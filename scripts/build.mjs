@@ -56,6 +56,11 @@ const read = (f) => appliquerAdmin(f, lireBrut(f));
 const site = read('site.json');
 const SRC = read('sources.json');
 const ASTUCES = read('astuces.json');
+// V200 : corrections argent ciblées, références internes.
+Object.assign(SRC, {"v200-powerpyx": {"n": "PowerPyx", "u": "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"}, "v200-gtabase": {"n": "GTABase", "u": "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"}, "v200-pcgamer": {"n": "PC Gamer", "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"}, "v200-gamesradar": {"n": "GamesRadar+", "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"}});
+const PATCH_ARGENT_V200 = {"garder-son-argent": {"titre": "Comment protéger son argent dans GTA 6 ?", "reponse": "Distingue tes espèces, ton compte BuckMe et ton épargne familiale. Le compte courant ne garantit pas une protection intégrale.", "etapes": ["Consulte tes soldes dans BuckMe.", "Dépose tes espèces lorsque cela est utile.", "Avant la fin du chapitre 1, vérifie les conditions de conservation de tes économies."], "asavoir": "Ne confonds pas le compte courant et l’épargne familiale. Évite de farmer inutilement avant la fin du chapitre 1."}, "code-argent": {"titre": "Code argent GTA 6 : combinaison et conditions", "reponse": "La combinaison rapportée pour obtenir 250 000 $ est ↑ → ↓ ← ↑ ← ↓ →. Les conditions exactes de déblocage restent à vérifier.", "etapes": ["Sauvegarde ta partie avant toute tentative.", "Vérifie si le code est disponible dans ta partie.", "Saisis la combinaison avec la croix directionnelle."], "asavoir": "Les codes peuvent désactiver les trophées et la sauvegarde. Ne compte pas sur cet argent pour ta progression.", "statut": "a-verifier"}, "argent-debut": {"titre": "GTA 6 : gagner de l’argent dès le début du jeu", "reponse": "Au chapitre 1, privilégie la progression de l’histoire. Les opérations de gangs et les plongées sont des activités complémentaires. Au chapitre 2, la vente de véhicules à Moses devient intéressante.", "asavoir": "Une partie des économies peut être perdue à la fin du chapitre 1. Les gains des activités varient.", "sources": ["v200-powerpyx", "v200-pcgamer", "v200-gamesradar"]}, "plongees-kenton": {"titre": "Trésors sous-marins GTA 6 : plongées de Kenton", "reponse": "Après Island Dreams, retrouve Kenton dans les Keys pour les plongées au trésor. Les récompenses varient selon les objets récupérés.", "asavoir": "Aucun rendement fixe par plongée ou par heure n’est garanti."}, "vendre-voitures-moses": {"titre": "GTA 6 : où vendre ses voitures à Moses ?", "reponse": "Dès le chapitre 2, retrouve Moses à Watkins Auto Parts, à Port Gellhorn. Une voiture sans traceur rapporte souvent environ 1 000 $ ou davantage, selon le modèle et son état.", "etapes": ["Débloque Moses en avançant dans le chapitre 2.", "Vérifie que le véhicule est accepté et dépourvu de traceur.", "Livre-le au garage et attends que la vente suivante soit disponible."], "asavoir": "Le prix varie. Les demandes spécifiques peuvent être mieux rémunérées.", "sources": ["v200-powerpyx", "v200-pcgamer", "v200-gamesradar"], "voir": ["dossier:argent-rapide", "vendre-voitures-randy", "voiture-rare", "argent-debut"]}, "braquer-bijouteries": {"titre": "GTA 6 : gains des bijouteries et des banques", "reponse": "Les bijouteries deviennent intéressantes au chapitre 3. Les grandes banques se débloquent plus tard, vers la fin du chapitre 4. Le gain réel dépend du butin et de sa revente.", "asavoir": "Ne confonds pas la valeur du butin et l’argent disponible. Aucun gain fixe garanti.", "sources": ["v200-powerpyx", "v200-gtabase"]}, "caches-argent": {"reponse": "Explore les cachettes signalées sur la carte interactive. Les sommes récupérées varient selon le lieu.", "asavoir": "Les montants individuels ne sont pas suffisamment recoupés pour garantir une somme.", "etapes": ["Consulte les repères de la carte.", "Explore les lieux signalés et vérifie le butin disponible."]}, "fourgons-blindes": {"reponse": "Les fourgons blindés constituent une activité de gains variable. Consulte les missions disponibles auprès de Yasmani.", "asavoir": "Le coût éventuel d’un renseignement ne constitue pas une récompense.", "etapes": ["Vérifie les activités disponibles auprès de Yasmani.", "Consulte la valeur réelle du butin après revente."]}, "preteurs-sur-gages": {"reponse": "Les prêteurs sur gages peuvent fournir du butin, dont des billets marqués. Le gain réel dépend de la revente.", "asavoir": "Aucun montant garanti.", "etapes": ["Repère les commerces disponibles dans le jeu.", "Vérifie la nature du butin et son prix de revente."]}, "distributeurs": {"reponse": "Les distributeurs constituent une activité de gains variable. Distingue les activités ordinaires et les demandes de Yasmani.", "asavoir": "Le butin peut contenir des billets marqués. La somme disponible après revente varie.", "etapes": ["Consulte les activités disponibles dans ton chapitre.", "Vérifie la nature du butin et les conditions de revente."]}};
+for (const a of ASTUCES) if (Object.hasOwn(PATCH_ARGENT_V200,a.slug)) Object.assign(a,PATCH_ARGENT_V200[a.slug]);
+if (!ASTUCES.some(a=>a.slug === "vendre-voitures-randy")) ASTUCES.push({"slug": "vendre-voitures-randy", "cat": "argent", "icon": "car", "titre": "GTA 6 : où vendre les voitures à Randy ?", "court": "Vendre à Randy", "reponse": "Au chapitre 3, Randy devient un acheteur de véhicules haut de gamme à Vice City. Il accepte aussi des véhicules équipés de traceurs. Les demandes spécifiques peuvent rapporter davantage.", "etapes": ["Avance dans le chapitre 3 jusqu’au déblocage de Randy.", "Consulte sa liste de véhicules recherchés.", "Retrouve les véhicules signalés sur la carte et vérifie leur état avant la livraison."], "asavoir": "Les prix dépendent du modèle, de l’état et des éventuels bonus. Aucun prix fixe par véhicule n’est garanti.", "duree": 5, "niveau": "intermediaire", "statut": "a-verifier", "sources": ["v200-powerpyx", "v200-pcgamer", "v200-gamesradar"], "kw": ["randy", "voiture", "vendre", "vehicule", "wish list", "liste", "vice city", "argent"], "voir": ["vendre-voitures-moses", "dossier:argent-rapide", "voiture-rare"]});
 // V199 : enrichissement ciblé du guide des billets marqués.
 Object.assign(SRC, {"v199-pcgamer": {"n": "PC Gamer – receleurs et missions", "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"}, "v199-gtabase": {"n": "GTABase – receleurs et billets marqués", "u": "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy"}, "v199-gamesradar": {"n": "GamesRadar+ – emplacements et tarifs", "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"}});
 const billetsV199 = ASTUCES.find(a => a.slug === "billets-marques");
@@ -169,6 +174,8 @@ const CARTE = read('carte.json');
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
+const dossierArgentV200 = DOSSIERS.find(d => d.slug === "argent-rapide");
+if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner de l’argent rapidement dans GTA 6 ?", "seo": "GTA 6 : comment gagner de l’argent rapidement ?", "desc": "Les méthodes pour gagner de l’argent dans GTA 6 par chapitre : véhicules, trésors, bijouteries, banques et gestion des économies.", "reponse": "Avance dans l’histoire pour débloquer les activités les plus rentables. Dès le chapitre 2, les véhicules sans traceur intéressent Moses ; au chapitre 3, Randy et les bijouteries offrent de nouvelles possibilités. Les gains varient.", "sections": [{"titre": "Chapitre 1 : bien débuter", "icon": "bolt", "items": [{"t": "Progresser dans l’histoire", "d": "Évite d’accumuler inutilement des économies avant la fin du chapitre.", "lien": "astuces/argent-debut/"}, {"t": "Plongées au trésor", "d": "Découvre les épaves avec Kenton.", "lien": "astuces/plongees-kenton/"}, {"t": "Cachettes et opérations de gangs", "d": "Le butin varie selon le lieu.", "lien": "astuces/caches-argent/"}]}, {"titre": "Chapitre 2 : vendre des véhicules", "icon": "car", "items": [{"t": "Moses", "d": "Souvent environ 1 000 $ ou davantage selon le véhicule sans traceur.", "lien": "astuces/vendre-voitures-moses/"}, {"t": "Chasse", "d": "Les récompenses varient selon les animaux.", "lien": "astuces/chasse/"}]}, {"titre": "Chapitre 3 et après", "icon": "trophy", "items": [{"t": "Randy", "d": "Les véhicules recherchés peuvent être mieux rémunérés.", "lien": "astuces/vendre-voitures-randy/"}, {"t": "Bijouteries et grandes banques", "d": "Les grandes banques se débloquent vers la fin du chapitre 4.", "lien": "astuces/braquer-bijouteries/"}, {"t": "Receleurs", "d": "Compare les spécialités et la valeur réelle du butin.", "lien": "astuces/ou-vendre-butin/"}, {"t": "Distributeurs", "d": "Gains variables et billets marqués possibles.", "lien": "astuces/distributeurs/"}, {"t": "Fourgons blindés", "d": "Vérifie les activités proposées par Yasmani.", "lien": "astuces/fourgons-blindes/"}]}, {"titre": "Protéger ses économies", "icon": "shield", "items": [{"t": "Compte et épargne", "d": "Le compte courant ne garantit pas une protection intégrale.", "lien": "astuces/garder-son-argent/"}, {"t": "Billets marqués", "d": "Vérifie les conditions de revente selon ton chapitre.", "lien": "astuces/billets-marques/"}]}, {"titre": "Codes et glitchs", "icon": "code", "items": [{"t": "Code argent", "d": "Vérifie le déblocage et les effets sur la sauvegarde.", "lien": "astuces/code-argent/"}, {"t": "Glitchs", "d": "Vérifie la compatibilité avec la version actuelle du jeu.", "lien": "glitchs/"}]}], "liens": ["astuces/garder-son-argent/", "astuces/ou-vendre-butin/", "astuces/billets-marques/", "codes/"], "faq": [["Comment gagner de l’argent au début ?", "Privilégie la progression et les activités accessibles dans ton chapitre."], ["Où vendre les véhicules ?", "Moses dès le chapitre 2, Randy dès le chapitre 3."], ["Les gains sont-ils garantis ?", "Non, ils varient selon les objets, véhicules et conditions de jeu."], ["Le code argent permet-il de conserver ses gains ?", "Les codes peuvent empêcher la sauvegarde : ne compte pas sur eux pour ta progression."]], "sources": [["PowerPyx", "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"], ["GTABase", "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"], ["PC Gamer", "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"], ["GamesRadar+", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"]]});
 {
   const errs = [
     ...validate(read('schemas/accueil.schema.json'), ACCUEIL, 'accueil'),
@@ -525,7 +532,7 @@ function gCarte(g, R, grand = false) {
 // astuce → repères carte liés
 const astuceMap = {};
 for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= []).push(l.id);
-const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'cat=vehicules', 'stocker-vehicules': 'cat=vehicules' };
+const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=o-fence-007', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
 const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
@@ -609,6 +616,17 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
       const label = content.replace(/<[^>]*>/g, '').trim();
       return palette[label] ? `<dt class="veh-label--${palette[label]}">${content}</dt>` : whole;
     }));
+  }
+  // V200.1 : disposition mobile des actions et cartes Randy.
+  if (p === 'astuces/vendre-voitures-randy/') {
+    body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2004-gain{color:#39dca0;font-size:.9rem;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}.randy-v2004-unknown{color:inherit;font-size:.78rem;font-weight:500;opacity:.75}.randy-v2001 h2{margin:16px 0 10px}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.randy-v2001-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#39dca0;min-height:44px;padding:8px 12px;border:1px solid rgba(57,220,160,.38);border-radius:10px;background:rgba(57,220,160,.065);font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}.randy-v2001-links a[href*="/vehicules/"]{color:#83dce9;border-color:rgba(131,220,233,.35);background:rgba(131,220,233,.055)}.randy-v2001-links a:hover,.randy-v2001-links a:active{background:rgba(57,220,160,.15);border-color:currentColor}.randy-v2001-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.randy-v2001-links svg{width:16px;height:16px;flex-shrink:0}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
+    title = 'Randy GTA 6 : 15 voitures recherchées, prix et emplacements';
+    desc = 'Les 15 voitures recherchées par Randy dans GTA 6 : récompenses indicatives, photos, emplacements et liens vers les fiches véhicules.';
+  }
+  // V200 : ne pas afficher les références des guides argent.
+  if (p === 'dossiers/argent-rapide/' || ASTUCES.some(a => a.cat === 'argent' && p === `astuces/${a.slug}/`)) {
+    body = body.replace(/<details class="sources"[^>]*>[\s\S]*?<\/details>/g, '')
+      .replaceAll("Les chiffres de cette réponse viennent des guides cités et n'ont pas encore été vérifiés en jeu.", "Les chiffres sont indicatifs et n’ont pas encore été vérifiés en jeu.");
   }
   if (!noindex && Object.hasOwn(SEO_V198, p)) {
     ({ title, desc } = SEO_V198[p]);
@@ -1068,12 +1086,64 @@ function guideBilletsV199(R) {
   return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs rapportés par les guides, pas des montants garantis. Positions communautaires approximatives.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix signalé</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif signalé : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Les guides situent son obtention au chapitre 3, pendant la mission ${missionLien('Credit Check')}. Les conditions précises de revente restent à confirmer en jeu.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
+// V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
+function guideRandyV2001(R) {
+  const slugs = {'vehicle-request-002':'pegassi-tempesta','vehicle-request-006':'pegassi-vitello','vehicle-request-008':'ascot-paragon','vehicle-request-011':'pegassi-infernus','vehicle-request-012':'invetero-coquette-d10','vehicle-request-013':'granforma-zorrusso','vehicle-request-014':'bravado-banshee','vehicle-request-015':'piccia-furia','vehicle-request-016':'bravado-gauntlet-hellfire','vehicle-request-017':'benefactor-dubsta'};
+  const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
+  const demandes = OGM.lieux.filter(o => o.s === 'Véhicule à commander' && /\(demande de Randy\)$/i.test(o.n));
+  const randy = mapIndex['o-fence-009'] || Object.values(mapIndex).find(f => /^Randy$/i.test(f.properties.nom));
+  // V200.4 — Liste principale recoupée : PowerPyx et GTABase, 25–29 novembre 2026.
+  // Montants indicatifs avant bonus ; la Zorrusso et la Coquette sont des missions distinctes.
+  const liste = [
+    ['pegassi-tempesta','Pegassi Tempesta',16300,'Tallaloko', 'vehicle-request-002'],
+    ['pegassi-vitello','Pegassi Vitello',17150,'Waning Sands','vehicle-request-006'],
+    ['ascot-paragon','Ascot Paragon',14755,'Ambrosia','vehicle-request-008'],
+    ['pegassi-infernus',"Pegassi ’96 Infernus",15600,'Crosstown','vehicle-request-011'],
+    ['bravado-banshee','Bravado Banshee',3150,'Vice City','vehicle-request-014'],
+    ['piccia-furia','Piccia Furia',20200,'Vice City','vehicle-request-015'],
+    ['bravado-gauntlet-hellfire','Bravado Gauntlet Hellfire',9200,'Hamlet','vehicle-request-016'],
+    ['benefactor-dubsta','Benefactor Dubsta',5650,'Vice Beach','vehicle-request-017'],
+    ['buckingham-windsor-drop','Buckingham Windsor Drop',7100,'Bayside · concession'],
+    ['pegassi-toros','Pegassi Toros',13250,'Southside · concession'],
+    ['ocelot-jugular','Ocelot Jugular',9650,'Ocean Beach · circulation et parkings'],
+    ['buckingham-jubilee','Buckingham Jubilee',15650,'Bayside · concession'],
+    ['grotti-itali-rsx','Grotti Itali RSX',16600,'Bayside · concession'],
+    ['pfister-growler','Pfister Growler',12100,'Southside · Marlin Motors'],
+    ['gallivanter-baller-st-d','Gallivanter Baller ST-D',20200,'Rialto Islands · villas']
+  ];
+  const autres = [
+    ['granforma-zorrusso','Granforma Zorrusso',21250,'Vice Beach · mission de déblocage','vehicle-request-013'],
+    ['invetero-coquette-d10','Invetero Coquette D10',null,'Vice City · demande distincte','vehicle-request-012']
+  ];
+  const rendu = ([slug,nom,gain,zone,id]) => {
+    const o = id && demandes.find(x => x.id === id);
+    const v = catalogue.find(x => x.slug === slug);
+    const photo = v && vehImagePath(v);
+    const memePosition = f => o && f && f.properties.cat === 'vehicules' && f.geometry.coordinates[0] === o.x && f.geometry.coordinates[1] === o.y;
+    const ficheRepere = o && VEHICULES.find(x => x.slug === slug && x.ancre === id);
+    const repereFusionne = ficheRepere && mapIndex['v-' + slug];
+    const f = o ? (mapIndex['o-' + id] || Object.values(mapIndex).find(f => f.properties.nom === o.n && memePosition(f)) || (memePosition(repereFusionne) ? repereFusionne : null)) : null;
+    // Pour les nouvelles voitures, ne pas confondre un repère du catalogue avec le lieu décrit ci-dessus.
+    // V200.5 : les variantes du catalogue ont parfois un nom différent du modèle.
+    // Ne proposer que les repères explicitement associés au modèle, jamais une position inventée.
+    const candidats = !o ? (CAT_CARTE[slug] || []).map(k => mapIndex[k]).filter(f => f && f.properties.cat === 'vehicules' && !DOUBLONS.doublons[f.properties.id]) : [];
+    const exact = candidats.find(f => norm(f.properties.nom) === norm(nom));
+    const variantes = { 'ocelot-jugular': ['o-standout-vehicle-038'], 'buckingham-jubilee': ['o-standout-vehicle-201'], 'pfister-growler': ['o-standout-vehicle-141','o-standout-vehicle-230'] };
+    const variante = !exact && (variantes[slug] || []).map(k => candidats.find(f => f.properties.id === k)).find(Boolean);
+    const cataloguePoint = exact || variante;
+    const point = f || cataloguePoint;
+    const prix = gain === null ? 'Montant à confirmer' : `${gain.toLocaleString('fr-FR')} $`;
+    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small><span class="randy-v2004-gain${gain === null ? ' randy-v2004-unknown' : ''}">${gain === null ? esc(prix) : `≈ ${esc(prix)}`}</span><div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}"${cataloguePoint ? ' title="Autre position signalée pour ce modèle"' : ''}>${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>${variante ? '<small>Carte : variante du modèle, livraison non confirmée</small>' : cataloguePoint ? '<small>Carte : autre position signalée</small>' : ''}</div></article>`;
+  };
+  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
+}
+
 // ---------- FICHE ASTUCE ----------
 for (const a of ASTUCES) {
   const p = `astuces/${a.slug}/`, R = R_(p);
   const c = cat('astuces', a.cat);
   const mapIds = astuceMap[a.slug] || [];
-  const mapHref = a.slug === 'billets-marques' ? null : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
+  const mapHref = a.slug === 'billets-marques' ? null : ['vendre-voitures-moses','vendre-voitures-randy','plongees-kenton'].includes(a.slug) && ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head" data-reveal-group>
     <div class="fiche-ico">${icon(a.icon, 'ic-xl')}</div>
@@ -1085,7 +1155,7 @@ for (const a of ASTUCES) {
   <section class="answer" id="solution" aria-label="Réponse">
     <span class="answer-k">${icon('bolt')}Réponse</span>
     <p>${esc(a.reponse)}</p>
-    ${!['confirme', 'teste'].includes(a.statut) && /\d/.test(a.reponse) ? `<p class="muted small">${icon('info')}Les chiffres de cette réponse viennent des guides cités et n'ont pas encore été vérifiés en jeu.</p>` : ''}
+    ${!['confirme', 'teste'].includes(a.statut) && a.slug !== 'vendre-voitures-randy' && /\d/.test(a.reponse) ? `<p class="muted small">${icon('info')}Les chiffres de cette réponse viennent des guides cités et n'ont pas encore été vérifiés en jeu.</p>` : ''}
   </section>
   <div class="actions${a.slug === 'billets-marques' ? ' actions-billets-v1991' : ''}"${a.slug === 'billets-marques' ? ' style="display:flex;flex-wrap:wrap;gap:10px;align-items:stretch"' : ''}> 
     <a class="btn btn--primary" href="#etapes">${icon('list')}Voir les étapes</a>
@@ -1099,6 +1169,7 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
+  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
   ${listeRepères(a.slug, R)}
