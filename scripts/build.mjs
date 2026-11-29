@@ -619,9 +619,9 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
   }
   // V200.1 : disposition mobile des actions et cartes Randy.
   if (p === 'astuces/vendre-voitures-randy/') {
-    body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.randy-v2001-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#39dca0;min-height:44px;padding:8px 12px;border:1px solid rgba(57,220,160,.38);border-radius:10px;background:rgba(57,220,160,.065);font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}.randy-v2001-links a[href*="/vehicules/"]{color:#83dce9;border-color:rgba(131,220,233,.35);background:rgba(131,220,233,.055)}.randy-v2001-links a:hover,.randy-v2001-links a:active{background:rgba(57,220,160,.15);border-color:currentColor}.randy-v2001-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.randy-v2001-links svg{width:16px;height:16px;flex-shrink:0}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
-    title = 'Randy GTA 6 : véhicules recherchés et emplacements';
-    desc = 'Retrouve les véhicules recherchés par Randy dans GTA 6, leurs photos, les repères de la carte et les conditions de livraison.';
+    body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2004-gain{color:#39dca0;font-size:.9rem;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}.randy-v2004-unknown{color:inherit;font-size:.78rem;font-weight:500;opacity:.75}.randy-v2001 h2{margin:16px 0 10px}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.randy-v2001-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#39dca0;min-height:44px;padding:8px 12px;border:1px solid rgba(57,220,160,.38);border-radius:10px;background:rgba(57,220,160,.065);font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}.randy-v2001-links a[href*="/vehicules/"]{color:#83dce9;border-color:rgba(131,220,233,.35);background:rgba(131,220,233,.055)}.randy-v2001-links a:hover,.randy-v2001-links a:active{background:rgba(57,220,160,.15);border-color:currentColor}.randy-v2001-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.randy-v2001-links svg{width:16px;height:16px;flex-shrink:0}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
+    title = 'Randy GTA 6 : 15 voitures recherchées, prix et emplacements';
+    desc = 'Les 15 voitures recherchées par Randy dans GTA 6 : récompenses indicatives, photos, emplacements et liens vers les fiches véhicules.';
   }
   // V200 : ne pas afficher les références des guides argent.
   if (p === 'dossiers/argent-rapide/' || ASTUCES.some(a => a.cat === 'argent' && p === `astuces/${a.slug}/`)) {
@@ -1092,18 +1092,44 @@ function guideRandyV2001(R) {
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
   const demandes = OGM.lieux.filter(o => o.s === 'Véhicule à commander' && /\(demande de Randy\)$/i.test(o.n));
   const randy = mapIndex['o-fence-009'] || Object.values(mapIndex).find(f => /^Randy$/i.test(f.properties.nom));
-  const cartes = demandes.map(o => {
-    const nom = o.n.replace(/\s*\(demande de Randy\)$/i, '');
-    const v = catalogue.find(v => v.slug === slugs[o.id]);
+  // V200.4 — Liste principale recoupée : PowerPyx et GTABase, 25–29 novembre 2026.
+  // Montants indicatifs avant bonus ; la Zorrusso et la Coquette sont des missions distinctes.
+  const liste = [
+    ['pegassi-tempesta','Pegassi Tempesta',16300,'Tallaloko', 'vehicle-request-002'],
+    ['pegassi-vitello','Pegassi Vitello',17150,'Waning Sands','vehicle-request-006'],
+    ['ascot-paragon','Ascot Paragon',14755,'Ambrosia','vehicle-request-008'],
+    ['pegassi-infernus',"Pegassi ’96 Infernus",15600,'Crosstown','vehicle-request-011'],
+    ['bravado-banshee','Bravado Banshee',3150,'Vice City','vehicle-request-014'],
+    ['piccia-furia','Piccia Furia',20200,'Vice City','vehicle-request-015'],
+    ['bravado-gauntlet-hellfire','Bravado Gauntlet Hellfire',9200,'Hamlet','vehicle-request-016'],
+    ['benefactor-dubsta','Benefactor Dubsta',5650,'Vice Beach','vehicle-request-017'],
+    ['buckingham-windsor-drop','Buckingham Windsor Drop',7100,'Bayside · concession'],
+    ['pegassi-toros','Pegassi Toros',13250,'Southside · concession'],
+    ['ocelot-jugular','Ocelot Jugular',9650,'Ocean Beach · circulation et parkings'],
+    ['buckingham-jubilee','Buckingham Jubilee',15650,'Bayside · concession'],
+    ['grotti-itali-rsx','Grotti Itali RSX',16600,'Bayside · concession'],
+    ['pfister-growler','Pfister Growler',12100,'Southside · Marlin Motors'],
+    ['gallivanter-baller-st-d','Gallivanter Baller ST-D',20200,'Rialto Islands · villas']
+  ];
+  const autres = [
+    ['granforma-zorrusso','Granforma Zorrusso',21250,'Vice Beach · mission de déblocage','vehicle-request-013'],
+    ['invetero-coquette-d10','Invetero Coquette D10',null,'Vice City · demande distincte','vehicle-request-012']
+  ];
+  const rendu = ([slug,nom,gain,zone,id]) => {
+    const o = id && demandes.find(x => x.id === id);
+    const v = catalogue.find(x => x.slug === slug);
     const photo = v && vehImagePath(v);
-    // V200.2 : le repère OGM peut avoir été fusionné avec celui de la fiche.
-    const memePosition = f => f && f.properties.cat === 'vehicules' && f.geometry.coordinates[0] === o.x && f.geometry.coordinates[1] === o.y;
-    const ficheRepere = VEHICULES.find(v => v.slug === slugs[o.id] && v.ancre === o.id);
-    const repereFusionne = ficheRepere && mapIndex['v-' + ficheRepere.slug];
-    const f = mapIndex['o-' + o.id] || Object.values(mapIndex).find(f => f.properties.nom === o.n && memePosition(f)) || (memePosition(repereFusionne) ? repereFusionne : null);
-    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(o.a || 'Zone à préciser')} · Position signalée</small><div class="randy-v2001-links">${f ? `<a href="${R}carte/?focus=${encodeURIComponent(f.properties.id)}">${icon('pin')} Carte</a>` : '<small>Repère indisponible</small>'}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div></div></article>`;
-  }).join('');
-  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (${demandes.length} repères)</h2><p>Randy est signalé à Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Demandes recensées sur la carte du jeu : liste non exhaustive, positions à vérifier en jeu. Les récompenses varient selon le modèle et son état.</p><div class="randy-v2001-grid">${cartes}</div></section>`;
+    const memePosition = f => o && f && f.properties.cat === 'vehicules' && f.geometry.coordinates[0] === o.x && f.geometry.coordinates[1] === o.y;
+    const ficheRepere = o && VEHICULES.find(x => x.slug === slug && x.ancre === id);
+    const repereFusionne = ficheRepere && mapIndex['v-' + slug];
+    const f = o ? (mapIndex['o-' + id] || Object.values(mapIndex).find(f => f.properties.nom === o.n && memePosition(f)) || (memePosition(repereFusionne) ? repereFusionne : null)) : null;
+    // Pour les nouvelles voitures, ne pas confondre un repère du catalogue avec le lieu décrit ci-dessus.
+    const cataloguePoint = !o && (CAT_CARTE[slug] || []).map(k => mapIndex[k]).find(f => f && f.properties.cat === 'vehicules' && norm(f.properties.nom) === norm(nom));
+    const point = f || cataloguePoint;
+    const prix = gain === null ? 'Montant à confirmer' : `${gain.toLocaleString('fr-FR')} $`;
+    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small><span class="randy-v2004-gain${gain === null ? ' randy-v2004-unknown' : ''}">${gain === null ? esc(prix) : `≈ ${esc(prix)}`}</span><div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}"${cataloguePoint ? ' title="Autre position signalée pour ce modèle"' : ''}>${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>${cataloguePoint ? '<small>Carte : autre position signalée</small>' : ''}</div></article>`;
+  };
+  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
 }
 
 // ---------- FICHE ASTUCE ----------
