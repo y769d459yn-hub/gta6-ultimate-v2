@@ -1180,7 +1180,7 @@ function guideMosesV201(R) {
     ['western-nightblade','Western Nightblade',6400,'Final Chapter MC · Ambrosia','vehicle-request-005','']
   ];
   const mission = ['canis-crawler-82','Canis ’82 Crawler',null,'Ancien bâtiment Traders’ Union','vehicle-request-004','Mission principale : Daily Driver'];
-  const cadeau = ['emperor-sultan','Emperor Moses’ Sultan',null,'Petit garage près de Watkins Auto Parts',null,'Véhicule offert après les demandes · immatriculation potentiellement payante'];
+  const cadeau = ['emperor-sultan','Emperor Moses’ Sultan',null,'Petit garage près de Watkins Auto Parts','standout-vehicle-200','Véhicule offert après les demandes · immatriculation potentiellement payante'];
   const resoudre = (id) => {
     if (!id) return null;
     const original = OGM.lieux.find(x => x.id === id);
@@ -1199,8 +1199,9 @@ function guideMosesV201(R) {
     const v = catalogue.find(x => x.slug === slug);
     const photo = vehImagePath(v || { slug }); // V201.1 : images fournies pour les demandes sans fiche catalogue
     const point = resoudre(id);
+    const garageSecours = !point && id === 'standout-vehicle-200' ? garage : null;
     const fiche = v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : '';
-    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small>${gain === null ? '' : `<span class="randy-v2004-gain">≈ ${gain.toLocaleString('fr-FR')} $</span>`}${note ? `<small>${esc(note)}</small>` : ''}<div class="randy-v2001-links">${carte(point)}${fiche}</div>${!photo ? '<small>Photo non disponible</small>' : ''}${id && !point ? '<small>Repère indisponible</small>' : ''}</div></article>`;
+    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small>${gain === null ? '' : `<span class="randy-v2004-gain">≈ ${gain.toLocaleString('fr-FR')} $</span>`}${note ? `<small>${esc(note)}</small>` : ''}<div class="randy-v2001-links">${carte(point)}${carte(garageSecours, 'Carte · garage')}${fiche}</div>${!photo ? '<small>Photo non disponible</small>' : ''}${garageSecours ? '<small>Repère du garage de Moses, position du véhicule non disponible</small>' : id && !point ? '<small>Repère indisponible</small>' : ''}</div></article>`;
   };
   return `<section class="related randy-v2001" aria-labelledby="moses-v201-title"><p>Moses : Watkins Auto Parts, Port Gellhorn. ${garage ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(garage.properties.id)}">${icon('map')} Localiser Moses</a>` : ''}</p><p class="muted small">Gains indicatifs, hors bonus d’état. Les repères sont à vérifier en jeu. Les demandes peuvent apparaître dans un ordre différent selon la progression.</p><h2 class="h3" id="moses-v201-title">${icon('car')} Véhicules recherchés par Moses (6)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Mission de déblocage</h2><div class="randy-v2001-grid">${rendu(mission)}</div><h2 class="h3">Récompense finale</h2><div class="randy-v2001-grid">${rendu(cadeau)}</div>${garage ? `<p>La Sultan est à récupérer près du garage de Moses. <a href="${R}carte/?focus=${encodeURIComponent(garage.properties.id)}">Localiser le garage</a>.</p>` : ''}</section>`;
 }
