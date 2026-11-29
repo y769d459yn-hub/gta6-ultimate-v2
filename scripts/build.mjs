@@ -606,6 +606,21 @@ const SEO_V198 = {
     "desc": "Retrouvez la Sanchez dans GTA 6 : moto tout-terrain, variantes et 5 repères communautaires pour la localiser."
   }
 };
+// V202 : métadonnées ciblées sur trois fiches non traitées par la V198.
+const SEO_V202 = {
+  "vehicules/karin-contender/": {
+    "title": "Karin Contender GTA 6 : emplacement, photo et fiche",
+    "desc": "Où trouver le Karin Contender dans GTA 6 ? Consulte son repère communautaire, sa photo et les caractéristiques de ce SUV 4x4. Apparition à vérifier."
+  },
+  "vehicules/declasse-tulip-72/": {
+    "title": "Declasse Tulip ’72 GTA 6 : emplacement à Vice City",
+    "desc": "Retrouve la Declasse Tulip ’72 dans GTA 6 : repère signalé à Vice City, photo et fiche de cette muscle car inspirée de modèles américains de 1972."
+  },
+  "vehicules/shifter/": {
+    "title": "Shifter GTA 6 : emplacement à Key Lento et photo",
+    "desc": "Découvre le Shifter dans GTA 6, un fourgon inspiré du Ford Transit. Photo, caractéristiques et repère communautaire à Key Lento, à vérifier en jeu."
+  }
+};
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
   const vehSlug = /^vehicules\/([^/]+)\/$/.exec(p)?.[1];
@@ -660,6 +675,9 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
   }
   if (!noindex && Object.hasOwn(SEO_V198, p)) {
     ({ title, desc } = SEO_V198[p]);
+  }
+  if (!noindex && Object.hasOwn(SEO_V202, p)) {
+    ({ title, desc } = SEO_V202[p]);
   }
   if (v2 && cls !== 'home' && !styles.includes('pages.css')) styles = [...styles, 'pages.css'];
   if (v2 && cls !== 'home' && cls !== 'p-atlas' && !scripts.includes('pages.js')) scripts = [...scripts, 'pages.js'];
