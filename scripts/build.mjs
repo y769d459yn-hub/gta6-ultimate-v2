@@ -617,6 +617,12 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
       return palette[label] ? `<dt class="veh-label--${palette[label]}">${content}</dt>` : whole;
     }));
   }
+  // V200.1 : disposition mobile des actions et cartes Randy.
+  if (p === 'astuces/vendre-voitures-randy/') {
+    body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px 14px}.randy-v2001-links a{display:inline-flex;align-items:center;gap:4px;color:#39dca0;min-height:44px}.randy-v2001-links svg{width:16px;height:16px}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
+    title = 'Randy GTA 6 : véhicules recherchés et emplacements';
+    desc = 'Retrouve les véhicules recherchés par Randy dans GTA 6, leurs photos, les repères de la carte et les conditions de livraison.';
+  }
   // V200 : ne pas afficher les références des guides argent.
   if (p === 'dossiers/argent-rapide/' || ASTUCES.some(a => a.cat === 'argent' && p === `astuces/${a.slug}/`)) {
     body = body.replace(/<details class="sources"[^>]*>[\s\S]*?<\/details>/g, '')
@@ -1080,6 +1086,22 @@ function guideBilletsV199(R) {
   return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs rapportés par les guides, pas des montants garantis. Positions communautaires approximatives.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix signalé</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif signalé : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Les guides situent son obtention au chapitre 3, pendant la mission ${missionLien('Credit Check')}. Les conditions précises de revente restent à confirmer en jeu.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
+// V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
+function guideRandyV2001(R) {
+  const slugs = {'vehicle-request-002':'pegassi-tempesta','vehicle-request-006':'pegassi-vitello','vehicle-request-008':'ascot-paragon','vehicle-request-011':'pegassi-infernus','vehicle-request-012':'invetero-coquette-d10','vehicle-request-013':'granforma-zorrusso','vehicle-request-014':'bravado-banshee','vehicle-request-015':'piccia-furia','vehicle-request-016':'bravado-gauntlet-hellfire','vehicle-request-017':'benefactor-dubsta'};
+  const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
+  const demandes = OGM.lieux.filter(o => o.s === 'Véhicule à commander' && /\(demande de Randy\)$/i.test(o.n));
+  const randy = mapIndex['o-fence-009'] || Object.values(mapIndex).find(f => /^Randy$/i.test(f.properties.nom));
+  const cartes = demandes.map(o => {
+    const nom = o.n.replace(/\s*\(demande de Randy\)$/i, '');
+    const v = catalogue.find(v => v.slug === slugs[o.id]);
+    const photo = v && vehImagePath(v);
+    const f = mapIndex['o-' + o.id] || Object.values(mapIndex).find(f => f.properties.nom === o.n);
+    return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(o.a || 'Zone à préciser')} · Position signalée</small><div class="randy-v2001-links">${f ? `<a href="${R}carte/?focus=${encodeURIComponent(f.properties.id)}">${icon('pin')} Carte</a>` : '<small>Repère indisponible</small>'}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div></div></article>`;
+  }).join('');
+  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (${demandes.length} repères)</h2><p>Randy est signalé à Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Demandes recensées sur la carte du jeu : liste non exhaustive, positions à vérifier en jeu. Les récompenses varient selon le modèle et son état.</p><div class="randy-v2001-grid">${cartes}</div></section>`;
+}
+
 // ---------- FICHE ASTUCE ----------
 for (const a of ASTUCES) {
   const p = `astuces/${a.slug}/`, R = R_(p);
@@ -1097,7 +1119,7 @@ for (const a of ASTUCES) {
   <section class="answer" id="solution" aria-label="Réponse">
     <span class="answer-k">${icon('bolt')}Réponse</span>
     <p>${esc(a.reponse)}</p>
-    ${!['confirme', 'teste'].includes(a.statut) && /\d/.test(a.reponse) ? `<p class="muted small">${icon('info')}Les chiffres de cette réponse viennent des guides cités et n'ont pas encore été vérifiés en jeu.</p>` : ''}
+    ${!['confirme', 'teste'].includes(a.statut) && a.slug !== 'vendre-voitures-randy' && /\d/.test(a.reponse) ? `<p class="muted small">${icon('info')}Les chiffres de cette réponse viennent des guides cités et n'ont pas encore été vérifiés en jeu.</p>` : ''}
   </section>
   <div class="actions${a.slug === 'billets-marques' ? ' actions-billets-v1991' : ''}"${a.slug === 'billets-marques' ? ' style="display:flex;flex-wrap:wrap;gap:10px;align-items:stretch"' : ''}> 
     <a class="btn btn--primary" href="#etapes">${icon('list')}Voir les étapes</a>
@@ -1111,6 +1133,7 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
+  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
   ${listeRepères(a.slug, R)}
