@@ -1128,7 +1128,7 @@ function guideRandyV2001(R) {
     // Ne proposer que les repères explicitement associés au modèle, jamais une position inventée.
     const candidats = !o ? (CAT_CARTE[slug] || []).map(k => mapIndex[k]).filter(f => f && f.properties.cat === 'vehicules' && !DOUBLONS.doublons[f.properties.id]) : [];
     const exact = candidats.find(f => norm(f.properties.nom) === norm(nom));
-    const variantes = { 'buckingham-jubilee': ['o-standout-vehicle-201'], 'pfister-growler': ['o-standout-vehicle-141','o-standout-vehicle-230'] };
+    const variantes = { 'ocelot-jugular': ['o-standout-vehicle-038'], 'buckingham-jubilee': ['o-standout-vehicle-201'], 'pfister-growler': ['o-standout-vehicle-141','o-standout-vehicle-230'] };
     const variante = !exact && (variantes[slug] || []).map(k => candidats.find(f => f.properties.id === k)).find(Boolean);
     const cataloguePoint = exact || variante;
     const point = f || cataloguePoint;
