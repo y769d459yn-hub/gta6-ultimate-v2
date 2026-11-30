@@ -27,32 +27,6 @@
   const KEY_T = 'lg:carte-trouves';
   let trouves = new Set(); try { trouves = new Set(JSON.parse(store.get(KEY_T) || '[]')); } catch (e) { /* */ }
   const saveT = () => store.set(KEY_T, JSON.stringify([...trouves]));
-  // Diagnostic temporaire, accessible uniquement sur une prévisualisation Netlify.
-  if (/^deploy-preview-\d+--gta6-ultimate-v2\.netlify\.app$/.test(location.hostname) && params.get('diagnostic') === '1') {
-    let events = 0;
-    const diag = document.createElement('aside');
-    diag.style.cssText = 'position:fixed;top:calc(85px + env(safe-area-inset-top, 0px));left:8px;right:8px;max-width:350px;z-index:2147483100;background:#15101f;color:white;border:1px solid #55dce4;border-radius:10px;padding:10px;font:12px/1.4 system-ui;box-sizing:border-box';
-    const info = document.createElement('div');
-    const reset = document.createElement('button'); reset.type = 'button'; reset.textContent = 'Réinitialiser le test';
-    const close = document.createElement('button'); close.type = 'button'; close.textContent = 'Fermer';
-    for (const b of [reset, close]) b.style.cssText = 'margin:6px 8px 0 0;padding:8px;background:#33233e;color:white;border:1px solid #777;border-radius:6px';
-    function refreshDiag() {
-      const cfg = window.LG_SB;
-      const ref = cfg && cfg.url ? cfg.url.replace(/^https:\/\//, '').split('.')[0] : '';
-      const session = ref && store.get('sb-' + ref + '-auth-token');
-      const last = Number(store.get('lg:invite-v2-last')) || 0;
-      const delay = Math.max(0, Math.ceil((last + 72 * 3600000 - Date.now()) / 60000));
-      info.textContent = 'Diagnostic V5 | Carte V5 | Compte ' + (document.documentElement.dataset.inviteCompte || 'V5 non détectée') + ' | Config : ' + (cfg && cfg.url && cfg.cle ? 'OK' : 'absente') + ' | Session : ' + (session ? 'présente' : 'absente') + ' | Événements carte : ' + events + ' | Compteur : ' + (store.get('lg:invite-v2-count') || '0') + '/2 | Délai restant : ' + delay + ' min | Invitation : ' + (document.querySelector('[data-player-invite]') ? 'visible' : 'absente') + ' | Repères : ' + trouves.size;
-    }
-    reset.addEventListener('click', () => { try { localStorage.removeItem('lg:invite-v2-count'); localStorage.removeItem('lg:invite-v2-last'); } catch (_) {} document.querySelector('[data-player-invite]')?.remove(); events = 0; refreshDiag(); });
-    diag.append(info, reset, close); document.body.append(diag);
-    const interval = setInterval(refreshDiag, 500);
-    const eventDiag = () => { events++; refreshDiag(); };
-    document.addEventListener('lg:carte-sauvegarde', eventDiag);
-    close.addEventListener('click', () => { clearInterval(interval); document.removeEventListener('lg:carte-sauvegarde', eventDiag); diag.remove(); });
-    refreshDiag();
-  }
-
   let dernier = null; // dernière action « trouvé », pour pouvoir l'annuler
   // clics sur les recherches populaires : comptés sur cet appareil (et en compteur anonyme s'il est actif), jamais affichés comme des statistiques
   const KEY_POP = 'lg:carte-pop', KEY_POPR = 'lg:carte-pop-replie';
