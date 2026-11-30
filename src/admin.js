@@ -92,17 +92,17 @@
     <p class="muted small">Visites du site : GoatCounter${GC ? ` (<a href="https://${GC}.goatcounter.com/" target="_blank" rel="noopener">tableau de bord</a>)` : ''}. Recherches Google : Google Search Console.</p>`;
     const bloc = document.createElement('section');
     bloc.className = 'adm-card';
-    bloc.innerHTML = '<h2 class="h3">Invitations à créer un compte (30 j)</h2><div data-invite-stats aria-live="polite">Chargement…</div><p class="muted small">Clics sur les invitations, pas inscriptions attribuées. Les tests sont inclus.</p>';
+    bloc.innerHTML = '<h2 class="h3">Invitations à créer un compte (depuis le début)</h2><div data-invite-stats aria-live="polite">Chargement…</div><p class="muted small">Clics sur les invitations, pas inscriptions attribuées. Les tests sont inclus.</p>';
     $('[data-conversion-stats]', v).closest('section').after(bloc);
     (async () => {
       const cible = $('[data-invite-stats]', bloc);
       try {
-        const {data, error} = await sb.rpc('invitation_admin_stats');
+        const {data, error} = await sb.rpc('admin_invitations_stats');
         if (error || !Array.isArray(data)) throw new Error();
         const noms = {favoris:'Favoris', missions:'Missions', carte:'Carte interactive', astuces:'Astuces', autre:'Autre'};
         const lignes = Object.entries(noms).map(([k,t]) => {
           const r = data.find(x => x.source === k) || {};
-          return [t, Number(r.vues || 0), Number(r.clics || 0)];
+          return [t, Number(r.affichages || 0), Number(r.clics || 0)];
         });
         const vues = lignes.reduce((n,r)=>n+r[1],0), clics = lignes.reduce((n,r)=>n+r[2],0);
         const taux = (v,c) => v ? (100*c/v).toLocaleString('fr-FR',{maximumFractionDigits:1})+' %' : '—';
