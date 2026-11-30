@@ -6,6 +6,7 @@
   'use strict';
   // les autres scripts (administration) attendent cette promesse : { sb, user } ou null sans compte
   let pret; window.LG_COMPTE = new Promise((ok) => { pret = ok; });
+  if (/^deploy-preview-\d+--gta6-ultimate-v2\.netlify\.app$/.test(location.hostname)) document.documentElement.dataset.inviteCompte = 'V5';
   const CFG = window.LG_SB; if (!CFG || !CFG.url || !CFG.cle) return pret(null);
   const ROOT = document.body.dataset.root || './';
   const REF = CFG.url.replace(/^https:\/\//, '').split('.')[0];
