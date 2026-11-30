@@ -2265,8 +2265,8 @@ for (const a of ACTUS) {
 {
   const p = 'compte/', R = R_(p);
   const body = `<section class="wrap section" data-account data-total="${ASTUCES.length}">
-  <h1 class="h1">Mon espace</h1>
-  <p class="lead">Ton compte, tes favoris et ta progression.</p>
+  <h1 class="h1">Mon aventure GTA 6</h1>
+  <p class="lead">Retrouve tes favoris et suis ta progression.</p>
   <div class="auth" data-auth>
     <div data-auth-off>
       <div class="auth-tabs" role="tablist"><button type="button" role="tab" data-auth-tab="connexion" aria-selected="true">Se connecter</button><button type="button" role="tab" data-auth-tab="inscription" aria-selected="false">Créer un compte</button></div>
@@ -2292,31 +2292,59 @@ for (const a of ACTUS) {
       </form>
     </div>
     <div data-auth-on hidden>
-      <div class="auth-me"><span class="tile-ico">${icon('user')}</span><div><small>Connecté avec</small><b data-auth-email></b><span class="auth-sync" data-auth-sync>Synchronisation…</span></div></div>
+      <div class="auth-me"><span class="tile-ico">${icon('user')}</span><div><b>Mon espace joueur</b><span class="auth-sync" data-auth-sync>Synchronisation…</span></div></div>
       <form class="auth-form" data-auth-new data-form="nouveau" hidden><label>Nouveau mot de passe<input type="password" name="mdp" autocomplete="new-password" minlength="8" required></label><button class="btn btn--primary" type="submit">${icon('check')}Enregistrer</button></form>
+      <details class="acc-settings"><summary>Paramètres du compte</summary><p class="muted small">Connecté avec <b data-auth-email></b></p>
       <a class="btn btn--primary auth-admin" href="${R}admin/" data-auth-admin hidden>${icon('shield')}Administration</a>
       <div class="auth-actions"><button class="btn" type="button" data-auth-out>${icon('arrow-left')}Me déconnecter</button><button class="btn btn--ghost auth-del" type="button" data-auth-del>${icon('x')}Supprimer mon compte</button></div>
+      </details>
     </div>
     <p class="auth-msg" data-auth-msg role="status" aria-live="polite" hidden></p>
   </div>
   <div class="acc-grid">
-    <a class="acc-card" href="${R}favoris/" style="--c:#ff2d87"><span class="tile-ico">${icon('heart')}</span><b>Mes favoris</b><span class="acc-big" data-acc-favs>0</span><small>enregistrés</small></a>
-    <div class="acc-card" style="--c:#3ddc84"><span class="tile-ico">${icon('trophy')}</span><b>Ma progression</b><div class="ring" data-ring style="--p:0"><span data-acc-done>0</span><small>/ ${ASTUCES.length}</small></div><small>astuces marquées « fait »</small><button class="link-btn" type="button" data-reset-done>Remettre à zéro</button></div>
     <div class="acc-card" style="--c:#ffd23f"><span class="tile-ico">${icon('flag')}</span><b>Missions terminées</b><div class="ring" data-ring-mis style="--p:0"><span data-acc-mis>0</span><small>/ ${MISSIONS.missions.length}</small></div><a class="link-btn" href="${R}missions/">Voir les missions</a></div>
     <div class="acc-card" style="--c:#ff2bd6"><span class="tile-ico">${icon('badge')}</span><b>Objets trouvés</b><div class="ring" data-ring-obj style="--p:0"><span data-acc-obj>0</span><small>/ ${COLL.reduce((n, t) => n + t.items.length, 0)}</small></div><a class="link-btn" href="${R}collection/">Voir les objets</a></div>
-    <div class="acc-card acc-card--prefs" style="--c:#9b6bff"><span class="tile-ico">${icon('sliders')}</span><b>Mes préférences</b>
+    <a class="acc-card" href="${R}favoris/" style="--c:#ff2d87"><span class="tile-ico">${icon('heart')}</span><b>Mes favoris</b><span class="acc-big" data-acc-favs>0</span><small>Voir mes favoris →</small></a>
+    <div class="acc-card" style="--c:#3ddc84"><span class="tile-ico">${icon('trophy')}</span><b>Astuces réalisées</b><div class="ring" data-ring style="--p:0"><span data-acc-done>0</span><small>/ ${ASTUCES.length}</small></div><small>astuces marquées « fait »</small><a class="link-btn" href="${R}astuces/">Voir les astuces</a></div>
+    </div>
+  <section class="acc-sec acc-next"><h2 class="h3">Continuer mon aventure</h2><a class="btn" href="${R}carte/">${icon('map')}Explorer Leonida</a><a class="btn" href="${R}missions/">${icon('flag')}Avancer dans les missions</a></section>
+  <details class="acc-card acc-card--prefs" style="--c:#9b6bff"><span class="tile-ico">${icon('sliders')}</span><summary>Mes préférences</summary>
       <p class="sheet-l">Animations</p><div class="chips" data-pref="motion"><button class="chip" data-value="on" aria-pressed="false">Oui</button><button class="chip" data-value="off" aria-pressed="false">Réduites</button></div>
       <p class="sheet-l">Résumés des missions (spoilers)</p><div class="chips" data-pref="spoil"><button class="chip" data-value="" aria-pressed="false">Afficher</button><button class="chip" data-value="off" aria-pressed="false">Masquer</button></div>
       <p class="sheet-l">Taille du texte</p><div class="chips" data-pref="size"><button class="chip" data-value="" aria-pressed="false">Normale</button><button class="chip" data-value="l" aria-pressed="false">Grande</button></div>
-    </div>
-  </div>
+    </details>
   <section class="acc-sec" data-recents-box hidden><h2 class="h3">${icon('clock')}Consultés récemment</h2><ul class="acc-recents" data-recents></ul><button class="link-btn" type="button" data-recents-clear>Effacer cet historique</button></section>
-  <section class="acc-sec"><h2 class="h3">${icon('shield')}Mes données</h2>
-    <p class="muted small">Sans compte, tes favoris, ta progression et cet historique restent uniquement sur cet appareil. Tu peux les télécharger, les remettre sur un autre appareil avec « Importer un fichier », ou les effacer à tout moment.</p>
-    <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div>
-  </section>
+  <details class="acc-sec acc-settings"><summary>Mes données</summary>
+    <p class="muted small">Tu peux télécharger tes données locales, les importer sur un autre appareil ou les effacer. Avec un compte, tes favoris et ta progression sont synchronisés selon l’état affiché plus haut.</p>
+    <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div><div class="acc-reset"><button class="link-btn" type="button" data-reset-done>Remettre les astuces à zéro</button></div>
+  </details>
   <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => i.f.properties.id)) })}</script>
-</section>`;
+</section>
+<style>
+.p-account [data-account] .acc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.p-account [data-account] .acc-card{min-width:0;min-height:0;padding:14px;gap:8px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.p-account [data-account] .acc-card .tile-ico{width:40px;height:40px;min-height:40px;margin:0}
+.p-account [data-account] .acc-card .ring{width:86px;height:86px;min-width:86px;min-height:86px;margin:4px 0;font-size:1.15rem}
+.p-account [data-account] .acc-card .ring span{font-size:1.35rem}.p-account [data-account] .acc-card .ring small{font-size:.75rem}
+.p-account [data-account] .acc-card .acc-big{font-size:2rem}.p-account [data-account] .acc-card b{font-size:1rem;overflow-wrap:anywhere}
+.p-account [data-account] .acc-card .link-btn{white-space:normal;text-align:left;min-height:44px}
+.p-account [data-account] .acc-card--prefs{grid-column:1/-1;display:block}.p-account [data-account] .acc-card--prefs>summary,.p-account .acc-settings>summary{cursor:pointer;padding:12px 0;font-weight:700;min-height:44px}
+.p-account [data-account] .acc-card--prefs:not([open])> :not(summary){display:none}.p-account [data-account] .acc-card--prefs[open] .tile-ico{display:none}
+.p-account .auth-me{gap:10px;flex-wrap:wrap}.p-account .auth-me>div{min-width:0;overflow-wrap:anywhere}.p-account .auth-actions{margin-top:10px}.p-account .auth-actions .btn{white-space:normal;min-height:44px}
+@media(min-width:850px){.p-account [data-account] .acc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:340px){.p-account [data-account] .acc-grid{grid-template-columns:1fr}}
+
+.p-account [data-account] .acc-card{padding:12px;gap:5px}
+.p-account [data-account] .acc-card .tile-ico{width:32px;height:32px;min-height:32px}
+.p-account [data-account] .acc-card .ring{position:relative;display:flex;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:4px;width:100%;height:auto;min-width:0;min-height:0;margin:0;padding:0 0 12px;border:0;border-radius:0;background:none;box-shadow:none;color:var(--c);isolation:isolate}
+.p-account [data-account] .acc-card .ring::before{content:none;display:none}
+.p-account [data-account] .acc-card .ring::after{content:"";position:absolute;inset:auto 0 0;height:5px;width:100%;border-radius:8px;background:linear-gradient(to right,var(--c) 0%,var(--c) clamp(0%,calc(var(--p,0)*1%),100%),#302c3b clamp(0%,calc(var(--p,0)*1%),100%),#302c3b 100%);z-index:0}
+.p-account [data-account] .acc-card .ring span,.p-account [data-account] .acc-card .acc-big{font-size:1.5rem;line-height:1.2}
+.p-account [data-account] .acc-card .ring small{font-size:.8rem}
+.p-account [data-account] .acc-card .link-btn{min-height:44px;display:flex;align-items:center;margin-top:auto;font-size:.85rem}
+.p-account [data-account] .acc-next{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.p-account [data-account] .acc-next h2{width:100%;margin:0}.p-account [data-account] .acc-next .btn{flex:1 1 145px;min-height:44px;white-space:normal}
+.p-account [data-account] .acc-card--prefs{margin:12px 0}.p-account [data-account] .acc-reset{margin-top:12px}.p-account [data-account] .acc-reset .link-btn{min-height:44px}
+</style>`;
   emit(p, layout({ p, title: `Mon compte | ${M}`, desc: 'Accédez à vos favoris et préférences.', body, noindex: true, cls: 'p-account' }));
 }
 
