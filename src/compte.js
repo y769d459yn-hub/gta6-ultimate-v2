@@ -47,6 +47,20 @@
       box.append(link);
       box.querySelector('button').addEventListener('click', () => box.remove());
       document.body.append(box);
+      // Mesure facultative : aucune donnée de compte ni adresse IP envoyée par le navigateur.
+      try {
+        const invitation_id = crypto.randomUUID();
+        const source = ({favs:'favoris', done:'astuces', missions:'missions', trouves:'carte'})[categorie] || 'autre';
+        const envoyer = evenement => fetch('/.netlify/functions/invitation-stats', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({invitation_id, evenement, source}), keepalive:true, credentials:'omit'
+        }).catch(() => {});
+        envoyer('invitation_vue');
+        link.addEventListener('click', () => {
+          // Le serveur doit accepter le clic même si la vue arrive après lui.
+          envoyer('invitation_clic');
+        }, {once:true});
+      } catch (_) { /* Les statistiques ne doivent jamais bloquer le joueur. */ }
       ls.set(timeKey, String(Date.now()));
       ls.set(countKey, '0');
     }
