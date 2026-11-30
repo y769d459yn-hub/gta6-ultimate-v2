@@ -732,3 +732,15 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 .so-plus { height: 40px; padding: 0 14px; border-radius: 999px; background: none; border: 1.5px dashed var(--line2); color: var(--tx2, var(--muted)); font-weight: 700; font-size: .88rem; cursor: pointer; }
 .so-empty-a { justify-content: center; margin: 4px 0 6px; }
 .code-var + .code-var { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+
+/* Liens Instagram discrets, sans script externe. */
+.ibtn--instagram { color: #e879b9; }
+.ibtn--instagram .ic { width: 19px; height: 19px; }
+.foot-instagram { display: inline-flex; align-items: center; gap: 5px; }
+.foot-instagram .ic { width: 16px; height: 16px; color: #e879b9; }
+@media (max-width: 559px) {
+  .top-actions:has(.ibtn--instagram) { gap: 4px; }
+  .top-actions:has(.ibtn--instagram) .ibtn { width: 34px; height: 38px; }
+  .top:has(.ibtn--instagram) { gap: 6px; padding-inline: 10px; }
+  .top:has(.ibtn--instagram) .search-trigger { padding-inline: 6px; }
+}
