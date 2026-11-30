@@ -14,6 +14,49 @@
   const UID = 'lg:sb-uid';
   const page = document.querySelector('[data-auth]');
   const ls = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* */ } }, del: (k) => { try { localStorage.removeItem(k); } catch (e) { /* */ } } };
+  // Invitation facultative : les sauvegardes restent locales sans compte.
+  if (!page && !ls.get(SESSION)) {
+    // V2 : observe les actions utilisateur après les gestionnaires existants,
+    // sans remplacer Storage.prototype pour les visiteurs anonymes.
+    const countKey = 'lg:invite-v2-count', timeKey = 'lg:invite-v2-last';
+    const size = (v) => { try { const a = JSON.parse(v || '[]'); return Array.isArray(a) ? a.length : 0; } catch (_) { return 0; } };
+    const snapshot = () => Object.values(CLES).map(k => size(ls.get(k)));
+    const eligible = () => !ls.get(SESSION) && Date.now() - (Number(ls.get(timeKey)) || 0) >= 72 * 3600000;
+    let pending = false;
+    function showInvite() {
+      if (!eligible() || document.querySelector('[data-player-invite]')) return;
+      const box = document.createElement('aside');
+      box.dataset.playerInvite = '1';
+      box.setAttribute('aria-label', 'Sauvegarder ta progression');
+      box.setAttribute('aria-live', 'polite');
+      box.style.cssText = 'position:fixed;z-index:2147483000;bottom:calc(115px + env(safe-area-inset-bottom, 0px));right:12px;left:12px;max-width:360px;margin-left:auto;padding:12px;border:1px solid #77405e;border-radius:14px;background:#191223;color:#fff;box-shadow:0 6px 24px #0008;font:inherit;box-sizing:border-box';
+      box.innerHTML = '<div style="display:flex;align-items:flex-start;gap:8px"><div style="flex:1"><strong>Conserve ta progression</strong><div style="font-size:13px;color:#d5c9df;margin-top:4px">Retrouve tes découvertes sur tous tes appareils.</div></div><button type="button" aria-label="Fermer l’invitation" style="background:transparent;color:inherit;border:0;font-size:24px;min-width:44px;min-height:44px;cursor:pointer">×</button></div>';
+      const link = document.createElement('a');
+      link.href = ROOT + 'compte/?vue=inscription';
+      link.textContent = 'Créer mon compte gratuit';
+      link.style.cssText = 'display:flex;align-items:center;justify-content:center;min-height:44px;background:#a91d78;color:white;border-radius:9px;margin-top:8px;text-decoration:none;font-weight:700';
+      box.append(link);
+      box.querySelector('button').addEventListener('click', () => box.remove());
+      document.body.append(box);
+      ls.set(timeKey, String(Date.now()));
+      ls.set(countKey, '0');
+    }
+    document.addEventListener('click', () => {
+      if (!eligible()) return;
+      const before = snapshot();
+      // Les boutons favoris, missions, astuces et carte écrivent de façon synchrone.
+      // Un timer laisse tous leurs gestionnaires terminer avant la comparaison.
+      setTimeout(() => {
+        if (!eligible() || !snapshot().some((n, i) => n > before[i])) return;
+        const n = Math.min(2, (Number(ls.get(countKey)) || 0) + 1);
+        ls.set(countKey, String(n));
+        if (n >= 2 && !pending) {
+          pending = true;
+          setTimeout(() => { pending = false; showInvite(); }, 300);
+        }
+      }, 0);
+    }, true);
+  }
   if (!page && !ls.get(SESSION)) return pret(null); // pas de compte sur cet appareil : rien à faire
 
   const $ = (s, c = document) => c.querySelector(s);
