@@ -84,11 +84,26 @@
       ${[['Comptes', s.comptes, 'user'], ['Nouveaux (7 j)', s.nouveaux_7j, 'plus'], ['Nouveaux (30 j)', s.nouveaux_30j, 'star'], ['Actifs (7 j)', s.actifs_7j, 'bolt'], ['E-mails confirmés', s.confirmes, 'check'], ['Favoris enregistrés', s.favoris, 'heart']]
         .map(([t, n, i]) => `<div class="adm-num">${ic(i)}<b>${n}</b><small>${t}</small></div>`).join('')}
     </div>
+    <section class="adm-card"><h2 class="h3">Inscriptions et connexions</h2><div data-conversion-stats aria-live="polite">Chargement…</div><p class="muted small">Google et e-mail : méthode initiale de création du compte. Les comptes de test sont inclus.</p></section>
     ${top(`${ic('heart')}Les plus ajoutés en favoris`, s.top_favs, (x) => `<a href="${ROOT}${esc(x.u || '')}">${esc(x.t || x.id)}</a> <small class="muted">${TYPES[x.type] || esc(x.type || '')}</small>`)}
     ${top(`${ic('flag')}Missions les plus terminées`, s.top_missions, (x) => esc(titre('missions', x.id)))}
     ${top(`${ic('check')}Astuces les plus marquées « faites »`, s.top_faites, (x) => esc(titre('astuces', x.id)))}
     ${GC ? `<section class="adm-card"><h2 class="h3">${ic('search')}Recherches sans résultat</h2><p class="muted small">Ce que les visiteurs cherchent sur le site sans rien trouver : ce sont les contenus qui manquent. Compté de façon anonyme, sans cookie, par GoatCounter (ainsi que les combinaisons de codes copiées).</p><p><a class="btn-s" href="https://${GC}.goatcounter.com/?filter=recherche-sans-resultat" target="_blank" rel="noopener">${ic('arrow-right')}<span>Voir les recherches sans résultat</span></a> <a class="btn-s btn-s--ghost" href="https://${GC}.goatcounter.com/?filter=code-copie" target="_blank" rel="noopener"><span>Codes copiés</span></a></p></section>` : ''}
     <p class="muted small">Visites du site : GoatCounter${GC ? ` (<a href="https://${GC}.goatcounter.com/" target="_blank" rel="noopener">tableau de bord</a>)` : ''}. Recherches Google : Google Search Console.</p>`;
+    const cible = $('[data-conversion-stats]', v);
+    try {
+      const { data: c, error: err } = await sb.rpc('conversion_admin_stats');
+      if (!cible.isConnected) return;
+      if (err || !c) throw new Error('Statistiques indisponibles');
+      const chiffre = n => typeof n === 'number' && Number.isFinite(n) && n >= 0 ? n.toLocaleString('fr-FR') : '—';
+      cible.innerHTML = '<div class="adm-nums">' + [
+        ['Inscriptions (24 h)', c.inscriptions_24h],
+        ['Inscriptions (7 j)', c.inscriptions_7j],
+        ['Inscriptions (30 j)', c.inscriptions_30j],
+        ['Google', c.google], ['E-mail', c.email],
+        ['Connectés (30 j)', c.actifs_30j]
+      ].map(([t,n]) => '<div class="adm-num"><b>'+chiffre(n)+'</b><small>'+t+'</small></div>').join('') + '</div>';
+    } catch (e) { cible.textContent = 'Nouvelles statistiques indisponibles.'; }
   }
 
   // ---------- comptes ----------
