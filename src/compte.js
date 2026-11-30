@@ -172,17 +172,45 @@
       const { error } = await sb.auth.signInWithPassword({ email: f.email.value.trim(), password: f.mdp.value });
       occupe(f, false); if (error) msg(FR(error)); else f.reset();
     });
+    // Inscription compacte : amélioration progressive du formulaire existant.
+    const inscription = $('[data-form=inscription]', page);
+    const confirmation = inscription.querySelector('input[name="mdp2"]');
+    const mdp = inscription.querySelector('input[name="mdp"]');
+    if (mdp) {
+      const bouton = document.createElement('button');
+      bouton.type = 'button'; bouton.className = 'btn btn--ghost';
+      bouton.textContent = 'Afficher le mot de passe';
+      bouton.setAttribute('aria-pressed', 'false');
+      bouton.style.cssText = 'min-height:44px;align-self:flex-end;font-size:13px';
+      const masquer = () => { mdp.type = 'password'; bouton.textContent = 'Afficher le mot de passe'; bouton.setAttribute('aria-pressed', 'false'); };
+      bouton.addEventListener('click', () => {
+        if (mdp.type === 'text') return masquer();
+        mdp.type = 'text'; bouton.textContent = 'Masquer le mot de passe'; bouton.setAttribute('aria-pressed', 'true');
+      });
+      mdp.closest('label').after(bouton);
+      inscription.addEventListener('reset', masquer);
+      page.querySelectorAll('[data-auth-tab]').forEach(b => b.addEventListener('click', masquer));
+      if (confirmation) confirmation.closest('label').remove();
+      const avantages = document.createElement('div');
+      avantages.style.cssText = 'display:grid;gap:5px;font-size:14px;line-height:1.45;padding:10px 12px;border:1px solid #77405e;border-radius:12px';
+      ['Compte gratuit, sans abonnement', '✓ Retrouve tes véhicules et guides favoris', '✓ Sauvegarde tes missions et découvertes', '✓ Synchronise ta progression sur tes appareils'].forEach((texte, i) => {
+        const ligne = document.createElement(i === 0 ? 'strong' : 'span'); ligne.textContent = texte; avantages.append(ligne);
+      });
+      inscription.prepend(avantages);
+      const submit = inscription.querySelector('button[type="submit"]');
+      if (submit) submit.textContent = 'Créer mon compte gratuit';
+    }
     $('[data-form=inscription]', page).addEventListener('submit', async (e) => {
       e.preventDefault(); const f = e.target; msg('');
       if (f.mdp.value.length < 8) return msg('Le mot de passe doit faire au moins 8 caractères.');
-      if (f.mdp.value !== f.mdp2.value) return msg('Les deux mots de passe ne sont pas identiques.');
+      if (f.mdp2 && f.mdp.value !== f.mdp2.value) return msg('Les deux mots de passe ne sont pas identiques.');
       if (!f.ok.checked) return msg('Coche la case pour accepter l’utilisation de ton e-mail.');
       occupe(f, true);
       const { data, error } = await sb.auth.signUp({ email: f.email.value.trim(), password: f.mdp.value, options: { emailRedirectTo: lien } });
       occupe(f, false);
       if (error) return msg(FR(error));
       if (data && data.session) { f.reset(); return; }
-      f.reset(); vue('connexion'); msg('Compte créé ! Ouvre l’e-mail de confirmation que tu viens de recevoir, puis connecte-toi.', true);
+      f.reset(); vue('connexion'); msg('Vérifie ta boîte e-mail (et tes courriers indésirables). Si tu reçois un lien de confirmation, ouvre-le pour activer ton compte, puis connecte-toi.', true);
     });
     $('[data-form=oubli]', page).addEventListener('submit', async (e) => {
       e.preventDefault(); const f = e.target; occupe(f, true);
