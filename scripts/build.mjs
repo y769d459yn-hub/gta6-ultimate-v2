@@ -740,7 +740,7 @@ ${schema.map(ld).join('\n')}
   </button>
   <nav class="nav-desktop" aria-label="Principal">${nav.map(([u, t, i]) => `<a href="${R}${u}"${cur(u)}>${icon(i)}<span>${t}</span></a>`).join('')}</nav>
   <div class="top-actions">
-    <a class="ibtn" href="${R}dossiers/" aria-label="Tous les guides">${icon('bookmark')}</a>
+    <a class="ibtn" href="${R}compte/" aria-label="Mon espace joueur" title="Mon espace">${icon('user')}</a>
     <a class="ibtn" href="${R}favoris/" aria-label="Mes favoris">${icon('heart')}<span class="count" data-fav-count hidden>0</span></a>
     <a class="ibtn ibtn--bell" href="${R}actualites/" aria-label="Actualités${NOUVEAU ? ' (nouveautés)' : ''}">${icon('bell')}${NOUVEAU ? '<i class="dot" aria-hidden="true"></i>' : ''}</a>
     <button class="ibtn" type="button" data-menu aria-expanded="false" aria-controls="menu" aria-label="Menu">${icon('menu')}</button>
@@ -797,6 +797,7 @@ ${tabs.map(([u, t, i]) => u === '#search'
 ${v2 ? ['gsap', ...(cls === 'home' ? ['ScrollTrigger'] : []), 'SplitText', 'DrawSVGPlugin'].map((n) => `<script src="${R}assets/${n}.min.js" defer></script>`).join('\n') : ''}
 <script src="${R}assets/app.js" defer></script>
 <script src="${R}assets/compte.js" defer></script>
+${p === '' || p === 'compte/' ? `<script>document.addEventListener('DOMContentLoaded',function(){var api=window.LG_COMPTE;if(!api)return;api.then(function(ctx){if(document.querySelector('[data-player-banner]')&&ctx&&ctx.user){var b=document.querySelector('[data-player-banner]');b.classList.add('is-member');b.querySelector('[data-player-cta]').textContent='Ouvrir →';b.querySelector('[data-player-cta]').href=(document.body.dataset.root||'./')+'compte/';b.querySelector('[data-player-copy]').textContent='Reprendre mon aventure';b.querySelector('[data-player-login]').hidden=true;}if(ctx&& !ctx.user && new URLSearchParams(location.search).get('vue')==='inscription'){var t=document.querySelector('[data-auth-tab="inscription"]');if(t)t.click();}}).catch(function(){});});</script>` : ''}
 ${MESURE ? `<script src="${R}assets/mesure.js" defer data-gc="${MESURE}"></script>` : ''}
 ${scripts.map((s) => `<script src="${R}assets/${s}" defer></script>`).join('\n')}
 </body>
@@ -1028,6 +1029,15 @@ function homePalms() {
     <button class="hx-search" type="button" data-open-search aria-label="Rechercher un code, une mission, un véhicule">${icon('search')}<span>Rechercher un code, une mission, un véhicule…</span>${icon('sparkle')}</button>
     <nav class="hx-cats" aria-label="Rubriques">${CATS5.map(([u, t, i, c]) => `<a href="${R}${u}" style="--c:${c}">${icon(i)}<span>${t}</span></a>`).join('')}</nav>
   </div>
+</section>
+
+<section class="wrap hx-sec hx-player-sec" aria-label="Mon espace joueur">
+  <div class="hx-player" data-player-banner>
+    <div class="hx-player-head">${icon('user')}<span data-player-copy>Sauvegarde ta progression</span></div>
+    <a class="hx-player-cta" data-player-cta href="${R}compte/?vue=inscription">S’inscrire ${icon('arrow-right')}</a>
+    <a data-player-login href="${R}compte/" hidden>Se connecter</a>
+  </div>
+  <style>.hx-player-sec{margin-block:8px!important;padding-block:0!important}.hx-player{box-sizing:border-box;min-height:46px;padding:0 10px;border:1px solid #68304f;border-radius:11px;background:#17101f;color:#f5efff;display:flex;align-items:center;justify-content:space-between;gap:8px}.hx-player-head{display:flex;align-items:center;gap:7px;min-width:0;font-size:clamp(.7rem,3.1vw,.88rem);font-weight:600;line-height:1.25}.hx-player-head>svg{flex:none;width:18px;height:18px;color:#ff62bd}.hx-player-cta{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;min-height:44px;color:#ff83ce!important;font-size:clamp(.72rem,3.2vw,.9rem);font-weight:750;text-decoration:none!important;white-space:nowrap}.hx-player-cta>svg{width:14px;height:14px}.hx-player [hidden]{display:none!important}.hx-player.is-member{background:#101c21;border-color:#275357}.hx-player.is-member .hx-player-cta,.hx-player.is-member .hx-player-head>svg{color:#28dce4!important}</style>
 </section>
 
 <section class="wrap hx-sec" aria-labelledby="une-t">
