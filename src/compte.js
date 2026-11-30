@@ -50,23 +50,26 @@
       ls.set(timeKey, String(Date.now()));
       ls.set(countKey, '0');
     }
+    function enregistrerInvitation(categorie) {
+      if (!eligible()) return;
+      const n = Math.min(2, (Number(ls.get(countKey)) || 0) + 1);
+      ls.set(countKey, String(n));
+      if (n >= 2 && !pending) {
+        pending = true;
+        setTimeout(() => { pending = false; showInvite(categorie); }, 300);
+      }
+    }
+    // La carte signale explicitement un nouveau repère enregistré.
+    document.addEventListener('lg:carte-sauvegarde', () => enregistrerInvitation('trouves'));
     document.addEventListener('click', () => {
       if (!eligible()) return;
       const before = snapshot();
-      // Les boutons favoris, missions, astuces et carte écrivent de façon synchrone.
-      // Un timer laisse tous leurs gestionnaires terminer avant la comparaison.
       setTimeout(() => {
         if (!eligible()) return;
         const apres = snapshot();
-        const index = apres.findIndex((n, i) => n > before[i]);
-        if (index < 0) return;
-        const categorie = Object.keys(CLES)[index];
-        const n = Math.min(2, (Number(ls.get(countKey)) || 0) + 1);
-        ls.set(countKey, String(n));
-        if (n >= 2 && !pending) {
-          pending = true;
-          setTimeout(() => { pending = false; showInvite(categorie); }, 300);
-        }
+        // Les repères de carte sont comptés uniquement par leur événement dédié.
+        const index = apres.findIndex((n, i) => Object.keys(CLES)[i] !== 'trouves' && n > before[i]);
+        if (index >= 0) enregistrerInvitation(Object.keys(CLES)[index]);
       }, 0);
     }, true);
   }
