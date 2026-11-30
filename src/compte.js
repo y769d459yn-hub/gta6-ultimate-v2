@@ -47,6 +47,26 @@
       box.append(link);
       box.querySelector('button').addEventListener('click', () => box.remove());
       document.body.append(box);
+      // Mesure facultative : aucune donnée de compte ni adresse IP envoyée par le navigateur.
+      try {
+        const invitation_id = crypto.randomUUID();
+        const source = ({favs:'favoris', done:'astuces', missions:'missions', trouves:'carte'})[categorie] || 'autre';
+        const envoyer = async evenement => {
+          try {
+            const r = await fetch(CFG.url.replace(/\/$/, '') + '/functions/v1/conversion-invitations', {
+              method: 'POST', headers: {'Content-Type':'application/json'},
+              body: JSON.stringify({p_id: invitation_id, p_evenement: evenement, p_source: source}),
+              keepalive: true, credentials: 'omit'
+            });
+            return r.ok;
+          } catch (_) { return false; }
+        };
+        const vue = envoyer('invitation_vue');
+        link.addEventListener('click', () => {
+          // Attendre la vue avant le clic : la base exige cet ordre.
+          vue.then(ok => { if (ok) return envoyer('invitation_clic'); });
+        }, {once:true});
+      } catch (_) { /* Les statistiques ne doivent jamais bloquer le joueur. */ }
       ls.set(timeKey, String(Date.now()));
       ls.set(countKey, '0');
     }
