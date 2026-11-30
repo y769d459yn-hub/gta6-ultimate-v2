@@ -23,7 +23,13 @@
     const snapshot = () => Object.values(CLES).map(k => size(ls.get(k)));
     const eligible = () => !ls.get(SESSION) && Date.now() - (Number(ls.get(timeKey)) || 0) >= 72 * 3600000;
     let pending = false;
-    function showInvite() {
+    const messages = {
+      favs: ['Conserve tes favoris', 'Retrouve ta collection sur tous tes appareils.'],
+      done: ['Sauvegarde tes astuces', 'Retrouve les astuces que tu as déjà réalisées.'],
+      missions: ['Sauvegarde ton aventure', 'Retrouve tes missions terminées sur tous tes appareils.'],
+      trouves: ['Conserve tes découvertes', 'Retrouve les objets que tu as déjà collectés sur Leonida.']
+    };
+    function showInvite(categorie) {
       if (!eligible() || document.querySelector('[data-player-invite]')) return;
       const box = document.createElement('aside');
       box.dataset.playerInvite = '1';
@@ -31,6 +37,9 @@
       box.setAttribute('aria-live', 'polite');
       box.style.cssText = 'position:fixed;z-index:2147483000;bottom:calc(115px + env(safe-area-inset-bottom, 0px));right:12px;left:12px;max-width:360px;margin-left:auto;padding:12px;border:1px solid #77405e;border-radius:14px;background:#191223;color:#fff;box-shadow:0 6px 24px #0008;font:inherit;box-sizing:border-box';
       box.innerHTML = '<div style="display:flex;align-items:flex-start;gap:8px"><div style="flex:1"><strong>Conserve ta progression</strong><div style="font-size:13px;color:#d5c9df;margin-top:4px">Retrouve tes découvertes sur tous tes appareils.</div></div><button type="button" aria-label="Fermer l’invitation" style="background:transparent;color:inherit;border:0;font-size:24px;min-width:44px;min-height:44px;cursor:pointer">×</button></div>';
+      const [titre, description] = messages[categorie] || messages.favs;
+      box.querySelector('strong').textContent = titre;
+      box.querySelector('strong').nextElementSibling.textContent = description;
       const link = document.createElement('a');
       link.href = ROOT + 'compte/?vue=inscription';
       link.textContent = 'Créer mon compte gratuit';
@@ -47,12 +56,16 @@
       // Les boutons favoris, missions, astuces et carte écrivent de façon synchrone.
       // Un timer laisse tous leurs gestionnaires terminer avant la comparaison.
       setTimeout(() => {
-        if (!eligible() || !snapshot().some((n, i) => n > before[i])) return;
+        if (!eligible()) return;
+        const apres = snapshot();
+        const index = apres.findIndex((n, i) => n > before[i]);
+        if (index < 0) return;
+        const categorie = Object.keys(CLES)[index];
         const n = Math.min(2, (Number(ls.get(countKey)) || 0) + 1);
         ls.set(countKey, String(n));
         if (n >= 2 && !pending) {
           pending = true;
-          setTimeout(() => { pending = false; showInvite(); }, 300);
+          setTimeout(() => { pending = false; showInvite(categorie); }, 300);
         }
       }, 0);
     }, true);
