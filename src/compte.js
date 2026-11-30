@@ -150,6 +150,7 @@
     return 'Une erreur est survenue. Réessaie.';
   };
   function vue(nom) {
+    page.dataset.vue = nom;
     page.querySelectorAll('[data-auth-view]').forEach((v) => { v.hidden = v.dataset.authView !== nom; });
     page.querySelectorAll('[data-auth-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.authTab === nom)));
     msg('');
@@ -172,17 +173,68 @@
       const { error } = await sb.auth.signInWithPassword({ email: f.email.value.trim(), password: f.mdp.value });
       occupe(f, false); if (error) msg(FR(error)); else f.reset();
     });
+    // Inscription compacte : amélioration progressive du formulaire existant.
+    const inscription = $('[data-form=inscription]', page);
+    const confirmation = inscription.querySelector('input[name="mdp2"]');
+    const mdp = inscription.querySelector('input[name="mdp"]');
+    if (mdp) {
+      const style = document.createElement('style');
+      style.textContent = `[data-auth][data-vue="inscription"] .auth-why{display:none!important}
+        [data-form="inscription"] .lg-password{position:relative;display:block;width:100%}
+        [data-form="inscription"] .lg-password input{width:100%;box-sizing:border-box;padding-right:52px!important}
+        [data-form="inscription"] .lg-password button{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;min-height:44px;display:grid;place-items:center;background:transparent;color:inherit;border:0;cursor:pointer;padding:0;border-radius:8px}
+        [data-form="inscription"] .lg-password button:focus-visible{outline:2px solid #f51db4}
+        [data-form="inscription"] .lg-register{background:#f51db4!important;color:#160916!important;border:0!important;font-weight:800;min-height:48px}
+        [data-form="inscription"] .lg-register:disabled{opacity:.65}
+        [data-form="inscription"] .lg-benefits{display:grid;gap:4px;font-size:13px;line-height:1.4;padding:10px 12px;background:#201724;border-radius:12px;color:#f5edf8}
+        [data-form="inscription"] .lg-benefits strong{font-size:15px}`;
+      document.head.append(style);
+      const bouton = document.createElement('button');
+      bouton.type = 'button';
+      const oeil = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+      const etatMdp = (visible) => {
+        mdp.type = visible ? 'text' : 'password';
+        bouton.setAttribute('aria-label', visible ? 'Masquer le mot de passe' : 'Afficher le mot de passe');
+        bouton.setAttribute('aria-pressed', String(visible));
+        bouton.innerHTML = visible ? oeil.replace('</svg>', '<path d="M3 3l18 18"/></svg>') : oeil;
+      };
+      const masquer = () => etatMdp(false);
+      masquer();
+      bouton.addEventListener('click', () => etatMdp(mdp.type !== 'text'));
+      const champ = document.createElement('span'); champ.className = 'lg-password';
+      mdp.before(champ); champ.append(mdp, bouton);
+      mdp.placeholder = '8 caractères minimum';
+      const aide = mdp.closest('label').querySelector('small'); if (aide) aide.remove();
+      const email = inscription.querySelector('input[name="email"]'); if (email) email.placeholder = 'ton@email.fr';
+      inscription.addEventListener('reset', masquer);
+      page.querySelectorAll('[data-auth-tab], [data-auth-go]').forEach(b => b.addEventListener('click', masquer));
+      if (confirmation) confirmation.closest('label').remove();
+      const avantages = document.createElement('div'); avantages.className = 'lg-benefits';
+      ['100 % gratuit · Sans abonnement', '✓ Tes véhicules et guides favoris', '✓ Tes missions et découvertes', '✓ Ta progression sur tous tes appareils'].forEach((texte, i) => {
+        const ligne = document.createElement(i === 0 ? 'strong' : 'span'); ligne.textContent = texte; avantages.append(ligne);
+      });
+      inscription.prepend(avantages);
+      const consentement = inscription.querySelector('.auth-check span');
+      const confidentialite = consentement && consentement.querySelector('a');
+      if (confidentialite) {
+        confidentialite.textContent = 'Confidentialité';
+        consentement.replaceChildren(document.createTextNode('J’accepte que mon e-mail serve uniquement à mon compte. '), confidentialite);
+      }
+      const submit = inscription.querySelector('button[type="submit"]');
+      if (submit) { submit.textContent = 'Créer mon compte gratuit'; submit.classList.add('lg-register'); }
+
+    }
     $('[data-form=inscription]', page).addEventListener('submit', async (e) => {
       e.preventDefault(); const f = e.target; msg('');
       if (f.mdp.value.length < 8) return msg('Le mot de passe doit faire au moins 8 caractères.');
-      if (f.mdp.value !== f.mdp2.value) return msg('Les deux mots de passe ne sont pas identiques.');
+      if (f.mdp2 && f.mdp.value !== f.mdp2.value) return msg('Les deux mots de passe ne sont pas identiques.');
       if (!f.ok.checked) return msg('Coche la case pour accepter l’utilisation de ton e-mail.');
       occupe(f, true);
       const { data, error } = await sb.auth.signUp({ email: f.email.value.trim(), password: f.mdp.value, options: { emailRedirectTo: lien } });
       occupe(f, false);
       if (error) return msg(FR(error));
       if (data && data.session) { f.reset(); return; }
-      f.reset(); vue('connexion'); msg('Compte créé ! Ouvre l’e-mail de confirmation que tu viens de recevoir, puis connecte-toi.', true);
+      f.reset(); vue('connexion'); msg('Vérifie ta boîte e-mail (et tes courriers indésirables). Si tu reçois un lien de confirmation, ouvre-le pour activer ton compte, puis connecte-toi.', true);
     });
     $('[data-form=oubli]', page).addEventListener('submit', async (e) => {
       e.preventDefault(); const f = e.target; occupe(f, true);
