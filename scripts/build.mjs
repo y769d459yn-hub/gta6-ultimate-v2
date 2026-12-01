@@ -1861,6 +1861,10 @@ const COLL = (() => {
     const i = histoire.indexOf(m);
     const prec = i > 0 ? histoire[i - 1] : null, suiv = i >= 0 && i < histoire.length - 1 ? histoire[i + 1] : null;
     const memeChap = m.facultative ? MS.filter((x) => x.chapitre === m.chapitre && x.facultative && x.id !== m.id).slice(0, 4) : [];
+    const groupe = MS.filter((x) => x.chapitre === m.chapitre);
+    const pos = groupe.indexOf(m);
+    const deja = new Set([m.id, prec?.id, suiv?.id, ...memeChap.map(x => x.id), ...memeLieu.map(x => x.id)]);
+    const autresChap = [-1, 1, -2, 2, -3, 3].map(d => groupe[pos+d]).filter(x => x && !deja.has(x.id)).slice(0, 3);
     const lienM = (x, k) => `<a class="mini" href="${R}missions/${x.id}/" style="--c:#ff3d6e"><span class="mini-ico">${icon('flag')}</span><span><small>${esc(k)}</small><b${k.startsWith('Mission suivante') ? ' class="spoil"' : ''}>${esc(x.nom)}</b></span>${icon('arrow-right')}</a>`;
     const tags = [m.facultative ? 'Facultative' : m.tache ? 'Petite tâche' : 'Histoire principale', m.manquable ? 'Peut être manquée' : ''].filter(Boolean);
     // fiche enrichie : solution rapide d'abord, conditions ensuite, explications complémentaires repliées en bas
@@ -1917,6 +1921,7 @@ const COLL = (() => {
   ${prec || suiv ? `<nav class="related" aria-label="Missions de l'histoire"><h2 class="h3">${icon('flag')}Dans l'histoire</h2><div class="minis">${prec ? lienM(prec, ordreAVerifier(m) || ordreAVerifier(prec) ? 'Mission précédente dans notre liste (ordre à vérifier)' : 'Mission précédente') : ''}${suiv ? lienM(suiv, ordreAVerifier(m) || ordreAVerifier(suiv) ? 'Mission suivante dans notre liste (ordre à vérifier)' : 'Mission suivante') : ''}</div></nav>` : ''}
   ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes('mission:' + m.id)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Astuces liées à cette mission</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}${memeChap.length ? `<section class="related"><h2 class="h3">${icon('plus')}Autres missions facultatives du ${chNom(m.chapitre).toLowerCase()}</h2><div class="minis">${memeChap.map((x) => lienM(x, 'Facultative')).join('')}</div></section>` : ''}
   ${memeLieu.length ? `<section class="related"><h2 class="h3">${icon('pin')}Au même endroit</h2><div class="minis">${memeLieu.map((x) => lienM(x, chNom(x.chapitre))).join('')}</div></section>` : ''}
+  ${autresChap.length ? `<section class="related"><h2 class="h3">${icon('flag')}Autres missions du même chapitre</h2><div class="minis">${autresChap.map(x => lienM(x, x.facultative ? 'Facultative' : chNom(x.chapitre))).join('')}</div></section>` : ''}
   <p class="muted small">${icon('info')}${misSrc(m)} <a href="${R}missions/">Toutes les missions</a></p>
 </article>`;
     emit(p, layout({
@@ -2278,6 +2283,10 @@ for (const l of LIEUX) {
   const vehs = VEHICULES.filter((v) => v.lieu === l.id || (l.type === 'region' && L[v.lieu] && L[v.lieu].region === l.id));
   const mis = [...new Set(MLIEUX.filter((e) => e.lieu === l.id).flatMap((e) => e.missions))].map((id) => MIS[id]).filter(Boolean).sort((a, b) => (a.num || 999) - (b.num || 999));
   const dedans = l.type === 'region' ? LIEUX.filter((x) => x.id !== l.id && x.region === l.id).slice(0, 24) : zone ? voisinsDe(LIEUX.filter((x) => x.region === zone && x.type !== 'region'), l, 6) : [];
+  const similaires = LIEUX.filter(x => x.type === l.type);
+  const posLieu = similaires.indexOf(l);
+  const exclus = new Set([l.id, reg?.id, ...dedans.map(x => x.id)]);
+  const autresLieux = [-1, 1, -2, 2, -3, 3].map(d => similaires[posLieu+d]).filter(x => x && !exclus.has(x.id)).slice(0, 3);
   const astuce = l.astuce && A[l.astuce];
   const mini = (u, ico, k, t, col) => `<a class="mini" href="${R}${u}" style="--c:${col}"><span class="mini-ico">${icon(ico)}</span><span><small>${esc(k)}</small><b>${esc(t)}</b></span>${icon('arrow-right')}</a>`;
   const body = `<article class="wrap fiche" style="--c:${c.color}">
@@ -2303,6 +2312,7 @@ for (const l of LIEUX) {
   ${mis.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions ici</h2><div class="minis">${mis.slice(0, 8).map((x) => mini(`missions/${x.id}/`, 'flag', x.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${x.chapitre}`, x.nom, '#ff3d6e')).join('')}</div></section>` : ''}
   ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R)).join('')}</div></section>` : ''}
   ${dedans.length ? `<section class="related"><h2 class="h3">${icon('pin')}${l.type === 'region' ? 'Dans cette région' : 'À proximité, dans la même région'}</h2><div class="minis">${dedans.map((x) => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom.replace(/s$/, ''), x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
+  ${autresLieux.length ? `<section class="related"><h2 class="h3">${icon('pin')}Autres lieux de cette catégorie</h2><div class="minis">${autresLieux.map(x => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom, x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
   ${sourcesBlock(l.sources)}
 </article>`;
   emit(p, layout({
