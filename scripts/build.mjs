@@ -198,7 +198,7 @@ const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
 const dossierArgentV200 = DOSSIERS.find(d => d.slug === "argent-rapide");
-if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner de l’argent rapidement dans GTA 6 ?", "seo": "GTA 6 : comment gagner de l’argent rapidement ?", "desc": "Les méthodes pour gagner de l’argent dans GTA 6 par chapitre : véhicules, trésors, bijouteries, banques et gestion des économies.", "reponse": "Avance dans l’histoire pour débloquer les activités les plus rentables. Dès le chapitre 2, les véhicules sans traceur intéressent Moses ; au chapitre 3, Randy et les bijouteries offrent de nouvelles possibilités. Les gains varient.", "sections": [{"titre": "Chapitre 1 : bien débuter", "icon": "bolt", "items": [{"t": "Progresser dans l’histoire", "d": "Évite d’accumuler inutilement des économies avant la fin du chapitre.", "lien": "astuces/argent-debut/"}, {"t": "Plongées au trésor", "d": "Découvre les épaves avec Kenton.", "lien": "astuces/plongees-kenton/"}, {"t": "Cachettes et opérations de gangs", "d": "Le butin varie selon le lieu.", "lien": "astuces/caches-argent/"}]}, {"titre": "Chapitre 2 : vendre des véhicules", "icon": "car", "items": [{"t": "Moses", "d": "Souvent environ 1 000 $ ou davantage selon le véhicule sans traceur.", "lien": "astuces/vendre-voitures-moses/"}, {"t": "Chasse", "d": "Les récompenses varient selon les animaux.", "lien": "astuces/chasse/"}]}, {"titre": "Chapitre 3 et après", "icon": "trophy", "items": [{"t": "Randy", "d": "Les véhicules recherchés peuvent être mieux rémunérés.", "lien": "astuces/vendre-voitures-randy/"}, {"t": "Bijouteries et grandes banques", "d": "Les grandes banques se débloquent vers la fin du chapitre 4.", "lien": "astuces/braquer-bijouteries/"}, {"t": "Receleurs", "d": "Compare les spécialités et la valeur réelle du butin.", "lien": "astuces/ou-vendre-butin/"}, {"t": "Distributeurs", "d": "Gains variables et billets marqués possibles.", "lien": "astuces/distributeurs/"}, {"t": "Fourgons blindés", "d": "Vérifie les activités proposées par Yasmani.", "lien": "astuces/fourgons-blindes/"}]}, {"titre": "Protéger ses économies", "icon": "shield", "items": [{"t": "Compte et épargne", "d": "Le compte courant ne garantit pas une protection intégrale.", "lien": "astuces/garder-son-argent/"}, {"t": "Billets marqués", "d": "Vérifie les conditions de revente selon ton chapitre.", "lien": "astuces/billets-marques/"}]}, {"titre": "Codes et glitchs", "icon": "code", "items": [{"t": "Code argent", "d": "Vérifie le déblocage et les effets sur la sauvegarde.", "lien": "astuces/code-argent/"}, {"t": "Glitchs", "d": "Vérifie la compatibilité avec la version actuelle du jeu.", "lien": "glitchs/"}]}], "liens": ["astuces/garder-son-argent/", "astuces/ou-vendre-butin/", "astuces/billets-marques/", "codes/"], "faq": [["Comment gagner de l’argent au début ?", "Privilégie la progression et les activités accessibles dans ton chapitre."], ["Où vendre les véhicules ?", "Moses dès le chapitre 2, Randy dès le chapitre 3."], ["Les gains sont-ils garantis ?", "Non, ils varient selon les objets, véhicules et conditions de jeu."], ["Le code argent permet-il de conserver ses gains ?", "Les codes peuvent empêcher la sauvegarde : ne compte pas sur eux pour ta progression."]], "sources": [["PowerPyx", "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"], ["GTABase", "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"], ["PC Gamer", "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"], ["GamesRadar+", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"]]});
+if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner de l’argent rapidement dans GTA 6 ?", "seo": "GTA 6 : comment gagner de l’argent rapidement ?", "desc": "Comment gagner de l’argent dans GTA 6 : activités par chapitre, revente de véhicules, trésors, billets marqués et méthodes à confirmer.", "reponse": "Compare les activités selon ton chapitre, les conditions d’accès et les gains réellement obtenus. Les déblocages, montants et méthodes présentés ci-dessous restent à vérifier indépendamment.", "sections": [{"titre": "Chapitre 1 : bien débuter", "icon": "bolt", "items": [{"t": "Progresser dans l’histoire", "d": "Évite d’accumuler inutilement des économies avant la fin du chapitre.", "lien": "astuces/argent-debut/"}, {"t": "Plongées au trésor", "d": "Découvre les épaves avec Kenton.", "lien": "astuces/plongees-kenton/"}, {"t": "Cachettes et opérations de gangs", "d": "Le butin varie selon le lieu.", "lien": "astuces/caches-argent/"}]}, {"titre": "Chapitre 2 : vendre des véhicules", "icon": "car", "items": [{"t": "Moses", "d": "Montant indicatif signalé : environ 1 000 $ ou davantage selon le véhicule sans traceur, à confirmer.", "lien": "astuces/vendre-voitures-moses/"}, {"t": "Chasse", "d": "Les récompenses varient selon les animaux.", "lien": "astuces/chasse/"}]}, {"titre": "Chapitre 3 et après", "icon": "trophy", "items": [{"t": "Randy", "d": "Les véhicules recherchés peuvent être mieux rémunérés.", "lien": "astuces/vendre-voitures-randy/"}, {"t": "Bijouteries et grandes banques", "d": "Déblocage des grandes banques signalé vers la fin du chapitre 4, à confirmer.", "lien": "astuces/braquer-bijouteries/"}, {"t": "Receleurs", "d": "Compare les spécialités et la valeur réelle du butin.", "lien": "astuces/ou-vendre-butin/"}, {"t": "Distributeurs", "d": "Gains variables et billets marqués possibles.", "lien": "astuces/distributeurs/"}, {"t": "Fourgons blindés", "d": "Vérifie les activités proposées par Yasmani.", "lien": "astuces/fourgons-blindes/"}]}, {"titre": "Protéger ses économies", "icon": "shield", "items": [{"t": "Compte et épargne", "d": "Le compte courant ne garantit pas une protection intégrale.", "lien": "astuces/garder-son-argent/"}, {"t": "Billets marqués", "d": "Vérifie les conditions de revente selon ton chapitre.", "lien": "astuces/billets-marques/"}]}, {"titre": "Codes et glitchs", "icon": "code", "items": [{"t": "Code argent", "d": "Vérifie le déblocage et les effets sur la sauvegarde.", "lien": "astuces/code-argent/"}, {"t": "Glitchs", "d": "Vérifie la compatibilité avec la version actuelle du jeu.", "lien": "glitchs/"}]}], "liens": ["astuces/garder-son-argent/", "astuces/ou-vendre-butin/", "astuces/billets-marques/", "codes/"], "faq": [["Comment gagner de l’argent au début ?", "Privilégie la progression et les activités accessibles dans ton chapitre."], ["Où vendre les véhicules ?", "Les déblocages de Moses au chapitre 2 et de Randy au chapitre 3 sont signalés mais restent à confirmer."], ["Les gains sont-ils garantis ?", "Non, ils varient selon les objets, véhicules et conditions de jeu."], ["Le code argent permet-il de conserver ses gains ?", "Les codes peuvent empêcher la sauvegarde : ne compte pas sur eux pour ta progression."], ["Quelle méthode rapporte le plus ?", "Aucun classement fiable des gains par minute n’a encore été établi. Compare les gains nets, le temps nécessaire et les conditions de déblocage."], ["Que faire des billets marqués ?", "Consulte le guide dédié pour les conditions de revente signalées et leur niveau de confirmation."]], "sources": [["PowerPyx", "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"], ["GTABase", "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"], ["PC Gamer", "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"], ["GamesRadar+", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"]]});
 {
   const errs = [
     ...validate(read('schemas/accueil.schema.json'), ACCUEIL, 'accueil'),
@@ -209,6 +209,20 @@ if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner
   [...ACCUEIL.tuiles.map((t) => t.icon), ...ACCUEIL.hero.raccourcis.map((r) => r.icon)].forEach((n) => { if (!iconDefs[n]) errs.push(`accueil : icône inconnue « ${n} »`); });
   if (errs.length) { console.error('✗ Données invalides :\n  ' + errs.join('\n  ')); process.exit(1); }
 }
+
+// SEO ciblé : coffres et fourgons, sans nouveaux faits non vérifiés.
+const coffreGuide = DOSSIERS.find(d => d.slug === 'codes-coffres');
+if (coffreGuide) {
+  Object.assign(coffreGuide, {seo: 'Codes des coffres-forts GTA 6 : liste et carte', desc: 'Codes de coffres-forts GTA 6 classés par lieu, repères sur la carte et combinaisons contradictoires signalées. Codes à vérifier en jeu.', reponse: 'Retrouve les combinaisons signalées par lieu. Les guides distinguent les coffres à code fixe et ceux dont le code peut varier selon le braquage. Aucun code de cette liste n’a été testé en jeu par notre équipe.'});
+  coffreGuide.sections[1].intro = 'Codes signalés pour les missions de Yasmani ; leur caractère fixe reste à vérifier en jeu.';
+  coffreGuide.sections[3].etapes[3] = 'Si le code indiqué ne fonctionne pas, vérifie les indices de ta partie : certains codes peuvent varier.';
+  coffreGuide.faq[0][1] = 'Un code peut varier ou être erroné. Vérifie les indices de ta partie et les éventuelles divergences signalées dans notre liste.';
+  coffreGuide.faq.push(['Les codes de cette liste sont-ils vérifiés ?', 'Non, ils sont recensés dans des guides externes et restent à tester en jeu. Les divergences connues sont indiquées.']);
+}
+const coffreAstuce = ASTUCES.find(a => a.slug === 'codes-coffres');
+if (coffreAstuce) Object.assign(coffreAstuce, {reponse: 'Consulte notre liste de codes par lieu et les repères sur la carte. Pour les braquages, les guides signalent que certaines combinaisons peuvent varier : vérifie les indices dans ta partie.', asavoir: 'Les codes et méthodes recensés restent à vérifier en jeu.', statut: 'a-verifier'});
+const fourgonAstuce = ASTUCES.find(a => a.slug === 'fourgons-blindes');
+if (fourgonAstuce) Object.assign(fourgonAstuce, {reponse: 'Les guides signalent une activité de fourgons blindés liée à Yasmani après des missions Payday Loan. Le prix annoncé du renseignement (10 000 $), les conditions de déblocage et les gains restent à vérifier en jeu.', asavoir: 'Les étapes ci-dessous sont une méthode rapportée, non testée par notre équipe. Aucun gain garanti.', statut: 'a-verifier'});
 
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -565,9 +579,11 @@ const NOUVEAU = ACTUS.length && (new Date(site.majLe) - new Date(ACTUS[0].date))
 const BRAND_PALM = `<svg class="mark mark--palm" viewBox="0 0 48 40" aria-hidden="true"><defs><linearGradient id="pm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a3d"/><stop offset=".5" stop-color="#ff2bd6"/><stop offset="1" stop-color="#b44dff"/></linearGradient></defs><path fill="url(#pm-g)" d="M23 13c-5-6-13-7-19-3 6-1 11 0 16 4-7-1-13 2-16 8 5-4 11-5 16-3-4 3-6 8-5 14l2 .5c-.5-6 1.5-10 5-13 .7 6 1 12 .2 19h3.4c.6-8 .2-14-1-20 4 2 7 6 7.5 11 2-6-1-11-6-14 6-1 11 1 15 5-2-7-9-10-16-8 4-4 10-5 15-3-5-5-13-4-18 1-1-4-4-7-8-8 3 2 5 5 5 8z"/></svg>`;
 // V198 : métadonnées ciblées, sans modification du contenu ni de l’indexation.
 const SEO_V198 = {
+  "astuces/codes-coffres/": {title: "GTA 6 : comment ouvrir un coffre-fort ?", desc: "Comment trouver les codes des coffres dans GTA 6 : indices, liste des combinaisons signalées et carte. Méthodes à vérifier en jeu."},
+  "astuces/fourgons-blindes/": {title: "Fourgons blindés GTA 6 : guide et déblocage", desc: "Fourgons blindés dans GTA 6 : activité de Yasmani, conditions de déblocage et méthode signalée. Prix et gains à confirmer."},
   "astuces/billets-marques/": {
-    "title": "Billets marqués GTA 6 : que faire et où les revendre ?",
-    "desc": "Où vendre les billets marqués dans GTA 6 ? Compare les receleurs signalés, dont Yasmani, leurs missions de déblocage et le rôle du brouilleur."
+    "title": "Billets marqués GTA 6 : où les vendre ?",
+    "desc": "Billets marqués dans GTA 6 : receleurs signalés, missions de déblocage, brouilleur et conditions de revente restant à confirmer."
   },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : emplacements et variantes",
@@ -619,6 +635,129 @@ const SEO_V202 = {
   "vehicules/shifter/": {
     "title": "Shifter GTA 6 : emplacement à Key Lento et photo",
     "desc": "Découvre le Shifter dans GTA 6, un fourgon inspiré du Ford Transit. Photo, caractéristiques et repère communautaire à Key Lento, à vérifier en jeu."
+  }
+};
+// SEO ciblé : trente fiches, sans modification de l’indexation.
+const SEO_CIBLE = {
+  "vehicules/benefactor-dubsta/": {
+    "title": "Benefactor Dubsta GTA 6 : où le trouver ?",
+    "desc": "Six emplacements signalés du Dubsta dans GTA 6, dont des variantes spéciales : carte, photos et caractéristiques. Apparitions à vérifier."
+  },
+  "vehicules/obey-tailgater-s/": {
+    "title": "Obey Tailgater S GTA 6 : photo et fiche",
+    "desc": "Découvrez la Tailgater S dans GTA 6, inspirée de l’Audi RS3 Sedan : photo et caractéristiques. Aucun emplacement précis confirmé."
+  },
+  "vehicules/ocelot-jugular/": {
+    "title": "Ocelot Jugular GTA 6 : emplacements et photo",
+    "desc": "Deux repères communautaires pour l’Ocelot Jugular dans GTA 6 : carte, photo et caractéristiques. Apparitions à confirmer en jeu."
+  },
+  "vehicules/maibatsu-manchez/": {
+    "title": "Maibatsu Manchez GTA 6 : où la trouver ?",
+    "desc": "Trois emplacements signalés de la moto Manchez dans GTA 6, notamment à Vice City : carte, photo et caractéristiques. À vérifier en jeu."
+  },
+  "vehicules/vapid-stanier-55/": {
+    "title": "Vapid Stanier '55 GTA 6 : emplacement",
+    "desc": "Un repère signalé à l’Ocean View Hotel, à Ocean Beach, pour la Stanier 55 dans GTA 6. Conditions de récupération et apparition à vérifier."
+  },
+  "vehicules/declasse-vigero-zx-convertible/": {
+    "title": "Vigero ZX Convertible GTA 6 : photo et fiche",
+    "desc": "Découvrez la Vigero ZX Convertible dans GTA 6, inspirée de la Chevrolet Camaro : photo et caractéristiques. Emplacement à confirmer."
+  },
+  "vehicules/vapid-aleutian/": {
+    "title": "Vapid Aleutian GTA 6 : photo et caractéristiques",
+    "desc": "Découvrez le SUV Vapid Aleutian dans GTA 6, inspiré du Ford Expedition : photo, transmission et caractéristiques. Emplacement à confirmer."
+  },
+  "vehicules/albany-manana-77/": {
+    "title": "Albany Manana '77 GTA 6 : emplacements",
+    "desc": "Quatre repères communautaires pour la Manana 77 dans GTA 6, notamment à Hamlet : carte, photo et caractéristiques. Apparitions à vérifier."
+  },
+  "vehicules/vapid-montagne-xl/": {
+    "title": "Vapid Montagne XL GTA 6 : photo et fiche",
+    "desc": "Découvrez le SUV Vapid Montagne XL dans GTA 6, inspiré du Ford Explorer de deuxième génération. Photo et emplacement à confirmer."
+  },
+  "vehicules/canis-mesa/": {
+    "title": "Canis Mesa GTA 6 : emplacements et photo",
+    "desc": "Deux repères signalés pour le Canis Mesa dans GTA 6 : carte, variante skull, photo et caractéristiques du SUV. Apparitions à vérifier."
+  },
+  "vehicules/principe-lectro/": {
+    "title": "Principe Lectro GTA 6 : emplacement et photo",
+    "desc": "Un repère communautaire pour la moto Lectro dans GTA 6 : carte, photo et caractéristiques. Apparition et récupération à confirmer."
+  },
+  "vehicules/piccia-furia/": {
+    "title": "Piccia Furia GTA 6 : emplacements et photo",
+    "desc": "Trois repères signalés pour la Piccia Furia dans GTA 6, notamment à Vice City. Carte, photo et caractéristiques. Apparitions à confirmer."
+  },
+  "vehicules/bravado-sojourn/": {
+    "title": "Bravado Sojourn GTA 6 : photo et fiche",
+    "desc": "Découvrez le Bravado Sojourn dans GTA 6, un véhicule à quatre places inspiré du Dodge Grand Caravan. Emplacement à confirmer."
+  },
+  "vehicules/pfister-growler/": {
+    "title": "Pfister Growler GTA 6 : emplacements",
+    "desc": "Trois repères communautaires pour la Pfister Growler dans GTA 6 : carte, photo et caractéristiques de cette sportive. Apparitions à confirmer."
+  },
+  "vehicules/bravado-banshee/": {
+    "title": "Bravado Banshee GTA 6 : où la trouver ?",
+    "desc": "Six repères signalés pour la Banshee dans GTA 6, dont Port Gellhorn et Hamlet. Carte, photo et variante DriveShaft. Apparitions à confirmer."
+  },
+  "vehicules/canis-crawler-82/": {
+    "title": "Canis Crawler '82 GTA 6 : emplacements",
+    "desc": "Deux repères communautaires pour le Canis Crawler 82 dans GTA 6, notamment à Port Gellhorn. Carte et photo. Apparitions à confirmer."
+  },
+  "vehicules/dinka-sugoi/": {
+    "title": "Dinka Sugoi GTA 6 : photo et caractéristiques",
+    "desc": "Découvrez la Dinka Sugoi dans GTA 6, inspirée de la Honda Civic Type R FK8 : photo et caractéristiques. Emplacement à confirmer."
+  },
+  "vehicules/pegassi-tempesta/": {
+    "title": "Pegassi Tempesta GTA 6 : emplacements et photo",
+    "desc": "Onze repères signalés pour la Tempesta dans GTA 6, dont Eden Grove Marina à Vice Beach. Carte, variantes et photo. Apparitions à confirmer."
+  },
+  "vehicules/declasse-tulip-72/": {
+    "title": "Declasse Tulip '72 GTA 6 : variante Pink Gin",
+    "desc": "Découvrez la Tulip 72 dans GTA 6 : photo et repère signalé de la variante Pink Gin à Vice City. Emplacement du modèle de série inconnu."
+  },
+  "vehicules/karin-contender/": {
+    "title": "Karin Contender GTA 6 : emplacement et photo",
+    "desc": "Un repère communautaire pour la variante noire du Karin Contender dans GTA 6, signalée de nuit. Apparition à vérifier."
+  },
+  "vehicules/shifter/": {
+    "title": "Shifter GTA 6 : variante et emplacement",
+    "desc": "Photo et fiche du Shifter dans GTA 6 : repère signalé de la variante Shrimp and Save à Key Lento. Emplacement du modèle de série inconnu."
+  },
+  "vehicules/annis-hellion-95/": {
+    "title": "Annis Hellion '95 GTA 6 : emplacements",
+    "desc": "Deux repères signalés pour le Hellion 95 dans GTA 6, dont une demande de Moses à Port Gellhorn. Apparitions à vérifier."
+  },
+  "vehicules/ubermacht-rebla-gts/": {
+    "title": "Übermacht Rebla GTS GTA 6 : photo et fiche",
+    "desc": "Photo et caractéristiques du Rebla GTS dans GTA 6, SUV inspiré du BMW X5. Aucun emplacement fiable recensé."
+  },
+  "vehicules/granforma-zorrusso/": {
+    "title": "Granforma Zorrusso GTA 6 : où la trouver ?",
+    "desc": "Trois repères signalés pour la Zorrusso dans GTA 6, dont le secteur de Capri. Consulte la carte et la fiche. Apparitions à vérifier."
+  },
+  "vehicules/vapid-caracara-4x4/": {
+    "title": "Vapid Caracara 4x4 GTA 6 : emplacement",
+    "desc": "Photo et caractéristiques du Caracara 4x4 dans GTA 6, avec un repère communautaire dans un garage. Apparition à vérifier."
+  },
+  "vehicules/ubermacht-sentinel-85/": {
+    "title": "Übermacht Sentinel '85 GTA 6 : photo et fiche",
+    "desc": "Découvrez la Sentinel 85 dans GTA 6, inspirée de la BMW E30 M3 : photo et caractéristiques. Aucun emplacement fiable recensé."
+  },
+  "vehicules/bravado-dorado/": {
+    "title": "Bravado Dorado GTA 6 : emplacement et photo",
+    "desc": "Un repère signalé pour le Bravado Dorado dans GTA 6 sur la Sunbelt Highway à Key Lento. Photo et fiche. Apparition à vérifier."
+  },
+  "vehicules/karin-futo-85/": {
+    "title": "Karin Futo '85 GTA 6 : emplacements",
+    "desc": "Deux repères signalés pour la Futo 85 dans GTA 6, à Port Gellhorn et Key Lento, dont une demande de Moses. Apparitions à vérifier."
+  },
+  "vehicules/grotti-cheetah-95/": {
+    "title": "Grotti Cheetah '95 GTA 6 : emplacement",
+    "desc": "Un emplacement signalé pour la Cheetah 95 dans GTA 6 au parking des Pegassi Residences à Tequesta. Accès et apparition à confirmer."
+  },
+  "vehicules/sirius-transgressor-67/": {
+    "title": "Sirius Transgressor '67 GTA 6 : guide",
+    "desc": "Guide de la Transgressor 67 dans GTA 6 : piste des épaves de Port Gellhorn et restauration pour Wyman. Conditions à confirmer."
   }
 };
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
@@ -678,6 +817,9 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
   }
   if (!noindex && Object.hasOwn(SEO_V202, p)) {
     ({ title, desc } = SEO_V202[p]);
+  }
+  if (!noindex && Object.hasOwn(SEO_CIBLE, p)) {
+    ({ title, desc } = SEO_CIBLE[p]);
   }
   if (v2 && cls !== 'home' && !styles.includes('pages.css')) styles = [...styles, 'pages.css'];
   if (v2 && cls !== 'home' && cls !== 'p-atlas' && !scripts.includes('pages.js')) scripts = [...scripts, 'pages.js'];
@@ -1141,9 +1283,9 @@ function palms() {
 // V199 : bloc spécifique, rendu statique et liens uniquement vers les repères effectivement exportés.
 function guideBilletsV199(R) {
   const receleurs = [["Yasmani", "Little Cuba, Vice City", "3", "Élevé", "Boobie Time", "o-fence-013"], ["Tyrone", "La Perle, Vice City", "3", "Moyen", "Here, Kitty Kitty", ""], ["Dunk", "Port Gellhorn", "2", "Très faible", "Slam Dunk", "o-fence-008"], ["Donnie", "Key Lento", "1", "Très faible", "Clean Up After Donnie", ""], ["Brian", "Key Lento", "1", "Très faible", "Lab Fees", "o-fence-005"]];
-  const faq = [["Peut-on dépenser directement les billets marqués ?", "Non, les guides indiquent qu’ils doivent être revendus à un receleur."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani est le mieux rémunéré pour les billets marqués selon les guides consultés, une fois débloqué."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Les guides indiquent de les revendre à un receleur disponible. Les conditions exactes avant le chapitre 3 restent à confirmer."], ["À quoi sert le brouilleur de packs d’encre ?", "Il neutralise les packs d’encre dans le jeu selon les guides. Il est obtenu pendant Credit Check, au chapitre 3."], ["Peut-on revendre avant le chapitre 3 ?", "Les sources ne permettent pas de garantir les conditions exactes. Vérifie les options disponibles dans le jeu."]];
+  const faq = [["Peut-on dépenser directement les billets marqués ?", "Les guides indiquent une revente à un receleur plutôt qu’une dépense directe. Cette mécanique reste à confirmer en jeu."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani est présenté comme le receleur offrant le meilleur prix après son déblocage. Ce classement reste à confirmer en jeu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Les guides indiquent de les revendre à un receleur disponible. Les conditions exactes avant le chapitre 3 restent à confirmer."], ["À quoi sert le brouilleur de packs d’encre ?", "Il neutralise les packs d’encre dans le jeu selon les guides. Il est obtenu pendant Credit Check, au chapitre 3."], ["Peut-on revendre avant le chapitre 3 ?", "Les sources ne permettent pas de garantir les conditions exactes. Vérifie les options disponibles dans le jeu."]];
   const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)} (${esc(nom)})</a>` : esc(nom); };
-  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs rapportés par les guides, pas des montants garantis. Positions communautaires approximatives.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix signalé</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif signalé : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Les guides situent son obtention au chapitre 3, pendant la mission ${missionLien('Credit Check')}. Les conditions précises de revente restent à confirmer en jeu.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Informations à vérifier en jeu : tarifs relatifs signalés, sans montant garanti. Les positions communautaires sont approximatives.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix signalé</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif signalé : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Les guides situent son obtention au chapitre 3, pendant la mission ${missionLien('Credit Check')}. Les conditions précises de revente restent à confirmer en jeu.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
@@ -1236,6 +1378,18 @@ function guideMosesV201(R) {
   return `<section class="related randy-v2001" aria-labelledby="moses-v201-title"><p>Moses : Watkins Auto Parts, Port Gellhorn. ${garage ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(garage.properties.id)}">${icon('map')} Localiser Moses</a>` : ''}</p><p class="muted small">Gains indicatifs, hors bonus d’état. Les repères sont à vérifier en jeu. Les demandes peuvent apparaître dans un ordre différent selon la progression.</p><h2 class="h3" id="moses-v201-title">${icon('car')} Véhicules recherchés par Moses (6)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Mission de déblocage</h2><div class="randy-v2001-grid">${rendu(mission)}</div><h2 class="h3">Récompense finale</h2><div class="randy-v2001-grid">${rendu(cadeau)}</div>${garage ? `<p>La Sultan est à récupérer près du garage de Moses. <a href="${R}carte/?focus=${encodeURIComponent(garage.properties.id)}">Localiser le garage</a>.</p>` : ''}</section>`;
 }
 
+// Maillage ciblé : liens contextuels, sans doublons dans Voir aussi.
+const liensArgentSEO = {
+  'billets-marques': ['dossier:argent-rapide', 'fourgons-blindes'],
+  'fourgons-blindes': ['dossier:argent-rapide', 'billets-marques'],
+  'codes-coffres': ['dossier:codes-coffres', 'dossier:argent-rapide'],
+  'vendre-voitures-randy': ['dossier:argent-rapide', 'vendre-voitures-moses'],
+  'vendre-voitures-moses': ['dossier:argent-rapide', 'vendre-voitures-randy']
+};
+function liensAstuceSEO(a) {
+  return [...new Set([...(liensArgentSEO[a.slug] || []), ...a.voir])].filter(s => s !== a.slug && ref(s));
+}
+
 // ---------- FICHE ASTUCE ----------
 for (const a of ASTUCES) {
   const p = `astuces/${a.slug}/`, R = R_(p);
@@ -1272,7 +1426,7 @@ for (const a of ASTUCES) {
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
   ${listeRepères(a.slug, R)}
-  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${a.voir.map((s) => relCard(s, R)).join('')}${ENC.filter((e) => e.liens.includes(a.slug)).slice(0, 2).map((e) => `<a class="mini" href="${R}encyclopedie/${e.slug}/" style="--c:${cat('encyclopedie', e.cat).color}"><span class="mini-ico">${icon(e.icon)}</span><span><small>Encyclopédie</small><b>${esc(e.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
+  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${liensAstuceSEO(a).map((s) => relCard(s, R)).join('')}${ENC.filter((e) => e.liens.includes(a.slug)).slice(0, 2).map((e) => `<a class="mini" href="${R}encyclopedie/${e.slug}/" style="--c:${cat('encyclopedie', e.cat).color}"><span class="mini-ico">${icon(e.icon)}</span><span><small>Encyclopédie</small><b>${esc(e.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
   ${sourcesBlock(a.sources)}
 </article>`;
   emit(p, layout({
@@ -1469,10 +1623,10 @@ for (const v of VEHICULES) {
   const sameReg = l ? VEHICULES.filter((x) => x.slug !== v.slug && L[x.lieu] && (L[x.lieu].region || L[x.lieu].id) === (l.region || l.id) && !similar.includes(x)).sort((a, b) => (a.type === v.type ? 0 : 1) - (b.type === v.type ? 0 : 1)).slice(0, 2) : [];
   const body = `<article class="wrap fiche" style="--c:${v.color || c.color}">
   <header class="fiche-head fiche-head--veh" data-reveal-group>
-    ${MODELES[v.slug] ? `<div class="veh-hero veh-hero--3d${PHOTOS[v.slug] ? ' is-photo' : ''}" data-v3d="${esc(JSON.stringify({ ...MODELES[v.slug], ...(GLB.has(v.slug) ? { glb: `modeles/${v.slug}.glb` } : {}) }))}"${PHOTOS[v.slug] ? ' data-v3d-attente' : ''}>${rendu(v, R).replace(' loading="lazy"', '')}<div class="v3d-stage"></div>${PHOTOS[v.slug] ? photoJeu(v, R, ' veh-jeu').replace(' loading="lazy"', '') : ''}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}
+    ${MODELES[v.slug] ? `<div class="veh-hero veh-hero--3d${PHOTOS[v.slug] ? ' is-photo' : ''}" data-v3d="${esc(JSON.stringify({ ...MODELES[v.slug], ...(GLB.has(v.slug) ? { glb: `modeles/${v.slug}.glb` } : {}) }))}"${PHOTOS[v.slug] ? ' data-v3d-attente' : ''}>${PHOTOS[v.slug] ? rendu(v, R) : rendu(v, R).replace(' loading="lazy"', ' fetchpriority="high"')}<div class="v3d-stage"></div>${PHOTOS[v.slug] ? photoJeu(v, R, ' veh-jeu').replace(' loading="lazy"', ' fetchpriority="high"') : ''}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}
       <div class="v3d-bar" role="group" aria-label="Affichage du véhicule">${PHOTOS[v.slug] ? `<button type="button" data-vue="photo" aria-pressed="true">${icon('eye')}Photo du jeu</button>` : ''}<button type="button" data-vue="3d" aria-pressed="${PHOTOS[v.slug] ? 'false' : 'true'}">${icon('refresh')}Vue 3D</button></div>
       <span class="v3d-hint" aria-hidden="true">${icon('refresh')}Glisse pour le faire tourner</span></div>`
-    : `<div class="veh-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${vehVisuel(v, R, 'veh-svg--xl')}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}</div>`}
+    : `<div class="veh-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}</div>`}
     ${vehCredit(v)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a>${badge(v.dispo)}</div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>
@@ -1652,7 +1806,7 @@ const COLL = (() => {
     </div>
   </details>`;
   const body = `<section class="wrap section missions" data-missions>
-  <h1 class="h1">Missions et solutions</h1>
+  <h1 class="h1">Missions GTA 6 : liste et solutions</h1>
   <p class="note">Les intitulés français sont recoupés avec des guides et des relevés en jeu, mais certains restent à confirmer. Recherche aussi un ancien nom, un nom anglais ou un objectif affiché sur la carte.</p>
   <p class="lead">L'histoire par chapitre : <b>${vraies} missions principales</b> et <b>${taches} petites tâches</b> (envoyer de l'argent, faire les courses…), plus <b>${fac} missions facultatives</b>. Pour chacune : ce qu'il faut faire, étape par étape, et quoi faire si tu bloques.</p>
   <div class="mis-now" data-mnow>
@@ -1682,15 +1836,15 @@ const COLL = (() => {
   <p class="empty" data-mempty hidden>${icon('search')}Aucune mission ne correspond. Essaie un autre mot.</p>
   <section class="faq mis-stuck" aria-labelledby="stuck-t"><h2 class="h3" id="stuck-t">${icon('question')}Bloqué ? Les réponses rapides</h2>
     <details><summary>Je ne trouve pas la mission suivante</summary><p>1. Ouvre la carte et touche l'icône en forme de livre : c'est la liste des missions. 2. Si rien n'est marqué, la suite arrive souvent par un appel ou un SMS : fais autre chose quelques heures de jeu ou dors dans ta planque. 3. Certaines missions demandent d'en finir d'autres avant (c'est indiqué dans « Si tu es bloqué »).</p></details>
-    <details><summary>Il me faut de l'argent pour continuer</summary><p>Certaines missions ne s'ouvrent qu'avec assez d'argent : par exemple 15 000 $ à la fin du chapitre 2. Braque des magasins, vends des voitures à Moses ou à Randy, ou fais les missions facultatives. Mets ton argent à la banque (BuckMe) : l'argent liquide est perdu si tu meurs.</p></details>
+    <details><summary>Il me faut de l'argent pour continuer</summary><p>Certains guides signalent des conditions financières pour débloquer des missions. Les montants exacts restent à vérifier. Consulte notre <a href="${R}dossiers/argent-rapide/">guide pour gagner de l’argent dans GTA 6</a> pour comparer les méthodes signalées.</p></details>
     <details><summary>La mission est trop dure</summary><p>1. Utilise le Focus : il ralentit le temps pour viser. 2. Soigne-toi avec des Zombix (5 maximum). 3. Change d'approche : en discrétion (accroupi, par derrière) ou à couvert avec une arme plus puissante. 4. Si tu échoues, tu reprends au dernier point de passage.</p></details>
-    <details><summary>Peut-on rejouer une mission ?</summary><p>Non : GTA 6 n'a ni rejouer de mission ni médaille d'or. Sauvegarde avant les grosses missions pour pouvoir revenir en arrière.</p></details>
+    <details><summary>Peut-on rejouer une mission ?</summary><p>La possibilité de rejouer une mission et les médailles restent à confirmer. Si le jeu le permet, conserve une sauvegarde séparée avant une mission importante.</p></details>
     <details><summary>J'ai raté une mission facultative</summary><p>Les missions marquées « peut être manquée » disparaissent au bout d'un moment. Ce n'est pas grave : elles ne comptent ni pour les trophées ni pour les 100 %.</p></details>
     <details><summary>Comment changer de personnage ?</summary><p>À partir de la mission « Pause café » (chapitre 2), maintiens droite sur la croix directionnelle pour passer de Jason à Lucia et donner des ordres à ton partenaire.</p></details>
   </section>
   <p class="note veh-sources">${icon('info')}<span>Liste et ordre des missions : <a href="https://www.gtabase.com/gta-6/missions" target="_blank" rel="noopener">GTABase</a>, recoupés avec <a href="https://gta6guide.fr/gta-6/missions" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> (relevé du 22/11/2026). Les résumés et les étapes sont écrits par GTA 6 Facile.</span></p>
 </section>`;
-  emit(p, layout({ p, title: 'Missions GTA 6 : solutions chapitre par chapitre', desc: `Solutions de ${MS.length} missions de GTA 6 (histoire principale et ${fac} missions facultatives), étape par étape, avec de l'aide si tu es bloqué.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
+  emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${vraies} missions principales, ${fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
 }
 
 // ---------- PAGES DES MISSIONS (une URL par mission) ----------
@@ -1735,7 +1889,7 @@ const COLL = (() => {
     <a class="btn" href="#bloque">${icon('question')}Je suis bloqué</a>
     ${missionsSur[m.id] ? `<a class="btn" href="${R}carte/?focus=${missionsSur[m.id]}&amp;mission=${m.id}">${icon('map')}Voir sur la carte</a>` : ''}
     <button class="btn btn--ghost" type="button" data-mission-faite="${m.id}" aria-pressed="false">${icon('check')}<span data-on="Mission faite" data-off="J'ai fini cette mission">J'ai fini cette mission</span></button>
-    ${suiv && (!G || suivSure) ? `<a class="btn btn--primary" href="${R}missions/${suiv.id}/" data-mission-suivante hidden>${icon('arrow-right')}<span>Mission suivante : <span class="spoil">${esc(suiv.nom)}</span></span></a>` : ''}
+    ${suivSure ? `<a class="btn btn--primary" href="${R}missions/${suiv.id}/" data-mission-suivante hidden>${icon('arrow-right')}<span>Mission suivante : <span class="spoil">${esc(suiv.nom)}</span></span></a>` : ''}
   </div>
   ${G ? `  <section class="steps-wrap" id="etapes" aria-labelledby="et-t">
     <h2 id="et-t" class="h3">${icon('list')}${G ? 'Solution rapide' : 'Solution étape par étape'}</h2>
@@ -1767,7 +1921,7 @@ const COLL = (() => {
 </article>`;
     emit(p, layout({
       p, title: titreSEO(`${m.nom} GTA 6 : solution de la mission`, `${m.nom} GTA 6 : solution`, `${m.nom} – GTA 6`),
-      desc: descSEO(`Solution de la mission « ${m.nom} » (${chNom(m.chapitre)}) de GTA 6 :`, m.resume, 'Étapes détaillées et aide si tu es bloqué.'),
+      desc: descSEO(`${m.nom} GTA 6 (${chNom(m.chapitre)}) :`, m.resume, 'Objectif, étapes et aide en cas de blocage. Informations à confirmer en jeu.'),
       body, cls: 'p-fiche', ogType: 'article',
       schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${m.nom} : solution de la mission`, description: m.resume, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, author: { '@type': 'Organization', name: M, url: site.url + '/' }, publisher: { '@type': 'Organization', name: M, url: site.url + '/' } }],
       crumbs: [['Accueil', ''], ['Missions', 'missions/'], [m.nom, p]]
@@ -1809,7 +1963,7 @@ const COLL = (() => {
     ${sec.items ? `<ul class="dos-list">${sec.items.map((it) => item(it, R)).join('')}</ul>` : ''}
     ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
   </section>`).join('')}
-  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...D.liens, ...autres].map((u) => relLien(u, R)).join('')}</div></section>
+  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
   ${D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}
 </article>`;
