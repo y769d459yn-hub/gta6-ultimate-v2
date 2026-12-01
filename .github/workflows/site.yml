@@ -46,7 +46,7 @@ jobs:
           pub=$(curl -fsS --max-time 20 "https://gta6facile.fr/assets/publication.json?t=$(date +%s)" || true)
           sha=$(echo "$pub" | sed -n 's/.*"sha":"\([0-9a-f]*\)".*/\1/p')
           commit=$(echo "$pub" | sed -n 's/.*"commit":"\([0-9a-f]*\)".*/\1/p')
-          if [ -n "$sha" ] && [ "$sha" = "${{ steps.contenu.outputs.sha }}" ] && [ "$commit" = "$GITHUB_SHA" ]; then echo "rien=1" >> "$GITHUB_OUTPUT"; echo "Rien de nouveau."; fi
+          if ! echo "$pub" | grep -q '"erreur":true' && [ -n "$sha" ] && [ "$sha" = "${{ steps.contenu.outputs.sha }}" ] && [ "$commit" = "$GITHUB_SHA" ]; then echo "rien=1" >> "$GITHUB_OUTPUT"; echo "Rien de nouveau."; fi
 
       - name: Construire le site
         if: steps.deja.outputs.rien != '1'
