@@ -2033,20 +2033,20 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   <h1 class="h1">Codes de triche GTA 6 : PS5 et Xbox</h1>
   <p>Retrouve les ${C.length} codes de triche recensés pour GTA 6 : argent, armes, munitions, tank, avions et voitures. ${connus} combinaisons sont renseignées. Les codes signalés ne constituent pas une garantie de fonctionnement.</p>
   ${fieldFilter('Chercher un code : argent, munitions, tank…')}
-  <section aria-labelledby="activation-codes" style="box-sizing:border-box;width:100%;min-width:0;padding:12px;border:1px solid rgba(180,160,220,.35);border-radius:14px;margin:12px 0;background:linear-gradient(135deg,rgba(233,74,169,.07),rgba(90,180,220,.04));font-size:.9rem;line-height:1.45">
-    <h2 id="activation-codes" style="font-size:1.05rem;margin:0 0 8px;line-height:1.3">Comment activer les codes GTA 6 ?</h2>
+  <section aria-labelledby="activation-codes" style="box-sizing:border-box;width:100%;min-width:0;padding:12px;border:1px solid #d92a9c;box-shadow:0 0 14px rgba(217,42,156,.12);border-radius:14px;margin:12px 0;background:linear-gradient(135deg,#251126,#141020);font-size:.9rem;line-height:1.45">
+    <h2 id="activation-codes" style="font-size:1.05rem;margin:0 0 8px;line-height:1.3;color:#ff79cf">Comment activer les codes GTA 6 ?</h2>
     <div style="display:block;min-width:0">
       <p style="margin:4px 0">1. Termine l’histoire principale.</p>
       <p style="margin:4px 0">2. Remplis les conditions du code.</p>
       <p style="margin:4px 0">3. Sors ton téléphone en jeu avec ↑.</p>
       <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0">
-        <div style="text-align:center;border:1px solid rgba(180,160,220,.3);border-radius:9px;padding:7px;min-width:0"><b>PS5</b><div style="margin-top:4px"><kbd>L1</kbd> + <kbd>R1</kbd></div></div>
-        <div style="text-align:center;border:1px solid rgba(180,160,220,.3);border-radius:9px;padding:7px;min-width:0"><b>Xbox</b><div style="margin-top:4px"><kbd>LB</kbd> + <kbd>RB</kbd></div></div>
+        <div style="text-align:center;background:#111b30;border:1px solid #498af5;border-radius:9px;padding:7px;min-width:0"><b style="color:#8ab8ff">PS5</b><div style="margin-top:4px"><kbd>L1</kbd> + <kbd>R1</kbd></div></div>
+        <div style="text-align:center;background:#11241b;border:1px solid #439b57;border-radius:9px;padding:7px;min-width:0"><b style="color:#8ce39e">Xbox</b><div style="margin-top:4px"><kbd>LB</kbd> + <kbd>RB</kbd></div></div>
       </div>
       <p style="margin:4px 0">Maintiens la première touche et appuie sur la seconde.</p>
       <p style="margin:4px 0">4. Saisis le code avec la croix directionnelle.</p>
     </div>
-    <p style="margin:8px 0 4px;padding-top:8px;border-top:1px solid rgba(180,160,220,.25);font-size:.8rem">⚠ Sauvegarde avant de tricher : sauvegardes et trophées pourraient être bloqués pendant la session. Quitte le jeu et recharge ta sauvegarde pour revenir à la normale.</p>
+    <p style="margin:8px 0 4px;padding-top:8px;border-top:1px solid rgba(180,160,220,.25);font-size:.8rem;color:#ffd17a">⚠ Sauvegarde avant de tricher : sauvegardes et trophées pourraient être bloqués pendant la session. Quitte le jeu et recharge ta sauvegarde pour revenir à la normale.</p>
     <p style="margin:0;font-size:.75rem;opacity:.8">Procédure rapportée, non testée en jeu.</p>
   </section>
   <div class="filterbar" role="group" aria-label="Filtrer les codes">
