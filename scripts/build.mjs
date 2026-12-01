@@ -2102,7 +2102,7 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   <header class="gl-head">
     <p class="kicker">${icon('bolt')}Rubrique Astuces</p>
     <h1 class="h1 gl-h1">Glitchs GTA 6</h1>
-    <p class="lead">Les meilleurs glitchs, leurs tutoriels et leur état de fonctionnement.</p>
+    <p class="lead">Glitchs d’argent, duplication du butin, véhicules rares et astuces de progression : découvre les tutoriels en français et leur état après les mises à jour.</p>
   </header>
   <label class="field gl-q">${icon('search')}<span class="sr-only">Rechercher un glitch</span><input type="search" placeholder="Rechercher un glitch…" data-gl-q autocomplete="off" enterkeyhint="search"></label>
   <div class="gl-filtres" role="group" aria-label="Filtrer les glitchs">
@@ -2118,7 +2118,7 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   <details class="gl-statuts"><summary>${icon('shield')}Comment nous évaluons un glitch</summary><ul>${Object.values(GSTATUTS).map((S) => `<li><span class="gl-st" style="--s:${S.c}">${icon(S.ic)}${esc(S.n)}</span><span>${esc(S.t)}</span></li>`).join('')}</ul>
     <p>Un glitch n'est publié que si au moins une source a été lue par notre équipe. Une vidéo populaire ou des commentaires enthousiastes ne suffisent jamais à le déclarer fonctionnel. Les votes des joueurs sont un indicateur : ils ne changent pas le statut sans nouvelle vérification.</p></details>
 </section>`;
-  emit(p, layout({ p, title: 'Glitchs GTA 6 : meilleurs glitchs et s’ils fonctionnent encore', desc: `Les glitchs GTA 6 documentés (argent infini, vue première personne…) avec tutoriel en français, sources et état de fonctionnement après la mise à jour ${VDERN ? VDERN.id : ''}.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
+  emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
     schema: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
 }
 // ---------- FICHE GLITCH ----------
@@ -2152,7 +2152,7 @@ for (const g of GLITCHS) {
   ${(g.problemes || []).length ? `<section class="gl-s"><h2 class="h3">${icon('wrench')}Problèmes fréquents</h2><dl class="gl-pb">${g.problemes.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>` : ''}
   ${(g.videos || []).length ? `<section class="gl-s"><h2 class="h3">${icon('eye')}Vidéos</h2><p class="gl-note">Vidéos des créateurs, chargées seulement si tu appuies dessus. Nous ne les avons pas visionnées : elles ne servent pas de preuve.</p><div class="gl-vids">${g.videos.map((v) => `<div class="gl-vid" data-yt="${esc(v.id)}"><button type="button" class="gl-vid-b" data-yt-go aria-label="Lire la vidéo : ${esc(v.titre)}"><span class="gl-vid-ic">${icon('replay')}</span><span><b>${esc(v.titre)}</b><small>${esc(v.createur)} · ${esc(v.plateforme)} · ${v.langue === 'fr' ? 'Français' : 'Anglais'}${v.versionCitee ? ` · version citée : ${esc(v.versionCitee)}` : ''}</small></span></button><a class="gl-vid-l" href="${esc(v.url)}" target="_blank" rel="noopener nofollow">Ouvrir sur ${esc(v.plateforme.split(' ')[0])}</a></div>`).join('')}</div></section>` : ''}
   <section class="gl-s gl-vote" data-gl-vote="${g.slug}" aria-labelledby="gl-vote-t"><h2 class="h3" id="gl-vote-t">${icon('talk')}Ce glitch fonctionne-t-il encore ?</h2>
-    <p class="gl-note" data-vote-etat>Chargement des votes…</p>
+    <p class="gl-note">Statut actuel : ${esc(GSTATUTS[st.id].n)}. ${esc(GSTATUTS[st.id].t)}${g.version ? ` Dernière version documentée : ${esc(g.version)}.` : ''}</p><p class="gl-note" data-vote-etat>Chargement des votes…</p>
     <div class="gl-vote-b" data-vote-btns hidden><button type="button" class="btn" data-vote="oui">Fonctionne 👍</button><button type="button" class="btn" data-vote="non">Ne fonctionne plus 👎</button><button type="button" class="btn" data-vote="partiel">Fonctionne partiellement</button></div>
     <form class="gl-vote-f" data-vote-form hidden>
       <label>Sur quelle console ?<select name="plateforme" required><option value="">Choisir</option><option value="ps5">PS5</option><option value="xsx">Xbox Series X</option><option value="xss">Xbox Series S</option></select></label>
@@ -2161,10 +2161,10 @@ for (const g of GLITCHS) {
     <p class="gl-note">Les votes sont un indicateur : ils ne changent pas le statut sans nouvelle vérification de notre équipe. Un vote par compte et par glitch.</p>
   </section>
   ${(g.historique || []).length ? `<details class="gl-hist"><summary>${icon('clock')}Historique du statut</summary><ul>${g.historique.map((h) => `<li><b>${fmtDate(h.date)}</b> · ${esc(GSTATUTS[h.statut] ? GSTATUTS[h.statut].n : h.statut)} · ${esc(h.note)}</li>`).join('')}${st.avant ? `<li><b>${fmtDate(st.depuis.date)}</b> · À revérifier · Mise à jour ${esc(st.depuis.id)} sortie depuis les dernières sources (calculé automatiquement).</li>` : ''}</ul></details>` : ''}
-  ${GLITCHS.length > 1 ? `<section class="gl-s"><h2 class="h3">${icon('bolt')}Autres glitchs</h2><div class="gl-grid">${GLITCHS.filter((x) => x !== g).slice(0, 3).map((x) => gCarte(x, R)).join('')}</div><p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p></section>` : `<p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p>`}
+  ${GLITCHS.length > 1 ? `<section class="gl-s"><h2 class="h3">${icon('bolt')}Autres glitchs</h2><div class="gl-grid">${GLITCHS.filter((x) => x !== g).sort((a,b) => Number(b.cat === g.cat) - Number(a.cat === g.cat)).slice(0, 3).map((x) => gCarte(x, R)).join('')}</div><p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p></section>` : `<p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p>`}
 </article>`;
   const howto = { '@context': 'https://schema.org', '@type': 'HowTo', name: g.titre, description: g.resume, inLanguage: 'fr', dateModified: g.verifieLe, datePublished: g.publieLe, step: g.etapes.map((e, i) => ({ '@type': 'HowToStep', position: i + 1, text: e.t })) };
-  emit(p, layout({ p, title: titreSEO(`${g.titre} : glitch GTA 6, tutoriel et état`, `${g.titre} : glitch GTA 6`, `Glitch GTA 6 : ${g.court || g.titre}`), desc: descSEO(`Glitch GTA 6 : ${g.court || g.titre}.`, `${GSTATUTS[st.id].n}.`, g.resume), body, cls: 'p-fiche p-glitch', ogType: 'article', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/'], [g.court || g.titre, p]], schema: [howto] }));
+  emit(p, layout({ p, title: titreSEO(g.slug === 'argent-infini-grange-rouge' ? 'Glitch argent infini GTA 6 : grange rouge et emplacement' : '', g.titre.includes('GTA 6') ? g.titre : `${g.titre} : glitch GTA 6`, `Glitch GTA 6 : ${g.court || g.titre}`), desc: descSEO(`Glitch GTA 6 : ${g.court || g.titre}.`, `${GSTATUTS[st.id].n}.`, g.resume), body, cls: 'p-fiche p-glitch', ogType: 'article', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/'], [g.court || g.titre, p]], schema: [howto] }));
 }
 
 // statuts de fiabilité de la carte (mêmes libellés dans la légende et dans carte.js)
