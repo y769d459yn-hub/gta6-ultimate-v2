@@ -1,5 +1,5 @@
 {
-  "info": "Catalogue de 61 entrées. Contrôle documentaire partiel du 01/12/2026 ; aucun test sur console par GTA6Facile.",
+  "info": "61 entrées. Contrôle documentaire du 01/12/2026 ; conditions incertaines signalées. Aucun test en jeu par GTA6Facile.",
   "categories": [
     {
       "id": "joueur",
@@ -38,7 +38,7 @@
       "cat": "joueur",
       "nom": "250 000 $",
       "effet": "Ajoute 250 000 $ pendant la session de triche ; les gains ne sont pas sauvegardés.",
-      "deblocage": "Terminer l'histoire.",
+      "deblocage": "Terminer l’histoire ; condition supplémentaire non établie (les guides divergent).",
       "nomEn": "$250,000 Money",
       "sequence": [
         "haut",
@@ -94,7 +94,7 @@
       "cat": "joueur",
       "nom": "Augmenter la pression policière",
       "effet": "Augmente le niveau de pression (« heat ») dans toute la carte.",
-      "deblocage": "Semer 25 fois un avis de recherche à 3 étoiles.",
+      "deblocage": "Condition spécifique non confirmée ; consulter le menu Progression.",
       "nomEn": "Raise Heat Level",
       "sequence": [
         "gauche",
@@ -146,7 +146,7 @@
       "cat": "joueur",
       "nom": "Focus illimité",
       "effet": "Ta jauge de Focus ne se vide plus.",
-      "deblocage": "Terminer l'histoire.",
+      "deblocage": "Terminer l’histoire ; condition supplémentaire non établie.",
       "nomEn": "Unlimited Focus",
       "sequence": [
         "bas",
@@ -260,7 +260,7 @@
       "cat": "joueur",
       "nom": "Réparer le véhicule",
       "effet": "Répare entièrement le véhicule dans lequel tu es.",
-      "deblocage": "Finir 1er de 10 courses à Gellhorn Raceway, Thrillbilly Mud Club et Boone Speedway.",
+      "deblocage": "Remporter 10 courses sur les circuits Gellhorn Raceway, Thrillby Mud Club et Boone Speedway.",
       "nomEn": "Repair Vehicle",
       "sequence": [
         "droite",
@@ -311,7 +311,7 @@
       "cat": "combat",
       "nom": "Munitions au maximum",
       "effet": "Remplit les munitions de toutes tes armes.",
-      "deblocage": "Obtenir des médailles de bronze ou mieux au stand de tir (20 selon PC Gamer ; seuil à vérifier).",
+      "deblocage": "Obtenir 20 ou 25 médailles de bronze ou mieux aux stands de tir (seuil contradictoire selon les guides).",
       "nomEn": "Max Ammo",
       "sequence": [
         "bas",
@@ -419,8 +419,8 @@
         "PC Gamer"
       ],
       "argent": false,
-      "note": "Séquence concordant avec le tableau PC Gamer du 30 novembre 2026. Non testée par GTA6Facile. Des divergences entre guides ont été signalées ; vérifier en jeu.",
-      "verification": "divergente"
+      "note": "Séquence publiée par PC Gamer et recoupée dans un comparatif ; non testée en jeu par GTA6Facile.",
+      "verification": "documentee"
     },
     {
       "id": "combat-15",
@@ -533,7 +533,7 @@
       "cat": "combat",
       "nom": "Force des attaques",
       "effet": "Tes balles et tes coups envoient les cibles voler.",
-      "deblocage": "Terminer l'histoire.",
+      "deblocage": "Terminer l’histoire ; condition supplémentaire non établie.",
       "nomEn": "Attack Force",
       "sequence": [
         "bas",
@@ -548,48 +548,13 @@
       ],
       "confirme": false,
       "sources": [
-        "GTABase",
-        "gta6guide.fr",
-        "PC Gamer"
+        "PC Gamer",
+        "PowerPyx",
+        "Insider Gaming"
       ],
       "argent": false,
-      "contradiction": "GTA Wiki donne 8 flèches ; GTABase et gta6guide.fr en donnent 9, avec un Bas de plus à la fin. Aucune des deux versions n'a été vérifiée en jeu : il est possible qu'aucune ne fonctionne.",
-      "variantes": [
-        {
-          "sources": [
-            "GTABase",
-            "gta6guide.fr"
-          ],
-          "sequence": [
-            "bas",
-            "haut",
-            "gauche",
-            "gauche",
-            "droite",
-            "bas",
-            "bas",
-            "haut",
-            "bas"
-          ]
-        },
-        {
-          "sources": [
-            "GTA Wiki"
-          ],
-          "sequence": [
-            "bas",
-            "haut",
-            "gauche",
-            "gauche",
-            "droite",
-            "bas",
-            "bas",
-            "haut"
-          ]
-        }
-      ],
-      "note": "Séquence concordant avec le tableau PC Gamer du 30 novembre 2026. Non testée par GTA6Facile. Des divergences entre guides ont été signalées ; vérifier en jeu.",
-      "verification": "divergente"
+      "note": "Séquence publiée par PC Gamer et recoupée dans un comparatif ; non testée en jeu par GTA6Facile.",
+      "verification": "documentee"
     },
     {
       "id": "combat-20",
@@ -625,7 +590,7 @@
       "cat": "combat",
       "nom": "Force des véhicules",
       "effet": "Les piétons percutés par un véhicule s’envolent.",
-      "deblocage": "Tuer 25 ennemis avec un véhicule (écraser des passants compte aussi).",
+      "deblocage": "Éliminer 25 ennemis avec un véhicule.",
       "nomEn": "Vehicle Force",
       "sequence": [
         "bas",
@@ -1236,7 +1201,7 @@
       "cat": "environnement",
       "nom": "Changer la météo",
       "effet": "Fait défiler les différentes météos.",
-      "deblocage": "Terminer l'histoire (un guide dit : révéler toute la carte).",
+      "deblocage": "Terminer l’histoire ; condition supplémentaire non établie.",
       "nomEn": "Cycle Weather",
       "sequence": [
         "bas",
@@ -1317,7 +1282,7 @@
       "cat": "filtres",
       "nom": "Pinhole",
       "effet": "Effet d'appareil photo sténopé.",
-      "deblocage": "Nettoyer 25 opérations de gangs avec ton partenaire.",
+      "deblocage": "Terminer 25 opérations de gangs avec ton partenaire en voiture.",
       "nomEn": "Pinhole",
       "sequence": [
         "bas",
@@ -1371,7 +1336,7 @@
       "cat": "filtres",
       "nom": "Yesteryear",
       "effet": "Image de vieille télé en noir et blanc.",
-      "deblocage": "Découvrir la Ridgeway.",
+      "deblocage": "Découvrir la Ridgway.",
       "nomEn": "Yesteryear",
       "sequence": [
         "bas",
