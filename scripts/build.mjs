@@ -2014,7 +2014,7 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   const FLT = { haut: '↑', bas: '↓', gauche: '←', droite: '→' };
   const texte = (seq) => seq.map((d) => FL[d]).join(', ');
   const fleches = (seq, k = 'Combinaison (croix directionnelle) :') => `<div class="code-seq" aria-hidden="true">${seq.map((d, i) => `<span class="dp dp--${d}">${icon('arrow-right')}</span>${i < seq.length - 1 ? '<i></i>' : ''}`).join('')}</div>
-    <p class="code-txt"><span class="code-txt-k">${k}</span> <span class="code-txt-v">${seq.map((d) => `${FLT[d]} ${FL[d]}`).join(' · ')}</span></p>
+    <p class="code-txt"><span class="code-txt-k">${k}</span> <span class="sr-only">${seq.map((d) => `${FLT[d]} ${FL[d]}`).join(' · ')}</span></p>
 `;
   const confirme = (c) => c.confirme && !c.contradiction && indepNoms(c.sources).length >= 2;
   const C = CODES.codes, cats = CODES.categories;
@@ -2026,14 +2026,16 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   const carte = (c, k) => `<article class="code" id="${c.id}" style="--c:${k.color}" data-cat="${c.cat}" data-seq="${c.sequence.length ? 1 : 0}" data-text="${esc(norm([c.nom, c.nomEn, c.effet, c.deblocage, k.nom, alias[c.id] || ""].join(' ')))}">
     <header class="code-h"><span class="code-ico">${icon(k.icon)}</span><div><h3>${esc(c.nom)}</h3></div><button class="code-fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: c.id, type: 'code', t: c.nom, u: `codes/#${c.id}`, i: k.icon, c: k.color }))}' aria-pressed="false" aria-label="Favori : code ${esc(c.nom)}">${icon('heart')}</button></header>
     <p class="code-effet">${esc(c.effet)}</p>
-    <p class="code-txt"><b>Fiabilité :</b> ${c.contradiction || c.variantes || c.verification === "divergente" ? "Divergences signalées" : c.verification === "documentee" ? "Séquence documentée par PC Gamer" : confirme(c) ? "Recoupé par plusieurs sources" : c.sequence.length ? "Combinaison signalée, à vérifier" : "Combinaison non renseignée"}</p>
-    <p class="code-unlock">${icon('trophy')}<span><b>Avant de saisir ce code :</b> ${esc(c.deblocage)} <small>Condition rapportée, non testée par GTA6Facile.</small></span></p>
+    <p class="code-txt"><b>Fiabilité :</b> ${c.contradiction || c.variantes || c.verification === "divergente" ? "Sources contradictoires" : c.verification === "documentee" ? "Code documenté, non testé" : confirme(c) ? "Recoupé par plusieurs sources" : c.sequence.length ? "Code à vérifier" : "Combinaison non renseignée"}</p>
+    <p class="code-unlock" style="padding:12px;border:1px solid rgba(180,160,220,.35);border-radius:10px;font-size:1rem;line-height:1.5">${icon('trophy')}<span><b style="display:block">Avant de saisir ce code :</b> ${esc(c.deblocage)} <small>Condition rapportée, non testée par GTA6Facile.</small></span></p>
     ${c.variantes ? `<p class="code-tba">${icon('alert')}Deux combinaisons différentes circulent, aucune n'est vérifiée en jeu.</p>${c.variantes.map((v, i) => `<div class="code-var">${fleches(v.sequence, `Version ${'AB'[i]}, selon ${esc(v.sources.join(' et '))} (${v.sequence.length} flèches, non vérifiée) :`)}</div>`).join('')}` : c.sequence.length ? fleches(c.sequence) : `<p class="code-tba">${icon('question')}Combinaison pas encore découverte</p>`}
     ${c.note ? `<p class="code-txt">${esc(c.note)}</p>` : ""}
   </article>`;
   const body = `<section class="wrap section codes" data-codes>
   <h1 class="h1">Codes de triche GTA 6 : PS5 et Xbox</h1>
   <p>Retrouve les ${C.length} codes de triche recensés pour GTA 6 : argent, armes, munitions, tank, avions et voitures. ${connus} combinaisons sont renseignées. Les codes signalés ne constituent pas une garantie de fonctionnement.</p>
+  ${fieldFilter('Chercher un code : argent, munitions, tank…')}
+  <details class="code-help"><summary>Comment activer les codes de triche ?</summary>
   <h2 class="h3">Avant d’utiliser les codes de triche</h2>
   <p>Les guides consultés indiquent les étapes suivantes. Conditions et procédure non testées par GTA6Facile.</p>
   <ol class="howto">
@@ -2041,12 +2043,8 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
     <li><span class="howto-n">2</span><span>${icon('trophy')}<b>Débloque le code</b> Chaque code a son défi (sport, tir, collection…).</span></li>
     <li><span class="howto-n">3</span><span>${icon('phone')}<b>Tape-le au téléphone</b> Sors le téléphone, maintiens L1 et appuie sur R1 (PS5) ou LB + RB (Xbox), puis tape les flèches avec la croix.</span></li>
   </ol>
-  <p class="note note--warn">${icon('alert')}<span>Un code actif <b>bloque la sauvegarde et les trophées</b> jusqu'à ce que tu quittes le jeu. Sauvegarde avant d'utiliser un code.</span></p>
-  ${(() => { const c = C.find(x => x.id === 'joueur-01'); return `<section aria-labelledby="code-argent-rapide"><h2 class="h3" id="code-argent-rapide">Code argent GTA 6 : 250 000 $</h2><p>${esc(c.effet)}</p><p class="code-unlock"><b>Avant de saisir ce code :</b> ${esc(c.deblocage)} (condition rapportée).</p><p class="code-txt"><b>Fiabilité :</b> séquence documentée, non testée par GTA6Facile.</p>${fleches(c.sequence, 'PS5 et Xbox :')}<p><a href="#joueur-01">Voir les détails du code argent</a></p></section>`; })()}
-  <section aria-labelledby="codes-prioritaires"><h2 class="h3" id="codes-prioritaires">Codes de triche incontournables</h2><p>Accès rapide aux codes les plus utiles : sélection éditoriale.</p><ol class="quick-codes">${priorites.map(([id, label]) => { const c = C.find(x => x.id === id); return `<li><a href="#${id}"><b>${esc(label)}</b></a>${c.verification === 'provisoire' || c.verification === 'divergente' ? ' <small>— à vérifier</small>' : ''}</li>`; }).join('')}</ol></section>
-  <nav aria-label="Catégories de codes"><p>${cats.map(k => `<a href="#cg-${k.id}">${esc(k.nom)}</a>`).join(" · ")}</p></nav>
-
-  ${fieldFilter('Chercher un code : argent, munitions, tank…')}
+  <p class="note note--warn">${icon('alert')}<span>Selon les guides consultés, un code actif <b>bloquerait la sauvegarde et les trophées</b> jusqu'à ce que tu quittes le jeu. Sauvegarde avant d'utiliser un code.</span></p>
+  </details>
   <div class="filterbar" role="group" aria-label="Filtrer les codes">
     <button class="chip" type="button" data-ccat="" aria-pressed="true">Tous <small>${C.length}</small></button>
     ${cats.map((k) => `<button class="chip" type="button" data-ccat="${k.id}" aria-pressed="false" style="--c:${k.color}">${icon(k.icon)}${esc(k.nom)} <small>${C.filter((c) => c.cat === k.id).length}</small></button>`).join('')}
