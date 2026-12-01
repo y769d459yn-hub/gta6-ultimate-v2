@@ -25,7 +25,7 @@
         "Xbox Series X|S"
       ],
       "mode": "Histoire",
-      "image": "",
+      "image": "img/m-argent.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -158,7 +158,7 @@
       "duree": "Environ 15 minutes pour remplir un van à moitié (PC Gamer)",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/o-safe-054.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -402,11 +402,11 @@
       "resume": "Accéder au garage d’Andrew Node sans terminer sa quête.",
       "gain": "20 000 à 22 000 $ à la revente (rapporté)",
       "gainCourt": "20 000 à 22 000 $ à la revente (rapporté)",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "catalogue-mini/truffade-thrax.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -488,11 +488,11 @@
       "resume": "Réouvrir les commerces via une mission à cinématique.",
       "gain": "Variable",
       "gainCourt": "Variable",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/adelphila-jewelry.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -571,11 +571,11 @@
       "resume": "Dépasser la limite de stockage d’un sac.",
       "gain": "116 000 $ rapportés sur Xbox",
       "gainCourt": "116 000 $ rapportés sur Xbox",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/o-fence-012.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -658,11 +658,11 @@
       "resume": "Renouveler le butin d’une opération illégale.",
       "gain": "21 000 à 22 000 $ rapportés",
       "gainCourt": "21 000 à 22 000 $ rapportés",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/entrepot-vice-dale.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -741,11 +741,11 @@
       "resume": "Exploiter un compteur de coffre bloqué.",
       "gain": "Paiement aléatoire",
       "gainCourt": "Paiement aléatoire",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "catalogue-mini/vapid-speedo.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -824,11 +824,11 @@
       "resume": "Confier la conduite au partenaire pour limiter les poursuites.",
       "gain": "Bonus de livraison intacte possible",
       "gainCourt": "Bonus de livraison intacte possible",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/v-granforma-zorrusso.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -904,11 +904,11 @@
       "resume": "Répéter une courte épreuve de tir.",
       "gain": "Environ 5 % par passage selon Musty Sky",
       "gainCourt": "Environ 5 % par passage selon Musty Sky",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "vignettes/ammu-phil.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
@@ -988,11 +988,11 @@
       "resume": "Enregistrer le pick-up policier comme un véhicule civil.",
       "gain": "Coût : environ 8 000 $",
       "gainCourt": "Coût : environ 8 000 $",
-      "difficulte": "moyen",
-      "duree": "Variable",
+      "difficulte": "moyenne",
+      "duree": "Durée non confirmée",
       "plateformes": [],
       "mode": "Histoire",
-      "image": "",
+      "image": "catalogue-mini/bravado-bison-1800-police.webp",
       "afficherPrerequis": true,
       "prerequis": [
         [
