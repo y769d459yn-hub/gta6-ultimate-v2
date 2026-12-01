@@ -1,9 +1,16 @@
 [
- {
-  "id": "01.002.002",
-  "date": "2026-11-23",
-  "notes": "Corrige des plantages, la météo bloquée, la sauvegarde automatique, des appels qui ne se déclenchaient pas, l'impossibilité de perdre son niveau de recherche, la barre de musculation de la salle de sport et les partenaires qui ne donnaient pas les sacs à revendre.",
-  "source": "Notebookcheck, d'après les notes publiées par Rockstar Support",
-  "url": "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html"
- }
+  {
+    "id": "01.002.002",
+    "date": "2026-11-23",
+    "notes": "Corrige des plantages, la météo bloquée, la sauvegarde automatique, des appels qui ne se déclenchaient pas, l'impossibilité de perdre son niveau de recherche, la barre de musculation de la salle de sport et les partenaires qui ne donnaient pas les sacs à revendre.",
+    "source": "Notebookcheck, d'après les notes publiées par Rockstar Support",
+    "url": "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html"
+  },
+  {
+    "id": "01.003.000",
+    "date": "2026-11-30",
+    "notes": "Correctifs de gameplay, dont la vue première personne et le problème de fréquence Xbox ; duplication de valeur du butin reproduite après le patch.",
+    "source": "Numerama",
+    "url": "https://www.numerama.com/pop-culture/2388475-un-bug-de-gta-6-permet-detre-riche-rapidement-et-il-na-toujours-pas-ete-corrige.html"
+  }
 ]
