@@ -214,10 +214,12 @@ if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner
 const coffreGuide = DOSSIERS.find(d => d.slug === 'codes-coffres');
 if (coffreGuide) {
   Object.assign(coffreGuide, {seo: 'Codes des coffres-forts GTA 6 : liste et carte', desc: 'Codes de coffres-forts GTA 6 classés par lieu, repères sur la carte et combinaisons contradictoires signalées. Codes à vérifier en jeu.', reponse: 'Retrouve les combinaisons signalées par lieu. Les guides distinguent les coffres à code fixe et ceux dont le code peut varier selon le braquage. Aucun code de cette liste n’a été testé en jeu par notre équipe.'});
-  coffreGuide.sections[1].intro = 'Codes signalés pour les missions de Yasmani ; leur caractère fixe reste à vérifier en jeu.';
-  coffreGuide.sections[3].etapes[3] = 'Si le code indiqué ne fonctionne pas, vérifie les indices de ta partie : certains codes peuvent varier.';
-  coffreGuide.faq[0][1] = 'Un code peut varier ou être erroné. Vérifie les indices de ta partie et les éventuelles divergences signalées dans notre liste.';
-  coffreGuide.faq.push(['Les codes de cette liste sont-ils vérifiés ?', 'Non, ils sont recensés dans des guides externes et restent à tester en jeu. Les divergences connues sont indiquées.']);
+  const yasmani = coffreGuide.sections?.find(s => s?.titre === 'Coffres des bijouteries de Yasmani (missions)');
+  if (yasmani) yasmani.intro = 'Codes signalés pour les missions de Yasmani ; leur caractère fixe reste à vérifier en jeu.';
+  const braquage = coffreGuide.sections?.find(s => s?.titre === 'Coffre de braquage : comment trouver le code');
+  if (Array.isArray(braquage?.etapes) && braquage.etapes.length > 3) braquage.etapes[3] = 'Si le code indiqué ne fonctionne pas, vérifie les indices de ta partie : certains codes peuvent varier.';
+  if (Array.isArray(coffreGuide.faq?.[0])) coffreGuide.faq[0][1] = 'Un code peut varier ou être erroné. Vérifie les indices de ta partie et les éventuelles divergences signalées dans notre liste.';
+  if (Array.isArray(coffreGuide.faq)) coffreGuide.faq.push(['Les codes de cette liste sont-ils vérifiés ?', 'Non, ils sont recensés dans des guides externes et restent à tester en jeu. Les divergences connues sont indiquées.']);
 }
 const coffreAstuce = ASTUCES.find(a => a.slug === 'codes-coffres');
 if (coffreAstuce) Object.assign(coffreAstuce, {reponse: 'Consulte notre liste de codes par lieu et les repères sur la carte. Pour les braquages, les guides signalent que certaines combinaisons peuvent varier : vérifie les indices dans ta partie.', asavoir: 'Les codes et méthodes recensés restent à vérifier en jeu.', statut: 'a-verifier'});
