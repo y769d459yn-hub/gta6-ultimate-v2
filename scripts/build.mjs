@@ -854,7 +854,7 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canonical" href="${canon}">`}
+${noindex ? '<meta name="robots" content="noindex, follow">' : `<meta name="robots" content="max-image-preview:large">\n<link rel="canonical" href="${canon}">`}
 <meta name="theme-color" content="${v2 ? '#040309' : '#140a22'}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${esc(M)}">
@@ -1962,7 +1962,7 @@ const COLL = (() => {
     const body = `<article class="wrap fiche dos" style="--c:${D.couleur}">
   <header class="fiche-head">
     <div class="fiche-ico">${icon(D.icon, 'ic-xl')}</div>
-    <div class="fiche-tags"><span class="pill pill--cat">${icon('book')}Dossier complet</span><span class="pill">${icon('clock')}Mis à jour le ${fmtDate('2026-11-23')}</span></div>
+    <div class="fiche-tags"><span class="pill pill--cat">${icon('book')}Dossier complet</span><span class="pill">${icon('clock')}Mis à jour le ${fmtDate(D.maj || '2026-11-23')}</span></div>
     <h1 class="h1 h1--fiche">${esc(D.titre)}</h1>
   </header>
   <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(D.reponse)}</p></section>
@@ -1997,7 +1997,8 @@ const COLL = (() => {
         ['missions/', 'missions', 'Missions et solutions', 'flag', 'mission soluce histoire'],
         ['vehicules/', 'vehicules', 'Tous les véhicules', 'car', 'voiture moto bateau avion'],
         ['dossiers/secrets/', 'exploration', 'Secrets et Easter eggs', 'sparkle', 'bigfoot ovni fantome'],
-        ['dossiers/100-pour-cent/', 'exploration', 'Obtenir 100 %', 'trophy', 'cent pour cent checklist']
+        ['dossiers/100-pour-cent/', 'exploration', 'Obtenir 100 %', 'trophy', 'cent pour cent checklist'],
+        ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement']
       ];
       const PRIO = ['code-argent', 'argent-debut', 'voiture-rare', 'voitures-gratuites', 'semer-la-police', 'armes-gratuites', 'meilleures-armes-debut', 'trouver-helicoptere', 'premier-avion', 'caches-argent', 'braquer-bijouteries', 'vendre-voitures-moses', 'operations-gangs', 'braquer-magasin', 'voler-voiture', 'garder-voiture-volee', 'entrer-un-code', 'code-focus-infini', 'codes-connus', 'codes-coffres', 'sauvegarder', 'se-soigner', 'augmenter-stats', 'voyage-rapide', 'fourgons-blindes', 'distributeurs', 'mode-focus', 'changer-de-look', 'personnaliser-voiture', 'stocker-vehicules'];
       const rang = (a) => { const k = PRIO.indexOf(a.slug); return k < 0 ? 100 + ASTUCES.indexOf(a) : k; };

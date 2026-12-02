@@ -710,7 +710,8 @@
     "missions/",
     "astuces/collection/",
     "astuces/defis-cascades/",
-    "codes/"
+    "codes/",
+    "dossiers/trophees/"
    ],
    "faq": [
     [
@@ -744,6 +745,337 @@
      "https://thegameswiki.com/gta6/wiki/100-completion"
     ]
    ]
+  },
+  {
+   "slug": "trophees",
+   "icon": "trophy",
+   "couleur": "#f5c542",
+   "court": "Trophées et succès",
+   "titre": "Liste des trophées et succès de GTA 6",
+   "seo": "Trophées GTA 6 : liste des 55 succès et comment les obtenir",
+   "desc": "Les 55 trophées et succès de GTA 6 : conditions d'obtention, grade, points et liens vers nos guides. Platine « C’est le prix de Vice City ! ».",
+   "reponse": "GTA 6 compte 55 trophées sur PlayStation et 55 succès sur Xbox (1000 G au total) : 1 platine, 2 en or, 6 en argent et 46 en bronze. Le platine « C’est le prix de Vice City ! » demande de tous les obtenir. 13 noms français sont officiels ; les 42 autres sont traduits par nos soins, avec le nom anglais officiel.",
+   "sections": [
+    {
+     "titre": "1. Histoire principale",
+     "icon": "flag",
+     "items": [
+      {
+       "t": "C’est le prix de Vice City ! (Platine)",
+       "d": "Nom anglais : Vice Got a Price!. Obtiens tous les autres trophées."
+      },
+      {
+       "t": "Un goût de paradis (Bronze, 5 G)",
+       "d": "Nom anglais : Just Like Paradise. Termine la mission « Partie de pêche » (Gone Fishing).",
+       "lien": "missions/gone-fishing/"
+      },
+      {
+       "t": "Paradis perdu (Bronze, 20 G)",
+       "d": "Nom anglais : Paradise Lost. Termine le chapitre 1.",
+       "lien": "missions/"
+      },
+      {
+       "t": "N*****s, cul et argent sale (Bronze, 20 G)",
+       "d": "Nom anglais : T**s Ass Drug Money. Termine le chapitre 2.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Vice City, baby ! (Bronze, 20 G)",
+       "d": "Nom anglais : Vice City, Baby!. Termine le chapitre 3.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Le top du top, Ma (Bronze, 20 G)",
+       "d": "Nom anglais : Top Of The World, Ma. Termine le chapitre 4.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Savoir s’arrêter à temps (Or, 50 G)",
+       "d": "Nom anglais : You Gotta Know When to Get Off (nom français non officiel). Termine la dernière mission de l’histoire.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Tu me fais confiance ? (Bronze, 10 G)",
+       "d": "Nom anglais : Trust. Termine la mission « Course matinale » (Breakfast Run).",
+       "lien": "missions/breakfast-run/"
+      },
+      {
+       "t": "Faire sauter la banque (Bronze, 25 G)",
+       "d": "Nom anglais : Break the Bank. Termine la mission « Le coup du cartel » (The Cartel Heist).",
+       "lien": "missions/the-cartel-heist/"
+      },
+      {
+       "t": "La vie de famille (Bronze, 15 G)",
+       "d": "Nom anglais : Family Matters. Termine la mission « Jeu d’enfant » (Child’s Play).",
+       "lien": "missions/childs-play/"
+      },
+      {
+       "t": "La chute de DWNPLY (Bronze, 15 G)",
+       "d": "Nom anglais : DWNFALL. Termine la mission « Têtes d’affiche » (Headliners).",
+       "lien": "missions/headliners/"
+      },
+      {
+       "t": "Détournement (Bronze, 25 G)",
+       "d": "Nom anglais : Hi-Jacked. Termine la mission « Trafic aérien » (VCIA Takedown).",
+       "lien": "missions/vcia-takedown/"
+      },
+      {
+       "t": "Tempête de neige (Bronze, 25 G)",
+       "d": "Nom anglais : Snow Storm. Termine la mission « Opération Savage Glory » (Operation Savage Glory).",
+       "lien": "missions/operation-savage-glory/"
+      }
+     ]
+    },
+    {
+     "titre": "2. Personnages et missions secondaires",
+     "icon": "talk",
+     "items": [
+      {
+       "t": "Sur la voie de la guérison (Bronze, 15 G)",
+       "d": "Nom anglais : Road to Rehabilitation (nom français non officiel). Termine la dernière mission pour Andy."
+      },
+      {
+       "t": "Ce n’était pas un accident de bateau (Bronze, 15 G)",
+       "d": "Nom anglais : This Was No Boat Accident (nom français non officiel). Termine la dernière mission pour Kenton.",
+       "lien": "astuces/plongees-kenton/"
+      },
+      {
+       "t": "Le cavalier solitaire (Bronze, 15 G)",
+       "d": "Nom anglais : The Lone Rider (nom français non officiel). Termine la dernière mission pour Billy."
+      },
+      {
+       "t": "Inconnus et détraqués (Argent, 30 G)",
+       "d": "Nom anglais : Strangers & Freaks (nom français non officiel). Termine 8 séries de missions d’inconnus dans l’État de Leonida."
+      },
+      {
+       "t": "L’offre et la demande (Bronze, 20 G)",
+       "d": "Nom anglais : Supply & Demand (nom français non officiel). Termine la dernière mission pour Randy.",
+       "lien": "astuces/vendre-voitures-randy/"
+      },
+      {
+       "t": "Tourne là-dessus ! (Bronze, 15 G)",
+       "d": "Nom anglais : Spin On This! (nom français non officiel). Termine la dernière mission pour Tyrone."
+      }
+     ]
+    },
+    {
+     "titre": "3. Activités et 100 %",
+     "icon": "trophy",
+     "items": [
+      {
+       "t": "Une longue route (Or, 100 G)",
+       "d": "Nom anglais : A Long Road (nom français non officiel). Atteins 100 % de complétion.",
+       "lien": "dossiers/100-pour-cent/"
+      },
+      {
+       "t": "Cascades rusées (Argent, 40 G)",
+       "d": "Nom anglais : Cunning Stunts (nom français non officiel). Réussis 250 cascades.",
+       "lien": "astuces/defis-cascades/"
+      },
+      {
+       "t": "Touche-à-tout (Bronze, 20 G)",
+       "d": "Nom anglais : Master of None (nom français non officiel). Essaie chaque type d’activité au moins une fois."
+      },
+      {
+       "t": "Le tireur d’élite (Argent, 40 G)",
+       "d": "Nom anglais : The Shootist (nom français non officiel). Obtiens la médaille d’or à tous les défis des stands de tir.",
+       "lien": "astuces/stands-de-tir/"
+      },
+      {
+       "t": "Que du fun (Bronze, 15 G)",
+       "d": "Nom anglais : Top Fun (nom français non officiel). Gagne une course de drones Top Fun à chaque emplacement."
+      },
+      {
+       "t": "Du cash, pas des likes (Bronze, 20 G)",
+       "d": "Nom anglais : Earn Cash, Not Kudos (nom français non officiel). Gagne 20 courses différentes."
+      },
+      {
+       "t": "Ça mord ! (Bronze, 10 G)",
+       "d": "Nom anglais : Baited My Tackle (nom français non officiel). Bats Cal à un défi de pêche.",
+       "lien": "astuces/peche/"
+      },
+      {
+       "t": "As du joystick (Bronze, 10 G)",
+       "d": "Nom anglais : Stick Fiddler (nom français non officiel). Termine un jeu d’arcade."
+      },
+      {
+       "t": "Attitude positive (Bronze, 10 G)",
+       "d": "Nom anglais : Positive Mental Attitude (nom français non officiel). Médite à tous les points de méditation de Leonida."
+      },
+      {
+       "t": "Gibier autorisé (Bronze, 15 G)",
+       "d": "Nom anglais : Fair Game (nom français non officiel). Chasse un animal unique pour Bret.",
+       "lien": "astuces/chasse/"
+      },
+      {
+       "t": "Une dernière chose (Bronze, 5 G)",
+       "d": "Nom anglais : One Last Thing (nom français non officiel). Réussis 50 défis."
+      }
+     ]
+    },
+    {
+     "titre": "4. Exploration, collection et achats",
+     "icon": "map",
+     "items": [
+      {
+       "t": "Touche pas à mes cartes (Argent, 30 G)",
+       "d": "Nom anglais : Don't Touch My Deck (nom français non officiel). Complète 3 séries de cartes à collectionner.",
+       "lien": "astuces/collection/"
+      },
+      {
+       "t": "Espèce de WAiNKer ! (Argent, 30 G)",
+       "d": "Nom anglais : You WAiNKer! (nom français non officiel). Utilise WAiNK à 100 endroits."
+      },
+      {
+       "t": "Belle caisse (Bronze, 20 G)",
+       "d": "Nom anglais : Whip It Good (nom français non officiel). Découvre 100 véhicules.",
+       "lien": "vehicules/"
+      },
+      {
+       "t": "L’État du bon temps (Bronze, 20 G)",
+       "d": "Nom anglais : The Goodtime State (nom français non officiel). Explore tout Leonida.",
+       "lien": "carte/"
+      },
+      {
+       "t": "Fais-toi plaisir (Bronze, 15 G)",
+       "d": "Nom anglais : Treat Yo Self (nom français non officiel). Dépense 100 000 $ dans l’ensemble des magasins."
+      },
+      {
+       "t": "Petites boîtes (Bronze, 15 G)",
+       "d": "Nom anglais : Little Boxes (nom français non officiel). Achète tous les garages.",
+       "lien": "astuces/stocker-vehicules/"
+      },
+      {
+       "t": "Sur place (Bronze, 15 G)",
+       "d": "Nom anglais : On the Spot (nom français non officiel). Enregistre 10 véhicules dans l’appli Scooter Bros.",
+       "lien": "astuces/livrer-vehicule/"
+      }
+     ]
+    },
+    {
+     "titre": "5. Crimes et argent",
+     "icon": "money",
+     "items": [
+      {
+       "t": "Chauds ensemble (Bronze, 20 G)",
+       "d": "Nom anglais : Hot Together (nom français non officiel). Perds un avis de recherche 4 étoiles avec ton partenaire et échappe à la police.",
+       "lien": "astuces/semer-la-police/"
+      },
+      {
+       "t": "Thérapie par le shopping (Bronze, 20 G)",
+       "d": "Nom anglais : Retail Therapy (nom français non officiel). Braque 3 magasins d’affilée avec ton partenaire sans perdre ton avis de recherche.",
+       "lien": "astuces/braquer-magasin/"
+      },
+      {
+       "t": "Pistolero (Bronze, 10 G)",
+       "d": "Nom anglais : Gunslinger (nom français non officiel). Élimine 5 ennemis en une seule utilisation du Focus de combat.",
+       "lien": "astuces/mode-focus/"
+      },
+      {
+       "t": "Voleur furtif (Bronze, 10 G)",
+       "d": "Nom anglais : Sneakthief (nom français non officiel). Braque une bijouterie sans être repéré.",
+       "lien": "astuces/braquer-bijouteries/"
+      },
+      {
+       "t": "Retrait maximum (Argent, 40 G)",
+       "d": "Nom anglais : Maximum Withdrawal (nom français non officiel). Braque 5 chambres fortes de banque et échappe-toi.",
+       "lien": "dossiers/argent-rapide/"
+      },
+      {
+       "t": "Coup classique de l’attaque éclair (Bronze, 10 G)",
+       "d": "Nom anglais : A Classic Blitz Play. Braque un fourgon blindé et échappe-toi.",
+       "lien": "astuces/fourgons-blindes/"
+      },
+      {
+       "t": "Dératisation (Bronze, 20 G)",
+       "d": "Nom anglais : Pest Control (nom français non officiel). Pille une opération illégale de chaque gang.",
+       "lien": "astuces/operations-gangs/"
+      },
+      {
+       "t": "Dix cents par dollar (Bronze, 20 G)",
+       "d": "Nom anglais : Dime on the Dollar (nom français non officiel). Gagne 250 000 $ en blanchissant des billets marqués auprès de tes contacts.",
+       "lien": "astuces/billets-marques/"
+      }
+     ]
+    },
+    {
+     "titre": "6. Trophées secrets ou humoristiques",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "Arrête-moi si tu peux (Bronze, 10 G)",
+       "d": "Nom anglais : Catch Me If You Can (nom français non officiel). « Make an unscheduled departure at VCIA » : un départ imprévu à l’aéroport VCIA."
+      },
+      {
+       "t": "Char d’assaut (Bronze, 10 G)",
+       "d": "Nom anglais : Challenging Tank (nom français non officiel). « Kinda hot in these Rhinos » : lié au tank Rhino."
+      },
+      {
+       "t": "Au commencement… (Bronze, 5 G)",
+       "d": "Nom anglais : In The Beginning... (nom français non officiel). Bois un cocktail avec vue sur Ocean Beach."
+      },
+      {
+       "t": "Crime capital (Bronze, 5 G)",
+       "d": "Nom anglais : Capital Offense (nom français non officiel). Sors d’un showroom de voitures en passant à travers la vitrine."
+      },
+      {
+       "t": "On va au bowling (Bronze, 5 G)",
+       "d": "Nom anglais : Let's Go Bowling (nom français non officiel). « Follow-through at the Kolt & Associates’ bowling alley » : au bowling Kolt & Associates."
+      },
+      {
+       "t": "Record personnel (Bronze, 5 G)",
+       "d": "Nom anglais : Personal Best (nom français non officiel). « A partnership with mass appeal » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Les actes comptent (Bronze, 5 G)",
+       "d": "Nom anglais : Actions Speak Louder (nom français non officiel). « Choices made (for better or worse) » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Pas de chance, j’imagine (Bronze, 5 G)",
+       "d": "Nom anglais : Bad Luck, I Guess (nom français non officiel). « Second time's the charm » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "La vérité est ailleurs (Bronze, 5 G)",
+       "d": "Nom anglais : The Truth Is Out There (nom français non officiel). « What the hell just happened? » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Strike (Bronze, 5 G)",
+       "d": "Nom anglais : Ten Pin (nom français non officiel). « Bowl ’em over with a melee drive-by » : une attaque au corps à corps depuis un véhicule."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/100-pour-cent/",
+    "missions/",
+    "astuces/collection/",
+    "carte/"
+   ],
+   "faq": [
+    [
+     "Combien y a-t-il de trophées dans GTA 6 ?",
+     "55 : 1 platine, 2 en or, 6 en argent et 46 en bronze."
+    ],
+    [
+     "Le 100 % donne-t-il un trophée ?",
+     "Oui : « A Long Road » (or, 100 G)."
+    ],
+    [
+     "Certains trophées sont-ils secrets ?",
+     "Plusieurs n’ont qu’une description humoristique. Nous indiquons seulement ce que dit la description officielle, sans deviner la condition exacte."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki : Achievements and Trophies in GTA VI",
+     "https://gta.wiki/wiki/Achievements_and_Trophies_in_GTA_VI"
+    ],
+    [
+     "jeuxvideo.com : Liste des trophées GTA 6",
+     "https://www.jeuxvideo.com/news/2117214/liste-des-trophees-gta-6-comment-les-obtenir.htm"
+    ]
+   ],
+   "maj": "2026-12-02"
   }
  ]
 }
