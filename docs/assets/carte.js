@@ -601,7 +601,17 @@
     });
   }
   function marquer(f, on) {
+    const nouveau = on && !trouves.has(f.id);
     on ? trouves.add(f.id) : trouves.delete(f.id); saveT();
+    if (nouveau) {
+      // Signaler seulement un nouveau repère réellement enregistré (pas un retrait).
+      try {
+        const sauvegardes = JSON.parse(store.get(KEY_T) || '[]');
+        if (Array.isArray(sauvegardes) && sauvegardes.includes(f.id)) {
+          document.dispatchEvent(new CustomEvent('lg:carte-sauvegarde'));
+        }
+      } catch (_) { /* La carte reste utilisable si le stockage est indisponible. */ }
+    }
     dernier = { f, on };
     atlas.markFound && atlas.markFound(trouves);
     if (opt.cacheT) applyFilter();
