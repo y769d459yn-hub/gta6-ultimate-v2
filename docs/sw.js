@@ -1,6 +1,6 @@
-/* GTA 6 Facile, service worker (version 20261202124217) */
+/* GTA 6 Facile, service worker (version 20261202125359) */
 'use strict';
-const V = '20261202124217', BASE = '/';
+const V = '20261202125359', BASE = '/';
 const PAGES = 'lg-pages-' + V, FICHIERS = 'lg-fichiers-' + V, IMAGES = 'lg-images-' + V;
 const ESSENTIELS = [BASE, BASE + 'hors-ligne.html', BASE + 'assets/app.css', BASE + 'assets/app.js', BASE + 'favicon.svg', BASE + 'assets/icon-192.png'];
 const JAMAIS = /\/(admin|compte)\/|publication\.json|admin-donnees\.json|sw\.js$/;

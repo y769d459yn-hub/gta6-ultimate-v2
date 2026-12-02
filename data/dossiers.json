@@ -710,7 +710,8 @@
     "missions/",
     "astuces/collection/",
     "astuces/defis-cascades/",
-    "codes/"
+    "codes/",
+    "dossiers/trophees/"
    ],
    "faq": [
     [
@@ -744,6 +745,333 @@
      "https://thegameswiki.com/gta6/wiki/100-completion"
     ]
    ]
+  },
+  {
+   "slug": "trophees",
+   "icon": "trophy",
+   "couleur": "#f5c542",
+   "court": "Trophées et succès",
+   "titre": "Liste des trophées et succès de GTA 6",
+   "seo": "Trophées GTA 6 : liste des 55 succès et comment les obtenir",
+   "desc": "Les 55 trophées et succès de GTA 6 : conditions d'obtention, grade, points et liens vers nos guides. Platine « Vice Got a Price! ».",
+   "reponse": "GTA 6 compte 55 trophées sur PlayStation et 55 succès sur Xbox (1000 G au total) : 1 platine, 2 en or, 6 en argent et 46 en bronze. Le platine « Vice Got a Price! » demande de tous les obtenir. Les noms sont donnés en anglais, comme dans la liste de GTA Wiki.",
+   "sections": [
+    {
+     "titre": "1. Histoire principale",
+     "icon": "flag",
+     "items": [
+      {
+       "t": "Vice Got a Price! (Platine)",
+       "d": "Obtiens tous les autres trophées."
+      },
+      {
+       "t": "Just Like Paradise (Bronze, 5 G)",
+       "d": "Termine la mission « Partie de pêche » (Gone Fishing).",
+       "lien": "missions/gone-fishing/"
+      },
+      {
+       "t": "Paradise Lost (Bronze, 20 G)",
+       "d": "Termine le chapitre 1.",
+       "lien": "missions/"
+      },
+      {
+       "t": "T**s Ass Drug Money (Bronze, 20 G)",
+       "d": "Termine le chapitre 2.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Vice City, Baby! (Bronze, 20 G)",
+       "d": "Termine le chapitre 3.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Top Of The World, Ma (Bronze, 20 G)",
+       "d": "Termine le chapitre 4.",
+       "lien": "missions/"
+      },
+      {
+       "t": "You Gotta Know When to Get Off (Or, 50 G)",
+       "d": "Termine la dernière mission de l’histoire.",
+       "lien": "missions/"
+      },
+      {
+       "t": "Trust (Bronze, 10 G)",
+       "d": "Termine la mission « Course matinale » (Breakfast Run).",
+       "lien": "missions/breakfast-run/"
+      },
+      {
+       "t": "Break the Bank (Bronze, 25 G)",
+       "d": "Termine la mission « Le coup du cartel » (The Cartel Heist).",
+       "lien": "missions/the-cartel-heist/"
+      },
+      {
+       "t": "Family Matters (Bronze, 15 G)",
+       "d": "Termine la mission « Jeu d’enfant » (Child’s Play).",
+       "lien": "missions/childs-play/"
+      },
+      {
+       "t": "DWNFALL (Bronze, 15 G)",
+       "d": "Termine la mission « Têtes d’affiche » (Headliners).",
+       "lien": "missions/headliners/"
+      },
+      {
+       "t": "Hi-Jacked (Bronze, 25 G)",
+       "d": "Termine la mission « Trafic aérien » (VCIA Takedown).",
+       "lien": "missions/vcia-takedown/"
+      },
+      {
+       "t": "Snow Storm (Bronze, 25 G)",
+       "d": "Termine la mission « Opération Savage Glory » (Operation Savage Glory).",
+       "lien": "missions/operation-savage-glory/"
+      }
+     ]
+    },
+    {
+     "titre": "2. Personnages et missions secondaires",
+     "icon": "talk",
+     "items": [
+      {
+       "t": "Road to Rehabilitation (Bronze, 15 G)",
+       "d": "Termine la dernière mission pour Andy."
+      },
+      {
+       "t": "This Was No Boat Accident (Bronze, 15 G)",
+       "d": "Termine la dernière mission pour Kenton.",
+       "lien": "astuces/plongees-kenton/"
+      },
+      {
+       "t": "The Lone Rider (Bronze, 15 G)",
+       "d": "Termine la dernière mission pour Billy."
+      },
+      {
+       "t": "Strangers & Freaks (Argent, 30 G)",
+       "d": "Termine 8 séries de missions d’inconnus dans l’État de Leonida."
+      },
+      {
+       "t": "Supply & Demand (Bronze, 20 G)",
+       "d": "Termine la dernière mission pour Randy.",
+       "lien": "astuces/vendre-voitures-randy/"
+      },
+      {
+       "t": "Spin On This! (Bronze, 15 G)",
+       "d": "Termine la dernière mission pour Tyrone."
+      }
+     ]
+    },
+    {
+     "titre": "3. Activités et 100 %",
+     "icon": "trophy",
+     "items": [
+      {
+       "t": "A Long Road (Or, 100 G)",
+       "d": "Atteins 100 % de complétion.",
+       "lien": "dossiers/100-pour-cent/"
+      },
+      {
+       "t": "Cunning Stunts (Argent, 40 G)",
+       "d": "Réussis 250 cascades.",
+       "lien": "astuces/defis-cascades/"
+      },
+      {
+       "t": "Master of None (Bronze, 20 G)",
+       "d": "Essaie chaque type d’activité au moins une fois."
+      },
+      {
+       "t": "The Shootist (Argent, 40 G)",
+       "d": "Obtiens la médaille d’or à tous les défis des stands de tir.",
+       "lien": "astuces/stands-de-tir/"
+      },
+      {
+       "t": "Top Fun (Bronze, 15 G)",
+       "d": "Gagne une course de drones Top Fun à chaque emplacement."
+      },
+      {
+       "t": "Earn Cash, Not Kudos (Bronze, 20 G)",
+       "d": "Gagne 20 courses différentes."
+      },
+      {
+       "t": "Baited My Tackle (Bronze, 10 G)",
+       "d": "Bats Cal à un défi de pêche.",
+       "lien": "astuces/peche/"
+      },
+      {
+       "t": "Stick Fiddler (Bronze, 10 G)",
+       "d": "Termine un jeu d’arcade."
+      },
+      {
+       "t": "Positive Mental Attitude (Bronze, 10 G)",
+       "d": "Médite à tous les points de méditation de Leonida."
+      },
+      {
+       "t": "Fair Game (Bronze, 15 G)",
+       "d": "Chasse un animal unique pour Bret.",
+       "lien": "astuces/chasse/"
+      },
+      {
+       "t": "One Last Thing (Bronze, 5 G)",
+       "d": "Réussis 50 défis."
+      }
+     ]
+    },
+    {
+     "titre": "4. Exploration, collection et achats",
+     "icon": "map",
+     "items": [
+      {
+       "t": "Don't Touch My Deck (Argent, 30 G)",
+       "d": "Complète 3 séries de cartes à collectionner.",
+       "lien": "astuces/collection/"
+      },
+      {
+       "t": "You WAiNKer! (Argent, 30 G)",
+       "d": "Utilise WAiNK à 100 endroits."
+      },
+      {
+       "t": "Whip It Good (Bronze, 20 G)",
+       "d": "Découvre 100 véhicules.",
+       "lien": "vehicules/"
+      },
+      {
+       "t": "The Goodtime State (Bronze, 20 G)",
+       "d": "Explore tout Leonida.",
+       "lien": "carte/"
+      },
+      {
+       "t": "Treat Yo Self (Bronze, 15 G)",
+       "d": "Dépense 100 000 $ dans l’ensemble des magasins."
+      },
+      {
+       "t": "Little Boxes (Bronze, 15 G)",
+       "d": "Achète tous les garages.",
+       "lien": "astuces/stocker-vehicules/"
+      },
+      {
+       "t": "On the Spot (Bronze, 15 G)",
+       "d": "Enregistre 10 véhicules dans l’appli Scooter Bros.",
+       "lien": "astuces/livrer-vehicule/"
+      }
+     ]
+    },
+    {
+     "titre": "5. Crimes et argent",
+     "icon": "money",
+     "items": [
+      {
+       "t": "Hot Together (Bronze, 20 G)",
+       "d": "Perds un avis de recherche 4 étoiles avec ton partenaire et échappe à la police.",
+       "lien": "astuces/semer-la-police/"
+      },
+      {
+       "t": "Retail Therapy (Bronze, 20 G)",
+       "d": "Braque 3 magasins d’affilée avec ton partenaire sans perdre ton avis de recherche.",
+       "lien": "astuces/braquer-magasin/"
+      },
+      {
+       "t": "Gunslinger (Bronze, 10 G)",
+       "d": "Élimine 5 ennemis en une seule utilisation du Focus de combat.",
+       "lien": "astuces/mode-focus/"
+      },
+      {
+       "t": "Sneakthief (Bronze, 10 G)",
+       "d": "Braque une bijouterie sans être repéré.",
+       "lien": "astuces/braquer-bijouteries/"
+      },
+      {
+       "t": "Maximum Withdrawal (Argent, 40 G)",
+       "d": "Braque 5 chambres fortes de banque et échappe-toi.",
+       "lien": "dossiers/argent-rapide/"
+      },
+      {
+       "t": "A Classic Blitz Play (Bronze, 10 G)",
+       "d": "Braque un fourgon blindé et échappe-toi.",
+       "lien": "astuces/fourgons-blindes/"
+      },
+      {
+       "t": "Pest Control (Bronze, 20 G)",
+       "d": "Pille une opération illégale de chaque gang.",
+       "lien": "astuces/operations-gangs/"
+      },
+      {
+       "t": "Dime on the Dollar (Bronze, 20 G)",
+       "d": "Gagne 250 000 $ en blanchissant des billets marqués auprès de tes contacts.",
+       "lien": "astuces/billets-marques/"
+      }
+     ]
+    },
+    {
+     "titre": "6. Trophées secrets ou humoristiques",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "Catch Me If You Can (Bronze, 10 G)",
+       "d": "« Make an unscheduled departure at VCIA » : un départ imprévu à l’aéroport VCIA."
+      },
+      {
+       "t": "Challenging Tank (Bronze, 10 G)",
+       "d": "« Kinda hot in these Rhinos » : lié au tank Rhino."
+      },
+      {
+       "t": "In The Beginning... (Bronze, 5 G)",
+       "d": "Bois un cocktail avec vue sur Ocean Beach."
+      },
+      {
+       "t": "Capital Offense (Bronze, 5 G)",
+       "d": "Sors d’un showroom de voitures en passant à travers la vitrine."
+      },
+      {
+       "t": "Let's Go Bowling (Bronze, 5 G)",
+       "d": "« Follow-through at the Kolt & Associates’ bowling alley » : au bowling Kolt & Associates."
+      },
+      {
+       "t": "Personal Best (Bronze, 5 G)",
+       "d": "« A partnership with mass appeal » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Actions Speak Louder (Bronze, 5 G)",
+       "d": "« Choices made (for better or worse) » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Bad Luck, I Guess (Bronze, 5 G)",
+       "d": "« Second time's the charm » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "The Truth Is Out There (Bronze, 5 G)",
+       "d": "« What the hell just happened? » (description officielle, sans plus de détail)."
+      },
+      {
+       "t": "Ten Pin (Bronze, 5 G)",
+       "d": "« Bowl ’em over with a melee drive-by » : une attaque au corps à corps depuis un véhicule."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/100-pour-cent/",
+    "missions/",
+    "astuces/collection/",
+    "carte/"
+   ],
+   "faq": [
+    [
+     "Combien y a-t-il de trophées dans GTA 6 ?",
+     "55 : 1 platine, 2 en or, 6 en argent et 46 en bronze."
+    ],
+    [
+     "Le 100 % donne-t-il un trophée ?",
+     "Oui : « A Long Road » (or, 100 G)."
+    ],
+    [
+     "Certains trophées sont-ils secrets ?",
+     "Plusieurs n’ont qu’une description humoristique. Nous indiquons seulement ce que dit la description officielle, sans deviner la condition exacte."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki : Achievements and Trophies in GTA VI",
+     "https://gta.wiki/wiki/Achievements_and_Trophies_in_GTA_VI"
+    ]
+   ],
+   "maj": "2026-12-02"
   }
  ]
 }
