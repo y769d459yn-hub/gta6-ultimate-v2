@@ -753,40 +753,40 @@
    "court": "Trophées et succès",
    "titre": "Liste des trophées et succès de GTA 6",
    "seo": "Trophées GTA 6 : liste des 55 succès et comment les obtenir",
-   "desc": "Les 55 trophées et succès de GTA 6 : conditions d'obtention, grade, points et liens vers nos guides. Platine « Vice Got a Price! ».",
-   "reponse": "GTA 6 compte 55 trophées sur PlayStation et 55 succès sur Xbox (1000 G au total) : 1 platine, 2 en or, 6 en argent et 46 en bronze. Le platine « Vice Got a Price! » demande de tous les obtenir. Les noms sont donnés en anglais, comme dans la liste de GTA Wiki.",
+   "desc": "Les 55 trophées et succès de GTA 6 : conditions d'obtention, grade, points et liens vers nos guides. Platine « C’est le prix de Vice City ! ».",
+   "reponse": "GTA 6 compte 55 trophées sur PlayStation et 55 succès sur Xbox (1000 G au total) : 1 platine, 2 en or, 6 en argent et 46 en bronze. Le platine « C’est le prix de Vice City ! » demande de tous les obtenir. Les noms français connus sont indiqués ; les autres restent en anglais en attendant d’être vérifiés.",
    "sections": [
     {
      "titre": "1. Histoire principale",
      "icon": "flag",
      "items": [
       {
-       "t": "Vice Got a Price! (Platine)",
-       "d": "Obtiens tous les autres trophées."
+       "t": "C’est le prix de Vice City ! (Platine)",
+       "d": "Nom anglais : Vice Got a Price!. Obtiens tous les autres trophées."
       },
       {
-       "t": "Just Like Paradise (Bronze, 5 G)",
-       "d": "Termine la mission « Partie de pêche » (Gone Fishing).",
+       "t": "Un goût de paradis (Bronze, 5 G)",
+       "d": "Nom anglais : Just Like Paradise. Termine la mission « Partie de pêche » (Gone Fishing).",
        "lien": "missions/gone-fishing/"
       },
       {
-       "t": "Paradise Lost (Bronze, 20 G)",
-       "d": "Termine le chapitre 1.",
+       "t": "Paradis perdu (Bronze, 20 G)",
+       "d": "Nom anglais : Paradise Lost. Termine le chapitre 1.",
        "lien": "missions/"
       },
       {
-       "t": "T**s Ass Drug Money (Bronze, 20 G)",
-       "d": "Termine le chapitre 2.",
+       "t": "N*****s, cul et argent sale (Bronze, 20 G)",
+       "d": "Nom anglais : T**s Ass Drug Money. Termine le chapitre 2.",
        "lien": "missions/"
       },
       {
-       "t": "Vice City, Baby! (Bronze, 20 G)",
-       "d": "Termine le chapitre 3.",
+       "t": "Vice City, baby ! (Bronze, 20 G)",
+       "d": "Nom anglais : Vice City, Baby!. Termine le chapitre 3.",
        "lien": "missions/"
       },
       {
-       "t": "Top Of The World, Ma (Bronze, 20 G)",
-       "d": "Termine le chapitre 4.",
+       "t": "Le top du top, Ma (Bronze, 20 G)",
+       "d": "Nom anglais : Top Of The World, Ma. Termine le chapitre 4.",
        "lien": "missions/"
       },
       {
@@ -795,33 +795,33 @@
        "lien": "missions/"
       },
       {
-       "t": "Trust (Bronze, 10 G)",
-       "d": "Termine la mission « Course matinale » (Breakfast Run).",
+       "t": "Tu me fais confiance ? (Bronze, 10 G)",
+       "d": "Nom anglais : Trust. Termine la mission « Course matinale » (Breakfast Run).",
        "lien": "missions/breakfast-run/"
       },
       {
-       "t": "Break the Bank (Bronze, 25 G)",
-       "d": "Termine la mission « Le coup du cartel » (The Cartel Heist).",
+       "t": "Faire sauter la banque (Bronze, 25 G)",
+       "d": "Nom anglais : Break the Bank. Termine la mission « Le coup du cartel » (The Cartel Heist).",
        "lien": "missions/the-cartel-heist/"
       },
       {
-       "t": "Family Matters (Bronze, 15 G)",
-       "d": "Termine la mission « Jeu d’enfant » (Child’s Play).",
+       "t": "La vie de famille (Bronze, 15 G)",
+       "d": "Nom anglais : Family Matters. Termine la mission « Jeu d’enfant » (Child’s Play).",
        "lien": "missions/childs-play/"
       },
       {
-       "t": "DWNFALL (Bronze, 15 G)",
-       "d": "Termine la mission « Têtes d’affiche » (Headliners).",
+       "t": "La chute de DWNPLY (Bronze, 15 G)",
+       "d": "Nom anglais : DWNFALL. Termine la mission « Têtes d’affiche » (Headliners).",
        "lien": "missions/headliners/"
       },
       {
-       "t": "Hi-Jacked (Bronze, 25 G)",
-       "d": "Termine la mission « Trafic aérien » (VCIA Takedown).",
+       "t": "Détournement (Bronze, 25 G)",
+       "d": "Nom anglais : Hi-Jacked. Termine la mission « Trafic aérien » (VCIA Takedown).",
        "lien": "missions/vcia-takedown/"
       },
       {
-       "t": "Snow Storm (Bronze, 25 G)",
-       "d": "Termine la mission « Opération Savage Glory » (Operation Savage Glory).",
+       "t": "Tempête de neige (Bronze, 25 G)",
+       "d": "Nom anglais : Snow Storm. Termine la mission « Opération Savage Glory » (Operation Savage Glory).",
        "lien": "missions/operation-savage-glory/"
       }
      ]
@@ -982,8 +982,8 @@
        "lien": "dossiers/argent-rapide/"
       },
       {
-       "t": "A Classic Blitz Play (Bronze, 10 G)",
-       "d": "Braque un fourgon blindé et échappe-toi.",
+       "t": "Coup classique de l’attaque éclair (Bronze, 10 G)",
+       "d": "Nom anglais : A Classic Blitz Play. Braque un fourgon blindé et échappe-toi.",
        "lien": "astuces/fourgons-blindes/"
       },
       {
@@ -1069,6 +1069,10 @@
     [
      "GTA Wiki : Achievements and Trophies in GTA VI",
      "https://gta.wiki/wiki/Achievements_and_Trophies_in_GTA_VI"
+    ],
+    [
+     "jeuxvideo.com : Liste des trophées GTA 6",
+     "https://www.jeuxvideo.com/news/2117214/liste-des-trophees-gta-6-comment-les-obtenir.htm"
     ]
    ],
    "maj": "2026-12-02"
