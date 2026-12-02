@@ -377,12 +377,13 @@
    "Maintiens L2 / LT sur le policier.",
    "Choisis la réponse calme."
   ],
-  "asavoir": "Ça ne marche pas à chaque fois. Les commandes viennent d'un seul guide.",
+  "asavoir": "Ça ne marche pas à chaque fois. Les commandes viennent d'un seul guide. Selon GTA Wiki, si ton profil criminel est chargé, la police peut tirer sans te laisser le temps de te rendre.",
   "duree": 1,
   "niveau": "facile",
   "statut": "provisoire",
   "sources": [
-   "gtabase-wanted"
+   "gtabase-wanted",
+   "gtawiki-wanted"
   ],
   "kw": [
    "arrestation",
@@ -1081,7 +1082,7 @@
   "icon": "paw",
   "titre": "Comment gagner de l'argent avec la chasse ?",
   "court": "Chasse",
-  "reponse": "Vends tes prises à Bret, dans sa cabane du parc de Mount Kalaga. Une bête tuée d'une seule balle (tête ou cœur) est « intacte » et se vend plus cher.",
+  "reponse": "Vends tes prises à Bret, dans sa cabane du comté de Lummox, près de Mount Kalaga. Une bête tuée d'une seule balle (tête ou cœur) est « intacte » et se vend plus cher.",
   "etapes": [
    "Va chasser : cerfs vers la rivière Kalaga, alligators dans les marais de Grassrivers, pumas dans le parc de Mount Kalaga.",
    "Vise la tête ou le cœur pour un tir unique.",
@@ -1093,7 +1094,8 @@
   "statut": "a-verifier",
   "sources": [
    "metaforge-hunting",
-   "gamesradar-activities"
+   "gamesradar-activities",
+   "gtawiki-bret"
   ],
   "kw": [
    "chasse",
@@ -1551,13 +1553,14 @@
    "Ouvre le téléphone, puis Contacts, puis Joey.",
    "Demande la réparation et attends la livraison."
   ],
-  "asavoir": "Un atelier de personnalisation répare aussi la voiture avant les modifications.",
+  "asavoir": "Selon GTA Wiki, la réparation gratuite de Joey n’est offerte qu’une fois, pour la Ganado de Jason (mission « Just a Scratch »). Un atelier de personnalisation répare aussi la voiture avant les modifications.",
   "duree": 1,
   "niveau": "facile",
   "statut": "a-verifier",
   "sources": [
    "game8-repair",
-   "gamesgg-joey"
+   "gamesgg-joey",
+   "gtawiki-joey"
   ],
   "kw": [
    "reparer",
@@ -1980,20 +1983,21 @@
   "icon": "garage",
   "titre": "Comment garder une voiture volée ?",
   "court": "Garder une voiture volée",
-  "reponse": "Fais-la immatriculer (c'est payant) : elle devient à toi et va dans ton garage. Impossible avec un traceur rouge.",
+  "reponse": "Fais-la immatriculer dans un Pay ’n’ Spray (c’est payant) : elle devient à toi et va dans ton garage. Une voiture avec traceur ne peut pas être immatriculée avant d’avoir avancé dans l’histoire.",
   "etapes": [
    "Vérifie qu'elle n'a pas de traceur rouge (WAiNK).",
-   "Paie l'immatriculation (chez Moses ou en atelier, selon les guides).",
+   "Va dans un Pay ’n’ Spray et paie l’immatriculation.",
    "Range-la dans un garage pour ne pas la perdre."
   ],
-  "asavoir": "Plus la voiture est chère, plus l'immatriculation coûte cher.",
+  "asavoir": "Plus la voiture est récente, plus l’immatriculation coûte cher (mais elle se revend aussi plus cher).",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
   "sources": [
    "gtabase-steal",
    "stealthy-steal",
-   "keengamer-ff"
+   "keengamer-ff",
+   "gtawiki-paynspray"
   ],
   "kw": [
    "garder",
