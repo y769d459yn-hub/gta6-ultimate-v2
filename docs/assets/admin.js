@@ -68,8 +68,8 @@
     const attente = LIGNES.filter((l) => !depuis || new Date(l.maj) > depuis).length;
     // modifications en attente depuis plus d'une heure : la publication automatique est probablement arrêtée
     const vieille = LIGNES.filter((l) => depuis && new Date(l.maj) > depuis && Date.now() - new Date(l.maj) > 3600e3).length;
-    e.innerHTML = (vieille ? `<p class="adm-err">${ic('alert')}<span>${vieille} modification${vieille > 1 ? 's attendent' : ' attend'} depuis plus d’une heure. La publication automatique semble arrêtée : sur GitHub, onglet <b>Actions</b> → <b>Publier le site</b>, vérifie qu’elle est activée (GitHub la met en pause après 60 jours sans activité sur le dépôt) puis touche <b>Run workflow</b>.</span></p>` : '') + `<p>${ic('refresh')}<span>Site mis à jour le <b>${date(PUB && PUB.date)}</b>.${attente ? ` <b class="adm-wait">${attente} modification${attente > 1 ? 's' : ''} en attente</b> : en ligne d’ici 10 à 20 minutes.` : ' Tout est en ligne.'}</span></p>` +
-      (PUB && PUB.erreur ? `<p class="adm-err">${ic('x')}<span>La dernière publication a échoué à cause d’une modification : le site est resté sur l’ancienne version. Vérifie tes dernières modifications.</span></p>` : '');
+    e.innerHTML = (vieille ? `<p class="adm-err">${ic('alert')}<span>${vieille} modification${vieille > 1 ? 's attendent' : ' attend'} depuis plus d’une heure. La publication automatique semble arrêtée : sur GitHub, onglet <b>Actions</b> → <b>Publier le site</b>, vérifie qu’elle est activée (GitHub la met en pause après 60 jours sans activité sur le dépôt) puis touche <b>Run workflow</b>.</span></p>` : '') + `<p>${ic('refresh')}<span>Site mis à jour le <b>${date(PUB && PUB.date)}</b>.${attente ? ` <b class="adm-wait">${attente} modification${attente > 1 ? 's' : ''} en attente</b> : en ligne d’ici 10 à 20 minutes.` : PUB?.erreur ? ' Certaines modifications ne sont pas publiées.' : PUB ? ' Tout est en ligne.' : ' État de publication indisponible.'}</span></p>` +
+      (PUB && PUB.erreur ? `<p class="adm-err">${ic('x')}<span>Le site a été publié sans les modifications de l’administration après un échec de construction. Vérifie tes modifications.</span></p>` : '');
   }
 
   // ---------- statistiques ----------
@@ -84,11 +84,45 @@
       ${[['Comptes', s.comptes, 'user'], ['Nouveaux (7 j)', s.nouveaux_7j, 'plus'], ['Nouveaux (30 j)', s.nouveaux_30j, 'star'], ['Actifs (7 j)', s.actifs_7j, 'bolt'], ['E-mails confirmés', s.confirmes, 'check'], ['Favoris enregistrés', s.favoris, 'heart']]
         .map(([t, n, i]) => `<div class="adm-num">${ic(i)}<b>${n}</b><small>${t}</small></div>`).join('')}
     </div>
+    <section class="adm-card"><h2 class="h3">Inscriptions et connexions</h2><div data-conversion-stats aria-live="polite">Chargement…</div><p class="muted small">Google et e-mail : méthode initiale de création du compte. Les comptes de test sont inclus.</p></section>
     ${top(`${ic('heart')}Les plus ajoutés en favoris`, s.top_favs, (x) => `<a href="${ROOT}${esc(x.u || '')}">${esc(x.t || x.id)}</a> <small class="muted">${TYPES[x.type] || esc(x.type || '')}</small>`)}
     ${top(`${ic('flag')}Missions les plus terminées`, s.top_missions, (x) => esc(titre('missions', x.id)))}
     ${top(`${ic('check')}Astuces les plus marquées « faites »`, s.top_faites, (x) => esc(titre('astuces', x.id)))}
     ${GC ? `<section class="adm-card"><h2 class="h3">${ic('search')}Recherches sans résultat</h2><p class="muted small">Ce que les visiteurs cherchent sur le site sans rien trouver : ce sont les contenus qui manquent. Compté de façon anonyme, sans cookie, par GoatCounter (ainsi que les combinaisons de codes copiées).</p><p><a class="btn-s" href="https://${GC}.goatcounter.com/?filter=recherche-sans-resultat" target="_blank" rel="noopener">${ic('arrow-right')}<span>Voir les recherches sans résultat</span></a> <a class="btn-s btn-s--ghost" href="https://${GC}.goatcounter.com/?filter=code-copie" target="_blank" rel="noopener"><span>Codes copiés</span></a></p></section>` : ''}
     <p class="muted small">Visites du site : GoatCounter${GC ? ` (<a href="https://${GC}.goatcounter.com/" target="_blank" rel="noopener">tableau de bord</a>)` : ''}. Recherches Google : Google Search Console.</p>`;
+    const bloc = document.createElement('section');
+    bloc.className = 'adm-card';
+    bloc.innerHTML = '<h2 class="h3">Invitations à créer un compte (depuis le début)</h2><div data-invite-stats aria-live="polite">Chargement…</div><p class="muted small">Clics sur les invitations, pas inscriptions attribuées. Les tests sont inclus.</p>';
+    $('[data-conversion-stats]', v).closest('section').after(bloc);
+    (async () => {
+      const cible = $('[data-invite-stats]', bloc);
+      try {
+        const {data, error} = await sb.rpc('admin_invitations_stats');
+        if (error || !Array.isArray(data)) throw new Error();
+        const noms = {favoris:'Favoris', missions:'Missions', carte:'Carte interactive', astuces:'Astuces', autre:'Autre'};
+        const lignes = Object.entries(noms).map(([k,t]) => {
+          const r = data.find(x => x.source === k) || {};
+          return [t, Number(r.affichages || 0), Number(r.clics || 0)];
+        });
+        const vues = lignes.reduce((n,r)=>n+r[1],0), clics = lignes.reduce((n,r)=>n+r[2],0);
+        const taux = (v,c) => v ? (100*c/v).toLocaleString('fr-FR',{maximumFractionDigits:1})+' %' : '—';
+        cible.innerHTML = '<div class="adm-nums">'+[['Affichages',vues],['Clics',clics],['Taux de clic',taux(vues,clics)]].map(([t,n])=>'<div class="adm-num"><b>'+esc(n)+'</b><small>'+t+'</small></div>').join('')+'</div><ol class="adm-top">'+lignes.map(([t,v,c])=>'<li><span>'+t+'<br><small>'+v+' vues · '+c+' clics</small></span><b>'+taux(v,c)+'</b></li>').join('')+'</ol>';
+      } catch (_) { cible.textContent = 'Statistiques des invitations indisponibles.'; }
+    })();
+    const cible = $('[data-conversion-stats]', v);
+    try {
+      const { data: c, error: err } = await sb.rpc('conversion_admin_stats');
+      if (!cible.isConnected) return;
+      if (err || !c) throw new Error('Statistiques indisponibles');
+      const chiffre = n => typeof n === 'number' && Number.isFinite(n) && n >= 0 ? n.toLocaleString('fr-FR') : '—';
+      cible.innerHTML = '<div class="adm-nums">' + [
+        ['Inscriptions (24 h)', c.inscriptions_24h],
+        ['Inscriptions (7 j)', c.inscriptions_7j],
+        ['Inscriptions (30 j)', c.inscriptions_30j],
+        ['Google', c.google], ['E-mail', c.email],
+        ['Connectés (30 j)', c.actifs_30j]
+      ].map(([t,n]) => '<div class="adm-num"><b>'+chiffre(n)+'</b><small>'+t+'</small></div>').join('') + '</div>';
+    } catch (e) { cible.textContent = 'Nouvelles statistiques indisponibles.'; }
   }
 
   // ---------- comptes ----------

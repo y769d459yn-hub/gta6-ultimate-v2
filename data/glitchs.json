@@ -393,7 +393,7 @@
       "court": "Truffade Thrax gratuite",
       "publie": true,
       "cat": "vehicules",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -469,6 +469,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -479,7 +484,7 @@
       "court": "Réinitialiser les commerces braqués",
       "publie": true,
       "cat": "argent",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -552,6 +557,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -562,7 +572,7 @@
       "court": "Capacité illimitée des sacs",
       "publie": true,
       "cat": "argent",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -639,6 +649,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -649,7 +664,7 @@
       "court": "Réinitialiser les planques de gangs",
       "publie": true,
       "cat": "argent",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -722,6 +737,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -732,7 +752,7 @@
       "court": "Sacs supplémentaires depuis le coffre",
       "publie": true,
       "cat": "argent",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -805,6 +825,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -815,7 +840,7 @@
       "court": "Livrer les voitures de Randy sans police",
       "publie": true,
       "cat": "vehicules",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -885,6 +910,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -895,7 +925,7 @@
       "court": "Augmenter rapidement son Focus",
       "publie": true,
       "cat": "gameplay",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -969,6 +999,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
@@ -979,7 +1014,7 @@
       "court": "Conserver le Police Bison",
       "publie": true,
       "cat": "vehicules",
-      "statut": "documente",
+      "statut": "non-confirme",
       "version": "01.002.002",
       "etabliLe": "2026-11-25",
       "verifieLe": "2026-12-01",
@@ -1049,6 +1084,11 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Guide consulté ; dernier état documenté au 25 novembre."
+        },
+        {
+          "date": "2026-12-02",
+          "statut": "non-confirme",
+          "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
         }
       ]
     },
