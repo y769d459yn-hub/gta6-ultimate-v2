@@ -608,7 +608,7 @@
       },
       {
        "t": "15 des 18 points de méditation",
-       "lien": "carte/?cat=activites"
+       "lien": "collection/meditation/"
       },
       {
        "t": "Les 33 découvertes sous-marines"
@@ -900,7 +900,8 @@
       },
       {
        "t": "Attitude positive (Bronze, 10 G)",
-       "d": "Nom anglais : Positive Mental Attitude (nom français non officiel). Médite à tous les points de méditation de Leonida."
+       "d": "Nom anglais : Positive Mental Attitude (nom français non officiel). Médite à tous les points de méditation de Leonida.",
+       "lien": "collection/meditation/"
       },
       {
        "t": "Gibier autorisé (Bronze, 15 G)",
