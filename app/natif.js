@@ -1,6 +1,7 @@
 /* GTA6Facile, couche appli (ajoutée seulement dans l'application mobile, jamais sur le site).
    Chargée en tête de chaque page, avant les scripts du site.
    Phase 1 : liens de dossier, bouton retour Android, barre d'état, écran de démarrage.
+   Phase 3 : détail du 100 % dans le Profil, choix des notifications.
    Phase 2 : partage natif, hors connexion, images de secours, connexion Google (Apple prête),
              liens profonds, mises à jour du contenu (données seulement, vérifiées, avec retour arrière). */
 (() => {
@@ -252,6 +253,90 @@
     const poser = () => { document.body.appendChild(bandeau); P.Network.getStatus().then(maj).catch(() => {}); };
     if (document.body) poser(); else document.addEventListener('DOMContentLoaded', poser);
     P.Network.addListener('networkStatusChange', (s) => { maj(s); if (s.connected) chercherMiseAJour(); });
+  }
+
+  // ---------- Profil : détail du 100 % et notifications (appli seulement) ----------
+  const PUSH_ACTIF = false; // à activer avec Firebase (gratuit) + clé APNs (compte Apple) : voir app/README-IPHONE.md
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s = '') => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9$]+/g, ' ').trim();
+  const lireListe = (k) => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch (e) { return new Set(); } };
+  const SUJETS = [['actus', 'Actualités GTA 6 confirmées'], ['vehicules', 'Nouveaux véhicules et emplacements'], ['guides', 'Nouveaux guides et astuces']];
+  async function profilAppli() {
+    const acc = document.querySelector('[data-account]'), grille = acc && acc.querySelector('.acc-grid');
+    if (!grille) return;
+    const [carte, noms] = await Promise.all([
+      window.fetch(ROOT + 'data/carte.json').then((r) => r.json()).catch(() => null),
+      fetchOrig(ROOT + 'assets/appli-collections.json').then((r) => r.json()).catch(() => ({})),
+    ]);
+    const types = {};
+    for (const f of (carte && carte.features) || []) {
+      const p = f.properties || {};
+      if (p.cat !== 'collection' && p.service !== 'Méditation') continue;
+      const slug = norm(p.service).replace(/ /g, '-');
+      (types[slug] ||= { slug, nom: noms[slug] || p.service, ids: [] }).ids.push(p.id);
+    }
+    const liste = Object.values(types).sort((a, b) => b.ids.length - a.ids.length);
+    const bloc = document.createElement('section');
+    bloc.className = 'acc-sec natif-cent';
+    grille.after(bloc);
+    const total = (sel) => { const s = acc.querySelector(sel); const m = s && s.parentElement.textContent.match(/\/\s*(\d+)/); return m ? +m[1] : 0; };
+    const rendre = () => {
+      const trouves = lireListe('lg:carte-trouves'), mis = lireListe('lg:missions'), faits = lireListe('lg:done');
+      let ids = { mis: [] }; try { ids = JSON.parse(acc.querySelector('[data-acc-ids]').textContent); } catch (e) {}
+      const parts = [[ids.mis.filter((i) => mis.has(i)).length, ids.mis.length], [0, 0], [Math.min(faits.size, total('[data-acc-done]')), total('[data-acc-done]')]];
+      let nObj = 0, tObj = 0;
+      const lignes = liste.map((c) => {
+        const n = c.ids.filter((i) => trouves.has(i)).length; nObj += n; tObj += c.ids.length;
+        const pc = Math.round((n / c.ids.length) * 100);
+        const lien = noms[c.slug] ? `${ROOT}collection/${c.slug}/index.html` : `${ROOT}collection/index.html`;
+        return `<li><a href="${lien}"><span>${esc(c.nom)}</span><b>${n} / ${c.ids.length}</b></a><i style="--p:${pc}%"></i></li>`;
+      }).join('');
+      parts[1] = [nObj, tObj];
+      const fait = parts.reduce((s, [n]) => s + n, 0), tout = parts.reduce((s, [, t]) => s + t, 0);
+      const pcG = tout ? Math.floor((fait / tout) * 1000) / 10 : 0;
+      bloc.innerHTML = `<h2 class="h3">Mon 100 %</h2>
+        <p class="natif-cent-g"><b>${String(pcG).replace('.', ',')} %</b> <span>${fait} / ${tout} (missions, objets et astuces)</span></p>
+        <div class="natif-barre"><i style="--p:${pcG}%"></i></div>
+        <details><summary>Détail des objets à collectionner (${nObj} / ${tObj})</summary><ul class="natif-cent-l">${lignes}</ul></details>
+        <p class="muted small">Pour cocher un objet trouvé : ouvre-le sur la carte. Avec un compte, ta progression est sauvegardée en ligne.</p>`;
+    };
+    rendre();
+    document.addEventListener('lg:remote', rendre);
+    window.addEventListener('pageshow', rendre);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) rendre(); });
+
+    // notifications : choix enregistrés sur l'appareil ; l'envoi sera branché quand les comptes des stores existeront
+    const notif = document.createElement('details');
+    notif.className = 'acc-card acc-card--prefs natif-notif'; notif.style.setProperty('--c', '#2de2e6');
+    const choix = Object.assign({ actus: false, vehicules: false, guides: false }, (PREF && await prefLire('notif.choix')) || {});
+    notif.innerHTML = `<summary>Notifications</summary>
+      <p class="muted small">Choisis ce que tu veux recevoir. Rien n'est envoyé sans ton accord, et tu peux tout couper ici à tout moment.</p>
+      ${SUJETS.map(([k, t]) => `<p class="sheet-l">${t}</p><div class="chips" data-notif="${k}"><button class="chip" type="button" data-v="1" aria-pressed="${choix[k]}">Oui</button><button class="chip" type="button" data-v="0" aria-pressed="${!choix[k]}">Non</button></div>`).join('')}
+      <p class="muted small" data-notif-etat>${PUSH_ACTIF ? '' : 'Tes choix sont enregistrés. Les notifications arriveront avec la version de l’appli publiée sur l’App Store et Google Play.'}</p>`;
+    bloc.after(notif);
+    notif.addEventListener('click', async (e) => {
+      const b = e.target.closest('[data-notif] .chip'); if (!b) return;
+      const k = b.parentElement.dataset.notif; choix[k] = b.dataset.v === '1';
+      b.parentElement.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+      if (PREF) await prefEcrire('notif.choix', choix);
+      if (PUSH_ACTIF && choix[k] && P.PushNotifications) {
+        const perm = await P.PushNotifications.requestPermissions().catch(() => ({ receive: 'denied' }));
+        if (perm.receive === 'granted') P.PushNotifications.register();
+        else notif.querySelector('[data-notif-etat]').textContent = 'Notifications refusées dans les réglages du téléphone : autorise-les pour GTA6Facile pour les recevoir.';
+      }
+    });
+  }
+  if (location.pathname.startsWith('/compte/')) {
+    const st2 = document.createElement('style');
+    st2.textContent = '.natif-cent-g{display:flex;align-items:baseline;gap:10px;margin:.4em 0}.natif-cent-g b{font-size:2rem;color:#39ff88}'
+      + '.natif-barre,.natif-cent-l i{display:block;height:8px;border-radius:8px;background:#ffffff1a;overflow:hidden;position:relative}'
+      + '.natif-barre i,.natif-cent-l i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);background:linear-gradient(90deg,#ff2bd6,#39ff88);border-radius:8px}'
+      + '.natif-barre i{display:block;height:100%}.natif-cent-l{list-style:none;padding:0;margin:.6em 0;display:grid;gap:10px}'
+      + '.natif-cent-l a{display:flex;justify-content:space-between;gap:10px;color:inherit;text-decoration:none;margin-bottom:4px}'
+      + '.natif-cent details summary{cursor:pointer;margin:.6em 0;font-weight:600}';
+    document.head.appendChild(st2);
+    const go = () => profilAppli().catch(() => {});
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(go, 0)); else go();
   }
 
   // ---------- démarrage, barre d'état, bouton retour ----------

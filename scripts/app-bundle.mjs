@@ -73,6 +73,14 @@ copier('');
 fs.copyFileSync(path.join(ROOT, 'app', 'natif.js'), path.join(OUT, 'assets', 'natif.js'));
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
+// collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page
+const COLLECTIONS = {};
+for (const d of fs.readdirSync(path.join(OUT, 'collection'), { withFileTypes: true })) {
+  if (!d.isDirectory()) continue;
+  const h = (fs.readFileSync(path.join(OUT, 'collection', d.name, 'index.html'), 'utf8').match(/<h1[^>]*>([^<]*)/) || [])[1] || d.name;
+  COLLECTIONS[d.name] = h.replace(/\s*GTA 6.*$/, '').trim();
+}
+fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.stringify(COLLECTIONS));
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
 fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(manifeste(OUT, versionMaintenant())));
 console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);

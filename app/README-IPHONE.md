@@ -62,3 +62,8 @@ Astuce : sur iPhone, les artifacts se téléchargent en .zip ; l'app **Fichiers*
 1. **Supabase** → Authentication → URL Configuration → *Redirect URLs* : ajouter `fr.gta6facile.app://auth` (sinon Google ne revient pas dans l'appli).
 2. **Mises à jour du contenu à distance** : rien n'est en ligne pour l'instant. Quand tu le voudras, `node scripts/app-contenu.mjs` prépare le paquet (`app/contenu-distant/`) à publier dans `https://gta6facile.fr/appli/contenu/` : cela ajoute un dossier au site, donc seulement avec ton accord.
 3. **Apple** (avec le compte payant) : activer « Sign in with Apple » dans Supabase, puis `APPLE_ACTIF = true`. Obligatoire pour l'App Store puisque Google est proposé.
+
+## Phase 3
+- **Profil → Mon 100 %** : pourcentage global (missions, objets, astuces) et détail par type d'objet, hors connexion, synchronisé avec le compte.
+- **Profil → Notifications** : choix enregistrés ; envoi à activer plus tard (voir `app/DROITS-ET-STORES.md`).
+- **Droits, nom de l'appli, AdMob** : inventaire et recommandations dans `app/DROITS-ET-STORES.md`.
