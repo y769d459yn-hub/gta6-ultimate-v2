@@ -420,14 +420,15 @@
     window.addEventListener('pageshow', rendre);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) rendre(); });
 
-    // notifications : choix enregistrés sur l'appareil ; l'envoi sera branché quand les comptes des stores existeront
+    // notifications : affichées seulement quand l'envoi fonctionne (Firebase + APNs), pour ne montrer aucune fonction inactive
+    if (!PUSH_ACTIF) return;
     const notif = document.createElement('details');
     notif.className = 'acc-card acc-card--prefs natif-notif'; notif.style.setProperty('--c', '#2de2e6');
     const choix = Object.assign({ actus: false, vehicules: false, guides: false }, (PREF && await prefLire('notif.choix')) || {});
     notif.innerHTML = `<summary>Notifications</summary>
       <p class="muted small">Choisis ce que tu veux recevoir. Rien n'est envoyé sans ton accord, et tu peux tout couper ici à tout moment.</p>
       ${SUJETS.map(([k, t]) => `<p class="sheet-l">${t}</p><div class="chips" data-notif="${k}"><button class="chip" type="button" data-v="1" aria-pressed="${choix[k]}">Oui</button><button class="chip" type="button" data-v="0" aria-pressed="${!choix[k]}">Non</button></div>`).join('')}
-      <p class="muted small" data-notif-etat>${PUSH_ACTIF ? '' : 'Tes choix sont enregistrés. Les notifications arriveront avec la version de l’appli publiée sur l’App Store et Google Play.'}</p>`;
+      <p class="muted small" data-notif-etat></p>`;
     bloc.after(notif);
     notif.addEventListener('click', async (e) => {
       const b = e.target.closest('[data-notif] .chip'); if (!b) return;
