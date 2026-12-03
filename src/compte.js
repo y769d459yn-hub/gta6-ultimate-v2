@@ -11,6 +11,7 @@
   const REF = CFG.url.replace(/^https:\/\//, '').split('.')[0];
   const SESSION = `sb-${REF}-auth-token`;
   const CLES = { favs: 'lg:favs', done: 'lg:done', missions: 'lg:missions', trouves: 'lg:carte-trouves' };
+  const ATTENTE = 'lg:sync-attente'; // modification locale pas encore arrivée sur le compte (hors connexion)
   const UID = 'lg:sb-uid';
   const page = document.querySelector('[data-auth]');
   const ls = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* */ } }, del: (k) => { try { localStorage.removeItem(k); } catch (e) { /* */ } } };
@@ -133,12 +134,13 @@
   async function envoyer() {
     if (!sb || !user) return;
     const { error } = await sb.from('espace').upsert({ user_id: user.id, donnees: local(), maj: new Date().toISOString() });
+    if (!error) ls.del(ATTENTE); // tout est bien arrivé sur le compte
     etat(error ? 'erreur' : 'ok');
   }
   const plusTard = () => { clearTimeout(pousse); pousse = setTimeout(envoyer, 800); };
   // toute modification des favoris ou de la progression part vers le compte
   const setItem = Storage.prototype.setItem;
-  Storage.prototype.setItem = function (k, v) { setItem.call(this, k, v); if (!applique && user && this === window.localStorage && Object.values(CLES).includes(k)) plusTard(); };
+  Storage.prototype.setItem = function (k, v) { setItem.call(this, k, v); if (!applique && user && this === window.localStorage && Object.values(CLES).includes(k)) { setItem.call(this, ATTENTE, '1'); plusTard(); } };
 
   async function synchroniser() {
     const { data, error } = await sb.from('espace').select('donnees').eq('user_id', user.id).maybeSingle();
@@ -147,6 +149,8 @@
     if (ls.get(UID) !== user.id) { // première connexion sur cet appareil : on garde tout
       ecrireLocal(fusion(local(), distant)); ls.set(UID, user.id); await envoyer();
       const n = (local().favs || []).length; if (n) toast(`${n} favori${n > 1 ? 's' : ''} sur ton compte`);
+    } else if (data && ls.get(ATTENTE)) { // modifications faites ici sans réseau, pas encore envoyées : on fusionne au lieu d'écraser
+      ecrireLocal(fusion(local(), distant)); await envoyer();
     } else if (data) { ecrireLocal({ ...local(), ...distant }); etat('ok'); } else await envoyer();
     sessionStorage.removeItem('lg:rechargé');
   }
@@ -294,12 +298,12 @@
       occupe(f, true); const { error } = await sb.auth.updateUser({ password: f.mdp.value }); occupe(f, false);
       if (error) msg(FR(error)); else { f.reset(); toast('Mot de passe modifié'); afficher(); }
     });
-    $('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); user = null; afficher(); vue('connexion'); toast('Tu es déconnecté'); });
+    $('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Tu es déconnecté'); });
     $('[data-auth-del]', page).addEventListener('click', async () => {
       if (!confirm('Supprimer ton compte ? Tes favoris restent sur cet appareil, mais ne seront plus sauvegardés en ligne. Cette action est définitive.')) return;
       const { error } = await sb.rpc('supprimer_mon_compte');
       if (error) return msg(FR(error));
-      await sb.auth.signOut(); ls.del(UID); user = null; afficher(); vue('connexion'); toast('Compte supprimé');
+      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');
     });
     vue('connexion');
   }
