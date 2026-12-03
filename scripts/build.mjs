@@ -898,10 +898,10 @@ ${schema.map(ld).join('\n')}
   <div class="drawer-bg" data-menu-close></div>
   <nav class="drawer-in" aria-label="Menu">
     <div class="drawer-h"><b>Menu</b><button class="ibtn" type="button" data-menu-close aria-label="Fermer le menu">${icon('x')}</button></div>
-    ${[['Explorer GTA 6', [['', 'Accueil', 'home', 'c'], ['codes/', 'Codes de triche', 'gamepad', 'p'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', 'p'], ['dossiers/', 'Astuces et guides', 'bolt', 'c'], ['missions/', 'Missions et solutions', 'flag', 'c'], ['vehicules/', 'Véhicules', 'car', 'c'], ['collection/', 'Objets à collectionner', 'badge', 'p'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', 'p'], ['carte/', 'Carte interactive', 'map', 'c']]],
-      ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', 'c'], ['actualites/', 'Actualités', 'news', 'c']]],
-      ['Personnel', [['favoris/', 'Mes favoris', 'heart', 'p'], ['compte/', 'Mon espace', 'user', 'p']]],
-      ['', [['a-propos/', 'À propos et fiabilité', 'shield', 'c']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a drawer-a--${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}</div>`).join('')}
+    ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
+      ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
+      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
+      ['', [['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}</div>`).join('')}
   </nav>
 </div>
 <main id="main" class="page">
