@@ -70,7 +70,8 @@ function copier(dir) {
 }
 fs.mkdirSync(OUT, { recursive: true });
 copier('');
-fs.copyFileSync(path.join(ROOT, 'app', 'natif.js'), path.join(OUT, 'assets', 'natif.js'));
+// contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), fs.readFileSync(path.join(ROOT, 'app', 'verif-page.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'app', 'natif.js'), 'utf8'));
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
 // collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page
@@ -82,5 +83,10 @@ for (const d of fs.readdirSync(path.join(OUT, 'collection'), { withFileTypes: tr
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.stringify(COLLECTIONS));
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
-fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(manifeste(OUT, versionMaintenant())));
+{
+  const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant());
+  for (const f of Object.values(m.fichiers)) delete f.src;
+  fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(m));
+  fs.writeFileSync(path.join(OUT, 'assets', 'contenu-regles.json'), JSON.stringify(r));
+}
 console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);

@@ -35,16 +35,18 @@ for (const f of fichiers.filter((x) => x.endsWith('.css'))) for (const m of fs.r
   const v = m[1]; if (/^(data:|https?:|#|%23|var\()/.test(v)) continue; refs++;
   if (!fs.existsSync(path.resolve(path.dirname(f), v.split(/[?#]/)[0]))) warn.push(`${path.relative(WWW, f)} : url() introuvable → ${v}`);
 }
-// manifeste de contenu embarqué : données seulement, empreintes justes
+// manifeste de contenu embarqué : pages, données et images seulement, empreintes justes, aucune page refusée
 try {
+  const { formePaquet, sha256, EST_PAGE, EST_DONNEE, EST_IMAGE, FORMAT } = await import('./app-contenu.mjs');
   const man = JSON.parse(fs.readFileSync(path.join(WWW, 'assets', 'contenu-manifeste.json'), 'utf8'));
-  const crypto = await import('node:crypto');
-  if (man.format !== 1 || !Number.isInteger(man.version)) err.push('contenu-manifeste.json : format ou version invalide');
+  if (man.format !== FORMAT || !Number.isInteger(man.version) || !man.code) err.push('contenu-manifeste.json : format, version ou code invalide');
   for (const [rel, f] of Object.entries(man.fichiers || {})) {
-    if (!/^data\/[a-z0-9-]+\.json$/.test(rel)) err.push(`contenu-manifeste.json : fichier non autorisé ${rel}`);
-    else if (crypto.createHash('sha256').update(fs.readFileSync(path.join(WWW, rel))).digest('hex') !== f.sha256) err.push(`contenu-manifeste.json : empreinte fausse ${rel}`);
+    if (!(EST_PAGE.test(rel) || EST_DONNEE.test(rel) || EST_IMAGE.test(rel))) { err.push(`contenu-manifeste.json : fichier non autorisé ${rel}`); continue; }
+    const b = fs.readFileSync(path.join(WWW, rel));
+    if (sha256(EST_PAGE.test(rel) ? Buffer.from(formePaquet(b.toString('utf8'), rel)) : b) !== f.sha256) err.push(`contenu-manifeste.json : empreinte fausse ${rel}`);
   }
-} catch (e) { err.push('contenu-manifeste.json absent ou illisible'); }
+  if (Object.keys(man.fichiers || {}).some((r) => /\.(js|css|svg)$/.test(r))) err.push('contenu-manifeste.json : du code est suivi');
+} catch (e) { err.push('contenu-manifeste.json absent ou illisible : ' + e.message); }
 const mo = fichiers.reduce((s, f) => s + fs.statSync(f).size, 0) / 1048576;
 const uniq = (a) => [...new Set(a)];
 console.log(`${pages} pages, ${refs} références locales, ${mo.toFixed(1)} Mo`);
