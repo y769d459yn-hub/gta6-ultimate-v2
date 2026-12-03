@@ -19,8 +19,9 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
       fs.writeFileSync(`${OUT}/${String(i + 2).padStart(2, '0')}-${p.split('/')[0] || 'accueil'}.png`, await dev.screenshot());
     } catch (e) { ko++; res.push(`✗ ${p} — ${e.message}`); }
   }
+  await page.goto(base + 'vehicules/pegassi-infernus/index.html'); await page.waitForTimeout(2500);
   const img = await page.$$eval('img', (im) => { const v = im.filter((i) => i.complete && i.currentSrc); return [v.filter((i) => i.naturalWidth > 0).length, v.length]; }).catch(() => [0, 0]);
-  const rapport = [...res, `images chargées sur la dernière page : ${img[0]}/${img[1]}`, `erreurs JavaScript : ${errs.length}`, ...errs.slice(0, 10)].join('\n');
+  const rapport = [...res, `images chargées sur la fiche Infernus : ${img[0]}/${img[1]}`, `erreurs JavaScript : ${errs.length}`, ...errs.slice(0, 10)].join('\n');
   fs.writeFileSync(`${OUT}/rapport.txt`, rapport); console.log(rapport);
-  await dev.close(); process.exit(ko || errs.length ? 1 : 0);
+  await dev.close(); process.exit(ko || errs.length || (img[1] && img[0] < img[1]) ? 1 : 0);
 })();
