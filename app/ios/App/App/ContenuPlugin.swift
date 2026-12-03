@@ -8,6 +8,7 @@ class ControleurAppli: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(ContenuPlugin())
         bridge?.registerPluginInstance(ApplePlugin())
+        bridge?.registerPluginInstance(AchatsPlugin())
     }
 }
 

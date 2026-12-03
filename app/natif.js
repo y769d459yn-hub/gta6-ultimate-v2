@@ -463,7 +463,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
   try {
     P.App && P.App.addListener('backButton', ({ canGoBack }) => {
-      const ouvert = document.querySelector('[data-install-ios]:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
+      const ouvert = document.querySelector('[data-install-ios]:not([hidden]), #menu:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
       if (ouvert) { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); return; }
       const accueil = CHEMIN === '/index.html';
       if (canGoBack && !accueil) history.back();

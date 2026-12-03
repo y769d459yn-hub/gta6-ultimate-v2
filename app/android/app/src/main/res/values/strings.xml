@@ -4,4 +4,6 @@
     <string name="title_activity_main">GTA 6 Facile</string>
     <string name="package_name">fr.gta6facile.app</string>
     <string name="custom_url_scheme">fr.gta6facile.app</string>
+    <!-- AdMob : identifiant d'appli de TEST de Google. À remplacer seulement après validation des droits (voir app/MONETISATION.md) -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
 </resources>

@@ -71,7 +71,10 @@ function copier(dir) {
 fs.mkdirSync(OUT, { recursive: true });
 copier('');
 // contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
-fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), fs.readFileSync(path.join(ROOT, 'app', 'verif-page.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'app', 'natif.js'), 'utf8'));
+const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [lire('verif-page.js'), lire('natif.js'), lire('commerce.js')].join('\n'));
+// annonces natives : Capacitor + module AdMob (licence MIT, copiés dans app/vendor), chargés seulement par les pages de listes
+fs.writeFileSync(path.join(OUT, 'assets', 'natif-admob.js'), [lire('vendor', 'capacitor-core.js'), lire('vendor', 'admob.js'), ';window.natifAdMob=capacitorStripe;'].join('\n'));
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
 // collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page

@@ -47,6 +47,18 @@ try {
   }
   if (Object.keys(man.fichiers || {}).some((r) => /\.(js|css|svg)$/.test(r))) err.push('contenu-manifeste.json : du code est suivi');
 } catch (e) { err.push('contenu-manifeste.json absent ou illisible : ' + e.message); }
+// monétisation : publicités et Premium restent en mode test tant que les droits commerciaux ne sont pas validés
+{
+  const com = fs.readFileSync(path.join(ROOT, 'app', 'commerce.js'), 'utf8');
+  const modes = [...com.matchAll(/mode: '([a-z]+)'/g)].map((m) => m[1]);
+  if (modes.length !== 2 || modes.some((m) => !['off', 'test', 'prod'].includes(m))) err.push('commerce.js : modes de publicité et d\'achat illisibles');
+  if (modes.includes('prod') && process.env.MONETISATION_VALIDEE !== 'oui') err.push('commerce.js : mode « prod » interdit sans validation des droits (MONETISATION_VALIDEE=oui)');
+  const ids = [...com.matchAll(/ca-app-pub-\d+[~/]\d+/g)].map((m) => m[0]);
+  const natifs = ['android/app/src/main/res/values/strings.xml', 'ios/App/App/Info.plist'].map((f) => fs.readFileSync(path.join(ROOT, 'app', f), 'utf8'));
+  natifs.forEach((t) => ids.push(...[...t.matchAll(/ca-app-pub-\d+[~/]\d+/g)].map((m) => m[0])));
+  if (!modes.includes('prod') && ids.some((i) => !i.includes('3940256099942544'))) err.push('identifiant AdMob réel présent alors que la publicité est en mode test');
+  if (!fs.existsSync(path.join(WWW, 'assets', 'natif-admob.js'))) err.push('assets/natif-admob.js absent');
+}
 const mo = fichiers.reduce((s, f) => s + fs.statSync(f).size, 0) / 1048576;
 const uniq = (a) => [...new Set(a)];
 console.log(`${pages} pages, ${refs} références locales, ${mo.toFixed(1)} Mo`);
