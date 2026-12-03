@@ -322,7 +322,7 @@
       if (PUSH_ACTIF && choix[k] && P.PushNotifications) {
         const perm = await P.PushNotifications.requestPermissions().catch(() => ({ receive: 'denied' }));
         if (perm.receive === 'granted') P.PushNotifications.register();
-        else notif.querySelector('[data-notif-etat]').textContent = 'Notifications refusées dans les réglages du téléphone : autorise-les pour GTA6Facile pour les recevoir.';
+        else notif.querySelector('[data-notif-etat]').textContent = 'Notifications refusées dans les réglages du téléphone : autorise-les pour GTA 6 Facile pour les recevoir.';
       }
     });
   }

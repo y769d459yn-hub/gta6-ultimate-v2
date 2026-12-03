@@ -1,6 +1,6 @@
 {
   "appId": "fr.gta6facile.app",
-  "appName": "GTA6Facile",
+  "appName": "GTA 6 Facile",
   "webDir": "www",
   "backgroundColor": "#140a22",
   "android": { "allowMixedContent": false, "backgroundColor": "#140a22" },

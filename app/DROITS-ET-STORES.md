@@ -22,11 +22,8 @@
 - Un guide de jeu non officiel est souvent accepté **si** son nom et son icône ne laissent pas croire à une appli officielle, et si les images de l'éditeur sont limitées.
 
 ## 3. Recommandations, par ordre de priorité
-1. **Retirer ou remplacer** dans l'appli les 3 images créditées `gta6guide.fr` (elles servent aussi sur le site).
-2. **Nom de l'appli** : éviter « GTA » en tête du nom. Pistes à vérifier par une recherche de marque :
-   - « Guide Facile pour GTA 6 » (la marque n'apparaît qu'à titre descriptif) ;
-   - « Leonida Facile – Guide non officiel » ;
-   - garder « GTA6Facile » comme nom du site seulement.
+1. **Décision du 03/12/2026 : les 3 images créditées `gta6guide.fr` sont conservées.** Risque accepté par le propriétaire ; à remplacer si un refus de store ou une réclamation le demande.
+2. **Décision du 03/12/2026 : nom de l'appli « GTA 6 Facile »** (affiché sous l'icône, Android et iOS). Risque accepté par le propriétaire : si un store refuse le nom, solution de repli prévue, « Guide Facile pour GTA 6 ».
 3. **Images Rockstar** : deux voies possibles.
    - Prudente : n'embarquer dans l'appli que les images sous licence libre et nos modèles 3D, et afficher les captures Rockstar **depuis le site, à la demande** (comme les images HD aujourd'hui). Le risque diminue mais ne disparaît pas.
    - Complète : demander une autorisation écrite à Rockstar / Take-Two. Elle est rarement accordée aux guides, mais c'est la seule voie sûre.
