@@ -34,8 +34,36 @@
     + 'html.est-appli .v2 .h-hero{margin-top:calc((var(--top-h) + var(--sat)) * -1);padding-top:calc(var(--top-h) + var(--sat) + 14px)}'
     + 'html.est-appli .hx-banner:not(.hx-banner--img){padding-top:calc(var(--top-h,64px) + 6px + var(--sat))}'
     + 'html.est-appli .drawer-in{padding-top:calc(16px + var(--sat))}'
-    + 'html.est-appli .skip{top:calc(8px + var(--sat))}';
+    + 'html.est-appli .skip{top:calc(8px + var(--sat))}'
+    // batterie : les animations décoratives sans fin s'arrêtent après deux tours (les repères de la carte restent animés)
+    + 'html.est-appli .ic[data-anim],html.est-appli .tile-ico .ic,html.est-appli .palm,html.est-appli .fiche-ico .ic,html.est-appli .veh-hero .ic,'
+    + 'html.est-appli .empty .ic,html.est-appli .h-dot,html.est-appli .h-floor-grid,html.est-appli .h-caret,html.est-appli .hm-dot::after,'
+    + 'html.est-appli .veh-svg,html.est-appli .map-banner i,html.est-appli .ht::before{animation-iteration-count:2!important}'
+    // fluidité : pas de flou en temps réel sous les éléments fixes ni sur chaque carte (fonds presque opaques à la place)
+    + 'html.est-appli .tabbar{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(12,9,20,.96)}'
+    + 'html.est-appli .top:not(.v2 .top),html.est-appli .v2 .top.is-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,6,14,.95)}'
+    + 'html.est-appli .v2 .card--v .veh-type{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,7,14,.78)}'
+    // longues listes : les rubriques hors de l'écran ne sont pas dessinées (chargement et défilement plus légers)
+    + 'html.est-appli .vgrp,html.est-appli .mis-list{content-visibility:auto;contain-intrinsic-size:auto 900px}';
   document.head.appendChild(st);
+
+  // ---------- illustrations originales (appli fabriquée sans images Rockstar) ----------
+  // aucune image ne vient du site : une page mise à jour qui viserait une image HD du site est bloquée,
+  // puis remplacée par la version locale (déjà remplacée) grâce au secours ci-dessous
+  if (window.NATIF_IMAGES === 'originales') {
+    const csp = document.createElement('meta');
+    csp.httpEquiv = 'Content-Security-Policy';
+    csp.content = "img-src 'self' data: blob: https://*.googleusercontent.com https://*.supabase.co";
+    document.head.prepend(csp);
+    // page mise à jour depuis le site : on retire aussi la mention de l'image d'origine
+    document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.veh-credit').forEach((c) => { if (/Rockstar/i.test(c.textContent)) c.textContent = 'Illustration : GTA 6 Facile'; }));
+  }
+
+  // ---------- batterie : la boucle de secours de ScrollTrigger (60 fois par seconde, même au repos) passe à 1 fois par seconde ----------
+  {
+    const raf = window.requestAnimationFrame.bind(window);
+    window.requestAnimationFrame = (f) => (f && f.name === '_rafBugFix' ? setTimeout(() => raf(f), 1000) : raf(f));
+  }
 
   // ---------- liens internes : « dossier/ » → « dossier/index.html » ----------
   const versPage = (p) => (/\.[a-z0-9]+$/i.test(p) ? p : p.replace(/\/?$/, '/index.html'));
@@ -201,7 +229,9 @@
       if (!valider(m) || m.version <= Math.max(embarque.version || 0, etat.actif ? etat.actif.version : 0)) { etat.verif = Date.now(); await prefEcrire('contenu.etat', etat); return; }
       if (etat.dernierEchec && etat.dernierEchec.version === m.version) return;
       const memeCode = m.code === embarque.code;
-      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (memeCode || !EST_PAGE.test(rel)) && f.sha256 !== courant(rel));
+      // appli fabriquée avec des illustrations originales : les images d'origine Rockstar ne sont jamais téléchargées
+      const exclus = embarque.exclus ? new RegExp(embarque.exclus) : null;
+      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (memeCode || !EST_PAGE.test(rel)) && !(exclus && exclus.test(rel)) && f.sha256 !== courant(rel));
       const total = aPrendre.reduce((s, [, f]) => s + f.taille, 0);
       if (total > MAX_TOTAL) return;
       if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour : en Wi-Fi seulement
@@ -461,6 +491,10 @@
     try { P.StatusBar && P.StatusBar.setStyle({ style: 'DARK' }); P.StatusBar && plateforme === 'android' && P.StatusBar.setBackgroundColor({ color: '#140a22' }); } catch (e) {}
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
+  // batterie : les animations GSAP qui tournent sans fin (texte qui s'écrit tout seul…) s'arrêtent après un tour de plus
+  addEventListener('load', () => setTimeout(() => {
+    try { window.gsap && window.gsap.globalTimeline.getChildren(true, true, true).forEach((x) => { if (x.repeat && x.repeat() === -1) x.repeat(1); }); } catch (e) {}
+  }, 3000));
   try {
     P.App && P.App.addListener('backButton', ({ canGoBack }) => {
       const ouvert = document.querySelector('[data-install-ios]:not([hidden]), #menu:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');

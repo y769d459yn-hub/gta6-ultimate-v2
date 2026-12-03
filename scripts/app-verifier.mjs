@@ -59,6 +59,21 @@ try {
   if (!modes.includes('prod') && ids.some((i) => !i.includes('3940256099942544'))) err.push('identifiant AdMob réel présent alors que la publicité est en mode test');
   if (!fs.existsSync(path.join(WWW, 'assets', 'natif-admob.js'))) err.push('assets/natif-admob.js absent');
 }
+// mode « illustrations originales » : aucune image d'origine Rockstar ne doit rester dans l'appli
+try {
+  const man = JSON.parse(fs.readFileSync(path.join(WWW, 'assets', 'contenu-manifeste.json'), 'utf8'));
+  if (man.images === 'originales') {
+    const motif = new RegExp(man.exclus); let reste = 0, vus = 0;
+    for (const f of fichiers) {
+      const rel = path.relative(WWW, f).split(path.sep).join('/');
+      if (!motif.test(rel)) continue; vus++;
+      const site = path.join(ROOT, 'docs', rel);
+      if (fs.existsSync(site) && fs.readFileSync(site).equals(fs.readFileSync(f))) reste++;
+    }
+    if (reste) err.push(`${reste} image(s) d'origine Rockstar encore présentes en mode « originales »`);
+    else console.log(`mode illustrations originales : ${vus} images remplacées, aucune image d'origine`);
+  }
+} catch (e) { /* manifeste absent : signalé plus haut */ }
 const mo = fichiers.reduce((s, f) => s + fs.statSync(f).size, 0) / 1048576;
 const uniq = (a) => [...new Set(a)];
 console.log(`${pages} pages, ${refs} références locales, ${mo.toFixed(1)} Mo`);

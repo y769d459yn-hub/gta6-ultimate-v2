@@ -18,7 +18,20 @@ const EXCLUS = new Set([...DISTANTS, 'admin', 'sw.js', 'ads.txt', 'CNAME', '.noj
 if (!fs.existsSync(path.join(SRC, 'index.html'))) { console.error('docs/ est vide : lance d\'abord node scripts/build.mjs'); process.exit(1); }
 fs.rmSync(OUT, { recursive: true, force: true });
 
+// Images : « site » (par défaut) = celles du site ; « originales » = toute image issue de Rockstar Games est remplacée
+// par app/illustrations/<même chemin> si elle existe, sinon par une illustration neutre. Choix : variable APP_IMAGES
+// ou fichier app/illustrations/MODE (une ligne : site ou originales). Voir app/ILLUSTRATIONS.md.
+const IMAGES = (process.env.APP_IMAGES || (() => { try { return fs.readFileSync(path.join(ROOT, 'app', 'illustrations', 'MODE'), 'utf8').trim(); } catch { return 'site'; } })());
+if (!['site', 'originales'].includes(IMAGES)) { console.error(`APP_IMAGES inconnu : ${IMAGES} (site ou originales)`); process.exit(1); }
+// images d'origine Rockstar (crédits des données : « Rockstar Games, via … ») ; la carte (licence libre) et les icônes restent
+const ROCKSTAR = /^(?:catalogue|catalogue-mini|photos|photos-lieux|vignettes)\/.+\.(?:webp|jpe?g|png|avif)$|^assets\/(?:glitch-|hx-|m-(?!carte)|og\.)[^/]*\.(?:webp|jpe?g|png|avif)$/;
 const distants = new RegExp(`(?:\\.\\.?/)*(${[...DISTANTS, 'admin'].join('|')})/`, 'g');
+// HD : sur le site (chargées à la demande) ; en mode « originales », la version locale remplacée (rien chez Rockstar)
+const versDistant = (m, d) => (IMAGES === 'originales' && d !== 'admin' ? m.replace(`${d}/`, `${d.replace(/-hd$/, '')}/`) : `${SITE}${d}/`);
+// mode « originales » : la mention « Image : Rockstar Games… » ne doit plus accompagner une illustration remplacée
+const sansCreditRockstar = (h) => h
+  .replace(/(<(p|figcaption) class="veh-credit"[^>]*>)[\s\S]*?(<\/\2>)/g, '$1Illustration : GTA 6 Facile$3')
+  .replace(/Photos : Rockstar Games[^<.]*\./g, 'Illustrations : GTA 6 Facile.');
 // lien relatif vers un dossier (« ../missions/ », « carte/?cat=x », « ./ ») : le serveur local de Capacitor
 // renvoie l'accueil pour tout chemin sans extension, il faut donc viser index.html explicitement
 const versIndex = (v) => {
@@ -47,7 +60,8 @@ const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigat
 let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
 function traiterHtml(t, rel) {
   const prof = rel.split('/').length - 1, R = prof ? '../'.repeat(prof) : './';
-  t = t.replace(distants, `${SITE}$1/`);
+  t = t.replace(distants, versDistant);
+  if (IMAGES === 'originales') t = sansCreditRockstar(t);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
   t = t.replace(/<script[^>]*(?:adsbygoogle|pagead2)[^>]*>(?:<\/script>)?\n?/g, ''); // pas d'AdSense dans l'appli
   t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
@@ -63,16 +77,29 @@ function copier(dir) {
     const de = path.join(SRC, rel), vers = path.join(OUT, rel);
     if (e.isDirectory()) { fs.mkdirSync(vers, { recursive: true }); copier(rel); continue; }
     if (rel.endsWith('.html')) { fs.writeFileSync(vers, traiterHtml(fs.readFileSync(de, 'utf8'), rel)); n.html++; }
-    else if (/\.(css|js)$/.test(rel)) { fs.writeFileSync(vers, fs.readFileSync(de, 'utf8').replace(distants, `${SITE}$1/`)); n.autres++; }
+    else if (/\.(css|js)$/.test(rel)) { fs.writeFileSync(vers, fs.readFileSync(de, 'utf8').replace(distants, versDistant)); n.autres++; }
     else { fs.copyFileSync(de, vers); n.autres++; }
     n.octets += fs.statSync(vers).size;
   }
 }
 fs.mkdirSync(OUT, { recursive: true });
 copier('');
+if (IMAGES === 'originales') {
+  const ILL = path.join(ROOT, 'app', 'illustrations');
+  const c = { propres: 0, neutres: 0 };
+  const tout = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? tout(path.join(d, e.name)) : [path.join(d, e.name)]));
+  for (const f of tout(OUT)) {
+    const rel = path.relative(OUT, f).split(path.sep).join('/');
+    if (!ROCKSTAR.test(rel)) continue;
+    const propre = path.join(ILL, rel), ext = path.extname(rel).slice(1).replace('jpeg', 'jpg');
+    if (fs.existsSync(propre)) { fs.copyFileSync(propre, f); c.propres++; }
+    else { fs.copyFileSync(path.join(ILL, `_neutre.${ext === 'avif' ? 'webp' : ext}`), f); c.neutres++; }
+  }
+  console.log(`images Rockstar remplacées : ${c.propres} illustrations originales, ${c.neutres} illustrations neutres`);
+}
 // contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
 const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
-fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [lire('verif-page.js'), lire('natif.js'), lire('commerce.js')].join('\n'));
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('commerce.js')].join('\n'));
 // annonces natives : Capacitor + module AdMob (licence MIT, copiés dans app/vendor), chargés seulement par les pages de listes
 fs.writeFileSync(path.join(OUT, 'assets', 'natif-admob.js'), [lire('vendor', 'capacitor-core.js'), lire('vendor', 'admob.js'), ';window.natifAdMob=capacitorStripe;'].join('\n'));
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
@@ -89,6 +116,8 @@ fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.string
 {
   const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant());
   for (const f of Object.values(m.fichiers)) delete f.src;
+  // mode « originales » : les mises à jour à distance ne reprennent jamais ces images depuis le site
+  m.images = IMAGES; if (IMAGES === 'originales') { m.exclus = ROCKSTAR.source; for (const rel of Object.keys(m.fichiers)) if (ROCKSTAR.test(rel)) delete m.fichiers[rel]; }
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(m));
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-regles.json'), JSON.stringify(r));
 }
