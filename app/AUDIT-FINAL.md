@@ -11,8 +11,8 @@ Branche `app-mobile`. Légende :
 |---|---|
 | Compilation Android (API 36) et iOS (Xcode 26) | ✅ voir § 9 |
 | Pages, carte, fiches dans l'appli | ✅ émulateur Android, 0 erreur JavaScript |
-| Mises à jour automatiques | ✅ **données** (carte, recherche, communauté) : réelles et sur l'émulateur Android ; ⬜ sur iPhone. ⚠️ **pages désactivées** : voir § 5 |
-| Sécurité des mises à jour | ✅ 5 tentatives d'injection refusées ; seules des données JSON sont prises |
+| Mises à jour automatiques | ✅ pages, données et images sur l'émulateur Android (module natif) ; ⬜ sur iPhone (compile, à essayer) |
+| Sécurité des mises à jour | ✅ injections de code, mauvaise empreinte, chemins interdits : tous refusés |
 | Affichage Android 15 (bord à bord) | ⚠️ à vérifier : le haut de l'écran pourrait passer sous la barre d'état (§ 10) |
 | Connexion Google | 🟡 lien de connexion correct ; ⬜ aller-retour complet sur téléphone |
 | Favoris synchronisés | ⬜ (demande un vrai compte) |
@@ -38,17 +38,25 @@ Branche `app-mobile`. Légende :
 - ⬜ **À tester** : fluidité au doigt (zoom à deux doigts, glisser), position des repères, partage d'un repère.
 
 ## 5. Mises à jour automatiques
-**Découverte pendant l'audit** : sur le vrai émulateur Android, une page téléchargée ne s'affiche pas. Capacitor (le moteur de l'appli) bloque désormais, par sécurité, toute page HTML lue depuis la mémoire du téléphone. Le test en navigateur ne le montrait pas.
+**Problème découvert pendant l'audit** : Capacitor bloque l'affichage d'une page HTML lue depuis la mémoire du téléphone. La première méthode ne pouvait donc mettre à jour que les données.
 
-**Choix appliqué (mode sûr)** :
-- ✅ Les **données** se mettent à jour toutes seules : carte et repères (`data/carte.json`…), index de recherche, communauté. Elles sont lues par la fonction native de lecture de fichiers, sans passer par ce blocage.
-- ✅ Essai réel contre gta6facile.fr : 3 fichiers de données changés détectés, téléchargés, vérifiés (sha256), puis servis à l'appli à la place des anciens. 0 erreur.
-- ✅ Émulateur Android : une donnée écrite dans la mémoire du téléphone remplace bien celle de l'appli (CI du 03/12/2026 réussie).
-- ⛔ **Pages (textes des fiches, articles)** : désactivées. Un nouveau texte n'arrive qu'avec une nouvelle version sur les stores.
-- Toujours en place : vérification de chaque fichier, version précédente gardée, retour arrière automatique si une donnée est illisible.
-- ⬜ **À tester sur iPhone**.
+**Solution en place (ta décision du 03/12/2026)** : le mécanisme officiel de Capacitor, avec un petit module natif à nous (`ContenuPlugin`, Android et iOS) :
+1. l'appli lit le paquet du site (`/appli/contenu/manifeste.json`) ;
+2. elle prépare un dossier de version : copie du contenu livré avec l'appli (1 s sur l'émulateur), ou de la version précédente sans place en plus (liens Android, copie APFS iOS) ;
+3. elle n'y remplace que les fichiers changés : pages contrôlées (aucun code nouveau), données JSON lisibles, images vérifiées par empreinte ;
+4. ce dossier est servi au prochain démarrage, ou au retour dans l'appli après 15 min d'absence ;
+5. une version qui ne s'affiche pas sans erreur après 3 démarrages est abandonnée : retour à la précédente, ou au contenu livré ;
+6. une nouvelle version de l'appli sur le store repart toujours de son propre contenu.
 
-**Pour avoir aussi les pages à jour** (à décider) : utiliser le mécanisme officiel de Capacitor, qui remplace tout le contenu de l'appli par une copie téléchargée. Inconvénients : environ **93 Mo** de plus dans le téléphone, une première mise à jour lourde (Wi-Fi), et un travail de quelques jours avec de nouveaux essais. Apple l'accepte tant qu'il ne s'agit que de contenu.
+Essais :
+- ✅ **Émulateur Android** : page modifiée affichée, code de l'appli actif, image téléchargée et vérifiée, retour au contenu livré, 0 erreur JavaScript.
+- ✅ Refus vérifiés sur l'appareil : mauvaise empreinte, chemin hors du dossier (`../`), écriture d'un fichier de code (`assets/natif.js`).
+- ✅ Chaîne complète contre gta6facile.fr sur l'émulateur : 3 fichiers (page, donnée, image) téléchargés, vérifiés et installés en 5 s, puis 4 pages (accueil, carte, fiche, à propos) servies depuis cette version : 0 erreur.
+- ⬜ **iPhone** : le module compile (Xcode 26) ; l'essai réel se fera sur TestFlight.
+
+Place utilisée : environ **100 Mo** en plus dès la première mise à jour (copie du contenu), puis seulement les fichiers changés.
+
+Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec une nouvelle version sur les stores. Dans ce cas, l'appli prend quand même les données et les images.
 
 ## 6. Notifications et AdMob
 - Notifications : choix enregistrés dans Profil, **envoi non actif**. Il faudra un projet Firebase (gratuit) et une clé APNs (compte Apple). ⬜
@@ -56,12 +64,12 @@ Branche `app-mobile`. Légende :
 
 ## 7. Sécurité
 - ✅ Aucune clé privée, aucun certificat ni mot de passe dans le dépôt. La clé Supabase présente est la clé publique, prévue pour être visible.
-- ✅ Mises à jour : HTTPS, seulement des fichiers `data/*.json` (JSON valide), taille et empreinte sha256 vérifiées. Le contrôle des pages (aucun script, événement, iframe ou lien `javascript:` nouveau) reste prêt pour le jour où les pages seront réactivées.
+- ✅ Mises à jour : HTTPS vers gta6facile.fr seulement, types de fichiers limités (pages, `data/*.json`, images), taille et empreinte sha256 vérifiées. Aucune page n'est acceptée si elle ajoute un script, un événement, une iframe ou un lien `javascript:`. Le module natif refuse tout chemin hors du dossier de version et tout fichier de `assets/` (le code).
 - ✅ Liens profonds : chemins vérifiés, les adresses douteuses sont ignorées.
 - ✅ Corrigé pendant l'audit : la sauvegarde système Android est désactivée, pour que les jetons de session ne partent pas dans les sauvegardes.
 - ✅ Aucune mesure d'audience ni publicité dans l'appli (GoatCounter s'y désactive de lui-même).
 - ✅ `npm audit` : 0 faille dans ce qui part dans l'appli. Les 7 alertes concernent un outil de fabrication des icônes (sharp), qui n'est pas embarqué.
-- À savoir : le paquet n'est pas signé. Sa sécurité repose sur HTTPS. Quelqu'un qui prendrait la main sur le site pourrait changer des données (repères de la carte), mais pas ajouter de code.
+- À savoir : le paquet n'est pas signé. Sa sécurité repose sur HTTPS. Quelqu'un qui prendrait la main sur le site pourrait changer des textes et des images, mais pas ajouter de code.
 
 ## 8. Droits Rockstar Games / GTA
 - ⛔ **254 images** de véhicules et de lieux sont des captures **Rockstar Games / Take-Two** (via GTA Wiki, GTABase…). Aucune autorisation. La mention « non officiel » ne suffit pas.
@@ -100,11 +108,11 @@ Branche `app-mobile`. Légende :
 4. Carte : zoom, glisser, repère, « trouvé », partage.
 5. Mode avion : pages, carte et bandeau « Hors connexion ».
 6. Lien `fr.gta6facile.app://vehicules/pegassi-infernus` collé dans Notes et touché.
-7. Mise à jour : ajouter ou modifier un repère de la carte dans l'administration du site, attendre la publication, rouvrir l'appli deux fois.
+7. Mise à jour : modifier un texte dans l'administration du site, attendre la publication, ouvrir l'appli, puis la fermer complètement et la rouvrir.
 8. Profil → Mon 100 %, Notifications (choix enregistrés).
 
 ## 12. Résultats des essais automatiques (CI GitHub)
 - Site intact (titres, URL, robots.txt) : ✅
 - Fabrication de l'appli et vérification du contenu : ✅
 - iOS : compilation Xcode 26.3 et lancement dans le simulateur : ✅
-- Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des données ✅ (fichier téléchargé servi à la place de celui de l'appli, manifeste en ligne lu : 1 571 fichiers).
+- Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des pages, données et images ✅ (module natif, voir § 5).
