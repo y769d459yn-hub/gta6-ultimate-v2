@@ -66,7 +66,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: app/package-lock.json
       - uses: actions/setup-java@v5
@@ -97,7 +97,7 @@ jobs:
       - name: Essai sur un téléphone Android virtuel
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: 35
           arch: x86_64
           target: google_apis
           profile: pixel_6
@@ -113,13 +113,14 @@ jobs:
   ios:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
-    runs-on: macos-15-intel
+    # Xcode 26 (SDK iOS 26) : exigé par Apple pour tout envoi sur l'App Store et TestFlight
+    runs-on: macos-26
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - uses: actions/download-artifact@v4
         with:
           name: www
