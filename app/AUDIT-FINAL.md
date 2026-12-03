@@ -11,8 +11,9 @@ Branche `app-mobile`. Légende :
 |---|---|
 | Compilation Android (API 36) et iOS (Xcode 26) | ✅ voir § 9 |
 | Pages, carte, fiches dans l'appli | ✅ émulateur Android, 0 erreur JavaScript |
-| Mises à jour automatiques | ✅ réelles (site en ligne → appli) ; ✅ sur l'émulateur Android ; ⬜ sur iPhone |
-| Sécurité des mises à jour | ✅ 5 tentatives d'injection de code refusées |
+| Mises à jour automatiques | ✅ **données** (carte, recherche, communauté) : réelles et sur l'émulateur Android ; ⬜ sur iPhone. ⚠️ **pages désactivées** : voir § 5 |
+| Sécurité des mises à jour | ✅ 5 tentatives d'injection refusées ; seules des données JSON sont prises |
+| Affichage Android 15 (bord à bord) | ⚠️ à vérifier : le haut de l'écran pourrait passer sous la barre d'état (§ 10) |
 | Connexion Google | 🟡 lien de connexion correct ; ⬜ aller-retour complet sur téléphone |
 | Favoris synchronisés | ⬜ (demande un vrai compte) |
 | Notifications | ⬜ préparées, non actives (Firebase + compte Apple) |
@@ -33,19 +34,21 @@ Branche `app-mobile`. Légende :
 
 ## 4. Carte interactive
 - ✅ Émulateur Android : la carte s'ouvre sans erreur, et les tuiles s'affichent.
-- 🟡 Simulation : la carte fonctionne aussi quand sa page vient d'une mise à jour.
+- ✅ Simulation contre le site en ligne : la carte s'affiche avec les données mises à jour, 0 erreur.
 - ⬜ **À tester** : fluidité au doigt (zoom à deux doigts, glisser), position des repères, partage d'un repère.
 
 ## 5. Mises à jour automatiques
-- ✅ **Réel** : une ancienne version a récupéré le vrai paquet de gta6facile.fr : 683 pages en 101 s, 0 erreur. La page à jour s'est affichée depuis la mémoire du téléphone.
-- ✅ **Émulateur Android** : une page du site en ligne a été vérifiée, écrite dans la mémoire du téléphone et affichée. Une page piégée a été refusée.
-- 🟡 Simulation complète :
-  - page nouvelle et index de recherche à jour ;
-  - retour automatique à la version précédente ;
-  - abandon du contenu téléchargé quand une nouvelle version de l'appli arrive ;
-  - si le code du site change, seules les données sont prises.
-- ⬜ **À tester sur iPhone** : même essai (WKWebView).
-- Limite : une modification du **code** du site (design, fonctions) n'arrive dans l'appli qu'avec une nouvelle version sur les stores.
+**Découverte pendant l'audit** : sur le vrai émulateur Android, une page téléchargée ne s'affiche pas. Capacitor (le moteur de l'appli) bloque désormais, par sécurité, toute page HTML lue depuis la mémoire du téléphone. Le test en navigateur ne le montrait pas.
+
+**Choix appliqué (mode sûr)** :
+- ✅ Les **données** se mettent à jour toutes seules : carte et repères (`data/carte.json`…), index de recherche, communauté. Elles sont lues par la fonction native de lecture de fichiers, sans passer par ce blocage.
+- ✅ Essai réel contre gta6facile.fr : 3 fichiers de données changés détectés, téléchargés, vérifiés (sha256), puis servis à l'appli à la place des anciens. 0 erreur.
+- ✅ Émulateur Android : une donnée écrite dans la mémoire du téléphone remplace bien celle de l'appli (résultat de la CI : voir § 12).
+- ⛔ **Pages (textes des fiches, articles)** : désactivées. Un nouveau texte n'arrive qu'avec une nouvelle version sur les stores.
+- Toujours en place : vérification de chaque fichier, version précédente gardée, retour arrière automatique si une donnée est illisible.
+- ⬜ **À tester sur iPhone**.
+
+**Pour avoir aussi les pages à jour** (à décider) : utiliser le mécanisme officiel de Capacitor, qui remplace tout le contenu de l'appli par une copie téléchargée. Inconvénients : environ **93 Mo** de plus dans le téléphone, une première mise à jour lourde (Wi-Fi), et un travail de quelques jours avec de nouveaux essais. Apple l'accepte tant qu'il ne s'agit que de contenu.
 
 ## 6. Notifications et AdMob
 - Notifications : choix enregistrés dans Profil, **envoi non actif**. Il faudra un projet Firebase (gratuit) et une clé APNs (compte Apple). ⬜
@@ -53,12 +56,12 @@ Branche `app-mobile`. Légende :
 
 ## 7. Sécurité
 - ✅ Aucune clé privée, aucun certificat ni mot de passe dans le dépôt. La clé Supabase présente est la clé publique, prévue pour être visible.
-- ✅ Mises à jour : HTTPS, types de fichiers limités (pages, `data/*.json`, images), taille et empreinte sha256 vérifiées. Aucune page n'est acceptée si elle ajoute un script, un événement, une iframe ou un lien `javascript:`.
+- ✅ Mises à jour : HTTPS, seulement des fichiers `data/*.json` (JSON valide), taille et empreinte sha256 vérifiées. Le contrôle des pages (aucun script, événement, iframe ou lien `javascript:` nouveau) reste prêt pour le jour où les pages seront réactivées.
 - ✅ Liens profonds : chemins vérifiés, les adresses douteuses sont ignorées.
 - ✅ Corrigé pendant l'audit : la sauvegarde système Android est désactivée, pour que les jetons de session ne partent pas dans les sauvegardes.
 - ✅ Aucune mesure d'audience ni publicité dans l'appli (GoatCounter s'y désactive de lui-même).
 - ✅ `npm audit` : 0 faille dans ce qui part dans l'appli. Les 7 alertes concernent un outil de fabrication des icônes (sharp), qui n'est pas embarqué.
-- À savoir : le paquet n'est pas signé. Sa sécurité repose sur HTTPS et le contrôle des pages. Quelqu'un qui prendrait la main sur le site pourrait changer le texte, mais pas ajouter de code.
+- À savoir : le paquet n'est pas signé. Sa sécurité repose sur HTTPS. Quelqu'un qui prendrait la main sur le site pourrait changer des données (repères de la carte), mais pas ajouter de code.
 
 ## 8. Droits Rockstar Games / GTA
 - ⛔ **254 images** de véhicules et de lieux sont des captures **Rockstar Games / Take-Two** (via GTA Wiki, GTABase…). Aucune autorisation. La mention « non officiel » ne suffit pas.
@@ -84,7 +87,8 @@ Branche `app-mobile`. Légende :
 | Taille | APK de test ≈ 69 Mo (limite Play : 200 Mo) ✅ |
 
 ## 10. Performances
-- ✅ Démarrage à froid sur l'émulateur : ≈ 7 s (émulateur lent, version de test). ⬜ à mesurer sur iPhone, où on attend nettement moins.
+- ✅ Démarrage à froid sur l'émulateur : ≈ 5 s (émulateur lent, version de test). ⬜ à mesurer sur iPhone, où on attend nettement moins.
+- ⚠️ Android 15 : l'appli s'affiche « bord à bord ». Sur l'émulateur, les marges de sécurité mesurées valent 0 : l'en-tête pourrait passer sous l'heure et la batterie. À regarder sur une capture ou un vrai téléphone, puis à corriger avant Google Play.
 - ✅ Contenu embarqué : 93 Mo. Images HD chargées à la demande, et hors connexion l'image normale reste affichée.
 - ✅ Mises à jour : seuls les fichiers changés sont téléchargés. Au-delà de 5 Mo, en Wi-Fi seulement.
 - ⬜ À tester : fluidité de la carte sur un vieil iPhone, connexion lente.
@@ -96,5 +100,11 @@ Branche `app-mobile`. Légende :
 4. Carte : zoom, glisser, repère, « trouvé », partage.
 5. Mode avion : pages, carte et bandeau « Hors connexion ».
 6. Lien `fr.gta6facile.app://vehicules/pegassi-infernus` collé dans Notes et touché.
-7. Mise à jour : modifier un texte dans l'administration du site, attendre la publication, rouvrir l'appli deux fois.
+7. Mise à jour : ajouter ou modifier un repère de la carte dans l'administration du site, attendre la publication, rouvrir l'appli deux fois.
 8. Profil → Mon 100 %, Notifications (choix enregistrés).
+
+## 12. Résultats des essais automatiques (CI GitHub)
+- Site intact (titres, URL, robots.txt) : ✅
+- Fabrication de l'appli et vérification du contenu : ✅
+- iOS : compilation Xcode 26.3 et lancement dans le simulateur : ✅
+- Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des données : voir la dernière exécution « Application mobile ».

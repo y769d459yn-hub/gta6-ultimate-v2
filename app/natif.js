@@ -95,6 +95,9 @@
   // aucun code nouveau (natifVerif). Si le code du site a changé depuis cette version de l'appli, seules les
   // données et les images sont prises. La version précédente est gardée ; retour automatique en cas de problème.
   const DISTANT = SITE + '/';
+  // Pages et images : désactivées. Capacitor sert les fichiers du téléphone en « sandbox » (scripts coupés) :
+  // une page téléchargée y serait cassée. Seules les données passent, lues par le module Filesystem.
+  const PAGES_ACTIVES = false;
   const FORMAT = 2, MAX_FICHIER = 8e6, MAX_TOTAL = 120e6, MAX_SANS_WIFI = 5e6, INTERVALLE = 3600e3;
   const EST_PAGE = /^(?:[a-z0-9-]+\/)*[a-z0-9-]+\.html$/, EST_DONNEE = /^data\/[a-z0-9-]+\.json$/;
   const EST_IMAGE = /^(?!assets\/)(?:[a-z0-9-]+\/)+[a-z0-9._-]+\.(?:webp|png|jpe?g|avif)$/;
@@ -111,7 +114,7 @@
   // table synchrone lue en tête de chaque page : uniquement pages et images (les données passent par fetch)
   function publierTable() {
     const f = {};
-    if (etat.actif && baseFichiers) for (const [rel, x] of Object.entries(etat.actif.fichiers)) if (!EST_DONNEE.test(rel)) f['/' + rel] = x.v;
+    if (PAGES_ACTIVES && etat.actif && baseFichiers) for (const [rel, x] of Object.entries(etat.actif.fichiers)) if (!EST_DONNEE.test(rel)) f['/' + rel] = x.v;
     TABLE = { base: baseFichiers, f };
     try { localStorage.setItem('natif.contenu', JSON.stringify(TABLE)); } catch (e) {}
   }
@@ -135,6 +138,7 @@
     try { embarque = await (await fetchOrig(ROOT + 'assets/contenu-manifeste.json')).json(); } catch (e) {}
     try { const { uri } = await FS.getUri({ path: 'contenu', directory: DIR }); baseFichiers = C.convertFileSrc(uri).replace(/\/$/, ''); if (baseFichiers.startsWith('/')) baseFichiers = location.origin + baseFichiers; baseFichiers = new URL(baseFichiers, location.href).pathname; } catch (e) {}
     etat = Object.assign(etat, await prefLire('contenu.etat'));
+    if (!PAGES_ACTIVES) for (const v of [etat.actif, etat.precedent]) if (v && v.fichiers) for (const rel of Object.keys(v.fichiers)) if (!EST_DONNEE.test(rel)) delete v.fichiers[rel];
     if (etat.actif && (etat.actif.format !== FORMAT || etat.actif.version <= embarque.version)) {
       // nouvelle version de l'appli (store) au contenu plus récent, ou ancien format : on repart du contenu livré
       etat.actif = null; etat.precedent = null; etat.essai = null; await prefEcrire('contenu.etat', etat); nettoyer();
@@ -156,10 +160,12 @@
       if (m) {
         await pret;
         const x = etat.actif && etat.actif.fichiers[m[1]];
-        if (x && baseFichiers) {
-          const r = await fetchOrig(`${baseFichiers}/v${x.v}/${m[1]}`).catch(() => null);
-          if (r && r.ok) return r;
-          await retourArriere('lecture');
+        if (x) {
+          try {
+            const { data } = await FS.readFile({ path: `contenu/v${x.v}/${m[1]}`, directory: DIR, encoding: 'utf8' });
+            JSON.parse(data);
+            return new Response(data, { status: 200, headers: { 'Content-Type': 'application/json' } });
+          } catch (err) { await retourArriere('lecture'); }
         }
       }
     } catch (e) {}
@@ -216,7 +222,7 @@
       if (!valider(m) || m.version <= Math.max(embarque.version || 0, etat.actif ? etat.actif.version : 0)) { etat.verif = Date.now(); await prefEcrire('contenu.etat', etat); return; }
       if (etat.dernierEchec && etat.dernierEchec.version === m.version) return;
       const memeCode = m.code === embarque.code;
-      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (memeCode || !EST_PAGE.test(rel)) && f.sha256 !== courant(rel));
+      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (PAGES_ACTIVES ? (memeCode || !EST_PAGE.test(rel)) : EST_DONNEE.test(rel)) && f.sha256 !== courant(rel));
       const total = aPrendre.reduce((s, [, f]) => s + f.taille, 0);
       if (total > MAX_TOTAL) return;
       if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi') return; // grosse mise à jour : en Wi-Fi seulement
