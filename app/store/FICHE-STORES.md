@@ -1,15 +1,11 @@
 # Fiches App Store et Google Play : tout ce qu'il faut copier-coller
 
-État au 03/12/2026. Les éléments graphiques sont dans ce dossier (`app/store/`).
+État au 03/12/2026 (nom des stores décidé, monétisation en mode test). Les éléments graphiques sont dans ce dossier (`app/store/`).
 
-## 1. Nom de l'appli (à décider)
-| Choix | App Store (30 car. max) | Risque |
-|---|---|---|
-| A. Ton choix actuel | `GTA 6 Facile` | **élevé** : Apple 4.1(c) interdit le nom du produit d'un autre éditeur dans le nom de l'appli sans son accord ; Apple 2.3.7 interdit les marques dans les métadonnées |
-| B. Recommandé | `Guide Facile pour GTA 6` | moyen : la forme « … pour [jeu] » montre que l'appli n'est pas officielle, c'est la plus tolérée |
-| C. Le plus sûr | `Guide Facile : carte & soluces` | faible : aucune marque dans le nom, « GTA 6 » seulement dans la description |
-
-Le nom sous l'icône (`GTA 6 Facile`) peut rester différent du nom sur le store. Il est vérifié aussi, mais moins sévèrement.
+## 1. Nom de l'appli (décidé le 03/12/2026)
+- **Nom sur les stores** : `Guide Facile : Carte & Astuces` (30 caractères, le maximum d'Apple). Aucune marque dans le nom : c'est le choix le plus sûr pour les règles 4.1(c) et 2.3.7 d'Apple et pour la règle « usurpation d'identité » de Google.
+- **Nom sous l'icône** : `GTA 6 Facile`, conservé sous réserve des droits. S'il est refusé, il se change en une ligne : `appName` dans `capacitor.config.json`, `app_name` dans `strings.xml`, `CFBundleDisplayName` dans `Info.plist`.
+- « GTA 6 » n'apparaît que dans la description, comme référence, avec la mention de non-affiliation.
 
 ## 2. Textes (français)
 **Sous-titre App Store** (30 car.) : `Carte, missions et astuces`
@@ -44,12 +40,12 @@ TON 100 %
 • Connexion par e-mail, Google ou Apple
 
 RESPECT DE TA VIE PRIVÉE
-• Aucune publicité, aucun pistage, aucune mesure d'audience dans l'appli
+• Aucun pistage, aucun cookie de mesure : seule l'ouverture de l'appli est comptée, de façon anonyme
 • Suppression du compte en un geste, depuis l'appli
 
 Le contenu est mis à jour régulièrement, sans attendre une nouvelle version de l'appli.
 
-GTA 6 Facile est un guide de fan indépendant. Il n'est ni affilié, ni approuvé par Rockstar Games ou Take-Two Interactive. Grand Theft Auto et GTA sont des marques de Take-Two Interactive.
+Guide Facile (GTA 6 Facile) est un guide de fan indépendant. Il n'est ni affilié, ni approuvé par Rockstar Games ou Take-Two Interactive. Grand Theft Auto et GTA sont des marques de Take-Two Interactive.
 ```
 
 **Mots-clés App Store** (100 car., sans marque, règle 2.3.7) :
@@ -88,13 +84,16 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
   - Coordonnées → **Nom** (seulement si Google ou Apple le partagent) ;
   - Identifiants → **Identifiant utilisateur** ;
   - Contenu utilisateur → **Autre contenu utilisateur** (favoris, progression).
+- **Usage** → aucune donnée liée : l'ouverture de l'appli est comptée sans identifiant (GoatCounter, au plus une fois par jour, système et version seulement). Elle n'est donc pas « collectée » au sens d'Apple. Si tu préfères être très prudent : Données d'utilisation → Interaction avec le produit, **non liée**, Analytique.
 - Le fichier `PrivacyInfo.xcprivacy` de l'appli déclare la même chose.
+- Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
 
 **Google Play, « Sécurité des données »** :
 - Données collectées : **Informations personnelles** (adresse e-mail, nom, identifiants utilisateur) et **Activité dans l'appli** (autre contenu généré par l'utilisateur : favoris, progression).
 - Partagées avec des tiers : **Non**.
 - Facultatives : **Oui** (le compte est facultatif).
 - Finalité : **Fonctionnalités de l'appli** et **Gestion du compte**.
+- Statistiques d'ouverture : anonymes, sans identifiant ni donnée personnelle (pas à déclarer comme donnée collectée).
 - Chiffrées en transit : **Oui**.
 - Suppression sur demande : **Oui** (dans l'appli, sur le site, par e-mail).
 
@@ -111,18 +110,21 @@ Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions crimi
 
 ## 8. Autres réponses
 - **Chiffrement (export)** : HTTPS standard seulement. Déjà déclaré dans l'appli (`ITSAppUsesNonExemptEncryption = NO`), donc aucune question à la publication.
-- **Publicité** : l'appli **ne contient pas de publicité** (Google Play le demande).
+- **Publicité** : **Non** tant que la publicité est en mode test (visible seulement des testeurs). Passe à **Oui** avec le mode commercial (voir `MONETISATION.md` § 6, et la description : remplacer la ligne « Aucun pistage… » par « Publicités discrètes, retirées par Premium (2,99 €, achat unique) »).
+- **Achats intégrés** : Premium `fr.gta6facile.app.premium` (Apple) / `premium` (Google), 2,99 €, non consommable. À déclarer seulement au passage en mode commercial.
 - **Accès aux fonctions** (Google Play, « Accès aux applications ») : tout est accessible sans compte. Le compte sert seulement à synchroniser.
 - **Public cible** (Google Play) : 13 ans et plus, ou 16 ans et plus. **Ne pas** cocher « enfants ».
 
 ## 9. Note pour l'équipe de vérification d'Apple (App Review Information)
 ```
-GTA 6 Facile est un guide de fan non officiel. Toutes les fonctions sont utilisables sans compte.
+Guide Facile (GTA 6 Facile) est un guide de fan non officiel. Toutes les fonctions sont utilisables sans compte.
 Le compte (facultatif : e-mail, Google ou « Se connecter avec Apple ») synchronise les favoris et la
 progression avec le site gta6facile.fr. Suppression du compte : Profil > Mon espace > Supprimer mon compte.
 Mises à jour du contenu : l'appli télécharge depuis gta6facile.fr uniquement des pages HTML, des données
 JSON et des images, contrôlées (empreinte SHA-256, aucun script nouveau accepté). Aucun code exécutable
 n'est téléchargé : toute évolution du code passe par une nouvelle version soumise à l'App Store.
+Publicités et Premium : en mode test dans cette version (annonces de démonstration de Google et
+achats du bac à sable, visibles seulement en mode testeur : Profil > toucher 5 fois « Version »).
 Compte de démonstration : [à créer avant l'envoi : adresse et mot de passe]
 ```
 Crée le compte de démonstration sur le site avec une adresse dédiée, puis indique-le ici. Il n'est pas obligatoire, puisque tout marche sans compte, mais il évite un aller-retour avec Apple.

@@ -195,3 +195,73 @@ jobs:
       - name: Compiler, signer et envoyer sur TestFlight
         working-directory: app
         run: fastlane ios testflight_ci
+
+  # Clé d'envoi Google Play (une seule fois) : message d'envoi contenant [cle-android] et secret ANDROID_KEYSTORE_PASSWORD créé.
+  # La clé est protégée par ce mot de passe ; le texte à copier dans le secret ANDROID_KEYSTORE_B64 est un artefact
+  # conservé 1 jour. Voir app/PUBLIER-DEPUIS-IPHONE.md.
+  cle-android:
+    name: Clé d'envoi Android (sur demande)
+    if: contains(github.event.head_commit.message, '[cle-android]')
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+    steps:
+      - name: Créer la clé
+        run: |
+          if [ ${#ANDROID_KEYSTORE_PASSWORD} -lt 16 ]; then echo "::error::Secret ANDROID_KEYSTORE_PASSWORD absent ou trop court (16 caractères minimum)"; exit 1; fi
+          mkdir cle && keytool -genkeypair -v -storetype PKCS12 -keystore cle/envoi.p12 -alias envoi -keyalg RSA -keysize 4096 -validity 10000 \
+            -storepass "$ANDROID_KEYSTORE_PASSWORD" -keypass "$ANDROID_KEYSTORE_PASSWORD" -dname "CN=GTA 6 Facile, O=GTA 6 Facile, C=FR"
+          base64 -w0 cle/envoi.p12 > cle/ANDROID_KEYSTORE_B64.txt
+          keytool -list -v -keystore cle/envoi.p12 -storepass "$ANDROID_KEYSTORE_PASSWORD" | grep -E "SHA1|SHA256" > cle/empreintes.txt
+          rm cle/envoi.p12
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cle-android-a-copier
+          path: cle
+          retention-days: 1
+
+  # Paquet Google Play (.aab signé) : message d'envoi contenant [play]. Ne publie rien : le fichier est à déposer
+  # dans la Play Console (test interne ou fermé). Voir app/PUBLIER-DEPUIS-IPHONE.md.
+  play:
+    name: Paquet Google Play (sur demande)
+    needs: contenu
+    if: contains(github.event.head_commit.message, '[play]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+    steps:
+      - name: Secrets Android présents ?
+        run: |
+          for v in ANDROID_KEYSTORE_B64 ANDROID_KEYSTORE_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/PUBLIER-DEPUIS-IPHONE.md"; exit 1; fi
+          done
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync android
+      - name: Compiler et signer le paquet
+        working-directory: app/android
+        run: |
+          echo "$ANDROID_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/envoi.p12"
+          export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/envoi.p12" VERSION_CODE=$((GITHUB_RUN_NUMBER + 100))
+          for i in 1 2 3; do ./gradlew --no-daemon bundleRelease && break; sleep 60; done
+          rm -f "$RUNNER_TEMP/envoi.p12"
+          ls -la app/build/outputs/bundle/release/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: google-play-aab
+          path: app/android/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 14

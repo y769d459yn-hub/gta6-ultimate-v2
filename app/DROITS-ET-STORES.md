@@ -64,12 +64,12 @@
   - il est supprimé quand on coupe les notifications ou qu'on supprime son compte ;
   - le traitement est à ajouter à la page « Données personnelles » au moment de l'activation.
 
-## 5. Publicité AdMob (plus tard, non intégrée)
-- **Rien n'est intégré maintenant** : le module AdMob exige un identifiant d'appli, sans lequel l'appli Android se ferme au démarrage.
-- Règles prévues :
-  - une seule bannière discrète en bas de certaines pages, au-dessus de la barre du bas ;
-  - **jamais** de publicité plein écran, ni sur la carte, ni pendant la recherche ;
-  - aucune publicité dans le Profil.
-- RGPD : formulaire de consentement **Google UMP** (gratuit) au premier lancement, et publicités non personnalisées si l'utilisateur refuse.
-- iOS : demande de suivi **App Tracking Transparency** obligatoire.
-- Les images Rockstar (point 3) pèsent plus lourd dès qu'il y a des revenus : à régler **avant** d'activer la publicité.
+## 5. Publicité AdMob et Premium (intégrés en mode test le 03/12/2026)
+- Intégrés avec les **identifiants de démonstration de Google** uniquement, visibles seulement en mode testeur. Achats Premium (2,99 €) seulement dans le bac à sable d'Apple ou par les testeurs de Google.
+- Règles appliquées :
+  - bannière adaptative en bas ;
+  - annonces natives discrètes entre les rubriques des listes ;
+  - **jamais** de plein écran, ni sur la carte, la recherche, le Profil, les favoris ou l'accueil.
+- Consentement : formulaire Google UMP (RGPD) puis ATT sur iPhone, avant toute annonce.
+- Détails, garde-fous et passage en réel : `MONETISATION.md`.
+- **Condition du mode commercial** : accord écrit de Rockstar/Take-Two, **ou** appli passée en illustrations originales (`ILLUSTRATIONS.md`). Le nom sur les stores ne contient déjà plus « GTA ».

@@ -1,5 +1,7 @@
 # Installer et tester GTA 6 Facile sur ton iPhone (sans Mac)
 
+Procédure complète, du compte développeur à la publication : `PUBLIER-DEPUIS-IPHONE.md`.
+
 Tout se fait depuis l'iPhone : Safari, l'appli **Apple Developer**, l'appli **TestFlight** et l'appli **GitHub**. La compilation et la signature sont faites par GitHub Actions (des Mac dans le cloud, gratuits pour un dépôt public).
 
 ## Ce qui est possible aujourd'hui, sans payer
@@ -18,7 +20,7 @@ Environ 30 minutes de manipulations, puis chaque nouvelle version arrive toute s
 ### 2. Déclarer l'appli (une fois, dans Safari)
 Astuce : dans Safari, bouton **aA** → **Demander le site pour ordinateur** si une page s'affiche mal.
 1. https://developer.apple.com/account/resources/identifiers/list → **+** → App IDs → App → Description `GTA 6 Facile`, Bundle ID **explicite** `fr.gta6facile.app` → Continue → Register.
-2. https://appstoreconnect.apple.com/apps → **+** → Nouvelle app → iOS, nom `GTA 6 Facile`, langue Français, Bundle ID `fr.gta6facile.app`, SKU `gta6facile`.
+2. https://appstoreconnect.apple.com/apps → **+** → Nouvelle app → iOS, nom `Guide Facile : Carte & Astuces`, langue Français, Bundle ID `fr.gta6facile.app`, SKU `gta6facile`.
 3. Note ton **Team ID** : https://developer.apple.com/account → Détails de l'abonnement (10 caractères, ex. `AB12CD34EF`).
 
 ### 3. Créer la clé d'envoi (une fois)

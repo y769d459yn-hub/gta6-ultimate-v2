@@ -19,7 +19,11 @@ Branche `app-mobile`. Légende :
 | Connexion Apple (iPhone) | ✅ code natif prêt, compile (Xcode 26), testé avec Supabase simulé ; ⬜ configuration du compte Apple (`CONNEXION-APPLE.md`) |
 | Favoris et progression synchronisés | ✅ testés avec Supabase simulé : fusion, envoi, site ↔ appli, hors connexion (bug corrigé, voir § 3) ; ⬜ vrai compte |
 | Notifications | non actives (Firebase + compte Apple) ; réglage masqué tant qu'inactif |
-| AdMob | non intégré (volontaire) |
+| Publicités AdMob | ✅ intégrées **en mode test** (annonces de démonstration de Google, testeurs seulement), consentement RGPD + ATT ; vraie bannière de test chargée sur l'émulateur ; ⬜ annonces natives des listes sur un vrai téléphone — `MONETISATION.md` |
+| Premium 2,99 € (achat unique) | ✅ code StoreKit 2 / Play Billing, relu à chaque lancement, restauration ; testé en simulation (achat, annulation, réinstallation) ; ⬜ bac à sable Apple et testeurs Google (comptes nécessaires) |
+| Statistiques | ✅ ouverture de l'appli comptée sans identifiant (1 fois par jour) ; téléchargements, revenus et achats lus dans les consoles d'Apple, de Google et d'AdMob |
+| Images Rockstar | ✅ mode « illustrations originales » prêt (553 images remplacées en une action) — `ILLUSTRATIONS.md` |
+| Batterie, fluidité | ✅ processeur au repos sur l'accueil ÷ 20 environ, mise en page de la liste des véhicules ÷ 2 (§ 10) |
 | Se connecter avec Apple | prêt ; il ne reste que la configuration du compte Apple |
 | ⛔ Droits Rockstar / marque GTA | risque de refus ou de retrait : voir § 8 |
 
@@ -64,7 +68,7 @@ Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec
 
 ## 6. Notifications et AdMob
 - Notifications : choix enregistrés dans Profil, **envoi non actif**. Il faudra un projet Firebase (gratuit) et une clé APNs (compte Apple). ⬜
-- AdMob : **non intégré**. Sans identifiant AdMob, l'appli Android se fermerait au démarrage. Le plan (bannière discrète, consentement RGPD, ATT sur iOS) est dans `DROITS-ET-STORES.md`.
+- AdMob : **intégré en mode test** (03/12/2026) avec les identifiants de démonstration de Google. Détails, garde-fous et passage en mode commercial : `MONETISATION.md`.
 
 ## 7. Sécurité
 - ✅ Aucune clé privée, aucun certificat ni mot de passe dans le dépôt. La clé Supabase présente est la clé publique, prévue pour être visible.
@@ -78,7 +82,8 @@ Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec
 ## 8. Droits Rockstar Games / GTA
 - ⛔ **254 images** de véhicules et de lieux sont des captures **Rockstar Games / Take-Two** (via GTA Wiki, GTABase…). Aucune autorisation. La mention « non officiel » ne suffit pas.
 - ⛔ **3 images** viennent de gta6guide.fr : tu as choisi de les garder.
-- ⛔ **Nom « GTA 6 Facile »** : « GTA » est une marque de Take-Two. Apple (règle 5.2) et Google (propriété intellectuelle, usurpation) peuvent refuser l'appli ou la retirer sur plainte. Tu as choisi de garder ce nom ; le repli prévu est « Guide Facile pour GTA 6 ».
+- ⚠️ **Nom** : sur les stores, `Guide Facile : Carte & Astuces` (sans marque, décidé le 03/12/2026). Le nom sous l'icône reste « GTA 6 Facile », sous réserve des droits ; il se change en une ligne s'il est refusé.
+- ✅ **Repli prêt** : mode « illustrations originales » (`ILLUSTRATIONS.md`), qui retire toutes les images Rockstar de l'appli en une action.
 - ✅ Sans problème : la carte et les repères (CC BY 4.0, déjà crédités), les polices (OFL), l'icône et le logo originaux, les modèles 3D faits par le site.
 - Conseil : pour réduire le risque sans tout changer, mettre la mention « Guide non officiel » dans le sous-titre des stores, et ne pas utiliser de captures Rockstar dans les captures d'écran des fiches App Store et Play.
 
@@ -103,7 +108,14 @@ Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec
 - ✅ Barre d'état : l'en-tête, la carte et le menu descendent sous l'heure et la batterie (iPhone, Android 15 récents). Sur l'émulateur (WebView plus ancienne), Capacitor décale déjà la vue de 73 px.
 - ✅ Contenu embarqué : 93 Mo. Images HD chargées à la demande, et hors connexion l'image normale reste affichée.
 - ✅ Mises à jour : seuls les fichiers changés sont téléchargés. Au-delà de 5 Mo, en Wi-Fi seulement.
-- ⬜ À tester : fluidité de la carte sur un vieil iPhone, connexion lente.
+- ✅ Optimisations propres à l'appli (03/12/2026), mesurées dans un mobile simulé avec un processeur ralenti 4 fois :
+  - animations décoratives sans fin limitées à deux tours ;
+  - boucle de secours de ScrollTrigger ralentie (de 60 à 1 fois par seconde) ;
+  - flous en temps réel remplacés par des fonds opaques ;
+  - longues listes dessinées à la demande.
+  - Résultats : processeur au repos sur l'accueil (après 15 s) **10,9 → 1,9 ms/s**, et 37 → 9,5 ms/s sur les premières secondes ; style et mise en page de la liste des véhicules **0,72 → 0,30 à 0,46 s** ; liste des véhicules au repos 9,8 → 5,4 ms/s ; fiche véhicule au repos 6,7 → 4,2 ms/s.
+- ✅ Annonces chargées seulement sur les pages concernées : le module des annonces natives (69 Ko) n'est chargé que par les 3 pages de listes.
+- ⬜ À tester : fluidité de la carte sur un vieil iPhone, connexion lente, consommation réelle (Réglages → Batterie).
 
 ## 11. Ce qui reste à tester sur ton iPhone (dès TestFlight)
 1. Ouverture, barre du bas, retour, rotation.
@@ -113,10 +125,20 @@ Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec
 5. Mode avion : pages, carte et bandeau « Hors connexion ».
 6. Lien `fr.gta6facile.app://vehicules/pegassi-infernus` collé dans Notes et touché.
 7. Mise à jour : modifier un texte dans l'administration du site, attendre la publication, ouvrir l'appli, puis la fermer complètement et la rouvrir.
-8. Profil → Mon 100 %, Notifications (choix enregistrés).
+8. Profil → Mon 100 %.
+9. Publicités (mode testeur : Profil → 5 touches sur « Version ») :
+   - formulaire de consentement en français ;
+   - demande ATT ;
+   - bannière en bas et barre du bas au-dessus ;
+   - annonces dans les listes de véhicules et de guides ;
+   - rien sur la carte.
+10. Premium (compte de test du bac à sable) : achat, publicités disparues ; puis suppression et réinstallation de l'appli, Premium revenu ; puis « Restaurer mes achats ».
 
 ## 12. Résultats des essais automatiques (CI GitHub)
 - Site intact (titres, URL, robots.txt) : ✅
 - Fabrication de l'appli et vérification du contenu : ✅
 - iOS : compilation Xcode 26.3 et lancement dans le simulateur : ✅
 - Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des pages, données et images ✅ (module natif, voir § 5).
+- Android (émulateur) : vraie bannière de démonstration de Google chargée ✅ ; carte sans publicité ✅ ; Premium sans publicité ✅ ; module d'achat ✅ ; annonces natives : « Internal error » renvoyé par Google sur l'émulateur ⬜.
+- iOS : compilation avec AdMob, StoreKit 2 et « Se connecter avec Apple » ✅.
+- Simulation iPhone et Android des publicités, de Premium et des statistiques : **74/74** ✅.
