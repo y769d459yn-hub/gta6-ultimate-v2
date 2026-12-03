@@ -902,8 +902,10 @@ ${schema.map(ld).join('\n')}
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
       ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
       ['', [['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}</div>`).join('')}
+    <div class="drawer-sec" data-install-zone hidden><button class="drawer-a" type="button" data-install style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button></div>
   </nav>
 </div>
+<div class="inst-ios" data-install-ios hidden role="dialog" aria-modal="true" aria-labelledby="inst-t"><div class="inst-box"><p class="h3" id="inst-t">${icon('download')}Installer GTA 6 Facile</p><ol><li>Touche le bouton <b>Partager</b> ${icon('share')} en bas de Safari.</li><li>Choisis <b>Sur l’écran d’accueil</b>.</li><li>Touche <b>Ajouter</b> : l’appli apparaît avec tes autres applis.</li></ol><button class="btn btn--primary btn--wide" type="button" data-install-close>J’ai compris</button></div></div>
 <main id="main" class="page">
 ${deco}
 ${crumbHtml}
@@ -1178,6 +1180,7 @@ function homePalms() {
   <div class="wrap hx-in">
     <button class="hx-search" type="button" data-open-search aria-label="Rechercher un code, une mission, un véhicule">${icon('search')}<span>Rechercher un code, une mission, un véhicule…</span>${icon('sparkle')}</button>
     <nav class="hx-cats" aria-label="Rubriques">${CATS5.map(([u, t, i, c]) => `<a href="${R}${u}" style="--c:${c}">${icon(i)}<span>${t}</span></a>`).join('')}</nav>
+    <div class="hx-inst" data-install-zone hidden><button class="hx-inst-b" type="button" data-install>${icon('download')}<span><b>Installer l’appli GTA 6 Facile</b><small>Gratuite, sur ton écran d’accueil, même hors ligne</small></span></button></div>
   </div>
 </section>
 

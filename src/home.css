@@ -542,3 +542,18 @@ html.menu-open { overflow: hidden; }
 /* rubriques de l'accueil : 6 tuiles (Glitchs ajouté) — deux rangées de trois sur téléphone pour garder les noms lisibles */
 .hx-cats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 @media (max-width: 599px) { .hx-cats { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hx-cats a { min-height: 68px; } }
+
+/* installer l’appli */
+.drawer-in button.drawer-a { width: 100%; background: none; border: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.inst-ios { position: fixed; inset: 0; z-index: 200; display: grid; place-items: end center; padding: 16px; background: rgba(8, 4, 16, .7); backdrop-filter: blur(6px); }
+.inst-ios[hidden] { display: none; }
+.inst-box { width: min(100%, 440px); margin-bottom: max(16px, env(safe-area-inset-bottom)); padding: 20px; border-radius: 20px; background: #1a1030; border: 1px solid rgba(57, 255, 136, .4); color: #f4f1ff; }
+.inst-box .h3 { display: flex; gap: 8px; align-items: center; margin: 0 0 10px; }
+.inst-box ol { margin: 0 0 16px; padding-left: 20px; line-height: 1.6; }
+.inst-box ol .ic { display: inline-block; width: 18px; height: 18px; vertical-align: -3px; color: #2de2e6; }
+.hx-inst { margin: 14px 0 0; }
+.hx-inst[hidden] { display: none; }
+.hx-inst-b { width: 100%; display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(57, 255, 136, .45); background: linear-gradient(120deg, rgba(57, 255, 136, .14), rgba(45, 226, 230, .08)); color: #f4f1ff; font: inherit; text-align: left; cursor: pointer; }
+.hx-inst-b .ic { width: 26px; height: 26px; color: #39ff88; flex: none; }
+.hx-inst-b span { display: grid; gap: 2px; }
+.hx-inst-b small { color: rgba(244, 241, 255, .7); }
