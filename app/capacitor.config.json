@@ -3,10 +3,31 @@
   "appName": "GTA 6 Facile",
   "webDir": "www",
   "backgroundColor": "#140a22",
-  "android": { "allowMixedContent": false, "backgroundColor": "#140a22" },
-  "ios": { "contentInset": "never", "backgroundColor": "#140a22", "scheme": "GTA6Facile" },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#140a22"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#140a22",
+    "scheme": "GTA6Facile"
+  },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 1500, "launchAutoHide": true, "backgroundColor": "#140a22", "showSpinner": false },
-    "StatusBar": { "style": "DARK", "backgroundColor": "#140a22", "overlaysWebView": false }
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#140a22",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#140a22",
+      "overlaysWebView": false
+    },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK",
+      "initialViewportFitValueHint": "cover"
+    }
   }
 }

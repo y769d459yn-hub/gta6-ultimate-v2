@@ -24,7 +24,18 @@
   st.textContent = '[data-install-zone],[data-install-ios]{display:none!important}'
     + '.natif-reseau{position:fixed;left:0;right:0;top:0;z-index:9999;padding:calc(env(safe-area-inset-top) + 6px) 14px 6px;'
     + 'background:#2a1240;color:#ffd23f;font:600 13px/1.35 system-ui,sans-serif;text-align:center;box-shadow:0 2px 10px #0008}'
-    + '.natif-reseau[hidden]{display:none}';
+    + '.natif-reseau[hidden]{display:none}'
+    // bord à bord (iPhone, Android 15+) : l'en-tête et ce qui se place dessous descendent sous la barre d'état.
+    // Android avec une WebView ancienne : Capacitor décale déjà la vue, et --sat vaut 0.
+    + 'html.est-appli{--sat:env(safe-area-inset-top,0px);scroll-padding-top:calc(var(--top-h) + var(--sat) + 12px)}'
+    + 'html.est-appli .top{height:calc(var(--top-h) + var(--sat));padding-top:var(--sat)}'
+    + 'html.est-appli .map-page{top:calc(var(--top-h) + var(--sat))}'
+    + 'html.est-appli .atp{top:calc(var(--top-h,60px) + var(--sat))}'
+    + 'html.est-appli .atp-snack{top:calc(var(--top-h,60px) + 10px + var(--sat))}'
+    + 'html.est-appli .v2 .h-hero{margin-top:calc((var(--top-h) + var(--sat)) * -1);padding-top:calc(var(--top-h) + var(--sat) + 14px)}'
+    + 'html.est-appli .hx-banner:not(.hx-banner--img){padding-top:calc(var(--top-h,64px) + 6px + var(--sat))}'
+    + 'html.est-appli .drawer-in{padding-top:calc(16px + var(--sat))}'
+    + 'html.est-appli .skip{top:calc(8px + var(--sat))}';
   document.head.appendChild(st);
 
   // ---------- liens internes : « dossier/ » → « dossier/index.html » ----------

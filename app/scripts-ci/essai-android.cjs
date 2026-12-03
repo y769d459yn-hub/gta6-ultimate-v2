@@ -22,11 +22,15 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   // Android 15+ (affichage bord à bord) : l'en-tête ne doit pas passer sous la barre d'état, ni la barre du bas sous les boutons système
   await page.goto(base + 'index.html'); await page.waitForTimeout(1500);
   const bords = await page.evaluate(() => {
-    const t = document.createElement('div'); t.style.cssText = 'position:fixed;top:0;height:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)'; document.body.appendChild(t);
-    const cs = getComputedStyle(t); const h = document.querySelector('header'); const b = document.querySelector('nav.tabbar');
-    return { haut: parseFloat(cs.height), bas: parseFloat(cs.paddingBottom), entete: h ? Math.round(h.getBoundingClientRect().top) : null, barre: b ? Math.round(innerHeight - b.getBoundingClientRect().bottom) : null, vh: innerHeight };
+    const h = document.querySelector('header.top'); const b = document.querySelector('nav.tabbar');
+    const sat = parseFloat(getComputedStyle(h).paddingTop) || 0;
+    // la vue occupe-t-elle tout l'écran (bord à bord) ou Capacitor l'a-t-il décalée sous la barre d'état ?
+    const decale = Math.round(screen.height - innerHeight);
+    return { sat, decale, entete: Math.round(h.getBoundingClientRect().top), barre: b ? Math.round(innerHeight - b.getBoundingClientRect().bottom) : null, vh: innerHeight, ecran: screen.height };
   }).catch((e) => ({ erreur: e.message }));
-  res.push(`bords de l'écran : ${JSON.stringify(bords)}`);
+  const bordsOk = !bords.erreur && (bords.sat >= 20 || bords.decale >= 20);
+  if (!bordsOk) ko++;
+  res.push(`${bordsOk ? '✓' : '✗'} barre d'état : en-tête dégagé (${JSON.stringify(bords)})`);
   await page.goto(base + 'vehicules/pegassi-infernus/index.html'); await page.waitForTimeout(2500);
   const img = await page.$$eval('img', (im) => { const v = im.filter((i) => i.complete && i.currentSrc); return [v.filter((i) => i.naturalWidth > 0).length, v.length]; }).catch(() => [0, 0]);
   // mises à jour à distance sur le vrai téléphone virtuel (module natif « Contenu »)
@@ -69,6 +73,7 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     await CT('activer', { version: V, maintenant: true }); await attendre();
     const e1 = errs.length;
     await page.goto(base + 'a-propos/index.html'); await page.waitForTimeout(1500);
+    const place = ((await CT('etat')).octets || {})[V];
     const vu = await page.evaluate(() => ({ marque: document.body.innerText.includes('ESSAI-CI-PAGE'), appli: document.documentElement.classList.contains('est-appli') }));
     const imgOk = await page.evaluate((ir) => new Promise((res) => { const i = new Image(); i.onload = () => res(i.naturalWidth > 0); i.onerror = () => res(false); i.src = '/' + ir; }), ir);
     await CT('activer', { version: 'paquet', maintenant: true }); await attendre();
@@ -76,7 +81,7 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     const retour = !(await page.evaluate(() => document.body.innerText.includes('ESSAI-CI-PAGE')));
     const bon = vu.marque && vu.appli && imgOk && retour && refus === 'oui/oui/oui' && errs.length === e1;
     if (!bon) ko++;
-    maj.push(`${bon ? '✓' : '✗'} page mise à jour affichée (${vu.marque}), code de l'appli actif (${vu.appli}), image téléchargée (${imgOk}), refus empreinte/chemin/code (${refus}), retour au contenu livré (${retour}) ; copie du contenu livré : ${copie} s`);
+    maj.push(`${bon ? '✓' : '✗'} page mise à jour affichée (${vu.marque}), code de l'appli actif (${vu.appli}), image téléchargée (${imgOk}), refus empreinte/chemin/code (${refus}), retour au contenu livré (${retour}) ; version préparée en ${copie} s, place utilisée : ${place == null ? '?' : Math.round(place / 1024) + ' Ko'}`);
   } catch (e) { ko++; maj.push('✗ mise à jour : ' + e.message); }
   try {
     await page.evaluate(async () => {

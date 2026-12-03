@@ -1,8 +1,5 @@
 package fr.gta6facile.app;
 
-import android.app.Activity;
-import android.content.SharedPreferences;
-import android.content.res.AssetManager;
 import android.system.Os;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
@@ -24,22 +21,22 @@ import java.util.regex.Pattern;
 
 /**
  * Mises à jour du CONTENU de l'appli (pages, données, images), jamais du code.
- * Chaque version est un dossier complet « contenu/vAAAAMMJJhhmmss » : copie des fichiers livrés avec l'appli
- * (ou liens vers la version précédente), puis remplacement des seuls fichiers changés, vérifiés.
- * L'appli est ensuite servie depuis ce dossier (mécanisme officiel de Capacitor : serverBasePath).
- * Une nouvelle version de l'appli sur le store efface ce choix (Capacitor, isNewBinary).
+ * Chaque version est un dossier « contenu/vAAAAMMJJhhmmss » qui ne contient que les fichiers changés
+ * (plus des liens vers ceux de la version précédente). Superposition sert chaque fichier depuis ce dossier
+ * s'il y est, sinon depuis le contenu livré avec l'appli. Une nouvelle version sur le store efface ce choix.
  */
 @CapacitorPlugin(name = "Contenu")
 public class ContenuPlugin extends Plugin {
 
     private static final Pattern VERSION = Pattern.compile("^v[0-9]{14}$");
+    static final String MARQUE = ".version";
+    static boolean versionValide(String v) { return v != null && VERSION.matcher(v).matches(); }
     private static final Pattern CHEMIN = Pattern.compile("^(?:[a-z0-9-]+/)*[a-z0-9._-]+\\.(?:html|json|webp|png|jpe?g|avif)$");
     private static final String SITE = "https://gta6facile.fr/";
-    private static final String PREFS = com.getcapacitor.plugin.WebView.WEBVIEW_PREFS_NAME;
-    private static final String CLE = com.getcapacitor.plugin.WebView.CAP_SERVER_PATH;
     private final ExecutorService fil = Executors.newSingleThreadExecutor();
 
-    private File racine() { return new File(getContext().getFilesDir(), "contenu"); }
+    private File racine() { return Superposition.racine(getContext()); }
+    private Superposition sup() { return Superposition.de(getContext()); }
 
     private File dossier(PluginCall call, String cle) throws IOException {
         String v = call.getString(cle, "");
@@ -60,33 +57,37 @@ public class ContenuPlugin extends Plugin {
 
     interface Travail { JSObject faire() throws Exception; }
 
-    // ---------- état : dossier servi, dossier retenu au prochain démarrage, versions présentes ----------
+    // ---------- état : version servie, version retenue au prochain démarrage, versions présentes ----------
     @PluginMethod
     public void etat(PluginCall call) {
         JSObject r = new JSObject();
-        String servi = getBridge().getServerBasePath();
-        r.put("servi", servi != null && servi.startsWith(racine().getPath()) ? new File(servi).getName() : "paquet");
-        String p = getContext().getSharedPreferences(PREFS, Activity.MODE_PRIVATE).getString(CLE, "");
-        r.put("retenu", p != null && p.startsWith(racine().getPath()) ? new File(p).getName() : "paquet");
+        File d = sup().servi();
+        r.put("servi", d == null ? "paquet" : d.getName());
+        String p = sup().retenu();
+        r.put("retenu", p.isEmpty() ? "paquet" : p);
         com.getcapacitor.JSArray l = new com.getcapacitor.JSArray();
         String[] noms = racine().list();
-        if (noms != null) for (String n : noms) if (VERSION.matcher(n).matches()) l.put(n);
+        JSObject tailles = new JSObject();
+        if (noms != null) for (String n : noms) if (VERSION.matcher(n).matches()) { l.put(n); tailles.put(n, taille(new File(racine(), n))); }
         r.put("versions", l);
+        r.put("octets", tailles);
         call.resolve(r);
     }
 
-    // ---------- nouvelle version : copie de l'appli livrée, ou liens vers une version existante ----------
+    // ---------- nouvelle version : vide (seuls les fichiers changés y seront écrits), ou liens vers une version existante ----------
     @PluginMethod
     public void preparer(PluginCall call) {
         tache(call, () -> {
             File dest = dossier(call, "version");
+            File servi = sup().servi();
+            if (servi != null && servi.getPath().equals(dest.getPath())) throw new IOException("version en service");
             effacer(dest);
             String depuis = call.getString("depuis", "paquet");
             File tmp = new File(racine(), dest.getName() + ".tmp");
             effacer(tmp);
-            if ("paquet".equals(depuis)) copierAssets(getContext().getAssets(), "public", tmp);
-            else { File src = dossier(call, "depuis"); if (!new File(src, "index.html").exists()) throw new IOException("version absente"); lier(src, tmp); }
-            if (!new File(tmp, "index.html").exists()) throw new IOException("copie incomplète");
+            if ("paquet".equals(depuis)) { if (!tmp.mkdirs()) throw new IOException("dossier"); }
+            else { File src = dossier(call, "depuis"); if (!new File(src, MARQUE).isFile()) throw new IOException("version absente"); lier(src, tmp); }
+            remplacer(new File(tmp, MARQUE), dest.getName().getBytes(StandardCharsets.UTF_8));
             if (!tmp.renameTo(dest)) throw new IOException("renommage");
             return new JSObject();
         });
@@ -133,16 +134,13 @@ public class ContenuPlugin extends Plugin {
         try {
             String v = call.getString("version", "paquet");
             boolean maintenant = Boolean.TRUE.equals(call.getBoolean("maintenant", false));
-            SharedPreferences.Editor ed = getContext().getSharedPreferences(PREFS, Activity.MODE_PRIVATE).edit();
-            if ("paquet".equals(v)) {
-                ed.putString(CLE, "").apply();
-                if (maintenant) getBridge().setServerAssetPath("public");
-            } else {
-                File d = dossier(call, "version");
-                if (!new File(d, "index.html").exists()) throw new IOException("version absente");
-                ed.putString(CLE, d.getPath()).apply();
-                if (maintenant) getBridge().setServerBasePath(d.getPath());
+            File d = null;
+            if (!"paquet".equals(v)) {
+                d = dossier(call, "version");
+                if (!new File(d, MARQUE).isFile()) throw new IOException("version absente");
             }
+            sup().retenir(d == null ? null : d.getName());
+            if (maintenant) { sup().servir(d); getBridge().reload(); }
             call.resolve();
         } catch (Exception e) { call.reject(String.valueOf(e.getMessage())); }
     }
@@ -151,27 +149,14 @@ public class ContenuPlugin extends Plugin {
     public void supprimer(PluginCall call) {
         tache(call, () -> {
             File d = dossier(call, "version");
-            String servi = getBridge().getServerBasePath();
-            if (d.getPath().equals(servi)) throw new IOException("version en service");
+            File servi = sup().servi();
+            if (servi != null && d.getPath().equals(servi.getPath())) throw new IOException("version en service");
             effacer(d);
             return new JSObject();
         });
     }
 
     // ---------- outils ----------
-    private static void copierAssets(AssetManager am, String src, File dest) throws IOException {
-        String[] enfants = am.list(src);
-        if (enfants != null && enfants.length > 0) {
-            if (!dest.isDirectory() && !dest.mkdirs()) throw new IOException("dossier");
-            for (String e : enfants) copierAssets(am, src + "/" + e, new File(dest, e));
-        } else {
-            try (InputStream in = am.open(src); OutputStream out = new FileOutputStream(dest)) {
-                byte[] buf = new byte[65536]; int n;
-                while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
-            }
-        }
-    }
-
     // liens « durs » : les fichiers inchangés ne prennent pas de place en plus
     private static void lier(File src, File dest) throws IOException {
         if (src.isDirectory()) {
@@ -210,6 +195,13 @@ public class ContenuPlugin extends Plugin {
         StringBuilder s = new StringBuilder();
         for (byte x : b) s.append(String.format("%02x", x));
         return s.toString();
+    }
+
+    private static long taille(File f) {
+        if (!f.isDirectory()) return f.length();
+        long t = 0; File[] l = f.listFiles();
+        if (l != null) for (File e : l) t += taille(e);
+        return t;
     }
 
     private static void effacer(File f) {
