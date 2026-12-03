@@ -534,8 +534,7 @@ html.menu-open { overflow: hidden; }
 .drawer-t { margin: 4px 0 6px; font: 600 .78rem/1 var(--fd); letter-spacing: .08em; text-transform: uppercase; color: rgba(205, 200, 235, .62); }
 .drawer-in a.drawer-a { gap: 16px; padding: 15px 2px; border-radius: 0; font: 500 1.12rem var(--fd); color: #fff; }
 .drawer-in a.drawer-a > .ic:first-child { width: 22px; height: 22px; stroke-width: 1.7; }
-.drawer-in a.drawer-a--c > .ic:first-child { color: #5fe3df; }
-.drawer-in a.drawer-a--p > .ic:first-child { color: #ff7ac6; }
+.drawer-in a.drawer-a > .ic:first-child { color: var(--ic, #5fe3df); }
 .drawer-in a.drawer-a > .ic:last-child { width: 18px; height: 18px; color: rgba(255, 255, 255, .55); }
 .drawer-in a.drawer-a:hover { background: rgba(255, 255, 255, .04); }
 .drawer-in a.drawer-a[aria-current] { background: transparent; }
