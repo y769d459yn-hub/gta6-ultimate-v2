@@ -628,3 +628,22 @@
   dr.querySelectorAll('[data-menu-close]').forEach((b) => b.addEventListener('click', () => set(false)));
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !dr.hidden) set(false); });
 })();
+
+// ---------- Installer l’appli (Android/Chrome : invite native ; iPhone : mode d’emploi) ----------
+(() => {
+  const solo = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  const zones = [...document.querySelectorAll('[data-install-zone]')], ios = document.querySelector('[data-install-ios]');
+  if (solo || !zones.length) return;
+  const estIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let invite = null;
+  const montrer = () => zones.forEach((z) => (z.hidden = false));
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; montrer(); });
+  addEventListener('appinstalled', () => zones.forEach((z) => (z.hidden = true)));
+  if (estIOS) montrer();
+  document.addEventListener('click', async (e) => {
+    if (e.target.closest('[data-install-close]') || e.target === ios) { ios.hidden = true; return; }
+    if (!e.target.closest('[data-install]')) return;
+    if (invite) { invite.prompt(); const r = await invite.userChoice; if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true)); invite = null; }
+    else if (ios) ios.hidden = false;
+  });
+})();
