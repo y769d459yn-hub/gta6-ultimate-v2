@@ -64,6 +64,17 @@ jobs:
         continue-on-error: true
         run: node scripts/verifier.mjs
 
+      # Appli mobile : paquet de mise à jour à distance (pages, données, images ; jamais de code), publié dans /appli/contenu/.
+      # Ne bloque jamais la publication du site : en cas d'échec, le site part sans paquet et l'appli garde son contenu.
+      - name: Paquet de mise à jour de l'appli
+        if: steps.deja.outputs.rien != '1'
+        continue-on-error: true
+        run: |
+          if ! (node scripts/app-bundle.mjs && node scripts/app-contenu.mjs); then
+            echo "::warning::Paquet de l'appli non fabriqué : le site est publié sans lui."
+            rm -rf docs/appli
+          fi
+
       - uses: actions/configure-pages@v5
         if: steps.deja.outputs.rien != '1'
 

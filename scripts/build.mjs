@@ -2990,7 +2990,7 @@ self.addEventListener('fetch', (e) => {
   else e.respondWith(reseauDabord(req, req.mode === 'navigate' ? PAGES : FICHIERS));
 });
 `);
-write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /appli/\nSitemap: ${site.url}/sitemap.xml\n`);
 const indexable = pages.filter(({ p, html }) => !p.endsWith('.html') && !html.includes('noindex'));
 // lastmod : date à laquelle le contenu principal de la page a réellement changé (empreinte du <main>, gardée dans data/lastmod.json)
 const LM_F = path.join(ROOT, 'data', 'lastmod.json');
