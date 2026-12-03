@@ -113,10 +113,16 @@ jobs:
   ios:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
-    # Xcode 26 (SDK iOS 26) : exigé par Apple pour tout envoi sur l'App Store et TestFlight
-    runs-on: macos-26
+    # Mac Intel (les Mac Apple Silicon de GitHub sont souvent indisponibles) avec Xcode 26 s'il est installé
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
+      - name: Choisir le Xcode le plus récent (26 exigé par Apple pour TestFlight et l'App Store)
+        run: |
+          ls -d /Applications/Xcode*.app
+          x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$x" ]; then sudo xcode-select -s "$x/Contents/Developer"; else echo "::warning::Xcode 26 absent de cette machine"; fi
+          xcodebuild -version
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -155,7 +161,7 @@ jobs:
     name: TestFlight (sur demande)
     needs: [contenu, ios]
     if: contains(github.event.head_commit.message, '[testflight]')
-    runs-on: macos-26
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -179,6 +185,11 @@ jobs:
       - name: Installer Capacitor et synchroniser
         working-directory: app
         run: npm ci && npx cap sync ios
+      - name: Xcode 26 obligatoire pour TestFlight
+        run: |
+          x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$x" ]; then echo "::error::Xcode 26 introuvable sur la machine : Apple refuserait l'envoi"; exit 1; fi
+          sudo xcode-select -s "$x/Contents/Developer"; xcodebuild -version
       - name: Installer fastlane
         run: gem install fastlane --no-document
       - name: Compiler, signer et envoyer sur TestFlight
