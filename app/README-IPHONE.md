@@ -67,3 +67,12 @@ Astuce : sur iPhone, les artifacts se téléchargent en .zip ; l'app **Fichiers*
 - **Profil → Mon 100 %** : pourcentage global (missions, objets, astuces) et détail par type d'objet, hors connexion, synchronisé avec le compte.
 - **Profil → Notifications** : choix enregistrés ; envoi à activer plus tard (voir `app/DROITS-ET-STORES.md`).
 - **Droits, nom de l'appli, AdMob** : inventaire et recommandations dans `app/DROITS-ET-STORES.md`.
+
+## Mises à jour automatiques du contenu (en service depuis le 03/12/2026)
+- À chaque mise en ligne du site (« Publier le site »), le paquet `https://gta6facile.fr/appli/contenu/` est refait : pages, données (carte, recherche, communauté) et images.
+- L'appli le consulte au démarrage, au retour dans l'appli et au plus toutes les heures. Elle télécharge seulement ce qui a changé, puis l'affiche à la page suivante.
+- Plus de 5 Mo à télécharger : attente du **Wi-Fi**.
+- **Jamais de code** : toute page qui ajoute un script, un événement, une iframe ou un lien `javascript:` est refusée. Les fichiers `.js`, `.css` et `.svg` ne sont jamais pris.
+- **Si le code du site change** (nouvelle fonction, nouveau design) : l'appli continue de recevoir les données et les images, mais pas les pages. Les pages repartent avec la version suivante de l'appli sur les stores.
+- **Retour arrière** : l'appli garde la version précédente. Une version qui ne s'affiche pas sans erreur après 3 démarrages est abandonnée.
+- Côté site : `/appli/` est exclu des moteurs (`robots.txt`, pages en noindex avec leur canonique). Si l'étape échoue, le site est publié quand même, sans paquet.
