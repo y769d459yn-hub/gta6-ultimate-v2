@@ -17,3 +17,5 @@ ios/DerivedData/
 *.mobileprovision
 *.p8
 contenu-distant/
+build-ios/
+AuthKey.p8

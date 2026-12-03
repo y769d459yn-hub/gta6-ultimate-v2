@@ -135,9 +135,52 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 30
       - name: Essai sur un iPhone virtuel
         run: bash app/scripts-ci/essai-ios.sh
+      - name: Appli pour simulateur en .zip (à envoyer sur Appetize pour l'essayer dans Safari)
+        run: cd app/ios/App/build/Build/Products/Debug-iphonesimulator && ditto -c -k --sequesterRsrc --keepParent App.app "$GITHUB_WORKSPACE/GTA6Facile-simulateur.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulateur
+          path: GTA6Facile-simulateur.zip
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ios-captures
           path: app/captures-ios
           retention-days: 14
+
+  # Version de test sur l'iPhone via TestFlight : seulement quand le message de l'envoi contient [testflight]
+  # et que les secrets Apple existent (Settings → Secrets and variables → Actions). Ne publie rien sur l'App Store.
+  testflight:
+    name: TestFlight (sur demande)
+    needs: [contenu, ios]
+    if: contains(github.event.head_commit.message, '[testflight]')
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - name: Secrets Apple présents ?
+        run: |
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/INSTALLER-SUR-IPHONE.md"; exit 1; fi
+          done
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync ios
+      - name: Installer fastlane
+        run: gem install fastlane --no-document
+      - name: Compiler, signer et envoyer sur TestFlight
+        working-directory: app
+        run: fastlane ios testflight_ci
