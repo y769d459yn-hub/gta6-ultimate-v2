@@ -6,13 +6,22 @@ name: Application mobile
 on:
   push:
     branches: [app-mobile]
+  # Tâches spéciales (TestFlight, clé Android, paquet Google Play) : SEULEMENT par « Run workflow » dans l'onglet
+  # Actions, en choisissant la tâche. Un envoi de code (push) ne les lance jamais, quel que soit son message.
   workflow_dispatch:
+    inputs:
+      tache:
+        description: "Tâche en plus des essais habituels"
+        type: choice
+        default: aucune
+        options: [aucune, testflight, cle-android, play]
 
 permissions:
   contents: read
 
 concurrency:
-  group: appli-${{ github.ref }}
+  # un envoi de code n'annule jamais une tâche lancée à la main (TestFlight, Google Play)
+  group: appli-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
@@ -155,12 +164,12 @@ jobs:
           path: app/captures-ios
           retention-days: 14
 
-  # Version de test sur l'iPhone via TestFlight : seulement quand le message de l'envoi contient [testflight]
+  # Version de test sur l'iPhone via TestFlight : seulement par « Run workflow », tâche « testflight »,
   # et que les secrets Apple existent (Settings → Secrets and variables → Actions). Ne publie rien sur l'App Store.
   testflight:
     name: TestFlight (sur demande)
     needs: [contenu, ios]
-    if: contains(github.event.head_commit.message, '[testflight]')
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
     runs-on: macos-15-intel
     timeout-minutes: 60
     env:
@@ -196,12 +205,12 @@ jobs:
         working-directory: app
         run: fastlane ios testflight_ci
 
-  # Clé d'envoi Google Play (une seule fois) : message d'envoi contenant [cle-android] et secret ANDROID_KEYSTORE_PASSWORD créé.
+  # Clé d'envoi Google Play (une seule fois) : « Run workflow », tâche « cle-android », avec le secret ANDROID_KEYSTORE_PASSWORD créé.
   # La clé est protégée par ce mot de passe ; le texte à copier dans le secret ANDROID_KEYSTORE_B64 est un artefact
   # conservé 1 jour. Voir app/PUBLIER-DEPUIS-IPHONE.md.
   cle-android:
     name: Clé d'envoi Android (sur demande)
-    if: contains(github.event.head_commit.message, '[cle-android]')
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'cle-android'
     runs-on: ubuntu-latest
     env:
       ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -220,12 +229,12 @@ jobs:
           path: cle
           retention-days: 1
 
-  # Paquet Google Play (.aab signé) : message d'envoi contenant [play]. Ne publie rien : le fichier est à déposer
+  # Paquet Google Play (.aab signé) : « Run workflow », tâche « play ». Ne publie rien : le fichier est à déposer
   # dans la Play Console (test interne ou fermé). Voir app/PUBLIER-DEPUIS-IPHONE.md.
   play:
     name: Paquet Google Play (sur demande)
     needs: contenu
-    if: contains(github.event.head_commit.message, '[play]')
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'play'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

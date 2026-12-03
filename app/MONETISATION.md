@@ -41,10 +41,11 @@ Le bouton **Profil → Mes choix publicitaires** rouvre le formulaire de Google 
 - **Le droit est relu auprès d'Apple ou de Google à chaque lancement**, avant toute publicité :
   - après une **réinstallation**, ou sur un autre appareil du même compte, Premium revient tout seul, sans publicité ;
   - le bouton **Restaurer mes achats** force cette vérification ;
-  - si Apple ou Google ne répond pas (hors connexion), le dernier état connu est gardé : un client Premium ne voit pas de publicité dans le métro.
+  - si Apple ou Google ne répond pas (hors connexion), le dernier état connu est gardé : un client Premium ne voit pas de publicité dans le métro. Cet état est aussi enregistré dans le stockage natif, que l'iPhone n'efface pas seul ;
+  - aucune publicité n'est demandée pendant la vérification ; une réponse arrivée après 4 s est quand même prise en compte.
 - Achat en attente (approbation parentale, paiement différé) : Premium s'active tout seul une fois l'achat confirmé.
 - Android : chaque achat est **confirmé** (« acknowledge ») ; sinon Google le rembourse au bout de 3 jours.
-- Remboursement : le droit disparaît au lancement suivant.
+- Remboursement : Apple et Google retirent l'achat de leur réponse, et Premium disparaît au lancement suivant. Sur iPhone, il disparaît aussitôt si le remboursement arrive pendant l'utilisation. Une annulation d'achat ne retire jamais un Premium déjà acquis.
 
 ## 4. Mode test et mode commercial
 Réglages en haut de `app/commerce.js` (`REGLAGES`). Ils ne peuvent changer qu'avec une nouvelle version de l'appli : les mises à jour à distance refusent tout fichier de code.
@@ -103,7 +104,8 @@ Ce qui n'est **pas** collecté : aucun outil d'analyse tiers (pas de Firebase An
 - Compte non concerné : Premium ne dépend pas du compte du site. L'achat est lié au compte Apple ou Google.
 
 ## 7. Résultats des essais (03/12/2026)
-- ✅ **Simulation iPhone et Android : 74 essais sur 74** (`t_pub.js`) :
+- ✅ **Simulation iPhone et Android : 88 essais sur 88** :
+  - Premium validé puis hors connexion, stockage de la page effacé, vérification lente sans publicité, remboursement ;
   - consentement avant toute annonce, ATT seulement sur iPhone ;
   - bannière adaptative de démonstration ;
   - aucune publicité sur la carte, le profil, la recherche, les favoris et l'accueil ;

@@ -41,7 +41,7 @@ Safari → https://github.com/y769d459yn-hub/gta6-ultimate-v2/settings/secrets/a
 Puis supprime le fichier `.txt` de ton iPhone. Les secrets ne sont jamais visibles dans le dépôt public.
 
 ### 5. Recevoir l'appli
-1. Dis-moi « **envoie sur TestFlight** » : j'envoie une version avec `[testflight]` dans le message. GitHub compile, signe et dépose l'appli (environ 30 minutes, plus 10 à 30 minutes de traitement par Apple).
+1. GitHub → Actions → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **testflight** (ou dis-moi « **envoie sur TestFlight** »). GitHub compile, signe et dépose l'appli (environ 30 minutes, plus 10 à 30 minutes de traitement par Apple).
 2. App Store Connect → ton app → **TestFlight** → Test interne → ajoute-toi comme testeur (ton identifiant Apple). Pas de validation d'Apple pour le test interne.
 3. Installe l'appli **TestFlight** depuis l'App Store → ouvre l'invitation reçue par e-mail → **Installer**.
 

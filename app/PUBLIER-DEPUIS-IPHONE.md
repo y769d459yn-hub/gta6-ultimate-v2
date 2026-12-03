@@ -37,7 +37,9 @@ Les étapes marquées 💶 coûtent de l'argent. Elles ne sont à faire que lors
 ## Étape 3 : TestFlight (installer l'appli sur ton iPhone)
 Suis `INSTALLER-SUR-IPHONE.md`, parties 3 à 5 : clé d'API App Store Connect, 4 secrets GitHub, puis « envoie sur TestFlight ». Compte environ 30 minutes la première fois.
 
-Ensuite, à chaque nouvelle version, dis-moi « envoie sur TestFlight ». La version arrive toute seule dans l'appli TestFlight.
+Ensuite, pour chaque nouvelle version : Actions → **Application mobile** → **Run workflow** → tâche **testflight**, ou dis-moi « envoie sur TestFlight ». La version arrive ensuite dans l'appli TestFlight.
+
+Ces tâches ne partent **que** de cette façon : un envoi de code ne les lance jamais.
 
 ## Étape 4 : « Se connecter avec Apple »
 Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
@@ -57,7 +59,7 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 2. GitHub (Safari) → dépôt → Settings → Secrets and variables → Actions → **New repository secret** :
    - nom `ANDROID_KEYSTORE_PASSWORD` ;
    - valeur : ce mot de passe.
-3. Dis-moi « **crée la clé Android** ». J'envoie une version avec `[cle-android]`.
+3. Lance la tâche : GitHub (Safari, site pour ordinateur) → onglet **Actions** → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **cle-android** → Run workflow. Tu peux aussi me dire « **crée la clé Android** » : je la lance pour toi.
 4. GitHub → Actions → cette exécution → artefact **cle-android-a-copier**. Il est conservé 1 jour.
 5. Ouvre le zip dans Fichiers → ouvre `ANDROID_KEYSTORE_B64.txt` → tout sélectionner → Copier.
 6. Nouveau secret GitHub : nom `ANDROID_KEYSTORE_B64`, valeur : le texte copié.
@@ -66,7 +68,7 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 Google Play garde ensuite sa propre clé de signature (« signature par Google Play », activée par défaut). Si la clé d'envoi est perdue, elle se remplace dans la Play Console.
 
 ## Étape 7 : premier paquet Google Play et test fermé (14 jours)
-1. Dis-moi « **fais le paquet Play** ». J'envoie une version avec `[play]`.
+1. Actions → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **play** → Run workflow. Tu peux aussi me dire « **fais le paquet Play** ».
 2. GitHub → Actions → artefact **google-play-aab** → télécharge-le, puis ouvre le zip dans Fichiers. Il contient `app-release.aab`.
 3. Play Console → ton appli → **Tests → Test fermé** → Créer une version → **Importer** → choisis `app-release.aab`.
 4. **Testeurs** : ajoute **au moins 12 personnes** (leurs adresses Gmail), par une liste d'e-mails ou un groupe Google.

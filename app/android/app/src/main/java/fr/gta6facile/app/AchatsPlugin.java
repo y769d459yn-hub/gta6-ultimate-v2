@@ -129,7 +129,8 @@ public class AchatsPlugin extends Plugin {
         }
         if (code == BillingClient.BillingResponseCode.ITEM_ALREADY_OWNED) premium = true;
         JSObject o = new JSObject(); o.put("premium", premium);
-        notifyListeners("premium", o);
+        // seulement un achat validé : une annulation ne doit jamais retirer un Premium déjà acquis
+        if (premium) notifyListeners("premium", o);
         if (call == null) return;
         if (premium || attente) { o.put("enAttente", attente && !premium); call.resolve(o); }
         else if (code == BillingClient.BillingResponseCode.USER_CANCELED) call.reject("Achat annulé", "ANNULE");

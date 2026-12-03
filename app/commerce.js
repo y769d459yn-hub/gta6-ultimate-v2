@@ -54,26 +54,39 @@
   const CLE_P = 'natif.premium';
   let premium = ls.get(CLE_P) === '1';
   const ecouteurs = new Set();
+  // l'état Premium est gardé à deux endroits : stockage de la page (lecture immédiate) et stockage natif
+  // (Preferences), que l'iPhone n'efface jamais seul ; ainsi Premium reste actif hors connexion
+  const PREF = P.Preferences;
   function majPremium(v) {
     v = !!v;
+    if (PREF) PREF.set({ key: 'natif.premium', value: v ? '1' : '0' }).catch(() => {});
     if (v === premium) return;
     premium = v;
     ls.set(CLE_P, v ? '1' : null);
     if (v) arreterPubs();
     ecouteurs.forEach((f) => { try { f(v); } catch (e) {} });
   }
-  // une seule vérification par lancement (sessionStorage dure tant que l'appli est ouverte)
+  // Avant toute publicité : 1) dernier état connu (page, puis stockage natif) ; 2) vérification auprès d'Apple ou
+  // de Google, une fois par lancement. Hors connexion ou sans réponse, le dernier état connu est gardé.
+  // Un achat remboursé ou annulé par le store disparaît de la réponse : Premium est alors retiré.
   const verification = (async () => {
-    if (!P.Achats) return premium;
-    if (ss.get('natif.premium.lu') === '1') return premium;
+    if (!premium && PREF) {
+      try { const r = await avecDelai(PREF.get({ key: 'natif.premium' }), 1500); if (r && r.value === '1') { premium = true; ls.set(CLE_P, '1'); } } catch (e) {}
+    }
+    if (!P.Achats || ss.get('natif.premium.lu') === '1') return premium;
+    const lecture = P.Achats.droits();
     try {
-      const r = await avecDelai(P.Achats.droits(), 4000);
+      const r = await avecDelai(lecture, 4000);
       majPremium(r && r.premium);
       ss.set('natif.premium.lu', '1');
-    } catch (e) { /* hors connexion ou store indisponible : on garde le dernier état connu */ }
+    } catch (e) {
+      // réponse trop lente : on n'attend plus, mais une réponse tardive est quand même prise en compte
+      lecture.then((r) => { majPremium(r && r.premium); ss.set('natif.premium.lu', '1'); }, () => {});
+    }
     return premium;
   })();
-  try { P.Achats && P.Achats.addListener('premium', (e) => { if (e && e.premium) majPremium(true); }); } catch (e) {}
+  // achat confirmé hors de l'appli (achat en attente, approbation parentale) ou, sur iPhone, remboursement
+  try { P.Achats && P.Achats.addListener('premium', (e) => { if (e && typeof e.premium === 'boolean') majPremium(e.premium); }); } catch (e) {}
 
   async function acheter(btn, etat) {
     btn.disabled = true; etat.textContent = 'Ouverture du paiement…';
