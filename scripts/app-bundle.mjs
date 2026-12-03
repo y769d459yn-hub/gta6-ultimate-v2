@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { manifeste, versionMaintenant } from './app-contenu.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'docs');
@@ -31,15 +32,28 @@ const versIndex = (v) => {
 // bloc ajouté dans l'accueil : si une navigation faite par un script tombe sur un dossier, on rejoint sa page
 const FILET = `<script>(function(){var p=location.pathname;if(p!=='/'&&p!=='/index.html'&&!/\\.html$/.test(p))location.replace(p.replace(/\\/?$/,'/index.html')+location.search+location.hash)})()</script>`;
 
-let n = { html: 0, autres: 0, octets: 0, liens: 0 };
+// barre du bas de l'appli : Accueil, Carte, Guides, Favoris, Profil (la recherche reste dans l'en-tête)
+const SVG = (d) => `<svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ONGLETS = [
+  ['', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html'],
+  ['carte/', 'Carte', '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>', (p) => /^(carte|lieux)\//.test(p)],
+  ['astuces/', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|encyclopedie|actualites)\//.test(p)],
+  ['favoris/', 'Favoris', '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>', (p) => p.startsWith('favoris/')],
+  ['compte/', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => p.startsWith('compte/')],
+];
+const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif]) =>
+  `<a class="tab" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
+
+let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
 function traiterHtml(t, rel) {
   const prof = rel.split('/').length - 1, R = prof ? '../'.repeat(prof) : './';
   t = t.replace(distants, `${SITE}$1/`);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
   t = t.replace(/<script[^>]*(?:adsbygoogle|pagead2)[^>]*>(?:<\/script>)?\n?/g, ''); // pas d'AdSense dans l'appli
+  t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
-  t = t.replace('</body>', `<script src="${R}assets/natif.js" defer></script>\n</body>`);
-  if (rel === 'index.html') t = t.replace('<head>', `<head>${FILET}`);
+  // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
+  t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
   return t;
 }
 function copier(dir) {
@@ -59,4 +73,6 @@ copier('');
 fs.copyFileSync(path.join(ROOT, 'app', 'natif.js'), path.join(OUT, 'assets', 'natif.js'));
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
-console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits`);
+// contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
+fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(manifeste(OUT, versionMaintenant())));
+console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);

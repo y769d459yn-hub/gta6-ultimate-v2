@@ -47,3 +47,18 @@ Astuce : sur iPhone, les artifacts se téléchargent en .zip ; l'app **Fichiers*
 | Avant Google Play | compte Google Play Console (25 $) | https://play.google.com/console/signup |
 | Une seule fois | vérifier l'accès à un **téléphone Android physique** (Android 10+, une minute, un téléphone emprunté suffit) | appli Play Console sur ce téléphone |
 | Avant la production Android | test fermé : **12 testeurs pendant 14 jours** (compte personnel) | Play Console → Tests → Test fermé |
+
+## Phase 2 : ce que l'appli sait faire en plus
+| Fonction | Détail |
+|---|---|
+| Barre du bas | Accueil, Carte, Guides, Favoris, Profil (la recherche reste en haut) |
+| Partage natif | feuille de partage du téléphone, avec le lien public `https://gta6facile.fr/…` |
+| Hors connexion | toutes les pages, cartes et images normales sont dans l'appli ; un bandeau prévient quand le réseau manque |
+| Connexion | e-mail (déjà en place) et Google via le navigateur du téléphone ; Apple prêt mais désactivé (`APPLE_ACTIF` dans `app/natif.js`) |
+| Liens profonds | `fr.gta6facile.app://vehicules/pegassi-infernus` ouvre la fiche dans l'appli |
+| Mises à jour du contenu | **données seulement** (`data/*.json`), jamais de code ; chaque fichier est vérifié (taille, empreinte sha256, JSON lisible) ; la version précédente est gardée et l'appli y revient seule si la nouvelle pose problème |
+
+## À faire de ton côté (gratuit, plus tard)
+1. **Supabase** → Authentication → URL Configuration → *Redirect URLs* : ajouter `fr.gta6facile.app://auth` (sinon Google ne revient pas dans l'appli).
+2. **Mises à jour du contenu à distance** : rien n'est en ligne pour l'instant. Quand tu le voudras, `node scripts/app-contenu.mjs` prépare le paquet (`app/contenu-distant/`) à publier dans `https://gta6facile.fr/appli/contenu/` : cela ajoute un dossier au site, donc seulement avec ton accord.
+3. **Apple** (avec le compte payant) : activer « Sign in with Apple » dans Supabase, puis `APPLE_ACTIF = true`. Obligatoire pour l'App Store puisque Google est proposé.
