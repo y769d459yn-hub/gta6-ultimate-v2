@@ -117,7 +117,11 @@
 
   const pret = (CT && PREF) ? (async () => {
     try { embarque = await (await fetch(ROOT + 'assets/contenu-manifeste.json')).json(); } catch (e) {}
-    if (ESSAI) embarque.version = 0;
+    if (ESSAI) { // essai CI : l'appli se croit ancienne, et 3 fichiers sont considérés comme changés en ligne
+      embarque.version = 0;
+      const pris = Object.keys(embarque.fichiers || {});
+      for (const t of [/^a-propos\/index\.html$/, /^data\/carte-accueil\.json$/, /^catalogue\/.+\.webp$/]) { const k = pris.find((r) => t.test(r)); if (k) delete embarque.fichiers[k]; }
+    }
     etat = Object.assign(etat, await prefLire('contenu.etat'));
     await lireNatif();
     const vide = () => { etat.actif = null; etat.precedent = null; etat.essai = null; };
