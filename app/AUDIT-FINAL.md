@@ -43,7 +43,7 @@ Branche `app-mobile`. Légende :
 **Choix appliqué (mode sûr)** :
 - ✅ Les **données** se mettent à jour toutes seules : carte et repères (`data/carte.json`…), index de recherche, communauté. Elles sont lues par la fonction native de lecture de fichiers, sans passer par ce blocage.
 - ✅ Essai réel contre gta6facile.fr : 3 fichiers de données changés détectés, téléchargés, vérifiés (sha256), puis servis à l'appli à la place des anciens. 0 erreur.
-- ✅ Émulateur Android : une donnée écrite dans la mémoire du téléphone remplace bien celle de l'appli (résultat de la CI : voir § 12).
+- ✅ Émulateur Android : une donnée écrite dans la mémoire du téléphone remplace bien celle de l'appli (CI du 03/12/2026 réussie).
 - ⛔ **Pages (textes des fiches, articles)** : désactivées. Un nouveau texte n'arrive qu'avec une nouvelle version sur les stores.
 - Toujours en place : vérification de chaque fichier, version précédente gardée, retour arrière automatique si une donnée est illisible.
 - ⬜ **À tester sur iPhone**.
@@ -107,4 +107,4 @@ Branche `app-mobile`. Légende :
 - Site intact (titres, URL, robots.txt) : ✅
 - Fabrication de l'appli et vérification du contenu : ✅
 - iOS : compilation Xcode 26.3 et lancement dans le simulateur : ✅
-- Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des données : voir la dernière exécution « Application mobile ».
+- Android (émulateur API 35) : 8 pages, images, carte, 0 erreur JavaScript : ✅ ; mise à jour des données ✅ (fichier téléchargé servi à la place de celui de l'appli, manifeste en ligne lu : 1 571 fichiers).
