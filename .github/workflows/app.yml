@@ -44,6 +44,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Construire le site comme en ligne (avec le contenu de l'administration)
+        run: |
+          node scripts/contenu.mjs || echo "::warning::contenu de l'administration indisponible : appli construite sans lui"
+          node scripts/build.mjs
       - name: Fabriquer app/www depuis docs/
         run: node scripts/app-bundle.mjs
       - name: Vérifier chaque lien et chaque fichier
@@ -69,6 +73,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
       - uses: actions/download-artifact@v4
         with:
           name: www
@@ -78,7 +83,8 @@ jobs:
         run: npm ci && npx cap sync android
       - name: Compiler l'APK de test
         working-directory: app/android
-        run: ./gradlew --no-daemon assembleDebug
+        # le dépôt Maven refuse parfois trop de requêtes à la suite (erreur 429) : jusqu'à 3 essais espacés
+        run: for i in 1 2 3; do ./gradlew --no-daemon assembleDebug && exit 0; echo "essai $i raté, nouvel essai dans 60 s"; sleep 60; done; exit 1
       - uses: actions/upload-artifact@v4
         with:
           name: android-apk-test
