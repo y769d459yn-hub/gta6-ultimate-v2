@@ -1,0 +1,136 @@
+# Application mobile GTA6Facile (Capacitor) : contrôle, compilation Android et iOS, essais sur émulateur.
+# Totalement indépendant de la publication du site (« Publier le site ») : ne publie rien, ne touche pas GitHub Pages.
+# Se lance à chaque envoi sur la branche app-mobile, ou depuis l'onglet Actions (« Run workflow »).
+name: Application mobile
+
+on:
+  push:
+    branches: [app-mobile]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: appli-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site-intact:
+    name: Le site n'est pas modifié
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Seuls les fichiers de l'appli changent par rapport à main
+        run: |
+          git fetch -q origin main
+          base=$(git merge-base HEAD origin/main)
+          hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
+          if [ -n "$hors" ]; then echo "::error::Fichiers du site modifiés par la branche de l'appli :"; echo "$hors"; exit 1; fi
+          echo "OK : aucun fichier du site, des URL ni du déploiement n'est modifié."
+      - name: Le site se construit et passe ses contrôles
+        run: node scripts/build.mjs && node scripts/verifier.mjs
+
+  contenu:
+    name: Contenu de l'appli
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fabriquer app/www depuis docs/
+        run: node scripts/app-bundle.mjs
+      - name: Vérifier chaque lien et chaque fichier
+        run: node scripts/app-verifier.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: www
+          path: app/www
+          retention-days: 3
+
+  android:
+    name: Android (APK de test)
+    needs: contenu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync android
+      - name: Compiler l'APK de test
+        working-directory: app/android
+        run: ./gradlew --no-daemon assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apk-test
+          path: app/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
+      - name: Activer l'accélération de l'émulateur
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Essai sur un téléphone Android virtuel
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: bash app/scripts-ci/essai-android.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-captures
+          path: app/captures-android
+          retention-days: 14
+
+  ios:
+    name: iOS (compilation sans signature + simulateur)
+    needs: contenu
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync ios
+      - name: Compiler pour le simulateur (sans signature)
+        working-directory: app/ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 30
+      - name: Essai sur un iPhone virtuel
+        run: bash app/scripts-ci/essai-ios.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-captures
+          path: app/captures-ios
+          retention-days: 14
