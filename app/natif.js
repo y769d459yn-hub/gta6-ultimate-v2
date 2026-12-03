@@ -11,7 +11,6 @@
   const SITE = 'https://gta6facile.fr';
   const SCHEMA = 'fr.gta6facile.app';
   const RETOUR_AUTH = SCHEMA + '://auth';
-  const APPLE_ACTIF = false; // à passer à true quand « Se connecter avec Apple » sera configuré (compte Apple Developer + Supabase)
   const ROOT = location.origin + '/';
   const html = document.documentElement;
   html.classList.add('est-appli');
@@ -276,7 +275,8 @@
     };
     const attente = sessionStorage.getItem('natif.code');
     if (attente) { sessionStorage.removeItem('natif.code'); setTimeout(() => echangerCode(attente), 0); }
-    if (APPLE_ACTIF) ajouterApple(c);
+    if (plateforme === 'ios' && P.AppleConnexion) ajouterApple(c); // obligatoire sur l'App Store (règle 4.8)
+    proteger(c);
   }
   function envelopper(lib) {
     if (!lib || typeof lib.createClient !== 'function' || lib.__natif) return lib;
@@ -292,17 +292,53 @@
   }
   let libSb = window.supabase ? envelopper(window.supabase) : undefined;
   try { Object.defineProperty(window, 'supabase', { configurable: true, get: () => libSb, set: (v) => { libSb = envelopper(v); } }); } catch (e) {}
+  // « Se connecter avec Apple » (iPhone) : fenêtre native d'Apple, puis session Supabase à partir du jeton Apple
+  const FONCTION_APPLE = 'https://shpzxvdubrqkastpvcgz.supabase.co/functions/v1/apple'; // révocation à la suppression du compte
+  const aleatoire = () => hex(crypto.getRandomValues(new Uint8Array(32)));
+  async function appelApple(c, action, extra) {
+    try {
+      const { data } = await c.auth.getSession(); const s = data && data.session;
+      if (!s) return false;
+      const r = await fetch(FONCTION_APPLE, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + s.access_token }, body: JSON.stringify(Object.assign({ action }, extra)) });
+      return r.ok;
+    } catch (e) { return false; }
+  }
+  async function connexionApple(c, bouton) {
+    const nonce = aleatoire();
+    let rep;
+    try { rep = await P.AppleConnexion.connecter({ nonce: await shaTexte(nonce) }); }
+    catch (e) { if (!/annul/i.test(e.message || '')) alert('Connexion Apple impossible : ' + (e.message || 'réessaie dans un instant.')); return; }
+    const { error } = await c.auth.signInWithIdToken({ provider: 'apple', token: rep.jeton, nonce });
+    if (error) { alert('Connexion Apple impossible : ' + (error.message || 'réessaie dans un instant.')); return; }
+    // Apple ne donne le nom qu'à la première connexion : on le garde dans le profil
+    const nom = [rep.prenom, rep.nom].filter(Boolean).join(' ');
+    if (nom) c.auth.updateUser({ data: { full_name: nom } }).catch(() => {});
+    if (rep.code) appelApple(c, 'enregistrer', { code: rep.code });
+    if (bouton) bouton.disabled = false;
+  }
   function ajouterApple(c) {
     const poser = () => {
       const g = [...document.querySelectorAll('button')].find((b) => /Google/.test(b.textContent) && !b.dataset.natifApple);
       if (!g) return false;
       g.dataset.natifApple = '1';
-      const a = document.createElement('button'); a.type = 'button'; a.className = g.className; a.textContent = 'Continuer avec Apple';
-      a.style.cssText = 'background:#000;color:#fff';
-      a.addEventListener('click', async () => { a.disabled = true; const { error } = await c.auth.signInWithOAuth({ provider: 'apple' }); if (error) a.disabled = false; });
-      g.after(a); return true;
+      const a = document.createElement('button'); a.type = 'button'; a.className = g.className;
+      // présentation conforme aux règles d'Apple : logo Apple, fond noir, même taille que Google
+      a.innerHTML = '<svg viewBox="0 0 17 20" width="16" height="19" aria-hidden="true" style="margin-right:8px;vertical-align:-3px"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-3-4.4zM11.5 2.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>Continuer avec Apple';
+      a.style.cssText = 'background:#000;color:#fff;border-color:#000';
+      a.addEventListener('click', async () => { a.disabled = true; try { await connexionApple(c, a); } finally { a.disabled = false; } });
+      g.before(a); return true; // Apple au-dessus de Google, au moins aussi visible
     };
     if (!poser()) { const mo = new MutationObserver(() => { if (poser()) mo.disconnect(); }); mo.observe(document.documentElement, { childList: true, subtree: true }); }
+  }
+  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple), sans bloquer la suppression
+  function proteger(c) {
+    const rpc = c.rpc.bind(c);
+    c.rpc = async (nom, ...args) => {
+      if (nom === 'supprimer_mon_compte') {
+        try { const { data } = await c.auth.getUser(); const ids = (data && data.user && data.user.identities) || []; if (ids.some((i) => i.provider === 'apple')) await appelApple(c, 'revoquer'); } catch (e) {}
+      }
+      return rpc(nom, ...args);
+    };
   }
   // fenêtre de connexion fermée sans aller au bout : on réactive les boutons
   try { P.Browser && P.Browser.addListener('browserFinished', () => setTimeout(() => document.querySelectorAll('.compte button[disabled], [data-form] button[disabled], button[disabled]').forEach((b) => { b.disabled = false; }), 800)); } catch (e) {}

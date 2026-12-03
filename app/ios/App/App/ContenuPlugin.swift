@@ -1,11 +1,13 @@
 import Foundation
 import Capacitor
 import CryptoKit
+import AuthenticationServices
 
 /// Contrôleur de l'appli : identique à celui de Capacitor, avec le module « Contenu » en plus.
 class ControleurAppli: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(ContenuPlugin())
+        bridge?.registerPluginInstance(ApplePlugin())
     }
 }
 
@@ -156,5 +158,61 @@ public class ContenuPlugin: CAPPlugin, CAPBridgedPlugin {
             try? self.fm.removeItem(at: d)
             return [:]
         }
+    }
+}
+
+/// « Se connecter avec Apple » natif (exigé par l'App Store, règle 4.8, puisque Google est proposé).
+/// Renvoie le jeton d'identité, que l'appli transmet à Supabase (signInWithIdToken), et le code
+/// d'autorisation, qui sert à révoquer l'accès quand l'utilisateur supprime son compte.
+@objc(ApplePlugin)
+public class ApplePlugin: CAPPlugin, CAPBridgedPlugin, ASAuthorizationControllerDelegate, ASAuthorizationControllerPresentationContextProviding {
+    public let identifier = "ApplePlugin"
+    public let jsName = "AppleConnexion"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "connecter", returnType: CAPPluginReturnPromise)
+    ]
+    private var enCours: CAPPluginCall?
+
+    @objc func connecter(_ call: CAPPluginCall) {
+        guard let nonce = call.getString("nonce"), nonce.range(of: "^[0-9a-f]{64}$", options: .regularExpression) != nil else {
+            call.reject("nonce invalide"); return
+        }
+        DispatchQueue.main.async {
+            if self.enCours != nil { call.reject("déjà en cours"); return }
+            self.enCours = call
+            let req = ASAuthorizationAppleIDProvider().createRequest()
+            req.requestedScopes = [.fullName, .email]
+            req.nonce = nonce // empreinte sha256 du nonce, que Supabase vérifie
+            let c = ASAuthorizationController(authorizationRequests: [req])
+            c.delegate = self
+            c.presentationContextProvider = self
+            c.performRequests()
+        }
+    }
+
+    public func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {
+        return bridge?.viewController?.view.window ?? ASPresentationAnchor()
+    }
+
+    public func authorizationController(controller: ASAuthorizationController, didCompleteWithAuthorization authorization: ASAuthorization) {
+        guard let call = enCours else { return }
+        enCours = nil
+        guard let cred = authorization.credential as? ASAuthorizationAppleIDCredential,
+              let jeton = cred.identityToken.flatMap({ String(data: $0, encoding: .utf8) }) else {
+            call.reject("réponse Apple illisible"); return
+        }
+        call.resolve([
+            "jeton": jeton,
+            "code": cred.authorizationCode.flatMap { String(data: $0, encoding: .utf8) } ?? "",
+            "prenom": cred.fullName?.givenName ?? "",
+            "nom": cred.fullName?.familyName ?? ""
+        ])
+    }
+
+    public func authorizationController(controller: ASAuthorizationController, didCompleteWithError error: Error) {
+        guard let call = enCours else { return }
+        enCours = nil
+        let annule = (error as? ASAuthorizationError)?.code == .canceled
+        call.reject(annule ? "annulé" : error.localizedDescription, annule ? "ANNULE" : "ERREUR")
     }
 }
