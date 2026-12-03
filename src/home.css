@@ -551,9 +551,6 @@ html.menu-open { overflow: hidden; }
 .inst-box .h3 { display: flex; gap: 8px; align-items: center; margin: 0 0 10px; }
 .inst-box ol { margin: 0 0 16px; padding-left: 20px; line-height: 1.6; }
 .inst-box ol .ic { display: inline-block; width: 18px; height: 18px; vertical-align: -3px; color: #2de2e6; }
-.hx-inst { margin: 14px 0 0; }
-.hx-inst[hidden] { display: none; }
-.hx-inst-b { width: 100%; display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(57, 255, 136, .45); background: linear-gradient(120deg, rgba(57, 255, 136, .14), rgba(45, 226, 230, .08)); color: #f4f1ff; font: inherit; text-align: left; cursor: pointer; }
-.hx-inst-b .ic { width: 26px; height: 26px; color: #39ff88; flex: none; }
-.hx-inst-b span { display: grid; gap: 2px; }
-.hx-inst-b small { color: rgba(244, 241, 255, .7); }
+.foot-inst { display: inline-flex; align-items: center; gap: 6px; padding: 0; background: none; border: 0; font: inherit; font-size: .85em; color: rgba(244, 241, 255, .6); cursor: pointer; }
+.foot-inst[hidden] { display: none; }
+.foot-inst .ic { width: 15px; height: 15px; }
