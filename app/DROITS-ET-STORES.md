@@ -1,6 +1,6 @@
 # Appli GTA6Facile : droits, stores, notifications et publicité
 
-État au 03/12/2026. Ce document fait l'inventaire des contenus tiers et des risques. Ce n'est pas un avis juridique : pour un usage commercial (publicité, abonnement), une consultation d'un juriste en propriété intellectuelle reste recommandée.
+État au 03/12/2026 (mis à jour après l'étude des règles). Ce document fait l'inventaire des contenus tiers et des risques. Ce n'est pas un avis juridique : pour un usage commercial (publicité, abonnement), une consultation d'un juriste en propriété intellectuelle reste recommandée.
 
 ## 1. Inventaire des contenus tiers
 | Contenu | Volume | Origine indiquée dans le dépôt | Droits | Risque |
@@ -16,14 +16,35 @@
 | **3 images créditées « gta6guide.fr »** | `grotti-bestia-gts`, `western-cliffhanger`, `vysser-neo` | site concurrent | aucun droit connu | **à retirer ou remplacer avant toute publication** |
 | Noms « GTA », « Grand Theft Auto », « Vice City », « Leonida » | nom de l'appli, textes | marques de Take-Two Interactive | l'usage descriptif dans les textes est courant ; l'usage **dans le nom et l'icône d'une appli** est le point le plus souvent refusé par les stores | **élevé** |
 
-## 2. Ce que disent les stores (à relire au moment de publier)
-- **Apple App Store, règle 5.2 (propriété intellectuelle)** : une appli ne doit pas utiliser de contenus ou de marques protégés sans autorisation. Le titulaire peut faire retirer l'appli.
-- **Google Play, règles « Propriété intellectuelle » et « Usurpation d'identité »** : même principe, avec un risque de suspension du compte en cas de récidive.
-- Un guide de jeu non officiel est souvent accepté **si** son nom et son icône ne laissent pas croire à une appli officielle, et si les images de l'éditeur sont limitées.
+## 2. Ce que disent Rockstar et les stores (étude du 03/12/2026)
+**Rockstar / Take-Two :**
+- La « Policy on posting copyrighted Rockstar Games material » (support.rockstargames.com) vise un usage **occasionnel et non commercial** par des fans.
+- Elle ne couvre pas les livres, magazines ou la **publication numérique**. Une appli sur un store en relève, même gratuite.
+- Aucune règle publique n'autorise l'usage du nom « GTA » dans le nom d'un produit. Take-Two défend activement ses marques (oppositions à l'USPTO, procès contre la BBC en 2015 pour un titre).
+- La seule voie sûre est une autorisation écrite. Contact indiqué par Rockstar : `copyright@take2games.com`.
+
+**Apple (règles de l'App Store) :**
+- **4.1 (c)** : pas le nom ou la marque du produit d'un autre éditeur dans le nom ou l'icône de l'appli sans son accord.
+- **2.3.7** : pas de marques dans les métadonnées (nom, mots-clés) pour attirer des recherches.
+- **2.3.9** : il faut avoir les droits sur tout ce qui apparaît dans l'icône, les captures et les vidéos.
+- **5.2.1** : pas de contenu protégé de tiers sans autorisation.
+- Cas connu : une appli de codes GTA 5 a été refusée au titre de la règle **4.2.2** (contenu trop « catalogue », proche d'un site).
+
+**Google Play :**
+- Pas de marque d'autrui créant une confusion sur l'auteur.
+- Pas de suggestion de lien avec l'éditeur.
+- La forme « … pour [jeu] » et la mention « non officiel » sont la pratique la plus tolérée.
+
+**Conclusion :**
+- **Refus possible** sur le nom « GTA 6 Facile » : probable chez Apple, possible chez Google.
+- **Retrait sur plainte** : possible à tout moment pour les 254 images Rockstar. Le risque augmente avec la publicité.
+- Les captures et l'icône des fiches ne contiennent rien de Rockstar (déjà fait dans `app/store/`).
 
 ## 3. Recommandations, par ordre de priorité
 1. **Décision du 03/12/2026 : les 3 images créditées `gta6guide.fr` sont conservées.** Risque accepté par le propriétaire ; à remplacer si un refus de store ou une réclamation le demande.
-2. **Décision du 03/12/2026 : nom de l'appli « GTA 6 Facile »** (affiché sous l'icône, Android et iOS). Risque accepté par le propriétaire : si un store refuse le nom, solution de repli prévue, « Guide Facile pour GTA 6 ».
+2. **Décision du 03/12/2026 : nom de l'appli « GTA 6 Facile »** (affiché sous l'icône, Android et iOS). Risque accepté par le propriétaire.
+   - Conseil après l'étude : sur les stores, utiliser **« Guide Facile pour GTA 6 »** (risque moyen) ou **« Guide Facile : carte & soluces »** (risque faible). Le nom sous l'icône peut rester « GTA 6 Facile ».
+   - Les trois choix sont détaillés dans `store/FICHE-STORES.md`.
 3. **Images Rockstar** : deux voies possibles.
    - Prudente : n'embarquer dans l'appli que les images sous licence libre et nos modèles 3D, et afficher les captures Rockstar **depuis le site, à la demande** (comme les images HD aujourd'hui). Le risque diminue mais ne disparaît pas.
    - Complète : demander une autorisation écrite à Rockstar / Take-Two. Elle est rarement accordée aux guides, mais c'est la seule voie sûre.
@@ -31,7 +52,8 @@
 5. Informations GTA 6 : continuer à distinguer **confirmé** / **à vérifier** (champ `statut` déjà affiché sur la carte et les fiches).
 
 ## 4. Notifications (préparées, pas actives)
-- Dans l'appli : **Profil → Notifications**. Trois choix (actualités confirmées, véhicules, guides), tous sur « Non » par défaut et enregistrés sur le téléphone seulement.
+- Le réglage **Profil → Notifications** existe dans le code, mais il est **masqué** tant que l'envoi ne fonctionne pas (`PUSH_ACTIF = false`). Apple refuse les fonctions visibles mais inactives (règle 2.1).
+- Aucun module de notification n'est embarqué aujourd'hui : rien à déclarer aux stores.
 - Pour les activer plus tard, sans service payant :
   1. créer un projet **Firebase** (gratuit) et y ajouter l'appli Android `fr.gta6facile.app` ; le fichier `google-services.json` ira dans un **secret GitHub**, jamais dans le dépôt ;
   2. avec le compte Apple payant : créer une clé **APNs** et l'ajouter au projet Firebase ;

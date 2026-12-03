@@ -13,12 +13,14 @@ Branche `app-mobile`. Légende :
 | Pages, carte, fiches dans l'appli | ✅ émulateur Android, 0 erreur JavaScript |
 | Mises à jour automatiques | ✅ pages, données et images sur l'émulateur Android (module natif) ; ⬜ sur iPhone (compile, à essayer) |
 | Sécurité des mises à jour | ✅ injections de code, mauvaise empreinte, chemins interdits : tous refusés |
-| Affichage Android 15 (bord à bord) | ⚠️ à vérifier : le haut de l'écran pourrait passer sous la barre d'état (§ 10) |
+| Affichage sous la barre d'état (iPhone, Android 15) | ✅ corrigé dans la couche appli ; vérifié en simulation et sur l'émulateur |
+| Place des mises à jour | ✅ Android : 95 Ko par version au lieu de 100 Mo ; iPhone : copie APFS sans place en plus |
 | Connexion Google | 🟡 lien de connexion correct ; ⬜ aller-retour complet sur téléphone |
-| Favoris synchronisés | ⬜ (demande un vrai compte) |
-| Notifications | ⬜ préparées, non actives (Firebase + compte Apple) |
+| Connexion Apple (iPhone) | ✅ code natif prêt, compile (Xcode 26), testé avec Supabase simulé ; ⬜ configuration du compte Apple (`CONNEXION-APPLE.md`) |
+| Favoris et progression synchronisés | ✅ testés avec Supabase simulé : fusion, envoi, site ↔ appli, hors connexion (bug corrigé, voir § 3) ; ⬜ vrai compte |
+| Notifications | non actives (Firebase + compte Apple) ; réglage masqué tant qu'inactif |
 | AdMob | non intégré (volontaire) |
-| ⛔ Se connecter avec Apple | obligatoire sur l'App Store puisque Google est proposé : à activer avec le compte Apple |
+| Se connecter avec Apple | prêt ; il ne reste que la configuration du compte Apple |
 | ⛔ Droits Rockstar / marque GTA | risque de refus ou de retrait : voir § 8 |
 
 ## 2. Connexion Google
@@ -30,7 +32,9 @@ Branche `app-mobile`. Légende :
 ## 3. Favoris synchronisés
 - ✅ Même code que le site (`compte.js`) : favoris, astuces faites, missions et objets trouvés sont envoyés au compte. Fusion sans perte à la première connexion.
 - ✅ Suppression du compte présente (exigée par Apple et Google).
-- ⬜ **À tester** : ajouter un favori sur le site, le retrouver dans l'appli, et inversement.
+- ✅ Essai avec un faux serveur Supabase (iPhone simulé) : fusion à la première connexion, envoi automatique d'un favori, d'une mission et d'un objet trouvé, favori du site retrouvé dans l'appli.
+- ✅ **Bug trouvé et corrigé** : un favori ajouté **sans réseau** était écrasé par le compte à la réouverture. Il est maintenant gardé puis envoyé. La correction touche le site (`src/compte.js`), elle est donc sur la branche du site et attend ton accord pour `main`.
+- ⬜ **À tester** : avec un vrai compte, sur le site puis dans l'appli.
 
 ## 4. Carte interactive
 - ✅ Émulateur Android : la carte s'ouvre sans erreur, et les tuiles s'affichent.
@@ -42,7 +46,7 @@ Branche `app-mobile`. Légende :
 
 **Solution en place (ta décision du 03/12/2026)** : le mécanisme officiel de Capacitor, avec un petit module natif à nous (`ContenuPlugin`, Android et iOS) :
 1. l'appli lit le paquet du site (`/appli/contenu/manifeste.json`) ;
-2. elle prépare un dossier de version : copie du contenu livré avec l'appli (1 s sur l'émulateur), ou de la version précédente sans place en plus (liens Android, copie APFS iOS) ;
+2. elle prépare un dossier de version : sur Android, seulement les fichiers changés, servis par-dessus le contenu livré ; sur iPhone, une copie APFS instantanée ;
 3. elle n'y remplace que les fichiers changés : pages contrôlées (aucun code nouveau), données JSON lisibles, images vérifiées par empreinte ;
 4. ce dossier est servi au prochain démarrage, ou au retour dans l'appli après 15 min d'absence ;
 5. une version qui ne s'affiche pas sans erreur après 3 démarrages est abandonnée : retour à la précédente, ou au contenu livré ;
@@ -54,7 +58,7 @@ Essais :
 - ✅ Chaîne complète contre gta6facile.fr sur l'émulateur : 3 fichiers (page, donnée, image) téléchargés, vérifiés et installés en 5 s, puis 4 pages (accueil, carte, fiche, à propos) servies depuis cette version : 0 erreur.
 - ⬜ **iPhone** : le module compile (Xcode 26) ; l'essai réel se fera sur TestFlight.
 
-Place utilisée : environ **100 Mo** en plus dès la première mise à jour (copie du contenu), puis seulement les fichiers changés.
+Place utilisée : **Android** environ 95 Ko pour une version de 3 fichiers (seuls les fichiers changés sont stockés, le reste est lu dans l'appli) ; **iPhone** : copie APFS instantanée, sans place en plus.
 
 Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec une nouvelle version sur les stores. Dans ce cas, l'appli prend quand même les données et les images.
 
@@ -96,7 +100,7 @@ Limite : une modification du **code** du site (scripts, design) n'arrive qu'avec
 
 ## 10. Performances
 - ✅ Démarrage à froid sur l'émulateur : ≈ 5 s (émulateur lent, version de test). ⬜ à mesurer sur iPhone, où on attend nettement moins.
-- ⚠️ Android 15 : l'appli s'affiche « bord à bord ». Sur l'émulateur, les marges de sécurité mesurées valent 0 : l'en-tête pourrait passer sous l'heure et la batterie. À regarder sur une capture ou un vrai téléphone, puis à corriger avant Google Play.
+- ✅ Barre d'état : l'en-tête, la carte et le menu descendent sous l'heure et la batterie (iPhone, Android 15 récents). Sur l'émulateur (WebView plus ancienne), Capacitor décale déjà la vue de 73 px.
 - ✅ Contenu embarqué : 93 Mo. Images HD chargées à la demande, et hors connexion l'image normale reste affichée.
 - ✅ Mises à jour : seuls les fichiers changés sont téléchargés. Au-delà de 5 Mo, en Wi-Fi seulement.
 - ⬜ À tester : fluidité de la carte sur un vieil iPhone, connexion lente.
