@@ -1174,7 +1174,7 @@ function homePalms() {
   const body = `
 <section class="hx" aria-labelledby="h-title">
   <div class="hx-banner hx-banner--img">
-    <img src="${R}assets/m-banniere-titre-1320.webp" srcset="${R}assets/m-banniere-titre-828.webp 828w, ${R}assets/m-banniere-titre-1320.webp 1320w, ${R}assets/m-banniere-titre.webp 2640w" sizes="(min-width: 1600px) 1600px, 100vw" width="2640" height="516" alt="" fetchpriority="high" decoding="async">
+    <img src="${R}assets/m-banniere-titre-1320.webp" srcset="${R}assets/m-banniere-titre-828.webp 828w, ${R}assets/m-banniere-titre-1320.webp 1320w, ${R}assets/m-banniere-titre.webp 2640w, ${R}assets/m-banniere-titre-3200.webp 3200w" sizes="(min-width: 1600px) 1600px, 100vw" width="2640" height="516" alt="" fetchpriority="high" decoding="async">
     <h1 class="sr-only" id="h-title">GTA 6 : guides, astuces, codes de triche et carte interactive</h1>
   </div>
   <div class="wrap hx-in">
