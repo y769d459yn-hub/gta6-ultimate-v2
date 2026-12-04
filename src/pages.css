@@ -968,3 +968,12 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
   .gl-card:not(.gl-card--une) { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .gl-card:not(.gl-card--une) > .gl-vis { width: 100%; aspect-ratio: 16 / 9; }
 }
+
+/* Glitchs sur ordinateur : une carte seule occupe toute la ligne (plus de colonne étroite avec un grand vide) */
+@media (min-width: 760px) {
+  .gl-grid--une { grid-template-columns: minmax(0, 1fr); }
+  .gl-grid--une .gl-card--une { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+  .gl-card--une .gl-body { padding: 22px 24px; justify-content: center; }
+  .gl-card--une .gl-t { font-size: 1.55rem; }
+  .gl-grid > .gl-card:only-child:not(.gl-card--une) { grid-column: 1 / -1; grid-template-columns: 300px minmax(0, 1fr); gap: 18px; padding: 12px; }
+}
