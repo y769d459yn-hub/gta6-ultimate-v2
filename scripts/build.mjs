@@ -193,6 +193,9 @@ const ENC = read('encyclopedie.json');
 const PERSO_ENC = Object.fromEntries(ENC.filter((e) => e.cat === 'personnages').map((e) => [e.nom, e.slug]));
 const MESURE = (site.mesure && /^[a-z0-9-]{2,40}$/.test(site.mesure.goatcounter || '') && site.mesure.goatcounter) || '';
 const CORR = fs.existsSync(path.join(ROOT, 'data', 'corrections.json')) ? read('corrections.json') : { corrections: [] };
+// Partenaires (page /partenaires/ et encarts « Pour aller plus loin » sur des pages convenues)
+const PARTENAIRES = read('partenaires.json');
+const encartPartenaire = (p) => PARTENAIRES.encarts.filter((e) => e.page === p).map((e) => `<aside class="part-encart" aria-label="${esc(e.titre)}"><p class="part-encart-t">${icon('handshake')}${esc(e.titre)}</p><p>${esc(e.avant)}<a href="${e.url}" target="_blank" rel="noopener">${esc(e.lien)}</a>${esc(e.apres)}</p></aside>`).join('');
 const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date));
 // date de mise à jour affichée (pied de page, plan du site) : la plus récente entre site.json, les actualités et l'administration
 site.majLe = [site.majLe, ...ACTUS.map((x) => x.date), ...ADMIN_ROWS.map((r) => String(r.maj || '').slice(0, 10))].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= new Date().toISOString().slice(0, 10)).sort().pop();
@@ -901,7 +904,7 @@ ${schema.map(ld).join('\n')}
     ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
       ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
-      ['', [['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
+      ['', [['partenaires/', 'Partenaires', 'handshake', '#ffb547'], ['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
   </nav>
 </div>
 <div class="inst-ios" data-install-ios hidden role="dialog" aria-modal="true" aria-labelledby="inst-t"><div class="inst-box"><p class="h3" id="inst-t">${icon('download')}Installer GTA 6 Facile</p><ol><li>Touche le bouton <b>Partager</b> ${icon('share')} en bas de Safari.</li><li>Choisis <b>Sur l’écran d’accueil</b>.</li><li>Touche <b>Ajouter</b> : l’appli apparaît avec tes autres applis.</li></ol><button class="btn btn--primary btn--wide" type="button" data-install-close>J’ai compris</button></div></div>
@@ -1994,6 +1997,7 @@ const COLL = (() => {
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
   ${D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}
+  ${encartPartenaire(p)}
 </article>`;
     emit(p, layout({
       p, title: titreSEO(D.seo, `${D.titre}`), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
@@ -2489,6 +2493,24 @@ function emitActuArticle(a, p, R, src, similar) {
   <a class="btn btn--ghost" href="${R}actualites/">${icon('arrow-left')}Toutes les actualités</a>
 </article>`;
   emit(p, layout({ p, title: x.titreSeo, desc: x.description, body, cls: 'p-fiche', ogType: 'article', image: x.imageOg, crumbs: [['Accueil', ''], ['Actualités', 'actualites/'], [a.titre, p]], schema: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.titre, description: x.description, image: [`${site.url}/${x.image}`, `${site.url}/${x.imageOg}`], datePublished: a.date, dateModified: a.date, inLanguage: 'fr', mainEntityOfPage: `${site.url}/${p}`, author: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url }, publisher: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url, logo: { '@type': 'ImageObject', url: `${site.url}/assets/og.png` } }, citation: srcs.map((t) => t.u) }] }));
+}
+
+// ---------- PARTENAIRES ----------
+{
+  const p = 'partenaires/', R = R_(p);
+  const mail = site.editeur && site.editeur.email;
+  const carte = (x) => `<li class="part-card" style="--c:${x.couleur || '#ff2bd6'}">
+      <div class="part-logo">${x.logo ? `<img src="${R}${x.logo}" alt="Logo ${esc(x.nom)}" loading="lazy" decoding="async"${wh('img/' + x.logo.replace(/^assets\//, ''))}>` : `<span aria-hidden="true">${icon('handshake')}</span>`}</div>
+      <div class="part-txt"><h2>${esc(x.nom)}</h2><p>${esc(x.description)}</p></div>
+      <a class="btn btn--primary part-btn" href="${x.url}" target="_blank" rel="noopener">${esc(x.bouton)}${icon('arrow-right')}</a>
+    </li>`;
+  const body = `<section class="wrap fiche part" style="--c:#ffb547">
+  <header class="fiche-head"><div class="fiche-tags"><span class="pill pill--cat">${icon('handshake')}Partenaires</span></div><h1 class="h1 h1--fiche">Nos partenaires</h1></header>
+  <p class="part-intro">Découvrez les partenaires de GTA6Facile.fr et retrouvez encore plus de contenus autour de GTA 6.</p>
+  <ul class="part-list">${PARTENAIRES.partenaires.map(carte).join('')}</ul>
+  <section class="part-devenir" aria-labelledby="part-dev"><h2 class="h3" id="part-dev">${icon('sparkle')}Devenir partenaire</h2><p>Vous êtes créateur de contenu ou propriétaire d’un site consacré à GTA 6 ? Vous souhaitez collaborer avec GTA6Facile.fr ? Contactez-nous pour discuter d’un éventuel partenariat.</p>${mail ? `<a class="btn" href="mailto:${mail}?subject=${encodeURIComponent('Partenariat avec GTA6Facile.fr')}">${icon('mail')}${esc(mail)}</a>` : ''}</section>
+</section>`;
+  emit(p, layout({ p, title: 'Partenaires de GTA 6 Facile : sites GTA 6 recommandés', desc: 'Découvrez les partenaires de GTA6Facile.fr : des sites recommandés pour retrouver encore plus d’actualités, de guides et d’astuces sur GTA 6.', body, cls: 'p-part', crumbs: [['Accueil', ''], ['Partenaires', p]] }));
 }
 
 // ---------- FAVORIS ----------

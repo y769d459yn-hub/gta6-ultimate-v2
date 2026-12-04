@@ -1,0 +1,24 @@
+{
+ "partenaires": [
+  {
+   "id": "gtasix",
+   "nom": "GTAsix.fr",
+   "url": "https://www.gtasix.fr",
+   "description": "Retrouvez des actualités, guides et astuces complémentaires sur l’univers de GTA 6.",
+   "bouton": "Découvrir GTAsix.fr",
+   "logo": "",
+   "couleur": "#ff2bd6"
+  }
+ ],
+ "encarts": [
+  {
+   "page": "dossiers/100-pour-cent/",
+   "partenaire": "gtasix",
+   "titre": "Pour aller plus loin",
+   "avant": "Retrouvez tous les ",
+   "lien": "codes GTA 6",
+   "apres": " sur GTAsix.fr.",
+   "url": "https://www.gtasix.fr/codes-gta-6/"
+  }
+ ]
+}
