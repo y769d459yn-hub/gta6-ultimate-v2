@@ -518,5 +518,40 @@
  "gtawiki-paynspray": {
   "n": "GTA Wiki : Pay 'n' Spray",
   "u": "https://gta.wiki/wiki/Pay_%27n%27_Spray"
+ },
+ "gtabase-online-fuite": {
+  "n": "GTABase : fuite sur GTA 6 Online",
+  "u": "https://www.gtabase.com/gta-6/articles/some-information-regarding-gta-6-online-has-recently-leaked",
+  "official": false
+ },
+ "destructoid-online-fuite": {
+  "n": "Destructoid : fuite anonyme sur le mode en ligne",
+  "u": "https://www.destructoid.com/gta-6-2-weeks-faceless-leaks-online-mode/",
+  "official": false
+ },
+ "bo3-online-fuite": {
+  "n": "Bo3.gg : métiers et niveau maximum",
+  "u": "https://bo3.gg/games/news/gta-6-online-new-leak-reveals-jobs-maximum-level-and-multiplayer-features",
+  "official": false
+ },
+ "3dm-online-fuite": {
+  "n": "3DMGame : métiers, camping-cars et animaux",
+  "u": "https://en.3dmgame.com/news/12459",
+  "official": false
+ },
+ "cosmic-online-fuite": {
+  "n": "Cosmic Book News : niveau 250 et mode Hunt 1v1",
+  "u": "https://cosmicbook.news/gta-6-online-leak",
+  "official": false
+ },
+ "ezg-online-fuite": {
+  "n": "EZG : propriétés, métiers et perquisitions",
+  "u": "https://www.ezg.com/blog/gta-6-online-rumors-custom-homes-jobs-property-raids",
+  "official": false
+ },
+ "rockstarintel-online-2027": {
+  "n": "RockstarINTEL : 2027 selon le PDG de Twitch",
+  "u": "https://rockstarintel.com/gta-6-online-releasing-in-2027-says-twitch-ceo-after-talks-with-rockstar/",
+  "official": false
  }
 }

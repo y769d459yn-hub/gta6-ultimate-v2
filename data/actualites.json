@@ -218,5 +218,121 @@
   "liens": [
    "plateformes"
   ]
+ },
+ {
+  "slug": "gta-6-online-nouveautes",
+  "date": "2026-12-04",
+  "statut": "a-verifier",
+  "theme": "sortie",
+  "titre": "GTA 6 Online : 8 nouvelles fonctionnalités en fuite ?",
+  "bref": "Une fuite anonyme prête à GTA 6 Online un niveau maximum de 250, des métiers civils, des camping-cars habitables et des planques exposées aux perquisitions. Rockstar n'a rien confirmé.",
+  "annonce": [
+   "GTA 6 est sorti le 19 novembre 2026 sur PS5 et Xbox Series X|S, en solo uniquement.",
+   "Rockstar n'a annoncé ni la date ni le contenu d'un mode en ligne pour GTA 6.",
+   "Take-Two a indiqué continuer à faire vivre GTA Online (celui de GTA 5) après la sortie de GTA 6."
+  ],
+  "change": "Rien pour l'instant : GTA 6 se joue toujours en solo. Ces pistes donnent une idée de la direction possible du mode en ligne, sans aucune garantie.",
+  "inconnu": [
+   "La date de sortie de GTA 6 Online.",
+   "Les fonctionnalités que Rockstar retiendra réellement.",
+   "L'arrivée en même temps, ou non, d'une version PC."
+  ],
+  "sources": [
+   "gtabase-online-fuite",
+   "destructoid-online-fuite",
+   "bo3-online-fuite",
+   "3dm-online-fuite",
+   "cosmic-online-fuite",
+   "ezg-online-fuite",
+   "rockstarintel-online-2027",
+   "vice-online"
+  ],
+  "liens": [
+   "plateformes"
+  ],
+  "article": {
+   "titreSeo": "GTA 6 Online : 8 nouveautés en fuite pour 2027 ?",
+   "description": "Fuite GTA 6 Online : niveau 250, métiers (banque, taxi), camping-cars, perquisitions, mode Chasse 1v1 et sortie en 2027 ? Le vrai du faux, sources à l'appui.",
+   "image": "assets/actu-gta-6-online-nouveautes.webp",
+   "image800": "assets/actu-gta-6-online-nouveautes-800.webp",
+   "imageOg": "assets/actu-gta-6-online-nouveautes.jpg",
+   "imageAlt": "Illustration GTA 6 Online : niveau 250, missions, camping-cars, métiers, propriétés, véhicules, perquisitions et Chasse 1v1",
+   "rumeur": "Les fonctionnalités présentées ici proviennent d'une fuite anonyme. Elles restent des rumeurs tant qu'elles ne sont pas confirmées par Rockstar Games.",
+   "intro": [
+    "Deux semaines à peine après la sortie de GTA 6, le mode en ligne fait déjà parler de lui. Une fuite relayée par plusieurs sites spécialisés détaille huit fonctionnalités qui donneraient à GTA 6 Online un visage bien différent de celui de GTA Online : plus de vie quotidienne, plus de personnalisation et plus de risques pour vos biens.",
+    "Voici ce que contient cette fuite, d'où elle vient, et ce qu'il faut en penser."
+   ],
+   "fonctions": [
+    {
+     "ic": "star",
+     "h": "Un niveau maximum fixé à 250",
+     "p": "La progression serait plafonnée au niveau 250, du moins dans la version décrite par la fuite. L'idée : des récompenses plus fréquentes et moins d'heures à accumuler de l'expérience. Un changement net par rapport au GTA Online actuel, dont les rangs montent jusqu'à 8 000."
+    },
+    {
+     "ic": "map",
+     "h": "Des missions lancées dans le monde ouvert",
+     "p": "Selon GTABase, les missions se dérouleraient directement dans le monde ouvert, sans écran de chargement pour passer d'une activité à l'autre. Une vraie rupture avec GTA Online, où lancer une mission passe souvent par un chargement."
+    },
+    {
+     "ic": "truck",
+     "h": "Des camping-cars où vivre",
+     "p": "Les camping-cars seraient entièrement accessibles de l'intérieur et personnalisables, au point de servir de base mobile pour vivre et se déplacer à travers Leonida."
+    },
+    {
+     "ic": "bank",
+     "h": "De nouveaux métiers : banque, restaurant, taxi",
+     "p": "La fuite évoque des métiers légaux sous forme de courts mini-jeux rémunérés en argent et en expérience : caissier de banque, employé de restaurant ou chauffeur de taxi. De quoi gagner sa vie autrement que par le crime."
+    },
+    {
+     "ic": "home",
+     "h": "Des propriétés entièrement personnalisables",
+     "p": "Les logements pourraient être meublés et décorés librement : achat de mobilier, objets de décoration et choix de l'aménagement intérieur."
+    },
+    {
+     "ic": "heli",
+     "h": "Bateaux, hélicoptères et avions à personnaliser",
+     "p": "Posséder ses bateaux, hélicoptères et avions, les personnaliser et pouvoir y entrer fait aussi partie des pistes évoquées."
+    },
+    {
+     "ic": "siren",
+     "h": "Des planques exposées aux perquisitions",
+     "p": "C'est le point le plus inédit : d'autres joueurs pourraient attaquer votre planque, et la police pourrait la perquisitionner en fonction de votre activité criminelle. Posséder une planque deviendrait un risque à gérer."
+    },
+    {
+     "ic": "eye",
+     "h": "Un mode « Chasse 1v1 »",
+     "p": "Ce duel opposerait un chasseur, équipé de lunettes de vision nocturne, à un adversaire qui doit lui échapper. Plusieurs reprises le présentent comme une traque nocturne sous tension (« Hunt 1v1 »)."
+    }
+   ],
+   "sections": [
+    {
+     "h": "D'où vient cette fuite ?",
+     "p": [
+      "Ces informations ont été publiées début décembre 2026 par un compte anonyme sur X. Son auteur affirme les tenir d'un ancien développeur de Rockstar licencié, et précise qu'elles datent d'environ 18 mois.",
+      "Elles ont été reprises par plusieurs sites spécialisés, dont GTABase, Destructoid, Bo3.gg et 3DMGame. Tous les présentent comme non vérifiées."
+     ]
+    },
+    {
+     "h": "GTA 6 Online en 2027 ?",
+     "p": [
+      "Rockstar n'a annoncé aucune date. La piste de 2027 vient surtout du PDG de Twitch, Dan Clancy, qui a évoqué cette année après des échanges avec Rockstar, sans confirmation de l'éditeur.",
+      "Les rumeurs ne s'accordent même pas sur le mois : février, mars ou 1er mai 2027 selon les sources. Pour l'état officiel, voir [notre actualité sur l'absence de mode en ligne](actualites/pas-de-mode-en-ligne/)."
+     ]
+    },
+    {
+     "h": "Faut-il y croire ?",
+     "p": [
+      "Prudence. Le compte à l'origine de la fuite est anonyme et peu actif, et les informations décrivent une version de développement vieille d'environ 18 mois. Même si elles sont authentiques, Rockstar a pu abandonner ou modifier certaines idées depuis.",
+      "Seule une annonce de Rockstar Games permettra de trancher. Nous mettrons cet article à jour dès qu'elle tombera."
+     ]
+    },
+    {
+     "h": "En attendant GTA 6 Online",
+     "p": [
+      "Le mode solo a déjà de quoi vous occuper : [gagner de l'argent rapidement](dossiers/argent-rapide/), [les glitchs du moment](glitchs/), [les véhicules rares](vehicules/) et [la carte interactive de Leonida](carte/)."
+     ]
+    }
+   ]
+  }
  }
 ]

@@ -2439,6 +2439,7 @@ for (const a of ACTUS) {
   const off = a.statut === 'officiel';
   const src = SRC[a.sources[0]];
   const similar = ACTUS.filter((x) => x.slug !== a.slug && x.theme === a.theme).slice(0, 2);
+  if (a.article) { emitActuArticle(a, p, R, src, similar); continue; }
   const body = `<article class="wrap fiche" style="--c:${off ? '#3ddc84' : '#ffd23f'}">
   <header class="fiche-head" data-reveal-group>
     <div class="fiche-tags"><time class="pill" datetime="${a.date}">${icon('clock')}${fmtDate(a.date)}</time><span class="badge ${off ? 'b-confirme' : 'b-a-verifier'}">${icon(off ? 'badge' : 'question')}${off ? 'Officiel' : 'À vérifier'}</span>${src ? `<a class="pill" href="${src.u}" rel="nofollow noopener" target="_blank">${icon('shield')}${esc(src.n)}</a>` : ''}</div>
@@ -2460,6 +2461,34 @@ for (const a of ACTUS) {
   ${src ? `<p class="muted small">${icon('shield')}Source : <a href="${src.u}" rel="nofollow noopener" target="_blank">${esc(src.u)}</a> — information du ${fmtDate(a.date)}.</p>` : ''}
 </article>`;
   emit(p, layout({ p, title: titreSEO(...(/GTA 6/.test(a.titre) ? [`${a.titre} : l'essentiel`, a.titre] : [`${a.titre} – GTA 6 : l'essentiel`, `${a.titre} – GTA 6`, `GTA 6 : ${a.titre}`])), desc: descSEO(a.bref, a.change), body, cls: 'p-fiche', ogType: 'article', crumbs: [['Accueil', ''], ['Actualités', 'actualites/'], [a.titre, p]], schema: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.titre, datePublished: a.date, dateModified: site.majLe, description: a.bref, inLanguage: 'fr', isBasedOn: src ? src.u : undefined }] }));
+}
+
+// Actualité rédigée (article long, ex. rumeurs) : couverture, encadré « rumeur », officiel / spéculations séparés, toutes les sources
+function emitActuArticle(a, p, R, src, similar) {
+  const x = a.article;
+  const lien = (t) => esc(t).replace(/\[([^\]]+)\]\(([a-z0-9\-/]+\/)\)/g, (_, txt, u) => `<a href="${R}${u}">${txt}</a>`);
+  const srcs = a.sources.map((k) => SRC[k]).filter(Boolean);
+  const body = `<article class="wrap fiche actu-art" style="--c:#ffd23f">
+  <header class="fiche-head" data-reveal-group>
+    <div class="fiche-tags"><time class="pill" datetime="${a.date}">${icon('clock')}${fmtDate(a.date)}</time><span class="badge b-a-verifier">${icon('question')}Rumeur</span></div>
+    <h1 class="h1 h1--fiche">${esc(a.titre)}</h1>
+  </header>
+  <figure class="actu-couv"><img src="${R}${x.image}" srcset="${R}${x.image800} 800w, ${R}${x.image} 1600w" sizes="(min-width: 900px) 860px, 100vw" width="1600" height="900" alt="${esc(x.imageAlt)}" fetchpriority="high" decoding="async"></figure>
+  <aside class="actu-rumeur" role="note">${icon('alert')}<p><b>Rumeurs non confirmées.</b> ${esc(x.rumeur)}</p></aside>
+  <section class="answer"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(a.bref)}</p></section>
+  <div class="actu-txt">${x.intro.map((t) => `<p>${lien(t)}</p>`).join('')}</div>
+  <section class="known"><h2 class="h3">${icon('badge')}Ce qui est officiel</h2><ul>${a.annonce.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
+  <section class="actu-fuite"><h2 class="h2">Les ${x.fonctions.length} fonctionnalités évoquées par la fuite</h2>
+    <ol class="actu-fx">${x.fonctions.map((f, i) => `<li><h3>${icon(f.ic)}<span>${i + 1}. ${esc(f.h)}</span></h3><p>${lien(f.p)}</p><span class="actu-tag">${icon('question')}Rumeur</span></li>`).join('')}</ol>
+  </section>
+  ${x.sections.map((t) => `<section class="actu-txt"><h2 class="h2">${esc(t.h)}</h2>${t.p.map((q) => `<p>${lien(q)}</p>`).join('')}</section>`).join('')}
+  ${a.inconnu.length ? `<section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste inconnu</h2><ul>${a.inconnu.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+  ${a.liens.length ? `<section class="related" id="guides"><h2 class="h3">${icon('bolt')}Guides associés</h2><div class="minis">${a.liens.map((t) => relCard(t, R)).join('')}</div></section>` : ''}
+  ${similar.length ? `<section class="related"><h2 class="h3">${icon('news')}Sur le même thème</h2><div class="minis">${similar.map((t) => relCard(t.slug, R)).join('')}</div></section>` : ''}
+  <section class="actu-src" id="sources"><h2 class="h3">${icon('shield')}Sources</h2><ul>${srcs.map((t) => `<li><a href="${t.u}" rel="nofollow noopener" target="_blank">${esc(t.n)}</a></li>`).join('')}</ul><p class="muted small">Article publié le ${fmtDate(a.date)}. Aucune de ces informations n'est officielle tant que Rockstar Games ne l'a pas annoncée.</p></section>
+  <a class="btn btn--ghost" href="${R}actualites/">${icon('arrow-left')}Toutes les actualités</a>
+</article>`;
+  emit(p, layout({ p, title: x.titreSeo, desc: x.description, body, cls: 'p-fiche', ogType: 'article', image: x.imageOg, crumbs: [['Accueil', ''], ['Actualités', 'actualites/'], [a.titre, p]], schema: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.titre, description: x.description, image: [`${site.url}/${x.image}`, `${site.url}/${x.imageOg}`], datePublished: a.date, dateModified: a.date, inLanguage: 'fr', mainEntityOfPage: `${site.url}/${p}`, author: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url }, publisher: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url, logo: { '@type': 'ImageObject', url: `${site.url}/assets/og.png` } }, citation: srcs.map((t) => t.u) }] }));
 }
 
 // ---------- FAVORIS ----------
