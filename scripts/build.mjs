@@ -591,7 +591,7 @@ const SEO_V198 = {
   "astuces/fourgons-blindes/": {title: "Fourgons blindés GTA 6 : guide et déblocage", desc: "Fourgons blindés dans GTA 6 : activité de Yasmani, conditions de déblocage et méthode signalée. Prix et gains à confirmer."},
   "astuces/billets-marques/": {
     "title": "Que faire des billets marqués dans GTA 6 : solution pas à pas",
-    "desc": "Billets marqués dans GTA 6 : receleurs signalés, missions de déblocage, brouilleur et conditions de revente restant à confirmer."
+    "desc": "Billets marqués GTA 6 : vends-les chez Yasmani à Little Cuba (chapitre 3), le receleur le mieux payé selon les guides. Étapes, brouilleur et autres receleurs."
   },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : emplacements et variantes",
@@ -649,7 +649,7 @@ const SEO_V202 = {
 const SEO_CIBLE = {
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : où le trouver ?",
-    "desc": "Six emplacements signalés du Dubsta dans GTA 6, dont des variantes spéciales : carte, photos et caractéristiques. Apparitions à vérifier."
+    "desc": "Où trouver le Dubsta dans GTA 6 : 6 emplacements sur la carte, dont le Gilded Dubsta doré, le Red Queen et le Fatstaks. Photos, prix (20 750 $) et fiche."
   },
   "vehicules/obey-tailgater-s/": {
     "title": "Obey Tailgater S GTA 6 : photo et fiche",
@@ -661,7 +661,7 @@ const SEO_CIBLE = {
   },
   "vehicules/maibatsu-manchez/": {
     "title": "Maibatsu Manchez GTA 6 : où la trouver ?",
-    "desc": "Trois emplacements signalés de la moto Manchez dans GTA 6, notamment à Vice City : carte, photo et caractéristiques. À vérifier en jeu."
+    "desc": "Manchez GTA 6 : 3 versions uniques à récupérer (MyWays, Tropical, rose et bleu) avec carte, photo, prix (2 700 $) et accès au garage."
   },
   "vehicules/vapid-stanier-55/": {
     "title": "Vapid Stanier '55 GTA 6 : emplacement",
@@ -689,7 +689,7 @@ const SEO_CIBLE = {
   },
   "vehicules/principe-lectro/": {
     "title": "Principe Lectro GTA 6 : emplacement et photo",
-    "desc": "Un repère communautaire pour la moto Lectro dans GTA 6 : carte, photo et caractéristiques. Apparition et récupération à confirmer."
+    "desc": "Principe Lectro GTA 6 : où trouver la Lectro d’Emilio, une version unique garée dans son garage. Carte, photo et caractéristiques de la moto."
   },
   "vehicules/piccia-furia/": {
     "title": "Piccia Furia GTA 6 : emplacements et photo",
