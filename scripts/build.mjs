@@ -1994,10 +1994,10 @@ const COLL = (() => {
     ${sec.items ? `<ul class="dos-list">${sec.items.map((it) => item(it, R)).join('')}</ul>` : ''}
     ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
   </section>`).join('')}
+  ${encartPartenaire(p)}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
   ${D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}
-  ${encartPartenaire(p)}
 </article>`;
     emit(p, layout({
       p, title: titreSEO(D.seo, `${D.titre}`), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
