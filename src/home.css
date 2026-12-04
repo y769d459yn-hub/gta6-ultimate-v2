@@ -556,3 +556,5 @@ html.menu-open { overflow: hidden; }
 .foot-inst .ic { width: 15px; height: 15px; }
 .drawer-in button.drawer-a[hidden] { display: none; }
 .drawer-in button.drawer-a > span { flex: 1; }
+.hx-map-img picture { display: block; width: 100%; height: 100%; }
+@media (max-width: 600px) { .hx-map { grid-template-columns: 1fr 44%; } .hx-map-img { aspect-ratio: 1080 / 1416; } }
