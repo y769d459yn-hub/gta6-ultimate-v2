@@ -782,7 +782,7 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 @media (min-width: 700px) { .part-card { grid-template-columns: 80px minmax(0, 1fr) auto; } .part-logo { width: 80px; height: 80px; } .part-btn { grid-column: auto; } }
 .part-devenir { margin-top: 26px; padding: 16px; border-radius: var(--r-s); background: var(--card); border: 1px dashed var(--line); }
 .part-devenir p { margin: 0 0 12px; color: var(--tx2); line-height: 1.55; }
-.part-encart { margin-top: 18px; padding: 12px 14px; border-radius: var(--r-s); background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--c, var(--teal)); font-size: .95rem; }
+.part-encart { margin: 4px 0 22px; padding: 12px 14px; border-radius: var(--r-s); background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--c, var(--teal)); font-size: .95rem; }
 .part-encart p { margin: 0; color: var(--tx2); line-height: 1.5; }
 .part-encart-t { display: flex; align-items: center; gap: 6px; margin-bottom: 4px !important; font: 800 .78rem/1 var(--f-b); letter-spacing: .08em; text-transform: uppercase; color: var(--tx) !important; }
 .part-encart-t .ic { width: 16px; height: 16px; color: var(--c, var(--teal)); }
