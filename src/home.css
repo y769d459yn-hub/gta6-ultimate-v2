@@ -556,5 +556,3 @@ html.menu-open { overflow: hidden; }
 .foot-inst .ic { width: 15px; height: 15px; }
 .drawer-in button.drawer-a[hidden] { display: none; }
 .drawer-in button.drawer-a > span { flex: 1; }
-.hx-map-src { position: absolute; right: 10px; bottom: 6px; font: 500 .62rem/1 var(--fd, sans-serif); color: rgba(255, 255, 255, .55); text-shadow: 0 0 4px #000; pointer-events: none; }
-@media (max-width: 600px) { .hx-map-src { right: 7px; bottom: 5px; font-size: .5rem; } .hx-map-src span { display: none; } }

@@ -1214,7 +1214,7 @@ function homePalms() {
 <section class="wrap hx-sec">
   <a class="hx-map" href="${R}carte/">
     <span class="hx-map-t"><b>${icon('pin')}Carte interactive de Leonida</b><small>Explore la carte de GTA 6 : missions, véhicules, lieux secrets, objets à collectionner et bien plus.</small><span class="hx-btn">${icon('map')}Ouvrir la carte${icon('arrow-right')}</span></span>
-    <span class="hx-map-img" aria-hidden="true"><img src="${R}assets/m-carte.webp" srcset="${R}assets/m-carte-480.webp 480w, ${R}assets/m-carte.webp 872w, ${R}assets/m-carte-1744.webp 1744w" sizes="(min-width: 900px) 440px, 40vw" alt=""${wh('img/m-carte.webp')} loading="lazy" decoding="async"><small class="hx-map-src"><span>Fond : </span>GTADB<span>, CC BY 4.0</span></small></span>
+    <span class="hx-map-img" aria-hidden="true"><img src="${R}assets/m-carte.webp" srcset="${R}assets/m-carte-480.webp 480w, ${R}assets/m-carte.webp 872w, ${R}assets/m-carte-1744.webp 1744w" sizes="(min-width: 900px) 440px, 40vw" alt=""${wh('img/m-carte.webp')} loading="lazy" decoding="async"></span>
   </a>
 </section>
 
