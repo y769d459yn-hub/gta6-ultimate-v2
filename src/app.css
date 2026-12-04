@@ -744,3 +744,27 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
   .top:has(.ibtn--instagram) { gap: 6px; padding-inline: 10px; }
   .top:has(.ibtn--instagram) .search-trigger { padding-inline: 6px; }
 }
+
+/* Actualité rédigée (article long : couverture, encadré rumeur, fonctionnalités) */
+.actu-art > * + * { margin-top: 16px; }
+.actu-couv { margin: 14px 0 0; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #120726; }
+.actu-couv img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.actu-rumeur { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: var(--r-s); background: color-mix(in srgb, var(--yellow) 10%, var(--card)); border: 1px solid color-mix(in srgb, var(--yellow) 55%, transparent); color: var(--tx); font-size: .95rem; line-height: 1.45; }
+.actu-rumeur .ic { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--yellow); }
+.actu-rumeur p { margin: 0; }
+.actu-rumeur b { color: var(--yellow); }
+.actu-txt p { margin: 0 0 12px; font-size: 1.04rem; line-height: 1.65; }
+.actu-txt p:last-child { margin-bottom: 0; }
+.actu-txt a, .actu-fx a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+.actu-art .h2 { margin: 8px 0 12px; font: 800 clamp(1.3rem, 4.6vw, 1.7rem)/1.25 var(--f-b, sans-serif); }
+.actu-fx { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.actu-fx li { position: relative; padding: 14px 16px; border-radius: var(--r-s); background: var(--card); border: 1px solid var(--line); }
+.actu-fx h3 { display: flex; gap: 10px; align-items: center; margin: 0 0 6px; padding-right: 86px; font: 800 1.08rem/1.3 var(--f-b, sans-serif); }
+.actu-fx h3 .ic { flex: none; width: 22px; height: 22px; color: var(--c); }
+.actu-fx p { margin: 0; line-height: 1.6; color: var(--tx2); }
+.actu-tag { position: absolute; top: 14px; right: 14px; display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 999px; font: 700 .7rem/1 var(--f-b, sans-serif); text-transform: uppercase; letter-spacing: .05em; color: var(--yellow); border: 1px solid color-mix(in srgb, var(--yellow) 50%, transparent); }
+.actu-tag .ic { width: 12px; height: 12px; }
+.actu-src ul { margin: 8px 0; padding-left: 1.1em; display: grid; gap: 6px; }
+.actu-src a { color: var(--teal); }
+@media (min-width: 760px) { .actu-fx { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .actu-fx h3 { padding-right: 0; } .actu-tag { position: static; margin-top: 8px; } }
