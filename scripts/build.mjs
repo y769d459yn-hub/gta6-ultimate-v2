@@ -1163,14 +1163,28 @@ function homePalms() {
   const CATS5 = [['codes/', 'Codes', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Argent', 'dollar', '#3ddc84'], ['carte/', 'Carte', 'map', '#2de2e6'], ['missions/', 'Missions', 'flag', '#b44dff'], ['vehicules/', 'Véhicules', 'car', '#ffb547'], ['glitchs/', 'Glitchs', 'bolt', '#ff5c70']];
   const UNE = D_('argent-rapide');
   const POP = [
-    ['codes/', 'Codes', `Codes de triche GTA 6 (PS5 et Xbox)`, 'm-codes', '#ff2bd6', `${CODES.codes.length} codes avec leurs flèches`],
-    ['dossiers/secrets/', 'Secrets', 'Secrets et Easter eggs de Leonida', 'm-secrets', '#9d7bff', 'Bigfoot, OVNI, fantômes…'],
-    ['dossiers/codes-coffres/', 'Coffres', 'Les codes de coffres connus', 'vapid-stanier-55', '#ffb547', 'Repaires de gangs et lieux secrets'],
-    ['dossiers/trophees/', 'Trophées', 'Les 55 trophées et succès', 'grotti-cheetah-95', '#f5c542', 'Liste complète et platine'],
-    ['dossiers/100-pour-cent/', '100 %', 'Finir GTA 6 à 100 %', 'kayak-crest', '#2de2e6', 'La checklist complète'],
-    ['astuces/voiture-rare/', 'Véhicules', 'Trouver une voiture rare', 'progen-emerus-royal-ruby', '#ffb547', 'Où sont garées les plus belles'],
-    ['carte/?cat=armes', 'Armes', 'Où trouver les armes', 'jets-militaires', '#ff5a5a', 'Armes au sol et armes uniques']
+    ['codes/', 'Codes', `Codes de triche GTA 6 (PS5 et Xbox)`, 'codes-triche-gta-6-manette-ps5', '#ff2bd6', `${CODES.codes.length} codes avec leurs flèches`],
+    ['dossiers/secrets/', 'Secrets', 'Secrets et Easter eggs de Leonida', 'secrets-easter-eggs-gta-6', '#9d7bff', 'Bigfoot, OVNI, fantômes…'],
+    ['dossiers/codes-coffres/', 'Coffres', 'Les codes de coffres connus', 'codes-coffres-gta-6', '#ffb547', 'Repaires de gangs et lieux secrets'],
+    ['dossiers/trophees/', 'Trophées', 'Les 55 trophées et succès', 'trophees-gta-6', '#f5c542', 'Liste complète et platine'],
+    ['dossiers/100-pour-cent/', '100 %', 'Finir GTA 6 à 100 %', 'gta-6-100-pour-cent', '#2de2e6', 'La checklist complète'],
+    ['astuces/voiture-rare/', 'Véhicules', 'Trouver une voiture rare', 'voiture-rare-gta-6', '#ffb547', 'Où sont garées les plus belles'],
+    ['carte/?cat=armes', 'Armes', 'Où trouver les armes', 'armes-gta-6', '#ff5a5a', 'Armes au sol et armes uniques']
   ];
+  // Illustrations du carrousel : texte alternatif et point de cadrage (object-position)
+  const POP_IMG = {
+    'codes-triche-gta-6-manette-ps5': ['Manette PS5 aux couleurs de Vice City pour les codes de triche GTA 6', '50% 45%'],
+    'secrets-easter-eggs-gta-6': ['Enquêteur devant un tableau d’indices sur les secrets de GTA 6', '68% 45%'],
+    'codes-coffres-gta-6': ['Coffre-fort avec billets et plans pour les codes de coffres GTA 6', '50% 50%'],
+    'trophees-gta-6': ['Manette PS5 blanche et trophée doré pour les trophées GTA 6', '50% 45%'],
+    'gta-6-100-pour-cent': ['Couple face à Vice City au coucher du soleil pour finir GTA 6 à 100 %', '38% 40%'],
+    'voiture-rare-gta-6': ['Voiture de sport dans les rues de Vice City pour trouver une voiture rare', '55% 60%'],
+    'armes-gta-6': ['Armurerie aux néons roses et bleus pour trouver les armes de GTA 6', '50% 50%']
+  };
+  const popImg = (img) => {
+    const [alt, pos] = POP_IMG[img];
+    return `<img class="hx-card-img" src="${R}assets/hx-${img}-640.webp" srcset="${R}assets/hx-${img}-640.webp 640w, ${R}assets/hx-${img}.webp 960w" sizes="(min-width: 900px) 360px, 46vw" width="960" height="600" alt="${esc(alt)}" loading="lazy" decoding="async" style="object-position:${pos}">`;
+  };
   const body = `
 <section class="hx" aria-labelledby="h-title">
   <div class="hx-banner hx-banner--img">
@@ -1205,7 +1219,7 @@ function homePalms() {
   <header class="hx-h"><h2 id="pop-t">${icon('stack')}Guides populaires</h2><a href="${R}dossiers/">Tout voir${icon('arrow-right')}</a></header>
   <div class="hx-car">
     <button class="hx-arr hx-arr--l" type="button" data-car="-1" aria-label="Guides précédents">${icon('chevron-left')}</button>
-    <ul class="hx-track" data-track>${POP.map(([u, tag, t, img, c, sub]) => `<li><a class="hx-card" href="${R}${u}" style="--c:${c};--img:url(${ph(img)})"><span class="hx-tag">${esc(tag)}</span><b>${esc(t)}</b><small>${esc(sub)}</small></a></li>`).join('')}</ul>
+    <ul class="hx-track" data-track>${POP.map(([u, tag, t, img, c, sub]) => `<li><a class="hx-card" href="${R}${u}" style="--c:${c}">${popImg(img)}<span class="hx-tag">${esc(tag)}</span><b>${esc(t)}</b><small>${esc(sub)}</small></a></li>`).join('')}</ul>
     <button class="hx-arr hx-arr--r" type="button" data-car="1" aria-label="Guides suivants">${icon('chevron')}</button>
   </div>
   <div class="hx-dots" data-dots aria-hidden="true"></div>
