@@ -123,6 +123,18 @@
     "Guides via recherche web : manofmany, gamesfuze (Casa Guardia) ; xboxplay.games, nerdschalk (Kamar Devon) ; itemlevel.net, game8 (Southside Trap House) ; insider-gaming, beebom, mobalytics, xboxplay.games (Saber Shipping, code 1122) ; mobalytics, gtaboom, beebom (Leonida Carrier Warehouse) ; finalboss.io, manofmany, beebom (Kaleidoscope) ; games.gg, PowerPyx (Alcázar, Key Lento) ; videogameschronicle, beebom, gtaboom, playnews (Marbelle Hotel)"
    ],
    "concordance": "Lieu décrit identique à la position relevée. Modèle de la Leonida Carrier Warehouse contradictoire (Ark Royal Ashore / Octane Midas) : non précisé."
+  },
+  {
+   "reperes": [
+    "underwater-007",
+    "underwater-016"
+   ],
+   "objet": "2 découvertes sous-marines ajoutées (19 placées + 6 épaves de Kenton sur 33).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions, captures en jeu)",
+    "Guides via recherche web : allthings.how, PowerPyx, gaming.net, u7buy, theclick.gg (zones et profondeur ~5 m)"
+   ],
+   "concordance": "Bobcat Key Carcass : nord-ouest de Watson Bay, sud de la piste de Bobcat Key. Capri Sound Carcass : à l'est du sud de Belpoint, sud-ouest de Capri. Zones cohérentes avec les positions relevées."
   }
  ],
  "ecartes": [
@@ -164,7 +176,7 @@
   },
   {
    "objet": "Carcasses de Capri Sound et de Bobcat Key",
-   "raison": "Zone non confirmée par une seconde source."
+   "raison": "Zone non confirmée par une seconde source. Recoupé le 05/12/2026 : ajoutées."
   },
   {
    "objet": "27 autres montres d'Open GTA 6 Map",
@@ -173,6 +185,10 @@
   {
    "objet": "Montres restantes : Capri (014, 016, 027, 035, 044), joueur VR (011, 028), Little Cuba (018, 020), conteneur SCOOP (042), toits de Vice Beach (017, 034), garage du Brimstone Golfer (024), Kitty Litter Lab (025), 012, 013, 022, 033, doublon 015",
    "raison": "Une seule source, ou guides contradictoires sur le modèle ou la maison (Capri, Key Lento), ou comté différent selon PowerPyx (Ratface)."
+  },
+  {
+   "objet": "8 découvertes sous-marines restantes (dont Freighter Wreck, Wrecked Submarine, Burg Facility 2 cités par des guides)",
+   "raison": "Aucune position relevée dans Open GTA 6 Map ; les guides n'indiquent qu'une zone. Pas de coordonnées inventées."
   }
  ]
 }
