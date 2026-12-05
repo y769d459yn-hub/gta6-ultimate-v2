@@ -449,6 +449,11 @@ for (const g of GTADB) {
 }
 // Open GTA 6 Map (CC BY 4.0) : objets à collectionner, armes au sol, véhicules, braquages, commerces, activités
 const OGM = fs.existsSync(path.join(ROOT, 'data', 'carte-ogm.json')) ? read('carte-ogm.json') : { lieux: [] };
+// retouches (noms, descriptions traduites ou complétées) gardées à part : une nouvelle importation ne les efface pas
+if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
+  const RT = read('carte-ogm-retouches.json').retouches;
+  for (const o of OGM.lieux) { const r = RT[o.id]; if (!r) continue; if (r.n) o.n = r.n; if (r.d) o.d = r.d; if (r.en === 0) delete o.en; }
+}
 {
   const pres = (f, x, y, r) => Math.hypot(f.geometry.coordinates[0] - x, f.geometry.coordinates[1] - y) < r;
   const retirer = new Set();
@@ -579,7 +584,7 @@ function gCarte(g, R, grand = false) {
 // astuce → repères carte liés
 const astuceMap = {};
 for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= []).push(l.id);
-const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=o-fence-007', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'stocker-vehicules': 'cat=vehicules' };
+const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=o-fence-007', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
 const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
@@ -1420,7 +1425,7 @@ for (const a of ASTUCES) {
   const p = `astuces/${a.slug}/`, R = R_(p);
   const c = cat('astuces', a.cat);
   const mapIds = astuceMap[a.slug] || [];
-  const mapHref = a.slug === 'billets-marques' ? null : ['vendre-voitures-moses','vendre-voitures-randy','plongees-kenton'].includes(a.slug) && ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
+  const mapHref = a.slug === 'billets-marques' ? null : ['vendre-voitures-moses','vendre-voitures-randy','plongees-kenton','ou-vendre-butin','liste-randy'].includes(a.slug) && ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head" data-reveal-group>
     <div class="fiche-ico">${icon(a.icon, 'ic-xl')}</div>
@@ -2241,7 +2246,7 @@ const STATUTS_CARTE = [
       </div>
       <button type="button" class="atp-fbtn" data-filtres aria-haspopup="dialog">${icon('filter')}<span>Filtres</span><b class="atp-nf" data-nf hidden></b></button>
     </div>
-    <div class="atp-pop" data-pop-box role="group" aria-label="Recherches populaires"><button type="button" class="atp-pop-k" data-pop-tog aria-expanded="true" aria-controls="atp-pop-l">${icon('flame')}<span>Populaires</span>${icon('chevron')}</button><div class="atp-pop-l" id="atp-pop-l">${CO2.populaires.map((x, i) => `<button type="button" class="atp-popb" data-pop="${x.id}" aria-pressed="false" style="--c:${cc(x.cat).color}"${i >= 6 ? ' data-pop-extra hidden' : ''}>${icon(x.icon)}${esc(x.nom)}</button>`).join('')}${CO2.populaires.length > 6 ? `<button type="button" class="atp-popb atp-popb--plus" data-pop-plus aria-expanded="false">${icon('plus')}<span>Plus de recherches</span></button>` : ''}</div></div>
+    <div class="atp-pop" data-pop-box role="group" aria-label="Raccourcis de recherche"><button type="button" class="atp-pop-k" data-pop-tog aria-expanded="true" aria-controls="atp-pop-l">${icon('flame')}<span>Raccourcis</span>${icon('chevron')}</button><div class="atp-pop-l" id="atp-pop-l">${CO2.populaires.map((x, i) => `<button type="button" class="atp-popb" data-pop="${x.id}" aria-pressed="false" style="--c:${cc(x.cat).color}"${i >= 6 ? ' data-pop-extra hidden' : ''}>${icon(x.icon)}${esc(x.nom)}</button>`).join('')}${CO2.populaires.length > 6 ? `<button type="button" class="atp-popb atp-popb--plus" data-pop-plus aria-expanded="false">${icon('plus')}<span>Plus de recherches</span></button>` : ''}</div></div>
     <div class="atp-vide" data-vide hidden role="status">${icon('search')}<span>Choisis ce que tu recherches pour afficher les lieux sur la carte.</span></div>
     <div class="atp-solo atp-keep" data-keep hidden role="status">${icon('pin')}<span>Repère choisi : <b data-keep-nom></b></span><button type="button" data-keep-voir>${icon('arrow-right')}Voir</button><button type="button" class="atp-keep-x" data-keep-off aria-label="Effacer le repère choisi">${icon('x')}</button></div>
     <div class="atp-solo" data-solo hidden role="status">${icon('flag')}<span>Seul le lieu de ta mission est affiché : <b data-solo-nom></b>.<i class="atp-solo-more"> Choisis ce que tu cherches pour voir le reste.</i></span><button type="button" data-solo-off>${icon('map')}Tout afficher</button></div>
@@ -2958,7 +2963,7 @@ function noterVehicules(lie) {
     const prouve = fi === 'probable' || fi === 'confirme';
     const ordinaire = ['vans', 'utilitaires', 'velos', 'service', 'industriels', 'berlines'].includes(grp) || /scorcher|bmx|\bbike\b|v[ée]lo/i.test(`${p.vo || ''} ${p.nom}`);
     const garde = (prouve && (e >= 2 || (!sel && kind === 'unique' && p.cap && !ordinaire))) || (fi === 'approx' && e >= 2);
-    if (!garde) p.hv = 1;
+    if (!garde && kind !== 'demande') p.hv = 1; // les demandes (Randy, Moses, Wyman) restent visibles : missions rémunérées
     // « Véhicules rares et uniques » : versions uniques prouvées, et véhicules 3 étoiles à l'emplacement prouvé
     if (!p.hv && prouve && ((kind === 'unique' && p.cap) || e === 3)) { p.ru = 1; p.icon = 'diamond'; }
   }

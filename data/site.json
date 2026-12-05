@@ -272,6 +272,30 @@
       }
      },
      {
+      "id": "randy",
+      "nom": "Véhicules demandés par Randy",
+      "r": {
+       "re": "\\(demande de Randy\\)$",
+       "ids": [
+        "v-pegassi-infernus",
+        "v-bravado-gauntlet-hellfire"
+       ]
+      }
+     },
+     {
+      "id": "commandes",
+      "nom": "Toutes les commandes de véhicules",
+      "r": {
+       "s": [
+        "Véhicule à commander"
+       ],
+       "ids": [
+        "v-pegassi-infernus",
+        "v-bravado-gauntlet-hellfire"
+       ]
+      }
+     },
+     {
       "id": "supercars",
       "nom": "Supercars",
       "r": {
@@ -563,6 +587,15 @@
      {
       "id": "sousmarins",
       "nom": "Trésors sous-marins"
+     },
+     {
+      "id": "montres",
+      "nom": "Montres de luxe",
+      "r": {
+       "s": [
+        "Montre de luxe"
+       ]
+      }
      },
      {
       "id": "rares",
@@ -1519,14 +1552,24 @@
     "page": "astuces/voiture-rare/"
    },
    {
-    "id": "armes-gratuites",
-    "nom": "Armes gratuites",
-    "icon": "gun",
-    "cat": "armes",
+    "id": "montres",
+    "nom": "Montres de luxe",
+    "icon": "clock",
+    "cat": "collection",
     "sc": [
-     "gratuites"
+     "montres"
     ],
-    "page": "astuces/armes-gratuites/"
+    "page": "collection/montre-de-luxe/"
+   },
+   {
+    "id": "receleurs",
+    "nom": "Receleurs",
+    "icon": "money",
+    "cat": "argent",
+    "sc": [
+     "receleurs"
+    ],
+    "page": "astuces/ou-vendre-butin/"
    },
    {
     "id": "codes-coffres",
@@ -1537,6 +1580,53 @@
      "codes"
     ],
     "page": "dossiers/codes-coffres/"
+   },
+   {
+    "id": "armes-gratuites",
+    "nom": "Armes gratuites",
+    "icon": "gun",
+    "cat": "armes",
+    "sc": [
+     "gratuites"
+    ],
+    "page": "astuces/armes-gratuites/"
+   },
+   {
+    "id": "cent-pour-cent",
+    "nom": "Terminer le jeu à 100 %",
+    "icon": "progress",
+    "cat": "collection",
+    "sc": [],
+    "page": "dossiers/100-pour-cent/"
+   },
+   {
+    "id": "secrets",
+    "nom": "Secrets cachés",
+    "icon": "secret",
+    "cat": "secrets",
+    "sc": [],
+    "page": "dossiers/secrets/"
+   },
+   {
+    "id": "vehicules-randy",
+    "nom": "Véhicules de Randy",
+    "icon": "phone",
+    "cat": "vehicules",
+    "sc": [
+     "randy"
+    ],
+    "page": "astuces/liste-randy/",
+    "nonverif": true
+   },
+   {
+    "id": "objets-rares",
+    "nom": "Objets rares",
+    "icon": "diamond",
+    "cat": "collection",
+    "sc": [
+     "rares"
+    ],
+    "page": "collection/"
    },
    {
     "id": "tresors",
@@ -1557,14 +1647,6 @@
      "uniques"
     ],
     "page": "astuces/voiture-rare/"
-   },
-   {
-    "id": "secrets",
-    "nom": "Secrets cachés",
-    "icon": "secret",
-    "cat": "secrets",
-    "sc": [],
-    "page": "dossiers/secrets/"
    },
    {
     "id": "helicos",
@@ -1594,14 +1676,6 @@
     "page": "collection/"
    },
    {
-    "id": "cent-pour-cent",
-    "nom": "Terminer le jeu à 100 %",
-    "icon": "progress",
-    "cat": "collection",
-    "sc": [],
-    "page": "dossiers/100-pour-cent/"
-   },
-   {
     "id": "planques-garages",
     "nom": "Planques et garages",
     "icon": "home",
@@ -1610,16 +1684,6 @@
      "planques",
      "garages"
     ]
-   },
-   {
-    "id": "objets-rares",
-    "nom": "Objets rares",
-    "icon": "diamond",
-    "cat": "collection",
-    "sc": [
-     "rares"
-    ],
-    "page": "collection/"
    }
   ],
   "synonymes": [
@@ -1741,6 +1805,37 @@
    [
     "proche",
     "autour"
+   ],
+   [
+    "montre",
+    "montres",
+    "watch",
+    "watches",
+    "rolex",
+    "crowex",
+    "novak",
+    "horloge"
+   ],
+   [
+    "receleur",
+    "receleurs",
+    "fence",
+    "fences",
+    "revendre",
+    "revente",
+    "recel"
+   ],
+   [
+    "bijou",
+    "bijoux",
+    "jewelry",
+    "jewellery",
+    "joaillerie",
+    "bijouterie"
+   ],
+   [
+    "randy",
+    "kozlov"
    ]
   ],
   "traductions": [
@@ -2231,6 +2326,53 @@
     ],
     "cat": "proprietes",
     "sc": "planques"
+   },
+   {
+    "q": [
+     "montre",
+     "montres",
+     "montre de luxe",
+     "montres de luxe",
+     "luxury watch",
+     "luxury watches"
+    ],
+    "cat": "collection",
+    "sc": "montres"
+   },
+   {
+    "q": [
+     "vendre bijoux",
+     "vendre les bijoux",
+     "ou vendre",
+     "revendre butin",
+     "vendre drogue",
+     "vendre billets"
+    ],
+    "cat": "argent",
+    "sc": "receleurs"
+   },
+   {
+    "q": [
+     "randy",
+     "liste de randy",
+     "vehicule randy",
+     "vehicules randy",
+     "voiture randy",
+     "demande de randy"
+    ],
+    "cat": "vehicules",
+    "sc": "randy"
+   },
+   {
+    "q": [
+     "commande vehicule",
+     "vehicule a commander",
+     "vehicules a commander",
+     "moses",
+     "wyman"
+    ],
+    "cat": "vehicules",
+    "sc": "commandes"
    }
   ],
   "explorer": [

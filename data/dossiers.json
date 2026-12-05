@@ -392,6 +392,11 @@
        "t": "L'homme-sirène",
        "d": "En direct sur internet sur la plage : prends plus de 2 selfies pour une surprise.",
        "carte": "o-random-event-076"
+      },
+      {
+       "t": "La carcasse d'Abismo Key",
+       "d": "Sur une plage d'Abismo Key, le squelette d'une créature inconnue (crâne de reptile, côtes et membres presque humains). Scanne-le avec WAiNK : il compte comme une curiosité.",
+       "carte": "o-waink-curiosity-035"
       }
      ]
     },
@@ -449,6 +454,11 @@
        "t": "Preuves d'un meurtre",
        "d": "Derrière la maison de Mandy : un fût et un carré de terre fraîchement retournée.",
        "carte": "o-hidden-package-072"
+      },
+      {
+       "t": "Les fantômes du phare",
+       "d": "Viens la nuit au phare du nord de Hardin Island : tu entends des voix et tu vois des fantômes.",
+       "carte": "o-random-event-093"
       }
      ]
     },
@@ -490,6 +500,11 @@
        "t": "Ocean View Hotel",
        "d": "L'hôtel culte de GTA Vice City est de retour sur Ocean Beach.",
        "carte": "o-landmark-007"
+      },
+      {
+       "t": "Le chien en jet-ski",
+       "d": "Perdu en pleine mer au large de Key Lento, nage un moment : un chien à lunettes vertes, sur un jet-ski, vient te chercher. Monte derrière lui.",
+       "carte": "o-random-event-038"
       }
      ]
     },
@@ -533,6 +548,10 @@
     [
      "PowerPyx",
      "https://www.powerpyx.com/"
+    ],
+    [
+     "GTA Wiki",
+     "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"
     ]
    ]
   },

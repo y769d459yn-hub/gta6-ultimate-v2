@@ -1,0 +1,337 @@
+{
+ "info": "Retouches de la carte des joueurs (Open GTA 6 Map), appliquées à la construction : noms et descriptions corrigés ou traduits. Gardées à part pour survivre à une nouvelle importation (tools/opengta6map.py). Suivi des sources : tools/suivi/.",
+ "retouches": {
+  "fence-005": {
+   "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu"
+  },
+  "fence-006": {
+   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : chapitre 1 · Plus disponible à la fin du chapitre 1 · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
+  },
+  "fence-008": {
+   "d": "Dunk rachète, pour pas grand-chose, les objets volés déposés à sa caravane. · Débloqué : après Slam Dunk (chapitre 2) · Reste disponible ensuite · Drogue : peu · Bijoux : peu · Billets marqués : très peu"
+  },
+  "fence-009": {
+   "n": "Randy Kozlov",
+   "d": "Randy Kozlov rachète les véhicules haut de gamme volés (avec un traceur standard), les enregistre, les répare ou les repeint dans sa concession de Balsero. Il passe aussi des commandes de véhicules précis. · Débloqué : chapitre 3 · Reste disponible ensuite"
+  },
+  "fence-012": {
+   "n": "Tyrone Russo",
+   "d": "Tyrone Russo, à La Perle : le receleur qui paie le mieux la drogue. · Débloqué : après Here, Kitty Kitty (chapitre 3) · Reste disponible ensuite · Drogue : beaucoup · Bijoux : moyen · Billets marqués : moyen"
+  },
+  "fence-013": {
+   "n": "Yasmani Cabrera",
+   "d": "Yasmani Cabrera, à Little Cuba : le receleur qui paie le mieux les bijoux et les billets marqués. Après son déblocage, tu peux aussi déposer ton butin dans un garage et choisir le receleur. · Débloqué : après Boobie Time (chapitre 3) · Reste disponible ensuite · Drogue : moyen · Bijoux : beaucoup · Billets marqués : beaucoup"
+  },
+  "random-event-093": {
+   "n": "Les fantômes du phare"
+  },
+  "vehicle-spawn-042": {
+   "n": "Camion (garage)",
+   "d": "Ouvre le garage : un camion apparaît à l'intérieur.",
+   "en": 0
+  },
+  "vehicle-spawn-044": {
+   "n": "Chars d'assaut",
+   "d": "Plus de 10 chars d'assaut apparaissent ici.",
+   "en": 0
+  },
+  "standout-vehicle-290": {
+   "d": "Grotti Itali RSX prête pour la piste, avec une livrée de course. Repérée au Gellhorn International Raceway, sur le plateau d'une dépanneuse.",
+   "en": 0
+  },
+  "vehicle-spawn-047": {
+   "d": "Sur l'héliport : l'hélicoptère est déverrouillé.",
+   "en": 0
+  },
+  "standout-vehicle-155": {
+   "d": "Western Zombie Bobber unique, devant un chalet près du mont Kalaga. Pneus extra-larges pour le tout-terrain.",
+   "en": 0
+  },
+  "standout-vehicle-156": {
+   "d": "Bravado Gauntlet Custom '69 très rouillée, héritage de famille. Chez Sid Thompson, à Grayson.",
+   "en": 0
+  },
+  "standout-vehicle-157": {
+   "d": "Western Zombie Bobber à la peinture verte éclatante, derrière une maison de Grayson.",
+   "en": 0
+  },
+  "standout-vehicle-161": {
+   "d": "Declasse Bobcat 500 '55 unique, préparée en hot rod avec une livrée spéciale, devant un ranch du nord de Leonard County.",
+   "en": 0
+  },
+  "standout-vehicle-162": {
+   "d": "Bottcher Duster unique à la livrée spéciale, sur un aérodrome du nord de Kelly County.",
+   "en": 0
+  },
+  "standout-vehicle-170": {
+   "d": "Declasse Picador '72 renforcée et préparée pour la course, dans une grange du sud de Kelly County.",
+   "en": 0
+  },
+  "standout-vehicle-172": {
+   "d": "Maibatsu Penumbra prête pour la piste, peinture personnalisée, à l'Ambrosia Raceway.",
+   "en": 0
+  },
+  "standout-vehicle-177": {
+   "d": "Lapwing Mallard à la livrée unique, offerte quand tu réussis les cascades aériennes « vol sur la tranche ».",
+   "en": 0
+  },
+  "standout-vehicle-182": {
+   "d": "Declasse Picador '72 à la peinture psychédélique, dans une ferme de Frogswater.",
+   "en": 0
+  },
+  "standout-vehicle-184": {
+   "d": "Lapwing Mallard de Kyle McKittrick, qui s'en sert pour épandre ses cultures. Dans sa ferme de Frogswater.",
+   "en": 0
+  },
+  "standout-vehicle-190": {
+   "d": "Del Perro Erode personnalisée, peinture bleue pailletée, à l'arrière d'un magasin de Port Gellhorn.",
+   "en": 0
+  },
+  "standout-vehicle-199": {
+   "d": "Lapwing Mallard personnalisée, finition argentée brillante, dans un hangar de Wild Hog Point.",
+   "en": 0
+  },
+  "standout-vehicle-206": {
+   "d": "Gallivanter Baller ST-D aux grandes jantes dorées, près d'un immeuble de luxe de Washington Beach.",
+   "en": 0
+  },
+  "standout-vehicle-207": {
+   "d": "Airgator Airboat 09 personnalisé, avec des flammes, sur un ponton de Buckskin Swamp.",
+   "en": 0
+  },
+  "standout-vehicle-209": {
+   "d": "Western Zombie Bobber au style rétro, double échappement, sur un parking de Washington Beach.",
+   "en": 0
+  },
+  "standout-vehicle-210": {
+   "d": "Benefactor Schutzen du rappeur de Vice City DWNPLY, devant un Pay 'n' Spray de Stockyard.",
+   "en": 0
+  },
+  "standout-vehicle-211": {
+   "d": "Western Sovereign 107 préparée en hot rod, livrée sur mesure, dans un garage de La Perle.",
+   "en": 0
+  },
+  "standout-vehicle-213": {
+   "d": "Airgator Airboat 09 aux couleurs du village amérindien de Kowaachobee, près d'une plateforme d'observation de Buckskin Swamp.",
+   "en": 0
+  },
+  "standout-vehicle-217": {
+   "d": "Western Zombie Bobber à la livrée très années 80, trouvée après une expérience étrange dans une centrale électrique.",
+   "en": 0
+  },
+  "standout-vehicle-218": {
+   "d": "Airgator Airboat 09 patriotique, chargé de carcasses d'alligators, sur l'eau devant Swampy Sal's.",
+   "en": 0
+  },
+  "standout-vehicle-219": {
+   "d": "Calder Dibnah unique, finition pop art colorée, amarré aux Rialto Islands.",
+   "en": 0
+  },
+  "standout-vehicle-221": {
+   "d": "Dinka Chavos XS unique, peinte à la main, devant un immeuble de La Perle.",
+   "en": 0
+  },
+  "standout-vehicle-224": {
+   "d": "Grotti Itali RSX modifiée au style très italien, dans une villa de luxe des Rialto Islands.",
+   "en": 0
+  },
+  "standout-vehicle-225": {
+   "d": "Donk construite sur une Vapid Stanier '98, grandes jantes et peinture nacrée, devant un magasin de La Perle.",
+   "en": 0
+  },
+  "standout-vehicle-228": {
+   "d": "Lowrider construit sur une Declasse Picador '72, dans un parking couvert d'Ocean Beach.",
+   "en": 0
+  },
+  "standout-vehicle-234": {
+   "d": "Hélicoptère Nagasaki Sea Sparrow aux couleurs du marais, sur un ponton de Buckskin Swamp.",
+   "en": 0
+  },
+  "standout-vehicle-235": {
+   "d": "Progen Emerus modifiée, motif nid d'abeille, chez Dolos Exotic Car Rental.",
+   "en": 0
+  },
+  "standout-vehicle-237": {
+   "d": "Western Sovereign 107 élégante, personnalisée avec soin par Hunter Bradley, un habitant de Gellhorn.",
+   "en": 0
+  },
+  "standout-vehicle-242": {
+   "d": "Principe Alvino V1 unique, finition métallisée brillante, dans un garage de Starfish Island.",
+   "en": 0
+  },
+  "standout-vehicle-243": {
+   "d": "Albany Cavalcade XL aux couleurs des Vice City Narcos, dans un parking couvert de Downtown.",
+   "en": 0
+  },
+  "standout-vehicle-249": {
+   "d": "Pfister Comet '88 personnalisée, décor or et crème, dans une villa de la côte de Capri.",
+   "en": 0
+  },
+  "standout-vehicle-252": {
+   "d": "Maibatsu Penumbra à touches rose vif et néons sous caisse, sur le parking d'un hôtel de Capri.",
+   "en": 0
+  },
+  "standout-vehicle-265": {
+   "d": "Buckingham Volatus unique, peinture nacrée, au sommet de la New Quay Plaza, à Downtown.",
+   "en": 0
+  },
+  "standout-vehicle-266": {
+   "d": "Buckingham Volatus unique, camouflage océan, dans un hangar du VCIA.",
+   "en": 0
+  },
+  "standout-vehicle-267": {
+   "d": "Declasse Bobcat XL '84 chargée de flamants roses de jardin, devant un poste de gardes forestiers de Belpoint.",
+   "en": 0
+  },
+  "standout-vehicle-272": {
+   "d": "Pfister Comet S2 voyante d'une agente immobilière, devant un motel de Salton.",
+   "en": 0
+  },
+  "standout-vehicle-273": {
+   "d": "Calder Dibnah au design unique, sur un ponton de Dalton Island.",
+   "en": 0
+  },
+  "standout-vehicle-275": {
+   "d": "Albany Cavalcade XL publicitaire d'un site pour adultes, garée chez le fondateur de l'entreprise, à Peacock Estates.",
+   "en": 0
+  },
+  "standout-vehicle-278": {
+   "d": "Imponte Phoenix '77 avec un gros compresseur et une peinture personnalisée, dans un garage de Watson Bay.",
+   "en": 0
+  },
+  "standout-vehicle-287": {
+   "d": "Imponte Phoenix '77 d'un dealer de cannabis, volée à la fourrière de la police par Jason et Cal.",
+   "en": 0
+  },
+  "vehicle-spawn-048": {
+   "d": "Sur l'eau, près du petit ponton : l'hélicoptère est déverrouillé.",
+   "en": 0
+  },
+  "vehicle-spawn-051": {
+   "n": "Hélicoptère amphibie",
+   "d": "À côté des chasseurs de Bigfoot et de l'hydroglisseur.",
+   "en": 0
+  },
+  "vehicle-spawn-052": {
+   "d": "Verrouillée, sans alarme ni traceur. Une caisse à côté contient du Zombex et un portefeuille.",
+   "en": 0
+  },
+  "standout-vehicle-293": {
+   "d": "Western Sovereign 107 unique au look rétro, dans un conteneur de Draper Island. C'est le conteneur SCOOP posé sur les conteneurs bleus : monte avec un camion plus haut.",
+   "en": 0
+  },
+  "vehicle-spawn-056": {
+   "d": "Sur l'eau.",
+   "en": 0
+  },
+  "vehicle-rental-004": {
+   "n": "Location de vélos LomBike (5 $)",
+   "d": "Devant Dynamix Fitness.",
+   "en": 0
+  },
+  "vehicle-spawn-069": {
+   "d": "Derrière la maison, appuyé contre le mur.",
+   "en": 0
+  },
+  "vehicle-spawn-070": {
+   "d": "Sur l'eau à côté de la maison, à la mise à l'eau.",
+   "en": 0
+  },
+  "vehicle-request-018": {
+   "n": "'67 Transgressor (demande de Wyman)",
+   "d": "Épave à scanner avec WAiNK pour Wyman, dans le garage.",
+   "en": 0
+  },
+  "vehicle-spawn-077": {
+   "n": "Hydravion Dodo",
+   "d": "Déverrouillé, au bout du ponton.",
+   "en": 0
+  },
+  "vehicle-spawn-079": {
+   "n": "Hydravions Dodo",
+   "d": "Deux hydravions Dodo ici.",
+   "en": 0
+  },
+  "vehicle-spawn-080": {
+   "n": "Tags des plaques d'égout : voiture en récompense",
+   "d": "La voiture du garage, au bout de la piste des tags de plaques d'égout.",
+   "en": 0
+  },
+  "vehicle-spawn-083": {
+   "n": "Les tigres du garage",
+   "d": "Quatre sportives dans l'allée. Si tu ouvres les portes du garage, un tigre t'attaque de chaque côté.",
+   "en": 0
+  },
+  "vehicle-spawn-084": {
+   "d": "Garée dans l'allée derrière le portail de la villa, à côté du garage où un guépard est en cage.",
+   "en": 0
+  },
+  "vehicle-spawn-085": {
+   "d": "Sur le toit, déverrouillé.",
+   "en": 0
+  },
+  "vehicle-spawn-087": {
+   "d": "En remontant le marais, après la mission de Donnie où tu récupères les briques de cocaïne.",
+   "en": 0
+  },
+  "vehicle-spawn-089": {
+   "n": "Sentinel '85 (personnalisée)",
+   "d": "Sentinel personnalisée, feux arrière blancs et suspension pneumatique.",
+   "en": 0
+  },
+  "vehicle-spawn-108": {
+   "n": "Hydravions et hélicoptères (île)",
+   "d": "Hydravions et hélicoptères.",
+   "en": 0
+  },
+  "vehicle-request-019": {
+   "n": "Mamba GT Shell (demande de Wyman)",
+   "d": "À scanner avec WAiNK pour Wyman.",
+   "en": 0
+  },
+  "standout-vehicle-294": {
+   "d": "Declasse Bobcat unique, peinture rouge et blanche, dans un garage.",
+   "en": 0
+  },
+  "vehicle-spawn-115": {
+   "n": "Cargo (pilotable)",
+   "d": "Un immense cargo pilotable, avec deux conteneurs SCOOP à bord.",
+   "en": 0
+  },
+  "vehicle-spawn-097": {
+   "d": "Sur le côté gauche de la maison : force le garage (pas d'alarme).",
+   "en": 0
+  },
+  "vehicle-spawn-122": {
+   "n": "Jet-ski (caravane)",
+   "d": "Sur le côté gauche du bâtiment fermé, sur une remorque.",
+   "en": 0
+  },
+  "vehicle-spawn-119": {
+   "d": "Une Comet S2 entièrement orange avec un traceur avancé, dans le garage.",
+   "en": 0
+  },
+  "vehicle-spawn-098": {
+   "d": "Autre apparition de la Dolce Vita RSX, la Grotti Itali RSX à bandes rouge, blanche et verte.",
+   "en": 0
+  },
+  "vehicle-spawn-129": {
+   "d": "Garée derrière le portail noir.",
+   "en": 0
+  },
+  "vehicle-spawn-136": {
+   "n": "Rumpo (épave)",
+   "d": "Un Rumpo en mauvais état, avec des pièces manquantes. On ne peut y monter que s'il a une porte passager et qu'il lui manque la porte conducteur.",
+   "en": 0
+  },
+  "vehicle-spawn-134": {
+   "n": "Bus de location (église)",
+   "d": "Un bus de location est toujours là, près de l'église.",
+   "en": 0
+  },
+  "standout-vehicle-296": {
+   "d": "Progen Emerus noire à la livrée personnalisée, dans un conteneur SCOOP. Il faut la disqueuse (chapitre 3).",
+   "en": 0
+  }
+ }
+}

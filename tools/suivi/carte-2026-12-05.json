@@ -1,0 +1,29 @@
+{
+ "info": "Suivi interne des vérifications de la carte (non publié sur le site). Une information n'est ajoutée que si au moins deux sources indépendantes concordent.",
+ "date": "2026-12-05",
+ "modifications": [
+  {
+   "reperes": ["o-fence-005", "o-fence-006", "o-fence-008", "o-fence-009", "o-fence-012", "o-fence-013"],
+   "objet": "Receleurs : conditions de déblocage, disponibilité et niveaux de prix (drogue, bijoux, billets marqués).",
+   "sources": ["https://gta.wiki/w/Fences (liste des receleurs de GTA VI)", "https://beebom.com/gta-6-fence-locations/ (19/11/2026)"],
+   "concordance": "Niveaux de prix identiques dans les deux sources pour Brian, Donnie, Dunk, Tyrone et Yasmani. Mission de déblocage de Donnie contradictoire entre les guides (Gone Fishing / Clean Up After Donnie) : seul « chapitre 1 » est publié. Mission de déblocage de Randy contradictoire (Car Service / Clonin' Keys) : seul « chapitre 3 » est publié."
+  },
+  {
+   "reperes": ["o-waink-curiosity-035", "o-random-event-093", "o-random-event-038"],
+   "objet": "Secrets ajoutés au dossier Secrets (carcasse d'Abismo Key, fantômes du phare, chien en jet-ski).",
+   "sources": ["https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI", "Open GTA 6 Map (CC BY 4.0), relevé des joueurs avec position"],
+   "concordance": "Seule la partie commune aux deux sources est publiée. Pour le phare, la quête du couteau maudit et le vaisseau fantôme (une seule source) ne sont pas repris dans le dossier."
+  },
+  {
+   "reperes": ["73 repères véhicules Open GTA 6 Map marqués « en »"],
+   "objet": "Traduction en français des descriptions restées en anglais (aucune information ajoutée).",
+   "sources": ["Open GTA 6 Map (texte d'origine)"]
+  }
+ ],
+ "ecartes": [
+  {"objet": "Montres de luxe : 34 au total, emplacements différents pour Jason et Lucia, déblocage après Gone Fishing", "raison": "Total de 34 cité par GTA Wiki et des guides, mais emplacements non recoupables (GTABase, Dexerto, PowerPyx inaccessibles depuis l'environnement). Déblocage après Gone Fishing : GTA Wiki seul.", "sources": ["https://gta.wiki/w/Luxury_Watches"]},
+  {"objet": "Montres : codes de triche débloqués à 10 et 20 montres", "raison": "Une seule source.", "sources": []},
+  {"objet": "Receleurs « Pete », « Killtelligence Provisions » et prêteurs sur gages", "raison": "Absents de la liste des receleurs de GTA Wiki et de Beebom : rôle non confirmé, repères laissés tels quels.", "sources": []},
+  {"objet": "Voyante (4e mur) près de Tallaloco", "raison": "Le repère « Fortune Teller » de la carte est à Key Lento : lieu différent, pas de rapprochement.", "sources": ["https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"]}
+ ]
+}
