@@ -72,7 +72,38 @@
       {
        "t": "Marbelle Hotel",
        "code": "955214",
-       "d": "Code donné par plusieurs guides."
+       "d": "Coffre du bureau du rez-de-chaussée, avec la montre Crowex Ambassador « Breakfast ». Code donné par plusieurs guides.",
+       "carte": "o-safe-102"
+      },
+      {
+       "t": "Saber Shipping Facility (Vice City)",
+       "code": "1122",
+       "d": "Coffre du bureau, à côté de la montre de luxe. Le code 1965 affiché sur une carte murale du bâtiment est celui de Casa Guardia.",
+       "carte": "o-safe-026"
+      },
+      {
+       "t": "Casa Guardia (Vice City)",
+       "code": "1965",
+       "d": "Le code est affiché sur une carte murale à Saber Shipping Facility. Le coffre peut aussi s'ouvrir à l'explosif.",
+       "carte": "o-safe-027"
+      },
+      {
+       "t": "Leonida Carrier Warehouse (Balsero)",
+       "code": "9256",
+       "d": "Le code est aussi affiché sur un ordinateur portable du bâtiment principal.",
+       "carte": "o-safe-023"
+      },
+      {
+       "t": "Planque de Watson Bay (La Polilla Negra)",
+       "code": "1819",
+       "d": "Le code est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance.",
+       "carte": "o-safe-034"
+      },
+      {
+       "t": "Palmer Fishing Warehouse (Bobcat Key)",
+       "code": "1886",
+       "d": "Le code est aussi affiché sur un écran d'ordinateur dans l'entrepôt.",
+       "carte": "o-safe-035"
       }
      ],
      "intro": "Ces codes sont donnés par plusieurs guides, qui se recopient peut-être : ce n'est pas une confirmation. Aucun n'a été vérifié en jeu par GTA 6 Facile."
@@ -106,12 +137,6 @@
        "t": "Repaire des bikers (Ambrosia)",
        "code": "1982",
        "carte": "o-safe-011"
-      },
-      {
-       "t": "Saber Shipping Facility (Vice City)",
-       "code": "1122 / 1965",
-       "d": "Les guides ne donnent pas le même code ; aucun des deux n'a été vérifié en jeu.",
-       "carte": "o-safe-026"
       },
       {
        "t": "Coffre de Stormy",

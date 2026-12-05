@@ -135,6 +135,29 @@
     "Guides via recherche web : allthings.how, PowerPyx, gaming.net, u7buy, theclick.gg (zones et profondeur ~5 m)"
    ],
    "concordance": "Bobcat Key Carcass : nord-ouest de Watson Bay, sud de la piste de Bobcat Key. Capri Sound Carcass : à l'est du sud de Belpoint, sud-ouest de Capri. Zones cohérentes avec les positions relevées."
+  },
+  {
+   "reperes": [
+    "safe-023",
+    "safe-026",
+    "safe-027",
+    "safe-034",
+    "safe-035",
+    "safe-102 (nouveau)",
+    "luxury-watch-021",
+    "dossier codes-coffres"
+   ],
+   "objet": "Codes fixes des coffres de 5 opérations illégales ajoutés (9256, 1122, 1965, 1819, 1886) ; coffre du Marbelle Hotel ajouté (955214). Saber Shipping Facility : 1122 confirmé, 1965 est le code de Casa Guardia affiché sur place.",
+   "sources": [
+    "beebom.com (pages code de coffre de chaque lieu)",
+    "mobalytics.gg, insider-gaming.com, xboxplay.games (Saber Shipping Facility)",
+    "games.gg, magicgameworld, itemlevel, xboxplay.games (Casa Guardia)",
+    "dexerto (tableau des codes), noobfeed, gamingdeputy (Leonida Carrier, Watson Bay)",
+    "games.gg, ofzenandcomputing, magicgameworld (Palmer Fishing)",
+    "videogameschronicle, gtaboom, playnews (Marbelle Hotel)",
+    "Open GTA 6 Map (positions)"
+   ],
+   "concordance": "Chaque code est donné à l'identique par au moins trois guides. Emplacement exact du coffre de Watson Bay contradictoire (cuisine / étage) : non précisé."
   }
  ],
  "ecartes": [
@@ -189,6 +212,14 @@
   {
    "objet": "8 découvertes sous-marines restantes (dont Freighter Wreck, Wrecked Submarine, Burg Facility 2 cités par des guides)",
    "raison": "Aucune position relevée dans Open GTA 6 Map ; les guides n'indiquent qu'une zone. Pas de coordonnées inventées."
+  },
+  {
+   "objet": "Codes de coffres de magasins, prêteurs sur gages et bijouteries relevés par Open GTA 6 Map (3476, 5107, 1237, 9665…), coffre « Marina Warehouse » (0135)",
+   "raison": "Coffres de braquage dont le code change à chaque partie selon les guides, ou code contredit (Kowalski : 1282 chez un guide) ou introuvable ailleurs."
+  },
+  {
+   "objet": "174 autres coffres-forts d'Open GTA 6 Map (dont « No code needed » par quartier)",
+   "raison": "Ni capture en jeu ni seconde source : positions non recoupables."
   }
  ]
 }

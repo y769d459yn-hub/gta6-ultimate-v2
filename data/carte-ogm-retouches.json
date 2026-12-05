@@ -907,7 +907,7 @@
   },
   "luxury-watch-021": {
    "n": "Crowex Octane 'Elite'",
-   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre signalé par un joueur : 1886 (non vérifié)."
+   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre donné par plusieurs guides : 1886."
   },
   "luxury-watch-023": {
    "n": "Montre de luxe · repaire de La Polilla Negra",
@@ -960,6 +960,25 @@
   "underwater-016": {
    "n": "Carcasse de Capri Sound",
    "d": "À l'est du sud de Belpoint, au sud-ouest de Capri, juste sous la surface (environ 5 m). Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Capri Sound Carcass."
+  },
+  "safe-023": {
+   "d": "Code donné par plusieurs guides : 9256. Il est aussi affiché sur un ordinateur portable du bâtiment principal."
+  },
+  "safe-026": {
+   "d": "Code donné par plusieurs guides : 1122. Coffre du bureau, à côté de la montre de luxe. Ne pas confondre avec le code de Casa Guardia (1965), affiché sur une carte murale de ce bâtiment."
+  },
+  "safe-027": {
+   "d": "Code donné par plusieurs guides : 1965. Il est affiché sur une carte murale à Saber Shipping Facility. Le coffre peut aussi s'ouvrir à l'explosif."
+  },
+  "safe-034": {
+   "d": "Code donné par plusieurs guides : 1819. Il est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance."
+  },
+  "safe-035": {
+   "d": "Code donné par plusieurs guides : 1886. Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt."
+  },
+  "safe-102": {
+   "n": "Coffre-fort · Marbelle Hotel",
+   "d": "Hôtel hanté de Vice City : coffre du bureau du rez-de-chaussée, sous l'escalier à l'entrée. Code donné par plusieurs guides : 955214. Il contient la montre Crowex Ambassador « Breakfast » et un peu d'argent."
   }
  }
 }
