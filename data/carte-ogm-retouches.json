@@ -952,6 +952,14 @@
   "luxury-watch-008": {
    "n": "Crowex Ambassador « Breakfast » · Marbelle Hotel",
    "d": "Marbelle Hotel (hôtel hanté de Vice City) : dans le coffre-fort du bureau du rez-de-chaussée, avec un peu d'argent. Code donné par plusieurs guides : 955214 (il apparaît aussi dans l'hôtel pendant l'événement)."
+  },
+  "underwater-007": {
+   "n": "Carcasse de Bobcat Key",
+   "d": "Au nord-ouest de Watson Bay, au sud de la piste d'atterrissage de Bobcat Key, juste sous la surface (environ 5 m). Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Bobcat Key Carcass."
+  },
+  "underwater-016": {
+   "n": "Carcasse de Capri Sound",
+   "d": "À l'est du sud de Belpoint, au sud-ouest de Capri, juste sous la surface (environ 5 m). Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Capri Sound Carcass."
   }
  }
 }
