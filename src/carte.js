@@ -167,7 +167,8 @@
   }
   const nbOpts = () => ['verif', 'cacheT', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]).length + (state.glitch ? 1 : 0) + (!opt.approx ? 1 : 0) + (opt.nonconf ? 1 : 0) + (opt.sect ? 1 : 0) + (state.commu ? 1 : 0);
   const filtresActifs = () => !state.vide || nbOpts() > 0;
-  const nPop = (p) => atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length;
+  // un raccourci peut afficher aussi les emplacements non vérifiés (signalés comme tels sur chaque fiche)
+  const nPop = (p) => { const av = opt.nonconf; if (p.nonverif) opt.nonconf = true; try { return atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length; } finally { opt.nonconf = av; } };
   // nombres affichés sur les boutons : repères de la catégorie (options comprises)
   function comptes() {
     lireFavs();
@@ -201,6 +202,7 @@
   }
   function appliquerPop(p, init) {
     state.pop = p.id;
+    if (p.nonverif) opt.nonconf = true;
     if (init) { sel.add(p.cat); if (p.sc && p.sc.length) subs[p.cat] = new Set(p.sc.filter((x) => subNoms[p.cat + ':' + x])); state.vide = false; return; }
     choisirCats([p.cat], p.sc && p.sc.length ? { [p.cat]: p.sc } : null); state.pop = p.id; sync();
     try { const m = JSON.parse(store.get(KEY_POP) || '{}'); m[p.id] = (m[p.id] || 0) + 1; store.set(KEY_POP, JSON.stringify(m)); } catch (e) { /* */ }
@@ -474,7 +476,7 @@
     const chips = seule ? [`<button type="button" class="pn-chip" data-sub="" aria-pressed="${!(subs[seule] && subs[seule].size)}">Tous</button>`, ...c.sous.map((s) => { const n = base.filter((f) => dans(f, seule) && scDe(f, seule).includes(s.id)).length; return n ? `<button type="button" class="pn-chip" data-sub="${s.id}" aria-pressed="${!!(subs[seule] && subs[seule].has(s.id))}">${escH(s.nom)} <small>${n}</small></button>` : ''; })]
       : [...sel].map((k) => `<button type="button" class="pn-chip" data-only="${k}" style="--c:${cats[k].color}">${ic(cats[k].icon)}${escH(cats[k].court || cats[k].nom)}</button>`);
     const t = panel.dataset.taille, c0 = $('.pn-c', panel), y = garderTaille && c0 ? c0.scrollTop : 0;
-    showPanel(`${head(pop ? pop.icon : c.icon, c.color, pop ? 'Recherche populaire' : seule ? 'Catégorie' : 'Résultats', pop ? pop.nom : seule && !(subs[seule] && subs[seule].size) ? c.nom : resume() || 'Tous les repères', `<span class="pn-count"><b>${list.length}</b><small>${nf ? `${nf} trouvé${nf > 1 ? 's' : ''}` : `résultat${list.length > 1 ? 's' : ''}`}</small></span>`)}
+    showPanel(`${head(pop ? pop.icon : c.icon, c.color, pop ? 'Raccourci' : seule ? 'Catégorie' : 'Résultats', pop ? pop.nom : seule && !(subs[seule] && subs[seule].size) ? c.nom : resume() || 'Tous les repères', `<span class="pn-count"><b>${list.length}</b><small>${nf ? `${nf} trouvé${nf > 1 ? 's' : ''}` : `résultat${list.length > 1 ? 's' : ''}`}</small></span>`)}
       <div class="pn-chips" role="group" aria-label="Sous-catégories" style="--c:${c.color}">${chips.join('')}</div>
       ${outilsListe(list.length)}
       <div class="pn-ra pn-more"><button type="button" class="pn-lnk" data-open-f>${ic('filter')}Tous les filtres</button><button type="button" class="pn-lnk" data-fit>${ic('locate')}Voir sur la carte</button>${pop && pop.page ? `<a class="pn-lnk" href="${ROOT}${pop.page}">${ic('guide')}Le guide</a>` : ''}</div>
@@ -835,7 +837,7 @@
         const a = `role="option" data-i="${i}" aria-selected="${i === 0}"`;
         if (r.info) return `<div class="sg-info" role="option" data-i="${i}" aria-selected="${i === 0}">${ic('info')}<span><b>${escH(r.info)}</b><small>Les données sont ajoutées dès qu’une source fiable les publie. Voir toute la catégorie « ${escH(r.cat.nom)} ».</small></span></div>`;
         if (r.action === 'progression') return `<button type="button" ${a} style="--c:#39ff88" class="sg-cat">${ic('progress')}<span><b>Ma progression</b><small>Objets trouvés et restants, collection par collection</small></span></button>`;
-        if (r.pop) { const c = cats[r.pop.cat]; return `<button type="button" ${a} style="--c:${c.color}" class="sg-cat">${ic(r.pop.icon)}<span><b>${escH(r.pop.nom)}</b><small>Recherche populaire · ${nPop(r.pop)} emplacements</small></span></button>`; }
+        if (r.pop) { const c = cats[r.pop.cat]; return `<button type="button" ${a} style="--c:${c.color}" class="sg-cat">${ic(r.pop.icon)}<span><b>${escH(r.pop.nom)}</b><small>Raccourci · ${nPop(r.pop)} emplacements</small></span></button>`; }
         if (r.cat) return `<button type="button" ${a} style="--c:${r.cat.color}" class="sg-cat">${ic(r.cat.icon)}<span><b>${escH(r.sub ? r.sub.nom : r.cat.nom)}</b><small>${r.sub ? 'Sous-catégorie · ' + escH(r.cat.nom) : 'Catégorie'} · ${nCat(r.cat.id, r.sub && r.sub.id)} emplacements</small></span></button>`;
         if (r.f) return `<button type="button" ${a} style="--c:${(cats[r.f.cat] || {}).color || '#ff2bd6'}"><i></i><span><b>${escH(r.f.nom)}</b><small>${r.f.label ? 'Région' : escH(sousNom(r.f))}${secteur(r.f) ? ' · ' + escH(secteur(r.f)) : ''}</small></span></button>`;
         return `<button type="button" ${a} style="--c:#c7c2e0"><i></i><span><b>${escH(r.p.n)}</b><small>Communauté${r.p.z ? ' · ' + escH(r.p.z) : ''}</small></span></button>`;
@@ -896,7 +898,7 @@
     });
     // recherches populaires repliables (choix gardé sur cet appareil)
     const pt = $('[data-pop-tog]'), pb = $('[data-pop-box]');
-    const replier = (on) => { pb.classList.toggle('is-replie', on); pt.setAttribute('aria-expanded', !on); pt.setAttribute('aria-label', on ? 'Afficher les recherches populaires' : 'Masquer les recherches populaires'); store.set(KEY_POPR, on ? '1' : ''); setTimeout(() => { atlas.setPad(padding()); majCtrl(); }, 260); };
+    const replier = (on) => { pb.classList.toggle('is-replie', on); pt.setAttribute('aria-expanded', !on); pt.setAttribute('aria-label', on ? 'Afficher les raccourcis' : 'Masquer les raccourcis'); store.set(KEY_POPR, on ? '1' : ''); setTimeout(() => { atlas.setPad(padding()); majCtrl(); }, 260); };
     replier(store.get(KEY_POPR) === '1');
     pt.addEventListener('click', () => replier(!pb.classList.contains('is-replie')));
     $('[data-solo-off]').addEventListener('click', () => { unsolo(); tout(); closePanel(); });
