@@ -884,6 +884,42 @@
   "underwater-025": {
    "n": "Avion de ligne englouti",
    "d": "À l'est-sud-est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Passenger Jet."
+  },
+  "luxury-watch-031": {
+   "n": "B&G Ark Royal Ashore (céramique noire)",
+   "d": "Aéroport VCIA, au bureau des objets trouvés : entre dans l'aéroport mais reste devant, sans passer la sécurité. Si tu passes la sécurité, attends-toi à un avis de recherche."
+  },
+  "luxury-watch-039": {
+   "n": "Crowex Submerge · Domestobot",
+   "d": "À Balsero, dans un box de stockage : fais un doigt d'honneur au Domestobot, il ouvre un compartiment secret avec la montre et de l'argent (environ 1 800 $ selon un guide)."
+  },
+  "luxury-watch-030": {
+   "n": "Montre de luxe · le chien de la plage",
+   "d": "Le matin, un chien qui aboie sur la plage t'emmène jusqu'à la montre. Suis-le."
+  },
+  "luxury-watch-043": {
+   "n": "B&G Ark Royal Ashore Chrono · chien de la plage",
+   "d": "Suis le chien qui aboie sur la plage : il te mène dans des buissons où se trouvent un portefeuille et la montre. Événement du matin."
+  },
+  "luxury-watch-036": {
+   "n": "B&G Ark Royal Ashore · yacht échoué",
+   "d": "Dans le coffre-fort au sol du yacht échoué, au sud de Belpoint. Code donné par un guide : 731997 (non vérifié)."
+  },
+  "luxury-watch-021": {
+   "n": "Crowex Octane 'Elite'",
+   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre signalé par un joueur : 1886 (non vérifié)."
+  },
+  "luxury-watch-023": {
+   "n": "Montre de luxe · repaire de La Polilla Negra",
+   "d": "Dans le repaire du gang La Polilla Negra, sur un bureau de la maison. Les guides ne donnent pas tous le même modèle."
+  },
+  "luxury-watch-009": {
+   "n": "Novak Laurent Argonaut",
+   "d": "À Capri : sur le lit de la chambre principale d'une maison de Clovis Way."
+  },
+  "luxury-watch-006": {
+   "n": "Crowex Octane 'Orca'",
+   "d": "Kingpin Bowling, à Port Gellhorn : dans le bureau du fond (une des arrière-salles)."
   }
  }
 }

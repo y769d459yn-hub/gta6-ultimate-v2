@@ -87,6 +87,24 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/ (33 au total, 100 %, noms des trésors par épave)"
    ],
    "concordance": "Zone décrite par les guides cohérente avec la position relevée. Les noms des 41 trésors de Kenton sont identiques sur games.gg."
+  },
+  {
+   "reperes": [
+    "luxury-watch-031",
+    "luxury-watch-039",
+    "luxury-watch-030",
+    "luxury-watch-043",
+    "luxury-watch-036",
+    "luxury-watch-021",
+    "luxury-watch-023",
+    "luxury-watch-009"
+   ],
+   "objet": "8 montres de luxe ajoutées (16 au total sur 34).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides via recherche web : GTABase, bo3.gg, tracker.gg, beebom, gamer.org, playstationtrophies.org, theclick.gg, manofmany (lieux et modèles)"
+   ],
+   "concordance": "Lieu décrit identique (aéroport, Domestobot à Balsero, chien de la plage, yacht échoué de Belpoint, Palmer Fishing Warehouse, repaire de La Polilla Negra, Clovis Way à Capri). Codes de coffre d'une seule source marqués non vérifiés. Récompense 10/20 montres : PowerPyx (codes de triche) + autre guide, déjà dans codes.json."
   }
  ],
  "ecartes": [
@@ -129,6 +147,10 @@
   {
    "objet": "Carcasses de Capri Sound et de Bobcat Key",
    "raison": "Zone non confirmée par une seconde source."
+  },
+  {
+   "objet": "27 autres montres d'Open GTA 6 Map",
+   "raison": "Lieu non recoupé, ou contradictoire avec les guides (Crowex Ambassador du meuble TV, Octane Pluto, Ashore Chrono, maison du joueur VR), ou doublon probable (luxury-watch-015 à côté du yacht échoué)."
   }
  ]
 }
