@@ -1281,7 +1281,7 @@ function palms() {
   const glBande = GL_RECO.length ? `<a class="gl-bande" href="${R}glitchs/">${icon('bolt')}<span><b>Meilleurs glitchs GTA 6</b><small>${esc(GL_RECO.slice(0, 2).map((g) => g.court || g.titre).join(' · '))}</small></span>${icon('arrow-right')}</a>` : '';
   const body = `<section class="wrap section" data-list>
   ${ongletsAstuces(R, 'tous')}
-  <h1 class="h1">De quoi as-tu besoin ?</h1>
+  <h1 class="h1">Astuces GTA 6</h1>
   ${glBande}
   <span id="astuces-liste"></span>
   ${fieldFilter('Trouver une astuce')}
@@ -2119,6 +2119,23 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   const aRevoir = actifs.filter((g) => gStatut(g).avant);
   const sec = (id, titre, ic, list, grand) => (list.length ? `<section class="gl-sec" data-gl-sec aria-labelledby="gl-${id}"><h2 class="gl-h" id="gl-${id}">${icon(ic)}${titre}</h2><div class="gl-grid${grand ? ' gl-grid--une' : ''}">${list.map((g) => gCarte(g, R, grand)).join('')}</div></section>` : '');
   const cats = Object.entries(GCATS).filter(([id]) => actifs.some((g) => g.cat === id));
+  // Guide et FAQ (chiffres calculés depuis les données, rien d'écrit en dur)
+  const nDoc = actifs.filter((g) => gStatut(g).id === 'documente').length;
+  const nCorr = corriges.length;
+  const glFaq = [
+    ['Les glitchs de GTA 6 fonctionnent-ils encore après les mises à jour ?', `Pas toujours : une mise à jour peut corriger un glitch sans le signaler, et Rockstar ne publie pas toujours de notes de patch détaillées. C’est pourquoi chaque glitch affiche un statut et la date de vérification de ses sources. Aujourd’hui, ${actifs.length} glitch${actifs.length > 1 ? 's sont recensés' : ' est recensé'}${nCorr ? `, et ${nCorr} glitch${nCorr > 1 ? 's corrigés sont regroupés' : ' corrigé est regroupé'} en bas de page` : ''}.`],
+    ['Risque-t-on un bannissement en utilisant un glitch dans GTA 6 ?', 'GTA 6 se joue pour l’instant uniquement en solo, en mode Histoire. À notre connaissance, Rockstar n’a annoncé aucune sanction liée aux glitchs du mode Histoire. Un glitch peut en revanche bloquer une mission ou abîmer une sauvegarde : sauvegarde ta partie sur un emplacement séparé avant d’essayer.'],
+    ...(moment ? [['Quel est le meilleur glitch de GTA 6 en ce moment ?', `Notre glitch du moment est « ${moment.court || moment.titre} », avec le statut « ${GSTATUTS[gStatut(moment).id].n} ». Le classement tient compte de la fiabilité des sources, de l’utilité et de la date de vérification ; il change après chaque mise à jour.`]] : []),
+    ['Comment savoir si un glitch est fiable ?', `Regarde son statut. « Fonctionnel » signifie reproduit de façon documentée sur une version identifiée du jeu ; « Bien documenté » signifie que plusieurs sources indépendantes concordent${nDoc ? ` (c’est le cas de ${nDoc} glitch${nDoc > 1 ? 's' : ''} aujourd’hui)` : ''}. « Non confirmé » ou « À revérifier » invitent à la prudence.`],
+    ['Les glitchs marchent-ils sur PS5 et Xbox Series ?', 'GTA 6 n’est disponible que sur PS5 et Xbox Series X|S. Chaque fiche indique les plateformes concernées quand les sources le précisent, car un glitch peut fonctionner sur une console et pas sur l’autre.']
+  ];
+  const glGuide = `<section class="gl-guide" aria-labelledby="gl-guide-t">
+    <h2 class="gl-h" id="gl-guide-t">${icon('book')}Bien utiliser les glitchs de GTA 6</h2>
+    <p>Un glitch est un bug du jeu exploité volontairement : dupliquer un butin, gagner de l’argent plus vite ou garder un véhicule rare. Dans GTA 6, sorti le 19 novembre 2026 sans mode en ligne, ils se font tous en mode Histoire.</p>
+    <p>Avant d’essayer, <a href="${R}astuces/sauvegarder/">sauvegarde ta partie</a> sur un emplacement séparé, suis les étapes dans l’ordre et vérifie le statut du glitch : il est mis à jour après chaque patch. Pour gagner de l’argent sans bug, consulte aussi <a href="${R}dossiers/argent-rapide/">notre guide de l’argent rapide</a>.</p>
+    <h2 class="gl-h">${icon('question')}Questions fréquentes</h2>
+    <div class="gl-faq">${glFaq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div>
+  </section>`;
   const body = `<section class="wrap section gl-page" data-gl>
   ${ongletsAstuces(R, 'glitchs')}
   <header class="gl-head">
@@ -2137,11 +2154,12 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   ${sec('nouveaux', 'Nouveaux glitchs', 'sparkle', nouveaux)}
   ${sec('tous', 'Tous les glitchs', 'list', autres)}
   ${corriges.length ? `<details class="gl-corr"><summary>${icon('x')}Glitchs corrigés (${corriges.length})</summary><div class="gl-grid">${corriges.map((g) => gCarte(g, R)).join('')}</div></details>` : ''}
+  ${glGuide}
   <details class="gl-statuts"><summary>${icon('shield')}Comment nous évaluons un glitch</summary><ul>${Object.values(GSTATUTS).map((S) => `<li><span class="gl-st" style="--s:${S.c}">${icon(S.ic)}${esc(S.n)}</span><span>${esc(S.t)}</span></li>`).join('')}</ul>
     <p>Un glitch n'est publié que si au moins une source a été lue par notre équipe. Une vidéo populaire ou des commentaires enthousiastes ne suffisent jamais à le déclarer fonctionnel. Les votes des joueurs sont un indicateur : ils ne changent pas le statut sans nouvelle vérification.</p></details>
 </section>`;
   emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
-    schema: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: glFaq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }, { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
 }
 // ---------- FICHE GLITCH ----------
 for (const g of GLITCHS) {

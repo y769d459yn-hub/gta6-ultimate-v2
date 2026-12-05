@@ -977,3 +977,17 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
   .gl-card--une .gl-t { font-size: 1.55rem; }
   .gl-grid > .gl-card:only-child:not(.gl-card--une) { grid-column: 1 / -1; grid-template-columns: 300px minmax(0, 1fr); gap: 18px; padding: 12px; }
 }
+
+/* Glitchs : guide et questions fréquentes */
+.gl-guide { margin-top: 26px; padding: 18px; border-radius: 18px; background: #110f1b; border: 1px solid rgba(255, 255, 255, .09); }
+.gl-guide > p { margin: 0 0 12px; color: #ddd8ef; line-height: 1.65; }
+.gl-guide a { color: #19d3e3; text-decoration: underline; text-underline-offset: 3px; }
+.gl-guide .gl-h + p { margin-top: 4px; }
+.gl-guide .gl-h:not(:first-child) { margin-top: 20px; }
+.gl-faq { display: grid; gap: 8px; }
+.gl-faq details { border-radius: 12px; background: rgba(255, 255, 255, .03); border: 1px solid rgba(255, 255, 255, .08); }
+.gl-faq summary { cursor: pointer; padding: 12px 14px; font-weight: 700; color: #fff; line-height: 1.35; list-style: none; }
+.gl-faq summary::-webkit-details-marker { display: none; }
+.gl-faq summary::after { content: '+'; float: right; margin-left: 10px; color: #19d3e3; font-weight: 800; }
+.gl-faq details[open] summary::after { content: '–'; }
+.gl-faq p { margin: 0; padding: 0 14px 14px; color: #c9c3df; line-height: 1.6; }
