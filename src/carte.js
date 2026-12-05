@@ -756,12 +756,16 @@
     return SYN[t] || [t];
   }
   // un mot de la requête correspond-il à un mot du texte ? (exact, début de mot, synonyme, ou une faute de frappe sur les mots longs)
+  // distances déjà calculées (les mêmes mots reviennent dans des milliers de fiches)
+  const LEVC = new Map();
+  const levC = (a, b) => { const k = a + '|' + b; let r = LEVC.get(k); if (r === undefined) { if (LEVC.size > 60000) LEVC.clear(); r = lev(a, b); LEVC.set(k, r); } return r; };
   function motOk(t, mots) {
     let best = 0;
     for (const v of synonymes(t)) for (const w of mots) {
       if (w === v) return 3;
       if (v.length >= 2 && w.startsWith(v)) best = Math.max(best, 2);
-      else if (v.length >= 5 && w.length >= 4 && Math.abs(w.length - v.length) <= 2 && lev(v, w) <= (v.length >= 8 ? 2 : 1)) best = Math.max(best, 1);
+      // faute de frappe : seulement sur le mot tapé (les synonymes sont des mots exacts)
+      else if (v === t && best < 1 && v.length >= 5 && w.length >= 4 && Math.abs(w.length - v.length) <= 2 && levC(v, w) <= (v.length >= 8 ? 2 : 1)) best = 1;
     }
     return best;
   }
