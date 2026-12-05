@@ -105,6 +105,24 @@
     "Guides via recherche web : GTABase, bo3.gg, tracker.gg, beebom, gamer.org, playstationtrophies.org, theclick.gg, manofmany (lieux et modèles)"
    ],
    "concordance": "Lieu décrit identique (aéroport, Domestobot à Balsero, chien de la plage, yacht échoué de Belpoint, Palmer Fishing Warehouse, repaire de La Polilla Negra, Clovis Way à Capri). Codes de coffre d'une seule source marqués non vérifiés. Récompense 10/20 montres : PowerPyx (codes de triche) + autre guide, déjà dans codes.json."
+  },
+  {
+   "reperes": [
+    "luxury-watch-029",
+    "luxury-watch-032",
+    "luxury-watch-040",
+    "luxury-watch-041",
+    "luxury-watch-019",
+    "luxury-watch-010",
+    "luxury-watch-038",
+    "luxury-watch-008 (retouche)"
+   ],
+   "objet": "7 montres de luxe ajoutées (23 au total sur 34) ; montre du Marbelle Hotel précisée (modèle et code 955214).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides via recherche web : manofmany, gamesfuze (Casa Guardia) ; xboxplay.games, nerdschalk (Kamar Devon) ; itemlevel.net, game8 (Southside Trap House) ; insider-gaming, beebom, mobalytics, xboxplay.games (Saber Shipping, code 1122) ; mobalytics, gtaboom, beebom (Leonida Carrier Warehouse) ; finalboss.io, manofmany, beebom (Kaleidoscope) ; games.gg, PowerPyx (Alcázar, Key Lento) ; videogameschronicle, beebom, gtaboom, playnews (Marbelle Hotel)"
+   ],
+   "concordance": "Lieu décrit identique à la position relevée. Modèle de la Leonida Carrier Warehouse contradictoire (Ark Royal Ashore / Octane Midas) : non précisé."
   }
  ],
  "ecartes": [
@@ -151,6 +169,10 @@
   {
    "objet": "27 autres montres d'Open GTA 6 Map",
    "raison": "Lieu non recoupé, ou contradictoire avec les guides (Crowex Ambassador du meuble TV, Octane Pluto, Ashore Chrono, maison du joueur VR), ou doublon probable (luxury-watch-015 à côté du yacht échoué)."
+  },
+  {
+   "objet": "Montres restantes : Capri (014, 016, 027, 035, 044), joueur VR (011, 028), Little Cuba (018, 020), conteneur SCOOP (042), toits de Vice Beach (017, 034), garage du Brimstone Golfer (024), Kitty Litter Lab (025), 012, 013, 022, 033, doublon 015",
+   "raison": "Une seule source, ou guides contradictoires sur le modèle ou la maison (Capri, Key Lento), ou comté différent selon PowerPyx (Ratface)."
   }
  ]
 }
