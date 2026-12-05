@@ -60,7 +60,8 @@
       {
        "t": "Avant-poste de Pelican Valley",
        "code": "0072",
-       "d": "Coffre de l'avant-poste. Le code 0212 ouvre une porte près du ponton, pas un coffre. Aussi indiqué sur Open GTA 6 Map (carte de joueurs)."
+       "d": "Coffre de l'avant-poste. Le code 0212 ouvre une porte près du ponton, pas un coffre. Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
+       "carte": "o-safe-070"
       },
       {
        "t": "Delights (Port Gellhorn)",
@@ -155,7 +156,8 @@
       },
       {
        "t": "Hangar de Pilot Pete (aérodrome de Sundown)",
-       "code": "3718"
+       "code": "3718",
+       "carte": "o-safe-307"
       },
       {
        "t": "Fleeca Bank de Key Lento",
@@ -893,7 +895,8 @@
       },
       {
        "t": "Touche-à-tout (Bronze, 20 G)",
-       "d": "Nom anglais : Master of None (nom français non officiel). Essaie chaque type d’activité au moins une fois."
+       "d": "Nom anglais : Master of None (nom français non officiel). Essaie chaque type d’activité au moins une fois.",
+       "lien": "carte/?cat=activites"
       },
       {
        "t": "Le tireur d’élite (Argent, 40 G)",
@@ -902,11 +905,13 @@
       },
       {
        "t": "Que du fun (Bronze, 15 G)",
-       "d": "Nom anglais : Top Fun (nom français non officiel). Gagne une course de drones Top Fun à chaque emplacement."
+       "d": "Nom anglais : Top Fun (nom français non officiel). Gagne une course de drones Top Fun à chaque emplacement.",
+       "lien": "carte/?cat=activites&sc=courses"
       },
       {
        "t": "Du cash, pas des likes (Bronze, 20 G)",
-       "d": "Nom anglais : Earn Cash, Not Kudos (nom français non officiel). Gagne 20 courses différentes."
+       "d": "Nom anglais : Earn Cash, Not Kudos (nom français non officiel). Gagne 20 courses différentes.",
+       "lien": "carte/?cat=activites&sc=courses"
       },
       {
        "t": "Ça mord ! (Bronze, 10 G)",
@@ -944,7 +949,8 @@
       },
       {
        "t": "Espèce de WAiNKer ! (Argent, 30 G)",
-       "d": "Nom anglais : You WAiNKer! (nom français non officiel). Utilise WAiNK à 100 endroits."
+       "d": "Nom anglais : You WAiNKer! (nom français non officiel). Utilise WAiNK à 100 endroits.",
+       "lien": "carte/?cat=collection&sc=waink"
       },
       {
        "t": "Belle caisse (Bronze, 20 G)",
@@ -958,7 +964,8 @@
       },
       {
        "t": "Fais-toi plaisir (Bronze, 15 G)",
-       "d": "Nom anglais : Treat Yo Self (nom français non officiel). Dépense 100 000 $ dans l’ensemble des magasins."
+       "d": "Nom anglais : Treat Yo Self (nom français non officiel). Dépense 100 000 $ dans l’ensemble des magasins.",
+       "lien": "carte/?cat=commerces"
       },
       {
        "t": "Petites boîtes (Bronze, 15 G)",
@@ -1024,7 +1031,8 @@
      "items": [
       {
        "t": "Arrête-moi si tu peux (Bronze, 10 G)",
-       "d": "Nom anglais : Catch Me If You Can (nom français non officiel). « Make an unscheduled departure at VCIA » : un départ imprévu à l’aéroport VCIA."
+       "d": "Nom anglais : Catch Me If You Can (nom français non officiel). « Make an unscheduled departure at VCIA » : un départ imprévu à l’aéroport VCIA.",
+       "lien": "carte/?cat=services&sc=aeroports"
       },
       {
        "t": "Char d’assaut (Bronze, 10 G)",

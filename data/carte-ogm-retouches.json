@@ -332,6 +332,490 @@
   "standout-vehicle-296": {
    "d": "Progen Emerus noire à la livrée personnalisée, dans un conteneur SCOOP. Il faut la disqueuse (chapitre 3).",
    "en": 0
+  },
+  "treasure-010": {
+   "n": "Coupe de l'amant",
+   "d": "Coupe en or massif ornée de rubis. Un des trésors de Kenton, dans l'épave Belpoint Strait : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Lover's Grail."
+  },
+  "treasure-011": {
+   "n": "Bracelet antique",
+   "d": "Bracelet en or massif. Un des trésors de Kenton, dans l'épave Belpoint Strait : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ancient Bracelet."
+  },
+  "treasure-012": {
+   "n": "Assiette au pélican",
+   "d": "Assiette en or massif en forme de pélican. Un des trésors de Kenton, dans l'épave Belpoint Strait : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Avian Plate."
+  },
+  "treasure-013": {
+   "n": "Lingot antique",
+   "d": "Lingot d'or massif grossièrement façonné. Un des trésors de Kenton, dans l'épave Belpoint Strait : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ancient Ingot."
+  },
+  "treasure-014": {
+   "n": "Poisson doré",
+   "d": "Bloc d'or massif sculpté. Un des trésors de Kenton, dans l'épave Belpoint Strait : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Fish."
+  },
+  "treasure-015": {
+   "n": "Pirate en céramique",
+   "d": "Figurine en céramique d'un pirate squelette. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ceramic Pirate."
+  },
+  "treasure-016": {
+   "n": "Astrolabe",
+   "d": "Instrument d'astronomie en or massif. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Astrolabe."
+  },
+  "treasure-017": {
+   "n": "Sifflet du capitaine",
+   "d": "Sifflet en laiton massif. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Captain's Whistle."
+  },
+  "treasure-018": {
+   "n": "Sablier de marine",
+   "d": "Sablier en laiton massif. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Naval Hourglass."
+  },
+  "treasure-019": {
+   "n": "Cadran solaire en ivoire",
+   "d": "Cadran solaire de poche en ivoire. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ivory Sundial."
+  },
+  "treasure-020": {
+   "n": "Boucle de pirate",
+   "d": "Boucle de ceinture en argent massif représentant deux pirates. Un des trésors de Kenton, dans l'épave Bobcat Dive Site : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Pirate's Buckle."
+  },
+  "treasure-021": {
+   "n": "Plat de cérémonie",
+   "d": "Grand plat doré décoré d'un visage grimaçant. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ceremonial Plate."
+  },
+  "treasure-022": {
+   "n": "Gant doré",
+   "d": "Gant en or massif avec une bague en jade. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Glove."
+  },
+  "treasure-023": {
+   "n": "Coupe à l'œil de jade",
+   "d": "Coupe en or massif ornée de jade. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Jade-Eye Cup."
+  },
+  "treasure-024": {
+   "n": "Doublon rouillé",
+   "d": "Pièce de bronze rouillée. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Rusty Doubloon."
+  },
+  "treasure-025": {
+   "n": "Collier sacré",
+   "d": "Collier de cérémonie en or. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Sacred Necklace."
+  },
+  "treasure-026": {
+   "n": "Masque de cérémonie",
+   "d": "Masque mortuaire doré représentant une divinité. Un des trésors de Kenton, dans l'épave Urca de Cinco Torres : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ancient Ceremonial Mask."
+  },
+  "treasure-027": {
+   "n": "Couteau de cérémonie",
+   "d": "Couteau en or massif au manche en forme de guerrier. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ceremonial Knife."
+  },
+  "treasure-028": {
+   "n": "Doublon brillant",
+   "d": "Pièce d'argent brillante. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Shiny Doubloon."
+  },
+  "treasure-029": {
+   "n": "Statuette dorée",
+   "d": "Petite statue en or d'un homme barbu. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Statuette."
+  },
+  "treasure-030": {
+   "n": "Chope au lobe de jade",
+   "d": "Chope en or en forme de tête humaine. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Jade-Lobe Tankard."
+  },
+  "treasure-031": {
+   "n": "Lama doré",
+   "d": "Figurine de lama en or massif. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Llama."
+  },
+  "treasure-032": {
+   "n": "Bol de cérémonie",
+   "d": "Bol en or massif. Un des trésors de Kenton, dans l'épave Nuestra Señora Lujuriosa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ceremonial Bowl."
+  },
+  "treasure-033": {
+   "n": "Doublon usé",
+   "d": "Pièce de bronze usée. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Worn Doubloon."
+  },
+  "treasure-034": {
+   "n": "Montre à gousset ornée",
+   "d": "Montre à gousset en or massif finement gravée. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ornate Pocket Watch."
+  },
+  "treasure-035": {
+   "n": "Cloche de la Santa Sierra",
+   "d": "Cloche en laiton du navire coulé. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Santa Sierra Bell."
+  },
+  "treasure-036": {
+   "n": "Compas à pointes sèches",
+   "d": "Outil de navigation en laiton massif. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Dividing Compass."
+  },
+  "treasure-037": {
+   "n": "Flasque en argent",
+   "d": "Flasque en argent massif, fabriquée en Angleterre. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Silver Hip Flask."
+  },
+  "treasure-038": {
+   "n": "Longue-vue en laiton",
+   "d": "Petite longue-vue en laiton, fabriquée en Angleterre. Un des trésors de Kenton, dans l'épave Urca de Santa Sierra : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Brass Spyglass."
+  },
+  "treasure-039": {
+   "n": "Gantelet en étain",
+   "d": "Gantelet ancien en étain. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Pewter Gauntlet."
+  },
+  "treasure-040": {
+   "n": "Saint en ivoire",
+   "d": "Figurine en ivoire d'un saint inconnu. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ivory Saint."
+  },
+  "treasure-041": {
+   "n": "Doublon taché",
+   "d": "Pièce d'argent tachée. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Stained Doubloon."
+  },
+  "treasure-042": {
+   "n": "Statue du serpent",
+   "d": "Statue en ivoire d'un serpent aux yeux d'améthyste. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Serpentine Statue."
+  },
+  "treasure-043": {
+   "n": "Pierre précieuse violette",
+   "d": "Gros morceau de saphir violet. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Purple Gemstone."
+  },
+  "treasure-044": {
+   "n": "Pipe au dragon",
+   "d": "Pipe en ivoire gravée d'un dragon. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Dragon Pipe."
+  },
+  "treasure-045": {
+   "n": "Chandelier ancien",
+   "d": "Bougeoir en argent massif. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Noche : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Antique Candlestick."
+  },
+  "treasure-046": {
+   "n": "Tabatière ancienne",
+   "d": "Ancienne boîte à tabac en or. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Ética Laxa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ancient Snuff Box."
+  },
+  "treasure-047": {
+   "n": "Calice doré",
+   "d": "Ancienne coupe en or massif. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Ética Laxa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Chalice."
+  },
+  "treasure-048": {
+   "n": "Pendentif doré",
+   "d": "Pendentif censé porter chance et richesse. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Ética Laxa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Golden Pendant."
+  },
+  "treasure-049": {
+   "n": "Cuillère de cérémonie",
+   "d": "Grande cuillère de service au manche décoré. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Ética Laxa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Ceremonial Spoon."
+  },
+  "treasure-050": {
+   "n": "Doublon cabossé",
+   "d": "Pièce d'or cabossée. Un des trésors de Kenton, dans l'épave Nuestra Señora de la Ética Laxa : plonge et déterre-le avec le détecteur de métaux. Nom en anglais : Battered Doubloon."
+  },
+  "shipwreck-003": {
+   "n": "Trésor : Bobcat Dive Site",
+   "d": "Épave d'un des derniers sites de plongée de Kenton : 6 trésors à déterrer avec le détecteur de métaux."
+  },
+  "shipwreck-007": {
+   "n": "Trésor : Belpoint Strait",
+   "d": "Épave d'un des derniers sites de plongée de Kenton : 5 trésors à déterrer avec le détecteur de métaux."
+  },
+  "treasure-051": {
+   "n": "Trésor : Nuestra Señora del Ocio",
+   "d": "Épave de la mission Island Dreams (chapitre 1), au large de Key Lento : des doublons d'or à trouver avec le détecteur de métaux. GTA Wiki en compte 10."
+  },
+  "safe-076": {
+   "n": "Coffre-fort (sans clavier)",
+   "d": "À l'étage."
+  },
+  "safe-092": {
+   "n": "Coffre-fort · station-service",
+   "d": "Dans le bureau à l'arrière de la station-service. De l'argent à l'intérieur."
+  },
+  "safe-093": {
+   "n": "Coffre-fort · conteneur de chantier",
+   "d": "Au rez-de-chaussée du conteneur de chantier."
+  },
+  "safe-095": {
+   "n": "Coffre-fort · placard de la chambre",
+   "d": "Dans le placard de la chambre de devant."
+  },
+  "safe-098": {
+   "n": "Coffret (médicaments)",
+   "d": "Un petit coffret avec des médicaments. Pas d'alarme."
+  },
+  "safe-099": {
+   "n": "Coffret · stand de Tucker",
+   "d": "En bas, au milieu du stand de Tucker."
+  },
+  "safe-111": {
+   "n": "Coffre-fort · Richardson Jewelry",
+   "d": "Coffre de la bijouterie Richardson Jewelry & Diamonds. Code donné par les guides pour la mission de Yasmani : 6815."
+  },
+  "safe-119": {
+   "n": "Coffre-fort · station-service",
+   "d": "Dans la station-service."
+  },
+  "safe-120": {
+   "n": "Coffre-fort · Pawn City",
+   "d": "Des bijoux et environ 1 000 $. Code : 3562 (signalé par un joueur, non vérifié)."
+  },
+  "safe-123": {
+   "n": "Coffre-fort · Pawn & Gun (Port Gellhorn)",
+   "d": "Dans le coin, derrière le comptoir de gauche. Code : 8668 (signalé par un joueur, non vérifié)."
+  },
+  "safe-124": {
+   "n": "Coffre-fort",
+   "d": "Dans le bâtiment."
+  },
+  "safe-125": {
+   "n": "Coffre-fort · garage",
+   "d": "Un petit coffre avec des bijoux, dans le garage."
+  },
+  "safe-126": {
+   "n": "Coffre-fort · premier étage",
+   "d": "Un petit coffre avec des bijoux, au premier étage."
+  },
+  "safe-122": {
+   "n": "Coffre-fort · deuxième étage",
+   "d": "Sur l'étagère de la pièce du deuxième étage."
+  },
+  "safe-128": {
+   "n": "Coffre-fort · bureau de la station-service",
+   "d": "Dans le bureau de la station-service. Pas besoin de code."
+  },
+  "safe-127": {
+   "n": "Coffre-fort · garage",
+   "d": "Au fond du garage, un petit coffre. Un paquet de drogue sur l'étagère du mur ouest."
+  },
+  "safe-129": {
+   "n": "Coffre-fort · Payline Loans",
+   "d": "Le code est dans les chiffres en surbrillance au-dessus des ordinateurs."
+  },
+  "safe-130": {
+   "n": "Coffre-fort (deuxième coffre)",
+   "d": "Il y a deux coffres dans ce bâtiment."
+  },
+  "safe-131": {
+   "n": "Coffre-fort",
+   "d": "De l'argent à l'intérieur."
+  },
+  "safe-132": {
+   "n": "Coffre-fort · arrière-boutique (prêt sur gages)",
+   "d": "Le code est à côté de la caisse. Le coffre est dans l'arrière-boutique."
+  },
+  "safe-133": {
+   "n": "Coffre-fort · chambre 103",
+   "d": "Coffre de la chambre 103 du motel (93 $)."
+  },
+  "safe-134": {
+   "n": "Coffre-fort · homme attaché au lit",
+   "d": "Un homme est attaché au lit : tu peux le libérer ou vider le coffre. Le coffre est dans le tiroir à gauche du lit."
+  },
+  "safe-135": {
+   "n": "Coffre-fort · pièce secrète du garage",
+   "d": "Un code et un coffre dans une pièce secrète du garage du studio. Il y a aussi un clavier jouable."
+  },
+  "safe-136": {
+   "n": "Coffre-fort · bureau des Vice City Narcos",
+   "d": "Dans le bureau des Vice City Narcos. Entre par le quai de chargement. Environ 2 000 $."
+  },
+  "safe-137": {
+   "n": "Coffre-fort · White Sand Jewelry Pawn",
+   "d": "Dans l'arrière-boutique. Le code est sur un papier dans le bureau, aussi dans l'arrière-boutique."
+  },
+  "safe-138": {
+   "n": "Coffre-fort · pont supérieur du navire",
+   "d": "En haut du navire : grimpe à l'échelle sur le côté, puis passe la rambarde."
+  },
+  "safe-139": {
+   "n": "Coffre-fort · Quick Buck Loan",
+   "d": "Dans l'arrière-boutique de Quick Buck Loan, à côté du Hamlet Pawn."
+  },
+  "safe-140": {
+   "n": "Coffre-fort · Decor Plaza",
+   "d": "Le code est sur le vigile : 9010 (signalé par un joueur, non vérifié)."
+  },
+  "safe-141": {
+   "n": "Coffre-fort · Ramon's Groceries",
+   "d": "Dans le bureau du fond de Ramon's Groceries, à gauche du bureau avec l'ordinateur, sous une bibliothèque."
+  },
+  "safe-142": {
+   "n": "Coffre-fort · Globe Oil Food Center (Hamlet)",
+   "d": "Dans le bureau au fond de la supérette, posé sur un classeur noir."
+  },
+  "safe-143": {
+   "n": "Coffre-fort · Righto Cash & Carry (Hamlet)",
+   "d": "Dans le bureau du fond, sur le bureau à côté de l'écran d'ordinateur."
+  },
+  "safe-144": {
+   "n": "Coffre-fort · appartement",
+   "d": "Pas besoin de code."
+  },
+  "safe-147": {
+   "n": "Coffre-fort · Downtown 2",
+   "d": "Code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+  },
+  "safe-149": {
+   "n": "Coffre-fort · Downtown 3",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-150": {
+   "n": "Coffre-fort · Peacock Bay",
+   "d": "Code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+  },
+  "safe-158": {
+   "n": "Coffre-fort · Crosstown 3",
+   "d": "Deux coffres ici, dans des pièces ou à des étages différents. Pas besoin de code."
+  },
+  "safe-160": {
+   "n": "Coffre-fort · Washington Beach",
+   "d": "Deux coffres ici, dans des pièces ou à des étages différents. L'un s'ouvre sans code ; pour l'autre, code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+  },
+  "safe-163": {
+   "n": "Coffre-fort · Vice Beach 4",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-164": {
+   "n": "Coffre-fort · Vice Beach 5",
+   "d": "Code possible (signalé par un joueur, non vérifié) : 6749, 8256, 1561, 1264 ou 2935."
+  },
+  "safe-171": {
+   "n": "Coffre-fort · Vice Beach 9",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-174": {
+   "n": "Coffre-fort · Rockridge 2",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-179": {
+   "n": "Coffre-fort · Southside",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-186": {
+   "n": "Coffre-fort · Capri 2",
+   "d": "Code possible (signalé par un joueur, non vérifié) : 2526, 4654, 7432, 0660 ou 5287."
+  },
+  "safe-187": {
+   "n": "Coffre-fort · Belville",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-188": {
+   "n": "Coffre-fort · Watson Bay",
+   "d": "Deux coffres ici, dans des pièces ou à des étages différents. L'un s'ouvre sans code ; pour l'autre, le code se trouve dans le jeu, près du coffre."
+  },
+  "safe-190": {
+   "n": "Coffre-fort · Ocean Beach 5",
+   "d": "Le code se trouve dans le jeu, près du coffre : sur une note, un ordinateur ou une personne."
+  },
+  "safe-205": {
+   "n": "Coffre-fort · Peacock Bay 5",
+   "d": "Pas besoin de code."
+  },
+  "safe-206": {
+   "n": "Coffre-fort · Lummox County 2",
+   "d": "Pas besoin de code."
+  },
+  "safe-213": {
+   "n": "Coffre-fort · Balsero 4",
+   "d": "Pas besoin de code."
+  },
+  "safe-219": {
+   "n": "Coffre-fort · Kelly County 4",
+   "d": "Pas besoin de code."
+  },
+  "safe-224": {
+   "n": "Coffre-fort · Kelly County 5",
+   "d": "Pas besoin de code."
+  },
+  "safe-227": {
+   "n": "Coffre-fort · Waning Sands 4",
+   "d": "Deux coffres ici, dans des pièces ou à des étages différents. Pas besoin de code."
+  },
+  "safe-233": {
+   "n": "Coffre-fort · Millport 2",
+   "d": "Pas besoin de code."
+  },
+  "safe-245": {
+   "n": "Coffre-fort · Leonard County",
+   "d": "Pas besoin de code."
+  },
+  "safe-247": {
+   "n": "Coffre-fort · Washington Beach 4",
+   "d": "Pas besoin de code."
+  },
+  "safe-248": {
+   "n": "Coffre-fort · Port Vice City",
+   "d": "Pas besoin de code."
+  },
+  "safe-249": {
+   "n": "Coffre-fort · Port Vice City 2",
+   "d": "Pas besoin de code."
+  },
+  "safe-250": {
+   "n": "Coffre-fort · Port Vice City 3",
+   "d": "Pas besoin de code."
+  },
+  "safe-252": {
+   "n": "Coffre-fort · Ocean Beach 6",
+   "d": "Pas besoin de code."
+  },
+  "safe-255": {
+   "n": "Coffre-fort · Rockridge 7",
+   "d": "Pas besoin de code."
+  },
+  "safe-262": {
+   "n": "Coffre-fort · Southside 3",
+   "d": "Pas besoin de code."
+  },
+  "safe-270": {
+   "n": "Coffre-fort · Kelly County 6",
+   "d": "Pas besoin de code."
+  },
+  "safe-276": {
+   "n": "Coffre-fort · Ambrosia 3",
+   "d": "Pas besoin de code."
+  },
+  "safe-279": {
+   "n": "Coffre-fort · Ambrosia 6",
+   "d": "Deux coffres ici, dans des pièces ou à des étages différents. Pas besoin de code."
+  },
+  "safe-288": {
+   "n": "Coffre-fort · Belville 2",
+   "d": "Pas besoin de code."
+  },
+  "safe-308": {
+   "n": "Caisse à billets (porte verrouillée)",
+   "d": "Une caisse ouverte derrière la porte verrouillée."
+  },
+  "safe-309": {
+   "n": "Coffre-fort (sans code)",
+   "d": "Force la porte pour entrer. Pas besoin de code."
+  },
+  "safe-310": {
+   "n": "Coffre-fort · bunker sous la caravane",
+   "d": "Dans le bunker sous la caravane : un coffre avec des armes, et un corps sans tête avec une vidéo."
+  },
+  "safe-311": {
+   "n": "Coffre-fort · maison",
+   "d": "Dans la maison."
+  },
+  "safe-312": {
+   "n": "Coffre-fort · salle de sécurité",
+   "d": "Dans la salle des enregistrements et des alarmes. Environ 700 $."
+  },
+  "safe-313": {
+   "n": "Coffre-fort · Ambrosia Liquors",
+   "d": "Pas besoin de code. Environ 1 200 $."
+  },
+  "safe-314": {
+   "n": "Coffre-fort · bureau du premier étage",
+   "d": "Dans le bureau du premier étage. Pas besoin de code."
+  },
+  "safe-070": {
+   "n": "Coffre-fort · labo de recherche abandonné",
+   "d": "Code donné par les guides : 0072. Le mot de passe de l'ordinateur est CLEAVES."
+  },
+  "safe-303": {
+   "n": "Coffre-fort · Delights (Port Gellhorn)",
+   "d": "Code donné par les guides : 2008."
+  },
+  "safe-307": {
+   "n": "Coffre-fort · hangar de Pilot Pete",
+   "d": "Code donné par les guides : 3718."
+  },
+  "treasure-001": {
+   "n": "Trésor : Nuestra Señora de la Noche",
+   "d": "Épave de Kenton : 7 trésors à déterrer avec le détecteur de métaux."
+  },
+  "treasure-002": {
+   "n": "Trésor : Nuestra Señora de la Ética Laxa",
+   "d": "Épave de Kenton : 5 trésors à déterrer avec le détecteur de métaux."
   }
  }
 }

@@ -3,27 +3,116 @@
  "date": "2026-12-05",
  "modifications": [
   {
-   "reperes": ["o-fence-005", "o-fence-006", "o-fence-008", "o-fence-009", "o-fence-012", "o-fence-013"],
+   "reperes": [
+    "o-fence-005",
+    "o-fence-006",
+    "o-fence-008",
+    "o-fence-009",
+    "o-fence-012",
+    "o-fence-013"
+   ],
    "objet": "Receleurs : conditions de déblocage, disponibilité et niveaux de prix (drogue, bijoux, billets marqués).",
-   "sources": ["https://gta.wiki/w/Fences (liste des receleurs de GTA VI)", "https://beebom.com/gta-6-fence-locations/ (19/11/2026)"],
+   "sources": [
+    "https://gta.wiki/w/Fences (liste des receleurs de GTA VI)",
+    "https://beebom.com/gta-6-fence-locations/ (19/11/2026)"
+   ],
    "concordance": "Niveaux de prix identiques dans les deux sources pour Brian, Donnie, Dunk, Tyrone et Yasmani. Mission de déblocage de Donnie contradictoire entre les guides (Gone Fishing / Clean Up After Donnie) : seul « chapitre 1 » est publié. Mission de déblocage de Randy contradictoire (Car Service / Clonin' Keys) : seul « chapitre 3 » est publié."
   },
   {
-   "reperes": ["o-waink-curiosity-035", "o-random-event-093", "o-random-event-038"],
+   "reperes": [
+    "o-waink-curiosity-035",
+    "o-random-event-093",
+    "o-random-event-038"
+   ],
    "objet": "Secrets ajoutés au dossier Secrets (carcasse d'Abismo Key, fantômes du phare, chien en jet-ski).",
-   "sources": ["https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI", "Open GTA 6 Map (CC BY 4.0), relevé des joueurs avec position"],
+   "sources": [
+    "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "Open GTA 6 Map (CC BY 4.0), relevé des joueurs avec position"
+   ],
    "concordance": "Seule la partie commune aux deux sources est publiée. Pour le phare, la quête du couteau maudit et le vaisseau fantôme (une seule source) ne sont pas repris dans le dossier."
   },
   {
-   "reperes": ["73 repères véhicules Open GTA 6 Map marqués « en »"],
+   "reperes": [
+    "73 repères véhicules Open GTA 6 Map marqués « en »"
+   ],
    "objet": "Traduction en français des descriptions restées en anglais (aucune information ajoutée).",
-   "sources": ["Open GTA 6 Map (texte d'origine)"]
+   "sources": [
+    "Open GTA 6 Map (texte d'origine)"
+   ]
+  },
+  {
+   "reperes": [
+    "o-treasure-010 à o-treasure-050",
+    "o-shipwreck-003",
+    "o-shipwreck-007",
+    "o-treasure-051"
+   ],
+   "objet": "41 trésors de Kenton répartis dans 7 épaves, 2 épaves (Bobcat Dive Site, Belpoint Strait) et l'épave Nuestra Señora del Ocio.",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions, CC BY 4.0)",
+    "https://gta.wiki/w/Underwater_Discoveries (nombre de trésors par épave, d'après games.gg et PowerPyx)",
+    "https://thegameswiki.com/gta6/wiki/kentons-treasures (41 trésors sur 7 sites)",
+    "https://www.magicgameworld.com/?p=151742 (Belpoint Strait et Bobcat Dive Site)"
+   ],
+   "concordance": "Nombre par épave identique : Noche 7, Ética Laxa 5, Cinco Torres 6, Lujuriosa 6, Santa Sierra 6 ; total 41 sur 7 sites. Noms français des objets = traduction (nom anglais du jeu indiqué). Positions : relevé des joueurs uniquement."
+  },
+  {
+   "reperes": [
+    "75 coffres-forts o-safe-0xx"
+   ],
+   "objet": "Coffres-forts ajoutés : uniquement ceux avec une capture prise en jeu (72), et 3 dont le code est aussi donné par les guides du dossier Codes de coffres (labo de recherche abandonné 0072, Delights 2008, hangar de Pilot Pete 3718).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026",
+    "Dossier Codes de coffres (GameSpot, GamesRadar, Tracker.gg, Metaforge, bo3.gg)"
+   ],
+   "concordance": "Les codes signalés par un seul joueur sont marqués « non vérifié ». 3 coffres non ajoutés car un repère du guide existe déjà au même endroit."
+  },
+  {
+   "reperes": [
+    "dossier trophées"
+   ],
+   "objet": "6 trophées reliés au bon filtre de la carte (courses, WAiNK, aéroports, activités, commerces).",
+   "sources": [
+    "Dossier trophées existant"
+   ]
   }
  ],
  "ecartes": [
-  {"objet": "Montres de luxe : 34 au total, emplacements différents pour Jason et Lucia, déblocage après Gone Fishing", "raison": "Total de 34 cité par GTA Wiki et des guides, mais emplacements non recoupables (GTABase, Dexerto, PowerPyx inaccessibles depuis l'environnement). Déblocage après Gone Fishing : GTA Wiki seul.", "sources": ["https://gta.wiki/w/Luxury_Watches"]},
-  {"objet": "Montres : codes de triche débloqués à 10 et 20 montres", "raison": "Une seule source.", "sources": []},
-  {"objet": "Receleurs « Pete », « Killtelligence Provisions » et prêteurs sur gages", "raison": "Absents de la liste des receleurs de GTA Wiki et de Beebom : rôle non confirmé, repères laissés tels quels.", "sources": []},
-  {"objet": "Voyante (4e mur) près de Tallaloco", "raison": "Le repère « Fortune Teller » de la carte est à Key Lento : lieu différent, pas de rapprochement.", "sources": ["https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"]}
+  {
+   "objet": "Montres de luxe : 34 au total, emplacements différents pour Jason et Lucia, déblocage après Gone Fishing",
+   "raison": "Total de 34 cité par GTA Wiki et des guides, mais emplacements non recoupables (GTABase, Dexerto, PowerPyx inaccessibles depuis l'environnement). Déblocage après Gone Fishing : GTA Wiki seul.",
+   "sources": [
+    "https://gta.wiki/w/Luxury_Watches"
+   ]
+  },
+  {
+   "objet": "Montres : codes de triche débloqués à 10 et 20 montres",
+   "raison": "Une seule source.",
+   "sources": []
+  },
+  {
+   "objet": "Receleurs « Pete », « Killtelligence Provisions » et prêteurs sur gages",
+   "raison": "Absents de la liste des receleurs de GTA Wiki et de Beebom : rôle non confirmé, repères laissés tels quels.",
+   "sources": []
+  },
+  {
+   "objet": "Voyante (4e mur) près de Tallaloco",
+   "raison": "Le repère « Fortune Teller » de la carte est à Key Lento : lieu différent, pas de rapprochement.",
+   "sources": [
+    "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"
+   ]
+  },
+  {
+   "objet": "177 autres coffres-forts d'Open GTA 6 Map",
+   "raison": "Pas de capture en jeu ni seconde source ; souvent sans description utile."
+  },
+  {
+   "objet": "Doublons d'or isolés (treasure-006, 055 à 061) et « Ancient Bracelet (under the sea base) »",
+   "raison": "Une seule source ; le bracelet est placé ailleurs par un guide."
+  },
+  {
+   "objet": "25 découvertes sous-marines (33 pour le 100 %)",
+   "raison": "Positions copiées d'une seule source (la liste de GTA Wiki reprend Open GTA 6 Map). À traiter avec une seconde source."
+  }
  ]
 }
