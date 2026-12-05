@@ -1760,7 +1760,7 @@ for (const x of CATALOGUE.vehicules) {
 
 // ---------- OBJETS À COLLECTIONNER (une page par type ; repères communautaires Open GTA 6 Map, CC BY 4.0) ----------
 const COLL = (() => {
-  const PLURIEL = { 'Méditation': 'Points de méditation', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
+  const PLURIEL = { 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
   const objets = features.filter((f) => f.properties.cat === 'collection' || f.properties.service === 'Méditation');
   const zones = features.filter((f) => f.properties.zone);
   // secteur : celui de la source, sinon le repère nommé le plus proche (à moins de 500 m), signalé comme estimé

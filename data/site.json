@@ -586,7 +586,20 @@
      },
      {
       "id": "sousmarins",
-      "nom": "Trésors sous-marins"
+      "nom": "Découvertes sous-marines",
+      "r": {
+       "s": [
+        "Découverte sous-marine"
+       ],
+       "ids": [
+        "o-treasure-001",
+        "o-treasure-002",
+        "o-treasure-003",
+        "o-treasure-004",
+        "o-treasure-005",
+        "o-treasure-051"
+       ]
+      }
      },
      {
       "id": "montres",
@@ -2373,6 +2386,19 @@
     ],
     "cat": "vehicules",
     "sc": "commandes"
+   },
+   {
+    "q": [
+     "decouverte sous marine",
+     "decouvertes sous marines",
+     "underwater discovery",
+     "underwater discoveries",
+     "plongee",
+     "epave",
+     "epaves"
+    ],
+    "cat": "collection",
+    "sc": "sousmarins"
    }
   ],
   "explorer": [
