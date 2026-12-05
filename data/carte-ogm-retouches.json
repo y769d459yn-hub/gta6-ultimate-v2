@@ -816,6 +816,74 @@
   "treasure-002": {
    "n": "Trésor : Nuestra Señora de la Ética Laxa",
    "d": "Épave de Kenton : 5 trésors à déterrer avec le détecteur de métaux."
+  },
+  "underwater-001": {
+   "n": "Épave de voilier",
+   "d": "Près des îlots au nord de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sailboat Wreck."
+  },
+  "underwater-003": {
+   "n": "Galion naufragé",
+   "d": "Loin au sud d'Abismo Key. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Wrecked Galleon."
+  },
+  "underwater-005": {
+   "n": "Bateau de pêche immergé",
+   "d": "À l'est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Submerged Fishing Boat."
+  },
+  "underwater-006": {
+   "n": "Jet privé abattu",
+   "d": "Au sud-ouest de Key Lento, au sud-est d'Abismo Key. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Downed Private Jet."
+  },
+  "underwater-009": {
+   "n": "Carcasse de Leonida Bay",
+   "d": "Au sud-ouest de Watson Bay. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Leonida Bay Carcass."
+  },
+  "underwater-010": {
+   "n": "Hôtel sous-marin",
+   "d": "Au large de Key Lento, à faible profondeur (environ 5 m). Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Underwater Hotel."
+  },
+  "underwater-012": {
+   "n": "Sculpture du Kraken",
+   "d": "Au large, au sud-est de Gloriana Key (Vice-Dale County). Le Kraken est un décor : il n'attaque pas. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Kraken Sculpture."
+  },
+  "underwater-013": {
+   "n": "Récifs des tramways",
+   "d": "Entre Maroon Key (au sud de Key Lento) et Wetman Bay. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Trolley Car Reefs."
+  },
+  "underwater-014": {
+   "n": "Voilier naufragé",
+   "d": "À l'est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Wrecked Sailing Ship."
+  },
+  "underwater-017": {
+   "n": "Hélicoptère englouti",
+   "d": "À l'est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Helicopter."
+  },
+  "underwater-018": {
+   "n": "Navire de pêche englouti",
+   "d": "Au sud de Key Lento, en profondeur (environ 55 m). Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Fishing Vessel."
+  },
+  "underwater-019": {
+   "n": "Cercle de selfies",
+   "d": "Des silhouettes humaines disposées en cercle au fond de l'eau, entre Port Gellhorn et les Crude Islands (Kelly County). Un fragment de météorite est aussi au bord sud. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Selfie Circle."
+  },
+  "underwater-020": {
+   "n": "Avion de chasse englouti",
+   "d": "Au nord-est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Fighter Plane."
+  },
+  "underwater-021": {
+   "n": "Vieille épave",
+   "d": "À l'est de Key Lento. Un fragment de météorite rouge est sous le bateau. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Old Shipwreck."
+  },
+  "underwater-022": {
+   "n": "Ferme de corail",
+   "d": "Au sud-est d'Abismo Key. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Coral Farm."
+  },
+  "underwater-024": {
+   "n": "Yacht englouti",
+   "d": "Au large de Key Lento, vers 20 m de profondeur. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Yacht."
+  },
+  "underwater-025": {
+   "n": "Avion de ligne englouti",
+   "d": "À l'est-sud-est de Key Lento. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Sunken Passenger Jet."
   }
  }
 }

@@ -75,6 +75,18 @@
    "sources": [
     "Dossier trophées existant"
    ]
+  },
+  {
+   "reperes": [
+    "17 découvertes sous-marines o-underwater-0xx"
+   ],
+   "objet": "Nouveau type « Découverte sous-marine » (page collection/decouverte-sous-marine/) et filtre Découvertes sous-marines (17 + 6 épaves de Kenton).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides cités par recherche web : allthings.how, PowerPyx, gta.tech4gamers, theclick.gg, u7buy, playstationtrophies.org, gfinityesports (zones et profondeurs)",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/ (33 au total, 100 %, noms des trésors par épave)"
+   ],
+   "concordance": "Zone décrite par les guides cohérente avec la position relevée. Les noms des 41 trésors de Kenton sont identiques sur games.gg."
   }
  ],
  "ecartes": [
@@ -113,6 +125,10 @@
   {
    "objet": "25 découvertes sous-marines (33 pour le 100 %)",
    "raison": "Positions copiées d'une seule source (la liste de GTA Wiki reprend Open GTA 6 Map). À traiter avec une seconde source."
+  },
+  {
+   "objet": "Carcasses de Capri Sound et de Bobcat Key",
+   "raison": "Zone non confirmée par une seconde source."
   }
  ]
 }
