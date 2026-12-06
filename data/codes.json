@@ -834,13 +834,14 @@
         "haut",
         "bas"
       ],
-      "confirme": false,
+      "confirme": true,
       "sources": [
-        "GamesRadar+"
+        "GamesRadar+",
+        "GTA Wiki",
+        "Game8"
       ],
       "argent": false,
-      "note": "Combinaison publiée, non recoupée individuellement lors du contrôle du 1er décembre. Non testée en jeu.",
-      "verification": "provisoire"
+      "note": "Combinaison et condition (50 flamants à cocaïne détruits) identiques chez GamesRadar+, GTA Wiki et Game8, recoupées le 6 décembre 2026. Non testée en jeu par GTA6Facile."
     },
     {
       "id": "vehicules-31",
