@@ -1232,6 +1232,12 @@
   "google": "",
   "bing": ""
  },
+ "publicite": {
+  "_note": "Google AdSense, préparé mais désactivé. Ne passer actif à true qu'après l'acceptation AdSense, la publication du message de consentement (Confidentialité et messages, dans AdSense) et l'accord de l'éditeur. Aucune annonce sur la carte, le compte ni l'appli.",
+  "actif": false,
+  "client": "ca-pub-5400900635133774",
+  "pagesSansPub": ["carte/", "compte/", "appli/", "recherche/", "admin/"]
+ },
  "reponsesDirectes": [
   [
    "100",

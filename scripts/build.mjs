@@ -191,6 +191,9 @@ for (const f of Object.values(CATALOGUE.fiches)) if (f.inspiration) f.inspiratio
 const LIEUX = read('lieux.json');
 const ENC = read('encyclopedie.json');
 const PERSO_ENC = Object.fromEntries(ENC.filter((e) => e.cat === 'personnages').map((e) => [e.nom, e.slug]));
+// Publicité Google AdSense : préparée, inactive tant que data/site.json « publicite.actif » vaut false (aucun script, aucun cookie)
+const PUB = site.publicite && site.publicite.actif === true && /^ca-pub-\d{10,20}$/.test(site.publicite.client || '') ? site.publicite : null;
+const pubSur = (p) => !!PUB && !(PUB.pagesSansPub || []).some((x) => p.startsWith(x));
 const MESURE = (site.mesure && /^[a-z0-9-]{2,40}$/.test(site.mesure.goatcounter || '') && site.mesure.goatcounter) || '';
 const CORR = fs.existsSync(path.join(ROOT, 'data', 'corrections.json')) ? read('corrections.json') : { corrections: [] };
 // Partenaires (page /partenaires/ et encarts « Pour aller plus loin » sur des pages convenues)
@@ -496,6 +499,15 @@ for (const [slug, w] of Object.entries(WIKI_V.vehicules)) {
   if (ids.length) CAT_CARTE[slug] = [...ids, ...(CAT_CARTE[slug] || [])];
 }
 
+// Apparitions officielles (bandes-annonces, captures Rockstar) relevées par GTA Wiki ; jamais de fuites ni de données GTA V / Online
+const APPAR = fs.existsSync(path.join(ROOT, 'data', 'vehicules-apparitions.json')) ? read('vehicules-apparitions.json') : { vehicules: {} };
+for (const [slug, w] of Object.entries(APPAR.vehicules)) {
+  const x = CATALOGUE.vehicules.find((v) => v.slug === slug);
+  if (!x) { console.warn(`vehicules-apparitions : véhicule inconnu « ${slug} », ignoré`); continue; }
+  const src = { nom: `GTA Wiki (${w.page})`, url: APPAR.source.url + encodeURIComponent(w.page.replace(/ /g, '_')) };
+  if (w.ou && !x.obtenir) { x.obtenir = w.ou; x.obtenirMedias = true; } // titre SEO inchangé : il ne dépend que des emplacements d'origine
+  if (!(x.sources || []).some((s) => s.url === src.url)) x.sources = [...(x.sources || []), src];
+}
 // Missions : où elles se passent (repère du guide ou lieu GTADB)
 const MLIEUX = fs.existsSync(path.join(ROOT, 'data', 'carte-missions.json')) ? read('carte-missions.json').lieux : [];
 const MIS = Object.fromEntries(MISSIONS.missions.map((m) => [m.id, m]));
@@ -532,6 +544,18 @@ function secteurDe(f) {
 const LISTES_ASTUCE = {
   'armes-gratuites': { titre: 'armes uniques signalées', filtre: (f) => f.properties.cat === 'armes' && f.properties.service === 'Arme unique' },
   'voiture-rare': { titre: 'véhicules remarquables signalés', filtre: (f) => /^o-standout-vehicle-/.test(f.properties.id) },
+  'ou-vendre-butin': { titre: "receleurs repérés", filtre: (f) => ["Receleur"].includes(f.properties.service) },
+  'acheter-silencieux': { titre: "armureries repérées", filtre: (f) => ["Armurerie"].includes(f.properties.service) },
+  'stands-de-tir': { titre: "stands de tir repérés", filtre: (f) => ["Stand de tir"].includes(f.properties.service) },
+  'pay-n-spray': { titre: "Pay 'n' Spray repérés", filtre: (f) => ["Pay 'n' Spray"].includes(f.properties.service) },
+  'personnaliser-voiture': { titre: "ateliers de personnalisation repérés", filtre: (f) => ["Garage auto"].includes(f.properties.service) },
+  'essence': { titre: "stations-service repérées", filtre: (f) => ["Station-service"].includes(f.properties.service) },
+  'peche': { titre: "coins de pêche repérés", filtre: (f) => ["Coin de pêche"].includes(f.properties.service) },
+  'operations-gangs': { titre: "opérations de gangs repérées", filtre: (f) => ["Opération de gang"].includes(f.properties.service) },
+  'distributeurs': { titre: "distributeurs à arracher repérés", filtre: (f) => ["Distributeur à arracher"].includes(f.properties.service) },
+  'braquer-magasin': { titre: "magasins à braquer repérés", filtre: (f) => ["Magasin à braquer"].includes(f.properties.service) },
+  'se-soigner': { titre: "hôpitaux repérés", filtre: (f) => ["Hôpital"].includes(f.properties.service) },
+  'augmenter-stats': { titre: "salles de sport repérées", filtre: (f) => ["Salle de sport"].includes(f.properties.service) },
 };
 function listeRepères(slug, R) {
   const L = LISTES_ASTUCE[slug]; if (!L) return '';
@@ -859,7 +883,7 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">${p === '' && site.verification.google ? `\n<meta name="google-site-verification" content="${esc(site.verification.google)}">` : ''}${p === '' && site.verification.bing ? `\n<meta name="msvalidate.01" content="${esc(site.verification.bing)}">` : ''}
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">${PUB ? `\n<meta name="google-adsense-account" content="${PUB.client}">` : ''}${pubSur(p) ? `\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${PUB.client}" crossorigin="anonymous"></script>` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex, follow">' : `<meta name="robots" content="max-image-preview:large">\n<link rel="canonical" href="${canon}">`}
@@ -923,7 +947,7 @@ ${(cls === 'p-fiche' || cls === 'p-fiche p-vfiche') && site.editeur && site.edit
   <div class="foot-in">
     <a class="brand brand--foot" href="${R}">${v2 ? BRAND_PALM.replace(/pm-g/g, 'pm-f') : '<span class="brand-sun" aria-hidden="true"></span>'}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
     <nav aria-label="Pied de page">
-      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>
+      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>${PUB ? `<button class="foot-cmp" type="button" data-cmp>Gérer mes cookies</button>` : ''}
       <a class="foot-instagram" href="https://www.instagram.com/gta6facile/" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
       <button class="foot-inst" type="button" data-install data-install-zone hidden>${icon('download')}Installer l’appli</button>
     </nav>
@@ -1732,15 +1756,15 @@ function comparatifCatalogue(x, R, nbReperes) {
     const med = tri.map(([, n]) => n).sort((a, b) => a - b)[Math.floor(tri.length / 2)];
     lignes.push(['shield', 'Poids', `${esc(x.poids)} : ${rang === 1 ? 'le plus lourd' : rang === tri.length ? 'le plus léger' : `${rang}<sup>e</sup> plus lourd`} des ${tri.length} modèles de la catégorie « ${esc(nomGrp)} » dont le poids est connu (médiane ${fmtFr(med)} kg).${rang !== 1 ? ` Plus lourd : ${VEH_LIEN(lourd[0], R)} (${esc(lourd[0].poids)}).` : ''}${rang !== tri.length ? ` Plus léger : ${VEH_LIEN(leger[0], R)} (${esc(leger[0].poids)}).` : ''}`]);
   }
-  const tr = pairs.filter((y) => y.transmission);
-  if (x.transmission && tr.length >= 4) {
-    const meme = tr.filter((y) => y.transmission === x.transmission).length;
-    lignes.push(['sliders', 'Transmission', `${esc(x.transmission.charAt(0).toUpperCase() + x.transmission.slice(1))} : ${meme === 1 ? 'seul modèle dans ce cas' : `${meme} modèles sur ${tr.length}`} dans la catégorie « ${esc(nomGrp)} » (transmission renseignée).`]);
-  }
   const o = PATCH_VEH_OBS.get(x.slug);
   if (o && Number.isFinite(o.immatriculation_affichee)) {
     const prix = pairs.map((y) => [y, (PATCH_VEH_OBS.get(y.slug) || {}).immatriculation_affichee]).filter(([, n]) => Number.isFinite(n)).sort((a, b) => b[1] - a[1]);
     if (prix.length >= 3) { const r = prix.findIndex(([y]) => y === x) + 1; lignes.push(['money', 'Prix relevé', `${fmtFr(o.immatriculation_affichee)} $ : ${r === 1 ? 'le plus élevé' : r === prix.length ? 'le plus bas' : `${r}<sup>e</sup> plus élevé`} des ${prix.length} modèles de la catégorie dont un prix d’immatriculation a été relevé (valeurs indicatives, selon l’exemplaire).`]); }
+  }
+  {
+    // conseil pratique : les modèles de la même catégorie qui ont le plus de repères sur la carte (plus simples à trouver)
+    const alt = pairs.filter((y) => y !== x && (CAT_CARTE[y.slug] || []).length).sort((a, b) => (CAT_CARTE[b.slug].length - CAT_CARTE[a.slug].length) || a.nom.localeCompare(b.nom, 'fr')).slice(0, 4);
+    if (alt.length && (CAT_CARTE[x.slug] || []).length < CAT_CARTE[alt[0].slug].length) lignes.push(['locate', nbReperes ? 'Plus souvent repérés' : 'Plus faciles à trouver', `${nbReperes ? 'Dans la même catégorie, ces modèles ont plus de repères sur la carte' : 'Aucun repère pour ce modèle ; dans la même catégorie, ces modèles en ont'} : ${alt.map((y) => `${VEH_LIEN(y, R)} (${CAT_CARTE[y.slug].length})`).join(', ')}.`]);
   }
   if (nbReperes) {
     const avec = pairs.filter((y) => (CAT_CARTE[y.slug] || []).length).length;
@@ -1808,14 +1832,16 @@ for (const x of CATALOGUE.vehicules) {
     ${faits.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}
   </dl></section>
   ${comparatifCatalogue(x, R, lo.length)}
+  ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
+    return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
   ${memeMarque.length ? `<section class="related"><h2 class="h3">${icon('badge')}Autres véhicules ${esc(x.fabricant)}</h2><div class="minis">${memeMarque.map(mini).join('')}</div></section>` : ''}
   ${x.sources && x.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.nom)}</a></li>`).join('')}</ul></details>` : ''}
 </article>`;
   const argsC = {
-    p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || x.obtenir ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
-    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
+    p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
+    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
     body, cls: 'p-fiche', ogType: 'article', noindex: false, image: x.img ? `catalogue/${x.img}` : '',
     // la page décrit un véhicule du jeu : WebPage + image principale avec son crédit (pas de « Product », ce n'est pas un objet à vendre)
     schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${x.nom} dans GTA 6`, url: `${site.url}/${p}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(x.img ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/catalogue/${x.img}`, ...(x.credit ? { creditText: x.credit } : {}) } } : {}) }],
@@ -2833,11 +2859,18 @@ if (site.editeur && site.editeur.nom) {
   </section>
   <section class="related" id="confidentialite"><h2 class="h3">${icon('user')}Données personnelles</h2>
     <p><b>Responsable du traitement :</b> ${esc(E.nom)} — ${mail}.</p>
-    <p><b>Sans compte</b>, le site n'enregistre rien sur toi : tes favoris, ta progression et tes préférences restent dans la mémoire de ton navigateur (stockage local), sur ton appareil. Le site n'utilise ni cookie, ni publicité, ni bouton de réseau social${MESURE ? '' : ", ni outil de mesure d'audience"}.</p>
+    <p><b>Sans compte</b>, le site n'enregistre rien sur toi : tes favoris, ta progression et tes préférences restent dans la mémoire de ton navigateur (stockage local), sur ton appareil. ${PUB ? `Le site n'utilise aucun bouton de réseau social. Les seuls cookies sont ceux de la publicité, décrits ci-dessous, et seulement avec ton accord.` : `Le site n'utilise ni cookie, ni publicité, ni bouton de réseau social${MESURE ? '' : ", ni outil de mesure d'audience"}.`}</p>
     ${MESURE ? `<div id="mesure" class="mesure-box"><p><b>Mesure d'audience.</b> Pour savoir quelles pages sont utiles, on compte les visites avec <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">GoatCounter</a> (exploitant : Martin Tournoij, Irlande ; données sur des serveurs situés en Finlande et en Allemagne, dans l'Union européenne). <b>Aucun cookie</b> et rien n'est enregistré sur ton appareil. Sont transmis : la page vue, la page d'où tu viens, la taille de l'écran, le navigateur et le pays (déduit de l'adresse IP, qui n'est pas conservée). Sont aussi comptés, de façon anonyme, les recherches du site et de la carte qui ne donnent aucun résultat (le texte cherché, pour savoir quels guides manquent), les raccourcis « Recherches populaires » de la carte utilisés (pour les classer un jour selon les vrais usages) et les combinaisons de codes copiées. Si tu votes sur un glitch (« Ce glitch fonctionne-t-il encore ? »), ton vote est enregistré avec ton compte : ta réponse et ta console. Seuls des totaux sont affichés publiquement ; le détail n'est visible que par l'administrateur du site. On n'obtient que des statistiques globales et anonymes, utilisées uniquement par ${M}, jamais croisées avec d'autres données ni utilisées pour de la publicité. Elles sont conservées ${site.mesure.conservationMois} mois au maximum. Rien n'est compté si ton navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »).</p>
       <p><b>Tu peux refuser à tout moment</b> : <button class="btn btn--ghost" type="button" data-mesure-refus aria-pressed="false">${icon('eye')}<span data-on="Tes visites ne sont plus comptées (annuler)" data-off="Ne pas compter mes visites">Ne pas compter mes visites</span></button></p></div>` : ''}
     <p><b>Avec un compte</b>, on enregistre ton adresse e-mail, ton mot de passe (chiffré, illisible même pour nous ; aucun mot de passe si tu te connectes avec Google ou Apple), tes favoris et ta progression, dans le seul but de te les rendre sur tous tes appareils. Avec <b>Google</b> ou <b>Apple</b>, on reçoit seulement ton adresse e-mail (avec Apple, éventuellement une adresse relais qui masque la tienne), ton nom si tu acceptes de le partager, et un identifiant technique. Base légale : l'exécution du service que tu demandes en créant ton compte. Ces données ne sont ni vendues, ni partagées, ni utilisées pour de la publicité. Elles sont conservées tant que ton compte existe et effacées quand tu le supprimes depuis <a href="${R}compte/">Mon espace</a>.</p>
-    <p><b>Prestataires :</b> Supabase héberge les comptes ; GitHub héberge les pages et, comme tout hébergeur, peut conserver des journaux techniques (dont l'adresse IP) pour la sécurité du service.</p>
+    <div id="publicite"><p><b>Publicité.</b> ${PUB ? `Certaines pages affichent des annonces fournies par <b>Google AdSense</b> (Google Ireland Limited). Aucune annonce n'est affichée sur la carte interactive ni dans Mon espace.` : `Aucune publicité n'est affichée aujourd'hui. Si des annonces Google AdSense (Google Ireland Limited) sont ajoutées, voici comment elles fonctionneront, et cette page sera mise à jour avant leur activation :`}</p>
+    <ul>
+      <li>Des fournisseurs tiers, dont Google, utilisent des cookies pour diffuser des annonces en fonction de tes visites précédentes sur ce site ou sur d'autres sites.</li>
+      <li>Les cookies publicitaires permettent à Google et à ses partenaires de diffuser ces annonces. Détails : <a href="https://policies.google.com/technologies/partner-sites?hl=fr" rel="noopener" target="_blank">comment Google utilise les données des sites partenaires</a> et <a href="https://policies.google.com/technologies/ads?hl=fr" rel="noopener" target="_blank">cookies publicitaires de Google</a>.</li>
+      <li>Ton accord est demandé avant tout cookie publicitaire, par le message de consentement de Google (plateforme de gestion du consentement certifiée, conforme au cadre IAB TCF). Tu peux refuser : tu verras alors des annonces non personnalisées, ou aucune.</li>
+      <li>Tu peux changer d'avis à tout moment${PUB ? ` avec le bouton « Gérer mes cookies » en bas de chaque page` : ''}, et désactiver la personnalisation des annonces dans <a href="https://myadcenter.google.com/?hl=fr" rel="noopener" target="_blank">Mon Centre publicités</a> de Google.</li>
+    </ul></div>
+    <p><b>Prestataires :</b> Supabase héberge les comptes ;${PUB ? ' Google diffuse les annonces et le message de consentement ;' : ''} GitHub héberge les pages et, comme tout hébergeur, peut conserver des journaux techniques (dont l'adresse IP) pour la sécurité du service.</p>
     <p><b>Tes droits :</b> accès, rectification, effacement, portabilité, limitation et opposition. Écris à ${mail}. Tu peux aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">CNIL</a>.</p>
   </section>
   <section class="related" id="appli"><h2 class="h3">${icon('user')}Application mobile ${M}</h2>
