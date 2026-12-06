@@ -923,7 +923,7 @@ ${(cls === 'p-fiche' || cls === 'p-fiche p-vfiche') && site.editeur && site.edit
   <div class="foot-in">
     <a class="brand brand--foot" href="${R}">${v2 ? BRAND_PALM.replace(/pm-g/g, 'pm-f') : '<span class="brand-sun" aria-hidden="true"></span>'}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
     <nav aria-label="Pied de page">
-      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>
+      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>
       <a class="foot-instagram" href="https://www.instagram.com/gta6facile/" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
       <button class="foot-inst" type="button" data-install data-install-zone hidden>${icon('download')}Installer l’appli</button>
     </nav>
@@ -1238,6 +1238,18 @@ function homePalms() {
     <span class="hx-map-t"><b>${icon('pin')}Carte interactive de Leonida</b><small>Explore la carte de GTA 6 : missions, véhicules, lieux secrets, objets à collectionner et bien plus.</small><span class="hx-btn">${icon('map')}Ouvrir la carte${icon('arrow-right')}</span></span>
     <span class="hx-map-img" aria-hidden="true"><picture><source media="(max-width: 600px)" srcset="${R}assets/m-carte-mobile-360.webp 360w, ${R}assets/m-carte-mobile-720.webp 720w, ${R}assets/m-carte-mobile-1080.webp 1080w" sizes="44vw"><img src="${R}assets/m-carte.webp" srcset="${R}assets/m-carte-480.webp 480w, ${R}assets/m-carte.webp 872w, ${R}assets/m-carte-1744.webp 1744w, ${R}assets/m-carte-2616.webp 2616w" sizes="(min-width: 900px) 440px, 40vw" alt=""${wh('img/m-carte.webp')} loading="lazy" decoding="async"></picture></span>
   </a>
+</section>
+
+<section class="wrap hx-sec hx-about" aria-labelledby="about-t">
+  <header class="hx-h"><h2 id="about-t">${icon('shield')}Un guide GTA 6 vérifié, en français</h2></header>
+  <p>${M} rassemble ce qui est utile pour avancer dans GTA 6 : la solution des ${vraiesM} missions de l’histoire étape par étape, ${CODES.codes.length} codes de triche avec leurs combinaisons PS5 et Xbox, ${counts.vehicules} fiches de véhicules et une carte interactive de Leonida avec ${counts.reperes} repères.</p>
+  <p>Chaque information affiche son niveau de fiabilité : <b>confirmée</b> seulement si elle est officielle ou si au moins deux sources indépendantes concordent, sinon <b>à vérifier</b>. Les sources sont listées en bas de chaque fiche, et les erreurs signalées sont corrigées publiquement (<a href="${R}a-propos/">notre méthode</a>).</p>
+  <ul class="hx-about-l">
+    <li>${icon('map')}<span><b>Une carte qui retient ta progression</b> : coche les objets trouvés, garde tes favoris, et retrouve-les sur ton téléphone avec un compte gratuit.</span></li>
+    <li>${icon('search')}<span><b>Une recherche qui comprend les fautes de frappe</b> et les surnoms des véhicules et des lieux.</span></li>
+    <li>${icon('badge')}<span><b>Les objets à collectionner classés par secteur</b>, avec leur position sur la carte (<a href="${R}collection/">voir la collection</a>).</span></li>
+  </ul>
+  <p class="muted small">Site de fan indépendant, non affilié à Rockstar Games ni à Take-Two Interactive. Une question ou une erreur ? <a href="${R}contact/">Contacte-nous</a>.</p>
 </section>
 
 <section class="wrap hx-sec">
@@ -1689,6 +1701,62 @@ for (const v of VEHICULES) {
   else emit(p, layout(argsV));
 }
 
+// ---------- COMPARATIF DU CATALOGUE : uniquement des valeurs calculées à partir des données de la fiche (aucun avis inventé) ----------
+// Les résumés produits automatiquement (« … recensé dans le catalogue GTA 6. Consultez les indications… ») répétaient les mêmes phrases
+// sur des centaines de pages : ils sont remplacés par ce comparatif chiffré ; les résumés rédigés à la main restent affichés.
+const RESUME_GENERIQUE = [/recensée? dans le catalogue GTA 6\.$/, /^Consultez les indications/, /^Les apparitions et les conditions/, /^Déjà présent dans/, /^\d+ places?\b/, /^La carte communautaire recense/, /^Inspiration réelle/, /^Propulsion, \d+ rapports/, /^[\d  ]+ kg\.$/];
+const resumeGenerique = (r) => String(r || '').split(/(?<=[.!?])\s+|\n+/).filter((t) => t.trim()).every((t) => RESUME_GENERIQUE.some((re) => re.test(t.trim())));
+const kgNum = (t) => { const n = Number(String(t || '').replace(/[^\d]/g, '')); return n > 0 ? n : null; };
+const MARQUE_REELLE = (() => {
+  const alias = { Chevy: 'Chevrolet', VW: 'Volkswagen', Harley: 'Harley-Davidson' }, exclus = new Set(['Fourth', 'First', 'Second', 'Third', '2nd', '3rd', 'Sea', 'Generic', 'Custom', 'Modified']);
+  const m = new Map();
+  for (const y of CATALOGUE.vehicules) {
+    const t = String(y.inspiration || '').replace(/^((\d{4}s?|\d{4}\s*[-–]\s*\d{2,4}|Early|Late|Mid|Late-|Early-)\s+)+/i, '').split(/[\s,/]+/)[0] || '';
+    if (/^[A-Z][A-Za-z-]+$/.test(t) && !exclus.has(t)) m.set(y.slug, alias[t] || t);
+  }
+  return m;
+})();
+const VEH_LIEN = (y, R) => `<a href="${R}vehicules/${y.slug}/">${esc(y.nom)}</a>`;
+const fmtFr = (n) => n.toLocaleString('fr-FR').replace(/ /g, ' ');
+function comparatifCatalogue(x, R, nbReperes) {
+  const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
+  const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
+  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe);
+  const lignes = [];
+  const pk = kgNum(x.poids);
+  const pesés = pairs.map((y) => [y, kgNum(y.poids)]).filter(([, n]) => n);
+  if (pk && pesés.length >= 4) {
+    const tri = [...pesés].sort((a, b) => b[1] - a[1]);
+    const rang = tri.findIndex(([y]) => y === x) + 1;
+    const leger = tri[tri.length - 1], lourd = tri[0];
+    const med = tri.map(([, n]) => n).sort((a, b) => a - b)[Math.floor(tri.length / 2)];
+    lignes.push(['shield', 'Poids', `${esc(x.poids)} : ${rang === 1 ? 'le plus lourd' : rang === tri.length ? 'le plus léger' : `${rang}<sup>e</sup> plus lourd`} des ${tri.length} modèles de la catégorie « ${esc(nomGrp)} » dont le poids est connu (médiane ${fmtFr(med)} kg).${rang !== 1 ? ` Plus lourd : ${VEH_LIEN(lourd[0], R)} (${esc(lourd[0].poids)}).` : ''}${rang !== tri.length ? ` Plus léger : ${VEH_LIEN(leger[0], R)} (${esc(leger[0].poids)}).` : ''}`]);
+  }
+  const tr = pairs.filter((y) => y.transmission);
+  if (x.transmission && tr.length >= 4) {
+    const meme = tr.filter((y) => y.transmission === x.transmission).length;
+    lignes.push(['sliders', 'Transmission', `${esc(x.transmission.charAt(0).toUpperCase() + x.transmission.slice(1))} : ${meme === 1 ? 'seul modèle dans ce cas' : `${meme} modèles sur ${tr.length}`} dans la catégorie « ${esc(nomGrp)} » (transmission renseignée).`]);
+  }
+  const o = PATCH_VEH_OBS.get(x.slug);
+  if (o && Number.isFinite(o.immatriculation_affichee)) {
+    const prix = pairs.map((y) => [y, (PATCH_VEH_OBS.get(y.slug) || {}).immatriculation_affichee]).filter(([, n]) => Number.isFinite(n)).sort((a, b) => b[1] - a[1]);
+    if (prix.length >= 3) { const r = prix.findIndex(([y]) => y === x) + 1; lignes.push(['money', 'Prix relevé', `${fmtFr(o.immatriculation_affichee)} $ : ${r === 1 ? 'le plus élevé' : r === prix.length ? 'le plus bas' : `${r}<sup>e</sup> plus élevé`} des ${prix.length} modèles de la catégorie dont un prix d’immatriculation a été relevé (valeurs indicatives, selon l’exemplaire).`]); }
+  }
+  if (nbReperes) {
+    const avec = pairs.filter((y) => (CAT_CARTE[y.slug] || []).length).length;
+    lignes.push(['pin', 'Sur la carte', `${nbReperes} repère${nbReperes > 1 ? 's' : ''} pour ce modèle ; ${avec} des ${pairs.length} modèles de la catégorie ont au moins un repère sur la <a href="${R}carte/">carte interactive</a>.`]);
+  }
+  const mq = MARQUE_REELLE.get(x.slug);
+  if (mq) {
+    const autres = CATALOGUE.vehicules.filter((y) => y !== x && MARQUE_REELLE.get(y.slug) === mq).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+    if (autres.length) lignes.push(['car', `Inspirés de ${esc(mq)}`, `${autres.slice(0, 6).map((y) => `${VEH_LIEN(y, R)} (${esc(y.inspiration)})`).join(', ')}${autres.length > 6 ? ` et ${autres.length - 6} autre${autres.length - 6 > 1 ? 's' : ''}` : ''}.`]);
+  }
+  if (!lignes.length) return '';
+  return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('progress')}Face aux autres modèles « ${esc(grp ? grp.nom : x.classe)} »</h2>
+  <dl class="facts veh-tech-grid">${lignes.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+  <p class="muted small">Calculé à partir des ${pairs.length} fiches de la catégorie dans notre catalogue (données GTABase et gta6guide.fr, voir les sources).</p></section>`;
+}
+
 // ---------- FICHES DU CATALOGUE (une page indexable par véhicule ; fiabilité affichée séparément) ----------
 for (const x of CATALOGUE.vehicules) {
   const p = `vehicules/${x.slug}/`, R = R_(p);
@@ -1723,7 +1791,7 @@ for (const x of CATALOGUE.vehicules) {
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>
-    ${x.resume ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
+    ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
   </header>
   ${(() => {
     const srcL = [...new Set(lo.map(sourceLieu))];
@@ -1739,6 +1807,7 @@ for (const x of CATALOGUE.vehicules) {
   <dl class="facts veh-tech-grid">
     ${faits.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}
   </dl></section>
+  ${comparatifCatalogue(x, R, lo.length)}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
   ${memeMarque.length ? `<section class="related"><h2 class="h3">${icon('badge')}Autres véhicules ${esc(x.fabricant)}</h2><div class="minis">${memeMarque.map(mini).join('')}</div></section>` : ''}
@@ -2327,6 +2396,32 @@ function misSrc(m) {
   const ex = ind.length >= 2 ? `Existence de la mission recoupée par ${esc(ind.join(' et '))}.` : `Mission listée par ${esc(ind.join(', ') || m.sources[0])}${agr.length ? ` (et ${esc(agr.join(', '))}, qui reprend d'autres guides)` : ''} : pas encore recoupée par une source indépendante.`;
   return `${ex} Étapes, récompense et aide rédigées par ${M} d'après les guides cités, pas encore vérifiées en jeu.`;
 }
+// ---------- AUTOUR D'UN LIEU : repères de la carte dans un rayon donné (comptés, jamais estimés à la main) ----------
+const minus1 = (t) => (/^[A-ZÀ-Ý][a-zà-ÿ]/.test(t) && !/'n'/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t);
+const CAT_AUTOUR = { collection: 'Objets à collectionner', armes: 'Armes', argent: 'Argent et braquages', commerces: 'Commerces', services: 'Services', activites: 'Activités', vehicules: 'Véhicules', missions: 'Missions' };
+function autourDuLieu(l, R) {
+  if (l.type === 'region' || !['exacte', 'zone'].includes(l.precision)) return '';
+  const f0 = mapIndex[l.id]; if (!f0) return '';
+  const [x0, y0] = f0.geometry.coordinates, rayon = l.type === 'quartier' ? 900 : 450;
+  const pres = features.filter((f) => f !== f0 && CAT_AUTOUR[f.properties.cat] && Math.hypot(f.geometry.coordinates[0] - x0, f.geometry.coordinates[1] - y0) <= rayon);
+  if (pres.length < 3) return '';
+  const parCat = new Map();
+  for (const f of pres) { const c = f.properties.cat, t = f.properties.service || f.properties.sous || 'Autre'; if (!parCat.has(c)) parCat.set(c, new Map()); const m = parCat.get(c); m.set(t, (m.get(t) || 0) + 1); }
+  const lignes = Object.keys(CAT_AUTOUR).filter((c) => parCat.has(c)).map((c) => {
+    const m = [...parCat.get(c)].sort((a, b) => b[1] - a[1]);
+    const tot = m.reduce((n, [, k]) => n + k, 0);
+    const detail = c === 'vehicules' || c === 'missions' ? '' : ` : ${m.slice(0, 5).map(([t, k]) => `${k} × ${esc(minus1(String(t)))}`).join(', ')}${m.length > 5 ? '…' : ''}`;
+    return `<div><dt><a href="${R}carte/?cat=${c}">${esc(CAT_AUTOUR[c])}</a></dt><dd>${tot} repère${tot > 1 ? 's' : ''}${detail}</dd></div>`;
+  });
+  const nommes = pres.filter((f) => ['commerces', 'services', 'argent', 'armes'].includes(f.properties.cat) && f.properties.nom && !/^(Coffre|Distributeur|Arme au sol|Vitrine)/i.test(f.properties.nom))
+    .map((f) => [f, Math.round(Math.hypot(f.geometry.coordinates[0] - x0, f.geometry.coordinates[1] - y0) / 10) * 10]).sort((a, b) => a[1] - b[1]).slice(0, 6);
+  return `<section class="veh-tech lieu-autour" aria-labelledby="autour-t"><h2 id="autour-t" class="h3">${icon('locate')}Autour de ${esc(l.nom)} sur la carte</h2>
+  <p class="muted small">${pres.length} repères de la carte interactive à moins de ${rayon} m environ du repère de ce lieu.</p>
+  <dl class="facts veh-tech-grid">${lignes.join('')}</dl>
+  ${nommes.length ? `<h3 class="h4">Le plus proche</h3><ul class="autour-liste">${nommes.map(([f, d]) => `<li><a href="${R}carte/?focus=${esc(f.properties.id)}">${esc(f.properties.nom)}</a> <span class="muted">· ${esc(minus1(String(f.properties.service || f.properties.sous || '')))} · ~${d} m</span></li>`).join('')}</ul>` : ''}
+  <p class="muted small">Repères issus de la carte communautaire Open GTA 6 Map (CC BY 4.0) et de GTADB, à vérifier en jeu.</p></section>`;
+}
+
 // ---------- PAGES DES LIEUX (une URL par lieu) ----------
 for (const l of LIEUX) {
   const p = `lieux/${l.id}/`, R = R_(p);
@@ -2363,6 +2458,7 @@ for (const l of LIEUX) {
     ${l.service ? `<div><dt>${icon('bolt')}On y trouve</dt><dd>${esc(l.service)}</dd></div>` : ''}
     <div><dt>${icon('shield')}Fiabilité</dt><dd>${esc(statut(l.statut).nom)}${l.precision ? ` · position ${l.precision === 'exacte' ? 'vérifiée' : l.precision === 'zone' ? 'à l’échelle de la zone' : 'approximative'}` : ''}</dd></div>
   </dl>
+  ${autourDuLieu(l, R)}
   ${astuce ? `<section class="related"><h2 class="h3">${icon('bolt')}Le guide pour ce lieu</h2><div class="minis">${relCard(l.astuce, R)}</div></section>` : ''}
   ${mis.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions ici</h2><div class="minis">${mis.slice(0, 8).map((x) => mini(`missions/${x.id}/`, 'flag', x.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${x.chapitre}`, x.nom, '#ff3d6e')).join('')}</div></section>` : ''}
   ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R)).join('')}</div></section>` : ''}
@@ -2693,6 +2789,31 @@ function emitActuArticle(a, p, R, src, similar) {
   <p class="note">${icon('info')}<span>Site indépendant, non affilié à Rockstar Games ni Take-Two. Les pictogrammes et la carte néon sont des créations du site. Les images de véhicules appartiennent à Rockstar Games : leur origine est indiquée sous chaque image.</span></p>
 </section>`;
   emit(p, layout({ p, title: `À propos : méthode et fiabilité | ${M}`, desc: 'Découvrez comment les informations GTA 6 sont vérifiées et comment reconnaître les contenus confirmés.', body, cls: 'p-about', crumbs: [['Accueil', ''], ['À propos', 'a-propos/']] }));
+}
+
+// ---------- CONTACT ----------
+if (site.editeur && site.editeur.email) {
+  const p = 'contact/', R = R_(p);
+  const E = site.editeur, mail = `<a href="mailto:${E.email}">${E.email}</a>`;
+  const sujet = (t) => `mailto:${E.email}?subject=${encodeURIComponent(t)}`;
+  const body = `<article class="wrap fiche legal">
+  <h1 class="h1">Contacter ${M}</h1>
+  <p class="answer"><span class="answer-k">${icon('mail')}Par e-mail</span>Écris à ${mail}. Chaque message est lu par l’éditeur du site${E.nom ? `, ${esc(E.nom)}` : ''}.</p>
+  <div class="actions"><a class="btn btn--primary" href="${sujet('Erreur sur le site')}">${icon('alert')}Signaler une erreur</a><a class="btn" href="${sujet('Emplacement à ajouter ou corriger')}">${icon('pin')}Proposer un emplacement</a><a class="btn btn--ghost" href="${sujet('Question')}">${icon('question')}Autre question</a></div>
+  <section class="related"><h2 class="h3">${icon('alert')}Signaler une erreur ou un emplacement</h2>
+    <p>Le plus utile : l’adresse de la page concernée, ce qui est faux ou manquant, et une source (lien vers une vidéo, une capture ou un guide). Sur chaque fiche, le bouton « Signaler une erreur sur cette page » prépare ce message pour toi.</p>
+    <p>Une information n’est corrigée ou ajoutée qu’après vérification, selon la règle expliquée dans <a href="${R}a-propos/#statuts">notre méthode</a> : officielle, ou confirmée par au moins deux sources indépendantes. Les corrections faites sont listées dans <a href="${R}a-propos/#corrections">Corrections récentes</a>.</p>
+    <p>Tu peux aussi ouvrir un signalement public sur <a href="https://github.com/y769d459yn-hub/gta6-ultimate-v2/issues" rel="noopener" target="_blank">GitHub</a>.</p>
+  </section>
+  <section class="related"><h2 class="h3">${icon('user')}Compte et données personnelles</h2>
+    <p>Pour exercer tes droits (accès, rectification, suppression), écris à ${mail}. Tu peux aussi supprimer ton compte toi-même dans <a href="${R}compte/">Mon espace</a>. Détails : <a href="${R}mentions-legales/#confidentialite">mentions légales et confidentialité</a>.</p>
+  </section>
+  <section class="related"><h2 class="h3">${icon('handshake')}Partenariats</h2>
+    <p>Pour un partenariat, même adresse : ${mail}. Les partenaires actuels sont présentés sur la page <a href="${R}partenaires/">Partenaires</a>.</p>
+  </section>
+  <p class="note">${icon('info')}<span>${M} est un site indépendant, non affilié à Rockstar Games ni à Take-Two Interactive : nous ne pouvons pas répondre aux questions sur ton compte Rockstar, tes achats ou le support du jeu. Pour cela, contacte le <a href="https://support.rockstargames.com" rel="noopener" target="_blank">support de Rockstar Games</a>.</span></p>
+</article>`;
+  emit(p, layout({ p, title: `Contact | ${M}`, desc: `Contacter ${M} : signaler une erreur, proposer un emplacement GTA 6 ou poser une question sur tes données.`, body, cls: 'p-about', crumbs: [['Accueil', ''], ['Contact', p]] }));
 }
 
 // ---------- MENTIONS LÉGALES ET CONFIDENTIALITÉ (générée seulement quand l'éditeur est renseigné dans data/site.json) ----------
