@@ -1292,6 +1292,10 @@ function homePalms() {
   </a>
 </section>
 
+<section class="wrap hx-sec">
+  <a class="hx-all" href="${R}dossiers/"><span class="hx-all-ico">${icon('book')}</span><span><b>Tous les guides GTA 6</b><small>Retrouve l'ensemble des guides : astuces, secrets, codes, collection…</small></span><span class="hx-go">${icon('arrow-right')}</span></a>
+</section>
+
 <section class="wrap hx-sec hx-about" aria-labelledby="about-t">
   <header class="hx-h"><h2 id="about-t">${icon('shield')}Un guide GTA 6 vérifié, en français</h2></header>
   <p>${M} rassemble ce qui est utile pour avancer dans GTA 6 : la solution des ${vraiesM} missions de l’histoire étape par étape, ${CODES.codes.length} codes de triche avec leurs combinaisons PS5 et Xbox, ${counts.vehicules} fiches de véhicules et une carte interactive de Leonida avec ${counts.reperes} repères.</p>
@@ -1302,10 +1306,6 @@ function homePalms() {
     <li>${icon('badge')}<span><b>Les objets à collectionner classés par secteur</b>, avec leur position sur la carte (<a href="${R}collection/">voir la collection</a>).</span></li>
   </ul>
   <p class="muted small">Site de fan indépendant, non affilié à Rockstar Games ni à Take-Two Interactive. Une question ou une erreur ? <a href="${R}contact/">Contacte-nous</a>.</p>
-</section>
-
-<section class="wrap hx-sec">
-  <a class="hx-all" href="${R}dossiers/"><span class="hx-all-ico">${icon('book')}</span><span><b>Tous les guides GTA 6</b><small>Retrouve l'ensemble des guides : astuces, secrets, codes, collection…</small></span><span class="hx-go">${icon('arrow-right')}</span></a>
 </section>`;
   emit(p, layout({
     p, title: H.meta.title, desc: H.meta.description, cls: 'home', body, v2: true, scripts: ['home.js'],
