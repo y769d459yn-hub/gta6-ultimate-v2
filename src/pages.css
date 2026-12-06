@@ -991,3 +991,4 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .gl-faq summary::after { content: '+'; float: right; margin-left: 10px; color: #19d3e3; font-weight: 800; }
 .gl-faq details[open] summary::after { content: '–'; }
 .gl-faq p { margin: 0; padding: 0 14px 14px; color: #c9c3df; line-height: 1.6; }
+.gl-hero .gl-credit { position: absolute; right: 8px; bottom: 6px; padding: 2px 7px; border-radius: 6px; background: rgba(0,0,0,.55); color: #ddd; font-size: 11px; line-height: 1.4; }
