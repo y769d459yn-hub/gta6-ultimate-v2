@@ -50,6 +50,10 @@ function traiterHtml(t, rel) {
   t = t.replace(distants, `${SITE}$1/`);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
   t = t.replace(/<script[^>]*(?:adsbygoogle|pagead2)[^>]*>(?:<\/script>)?\n?/g, ''); // pas d'AdSense dans l'appli
+  t = t.replace(/<button class="foot-cmp"[^>]*>[^<]*<\/button>/g, ''); // ni le bouton de consentement AdSense (l'appli a son propre consentement AdMob)
+  t = t.replace(/<meta name="google-adsense-account"[^>]*>\n?/g, '');
+  t = t.replace(/(http-equiv="refresh" content="0; url=|location\.replace\(")([^"]*\/)"/g, '$1$2index.html"'); // redirections des fiches regroupées : vers le fichier, pas le dossier
+  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, ''); // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
   t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase

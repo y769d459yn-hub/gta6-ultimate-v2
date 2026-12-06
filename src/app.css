@@ -787,3 +787,4 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 .part-encart-t { display: flex; align-items: center; gap: 6px; margin-bottom: 4px !important; font: 800 .78rem/1 var(--f-b); letter-spacing: .08em; text-transform: uppercase; color: var(--tx) !important; }
 .part-encart-t .ic { width: 16px; height: 16px; color: var(--c, var(--teal)); }
 .part-encart a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.foot-cmp { padding: 0; background: none; border: 0; font: inherit; color: inherit; opacity: .8; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }

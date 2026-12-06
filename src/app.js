@@ -647,3 +647,10 @@
     else if (ios) ios.hidden = false;
   });
 })();
+
+// Bouton « Gérer mes cookies » (présent seulement si la publicité est activée) : rouvre le message de consentement de Google
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('[data-cmp]')) return;
+  window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push(() => window.googlefc.showRevocationMessage && window.googlefc.showRevocationMessage());
+});

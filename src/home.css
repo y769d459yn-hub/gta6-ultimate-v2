@@ -560,3 +560,11 @@ html.menu-open { overflow: hidden; }
 .drawer-in button.drawer-a > span { flex: 1; }
 .hx-map-img picture { display: block; width: 100%; height: 100%; }
 @media (max-width: 600px) { .hx-map { grid-template-columns: 1fr 44%; } .hx-map-img { aspect-ratio: 1080 / 1416; } }
+
+/* Présentation du guide (accueil) */
+.hx-about p { color: var(--tx2, #cfc6e6); line-height: 1.6; margin: 0 0 10px; max-width: 75ch; }
+.hx-about a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.hx-about-l { list-style: none; margin: 4px 0 12px; padding: 0; display: grid; gap: 8px; }
+.hx-about-l li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; color: var(--tx2, #cfc6e6); }
+.hx-about-l .ic { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #2de2e6; }
+.hx-about-l b { color: var(--tx, #f5efff); }

@@ -1,0 +1,21 @@
+{
+ "_note": "Apparitions des véhicules du catalogue dans les médias officiels de Rockstar Games (bandes-annonces, captures d'écran officielles), relevées par GTA Wiki avec l'horodatage de la vidéo. Les fuites (vidéos non officielles) et les informations de GTA V ou GTA Online ne sont jamais reprises. Relevé du 06/12/2026.",
+ "source": { "nom": "GTA Wiki", "url": "https://gta.wiki/wiki/" },
+ "vehicules": {
+  "amloco": { "page": "Amloco", "apparitions": ["Vidéo officielle « carte postale » de Port Gellhorn : la locomotive et ses voitures de voyageurs, argentées à bandes bleu foncé."] },
+  "benefactor-schafter": { "page": "Schafter S", "apparitions": ["Bande-annonce 2 (2:06) : en circulation sur Shore Drive, à Vice Beach, avec des jantes « Swangas » et le logo Benefactor sur la calandre."] },
+  "bravado-bison-3800": { "page": "Bison 3800", "apparitions": ["Bande-annonce 1 (0:50) : rouge, garé à une station-service Arrow du comté de Leonard, attelé à une remorque portant un hydroglisseur.", "Bande-annonce 2 : la benne du pick-up traîne un coffre-fort."], "design": "Pick-up à cabine double et roues arrière jumelées." },
+  "calder-yakuruna": { "page": "Yakuruna", "apparitions": ["Bande-annonce 1 (0:35) : dans les eaux des Leonida Keys.", "Bande-annonce de lancement : vu de près ; une capture officielle montre son nom sur la coque.", "Bande-annonce de préchargement : le yacht « Ships And Giggles », immatriculé dans l'État de Gloriana, avec des fêtards à l'arrière, près des Rialto Islands (Catalan Bay)."] },
+  "clarion": { "page": "Clarion", "apparitions": ["Bande-annonce 1 (0:24) : en course dans la baie, en jaune, rouge et noir.", "Capture officielle : une version rouge et blanche dans les Leonida Keys.", "Jaquette du jeu : une version bleue et blanche."] },
+  "dinka-b3000-excavator": { "page": "B3000 Excavator", "apparitions": ["Bande-annonce de lancement : sur un chantier, aux couleurs de Maibatsu."], "design": "Pelleteuse sur chenilles." },
+  "interstate-yankee-80": { "page": "Yankee", "apparitions": ["Bande-annonce 1 (0:51) : en dépanneuse sur l'autoroute, à côté d'un homme qui danse près de sa Ruiner."], "design": "Camion à deux essieux arrière et capot carré." },
+  "kellison-j4": { "page": "Kit Car", "apparitions": ["Médias officiels de l'édition Ultimate : en vert, avec Jason et Lucia, à Vice Beach.", "Capture officielle de la collection de voitures classiques de Wyman (édition Ultimate)."] },
+  "maibatsu-iota": { "page": "Iota", "apparitions": ["Bande-annonce 1 (0:50 et 1:03) : en version plateau, la seconde fois chargée de pneus."] },
+  "seashark-sedna": { "page": "Sedna", "apparitions": ["Bande-annonce 1 (0:22) : amarré à côté d'un Seashark rouge.", "Bande-annonce 2 (0:35) : sur une remorque tirée par un pick-up Bison."] },
+  "shasa": { "page": "Shasa", "apparitions": ["Bande-annonce 1 (0:30) : près des Rialto Islands, dans la Catalan Bay.", "Bande-annonce 2 (2:21) : avec des fêtards à bord, quand Jason et Lucia passent à côté en Seashark.", "Captures officielles de Jason Duval et des Leonida Keys."] },
+  "swamp-blaster": { "page": "Swamp Blaster", "apparitions": ["Bande-annonce 1 (0:55) : deux exemplaires au Thrillbilly Mud Club."], "design": "Buggy des marais haut sur roues, inspiré des « Palm Beach Buggies »." },
+  "willard-trotter-95": { "page": "Trotter", "apparitions": ["Capture officielle de Raul Bautista : sur une autoroute."] },
+  "hauners-apc": { "page": "APC", "ou": "Apparaît autour de la base aérienne de Mile Zero ; le voler donne 3 étoiles de recherche." },
+  "jet": { "page": "Jet", "ou": "Plusieurs sont garés à l'aéroport international de Vice City (VCIA), et on en voit décoller et atterrir. Dans GTA 6, il porte le nom « 020 » (constructeur Bottcher) et sa cabine est accessible." }
+ }
+}
