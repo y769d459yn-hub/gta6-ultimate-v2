@@ -510,6 +510,9 @@ if (FLAM) {
   }
   // chaque flamant de la carte renvoie vers le guide (liste, paliers, progression)
   for (const f of features) if (f.properties.service === FLAM_S) f.properties.url = `collection/${FLAM.guide.slug}/`;
+  const idsF = new Set(features.filter((f) => f.properties.service === FLAM_S).map((f) => f.properties.id.replace(/^o-/, '')));
+  for (const id of Object.keys(FLAM.nb)) if (!idsF.has(id)) throw new Error(`flamants.json : poids « nb » pour ${id}, absent de la carte`);
+  if ([...idsF].reduce((n, id) => n + (FLAM.nb[id] || 1), 0) > 125) throw new Error('flamants.json : plus de 125 flamants comptés, vérifier les doublons');
 }
 // Véhicules du catalogue : emplacements relevés sur GTA Wiki (texte + repères aux coordonnées du wiki, même repère que la carte)
 const WIKI_V = fs.existsSync(path.join(ROOT, 'data', 'catalogue-wiki.json')) ? read('catalogue-wiki.json') : { vehicules: {} };
@@ -1952,7 +1955,7 @@ const COLL = (() => {
   ${G ? `<section class="dos-sec" aria-labelledby="tips-t"><h2 class="h3" id="tips-t">${icon('sparkle')}Astuces</h2><ul class="dos-list">${G.astuces.map(dosIt).join('')}</ul></section>
   <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${G.faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
   <details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}
-  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du 06/12/2026, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
+  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du ${FLAM.source.date}, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
   <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
 </section>`;
     emit(p, layout({
