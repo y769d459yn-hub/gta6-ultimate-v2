@@ -992,3 +992,15 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .gl-faq details[open] summary::after { content: '–'; }
 .gl-faq p { margin: 0; padding: 0 14px 14px; color: #c9c3df; line-height: 1.6; }
 .gl-hero .gl-credit { position: absolute; right: 8px; bottom: 6px; padding: 2px 7px; border-radius: 6px; background: rgba(0,0,0,.55); color: #ddd; font-size: 11px; line-height: 1.4; }
+/* Flamants roses : paliers 50 / 100 / 125, fiabilité de chaque emplacement, illustration */
+.v2 .col-bar--paliers { position: relative; background-image: linear-gradient(90deg, transparent calc(40% - 1px), rgba(255, 255, 255, .35) calc(40% - 1px) 40%, transparent 40% calc(80% - 1px), rgba(255, 255, 255, .35) calc(80% - 1px) 80%, transparent 80%); }
+.v2 .col-paliers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 10px; padding: 0; list-style: none; }
+.v2 .col-paliers li { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 10px; border-radius: var(--r-s); background: var(--card); border: 1px solid var(--line2); font-size: .82rem; color: var(--tx2); line-height: 1.3; }
+.v2 .col-paliers b { font-family: var(--fm); font-size: 1.15rem; color: var(--pink); }
+.v2 .col-paliers li.is-ok { border-color: rgba(61, 220, 132, .5); background: rgba(61, 220, 132, .08); }
+.v2 .col-paliers li.is-ok b { color: #3ddc84; }
+.v2 .col-t .col-fi { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; font-size: .76rem; color: var(--muted); }
+.v2 .col-t .col-fi .ic { width: 13px; height: 13px; flex: none; }
+.v2 .col-t .col-fi--ok { color: #3ddc84; }
+.v2 .col-t .col-fi a { color: inherit; text-decoration: underline; }
+.flam-hero { aspect-ratio: 16 / 9; }

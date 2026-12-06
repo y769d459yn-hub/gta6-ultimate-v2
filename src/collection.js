@@ -27,19 +27,24 @@
   const q = box.querySelector('[data-search]'), cacher = box.querySelector('[data-col-cacher]');
   const nEl = box.querySelector('[data-col-n]'), bar = box.querySelector('[data-col-bar]'), vide = box.querySelector('[data-col-vide]');
   let masquer = false;
+  // flamants : un emplacement peut compter plusieurs objets (data-nb), total du jeu (data-col-total) et paliers (50, 100, 125)
+  const totEl = box.querySelector('[data-col-total]'), paliers = [...box.querySelectorAll('[data-palier]')];
+  const poids = (li) => Number(li.dataset.nb) || 1;
+  const total = totEl ? Number(totEl.dataset.colTotal) : items.reduce((s, li) => s + poids(li), 0);
 
   function afficher() {
     const t = lire(), mots = q && q.value ? norm(q.value).split(' ').filter(Boolean) : [];
     let n = 0, visibles = 0;
     items.forEach((li) => {
-      const ok = t.has(li.dataset.id); if (ok) n++;
+      const ok = t.has(li.dataset.id); if (ok) n += poids(li);
       li.classList.toggle('is-found', ok);
       li.querySelector('[data-trouve]').setAttribute('aria-pressed', String(ok));
       const vu = (!masquer || !ok) && mots.every((m) => li.dataset.text.includes(m));
       li.hidden = !vu; if (vu) visibles++;
     });
     zones.forEach((z) => { z.hidden = !z.querySelector('.col-it:not([hidden])'); });
-    nEl.textContent = n; bar.style.width = `${Math.round((n / items.length) * 100)}%`;
+    nEl.textContent = n; bar.style.width = `${Math.min(100, Math.round((n / total) * 100))}%`;
+    paliers.forEach((p) => p.classList.toggle('is-ok', n >= Number(p.dataset.palier)));
     vide.hidden = visibles > 0;
   }
   box.addEventListener('click', (e) => {

@@ -1,209 +1,708 @@
 {
- "info": "Flamants roses à cocaïne : guide et repères complémentaires. Les repères viennent de la carte « GTA VI: Hidden Packages » de GTA Wiki (descriptions traduites en français par GTA 6 Facile, licence CC BY-SA 3.0) ; ils complètent ceux d'Open GTA 6 Map, identiques au repère près. Relevé du 06/12/2026.",
+ "info": "Flamants roses à cocaïne : guide et repères complémentaires d'Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0 ; données recopiées automatiquement sur la carte « Hidden Packages » de GTA Wiki). Noms et indications traduits en français par GTA 6 Facile. « ph » : une capture d'écran de joueur montre le flamant. Relevé du 06/12/2026 (révision b2815363).",
  "source": {
-  "nom": "GTA Wiki, carte « GTA VI: Hidden Packages »",
-  "url": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages",
-  "licence": "CC BY-SA 3.0"
+  "nom": "Open GTA 6 Map",
+  "url": "https://github.com/fbritoferreira/gta6",
+  "licence": "CC BY 4.0",
+  "revision": "b2815363"
  },
  "ajouts": [
   {
-   "id": "flamant-wiki-78",
-   "x": -8048,
-   "y": -6794,
+   "id": "hidden-package-092",
+   "x": -8049,
+   "y": -6793,
    "n": "Flamant à cocaïne",
    "d": "Dans la maison."
   },
   {
-   "id": "flamant-wiki-80",
-   "x": -6455,
-   "y": 4179,
+   "id": "hidden-package-094",
+   "x": -6456,
+   "y": 4180,
    "n": "Flamant à cocaïne",
    "d": "Dans le jardin rempli de flamants : utilise le Focus pour repérer le bon.",
    "a": "Port Gellhorn"
   },
   {
-   "id": "flamant-wiki-82",
-   "x": -3909,
-   "y": 1384,
+   "id": "hidden-package-096",
+   "x": -3910,
+   "y": 1385,
    "n": "Flamant à cocaïne (flottant)",
    "d": "Des flamants en plastique flottent sur l'eau : tire sur l'un d'eux pour faire apparaître les paquets de cocaïne."
   },
   {
-   "id": "flamant-wiki-86",
-   "x": -879,
-   "y": 1473,
+   "id": "hidden-package-100",
+   "x": -880,
+   "y": 1474,
    "n": "Flamant à cocaïne",
    "d": "Caché dans la ruelle.",
-   "a": "Vice City"
+   "a": "Vice City",
+   "ph": 1
   },
   {
-   "id": "flamant-wiki-88",
-   "x": -7040,
-   "y": 116,
+   "id": "hidden-package-102",
+   "x": -7041,
+   "y": 117,
    "n": "Flamant à cocaïne",
    "d": "Dans le jardin, à l'entrée de l'hôtel.",
    "a": "Capri"
   },
   {
-   "id": "flamant-wiki-89",
-   "x": -6290,
-   "y": 3625,
+   "id": "hidden-package-103",
+   "x": -6291,
+   "y": 3626,
    "n": "Flamant à cocaïne",
    "d": "Deux flamants : tire sur l'un d'eux pour la cocaïne.",
    "a": "Port Gellhorn"
   },
   {
-   "id": "flamant-wiki-94",
-   "x": -6418,
-   "y": 4045,
+   "id": "hidden-package-108",
+   "x": -6419,
+   "y": 4046,
    "n": "Flamant à cocaïne",
    "d": "Au bâtiment du milieu.",
    "a": "Port Gellhorn"
   },
   {
-   "id": "flamant-wiki-96",
-   "x": -5230,
-   "y": 8117,
-   "n": "Flamants à cocaïne (2)",
-   "d": "Deux flamants : un dans l'eau, un sur une caisse de transport. Ceux qui tiennent debout contiennent la cocaïne."
-  },
-  {
-   "id": "flamant-wiki-97",
-   "x": -1637,
-   "y": -4853,
+   "id": "hidden-package-111",
+   "x": -1638,
+   "y": -4852,
    "n": "Flamant à cocaïne",
    "d": "Parmi les vrais flamants roses.",
-   "a": "Key Lento"
+   "a": "Key Lento",
+   "ph": 1
   },
   {
-   "id": "flamant-wiki-99",
-   "x": -2996,
-   "y": -6319,
+   "id": "hidden-package-113",
+   "x": -2997,
+   "y": -6318,
    "n": "Flamant à cocaïne",
    "d": "Le flamant debout sur la rive, près de plusieurs flamants qui flottent sur l'eau."
   },
   {
-   "id": "flamant-wiki-100",
-   "x": -4937,
-   "y": -2976,
+   "id": "hidden-package-114",
+   "x": -4938,
+   "y": -2975,
    "n": "Flamant à cocaïne",
    "d": "À côté du palmier, devant la maison.",
    "a": "Watson Bay"
   },
   {
-   "id": "flamant-wiki-106",
-   "x": -7975,
-   "y": -498,
+   "id": "hidden-package-120",
+   "x": -7976,
+   "y": -497,
    "n": "Flamant à cocaïne (phare)",
    "d": "Tout en haut de la tour du phare."
   },
   {
-   "id": "flamant-wiki-108",
-   "x": -7860,
-   "y": -494,
+   "id": "hidden-package-121",
+   "x": -7861,
+   "y": -493,
    "n": "Flamant à cocaïne",
    "d": "Sur le quai."
   },
   {
-   "id": "flamant-wiki-111",
-   "x": -7122,
-   "y": 444,
+   "id": "hidden-package-125",
+   "x": -7123,
+   "y": 445,
    "n": "Flamant à cocaïne",
    "d": "Dans la cour de la maison bleue, au milieu d'un grand groupe de flamants : le bon est au centre.",
    "a": "Capri"
   },
   {
-   "id": "flamant-wiki-119",
-   "x": 812,
-   "y": 3508,
+   "id": "hidden-package-133",
+   "x": 811,
+   "y": 3509,
    "n": "Flamant à cocaïne",
    "d": "Derrière la voiture, dans le garage."
   },
   {
-   "id": "flamant-wiki-124",
-   "x": -5431,
-   "y": 8213,
+   "id": "hidden-package-137",
+   "x": -5432,
+   "y": 8214,
    "n": "Flamant à cocaïne",
    "d": "Non loin de la caisse jaune."
   },
   {
-   "id": "flamant-wiki-126",
-   "x": -83,
-   "y": 5723,
+   "id": "hidden-package-142",
+   "x": -84,
+   "y": 5724,
    "n": "Flamants à cocaïne (2)",
    "d": "Deux flamants à cet endroit."
   },
   {
-   "id": "flamant-wiki-127",
-   "x": -5283,
-   "y": 8124,
+   "id": "hidden-package-143",
+   "x": -5284,
+   "y": 8125,
    "n": "Flamant à cocaïne (conteneur de l'épave)",
    "d": "Sur un conteneur tombé de l'épave : détruis le flamant encore debout."
   },
   {
-   "id": "flamant-wiki-129",
-   "x": -4228,
-   "y": 9407,
+   "id": "hidden-package-135",
+   "x": -4229,
+   "y": 9408,
    "n": "Flamant à cocaïne",
-   "d": "Tout au nord de l'île. Un seul flamant."
+   "d": "Tout au nord de l'île. Un seul flamant.",
+   "ph": 1
   },
   {
-   "id": "flamant-wiki-135",
-   "x": 5,
-   "y": 57,
+   "id": "hidden-package-149",
+   "x": 4,
+   "y": 58,
    "n": "Flamant à cocaïne",
    "d": "Juste devant la cabane de plage, sur la promenade.",
    "a": "Vice City"
   },
   {
-   "id": "flamant-wiki-136",
-   "x": -1314,
-   "y": 2989,
+   "id": "hidden-package-150",
+   "x": -1315,
+   "y": 2990,
    "n": "Flamant à cocaïne",
    "d": "Devant la maison."
   },
   {
-   "id": "flamant-wiki-141",
-   "x": -5472,
-   "y": 8214,
+   "id": "hidden-package-155",
+   "x": -5473,
+   "y": 8215,
    "n": "Flamant à cocaïne",
    "d": "Près des flamants en plastique échoués."
   },
   {
-   "id": "flamant-wiki-142",
-   "x": -5444,
-   "y": 8323,
+   "id": "hidden-package-156",
+   "x": -5445,
+   "y": 8324,
    "n": "Flamant à cocaïne",
    "d": "Couché sur la plage."
   },
   {
-   "id": "flamant-wiki-143",
-   "x": -3812,
-   "y": 7442,
+   "id": "hidden-package-157",
+   "x": -3813,
+   "y": 7443,
    "n": "Flamant à cocaïne",
    "d": "Posé à plat sur un rocher, au bord de la rivière."
   },
   {
-   "id": "flamant-wiki-148",
-   "x": -2324,
-   "y": 3812,
+   "id": "hidden-package-162",
+   "x": -2325,
+   "y": 3813,
    "n": "Flamant à cocaïne",
    "d": "À côté de la vendeuse.",
    "a": "Ambrosia"
   },
   {
-   "id": "flamant-wiki-149",
-   "x": 663,
-   "y": 1050,
+   "id": "hidden-package-163",
+   "x": 662,
+   "y": 1051,
    "n": "Flamants à cocaïne",
-   "d": "Juste sous le panneau « For Sale / For Lease »."
+   "d": "Juste sous le panneau « For Sale / For Lease ».",
+   "ph": 1
   },
   {
-   "id": "flamant-wiki-150",
-   "x": -5502,
-   "y": 6976,
+   "id": "hidden-package-164",
+   "x": -5503,
+   "y": 6977,
    "n": "Flamant à cocaïne",
    "d": "Devant la maison."
+  },
+  {
+   "id": "hidden-package-165",
+   "x": -7119,
+   "y": 583,
+   "n": "Flamant à cocaïne · Capri",
+   "d": "Sous le côté est du pont.",
+   "a": "Capri"
+  },
+  {
+   "id": "hidden-package-166",
+   "x": -3302,
+   "y": 4012,
+   "n": "Flamant à cocaïne · Ambrosia",
+   "d": "",
+   "a": "Ambrosia",
+   "ph": 1
+  },
+  {
+   "id": "hidden-package-173",
+   "x": -2054,
+   "y": 5100,
+   "n": "Flamant à cocaïne · lac Leonida",
+   "d": "Couché à côté du vieux bateau."
+  },
+  {
+   "id": "cocaine-flamingo-001",
+   "x": -272,
+   "y": 2162,
+   "n": "Flamant à cocaïne · Decor District",
+   "d": "Sur le toit du bâtiment de l'Art District où se trouve la boutique de vêtements Nola : prends la rampe."
+  },
+  {
+   "id": "cocaine-flamingo-002",
+   "x": -4830,
+   "y": 220,
+   "n": "Flamant à cocaïne (toilettes)",
+   "d": "Juste devant les toilettes."
+  },
+  {
+   "id": "cocaine-flamingo-003",
+   "x": -4709,
+   "y": 8013,
+   "n": "Flamant à cocaïne",
+   "d": "Environ 200 $ de cocaïne.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-004",
+   "x": -5800,
+   "y": 4873,
+   "n": "Flamant à cocaïne (îlot)",
+   "d": "Sur le côté ouest du petit îlot. Attention aux alligators."
+  },
+  {
+   "id": "cocaine-flamingo-005",
+   "x": -3056,
+   "y": 8383,
+   "n": "Flamants à cocaïne (2)",
+   "d": "Deux flamants à cocaïne."
+  },
+  {
+   "id": "cocaine-flamingo-006",
+   "x": 15,
+   "y": -1650,
+   "n": "Flamant à cocaïne",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-008",
+   "x": -914,
+   "y": 1233,
+   "n": "Flamant à cocaïne (maison blanche)",
+   "d": "Devant la maison blanche."
+  },
+  {
+   "id": "cocaine-flamingo-009",
+   "x": -1757,
+   "y": 931,
+   "n": "Flamant à cocaïne (rivière)",
+   "d": "Au bord de la rivière."
+  },
+  {
+   "id": "cocaine-flamingo-010",
+   "x": -722,
+   "y": 953,
+   "n": "Flamant à cocaïne (poubelles)",
+   "d": "À côté des poubelles."
+  },
+  {
+   "id": "cocaine-flamingo-011",
+   "x": -1865,
+   "y": -2173,
+   "n": "Flamant à cocaïne",
+   "d": "Devant la maison.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-012",
+   "x": -2697,
+   "y": -3279,
+   "n": "Flamant à cocaïne",
+   "d": "Devant la maison."
+  },
+  {
+   "id": "cocaine-flamingo-013",
+   "x": -565,
+   "y": 1028,
+   "n": "Flamant à cocaïne (clôture)",
+   "d": "Derrière la clôture, au bord de la route."
+  },
+  {
+   "id": "cocaine-flamingo-015",
+   "x": -6760,
+   "y": 3834,
+   "n": "Flamant à cocaïne (caravane)",
+   "d": "À côté d'une caravane."
+  },
+  {
+   "id": "cocaine-flamingo-018",
+   "x": -1279,
+   "y": -25,
+   "n": "Flamant à cocaïne · Little Cuba",
+   "d": "Deux flamants devant la maison : c'est celui de droite.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-019",
+   "x": -2865,
+   "y": 2928,
+   "n": "Flamant à cocaïne (flottant)",
+   "d": "Plusieurs flamants flottent sur l'eau : un seul est le bon (blanc au bec noir)."
+  },
+  {
+   "id": "cocaine-flamingo-022",
+   "x": -3842,
+   "y": 1352,
+   "n": "Flamant à cocaïne (campement du marais)",
+   "d": "Sur un petit îlot, à côté d'une chaise.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-017",
+   "x": -2830,
+   "y": 825,
+   "n": "Flamant à cocaïne (Zotico's)",
+   "d": "Devant le Zotico's Bar.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-016",
+   "x": 395,
+   "y": 2419,
+   "n": "Flamant à cocaïne (bouée)",
+   "d": "Une bouée flamant, avec la cocaïne en dessous.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-014",
+   "x": -2669,
+   "y": 4276,
+   "n": "Flamant à cocaïne (porche)",
+   "d": "Au coin avant gauche du porche de la maison."
+  },
+  {
+   "id": "cocaine-flamingo-024",
+   "x": -2571,
+   "y": 8089,
+   "n": "Flamant à cocaïne (mode Focus)",
+   "d": "Utilise le Focus pour repérer, parmi les flamants en plastique, celui qui se casse.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-025",
+   "x": -3555,
+   "y": 6575,
+   "n": "Flamant à cocaïne (cascade)",
+   "d": "Derrière la cascade, au pont en bois, sur une corniche à gauche.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-023",
+   "x": -2849,
+   "y": 723,
+   "n": "Flamant à cocaïne",
+   "d": "Au sud des toilettes.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-021",
+   "x": 642,
+   "y": 6123,
+   "n": "Flamant à cocaïne · Little Hardin Island",
+   "d": "Entre les deux points d'eau.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-026",
+   "x": -7002,
+   "y": 595,
+   "n": "Flamant à cocaïne (boutique au bord de la route)",
+   "d": "Devant la boutique, au bord de la route : utilise le Focus pour le voir.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-027",
+   "x": -4777,
+   "y": -2985,
+   "n": "Flamant à cocaïne (porte d'entrée)",
+   "d": "À droite de la porte d'entrée.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-028",
+   "x": -1387,
+   "y": -2322,
+   "n": "Flamant à cocaïne · Emory Ave",
+   "d": "Sur Emory Ave.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-030",
+   "x": -5143,
+   "y": -3526,
+   "n": "Flamant à cocaïne (ruelle)",
+   "d": "Sur le côté de la ruelle, près de la confiserie.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-029",
+   "x": -405,
+   "y": 801,
+   "n": "Flamant à cocaïne · Bayside (jeu d'échecs)",
+   "d": "Prends l'ascenseur de l'immeuble jusqu'au jeu d'échecs.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-031",
+   "x": -2771,
+   "y": 601,
+   "n": "Flamant à cocaïne · Balsero",
+   "d": "Au fond de la pépinière.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-032",
+   "x": 1597,
+   "y": 2023,
+   "n": "Flamant à cocaïne · Washington Beach",
+   "d": "Sur Bonita Court, derrière le buisson.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-033",
+   "x": 876,
+   "y": 3537,
+   "n": "Flamant à cocaïne · Leonard County",
+   "d": "Dans le labyrinthe.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-034",
+   "x": -1155,
+   "y": -587,
+   "n": "Flamant à cocaïne · Salton",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-035",
+   "x": -1936,
+   "y": -3828,
+   "n": "Flamant à cocaïne · Hamlet",
+   "d": "",
+   "a": "Hamlet",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-036",
+   "x": -4771,
+   "y": -3419,
+   "n": "Flamant à cocaïne · Watson Bay",
+   "d": "",
+   "a": "Watson Bay",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-037",
+   "x": -3527,
+   "y": -3380,
+   "n": "Flamant à cocaïne · Mariana County",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-038",
+   "x": -3502,
+   "y": -3371,
+   "n": "Flamant à cocaïne · Mariana County",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-039",
+   "x": -2222,
+   "y": -2418,
+   "n": "Flamant à cocaïne · Southside",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-040",
+   "x": -1950,
+   "y": -1961,
+   "n": "Flamant à cocaïne · Southside",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-041",
+   "x": -1130,
+   "y": -1903,
+   "n": "Flamant à cocaïne · Peacock Bay",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-042",
+   "x": 817,
+   "y": -1498,
+   "n": "Flamant à cocaïne · Gloriana Key",
+   "d": "",
+   "a": "Gloriana Key",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-043",
+   "x": -724,
+   "y": -1168,
+   "n": "Flamant à cocaïne · Tequesta",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-044",
+   "x": -1352,
+   "y": -798,
+   "n": "Flamant à cocaïne · Salton",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-045",
+   "x": -3770,
+   "y": 22,
+   "n": "Flamant à cocaïne · Vice-Dale County",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-046",
+   "x": 1688,
+   "y": 109,
+   "n": "Flamant à cocaïne · Ocean Beach",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-047",
+   "x": 1675,
+   "y": 663,
+   "n": "Flamant à cocaïne · Vice Beach",
+   "d": "",
+   "a": "Vice Beach",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-048",
+   "x": 1567,
+   "y": 1122,
+   "n": "Flamant à cocaïne · Vice Beach",
+   "d": "",
+   "a": "Vice Beach",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-049",
+   "x": -1225,
+   "y": 1597,
+   "n": "Flamant à cocaïne · La Perle",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-050",
+   "x": -694,
+   "y": 1838,
+   "n": "Flamant à cocaïne · La Perle",
+   "d": "Dans un groupe de flamants, près de la clôture et de la barrière en béton côté nord, à côté d'une plante en pot.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-051",
+   "x": -1411,
+   "y": 2709,
+   "n": "Flamant à cocaïne · Belville",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-052",
+   "x": 112,
+   "y": 3293,
+   "n": "Flamant à cocaïne · Waning Sands",
+   "d": "",
+   "a": "Waning Sands",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-053",
+   "x": -2284,
+   "y": 3356,
+   "n": "Flamant à cocaïne · Leonard County",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-054",
+   "x": 18,
+   "y": 3424,
+   "n": "Flamant à cocaïne · Waning Sands",
+   "d": "",
+   "a": "Waning Sands",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-056",
+   "x": 118,
+   "y": 3817,
+   "n": "Flamant à cocaïne · Waning Sands",
+   "d": "",
+   "a": "Waning Sands",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-057",
+   "x": -6954,
+   "y": 3723,
+   "n": "Flamant à cocaïne · Port Gellhorn",
+   "d": "Dans la piscine.",
+   "a": "Port Gellhorn",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-058",
+   "x": -4073,
+   "y": 8542,
+   "n": "Flamant à cocaïne · Lummox County",
+   "d": "",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-059",
+   "x": -3901,
+   "y": 7478,
+   "n": "Flamant à cocaïne (brasero)",
+   "d": "À côté de la chaise longue en bois blanc, près du brasero.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-062",
+   "x": -5094,
+   "y": -3018,
+   "n": "Flamant à cocaïne (allée)",
+   "d": "Dans l'allée, devant la maison.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-063",
+   "x": -2891,
+   "y": 726,
+   "n": "Flamant à cocaïne (étagère, sous un nain)",
+   "d": "Sur une étagère sous une statue de nain de jardin, dans une petite allée du marché.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-064",
+   "x": -5265,
+   "y": 8116,
+   "n": "Flamant à cocaïne (épave, pièce rouillée)",
+   "d": "Le deuxième flamant de l'épave : seul sur la droite, près d'une pièce de navire rouillée. L'autre est sur le conteneur.",
+   "ph": 1
+  },
+  {
+   "id": "cocaine-flamingo-065",
+   "x": -3414,
+   "y": 4153,
+   "n": "Flamant à cocaïne (parking)",
+   "d": "Sur le parking.",
+   "ph": 1
   }
  ],
  "guide": {
@@ -211,7 +710,7 @@
   "seo": "Flamants roses GTA 6 : emplacements, carte et récompenses",
   "desc": "Les 125 flamants roses à cocaïne de GTA 6 : comment les reconnaître, les emplacements connus sur la carte, la récompense à 50 et l'objectif du 100 %.",
   "h1": "Flamants roses GTA 6 : emplacements et récompenses",
-  "bref": "GTA 6 cache 125 flamants roses à cocaïne dans Vice City et le reste de Leonida. Il faut en détruire 100 pour le 100 %, et 50 débloquent le code de triche « Flamant rose gonflable ». Chaque vrai flamant contient de la cocaïne à revendre. Les vrais se reconnaissent à leur bec blanc et noir.",
+  "bref": "GTA 6 cache 125 flamants roses à cocaïne dans Vice City et le reste de Leonida. Il en faut 100 pour le 100 %, et 50 débloquent le code de triche « Flamant rose gonflable ». Chaque vrai flamant contient de la cocaïne à revendre ; on les reconnaît à leur bec blanc et noir. Notre carte en signale la plupart, avec une photo de joueur quand elle existe.",
   "recap": [
    {
     "n": "125",
@@ -219,12 +718,12 @@
    },
    {
     "n": "100",
-    "t": "à détruire pour le 100 %",
+    "t": "nécessaires pour le 100 %",
     "lien": "dossiers/100-pour-cent/"
    },
    {
     "n": "50",
-    "t": "pour débloquer le code « Flamant rose gonflable »",
+    "t": "débloquent le code « Flamant rose gonflable »",
     "lien": "codes/#vehicules-30"
    },
    {
@@ -295,10 +794,6 @@
     "url": "https://gta.wiki/w/Cheats_in_GTA_VI"
    },
    {
-    "nom": "GTA Wiki : carte des paquets cachés (CC BY-SA 3.0)",
-    "url": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages"
-   },
-   {
     "nom": "Game8 : All Cocaine Flamingos Locations",
     "url": "https://game8.co/games/GTA-6/archives/639239"
    },
@@ -307,9 +802,27 @@
     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
    },
    {
-    "nom": "Open GTA 6 Map (CC BY 4.0)",
+    "nom": "Open GTA 6 Map : emplacements et photos des joueurs (CC BY 4.0)",
     "url": "https://github.com/fbritoferreira/gta6"
+   },
+   {
+    "nom": "GTA Wiki : carte des paquets cachés (copie d'Open GTA 6 Map)",
+    "url": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages"
    }
   ]
- }
+ },
+ "ecartes": {
+  "cocaine-flamingo-007": "probable doublon du flamant de l'épave (cocaine-flamingo-064), sans photo",
+  "cocaine-flamingo-020": "doublon de cocaine-flamingo-022 (même position)",
+  "cocaine-flamingo-055": "doublon de cocaine-flamingo-054 (même position)",
+  "cocaine-flamingo-061": "doublon de hidden-package-029, déjà sur la carte",
+  "hidden-package-110": "doublon des deux flamants de l'épave (hidden-package-143 et cocaine-flamingo-064, ce dernier avec photo)"
+ },
+ "nb": {
+  "hidden-package-051": 3,
+  "hidden-package-142": 2,
+  "cocaine-flamingo-005": 2,
+  "hidden-package-163": 2
+ },
+ "photos": []
 }
