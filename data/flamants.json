@@ -1,0 +1,315 @@
+{
+ "info": "Flamants roses à cocaïne : guide et repères complémentaires. Les repères viennent de la carte « GTA VI: Hidden Packages » de GTA Wiki (descriptions traduites en français par GTA 6 Facile, licence CC BY-SA 3.0) ; ils complètent ceux d'Open GTA 6 Map, identiques au repère près. Relevé du 06/12/2026.",
+ "source": {
+  "nom": "GTA Wiki, carte « GTA VI: Hidden Packages »",
+  "url": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages",
+  "licence": "CC BY-SA 3.0"
+ },
+ "ajouts": [
+  {
+   "id": "flamant-wiki-78",
+   "x": -8048,
+   "y": -6794,
+   "n": "Flamant à cocaïne",
+   "d": "Dans la maison."
+  },
+  {
+   "id": "flamant-wiki-80",
+   "x": -6455,
+   "y": 4179,
+   "n": "Flamant à cocaïne",
+   "d": "Dans le jardin rempli de flamants : utilise le Focus pour repérer le bon.",
+   "a": "Port Gellhorn"
+  },
+  {
+   "id": "flamant-wiki-82",
+   "x": -3909,
+   "y": 1384,
+   "n": "Flamant à cocaïne (flottant)",
+   "d": "Des flamants en plastique flottent sur l'eau : tire sur l'un d'eux pour faire apparaître les paquets de cocaïne."
+  },
+  {
+   "id": "flamant-wiki-86",
+   "x": -879,
+   "y": 1473,
+   "n": "Flamant à cocaïne",
+   "d": "Caché dans la ruelle.",
+   "a": "Vice City"
+  },
+  {
+   "id": "flamant-wiki-88",
+   "x": -7040,
+   "y": 116,
+   "n": "Flamant à cocaïne",
+   "d": "Dans le jardin, à l'entrée de l'hôtel.",
+   "a": "Capri"
+  },
+  {
+   "id": "flamant-wiki-89",
+   "x": -6290,
+   "y": 3625,
+   "n": "Flamant à cocaïne",
+   "d": "Deux flamants : tire sur l'un d'eux pour la cocaïne.",
+   "a": "Port Gellhorn"
+  },
+  {
+   "id": "flamant-wiki-94",
+   "x": -6418,
+   "y": 4045,
+   "n": "Flamant à cocaïne",
+   "d": "Au bâtiment du milieu.",
+   "a": "Port Gellhorn"
+  },
+  {
+   "id": "flamant-wiki-96",
+   "x": -5230,
+   "y": 8117,
+   "n": "Flamants à cocaïne (2)",
+   "d": "Deux flamants : un dans l'eau, un sur une caisse de transport. Ceux qui tiennent debout contiennent la cocaïne."
+  },
+  {
+   "id": "flamant-wiki-97",
+   "x": -1637,
+   "y": -4853,
+   "n": "Flamant à cocaïne",
+   "d": "Parmi les vrais flamants roses.",
+   "a": "Key Lento"
+  },
+  {
+   "id": "flamant-wiki-99",
+   "x": -2996,
+   "y": -6319,
+   "n": "Flamant à cocaïne",
+   "d": "Le flamant debout sur la rive, près de plusieurs flamants qui flottent sur l'eau."
+  },
+  {
+   "id": "flamant-wiki-100",
+   "x": -4937,
+   "y": -2976,
+   "n": "Flamant à cocaïne",
+   "d": "À côté du palmier, devant la maison.",
+   "a": "Watson Bay"
+  },
+  {
+   "id": "flamant-wiki-106",
+   "x": -7975,
+   "y": -498,
+   "n": "Flamant à cocaïne (phare)",
+   "d": "Tout en haut de la tour du phare."
+  },
+  {
+   "id": "flamant-wiki-108",
+   "x": -7860,
+   "y": -494,
+   "n": "Flamant à cocaïne",
+   "d": "Sur le quai."
+  },
+  {
+   "id": "flamant-wiki-111",
+   "x": -7122,
+   "y": 444,
+   "n": "Flamant à cocaïne",
+   "d": "Dans la cour de la maison bleue, au milieu d'un grand groupe de flamants : le bon est au centre.",
+   "a": "Capri"
+  },
+  {
+   "id": "flamant-wiki-119",
+   "x": 812,
+   "y": 3508,
+   "n": "Flamant à cocaïne",
+   "d": "Derrière la voiture, dans le garage."
+  },
+  {
+   "id": "flamant-wiki-124",
+   "x": -5431,
+   "y": 8213,
+   "n": "Flamant à cocaïne",
+   "d": "Non loin de la caisse jaune."
+  },
+  {
+   "id": "flamant-wiki-126",
+   "x": -83,
+   "y": 5723,
+   "n": "Flamants à cocaïne (2)",
+   "d": "Deux flamants à cet endroit."
+  },
+  {
+   "id": "flamant-wiki-127",
+   "x": -5283,
+   "y": 8124,
+   "n": "Flamant à cocaïne (conteneur de l'épave)",
+   "d": "Sur un conteneur tombé de l'épave : détruis le flamant encore debout."
+  },
+  {
+   "id": "flamant-wiki-129",
+   "x": -4228,
+   "y": 9407,
+   "n": "Flamant à cocaïne",
+   "d": "Tout au nord de l'île. Un seul flamant."
+  },
+  {
+   "id": "flamant-wiki-135",
+   "x": 5,
+   "y": 57,
+   "n": "Flamant à cocaïne",
+   "d": "Juste devant la cabane de plage, sur la promenade.",
+   "a": "Vice City"
+  },
+  {
+   "id": "flamant-wiki-136",
+   "x": -1314,
+   "y": 2989,
+   "n": "Flamant à cocaïne",
+   "d": "Devant la maison."
+  },
+  {
+   "id": "flamant-wiki-141",
+   "x": -5472,
+   "y": 8214,
+   "n": "Flamant à cocaïne",
+   "d": "Près des flamants en plastique échoués."
+  },
+  {
+   "id": "flamant-wiki-142",
+   "x": -5444,
+   "y": 8323,
+   "n": "Flamant à cocaïne",
+   "d": "Couché sur la plage."
+  },
+  {
+   "id": "flamant-wiki-143",
+   "x": -3812,
+   "y": 7442,
+   "n": "Flamant à cocaïne",
+   "d": "Posé à plat sur un rocher, au bord de la rivière."
+  },
+  {
+   "id": "flamant-wiki-148",
+   "x": -2324,
+   "y": 3812,
+   "n": "Flamant à cocaïne",
+   "d": "À côté de la vendeuse.",
+   "a": "Ambrosia"
+  },
+  {
+   "id": "flamant-wiki-149",
+   "x": 663,
+   "y": 1050,
+   "n": "Flamants à cocaïne",
+   "d": "Juste sous le panneau « For Sale / For Lease »."
+  },
+  {
+   "id": "flamant-wiki-150",
+   "x": -5502,
+   "y": 6976,
+   "n": "Flamant à cocaïne",
+   "d": "Devant la maison."
+  }
+ ],
+ "guide": {
+  "slug": "flamants-roses",
+  "seo": "Flamants roses GTA 6 : emplacements, carte et récompenses",
+  "desc": "Les 125 flamants roses à cocaïne de GTA 6 : comment les reconnaître, les emplacements connus sur la carte, la récompense à 50 et l'objectif du 100 %.",
+  "h1": "Flamants roses GTA 6 : emplacements et récompenses",
+  "bref": "GTA 6 cache 125 flamants roses à cocaïne dans Vice City et le reste de Leonida. Il faut en détruire 100 pour le 100 %, et 50 débloquent le code de triche « Flamant rose gonflable ». Chaque vrai flamant contient de la cocaïne à revendre. Les vrais se reconnaissent à leur bec blanc et noir.",
+  "recap": [
+   {
+    "n": "125",
+    "t": "flamants à cocaïne dans le jeu"
+   },
+   {
+    "n": "100",
+    "t": "à détruire pour le 100 %",
+    "lien": "dossiers/100-pour-cent/"
+   },
+   {
+    "n": "50",
+    "t": "pour débloquer le code « Flamant rose gonflable »",
+    "lien": "codes/#vehicules-30"
+   },
+   {
+    "n": "1",
+    "t": "paquet de cocaïne par flamant, à revendre",
+    "lien": "astuces/ou-vendre-butin/"
+   }
+  ],
+  "etapes": [
+   "Repère un flamant en plastique au bec blanc et noir. Ceux au bec jaune et noir sont de simples décorations : ils ne se cassent pas.",
+   "Tire dessus pour le détruire : le paquet de cocaïne tombe au sol.",
+   "Ramasse la cocaïne, puis revends-la à un receleur.",
+   "Suis ton total dans le menu Progression, rubrique Collections (Exploration)."
+  ],
+  "astuces": [
+   {
+    "t": "Utilise le mode Focus",
+    "d": "Dans un groupe de flamants, il fait ressortir celui qui contient la cocaïne.",
+    "lien": "astuces/mode-focus/"
+   },
+   {
+    "t": "Regarde aussi sur l'eau et en hauteur",
+    "d": "Certains flottent, d'autres sont posés sur un conteneur, sur un rocher ou en haut d'un phare."
+   },
+   {
+    "t": "Tu as 25 flamants de marge",
+    "d": "Seuls 100 des 125 comptent pour le 100 % : inutile de chercher les plus difficiles."
+   },
+   {
+    "t": "Revends la cocaïne",
+    "d": "Elle compte dans l'objectif du 100 % « Revendre 100 000 $ de drogue ».",
+    "lien": "astuces/ou-vendre-butin/"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien y a-t-il de flamants roses dans GTA 6 ?",
+    "r": "125 flamants roses à cocaïne, répartis dans Vice City et le reste de Leonida."
+   },
+   {
+    "q": "Comment reconnaître un flamant à cocaïne ?",
+    "r": "À son bec blanc et noir. Les flamants au bec jaune et noir sont des décorations indestructibles."
+   },
+   {
+    "q": "Quelle est la récompense des flamants roses ?",
+    "r": "Chaque flamant détruit donne de la cocaïne à revendre. À 50 flamants, le code de triche « Flamant rose gonflable » se débloque. Il en faut 100 pour le 100 %."
+   },
+   {
+    "q": "Faut-il trouver les 125 flamants pour le 100 % ?",
+    "r": "Non : 100 des 125 suffisent."
+   },
+   {
+    "q": "Où voir combien de flamants j'ai détruits ?",
+    "r": "Dans le menu Progression, rubrique Collections (Exploration). Sur cette page, tu peux aussi cocher ceux que tu as trouvés."
+   }
+  ],
+  "sources": [
+   {
+    "nom": "GTA Wiki : Cocaine Flamingos",
+    "url": "https://gta.wiki/w/Cocaine_Flamingos"
+   },
+   {
+    "nom": "GTA Wiki : 100% Completion in GTA VI",
+    "url": "https://gta.wiki/w/100%25_Completion_in_GTA_VI"
+   },
+   {
+    "nom": "GTA Wiki : Cheats in GTA VI",
+    "url": "https://gta.wiki/w/Cheats_in_GTA_VI"
+   },
+   {
+    "nom": "GTA Wiki : carte des paquets cachés (CC BY-SA 3.0)",
+    "url": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages"
+   },
+   {
+    "nom": "Game8 : All Cocaine Flamingos Locations",
+    "url": "https://game8.co/games/GTA-6/archives/639239"
+   },
+   {
+    "nom": "GamesRadar+ : GTA 6 cheats",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+   },
+   {
+    "nom": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://github.com/fbritoferreira/gta6"
+   }
+  ]
+ }
+}

@@ -548,6 +548,15 @@
       }
      },
      {
+      "id": "flamants",
+      "nom": "Flamants roses",
+      "r": {
+       "s": [
+        "Flamant à cocaïne"
+       ]
+      }
+     },
+     {
       "id": "cartes",
       "nom": "Cartes",
       "r": {

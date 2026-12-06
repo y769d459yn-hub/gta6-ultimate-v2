@@ -498,6 +498,17 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   for (let i = features.length - 1; i >= 0; i--) { const f = features[i]; if (f.properties.id.startsWith('s-') && features.some((g) => L[g.properties.id] && pres(g, ...f.geometry.coordinates, 90) && proches(g.properties.nom, f.properties.nom))) features.splice(i, 1); }
   features.push(...out);
 }
+// Flamants roses à cocaïne : rangés à part des autres paquets cachés (identifiants inchangés : la progression cochée est conservée),
+// complétés par les repères de la carte « Hidden Packages » de GTA Wiki absents d'Open GTA 6 Map
+const FLAM = fs.existsSync(path.join(ROOT, 'data', 'flamants.json')) ? read('flamants.json') : null;
+const FLAM_S = 'Flamant à cocaïne';
+if (FLAM) {
+  for (const f of features) if (f.properties.service === 'Paquet caché' && /^Flamants? à cocaïne/.test(f.properties.nom)) { f.properties.service = FLAM_S; f.properties.sous = FLAM_S; }
+  for (const o of FLAM.ajouts) {
+    if (features.some((f) => f.properties.service === FLAM_S && Math.hypot(f.geometry.coordinates[0] - o.x, f.geometry.coordinates[1] - o.y) < 15)) continue;
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [o.x, o.y] }, properties: { id: 'w-' + o.id, nom: o.n, cat: 'collection', sous: FLAM_S, service: FLAM_S, region: null, statut: 'a-verifier', precision: 'zone', icon: 'chest', desc: o.d, ...(o.a ? { zone: o.a } : {}), ext: FLAM.source.url, src: 'wiki' } });
+  }
+}
 // Véhicules du catalogue : emplacements relevés sur GTA Wiki (texte + repères aux coordonnées du wiki, même repère que la carte)
 const WIKI_V = fs.existsSync(path.join(ROOT, 'data', 'catalogue-wiki.json')) ? read('catalogue-wiki.json') : { vehicules: {} };
 for (const [slug, w] of Object.entries(WIKI_V.vehicules)) {
@@ -1884,7 +1895,7 @@ for (const x of CATALOGUE.vehicules) {
 
 // ---------- OBJETS À COLLECTIONNER (une page par type ; repères communautaires Open GTA 6 Map, CC BY 4.0) ----------
 const COLL = (() => {
-  const PLURIEL = { 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
+  const PLURIEL = { 'Flamant à cocaïne': 'Flamants roses à cocaïne', 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
   const objets = features.filter((f) => f.properties.cat === 'collection' || f.properties.service === 'Méditation');
   const zones = features.filter((f) => f.properties.zone);
   // secteur : celui de la source, sinon le repère nommé le plus proche (à moins de 500 m), signalé comme estimé
@@ -1897,7 +1908,7 @@ const COLL = (() => {
   const types = {};
   for (const f of objets) {
     const t = f.properties.service;
-    (types[t] ||= { nom: t, pluriel: PLURIEL[t] || t, slug: norm(t).replace(/ /g, '-'), icon: f.properties.icon, items: [] }).items.push({ f, ...secteur(f) });
+    (types[t] ||= { nom: t, pluriel: PLURIEL[t] || t, slug: t === FLAM_S && FLAM ? FLAM.guide.slug : norm(t).replace(/ /g, '-'), icon: f.properties.icon, items: [] }).items.push({ f, ...secteur(f) });
   }
   return Object.values(types).sort((a, b) => b.items.length - a.items.length);
 })();
@@ -1913,21 +1924,32 @@ const COLL = (() => {
       <button class="col-ok" type="button" data-trouve="${it.f.properties.id}" aria-pressed="false" aria-label="Marquer « ${esc(it.f.properties.nom)} » comme trouvé">${icon('check')}</button>
       <span class="col-t"><b>${esc(it.f.properties.nom)}</b>${it.f.properties.desc ? `<small>${esc(it.f.properties.desc)}</small>` : ''}</span>
       <a class="col-map" href="${R}carte/?focus=${it.f.properties.id}" aria-label="Voir « ${esc(it.f.properties.nom)} » sur la carte">${icon('map')}<span>Carte</span></a></li>`;
+    const G = FLAM && T.nom === FLAM_S ? FLAM.guide : null;
+    const dosIt = (it) => `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${it.lien ? `<a class="dos-go" href="${R}${it.lien}" aria-label="Voir : ${esc(it.t)}">${icon('arrow-right')}<span>Voir</span></a>` : ''}</li>`;
     const body = `<section class="wrap section col" data-col style="--c:#ff2bd6">
-  <h1 class="h1">${esc(T.pluriel)} GTA 6 : les emplacements</h1>
-  <p class="lead">${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}, rangé${T.items.length > 1 ? 's' : ''} par secteur. Touche <b>Carte</b> pour voir la position relevée par les joueurs (approximative), et coche ce que tu as trouvé.</p>
+  <h1 class="h1">${G ? esc(G.h1) : `${esc(T.pluriel)} GTA 6 : les emplacements`}</h1>
+  ${G ? `<section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(G.bref)}</p></section>
+  <section class="dos-sec" aria-labelledby="obj-t"><h2 class="h3" id="obj-t">${icon('trophy')}Objectifs et récompenses</h2><ul class="dos-list">${G.recap.map(dosIt).join('')}</ul></section>
+  <section class="dos-sec" aria-labelledby="how-t"><h2 class="h3" id="how-t">${icon('check')}Comment les récupérer</h2><ol class="steps">${G.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol></section>
+  <h2 class="h3" id="liste-t">${icon('pin')}Emplacements des flamants roses</h2>` : ''}
+  <p class="lead">${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}${G ? ' sur 125' : ''}, rangé${T.items.length > 1 ? 's' : ''} par secteur. Touche <b>Carte</b> pour voir la position relevée par les joueurs (approximative), et coche ce que tu as trouvé.</p>
+  ${G ? `<p><a class="btn btn--primary" href="${R}carte/?cat=collection&amp;sc=collection:flamants">${icon('map')}Voir tous les flamants sur la carte</a></p>` : ''}
   ${COLL_NOTES[T.slug] ? `<p class="note">${icon('alert')}<span>${esc(COLL_NOTES[T.slug])}</span></p>` : ''}
   <div class="col-prog" aria-live="polite"><span><b data-col-n>0</b> / ${T.items.length} trouvés</span><i class="col-bar"><i data-col-bar></i></i></div>
   ${fieldFilter('Chercher un nom ou un secteur')}
   <div class="filterbar"><button class="chip chip--toggle" type="button" data-col-cacher aria-pressed="false">${icon('eye')}Masquer les objets trouvés</button></div>
   ${ordre.map((z) => `<section class="col-z" data-col-z><h2 class="vgrp-h">${z === '~' ? 'Secteur non indiqué' : esc(z)} <small>${groupes[z].length}</small></h2>${groupes[z].some((i) => i.estime) ? '<p class="muted small">Secteur estimé d’après les repères voisins pour certains objets : la position sur la carte est celle relevée par la communauté.</p>' : ''}<ul class="col-l">${groupes[z].sort((a, b) => a.f.properties.nom.localeCompare(b.f.properties.nom, 'fr')).map(ligne).join('')}</ul></section>`).join('')}
   <p class="empty" data-col-vide hidden>${icon('search')}Aucun objet ne correspond.</p>
-  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
+  ${G ? `<section class="dos-sec" aria-labelledby="tips-t"><h2 class="h3" id="tips-t">${icon('sparkle')}Astuces</h2><ul class="dos-list">${G.astuces.map(dosIt).join('')}</ul></section>
+  <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${G.faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
+  <details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}
+  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? ` et la <a href="${FLAM.source.url}" rel="noopener nofollow" target="_blank">carte des paquets cachés de GTA Wiki</a> (licence CC BY-SA 3.0)` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
   <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
 </section>`;
     emit(p, layout({
-      p, title: titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
-      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [T.pluriel, p]]
+      p, title: G ? titreSEO(G.seo, G.h1) : titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: G ? descSEO(G.desc) : descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
+      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [G ? 'Flamants roses' : T.pluriel, p]],
+      ...(G ? { schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: G.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) }] } : {})
     }));
   }
   const p = 'collection/', R = R_(p);
