@@ -71,6 +71,7 @@
     atlas = window.Atlas(stage, {
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
+      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .tabbar')],
       onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
     });
     atlas.setCommu(commu); atlas.markFound(trouves);
@@ -185,7 +186,7 @@
     const n = nbOpts() + (state.vide || tt ? 0 : [...sel].filter((c) => !(OPT.rapides || []).includes(c) || (subs[c] && subs[c].size)).length);
     const nf = $('[data-nf]'); nf.hidden = !n; nf.textContent = n;
     $('[data-reset]').hidden = !filtresActifs();
-    const hv = $('[data-vide]'); if (hv) hv.hidden = !state.vide || !panel.hidden || !!state.solo;
+    const hv = $('[data-vide]'); if (hv) { const avant = hv.hidden; hv.hidden = !state.vide || !panel.hidden || !!state.solo; if (avant !== hv.hidden && atlas && atlas.relabel) atlas.relabel(); }
     ecrireURL();
   }
   // ---------- choisir ----------

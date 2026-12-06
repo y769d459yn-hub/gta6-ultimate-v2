@@ -192,12 +192,15 @@ const frInsp = (s) => {
 for (const v of CATALOGUE.vehicules) v.inspiration = frInsp(v.inspiration);
 for (const f of Object.values(CATALOGUE.fiches)) if (f.inspiration) f.inspiration = frInsp(f.inspiration);
 const LIEUX = read('lieux.json');
-// Fiches encyclopédie regroupées avec une page plus complète (validé le 06/12/2026) : leur contenu est repris sur la page cible,
-// l'ancienne adresse devient une redirection immédiate (meta refresh 0 + canonique), traitée par Google comme une redirection permanente.
-// Regroupements de fiches (redirection vers la page la plus complète). En attente tant que le trafic
-// des anciennes adresses n'a pas été vérifié dans Search Console : passer à true pour les activer.
-const ENC_FUSION_ACTIVE = false;
-const ENC_FUSION_PREVUE = { sauvegarde: 'sauvegarder', telephone: 'telephone-apps', 'mode-focus-ency': 'mode-focus', gangs: 'operations-gangs', deplacements: 'voyage-rapide', 'edition-ultimate': 'bonus-ultimate', 'vehicules-remarquables': 'voiture-rare', grassrivers: 'lieu:grassrivers', 'leonida-keys': 'lieu:leonida-keys' };
+// Fiches encyclopédie regroupées : contenu repris sur la page cible, ancienne adresse = redirection immédiate (meta refresh 0 + canonique).
+// Regroupements de fiches (redirection vers la page la plus complète), décidés le 06/12/2026 d'après
+// Search Console (3 derniers mois). Regroupées : fiches quasi invisibles ou moins bien placées que leur cible
+// (sauvegarde 5 impr. pos. 20 ; telephone 2 impr. ; mode-focus-ency 7 impr. pos. 16 contre pos. 8 pour la cible ;
+// gangs 11 impr. pos. 20 contre 61 impr. pos. 9 ; grassrivers 3 impr. pos. 28).
+// Conservées (meilleur potentiel que la cible) : deplacements (15 impr. pos. 9,7), edition-ultimate (6 impr., cible sans impression),
+// vehicules-remarquables (2 clics, requête « véhicule remarquable »), leonida-keys (pos. 7,5 sur « leonida keys »).
+const ENC_FUSION_ACTIVE = true;
+const ENC_FUSION_PREVUE = { sauvegarde: 'sauvegarder', telephone: 'telephone-apps', 'mode-focus-ency': 'mode-focus', gangs: 'operations-gangs', grassrivers: 'lieu:grassrivers' };
 const ENC_FUSION = ENC_FUSION_ACTIVE ? ENC_FUSION_PREVUE : {};
 const ENC_TOUTES = read('encyclopedie.json');
 const ENC = ENC_TOUTES.filter((e) => !ENC_FUSION[e.slug]);
@@ -2527,6 +2530,102 @@ for (const l of LIEUX) {
   }));
 }
 
+// ---------- ENCYCLOPÉDIE : DOSSIERS APPROFONDIS (data/encyclopedie-dossiers.json) ----------
+// Textes rédigés à partir des fiches déjà sourcées du site ; les sections « auto » sont calculées ici à partir des données
+// (catalogue, lieux, carte communautaire, statuts). Les sources de chaque dossier = celles des fiches qu'il cite.
+const ENC_DOS = fs.existsSync(path.join(ROOT, 'data', 'encyclopedie-dossiers.json')) ? read('encyclopedie-dossiers.json').dossiers : [];
+for (const D of ENC_DOS) if (ENC_TOUTES.some((e) => e.slug === D.slug)) throw new Error(`dossier encyclopédie : « ${D.slug} » existe déjà comme fiche`);
+{
+  const fr = (n) => n.toLocaleString('fr-FR').replace(/ | /g, ' ');
+  const pl = (n, s, p) => `${fr(n)} ${n > 1 ? (p || s + 's') : s}`;
+  const groupeNom = Object.fromEntries((CATALOGUE.groupes || []).map((g) => [g.id, g.nom.toLowerCase()]));
+  const MARQUES_REELLES = ['Acura', 'Alfa', 'AMC', 'Aston', 'Audi', 'Bell', 'Bentley', 'BMW', 'Brabus', 'Bugatti', 'Buick', 'Cadillac', 'Caterpillar', 'Chevrolet', 'Chrysler', 'Corvette', 'Dodge', 'Ducati', 'Eurocopter', 'Ferrari', 'Fiat', 'Ford', 'Freightliner', 'GMC', 'Harley-Davidson', 'Honda', 'Hummer', 'Infiniti', 'International', 'Isuzu', 'Jaguar', 'Jeep', 'Kawasaki', 'Kenworth', 'Lamborghini', 'Land', 'Learjet', 'Lexus', 'Lincoln', 'Lotus', 'Maserati', 'Mazda', 'McLaren', 'Mercedes-Benz', 'Mercury', 'Mitsubishi', 'Nissan', 'Oldsmobile', 'Peterbilt', 'Plymouth', 'Pontiac', 'Porsche', 'Ram', 'Rolls-Royce', 'Shelby', 'Subaru', 'Suzuki', 'Tesla', 'Toyota', 'Triumph', 'Volkswagen', 'Volvo', 'Yamaha'];
+  const ALIAS_R = { Chevy: 'Chevrolet', VW: 'Volkswagen', Harley: 'Harley-Davidson', Mercedes: 'Mercedes-Benz', RAM: 'Ram', Land: 'Land Rover', Alfa: 'Alfa Romeo', Aston: 'Aston Martin' };
+  const reel = (y) => { const t = String(y.inspiration || '').replace(/^((\d{4}s?|\d{4}\s*[-–]\s*\d{2,4})\s+)+/i, '').split(/[\s,/;]+/)[0] || ''; const k = MARQUES_REELLES.includes(t) || ALIAS_R[t] ? (ALIAS_R[t] || t) : null; return k; };
+  const top = (m, n) => [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+  const compte = (arr, f) => { const m = new Map(); for (const x of arr) { const k = f(x); if (k) m.set(k, (m.get(k) || 0) + 1); } return m; };
+  const V = CATALOGUE.vehicules || [];
+  const parMarque = new Map(); for (const y of V) if (y.fabricant) (parMarque.get(y.fabricant) || parMarque.set(y.fabricant, []).get(y.fabricant)).push(y);
+  const marquesTri = [...parMarque.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  const OGM = features.map((f) => f.properties).filter((p) => p.src === 'ogm');
+  const carteLien = (id) => (mapIndex[id] ? `carte/?focus=${id}` : null);
+  const SRC_CATALOGUE = [['GTABase — véhicules de GTA 6', 'https://www.gtabase.com/fr/gta-6/vehicules/'], ['gta6guide.fr — véhicules', 'https://gta6guide.fr/gta-6/vehicules'], ['GTA Wiki — Vehicles in GTA VI', 'https://gta.wiki/w/Vehicles_in_GTA_VI']];
+  const AUTO = {
+    'marques-principales': () => ({ titre: 'Les grandes marques', icon: 'car', intro: 'Les marques qui comptent au moins quatre modèles dans notre catalogue, de la plus fournie à la moins fournie.', items: marquesTri.filter(([, L]) => L.length >= 4).map(([m, L]) => {
+      const r = top(compte(L, reel), 3), g = top(compte(L, (y) => groupeNom[y.groupe]), 3), ex = L.find((y) => CATALOGUE.fiches[y.slug] && reel(y)) || L[0];
+      return { t: m, n: String(L.length), d: `${pl(L.length, 'modèle')}, surtout ${g.map(([k]) => k.replace(/^suv$/i, 'SUV')).join(', ')}.${r.length ? ` Inspirations réelles : ${r.map(([k, n]) => `${k} (${n})`).join(', ')}.` : ''} Exemple : ${ex.nom}.`, lien: `vehicules/${ex.slug}/` };
+    }) }),
+    'marques-secondaires': () => { const L = marquesTri.filter(([, x]) => x.length < 4); return { titre: 'Les autres marques', icon: 'list', intro: `${pl(L.length, 'autre marque', 'autres marques')} ne comptent qu'un à trois modèles. Leurs modèles réels, quand ils sont connus :`, items: L.map(([m, x]) => { const r = top(compte(x, reel), 2); return { t: m, n: String(x.length), d: `${x.map((y) => y.modele || y.nom).join(', ')}${r.length ? ` · ${r.map(([k]) => k).join(', ')}` : ''}`, lien: `vehicules/${x[0].slug}/` }; }) }; },
+    'marques-heritage': () => { const h = compte(V, (y) => y.aussi); const sans = V.filter((y) => !y.aussi).length; return { titre: 'Des modèles déjà vus dans la série', icon: 'clock', intro: 'Pour chaque modèle, les guides indiquent s\'il existait déjà dans un ancien GTA. Un modèle sans mention n\'est pas forcément nouveau : l\'information manque simplement.', items: [...top(h, 6).map(([k, n]) => ({ t: `Déjà dans ${k}`, n: String(n), d: `${pl(n, 'modèle')} de notre catalogue.` })), { t: 'Sans antécédent indiqué', n: String(sans), d: `${pl(sans, 'modèle')} : nouveaux, ou antécédent non renseigné par les sources.` }] }; },
+    'constructeurs-reels': () => { const r = compte(V, reel); const n = V.filter(reel).length; return { titre: 'Les constructeurs réels les plus imités', icon: 'car', intro: `Sur ${pl(V.length, 'véhicule')} de notre catalogue, ${fr(n)} ont un constructeur réel identifiable dans leur inspiration. Voici les plus repris.`, items: top(r, 10).map(([k, c]) => { const L = V.filter((y) => reel(y) === k); const mq = top(compte(L, (y) => y.fabricant), 2).map(([x]) => x); return { t: k, n: String(c), d: `${pl(c, 'modèle')}, surtout chez ${mq.join(' et ')}. Exemple : ${L[0].nom} (${L[0].inspiration}).`, lien: `vehicules/${L[0].slug}/` }; }) }; },
+    'vehicules-miami': () => { const L = V.filter((y) => /Miami|Florida/.test(y.inspiration || '') || /Miami|Florida/.test((CATALOGUE.fiches[y.slug] || {}).inspiration || '')); return L.length ? { titre: 'Des véhicules typiques de Miami', icon: 'compass', intro: 'Certains véhicules reprennent directement des modèles ou des livrées de Miami, selon les guides.', items: L.map((y) => ({ t: y.nom, d: `Inspiration : ${(CATALOGUE.fiches[y.slug] || {}).inspiration || y.inspiration}.`, lien: `vehicules/${y.slug}/` })) } : null; },
+    'lieux-inspires': () => { const L = OGM.filter((p) => /inspir|version du jeu/i.test(p.desc || '') && (p.service === 'Lieu remarquable')); return { titre: 'Des monuments reconnaissables', icon: 'star', intro: `${pl(L.length, 'lieu remarquable', 'lieux remarquables')} de la carte de joueurs Open GTA 6 Map sont rapprochés d'un lieu réel. Touche « Voir sur la carte » pour les situer.`, items: L.map((p) => ({ t: p.nom, d: p.desc, carte: p.id })) }; },
+    'regions': () => ({ titre: 'Les six régions', icon: 'map', items: LIEUX.filter((l) => l.type === 'region').map((l) => { const q = LIEUX.filter((x) => x.region === l.id && x.type === 'quartier').map((x) => x.nom); const b = LIEUX.filter((x) => x.region === l.id && x.type !== 'quartier' && x.type !== 'region').length; const e = ENC_TOUTES.find((x) => x.slug === l.id); return { t: l.nom, d: `${l.desc}${e && e.sait[0] ? ` ${e.sait.find((s) => /Rockstar/.test(s)) || ''}` : ''}${q.length ? ` Quartiers cités : ${q.join(', ')}.` : ''}${b ? ` ${pl(b, 'lieu détaillé', 'lieux détaillés')} sur le site.` : ''}`.replace(/\s+/g, ' ').trim(), lien: `lieux/${l.id}/` }; }) }),
+    'zones-carte': () => { const z = compte(OGM, (p) => p.zone); const L = top(z, 10); const cat = (zn) => top(compte(OGM.filter((p) => p.zone === zn), (p) => p.service), 3).map(([k, n]) => `${k.toLowerCase()} (${n})`).join(', '); return { titre: 'Les secteurs les plus fournis sur la carte', icon: 'pin', intro: 'Nombre de repères de la carte de joueurs (Open GTA 6 Map) par secteur. Ces repères sont communautaires : ils donnent une idée de ce qu\'on trouve où, pas un inventaire officiel.', items: L.map(([k, n]) => ({ t: k, n: fr(n), d: `Surtout : ${cat(k)}.`, lien: 'carte/' })) }; },
+    'lieux-sans-region': () => { const L = LIEUX.filter((l) => !l.region && l.type !== 'region' && !l.id.startsWith('act-')); return { titre: 'Lieux dont la région reste à préciser', icon: 'question', intro: 'Ces lieux sont cités par les guides, mais leur région n\'est pas encore établie avec certitude.', items: L.map((l) => ({ t: l.nom, d: l.desc, lien: `lieux/${l.id}/` })) }; },
+    'receleurs': () => { const L = OGM.filter((p) => p.service === 'Receleur'); const z = top(compte(L, (p) => p.zone || 'secteur non précisé'), 8); return { titre: 'Où revendre : les receleurs de la carte', icon: 'pin', intro: `La carte de joueurs recense ${pl(L.length, 'receleur')}. Répartition par secteur :`, items: z.map(([k, n]) => ({ t: k, n: String(n), d: L.filter((p) => (p.zone || 'secteur non précisé') === k).map((p) => p.nom).slice(0, 4).join(', '), lien: 'astuces/ou-vendre-butin/' })) }; },
+    'butin-commerces': () => { const L = OGM.filter((p) => /Butin : [\d  ]+ à [\d  ]+ \$/.test(p.desc || '')); const val = (p) => { const m = p.desc.match(/Butin : ([\d  ]+) à ([\d  ]+) \$/); return [+m[1].replace(/\D/g, ''), +m[2].replace(/\D/g, '')]; }; const parType = new Map(); for (const p of L) (parType.get(p.service) || parType.set(p.service, []).get(p.service)).push(val(p)); return { titre: 'Le butin des commerces, d\'après la carte de joueurs', icon: 'money', intro: `${pl(L.length, 'cible')} de la carte Open GTA 6 Map indiquent une fourchette de butin. Valeurs relevées par les joueurs, non vérifiées.`, items: [...parType.entries()].sort((a, b) => b[1].length - a[1].length).map(([k, v]) => ({ t: k, n: String(v.length), d: `De ${fr(Math.min(...v.map((x) => x[0])))} $ à ${fr(Math.max(...v.map((x) => x[1])))} $ selon l'adresse.` })) }; },
+    'prix-vehicules': () => { const P = V.map((y) => [y, (PATCH_VEH_OBS.get(y.slug) || {}).immatriculation_affichee]).filter(([, n]) => Number.isFinite(n) && n > 0).sort((a, b) => a[1] - b[1]); if (P.length < 5) return null; const med = P[Math.floor(P.length / 2)][1]; return { titre: "Ce que coûte l'immatriculation d'un véhicule", icon: 'car', intro: `Prix d'immatriculation affiché en jeu, relevé pour ${pl(P.length, 'véhicule')} de notre catalogue. Valeur médiane : ${fr(med)} $. Selon les guides, plus la voiture est récente, plus l'immatriculation coûte cher.`, items: [...P.slice(0, 3), ...P.slice(-3).reverse()].map(([y, n], i) => ({ t: `${i < 3 ? 'Parmi les moins chers' : 'Parmi les plus chers'} : ${y.nom}`, d: `${fr(n)} $`, lien: `vehicules/${y.slug}/` })) }; },
+    'remarquables-zones': () => { const L = OGM.filter((p) => p.service === 'Véhicule remarquable'); const Z = L.filter((p) => p.zone); return { titre: 'Où se concentrent les véhicules remarquables', icon: 'pin', intro: `Notre carte place ${pl(L.length, 'véhicule remarquable', 'véhicules remarquables')}, d'après la carte de joueurs Open GTA 6 Map. Le secteur n'est indiqué que pour ${fr(Z.length)} d'entre eux ; voici ceux qui en comptent le plus.`, items: top(compte(Z, (p) => p.zone), 8).map(([k, n]) => ({ t: k, n: String(n), d: `Par exemple : ${Z.filter((p) => p.zone === k).slice(0, 3).map((p) => p.nom).join(', ')}.`, lien: 'astuces/voiture-rare/' })) }; },
+    'remarquables-modeles': () => { const L = OGM.filter((p) => p.service === 'Véhicule remarquable'); const m = compte(L, (p) => { const c = V.filter((v) => p.nom && v.fabricant && v.modele && p.nom.startsWith(v.fabricant + ' ') && new RegExp(`(^| )${v.modele.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}( |$)`).test(p.nom.slice(v.fabricant.length + 1))).sort((a, b) => b.modele.length - a.modele.length); return c[0] ? c[0].slug : null; }); const T = top(m, 8); return T.length ? { titre: 'Les modèles qui reviennent le plus', icon: 'star', intro: 'Les modèles dont on a relevé le plus de versions uniques sur la carte :', items: T.map(([s, n]) => { const y = V.find((v) => v.slug === s); return { t: y.nom, n: String(n), d: `${pl(n, 'version unique', 'versions uniques')} repérées.`, lien: `vehicules/${s}/` }; }) } : null; },
+    'statuts': () => { const st = (arr, f) => compte(arr, f); const A = st(ASTUCES, (a) => a.statut), E = st(ENC, (e) => e.statut), Lx = st(LIEUX, (l) => l.statut), Vv = st(Object.values(VERIF), (v) => v.statut); const lib = { confirme: 'confirmées', 'a-verifier': 'à vérifier', provisoire: 'provisoires', 'a-confirmer': 'à confirmer', 'non-confirme': 'non confirmées' }; const ligne = (m) => [...m.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${lib[k] || k}`).join(', '); return { titre: 'Où en est la vérification aujourd\'hui', icon: 'shield', intro: 'Le statut de chaque type de fiche, compté au moment de la publication de cette page. Une majorité d\'informations « à vérifier » est normale : beaucoup viennent de guides, sans confirmation officielle.', items: [{ t: 'Astuces', n: String(ASTUCES.length), d: ligne(A) + '.', lien: 'astuces/' }, { t: 'Fiches de l\'encyclopédie', n: String(ENC.length), d: ligne(E) + '.', lien: 'encyclopedie/' }, { t: 'Lieux', n: String(LIEUX.length), d: ligne(Lx) + '.', lien: 'lieux/' }, { t: 'Présence des véhicules dans GTA 6', n: String(Object.keys(VERIF).length), d: ligne(Vv) + ', d\'après le site officiel, GTA Wiki, GTABase et gta6guide.fr.', lien: 'vehicules/' }] }; },
+    'chiffres': () => ({ titre: 'Nos sources en chiffres', icon: 'book', items: [{ t: 'Sources référencées', n: String(Object.keys(SRC).length), d: `Dont ${Object.values(SRC).filter((s) => s.official).length} officielles (Rockstar). Toutes sont listées sur la page « À propos ».`, lien: 'a-propos/' }, { t: 'Repères sur la carte', n: fr(features.length), d: 'Issus de cartes communautaires sous licence CC BY 4.0, avec leurs auteurs cités.', lien: 'carte/' }, { t: 'Véhicules au catalogue', n: String(V.length), d: 'Chacun avec ses sources et son statut de présence dans GTA 6.', lien: 'vehicules/' }] }),
+    'corrections': () => (CORR.corrections.length ? { titre: 'Les dernières corrections', icon: 'clock', intro: `${pl(CORR.corrections.length, 'correction publiée', 'corrections publiées')} à ce jour, toutes détaillées dans le journal de la page « À propos et fiabilité ». Les dernières pages corrigées :`, items: CORR.corrections.slice(0, 5).map((x) => ({ t: x.titre, d: `Corrigée le ${fmtDate(x.date)}.`, lien: x.page })) } : null)
+  };
+  const FAQ_AUTO = { 'Quelle marque compte le plus de véhicules dans GTA 6 ?': () => { const [m, L] = marquesTri[0]; const r = top(compte(L, reel), 1)[0]; return `${m}, avec ${pl(L.length, 'modèle')} dans notre catalogue${r ? `, surtout inspirés de ${r[0]}` : ''}. Suivent ${marquesTri.slice(1, 3).map(([k, x]) => `${k} (${x.length})`).join(' et ')}.`; } };
+  const REPONSE_AUTO = { 'marques-automobiles': () => { const n = V.filter(reel).length; return `GTA 6 compte ${pl(marquesTri.length, 'marque')} de véhicules dans notre catalogue. Les plus fournies sont ${marquesTri.slice(0, 3).map(([k, L]) => `${k} (${L.length} modèles)`).join(', ')}. Chacune parodie de vrais constructeurs : Vapid reprend surtout Ford, Declasse Chevrolet, Bravado Dodge. ${fr(n)} modèles sur ${fr(V.length)} ont un constructeur réel identifiable.`; } };
+  // sources : celles des fiches citées (astuces, encyclopédie, lieux) + celles déclarées par le dossier
+  const sourcesDe = (D, sections) => {
+    const ids = new Set(D.sources || []), autres = [];
+    for (const sec of sections) for (const it of [...(sec.items || []), ...(sec.voir || []).map((lien) => ({ lien }))]) {
+      const u = it.lien || '';
+      let m;
+      if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); (a ? a.sources : []).forEach((s) => ids.add(s)); }
+      else if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC_TOUTES.find((x) => x.slug === m[1]); (e ? e.sources : []).forEach((s) => ids.add(s)); }
+      else if ((m = u.match(/^lieux\/([^/]+)\/$/))) { const l = LIEUX.find((x) => x.id === m[1]); (l ? l.sources : []).forEach((s) => ids.add(s)); }
+    }
+    if (sections.some((s) => /^(marques|constructeurs|vehicules-miami|prix|remarquables-modeles)/.test(s._auto || ''))) autres.push(...SRC_CATALOGUE);
+    return [...[...ids].filter((i) => SRC[i]).map((i) => [SRC[i].n, SRC[i].u]), ...autres].filter((x, i, a) => a.findIndex((y) => y[1] === x[1]) === i);
+  };
+  const lienItem = (it, R) => it.carte ? (carteLien(it.carte) ? `${R}${carteLien(it.carte)}` : null) : it.lien ? `${R}${it.lien}` : null;
+  const item = (it, R) => { const href = lienItem(it, R), surCarte = !!it.carte || (it.lien || '').startsWith('carte/'); return `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${href ? `<a class="dos-go" href="${href}" aria-label="${surCarte ? 'Voir sur la carte' : 'Voir'} : ${esc(it.t)}">${icon(surCarte ? 'map' : 'arrow-right')}<span>${surCarte ? 'Voir sur la carte' : 'Voir'}</span></a>` : ''}</li>`; };
+  const LIB_PAGE = (u) => { let m; const D = ENC_DOS.find((d) => `encyclopedie/${d.slug}/` === u); if (D) return [D.court, D.icon, D.couleur, 'Dossier']; const D2 = DOSSIERS.find((d) => `dossiers/${d.slug}/` === u); if (D2) return [D2.court, D2.icon, D2.couleur, 'Dossier']; if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC.find((x) => x.slug === m[1]); if (e) return [e.nom, e.icon, '#c3a6ff', 'Encyclopédie']; } if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); if (a) return [a.court, a.icon, '#ff2bd6', 'Astuce']; } return ({ 'vehicules/': ['Tous les véhicules', 'car', '#ff9a1f', 'Catalogue'], 'lieux/': ['Tous les lieux', 'pin', '#9d7bff', 'Lieux'], 'carte/': ['La carte interactive', 'map', '#2de2e6', 'Carte'], 'missions/': ['Missions et solutions', 'flag', '#ff3d6e', 'Missions'], 'codes/': ['Codes de triche', 'code', '#9b6bff', 'Codes'], 'encyclopedie/': ['Toute l\'encyclopédie', 'book', '#c3a6ff', 'Encyclopédie'], 'a-propos/': ['À propos et fiabilité', 'shield', '#b3aec4', 'Le site'], 'contact/': ['Nous contacter', 'mail', '#b3aec4', 'Le site'], 'actualites/': ['Actualités', 'news', '#b8ff3d', 'Actus'] })[u] || null; };
+  const rel = (u, R) => { const l = LIB_PAGE(u); return l ? `<a class="mini" href="${R}${u}" style="--c:${l[2]}"><span class="mini-ico">${icon(l[1])}</span><span><small>${esc(l[3])}</small><b>${esc(l[0])}</b></span>${icon('arrow-right')}</a>` : ''; };
+  for (const D of ENC_DOS) {
+    const p = `encyclopedie/${D.slug}/`, R = R_(p);
+    const sections = D.sections.map((s) => { if (!s.auto) return s; const g = AUTO[s.auto] && AUTO[s.auto](); if (g === undefined) throw new Error(`dossier ${D.slug} : section auto inconnue ${s.auto}`); return g ? { ...g, _auto: s.auto } : null; }).filter((s) => s && ((s.items && s.items.length) || s.etapes || s.texte));
+    const reponse = D.reponse === 'auto' ? REPONSE_AUTO[D.slug]() : D.reponse;
+    const faq = D.faq.map(([q, r]) => [q, r === 'auto' ? FAQ_AUTO[q]() : r]);
+    const sources = sourcesDe(D, sections);
+    const autres = ENC_DOS.filter((d) => d !== D).map((d) => `encyclopedie/${d.slug}/`);
+    const body = `<article class="wrap fiche dos" style="--c:${D.couleur}">
+  <header class="fiche-head">
+    <div class="fiche-ico">${icon(D.icon, 'ic-xl')}</div>
+    <div class="fiche-tags"><span class="pill pill--cat">${icon('book')}Dossier de l'encyclopédie</span><span class="pill">${icon('clock')}Mis à jour le ${fmtDate(D.maj || '2026-12-06')}</span></div>
+    <h1 class="h1 h1--fiche">${esc(D.titre)}</h1>
+  </header>
+  <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(reponse)}</p></section>
+  <nav class="dos-toc" aria-label="Sommaire">${sections.map((sec, i) => `<a href="#s${i + 1}">${icon(sec.icon)}${esc(sec.titre)}</a>`).join('')}</nav>
+  ${sections.map((sec, i) => `<section class="dos-sec${sec.warn ? ' dos-sec--warn' : ''}" id="s${i + 1}" aria-labelledby="s${i + 1}-t">
+    <h2 class="h3" id="s${i + 1}-t">${icon(sec.icon)}${esc(sec.titre)}</h2>
+    ${sec.intro ? `<p class="dos-intro">${esc(sec.intro)}</p>` : ''}
+    ${sec.texte ? `<aside class="note">${icon('info')}<p>${esc(sec.texte)}</p></aside>` : ''}
+    ${sec.items ? `<ul class="dos-list">${sec.items.map((it) => item(it, R)).join('')}</ul>` : ''}
+    ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
+    ${sec.voir ? `<p class="dos-intro">Détails : ${[...new Set(sec.voir)].map((u) => { const l = LIB_PAGE(u); return l ? `<a href="${R}${u}">${esc(l[0])}</a>` : ''; }).filter(Boolean).join(', ')}.</p>` : ''}
+  </section>`).join('')}
+  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...autres])].filter((u) => u !== p).map((u) => rel(u, R)).join('')}</div></section>
+  ${faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
+  ${sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${sources.length})</summary><ul>${sources.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Sources des fiches citées dans ce dossier. Textes rédigés par GTA 6 Facile ; chiffres calculés à partir des données du site le ${fmtDate(D.maj || '2026-12-06')}.</p></details>` : ''}
+</article>`;
+    emit(p, layout({
+      p, title: titreSEO(D.seo, D.titre), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
+      crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [D.court, p]],
+      schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: D.titre, description: D.desc, inLanguage: 'fr', dateModified: D.maj || '2026-12-06', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }, ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] : [])]
+    }));
+  }
+}
+
 // ---------- ENCYCLOPEDIE ----------
 {
   const p = 'encyclopedie/', R = R_(p);
@@ -2535,6 +2634,7 @@ for (const l of LIEUX) {
     const c = cat('encyclopedie', e.cat);
     return `<a class="card card--row" href="${R}encyclopedie/${e.slug}/" style="--c:${c.color}" data-cat="${e.cat}" data-ver="${e.statut}" data-alpha="${esc(norm(e.nom))}" data-text="${esc(norm([e.nom, e.bref, c.nom].join(' ')))}"><span class="card-ico">${icon(e.icon)}</span><span class="card-body"><b class="card-title">${esc(e.nom)}</b><span class="card-desc">${esc(e.bref)}</span></span>${badge(e.statut)}${icon('arrow-right', 'go')}</a>`;
   };
+  const dossiersEnc = ENC_DOS.length ? `<section class="related" aria-labelledby="enc-dos-t"><h2 id="enc-dos-t" class="h3">${icon('book')}Les grands dossiers</h2><div class="minis">${ENC_DOS.map((d) => `<a class="mini" href="${R}encyclopedie/${d.slug}/" style="--c:${d.couleur}"><span class="mini-ico">${icon(d.icon)}</span><span><small>Dossier</small><b>${esc(d.court)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : '';
   const body = `<section class="wrap section" data-list data-require-filter>
   <h1 class="h1">Que veux-tu comprendre ?</h1>
   ${fieldFilter('Chercher une information')}
@@ -2549,6 +2649,7 @@ for (const l of LIEUX) {
   <div class="list" data-items>${ENC.map(card).join('')}</div>
   ${emptyState('Rien trouvé. Essaie un autre mot.', R)}
   ${moreBtn}
+  ${dossiersEnc}
 </section>`;
   emit(p, layout({ p, title: 'Encyclopédie GTA 6 : personnages, lieux et gameplay', desc: 'Une encyclopédie GTA 6 claire pour comprendre les personnages, le monde du jeu et ses mécanismes.', body, cls: 'p-list', crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/']] }));
 }
