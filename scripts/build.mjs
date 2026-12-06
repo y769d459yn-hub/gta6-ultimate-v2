@@ -189,7 +189,12 @@ const frInsp = (s) => {
 for (const v of CATALOGUE.vehicules) v.inspiration = frInsp(v.inspiration);
 for (const f of Object.values(CATALOGUE.fiches)) if (f.inspiration) f.inspiration = frInsp(f.inspiration);
 const LIEUX = read('lieux.json');
-const ENC = read('encyclopedie.json');
+// Fiches encyclopédie regroupées avec une page plus complète (validé le 06/12/2026) : leur contenu est repris sur la page cible,
+// l'ancienne adresse devient une redirection immédiate (meta refresh 0 + canonique), traitée par Google comme une redirection permanente.
+const ENC_FUSION = { sauvegarde: 'sauvegarder', telephone: 'telephone-apps', 'mode-focus-ency': 'mode-focus', gangs: 'operations-gangs', deplacements: 'voyage-rapide', 'edition-ultimate': 'bonus-ultimate', 'vehicules-remarquables': 'voiture-rare', grassrivers: 'lieu:grassrivers', 'leonida-keys': 'lieu:leonida-keys' };
+const ENC_TOUTES = read('encyclopedie.json');
+const ENC = ENC_TOUTES.filter((e) => !ENC_FUSION[e.slug]);
+const ENC_FUSIONNEES = ENC_TOUTES.filter((e) => ENC_FUSION[e.slug]);
 const PERSO_ENC = Object.fromEntries(ENC.filter((e) => e.cat === 'personnages').map((e) => [e.nom, e.slug]));
 // Publicité Google AdSense : préparée, inactive tant que data/site.json « publicite.actif » vaut false (aucun script, aucun cookie)
 const PUB = site.publicite && site.publicite.actif === true && /^ca-pub-\d{10,20}$/.test(site.publicite.client || '') ? site.publicite : null;
@@ -302,6 +307,8 @@ function dimImg(rel) {
 const wh = (rel) => { const d = dimImg(rel); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
 
 function ref(slug) {
+  if (ENC_FUSION[slug]) return ref(ENC_FUSION[slug]);
+  if (slug.startsWith('lieu:') && L[slug.slice(5)]) { const l = L[slug.slice(5)], c = cat('lieux', l.type); return { t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: c.color, k: 'Lieu' }; }
   if (A[slug]) { const c = cat('astuces', A[slug].cat); return { t: A[slug].court, u: `astuces/${slug}/`, i: A[slug].icon, c: c.color, k: 'Astuce' }; }
   if (V[slug]) { const c = cat('vehicules', V[slug].type); return { t: V[slug].nom, u: `vehicules/${slug}/`, i: c.icon, c: c.color, k: 'Véhicule' }; }
   if (E[slug]) { const c = cat('encyclopedie', E[slug].cat); return { t: E[slug].nom, u: `encyclopedie/${slug}/`, i: E[slug].icon, c: c.color, k: c.nom }; }
@@ -1026,6 +1033,17 @@ function sourcesBlock(ids) {
 // Encyclopédie : références numérotées par affirmation, détail dans un bloc dépliable en bas de fiche
 // v = oui (citation relue), partiel (ne confirme qu'une partie), non (page inaccessible lors de la vérification : non revérifiée)
 const REFS_DATE = '25/11/2026';
+// contenu d'une fiche encyclopédie regroupée, affiché sur sa page cible (rien n'est perdu)
+function encFusionBloc(cible, R) {
+  return ENC_FUSIONNEES.filter((e) => ENC_FUSION[e.slug] === cible).map((e) => {
+    const refs = encyRefs(e);
+    return `<section class="related enc-fusion" id="enc-${e.slug}" aria-labelledby="encf-${e.slug}"><h2 id="encf-${e.slug}" class="h3">${icon('book')}${esc(e.nom)} : l’essentiel</h2>
+  <p>${esc(e.bref)}</p>
+  <div class="split"><section class="known"><h3 class="h4">${icon('check')}Ce qu'on sait</h3><ul>${e.sait.map((t, i) => `<li>${esc(t)}${refs.marque(i)}</li>`).join('')}</ul></section>
+  <section class="unknown"><h3 class="h4">${icon('question')}Ce qui reste incertain</h3><ul>${e.incertain.map((t) => `<li>${esc(t)}</li>`).join('') || '<li>Rien de notable.</li>'}</ul></section></div>
+  ${refs.bloc}</section>`;
+  }).join('');
+}
 function encyRefs(e) {
   const ordre = [];
   (e.refs || []).flat().forEach((x) => { if (SRC[x.s] && !ordre.includes(x.s)) ordre.push(x.s); });
@@ -1490,6 +1508,7 @@ for (const a of ASTUCES) {
   ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
+  ${encFusionBloc(a.slug, R)}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
   ${listeRepères(a.slug, R)}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${liensAstuceSEO(a).map((s) => relCard(s, R)).join('')}${ENC.filter((e) => e.liens.includes(a.slug)).slice(0, 2).map((e) => `<a class="mini" href="${R}encyclopedie/${e.slug}/" style="--c:${cat('encyclopedie', e.cat).color}"><span class="mini-ico">${icon(e.icon)}</span><span><small>Encyclopédie</small><b>${esc(e.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
@@ -2392,7 +2411,7 @@ const STATUTS_CARTE = [
     <span class="card-body"><span class="card-kicker">${esc(c.nom.replace(/s$/, '').replace("Points d'intérêt", "Point d'intérêt"))}${reg && l.type !== 'region' ? ` · ${esc(reg.nom)}` : ''}</span><b class="card-title"><a href="${R}lieux/${l.id}/">${esc(l.nom)}</a></b>
     <span class="card-desc">${esc(l.desc)}${l.acces ? ` <i>${icon('compass')}${esc(l.acces)}</i>` : ''}</span>
     <span class="card-meta">${badge(l.statut)}</span></span>
-    <span class="card-actions">${m ? `<a class="card-cta" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="card-cta card-cta--off">${icon('question')}Position non vérifiée</span>`}${l.enc ? `<a class="card-cta" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche</a>` : ''}<button class="card-cta fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: l.id, type: 'lieu', t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: color }))}' aria-pressed="false" aria-label="Favori : ${esc(l.nom)}">${icon('heart')}</button></span>
+    <span class="card-actions">${m ? `<a class="card-cta" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="card-cta card-cta--off">${icon('question')}Position non vérifiée</span>`}${l.enc && E[l.enc] ? `<a class="card-cta" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche</a>` : ''}<button class="card-cta fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: l.id, type: 'lieu', t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: color }))}' aria-pressed="false" aria-label="Favori : ${esc(l.nom)}">${icon('heart')}</button></span>
   </article>`;
   };
   const body = `<section class="wrap section" data-list>
@@ -2485,6 +2504,7 @@ for (const l of LIEUX) {
     <div><dt>${icon('shield')}Fiabilité</dt><dd>${esc(statut(l.statut).nom)}${l.precision ? ` · position ${l.precision === 'exacte' ? 'vérifiée' : l.precision === 'zone' ? 'à l’échelle de la zone' : 'approximative'}` : ''}</dd></div>
   </dl>
   ${autourDuLieu(l, R)}
+  ${encFusionBloc('lieu:' + l.id, R)}
   ${astuce ? `<section class="related"><h2 class="h3">${icon('bolt')}Le guide pour ce lieu</h2><div class="minis">${relCard(l.astuce, R)}</div></section>` : ''}
   ${mis.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions ici</h2><div class="minis">${mis.slice(0, 8).map((x) => mini(`missions/${x.id}/`, 'flag', x.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${x.chapitre}`, x.nom, '#ff3d6e')).join('')}</div></section>` : ''}
   ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R)).join('')}</div></section>` : ''}
@@ -3294,4 +3314,9 @@ write('assets/publication.json', JSON.stringify({ sha: process.env.CONTENU_SHA |
 if (!site.url.includes('github.io')) write('CNAME', new URL(site.url).hostname + '\n');
 
 console.log(`✓ ${pages.length} pages · ${index.length} entrées de recherche · ${features.length} repères carte → docs/`);
+for (const e of ENC_FUSIONNEES) {
+  const c = ref(ENC_FUSION[e.slug]); if (!c) throw new Error(`fusion encyclopédie : cible introuvable pour « ${e.slug} »`);
+  const rel = `../../${c.u}`, abs = `${site.url}/${c.u}`;
+  write(`encyclopedie/${e.slug}/index.html`, `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>${esc(e.nom)} : page déplacée | ${M}</title><link rel="canonical" href="${abs}"><meta http-equiv="refresh" content="0; url=${rel}"><meta name="viewport" content="width=device-width, initial-scale=1"><script>location.replace(${JSON.stringify(rel)} + location.hash)</script></head>\n<body><p>Cette fiche a été regroupée avec <a href="${rel}">${esc(c.t)}</a>.</p></body></html>\n`);
+}
 write('ads.txt', 'google.com, pub-5400900635133774, DIRECT, f08c47fec0942fa0\n');

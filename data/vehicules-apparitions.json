@@ -2,6 +2,7 @@
  "_note": "Apparitions des véhicules du catalogue dans les médias officiels de Rockstar Games (bandes-annonces, captures d'écran officielles), relevées par GTA Wiki avec l'horodatage de la vidéo. Les fuites (vidéos non officielles) et les informations de GTA V ou GTA Online ne sont jamais reprises. Relevé du 06/12/2026.",
  "source": { "nom": "GTA Wiki", "url": "https://gta.wiki/wiki/" },
  "vehicules": {
+  "amloco": { "page": "Amloco", "apparitions": ["Vidéo officielle « carte postale » de Port Gellhorn : la locomotive et ses voitures de voyageurs, argentées à bandes bleu foncé."] },
   "benefactor-schafter": { "page": "Schafter S", "apparitions": ["Bande-annonce 2 (2:06) : en circulation sur Shore Drive, à Vice Beach, avec des jantes « Swangas » et le logo Benefactor sur la calandre."] },
   "bravado-bison-3800": { "page": "Bison 3800", "apparitions": ["Bande-annonce 1 (0:50) : rouge, garé à une station-service Arrow du comté de Leonard, attelé à une remorque portant un hydroglisseur.", "Bande-annonce 2 : la benne du pick-up traîne un coffre-fort."], "design": "Pick-up à cabine double et roues arrière jumelées." },
   "calder-yakuruna": { "page": "Yakuruna", "apparitions": ["Bande-annonce 1 (0:35) : dans les eaux des Leonida Keys.", "Bande-annonce de lancement : vu de près ; une capture officielle montre son nom sur la coque.", "Bande-annonce de préchargement : le yacht « Ships And Giggles », immatriculé dans l'État de Gloriana, avec des fêtards à l'arrière, près des Rialto Islands (Catalan Bay)."] },
