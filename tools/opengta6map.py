@@ -2,7 +2,7 @@
 
 Usage : python3 tools/opengta6map.py <dossier du dépôt fbritoferreira/gta6> [--ajout]
   --ajout : garde tels quels les emplacements déjà importés (identifiants, retouches, compléments, progression des joueurs)
-            et n'ajoute que les nouveaux emplacements fiables : avec une capture en jeu, ou lieux fixes décrits
+            et ajoute les nouveaux emplacements (sans capture en jeu, la position est affichée comme indicative)
             (labos Kitty Litter, parkings, pièces Wyman, concessions, épaves, découvertes sous-marines).
             Les cartes à collectionner (data/cartes.json) et les flamants (data/flamants.json) ont leur propre outil.
 Garde les emplacements utiles (objets, armes, véhicules, braquages, commerces, services, activités),
@@ -160,8 +160,10 @@ def fr(desc):
 EXCLUS = {'Bus stop', 'Bus Stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad', 'Cocaine Flamingo'}
 AJOUT = '--ajout' in sys.argv
 DOUBLONS = json.load(open(os.path.join(ROOT, 'tools', 'carte-doublons.json')))['doublons'] if AJOUT else {}
-FIXES = {'Kitty Litter Lab', 'Parking Garage', 'Car Dealership'}  # lieux signalés par une icône sur la carte du jeu
+FIXES = set()  # plus utilisé : depuis le 08/12, les emplacements sans capture sont importés comme « position indicative »
 OUT = os.path.join(ROOT, 'data', 'carte-ogm.json')
+FLAM_IDS = {a['id'] for a in json.load(open(os.path.join(ROOT, 'data', 'flamants.json')))['ajouts']}
+FINITION = json.load(open(os.path.join(ROOT, 'tools', 'traductions', 'noms-finition.json')))
 AVANT = json.load(open(OUT)) if AJOUT else None
 DEJA = {o['id'] for o in AVANT['lieux']} if AJOUT else set()
 CARTES_IDS = {r['id'].removeprefix('o-') for k in ('cartes', 'reperes') for r in json.load(open(os.path.join(ROOT, 'data', 'cartes.json')))[k]} if AJOUT else set()
@@ -174,14 +176,15 @@ for l in L:
     if AJOUT:
         if l['id'] in DEJA or l['id'] in CARTES_IDS: continue
         if T[t][1] == 'Carte à collectionner': ecartes['carte (tools/cartes.py)'] += 1; continue
+        if l['id'] in FLAM_IDS: ecartes['flamant (data/flamants.json)'] += 1; continue
         if l['id'] in DOUBLONS: ecartes['doublon probable (tools/carte-doublons.json)'] += 1; continue
-        if not l.get('screenshot') and t not in FIXES: ecartes['sans capture en jeu'] += 1; continue
     cat, lab, ic = T[t]
     d, en = fr(l.get('description', ''))
     if en:
         t = traduire_desc(d)
         if t: d, en = t, False
     nom = traduire_nom(l['name'].strip())
+    nom = FINITION.get(nom, nom)  # noms restés partiellement en anglais (tools/traductions/noms-finition.json)
     out.append({'id': l['id'], 'c': cat, 's': lab, 'i': ic, 'n': nom, 'x': round(32 * l['x'] - 16385), 'y': round(16385 - 32 * l['y']),
                 **({'d': d} if d else {}), **({'en': 1} if en else {}), **({'ph': 1} if l.get('screenshot') else {}), **({'a': l['area']} if l.get('area') else {})})
 assert not manque, manque
@@ -189,7 +192,7 @@ if AJOUT:
     for o in out: o['aj'] = REV[:7]
     res = dict(AVANT); res['lieux'] = AVANT['lieux'] + out
     res['revisionAjout'] = REV
-    res['ajout'] = (f"Révision {REV[:7]} : {len(out)} emplacements ajoutés (capture en jeu, ou lieu fixe décrit), "
+    res['ajout'] = (f"Révision {REV[:7]} : {len(out)} emplacements ajoutés (avec ou sans capture en jeu : sans capture, la position est affichée comme indicative), "
                     f"anciens emplacements conservés tels quels ; écartés : {dict(ecartes)}.")
     print('écartés', dict(ecartes))
 else:

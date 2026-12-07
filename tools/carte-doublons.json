@@ -1,13 +1,14 @@
 {
-"info": "Emplacements d'Open GTA 6 Map jugés doublons probables d'un repère voisin (même objet, moins de 10 unités, descriptions concordantes). Ils ne sont pas importés sur la carte (tools/opengta6map.py --ajout) et restent dans la base interne rapports/carte/en-attente.json. Clé : emplacement écarté ; valeur : repère conservé.",
-"doublons": {
-"yellow-loot-box-273": "yellow-loot-box-019",
-"yellow-loot-box-735": "yellow-loot-box-020",
-"yellow-loot-box-726": "yellow-loot-box-026",
-"yellow-loot-box-717": "yellow-loot-box-241",
-"yellow-loot-box-651": "yellow-loot-box-607",
-"yellow-loot-box-387": "yellow-loot-box-437",
-"hidden-package-267": "hidden-package-015",
-"hidden-package-247": "hidden-package-254"
-}
+ "info": "Emplacements d'Open GTA 6 Map jugés doublons probables d'un repère voisin (même objet, moins de 10 unités, descriptions concordantes). Ils ne sont pas importés sur la carte (tools/opengta6map.py --ajout) et restent dans la base interne rapports/carte/en-attente.json. Clé : emplacement écarté ; valeur : repère conservé.",
+ "doublons": {
+  "yellow-loot-box-273": "yellow-loot-box-019",
+  "yellow-loot-box-735": "yellow-loot-box-020",
+  "yellow-loot-box-726": "yellow-loot-box-026",
+  "yellow-loot-box-717": "yellow-loot-box-241",
+  "yellow-loot-box-651": "yellow-loot-box-607",
+  "yellow-loot-box-387": "yellow-loot-box-437",
+  "hidden-package-267": "hidden-package-015",
+  "hidden-package-247": "hidden-package-254",
+  "scoop-container-048": "scoop-container-320"
+ }
 }

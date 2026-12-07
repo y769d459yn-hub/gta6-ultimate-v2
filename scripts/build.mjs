@@ -2163,7 +2163,7 @@ const COLL = (() => {
     const ordre = Object.keys(groupes).sort((a, b) => (a === '~') - (b === '~') || groupes[b].length - groupes[a].length || a.localeCompare(b, 'fr'));
     const G = FLAM && T.nom === FLAM_S ? FLAM.guide : null;
     const nbF = (pr) => (FLAM && FLAM.nb[pr.id.replace(/^o-/, '')]) || 1;
-    const fiab = (pr) => (pr.ph ? `<small class="col-fi col-fi--ok">${icon('check')}Photo d’un joueur : <a href="${pr.ext}" target="_blank" rel="noopener nofollow">voir</a></small>` : `<small class="col-fi">${icon('info')}Position approximative, sans photo</small>`);
+    const fiab = (pr) => (pr.ph ? `<small class="col-fi col-fi--ok">${icon('check')}Photo d’un joueur : <a href="${pr.ext}" target="_blank" rel="noopener nofollow">voir</a></small>` : `<small class="col-fi">${icon('info')}Position indicative (sans photo)</small>`);
     const ligne = (it) => `<li class="col-it" data-id="${it.f.properties.id}"${G && nbF(it.f.properties) > 1 ? ` data-nb="${nbF(it.f.properties)}"` : ''} data-text="${esc(norm(it.f.properties.nom + ' ' + it.z + ' ' + (it.f.properties.desc || '')))}">
       <button class="col-ok" type="button" data-trouve="${it.f.properties.id}" aria-pressed="false" aria-label="Marquer « ${esc(it.f.properties.nom)} » comme trouvé">${icon('check')}</button>
       <span class="col-t"><b>${esc(it.f.properties.nom)}</b>${it.f.properties.desc ? `<small>${esc(it.f.properties.desc)}</small>` : ''}${G ? fiab(it.f.properties) : ''}</span>
@@ -2610,9 +2610,9 @@ for (const g of GLITCHS) {
 // statuts de fiabilité de la carte (mêmes libellés dans la légende et dans carte.js)
 const STATUTS_CARTE = [
   { id: 'verifie', n: 'Confirmé', ic: 'check', c: '#4da3ff', t: 'Vérifié en jeu, ou établi par une source officielle et une source indépendante.' },
-  { id: 'capture', n: 'Capture en jeu', ic: 'eye', c: '#39dca0', t: 'Une capture d’écran prise en jeu sur place documente l’emplacement (source unique, lien vers la photo) : pas encore vérifié en jeu par notre équipe.' },
+  { id: 'capture', n: 'Capture en jeu', ic: 'eye', c: '#39dca0', t: 'Emplacement documenté par une capture d’écran prise en jeu par un joueur (lien vers la photo).' },
   { id: 'probable', n: 'Probable', ic: 'info', c: '#ffa53a', t: 'Position précise donnée par un guide ou une carte de joueurs, appuyée par une photo du lieu ou un indice concordant : pas encore vérifiée en jeu par notre équipe.' },
-  { id: 'releve', n: 'Non confirmé', ic: 'question', c: '#c9a7ff', t: 'Relevé par des joueurs, sans capture en jeu ni seconde source : à prendre comme une piste.' },
+  { id: 'releve', n: 'Position indicative', ic: 'pin', c: '#c9a7ff', t: 'Relevé par des joueurs sur une carte communautaire, sans capture : la position peut être légèrement décalée.' },
   { id: 'nonconf', n: 'Approximatif', ic: 'compass', c: '#ffd23f', t: 'Secteur connu, position exacte inconnue : le repère indique une zone de recherche.' },
   { id: 'nonverif', n: 'Non vérifié', ic: 'question', c: '#b3aec4', t: 'Une seule source sans preuve, ou information provisoire : masqué par défaut.' },
   { id: 'officiel', n: 'Confirmé', ic: 'badge', c: '#39ff88', t: 'Confirmé par Rockstar Games.' },
@@ -3516,7 +3516,8 @@ function noterVehicules(lie) {
     if (kind === 'guide') fi = ['confirme', 'teste'].includes(p.statut) && p.precision === 'exacte' ? 'confirme' : p.precision !== 'exacte' ? 'approx' : 'probable';
     else {
       const concorde = slug && proche(f, (g) => (g.properties.vs === slug) && !/^o-/.test(g.properties.id), 400);
-      fi = CAPTURE_SUR_PLACE.has(id) || concorde ? 'probable' : 'nonverif';
+      // capture en jeu d'Open GTA 6 Map (photo liée) : apparition observée ; sans capture : relevé de joueurs, position indicative (pas de « fi »)
+      fi = CAPTURE_SUR_PLACE.has(id) || concorde || p.ph ? 'probable' : null;
     }
     // capture prise en jeu sur place (GTABase) : le véhicule et le lieu sont visibles → fortement probable
     const gb = id.startsWith('o-') ? GBV.reperes[id.slice(2)] : null;
@@ -3537,8 +3538,8 @@ function noterVehicules(lie) {
       if (p.img) { p.imgT = MEME_VERSION[id] ? 'exacte' : 'modele'; if (!MEME_VERSION[id]) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
     }
     if (kind !== 'guide') p.precision = 'exacte'; // repère posé au point précis par la source (pas une zone)
-    p.nt = note; p.ntc = classe; p.fi = fi; p.dv = VERIF_DATE;
-    p.nat = fi === 'nonverif' ? 'Information communautaire non confirmée' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
+    p.nt = note; p.ntc = classe; if (fi) p.fi = fi; p.dv = VERIF_DATE;
+    p.nat = !fi ? 'Apparition possible : relevée par des joueurs, sans capture' : p.ph && !p.cap && kind !== 'guide' && !CAPTURE_SUR_PLACE.has(id) ? 'Apparition observée en jeu (capture d’un joueur) : pas un emplacement garanti' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
     if (e) { p.et = e; if (sel.nom !== p.vn) p.selNom = sel.nom; }
     p.ntx = [`Rareté ${rar}/25`, `Intérêt ${inter}/25`, `Performances ${perf}/20${grp ? ' (estimées d’après la catégorie)' : ' (inconnues)'}`, `Unicité ${uniq}/15`, `Personnalisation ${perso}/10 (inconnue)`, `Intérêt stratégique ${strat}/5`].join(' · ');
     // masqué par défaut : emplacement non vérifié, ou véhicule noté sous 60 (exception : les demandes, missions rémunérées)
@@ -3546,7 +3547,8 @@ function noterVehicules(lie) {
     // pour un véhicule de la sélection noté 2 ou 3 étoiles, ou une version unique (livrée spéciale) prouvée ; le reste reste dans les données
     const prouve = fi === 'probable' || fi === 'confirme';
     const ordinaire = ['vans', 'utilitaires', 'velos', 'service', 'industriels', 'berlines'].includes(grp) || /scorcher|bmx|\bbike\b|v[ée]lo/i.test(`${p.vo || ''} ${p.nom}`);
-    const garde = (prouve && (e >= 2 || (!sel && kind === 'unique' && p.cap && !ordinaire))) || (fi === 'approx' && e >= 2);
+    // depuis le 08/12 (décision du propriétaire) : tout véhicule observé en jeu (capture) est affiché ; les relevés sans capture restent dans « Afficher tous les véhicules »
+    const garde = prouve || (fi === 'approx' && e >= 2);
     if (!garde && kind !== 'demande') p.hv = 1; // les demandes (Randy, Moses, Wyman) restent visibles : missions rémunérées
     // « Véhicules rares et uniques » : versions uniques prouvées, et véhicules 3 étoiles à l'emplacement prouvé
     if (!p.hv && prouve && ((kind === 'unique' && p.cap) || e === 3)) { p.ru = 1; p.icon = 'diamond'; }

@@ -408,7 +408,7 @@
   const ligne = (f) => {
     const t = trouves.has(f.id), fv = estFav(f), st = statutDe(f), S = STATUTS[st] || {};
     const lieuNom = nomsListe[f.nom] > 1 ? (f.zone || f.lieuNom || secteur(f) || '') : '';
-    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', st !== 'probable' ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
+    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', !['probable', 'capture', 'releve'].includes(st) ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
     return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${vignette(f)}<span class="pn-r-b"><b>${escH(f.nom)}${lieuNom ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
   };
   function bindPick(from, racine = panel) {
@@ -430,7 +430,7 @@
     };
     ul.innerHTML = ''; plus();
   }
-  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, nonconf: 2, nonverif: 3 };
+  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, capture: 1, releve: 2, nonconf: 2, nonverif: 3 };
   function trier(list) {
     const L = [...list], az = (a, b) => COLL(a.nom, b.nom);
     const ch = state.choisi && !state.choisi.commu ? state.choisi : null;

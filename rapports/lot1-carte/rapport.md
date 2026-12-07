@@ -2,7 +2,61 @@
 
 Date : 7 décembre 2026 · Branche : `claude/carte-ogm-912310a` · Rien n'est fusionné ni mis en production.
 
-## Résumé
+## Version finale (08/12) : nouvelle méthode de validation
+
+Le propriétaire a assoupli la méthode le 08/12 : une source communautaire reconnue et cohérente suffit, et l'incertitude est signalée discrètement. Cette version remplace les chiffres plus bas, qui datent du 07/12.
+
+| | Avant (main) | Après |
+|---|---|---|
+| Repères sur la carte | 4 091 | **7 582** (+3 491) |
+| Identifiants supprimés | – | **0** (progression, favoris et cases cochées conservés) |
+| Doublons d'identifiants | – | 0 |
+| Pages de collection | 18 | 22 (+ Doublons, Magazines de style, Tenues à récupérer, Pièces Wyman) |
+| `carte.json` (gzip) | 220 Ko | 415 Ko |
+
+**Ce qui change :**
+- **Emplacements sans capture** : les 1 252 mis de côté sont tous intégrés et traduits en français. Ils sont affichés avec la mention discrète **« Position indicative »**, uniquement dans la fiche du repère et pas dans les listes. Exemples :
+
+  | Type | Nombre |
+  |---|---|
+  | Caisses jaunes | 787 |
+  | Coffres-forts | 314 |
+  | Météorites | 321 |
+  | Conteneurs SCOOP | 341 |
+  | Doublons d'or | 80 |
+
+- **Véhicules** : tout véhicule observé en jeu (capture d'un joueur) est visible par défaut, avec la mention « Apparition observée en jeu : pas un emplacement garanti ». Il y a 501 véhicules visibles contre 82 avant. Les relevés sans capture (172) restent accessibles avec « Afficher tous les véhicules ».
+- **Badges simplifiés** :
+  - pas de badge dans les listes pour les repères crédibles ;
+  - dans la fiche, « Capture en jeu » (avec lien vers la photo) ou « Position indicative ».
+- **Écartés :**
+  - 9 doublons probables (`tools/carte-doublons.json`) ;
+  - 26 emplacements déjà gérés par la page Flamants ;
+  - 12 cartes à collectionner (PR #176) ;
+  - 674 types utilitaires (distributeurs, arrêts de bus, bornes : choix de lisibilité).
+
+  Tout cela reste dans `rapports/carte/en-attente.json`.
+
+**Performances** (iPhone simulé, 4G, CPU ×4) :
+- tous les repères affichés en 2,0 – 2,35 s, contre 1,74 s sur main ;
+- mémoire : 21 – 23 Mo contre 11 Mo ;
+- zooms et déplacements rapides : 27 s, contre 58 s sur main, et 2 076 nœuds DOM contre 4 985.
+
+Par défaut, la carte s'ouvre sans tout afficher.
+
+**Tests :**
+- `npm test` : 691 pages, 0 erreur ;
+- appli : 0 erreur ;
+- ancien code de l'appli avec les nouvelles données : compatible. Les nouveaux statuts s'affichent comme « Probable », sans erreur.
+
+**Écarts de chiffres expliqués :**
+- 3 933 = repères Open GTA 6 Map de main ; 4 091 = tous les repères de main.
+- Les 17 d'écart du 07/12 = 13 fusions avec un repère du guide au même endroit, plus 4 flamants déjà présents.
+- Le « 231 » était une erreur de comptage : il y a 12 cartes à rattacher, traitées dans la PR #176.
+
+---
+
+## Résumé (version du 07/12, remplacée par la version finale ci-dessus)
 
 | | Avant (main 02fb0fb) | Après | Écart |
 |---|---|---|---|
