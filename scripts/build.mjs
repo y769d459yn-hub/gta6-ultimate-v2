@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { icon, iconDefs } from './icons.mjs';
+const ICONE_PAR_TRACE = new Map(Object.entries(iconDefs).map(([n, d]) => [d[1], n]).reverse());
 import { validate } from './validate.mjs';
 import { silhouette } from './silhouettes.mjs';
 
@@ -924,6 +925,19 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
       title = 'Où vendre des voitures volées dans GTA 6 : solution pas à pas';
       desc = 'Retrouve les six véhicules recherchés par Moses dans GTA 6, leurs récompenses, leurs emplacements et le code du garage de la Vamos.';
     }
+  }
+  // V203 (performance) : page Missions, icônes répétées remplacées par des références à un seul exemplaire (<use>).
+  // Même rendu, mêmes classes et animations ; le texte des missions reste dans le HTML (indexable).
+  if (p === 'missions/') {
+    const utilisees = new Map();
+    body = body.replace(/<svg class="(ic[^"]*)" data-anim="([^"]*)" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">([\s\S]*?)<\/svg>/g, (m, cls, anim, dedans) => {
+      const n = ICONE_PAR_TRACE.get(dedans);
+      if (!n) return m;
+      utilisees.set(n, dedans);
+      return `<svg class="${cls}" data-anim="${anim}" aria-hidden="true"><use href="#ic-${n}"/></svg>`;
+    });
+    // :where() = priorité nulle, comme les attributs d’origine : les règles existantes (.v2 .ic, .fav .ic…) gardent la main.
+    if (utilisees.size) body = `<style>:where(svg.ic){fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>${[...utilisees].map(([n, d]) => `<symbol id="ic-${n}" viewBox="0 0 24 24">${d}</symbol>`).join('')}</defs></svg>` + body;
   }
   // V200 : ne pas afficher les références des guides argent.
   if (p === 'dossiers/argent-rapide/' || ASTUCES.some(a => a.cat === 'argent' && p === `astuces/${a.slug}/`)) {
