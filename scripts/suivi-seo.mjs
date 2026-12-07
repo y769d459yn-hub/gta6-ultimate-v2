@@ -27,6 +27,9 @@ async function lire(p) {
         refresh: /http-equiv="refresh"/.test(t), title: g(t, /<title>([^<]*)/),
         desc: g(t, /<meta name="description" content="([^"]*)/), h1: (t.match(/<h1[\s>]/g) || []).length,
         pub: /adsbygoogle|pagead2\.googlesyndication/.test(t),
+        mots: (() => { const m = t.match(/<main[\s\S]*?<\/main>/); return m ? m[0].replace(/<(script|style|nav)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').split(/\s+/).filter((w) => /\p{L}{2,}/u.test(w)).length : 0; })(),
+        pied: ['a-propos/', 'contact/', 'mentions-legales/'].filter((l) => t.includes(`${l}"`)).length,
+        texte: p === 'mentions-legales/' ? t : '',
       };
     } catch (e) { if (essai === 2) return { p, err: String(e) }; }
   }
@@ -90,6 +93,35 @@ const etat = {
   exclusions: EXCL.length, noindex_attendus: NOINDEX.length,
   anomalies, alertes,
 };
+// 6. Critères de qualité et de conformité AdSense (surveillance seulement, aucune demande d'examen)
+const adsense = { pages_obligatoires: {}, ads_txt: null, page_404: null, https: null, robots: null };
+for (const p of ['a-propos/', 'contact/', 'mentions-legales/', 'partenaires/']) {
+  const x = R.get(p) || (await lire(p));
+  const ok = x && x.st === 200 && !(x.rob || '').includes('noindex');
+  adsense.pages_obligatoires[p] = ok;
+  if (!ok) anomalies.push(`AdSense : page ${p} indisponible ou en noindex (${x?.st})`);
+}
+const accueil = R.get('') || (await lire(''));
+if (accueil.pied < 3) anomalies.push(`AdSense : liens À propos / Contact / Mentions légales absents de l'accueil (${accueil.pied}/3)`);
+const ml = R.get('mentions-legales/')?.texte || (await (await fetch(SITE + 'mentions-legales/')).text());
+if (!/confidentialit/i.test(ml) || !/cookie/i.test(ml)) anomalies.push('AdSense : la politique de confidentialité ou la mention des cookies manque dans mentions-legales/');
+const adsAttendu = (fs.readFileSync(path.join(ROOT, 'scripts/build.mjs'), 'utf8').match(/write\('ads\.txt', '([^']*)\\n'\)/) || [])[1];
+const adsEnLigne = (await (await fetch(SITE + 'ads.txt?suivi=' + Date.now())).text()).trim();
+adsense.ads_txt = adsEnLigne === adsAttendu;
+if (!adsense.ads_txt) anomalies.push(`AdSense : ads.txt différent de celui du dépôt (« ${adsEnLigne.slice(0, 80)} »)`);
+const r404 = await fetch(SITE + 'page-inexistante-suivi-' + Date.now() + '/', { redirect: 'manual' });
+adsense.page_404 = r404.status === 404;
+if (!adsense.page_404) anomalies.push(`page inexistante : répond ${r404.status} au lieu de 404`);
+try { const h = await fetch('http://gta6facile.fr/', { redirect: 'manual' }); adsense.https = [301, 308].includes(h.status) && /^https:/.test(h.headers.get('location') || ''); } catch { adsense.https = null; }
+if (adsense.https === false) anomalies.push('HTTP ne redirige pas vers HTTPS');
+const robots = await (await fetch(SITE + 'robots.txt')).text();
+adsense.robots = !/^Disallow:\s*\/\s*$/mi.test(robots.split(/User-agent:\s*Mediapartners-Google/i)[1] || '') && !/User-agent:\s*\*\s*\nDisallow:\s*\/\s*$/mi.test(robots);
+if (!adsense.robots) anomalies.push('robots.txt bloque tout le site ou le robot AdSense');
+const courtes = plan.filter((p) => R.get(p)?.st === 200 && R.get(p).mots < 150);
+adsense.pages_courtes = courtes.length;
+adsense.exemples_pages_courtes = courtes.slice(0, 15);
+etat.adsense = adsense;
+
 const nouvelles = plan.filter((p) => !REF.performances.pages[p] && !REF.gsc.decouvertes_non_indexees.includes(p) && !REF.gsc.explorees_non_indexees.includes(p) && !REF.gsc.vehicules_ex_noindex.includes(p));
 etat.pages_sans_historique = nouvelles.length;
 
@@ -98,6 +130,7 @@ console.log(`Véhicules ex-noindex : ${etat.vehicules_ex_noindex.indexables}/${e
 console.log(`Pages découvertes non indexées (07/12) : ${etat.decouvertes_non_indexees.indexables}/${etat.decouvertes_non_indexees.suivies} indexables côté site (+ ${etat.decouvertes_non_indexees.exclues_volontairement} exclues volontairement)`);
 console.log(`Pages explorées non indexées (07/12) : ${etat.explorees_non_indexees.indexables}/${etat.explorees_non_indexees.total}`);
 console.log(`Noindex attendus : ${NOINDEX.length} (dont ${EXCL.length} exclusions)`);
+console.log(`AdSense : pages obligatoires ${Object.values(adsense.pages_obligatoires).filter(Boolean).length}/4, ads.txt ${adsense.ads_txt ? 'OK' : 'KO'}, 404 ${adsense.page_404 ? 'OK' : 'KO'}, HTTPS ${adsense.https === null ? '?' : adsense.https ? 'OK' : 'KO'}, robots ${adsense.robots ? 'OK' : 'KO'}, pages de moins de 150 mots : ${adsense.pages_courtes}`);
 console.log(`Anomalies importantes : ${anomalies.length}`); anomalies.slice(0, 40).forEach((a) => console.log('  ✗ ' + a));
 console.log(`Alertes : ${alertes.length}`); alertes.slice(0, 20).forEach((a) => console.log('  ! ' + a));
 if (sortie) fs.writeFileSync(sortie, JSON.stringify(etat, null, 1));

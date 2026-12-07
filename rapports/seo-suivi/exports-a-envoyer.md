@@ -17,11 +17,21 @@ Bilans prévus : 14/12/2026, 21/12/2026, 07/01/2027 (10 h).
 1. Ouvrir https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Agta6facile.fr
 2. Capture d'écran de la ligne « sitemap.xml » (état, date de dernière lecture, pages détectées).
 
-## 3. Performances en France
-1. Ouvrir https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Agta6facile.fr
-2. Date : « 28 derniers jours ». Ajouter un filtre « Pays » = France.
-3. Cocher « Position moyenne » en plus des clics et des impressions.
-4. Toucher « Exporter » → « Télécharger le fichier Excel » (contient requêtes, pages, appareils).
+## 3. Performances en France (deux exports)
+Lien : https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Agta6facile.fr
+
+**Export A, comparaison de périodes de même durée :**
+1. Toucher « Date » → onglet « Comparer ».
+2. Choisir :
+   - bilan du 14/12 et du 21/12 : « Comparer les 7 derniers jours à la période précédente » ;
+   - bilan du 07/01 : « Comparer les 28 derniers jours à la période précédente ».
+3. Ajouter un filtre « Pays » = France.
+4. Cocher « CTR moyen » et « Position moyenne » en plus des clics et des impressions.
+5. « Exporter » → « Télécharger le fichier Excel ». Le fichier contient les deux périodes pour chaque requête et chaque page.
+
+**Export B, historique jour par jour :**
+1. « Date » → « 3 derniers mois », sans comparaison, filtre « Pays » = France.
+2. « Exporter » → Excel. La feuille « Graphique » donne chaque jour : elle permet de comparer des fenêtres de même durée (les 2 derniers jours, incomplets chez Google, sont écartés).
 
 ## 4. Facultatif
 - Expérience → « Signaux Web essentiels » : capture d'écran s'il y a des URL « Lentes » ou « À améliorer ».
