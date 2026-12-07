@@ -142,6 +142,8 @@ function complementVehicule(slug, partie) {
 // Vérification de présence dans GTA 6 (tools/verification.py : site officiel, GTA Wiki, GTABase, gta6guide.fr)
 const VERIF = fs.existsSync(path.join(ROOT, 'data', 'verification.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'verification.json'), 'utf8')).vehicules : {};
 const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'; };
+// pages pauvres exclues de l'index (noindex, follow) jusqu'à leur enrichissement : liste revue à la main, voir data/seo-exclusions.json
+const SEO_EXCL = fs.existsSync(path.join(ROOT, 'data', 'seo-exclusions.json')) ? read('seo-exclusions.json').pages : {};
 const MISSIONS = fs.existsSync(path.join(ROOT, 'data', 'missions.json')) ? read('missions.json') : { chapitres: [], missions: [] };
 // Ordre des missions : position selon chaque source ; « ecart » = les sources ne donnent pas le même ordre dans le chapitre
 const MORDRE = fs.existsSync(path.join(ROOT, 'data', 'missions-ordre.json')) ? read('missions-ordre.json').missions : {};
@@ -831,6 +833,7 @@ const SEO_CIBLE = {
   }
 };
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
+  if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
   const vehSlug = /^vehicules\/([^/]+)\/$/.exec(p)?.[1];
   if (vehSlug && fs.existsSync(PATCH_VEH_F)) {
@@ -2705,6 +2708,7 @@ for (const e of ENC) {
   <div class="actions">
     ${lieu ? `<a class="btn btn--primary" href="${R}carte/?focus=${e.lieu}">${icon('map')}Voir sur la carte</a>` : ''}
     ${guides.length ? `<a class="btn${lieu ? '' : ' btn--primary'}" href="#guides">${icon('bolt')}Voir les guides liés</a>` : ''}
+    ${(() => { const rg = REG[e.slug] || (e.lieu && REG[e.lieu]); return rg ? `<a class="btn" href="${R}lieux/${rg.id}/">${icon('pin')}Lieux et missions de ${esc(rg.nom)}</a>` : ''; })()}
     <a class="btn btn--ghost" href="${R}encyclopedie/?cat=${e.cat}">${icon('arrow-left')}Retour à la catégorie</a>
   </div>
   <div class="split">
@@ -3157,6 +3161,26 @@ fs.rmSync(OUT, { recursive: true, force: true });
 // CSS allégé : commentaires et espaces inutiles retirés (aucune chaîne « content » du site ne contient ces caractères ; vérifié)
 const miniCSS = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/;}/g, '}');
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
+for (const k of Object.keys(SEO_EXCL)) if (!pages.some((x) => x.p === k)) throw new Error(`seo-exclusions.json : ${k} n'existe pas`);
+// Maillage : une mission citée entre guillemets (« Nom ») dans le contenu d'une autre page devient un lien vers sa fiche (une fois par page)
+{
+  const MIS_NOMS = new Map(MISSIONS.missions.map((m) => [m.nom.toLowerCase(), m]));
+  const lierMissions = (p, html) => {
+    if (p.endsWith('.html') || p.startsWith('missions/') || html.includes('content="noindex')) return html;
+    const a = html.indexOf('<main'), b = html.indexOf('</main>'); if (a < 0 || b < 0) return html;
+    const R = R_(p), vus = new Set(); let dansA = 0, dansH = 0;
+    const main = html.slice(a, b).split(/(<[^>]+>)/).map((x) => {
+      if (x.startsWith('<')) { if (/^<a[\s>]/.test(x)) dansA++; else if (x === '</a>') dansA = Math.max(0, dansA - 1); else if (/^<h[1-6][\s>]/.test(x)) dansH++; else if (/^<\/h[1-6]>/.test(x)) dansH = Math.max(0, dansH - 1); return x; }
+      if (dansA || dansH) return x;
+      return x.replace(/«((?:&nbsp;|\s| )?)([^«»<]{3,60}?)((?:&nbsp;|\s| )?)»/g, (t, g1, nom, g2) => {
+        const m = MIS_NOMS.get(nom.trim().toLowerCase()); if (!m || vus.has(m.id)) return t; vus.add(m.id);
+        return `«${g1}<a href="${R}missions/${m.id}/">${nom}</a>${g2}»`;
+      });
+    }).join('');
+    return html.slice(0, a) + main + html.slice(b);
+  };
+  for (const pg of pages) pg.html = lierMissions(pg.p, pg.html);
+}
 for (const { p, html } of pages) write(p.endsWith('.html') ? p : p + 'index.html', html);
 // pas deux résultats au même nom : on garde la page la plus complète (astuce, page, encyclopédie, véhicule, puis repère de carte)
 {
