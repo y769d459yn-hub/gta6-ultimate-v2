@@ -24,6 +24,11 @@ W = json.load(open(os.path.join(ROOT, 'rapports/cartes/liste-gta-wiki.json')))
 G = json.load(open(os.path.join(ROOT, 'rapports/cartes/gtabase-attribution.json')))
 CORR = json.load(open(os.path.join(ROOT, 'rapports/cartes/correspondance.json')))
 FR = json.load(open(os.path.join(ICI, 'traductions/cartes-descriptions.json')))
+# Descriptions GTABase traduites (cartes sans autre description) et classement visuel des captures GTABase :
+# L = lieu visible (preuve d'emplacement), C = carte seule (pas une preuve). Lien externe seulement, image jamais hébergée.
+GBD = {k: v for k, v in json.load(open(os.path.join(ICI, 'traductions/cartes-descriptions-gtabase.json'))).items() if not k.startswith('_')}
+GBZ = {k: v for k, v in json.load(open(os.path.join(ROOT, 'rapports/cartes/gtabase-secteurs.json'))).items() if not k.startswith('_')}
+GBP = {k: v for k, v in json.load(open(os.path.join(ICI, 'traductions/cartes-photos-gtabase.json'))).items() if not k.startswith('_')}
 UP = {x['id']: x for x in json.load(open(sys.argv[1])) if x.get('kind') == 'card'}
 ANC = {x['id']: x for x in json.load(open(os.path.join(ROOT, 'data/carte-ogm.json')))['lieux'] if x.get('s') == 'Carte à collectionner'}
 
@@ -47,12 +52,13 @@ COULEURS = {  # variante (GTA Wiki) → nom français, pastille
 # Corrections manuelles (les 6 cartes que la comparaison automatique GTA Wiki / GTABase ne relie pas)
 CORRECTIONS = {
     ('Vice City Manatees', 24): ('card-vice-city-manatees-019', 'ok', "GTA Wiki écrit « Maleek River », GTABase « Maleek Rivers » : même carte (faute de frappe)."),
-    ("Right Wing: America's Hero", 31): ('card-right-wing-016', 'a-confirmer', "GTA Wiki : « Flamer & Right Wing » ; GTABase : « Burning Desire ». Rapprochement par élimination (seules cartes restantes, mêmes couleurs) : à confirmer."),
-    ("Right Wing: America's Hero", 32): ('card-right-wing-021', 'a-confirmer', "Idem n° 31 (variante blanche)."),
-    ("Right Wing: America's Hero", 33): ('card-right-wing-022', 'a-confirmer', "Idem n° 31 (variante bleue)."),
-    ("Right Wing: America's Hero", 34): ('card-right-wing-020', 'a-confirmer', "GTA Wiki : « Great Uncle Sam & President Blunt » ; GTABase : « Red White & Boom ». Rapprochement par élimination : à confirmer."),
-    ("Right Wing: America's Hero", 35): ('card-right-wing-005', 'a-confirmer', "Idem n° 34 (variante blanche)."),
+    ("Right Wing: America's Hero", 31): ('card-right-wing-016', 'ok', "GTA Wiki nomme la carte d'après ses personnages (« Flamer & Right Wing ») ; le titre imprimé sur la carte, visible sur l'image de GTA Wiki, est « Burning Desire », le nom utilisé par GTABase. Même carte."),
+    ("Right Wing: America's Hero", 32): ('card-right-wing-021', 'ok', "Idem n° 31 (variante blanche)."),
+    ("Right Wing: America's Hero", 33): ('card-right-wing-022', 'ok', "Idem n° 31 (variante bleue)."),
+    ("Right Wing: America's Hero", 34): ('card-right-wing-020', 'ok', "GTA Wiki : « Great Uncle Sam & President Blunt » (personnages) ; titre imprimé sur la carte : « Red White & Boom », nom utilisé par GTABase. Même carte."),
+    ("Right Wing: America's Hero", 35): ('card-right-wing-005', 'ok', "Idem n° 34 (variante blanche)."),
 }
+TITRES = {("Right Wing: America's Hero", n): ('Burning Desire' if n <= 33 else 'Red White & Boom') for n in range(31, 37)}  # titre imprimé (image GTA Wiki)
 # Signalements vérifiés par au moins deux sources indépendantes en plus de GTABase / Open GTA 6 Map
 PREUVES = {
     'card-ed-comics-006': "Signalement d'un lecteur (Dr Placebo bleu clair, laverie La Perle Coin Laundry) + guide communautaire + photo Open GTA 6 Map.",
@@ -60,12 +66,7 @@ PREUVES = {
     'card-ed-comics-019': "Signalement d'un lecteur (Dr Placebo orange, garage abandonné sur une colline de l'ouest de Vice-Dale, près de Three Toe Lake) + guide communautaire + Open GTA 6 Map.",
 }
 
-# Lieu précis des cartes confirmées par un signalement + sources concordantes (remplace la description générique)
-PRECIS = {
-    'card-ed-comics-006': ('La Perle', "Dans la laverie La Perle Coin Laundry, à côté du Pay 'n' Spray : sur l'étagère, par l'entrée de derrière."),
-    'card-ed-comics-018': ('Bayside', "Dans la réserve de la station-service RON de Bayside, sur l'étagère du bureau."),
-    'card-ed-comics-019': ('Vice-Dale County', "Dans un garage abandonné sur une colline, à l'ouest du comté de Vice-Dale, près de Three Toe Lake : sur une étagère."),
-}
+RECOUP = {k: v for k, v in json.load(open(os.path.join(ICI, 'traductions/cartes-recoupees.json'))).items() if not k.startswith('_')}
 
 def n(t):
     t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()
@@ -97,31 +98,72 @@ for nom_col, feat in COLS:
         if oid in pris: raise SystemExit(f'repère attribué deux fois : {oid}')
         pris.add(oid)
         u = UP[oid]; x, y = pos(u); d, etat = desc(oid)
-        if oid in PRECIS: u = {**u, 'area': PRECIS[oid][0]}; d = PRECIS[oid][1]
+        if oid in RECOUP: u = {**u, 'area': RECOUP[oid]['zone']}; d = RECOUP[oid]['d']
+        ds = ''
+        if not d and oid in GBD: d, ds = GBD[oid], 'gtabase'
+        gb = not u.get('screenshot') and GBP.get(oid) == 'L'
+        fi = 'recoupe' if oid in RECOUP else 'photo' if u.get('screenshot') or gb else 'approx'
+        titre = TITRES.get((nom_col, num))
         if etat == 'a-traduire': suivi['a_traduire'][oid] = u.get('description')
         if v not in COULEURS: raise SystemExit(f'variante inconnue : {v}')
         coul, hexa = COULEURS[v]
-        cartes.append({'id': 'o-' + oid, 'col': slug(nom_col), 'num': num, 'nom': b, 'var': coul, 'hex': hexa, 'x': x, 'y': y,
-                       **({'zone': u['area']} if u.get('area') else ({'zone': ANC[oid]['a']} if oid in ANC and ANC[oid].get('a') else {})),
-                       **({'d': d} if d else {}), **({'ph': 1} if u.get('screenshot') else {}), **({'conf': conf} if conf != 'ok' else {}),
+        cartes.append({'id': 'o-' + oid, 'col': slug(nom_col), 'num': num, 'nom': titre or b, **({'alias': b} if titre else {}), 'var': coul, 'fi': fi, 'hex': hexa, 'x': x, 'y': y,
+                       **({'zone': u['area']} if u.get('area') else ({'zone': ANC[oid]['a']} if oid in ANC and ANC[oid].get('a') else ({'zone': GBZ[oid]} if oid in GBZ else {}))),
+                       **({'d': d} if d else {}), **({'ph': 1} if u.get('screenshot') else {}), **({'gb': feat} if gb else {}), **({'ds': ds} if ds else {}), **({'conf': conf} if conf != 'ok' else {}),
                        **({'nouveau': 1} if oid not in ANC else {})})
         suivi['cartes'][f'{nom_col} n° {num}'] = {
             'nom_gta_wiki': c['nom'], 'nom_gtabase': next((t.split(' · ')[0] for _, t, i in G[feat] if i == oid), ''), 'repere': oid,
-            'valeur_gta_wiki': c.get('valeur') or None, 'photo_joueur': bool(u.get('screenshot')), 'confiance': conf,
-            'sources': ['GTA Wiki (liste)', 'GTABase (attribution)', 'Open GTA 6 Map (position)'] + (['signalement lecteur', 'guide communautaire'] if oid in PREUVES else []),
+            'valeur_gta_wiki': c.get('valeur') or None, 'photo_joueur': bool(u.get('screenshot')), 'photo_gtabase': {'L': 'lieu visible', 'C': 'carte seule (pas une preuve)'}.get(GBP.get(oid), 'non examinée (photo Open GTA 6 Map)' if u.get('screenshot') else 'aucune'), **({'description_source': 'GTABase (traduite)'} if ds else {}), 'confiance': conf,
+            'sources': ['GTA Wiki (liste)', 'GTABase (attribution)', 'Open GTA 6 Map (position)'] + (['signalement lecteur', 'guide communautaire'] if oid in PREUVES else []) + (['Beebom (guide de la collection, 02/12/2026)'] if RECOUP.get(oid, {}).get('src') == 'beebom' else []), 'fiabilite': fi,
+            **({'ecart_entre_sources': RECOUP[oid]['ecart']} if RECOUP.get(oid, {}).get('ecart') else {}),
             **({'note': note} if note else {}), **({'preuve': PREUVES[oid]} if oid in PREUVES else {}),
             'description_originale': u.get('description') or '', 'deja_sur_le_site': oid in ANC,
         }
 
-# Autres repères de cartes : doublons possibles, deuxièmes emplacements, boîtes jaunes au contenu aléatoire, cartes hors liste.
-# Ceux déjà publiés restent sur le site (progression conservée) ; les nouveaux sont seulement notés dans le suivi.
+# Autres repères de cartes (non attribués par GTABase) : classés d'après leur nom et leur distance à la carte attribuée.
+#  doublon     : même carte, à moins de 60 unités du repère de la carte ;
+#  alternatif  : même carte identifiée sans ambiguïté (nom et variante, ou carte qui n'existe qu'en une variante), ailleurs ;
+#               GTA Wiki indique que certaines cartes se trouvent à plusieurs endroits ;
+#  ambigu      : personne identifiée mais variante inconnue (plusieurs couleurs possibles) ;
+#  boite       : boîte jaune (cadenas, caisse à outils, cabine) dont le contenu peut être aléatoire ;
+#  inconnu     : carte hors liste, nom générique.
+# Les anciens repères restent tous publiés (progression conservée) ; parmi les nouveaux, seuls les « alternatif » décrits ou photographiés le sont.
+PAR_NOM = {}
+for k in cartes: PAR_NOM.setdefault(n(k.get('alias') or k['nom']), []).append(k); PAR_NOM.setdefault(n(k['nom']), [])
+for k in cartes:
+    if k.get('alias'): PAR_NOM[n(k['nom'])].append(k)
+VAR_EN = {n(en): fr for en, (fr, _) in COULEURS.items()}
+COL_PAR_TYPE = {n(c): slug(c) for c, _ in COLS}
+def identifie(u):
+    nom = u['name']; t = nom.split(' · ')[0]
+    col = None
+    m = re.match(r"(.+?) card: (.+)$", t)
+    if m: col = COL_PAR_TYPE.get(n(m.group(1))) or COL_PAR_TYPE.get(n(m.group(1) + ' dancers')); t = m.group(2)
+    base, var = coupe(t); var_fr = VAR_EN.get(n(var)) if re.search(r'\(', t) else None
+    cands = [k for k in PAR_NOM.get(n(base), []) if not col or k['col'] == col] or PAR_NOM.get(n(base), [])
+    if not cands: return 'inconnu', []
+    if var_fr: cands = [k for k in cands if k['var'] == var_fr] or cands
+    return ('identifie' if len(cands) == 1 else 'ambigu'), cands
 reperes = []
 for oid, u in UP.items():
     if oid in pris: continue
-    suivi['reperes'][oid] = {'nom': u['name'], 'type': u.get('type'), 'description': u.get('description') or '', 'photo': bool(u.get('screenshot')), 'publie': oid in ANC}
-    if oid not in ANC: continue
-    a = ANC[oid]; x, y = pos(u)
-    reperes.append({'id': 'o-' + oid, 'n': a['n'], 'x': x, 'y': y, **({'zone': a['a']} if a.get('a') else {}), **({'d': a['d']} if a.get('d') and not a.get('en') else {}), **({'ph': 1} if u.get('screenshot') else {})})
+    x, y = pos(u); etat, cands = identifie(u)
+    if etat == 'identifie':
+        k = cands[0]; dist = round(((k['x'] - x) ** 2 + (k['y'] - y) ** 2) ** .5)
+        classe = 'doublon' if dist < 60 else 'alternatif'
+    else: classe, dist = etat, None
+    # boîte jaune (cadenas, caisse à outils, cabine) : le contenu peut être aléatoire, ce n'est pas un emplacement fixe de la carte
+    if classe in ('alternatif', 'doublon') and (u.get('type') == 'Yellow Loot Box' or re.search(r'yellow|lock ?box|toolbox|phone ?box|loot|\bcase\b|\bbox\b|container', u.get('description') or '', re.I)): classe = 'boite'
+    if u.get('type') == 'Yellow Loot Box': classe = 'boite'
+    suivi['reperes'][oid] = {'nom': u['name'], 'type': u.get('type'), 'description': u.get('description') or '', 'photo': bool(u.get('screenshot')), 'publie': oid in ANC or (classe == 'alternatif' and bool(u.get('description') or u.get('screenshot'))),
+                             'classe': classe, 'carte': [c['id'] for c in cands][:6], **({'distance': dist} if dist is not None else {})}
+    if oid not in ANC and not (classe == 'alternatif' and (u.get('description') or u.get('screenshot'))): continue
+    a = ANC.get(oid, {})
+    d = a.get('d') if a.get('d') and not a.get('en') else (FR.get(oid) or traduire_desc(u.get('description') or '') or '')
+    if oid not in ANC and u.get('description') and not d: suivi['a_traduire'][oid] = u['description']
+    reperes.append({'id': 'o-' + oid, 'n': a.get('n') or u['name'], 'x': x, 'y': y, 'classe': classe, **({'carte': cands[0]['id']} if classe in ('doublon', 'alternatif') else {}),
+                    **({'cands': [c['id'] for c in cands][:6]} if classe == 'ambigu' else {}),
+                    **({'zone': a['a']} if a.get('a') else ({'zone': u['area']} if u.get('area') else {})), **({'d': d} if d else {}), **({'ph': 1} if u.get('screenshot') else {}), **({'nouveau': 1} if oid not in ANC else {})})
 for oid in ANC:
     if oid not in UP: raise SystemExit(f'ancien repère disparu en amont : {oid}')
 
@@ -133,9 +175,9 @@ out = {
 }
 json.dump(out, open(os.path.join(ROOT, 'data/cartes.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 suivi['resume'] = {
-    'collections': len(cols), 'cartes': len(cartes), 'avec_photo': sum(1 for k in cartes if k.get('ph')), 'avec_description': sum(1 for k in cartes if k.get('d')),
-    'a_confirmer': sum(1 for k in cartes if k.get('conf')), 'nouvelles_sur_le_site': sum(1 for k in cartes if k.get('nouveau')),
-    'anciens_reperes': len(ANC), 'anciens_reperes_attribues': sum(1 for k in cartes if not k.get('nouveau')), 'anciens_reperes_non_attribues': len(reperes),
+    'collections': len(cols), 'cartes': len(cartes), 'avec_photo': sum(1 for k in cartes if k.get('ph')), 'avec_photo_gtabase_lieu': sum(1 for k in cartes if k.get('gb')), 'descriptions_gtabase': sum(1 for k in cartes if k.get('ds')), 'avec_description': sum(1 for k in cartes if k.get('d')),
+    'a_confirmer': sum(1 for k in cartes if k.get('conf')), 'recoupees': sum(1 for k in cartes if k['fi'] == 'recoupe'), 'fiabilite': Counter(k['fi'] for k in cartes), 'reperes_publies_par_classe': Counter(r['classe'] for r in reperes), 'reperes_amont_par_classe': Counter(v['classe'] for v in suivi['reperes'].values()), 'nouvelles_sur_le_site': sum(1 for k in cartes if k.get('nouveau')),
+    'anciens_reperes': len(ANC), 'anciens_reperes_attribues': sum(1 for k in cartes if not k.get('nouveau')), 'anciens_reperes_non_attribues': sum(1 for r in reperes if not r.get('nouveau')), 'nouveaux_reperes_publies': sum(1 for r in reperes if r.get('nouveau')),
     'reperes_amont': len(UP), 'reperes_amont_non_attribues': len(UP) - len(pris), 'par_variante': Counter(k['var'] for k in cartes),
 }
 json.dump(suivi, open(os.path.join(ROOT, 'rapports/cartes/suivi.json'), 'w'), ensure_ascii=False, indent=1)

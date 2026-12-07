@@ -999,8 +999,8 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .v2 .col-paliers b { font-family: var(--fm); font-size: 1.15rem; color: var(--pink); }
 .v2 .col-paliers li.is-ok { border-color: rgba(61, 220, 132, .5); background: rgba(61, 220, 132, .08); }
 .v2 .col-paliers li.is-ok b { color: #3ddc84; }
-.v2 .col-t .col-fi { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; font-size: .76rem; color: var(--muted); }
-.v2 .col-t .col-fi .ic { width: 13px; height: 13px; flex: none; }
+.v2 .col-t .col-fi { display: block; margin-top: 2px; line-height: 1.35; font-size: .76rem; color: var(--muted); }
+.v2 .col-t .col-fi .ic { width: 13px; height: 13px; display: inline-block; vertical-align: -2px; margin-right: 4px; }
 .v2 .col-t .col-fi--ok { color: #3ddc84; }
 .v2 .col-t .col-fi a { color: inherit; text-decoration: underline; }
 .flam-hero { aspect-ratio: 16 / 9; }

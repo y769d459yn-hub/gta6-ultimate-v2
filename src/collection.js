@@ -13,7 +13,7 @@
     const maj = () => {
       const t = lire();
       index.querySelectorAll('[data-col-type]').forEach((a) => {
-        const ids = a.dataset.colType.split(' '); const n = ids.filter((i) => t.has(i)).length;
+        const ids = a.dataset.colType.split(' '); const n = ids.filter((i) => i.split('|').some((x) => t.has(x))).length;
         const s = a.querySelector('[data-col-compte]'); s.textContent = n ? `${n} / ${ids.length} trouvés` : `${ids.length} emplacements`;
       });
     };
@@ -40,11 +40,12 @@
     const f = Object.fromEntries(filtres.map((s) => [s.dataset.f, s.value]));
     let n = 0, visibles = 0;
     items.forEach((li) => {
-      const ok = t.has(li.dataset.id); if (ok && !li.hasAttribute('data-hors')) n += poids(li);
+      const alts = li.dataset.alt ? li.dataset.alt.split(' ') : [];
+      const ok = t.has(li.dataset.id) || alts.some((x) => t.has(x)); if (ok && !li.hasAttribute('data-hors')) n += poids(li);
       li.classList.toggle('is-found', ok);
       li.querySelector('[data-trouve]').setAttribute('aria-pressed', String(ok));
       const d = li.dataset, hors = li.hasAttribute('data-hors');
-      const filtre = (!f.c || (!hors && d.c === f.c)) && (!f.v || (!hors && d.v === f.v)) && (!f.r || (!hors && d.r === f.r)) && (!f.s || (f.s === 'oui') === ok);
+      const filtre = (!f.c || (!hors && d.c === f.c)) && (!f.v || (!hors && d.v === f.v)) && (!f.r || (!hors && d.r === f.r)) && (!f.s || (f.s === 'oui') === ok) && (!f.fi || (!hors && d.fi === f.fi));
       const vu = (!masquer || !ok) && filtre && mots.every((m) => d.text.includes(m));
       li.hidden = !vu; if (vu && !hors) visibles++;
     });
@@ -52,7 +53,7 @@
     let complets = 0;
     const actif = mots.length || filtres.some((s) => s.value);
     sets.forEach((z) => {
-      const l = [...z.querySelectorAll('.col-it')], k = l.filter((li) => t.has(li.dataset.id)).length;
+      const l = [...z.querySelectorAll('.col-it')], k = l.filter((li) => li.classList.contains('is-found')).length;
       z.querySelector('[data-set-n]').textContent = k; z.querySelector('[data-set-bar]').style.width = `${Math.round((k / l.length) * 100)}%`;
       z.classList.toggle('is-done', k === l.length); if (k === l.length) complets++;
       if (actif && !z.hidden) z.open = true;
@@ -64,8 +65,9 @@
   }
   box.addEventListener('click', (e) => {
     const b = e.target.closest('[data-trouve]'); if (!b) return;
-    const t = lire(), id = b.dataset.trouve;
-    if (t.has(id)) t.delete(id); else { t.add(id); window.LG && window.LG.toast && window.LG.toast('Trouvé !'); }
+    const t = lire(), id = b.dataset.trouve, li = b.closest('.col-it'), alts = li && li.dataset.alt ? li.dataset.alt.split(' ') : [];
+    // décocher une carte retire aussi ses autres emplacements cochés (sinon elle resterait comptée)
+    if (t.has(id) || alts.some((x) => t.has(x))) { t.delete(id); alts.forEach((x) => t.delete(x)); } else { t.add(id); window.LG && window.LG.toast && window.LG.toast('Trouvé !'); }
     ecrire(t); afficher();
   });
   if (q) { let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(afficher, 80); }); }
