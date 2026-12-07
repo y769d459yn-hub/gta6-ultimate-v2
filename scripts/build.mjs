@@ -127,20 +127,20 @@ function reponseVehicule(slug, R) {
   const ri = RANDY ? RANDY.indices.find((x) => x.slug === slug) : null;
   const rx = ri || (RANDY ? RANDY.libres.find((x) => x.slug === slug) : null);
   if (!m && !rx) return '';
-  const gain = rx ? `≈ ${rx.gain.toLocaleString('fr-FR')} $` : '';
+  const gain = rx ? `≈ ${rx.gain.toLocaleString('fr-FR')} $ selon GTABase${rx.gain_pcg ? `, ${rx.gain_pcg.toLocaleString('fr-FR')} $ selon PC Gamer` : ''}` : '';
   const lignes = [];
-  lignes.push(['pin', 'Où', m && m.ou ? m.ou : `${rx.ou}${ri ? ' Lieu donné par l’indice de Randy.' : ''}`]);
+  lignes.push(['pin', 'Où', m && m.ou ? m.ou : rx.ou]);
   if (m && m.randy) lignes.push(['car', 'Liste de Randy', m.randy]);
   if (m && m.comment) lignes.push(['list', 'Comment', m.comment]);
   else if (rx && !(m && m.randy)) lignes.push(['list', 'Comment', `Voiture de la liste de Randy (${gain}) : vole-la avec le cloneur de clés du chapitre 3${ri ? ', après l’indice de Randy' : ''}, puis livre-la vite et sans dégâts à son showroom de Balsero.`]);
   const plus = [m && m.autres, !m && rx && rx.detail, !m && rx && rx.autres].filter(Boolean);
   if (plus.length) lignes.push(['layers', 'À savoir', plus.join(' ')]);
   if (m && m.condition) lignes.push(['alert', 'Condition', m.condition]);
-  const src = m && m.sources ? m.sources.map((id) => SRC[id] && SRC[id].n).filter(Boolean) : rx ? ['GTABase', 'VGC'] : [];
+  const src = m && m.sources ? m.sources.map((id) => SRC[id] && SRC[id].n).filter(Boolean) : rx ? ['GTABase', 'VGC', 'PC Gamer'] : [];
   return `<section class="veh-rep" aria-labelledby="veh-rep-t"><style>.veh-rep{margin:4px 0 18px;padding:14px 16px;border:1px solid rgba(57,220,160,.35);border-radius:14px;background:rgba(57,220,160,.06)}.veh-rep h2{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1rem}.veh-rep dl{display:grid;gap:8px;margin:0}.veh-rep dl div{display:grid;grid-template-columns:22px minmax(0,1fr);gap:2px 8px}.veh-rep dt{grid-column:2;font-size:.75rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7}.veh-rep dt .ic{position:absolute;margin-left:-30px;width:18px;height:18px}.veh-rep dt{position:relative}.veh-rep dd{grid-column:2;margin:0;line-height:1.45}.veh-rep-s{margin:10px 0 0;font-size:.82rem;opacity:.75}.veh-rep-s a{font-weight:650}</style>
   <h2 id="veh-rep-t">${icon('bolt')}Réponse rapide</h2>
   <dl>${lignes.map(([ic, k, v]) => `<div><dt>${icon(ic)}${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-  <p class="veh-rep-s">${m && !m.sources && rx ? 'D’après les sources de cette fiche (en bas de page) et, pour la liste de Randy, GTABase et VGC ; non vérifié en jeu par notre équipe.' : src.length ? `D’après ${esc(src.join(' et '))}, non vérifié en jeu par notre équipe.` : 'D’après les sources de cette fiche (en bas de page).'}${rx ? ` <a href="${R}astuces/liste-randy/">Toute la liste de Randy</a>` : ''}</p>
+  <p class="veh-rep-s">${m && !m.sources && rx ? 'D’après les sources de cette fiche (en bas de page) et, pour la liste de Randy, GTABase, VGC et PC Gamer ; non vérifié en jeu par notre équipe.' : src.length ? `D’après ${esc(src.length > 2 ? src.slice(0, -1).join(', ') + ' et ' + src.at(-1) : src.join(' et '))}, non vérifié en jeu par notre équipe.` : 'D’après les sources de cette fiche (en bas de page).'}${rx ? ` <a href="${R}astuces/liste-randy/">Toute la liste de Randy</a>` : ''}</p>
 </section>`;
 }
 const PATCH_VEH_SEO = new Map((PATCH_VEH.seo_brouillon || []).map(x => [x.slug, x]));
@@ -786,7 +786,7 @@ const SEO_CIBLE = {
   },
   "astuces/liste-randy/": {
     "title": "Liste de Randy GTA 6 : les 15 voitures et lieux",
-    "desc": "La liste de Randy dans GTA 6 : les 15 voitures à voler, où trouver chacune, indices de Randy, récompenses (3 150 à 20 200 $), traceurs et suite de la quête."
+    "desc": "La liste de Randy dans GTA 6 : les 15 voitures à voler, où trouver chacune, indices de Randy, récompenses, traceurs et suite de la quête."
   },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : où le trouver ?",
@@ -1600,6 +1600,8 @@ function guideListeRandyV203(R) {
       <div class="lr-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(x.nom)}"${wh(photo)} loading="lazy" decoding="async">` : icon('car')}</div>
       <div class="lr-info">
         <p class="lr-t"><span class="lr-n" aria-hidden="true">${String(n).padStart(2, '0')}</span><b>${esc(x.nom)}</b><span class="lr-gain">≈ ${x.gain.toLocaleString('fr-FR')} $</span></p>
+        ${x.gain_pcg ? `<p class="lr-d">Montant selon GTABase ; PC Gamer indique ${x.gain_pcg.toLocaleString('fr-FR')} $.</p>` : ''}
+        ${x.photo ? `<p class="lr-d">${esc(x.photo)}</p>` : ''}
         <p class="lr-ou"><span class="lr-badge${x.recoupe ? '' : ' lr-badge--var'}">${x.recoupe ? 'Lieu recoupé' : 'Lieux variables'}</span>${esc(x.ou)}</p>
         ${x.detail ? `<p class="lr-d">${esc(x.detail)}</p>` : ''}
         ${x.autres ? `<p class="lr-d lr-autres">${icon('pin')}${esc(x.autres)}</p>` : ''}
@@ -1609,13 +1611,12 @@ function guideListeRandyV203(R) {
   };
   const petit = (x) => { const v = fiche(x.slug); return `<li><b>${v ? `<a href="${R}vehicules/${v.slug}/">${esc(x.nom)}</a>` : esc(x.nom)}</b> : ${esc(x.texte)}</li>`; };
   const tous = [...RANDY.indices, ...RANDY.libres];
-  const min = Math.min(...tous.map((x) => x.gain)), max = Math.max(...tous.map((x) => x.gain)), total = tous.reduce((s, x) => s + x.gain, 0);
   return `<section class="related lr" aria-labelledby="lr-t">
   <h2 class="h3" id="lr-t">${icon('car')}Les ${tous.length} voitures de la liste de Randy</h2>
   <ul class="lr-bref">
     <li><b>Où livrer :</b> au showroom de Randy, à Balsero (Vice City).${randy ? ` <a href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">Voir sur la carte</a>` : ''}</li>
     <li><b>Outil :</b> le cloneur de clés, donné par Randy au chapitre 3.</li>
-    <li><b>Récompense :</b> de ${min.toLocaleString('fr-FR')} à ${max.toLocaleString('fr-FR')} $ par voiture, ${total.toLocaleString('fr-FR')} $ pour les ${tous.length} (montants indicatifs, avant bonus d’état).</li>
+    <li><b>Récompense :</b> quelques milliers à environ 20 000 $ par voiture, plus 5 000 $ si elle est intacte (PC Gamer). Les montants diffèrent selon les guides : ceux affichés viennent de GTABase.</li>
     <li><b>Suivi :</b> le jeu affiche ta progression dans la carte, avec les braquages (selon GTABase).</li>
   </ul>
   <h3 class="lr-h">${icon('phone')}Avec un indice de Randy (${RANDY.indices.length})</h3>
@@ -1624,13 +1625,15 @@ function guideListeRandyV203(R) {
   <h3 class="lr-h">${icon('search')}À trouver toi-même (${RANDY.libres.length})</h3>
   <p class="muted small">Disponibles dès que tu as la liste : concessions, villas, rassemblements de voitures ou circulation.</p>
   <ol class="lr-list" start="${RANDY.indices.length + 1}">${RANDY.libres.map((x, i) => carte(x, RANDY.indices.length + i + 1)).join('')}</ol>
+  <h3 class="lr-h">${icon('info')}Pourquoi 15 voitures, et pas 20 ou 22 ?</h3>
+  <p>La liste affichée dans le jeu compte 15 voitures (GTABase et GamesRadar+). Les guides qui en annoncent 20 ou 22, comme VGC, y ajoutent la Zorrusso de la mission d’ouverture, la Coquette D10 (demande séparée), les missions de suivi (Mamba GT, Thrax) et des voitures écrites sur le tableau de Randy mais absentes de la liste du jeu (Cypher, Carbonizzare, Neon).</p>
   <h3 class="lr-h">${icon('shield')}Alarmes, traceurs et état</h3>
   <p>La plupart de ces voitures ont un traceur avancé : roule vite et sans t’arrêter jusqu’à Randy, sinon la police te retrouve. Les dégâts réduisent le paiement ; une station-service, juste au nord du showroom, permet de réparer avant de livrer (GTABase). Les relevés « traceur » et « alarme » ci-dessus viennent d’un exemplaire et peuvent varier.</p>
   <h3 class="lr-h">${icon('flag')}Après la liste</h3>
   <ul class="lr-suite">${RANDY.suite.map(petit).join('')}</ul>
   <h3 class="lr-h">${icon('info')}Voitures citées ailleurs, hors liste</h3>
   <ul class="lr-suite">${RANDY.hors_liste.map(petit).join('')}</ul>
-  <p class="muted small">${icon('info')}Lieux recoupés entre GTABase et VGC le ${fmtDate(RANDY.verifie)}, non vérifiés en jeu par notre équipe. « Lieux variables » : les deux guides ne donnent pas le même endroit. Pour vendre ou livrer, voir aussi <a href="${R}astuces/vendre-voitures-randy/">Vendre à Randy</a>.</p>
+  <p class="muted small">${icon('info')}Lieux recoupés entre GTABase, VGC et PC Gamer le ${fmtDate(RANDY.verifie)}, non vérifiés en jeu par notre équipe. « Lieu recoupé » : au moins deux de ces guides donnent le même endroit ; « Lieux variables » : ils citent des endroits différents. Pour vendre ou livrer, voir aussi <a href="${R}astuces/vendre-voitures-randy/">Vendre à Randy</a>.</p>
 </section>`;
 }
 const liensArgentSEO = {
