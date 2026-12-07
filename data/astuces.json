@@ -689,16 +689,16 @@
   "icon": "focus",
   "titre": "Quel est le code pour le focus infini ?",
   "court": "Code focus infini",
-  "reponse": "Bas, Haut, Haut, Bas, Haut, Bas, Haut, Bas, Haut, Droite, une fois l'histoire terminée.",
+  "reponse": "La combinaison rapportée est Bas, Haut, Haut, Bas, Haut, Bas, Haut, Bas, Haut, Droite, une fois l'histoire terminée. Des divergences entre guides ont été signalées : vérifie en jeu.",
   "etapes": [
    "Termine l'histoire principale.",
    "Sauvegarde ta partie.",
    "Saisis : ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →"
   ],
-  "asavoir": "Combinaison confirmée par GTABase, GTA Wiki et gta6guide.fr. La sauvegarde est bloquée tant que le code est actif.",
+  "asavoir": "Séquence donnée par GTABase, GTA Wiki, gta6guide.fr et PC Gamer, mais des divergences ont été signalées et elle n'a pas été testée par GTA 6 Facile. La sauvegarde est bloquée tant que le code est actif.",
   "duree": 1,
   "niveau": "facile",
-  "statut": "confirme",
+  "statut": "a-verifier",
   "sources": [
    "gtabase-cheats",
    "gtawiki-cheats",
