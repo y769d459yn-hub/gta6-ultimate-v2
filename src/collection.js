@@ -31,20 +31,35 @@
   const totEl = box.querySelector('[data-col-total]'), paliers = [...box.querySelectorAll('[data-palier]')];
   const poids = (li) => Number(li.dataset.nb) || 1;
   const total = totEl ? Number(totEl.dataset.colTotal) : items.reduce((s, li) => s + poids(li), 0);
+  // cartes : filtres (collection, couleur, région, statut), compteurs par collection ; « data-hors » = repère hors des 480
+  const filtres = [...box.querySelectorAll('[data-f]')], sets = [...box.querySelectorAll('[data-set]')];
+  const nSets = box.querySelector('[data-col-sets]'), parSets = !!box.querySelector('[data-paliers-sets]'), tout = box.querySelector('[data-col-tout]');
 
   function afficher() {
     const t = lire(), mots = q && q.value ? norm(q.value).split(' ').filter(Boolean) : [];
+    const f = Object.fromEntries(filtres.map((s) => [s.dataset.f, s.value]));
     let n = 0, visibles = 0;
     items.forEach((li) => {
-      const ok = t.has(li.dataset.id); if (ok) n += poids(li);
+      const ok = t.has(li.dataset.id); if (ok && !li.hasAttribute('data-hors')) n += poids(li);
       li.classList.toggle('is-found', ok);
       li.querySelector('[data-trouve]').setAttribute('aria-pressed', String(ok));
-      const vu = (!masquer || !ok) && mots.every((m) => li.dataset.text.includes(m));
-      li.hidden = !vu; if (vu) visibles++;
+      const d = li.dataset, hors = li.hasAttribute('data-hors');
+      const filtre = (!f.c || (!hors && d.c === f.c)) && (!f.v || (!hors && d.v === f.v)) && (!f.r || (!hors && d.r === f.r)) && (!f.s || (f.s === 'oui') === ok);
+      const vu = (!masquer || !ok) && filtre && mots.every((m) => d.text.includes(m));
+      li.hidden = !vu; if (vu && !hors) visibles++;
     });
     zones.forEach((z) => { z.hidden = !z.querySelector('.col-it:not([hidden])'); });
+    let complets = 0;
+    const actif = mots.length || filtres.some((s) => s.value);
+    sets.forEach((z) => {
+      const l = [...z.querySelectorAll('.col-it')], k = l.filter((li) => t.has(li.dataset.id)).length;
+      z.querySelector('[data-set-n]').textContent = k; z.querySelector('[data-set-bar]').style.width = `${Math.round((k / l.length) * 100)}%`;
+      z.classList.toggle('is-done', k === l.length); if (k === l.length) complets++;
+      if (actif && !z.hidden) z.open = true;
+    });
+    if (nSets) nSets.textContent = complets;
     nEl.textContent = n; bar.style.width = `${Math.min(100, Math.round((n / total) * 100))}%`;
-    paliers.forEach((p) => p.classList.toggle('is-ok', n >= Number(p.dataset.palier)));
+    paliers.forEach((p) => p.classList.toggle('is-ok', (parSets ? complets : n) >= Number(p.dataset.palier)));
     vide.hidden = visibles > 0;
   }
   box.addEventListener('click', (e) => {
@@ -55,6 +70,16 @@
   });
   if (q) { let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(afficher, 80); }); }
   if (cacher) cacher.addEventListener('click', () => { masquer = !masquer; cacher.setAttribute('aria-pressed', String(masquer)); afficher(); });
+  filtres.forEach((s) => s.addEventListener('change', afficher));
+  if (tout) tout.addEventListener('click', () => { const o = sets.some((z) => !z.open); sets.forEach((z) => { z.open = o; }); });
   document.addEventListener('lg:remote', afficher);
   afficher();
+  // lien direct vers une carte (#o-…) depuis la carte interactive : déplier sa collection et la montrer
+  const viser = () => {
+    const id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
+    const el = document.getElementById(id); if (!el || !box.contains(el)) return;
+    const d = el.closest('details'); if (d) d.open = true;
+    el.classList.add('is-vise'); el.scrollIntoView({ block: 'center' });
+  };
+  viser(); window.addEventListener('hashchange', viser);
 })();

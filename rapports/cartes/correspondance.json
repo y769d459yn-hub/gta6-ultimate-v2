@@ -1,0 +1,3794 @@
+{
+"America's Next Top Hooker|14": {
+"set": "America's Next Top Hooker",
+"num": 14,
+"nom": "Drake (Silver)",
+"gtab": "Drake (Silver)",
+"ogm": "card-americas-next-top-hooker-002",
+"inogm": true
+},
+"America's Next Top Hooker|18": {
+"set": "America's Next Top Hooker",
+"num": 18,
+"nom": "Beverly (Gold)",
+"gtab": "Beverly (Gold)",
+"ogm": "card-americas-next-top-hooker-020",
+"inogm": true
+},
+"America's Next Top Hooker|24": {
+"set": "America's Next Top Hooker",
+"num": 24,
+"nom": "Sapphire (Gold)",
+"gtab": "Sapphire (Gold)",
+"ogm": "card-americas-next-top-hooker-023",
+"inogm": true
+},
+"America's Next Top Hooker|20": {
+"set": "America's Next Top Hooker",
+"num": 20,
+"nom": "Angel (Silver)",
+"gtab": "Angel (Silver)",
+"ogm": "card-americas-next-top-hooker-029",
+"inogm": true
+},
+"America's Next Top Hooker|9": {
+"set": "America's Next Top Hooker",
+"num": 9,
+"nom": "Boris (Gold)",
+"gtab": "Boris (Gold)",
+"ogm": "card-americas-next-top-hooker-031",
+"inogm": true
+},
+"America's Next Top Hooker|17": {
+"set": "America's Next Top Hooker",
+"num": 17,
+"nom": "Beverly (Silver)",
+"gtab": "Beverly (Silver)",
+"ogm": "card-americas-next-top-hooker-032",
+"inogm": true
+},
+"America's Next Top Hooker|5": {
+"set": "America's Next Top Hooker",
+"num": 5,
+"nom": "Skyla",
+"gtab": "Skyla (Standard)",
+"ogm": "card-americas-next-top-hooker-018",
+"inogm": true
+},
+"America's Next Top Hooker|2": {
+"set": "America's Next Top Hooker",
+"num": 2,
+"nom": "Chastity",
+"gtab": "Chastity (Standard)",
+"ogm": "card-americas-next-top-hooker-011",
+"inogm": true
+},
+"America's Next Top Hooker|4": {
+"set": "America's Next Top Hooker",
+"num": 4,
+"nom": "Diego",
+"gtab": "Diego (Standard)",
+"ogm": "card-americas-next-top-hooker-028",
+"inogm": true
+},
+"America's Next Top Hooker|21": {
+"set": "America's Next Top Hooker",
+"num": 21,
+"nom": "Angel (Gold)",
+"gtab": "Angel (Gold)",
+"ogm": "card-americas-next-top-hooker-034",
+"inogm": true
+},
+"America's Next Top Hooker|6": {
+"set": "America's Next Top Hooker",
+"num": 6,
+"nom": "Bambi",
+"gtab": "Bambi (Standard)",
+"ogm": "card-americas-next-top-hooker-001",
+"inogm": true
+},
+"America's Next Top Hooker|1": {
+"set": "America's Next Top Hooker",
+"num": 1,
+"nom": "Kalvyn",
+"gtab": "Kalvyn (Standard)",
+"ogm": "card-americas-next-top-hooker-024",
+"inogm": true
+},
+"America's Next Top Hooker|12": {
+"set": "America's Next Top Hooker",
+"num": 12,
+"nom": "Kalisha (Gold)",
+"gtab": "Kalisha (Gold)",
+"ogm": "card-americas-next-top-hooker-017",
+"inogm": true
+},
+"America's Next Top Hooker|3": {
+"set": "America's Next Top Hooker",
+"num": 3,
+"nom": "Crystal",
+"gtab": "Crystal (Standard)",
+"ogm": "card-americas-next-top-hooker-037",
+"inogm": true
+},
+"America's Next Top Hooker|19": {
+"set": "America's Next Top Hooker",
+"num": 19,
+"nom": "Angel (Bronze)",
+"gtab": "Angel (Bronze)",
+"ogm": "card-americas-next-top-hooker-014",
+"inogm": true
+},
+"America's Next Top Hooker|16": {
+"set": "America's Next Top Hooker",
+"num": 16,
+"nom": "Beverly (Bronze)",
+"gtab": "Beverly (Bronze)",
+"ogm": "card-americas-next-top-hooker-013",
+"inogm": true
+},
+"America's Next Top Hooker|7": {
+"set": "America's Next Top Hooker",
+"num": 7,
+"nom": "Boris (Bronze)",
+"gtab": "Boris (Bronze)",
+"ogm": "card-americas-next-top-hooker-033",
+"inogm": true
+},
+"America's Next Top Hooker|22": {
+"set": "America's Next Top Hooker",
+"num": 22,
+"nom": "Sapphire (Bronze)",
+"gtab": "Sapphire (Bronze)",
+"ogm": "card-americas-next-top-hooker-006",
+"inogm": true
+},
+"America's Next Top Hooker|13": {
+"set": "America's Next Top Hooker",
+"num": 13,
+"nom": "Drake (Bronze)",
+"gtab": "Drake (Bronze)",
+"ogm": "card-americas-next-top-hooker-007",
+"inogm": true
+},
+"America's Next Top Hooker|10": {
+"set": "America's Next Top Hooker",
+"num": 10,
+"nom": "Kalisha (Bronze)",
+"gtab": "Kalisha (Bronze)",
+"ogm": "card-americas-next-top-hooker-008",
+"inogm": true
+},
+"America's Next Top Hooker|23": {
+"set": "America's Next Top Hooker",
+"num": 23,
+"nom": "Sapphire (Silver)",
+"gtab": "Sapphire (Silver)",
+"ogm": "card-americas-next-top-hooker-019",
+"inogm": true
+},
+"America's Next Top Hooker|15": {
+"set": "America's Next Top Hooker",
+"num": 15,
+"nom": "Drake (Gold)",
+"gtab": "Drake (Gold)",
+"ogm": "collectible-card-119",
+"inogm": true
+},
+"America's Next Top Hooker|11": {
+"set": "America's Next Top Hooker",
+"num": 11,
+"nom": "Kalisha (Silver)",
+"gtab": "Kalisha (Silver)",
+"ogm": "card-americas-next-top-hooker-035",
+"inogm": true
+},
+"America's Next Top Hooker|8": {
+"set": "America's Next Top Hooker",
+"num": 8,
+"nom": "Boris (Silver)",
+"gtab": "Boris (Silver)",
+"ogm": "card-americas-next-top-hooker-030",
+"inogm": true
+},
+"Backyard Wrestling|11": {
+"set": "Backyard Wrestling",
+"num": 11,
+"nom": "J.D. Wild",
+"gtab": "J.D. Wild (Standard)",
+"ogm": "collectible-card-094",
+"inogm": true
+},
+"Backyard Wrestling|1": {
+"set": "Backyard Wrestling",
+"num": 1,
+"nom": "Chico Bonez",
+"gtab": "Chico Bonez (Standard)",
+"ogm": "card-backyard-wrestling-001",
+"inogm": true
+},
+"Backyard Wrestling|12": {
+"set": "Backyard Wrestling",
+"num": 12,
+"nom": "Danny McLean",
+"gtab": "Danny McLean (Standard)",
+"ogm": "card-backyard-wrestling-013",
+"inogm": true
+},
+"Backyard Wrestling|10": {
+"set": "Backyard Wrestling",
+"num": 10,
+"nom": "L.Heavy",
+"gtab": "L.Heavy (Standard)",
+"ogm": "card-backyard-wrestling-023",
+"inogm": true
+},
+"Backyard Wrestling|4": {
+"set": "Backyard Wrestling",
+"num": 4,
+"nom": "Cherry O' Glade",
+"gtab": "Cherry O'Glade (Standard)",
+"ogm": "card-backyard-wrestling-019",
+"inogm": true
+},
+"Backyard Wrestling|2": {
+"set": "Backyard Wrestling",
+"num": 2,
+"nom": "Judas Sterling",
+"gtab": "Judas Sterling (Standard)",
+"ogm": "card-backyard-wrestling-008",
+"inogm": true
+},
+"Backyard Wrestling|5": {
+"set": "Backyard Wrestling",
+"num": 5,
+"nom": "Katie K",
+"gtab": "Katie K (Standard)",
+"ogm": "card-backyard-wrestling-021",
+"inogm": true
+},
+"Backyard Wrestling|3": {
+"set": "Backyard Wrestling",
+"num": 3,
+"nom": "Axel Hughes",
+"gtab": "Axel Hughes (Standard)",
+"ogm": "card-backyard-wrestling-017",
+"inogm": true
+},
+"Backyard Wrestling|9": {
+"set": "Backyard Wrestling",
+"num": 9,
+"nom": "Blood Smith",
+"gtab": "Blood Smith (Standard)",
+"ogm": "card-backyard-wrestling-018",
+"inogm": true
+},
+"Backyard Wrestling|8": {
+"set": "Backyard Wrestling",
+"num": 8,
+"nom": "Shovel",
+"gtab": "Shovel (Standard)",
+"ogm": "card-backyard-wrestling-005",
+"inogm": true
+},
+"Backyard Wrestling|7": {
+"set": "Backyard Wrestling",
+"num": 7,
+"nom": "Luke X",
+"gtab": "Luke X (Standard)",
+"ogm": "card-backyard-wrestling-014",
+"inogm": true
+},
+"Backyard Wrestling|6": {
+"set": "Backyard Wrestling",
+"num": 6,
+"nom": "Chrissy Deangelo",
+"gtab": "Chrissy Deangelo (Standard)",
+"ogm": "card-backyard-wrestling-020",
+"inogm": true
+},
+"Delights Dancers|4": {
+"set": "Delights Dancers",
+"num": 4,
+"nom": "Thelma",
+"gtab": "Thelma (Standard)",
+"ogm": "collectible-card-085",
+"inogm": true
+},
+"Delights Dancers|2": {
+"set": "Delights Dancers",
+"num": 2,
+"nom": "Nicole",
+"gtab": "Nicole (Standard)",
+"ogm": "collectible-card-080",
+"inogm": true
+},
+"Delights Dancers|16": {
+"set": "Delights Dancers",
+"num": 16,
+"nom": "Mario",
+"gtab": "Mario (Standard)",
+"ogm": "collectible-card-074",
+"inogm": true
+},
+"Delights Dancers|1": {
+"set": "Delights Dancers",
+"num": 1,
+"nom": "Vicki",
+"gtab": "Vicki (Standard)",
+"ogm": "collectible-card-076",
+"inogm": true
+},
+"Delights Dancers|18": {
+"set": "Delights Dancers",
+"num": 18,
+"nom": "Chip",
+"gtab": "Chip (Standard)",
+"ogm": "collectible-card-078",
+"inogm": true
+},
+"Delights Dancers|14": {
+"set": "Delights Dancers",
+"num": 14,
+"nom": "Cyrus",
+"gtab": "Cyrus (Standard)",
+"ogm": "collectible-card-065",
+"inogm": true
+},
+"Delights Dancers|8": {
+"set": "Delights Dancers",
+"num": 8,
+"nom": "Tracy",
+"gtab": "Tracy (Standard)",
+"ogm": "collectible-card-063",
+"inogm": true
+},
+"Delights Dancers|6": {
+"set": "Delights Dancers",
+"num": 6,
+"nom": "Kandi",
+"gtab": "Kandi (Standard)",
+"ogm": "collectible-card-059",
+"inogm": true
+},
+"Delights Dancers|7": {
+"set": "Delights Dancers",
+"num": 7,
+"nom": "Crystal",
+"gtab": "Crystal (Standard)",
+"ogm": "collectible-card-060",
+"inogm": true
+},
+"Delights Dancers|10": {
+"set": "Delights Dancers",
+"num": 10,
+"nom": "Perla",
+"gtab": "Perla (Standard)",
+"ogm": "collectible-card-038",
+"inogm": true
+},
+"Delights Dancers|17": {
+"set": "Delights Dancers",
+"num": 17,
+"nom": "Lance",
+"gtab": "Lance (Standard)",
+"ogm": "collectible-card-064",
+"inogm": true
+},
+"Delights Dancers|13": {
+"set": "Delights Dancers",
+"num": 13,
+"nom": "Lucky",
+"gtab": "Lucky (Standard)",
+"ogm": "collectible-card-035",
+"inogm": true
+},
+"Delights Dancers|12": {
+"set": "Delights Dancers",
+"num": 12,
+"nom": "Daisy",
+"gtab": "Daisy (Standard)",
+"ogm": "collectible-card-032",
+"inogm": true
+},
+"Delights Dancers|5": {
+"set": "Delights Dancers",
+"num": 5,
+"nom": "Amber",
+"gtab": "Amber (Standard)",
+"ogm": "collectible-card-036",
+"inogm": true
+},
+"Delights Dancers|3": {
+"set": "Delights Dancers",
+"num": 3,
+"nom": "Harley",
+"gtab": "Harley (Standard)",
+"ogm": "collectible-card-024",
+"inogm": true
+},
+"Delights Dancers|15": {
+"set": "Delights Dancers",
+"num": 15,
+"nom": "Jason",
+"gtab": "Jason (Standard)",
+"ogm": "collectible-card-023",
+"inogm": true
+},
+"Delights Dancers|11": {
+"set": "Delights Dancers",
+"num": 11,
+"nom": "Cleo",
+"gtab": "Cleo (Standard)",
+"ogm": "hidden-package-010",
+"inogm": true
+},
+"Delights Dancers|9": {
+"set": "Delights Dancers",
+"num": 9,
+"nom": "Nevaeh",
+"gtab": "Nevaeh (Standard)",
+"ogm": "collectible-card-001",
+"inogm": true
+},
+"Ed Comics Universe|28": {
+"set": "Ed Comics Universe",
+"num": 28,
+"nom": "Femi-Nemesis (Bronze)",
+"gtab": "Femi-Nemesis (Bronze)",
+"ogm": "collectible-card-100",
+"inogm": true
+},
+"Ed Comics Universe|9": {
+"set": "Ed Comics Universe",
+"num": 9,
+"nom": "Diagnosis (Orange)",
+"gtab": "Diagnosis (Orange)",
+"ogm": "card-ed-comics-024",
+"inogm": true
+},
+"Ed Comics Universe|34": {
+"set": "Ed Comics Universe",
+"num": 34,
+"nom": "Right Wing (Bronze)",
+"gtab": "Rightwing (Bronze)",
+"ogm": "card-right-wing-008",
+"inogm": true
+},
+"Ed Comics Universe|13": {
+"set": "Ed Comics Universe",
+"num": 13,
+"nom": "Vaccerine (Light Blue)",
+"gtab": "Vaccerine (Light Blue)",
+"ogm": "collectible-card-111",
+"inogm": true
+},
+"Ed Comics Universe|32": {
+"set": "Ed Comics Universe",
+"num": 32,
+"nom": "Ratface (Silver)",
+"gtab": "Ratface (Silver)",
+"ogm": "card-ed-comics-003",
+"inogm": true
+},
+"Ed Comics Universe|26": {
+"set": "Ed Comics Universe",
+"num": 26,
+"nom": "Funny Bones (Pink)",
+"gtab": "Funny Bones (Pink)",
+"ogm": "card-ed-comics-022",
+"inogm": true
+},
+"Ed Comics Universe|6": {
+"set": "Ed Comics Universe",
+"num": 6,
+"nom": "General Surgeon (Orange)",
+"gtab": "General Surgeon (Orange)",
+"ogm": "card-ed-comics-002",
+"inogm": true
+},
+"Ed Comics Universe|8": {
+"set": "Ed Comics Universe",
+"num": 8,
+"nom": "Diagnosis (Pink)",
+"gtab": "Diagnosis (Pink)",
+"ogm": "card-ed-comics-023",
+"inogm": true
+},
+"Ed Comics Universe|35": {
+"set": "Ed Comics Universe",
+"num": 35,
+"nom": "Right Wing (Silver)",
+"gtab": "Rightwing (Silver)",
+"ogm": "card-ed-comics-029",
+"inogm": true
+},
+"Ed Comics Universe|1": {
+"set": "Ed Comics Universe",
+"num": 1,
+"nom": "Capsule (Light Blue)",
+"gtab": "Capsule (Light Blue)",
+"ogm": "card-ed-comics-016",
+"inogm": true
+},
+"Ed Comics Universe|29": {
+"set": "Ed Comics Universe",
+"num": 29,
+"nom": "Femi-Nemesis (Silver)",
+"gtab": "Femi-Nemesis (Silver)",
+"ogm": "card-ed-comics-031",
+"inogm": true
+},
+"Ed Comics Universe|36": {
+"set": "Ed Comics Universe",
+"num": 36,
+"nom": "Right Wing (Gold)",
+"gtab": "Rightwing (Gold)",
+"ogm": "card-ed-comics-032",
+"inogm": true
+},
+"Ed Comics Universe|25": {
+"set": "Ed Comics Universe",
+"num": 25,
+"nom": "Funny Bones (Light Blue)",
+"gtab": "Funny Bones (Light Blue)",
+"ogm": "card-ed-comics-026",
+"inogm": true
+},
+"Ed Comics Universe|22": {
+"set": "Ed Comics Universe",
+"num": 22,
+"nom": "Fornicator (Light Blue)",
+"gtab": "Fornicator (Light Blue)",
+"ogm": "card-ed-comics-020",
+"inogm": true
+},
+"Ed Comics Universe|19": {
+"set": "Ed Comics Universe",
+"num": 19,
+"nom": "MR.I (Light Blue)",
+"gtab": "MR.I (Light Blue)",
+"ogm": "card-ed-comics-030",
+"inogm": true
+},
+"Ed Comics Universe|4": {
+"set": "Ed Comics Universe",
+"num": 4,
+"nom": "General Surgeon (Light Blue)",
+"gtab": "General Surgeon (Light Blue)",
+"ogm": "card-ed-comics-013",
+"inogm": true
+},
+"Ed Comics Universe|18": {
+"set": "Ed Comics Universe",
+"num": 18,
+"nom": "Dr. Placebo (Orange)",
+"gtab": "Dr. Placebo (Orange)",
+"ogm": "card-ed-comics-019",
+"inogm": true
+},
+"Ed Comics Universe|24": {
+"set": "Ed Comics Universe",
+"num": 24,
+"nom": "Fornicator (Orange)",
+"gtab": "Fornicator (Orange)",
+"ogm": "comics-001",
+"inogm": true
+},
+"Ed Comics Universe|15": {
+"set": "Ed Comics Universe",
+"num": 15,
+"nom": "Vaccerine (Orange)",
+"gtab": "Vaccerine (Orange)",
+"ogm": "card-ed-comics-033",
+"inogm": true
+},
+"Ed Comics Universe|14": {
+"set": "Ed Comics Universe",
+"num": 14,
+"nom": "Vaccerine (Pink)",
+"gtab": "Vaccerine (Pink)",
+"ogm": "card-ed-comics-007",
+"inogm": true
+},
+"Ed Comics Universe|23": {
+"set": "Ed Comics Universe",
+"num": 23,
+"nom": "Fornicator (Pink)",
+"gtab": "Fornicator (Pink)",
+"ogm": "card-ed-comics-017",
+"inogm": true
+},
+"Ed Comics Universe|30": {
+"set": "Ed Comics Universe",
+"num": 30,
+"nom": "Femi-Nemesis (Gold)",
+"gtab": "Femi-Nemesis (Gold)",
+"ogm": "card-ed-comics-010",
+"inogm": true
+},
+"Ed Comics Universe|16": {
+"set": "Ed Comics Universe",
+"num": 16,
+"nom": "Dr. Placebo (Light Blue)",
+"gtab": "Dr. Placebo (Light Blue)",
+"ogm": "card-ed-comics-006",
+"inogm": true
+},
+"Ed Comics Universe|31": {
+"set": "Ed Comics Universe",
+"num": 31,
+"nom": "Ratface (Bronze)",
+"gtab": "Ratface (Bronze)",
+"ogm": "card-ed-comics-012",
+"inogm": true
+},
+"Ed Comics Universe|12": {
+"set": "Ed Comics Universe",
+"num": 12,
+"nom": "Side Effect (Orange)",
+"gtab": "Side Effect (Orange)",
+"ogm": "card-ed-comics-011",
+"inogm": true
+},
+"Ed Comics Universe|21": {
+"set": "Ed Comics Universe",
+"num": 21,
+"nom": "MR.I (Orange)",
+"gtab": "MR.I (Orange)",
+"ogm": "card-ed-comics-028",
+"inogm": true
+},
+"Ed Comics Universe|7": {
+"set": "Ed Comics Universe",
+"num": 7,
+"nom": "Diagnosis (Light Blue)",
+"gtab": "Diagnosis (Light Blue)",
+"ogm": "card-ed-comics-014",
+"inogm": true
+},
+"Ed Comics Universe|20": {
+"set": "Ed Comics Universe",
+"num": 20,
+"nom": "MR.I (Pink)",
+"gtab": "MR.I (Pink)",
+"ogm": "card-ed-comics-008",
+"inogm": true
+},
+"Ed Comics Universe|17": {
+"set": "Ed Comics Universe",
+"num": 17,
+"nom": "Dr. Placebo (Pink)",
+"gtab": "Dr. Placebo (Pink)",
+"ogm": "card-ed-comics-018",
+"inogm": true
+},
+"Ed Comics Universe|33": {
+"set": "Ed Comics Universe",
+"num": 33,
+"nom": "Ratface (Gold)",
+"gtab": "Ratface (Gold)",
+"ogm": "card-ed-comics-027",
+"inogm": true
+},
+"Ed Comics Universe|3": {
+"set": "Ed Comics Universe",
+"num": 3,
+"nom": "Capsule (Orange)",
+"gtab": "Capsule (Orange)",
+"ogm": "card-ed-comics-021",
+"inogm": true
+},
+"Ed Comics Universe|2": {
+"set": "Ed Comics Universe",
+"num": 2,
+"nom": "Capsule (Pink)",
+"gtab": "Capsule (Pink)",
+"ogm": "card-ed-comics-009",
+"inogm": true
+},
+"Ed Comics Universe|27": {
+"set": "Ed Comics Universe",
+"num": 27,
+"nom": "Funny Bones (Orange)",
+"gtab": "Funny Bones (Orange)",
+"ogm": "card-ed-comics-001",
+"inogm": true
+},
+"Ed Comics Universe|10": {
+"set": "Ed Comics Universe",
+"num": 10,
+"nom": "Side Effect (Light Blue)",
+"gtab": "Side Effect (Light Blue)",
+"ogm": "card-ed-comics-004",
+"inogm": true
+},
+"Ed Comics Universe|5": {
+"set": "Ed Comics Universe",
+"num": 5,
+"nom": "General Surgeon (Pink)",
+"gtab": "General Surgeon (Pink)",
+"ogm": "collectible-card-104",
+"inogm": true
+},
+"Ed Comics Universe|11": {
+"set": "Ed Comics Universe",
+"num": 11,
+"nom": "Side Effect (Pink)",
+"gtab": "Side Effect (Pink)",
+"ogm": "card-ed-comics-025",
+"inogm": true
+},
+"Jack of Hearts Dancers|24": {
+"set": "Jack of Hearts Dancers",
+"num": 24,
+"nom": "MonaLi$a (Gold)",
+"gtab": "MonaLi$a (Gold)",
+"ogm": "collectible-card-087",
+"inogm": true
+},
+"Jack of Hearts Dancers|32": {
+"set": "Jack of Hearts Dancers",
+"num": 32,
+"nom": "Pricilla Pace (Silver)",
+"gtab": "Pricilla Pace (Silver)",
+"ogm": "collectible-card-086",
+"inogm": true
+},
+"Jack of Hearts Dancers|10": {
+"set": "Jack of Hearts Dancers",
+"num": 10,
+"nom": "Brianna Blue (Deep Red)",
+"gtab": "Brianna Blue (Deep Red)",
+"ogm": "collectible-card-081",
+"inogm": true
+},
+"Jack of Hearts Dancers|35": {
+"set": "Jack of Hearts Dancers",
+"num": 35,
+"nom": "Jada Watts (Silver)",
+"gtab": "Jada Watts (Silver)",
+"ogm": "collectible-card-079",
+"inogm": true
+},
+"Jack of Hearts Dancers|1": {
+"set": "Jack of Hearts Dancers",
+"num": 1,
+"nom": "Kadisha (Deep Red)",
+"gtab": "Kadisha (Deep Red)",
+"ogm": "collectible-card-072",
+"inogm": true
+},
+"Jack of Hearts Dancers|18": {
+"set": "Jack of Hearts Dancers",
+"num": 18,
+"nom": "Jemila (Pink)",
+"gtab": "Jemila (Pink)",
+"ogm": "collectible-card-075",
+"inogm": true
+},
+"Jack of Hearts Dancers|29": {
+"set": "Jack of Hearts Dancers",
+"num": 29,
+"nom": "Vanessa (Silver)",
+"gtab": "Vanessa (Silver)",
+"ogm": "collectible-card-070",
+"inogm": true
+},
+"Jack of Hearts Dancers|5": {
+"set": "Jack of Hearts Dancers",
+"num": 5,
+"nom": "Kelly (Purple)",
+"gtab": "Kelly (Purple)",
+"ogm": "collectible-card-069",
+"inogm": true
+},
+"Jack of Hearts Dancers|3": {
+"set": "Jack of Hearts Dancers",
+"num": 3,
+"nom": "Kadisha (Pink)",
+"gtab": "Kadisha (Pink)",
+"ogm": "collectible-card-067",
+"inogm": true
+},
+"Jack of Hearts Dancers|9": {
+"set": "Jack of Hearts Dancers",
+"num": 9,
+"nom": "Christel (Pink)",
+"gtab": "Christel (Pink)",
+"ogm": "collectible-card-058",
+"inogm": true
+},
+"Jack of Hearts Dancers|19": {
+"set": "Jack of Hearts Dancers",
+"num": 19,
+"nom": "Zaria \"RI RI\" Luckett (Bronze)",
+"gtab": "Zaria RI RI Luckett (Bronze)",
+"ogm": "collectible-card-050",
+"inogm": true
+},
+"Jack of Hearts Dancers|16": {
+"set": "Jack of Hearts Dancers",
+"num": 16,
+"nom": "Jemila (Deep Red)",
+"gtab": "Jemila (Deep Red)",
+"ogm": "collectible-card-047",
+"inogm": true
+},
+"Jack of Hearts Dancers|7": {
+"set": "Jack of Hearts Dancers",
+"num": 7,
+"nom": "Christel (Deep Red)",
+"gtab": "Christel (Deep Red)",
+"ogm": "collectible-card-040",
+"inogm": true
+},
+"Jack of Hearts Dancers|30": {
+"set": "Jack of Hearts Dancers",
+"num": 30,
+"nom": "Vanessa (Gold)",
+"gtab": "Vanessa (Gold)",
+"ogm": "collectible-card-042",
+"inogm": true
+},
+"Jack of Hearts Dancers|8": {
+"set": "Jack of Hearts Dancers",
+"num": 8,
+"nom": "Christel (Purple)",
+"gtab": "Christel (Purple)",
+"ogm": "collectible-card-056",
+"inogm": true
+},
+"Jack of Hearts Dancers|17": {
+"set": "Jack of Hearts Dancers",
+"num": 17,
+"nom": "Jemila (Purple)",
+"gtab": "Jemila (Purple)",
+"ogm": "collectible-card-048",
+"inogm": true
+},
+"Jack of Hearts Dancers|14": {
+"set": "Jack of Hearts Dancers",
+"num": 14,
+"nom": "Malena (Purple)",
+"gtab": "Malena (Purple)",
+"ogm": "collectible-card-033",
+"inogm": true
+},
+"Jack of Hearts Dancers|26": {
+"set": "Jack of Hearts Dancers",
+"num": 26,
+"nom": "Lexi Campbell (Silver)",
+"gtab": "Lexi Campbell (Silver)",
+"ogm": "collectible-card-049",
+"inogm": true
+},
+"Jack of Hearts Dancers|22": {
+"set": "Jack of Hearts Dancers",
+"num": 22,
+"nom": "MonaLi$a (Bronze)",
+"gtab": "MonaLi$a (Bronze)",
+"ogm": "collectible-card-057",
+"inogm": true
+},
+"Jack of Hearts Dancers|33": {
+"set": "Jack of Hearts Dancers",
+"num": 33,
+"nom": "Pricilla Pace (Gold)",
+"gtab": "Pricilla Pace (Gold)",
+"ogm": "collectible-card-054",
+"inogm": true
+},
+"Jack of Hearts Dancers|11": {
+"set": "Jack of Hearts Dancers",
+"num": 11,
+"nom": "Brianna Blue (Purple)",
+"gtab": "Brianna Blue (Purple)",
+"ogm": "collectible-card-061",
+"inogm": true
+},
+"Jack of Hearts Dancers|36": {
+"set": "Jack of Hearts Dancers",
+"num": 36,
+"nom": "Jada Watts (Gold)",
+"gtab": "Jada Watts (Gold)",
+"ogm": "collectible-card-029",
+"inogm": true
+},
+"Jack of Hearts Dancers|2": {
+"set": "Jack of Hearts Dancers",
+"num": 2,
+"nom": "Kadisha (Purple)",
+"gtab": "Kadisha (Purple)",
+"ogm": "collectible-card-028",
+"inogm": true
+},
+"Jack of Hearts Dancers|20": {
+"set": "Jack of Hearts Dancers",
+"num": 20,
+"nom": "Zaria \"RI RI\" Luckett (Silver)",
+"gtab": "Zaria RI RI Luckett (Silver)",
+"ogm": "collectible-card-025",
+"inogm": true
+},
+"Jack of Hearts Dancers|34": {
+"set": "Jack of Hearts Dancers",
+"num": 34,
+"nom": "Jada Watts (Bronze)",
+"gtab": "Jada Watts (Bronze)",
+"ogm": "collectible-card-022",
+"inogm": true
+},
+"Jack of Hearts Dancers|27": {
+"set": "Jack of Hearts Dancers",
+"num": 27,
+"nom": "Lexi Campbell (Gold)",
+"gtab": "Lexi Campbell (Gold)",
+"ogm": "collectible-card-020",
+"inogm": true
+},
+"Jack of Hearts Dancers|4": {
+"set": "Jack of Hearts Dancers",
+"num": 4,
+"nom": "Kelly (Deep Red)",
+"gtab": "Kelly (Deep Red)",
+"ogm": "collectible-card-018",
+"inogm": true
+},
+"Jack of Hearts Dancers|13": {
+"set": "Jack of Hearts Dancers",
+"num": 13,
+"nom": "Malena (Deep Red)",
+"gtab": "Malena (Deep Red)",
+"ogm": "collectible-card-030",
+"inogm": true
+},
+"Jack of Hearts Dancers|6": {
+"set": "Jack of Hearts Dancers",
+"num": 6,
+"nom": "Kelly (Pink)",
+"gtab": "Kelly (Pink)",
+"ogm": "collectible-card-031",
+"inogm": true
+},
+"Jack of Hearts Dancers|21": {
+"set": "Jack of Hearts Dancers",
+"num": 21,
+"nom": "Zaria \"RI RI\" Luckett (Gold)",
+"gtab": "Zaria RI RI Luckett (Gold)",
+"ogm": "collectible-card-014",
+"inogm": true
+},
+"Jack of Hearts Dancers|25": {
+"set": "Jack of Hearts Dancers",
+"num": 25,
+"nom": "Lexi Campbell (Bronze)",
+"gtab": "Lexi Campbell (Bronze)",
+"ogm": "collectible-card-012",
+"inogm": true
+},
+"Jack of Hearts Dancers|28": {
+"set": "Jack of Hearts Dancers",
+"num": 28,
+"nom": "Vanessa (Bronze)",
+"gtab": "Vanessa (Bronze)",
+"ogm": "collectible-card-013",
+"inogm": true
+},
+"Jack of Hearts Dancers|15": {
+"set": "Jack of Hearts Dancers",
+"num": 15,
+"nom": "Malena (Pink)",
+"gtab": "Malena (Pink)",
+"ogm": "collectible-card-007",
+"inogm": true
+},
+"Jack of Hearts Dancers|31": {
+"set": "Jack of Hearts Dancers",
+"num": 31,
+"nom": "Pricilla Pace (Bronze)",
+"gtab": "Pricilla Pace (Bronze)",
+"ogm": "collectible-card-005",
+"inogm": true
+},
+"Jack of Hearts Dancers|12": {
+"set": "Jack of Hearts Dancers",
+"num": 12,
+"nom": "Brianna Blue (Pink)",
+"gtab": "Brianna Blue (Pink)",
+"ogm": "collectible-card-002",
+"inogm": true
+},
+"Jack of Hearts Dancers|23": {
+"set": "Jack of Hearts Dancers",
+"num": 23,
+"nom": "MonaLi$a (Silver)",
+"gtab": "MonaLi$a (Silver)",
+"ogm": "collectible-card-003",
+"inogm": true
+},
+"The Legends of Ratface|27": {
+"set": "The Legends of Ratface",
+"num": 27,
+"nom": "Wokester (Blue)",
+"gtab": "Wokester (Blue)",
+"ogm": "hidden-package-013",
+"inogm": true
+},
+"The Legends of Ratface|30": {
+"set": "The Legends of Ratface",
+"num": 30,
+"nom": "Death of Swallow (Blue)",
+"gtab": "Death of Swallow (Blue)",
+"ogm": "card-legends-of-ratface-024",
+"inogm": true
+},
+"The Legends of Ratface|14": {
+"set": "The Legends of Ratface",
+"num": 14,
+"nom": "Captain Kreuks (Maroon)",
+"gtab": "Captain Krueks (Maroon)",
+"ogm": "card-legends-of-ratface-001",
+"inogm": true
+},
+"The Legends of Ratface|12": {
+"set": "The Legends of Ratface",
+"num": 12,
+"nom": "Illuminaughty (Blue)",
+"gtab": "Illuminaughty (Blue)",
+"ogm": "card-legends-of-ratface-002",
+"inogm": true
+},
+"The Legends of Ratface|3": {
+"set": "The Legends of Ratface",
+"num": 3,
+"nom": "Ratface (Blue)",
+"gtab": "Ratface (Blue)",
+"ogm": "collectible-card-108",
+"inogm": true
+},
+"The Legends of Ratface|34": {
+"set": "The Legends of Ratface",
+"num": 34,
+"nom": "Silver Age Betrayal (Purple)",
+"gtab": "Silver Age Betrayal (Purple)",
+"ogm": "card-legends-of-ratface-012",
+"inogm": true
+},
+"The Legends of Ratface|8": {
+"set": "The Legends of Ratface",
+"num": 8,
+"nom": "iFred (Maroon)",
+"gtab": "iFred (Maroon)",
+"ogm": "card-legends-of-ratface-015",
+"inogm": true
+},
+"The Legends of Ratface|26": {
+"set": "The Legends of Ratface",
+"num": 26,
+"nom": "Wokester (Maroon)",
+"gtab": "Wokester (Maroon)",
+"ogm": "card-legends-of-ratface-039",
+"inogm": true
+},
+"The Legends of Ratface|35": {
+"set": "The Legends of Ratface",
+"num": 35,
+"nom": "Silver Age Betrayal (Maroon)",
+"gtab": "Silver Age Betrayal (Maroon)",
+"ogm": "card-legends-of-ratface-021",
+"inogm": true
+},
+"The Legends of Ratface|5": {
+"set": "The Legends of Ratface",
+"num": 5,
+"nom": "Diddler (Maroon)",
+"gtab": "Diddler (Maroon)",
+"ogm": "card-legends-of-ratface-027",
+"inogm": true
+},
+"The Legends of Ratface|29": {
+"set": "The Legends of Ratface",
+"num": 29,
+"nom": "Death of Swallow (Maroon)",
+"gtab": "Death of Swallow (Maroon)",
+"ogm": "card-legends-of-ratface-025",
+"inogm": true
+},
+"The Legends of Ratface|18": {
+"set": "The Legends of Ratface",
+"num": 18,
+"nom": "Swallow (Blue)",
+"gtab": "Swallow (Blue)",
+"ogm": "card-legends-of-ratface-029",
+"inogm": true
+},
+"The Legends of Ratface|24": {
+"set": "The Legends of Ratface",
+"num": 24,
+"nom": "Todd (Blue)",
+"gtab": "Todd (Blue)",
+"ogm": "card-legends-of-ratface-016",
+"inogm": true
+},
+"The Legends of Ratface|9": {
+"set": "The Legends of Ratface",
+"num": 9,
+"nom": "iFred (Blue)",
+"gtab": "iFred (Blue)",
+"ogm": "card-legends-of-ratface-037",
+"inogm": true
+},
+"The Legends of Ratface|36": {
+"set": "The Legends of Ratface",
+"num": 36,
+"nom": "Silver Age Betrayal (Blue)",
+"gtab": "Silver Age Betrayal (Blue)",
+"ogm": "card-legends-of-ratface-038",
+"inogm": true
+},
+"The Legends of Ratface|6": {
+"set": "The Legends of Ratface",
+"num": 6,
+"nom": "Diddler (Blue)",
+"gtab": "Diddler (Blue)",
+"ogm": "card-legends-of-ratface-034",
+"inogm": true
+},
+"The Legends of Ratface|28": {
+"set": "The Legends of Ratface",
+"num": 28,
+"nom": "Death of Swallow (Purple)",
+"gtab": "Death of Swallow (Purple)",
+"ogm": "card-legends-of-ratface-017",
+"inogm": true
+},
+"The Legends of Ratface|4": {
+"set": "The Legends of Ratface",
+"num": 4,
+"nom": "Diddler (Purple)",
+"gtab": "Diddler (Purple)",
+"ogm": "card-legends-of-ratface-026",
+"inogm": true
+},
+"The Legends of Ratface|13": {
+"set": "The Legends of Ratface",
+"num": 13,
+"nom": "Captain Kreuks (Purple)",
+"gtab": "Captain Krueks (Purple)",
+"ogm": "card-legends-of-ratface-031",
+"inogm": true
+},
+"The Legends of Ratface|15": {
+"set": "The Legends of Ratface",
+"num": 15,
+"nom": "Captain Kreuks (Blue)",
+"gtab": "Captain Krueks (Blue)",
+"ogm": "card-legends-of-ratface-009",
+"inogm": true
+},
+"The Legends of Ratface|25": {
+"set": "The Legends of Ratface",
+"num": 25,
+"nom": "Wokester (Purple)",
+"gtab": "Wokester (Purple)",
+"ogm": "card-legends-of-ratface-019",
+"inogm": true
+},
+"The Legends of Ratface|11": {
+"set": "The Legends of Ratface",
+"num": 11,
+"nom": "Illuminaughty (Maroon)",
+"gtab": "Illuminaughty (Maroon)",
+"ogm": "card-legends-of-ratface-028",
+"inogm": true
+},
+"The Legends of Ratface|17": {
+"set": "The Legends of Ratface",
+"num": 17,
+"nom": "Swallow (Maroon)",
+"gtab": "Swallow (Maroon)",
+"ogm": "card-legends-of-ratface-036",
+"inogm": true
+},
+"The Legends of Ratface|7": {
+"set": "The Legends of Ratface",
+"num": 7,
+"nom": "iFred (Purple)",
+"gtab": "iFred (Purple)",
+"ogm": "card-legends-of-ratface-032",
+"inogm": true
+},
+"The Legends of Ratface|19": {
+"set": "The Legends of Ratface",
+"num": 19,
+"nom": "The Ratster (Purple)",
+"gtab": "The Ratster (Purple)",
+"ogm": "card-legends-of-ratface-004",
+"inogm": true
+},
+"The Legends of Ratface|31": {
+"set": "The Legends of Ratface",
+"num": 31,
+"nom": "Disastrous Duo (Purple)",
+"gtab": "Disastrous Duo (Purple)",
+"ogm": "card-legends-of-ratface-035",
+"inogm": true
+},
+"The Legends of Ratface|21": {
+"set": "The Legends of Ratface",
+"num": 21,
+"nom": "The Ratster (Blue)",
+"gtab": "The Ratster (Blue)",
+"ogm": "card-legends-of-ratface-006",
+"inogm": true
+},
+"The Legends of Ratface|32": {
+"set": "The Legends of Ratface",
+"num": 32,
+"nom": "Disastrous Duo (Maroon)",
+"gtab": "Disastrous Duo (Maroon)",
+"ogm": "card-legends-of-ratface-014",
+"inogm": true
+},
+"The Legends of Ratface|2": {
+"set": "The Legends of Ratface",
+"num": 2,
+"nom": "Ratface (Maroon)",
+"gtab": "Ratface (Maroon)",
+"ogm": "card-legends-of-ratface-022",
+"inogm": true
+},
+"The Legends of Ratface|16": {
+"set": "The Legends of Ratface",
+"num": 16,
+"nom": "Swallow (Purple)",
+"gtab": "Swallow (Purple)",
+"ogm": "card-legends-of-ratface-003",
+"inogm": true
+},
+"The Legends of Ratface|33": {
+"set": "The Legends of Ratface",
+"num": 33,
+"nom": "Disastrous Duo (Blue)",
+"gtab": "Disastrous Duo (Blue)",
+"ogm": "card-legends-of-ratface-018",
+"inogm": true
+},
+"The Legends of Ratface|10": {
+"set": "The Legends of Ratface",
+"num": 10,
+"nom": "Illuminaughty (Purple)",
+"gtab": "Illuminaughty (Purple)",
+"ogm": "card-legends-of-ratface-010",
+"inogm": true
+},
+"The Legends of Ratface|23": {
+"set": "The Legends of Ratface",
+"num": 23,
+"nom": "Todd (Maroon)",
+"gtab": "Todd (Maroon)",
+"ogm": "card-legends-of-ratface-030",
+"inogm": true
+},
+"The Legends of Ratface|22": {
+"set": "The Legends of Ratface",
+"num": 22,
+"nom": "Todd (Purple)",
+"gtab": "Todd (Purple)",
+"ogm": "card-legends-of-ratface-020",
+"inogm": true
+},
+"The Legends of Ratface|20": {
+"set": "The Legends of Ratface",
+"num": 20,
+"nom": "The Ratster (Maroon)",
+"gtab": "The Ratster (Maroon)",
+"ogm": "card-legends-of-ratface-008",
+"inogm": true
+},
+"The Legends of Ratface|1": {
+"set": "The Legends of Ratface",
+"num": 1,
+"nom": "Ratface (Purple)",
+"gtab": "Ratface (Purple)",
+"ogm": "card-legends-of-ratface-033",
+"inogm": true
+},
+"Liberty City Penetrators|24": {
+"set": "Liberty City Penetrators",
+"num": 24,
+"nom": "Noah Marcus (Gold)",
+"gtab": "Noah Marcus (Gold)",
+"ogm": "collectible-card-106",
+"inogm": true
+},
+"Liberty City Penetrators|12": {
+"set": "Liberty City Penetrators",
+"num": 12,
+"nom": "Remy Herbert (Bright Orange)",
+"gtab": "Remy Herbert (Bright Orange)",
+"ogm": "collectible-card-101",
+"inogm": true
+},
+"Liberty City Penetrators|8": {
+"set": "Liberty City Penetrators",
+"num": 8,
+"nom": "Alexander Avain (Navy Blue)",
+"gtab": "Alexander Avain (Navy Blue)",
+"ogm": "card-liberty-city-penetrators-001",
+"inogm": true
+},
+"Liberty City Penetrators|6": {
+"set": "Liberty City Penetrators",
+"num": 6,
+"nom": "Taylor Blanc",
+"gtab": "Taylor Blanc (Standard)",
+"ogm": "card-liberty-city-penetrators-008",
+"inogm": true
+},
+"Liberty City Penetrators|2": {
+"set": "Liberty City Penetrators",
+"num": 2,
+"nom": "Wenyen Deng",
+"gtab": "Wenyen Deng (Standard)",
+"ogm": "card-liberty-city-penetrators-021",
+"inogm": true
+},
+"Liberty City Penetrators|11": {
+"set": "Liberty City Penetrators",
+"num": 11,
+"nom": "Remy Herbert (Navy Blue)",
+"gtab": "Remy Herbert (Navy Blue)",
+"ogm": "card-liberty-city-penetrators-010",
+"inogm": true
+},
+"Liberty City Penetrators|17": {
+"set": "Liberty City Penetrators",
+"num": 17,
+"nom": "Lev Volkov (Silver)",
+"gtab": "Lev Volkov (Silver)",
+"ogm": "card-liberty-city-penetrators-012",
+"inogm": true
+},
+"Liberty City Penetrators|4": {
+"set": "Liberty City Penetrators",
+"num": 4,
+"nom": "Lamont Berry",
+"gtab": "Lamont Berry (Standard)",
+"ogm": "card-liberty-city-penetrators-023",
+"inogm": true
+},
+"Liberty City Penetrators|10": {
+"set": "Liberty City Penetrators",
+"num": 10,
+"nom": "Remy Herbert (Silver)",
+"gtab": "Remy Herbert (Silver)",
+"ogm": "card-liberty-city-penetrators-019",
+"inogm": true
+},
+"Liberty City Penetrators|13": {
+"set": "Liberty City Penetrators",
+"num": 13,
+"nom": "Rion Yapa (Silver)",
+"gtab": "Rion Yapa (Silver)",
+"ogm": "card-liberty-city-penetrators-015",
+"inogm": true
+},
+"Liberty City Penetrators|23": {
+"set": "Liberty City Penetrators",
+"num": 23,
+"nom": "Noah Marcus (Silver)",
+"gtab": "Noah Marcus (Silver)",
+"ogm": "card-liberty-city-penetrators-013",
+"inogm": true
+},
+"Liberty City Penetrators|1": {
+"set": "Liberty City Penetrators",
+"num": 1,
+"nom": "Asher Rodriguez",
+"gtab": "Asher Rodriguez (Standard)",
+"ogm": "card-liberty-city-penetrators-028",
+"inogm": true
+},
+"Liberty City Penetrators|19": {
+"set": "Liberty City Penetrators",
+"num": 19,
+"nom": "Demario Richardson (Bronze)",
+"gtab": "Demario Richardson (Bronze)",
+"ogm": "card-liberty-city-penetrators-025",
+"inogm": true
+},
+"Liberty City Penetrators|7": {
+"set": "Liberty City Penetrators",
+"num": 7,
+"nom": "Alexander Avain (Silver)",
+"gtab": "Alexander Avain (Silver)",
+"ogm": "card-liberty-city-penetrators-016",
+"inogm": true
+},
+"Liberty City Penetrators|16": {
+"set": "Liberty City Penetrators",
+"num": 16,
+"nom": "Lev Volkov (Bronze)",
+"gtab": "Lev Volkov (Bronze)",
+"ogm": "card-liberty-city-penetrators-020",
+"inogm": true
+},
+"Liberty City Penetrators|22": {
+"set": "Liberty City Penetrators",
+"num": 22,
+"nom": "Noah Marcus (Bronze)",
+"gtab": "Noah Marcus (Bronze)",
+"ogm": "card-liberty-city-penetrators-009",
+"inogm": true
+},
+"Liberty City Penetrators|14": {
+"set": "Liberty City Penetrators",
+"num": 14,
+"nom": "Rion Yapa (Navy Blue)",
+"gtab": "Rion Yapa (Navy Blue)",
+"ogm": "card-liberty-city-penetrators-029",
+"inogm": true
+},
+"Liberty City Penetrators|18": {
+"set": "Liberty City Penetrators",
+"num": 18,
+"nom": "Lev Volkov (Gold)",
+"gtab": "Lev Volkov (Gold)",
+"ogm": "card-liberty-city-penetrators-017",
+"inogm": true
+},
+"Liberty City Penetrators|20": {
+"set": "Liberty City Penetrators",
+"num": 20,
+"nom": "Demario Richardson (Silver)",
+"gtab": "Demario Richardson (Silver)",
+"ogm": "card-liberty-city-penetrators-026",
+"inogm": true
+},
+"Liberty City Penetrators|9": {
+"set": "Liberty City Penetrators",
+"num": 9,
+"nom": "Alexander Avain (Bright Orange)",
+"gtab": "Alexander Avain (Bright Orange)",
+"ogm": "card-liberty-city-penetrators-027",
+"inogm": true
+},
+"Liberty City Penetrators|15": {
+"set": "Liberty City Penetrators",
+"num": 15,
+"nom": "Rion Yapa (Bright Orange)",
+"gtab": "Rion Yapa (Bright Orange)",
+"ogm": "card-liberty-city-penetrators-024",
+"inogm": true
+},
+"Liberty City Penetrators|3": {
+"set": "Liberty City Penetrators",
+"num": 3,
+"nom": "D'Angelou Miles",
+"gtab": "D'Angelou Miles (Standard)",
+"ogm": "card-liberty-city-penetrators-022",
+"inogm": true
+},
+"Liberty City Penetrators|5": {
+"set": "Liberty City Penetrators",
+"num": 5,
+"nom": "Dimitri Petrov",
+"gtab": "Dimitri Petrov (Standard)",
+"ogm": "card-liberty-city-penetrators-018",
+"inogm": true
+},
+"Liberty City Penetrators|21": {
+"set": "Liberty City Penetrators",
+"num": 21,
+"nom": "Demario Richardson (Gold)",
+"gtab": "Demario Richardson (Gold)",
+"ogm": "collectible-card-112",
+"inogm": true
+},
+"Liberty City Swingers|5": {
+"set": "Liberty City Swingers",
+"num": 5,
+"nom": "Christian Delgado",
+"gtab": "Christian Delgado (Standard)",
+"ogm": "card-liberty-city-swingers-004",
+"inogm": true
+},
+"Liberty City Swingers|12": {
+"set": "Liberty City Swingers",
+"num": 12,
+"nom": "Duke King (Navy Blue)",
+"gtab": "Duke King (Navy Blue)",
+"ogm": "card-liberty-city-swingers-020",
+"inogm": true
+},
+"Liberty City Swingers|2": {
+"set": "Liberty City Swingers",
+"num": 2,
+"nom": "Garth Buxton",
+"gtab": "Garth Buxton (Standard)",
+"ogm": "card-liberty-city-swingers-007",
+"inogm": true
+},
+"Liberty City Swingers|15": {
+"set": "Liberty City Swingers",
+"num": 15,
+"nom": "Christian Freeman (Navy Blue)",
+"gtab": "Christian Freeman (Navy Blue)",
+"ogm": "card-liberty-city-swingers-024",
+"inogm": true
+},
+"Liberty City Swingers|10": {
+"set": "Liberty City Swingers",
+"num": 10,
+"nom": "Duke King (Silver)",
+"gtab": "Duke King (Silver)",
+"ogm": "card-liberty-city-swingers-026",
+"inogm": true
+},
+"Liberty City Swingers|3": {
+"set": "Liberty City Swingers",
+"num": 3,
+"nom": "Ricardo Zamudio",
+"gtab": "Ricardo Zamudio (Standard)",
+"ogm": "card-liberty-city-swingers-008",
+"inogm": true
+},
+"Liberty City Swingers|14": {
+"set": "Liberty City Swingers",
+"num": 14,
+"nom": "Christian Freeman (Deep Red)",
+"gtab": "Christian Freeman (Deep Red)",
+"ogm": "card-liberty-city-swingers-022",
+"inogm": true
+},
+"Liberty City Swingers|1": {
+"set": "Liberty City Swingers",
+"num": 1,
+"nom": "Juan Carlos Garcia",
+"gtab": "Juan Carlos Garcia (Standard)",
+"ogm": "card-liberty-city-swingers-023",
+"inogm": true
+},
+"Liberty City Swingers|23": {
+"set": "Liberty City Swingers",
+"num": 23,
+"nom": "Ichiro Yamada (Silver)",
+"gtab": "Ichiro Yamada (Silver)",
+"ogm": "card-liberty-city-swingers-013",
+"inogm": true
+},
+"Liberty City Swingers|22": {
+"set": "Liberty City Swingers",
+"num": 22,
+"nom": "Ichiro Yamada (Bronze)",
+"gtab": "Ichiro Yamada (Bronze)",
+"ogm": "card-liberty-city-swingers-011",
+"inogm": true
+},
+"Liberty City Swingers|4": {
+"set": "Liberty City Swingers",
+"num": 4,
+"nom": "Seo-Jun Kim",
+"gtab": "Seo-Jun Kim (Standard)",
+"ogm": "collectible-card-096",
+"inogm": true
+},
+"Liberty City Swingers|6": {
+"set": "Liberty City Swingers",
+"num": 6,
+"nom": "Steven Kendricks",
+"gtab": "Steven Kendricks (Standard)",
+"ogm": "card-liberty-city-swingers-016",
+"inogm": true
+},
+"Liberty City Swingers|20": {
+"set": "Liberty City Swingers",
+"num": 20,
+"nom": "Lalo Velasco (Silver)",
+"gtab": "Lalo Velasco (Silver)",
+"ogm": "card-liberty-city-swingers-025",
+"inogm": true
+},
+"Liberty City Swingers|21": {
+"set": "Liberty City Swingers",
+"num": 21,
+"nom": "Lalo Velasco (Gold)",
+"gtab": "Lalo Velasco (Gold)",
+"ogm": "card-liberty-city-swingers-014",
+"inogm": true
+},
+"Liberty City Swingers|17": {
+"set": "Liberty City Swingers",
+"num": 17,
+"nom": "Blake Balls (Silver)",
+"gtab": "Blake Balls (Silver)",
+"ogm": "card-liberty-city-swingers-012",
+"inogm": true
+},
+"Liberty City Swingers|9": {
+"set": "Liberty City Swingers",
+"num": 9,
+"nom": "Mario Rugama (Navy Blue)",
+"gtab": "Mario Rugama (Navy Blue)",
+"ogm": "card-liberty-city-swingers-027",
+"inogm": true
+},
+"Liberty City Swingers|24": {
+"set": "Liberty City Swingers",
+"num": 24,
+"nom": "Ichiro Yamada (Gold)",
+"gtab": "Ichiro Yamada (Gold)",
+"ogm": "collectible-card-120",
+"inogm": true
+},
+"Liberty City Swingers|8": {
+"set": "Liberty City Swingers",
+"num": 8,
+"nom": "Mario Rugama (Deep Red)",
+"gtab": "Mario Rugama (Deep Red)",
+"ogm": "card-liberty-city-swingers-021",
+"inogm": true
+},
+"Liberty City Swingers|11": {
+"set": "Liberty City Swingers",
+"num": 11,
+"nom": "Duke King (Deep Red)",
+"gtab": "Duke King (Deep Red)",
+"ogm": "card-liberty-city-swingers-010",
+"inogm": true
+},
+"Liberty City Swingers|19": {
+"set": "Liberty City Swingers",
+"num": 19,
+"nom": "Lalo Velasco (Bronze)",
+"gtab": "Lalo Velasco (Bronze)",
+"ogm": "card-liberty-city-swingers-015",
+"inogm": true
+},
+"Liberty City Swingers|18": {
+"set": "Liberty City Swingers",
+"num": 18,
+"nom": "Blake Balls (Gold)",
+"gtab": "Blake Balls (Gold)",
+"ogm": "card-liberty-city-swingers-009",
+"inogm": true
+},
+"Liberty City Swingers|13": {
+"set": "Liberty City Swingers",
+"num": 13,
+"nom": "Christian Freeman (Silver)",
+"gtab": "Christian Freeman (Silver)",
+"ogm": "card-liberty-city-swingers-017",
+"inogm": true
+},
+"Liberty City Swingers|7": {
+"set": "Liberty City Swingers",
+"num": 7,
+"nom": "Mario Rugama (Silver)",
+"gtab": "Mario Rugama (Silver)",
+"ogm": "card-liberty-city-swingers-018",
+"inogm": true
+},
+"Liberty City Swingers|16": {
+"set": "Liberty City Swingers",
+"num": 16,
+"nom": "Blake Balls (Bronze)",
+"gtab": "Blake Balls (Bronze)",
+"ogm": "card-los-santos-panic-015",
+"inogm": true
+},
+"Liberty City Wrath|3": {
+"set": "Liberty City Wrath",
+"num": 3,
+"nom": "Dartanyon Pearson",
+"gtab": "Dartanyon Pearson (Standard)",
+"ogm": "collectible-card-103",
+"inogm": true
+},
+"Liberty City Wrath|8": {
+"set": "Liberty City Wrath",
+"num": 8,
+"nom": "Christian Yee (Deep Red)",
+"gtab": "Christian Yee (Deep Red)",
+"ogm": "card-liberty-city-wrath-011",
+"inogm": true
+},
+"Liberty City Wrath|12": {
+"set": "Liberty City Wrath",
+"num": 12,
+"nom": "Anthony Poke II (Navy Blue)",
+"gtab": "Anthony Poke II (Navy Blue)",
+"ogm": "card-liberty-city-wrath-023",
+"inogm": true
+},
+"Liberty City Wrath|14": {
+"set": "Liberty City Wrath",
+"num": 14,
+"nom": "James Bowery (Deep Red)",
+"gtab": "James Bowery (Deep Red)",
+"ogm": "card-liberty-city-wrath-021",
+"inogm": true
+},
+"Liberty City Wrath|19": {
+"set": "Liberty City Wrath",
+"num": 19,
+"nom": "Robbie Stine (Bronze)",
+"gtab": "Robbie Stine (Bronze)",
+"ogm": "card-liberty-city-wrath-013",
+"inogm": true
+},
+"Liberty City Wrath|4": {
+"set": "Liberty City Wrath",
+"num": 4,
+"nom": "Armando Ibarra JR.",
+"gtab": "Armando Ibarra JR. (Standard)",
+"ogm": "card-liberty-city-wrath-003",
+"inogm": true
+},
+"Liberty City Wrath|24": {
+"set": "Liberty City Wrath",
+"num": 24,
+"nom": "Thien Trinh (Gold)",
+"gtab": "Thien Trinh (Gold)",
+"ogm": "card-liberty-city-wrath-016",
+"inogm": true
+},
+"Liberty City Wrath|17": {
+"set": "Liberty City Wrath",
+"num": 17,
+"nom": "B'ryan Barnett (Silver)",
+"gtab": "B'ryan Barnett (Silver)",
+"ogm": "card-liberty-city-wrath-026",
+"inogm": true
+},
+"Liberty City Wrath|7": {
+"set": "Liberty City Wrath",
+"num": 7,
+"nom": "Christian Yee (Silver)",
+"gtab": "Christian Yee (Silver)",
+"ogm": "card-liberty-city-wrath-025",
+"inogm": true
+},
+"Liberty City Wrath|6": {
+"set": "Liberty City Wrath",
+"num": 6,
+"nom": "Tayson Briggs",
+"gtab": "Tayson Briggs (Standard)",
+"ogm": "card-liberty-city-wrath-028",
+"inogm": true
+},
+"Liberty City Wrath|18": {
+"set": "Liberty City Wrath",
+"num": 18,
+"nom": "B'ryan Barnett (Gold)",
+"gtab": "B'ryan Barnett (Gold)",
+"ogm": "card-liberty-city-wrath-020",
+"inogm": true
+},
+"Liberty City Wrath|16": {
+"set": "Liberty City Wrath",
+"num": 16,
+"nom": "B'ryan Barnett (Bronze)",
+"gtab": "B'ryan Barnett (Bronze)",
+"ogm": "card-liberty-city-wrath-022",
+"inogm": true
+},
+"Liberty City Wrath|5": {
+"set": "Liberty City Wrath",
+"num": 5,
+"nom": "Bruce Goosen",
+"gtab": "Bruce Goosen (Standard)",
+"ogm": "card-liberty-city-wrath-017",
+"inogm": true
+},
+"Liberty City Wrath|13": {
+"set": "Liberty City Wrath",
+"num": 13,
+"nom": "James Bowery (Silver)",
+"gtab": "James Bowery (Silver)",
+"ogm": "card-liberty-city-wrath-019",
+"inogm": true
+},
+"Liberty City Wrath|9": {
+"set": "Liberty City Wrath",
+"num": 9,
+"nom": "Christian Yee (Navy Blue)",
+"gtab": "Christian Yee (Navy Blue)",
+"ogm": "card-liberty-city-wrath-027",
+"inogm": true
+},
+"Liberty City Wrath|1": {
+"set": "Liberty City Wrath",
+"num": 1,
+"nom": "Atonga Alaalatoa",
+"gtab": "Atonga Alaalatoa (Standard)",
+"ogm": "card-liberty-city-wrath-029",
+"inogm": true
+},
+"Liberty City Wrath|11": {
+"set": "Liberty City Wrath",
+"num": 11,
+"nom": "Anthony Poke II (Deep Red)",
+"gtab": "Anthony Poke II (Deep Red)",
+"ogm": "card-liberty-city-wrath-009",
+"inogm": true
+},
+"Liberty City Wrath|10": {
+"set": "Liberty City Wrath",
+"num": 10,
+"nom": "Anthony Poke II (Silver)",
+"gtab": "Anthony Poke II (Silver)",
+"ogm": "card-liberty-city-wrath-018",
+"inogm": true
+},
+"Liberty City Wrath|15": {
+"set": "Liberty City Wrath",
+"num": 15,
+"nom": "James Bowery (Navy Blue)",
+"gtab": "James Bowery (Navy Blue)",
+"ogm": "card-liberty-city-wrath-024",
+"inogm": true
+},
+"Liberty City Wrath|2": {
+"set": "Liberty City Wrath",
+"num": 2,
+"nom": "Alvin Orlowski",
+"gtab": "Alvin Orlowski (Standard)",
+"ogm": "card-liberty-city-wrath-012",
+"inogm": true
+},
+"Liberty City Wrath|21": {
+"set": "Liberty City Wrath",
+"num": 21,
+"nom": "Robbie Stine (Gold)",
+"gtab": "Robbie Stine (Gold)",
+"ogm": "card-liberty-city-wrath-001",
+"inogm": true
+},
+"Liberty City Wrath|23": {
+"set": "Liberty City Wrath",
+"num": 23,
+"nom": "Thien Trinh (Silver)",
+"gtab": "Thien Trinh (Silver)",
+"ogm": "card-liberty-city-wrath-005",
+"inogm": true
+},
+"Liberty City Wrath|22": {
+"set": "Liberty City Wrath",
+"num": 22,
+"nom": "Thien Trinh (Bronze)",
+"gtab": "Thien Trinh (Bronze)",
+"ogm": "card-liberty-city-wrath-010",
+"inogm": true
+},
+"Liberty City Wrath|20": {
+"set": "Liberty City Wrath",
+"num": 20,
+"nom": "Robbie Stine (Silver)",
+"gtab": "Robbie Stine (Silver)",
+"ogm": "card-liberty-city-wrath-014",
+"inogm": true
+},
+"Los Santos Corkers|15": {
+"set": "Los Santos Corkers",
+"num": 15,
+"nom": "Samuel Buono (Navy Blue)",
+"gtab": "Samuel Buono (Navy Blue)",
+"ogm": "card-los-santos-corkers-022",
+"inogm": true
+},
+"Los Santos Corkers|10": {
+"set": "Los Santos Corkers",
+"num": 10,
+"nom": "Jonah Clemmons (Silver)",
+"gtab": "Jonah Clemmons (Silver)",
+"ogm": "card-los-santos-corkers-024",
+"inogm": true
+},
+"Los Santos Corkers|13": {
+"set": "Los Santos Corkers",
+"num": 13,
+"nom": "Samuel Buono (Silver)",
+"gtab": "Samuel Buono (Silver)",
+"ogm": "card-los-santos-corkers-019",
+"inogm": true
+},
+"Los Santos Corkers|9": {
+"set": "Los Santos Corkers",
+"num": 9,
+"nom": "Terrence Jackson (Navy Blue)",
+"gtab": "Terrence Jackson (Navy Blue)",
+"ogm": "card-los-santos-corkers-021",
+"inogm": true
+},
+"Los Santos Corkers|5": {
+"set": "Los Santos Corkers",
+"num": 5,
+"nom": "Xavier Gomez",
+"gtab": "Xavier Gomez (Standard)",
+"ogm": "card-los-santos-corkers-008",
+"inogm": true
+},
+"Los Santos Corkers|6": {
+"set": "Los Santos Corkers",
+"num": 6,
+"nom": "Jesus De Fuente",
+"gtab": "Jesus De Fuente (Standard)",
+"ogm": "card-los-santos-corkers-002",
+"inogm": true
+},
+"Los Santos Corkers|12": {
+"set": "Los Santos Corkers",
+"num": 12,
+"nom": "Jonah Clemmons (Navy Blue)",
+"gtab": "Jonah Clemmons (Navy Blue)",
+"ogm": "card-los-santos-corkers-031",
+"inogm": true
+},
+"Los Santos Corkers|1": {
+"set": "Los Santos Corkers",
+"num": 1,
+"nom": "Aoi Watanabe",
+"gtab": "Aoi Watanabe (Standard)",
+"ogm": "card-los-santos-corkers-016",
+"inogm": true
+},
+"Los Santos Corkers|11": {
+"set": "Los Santos Corkers",
+"num": 11,
+"nom": "Jonah Clemmons (Deep Red)",
+"gtab": "Jonah Clemmons (Deep Red)",
+"ogm": "card-los-santos-corkers-023",
+"inogm": true
+},
+"Los Santos Corkers|24": {
+"set": "Los Santos Corkers",
+"num": 24,
+"nom": "Anthony Herndon (Gold)",
+"gtab": "Anthony Herndon (Gold)",
+"ogm": "card-los-santos-corkers-014",
+"inogm": true
+},
+"Los Santos Corkers|14": {
+"set": "Los Santos Corkers",
+"num": 14,
+"nom": "Samuel Buono (Deep Red)",
+"gtab": "Samuel Buono (Deep Red)",
+"ogm": "card-los-santos-corkers-027",
+"inogm": true
+},
+"Los Santos Corkers|23": {
+"set": "Los Santos Corkers",
+"num": 23,
+"nom": "Anthony Herndon (Silver)",
+"gtab": "Anthony Herndon (Silver)",
+"ogm": "card-los-santos-corkers-028",
+"inogm": true
+},
+"Los Santos Corkers|20": {
+"set": "Los Santos Corkers",
+"num": 20,
+"nom": "Carlos Larios (Silver)",
+"gtab": "Carlos Larios (Silver)",
+"ogm": "card-los-santos-corkers-020",
+"inogm": true
+},
+"Los Santos Corkers|21": {
+"set": "Los Santos Corkers",
+"num": 21,
+"nom": "Carlos Larios (Gold)",
+"gtab": "Carlos Larios (Gold)",
+"ogm": "card-los-santos-corkers-005",
+"inogm": true
+},
+"Los Santos Corkers|19": {
+"set": "Los Santos Corkers",
+"num": 19,
+"nom": "Carlos Larios (Bronze)",
+"gtab": "Carlos Larios (Bronze)",
+"ogm": "card-los-santos-corkers-030",
+"inogm": true
+},
+"Los Santos Corkers|18": {
+"set": "Los Santos Corkers",
+"num": 18,
+"nom": "Franklin Turner (Gold)",
+"gtab": "Franklin Turner (Gold)",
+"ogm": "card-los-santos-corkers-015",
+"inogm": true
+},
+"Los Santos Corkers|2": {
+"set": "Los Santos Corkers",
+"num": 2,
+"nom": "Victor Maravilla",
+"gtab": "Victor Maravilla (Standard)",
+"ogm": "card-los-santos-corkers-033",
+"inogm": true
+},
+"Los Santos Corkers|22": {
+"set": "Los Santos Corkers",
+"num": 22,
+"nom": "Anthony Herndon (Bronze)",
+"gtab": "Anthony Herndon (Bronze)",
+"ogm": "collectible-card-093",
+"inogm": true
+},
+"Los Santos Corkers|16": {
+"set": "Los Santos Corkers",
+"num": 16,
+"nom": "Franklin Turner (Bronze)",
+"gtab": "Franklin Turner (Bronze)",
+"ogm": "card-los-santos-corkers-018",
+"inogm": true
+},
+"Los Santos Corkers|8": {
+"set": "Los Santos Corkers",
+"num": 8,
+"nom": "Terrence Jackson (Deep Red)",
+"gtab": "Terrence Jackson (Deep Red)",
+"ogm": "card-los-santos-corkers-029",
+"inogm": true
+},
+"Los Santos Corkers|17": {
+"set": "Los Santos Corkers",
+"num": 17,
+"nom": "Franklin Turner (Silver)",
+"gtab": "Franklin Turner (Silver)",
+"ogm": "card-los-santos-corkers-017",
+"inogm": true
+},
+"Los Santos Corkers|3": {
+"set": "Los Santos Corkers",
+"num": 3,
+"nom": "Si-Woo Choo",
+"gtab": "Si-Woo Choo (Standard)",
+"ogm": "card-los-santos-corkers-026",
+"inogm": true
+},
+"Los Santos Corkers|7": {
+"set": "Los Santos Corkers",
+"num": 7,
+"nom": "Terrence Jackson (Silver)",
+"gtab": "Terrence Jackson (Silver)",
+"ogm": "card-los-santos-corkers-025",
+"inogm": true
+},
+"Los Santos Corkers|4": {
+"set": "Los Santos Corkers",
+"num": 4,
+"nom": "Miguel Ayala",
+"gtab": "Miguel Ayala (Standard)",
+"ogm": "card-los-santos-corkers-032",
+"inogm": true
+},
+"Los Santos Panic|3": {
+"set": "Los Santos Panic",
+"num": 3,
+"nom": "Marquise Bernard",
+"gtab": "Marquise Bernard (Standard)",
+"ogm": "hidden-package-001",
+"inogm": true
+},
+"Los Santos Panic|4": {
+"set": "Los Santos Panic",
+"num": 4,
+"nom": "Santiago Lopez",
+"gtab": "Santiago Lopez (Standard)",
+"ogm": "card-los-santos-panic-001",
+"inogm": true
+},
+"Los Santos Panic|7": {
+"set": "Los Santos Panic",
+"num": 7,
+"nom": "Nikkander Orlov (Silver)",
+"gtab": "Nikkander Orlov (Silver)",
+"ogm": "card-los-santos-panic-002",
+"inogm": true
+},
+"Los Santos Panic|8": {
+"set": "Los Santos Panic",
+"num": 8,
+"nom": "Nikkander Orlov (Yellow)",
+"gtab": "Nikkander Orlov (Yellow)",
+"ogm": "card-los-santos-panic-018",
+"inogm": true
+},
+"Los Santos Panic|12": {
+"set": "Los Santos Panic",
+"num": 12,
+"nom": "Jakob Markic (Purple)",
+"gtab": "Jakob Markic (Purple)",
+"ogm": "card-los-santos-panic-025",
+"inogm": true
+},
+"Los Santos Panic|2": {
+"set": "Los Santos Panic",
+"num": 2,
+"nom": "Lloyd Robinson",
+"gtab": "Lloyd Robinson (Standard)",
+"ogm": "card-los-santos-panic-009",
+"inogm": true
+},
+"Los Santos Panic|21": {
+"set": "Los Santos Panic",
+"num": 21,
+"nom": "Terrance Ericks (Gold)",
+"gtab": "Terrance Ericks (Gold)",
+"ogm": "card-los-santos-panic-024",
+"inogm": true
+},
+"Los Santos Panic|6": {
+"set": "Los Santos Panic",
+"num": 6,
+"nom": "Jackson Belton",
+"gtab": "Jackson Belton (Standard)",
+"ogm": "card-los-santos-panic-014",
+"inogm": true
+},
+"Los Santos Panic|17": {
+"set": "Los Santos Panic",
+"num": 17,
+"nom": "Chibuike Bello (Silver)",
+"gtab": "Chibuike Bello (Silver)",
+"ogm": "card-los-santos-panic-022",
+"inogm": true
+},
+"Los Santos Panic|10": {
+"set": "Los Santos Panic",
+"num": 10,
+"nom": "Jakob Markic (Silver)",
+"gtab": "Jakob Markic (Silver)",
+"ogm": "card-los-santos-panic-017",
+"inogm": true
+},
+"Los Santos Panic|5": {
+"set": "Los Santos Panic",
+"num": 5,
+"nom": "Oluwa Mohammed",
+"gtab": "Oluwa Mohammed (Standard)",
+"ogm": "card-los-santos-panic-006",
+"inogm": true
+},
+"Los Santos Panic|19": {
+"set": "Los Santos Panic",
+"num": 19,
+"nom": "Terrance Ericks (Bronze)",
+"gtab": "Terrance Ericks (Bronze)",
+"ogm": "card-los-santos-panic-008",
+"inogm": true
+},
+"Los Santos Panic|20": {
+"set": "Los Santos Panic",
+"num": 20,
+"nom": "Terrance Ericks (Silver)",
+"gtab": "Terrance Ericks (Silver)",
+"ogm": "card-liberty-city-wrath-008",
+"inogm": true
+},
+"Los Santos Panic|13": {
+"set": "Los Santos Panic",
+"num": 13,
+"nom": "Damarion Carter (Silver)",
+"gtab": "Damarion Carter (Silver)",
+"ogm": "card-los-santos-panic-023",
+"inogm": true
+},
+"Los Santos Panic|15": {
+"set": "Los Santos Panic",
+"num": 15,
+"nom": "Damarion Carter (Purple)",
+"gtab": "Damarion Carter (Purple)",
+"ogm": "card-los-santos-panic-021",
+"inogm": true
+},
+"Los Santos Panic|9": {
+"set": "Los Santos Panic",
+"num": 9,
+"nom": "Nikkander Orlov (Purple)",
+"gtab": "Nikkander Orlov (Purple)",
+"ogm": "card-los-santos-panic-016",
+"inogm": true
+},
+"Los Santos Panic|16": {
+"set": "Los Santos Panic",
+"num": 16,
+"nom": "Chibuike Bello (Bronze)",
+"gtab": "Chibuike Bello (Bronze)",
+"ogm": "card-los-santos-panic-007",
+"inogm": true
+},
+"Los Santos Panic|24": {
+"set": "Los Santos Panic",
+"num": 24,
+"nom": "Quinton Allen (Gold)",
+"gtab": "Quinton Allen (Gold)",
+"ogm": "collectible-card-113",
+"inogm": true
+},
+"Los Santos Panic|1": {
+"set": "Los Santos Panic",
+"num": 1,
+"nom": "Carl Camp",
+"gtab": "Carl Camp (Standard)",
+"ogm": "card-los-santos-panic-020",
+"inogm": true
+},
+"Los Santos Panic|23": {
+"set": "Los Santos Panic",
+"num": 23,
+"nom": "Quinton Allen (Silver)",
+"gtab": "Quinton Allen (Silver)",
+"ogm": "card-los-santos-panic-013",
+"inogm": true
+},
+"Los Santos Panic|14": {
+"set": "Los Santos Panic",
+"num": 14,
+"nom": "Damarion Carter (Yellow)",
+"gtab": "Damarion Carter (Yellow)",
+"ogm": "card-los-santos-panic-026",
+"inogm": true
+},
+"Los Santos Panic|18": {
+"set": "Los Santos Panic",
+"num": 18,
+"nom": "Chibuike Bello (Gold)",
+"gtab": "Chibuike Bello (Gold)",
+"ogm": "card-los-santos-panic-012",
+"inogm": true
+},
+"Los Santos Panic|11": {
+"set": "Los Santos Panic",
+"num": 11,
+"nom": "Jakob Markic (Yellow)",
+"gtab": "Jakob Markic (Yellow)",
+"ogm": "card-los-santos-panic-019",
+"inogm": true
+},
+"Los Santos Panic|22": {
+"set": "Los Santos Panic",
+"num": 22,
+"nom": "Quinton Allen (Bronze)",
+"gtab": "Quinton Allen (Bronze)",
+"ogm": "card-los-santos-panic-011",
+"inogm": true
+},
+"Los Santos Pounders|13": {
+"set": "Los Santos Pounders",
+"num": 13,
+"nom": "Maximus Goldbart (Silver)",
+"gtab": "Maximus Goldbart (Silver)",
+"ogm": "card-los-santos-pounders-013",
+"inogm": true
+},
+"Los Santos Pounders|19": {
+"set": "Los Santos Pounders",
+"num": 19,
+"nom": "Laki Maivia (Bronze)",
+"gtab": "Laki Maivia (Bronze)",
+"ogm": "card-los-santos-pounders-001",
+"inogm": true
+},
+"Los Santos Pounders|11": {
+"set": "Los Santos Pounders",
+"num": 11,
+"nom": "Dravy Mease (Deep Red)",
+"gtab": "Dravy Mease (Deep Red)",
+"ogm": "card-los-santos-pounders-004",
+"inogm": true
+},
+"Los Santos Pounders|3": {
+"set": "Los Santos Pounders",
+"num": 3,
+"nom": "Lionel Taber",
+"gtab": "Lionel Taber (Standard)",
+"ogm": "card-los-santos-pounders-007",
+"inogm": true
+},
+"Los Santos Pounders|22": {
+"set": "Los Santos Pounders",
+"num": 22,
+"nom": "Randolph Topolski (Bronze)",
+"gtab": "Randolph Topolski (Bronze)",
+"ogm": "card-los-santos-pounders-018",
+"inogm": true
+},
+"Los Santos Pounders|14": {
+"set": "Los Santos Pounders",
+"num": 14,
+"nom": "Maximus Goldbart (Deep Red)",
+"gtab": "Maximus Goldbart (Deep Red)",
+"ogm": "card-los-santos-pounders-024",
+"inogm": true
+},
+"Los Santos Pounders|8": {
+"set": "Los Santos Pounders",
+"num": 8,
+"nom": "Sione Apa (Deep Red)",
+"gtab": "Sione Apa (Deep Red)",
+"ogm": "card-los-santos-pounders-019",
+"inogm": true
+},
+"Los Santos Pounders|24": {
+"set": "Los Santos Pounders",
+"num": 24,
+"nom": "Randolph Topolski (Gold)",
+"gtab": "Randolph Topolski (Gold)",
+"ogm": "card-los-santos-pounders-016",
+"inogm": true
+},
+"Los Santos Pounders|1": {
+"set": "Los Santos Pounders",
+"num": 1,
+"nom": "Granian Beach",
+"gtab": "Granian Beach (Standard)",
+"ogm": "collectible-card-110",
+"inogm": true
+},
+"Los Santos Pounders|16": {
+"set": "Los Santos Pounders",
+"num": 16,
+"nom": "Rider Butler (Bronze)",
+"gtab": "Rider Butler (Bronze)",
+"ogm": "card-los-santos-pounders-026",
+"inogm": true
+},
+"Los Santos Pounders|7": {
+"set": "Los Santos Pounders",
+"num": 7,
+"nom": "Sione Apa (Silver)",
+"gtab": "Sione Apa (Silver)",
+"ogm": "card-los-santos-pounders-008",
+"inogm": true
+},
+"Los Santos Pounders|21": {
+"set": "Los Santos Pounders",
+"num": 21,
+"nom": "Laki Maivia (Gold)",
+"gtab": "Laki Maivia (Gold)",
+"ogm": "card-los-santos-pounders-014",
+"inogm": true
+},
+"Los Santos Pounders|18": {
+"set": "Los Santos Pounders",
+"num": 18,
+"nom": "Rider Butler (Gold)",
+"gtab": "Rider Butler (Gold)",
+"ogm": "card-los-santos-pounders-022",
+"inogm": true
+},
+"Los Santos Pounders|12": {
+"set": "Los Santos Pounders",
+"num": 12,
+"nom": "Dravy Mease (Yellow)",
+"gtab": "Dravy Mease (Yellow)",
+"ogm": "hidden-package-004",
+"inogm": true
+},
+"Los Santos Pounders|20": {
+"set": "Los Santos Pounders",
+"num": 20,
+"nom": "Laki Maivia (Silver)",
+"gtab": "Laki Maivia (Silver)",
+"ogm": "card-los-santos-pounders-009",
+"inogm": true
+},
+"Los Santos Pounders|10": {
+"set": "Los Santos Pounders",
+"num": 10,
+"nom": "Dravy Mease (Silver)",
+"gtab": "Dravy Mease (Silver)",
+"ogm": "card-los-santos-pounders-015",
+"inogm": true
+},
+"Los Santos Pounders|15": {
+"set": "Los Santos Pounders",
+"num": 15,
+"nom": "Maximus Goldbart (Yellow)",
+"gtab": "Maximus Goldbart (Yellow)",
+"ogm": "card-los-santos-pounders-011",
+"inogm": true
+},
+"Los Santos Pounders|2": {
+"set": "Los Santos Pounders",
+"num": 2,
+"nom": "Zander Paton",
+"gtab": "Zander Paton (Standard)",
+"ogm": "card-los-santos-pounders-017",
+"inogm": true
+},
+"Los Santos Pounders|5": {
+"set": "Los Santos Pounders",
+"num": 5,
+"nom": "Benjamin Quintana",
+"gtab": "Benjamin Quintana (Standard)",
+"ogm": "card-los-santos-pounders-021",
+"inogm": true
+},
+"Los Santos Pounders|23": {
+"set": "Los Santos Pounders",
+"num": 23,
+"nom": "Randolph Topolski (Silver)",
+"gtab": "Randolph Topolski (Silver)",
+"ogm": "card-los-santos-pounders-005",
+"inogm": true
+},
+"Los Santos Pounders|6": {
+"set": "Los Santos Pounders",
+"num": 6,
+"nom": "Bingo Johnson",
+"gtab": "Bingo Johnson (Standard)",
+"ogm": "card-los-santos-pounders-006",
+"inogm": true
+},
+"Los Santos Pounders|9": {
+"set": "Los Santos Pounders",
+"num": 9,
+"nom": "Sione Apa (Yellow)",
+"gtab": "Sione Apa (Yellow)",
+"ogm": "card-los-santos-pounders-023",
+"inogm": true
+},
+"Los Santos Pounders|4": {
+"set": "Los Santos Pounders",
+"num": 4,
+"nom": "Tyson Brooks",
+"gtab": "Tyson Brooks (Standard)",
+"ogm": "card-los-santos-pounders-025",
+"inogm": true
+},
+"Los Santos Pounders|17": {
+"set": "Los Santos Pounders",
+"num": 17,
+"nom": "Rider Butler (Silver)",
+"gtab": "Rider Butler (Silver)",
+"ogm": "card-los-santos-pounders-020",
+"inogm": true
+},
+"Nine1Nine Dancers|17": {
+"set": "Nine1Nine Dancers",
+"num": 17,
+"nom": "Georgia (Purple)",
+"gtab": "Georgia (Purple)",
+"ogm": "collectible-card-084",
+"inogm": true
+},
+"Nine1Nine Dancers|1": {
+"set": "Nine1Nine Dancers",
+"num": 1,
+"nom": "Aimie (Pink)",
+"gtab": "Amie (Pink)",
+"ogm": "collectible-card-082",
+"inogm": true
+},
+"Nine1Nine Dancers|20": {
+"set": "Nine1Nine Dancers",
+"num": 20,
+"nom": "Jesenia (Silver)",
+"gtab": "Jesenia (Silver)",
+"ogm": "collectible-card-083",
+"inogm": true
+},
+"Nine1Nine Dancers|24": {
+"set": "Nine1Nine Dancers",
+"num": 24,
+"nom": "Clarissa (Gold)",
+"gtab": "Clarissa (Gold)",
+"ogm": "collectible-card-071",
+"inogm": true
+},
+"Nine1Nine Dancers|35": {
+"set": "Nine1Nine Dancers",
+"num": 35,
+"nom": "Julia (Silver)",
+"gtab": "Julia (Silver)",
+"ogm": "collectible-card-073",
+"inogm": true
+},
+"Nine1Nine Dancers|14": {
+"set": "Nine1Nine Dancers",
+"num": 14,
+"nom": "Lenora (Purple)",
+"gtab": "Lenora (Purple)",
+"ogm": "collectible-card-068",
+"inogm": true
+},
+"Nine1Nine Dancers|15": {
+"set": "Nine1Nine Dancers",
+"num": 15,
+"nom": "Lenora (Deep Red)",
+"gtab": "Lenora (Deep Red)",
+"ogm": "hidden-package-006",
+"inogm": true
+},
+"Nine1Nine Dancers|30": {
+"set": "Nine1Nine Dancers",
+"num": 30,
+"nom": "Serena (Gold)",
+"gtab": "Serena (Gold)",
+"ogm": "collectible-card-077",
+"inogm": true
+},
+"Nine1Nine Dancers|31": {
+"set": "Nine1Nine Dancers",
+"num": 31,
+"nom": "Louise (Bronze)",
+"gtab": "Louise (Bronze)",
+"ogm": "collectible-card-066",
+"inogm": true
+},
+"Nine1Nine Dancers|22": {
+"set": "Nine1Nine Dancers",
+"num": 22,
+"nom": "Clarissa (Bronze)",
+"gtab": "Clarissa (Bronze)",
+"ogm": "collectible-card-062",
+"inogm": true
+},
+"Nine1Nine Dancers|13": {
+"set": "Nine1Nine Dancers",
+"num": 13,
+"nom": "Lenora (Pink)",
+"gtab": "Lenora (Pink)",
+"ogm": "collectible-card-046",
+"inogm": true
+},
+"Nine1Nine Dancers|16": {
+"set": "Nine1Nine Dancers",
+"num": 16,
+"nom": "Georgia (Pink)",
+"gtab": "Georgia (Pink)",
+"ogm": "collectible-card-041",
+"inogm": true
+},
+"Nine1Nine Dancers|19": {
+"set": "Nine1Nine Dancers",
+"num": 19,
+"nom": "Jesenia (Bronze)",
+"gtab": "Jesenia (Bronze)",
+"ogm": "collectible-card-037",
+"inogm": true
+},
+"Nine1Nine Dancers|25": {
+"set": "Nine1Nine Dancers",
+"num": 25,
+"nom": "Meghan (Bronze)",
+"gtab": "Meghan (Bronze)",
+"ogm": "collectible-card-045",
+"inogm": true
+},
+"Nine1Nine Dancers|21": {
+"set": "Nine1Nine Dancers",
+"num": 21,
+"nom": "Jesenia (Gold)",
+"gtab": "Jesenia (Gold)",
+"ogm": "collectible-card-039",
+"inogm": true
+},
+"Nine1Nine Dancers|36": {
+"set": "Nine1Nine Dancers",
+"num": 36,
+"nom": "Julia (Gold)",
+"gtab": "Julia (Gold)",
+"ogm": "collectible-card-053",
+"inogm": true
+},
+"Nine1Nine Dancers|33": {
+"set": "Nine1Nine Dancers",
+"num": 33,
+"nom": "Louise (Gold)",
+"gtab": "Louise (Gold)",
+"ogm": "collectible-card-055",
+"inogm": true
+},
+"Nine1Nine Dancers|3": {
+"set": "Nine1Nine Dancers",
+"num": 3,
+"nom": "Aimie (Deep Red)",
+"gtab": "Amie (Deep Red)",
+"ogm": "collectible-card-043",
+"inogm": true
+},
+"Nine1Nine Dancers|27": {
+"set": "Nine1Nine Dancers",
+"num": 27,
+"nom": "Meghan (Gold)",
+"gtab": "Meghan (Gold)",
+"ogm": "collectible-card-044",
+"inogm": true
+},
+"Nine1Nine Dancers|4": {
+"set": "Nine1Nine Dancers",
+"num": 4,
+"nom": "Braelynn (Pink)",
+"gtab": "Braelynn (Pink)",
+"ogm": "collectible-card-034",
+"inogm": true
+},
+"Nine1Nine Dancers|2": {
+"set": "Nine1Nine Dancers",
+"num": 2,
+"nom": "Aimie (Purple)",
+"gtab": "Amie (Purple)",
+"ogm": "collectible-card-052",
+"inogm": true
+},
+"Nine1Nine Dancers|23": {
+"set": "Nine1Nine Dancers",
+"num": 23,
+"nom": "Clarissa (Silver)",
+"gtab": "Clarissa (Silver)",
+"ogm": "collectible-card-051",
+"inogm": true
+},
+"Nine1Nine Dancers|34": {
+"set": "Nine1Nine Dancers",
+"num": 34,
+"nom": "Julia (Bronze)",
+"gtab": "Julia (Bronze)",
+"ogm": "collectible-card-026",
+"inogm": true
+},
+"Nine1Nine Dancers|7": {
+"set": "Nine1Nine Dancers",
+"num": 7,
+"nom": "Chrissie (Pink)",
+"gtab": "Chrissie (Pink)",
+"ogm": "collectible-card-021",
+"inogm": true
+},
+"Nine1Nine Dancers|12": {
+"set": "Nine1Nine Dancers",
+"num": 12,
+"nom": "Lavinia (Deep Red)",
+"gtab": "Lavinia (Deep Red)",
+"ogm": "collectible-card-015",
+"inogm": true
+},
+"Nine1Nine Dancers|8": {
+"set": "Nine1Nine Dancers",
+"num": 8,
+"nom": "Chrissie (Purple)",
+"gtab": "Chrissie (Purple)",
+"ogm": "collectible-card-017",
+"inogm": true
+},
+"Nine1Nine Dancers|6": {
+"set": "Nine1Nine Dancers",
+"num": 6,
+"nom": "Braelynn (Deep Red)",
+"gtab": "Braelynn (Deep Red)",
+"ogm": "collectible-card-016",
+"inogm": true
+},
+"Nine1Nine Dancers|32": {
+"set": "Nine1Nine Dancers",
+"num": 32,
+"nom": "Louise (Silver)",
+"gtab": "Louise (Silver)",
+"ogm": "collectible-card-019",
+"inogm": true
+},
+"Nine1Nine Dancers|26": {
+"set": "Nine1Nine Dancers",
+"num": 26,
+"nom": "Meghan (Silver)",
+"gtab": "Meghan (Silver)",
+"ogm": "collectible-card-027",
+"inogm": true
+},
+"Nine1Nine Dancers|18": {
+"set": "Nine1Nine Dancers",
+"num": 18,
+"nom": "Georgia (Deep Red)",
+"gtab": "Georgia (Deep Red)",
+"ogm": "collectible-card-011",
+"inogm": true
+},
+"Nine1Nine Dancers|10": {
+"set": "Nine1Nine Dancers",
+"num": 10,
+"nom": "Lavinia (Pink)",
+"gtab": "Lavinia (Pink)",
+"ogm": "collectible-card-010",
+"inogm": true
+},
+"Nine1Nine Dancers|5": {
+"set": "Nine1Nine Dancers",
+"num": 5,
+"nom": "Braelynn (Purple)",
+"gtab": "Braelynn (Purple)",
+"ogm": "collectible-card-008",
+"inogm": true
+},
+"Nine1Nine Dancers|28": {
+"set": "Nine1Nine Dancers",
+"num": 28,
+"nom": "Serena (Bronze)",
+"gtab": "Serena (Bronze)",
+"ogm": "collectible-card-009",
+"inogm": true
+},
+"Nine1Nine Dancers|11": {
+"set": "Nine1Nine Dancers",
+"num": 11,
+"nom": "Lavinia (Purple)",
+"gtab": "Lavinia (Purple)",
+"ogm": "collectible-card-006",
+"inogm": true
+},
+"Nine1Nine Dancers|9": {
+"set": "Nine1Nine Dancers",
+"num": 9,
+"nom": "Chrissie (Deep Red)",
+"gtab": "Chrissie (Deep Red)",
+"ogm": "collectible-card-004",
+"inogm": true
+},
+"Nine1Nine Dancers|29": {
+"set": "Nine1Nine Dancers",
+"num": 29,
+"nom": "Serena (Silver)",
+"gtab": "Serena (Silver)",
+"ogm": "hidden-package-005",
+"inogm": true
+},
+"Right Wing: America's Hero|22": {
+"set": "Right Wing: America's Hero",
+"num": 22,
+"nom": "Immigrantasma (Red)",
+"gtab": "Immigrintasma (Red)",
+"ogm": "card-right-wing-002",
+"inogm": true
+},
+"Right Wing: America's Hero|14": {
+"set": "Right Wing: America's Hero",
+"num": 14,
+"nom": "The Educated Woman (White)",
+"gtab": "The Educated Woman (White)",
+"ogm": "card-right-wing-003",
+"inogm": true
+},
+"Right Wing: America's Hero|19": {
+"set": "Right Wing: America's Hero",
+"num": 19,
+"nom": "President Quinn (Red)",
+"gtab": "President Quinn (Red)",
+"ogm": "card-right-wing-007",
+"inogm": true
+},
+"Right Wing: America's Hero|2": {
+"set": "Right Wing: America's Hero",
+"num": 2,
+"nom": "Flamer (White)",
+"gtab": "Flamer (White)",
+"ogm": "card-right-wing-013",
+"inogm": true
+},
+"Right Wing: America's Hero|4": {
+"set": "Right Wing: America's Hero",
+"num": 4,
+"nom": "Right Wing (Red)",
+"gtab": "Right Wing (Red)",
+"ogm": "card-right-wing-004",
+"inogm": true
+},
+"Right Wing: America's Hero|30": {
+"set": "Right Wing: America's Hero",
+"num": 30,
+"nom": "Right Wing vs Left Wing (Blue)",
+"gtab": "Right Wing vs Left Wing (Blue)",
+"ogm": "collectible-card-107",
+"inogm": true
+},
+"Right Wing: America's Hero|26": {
+"set": "Right Wing: America's Hero",
+"num": 26,
+"nom": "Right Wing's Truck (White)",
+"gtab": "Right Wing's Truck (White)",
+"ogm": "card-right-wing-031",
+"inogm": true
+},
+"Right Wing: America's Hero|17": {
+"set": "Right Wing: America's Hero",
+"num": 17,
+"nom": "They (White)",
+"gtab": "They (White)",
+"ogm": "card-right-wing-026",
+"inogm": true
+},
+"Right Wing: America's Hero|3": {
+"set": "Right Wing: America's Hero",
+"num": 3,
+"nom": "Flamer (Blue)",
+"gtab": "Flamer (Blue)",
+"ogm": "card-right-wing-027",
+"inogm": true
+},
+"Right Wing: America's Hero|18": {
+"set": "Right Wing: America's Hero",
+"num": 18,
+"nom": "They (Blue)",
+"gtab": "They (Blue)",
+"ogm": "card-right-wing-032",
+"inogm": true
+},
+"Right Wing: America's Hero|15": {
+"set": "Right Wing: America's Hero",
+"num": 15,
+"nom": "The Educated Woman (Blue)",
+"gtab": "The Educated Woman (Blue)",
+"ogm": "card-right-wing-025",
+"inogm": true
+},
+"Right Wing: America's Hero|23": {
+"set": "Right Wing: America's Hero",
+"num": 23,
+"nom": "Immigrantasma (White)",
+"gtab": "Immigrintasma (White)",
+"ogm": "card-right-wing-017",
+"inogm": true
+},
+"Right Wing: America's Hero|13": {
+"set": "Right Wing: America's Hero",
+"num": 13,
+"nom": "The Educated Woman (Red)",
+"gtab": "The Educated Woman (Red)",
+"ogm": "collectible-card-121",
+"inogm": true
+},
+"Right Wing: America's Hero|10": {
+"set": "Right Wing: America's Hero",
+"num": 10,
+"nom": "Great Uncle Sam (Red)",
+"gtab": "Great Uncle Sam (Red)",
+"ogm": "card-right-wing-029",
+"inogm": true
+},
+"Right Wing: America's Hero|36": {
+"set": "Right Wing: America's Hero",
+"num": 36,
+"nom": "Great Uncle Sam & President Blunt (Blue)",
+"gtab": "Great Uncle Sam & President Blunt (Blue)",
+"ogm": "card-right-wing-019",
+"inogm": true
+},
+"Right Wing: America's Hero|16": {
+"set": "Right Wing: America's Hero",
+"num": 16,
+"nom": "They (Red)",
+"gtab": "They (Red)",
+"ogm": "card-right-wing-034",
+"inogm": true
+},
+"Right Wing: America's Hero|6": {
+"set": "Right Wing: America's Hero",
+"num": 6,
+"nom": "Right Wing (Blue)",
+"gtab": "Right Wing (Blue)",
+"ogm": "card-right-wing-001",
+"inogm": true
+},
+"Right Wing: America's Hero|8": {
+"set": "Right Wing: America's Hero",
+"num": 8,
+"nom": "President Blunt (White)",
+"gtab": "President Blunt (White)",
+"ogm": "card-right-wing-030",
+"inogm": true
+},
+"Right Wing: America's Hero|28": {
+"set": "Right Wing: America's Hero",
+"num": 28,
+"nom": "Right Wing vs Left Wing (Red)",
+"gtab": "Right Wing vs Left Wing (Red)",
+"ogm": "card-right-wing-006",
+"inogm": true
+},
+"Right Wing: America's Hero|7": {
+"set": "Right Wing: America's Hero",
+"num": 7,
+"nom": "President Blunt (Red)",
+"gtab": "President Blunt (Red)",
+"ogm": "card-right-wing-023",
+"inogm": true
+},
+"Right Wing: America's Hero|9": {
+"set": "Right Wing: America's Hero",
+"num": 9,
+"nom": "President Blunt (Blue)",
+"gtab": "President Blunt (Blue)",
+"ogm": "card-right-wing-011",
+"inogm": true
+},
+"Right Wing: America's Hero|25": {
+"set": "Right Wing: America's Hero",
+"num": 25,
+"nom": "Right Wing's Truck (Red)",
+"gtab": "Right Wing's Truck (Red)",
+"ogm": "card-right-wing-028",
+"inogm": true
+},
+"Right Wing: America's Hero|27": {
+"set": "Right Wing: America's Hero",
+"num": 27,
+"nom": "Right Wing's Truck (Blue)",
+"gtab": "Right Wing's Truck (Blue)",
+"ogm": "card-right-wing-033",
+"inogm": true
+},
+"Right Wing: America's Hero|24": {
+"set": "Right Wing: America's Hero",
+"num": 24,
+"nom": "Immigrantasma (Blue)",
+"gtab": "Immigrintasma (Blue)",
+"ogm": "card-right-wing-009",
+"inogm": true
+},
+"Right Wing: America's Hero|11": {
+"set": "Right Wing: America's Hero",
+"num": 11,
+"nom": "Great Uncle Sam (White)",
+"gtab": "Great Uncle Sam (White)",
+"ogm": "card-ed-comics-015",
+"inogm": true
+},
+"Right Wing: America's Hero|12": {
+"set": "Right Wing: America's Hero",
+"num": 12,
+"nom": "Great Uncle Sam (Blue)",
+"gtab": "Great Uncle Sam (Blue)",
+"ogm": "card-ed-comics-005",
+"inogm": true
+},
+"Right Wing: America's Hero|5": {
+"set": "Right Wing: America's Hero",
+"num": 5,
+"nom": "Right Wing (White)",
+"gtab": "Right Wing (White)",
+"ogm": "card-right-wing-012",
+"inogm": true
+},
+"Right Wing: America's Hero|21": {
+"set": "Right Wing: America's Hero",
+"num": 21,
+"nom": "President Quinn (Blue)",
+"gtab": "President Quinn (Blue)",
+"ogm": "card-right-wing-024",
+"inogm": true
+},
+"Right Wing: America's Hero|29": {
+"set": "Right Wing: America's Hero",
+"num": 29,
+"nom": "Right Wing vs Left Wing (White)",
+"gtab": "Right Wing vs Left Wing (White)",
+"ogm": "card-right-wing-018",
+"inogm": true
+},
+"Right Wing: America's Hero|20": {
+"set": "Right Wing: America's Hero",
+"num": 20,
+"nom": "President Quinn (White)",
+"gtab": "President Quinn (White)",
+"ogm": "card-right-wing-015",
+"inogm": true
+},
+"Right Wing: America's Hero|1": {
+"set": "Right Wing: America's Hero",
+"num": 1,
+"nom": "Flamer (Red)",
+"gtab": "Flamer (Red)",
+"ogm": "card-right-wing-010",
+"inogm": true
+},
+"Vice City Club De Fútbol|8": {
+"set": "Vice City Club De Fútbol",
+"num": 8,
+"nom": "Lupin Juarez",
+"gtab": "Lupin Juarez (Standard)",
+"ogm": "collectible-card-105",
+"inogm": true
+},
+"Vice City Club De Fútbol|19": {
+"set": "Vice City Club De Fútbol",
+"num": 19,
+"nom": "Renata Vasquez (Silver)",
+"gtab": "Renata Vasquez (Silver)",
+"ogm": "card-vice-city-club-de-futbol-024",
+"inogm": true
+},
+"Vice City Club De Fútbol|6": {
+"set": "Vice City Club De Fútbol",
+"num": 6,
+"nom": "Sue Prettyman",
+"gtab": "Sue Prettyman (Standard)",
+"ogm": "card-vice-city-club-de-futbol-009",
+"inogm": true
+},
+"Vice City Club De Fútbol|28": {
+"set": "Vice City Club De Fútbol",
+"num": 28,
+"nom": "Leon Correo (Silver)",
+"gtab": "Leon Correo (Silver)",
+"ogm": "card-vice-city-club-de-futbol-021",
+"inogm": true
+},
+"Vice City Club De Fútbol|1": {
+"set": "Vice City Club De Fútbol",
+"num": 1,
+"nom": "Badge (Bronze)",
+"gtab": "Badge (Bronze)",
+"ogm": "card-vice-city-club-de-futbol-019",
+"inogm": true
+},
+"Vice City Club De Fútbol|14": {
+"set": "Vice City Club De Fútbol",
+"num": 14,
+"nom": "Anne Florence (Teal)",
+"gtab": "Anne Florence (Teal)",
+"ogm": "card-vice-city-club-de-futbol-011",
+"inogm": true
+},
+"Vice City Club De Fútbol|17": {
+"set": "Vice City Club De Fútbol",
+"num": 17,
+"nom": "Ellie Burke (Teal)",
+"gtab": "Ellie Burke (Teal)",
+"ogm": "card-vice-city-club-de-futbol-006",
+"inogm": true
+},
+"Vice City Club De Fútbol|26": {
+"set": "Vice City Club De Fútbol",
+"num": 26,
+"nom": "Emma Croydon (Gold)",
+"gtab": "Emma Croydon (Gold)",
+"ogm": "card-vice-city-club-de-futbol-022",
+"inogm": true
+},
+"Vice City Club De Fútbol|15": {
+"set": "Vice City Club De Fútbol",
+"num": 15,
+"nom": "Anne Florence (Dusty Pink)",
+"gtab": "Anne Florence (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-025",
+"inogm": true
+},
+"Vice City Club De Fútbol|27": {
+"set": "Vice City Club De Fútbol",
+"num": 27,
+"nom": "Emma Croydon (Dusty Pink)",
+"gtab": "Emma Croydon (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-003",
+"inogm": true
+},
+"Vice City Club De Fútbol|7": {
+"set": "Vice City Club De Fútbol",
+"num": 7,
+"nom": "Gerry Northgate",
+"gtab": "Gerry Northgate (Standard)",
+"ogm": "card-vice-city-club-de-futbol-017",
+"inogm": true
+},
+"Vice City Club De Fútbol|13": {
+"set": "Vice City Club De Fútbol",
+"num": 13,
+"nom": "Anne Florence (Silver)",
+"gtab": "Anne Florence (Silver)",
+"ogm": "card-vice-city-club-de-futbol-016",
+"inogm": true
+},
+"Vice City Club De Fútbol|22": {
+"set": "Vice City Club De Fútbol",
+"num": 22,
+"nom": "Ian Harris (Silver)",
+"gtab": "Ian Harris (Silver)",
+"ogm": "card-vice-city-club-de-futbol-018",
+"inogm": true
+},
+"Vice City Club De Fútbol|24": {
+"set": "Vice City Club De Fútbol",
+"num": 24,
+"nom": "Ian Harris (Dusty Pink)",
+"gtab": "Ian Harris (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-010",
+"inogm": true
+},
+"Vice City Club De Fútbol|5": {
+"set": "Vice City Club De Fútbol",
+"num": 5,
+"nom": "Badge (Dusty Pink)",
+"gtab": "Badge (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-028",
+"inogm": true
+},
+"Vice City Club De Fútbol|20": {
+"set": "Vice City Club De Fútbol",
+"num": 20,
+"nom": "Renata Vasquez (Teal)",
+"gtab": "Renata Vasquez (Teal)",
+"ogm": "card-vice-city-club-de-futbol-030",
+"inogm": true
+},
+"Vice City Club De Fútbol|29": {
+"set": "Vice City Club De Fútbol",
+"num": 29,
+"nom": "Leon Correo (Gold)",
+"gtab": "Leon Correo (Gold)",
+"ogm": "card-vice-city-club-de-futbol-015",
+"inogm": true
+},
+"Vice City Club De Fútbol|12": {
+"set": "Vice City Club De Fútbol",
+"num": 12,
+"nom": "Oskar Wolff (Dusty Pink)",
+"gtab": "Oskar Wolff (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-020",
+"inogm": true
+},
+"Vice City Club De Fútbol|18": {
+"set": "Vice City Club De Fútbol",
+"num": 18,
+"nom": "Ellie Burke (Dusty Pink)",
+"gtab": "Ellie Burke (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-026",
+"inogm": true
+},
+"Vice City Club De Fútbol|4": {
+"set": "Vice City Club De Fútbol",
+"num": 4,
+"nom": "Badge (Teal)",
+"gtab": "Badge (Teal)",
+"ogm": "card-vice-city-club-de-futbol-008",
+"inogm": true
+},
+"Vice City Club De Fútbol|21": {
+"set": "Vice City Club De Fútbol",
+"num": 21,
+"nom": "Renata Vasquez (Dusty Pink)",
+"gtab": "Renata Vasquez (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-007",
+"inogm": true
+},
+"Vice City Club De Fútbol|23": {
+"set": "Vice City Club De Fútbol",
+"num": 23,
+"nom": "Ian Harris (Gold)",
+"gtab": "Ian Harris (Gold)",
+"ogm": "card-vice-city-club-de-futbol-012",
+"inogm": true
+},
+"Vice City Club De Fútbol|11": {
+"set": "Vice City Club De Fútbol",
+"num": 11,
+"nom": "Oskar Wolff (Teal)",
+"gtab": "Oskar Wolff (Teal)",
+"ogm": "card-vice-city-club-de-futbol-029",
+"inogm": true
+},
+"Vice City Club De Fútbol|25": {
+"set": "Vice City Club De Fútbol",
+"num": 25,
+"nom": "Emma Croydon (Silver)",
+"gtab": "Emma Croydon (Silver)",
+"ogm": "card-vice-city-club-de-futbol-014",
+"inogm": true
+},
+"Vice City Club De Fútbol|30": {
+"set": "Vice City Club De Fútbol",
+"num": 30,
+"nom": "Leon Correo (Dusty Pink)",
+"gtab": "Leon Correo (Dusty Pink)",
+"ogm": "card-vice-city-club-de-futbol-013",
+"inogm": true
+},
+"Vice City Club De Fútbol|10": {
+"set": "Vice City Club De Fútbol",
+"num": 10,
+"nom": "Oskar Wolff (Silver)",
+"gtab": "Oskar Wolff (Silver)",
+"ogm": "card-vice-city-club-de-futbol-027",
+"inogm": true
+},
+"Vice City Club De Fútbol|16": {
+"set": "Vice City Club De Fútbol",
+"num": 16,
+"nom": "Ellie Burke (Silver)",
+"gtab": "Ellie Burke (Silver)",
+"ogm": "card-vice-city-club-de-futbol-004",
+"inogm": true
+},
+"Vice City Club De Fútbol|9": {
+"set": "Vice City Club De Fútbol",
+"num": 9,
+"nom": "Ayokunumi Kasimu",
+"gtab": "Ayokunumi Kasimu (Standard)",
+"ogm": "card-vice-city-club-de-futbol-005",
+"inogm": true
+},
+"Vice City Club De Fútbol|2": {
+"set": "Vice City Club De Fútbol",
+"num": 2,
+"nom": "Badge (Silver)",
+"gtab": "Badge (Silver)",
+"ogm": "hidden-package-007",
+"inogm": true
+},
+"Vice City Club De Fútbol|3": {
+"set": "Vice City Club De Fútbol",
+"num": 3,
+"nom": "Badge (Gold)",
+"gtab": "Badge (Gold)",
+"ogm": "card-vice-city-club-de-futbol-023",
+"inogm": true
+},
+"Vice City Flamingos|8": {
+"set": "Vice City Flamingos",
+"num": 8,
+"nom": "Angel Cienfuegos (Pink)",
+"gtab": "Angel Cienfuegos (Pink)",
+"ogm": "card-vice-city-flamingos-002",
+"inogm": true
+},
+"Vice City Flamingos|2": {
+"set": "Vice City Flamingos",
+"num": 2,
+"nom": "Jude Flores",
+"gtab": "Jude Flores (Standard)",
+"ogm": "card-vice-city-flamingos-003",
+"inogm": true
+},
+"Vice City Flamingos|17": {
+"set": "Vice City Flamingos",
+"num": 17,
+"nom": "Julian Cruz (Silver)",
+"gtab": "Julian Cruz (Silver)",
+"ogm": "card-vice-city-flamingos-029",
+"inogm": true
+},
+"Vice City Flamingos|21": {
+"set": "Vice City Flamingos",
+"num": 21,
+"nom": "Mateo Caballero (Gold)",
+"gtab": "Mateo Caballero (Gold)",
+"ogm": "card-vice-city-flamingos-030",
+"inogm": true
+},
+"Vice City Flamingos|10": {
+"set": "Vice City Flamingos",
+"num": 10,
+"nom": "Elias Delgado (Silver)",
+"gtab": "Elias Delgado (Silver)",
+"ogm": "card-vice-city-flamingos-007",
+"inogm": true
+},
+"Vice City Flamingos|4": {
+"set": "Vice City Flamingos",
+"num": 4,
+"nom": "Bill Norton",
+"gtab": "Bill Norton (Standard)",
+"ogm": "card-vice-city-flamingos-027",
+"inogm": true
+},
+"Vice City Flamingos|15": {
+"set": "Vice City Flamingos",
+"num": 15,
+"nom": "Harold Toye (Light Blue)",
+"gtab": "Harold Toye (Light Blue)",
+"ogm": "card-vice-city-flamingos-028",
+"inogm": true
+},
+"Vice City Flamingos|23": {
+"set": "Vice City Flamingos",
+"num": 23,
+"nom": "Ulysses Whitlock (Silver)",
+"gtab": "Ulysses Whitlock (Silver)",
+"ogm": "card-vice-city-flamingos-031",
+"inogm": true
+},
+"Vice City Flamingos|3": {
+"set": "Vice City Flamingos",
+"num": 3,
+"nom": "Charlie Spears",
+"gtab": "Charlie Spears (Standard)",
+"ogm": "card-vice-city-flamingos-023",
+"inogm": true
+},
+"Vice City Flamingos|18": {
+"set": "Vice City Flamingos",
+"num": 18,
+"nom": "Julian Cruz (Gold)",
+"gtab": "Julian Cruz (Gold)",
+"ogm": "card-vice-city-flamingos-015",
+"inogm": true
+},
+"Vice City Flamingos|20": {
+"set": "Vice City Flamingos",
+"num": 20,
+"nom": "Mateo Caballero (Silver)",
+"gtab": "Mateo Caballero (Silver)",
+"ogm": "card-vice-city-flamingos-016",
+"inogm": true
+},
+"Vice City Flamingos|6": {
+"set": "Vice City Flamingos",
+"num": 6,
+"nom": "Julian Hall",
+"gtab": "Julian Hall (Standard)",
+"ogm": "card-vice-city-flamingos-017",
+"inogm": true
+},
+"Vice City Flamingos|9": {
+"set": "Vice City Flamingos",
+"num": 9,
+"nom": "Angel Cienfuegos (Light Blue)",
+"gtab": "Angel Cienfuegos (Light Blue)",
+"ogm": "card-vice-city-flamingos-025",
+"inogm": true
+},
+"Vice City Flamingos|22": {
+"set": "Vice City Flamingos",
+"num": 22,
+"nom": "Ulysses Whitlock (Bronze)",
+"gtab": "Ulysses Whitlock (Bronze)",
+"ogm": "card-vice-city-flamingos-011",
+"inogm": true
+},
+"Vice City Flamingos|12": {
+"set": "Vice City Flamingos",
+"num": 12,
+"nom": "Elias Delgado (Light Blue)",
+"gtab": "Elias Delgado (Light Blue)",
+"ogm": "card-vice-city-flamingos-021",
+"inogm": true
+},
+"Vice City Flamingos|11": {
+"set": "Vice City Flamingos",
+"num": 11,
+"nom": "Elias Delgado (Pink)",
+"gtab": "Elias Delgado (Pink)",
+"ogm": "card-vice-city-flamingos-026",
+"inogm": true
+},
+"Vice City Flamingos|14": {
+"set": "Vice City Flamingos",
+"num": 14,
+"nom": "Harold Toye (Pink)",
+"gtab": "Harold Toye (Pink)",
+"ogm": "card-vice-city-flamingos-018",
+"inogm": true
+},
+"Vice City Flamingos|7": {
+"set": "Vice City Flamingos",
+"num": 7,
+"nom": "Angel Cienfuegos (Silver)",
+"gtab": "Angel Cienfuegos (Silver)",
+"ogm": "card-vice-city-flamingos-020",
+"inogm": true
+},
+"Vice City Flamingos|5": {
+"set": "Vice City Flamingos",
+"num": 5,
+"nom": "Thunder Lee",
+"gtab": "Thunder Lee (Standard)",
+"ogm": "card-vice-city-flamingos-024",
+"inogm": true
+},
+"Vice City Flamingos|24": {
+"set": "Vice City Flamingos",
+"num": 24,
+"nom": "Ulysses Whitlock (Gold)",
+"gtab": "Ulysses Whitlock (Gold)",
+"ogm": "card-vice-city-flamingos-019",
+"inogm": true
+},
+"Vice City Flamingos|19": {
+"set": "Vice City Flamingos",
+"num": 19,
+"nom": "Mateo Caballero (Bronze)",
+"gtab": "Mateo Caballero (Bronze)",
+"ogm": "card-vice-city-flamingos-013",
+"inogm": true
+},
+"Vice City Flamingos|1": {
+"set": "Vice City Flamingos",
+"num": 1,
+"nom": "Sammy Woodsworth",
+"gtab": "Sammy Woodsworth (Standard)",
+"ogm": "card-vice-city-flamingos-008",
+"inogm": true
+},
+"Vice City Flamingos|16": {
+"set": "Vice City Flamingos",
+"num": 16,
+"nom": "Julian Cruz (Bronze)",
+"gtab": "Julian Cruz (Bronze)",
+"ogm": "card-vice-city-flamingos-004",
+"inogm": true
+},
+"Vice City Flamingos|13": {
+"set": "Vice City Flamingos",
+"num": 13,
+"nom": "Harold Toye (Silver)",
+"gtab": "Harold Toye (Silver)",
+"ogm": "card-vice-city-flamingos-010",
+"inogm": true
+},
+"Vice City Manatees|1": {
+"set": "Vice City Manatees",
+"num": 1,
+"nom": "Jacob Schneeman",
+"gtab": "Jacob Schneeman (Standard)",
+"ogm": "card-vice-city-manatees-030",
+"inogm": true
+},
+"Vice City Manatees|17": {
+"set": "Vice City Manatees",
+"num": 17,
+"nom": "Georgie Macklerath (Silver)",
+"gtab": "Georgie Macklerath (Silver)",
+"ogm": "collectible-card-091",
+"inogm": true
+},
+"Vice City Manatees|14": {
+"set": "Vice City Manatees",
+"num": 14,
+"nom": "Anthony Ross (Green)",
+"gtab": "Anthony Ross (Green)",
+"ogm": "card-vice-city-manatees-001",
+"inogm": true
+},
+"Vice City Manatees|16": {
+"set": "Vice City Manatees",
+"num": 16,
+"nom": "Georgie Macklerath (Bronze)",
+"gtab": "Georgie Macklerath (Bronze)",
+"ogm": "card-vice-city-manatees-003",
+"inogm": true
+},
+"Vice City Manatees|21": {
+"set": "Vice City Manatees",
+"num": 21,
+"nom": "Dominic Brizzolato (Gold)",
+"gtab": "Dominic Brizzolato (Gold)",
+"ogm": "card-vice-city-manatees-028",
+"inogm": true
+},
+"Vice City Manatees|9": {
+"set": "Vice City Manatees",
+"num": 9,
+"nom": "Tusi Taufua (Dusty Pink)",
+"gtab": "Tusi Taufua (Dusty Pink)",
+"ogm": "card-vice-city-manatees-018",
+"inogm": true
+},
+"Vice City Manatees|3": {
+"set": "Vice City Manatees",
+"num": 3,
+"nom": "Reggie Pierce",
+"gtab": "Reggie Pierce (Standard)",
+"ogm": "card-vice-city-manatees-014",
+"inogm": true
+},
+"Vice City Manatees|13": {
+"set": "Vice City Manatees",
+"num": 13,
+"nom": "Anthony Ross (Silver)",
+"gtab": "Anthony Ross (Silver)",
+"ogm": "card-vice-city-manatees-011",
+"inogm": true
+},
+"Vice City Manatees|15": {
+"set": "Vice City Manatees",
+"num": 15,
+"nom": "Anthony Ross (Dusty Pink)",
+"gtab": "Anthony Ross (Dusty Pink)",
+"ogm": "card-vice-city-manatees-015",
+"inogm": true
+},
+"Vice City Manatees|12": {
+"set": "Vice City Manatees",
+"num": 12,
+"nom": "John Morgan (Dusty Pink)",
+"gtab": "John Morgan (Dusty Pink)",
+"ogm": "card-vice-city-manatees-027",
+"inogm": true
+},
+"Vice City Manatees|11": {
+"set": "Vice City Manatees",
+"num": 11,
+"nom": "John Morgan (Green)",
+"gtab": "John Morgan (Green)",
+"ogm": "card-vice-city-manatees-021",
+"inogm": true
+},
+"Vice City Manatees|19": {
+"set": "Vice City Manatees",
+"num": 19,
+"nom": "Dominic Brizzolato (Bronze)",
+"gtab": "Dominic Brizzolato (Bronze)",
+"ogm": "card-vice-city-manatees-009",
+"inogm": true
+},
+"Vice City Manatees|2": {
+"set": "Vice City Manatees",
+"num": 2,
+"nom": "Manniken Stills",
+"gtab": "Manniken Stills (Standard)",
+"ogm": "card-vice-city-manatees-025",
+"inogm": true
+},
+"Vice City Manatees|20": {
+"set": "Vice City Manatees",
+"num": 20,
+"nom": "Dominic Brizzolato (Silver)",
+"gtab": "Dominic Brizzolato (Silver)",
+"ogm": "card-vice-city-manatees-023",
+"inogm": true
+},
+"Vice City Manatees|5": {
+"set": "Vice City Manatees",
+"num": 5,
+"nom": "Gouwan Marcus",
+"gtab": "Gouwan Marcus (Standard)",
+"ogm": "card-vice-city-manatees-007",
+"inogm": true
+},
+"Vice City Manatees|4": {
+"set": "Vice City Manatees",
+"num": 4,
+"nom": "Ali Zeidan",
+"gtab": "Ali Zeidan (Standard)",
+"ogm": "card-vice-city-manatees-012",
+"inogm": true
+},
+"Vice City Manatees|10": {
+"set": "Vice City Manatees",
+"num": 10,
+"nom": "John Morgan (Silver)",
+"gtab": "John Morgan (Silver)",
+"ogm": "card-vice-city-manatees-029",
+"inogm": true
+},
+"Vice City Manatees|6": {
+"set": "Vice City Manatees",
+"num": 6,
+"nom": "Delord Nathan Alford",
+"gtab": "Delord Nathan Alford (Standard)",
+"ogm": "card-vice-city-manatees-006",
+"inogm": true
+},
+"Vice City Manatees|22": {
+"set": "Vice City Manatees",
+"num": 22,
+"nom": "Maleek Rivers (Bronze)",
+"gtab": "Maleek Rivers (Bronze)",
+"ogm": "collectible-card-122",
+"inogm": true
+},
+"Vice City Manatees|23": {
+"set": "Vice City Manatees",
+"num": 23,
+"nom": "Maleek Rivers (Silver)",
+"gtab": "Maleek Rivers (Silver)",
+"ogm": "card-vice-city-manatees-022",
+"inogm": true
+},
+"Vice City Manatees|18": {
+"set": "Vice City Manatees",
+"num": 18,
+"nom": "Georgie Macklerath (Gold)",
+"gtab": "Georgie Macklerath (Gold)",
+"ogm": "card-vice-city-manatees-008",
+"inogm": true
+},
+"Vice City Manatees|8": {
+"set": "Vice City Manatees",
+"num": 8,
+"nom": "Tusi Taufua (Green)",
+"gtab": "Tusi Taufua (Green)",
+"ogm": "card-vice-city-manatees-024",
+"inogm": true
+},
+"Vice City Manatees|7": {
+"set": "Vice City Manatees",
+"num": 7,
+"nom": "Tusi Taufua (Silver)",
+"gtab": "Tusi Taufua (Silver)",
+"ogm": "card-vice-city-manatees-016",
+"inogm": true
+},
+"Vice City Narcos|2": {
+"set": "Vice City Narcos",
+"num": 2,
+"nom": "Carl Kasey",
+"gtab": "Carl Kasey (Standard)",
+"ogm": "collectible-card-090",
+"inogm": true
+},
+"Vice City Narcos|10": {
+"set": "Vice City Narcos",
+"num": 10,
+"nom": "Beck R. Heffer (Silver)",
+"gtab": "Beck R. Heffer (Silver)",
+"ogm": "card-vice-city-narcos-005",
+"inogm": true
+},
+"Vice City Narcos|23": {
+"set": "Vice City Narcos",
+"num": 23,
+"nom": "Leroy Rook (Silver)",
+"gtab": "Leroy Rook (Silver)",
+"ogm": "card-vice-city-narcos-002",
+"inogm": true
+},
+"Vice City Narcos|19": {
+"set": "Vice City Narcos",
+"num": 19,
+"nom": "Nicky McVee (Bronze)",
+"gtab": "Nicky McVee (Bronze)",
+"ogm": "card-vice-city-narcos-025",
+"inogm": true
+},
+"Vice City Narcos|20": {
+"set": "Vice City Narcos",
+"num": 20,
+"nom": "Nicky McVee (Silver)",
+"gtab": "Nicky McVee (Silver)",
+"ogm": "card-vice-city-narcos-015",
+"inogm": true
+},
+"Vice City Narcos|22": {
+"set": "Vice City Narcos",
+"num": 22,
+"nom": "Leroy Rook (Bronze)",
+"gtab": "Leroy Rook (Bronze)",
+"ogm": "card-vice-city-narcos-024",
+"inogm": true
+},
+"Vice City Narcos|14": {
+"set": "Vice City Narcos",
+"num": 14,
+"nom": "Otis Adams (Teal)",
+"gtab": "Otis Adams (Teal)",
+"ogm": "card-vice-city-narcos-027",
+"inogm": true
+},
+"Vice City Narcos|5": {
+"set": "Vice City Narcos",
+"num": 5,
+"nom": "Antoine Bello",
+"gtab": "Antoine Bello (Standard)",
+"ogm": "card-vice-city-narcos-007",
+"inogm": true
+},
+"Vice City Narcos|13": {
+"set": "Vice City Narcos",
+"num": 13,
+"nom": "Otis Adams (Silver)",
+"gtab": "Otis Adams (Silver)",
+"ogm": "card-vice-city-narcos-004",
+"inogm": true
+},
+"Vice City Narcos|11": {
+"set": "Vice City Narcos",
+"num": 11,
+"nom": "Beck R. Heffer (Teal)",
+"gtab": "Beck R. Heffer (Teal)",
+"ogm": "card-vice-city-narcos-018",
+"inogm": true
+},
+"Vice City Narcos|16": {
+"set": "Vice City Narcos",
+"num": 16,
+"nom": "Dylan Ezequiel Mack Jr. (Bronze)",
+"gtab": "Dylan Ezequiel Mack Jr. (Bronze)",
+"ogm": "card-vice-city-narcos-021",
+"inogm": true
+},
+"Vice City Narcos|6": {
+"set": "Vice City Narcos",
+"num": 6,
+"nom": "Christoph Schulz",
+"gtab": "Christoph Schulz (Standard)",
+"ogm": "card-vice-city-narcos-016",
+"inogm": true
+},
+"Vice City Narcos|3": {
+"set": "Vice City Narcos",
+"num": 3,
+"nom": "Branko Roncevic",
+"gtab": "Branko Roncevic (Standard)",
+"ogm": "card-vice-city-narcos-019",
+"inogm": true
+},
+"Vice City Narcos|8": {
+"set": "Vice City Narcos",
+"num": 8,
+"nom": "Kyle Lewicki (Teal)",
+"gtab": "Kyle Lewicki (Teal)",
+"ogm": "card-vice-city-narcos-011",
+"inogm": true
+},
+"Vice City Narcos|21": {
+"set": "Vice City Narcos",
+"num": 21,
+"nom": "Nicky McVee (Gold)",
+"gtab": "Nicky McVee (Gold)",
+"ogm": "card-vice-city-narcos-006",
+"inogm": true
+},
+"Vice City Narcos|18": {
+"set": "Vice City Narcos",
+"num": 18,
+"nom": "Dylan Ezequiel Mack Jr. (Gold)",
+"gtab": "Dylan Ezequiel Mack Jr. (Gold)",
+"ogm": "card-vice-city-narcos-022",
+"inogm": true
+},
+"Vice City Narcos|1": {
+"set": "Vice City Narcos",
+"num": 1,
+"nom": "Bryson Powers",
+"gtab": "Bryson Powers (Standard)",
+"ogm": "card-vice-city-narcos-028",
+"inogm": true
+},
+"Vice City Narcos|17": {
+"set": "Vice City Narcos",
+"num": 17,
+"nom": "Dylan Ezequiel Mack Jr. (Silver)",
+"gtab": "Dylan Ezequiel Mack Jr. (Silver)",
+"ogm": "card-vice-city-narcos-013",
+"inogm": true
+},
+"Vice City Narcos|9": {
+"set": "Vice City Narcos",
+"num": 9,
+"nom": "Kyle Lewicki (Orange)",
+"gtab": "Kyle Lewicki (Orange)",
+"ogm": "card-vice-city-narcos-023",
+"inogm": true
+},
+"Vice City Narcos|12": {
+"set": "Vice City Narcos",
+"num": 12,
+"nom": "Beck R. Heffer (Orange)",
+"gtab": "Beck R. Heffer (Orange)",
+"ogm": "card-vice-city-narcos-017",
+"inogm": true
+},
+"Vice City Narcos|24": {
+"set": "Vice City Narcos",
+"num": 24,
+"nom": "Leroy Rook (Gold)",
+"gtab": "Leroy Rook (Gold)",
+"ogm": "card-vice-city-narcos-012",
+"inogm": true
+},
+"Vice City Narcos|4": {
+"set": "Vice City Narcos",
+"num": 4,
+"nom": "Andre Stevenson",
+"gtab": "Andre Stevenson (Standard)",
+"ogm": "card-vice-city-narcos-020",
+"inogm": true
+},
+"Vice City Narcos|15": {
+"set": "Vice City Narcos",
+"num": 15,
+"nom": "Otis Adams (Orange)",
+"gtab": "Otis Adams (Orange)",
+"ogm": "card-vice-city-narcos-026",
+"inogm": true
+},
+"Vice City Narcos|7": {
+"set": "Vice City Narcos",
+"num": 7,
+"nom": "Kyle Lewicki (Silver)",
+"gtab": "Kyle Lewicki (Silver)",
+"ogm": "card-vice-city-narcos-003",
+"inogm": true
+}
+}

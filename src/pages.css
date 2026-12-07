@@ -1004,3 +1004,21 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .v2 .col-t .col-fi--ok { color: #3ddc84; }
 .v2 .col-t .col-fi a { color: inherit; text-decoration: underline; }
 .flam-hero { aspect-ratio: 16 / 9; }
+/* Cartes à collectionner : collections repliables, pastille de couleur, filtres */
+.v2 .col-sels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 8px 0; }
+.v2 .col-sels .sort { display: flex; align-items: center; gap: 6px; min-width: 0; padding: 0 10px; border-radius: 12px; min-height: 44px; }
+.v2 .col-sels select { flex: 1; min-width: 0; background: transparent; color: inherit; border: 0; font: inherit; font-size: .88rem; }
+.v2 .col-sels select option { color: #111; }
+@media (min-width: 760px) { .v2 .col-sels { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.v2 .col-set { margin: 8px 0; border: 1px solid rgba(255, 255, 255, .1); border-radius: 14px; background: rgba(255, 255, 255, .02); }
+.v2 .col-set[hidden] { display: none; }
+.v2 .col-set > summary { display: grid; gap: 6px; padding: 12px 14px; cursor: pointer; list-style: none; }
+.v2 .col-set > summary::-webkit-details-marker { display: none; }
+.v2 .col-set-t { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.v2 .col-set-t small { color: var(--muted); white-space: nowrap; }
+.v2 .col-set.is-done > summary b::after { content: " ✓"; color: #3ddc84; }
+.v2 .col-set > .col-l, .v2 .col-set > .note { margin: 0 10px 10px; }
+.v2 .cv { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 50%; background: var(--v); box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .35); vertical-align: -1px; }
+.v2 .cv-n { font-weight: 500; font-size: .8rem; color: var(--muted); }
+.v2 .col-lieu { display: inline-flex; align-items: center; gap: 4px; }
+.v2 .col-it.is-vise { outline: 2px solid var(--c, #ff2bd6); }
