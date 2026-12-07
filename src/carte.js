@@ -40,7 +40,10 @@
   // jamais « vérifié » à cause des seules coordonnées ; jamais « officiel » pour une donnée communautaire
   // véhicules : fiabilité de l'emplacement évaluée à la génération (confirmé, fortement probable, approximatif, non vérifié)
   const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
-  function statutDe(f) {
+  // mémorisé sur le repère (ne dépend que de ses propres champs) : appelé des dizaines de milliers de fois aux tris et filtres
+  const ST_MEMO = new WeakMap();
+  function statutDe(f) { let v = ST_MEMO.get(f); if (v === undefined) { v = statutCalc(f); ST_MEMO.set(f, v); } return v; }
+  function statutCalc(f) {
     if (f.fi) return FI_ST[f.fi];
     if (f.statut === 'teste') return 'verifie';
     if (f.statut === 'confirme' && !/^[osw]-/.test(f.id)) return 'verifie';

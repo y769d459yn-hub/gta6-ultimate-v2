@@ -439,7 +439,12 @@
      },
      {
       "id": "gilets",
-      "nom": "Gilets pare-balles"
+      "nom": "Gilets pare-balles",
+      "r": {
+       "s": [
+        "Gilet pare-balles"
+       ]
+      }
      },
      {
       "id": "equipements",
@@ -489,6 +494,9 @@
       "r": {
        "dossier": [
         "secrets:3"
+       ],
+       "s": [
+        "Easter egg"
        ]
       }
      },
@@ -499,6 +507,9 @@
        "dossier": [
         "secrets:0",
         "secrets:1"
+       ],
+       "s": [
+        "Énigme du portail de Vice City"
        ]
       }
      },
@@ -589,7 +600,8 @@
       "r": {
        "s": [
         "Trésor",
-        "Message dans une bouteille"
+        "Message dans une bouteille",
+        "Doublon"
        ]
       }
      },
@@ -639,7 +651,10 @@
         "Street art Ahol",
         "Boîte à livres",
         "Conteneur SCOOP",
-        "Fresque 1010"
+        "Fresque 1010",
+        "Magazine de style",
+        "Tenue à récupérer",
+        "Pièce de voiture (Wyman)"
        ]
       }
      }
@@ -1546,7 +1561,9 @@
    "services:Salle de sport": "activites",
    "activites:Événement aléatoire": "missions",
    "lieux:*": "services",
-   "vehicules:Location de véhicules": "services"
+   "vehicules:Location de véhicules": "services",
+   "lieux:Easter egg": "secrets",
+   "lieux:Énigme du portail de Vice City": "secrets"
   },
   "secretsPrimaire": [
    "o-random-event-",
