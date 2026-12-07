@@ -120,6 +120,30 @@ const VEHICULES = read('vehicules.json');
 const PATCH_VEH_F = path.join(ROOT, 'data', 'vehicules-complements.json');
 const PATCH_VEH = fs.existsSync(PATCH_VEH_F) ? JSON.parse(fs.readFileSync(PATCH_VEH_F, 'utf8')) : {};
 const PATCH_VEH_OBS = new Map((PATCH_VEH.correctifs || []).map(x => [x.slug, x.observation_exemplaire]));
+// V203 : réponse directe en tête de certaines fiches véhicules (data/reponses-vehicules.json + data/randy.json).
+const RANDY = fs.existsSync(path.join(ROOT, 'data', 'randy.json')) ? read('randy.json') : null;
+const REPONSES_VEH = fs.existsSync(path.join(ROOT, 'data', 'reponses-vehicules.json')) ? read('reponses-vehicules.json').fiches : {};
+function reponseVehicule(slug, R) {
+  const m = REPONSES_VEH[slug] || null;
+  const ri = RANDY ? RANDY.indices.find((x) => x.slug === slug) : null;
+  const rx = ri || (RANDY ? RANDY.libres.find((x) => x.slug === slug) : null);
+  if (!m && !rx) return '';
+  const gain = rx ? `≈ ${rx.gain.toLocaleString('fr-FR')} $ selon GTABase${rx.gain_pcg ? `, ${rx.gain_pcg.toLocaleString('fr-FR')} $ selon PC Gamer` : ''}` : '';
+  const lignes = [];
+  lignes.push(['pin', 'Où', m && m.ou ? m.ou : rx.ou]);
+  if (m && m.randy) lignes.push(['car', 'Liste de Randy', m.randy]);
+  if (m && m.comment) lignes.push(['list', 'Comment', m.comment]);
+  else if (rx && !(m && m.randy)) lignes.push(['list', 'Comment', `Voiture de la liste de Randy (${gain}) : vole-la avec le cloneur de clés du chapitre 3${ri ? ', après l’indice de Randy' : ''}, puis livre-la vite et sans dégâts à son showroom de Balsero.`]);
+  const plus = [m && m.autres, !m && rx && rx.detail, !m && rx && rx.autres].filter(Boolean);
+  if (plus.length) lignes.push(['layers', 'À savoir', plus.join(' ')]);
+  if (m && m.condition) lignes.push(['alert', 'Condition', m.condition]);
+  const src = m && m.sources ? m.sources.map((id) => SRC[id] && SRC[id].n).filter(Boolean) : rx ? ['GTABase', 'VGC', 'PC Gamer'] : [];
+  return `<section class="veh-rep" aria-labelledby="veh-rep-t"><style>.veh-rep{margin:4px 0 18px;padding:14px 16px;border:1px solid rgba(57,220,160,.35);border-radius:14px;background:rgba(57,220,160,.06)}.veh-rep h2{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1rem}.veh-rep dl{display:grid;gap:8px;margin:0}.veh-rep dl div{display:grid;grid-template-columns:22px minmax(0,1fr);gap:2px 8px}.veh-rep dt{grid-column:2;font-size:.75rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7}.veh-rep dt .ic{position:absolute;margin-left:-30px;width:18px;height:18px}.veh-rep dt{position:relative}.veh-rep dd{grid-column:2;margin:0;line-height:1.45}.veh-rep-s{margin:10px 0 0;font-size:.82rem;opacity:.75}.veh-rep-s a{font-weight:650}</style>
+  <h2 id="veh-rep-t">${icon('bolt')}Réponse rapide</h2>
+  <dl>${lignes.map(([ic, k, v]) => `<div><dt>${icon(ic)}${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+  <p class="veh-rep-s">${m && !m.sources && rx ? 'D’après les sources de cette fiche (en bas de page) et, pour la liste de Randy, GTABase, VGC et PC Gamer ; non vérifié en jeu par notre équipe.' : src.length ? `D’après ${esc(src.length > 2 ? src.slice(0, -1).join(', ') + ' et ' + src.at(-1) : src.join(' et '))}, non vérifié en jeu par notre équipe.` : 'D’après les sources de cette fiche (en bas de page).'}${rx ? ` <a href="${R}astuces/liste-randy/">Toute la liste de Randy</a>` : ''}</p>
+</section>`;
+}
 const PATCH_VEH_SEO = new Map((PATCH_VEH.seo_brouillon || []).map(x => [x.slug, x]));
 const PATCH_WYMAN = new Map((PATCH_VEH.collection_wyman || []).map(x => [x.slug_parent, x]));
 function complementVehicule(slug, partie) {
@@ -757,6 +781,14 @@ const SEO_V202 = {
 };
 // SEO ciblé : trente fiches, sans modification de l’indexation.
 const SEO_CIBLE = {
+  "astuces/fourgons-blindes/": {
+    "title": "Fourgons blindés GTA 6 : comment les braquer",
+    "desc": "Braquer un fourgon blindé dans GTA 6 : activité liée à Yasmani après les missions Payday Loan, renseignement signalé à 10 000 $. Étapes et précautions."
+  },
+  "astuces/liste-randy/": {
+    "title": "Liste de Randy GTA 6 : les 15 voitures et lieux",
+    "desc": "La liste de Randy dans GTA 6 : les 15 voitures à voler, où trouver chacune, indices de Randy, récompenses, traceurs et suite de la quête."
+  },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : où le trouver ?",
     "desc": "Où trouver le Dubsta dans GTA 6 : 6 emplacements sur la carte, dont le Gilded Dubsta doré, le Red Queen et le Fatstaks. Photos, prix (20 750 $) et fiche."
@@ -774,8 +806,8 @@ const SEO_CIBLE = {
     "desc": "Manchez GTA 6 : 3 versions uniques à récupérer (MyWays, Tropical, rose et bleu) avec carte, photo, prix (2 700 $) et accès au garage."
   },
   "vehicules/vapid-stanier-55/": {
-    "title": "Vapid Stanier '55 GTA 6 : emplacement",
-    "desc": "Un repère signalé à l’Ocean View Hotel, à Ocean Beach, pour la Stanier 55 dans GTA 6. Conditions de récupération et apparition à vérifier."
+    "title": "Vapid Stanier '55 (1955) GTA 6 : où la trouver",
+    "desc": "Stanier 1955 dans GTA 6 : à l’Ocean View Hotel d’Ocean Beach, au chapitre 3, avec l’édition Ultimate. Étapes pour la récupérer et garage de Bonita Court."
   },
   "vehicules/declasse-vigero-zx-convertible/": {
     "title": "Vigero ZX Convertible GTA 6 : photo et fiche",
@@ -798,12 +830,12 @@ const SEO_CIBLE = {
     "desc": "Deux repères signalés pour le Canis Mesa dans GTA 6 : carte, variante skull, photo et caractéristiques du SUV. Apparitions à vérifier."
   },
   "vehicules/principe-lectro/": {
-    "title": "Principe Lectro GTA 6 : emplacement et photo",
-    "desc": "Principe Lectro GTA 6 : où trouver la Lectro d’Emilio, une version unique garée dans son garage. Carte, photo et caractéristiques de la moto."
+    "title": "Principe Lectro GTA 6 : la moto d’Emilio",
+    "desc": "Où trouver la Lectro dans GTA 6 : la version d’Emilio est dans le garage arrière d’Emilio’s Auto Center, à Rockridge (Vice City). Carte, photo et fiche."
   },
   "vehicules/piccia-furia/": {
-    "title": "Piccia Furia GTA 6 : emplacements et photo",
-    "desc": "Trois repères signalés pour la Piccia Furia dans GTA 6, notamment à Vice City. Carte, photo et caractéristiques. Apparitions à confirmer."
+    "title": "Piccia Furia GTA 6 : où la trouver",
+    "desc": "Où trouver la Piccia Furia dans GTA 6 : garage d’une villa gardée pour la liste de Randy, et Dragon Gate Furia d’un client de l’hôtel Y. Carte et photo."
   },
   "vehicules/bravado-sojourn/": {
     "title": "Bravado Sojourn GTA 6 : photo et fiche",
@@ -826,12 +858,12 @@ const SEO_CIBLE = {
     "desc": "Découvrez la Dinka Sugoi dans GTA 6, inspirée de la Honda Civic Type R FK8 : photo et caractéristiques. Emplacement à confirmer."
   },
   "vehicules/pegassi-tempesta/": {
-    "title": "Pegassi Tempesta GTA 6 : où le trouver et comment l'obtenir",
-    "desc": "Onze repères signalés pour la Tempesta dans GTA 6, dont Eden Grove Marina à Vice Beach. Carte, variantes et photo. Apparitions à confirmer."
+    "title": "Pegassi Tempesta GTA 6 : où la trouver",
+    "desc": "Pegassi Tempesta GTA 6 : devant les hôtels Eden Grove Marina à Vice Beach, et à Tallaloko pour la liste de Randy. 11 repères, variantes et photo."
   },
   "vehicules/declasse-tulip-72/": {
-    "title": "Declasse Tulip '72 GTA 6 : variante Pink Gin",
-    "desc": "Découvrez la Tulip 72 dans GTA 6 : photo et repère signalé de la variante Pink Gin à Vice City. Emplacement du modèle de série inconnu."
+    "title": "Declasse Tulip '72 (1972) GTA 6 : Pink Gin",
+    "desc": "Tulip 1972 dans GTA 6 : la Pink Gin Tulip, version unique repérée à Vice City, avec sa position sur la carte, sa photo et ses caractéristiques."
   },
   "vehicules/karin-contender/": {
     "title": "Karin Contender GTA 6 : emplacement et photo",
@@ -908,6 +940,8 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
     };
     insererAvant(complementVehicule(vehSlug, 'prix'), ['<section class="ou-veh" id="ou"', '<section class="vf-ou" id="ou"']);
     insererAvant(complementVehicule(vehSlug, 'variantes'), ['<section class="veh-tech" aria-labelledby="veh-tech-t"', '<dl class="facts">', '<section class="vf-bloc" aria-labelledby="in-t"', '<section class="related"', '<section class="vf-bloc" aria-labelledby="si-t"']);
+    // V203 : réponse directe juste sous l’en-tête, avant les avertissements (qui restent en place).
+    { const rep = reponseVehicule(vehSlug, R_(p)); const h = body.indexOf('</header>'); if (rep && h >= 0) body = body.slice(0, h + 9) + rep + body.slice(h + 9); }
     cls += ' p-vehicle-detail';
     const palette = {'Marque':'identity','Catégorie':'identity','Type':'identity','Inspiré de':'identity','Inspirée de':'identity','Places':'technical','Transmission':'technical','Poids':'technical','Caractéristiques':'technical','Fiche technique':'technical','Déjà présent dans':'history','Ancien GTA':'history','Prix d’immatriculation':'price','Type de traceur':'tracker','Alarme':'alarm','État d’accès':'access','Outil d’accès':'tool'};
     body = body.replace(/<dl class="(?:facts(?: veh-tech-grid)?|vf-infos)">[\s\S]*?<\/dl>/g, block => block.replace(/<dt>([\s\S]*?)<\/dt>/g, (whole, content) => {
@@ -916,15 +950,25 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
     }));
   }
   // V200.1 : disposition mobile des actions et cartes Randy.
-  if (['astuces/vendre-voitures-randy/','astuces/vendre-voitures-moses/'].includes(p)) {
+  if (['astuces/vendre-voitures-randy/','astuces/vendre-voitures-moses/','astuces/liste-randy/'].includes(p)) {
     body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2004-gain{color:#39dca0;font-size:.9rem;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}.randy-v2004-unknown{color:inherit;font-size:.78rem;font-weight:500;opacity:.75}.randy-v2001 h2{margin:16px 0 10px}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.randy-v2001-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#39dca0;min-height:44px;padding:8px 12px;border:1px solid rgba(57,220,160,.38);border-radius:10px;background:rgba(57,220,160,.065);font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}.randy-v2001-links a[href*="/vehicules/"]{color:#83dce9;border-color:rgba(131,220,233,.35);background:rgba(131,220,233,.055)}.randy-v2001-links a:hover,.randy-v2001-links a:active{background:rgba(57,220,160,.15);border-color:currentColor}.randy-v2001-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.randy-v2001-links svg{width:16px;height:16px;flex-shrink:0}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
     if (p === 'astuces/vendre-voitures-randy/') {
       title = 'Randy GTA 6 : 15 voitures recherchées, prix et emplacements';
       desc = 'Les 15 voitures recherchées par Randy dans GTA 6 : récompenses indicatives, photos, emplacements et liens vers les fiches véhicules.';
-    } else {
+    } else if (p === 'astuces/liste-randy/') {
+      body += `<style>.lr-bref{display:grid;gap:6px;margin:0 0 14px;padding:12px 14px;border:1px solid rgba(57,220,160,.3);border-radius:12px;background:rgba(57,220,160,.05);list-style:none}.lr-bref li{line-height:1.45}.lr-h{display:flex;align-items:center;gap:8px;margin:22px 0 6px;font-size:1.05rem}.lr-list{display:grid;gap:12px;margin:10px 0 0;padding:0;list-style:none}.lr-car{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:start;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.lr-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.lr-img img{width:100%;height:100%;object-fit:contain}.lr-info{min-width:0;display:grid;gap:6px}.lr-info p{margin:0}.lr-t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.lr-n{font-size:.75rem;opacity:.6;font-variant-numeric:tabular-nums}.lr-gain{color:#39dca0;font-weight:750;font-variant-numeric:tabular-nums}.lr-ou{line-height:1.45}.lr-badge{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:999px;background:rgba(57,220,160,.14);color:#39dca0;font-size:.72rem;font-weight:700;vertical-align:1px}.lr-badge--var{background:rgba(255,190,90,.14);color:#ffbe5a}.lr-d,.lr-obs{font-size:.86rem;opacity:.82;line-height:1.45}.lr-obs .ic,.lr-autres .ic{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:4px}.lr-suite{display:grid;gap:6px;padding-left:18px}@media(max-width:420px){.lr-car{grid-template-columns:1fr}.lr-img{max-width:220px}}</style>`;
+    } else if (p === 'astuces/vendre-voitures-moses/') {
       title = 'Où vendre des voitures volées dans GTA 6 : solution pas à pas';
       desc = 'Retrouve les six véhicules recherchés par Moses dans GTA 6, leurs récompenses, leurs emplacements et le code du garage de la Vamos.';
     }
+  }
+  // V203 : trois pages proches sur les planques, chacune pour une question différente (adresses inchangées).
+  const PLANQUES_V203 = [['astuces/planques/', 'Où sont les planques ?', 'l’emplacement de chaque planque, chapitre par chapitre, et la mission qui la débloque.'], ['astuces/planque-perdue/', 'Planque perdue ou plus accessible', 'pourquoi une planque disparaît avec l’histoire, et quoi faire avant.'], ['encyclopedie/planques-ency/', 'Ce qu’on sait des planques', 'ce qui est confirmé, ce qui reste incertain, et les sources.']];
+  if (PLANQUES_V203.some(([u]) => u === p)) {
+    const Rp = R_(p);
+    const nav = `<nav class="related pq-v203" aria-labelledby="pq-v203-t"><h2 class="h3" id="pq-v203-t">${icon('home')}Planques : quelle page pour quelle question ?</h2><ul style="display:grid;gap:8px;padding-left:18px;margin:0">${PLANQUES_V203.map(([u, n, d]) => `<li>${u === p ? `<b aria-current="page">${esc(n)}</b> (cette page)` : `<a href="${Rp}${u}"><b>${esc(n)}</b></a>`} : ${esc(d)}</li>`).join('')}</ul></nav>`;
+    const i = body.indexOf('<section class="related"');
+    if (i >= 0) body = body.slice(0, i) + nav + body.slice(i);
   }
   // V203 (performance) : page Missions, icônes répétées remplacées par des références à un seul exemplaire (<use>).
   // Même rendu, mêmes classes et animations ; le texte des missions reste dans le HTML (indexable).
@@ -1509,7 +1553,7 @@ function guideRandyV2001(R) {
     const prix = gain === null ? 'Montant à confirmer' : `${gain.toLocaleString('fr-FR')} $`;
     return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small><span class="randy-v2004-gain${gain === null ? ' randy-v2004-unknown' : ''}">${gain === null ? esc(prix) : `≈ ${esc(prix)}`}</span><div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}"${cataloguePoint ? ' title="Autre position signalée pour ce modèle"' : ''}>${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>${variante ? '<small>Carte : variante du modèle, livraison non confirmée</small>' : cataloguePoint ? '<small>Carte : autre position signalée</small>' : ''}</div></article>`;
   };
-  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
+  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p class="muted small">${icon('pin')}Où trouver chaque voiture, avec les indices de Randy : <a href="${R}astuces/liste-randy/">guide de la liste de Randy</a>.</p><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
 }
 
 // V201 : cartes compactes de Moses, avec liens uniquement vers des repères réels.
@@ -1551,6 +1595,61 @@ function guideMosesV201(R) {
 }
 
 // Maillage ciblé : liens contextuels, sans doublons dans Voir aussi.
+// V203 — Guide de référence de la liste de Randy (données recoupées : data/randy.json).
+function guideListeRandyV203(R) {
+  if (!RANDY) return '';
+  const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
+  const fiche = (slug) => slug && catalogue.find((x) => x.slug === slug);
+  const randy = mapIndex['o-fence-009'];
+  const obs = (slug) => {
+    const o = PATCH_VEH_OBS.get(slug); if (!o) return '';
+    const t = [o.traceur && `traceur ${o.traceur}`, o.alarme && `alarme ${o.alarme}`].filter(Boolean).join(' · ');
+    return t ? `<p class="lr-obs">${icon('shield')}Relevé sur un exemplaire : ${esc(t)}</p>` : '';
+  };
+  const carte = (x, n) => {
+    const v = fiche(x.slug), photo = v && vehImagePath(v);
+    // repère de la demande, ou repère principal de la fiche quand la demande y a été fusionnée (même lieu)
+    const point = x.repere ? (mapIndex[x.repere] || mapIndex['v-' + x.slug]) : null;
+    return `<li class="lr-car" id="lr-${esc(x.slug)}">
+      <div class="lr-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(x.nom)}"${wh(photo)} loading="lazy" decoding="async">` : icon('car')}</div>
+      <div class="lr-info">
+        <p class="lr-t"><span class="lr-n" aria-hidden="true">${String(n).padStart(2, '0')}</span><b>${esc(x.nom)}</b><span class="lr-gain">≈ ${x.gain.toLocaleString('fr-FR')} $</span></p>
+        ${x.gain_pcg ? `<p class="lr-d">Montant selon GTABase ; PC Gamer indique ${x.gain_pcg.toLocaleString('fr-FR')} $.</p>` : ''}
+        ${x.photo ? `<p class="lr-d">${esc(x.photo)}</p>` : ''}
+        <p class="lr-ou"><span class="lr-badge${x.recoupe ? '' : ' lr-badge--var'}">${x.recoupe ? 'Lieu recoupé' : 'Lieux variables'}</span>${esc(x.ou)}</p>
+        ${x.detail ? `<p class="lr-d">${esc(x.detail)}</p>` : ''}
+        ${x.autres ? `<p class="lr-d lr-autres">${icon('pin')}${esc(x.autres)}</p>` : ''}
+        ${obs(x.slug)}
+        <div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}">${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>
+      </div></li>`;
+  };
+  const petit = (x) => { const v = fiche(x.slug); return `<li><b>${v ? `<a href="${R}vehicules/${v.slug}/">${esc(x.nom)}</a>` : esc(x.nom)}</b> : ${esc(x.texte)}</li>`; };
+  const tous = [...RANDY.indices, ...RANDY.libres];
+  return `<section class="related lr" aria-labelledby="lr-t">
+  <h2 class="h3" id="lr-t">${icon('car')}Les ${tous.length} voitures de la liste de Randy</h2>
+  <ul class="lr-bref">
+    <li><b>Où livrer :</b> au showroom de Randy, à Balsero (Vice City).${randy ? ` <a href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">Voir sur la carte</a>` : ''}</li>
+    <li><b>Outil :</b> le cloneur de clés, donné par Randy au chapitre 3.</li>
+    <li><b>Récompense :</b> quelques milliers à environ 20 000 $ par voiture, plus 5 000 $ si elle est intacte (PC Gamer). Les montants diffèrent selon les guides : ceux affichés viennent de GTABase.</li>
+    <li><b>Suivi :</b> le jeu affiche ta progression dans la carte, avec les braquages (selon GTABase).</li>
+  </ul>
+  <h3 class="lr-h">${icon('phone')}Avec un indice de Randy (${RANDY.indices.length})</h3>
+  <p class="muted small">Ces voitures n’apparaissent qu’après l’indice de Randy : repasse le voir après chaque livraison.</p>
+  <ol class="lr-list">${RANDY.indices.map((x, i) => carte(x, i + 1)).join('')}</ol>
+  <h3 class="lr-h">${icon('search')}À trouver toi-même (${RANDY.libres.length})</h3>
+  <p class="muted small">Disponibles dès que tu as la liste : concessions, villas, rassemblements de voitures ou circulation.</p>
+  <ol class="lr-list" start="${RANDY.indices.length + 1}">${RANDY.libres.map((x, i) => carte(x, RANDY.indices.length + i + 1)).join('')}</ol>
+  <h3 class="lr-h">${icon('info')}Pourquoi 15 voitures, et pas 20 ou 22 ?</h3>
+  <p>La liste affichée dans le jeu compte 15 voitures (GTABase et GamesRadar+). Les guides qui en annoncent 20 ou 22, comme VGC, y ajoutent la Zorrusso de la mission d’ouverture, la Coquette D10 (demande séparée), les missions de suivi (Mamba GT, Thrax) et des voitures écrites sur le tableau de Randy mais absentes de la liste du jeu (Cypher, Carbonizzare, Neon).</p>
+  <h3 class="lr-h">${icon('shield')}Alarmes, traceurs et état</h3>
+  <p>La plupart de ces voitures ont un traceur avancé : roule vite et sans t’arrêter jusqu’à Randy, sinon la police te retrouve. Les dégâts réduisent le paiement ; une station-service, juste au nord du showroom, permet de réparer avant de livrer (GTABase). Les relevés « traceur » et « alarme » ci-dessus viennent d’un exemplaire et peuvent varier.</p>
+  <h3 class="lr-h">${icon('flag')}Après la liste</h3>
+  <ul class="lr-suite">${RANDY.suite.map(petit).join('')}</ul>
+  <h3 class="lr-h">${icon('info')}Voitures citées ailleurs, hors liste</h3>
+  <ul class="lr-suite">${RANDY.hors_liste.map(petit).join('')}</ul>
+  <p class="muted small">${icon('info')}Lieux recoupés entre GTABase, VGC et PC Gamer le ${fmtDate(RANDY.verifie)}, non vérifiés en jeu par notre équipe. « Lieu recoupé » : au moins deux de ces guides donnent le même endroit ; « Lieux variables » : ils citent des endroits différents. Pour vendre ou livrer, voir aussi <a href="${R}astuces/vendre-voitures-randy/">Vendre à Randy</a>.</p>
+</section>`;
+}
 const liensArgentSEO = {
   'billets-marques': ['dossier:argent-rapide', 'fourgons-blindes'],
   'fourgons-blindes': ['dossier:argent-rapide', 'billets-marques'],
@@ -1593,7 +1692,7 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
-  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}
+  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}${a.slug === 'liste-randy' ? guideListeRandyV203(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${encFusionBloc(a.slug, R)}
