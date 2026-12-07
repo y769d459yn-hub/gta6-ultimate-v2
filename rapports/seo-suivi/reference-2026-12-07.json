@@ -1,0 +1,2070 @@
+{
+ "date": "2026-12-07",
+ "note": "Référence du suivi SEO après la mise en production #171. Sources : exports Search Console du 07/12/2026 (rapport Pages) et du 06/12/2026 (Performances, 3 derniers mois), contrôle en ligne du 07/12/2026.",
+ "gsc": {
+  "decouvertes_non_indexees": [
+   "astuces/bonus-ultimate/",
+   "astuces/code-focus-infini/",
+   "astuces/preteurs-sur-gages/",
+   "collection/fresque-1010/",
+   "collection/message-dans-une-bouteille/",
+   "collection/playlist-unique/",
+   "collection/scan-waink/",
+   "lieux/act-airboat/",
+   "lieux/act-basket/",
+   "lieux/act-chasse/",
+   "lieux/act-jetski/",
+   "lieux/act-kayak/",
+   "lieux/act-peche/",
+   "lieux/act-plongee/",
+   "lieux/adelphila-jewelry/",
+   "lieux/aeroport-vci/",
+   "lieux/ajax-gym/",
+   "lieux/ambrosia/",
+   "lieux/ammu-phil/",
+   "lieux/boone-speedway/",
+   "lieux/brian-marina/",
+   "lieux/cache-jason/",
+   "lieux/capri/",
+   "lieux/casanova-island/",
+   "lieux/commissariat-crosstown/",
+   "lieux/crimson-palms/",
+   "lieux/downtown/",
+   "lieux/electric-fang/",
+   "lieux/euroform/",
+   "lieux/gellhorn-raceway/",
+   "lieux/grand-majestic/",
+   "lieux/grassrivers/",
+   "lieux/hamlet/",
+   "lieux/hopital-vc/",
+   "lieux/kalaga-reservoir/",
+   "lieux/kenton/",
+   "lieux/key-lento/",
+   "lieux/la-perle/",
+   "lieux/lac-leonida/",
+   "lieux/leonida-keys/",
+   "lieux/little-cuba/",
+   "lieux/little-gems/",
+   "lieux/lombank-ocean/",
+   "lieux/lombank-tequesta/",
+   "lieux/manifest-canyon/",
+   "lieux/mile-zero/",
+   "lieux/moses-watkins/",
+   "lieux/mount-kalaga/",
+   "lieux/ocean-beach/",
+   "lieux/panos-plaza/",
+   "lieux/pawn-gun/",
+   "lieux/pawn-salton/",
+   "lieux/pelican-valley/",
+   "lieux/permit-keys/",
+   "lieux/planque-jason/",
+   "lieux/planque-lucia/",
+   "lieux/planque-starlet/",
+   "lieux/planque-y/",
+   "lieux/port-gellhorn/",
+   "lieux/port-vice-city/",
+   "lieux/prison-hamlet/",
+   "lieux/raffinerie-allied-crystal/",
+   "lieux/rideout-customs/",
+   "lieux/salton/",
+   "lieux/sara-salon/",
+   "lieux/southwind/",
+   "lieux/stock-305/",
+   "lieux/stockyard/",
+   "lieux/tequesta/",
+   "lieux/vespucci-island/",
+   "lieux/vice-beach-marina/",
+   "lieux/vice-city-pawn/",
+   "lieux/vice-city/",
+   "lieux/visitor-center/",
+   "lieux/washington-beach/",
+   "lieux/wasteland-offroad/",
+   "lieux/watson-bay/",
+   "lieux/wonder-whale/",
+   "missions/adventures-in-babysitting/",
+   "missions/afternoon-delight/",
+   "missions/amateur-hour/",
+   "missions/ambulance-chaser/",
+   "missions/another-life/",
+   "missions/attend-eddie-acostas-party/",
+   "missions/bad-driver/",
+   "missions/behind-on-payments/",
+   "missions/bird-in-the-hand/",
+   "missions/breakfast-run/",
+   "missions/bricked-up/",
+   "missions/buck-me/",
+   "missions/building-a-life/",
+   "missions/buy-flowers/",
+   "missions/buy-lucia-a-necklace/",
+   "missions/car-service/",
+   "missions/cash-injections/",
+   "missions/catch-a-bigger-fish/",
+   "missions/caught-slipping/",
+   "missions/checking-out/",
+   "missions/childs-play/",
+   "missions/clean-up-after-donnie/",
+   "missions/clear-skies/",
+   "missions/clock-out/",
+   "missions/close-surveillance/",
+   "missions/coffee-break/",
+   "missions/coming-home/",
+   "missions/company-cars/",
+   "missions/company-property/",
+   "missions/cooties/",
+   "missions/crosstown-traffic/",
+   "missions/daily-driver/",
+   "missions/day-release/",
+   "missions/dealers-choice/",
+   "missions/delivery-method/",
+   "missions/deposit-cash-into-buckme/",
+   "missions/dirty-work/",
+   "missions/discharge-time/",
+   "missions/doggie-bag/",
+   "missions/don-gone/",
+   "missions/donnies-lost-drugs/",
+   "missions/down-to-earth/",
+   "missions/dubious-provenance/",
+   "missions/feng-shui/",
+   "missions/find-the-lost-drugs/",
+   "missions/first-impressions/",
+   "missions/fresh-evidence/",
+   "missions/fully-catered/",
+   "missions/gear-up/",
+   "missions/get-lucias-clothes/",
+   "missions/get-shirleys-rum/",
+   "missions/get-the-chop/",
+   "missions/get-your-wheels/",
+   "missions/girls-trip/",
+   "missions/gone-fishing/",
+   "missions/headliners/",
+   "missions/heavy-lifting/",
+   "missions/heist-planning/",
+   "missions/here-kitty-kitty/",
+   "missions/hey-arnold/",
+   "missions/hidden-charges/",
+   "missions/hit-avery-pawn/",
+   "missions/hit-kingpin-bowling/",
+   "missions/home-sweet-home/",
+   "missions/honest-abe/",
+   "missions/how-do-i-look/",
+   "missions/impounded-vehicle/",
+   "missions/island-dreams/",
+   "missions/its-a-date/",
+   "missions/just-a-scratch/",
+   "missions/just-moved-in/",
+   "missions/lab-fees/",
+   "missions/lawyer-up/",
+   "missions/making-gainz/",
+   "missions/mami-knows-best/",
+   "missions/meditate-with-lucia/",
+   "missions/meet-the-heders/",
+   "missions/moses/",
+   "missions/new-look/",
+   "missions/ocean-beach/",
+   "missions/operation-savage-glory/",
+   "missions/overnight-charges/",
+   "missions/painkiller-supplier/",
+   "missions/party-hard/",
+   "missions/photo-shoot/",
+   "missions/pick-up-a-gun/",
+   "missions/pick-up-groceries/",
+   "missions/pipework/",
+   "missions/pool-day/",
+   "missions/power-play/",
+   "missions/prepare-for-vice-city/",
+   "missions/prologue/",
+   "missions/protective-custody/",
+   "missions/race-against-yago/",
+   "missions/recalibration/",
+   "missions/ride-or-die/",
+   "missions/ring-the-bell/",
+   "missions/safe-word/",
+   "missions/save-for-the-future/",
+   "missions/security-expert/",
+   "missions/send-money-to-lorena/",
+   "missions/send-more-money-to-lorena/",
+   "missions/sinfrontera-national-bank/",
+   "missions/slam-dunk/",
+   "missions/south-leonida-real-estate/",
+   "missions/starting-from-zero/",
+   "missions/steal-the-scooter/",
+   "missions/steal-the-zorrusso-for-randy/",
+   "missions/sunset/",
+   "missions/swamped/",
+   "missions/take-care-of-jason/",
+   "missions/take-out-kitty-litter/",
+   "missions/taking-liberties/",
+   "missions/team-building/",
+   "missions/thats-where-the-money-is/",
+   "missions/the-cartel-heist/",
+   "missions/the-end-of-the-road/",
+   "missions/the-missing-link/",
+   "missions/this-is-a-free-call-from/",
+   "missions/thrillbillies/",
+   "missions/tie-up-loose-ends/",
+   "missions/too-much-baggage/",
+   "missions/top-billing/",
+   "missions/tourist-trap/",
+   "missions/twist-wrist-smash-grab/",
+   "missions/unfinished-business/",
+   "missions/unwanted-attention/",
+   "missions/vc-baby/",
+   "missions/vcia-takedown/",
+   "missions/watch-it/",
+   "missions/welcome-to-vice-city/",
+   "missions/whats-in-the-bag/",
+   "missions/yasmanis-jewelry-jobs/",
+   "vehicules/airgator-airboat-09/",
+   "vehicules/ascot-paragon/",
+   "vehicules/benefactor-schafter-v12/",
+   "vehicules/bf-injection-73/",
+   "vehicules/bravado-bison-1800-police/",
+   "vehicules/bravado-bison-900-95/",
+   "vehicules/bravado-sojourn-taxi/",
+   "vehicules/brute-rental-bus/",
+   "vehicules/cartwright-biff/",
+   "vehicules/classique-stallion-68/",
+   "vehicules/declasse-impaler-80/",
+   "vehicules/declasse-impaler-sz-95/",
+   "vehicules/declasse-mamba-gt/",
+   "vehicules/dinka-b3000-excavator/",
+   "vehicules/dinka-marquis/",
+   "vehicules/dundreary-arcturus-93/",
+   "vehicules/emperor-vectre/",
+   "vehicules/grotti-carbonizzare/",
+   "vehicules/jobuilt-phantom/",
+   "vehicules/lampadati-novak/",
+   "vehicules/maibatsu-boomazoom/",
+   "vehicules/maibatsu-mule/",
+   "vehicules/mtl-wastelander/",
+   "vehicules/principe-esskey/",
+   "vehicules/schyster-deviant-72/",
+   "vehicules/taci-ragno/",
+   "vehicules/ubermacht-fcr-1000/",
+   "vehicules/vapid-dominator-buggy/",
+   "vehicules/vapid-dominator-gt/",
+   "vehicules/vapid-marshall/",
+   "vehicules/vapid-montagne/",
+   "vehicules/vapid-sandking-xt/",
+   "vehicules/vapid-shuttle/",
+   "vehicules/vapid-stanier-98/",
+   "vehicules/walter-cruiser/",
+   "vehicules/whiffler-airport-bus/",
+   "vehicules/willard-moocher-83/"
+  ],
+  "explorees_non_indexees": [
+   "actualites/gta-6-online-nouveautes/",
+   "collection/decouverte-sous-marine/",
+   "glitchs/duplication-sacs-butin/",
+   "glitchs/randy-sans-traceur/",
+   "vehicules/hauners-rhino-tank/"
+  ],
+  "noindex_volontaires": [
+   "compte/",
+   "recherche/",
+   "recherche/?q=%7Bsearch_term_string%7D"
+  ],
+  "vehicules_ex_noindex": [
+   "vehicules/benefactor-schafter/",
+   "vehicules/bf-surfer/",
+   "vehicules/brute-camper/",
+   "vehicules/brute-tipper-6-wheels/",
+   "vehicules/buckingham-windsor/",
+   "vehicules/canis-seminole-frontier/",
+   "vehicules/cruise-ship/",
+   "vehicules/declasse-tornado/",
+   "vehicules/declasse-walton-81/",
+   "vehicules/dingus-como/",
+   "vehicules/fishing-boat/",
+   "vehicules/grotti-bestia-gts/",
+   "vehicules/hvy-lifta/",
+   "vehicules/interstate-stockade-99/",
+   "vehicules/jobuilt-flatbed/",
+   "vehicules/kellison-j4/",
+   "vehicules/mammoth-patriot-92/",
+   "vehicules/obey-omnis-e-gt/",
+   "vehicules/pegassi-speeder/",
+   "vehicules/seashark-hydroblast/",
+   "vehicules/shitzu-tropic/",
+   "vehicules/ubermacht-apoc/",
+   "vehicules/ubermacht-sentinel-xs/",
+   "vehicules/vapid-caracara/",
+   "vehicules/vapid-dominator-gtx/",
+   "vehicules/vapid-liberator/",
+   "vehicules/vysser-neo/",
+   "vehicules/water-taxi/",
+   "vehicules/western-sovereign-107-police/"
+  ]
+ },
+ "exclusions_voulues": [
+  "lieux/act-airboat/",
+  "lieux/act-chasse/",
+  "lieux/act-jetski/",
+  "lieux/act-kayak/",
+  "lieux/act-peche/",
+  "lieux/act-plongee/",
+  "lieux/crimson-palms/",
+  "vehicules/rb-s/"
+ ],
+ "noindex_attendus": [
+  "admin/",
+  "compte/",
+  "favoris/",
+  "lieux/act-airboat/",
+  "lieux/act-chasse/",
+  "lieux/act-jetski/",
+  "lieux/act-kayak/",
+  "lieux/act-peche/",
+  "lieux/act-plongee/",
+  "lieux/crimson-palms/",
+  "recherche/",
+  "vehicules/rb-s/"
+ ],
+ "redirections": [
+  "encyclopedie/gangs/",
+  "encyclopedie/grassrivers/",
+  "encyclopedie/mode-focus-ency/",
+  "encyclopedie/sauvegarde/",
+  "encyclopedie/telephone/"
+ ],
+ "production": {
+  "urls_sitemap": 675,
+  "urls_depot": 673,
+  "dossiers_admin": [
+   "dossiers/caches-argent/",
+   "dossiers/operations-gangs/"
+  ],
+  "anomalies": 0,
+  "reperes_carte": 3872
+ },
+ "performances": {
+  "periode": "3 mois au 06/12/2026",
+  "colonnes": [
+   "clics",
+   "impressions",
+   "position"
+  ],
+  "pages": {
+   "vehicules/benefactor-dubsta/": [
+    17.0,
+    1583.0,
+    7.8
+   ],
+   "astuces/billets-marques/": [
+    29.0,
+    1406.0,
+    8.23
+   ],
+   "vehicules/maibatsu-manchez/": [
+    23.0,
+    903.0,
+    5.32
+   ],
+   "vehicules/obey-tailgater-s/": [
+    6.0,
+    836.0,
+    8.56
+   ],
+   "vehicules/ocelot-jugular/": [
+    5.0,
+    584.0,
+    8.18
+   ],
+   "vehicules/pegassi-tempesta/": [
+    8.0,
+    550.0,
+    7.99
+   ],
+   "vehicules/principe-lectro/": [
+    11.0,
+    489.0,
+    7.08
+   ],
+   "vehicules/pegassi-infernus/": [
+    34.0,
+    485.0,
+    7.06
+   ],
+   "vehicules/vapid-stanier-55/": [
+    0.0,
+    485.0,
+    5.69
+   ],
+   "vehicules/piccia-furia/": [
+    9.0,
+    468.0,
+    7.66
+   ],
+   "dossiers/codes-coffres/": [
+    5.0,
+    456.0,
+    27.48
+   ],
+   "missions/": [
+    3.0,
+    431.0,
+    9.05
+   ],
+   "vehicules/declasse-vigero-zx-convertible/": [
+    1.0,
+    356.0,
+    5.92
+   ],
+   "vehicules/declasse-tulip-72/": [
+    1.0,
+    350.0,
+    8.73
+   ],
+   "vehicules/bravado-gauntlet-hellfire/": [
+    18.0,
+    346.0,
+    8.93
+   ],
+   "vehicules/bravado-banshee/": [
+    4.0,
+    307.0,
+    9.67
+   ],
+   "vehicules/canis-mesa/": [
+    1.0,
+    305.0,
+    8.39
+   ],
+   "vehicules/pfister-growler/": [
+    9.0,
+    298.0,
+    13.35
+   ],
+   "collection/conteneur-scoop/": [
+    7.0,
+    291.0,
+    8.09
+   ],
+   "vehicules/vapid-aleutian/": [
+    0.0,
+    280.0,
+    8.97
+   ],
+   "vehicules/bravado-sojourn/": [
+    6.0,
+    278.0,
+    5.73
+   ],
+   "vehicules/albany-manana-77/": [
+    0.0,
+    277.0,
+    6.99
+   ],
+   "vehicules/pfister-comet-88/": [
+    16.0,
+    265.0,
+    6.17
+   ],
+   "vehicules/canis-crawler-82/": [
+    7.0,
+    238.0,
+    8.17
+   ],
+   "astuces/fourgons-blindes/": [
+    7.0,
+    225.0,
+    8.09
+   ],
+   "vehicules/vapid-montagne-xl/": [
+    5.0,
+    220.0,
+    6.11
+   ],
+   "vehicules/annis-hellion-95/": [
+    2.0,
+    210.0,
+    5.53
+   ],
+   "": [
+    139.0,
+    205.0,
+    3.27
+   ],
+   "vehicules/moto-sportive/": [
+    12.0,
+    204.0,
+    8.37
+   ],
+   "vehicules/ubermacht-rebla-gts/": [
+    1.0,
+    201.0,
+    8.53
+   ],
+   "vehicules/bravado-dorado/": [
+    1.0,
+    195.0,
+    8.88
+   ],
+   "vehicules/": [
+    5.0,
+    188.0,
+    10.24
+   ],
+   "vehicules/shifter/": [
+    4.0,
+    184.0,
+    8.52
+   ],
+   "vehicules/progen-emerus-royal-ruby/": [
+    1.0,
+    180.0,
+    3.91
+   ],
+   "astuces/etoiles-clignotantes/": [
+    3.0,
+    179.0,
+    7.16
+   ],
+   "vehicules/karin-contender/": [
+    1.0,
+    177.0,
+    7.85
+   ],
+   "vehicules/western-nightblade/": [
+    12.0,
+    168.0,
+    8.07
+   ],
+   "vehicules/dinka-sugoi/": [
+    3.0,
+    168.0,
+    8.12
+   ],
+   "vehicules/maibatsu-sanchez/": [
+    13.0,
+    163.0,
+    7.32
+   ],
+   "vehicules/vapid-sandking-xl/": [
+    2.0,
+    158.0,
+    7.46
+   ],
+   "missions/credit-check/": [
+    0.0,
+    155.0,
+    7.63
+   ],
+   "vehicules/vapid-caracara-4x4/": [
+    0.0,
+    154.0,
+    8.37
+   ],
+   "vehicules/vapid-dominator/": [
+    7.0,
+    151.0,
+    9.91
+   ],
+   "vehicules/sirius-transgressor-67/": [
+    3.0,
+    146.0,
+    7.22
+   ],
+   "vehicules/hauners-ridgway/": [
+    4.0,
+    143.0,
+    5.03
+   ],
+   "vehicules/granforma-zorrusso/": [
+    2.0,
+    143.0,
+    7.38
+   ],
+   "vehicules/canis-kamacho/": [
+    1.0,
+    142.0,
+    10.13
+   ],
+   "astuces/voitures-gratuites/": [
+    10.0,
+    141.0,
+    8.21
+   ],
+   "vehicules/ubermacht-sentinel-85/": [
+    2.0,
+    141.0,
+    7.87
+   ],
+   "vehicules/western-cliffhanger/": [
+    7.0,
+    133.0,
+    6.56
+   ],
+   "astuces/stands-de-tir/": [
+    1.0,
+    133.0,
+    8.3
+   ],
+   "dossiers/100-pour-cent/": [
+    4.0,
+    126.0,
+    11.57
+   ],
+   "vehicules/karin-futo-85/": [
+    2.0,
+    122.0,
+    8.12
+   ],
+   "astuces/armes-perdues/": [
+    1.0,
+    119.0,
+    7.82
+   ],
+   "astuces/planques/": [
+    12.0,
+    118.0,
+    7.75
+   ],
+   "vehicules/albany-emperor-85/": [
+    2.0,
+    117.0,
+    7.21
+   ],
+   "vehicules/karin-rebel-84/": [
+    4.0,
+    114.0,
+    6.57
+   ],
+   "vehicules/grotti-cheetah-95/": [
+    3.0,
+    113.0,
+    10.17
+   ],
+   "vehicules/bombora-s23/": [
+    4.0,
+    112.0,
+    5.63
+   ],
+   "vehicules/dundreary-chino-65/": [
+    1.0,
+    112.0,
+    5.6
+   ],
+   "vehicules/benefactor-xls/": [
+    0.0,
+    112.0,
+    5.72
+   ],
+   "vehicules/invetero-coquette/": [
+    5.0,
+    110.0,
+    8.31
+   ],
+   "vehicules/jet-ski/": [
+    6.0,
+    108.0,
+    7.22
+   ],
+   "vehicules/dinka-chavos-xs/": [
+    1.0,
+    104.0,
+    7.62
+   ],
+   "vehicules/fathom-fr36/": [
+    7.0,
+    101.0,
+    6.79
+   ],
+   "vehicules/emperor-sultan/": [
+    2.0,
+    101.0,
+    7.29
+   ],
+   "vehicules/declasse-rancher-86/": [
+    2.0,
+    100.0,
+    7.07
+   ],
+   "vehicules/buckingham-jubilee/": [
+    1.0,
+    100.0,
+    8.3
+   ],
+   "vehicules/mer-can-outlaw/": [
+    0.0,
+    99.0,
+    6.06
+   ],
+   "vehicules/declasse-tulip-m-100-78/": [
+    0.0,
+    99.0,
+    8.91
+   ],
+   "lieux/": [
+    1.0,
+    97.0,
+    8.73
+   ],
+   "vehicules/obey-animus/": [
+    0.0,
+    95.0,
+    8.52
+   ],
+   "vehicules/buckingham-windsor-drop/": [
+    0.0,
+    87.0,
+    7.86
+   ],
+   "vehicules/shitzu-squalo/": [
+    8.0,
+    86.0,
+    6.91
+   ],
+   "vehicules/declasse-akane/": [
+    1.0,
+    86.0,
+    6.65
+   ],
+   "astuces/ce-que-sait-la-police/": [
+    4.0,
+    83.0,
+    6.63
+   ],
+   "vehicules/imponte-ruiner/": [
+    3.0,
+    83.0,
+    11.35
+   ],
+   "vehicules/interstate-yankee-80/": [
+    0.0,
+    83.0,
+    6.96
+   ],
+   "vehicules/bravado-gresley-xt/": [
+    0.0,
+    83.0,
+    7.17
+   ],
+   "astuces/acheter-silencieux/": [
+    5.0,
+    81.0,
+    7.79
+   ],
+   "vehicules/mammoth-dodo/": [
+    1.0,
+    80.0,
+    8.9
+   ],
+   "vehicules/dinka-enduro/": [
+    3.0,
+    77.0,
+    7.1
+   ],
+   "astuces/": [
+    3.0,
+    77.0,
+    10.6
+   ],
+   "dossiers/secrets/": [
+    2.0,
+    77.0,
+    10.01
+   ],
+   "vehicules/canis-terminus/": [
+    13.0,
+    76.0,
+    6.18
+   ],
+   "collection/meteorite/": [
+    2.0,
+    76.0,
+    6.05
+   ],
+   "vehicules/lcc-avarus/": [
+    0.0,
+    76.0,
+    8.89
+   ],
+   "astuces/voiture-tracee/": [
+    0.0,
+    74.0,
+    7.03
+   ],
+   "vehicules/pegassi-toros/": [
+    0.0,
+    74.0,
+    7.93
+   ],
+   "vehicules/grotti-itali-gto/": [
+    3.0,
+    73.0,
+    9.82
+   ],
+   "vehicules/mer-can-blast/": [
+    4.0,
+    70.0,
+    5.61
+   ],
+   "astuces/stocker-vehicules/": [
+    1.0,
+    70.0,
+    10.96
+   ],
+   "vehicules/pfister-neon/": [
+    1.0,
+    69.0,
+    8.71
+   ],
+   "vehicules/sirius-sungrazer-61/": [
+    1.0,
+    68.0,
+    6.76
+   ],
+   "vehicules/nagasaki-nimbe/": [
+    0.0,
+    68.0,
+    7.63
+   ],
+   "astuces/courir-plus-vite/": [
+    0.0,
+    68.0,
+    7.96
+   ],
+   "vehicules/sea-sparrow/": [
+    3.0,
+    67.0,
+    8.27
+   ],
+   "vehicules/vapid-ganado/": [
+    4.0,
+    66.0,
+    9.15
+   ],
+   "dossiers/": [
+    2.0,
+    64.0,
+    5.81
+   ],
+   "carte/": [
+    1.0,
+    64.0,
+    8.08
+   ],
+   "codes/": [
+    0.0,
+    63.0,
+    53.4
+   ],
+   "vehicules/benefactor-spritz/": [
+    2.0,
+    62.0,
+    6.37
+   ],
+   "vehicules/pegassi-vitello/": [
+    1.0,
+    62.0,
+    8.52
+   ],
+   "astuces/operations-gangs/": [
+    0.0,
+    61.0,
+    8.66
+   ],
+   "vehicules/willard-lasso-90/": [
+    4.0,
+    60.0,
+    6.53
+   ],
+   "astuces/codes-coffres/": [
+    0.0,
+    60.0,
+    74.35
+   ],
+   "vehicules/willard-grouse-92/": [
+    1.0,
+    59.0,
+    7.47
+   ],
+   "vehicules/bf-greta/": [
+    0.0,
+    57.0,
+    8.86
+   ],
+   "astuces/trouver-helicoptere/": [
+    0.0,
+    57.0,
+    10.77
+   ],
+   "astuces/ou-vendre-butin/": [
+    0.0,
+    57.0,
+    11.72
+   ],
+   "vehicules/maibatsu-penumbra-shirley/": [
+    2.0,
+    56.0,
+    6.62
+   ],
+   "vehicules/willard-transient/": [
+    0.0,
+    56.0,
+    8.0
+   ],
+   "vehicules/pfister-astron/": [
+    0.0,
+    55.0,
+    12.93
+   ],
+   "vehicules/ubermacht-cypher/": [
+    1.0,
+    54.0,
+    9.69
+   ],
+   "astuces/personnaliser-voiture/": [
+    0.0,
+    54.0,
+    9.37
+   ],
+   "vehicules/vapid-montagne-pickup/": [
+    5.0,
+    53.0,
+    6.38
+   ],
+   "vehicules/vapid-lowline/": [
+    0.0,
+    52.0,
+    7.6
+   ],
+   "astuces/eviter-arrestation/": [
+    0.0,
+    51.0,
+    7.65
+   ],
+   "vehicules/maibatsu-penumbra-ff/": [
+    2.0,
+    50.0,
+    11.86
+   ],
+   "vehicules/bravado-bogan/": [
+    0.0,
+    50.0,
+    7.84
+   ],
+   "dossiers/caches-argent/": [
+    4.0,
+    49.0,
+    10.59
+   ],
+   "vehicules/declasse-parkland-71/": [
+    0.0,
+    48.0,
+    7.21
+   ],
+   "astuces/liste-randy/": [
+    3.0,
+    47.0,
+    8.91
+   ],
+   "vehicules/invetero-coquette-64/": [
+    0.0,
+    47.0,
+    8.06
+   ],
+   "vehicules/dinka-blista-85/": [
+    0.0,
+    46.0,
+    7.98
+   ],
+   "astuces/voiture-rare/": [
+    0.0,
+    45.0,
+    20.62
+   ],
+   "vehicules/karin-allander/": [
+    0.0,
+    44.0,
+    6.55
+   ],
+   "collection/street-art-ahol/": [
+    1.0,
+    43.0,
+    7.21
+   ],
+   "vehicules/bravado-bison-1800/": [
+    1.0,
+    43.0,
+    7.4
+   ],
+   "vehicules/truffade-thrax/": [
+    2.0,
+    41.0,
+    27.88
+   ],
+   "astuces/garder-son-argent/": [
+    0.0,
+    41.0,
+    10.05
+   ],
+   "collection/paquet-cache/": [
+    0.0,
+    39.0,
+    9.03
+   ],
+   "vehicules/hauners-apc/": [
+    0.0,
+    38.0,
+    6.26
+   ],
+   "vehicules/declasse-yosemite-67/": [
+    2.0,
+    37.0,
+    6.68
+   ],
+   "encyclopedie/gta-vi/": [
+    2.0,
+    37.0,
+    7.51
+   ],
+   "vehicules/western-zombie-chopper/": [
+    0.0,
+    37.0,
+    6.68
+   ],
+   "vehicules/albany-hermes-50/": [
+    2.0,
+    36.0,
+    6.56
+   ],
+   "vehicules/bravado-buffalo-07/": [
+    2.0,
+    35.0,
+    11.2
+   ],
+   "vehicules/dinka-verus/": [
+    0.0,
+    35.0,
+    8.23
+   ],
+   "vehicules/obey-8f-drafter/": [
+    0.0,
+    35.0,
+    15.63
+   ],
+   "astuces/distributeurs/": [
+    0.0,
+    34.0,
+    9.88
+   ],
+   "astuces/livrer-vehicule/": [
+    0.0,
+    34.0,
+    10.15
+   ],
+   "astuces/voler-voiture/": [
+    0.0,
+    34.0,
+    12.88
+   ],
+   "vehicules/imponte-phoenix-bloodbath/": [
+    1.0,
+    33.0,
+    9.03
+   ],
+   "vehicules/coil-raiden/": [
+    1.0,
+    33.0,
+    10.09
+   ],
+   "vehicules/albany-devanity-59/": [
+    0.0,
+    33.0,
+    6.55
+   ],
+   "vehicules/karin-vivanite/": [
+    0.0,
+    33.0,
+    7.12
+   ],
+   "collection/magazine-ou-bd/": [
+    0.0,
+    33.0,
+    8.45
+   ],
+   "astuces/vendre-voitures-moses/": [
+    1.0,
+    32.0,
+    8.84
+   ],
+   "vehicules/albany-cavalcade-xl/": [
+    0.0,
+    32.0,
+    7.94
+   ],
+   "vehicules/vapid-slamvan-56/": [
+    1.0,
+    31.0,
+    6.06
+   ],
+   "vehicules/vedette/": [
+    0.0,
+    30.0,
+    7.73
+   ],
+   "vehicules/declasse-impaler-20/": [
+    1.0,
+    29.0,
+    5.34
+   ],
+   "vehicules/schyster-pmp-700/": [
+    0.0,
+    29.0,
+    8.0
+   ],
+   "vehicules/clarion/": [
+    0.0,
+    29.0,
+    9.52
+   ],
+   "vehicules/annis-elegy-90/": [
+    1.0,
+    28.0,
+    8.64
+   ],
+   "astuces/caches-argent/": [
+    1.0,
+    28.0,
+    9.32
+   ],
+   "vehicules/tuff-bmx/": [
+    2.0,
+    27.0,
+    7.22
+   ],
+   "vehicules/zirconium-stratum/": [
+    2.0,
+    27.0,
+    9.22
+   ],
+   "vehicules/karin-feroci-98/": [
+    1.0,
+    27.0,
+    6.11
+   ],
+   "vehicules/hydroglisseur/": [
+    0.0,
+    27.0,
+    16.89
+   ],
+   "astuces/preparer-installation/": [
+    1.0,
+    26.0,
+    7.38
+   ],
+   "astuces/collection/": [
+    1.0,
+    26.0,
+    7.54
+   ],
+   "vehicules/vapid-hustler-32/": [
+    0.0,
+    26.0,
+    7.46
+   ],
+   "astuces/ouvrir-compte-bancaire/": [
+    0.0,
+    26.0,
+    10.35
+   ],
+   "vehicules/principe-alvino-v1/": [
+    0.0,
+    25.0,
+    7.8
+   ],
+   "vehicules/helicoptere-toits/": [
+    0.0,
+    25.0,
+    10.6
+   ],
+   "actualites/": [
+    0.0,
+    24.0,
+    6.62
+   ],
+   "vehicules/willard-faction-custom-donk/": [
+    0.0,
+    24.0,
+    7.88
+   ],
+   "astuces/augmenter-stats/": [
+    0.0,
+    24.0,
+    9.21
+   ],
+   "vehicules/albany-v-str/": [
+    0.0,
+    24.0,
+    15.62
+   ],
+   "astuces/sauvegarder/": [
+    0.0,
+    24.0,
+    49.67
+   ],
+   "collection/tresor/": [
+    1.0,
+    23.0,
+    8.65
+   ],
+   "vehicules/obey-tailgater/": [
+    1.0,
+    23.0,
+    9.61
+   ],
+   "encyclopedie/planques-ency/": [
+    1.0,
+    23.0,
+    10.48
+   ],
+   "vehicules/western-sovereign-107/": [
+    0.0,
+    23.0,
+    6.3
+   ],
+   "astuces/garder-voiture-volee/": [
+    0.0,
+    23.0,
+    7.35
+   ],
+   "vehicules/declasse-granger-3600lx/": [
+    0.0,
+    23.0,
+    10.26
+   ],
+   "vehicules/vulcar-ingot/": [
+    3.0,
+    22.0,
+    4.86
+   ],
+   "lieux/entrepot-vice-dale/": [
+    2.0,
+    22.0,
+    6.91
+   ],
+   "astuces/batiments-accessibles/": [
+    1.0,
+    22.0,
+    15.82
+   ],
+   "astuces/semer-la-police/": [
+    0.0,
+    22.0,
+    10.91
+   ],
+   "encyclopedie/lucia-caminos/": [
+    0.0,
+    22.0,
+    22.73
+   ],
+   "vehicules/vapid-riata-classic/": [
+    1.0,
+    21.0,
+    7.67
+   ],
+   "vehicules/bravado-rumpo-custom/": [
+    1.0,
+    21.0,
+    7.86
+   ],
+   "astuces/chasse/": [
+    0.0,
+    21.0,
+    8.76
+   ],
+   "encyclopedie/le-pitch/": [
+    1.0,
+    20.0,
+    5.1
+   ],
+   "vehicules/pegassi-bati-801/": [
+    1.0,
+    20.0,
+    8.05
+   ],
+   "encyclopedie/liste-des-codes/": [
+    0.0,
+    20.0,
+    54.6
+   ],
+   "dossiers/operations-gangs/": [
+    2.0,
+    19.0,
+    7.79
+   ],
+   "a-propos/": [
+    2.0,
+    19.0,
+    7.95
+   ],
+   "vehicules/vapid-sadler/": [
+    1.0,
+    19.0,
+    6.42
+   ],
+   "vehicules/nagasaki-blazer/": [
+    1.0,
+    19.0,
+    7.26
+   ],
+   "astuces/planque-perdue/": [
+    0.0,
+    19.0,
+    5.63
+   ],
+   "astuces/activites-eau/": [
+    0.0,
+    19.0,
+    6.95
+   ],
+   "vehicules/vapid-golfer/": [
+    0.0,
+    19.0,
+    8.05
+   ],
+   "vehicules/bravado-buffalo-19/": [
+    0.0,
+    19.0,
+    21.95
+   ],
+   "vehicules/dundreary-regina/": [
+    2.0,
+    18.0,
+    6.22
+   ],
+   "vehicules/declasse-granger/": [
+    1.0,
+    18.0,
+    10.44
+   ],
+   "encyclopedie/chapitres/": [
+    1.0,
+    18.0,
+    17.22
+   ],
+   "vehicules/declasse-d7700/": [
+    0.0,
+    18.0,
+    7.89
+   ],
+   "vehicules/declasse-yosemite-1500/": [
+    0.0,
+    18.0,
+    10.94
+   ],
+   "vehicules/dinka-double-t/": [
+    0.0,
+    18.0,
+    12.28
+   ],
+   "vehicules/interstate-benson-97/": [
+    1.0,
+    17.0,
+    6.35
+   ],
+   "vehicules/bravado-gauntlet-custom-69/": [
+    1.0,
+    17.0,
+    7.35
+   ],
+   "missions/boobie-time/": [
+    0.0,
+    17.0,
+    6.53
+   ],
+   "vehicules/mtl-pumper/": [
+    0.0,
+    17.0,
+    7.53
+   ],
+   "vehicules/calder-yakuruna/": [
+    0.0,
+    17.0,
+    8.0
+   ],
+   "vehicules/karin-intruder/": [
+    0.0,
+    17.0,
+    9.29
+   ],
+   "vehicules/amloco/": [
+    1.0,
+    16.0,
+    4.69
+   ],
+   "vehicules/vapid-tow-truck/": [
+    1.0,
+    16.0,
+    6.38
+   ],
+   "vehicules/albany-alpha/": [
+    0.0,
+    16.0,
+    6.56
+   ],
+   "encyclopedie/real-dimez/": [
+    0.0,
+    16.0,
+    6.62
+   ],
+   "astuces/changer-de-personnage/": [
+    0.0,
+    16.0,
+    7.81
+   ],
+   "vehicules/albany-buccaneer-65/": [
+    0.0,
+    16.0,
+    7.88
+   ],
+   "encyclopedie/vehicules-remarquables/": [
+    2.0,
+    15.0,
+    19.33
+   ],
+   "vehicules/swamp-blaster/": [
+    0.0,
+    15.0,
+    7.53
+   ],
+   "vehicules/vapid-reclaimer/": [
+    0.0,
+    15.0,
+    7.73
+   ],
+   "astuces/mode-focus/": [
+    0.0,
+    15.0,
+    8.27
+   ],
+   "vehicules/jobuilt-rubble/": [
+    0.0,
+    15.0,
+    9.2
+   ],
+   "encyclopedie/deplacements/": [
+    0.0,
+    15.0,
+    9.73
+   ],
+   "vehicules/vapid-minivan/": [
+    0.0,
+    15.0,
+    18.8
+   ],
+   "vehicules/schyster-woodland-85/": [
+    0.0,
+    14.0,
+    6.5
+   ],
+   "vehicules/lapwing-mammatus/": [
+    0.0,
+    14.0,
+    6.86
+   ],
+   "vehicules/grotti-itali-rsx/": [
+    0.0,
+    14.0,
+    10.07
+   ],
+   "vehicules/albany-primo/": [
+    0.0,
+    14.0,
+    11.64
+   ],
+   "vehicules/bottcher-buzzard-attack-chopper/": [
+    0.0,
+    14.0,
+    19.71
+   ],
+   "astuces/sauvegarde-par-chapitre/": [
+    0.0,
+    13.0,
+    6.54
+   ],
+   "vehicules/interstate-ambulance/": [
+    0.0,
+    13.0,
+    7.31
+   ],
+   "vehicules/nagasaki-carbon-rs/": [
+    0.0,
+    13.0,
+    14.92
+   ],
+   "vehicules/buckingham-swift/": [
+    0.0,
+    13.0,
+    19.08
+   ],
+   "vehicules/ped-scorcher/": [
+    1.0,
+    12.0,
+    8.17
+   ],
+   "encyclopedie/": [
+    0.0,
+    12.0,
+    6.42
+   ],
+   "astuces/pay-n-spray/": [
+    0.0,
+    12.0,
+    6.67
+   ],
+   "vehicules/declasse-bobcat-xl-84/": [
+    0.0,
+    12.0,
+    8.58
+   ],
+   "astuces/reparer-voiture-gratuit/": [
+    0.0,
+    12.0,
+    9.58
+   ],
+   "glitchs/": [
+    0.0,
+    12.0,
+    13.08
+   ],
+   "collection/": [
+    0.0,
+    12.0,
+    58.0
+   ],
+   "astuces/braquer-magasin/": [
+    2.0,
+    11.0,
+    16.55
+   ],
+   "vehicules/lapwing-nimbus/": [
+    1.0,
+    11.0,
+    6.45
+   ],
+   "encyclopedie/gangs/": [
+    1.0,
+    11.0,
+    19.91
+   ],
+   "vehicules/buckingham-valkyrie/": [
+    0.0,
+    11.0,
+    6.27
+   ],
+   "vehicules/nagasaki-tao/": [
+    0.0,
+    11.0,
+    10.45
+   ],
+   "encyclopedie/garages/": [
+    0.0,
+    11.0,
+    17.09
+   ],
+   "astuces/plongees-kenton/": [
+    0.0,
+    10.0,
+    6.1
+   ],
+   "vehicules/bottcher-police-buzzard/": [
+    0.0,
+    10.0,
+    7.7
+   ],
+   "vehicules/karin-asterope-gz/": [
+    0.0,
+    10.0,
+    8.2
+   ],
+   "collection/meditation/": [
+    0.0,
+    10.0,
+    11.8
+   ],
+   "vehicules/freight-train/": [
+    1.0,
+    9.0,
+    6.33
+   ],
+   "vehicules/dundreary-landstalker-xl/": [
+    0.0,
+    9.0,
+    7.78
+   ],
+   "dossiers/trophees/": [
+    0.0,
+    9.0,
+    8.89
+   ],
+   "astuces/rejouer-mission/": [
+    0.0,
+    9.0,
+    9.11
+   ],
+   "encyclopedie/cal-hampton/": [
+    0.0,
+    9.0,
+    16.67
+   ],
+   "astuces/argent-debut/": [
+    0.0,
+    9.0,
+    30.22
+   ],
+   "astuces/commandes-cachees/": [
+    1.0,
+    8.0,
+    7.75
+   ],
+   "vehicules/maibatsu-iota/": [
+    0.0,
+    8.0,
+    4.12
+   ],
+   "astuces/peche/": [
+    0.0,
+    8.0,
+    7.62
+   ],
+   "vehicules/bravado-police-buffalo-stx-pursuit/": [
+    0.0,
+    8.0,
+    8.5
+   ],
+   "astuces/essence/": [
+    0.0,
+    8.0,
+    9.5
+   ],
+   "vehicules/gallivanter-baller-st-d/": [
+    0.0,
+    8.0,
+    10.75
+   ],
+   "vehicules/lure-predator-l35p/": [
+    0.0,
+    8.0,
+    18.0
+   ],
+   "astuces/premier-avion/": [
+    0.0,
+    8.0,
+    20.25
+   ],
+   "dossiers/argent-rapide/": [
+    0.0,
+    8.0,
+    30.62
+   ],
+   "mentions-legales/": [
+    1.0,
+    7.0,
+    6.14
+   ],
+   "vehicules/declasse-moonbeam/": [
+    1.0,
+    7.0,
+    7.86
+   ],
+   "vehicules/buckingham-luxor/": [
+    0.0,
+    7.0,
+    6.86
+   ],
+   "vehicules/mallard-flammes/": [
+    0.0,
+    7.0,
+    7.0
+   ],
+   "vehicules/bravado-police-gauntlet-interceptor/": [
+    0.0,
+    7.0,
+    16.14
+   ],
+   "encyclopedie/mode-focus-ency/": [
+    0.0,
+    7.0,
+    16.43
+   ],
+   "vehicules/lapwing-stolen-valor/": [
+    0.0,
+    6.0,
+    4.83
+   ],
+   "vehicules/imponte-df8-90/": [
+    0.0,
+    6.0,
+    7.67
+   ],
+   "vehicules/dundreary-police-landstalker-xl/": [
+    0.0,
+    6.0,
+    8.33
+   ],
+   "collection/carte-a-collectionner/": [
+    0.0,
+    6.0,
+    9.33
+   ],
+   "vehicules/ocelot-locust/": [
+    0.0,
+    6.0,
+    11.17
+   ],
+   "encyclopedie/edition-ultimate/": [
+    0.0,
+    6.0,
+    14.83
+   ],
+   "encyclopedie/vice-city/": [
+    0.0,
+    6.0,
+    27.33
+   ],
+   "encyclopedie/niveau-de-recherche/": [
+    0.0,
+    6.0,
+    31.33
+   ],
+   "vehicules/seashark-sedna/": [
+    0.0,
+    5.0,
+    3.0
+   ],
+   "vehicules/bravado-bison-900-95-lifted/": [
+    0.0,
+    5.0,
+    4.8
+   ],
+   "vehicules/endurex-race-bike/": [
+    0.0,
+    5.0,
+    8.6
+   ],
+   "encyclopedie/sauvegarde/": [
+    0.0,
+    5.0,
+    20.4
+   ],
+   "collection/boite-a-livres/": [
+    0.0,
+    4.0,
+    5.0
+   ],
+   "vehicules/vapid-dominator-65/": [
+    0.0,
+    4.0,
+    8.75
+   ],
+   "astuces/se-soigner/": [
+    0.0,
+    4.0,
+    9.0
+   ],
+   "encyclopedie/ambrosia/": [
+    0.0,
+    4.0,
+    9.5
+   ],
+   "vehicules/declasse-granger-police/": [
+    0.0,
+    4.0,
+    9.5
+   ],
+   "vehicules/jet/": [
+    0.0,
+    4.0,
+    14.25
+   ],
+   "vehicules/albany-buccaneer-custom/": [
+    0.0,
+    4.0,
+    14.75
+   ],
+   "encyclopedie/statistiques/": [
+    0.0,
+    4.0,
+    24.0
+   ],
+   "vehicules/vapid-police-cruiser-stanier-le/": [
+    1.0,
+    3.0,
+    16.67
+   ],
+   "astuces/entrer-un-code/": [
+    0.0,
+    3.0,
+    3.33
+   ],
+   "vehicules/mtl-packer/": [
+    0.0,
+    3.0,
+    4.0
+   ],
+   "vehicules/vapid-stanier-taxi/": [
+    0.0,
+    3.0,
+    6.67
+   ],
+   "vehicules/vapid-police-montagne/": [
+    0.0,
+    3.0,
+    7.33
+   ],
+   "vehicules/brute-police-riot/": [
+    0.0,
+    3.0,
+    8.33
+   ],
+   "vehicules/buckingham-police-maverick/": [
+    0.0,
+    3.0,
+    8.67
+   ],
+   "carte/?focus=m-planque-starlet&mission=checking-out": [
+    0.0,
+    3.0,
+    9.0
+   ],
+   "vehicules/shasa/": [
+    0.0,
+    3.0,
+    9.33
+   ],
+   "vehicules/hvy-airtug/": [
+    0.0,
+    3.0,
+    10.0
+   ],
+   "astuces/meilleures-armes-debut/": [
+    0.0,
+    3.0,
+    10.33
+   ],
+   "encyclopedie/boobie-ike/": [
+    0.0,
+    3.0,
+    10.33
+   ],
+   "encyclopedie/mount-kalaga/": [
+    0.0,
+    3.0,
+    14.33
+   ],
+   "astuces/defis-cascades/": [
+    0.0,
+    3.0,
+    27.33
+   ],
+   "encyclopedie/grassrivers/": [
+    0.0,
+    3.0,
+    28.33
+   ],
+   "encyclopedie/raul-bautista/": [
+    0.0,
+    3.0,
+    29.67
+   ],
+   "vehicules/calder-cb69/": [
+    1.0,
+    2.0,
+    2.0
+   ],
+   "vehicules/declasse-granger-taxi/": [
+    1.0,
+    2.0,
+    4.5
+   ],
+   "vehicules/rb-s-ii/": [
+    1.0,
+    2.0,
+    8.0
+   ],
+   "astuces/?cat=vehicules": [
+    0.0,
+    2.0,
+    4.0
+   ],
+   "vehicules/brute-utility-truck/": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "vehicules/declasse-ambulance-90s/": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "astuces/codes-connus/": [
+    0.0,
+    2.0,
+    6.5
+   ],
+   "vehicules/jobuilt-hauler/": [
+    0.0,
+    2.0,
+    6.5
+   ],
+   "vehicules/rugger-rhode/": [
+    0.0,
+    2.0,
+    7.0
+   ],
+   "encyclopedie/leonida-keys/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "vehicules/vapid-montagne-pickup-lifeguard/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "vehicules/vapid-police-ghost-stanier-le/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "encyclopedie/plateformes/": [
+    0.0,
+    2.0,
+    9.5
+   ],
+   "vehicules/jets-militaires/": [
+    0.0,
+    2.0,
+    9.5
+   ],
+   "vehicules/lure-predator-l35p-police-boat/": [
+    0.0,
+    2.0,
+    10.0
+   ],
+   "astuces/voyage-rapide/": [
+    0.0,
+    2.0,
+    11.5
+   ],
+   "encyclopedie/telephone/": [
+    0.0,
+    2.0,
+    23.5
+   ],
+   "actualites/pas-de-mode-en-ligne/": [
+    0.0,
+    2.0,
+    27.0
+   ],
+   "encyclopedie/dre-quan-priest/": [
+    0.0,
+    2.0,
+    31.0
+   ],
+   "actualites/mise-a-jour-1-002-002/": [
+    0.0,
+    2.0,
+    44.5
+   ],
+   "astuces/armes-gratuites/": [
+    0.0,
+    2.0,
+    44.5
+   ],
+   "vehicules/buckingham-supervolito/": [
+    0.0,
+    2.0,
+    50.0
+   ],
+   "vehicules/buckingham-shamal/": [
+    0.0,
+    2.0,
+    84.5
+   ],
+   "encyclopedie/brian-heder/": [
+    0.0,
+    1.0,
+    3.0
+   ],
+   "vehicules/buckingham-maverick/": [
+    0.0,
+    1.0,
+    4.0
+   ],
+   "actualites/precharge-212-go/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "vehicules/hvy-mixer/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "vehicules/pfister-comet-s2/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "actualites/bande-annonce-1/": [
+    0.0,
+    1.0,
+    6.0
+   ],
+   "vehicules/maibatsu-caddy-82/": [
+    0.0,
+    1.0,
+    6.0
+   ],
+   "actualites/sortie-19-novembre-2026/": [
+    0.0,
+    1.0,
+    7.0
+   ],
+   "vehicules/bravado-youga-74/": [
+    0.0,
+    1.0,
+    8.0
+   ],
+   "vehicules/ferry/": [
+    0.0,
+    1.0,
+    8.0
+   ],
+   "vehicules/lombike/": [
+    0.0,
+    1.0,
+    9.0
+   ],
+   "vehicules/vapid-dominator-asp/": [
+    0.0,
+    1.0,
+    11.0
+   ],
+   "encyclopedie/leonida/": [
+    0.0,
+    1.0,
+    17.0
+   ],
+   "vehicules/bravado-police-cruiser-buffalo/": [
+    0.0,
+    1.0,
+    35.0
+   ],
+   "astuces/?cat=exploration": [
+    0.0,
+    1.0,
+    54.0
+   ],
+   "vehicules/western-company-duster/": [
+    0.0,
+    1.0,
+    68.0
+   ]
+  }
+ }
+}
