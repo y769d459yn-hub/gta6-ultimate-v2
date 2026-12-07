@@ -1,0 +1,5372 @@
+[
+ {
+  "set": "Vice City Flamingos",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Sammy Woodsworth",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-SammyWoodsworthStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-SammyWoodsworthStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Jude Flores",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JudeFloresStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JudeFloresStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Charlie Spears",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-CharlieSpearsStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-CharlieSpearsStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Bill Norton",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-BillNortonStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-BillNortonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Thunder Lee",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-ThunderLeeStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-ThunderLeeStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Julian Hall",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianHallStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianHallStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Angel Cienfuegos (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Angel Cienfuegos (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Angel Cienfuegos (Light Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosLightBlue-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-AngelCienfuegosLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Elias Delgado (Silver)",
+    "valeur": "$1,200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Elias Delgado (Pink)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Elias Delgado (Light Blue)",
+    "valeur": "$660",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoLightBlue-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-EliasDelgadoLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Harold Toye (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyeSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Harold Toye (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyePink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Harold Toye (Light Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyeLightBlue-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-HaroldToyeLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Julian Cruz (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Julian Cruz (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Julian Cruz (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-JulianCruzGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Mateo Caballero (Bronze)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Mateo Caballero (Silver)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Mateo Caballero (Gold)",
+    "valeur": "$2,700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-MateoCaballeroGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Ulysses Whitlock (Bronze)",
+    "valeur": "$2,100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Ulysses Whitlock (Silver)",
+    "valeur": "$2,600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Ulysses Whitlock (Gold)",
+    "valeur": "$3,500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityFlamingos-UlyssesWhitlockGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Vice City Narcos",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Bryson Powers",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-BrysonPowersStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-BrysonPowersStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Carl Kasey",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-CarlKaseyStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-CarlKaseyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Branko Roncevic",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-BrankoRoncevicStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-BrankoRoncevicStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Andre Stevenson",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-AndreStevensonStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-AndreStevensonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Antoine Bello",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-AntoineBelloStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-AntoineBelloStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Christoph Schulz",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-ChristophSchulzStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-ChristophSchulzStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Kyle Lewicki (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Kyle Lewicki (Teal)",
+    "valeur": "$115",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Kyle Lewicki (Orange)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiOrange-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-KyleLewickiOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Beck R. Heffer (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Beck R. Heffer (Teal)",
+    "valeur": "$215",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Beck R. Heffer (Orange)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferOrange-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-BeckRHefferOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Otis Adams (Silver)",
+    "valeur": "$900",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Otis Adams (Teal)",
+    "valeur": "$330",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Otis Adams (Orange)",
+    "valeur": "$510",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsOrange-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-OtisAdamsOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Dylan Ezequiel Mack Jr. (Bronze)",
+    "valeur": "$550",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Dylan Ezequiel Mack Jr. (Silver)",
+    "valeur": "$700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Dylan Ezequiel Mack Jr. (Gold)",
+    "valeur": "$1,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-DylanEzequielMackJrGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Nicky McVee (Bronze)",
+    "valeur": "$550",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Nicky McVee (Silver)",
+    "valeur": "$700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Nicky McVee (Gold)",
+    "valeur": "$1,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-NickyMcVeeGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Leroy Rook (Bronze)",
+    "valeur": "$4,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Leroy Rook (Silver)",
+    "valeur": "$6,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Leroy Rook (Gold)",
+    "valeur": "$8,500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityNarcos-LeroyRookGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Vice City Manatees",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Jacob Schneeman",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-JacobSchneemanStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-JacobSchneemanStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Manniken Stills",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-MannikenStillsStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-MannikenStillsStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Reggie Pierce",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-ReggiePierceStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-ReggiePierceStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Ali Zeidan",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-AliZeidanStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-AliZeidanStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Gouwan Marcus",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-GouwanMarcusStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-GouwanMarcusStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Delord Nathan Alford",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-DelordNathanAlfordStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-DelordNathanAlfordStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Tusi Taufua (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Tusi Taufua (Green)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaGreen-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaGreen-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Tusi Taufua (Dusty Pink)",
+    "valeur": "$130",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-TusiTaufuaDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "John Morgan (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "John Morgan (Green)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganGreen-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganGreen-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "John Morgan (Dusty Pink)",
+    "valeur": "$230",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-JohnMorganDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Anthony Ross (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Anthony Ross (Green)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossGreen-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossGreen-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Anthony Ross (Dusty Pink)",
+    "valeur": "$130",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-AnthonyRossDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Georgie Macklerath (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Georgie Macklerath (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Georgie Macklerath (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-GeorgieMacklerathGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Dominic Brizzolato (Bronze)",
+    "valeur": "$4,400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Dominic Brizzolato (Silver)",
+    "valeur": "$5,600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Dominic Brizzolato (Gold)",
+    "valeur": "$8,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-DominicBrizzolatoGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Maleek Rivers (Bronze)",
+    "valeur": "$4,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiversBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiversBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Maleek Rivers (Silver)",
+    "valeur": "$6,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiversSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiversSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Maleek River (Gold)",
+    "valeur": "$8,500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiverGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityManatees-MaleekRiverGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Vice City Club De Fútbol",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Badge (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeBronze-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Badge (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Badge (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Badge (Teal)",
+    "valeur": "$160",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Badge (Dusty Pink)",
+    "valeur": "$180",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-BadgeDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Sue Prettyman",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-SuePrettymanStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-SuePrettymanStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Gerry Northgate",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-GerryNorthgateStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-GerryNorthgateStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Lupin Juarez",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LupinJuarezStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LupinJuarezStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Ayokunumi Kasimu",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AyokunumiKasimuStandard-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AyokunumiKasimuStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Oskar Wolff (Silver)",
+    "valeur": "$250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Oskar Wolff (Teal)",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Oskar Wolff (Dusty Pink)",
+    "valeur": "$80",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-OskarWolffDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Anne Florence (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Anne Florence (Teal)",
+    "valeur": "$215",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Anne Florence (Dusty Pink)",
+    "valeur": "$230",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-AnneFlorenceDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Ellie Burke (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Ellie Burke (Teal)",
+    "valeur": "$215",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Ellie Burke (Dusty Pink)",
+    "valeur": "$130",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EllieBurkeDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Renata Vasquez (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Renata Vasquez (Teal)",
+    "valeur": "$215",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezTeal-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezTeal-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Renata Vasquez (Dusty Pink)",
+    "valeur": "$230",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-RenataVasquezDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Ian Harris (Silver)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Ian Harris (Gold)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Ian Harris (Dusty Pink)",
+    "valeur": "$840",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-IanHarrisDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Emma Croydon (Silver)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Emma Croydon (Gold)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Emma Croydon (Dusty Pink)",
+    "valeur": "$840",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-EmmaCroydonDustyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Leon Correo (Silver)",
+    "valeur": "$1,500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoSilver-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Leon Correo (Gold)",
+    "valeur": "$2,400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoGold-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Leon Correo (Dusty Pink)",
+    "valeur": "$990",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoDustyPink-Front.png",
+     "CollectibleCard-GTAVI-ViceCityClubDeFutbol-LeonCorreoDustyPink-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Liberty City Swingers",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Juan Carlos Garcia",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-JuanCarlosGarciaStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-JuanCarlosGarciaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Garth Buxton",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-GarthBuxtonStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-GarthBuxtonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Ricardo Zamudio",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-RicardoZamudioStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-RicardoZamudioStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Seo-Jun Kim",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-SeoJunKimStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-SeoJunKimStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Christian Delgado",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianDelgadoStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianDelgadoStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Steven Kendricks",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-StevenKendricksStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-StevenKendricksStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Mario Rugama (Silver)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Mario Rugama (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Mario Rugama (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-MarioRugamaNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Duke King (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Duke King (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Duke King (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-DukeKingNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Christian Freeman (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Christian Freeman (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Christian Freeman (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-ChristianFreemanNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Blake Balls (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Blake Balls (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Blake Balls (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-BlakeBallsGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Lalo Velasco (Bronze)",
+    "valeur": "$550",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Lalo Velasco (Silver)",
+    "valeur": "$700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Lalo Velasco (Gold)",
+    "valeur": "$1,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-LaloVelascoGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Ichiro Yamada (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Ichiro Yamada (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Ichiro Yamada (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCitySwingers-IchiroYamadaGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Liberty City Penetrators",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Asher Rodriguez",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AsherRodriguezStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AsherRodriguezStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Wenyen Deng",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-WenyenDengStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-WenyenDengStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "D'Angelou Miles",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DAngelouMilesStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DAngelouMilesStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Lamont Berry",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LamontBerryStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LamontBerryStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Dimitri Petrov",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DimitriPetrovStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DimitriPetrovStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Taylor Blanc",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-TaylorBlancStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-TaylorBlancStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Alexander Avain (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Alexander Avain (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Alexander Avain (Bright Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainBrightOrange-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-AlexanderAvainBrightOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Remy Herbert (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Remy Herbert (Navy Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Remy Herbert (Bright Orange)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertBrightOrange-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RemyHerbertBrightOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Rion Yapa (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Rion Yapa (Navy Blue)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Rion Yapa (Bright Orange)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaBrightOrange-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-RionYapaBrightOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Lev Volkov (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Lev Volkov (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Lev Volkov (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-LevVolkovGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Demario Richardson (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Demario Richardson (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Demario Richardson (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-DemarioRichardsonGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Noah Marcus (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Noah Marcus (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Noah Marcus (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityPenetrators-NoahMarcusGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Liberty City Wrath",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Atonga Alaalatoa",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-AtongaAlaalatoaStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-AtongaAlaalatoaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Alvin Orlowski",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-AlvinOrlowskiStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-AlvinOrlowskiStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Dartanyon Pearson",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-DartanyonPearsonStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-DartanyonPearsonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Armando Ibarra JR.",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ArmandoIbarraJRStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ArmandoIbarraJRStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Bruce Goosen",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-BruceGoosenStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-BruceGoosenStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Tayson Briggs",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-TaysonBriggsStandard-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-TaysonBriggsStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Christian Yee (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Christian Yee (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Christian Yee (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ChristianYeeNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Anthony Poke II (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIISilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIISilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Anthony Poke II (Deep Red)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIIDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIIDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Anthony Poke II (Navy Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIINavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-AnthonyPokeIINavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "James Bowery (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBowerySilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBowerySilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "James Bowery (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBoweryDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBoweryDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "James Bowery (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBoweryNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-JamesBoweryNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "B'ryan Barnett (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "B'ryan Barnett (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "B'ryan Barnett (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-BryanBarnettGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Robbie Stine (Bronze)",
+    "valeur": "$1,650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Robbie Stine (Silver)",
+    "valeur": "$2,100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Robbie Stine (Gold)",
+    "valeur": "$3,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-RobbieStineGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Thien Trinh (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhBronze-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Thien Trinh (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhSilver-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Thien Trinh (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhGold-Front.png",
+     "CollectibleCard-GTAVI-LibertyCityWrath-ThienTrinhGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Los Santos Corkers",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Aoi Watanabe",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-AoiWatanabeStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-AoiWatanabeStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Victor Maravilla",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-VictorMaravillaStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-VictorMaravillaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Si-Woo Choo",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-SiWooChooStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-SiWooChooStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Miguel Ayala",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-MiguelAyalaStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-MiguelAyalaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Xavier Gomez",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-XavierGomezStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-XavierGomezStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Jesus De Fuente",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-JesusDeFuenteStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-JesusDeFuenteStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Terrence Jackson (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Terrence Jackson (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Terrence Jackson (Navy Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-TerrenceJacksonNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Jonah Clemmons (Silver)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Jonah Clemmons (Deep Red)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Jonah Clemmons (Navy Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-JonahClemmonsNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Samuel Buono (Silver)",
+    "valeur": "$1,200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Samuel Buono (Deep Red)",
+    "valeur": "$660",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Samuel Buono (Navy Blue)",
+    "valeur": "$660",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoNavyBlue-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-SamuelBuonoNavyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Franklin Turner (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Franklin Turner (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Franklin Turner (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-FranklinTurnerGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Carlos Larios (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Carlos Larios (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Carlos Larios (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-CarlosLariosGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Anthony Herndon (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Anthony Herndon (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Anthony Herndon (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosCorkers-AnthonyHerndonGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Los Santos Panic",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Carl Camp",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-CarlCampStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-CarlCampStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Lloyd Robinson",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-LloydRobinsonStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-LloydRobinsonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Marquise Bernard",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-MarquiseBernardStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-MarquiseBernardStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Santiago Lopez",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-SantiagoLopezStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-SantiagoLopezStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Oluwa Mohammed",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-OluwaMohammedStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-OluwaMohammedStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Jackson Belton",
+    "valeur": "$2,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-JacksonBeltonStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-JacksonBeltonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Nikkander Orlov (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Nikkander Orlov (Yellow)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Nikkander Orlov (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovPurple-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-NikkanderOrlovPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Jakob Markic (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Jakob Markic (Yellow)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Jakob Markic (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicPurple-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-JakobMarkicPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Damarion Carter (Silver)",
+    "valeur": "$1,200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Damarion Carter (Yellow)",
+    "valeur": "$660",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Damarion Carter (Purple)",
+    "valeur": "$810",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterPurple-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-DamarionCarterPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Chibuike Bello (Bronze)",
+    "valeur": "$550",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Chibuike Bello (Silver)",
+    "valeur": "$700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Chibuike Bello (Gold)",
+    "valeur": "$1,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-ChibuikeBelloGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Terrance Ericks (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Terrance Ericks (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Terrance Ericks (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-TerranceEricksGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Quinton Allen (Bronze)",
+    "valeur": "$4,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Quinton Allen (Silver)",
+    "valeur": "$6,000",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Quinton Allen (Gold)",
+    "valeur": "$8,500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPanic-QuintonAllenGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Los Santos Pounders",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Granian Beach",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-GranianBeachStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-GranianBeachStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Zander Paton",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-ZanderPatonStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-ZanderPatonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Lionel Taber",
+    "valeur": "$20",
+    "lieu": "On top of the toilet",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-LionelTaberStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-LionelTaberStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Tyson Brooks",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-TysonBrooksStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-TysonBrooksStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Benjamin Quintana",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-BenjaminQuintanaStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-BenjaminQuintanaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Bingo Johnson",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-BingoJohnsonStandard-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-BingoJohnsonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Sione Apa (Silver)",
+    "valeur": "$400",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Sione Apa (Deep Red)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Sione Apa (Yellow)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-SioneApaYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Dravy Mease (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Dravy Mease (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Dravy Mease (Yellow)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-DravyMeaseYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Maximus Goldbart (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Maximus Goldbart (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartDeepRed-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Maximus Goldbart (Yellow)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartYellow-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-MaximusGoldbartYellow-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Rider Butler (Bronze)",
+    "valeur": "$450",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Rider Butler (Silver)",
+    "valeur": "$500",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Rider Butler (Gold)",
+    "valeur": "$800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RiderButlerGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Laki Maivia (Bronze)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Laki Maivia (Silver)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Laki Maivia (Gold)",
+    "valeur": "$2,700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-LakiMaiviaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Randolph Topolski (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiBronze-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Randolph Topolski (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiSilver-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Randolph Topolski (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiGold-Front.png",
+     "CollectibleCard-GTAVI-LosSantosPounders-RandolphTopolskiGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Backyard Wrestling",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Chico Bonez",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-ChicoBonezStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-ChicoBonezStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Judas Sterling",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-JudasSterlingStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-JudasSterlingStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Axel Hughes",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-AxelHughesStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-AxelHughesStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Cherry O' Glade",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-CherryOGladeStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-CherryOGladeStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Katie K",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-KatieKStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-KatieKStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Chrissy Deangelo",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-ChrissyDeangeloStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-ChrissyDeangeloStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Luke X",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-LukeXStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-LukeXStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Shovel",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-ShovelStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-ShovelStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Blood Smith",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-BloodSmithStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-BloodSmithStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "L.Heavy",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-LHeavyStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-LHeavyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "J.D. Wild",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-JDWildStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-JDWildStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Danny McLean",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-BackyardWrestling-DannyMcLeanStandard-Front.png",
+     "CollectibleCard-GTAVI-BackyardWrestling-DannyMcLeanStandard-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "America's Next Top Hooker",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Kalvyn",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalvynStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalvynStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Chastity",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-ChastityStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-ChastityStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Crystal",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-CrystalStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-CrystalStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Diego",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DiegoStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DiegoStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Skyla",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SkylaStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SkylaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Bambi",
+    "valeur": "$60",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BambiStandard-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BambiStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Boris (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Boris (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisSilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Boris (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BorisGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Kalisha (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Kalisha (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaSilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Kalisha (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-KalishaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Drake (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Drake (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeSilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Drake (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-DrakeGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Beverly (Bronze)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlyBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlyBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Beverly (Silver)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlySilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlySilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Beverly (Gold)",
+    "valeur": "$2,700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlyGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-BeverlyGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Angel (Bronze)",
+    "valeur": "$1,350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Angel (Silver)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelSilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Angel (Gold)",
+    "valeur": "$2,700",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-AngelGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Sapphire (Bronze)",
+    "valeur": "$1,800",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireBronze-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Sapphire (Silver)",
+    "valeur": "$2,250",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireSilver-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Sapphire (Gold)",
+    "valeur": "$3,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireGold-Front.png",
+     "CollectibleCard-GTAVI-AmericasNextTopHooker-SapphireGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Delights Dancers",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Vicki",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-VickiStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-VickiStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Nicole",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-NicoleStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-NicoleStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Harley",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-HarleyStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-HarleyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Thelma",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-ThelmaStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-ThelmaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Amber",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-AmberStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-AmberStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Kandi",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-KandiStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-KandiStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Crystal",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-CrystalStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-CrystalStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Tracy",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-TracyStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-TracyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Nevaeh",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-NevaehStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-NevaehStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Perla",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-PerlaStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-PerlaStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Cleo",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-CleoStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-CleoStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Daisy",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-DaisyStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-DaisyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Lucky",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-LuckyStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-LuckyStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Cyrus",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-CyrusStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-CyrusStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Jason",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-JasonStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-JasonStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Mario",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-MarioStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-MarioStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Lance",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-LanceStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-LanceStandard-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Chip",
+    "valeur": "$20",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-DelightsDancers-ChipStandard-Front.png",
+     "CollectibleCard-GTAVI-DelightsDancers-ChipStandard-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Jack of Hearts Dancers",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Kadisha (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Kadisha (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaPurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Kadisha (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaPink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KadishaPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Kelly (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Kelly (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyPurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Kelly (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyPink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-KellyPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Christel (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Christel (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelPurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Christel (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelPink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ChristelPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Brianna Blue (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBlueDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBlueDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Brianna Blue (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBluePurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBluePurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Brianna Blue (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBluePink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-BriannaBluePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Malena (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Malena (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaPurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Malena (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaPink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MalenaPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Jemila (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Jemila (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaPurple-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Jemila (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaPink-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JemilaPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Zaria \"RI RI\" Luckett (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettBronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Zaria \"RI RI\" Luckett (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettSilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Zaria \"RI RI\" Luckett (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-ZariaRIRILuckettGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "MonaLi$a (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiABronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiABronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "MonaLi$a (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiASilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiASilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "MonaLi$a (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiAGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-MonaLiAGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Lexi Campbell (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellBronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Lexi Campbell (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellSilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Lexi Campbell (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-LexiCampbellGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Vanessa (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaBronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Vanessa (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaSilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Vanessa (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-VanessaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "31",
+    "nom": "Pricilla Pace (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceBronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "32",
+    "nom": "Pricilla Pace (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceSilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "33",
+    "nom": "Pricilla Pace (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-PricillaPaceGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "34",
+    "nom": "Jada Watts (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsBronze-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "35",
+    "nom": "Jada Watts (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsSilver-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "36",
+    "nom": "Jada Watts (Gold)",
+    "valeur": "$1,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsGold-Front.png",
+     "CollectibleCard-GTAVI-JackOfHeartsDancers-JadaWattsGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Nine1Nine Dancers",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Aimie (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimiePink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimiePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Aimie (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimiePurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimiePurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Aimie (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimieDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-AimieDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Braelynn (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnPink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Braelynn (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnPurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Braelynn (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-BraelynnDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Chrissie (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissiePink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissiePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Chrissie (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissiePurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissiePurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Chrissie (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissieDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ChrissieDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Lavinia (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaPink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Lavinia (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaPurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Lavinia (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LaviniaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Lenora (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraPink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Lenora (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraPurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Lenora (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LenoraDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Georgia (Pink)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaPink-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Georgia (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaPurple-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Georgia (Deep Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaDeepRed-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-GeorgiaDeepRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "Jesenia (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "Jesenia (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "Jesenia (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JeseniaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Clarissa (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Clarissa (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Clarissa (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-ClarissaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Meghan (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Meghan (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Meghan (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-MeghanGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Serena (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Serena (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Serena (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-SerenaGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "31",
+    "nom": "Louise (Bronze)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "32",
+    "nom": "Louise (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "33",
+    "nom": "Louise (Gold)",
+    "valeur": "$650",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-LouiseGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "34",
+    "nom": "Julia (Bronze)",
+    "valeur": "$200",
+    "lieu": "In a small building below the [[Wild Hog Airfield]] air traffic control tower. On the ground next to a folding chair, on the right side of the room when entering.",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaBronze-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "35",
+    "nom": "Julia (Silver)",
+    "valeur": "$350",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaSilver-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "36",
+    "nom": "Julia (Gold)",
+    "valeur": "$1,150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaGold-Front.png",
+     "CollectibleCard-GTAVI-Nine1NineDancers-JuliaGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "The Legends of Ratface",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Ratface (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfacePurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfacePurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Ratface (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfaceMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfaceMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Ratface (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfaceBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-RatfaceBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Diddler (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Diddler (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Diddler (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DiddlerBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "iFred (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "iFred (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "iFred (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IFredBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Illuminaughty (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Illuminaughty (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Illuminaughty (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-IlluminaughtyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Captain Kreuks (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Captain Kreuks (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Captain Kreuks (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-CaptainKreuksBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Swallow (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Swallow (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Swallow (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SwallowBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "The Ratster (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "The Ratster (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "The Ratster (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-TheRatsterBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Todd (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Todd (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Todd (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-ToddBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Wokester (Purple)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Wokester (Maroon)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Wokester (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-WokesterBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Death of Swallow (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Death of Swallow (Maroon)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Death of Swallow (Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DeathOfSwallowBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "31",
+    "nom": "Disastrous Duo (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "32",
+    "nom": "Disastrous Duo (Maroon)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "33",
+    "nom": "Disastrous Duo (Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-DisastrousDuoBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "34",
+    "nom": "Silver Age Betrayal (Purple)",
+    "valeur": "$175",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalPurple-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalPurple-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "35",
+    "nom": "Silver Age Betrayal (Maroon)",
+    "valeur": "$100",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalMaroon-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalMaroon-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "36",
+    "nom": "Silver Age Betrayal (Blue)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalBlue-Front.png",
+     "CollectibleCard-GTAVI-TheLegendsOfRatface-SilverAgeBetrayalBlue-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Right Wing: America's Hero",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Flamer (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Flamer (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Flamer (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "Right Wing (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "Right Wing (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "Right Wing (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "President Blunt (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "President Blunt (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "President Blunt (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentBluntBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Great Uncle Sam (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Great Uncle Sam (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Great Uncle Sam (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "The Educated Woman (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "The Educated Woman (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "The Educated Woman (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheEducatedWomanBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "They (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "They (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "They (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-TheyBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "President Quinn (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "President Quinn (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "President Quinn (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-PresidentQuinnBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Immigrantasma (Red)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Immigrantasma (White)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Immigrantasma (Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-ImmigrantasmaBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Right Wing's Truck (Red)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Right Wing's Truck (White)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Right Wing's Truck (Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingsTruckBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Right Wing vs Left Wing (Red)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Right Wing vs Left Wing (White)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Right Wing vs Left Wing (Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-RightWingVsLeftWingBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "31",
+    "nom": "Flamer & Right Wing (Red)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "32",
+    "nom": "Flamer & Right Wing (White)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "33",
+    "nom": "Flamer & Right Wing (Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-FlamerRightWingBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "34",
+    "nom": "Great Uncle Sam & President Blunt (Red)",
+    "valeur": "$275",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntRed-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntRed-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "35",
+    "nom": "Great Uncle Sam & President Blunt (White)",
+    "valeur": "$200",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntWhite-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntWhite-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "36",
+    "nom": "Great Uncle Sam & President Blunt (Blue)",
+    "valeur": "$225",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntBlue-Front.png",
+     "CollectibleCard-GTAVI-RightWingAmericasHero-GreatUncleSamPresidentBluntBlue-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ },
+ {
+  "set": "Ed Comics Universe",
+  "cartes": [
+   {
+    "num": "1",
+    "nom": "Capsule (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsuleLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsuleLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "2",
+    "nom": "Capsule (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsulePink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsulePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "3",
+    "nom": "Capsule (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsuleOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-CapsuleOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "4",
+    "nom": "General Surgeon (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "5",
+    "nom": "General Surgeon (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "6",
+    "nom": "General Surgeon (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-GeneralSurgeonOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "7",
+    "nom": "Diagnosis (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "8",
+    "nom": "Diagnosis (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "9",
+    "nom": "Diagnosis (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DiagnosisOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "10",
+    "nom": "Side Effect (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "11",
+    "nom": "Side Effect (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "12",
+    "nom": "Side Effect (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-SideEffectOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "13",
+    "nom": "Vaccerine (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerineLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerineLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "14",
+    "nom": "Vaccerine (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerinePink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerinePink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "15",
+    "nom": "Vaccerine (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerineOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-VaccerineOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "16",
+    "nom": "Dr. Placebo (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "17",
+    "nom": "Dr. Placebo (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "18",
+    "nom": "Dr. Placebo (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-DrPlaceboOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "19",
+    "nom": "MR.I (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRILightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRILightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "20",
+    "nom": "MR.I (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRIPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRIPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "21",
+    "nom": "MR.I (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRIOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-MRIOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "22",
+    "nom": "Fornicator (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "23",
+    "nom": "Fornicator (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "24",
+    "nom": "Fornicator (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FornicatorOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "25",
+    "nom": "Funny Bones (Light Blue)",
+    "valeur": "$75",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesLightBlue-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesLightBlue-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "26",
+    "nom": "Funny Bones (Pink)",
+    "valeur": "$50",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesPink-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesPink-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "27",
+    "nom": "Funny Bones (Orange)",
+    "valeur": "$125",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesOrange-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FunnyBonesOrange-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "28",
+    "nom": "Femi-Nemesis (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisBronze-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "29",
+    "nom": "Femi-Nemesis (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisSilver-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "30",
+    "nom": "Femi-Nemesis (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisGold-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-FemiNemesisGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "31",
+    "nom": "Ratface (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceBronze-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "32",
+    "nom": "Ratface (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceSilver-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "33",
+    "nom": "Ratface (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceGold-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RatfaceGold-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "34",
+    "nom": "Right Wing (Bronze)",
+    "valeur": "$150",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingBronze-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingBronze-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "35",
+    "nom": "Right Wing (Silver)",
+    "valeur": "$300",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingSilver-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingSilver-Back.png"
+    ],
+    "mapimg": []
+   },
+   {
+    "num": "36",
+    "nom": "Right Wing (Gold)",
+    "valeur": "$600",
+    "lieu": "",
+    "img": [
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingGold-Front.png",
+     "CollectibleCard-GTAVI-EdComicsUniverse-RightWingGold-Back.png"
+    ],
+    "mapimg": []
+   }
+  ]
+ }
+]

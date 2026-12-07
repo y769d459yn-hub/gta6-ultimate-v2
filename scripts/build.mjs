@@ -516,6 +516,51 @@ if (FLAM) {
   for (const id of Object.keys(FLAM.nb)) if (!idsF.has(id)) throw new Error(`flamants.json : poids « nb » pour ${id}, absent de la carte`);
   if ([...idsF].reduce((n, id) => n + (FLAM.nb[id] || 1), 0) > 125) throw new Error('flamants.json : plus de 125 flamants comptés, vérifier les doublons');
 }
+// Cartes à collectionner (data/cartes.json, tools/cartes.py) : 18 collections, 480 cartes, une variante = un repère.
+// Identifiants inchangés (« o-<id Open GTA 6 Map> ») : les cases cochées restent valables. Les anciens repères non rattachés
+// à une carte précise restent sur la carte comme « autres repères signalés », sans compter dans les 480.
+const CARTES_S = 'Carte à collectionner';
+// jeton de progression d'un objet : « carte|autre emplacement|… » (un autre emplacement coché compte pour sa carte)
+const ALT_CARTE = {};
+const jeton = (id) => [id, ...(ALT_CARTE[id] || [])].join('|');
+const CARTES = fs.existsSync(path.join(ROOT, 'data', 'cartes.json')) ? read('cartes.json') : null;
+if (CARTES) {
+  const anciens = new Set(features.filter((f) => f.properties.service === CARTES_S).map((f) => f.properties.id));
+  for (let i = features.length - 1; i >= 0; i--) if (features[i].properties.service === CARTES_S) features.splice(i, 1);
+  const colNom = Object.fromEntries(CARTES.collections.map((c) => [c.id, c]));
+  // région estimée : celle du lieu du guide le plus proche
+  const lieuxR = features.filter((f) => L[f.properties.id] && f.properties.region);
+  const regionDe = (x, y) => { let best = null, d = Infinity; for (const g of lieuxR) { const e = Math.hypot(g.geometry.coordinates[0] - x, g.geometry.coordinates[1] - y); if (e < d) { d = e; best = g; } } return best ? best.properties.region : null; };
+  // photo du lieu : capture Open GTA 6 Map, sinon capture GTABase classée « lieu visible » (lien externe, jamais hébergée)
+  const ext = (k) => (k.ph ? { ext: `https://fbritoferreira.github.io/gta6/l/${k.id.replace(/^o-/, '')}/`, ph: 1 } : k.gb ? { ext: `https://www.gtabase.com/gta-6/map/?feature=${k.gb}#${k.id.replace(/^o-/, '')}`, ph: 1, phs: 'GTABase' } : k.d ? { ext: `https://fbritoferreira.github.io/gta6/l/${k.id.replace(/^o-/, '')}/` } : {});
+  const ids = new Set();
+  for (const k of CARTES.cartes) {
+    const c = colNom[k.col];
+    if (ids.has(k.id)) throw new Error(`cartes.json : identifiant en double ${k.id}`);
+    ids.add(k.id);
+    const FI = { recoupe: 'probable', photo: 'probable', approx: 'approx' }[k.fi];
+    const fiTxt = { recoupe: 'Emplacement recoupé par deux sources indépendantes.', photo: 'Emplacement relevé par un joueur, avec photo du lieu.', approx: 'Position approximative relevée par un joueur, sans photo.' }[k.fi];
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [k.x, k.y] }, properties: { id: k.id, nom: `${k.nom} (${k.var.toLowerCase()}) · ${c.nom} n° ${k.num}`, cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: k.fi === 'approx' ? 'zone' : 'exacte', fi: FI, icon: 'badge', desc: `Collection « ${c.nom} », carte n° ${k.num} sur ${c.n}, variante ${k.var.toLowerCase()}${k.alias ? ` (personnages : ${k.alias})` : ''}. ${k.d ? k.d + (k.ds ? ' (description GTABase)' : '') : 'Emplacement relevé par les joueurs, sans indication détaillée.'} ${fiTxt}`, ...(k.zone ? { zone: k.zone } : {}), ...ext(k), url: `collection/carte-a-collectionner/#${k.id}`, src: 'ogm', carte: { col: k.col, num: k.num, nom: k.nom, alias: k.alias || '', var: k.var, hex: k.hex, d: k.d || '', ...(k.ds ? { ds: 1 } : {}), fi: k.fi, reg: regionDe(k.x, k.y) } } });
+  }
+  const carteDe = Object.fromEntries(CARTES.cartes.map((k) => [k.id, k]));
+  const libK = (id) => { const k = carteDe[id]; return k ? `${k.nom} (${k.var.toLowerCase()}), ${colNom[k.col].nom} n° ${k.num}` : ''; };
+  for (const r of CARTES.reperes) {
+    if (ids.has(r.id)) throw new Error(`cartes.json : repère ${r.id} à la fois carte et autre repère`);
+    const K = r.carte ? carteDe[r.carte] : null;
+    const T = {
+      alternatif: [`Autre emplacement : ${K && libK(r.carte)}`, `Autre emplacement signalé par les joueurs pour la carte ${K && libK(r.carte)}. GTA Wiki indique que certaines cartes se trouvent à plusieurs endroits. Non recoupé.`, 'approx'],
+      doublon: [`Doublon : ${K && libK(r.carte)}`, `Repère en double de la carte ${K && libK(r.carte)}, au même endroit.`, 'nonverif'],
+      boite: [`${r.n} (boîte jaune)`, 'Boîte jaune signalée par les joueurs avec une carte dedans. Son contenu peut être aléatoire : ce n’est pas un emplacement fixe de la carte.', 'nonverif'],
+      ambigu: [`${r.n} (variante à identifier)`, 'Repère de carte signalé par les joueurs : la personne est identifiée, mais pas la couleur. Il ne compte pour aucune variante.', 'nonverif'],
+      inconnu: [`${r.n} (repère à identifier)`, 'Repère de carte signalé par les joueurs, qui ne correspond à aucune carte de la liste des 480.', 'nonverif'],
+    }[r.classe];
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [r.x, r.y] }, properties: { id: r.id, nom: T[0], cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: 'zone', fi: T[2], icon: 'badge', desc: `${T[1]}${r.d ? ' ' + r.d : ''}`, ...(r.zone ? { zone: r.zone } : {}), ...ext(r), url: `collection/carte-a-collectionner/#${K && ['alternatif', 'doublon'].includes(r.classe) ? r.carte : 'autres-reperes'}`, src: 'ogm', repere: 1, rc: { classe: r.classe, carte: r.carte || '', n: r.n, cands: r.cands || [] } } });
+  }
+  for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (ALT_CARTE[f.properties.rc.carte] ||= []).push(f.properties.id);
+  // aucune case déjà cochée ne doit disparaître : chaque ancien repère est encore une carte ou un « autre repère »
+  for (const id of anciens) if (!features.some((f) => f.properties.id === id)) throw new Error(`cartes.json : ancien repère ${id} perdu (progression des joueurs)`);
+  if (CARTES.cartes.length !== CARTES.collections.reduce((n, c) => n + c.n, 0)) throw new Error('cartes.json : total des collections incohérent');
+}
 // Véhicules du catalogue : emplacements relevés sur GTA Wiki (texte + repères aux coordonnées du wiki, même repère que la carte)
 const WIKI_V = fs.existsSync(path.join(ROOT, 'data', 'catalogue-wiki.json')) ? read('catalogue-wiki.json') : { vehicules: {} };
 for (const [slug, w] of Object.entries(WIKI_V.vehicules)) {
@@ -1904,7 +1949,7 @@ for (const x of CATALOGUE.vehicules) {
 // ---------- OBJETS À COLLECTIONNER (une page par type ; repères communautaires Open GTA 6 Map, CC BY 4.0) ----------
 const COLL = (() => {
   const PLURIEL = { 'Flamant à cocaïne': 'Flamants roses à cocaïne', 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
-  const objets = features.filter((f) => f.properties.cat === 'collection' || f.properties.service === 'Méditation');
+  const objets = features.filter((f) => (f.properties.cat === 'collection' || f.properties.service === 'Méditation') && !f.properties.repere);
   const zones = features.filter((f) => f.properties.zone);
   // secteur : celui de la source, sinon le repère nommé le plus proche (à moins de 500 m), signalé comme estimé
   const secteur = (f) => {
@@ -1923,6 +1968,80 @@ const COLL = (() => {
 {
   const OGM_SRC = '<a href="https://github.com/fbritoferreira/gta6" rel="noopener nofollow" target="_blank">Open GTA 6 Map</a> (licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener nofollow" target="_blank">CC BY 4.0</a>)';
   const total = COLL.reduce((n, t) => n + t.items.length, 0);
+  // Cartes à collectionner : 18 collections repliables, compteurs, filtres (collection, couleur, région, statut), recherche
+  function pageCartes(T, p, R) {
+    const REG = Object.fromEntries(CARTE.regions.map((r) => [r.id, r.nom]));
+    const FIAB = { recoupe: ['ok', 'check', 'Emplacement recoupé (2 sources)'], photo: ['ok', 'eye', 'Relevé d’un joueur'], approx: ['', 'info', 'Position approximative, sans photo'] };
+    const fiab = (pr) => { const [c, i, t] = FIAB[pr.carte.fi]; return `<small class="col-fi${c ? ' col-fi--' + c : ''}">${icon(i)}${t}${pr.ph ? ` · <a href="${pr.ext}" target="_blank" rel="noopener nofollow">photo du lieu${pr.phs ? ` (${pr.phs})` : ''}</a>` : ''}${pr.carte.ds ? ' · description GTABase' : ''}</small>`; };
+    const parCol = Object.fromEntries(CARTES.collections.map((c) => [c.id, []]));
+    for (const it of T.items) parCol[it.f.properties.carte.col].push(it);
+    // autres emplacements identifiés sans ambiguïté (même carte, ailleurs ou en double) : comptent pour la carte s'ils ont été cochés
+    const altDe = {};
+    for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (altDe[f.properties.rc.carte] ||= []).push(f);
+    const ligne = (it) => {
+      const pr = it.f.properties, k = pr.carte, alts = altDe[pr.id] || [];
+      return `<li class="col-it col-carte" id="${pr.id}" data-id="${pr.id}"${alts.length ? ` data-alt="${alts.map((f) => f.properties.id).join(' ')}"` : ''} data-c="${k.col}" data-v="${esc(norm(k.var))}" data-r="${k.reg || ''}" data-fi="${k.fi}" data-text="${esc(norm(`${k.nom} ${k.alias} ${k.var} ${k.num} ${it.z} ${k.d}`))}">
+      <button class="col-ok" type="button" data-trouve="${pr.id}" aria-pressed="false" aria-label="Marquer la carte ${esc(k.nom)} (${esc(k.var.toLowerCase())}) comme récupérée">${icon('check')}</button>
+      <span class="col-t"><b><i class="cv" style="--v:${k.hex}" aria-hidden="true"></i>n° ${k.num} · ${esc(k.nom)} <span class="cv-n">${esc(k.var)}</span></b>${k.alias ? `<small>Personnages : ${esc(k.alias)}</small>` : ''}${it.z ? `<small class="col-lieu">${icon('pin')}${esc(it.z)}${it.estime ? ' (secteur estimé)' : ''}</small>` : ''}${k.d ? `<small>${esc(k.d)}</small>` : ''}${fiab(pr)}${alts.filter((f) => f.properties.rc.classe === 'alternatif').map((f) => `<small class="col-fi">${icon('pin')}Autre emplacement signalé${f.properties.zone ? ` (${esc(f.properties.zone)})` : ''} : <a href="${R}carte/?focus=${f.properties.id}">voir sur la carte</a></small>`).join('')}</span>
+      <a class="col-map" href="${R}carte/?focus=${pr.id}" aria-label="Voir la carte ${esc(k.nom)} (${esc(k.var.toLowerCase())}) sur la carte">${icon('map')}<span>Carte</span></a></li>`;
+    };
+    const couleurs = [...new Map(T.items.map((it) => [it.f.properties.carte.var, it.f.properties.carte.hex])).entries()].sort((a, b) => a[0].localeCompare(b[0], 'fr'));
+    const regs = [...new Set(T.items.map((it) => it.f.properties.carte.reg).filter(Boolean))].sort((a, b) => REG[a].localeCompare(REG[b], 'fr'));
+    const nPh = T.items.filter((it) => it.f.properties.ph).length, nFi = (x) => T.items.filter((it) => it.f.properties.carte.fi === x).length;
+    const autres = features.filter((f) => f.properties.service === CARTES_S && f.properties.repere).sort((a, b) => a.properties.nom.localeCompare(b.properties.nom, 'fr'));
+    const NOTE_COL = { 'right-wing-america-s-hero': 'Cartes n° 31 à 36 : GTA Wiki les nomme d’après leurs personnages (« Flamer & Right Wing », « Great Uncle Sam & President Blunt »). Le titre imprimé sur la carte, que nous affichons, est « Burning Desire » et « Red White & Boom ».' };
+    const faq = [
+      { q: 'Combien y a-t-il de cartes à collectionner dans GTA 6 ?', r: '480 cartes, réparties en 18 collections de 12 à 36 cartes. Une même personne peut figurer sur plusieurs cartes de couleurs différentes : chaque couleur est une carte distincte, cachée à un endroit différent.' },
+      { q: 'Quand peut-on commencer à les ramasser ?', r: 'Après la mission « Gone Fishing » du chapitre 1, d’après GTA Wiki.' },
+      { q: 'Combien de collections faut-il pour le 100 % ?', r: '15 collections complètes sur 18. Les guides consultés concordent sur ce chiffre ; GTA Wiki précise que cela représente au moins 372 cartes.' },
+      { q: 'Quel trophée débloquent les cartes ?', r: 'Le trophée « Don’t Touch My Deck » demande de compléter 3 collections entières, et non de ramasser 3 cartes. N’importe quelles collections conviennent : les plus courtes sont Backyard Wrestling (12 cartes) et Delights Dancers (18 cartes).' },
+      { q: 'Faut-il vendre les cartes ? Est-ce qu’on les perd en les vendant ?', r: 'Les cartes se revendent chez les prêteurs sur gages. Plusieurs guides indiquent qu’une carte vendue reste comptée dans Progression, puis Collections. GTA Wiki va plus loin et indique qu’une carte doit être vendue pour compter. Dans les deux cas, la vente ne fait pas perdre la progression. Vérifie ton total dans le menu Progression du jeu.' },
+      { q: 'Combien valent les cartes ?', r: 'La valeur dépend de la rareté, indiquée par la couleur. Les montants publiés par les guides ne concordent pas encore : nous ne les affichons pas tant qu’ils ne sont pas confirmés par au moins deux sources.' },
+      { q: 'J’avais coché des cartes avant la mise à jour de cette liste : sont-elles conservées ?', r: 'Oui. Chaque carte garde l’identifiant de son repère sur la carte interactive. Un ancien repère sans couleur compte seulement pour la carte précise qui s’y trouve. Il n’est jamais réparti sur les autres variantes. Les repères que nous n’avons pas pu rattacher à une carte restent cochés dans « Autres repères signalés ».' },
+    ];
+    const body = `<section class="wrap section col col-cartes" data-col data-cartes style="--c:#ff2bd6">
+  <h1 class="h1">Cartes à collectionner GTA 6 : les 480 cartes et leurs emplacements</h1>
+  <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>GTA 6 compte 480 cartes à collectionner, réparties en 18 collections. Chaque variante de couleur est une carte à part, avec son propre emplacement. Il faut compléter 15 collections pour le 100 %. Coche chaque carte récupérée : ta progression est partagée avec la carte interactive et ton compte.</p></section>
+  <div class="col-prog" aria-live="polite" data-col-total="${T.items.length}"><span><b data-col-n>0</b> / ${T.items.length} cartes récupérées · <b data-col-sets>0</b> / ${CARTES.collections.length} collections complètes</span><i class="col-bar"><i data-col-bar></i></i></div>
+  <ol class="col-paliers" data-col-paliers data-paliers-sets>${[[3, 'Trophée « Don’t Touch My Deck »'], [15, 'Objectif du 100 %'], [18, 'Toutes les collections']].map(([n, t]) => `<li data-palier="${n}"><b>${n}</b><span>${t}</span></li>`).join('')}</ol>
+  <div class="col-filtres">
+    ${fieldFilter('Chercher un nom, un numéro ou un lieu')}
+    <div class="col-sels">
+      <label class="sort">${icon('badge')}<select data-f="c" aria-label="Collection"><option value="">Toutes les collections</option>${CARTES.collections.map((c) => `<option value="${c.id}">${esc(c.nom)}</option>`).join('')}</select></label>
+      <label class="sort">${icon('sparkle')}<select data-f="v" aria-label="Couleur"><option value="">Toutes les couleurs</option>${couleurs.map(([v]) => `<option value="${esc(norm(v))}">${esc(v)}</option>`).join('')}</select></label>
+      <label class="sort">${icon('map')}<select data-f="r" aria-label="Région (estimée)"><option value="">Toutes les régions</option>${regs.map((r) => `<option value="${r}">${esc(REG[r])}</option>`).join('')}</select></label>
+      <label class="sort">${icon('check')}<select data-f="s" aria-label="Statut"><option value="">Toutes</option><option value="non">À récupérer</option><option value="oui">Récupérées</option></select></label>
+      <label class="sort">${icon('shield')}<select data-f="fi" aria-label="Fiabilité de l’emplacement"><option value="">Toute fiabilité</option><option value="recoupe">Recoupé (2 sources) : ${nFi('recoupe')}</option><option value="photo">Avec photo : ${nFi('photo')}</option><option value="approx">Approximatif : ${nFi('approx')}</option></select></label>
+    </div>
+    <div class="filterbar"><button class="chip chip--toggle" type="button" data-col-cacher aria-pressed="false">${icon('eye')}Masquer les cartes récupérées</button><button class="chip" type="button" data-col-tout>${icon('expand')}Tout déplier</button></div>
+  </div>
+  ${CARTES.collections.map((c) => `<details class="col-set" data-set="${c.id}" data-col-z><summary><span class="col-set-t"><b>${esc(c.nom)}</b><small><span data-set-n>0</span> / ${c.n} cartes</small></span><i class="col-bar"><i data-set-bar></i></i></summary>${NOTE_COL[c.id] ? `<p class="note">${icon('alert')}<span>${esc(NOTE_COL[c.id])}</span></p>` : ''}<ul class="col-l">${parCol[c.id].sort((a, b) => a.f.properties.carte.num - b.f.properties.carte.num).map(ligne).join('')}</ul></details>`).join('')}
+  <p class="empty" data-col-vide hidden>${icon('search')}Aucune carte ne correspond.</p>
+  <p class="muted small">${icon('info')}Fiabilité : ${nFi('recoupe')} emplacements recoupés par deux sources, ${nFi('photo')} relevés avec photo du lieu prise par un joueur (Open GTA 6 Map ou GTABase ; une photo montrant seulement la carte en main n’est pas retenue), ${nFi('approx')} approximatifs. Le secteur et la région sont parfois estimés d’après le lieu le plus proche.</p>
+  <details class="more" id="autres-reperes"><summary>${icon('pin')}Autres repères signalés par les joueurs (${autres.length})</summary><p>Ces repères ne comptent pas dans les 480 et ne sont pas des cartes supplémentaires. Nous les gardons pour ne rien effacer de ce que tu avais déjà coché. Un autre emplacement ou un doublon coché compte pour sa carte. Les autres groupes ne comptent pour aucune carte.</p>${[
+      ['alternatif', 'Autres emplacements d’une carte identifiée', 'GTA Wiki indique que certaines cartes se trouvent à plusieurs endroits. Ces emplacements ne sont pas recoupés.'],
+      ['doublon', 'Doublons', 'Même carte, au même endroit que son repère principal.'],
+      ['boite', 'Boîtes jaunes', 'Une carte y a été trouvée, mais le contenu de ces boîtes peut être aléatoire.'],
+      ['ambigu', 'Variante à identifier', 'La personne est connue, pas la couleur : ces repères ne comptent pour aucune variante.'],
+      ['inconnu', 'Repères à identifier', 'Nom générique ou carte absente de la liste des 480.'],
+    ].map(([cl, h, t]) => { const l = autres.filter((f) => f.properties.rc.classe === cl); return l.length ? `<h3 class="h4">${h} (${l.length})</h3><p class="muted small">${t}</p><ul class="col-l">${l.map((f) => `<li class="col-it" id="${f.properties.id}" data-id="${f.properties.id}" data-hors data-text="${esc(norm(f.properties.nom + ' ' + (f.properties.zone || '')))}"><button class="col-ok" type="button" data-trouve="${f.properties.id}" aria-pressed="false" aria-label="Marquer ce repère comme vu">${icon('check')}</button><span class="col-t"><b>${esc(f.properties.nom)}</b>${f.properties.zone ? `<small class="col-lieu">${icon('pin')}${esc(f.properties.zone)}</small>` : ''}${cl === 'alternatif' || cl === 'doublon' ? `<small><a href="#${f.properties.rc.carte}">Voir la carte dans la liste</a></small>` : ''}</span><a class="col-map" href="${R}carte/?focus=${f.properties.id}" aria-label="Voir ce repère sur la carte">${icon('map')}<span>Carte</span></a></li>`).join('')}</ul>` : ''; }).join('')}</details>
+  <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
+  <details class="sources"><summary>${icon('shield')}Sources et méthode</summary><ul>
+    <li><a href="https://gta.wiki/w/Collectible_Card_Sets" rel="nofollow noopener" target="_blank">GTA Wiki : liste des 18 collections et des 480 cartes</a></li>
+    <li><a href="https://www.gtabase.com/gta-6/map/" rel="nofollow noopener" target="_blank">GTABase : attribution de chaque carte à un repère, captures et descriptions des joueurs</a></li>
+    <li><a href="https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/" rel="nofollow noopener" target="_blank">Beebom : cartes Vice City Flamingos</a> et <a href="https://beebom.com/gta-6-vice-city-narcos-basketball-collectible-card-locations/" rel="nofollow noopener" target="_blank">Vice City Narcos</a></li>
+    <li>${OGM_SRC} : positions, descriptions et photos des joueurs</li>
+  </ul><p class="muted">Relevé du ${CARTES.date.split('-').reverse().join('/')}. La liste vient de GTA Wiki. GTABase rattache chaque carte à un repère d’Open GTA 6 Map : ces deux sites utilisent la même base de positions. Ils ne comptent donc que pour une source. ${nFi('recoupe')} emplacements sont recoupés par une seconde source indépendante (guides Beebom des collections Flamingos et Narcos, signalement d’un lecteur), ${nFi('photo')} ont une photo de joueur, ${nFi('approx')} restent approximatifs. Descriptions rédigées ou traduites par GTA 6 Facile (celles qui viennent de GTABase sont signalées). Images des cartes non reproduites (droits de Rockstar Games).</p></details>
+  <p class="note">${icon('info')}<span>Une carte mal placée, une couleur erronée ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a> avec une capture si possible.</span></p>
+  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
+</section>`;
+    emit(p, layout({
+      p, title: titreSEO('Cartes à collectionner GTA 6 : les 480 cartes et emplacements', 'Cartes à collectionner GTA 6 : 480 emplacements'),
+      desc: descSEO('Les 480 cartes à collectionner de GTA 6 en 18 collections : emplacement de chaque variante, photos des lieux, carte interactive et suivi de ta progression.'),
+      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [T.pluriel, p]],
+      schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) }],
+    }));
+  }
   for (const T of COLL) {
     const p = `collection/${T.slug}/`, R = R_(p);
     const groupes = {};
@@ -1938,6 +2057,7 @@ const COLL = (() => {
     const totF = G ? T.items.reduce((n, it) => n + nbF(it.f.properties), 0) : 0, nPh = G ? T.items.filter((it) => it.f.properties.ph).length : 0;
     const recap = G ? [...G.recap.slice(0, 3), { n: String(totF), t: 'signalés sur notre carte', d: `${T.items.length} emplacements, dont ${nPh} confirmés par une photo de joueur. Les autres sont approximatifs.` }, ...G.recap.slice(3)] : [];
     const dosIt = (it) => `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${it.lien ? `<a class="dos-go" href="${R}${it.lien}" aria-label="Voir : ${esc(it.t)}">${icon('arrow-right')}<span>Voir</span></a>` : ''}</li>`;
+    if (CARTES && T.nom === CARTES_S) { pageCartes(T, p, R); continue; }
     const body = `<section class="wrap section col" data-col style="--c:#ff2bd6">
   <h1 class="h1">${G ? esc(G.h1) : `${esc(T.pluriel)} GTA 6 : les emplacements`}</h1>
   ${G ? `<figure class="gl-hero flam-hero"><img src="${R}assets/flamant-rose.svg" alt="Illustration : un flamant rose en plastique au bec blanc et noir" width="1280" height="720"></figure>
@@ -1971,7 +2091,7 @@ const COLL = (() => {
   const body = `<section class="wrap section" data-col-index>
   <h1 class="h1">Objets à collectionner dans GTA 6</h1>
   <p class="lead">${total} emplacements repérés, en ${COLL.length} types. Choisis un type pour voir la liste par secteur et ouvrir chaque emplacement sur la carte.</p>
-  <div class="minis">${COLL.map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6" data-col-type="${x.items.map((i) => i.f.properties.id).join(' ')}"><span class="mini-ico">${icon(x.icon)}</span><span><small data-col-compte="${x.items.length}">${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div>
+  <div class="minis">${COLL.map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6" data-col-type="${x.items.map((i) => jeton(i.f.properties.id)).join(' ')}"><span class="mini-ico">${icon(x.icon)}</span><span><small data-col-compte="${x.items.length}">${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div>
   <a class="btn btn--wide" href="${R}carte/?cat=collection">${icon('map')}Voir tous les objets sur la carte</a>
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}. Ils ne sont pas encore tous vérifiés en jeu.</span></p>
 </section>`;
@@ -2910,7 +3030,7 @@ function emitActuArticle(a, p, R, src, similar) {
     <p class="muted small">Tu peux télécharger tes données locales, les importer sur un autre appareil ou les effacer. Avec un compte, tes favoris et ta progression sont synchronisés selon l’état affiché plus haut.</p>
     <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div><div class="acc-reset"><button class="link-btn" type="button" data-reset-done>Remettre les astuces à zéro</button></div>
   </details>
-  <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => i.f.properties.id)) })}</script>
+  <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => jeton(i.f.properties.id))) })}</script>
 </section>
 <style>
 .p-account [data-account] .acc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -3328,7 +3448,7 @@ const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json'))
 // vérifications faites en jeu par l'équipe (data/verifications-en-jeu.json) : le repère devient « Confirmé », avec la date
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
-const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) };
+const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
   const db = DOUBLONS.doublons[p.id]; if (db) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }

@@ -515,7 +515,7 @@
     try { ids = JSON.parse($('[data-acc-ids]', acc).textContent); } catch (e) { /* ignoré */ }
     const lireLS = (k) => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } };
     const anneau = (sel, ring, liste, cle) => {
-      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => fait.has(i)).length;
+      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => String(i).split('|').some((x) => fait.has(x))).length;
       $(sel, acc).textContent = n; $(ring, acc).style.setProperty('--p', liste.length ? Math.round((n / liste.length) * 100) : 0);
     };
     const refresh = () => {
