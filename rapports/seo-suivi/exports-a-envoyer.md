@@ -33,6 +33,9 @@ Lien : https://search.google.com/search-console/performance/search-analytics?res
 1. « Date » → « 3 derniers mois », sans comparaison, filtre « Pays » = France.
 2. « Exporter » → Excel. La feuille « Graphique » donne chaque jour : elle permet de comparer des fenêtres de même durée (les 2 derniers jours, incomplets chez Google, sont écartés).
 
+## Rappel (07/12)
+L'export comparatif du 07/12 ne contenait pas la feuille « Graphique » : l'export B (jour par jour) est indispensable pour dater une baisse. Penser au filtre « Pays » = France sur les deux exports. Audit correspondant : `audit-trafic-2026-12-07.md`.
+
 ## 4. Facultatif
 - Expérience → « Signaux Web essentiels » : capture d'écran s'il y a des URL « Lentes » ou « À améliorer ».
 - Sécurité et actions manuelles : capture seulement si un problème est signalé.
