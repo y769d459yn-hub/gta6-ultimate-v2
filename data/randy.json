@@ -1,0 +1,210 @@
+{
+  "_note": "Liste de souhaits de Randy, recoupée le 07/12/2026 avec GTABase, VGC et PC Gamer (troisième source). « ou » = lieu donné par au moins deux sources indépendantes ; « recoupe: false » = les guides citent des lieux différents, chacun est attribué à sa source. Gains : « gain » = GTABase/PowerPyx, « gain_pcg » = PC Gamer ; les montants diffèrent selon les guides et restent indicatifs. Rien n'a été vérifié en jeu par l'équipe.",
+  "verifie": "2026-12-07",
+  "sources": [
+    "gtabase-randy",
+    "vgc-randy",
+    "gamesradar-randy",
+    "pcgamer-paragon"
+  ],
+  "indices": [
+    {
+      "slug": "pegassi-vitello",
+      "nom": "Pegassi Vitello",
+      "gain": 17150,
+      "repere": "o-vehicle-request-006",
+      "recoupe": true,
+      "ou": "Dans une grande villa de Waning Sands, indiquée par Randy.",
+      "detail": "Selon GTABase : la première villa près de Dwindle Wood, dans le garage de droite, gardé par un chien.",
+      "autres": "Souvent garée près de l'Ocean View Hotel, à Ocean Beach (GTABase)."
+    },
+    {
+      "slug": "pegassi-infernus",
+      "nom": "Pegassi ’96 Infernus",
+      "gain": 15600,
+      "repere": "o-vehicle-request-011",
+      "recoupe": true,
+      "ou": "Dans le parking à étages de la fourrière de police, à Crosstown : prends l'ascenseur jaune sur le côté du bâtiment.",
+      "detail": "Au 7e étage selon GTABase et PC Gamer (8e selon GamesRadar+). Le bâtiment est plein de policiers.",
+      "autres": "",
+      "gain_pcg": 15000
+    },
+    {
+      "slug": "ascot-paragon",
+      "nom": "Ascot Paragon",
+      "gain": 14755,
+      "repere": "o-vehicle-request-008",
+      "recoupe": true,
+      "ou": "Dans le garage d'une villa au nord de Belville.",
+      "detail": "Entre par la fenêtre ouverte du garage ; la voiture est garée à côté d'un avion (GTABase et PC Gamer).",
+      "autres": "Aussi chez Status Auto Imports, à Bayside, et dans les allées des villas de Waning Sands (GTABase).",
+      "gain_pcg": 16555
+    },
+    {
+      "slug": "piccia-furia",
+      "nom": "Piccia Furia",
+      "gain": 20200,
+      "repere": "o-vehicle-request-015",
+      "recoupe": true,
+      "ou": "Dans le garage d'une villa gardée (Peacock Estates, selon VGC).",
+      "detail": "Selon GTABase : les gardes sont armés et tirent à vue.",
+      "autres": "Au chapitre 4, la Dragon Gate Furia d'un client de l'hôtel Y est laissée avec les clés, sans alarme (GTABase et PC Gamer ; repère sur notre carte). PC Gamer en voit souvent devant le club NINE1NINE, dans le centre-ville."
+    },
+    {
+      "slug": "pegassi-tempesta",
+      "nom": "Pegassi Tempesta",
+      "gain": 16300,
+      "repere": "o-vehicle-request-002",
+      "recoupe": true,
+      "ou": "Dans l'allée d'une maison de la résidence de Tallaloko, au bord du lac.",
+      "detail": "Selon GTABase : résidence gardée ; entre par le trou du mur côté nord-ouest et regarde la deuxième cabane à droite.",
+      "autres": "Toujours une devant les Pegassi Residences, à Tequesta Retreat (GTABase)."
+    },
+    {
+      "slug": "bravado-gauntlet-hellfire",
+      "nom": "Bravado Gauntlet Hellfire",
+      "gain": 9200,
+      "repere": "o-vehicle-request-016",
+      "recoupe": true,
+      "ou": "Dans la casse Nova Auto Junkyard, à Hamlet, repaire du gang M7.",
+      "detail": "Les membres du M7 attaquent à vue.",
+      "autres": "Parkings à étages d'Ocean Beach et parking couvert d'un hôtel à Capri (GTABase).",
+      "photo": "Photo officielle de Rockstar : cet exemplaire porte une livrée personnalisée."
+    },
+    {
+      "slug": "bravado-banshee",
+      "nom": "Bravado Banshee",
+      "gain": 3150,
+      "repere": "o-vehicle-request-014",
+      "recoupe": true,
+      "ou": "Dans le hall de la concession Sunrise Premium Autos, au nord de Southside.",
+      "detail": "Sortir par la vitrine débloque le trophée « Capital Offense ». Selon GTABase, elle n'y est qu'en journée.",
+      "autres": "",
+      "gain_pcg": 6500
+    }
+  ],
+  "libres": [
+    {
+      "slug": "grotti-itali-rsx",
+      "nom": "Grotti Itali RSX",
+      "gain": 16600,
+      "recoupe": false,
+      "ou": "Devant des villas, mais pas les mêmes selon les guides.",
+      "detail": "GTABase : villas des îles du Rialto, Status Auto Imports (Bayside) et devant l'hôtel Golden Finger. VGC : devant une villa au nord-ouest de Capri. PC Gamer : souvent garée devant le club NINE1NINE, dans le centre-ville.",
+      "autres": ""
+    },
+    {
+      "slug": "buckingham-windsor-drop",
+      "nom": "Buckingham Windsor Drop",
+      "gain": 7100,
+      "recoupe": false,
+      "ou": "Lieux variables selon les guides.",
+      "detail": "GTABase : chez Status Auto Imports (Bayside), devant l'hôtel Y et au rassemblement de voitures du port, en journée. VGC : parfois sur le parking de Vice City Pawn, à Crosstown, en journée.",
+      "autres": ""
+    },
+    {
+      "slug": "pegassi-toros",
+      "nom": "Pegassi Toros",
+      "gain": 13250,
+      "recoupe": true,
+      "ou": "Devant le domaine viticole Paradise Wines, dans le comté de North Kelly.",
+      "detail": "Aussi devant les Pegassi Residences, à Tequesta Retreat (voir la fiche).",
+      "autres": "VGC l'a croisée en circulation dans le centre-ville de Vice City. La Charred Toros de La Perle est une variante unique (GTABase)."
+    },
+    {
+      "slug": "ocelot-jugular",
+      "nom": "Ocelot Jugular",
+      "gain": 9650,
+      "recoupe": true,
+      "ou": "Dans le garage d'une maison au nord de Belville (version « Bloodless »).",
+      "detail": "",
+      "autres": "Rassemblements de voitures et parkings d'Ocean Beach (GTABase).",
+      "repere": "o-standout-vehicle-038",
+      "photo": "Photo du modèle de série : Randy demande la version « Bloodless »."
+    },
+    {
+      "slug": "pfister-growler",
+      "nom": "Pfister Growler",
+      "gain": 12100,
+      "recoupe": true,
+      "ou": "Devant une concession du nord de Southside.",
+      "detail": "GTABase : Marlin Motors. VGC : la concession d'occasion en face du Ron Stop'N'Snack, avec deux Growler.",
+      "autres": "Aussi dans le parking à étages derrière l'Ocean View Hotel et dans les allées des villas de Capri (GTABase)."
+    },
+    {
+      "slug": "gallivanter-baller-st-d",
+      "nom": "Gallivanter Baller ST-D",
+      "gain": 20200,
+      "recoupe": true,
+      "ou": "Devant la concession Gallivanter de Southside, où deux ou trois sont souvent garés.",
+      "detail": "Concession citée par GTABase et PC Gamer.",
+      "autres": "Aussi sur les parkings de Waning Sands et de Dwindle Wood, et au Capri Country Club (GTABase) ; parfois sur le parking du port de Peacock Bay (VGC).",
+      "gain_pcg": 7755
+    },
+    {
+      "slug": "benefactor-dubsta",
+      "nom": "Benefactor Dubsta",
+      "gain": 5650,
+      "repere": "o-vehicle-request-017",
+      "recoupe": false,
+      "ou": "Lieux variables selon les guides.",
+      "detail": "GTABase : deux Dubsta toujours garés à gauche de l'entrée de Status Auto Imports, à Bayside. VGC : parfois sur le parking du parc national de Grassrivers. PC Gamer : quartiers aisés (Capri, Vice Beach, Peacock Bay), sans lieu garanti.",
+      "autres": "",
+      "gain_pcg": 6215
+    },
+    {
+      "slug": "buckingham-jubilee",
+      "nom": "Buckingham Jubilee",
+      "gain": 15650,
+      "recoupe": true,
+      "ou": "Devant des villas : au nord de Belville (GTABase, VGC) ou au nord-ouest de Starfish Island, où PC Gamer et GamesRadar+ en voient toujours une.",
+      "detail": "Traceur avancé (PC Gamer).",
+      "autres": "Derrière l'accueil de Status Auto Imports, à Bayside (GTABase).",
+      "gain_pcg": 17215
+    }
+  ],
+  "suite": [
+    {
+      "slug": "declasse-mamba-gt",
+      "nom": "Declasse Mamba GT",
+      "texte": "Mission de suivi : une Mamba GT à voler dans un manoir de Leaf Links, en cours de liste."
+    },
+    {
+      "slug": "truffade-thrax",
+      "nom": "Truffade Thrax",
+      "texte": "À voler à un client du spa de Dalton Island, accessible par le ferry de Waxman Island."
+    },
+    {
+      "slug": null,
+      "nom": "Dernière mission",
+      "texte": "Une course jusqu'au port avec la police aux trousses, pour l'exportation des voitures."
+    },
+    {
+      "slug": "pegassi-tempesta",
+      "nom": "Pegassi Tempesta offerte",
+      "texte": "Randy offre une Tempesta en remerciement, une fois tout terminé."
+    }
+  ],
+  "hors_liste": [
+    {
+      "slug": "invetero-coquette-d10",
+      "nom": "Invetero Coquette D10",
+      "texte": "Demande distincte de Randy (une opération illégale à Waxman Island, selon VGC), pas une voiture de la liste selon GTABase."
+    },
+    {
+      "slug": "ubermacht-cypher",
+      "nom": "Übermacht Cypher",
+      "texte": "Citée par VGC ; GTABase précise qu'elle ne fait pas partie de la liste."
+    },
+    {
+      "slug": "grotti-carbonizzare",
+      "nom": "Grotti Carbonizzare",
+      "texte": "Citée par VGC ; GTABase précise qu'elle ne fait pas partie de la liste."
+    },
+    {
+      "slug": "pfister-neon",
+      "nom": "Pfister Neon",
+      "texte": "Citée par VGC ; GTABase précise qu'elle ne fait pas partie de la liste."
+    }
+  ]
+}
