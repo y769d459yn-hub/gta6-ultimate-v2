@@ -120,6 +120,7 @@ if (!adsense.robots) anomalies.push('robots.txt bloque tout le site ou le robot 
 const courtes = plan.filter((p) => R.get(p)?.st === 200 && R.get(p).mots < 150);
 adsense.pages_courtes = courtes.length;
 adsense.exemples_pages_courtes = courtes.slice(0, 15);
+etat.pages_courtes = courtes.map((p) => ({ p, mots: R.get(p).mots, impressions: REF.performances.pages[p]?.[1] || 0 })).sort((a, b) => b.impressions - a.impressions || a.mots - b.mots);
 etat.adsense = adsense;
 
 const nouvelles = plan.filter((p) => !REF.performances.pages[p] && !REF.gsc.decouvertes_non_indexees.includes(p) && !REF.gsc.explorees_non_indexees.includes(p) && !REF.gsc.vehicules_ex_noindex.includes(p));
