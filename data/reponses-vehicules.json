@@ -1,0 +1,32 @@
+{
+  "_note": "Réponse rapide affichée en tête de certaines fiches véhicules (V203). Uniquement des faits déjà présents sur la fiche ou recoupés par deux sources ; les véhicules de la liste de Randy sont complétés automatiquement depuis data/randy.json. Les avertissements de la fiche restent en place, sous cette réponse.",
+  "fiches": {
+    "vapid-stanier-55": {
+      "ou": "À l'Ocean View Hotel, à Ocean Beach.",
+      "comment": "Au chapitre 3, suis la tâche « Exploration » jusqu'à l'hôtel et récupère la voiture : le garage de Bonita Court se débloque aussi.",
+      "condition": "Réservée à l'édition Ultimate du jeu."
+    },
+    "declasse-tulip-72": {
+      "ou": "La Pink Gin Tulip, une version unique, est repérée à Vice City : voir le repère sur la carte.",
+      "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
+    },
+    "principe-lectro": {
+      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City).",
+      "condition": "Aucun emplacement fiable du modèle de série pour l'instant.",
+      "sources": ["gamesgg-lectro", "insider-lectro"]
+    },
+    "maibatsu-manchez": {
+      "ou": "Trois versions uniques sont repérées : la MyWays, la Tropical (Vice City) et une rose et bleu au fond d'un garage.",
+      "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
+    },
+    "pegassi-tempesta": {
+      "ou": "Sur le parking des hôtels Eden Grove Marina, à Vice Beach : elle y apparaît souvent, pas à chaque visite.",
+      "randy": "Pour la liste de Randy : dans l'allée d'une maison de la résidence de Tallaloko, après son indice (≈ 16 300 $). Randy offre aussi une Tempesta à la fin de sa quête."
+    },
+    "benefactor-dubsta": {
+      "ou": "Lieux variables selon les guides : Status Auto Imports à Bayside (GTABase), parking du parc national de Grassrivers (VGC).",
+      "comment": "Il faut le cloneur de clés. Le Dubsta fait partie de la liste de Randy (≈ 5 650 $).",
+      "autres": "Variantes uniques : Gilded Dubsta, Red Queen, Fatstaks et Dubsta de Freddie (liste ci-dessous)."
+    }
+  }
+}
