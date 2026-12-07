@@ -2507,10 +2507,15 @@ function autourDuLieu(l, R) {
   });
   const nommes = pres.filter((f) => ['commerces', 'services', 'argent', 'armes'].includes(f.properties.cat) && f.properties.nom && !/^(Coffre|Distributeur|Arme au sol|Vitrine)/i.test(f.properties.nom))
     .map((f) => [f, Math.round(Math.hypot(f.geometry.coordinates[0] - x0, f.geometry.coordinates[1] - y0) / 10) * 10]).sort((a, b) => a[1] - b[1]).slice(0, 6);
+  // véhicules du catalogue repérés autour : liens vers leurs fiches (maillage lieux → véhicules)
+  const vehDe = (autourDuLieu.vehDe ||= Object.fromEntries(Object.entries(CAT_CARTE).flatMap(([sl, ids]) => (Array.isArray(ids) ? ids : []).map((i) => [i, sl]))));
+  const vehProches = [...new Set(pres.filter((f) => f.properties.cat === 'vehicules').map((f) => (f.properties.id.startsWith('v-') ? f.properties.id.slice(2) : vehDe[f.properties.id])).filter(Boolean))]
+    .map((sl) => VEHICULES.find((x) => x.slug === sl) || CATALOGUE.vehicules.find((x) => x.slug === sl)).filter((v) => v && !Object.hasOwn(SEO_EXCL, `vehicules/${v.slug}/`)).slice(0, 8);
   return `<section class="veh-tech lieu-autour" aria-labelledby="autour-t"><h2 id="autour-t" class="h3">${icon('locate')}Autour de ${esc(l.nom)} sur la carte</h2>
   <p class="muted small">${pres.length} repères de la carte interactive à moins de ${rayon} m environ du repère de ce lieu.</p>
   <dl class="facts veh-tech-grid">${lignes.join('')}</dl>
   ${nommes.length ? `<h3 class="h4">Le plus proche</h3><ul class="autour-liste">${nommes.map(([f, d]) => `<li><a href="${R}carte/?focus=${esc(f.properties.id)}">${esc(f.properties.nom)}</a> <span class="muted">· ${esc(minus1(String(f.properties.service || f.properties.sous || '')))} · ~${d} m</span></li>`).join('')}</ul>` : ''}
+  ${vehProches.length ? `<h3 class="h4">Véhicules repérés autour</h3><ul class="autour-liste">${vehProches.map((v) => `<li><a href="${R}vehicules/${v.slug}/">${esc(v.nom)}</a></li>`).join('')}</ul>` : ''}
   <p class="muted small">Repères issus de la carte communautaire Open GTA 6 Map (CC BY 4.0) et de GTADB, à vérifier en jeu.</p></section>`;
 }
 
@@ -2523,6 +2528,8 @@ for (const l of LIEUX) {
   const m = onMap(l.id);
   const vg = vign(l.id, R);
   const vehs = VEHICULES.filter((v) => v.lieu === l.id || (l.type === 'region' && L[v.lieu] && L[v.lieu].region === l.id));
+  // véhicules du catalogue dont la fiche (texte GTA Wiki « Où le trouver ») cite ce lieu : ex. Rhino Tank → Base aérienne de Mile Zero
+  if (l.type !== 'region' && l.nom.length >= 8) for (const [sl, w] of Object.entries(WIKI_V.vehicules || {})) if (w.obtenir && w.obtenir.toLowerCase().includes(l.nom.toLowerCase()) && !vehs.some((v) => v.slug === sl) && !Object.hasOwn(SEO_EXCL, `vehicules/${sl}/`)) { const v = CATALOGUE.vehicules.find((x) => x.slug === sl); if (v) vehs.push(v); }
   const mis = [...new Set(MLIEUX.filter((e) => e.lieu === l.id).flatMap((e) => e.missions))].map((id) => MIS[id]).filter(Boolean).sort((a, b) => (a.num || 999) - (b.num || 999));
   const dedans = l.type === 'region' ? LIEUX.filter((x) => x.id !== l.id && x.region === l.id).slice(0, 24) : zone ? voisinsDe(LIEUX.filter((x) => x.region === zone && x.type !== 'region'), l, 6) : [];
   const similaires = LIEUX.filter(x => x.type === l.type);
@@ -2539,6 +2546,7 @@ for (const l of LIEUX) {
   </header>
   ${vg && m ? `<a class="map-banner" href="${R}carte/?focus=${l.id}" style="--img:url(${vg})"><i></i><span>${icon('map')}Voir sur la carte</span><small>${l.precision === 'exacte' ? 'Position vérifiée' : 'Position approximative'}</small></a>` : ''}
   <section class="answer"><span class="answer-k">${icon('pin')}${l.type === 'region' ? 'La région' : 'Le lieu'}</span><p>${esc(l.desc)}</p></section>
+  ${l.wiki ? `<section class="known lieu-wiki"><h2 class="h3">${icon('book')}Ce qu'en dit GTA Wiki</h2><ul>${l.wiki.faits.map((f) => `<li>${esc(f)}</li>`).join('')}</ul><p class="muted small">Source : <a href="https://gta.wiki/wiki/${encodeURIComponent(l.wiki.page.replace(/ /g, '_'))}" target="_blank" rel="nofollow noopener">GTA Wiki, ${esc(l.wiki.page)}</a> (CC BY-SA 3.0), résumé en français par GTA 6 Facile.</p></section>` : ''}
   <div class="actions">
     ${m ? `<a class="btn btn--primary" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="btn btn--off" aria-disabled="true">${icon('map')}Position non vérifiée</span>`}
     ${l.enc && E[l.enc] ? `<a class="btn" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche encyclopédie</a>` : ''}
@@ -2554,7 +2562,7 @@ for (const l of LIEUX) {
   ${encFusionBloc('lieu:' + l.id, R)}
   ${astuce ? `<section class="related"><h2 class="h3">${icon('bolt')}Le guide pour ce lieu</h2><div class="minis">${relCard(l.astuce, R)}</div></section>` : ''}
   ${mis.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions ici</h2><div class="minis">${mis.slice(0, 8).map((x) => mini(`missions/${x.id}/`, 'flag', x.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${x.chapitre}`, x.nom, '#ff3d6e')).join('')}</div></section>` : ''}
-  ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R)).join('')}</div></section>` : ''}
+  ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R) || mini(`vehicules/${v.slug}/`, 'car', v.classe || 'Véhicule', v.nom, '#ff9a1f')).join('')}</div></section>` : ''}
   ${dedans.length ? `<section class="related"><h2 class="h3">${icon('pin')}${l.type === 'region' ? 'Dans cette région' : 'À proximité, dans la même région'}</h2><div class="minis">${dedans.map((x) => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom.replace(/s$/, ''), x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
   ${autresLieux.length ? `<section class="related"><h2 class="h3">${icon('pin')}Autres lieux de cette catégorie</h2><div class="minis">${autresLieux.map(x => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom, x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
   ${sourcesBlock(l.sources)}
