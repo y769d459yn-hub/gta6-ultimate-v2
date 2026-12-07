@@ -48,6 +48,8 @@
     if (f.statut === 'teste') return 'verifie';
     if (f.statut === 'confirme' && !/^[osw]-/.test(f.id)) return 'verifie';
     if (approx(f) || /^v-/.test(f.id)) return 'nonconf';
+    // repères d'Open GTA 6 Map sans évaluation propre : capture en jeu (photo liée) ou simple relevé de joueurs
+    if (/^o-/.test(f.id) && STATUTS.capture) return f.ph ? 'capture' : 'releve';
     return 'probable';
   }
   const precisionTxt = (f) => (f.precision === 'exacte' ? 'Position précise selon la source (pas vérifiée en jeu)' : f.precision === 'region' ? 'Zone seulement : position non précise' : f.precision === 'inconnue' ? 'Position inconnue' : 'Position approximative');
@@ -150,7 +152,7 @@
     // doublon (zone approximative d'une fiche au même endroit qu'un repère précis) : jamais affiché, sauf s'il est visé
     if (f.dbl && f.id !== state.cible && f.id !== state.spot) return false;
     // emplacements prouvés : capture prise en jeu sur place, deux sources concordantes, ou vérifié en jeu
-    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme')) return false;
+    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme' || (f.ph && !f.fi))) return false;
     if (f.hv && !opt.tousv && f.id !== state.cible && f.id !== state.spot && f.id !== state.solo) return false;
     if (state.glitch && !(f.gl || []).some((x) => x.s === state.glitch)) return false;
     // approximatif : zone seulement ; non vérifié : masqué par défaut, affiché à la demande

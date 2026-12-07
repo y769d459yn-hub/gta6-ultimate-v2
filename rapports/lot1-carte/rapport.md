@@ -6,20 +6,20 @@ Date : 7 décembre 2026 · Branche : `claude/carte-ogm-912310a` · Rien n'est fu
 
 | | Avant (main 02fb0fb) | Après | Écart |
 |---|---|---|---|
-| Repères sur la carte | 4 091 | 6 363 | **+2 272** |
+| Repères sur la carte | 4 091 | 6 336 | **+2 245** |
 | Identifiants de repères supprimés | – | **0** | progression et favoris conservés |
-| Pages du site | 690 | 694 | +4 (pages de collection) |
+| Pages du site | 687 | 690 | +3 (pages de collection) |
 | URL modifiées ou supprimées | – | 0 | – |
-| `carte.json` (gzip) | 220 Ko | 362 Ko | +142 Ko |
-| Mémoire JS (iPhone simulé) | ~11 Mo | ~17 Mo | +6 Mo |
+| `carte.json` (gzip) | 220 Ko | 359 Ko | +139 Ko |
+| Emplacements mis de côté (base interne) | – | 2 037 | jamais affichés, jamais abandonnés |
 
 ### Par catégorie
 
 | Catégorie | Avant | Après | Écart |
 |---|---|---|---|
-| Objets à collectionner | 1 228 | 2 349 | +1 121 |
+| Objets à collectionner | 1 228 | 2 322 | +1 094 |
 | Missions et événements | 194 | 623 | +429 |
-| Véhicules | 472 | 673 | +201 |
+| Véhicules | 472 | 673 | +201 (masqués par défaut, voir plus bas) |
 | Secrets | 18 | 203 | +185 |
 | Armes | 155 | 296 | +141 |
 | Activités | 722 | 783 | +61 |
@@ -28,127 +28,195 @@ Date : 7 décembre 2026 · Branche : `claude/carte-ogm-912310a` · Rien n'est fu
 | Argent | 435 | 467 | +32 |
 | Propriétés | 19 | 21 | +2 |
 
-## Ce qui a été importé, et ce qui ne l'a pas été
+## Explication des compteurs
 
-Le fichier brut d'Open GTA 6 Map (révision 912310a) contient **8 207 entrées**. L'audit en comptait 7 533, sans les types utilitaires. Avant ce lot, le guide en reprenait **3 689** (hors cartes à collectionner, gérées à part).
+### 3 933 (audit) et 4 091 (référence)
 
-| Statut | Nombre | Raison |
+- **3 933** = repères venant d'Open GTA 6 Map (identifiants `o-…`) dans main.
+- **4 091** = tous les repères de la carte de main : ces 3 933, plus 158 repères du guide, de GTADB, des wikis et des cartes à collectionner.
+- Les deux chiffres sont justes : ils ne comptent pas la même chose.
+
+### Pourquoi 4 091 + 2 289 ≠ 6 363 (version précédente de cette PR)
+
+- 13 ajouts tombaient au même endroit qu'un repère du guide portant le même nom : le build les fusionne (règle existante).
+- 4 ajouts (`o-hidden-package-100`, `111`, `135`, `163`) étaient déjà affichés comme flamants à cocaïne via `data/flamants.json`.
+- 2 289 − 13 − 4 = 2 272 nouveaux identifiants, et 4 091 + 2 272 = 6 363. Aucun identifiant perdu, aucun en double.
+
+### Version finale : 6 336
+
+Depuis, j'ai retiré 27 ajouts :
+- **8 doublons probables** (même objet, deux identifiants : 6 caisses jaunes, 2 paquets cachés), listés dans `tools/carte-doublons.json` ;
+- **19 emplacements sans capture en jeu** (13 pièces de voiture Wyman, 3 épaves, 3 découvertes sous-marines). Seuls les lieux signalés par une icône sur la carte du jeu (labos, parkings, concessions) restent publiés sans capture.
+
+Résultat : 2 262 ajouts, 13 fusionnés et 4 déjà présents, donc 2 245 nouveaux repères. 4 091 + 2 245 = 6 336.
+
+### « 231 » emplacements de cartes : erreur corrigée
+
+- Ce chiffre était faux : le script comparait les identifiants avec et sans le préfixe `o-`, donc des cartes déjà sur la carte étaient comptées comme mises de côté.
+- Chiffres réels :
+  - 602 emplacements de cartes chez Open GTA 6 Map ;
+  - 590 déjà sur la carte (480 cartes et 110 repères complémentaires) ;
+  - **12 à rattacher** dans le lot 1b (11 dans la base interne, plus `collectible-card-115`, retiré en amont).
+
+## Niveaux de fiabilité
+
+Chaque repère porte un badge discret dans sa fiche, et la légende de la carte les explique.
+
+| Niveau | Badge | Nouveaux repères |
 |---|---|---|
-| **Ajoutées** | 2 289 | 2 276 affichées ; 13 écartées automatiquement car un repère du guide existait déjà au même endroit. |
-| **Écartées : sans capture d'écran en jeu** | 1 257 | Une donnée communautaire n'est pas considérée comme confirmée. Je n'ai gardé que les entrées qui ont une capture en jeu, sauf les lieux fixes (labos, parkings, concessions, épaves…), visibles sur la carte du jeu. |
-| **Mises de côté : cartes à collectionner** | 231 | Elles passent par `tools/cartes.py`, qui rattache chaque emplacement à une carte précise. À traiter dans un sous-lot 1b. |
-| **Exclues : types utilitaires ou déjà gérés** | ~740 | Distributeurs (192), arrêts de bus (287), bornes électriques (124), héliports (54), villes (15), flamants à cocaïne (67, gérés à part). |
+| Confirmé par plusieurs sources indépendantes | « Vérifié » / « Probable » | 0 (aucun nouveau repère n'a de seconde source à ce jour) |
+| Documenté par une capture en jeu | **« Capture en jeu »** (nouveau), avec lien vers la photo | 1 998 |
+| Position approximative | « Position approximative » | 0 |
+| Information non confirmée | **« Non confirmé »** (nouveau) | 47 lieux fixes (19 labos, 28 parkings) |
+| Non vérifié, masqué par défaut | – | 204 (201 véhicules, 3 locations de véhicules) |
 
-**Ce qui manque encore**, faute de capture en jeu :
+- Le filtre « Repères prouvés » n'inclut pas ces deux nouveaux niveaux.
+- Les anciennes versions de l'appli ne connaissent pas ces niveaux : elles affichent l'ancien badge « Probable », sans erreur.
 
-| Type | Écartés | Ajoutés |
+### Les captures correspondent-elles ?
+
+- Pour les 2 219 ajouts avec photo, le nom du fichier de capture correspond à l'identifiant du repère. Aucune capture ne manque.
+- Contrôle visuel de 12 captures au hasard, et des 4 véhicules de la liste Randy : objet et lieu cohérents.
+- Une incohérence en amont : `random-event-507` s'appelle « Bridge Jumping », mais sa description parle de voleurs de voitures. Elle est signalée, et le repère reste « Capture en jeu ».
+- Je ne peux pas vérifier au mètre près sans le jeu : la précision reste « zone ».
+
+## Base interne des emplacements mis de côté
+
+- **Fichier :** `rapports/carte/en-attente.json`, généré par `tools/carte_en_attente.py`. Il est interne, jamais publié sur le site.
+- **Contenu :** 2 037 entrées. Chacune a :
+  - l'identifiant, le type, le nom (VO et français) et les coordonnées converties ;
+  - le secteur et la description ;
+  - la raison de la mise de côté ;
+  - la date de première apparition et la liste des preuves trouvées.
+
+| Raison | Nombre |
+|---|---|
+| Sans capture en jeu | 1 252 |
+| Types utilitaires (distributeurs, arrêts de bus…) | 674 |
+| Flamants (suivis dans `data/flamants.json`) | 92 |
+| Cartes à rattacher (lot 1b) | 11 |
+| Doublons probables | 8 |
+
+Sans capture, par type :
+
+| Type | Nombre |
+|---|---|
+| Caisses jaunes | 242 |
+| Coffres-forts | 176 |
+| Météorites | 169 |
+| Conteneurs SCOOP | 156 |
+| Événements aléatoires | 153 |
+| Doublons (pièces) | 70 |
+| Paquets cachés | 49 |
+| Armes uniques | 38 |
+
+- **Historique :** il est conservé d'une exécution à l'autre. Rien n'est jamais supprimé ; une entrée retirée en amont reste, marquée `retire_amont`.
+- **Candidats :** le script liste les entrées qui ont reçu une capture depuis la révision précédente.
+- **Suivi quotidien :** la tâche planifiée relance ce script sur la dernière révision et cherche des sources indépendantes pour ces emplacements.
+
+## Contrôles de la carte
+
+- **Repères proches (135 paires à moins de 20 m du même type) :**
+  - presque tous sont des objets distincts : plusieurs armes dans un même abri, plusieurs magazines sur un présentoir, caisses de carrière à des étages différents ;
+  - 8 doublons probables sont retirés.
+- **Caisses jaunes :** 555 → **547**. Aucun total officiel n'existe.
+- **Nouveaux types :** tous les nouveaux types sont rangés dans les catégories existantes. Aucune nouvelle catégorie principale n'est ajoutée.
+
+| Filtre | Avant | Après |
 |---|---|---|
-| Coffres-forts | 176 | – |
-| Météorites | 169 | 101 |
-| Conteneurs SCOOP | 156 | 180 |
-| Doublons | 70 | 10 |
-| Caisses jaunes | 242 | 474 |
+| Argent | 435 | 467 |
+| Véhicules | 82 | 82 |
+| Armes | 155 | 296 |
+| Secrets | 26 | 211 |
+| Objets | 1 156 | 2 250 |
+| Missions | 194 | 623 |
 
-Je ne les ajoute pas tant qu'une deuxième source ou une capture ne les confirme pas. Je peux aussi les afficher en « non confirmé » si tu le souhaites, mais c'est ta décision.
+- **Icônes :** toutes les icônes utilisées existent. Couleurs et ordre des catégories inchangés. Sur mobile, les filtres restent sur une ligne défilante.
+- **Recherche :** les nouvelles pages (« Doublons », « Magazines de style », « Tenues à récupérer ») et l'énigme du « Portail » sont trouvées.
 
-### Types ajoutés à la carte (absents avant)
+### Pages de collection
 
-| Type | Nombre | Rangement |
-|---|---|---|
-| Easter egg | 171 | Secrets › Easter eggs |
-| Énigme du portail de Vice City | 14 | Secrets › Mystères (les 12 sous-stations, le réacteur, les étapes) |
-| Doublon | 10 | Collection › Trésors (nouvelle page `collection/doublon/`) |
-| Magazine de style | 15 | Collection (nouvelle page) |
-| Tenue à récupérer | 17 | Collection (nouvelle page) |
-| Pièce de voiture (Wyman) | 15 | Collection (nouvelle page) |
-| Labo Kitty Litter | 19 | Argent |
-| Parking | 30 | Services |
-| Gilet pare-balles | 2 | Armes |
-| Concession automobile | 2 | Véhicules |
-| Découverte sous-marine, Trésor (épaves), Scan WAiNK, Électronique, Vêtements de sport | – | rangés dans les catégories existantes |
+- 3 pages ajoutées : Doublons, Magazines de style, Tenues à récupérer.
+- Testé : compteurs, case « trouvé » conservée après rechargement, lien vers la carte, synchronisation collection → carte.
+- La page « Pièces de voiture (Wyman) » n'est **pas** créée : il ne reste que 2 emplacements avec capture. J'ai ajouté une règle : pas de page en dessous de 5 emplacements.
 
-Les autres ajouts complètent des types qui existaient déjà :
-- caisses jaunes : 81 → 555 ;
-- conteneurs SCOOP : 6 → 186 ;
-- météorites : 51 → 152 ;
-- paquets cachés : 48 → 201 ;
-- street art Ahol : 50 → 103 ;
-- montres de luxe : 23 → 33 ;
-- événements aléatoires, véhicules remarquables, armes au sol.
+### Liste Randy
 
-## 480 cartes ≠ 602 emplacements
+- Candidats trouvés : Growler, Jubilee, Itali RSX, Toros, Baller.
+- Pour l'Itali RSX, la capture montre Nine1Nine alors que notre fiche dit « devant des villas » : la contradiction est signalée.
+- `randy.json` n'est pas modifié : 9 véhicules sur 15 ont un lien vers la carte, comme avant.
 
-- Il existe **480 cartes uniques** : 18 collections, variantes comprises.
-- La carte affiche **480 repères de carte**, un par carte, à l'emplacement le plus sûr.
-- Elle affiche aussi **110 repères complémentaires** :
+### Flamants
 
-  | Type de repère | Nombre |
-  |---|---|
-  | Boîtes contenant une carte au hasard | 53 |
-  | Emplacements alternatifs d'une même carte | 38 |
-  | Carte non identifiée | 15 |
-  | Doublons | 2 |
-  | Cas ambigus | 2 |
+- Réimport en mode `--ajout` avec la révision suivante (670dc19) : 0 identifiant perdu, 117 repères de flamants conservés.
+- Les 55 paquets reclassés « Cocaine Flamingo » en amont ne touchent pas nos repères.
 
-  Total sur la carte : 590 repères.
-- Les 602 de l'audit correspondent aux emplacements d'Open GTA 6 Map : plusieurs emplacements peuvent montrer la même carte, et certains montrent une boîte au contenu aléatoire. **Le nombre d'emplacements n'est donc pas le nombre de cartes.**
-- Les 231 nouveaux emplacements de cartes (révision 912310a) ne sont pas importés dans ce lot. Il faut d'abord les rattacher à une carte (sous-lot 1b).
+### Véhicules
 
-## Fiabilité des données
-
-- Tous les repères importés gardent le statut **« à vérifier »** et la précision **« zone »**. La carte l'affiche déjà ; aucun n'est présenté comme confirmé.
-- Les coordonnées sont celles d'Open GTA 6 Map, converties avec la même formule que les 3 689 repères existants. Je n'ai fabriqué aucune coordonnée.
-- **Descriptions** : les 1 961 descriptions anglaises uniques sont traduites à la main en français (« tu », vocabulaire du jeu : Focus, disqueuse…). Il ne reste aucune description en anglais.
-- **Noms** : 1 560 noms traduits. Les noms propres restent en VO, car je n'ai pas de nom officiel français à citer :
-  - véhicules, armes uniques, commerces ;
-  - titres de livres et de magazines, coiffures des « magazines de style ».
-- **Doublons** : les entrées de même nom à moins de 15 unités sont fusionnées (règle existante). 135 nouveaux repères sont à moins de 20 unités d'un repère du même type mais portent un autre nom (ex. deux armes dans le même abri, deux événements au même carrefour). Ce sont des objets distincts, donc je les garde.
-- **Liens vers les fiches** : chaque repère d'objet à collectionner apparaît sur la page de sa collection, avec un lien « Carte » vers sa position. Les cartes à collectionner renvoient vers leur fiche. Les nouveaux repères (événements, easter eggs…) n'ont pas de fiche dédiée : les créer relève des lots 2 et 5.
+- Les 201 nouveaux véhicules sont masqués par défaut, avec la même règle que les 174 véhicules existants qui ont une capture Open GTA 6 Map.
+- Ils sont visibles avec « Tous les véhicules ».
+- **Décision à prendre :** les afficher en « Capture en jeu » ?
 
 ## Droits et licence
 
-- **Données d'Open GTA 6 Map** (positions, noms, textes) : licence **CC BY 4.0**. Elles sont créditées dans l'attribution de la carte (« Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0 »).
-- **Captures en jeu** : elles appartiennent à Rockstar et ne sont pas couvertes par cette licence. **Aucune image n'est hébergée** : chaque repère qui en a une affiche seulement un lien externe vers la page de l'emplacement sur Open GTA 6 Map (même fonctionnement qu'avant).
-- Aucune donnée GTABase n'est reprise dans ce lot.
+- **Données d'Open GTA 6 Map** (positions, noms, textes) : licence **CC BY 4.0**, vérifiée dans le fichier LICENSE du dépôt. Elle impose trois choses, toutes respectées sur la page Carte et les pages de collection :
+  - créditer l'auteur ;
+  - lier la licence ;
+  - indiquer les modifications : « positions converties et textes traduits ».
+- **Captures en jeu** : elles appartiennent à Rockstar / Take-Two et ne sont pas couvertes par cette licence. **Aucune image n'est hébergée** : seulement un lien externe vers la page de l'emplacement.
+- Aucune donnée GTABase n'est reprise.
 
 ## Performances
 
-Les mesures sont faites sur un iPhone 13 simulé (4G ~10 Mbit/s, CPU ralenti ×4), en comparant main et la branche, avec 3 passages chacun.
+Mesures Playwright, 2 à 3 passages par cas.
+
+### Tests
+
+| Test | Avant | Après |
+|---|---|---|
+| 4G, CPU ×4, `?cat=tout` : repères affichés | 1,37 – 1,58 s | 1,55 – 2,03 s |
+| Latence 300 ms : repères affichés | 2,57 – 2,61 s | 2,44 – 2,68 s |
+| Connexion lente (1,6 Mbit/s, latence 300 ms) : repères affichés | 4,1 – 4,3 s | 4,7 – 4,8 s |
+
+Sur la connexion lente, le fichier plus lourd coûte environ +0,5 s. Le préchargement fait démarrer le téléchargement de `carte.json` à 0,34 s au lieu de 1,97 s.
+
+### Stress test
+
+Ordinateur, CPU ×4, zooms rapides et glissés.
 
 | Mesure | Avant | Après |
 |---|---|---|
-| Repères affichés (`?cat=tout`) | 1,36 – 1,48 s | 1,53 – 1,64 s |
-| Début du téléchargement de `carte.json` | ~500 ms | ~100 ms (préchargement) |
-| Script pendant les déplacements (glisser) | 496 ms | 665 ms |
-| Tâche la plus longue | 81 ms | 94 ms (sous 100 ms) |
-| Nœuds DOM au zoom (`focus`) | 702 créés / 52 visibles | ~105 créés / 53 visibles |
-| Regroupement des repères au zoom 0,75 | 120 ms | 3 ms |
+| Durée | 48 – 54 s | ~25 s |
+| Tâches longues (total) | 36 – 40 s | 12,8 – 14 s |
+| Tâche la plus longue | 1,15 – 1,66 s | 0,35 – 0,95 s |
+| Nœuds DOM | ~5 100 | ~1 950 |
+| Mémoire JS | 8 – 11,5 Mo | 15,8 – 18,5 Mo |
 
-Changements techniques pour compenser le volume :
-- **Regroupement des repères** (`src/atlas.js`) : il passe par une grille spatiale. Le résultat est identique, mais le calcul est 15 à 40 fois plus rapide aux zooms moyens et forts.
-- **Groupes hors écran** : ils ne sont plus dessinés. Aucun repère n'est perdu, ils réapparaissent dès qu'on se déplace.
-- **Statut d'un repère** : il est calculé une seule fois puis mémorisé (`src/carte.js`).
-- **Préchargement de `carte.json`** : il n'est ajouté que sur la page Carte.
-- Par défaut, la carte s'ouvre toujours sans tous les repères. Les repères sont regroupés et les groupes hors écran ne sont pas dessinés, donc on ne charge jamais 6 000 éléments à l'écran.
+Changements techniques :
+- regroupement des repères par grille spatiale (`src/atlas.js`), même résultat, 15 à 40 fois plus rapide ;
+- les groupes hors écran ne sont plus dessinés ;
+- le statut de chaque repère est mémorisé ;
+- `carte.json` est préchargé, sur la page Carte uniquement.
 
-## Compatibilité
+## Compatibilité et retour arrière
 
-- **Format de `carte.json`** : aucun champ n'est retiré ni renommé. Les anciennes versions de l'appli téléchargent ce fichier et l'utilisent avec leur code embarqué. Le fichier fait 3,4 Mo, sous la limite de 8 Mo par fichier.
-- **Progression** : aucune clé n'a changé, aucun identifiant n'a disparu (0 sur 4 091) et Supabase n'est pas touché.
-- **Référencement** :
-  - 0 URL modifiée ou supprimée, 0 canonique changée ;
-  - seuls les titres et descriptions de 12 pages de collection changent, uniquement pour le nombre d'emplacements (ex. « 81 » → « 555 ») ;
-  - 4 pages ajoutées, aucune nouvelle exclusion.
-- **AdSense** : pas de publicité sur la carte, rien de changé.
+- **Ancien code + nouveau `carte.json`** : testé, 0 erreur, fiches correctes, aucun « undefined ». Aucun champ n'est retiré ni renommé. Le fichier fait 3,4 Mo (limite : 8 Mo).
+- **Progression et favoris** : aucune clé changée, 0 identifiant disparu, Supabase non touché.
+  - Côté appareil, les identifiants inconnus ne sont jamais purgés.
+  - À l'import cloud, ils sont ignorés sans être effacés.
+- **Retour arrière conseillé :** en cas de problème, revenir sur le **code** seulement et garder les **données**. Les nouveaux identifiants restent ainsi présents pour les joueurs qui les ont cochés. Même un retour complet ne casse rien : les cases inconnues restent stockées et réapparaissent au réimport.
+- **Référencement :**
+  - 0 URL modifiée ou supprimée, 0 canonique changée, aucune nouvelle exclusion ;
+  - seuls les titres et descriptions de 12 pages de collection changent, pour le nombre d'emplacements.
 
 ## Tests
 
 | Test | Résultat |
 |---|---|
-| `npm test` (build + vérificateur) | 691 pages générées, 0 erreur, 0 alerte |
-| `app-bundle` + `app-verifier` (appli) | 695 pages, 0 erreur, 0 alerte |
-| Captures sur iPhone 13, Pixel 7, ordinateur (1366 px) | 0 erreur dans la console |
-| Comparaison SEO main / branche | uniquement les comptes dans les titres |
+| `npm test` (build + vérificateur) | 690 pages, 0 erreur, 0 alerte |
+| `app-bundle` + `app-verifier` | 694 pages, 0 erreur, 0 alerte |
+| Pages de collection, synchronisation, filtres, ancien code | OK |
+| Captures sur iPhone 13, Pixel 7, ordinateur | 0 erreur dans la console |
 
 ## Captures (iPhone 13)
 
@@ -161,17 +229,19 @@ Changements techniques pour compenser le volume :
 
 ## Incertitudes
 
-- Ce sont des données communautaires, non vérifiées en jeu. Elles restent marquées « à vérifier ».
-- 555 caisses jaunes, c'est beaucoup. Rockstar n'a publié aucun total officiel ; il peut rester des doublons portant des noms différents.
-- Je n'ai pas fait de test sur un vrai iPhone ni sur l'appli installée : seulement les simulations Playwright, plus le vérificateur de l'appli.
+- Ce sont des données communautaires, non vérifiées en jeu par nous. Une capture prouve un lieu, pas forcément la position exacte.
+- Il peut rester des doublons portant des noms différents.
+- Je n'ai pas fait de test sur un vrai iPhone ni sur l'appli installée.
 
 ## Fichiers modifiés
 
 | Fichier | Modification |
 |---|---|
-| `data/carte-ogm.json` | 2 289 ajouts, marqués `aj: "912310a"` |
-| `tools/opengta6map.py` | mode `--ajout`, 15 nouveaux types |
+| `data/carte-ogm.json` | 2 262 ajouts, marqués `aj: "912310a"` |
+| `tools/opengta6map.py` | mode `--ajout`, nouveaux types, exclusion des doublons |
+| `tools/carte_en_attente.py`, `rapports/carte/en-attente.json` | base interne des emplacements mis de côté |
+| `tools/carte-doublons.json` | 8 doublons probables |
 | `tools/traductions/descriptions.json`, `noms.json` | traductions |
 | `data/site.json` | règles de classement |
-| `scripts/build.mjs` | pluriels, préchargement |
-| `src/atlas.js`, `src/carte.js` | performances |
+| `scripts/build.mjs` | niveaux de fiabilité, pluriels, préchargement, 5 emplacements minimum par page |
+| `src/atlas.js`, `src/carte.js` | performances, badges |

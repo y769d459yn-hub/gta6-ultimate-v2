@@ -159,11 +159,12 @@ def fr(desc):
 
 EXCLUS = {'Bus stop', 'Bus Stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad', 'Cocaine Flamingo'}
 AJOUT = '--ajout' in sys.argv
-FIXES = {'Kitty Litter Lab', 'Parking Garage', 'Wyman Car', 'Car Dealership', 'Shipwreck', 'Underwater discovery'}
+DOUBLONS = json.load(open(os.path.join(ROOT, 'tools', 'carte-doublons.json')))['doublons'] if AJOUT else {}
+FIXES = {'Kitty Litter Lab', 'Parking Garage', 'Car Dealership'}  # lieux signalés par une icône sur la carte du jeu
 OUT = os.path.join(ROOT, 'data', 'carte-ogm.json')
 AVANT = json.load(open(OUT)) if AJOUT else None
 DEJA = {o['id'] for o in AVANT['lieux']} if AJOUT else set()
-CARTES_IDS = {r['id'] for k in ('cartes', 'reperes') for r in json.load(open(os.path.join(ROOT, 'data', 'cartes.json')))[k]} if AJOUT else set()
+CARTES_IDS = {r['id'].removeprefix('o-') for k in ('cartes', 'reperes') for r in json.load(open(os.path.join(ROOT, 'data', 'cartes.json')))[k]} if AJOUT else set()
 ecartes = __import__('collections').Counter()
 out, manque = [], set()
 for l in L:
@@ -173,6 +174,7 @@ for l in L:
     if AJOUT:
         if l['id'] in DEJA or l['id'] in CARTES_IDS: continue
         if T[t][1] == 'Carte à collectionner': ecartes['carte (tools/cartes.py)'] += 1; continue
+        if l['id'] in DOUBLONS: ecartes['doublon probable (tools/carte-doublons.json)'] += 1; continue
         if not l.get('screenshot') and t not in FIXES: ecartes['sans capture en jeu'] += 1; continue
     cat, lab, ic = T[t]
     d, en = fr(l.get('description', ''))
