@@ -1,0 +1,2171 @@
+[
+ {
+  "nom_fr": "La combinaison rouge « Casa de Papel » (gobelet violet de Big House Storage)",
+  "nom_vo": "Scared Shit Coveralls (Big House Storage prank / purple cup)",
+  "type": "secret",
+  "emplacement": "Vice City, Crosstown (sud) : Big House Storage, centre de box de stockage. Prends l'ascenseur ; le box piégé est à droite en sortant. Rideau bleu avec un petit autocollant rouge « SCARED SHIT » au-dessus du digicode.",
+  "prerequis": "Y aller seul : le box ne s'ouvre pas si ton partenaire t'accompagne. Aucun chapitre précis n'est indiqué par les sources.",
+  "procedure": [
+   "Va à Big House Storage, dans le sud de Crosstown, sans ton partenaire.",
+   "Monte par l'ascenseur jusqu'aux box et tourne à droite.",
+   "Repère le rideau métallique bleu avec l'autocollant rouge « SCARED SHIT » au-dessus du clavier : c'est le box piégé.",
+   "À l'intérieur, sous une pancarte « Smile, you're on camera », bois le gobelet de liquide violet.",
+   "Ton personnage perd connaissance et se réveille en chute libre, jeté d'un appareil, avec un parachute sur le dos : ouvre-le et atterris.",
+   "La combinaison est ajoutée à ta garde-robe (catégorie combinaisons/salopettes), même si l'atterrissage se passe mal."
+  ],
+  "recompense": "Combinaison rouge « Scared Shit Coveralls », le nom de l'émission de caméra cachée imprimé dans le dos. Pas de masque fourni : c'est juste la combinaison. « Casa de Papel » est un surnom de joueurs dû à la couleur ; il n'y a ni masque de Dalí ni braquage associé dans le jeu.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://holdtoreset.com/how-to-get-the-scared-shit-coveralls-in-gta-6/",
+    "titre": "Hold to Reset – How to Get the Scared Shit Coveralls in GTA 6",
+    "ce_qu_elle_dit": "Box piégé à droite de l'ascenseur, seul ; gobelet violet ; réveil éjecté d'un appareil ; combinaison dans la garde-robe. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://gta6.house/library/items/scared-shit-coveralls",
+    "titre": "gta6.house – Scared Shit Coveralls",
+    "ce_qu_elle_dit": "Combinaison rouge avec le nom de l'émission dans le dos ; rangée dans One Pieces/Overalls ; obtenue même sans atterrissage propre. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://leonidahub.org/en/news/money-heist-la-casa-de-papel-outfit-in-gta-6-how-to-get-the-red-scared-shit-coveralls-at-big-house-storage",
+    "titre": "LeonidaHub – Money Heist (La Casa de Papel) outfit in GTA 6",
+    "ce_qu_elle_dit": "Le surnom Money Heist vient de la ressemblance ; tenue sans masque ; gobelet violet puis saut en parachute de nuit. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://xboxplay.games/gta-6/gta-6-should-you-drink-the-cup-in-big-house-storage-77735",
+    "titre": "XboxPlay – GTA 6 Big House Storage Cup",
+    "ce_qu_elle_dit": "Boire le gobelet débloque la tenue Scared Shit. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tyXx17htfx4",
+    "titre": "YouTube (Mizly) – Secret Heist Outfit in GTA 6",
+    "ce_qu_elle_dit": "Vidéo de gameplay montrant la tenue secrète de braqueur (titre et chaîne vérifiés via oEmbed). [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/fd7LcYSNZCw",
+    "titre": "YouTube (CODY-SEVEN2) – THIS SECRET RED OUTFIT IS FREE IN GTA 6!",
+    "ce_qu_elle_dit": "Short montrant la tenue rouge gratuite (titre vérifié via oEmbed). [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-038 « Mysterious Purple Drank » : ascenseur + boisson qui « déclenche une scène », sans la tenue ni la procédure)"
+ },
+ {
+  "nom_fr": "Le portail vers le Vice City de 2002 (énigme des 12 sous-stations)",
+  "nom_vo": "3D Universe Portal / Vice City retro easter egg (« LIFEISPASSINGMEBY »)",
+  "type": "easter-egg",
+  "emplacement": "Départ : tour radio Badger R&D, Key Lento. 12 sous-stations LPL dans tout Leonida. Arrivée : Réacteur 2 de la centrale T.H. (Turtle/Tortoise Head), sur une île à l'est de Hamlet.",
+  "prerequis": "Tout faire en moins de 24 h de jeu. Pas de voyage rapide (RydeMe), pas de conduite automatique, ne pas mourir ni se faire arrêter, ne pas changer de personnage. Réacteur entre 19 h et 6 h. VGC conseille d'y aller seul avec Jason (pas sûr que Lucia marche) ; GTA Wiki indique Jason ou Lucia.",
+  "procedure": [
+   "Monte dans la pièce haute de la tour Badger R&D : abaisse le levier du boîtier électrique, puis appuie sur le bouton à gauche de la télé. Un son de Vice City retentit et le néon du Malibu s'affiche : l'énigme est active.",
+   "Les lettres bleues peintes sur les 12 sous-stations LPL forment « LIFEISPASSINGMEBY », le code de saut de temps de GTA Vice City. Visite-les dans cet ordre, en n'actionnant que la commande indiquée.",
+   "1 « L » centre de Vice City sous l'échangeur (D) ; 2 « iF » Balsero près de la station Ron (D) ; 3 « Ei » Key Lento au nord du magasin de plongée de Kenton (« . », effraction = alarme) ; 4 « S » nord de Penmarch Isle (A) ; 5 « P » Crosstown au nord-est de chez Tyrone (levier « . ») ; 6 « A » Port Gellhorn à deux rues au nord de chez Moses (levier A) ; 7 « Ss » est de Hamlet derrière Big Shots (A) ; 8 « iN » station d'épuration de Gloriana Key (A) ; 9 « G » ouest de Hamlet au nord du Boone Speedway (levier « . ») ; 10 « Me » devant le Gellhorn Raceway (levier W) ; 11 « B » sud de Hamlet à l'ouest de Hamlet Thrift/Pawn (levier D) ; 12 « Y » nord du comté de Mariana au sud de la carrière de Breakwater (levier W).",
+   "Après la 12e, un SMS d'« Unknown » arrive : « U-235 REACTOR2 19-06 ». Pas de SMS = une étape ratée, il faut recommencer.",
+   "Va à la centrale T.H. entre 19 h et 6 h (hélicoptère, ou par-dessus la clôture est à l'arrière). Repère les étincelles du Réacteur 2 et tire le levier à gauche de la grande porte : le portail s'ouvre.",
+   "Tu arrives au Malibu Club du Vice City de 1986, en graphismes façon PS2 et dans la tenue de Tommy. Lance Vance danse sur scène ; Kent Paul est à l'étage, dans le bureau de préparation des coups (VGC le place derrière le bar).",
+   "Un portail te ramène à Leonida. Plus tard, « Unknown » appelle : Kent Paul a lui aussi été transporté à Leonida et s'y plaît."
+  ],
+  "recompense": "Chemise hawaïenne de Tommy Vercetti (style « Teal Palms ») et moto Malibu Zombie Bobber (inspirée de l'Angel de Vice City) avec la livrée « American Glory ». Immatriculée au Pay 'n' Spray, elle devient « Zombie Bobber » mais garde son drapeau américain.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/3D_Universe_Portal",
+    "titre": "GTA Wiki – 3D Universe Portal",
+    "ce_qu_elle_dit": "Ordre des boutons, délai de 24 h, créneau 19 h-6 h, Malibu Club de 1986, Lance Vance, Kent Paul à l'étage, récompenses Teal Palms / Malibu Zombie Bobber / American Glory."
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+    "titre": "VGC – Full Vice City retro easter egg walkthrough, all rewards",
+    "ce_qu_elle_dit": "Emplacements détaillés des 12 sous-stations, SMS « U-235 REACTOR2 19-06 », levier près de la porte, appel d'Unknown/Kent Paul, nom après immatriculation."
+   },
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-tommy-vercetti-gta-6-1664851/",
+    "titre": "Dexerto.fr – Easter egg de Tommy Vercetti",
+    "ce_qu_elle_dit": "Ordre D, D, ., A, ., A, A, A, ., W, D, W ; pas de voyage rapide ni de changement de personnage ; chemise et Biker Angel."
+   },
+   {
+    "url": "https://beebom.com/gta-6-old-vice-city-portal-easter-egg/",
+    "titre": "Beebom – How to Find the Secret 2002 Vice City Portal in GTA 6",
+    "ce_qu_elle_dit": "Mot LIFEISPASSINGMEBY, ordre des sous-stations, PS2, Kent Paul."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm vice-city-portal-001 à 014 et easter-egg-081 à 085 : étapes présentes ; manquent le délai de 24 h, l'appel de Kent Paul, Lance Vance et les noms exacts des récompenses)"
+ },
+ {
+  "nom_fr": "Astuce : semer 6 étoiles avec le portail ou le bunker du tank",
+  "nom_vo": "Escape six-star wanted level via the Vice City portal / tank bunker",
+  "type": "secret",
+  "emplacement": "Réacteur 2 de la centrale T.H. (portail) ou bunker du tank (quête des bunkers du président Russo).",
+  "prerequis": "Avoir préparé l'énigme du portail (SMS reçu) ou débloqué le bunker du tank. Méthode rapportée par des joueurs, non garantie.",
+  "procedure": [
+   "Avec 6 étoiles de recherche, rejoins le Réacteur 2 pendant le créneau 19 h-6 h et entre dans le portail : comme il t'envoie hors de Leonida, la police arrête de te chercher.",
+   "Variante rapportée : entrer dans le bunker du tank efface aussi les 6 étoiles (la base sous-marine, elle, ne marche pas)."
+  ],
+  "recompense": "Plus aucune étoile de recherche.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-players-escape-six-star-wanted-level/amp/",
+    "titre": "Beebom – GTA 6 Players Abuse Vice City Easter Egg to Escape Six-Star Wanted Level",
+    "ce_qu_elle_dit": "Une VTubeuse japonaise (Haigure Tamao) a semé 6 étoiles via le portail ; le YouTuber Fear rapporte la même chose avec le bunker du tank ; reproductibilité encore à vérifier."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "La radio secrète de Kodak Black : The Sniper of La Perle",
+  "nom_vo": "The Sniper of La Perle (Unique Playlist, Kodak Black)",
+  "type": "secret",
+  "emplacement": "La Perle (Vice City) pour 3 affiches, club Jack of Hearts pour la 4e.",
+  "prerequis": "Chapitre 3 atteint pour pouvoir monter à l'étage du Jack of Hearts. Appli WAiNK.",
+  "procedure": [
+   "Scanne avec WAiNK l'affiche posée sur le comptoir de la boutique Drip Drops (La Perle, façade de San4San).",
+   "Scanne celle de Twa Ponya Tattoo, sur une petite table à droite en entrant.",
+   "Scanne celle d'Aunt Zola's Soul Food (au sud-ouest de chez Tyrone), sur le mur de gauche.",
+   "Au chapitre 3, monte dans la cabine d'enregistrement à l'étage du Jack of Hearts (là où se trouve Dre'Quan) : l'affiche est sur une caisse.",
+   "Une fois les 4 scannées, la mixtape est disponible en « à la demande » sur la plupart des radios du jeu."
+  ],
+  "recompense": "Playlist « The Sniper of La Perle » (22 titres selon MeowDB, dont des morceaux de Kodak Black). Compte dans le suivi des Playlists uniques (x/4).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
+    "titre": "VGC – GTA 6: All Secret Radio Stations and how to unlock them",
+    "ce_qu_elle_dit": "4 affiches : Drip Drops, Twa Ponya Tattoo, Aunt Zola's Soul Food, Jack of Hearts (chapitre 3) ; scan WAiNK ; mixtape à la demande."
+   },
+   {
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+    "titre": "PC Gamer – GTA 6 has secret playlists",
+    "ce_qu_elle_dit": "Playlists secrètes débloquées en scannant des affiches. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://meowdb.com/gta6/radio/the-sniper-of-la-perle",
+    "titre": "MeowDB – The Sniper of La Perle Songs (22 Tracks)",
+    "ce_qu_elle_dit": "22 titres listés. [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm playlist-001 à 004 « Le tireur de La Perle n° 1-4 » : positions seulement, sans procédure ni prérequis)"
+ },
+ {
+  "nom_fr": "La radio secrète du Vault",
+  "nom_vo": "The Vault (Unique Playlist)",
+  "type": "secret",
+  "emplacement": "Club The Vault, centre de Vice City, un pâté de maisons à l'ouest du Nine1Nine.",
+  "prerequis": "Accès au club.",
+  "procedure": [
+   "Entre dans The Vault.",
+   "Dans la première volée d'escaliers, deux affiches sont devant toi : scanne celle de « The Vault » avec WAiNK.",
+   "La station (club/dance) devient écoutable en voiture et sur les autres radios."
+  ],
+  "recompense": "Station The Vault.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
+    "titre": "VGC – GTA 6: All Secret Radio Stations and how to unlock them",
+    "ce_qu_elle_dit": "Une seule affiche dans l'escalier du Vault, à l'ouest du Nine1Nine ; scan WAiNK."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm playlist-005 à 007 « Radio du Vault » : positions seulement ; le site parle de 3 points, VGC d'une seule affiche)"
+ },
+ {
+  "nom_fr": "Le vrai œuf de Pâques (nid en haut du mât radio)",
+  "nom_vo": "Literal Easter Egg (Bluegrass Radio Mast nest)",
+  "type": "easter-egg",
+  "emplacement": "Grand mât radio rouge et blanc au nord de Hamlet (sud du comté de Vice-Dale, secteur Bluegrass).",
+  "prerequis": "Aucun. Prévois 6 à 7 minutes d'échelles.",
+  "procedure": [
+   "Passe la clôture du mât et grimpe toutes les échelles jusqu'au sommet.",
+   "Inspecte le nid : appuie sur Triangle/Y pour prendre un œuf.",
+   "Vise avec L2/LT et lance avec R2/RT, de préférence vers la route."
+  ],
+  "recompense": "Courte cinématique : l'œuf s'écrase sur le pare-brise d'une voiture en contrebas. Rien à garder.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Mât au nord de Hamlet, 6-7 min d'échelles, œuf lancé vers la route, cinématique du pare-brise."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Triangle/Y pour prendre l'œuf, L2/LT + R2/RT pour viser et lancer."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Bluegrass Radio Mast : lancer un des œufs du nid déclenche une cinématique unique."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm hidden-package-076 et dossier secrets « nid d'oiseau sur le mât » : « tu peux seulement le lancer », sans la cinématique)"
+ },
+ {
+  "nom_fr": "Le clown de l'ascenseur (Pennywise)",
+  "nom_vo": "IT elevator / Pennywise (Scared Shit prank)",
+  "type": "easter-egg",
+  "emplacement": "Immeuble Haymarket, Ocean Beach (Vice Beach), près de la baie de Starfish Island : hall des ascenseurs à gauche de l'accueil.",
+  "prerequis": "GTAside indique après minuit ; les autres sources ne donnent pas d'heure.",
+  "procedure": [
+   "Entre dans le Haymarket et va vers les ascenseurs à gauche de l'accueil.",
+   "Appelle le deuxième ascenseur, celui avec la lumière qui clignote au-dessus (il est rempli de ballons).",
+   "Monte : les lumières s'éteignent, une musique de cirque joue et un clown surgit puis disparaît.",
+   "Attends que tous les ballons éclatent, puis sors."
+  ],
+  "recompense": "Aucune récompense confirmée (jump scare). Le site mentionne un bon pour un slip gratuit : non repris par ces sources.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://nerdschalk.com/pennywise-easter-egg-location-gta-6",
+    "titre": "Nerds Chalk – GTA 6 Pennywise The Killer Clown Easter Egg Location",
+    "ce_qu_elle_dit": "Haymarket Building, 2e ascenseur à la lumière clignotante ; ballons qui éclatent ; captures d'un joueur Reddit (XGarret)."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Ascenseur de droite du Haymarket, après minuit, jump scare."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Ascenseur rempli de ballons, lumières éteintes, musique de cirque, clown."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-186 « Clown tueur (ascenseur) »)"
+ },
+ {
+  "nom_fr": "L'appartement de Dexter, son kit sur le toit et son bateau",
+  "nom_vo": "Dexter's Apartment, Rooftop Kill Kit & Slice of Life boat",
+  "type": "easter-egg",
+  "emplacement": "Trinity Apartments, nord de Washington Island (Vice Beach) ; bateau au ponton ouest derrière l'immeuble ; salle de mise à mort dans un garage de Surfside Drive, sud de Key Lento.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Va aux Trinity Apartments (petit immeuble bleu clair avec escalier en colimaçon côté sud). Au 1er étage, tout à l'ouest, la porte bleue est fermée : regarde le climatiseur à gauche, où Dexter cachait ses lames de sang.",
+   "Fais le tour et prends l'échelle arrière jusqu'au toit : près du dôme, seringue, couteau, film plastique, ruban adhésif, corde, gants et une caisse à outils.",
+   "Au ponton ouest derrière l'immeuble, le premier bateau est un Lure Predator inspiré du « Slice of Life » : tu peux le voler (évite les témoins).",
+   "Pour la salle de mise à mort : maison avec garage attenant et ballon de plage, Surfside Drive (Key Lento) ; force le garage."
+  ],
+  "recompense": "De l'argent dans la caisse à outils du toit ; le bateau peut être volé. Le garage contient une piqûre d'adrénaline selon MeowDB.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-dexter-easter-eggs/",
+    "titre": "Beebom – How to Find All Dexter Easter Eggs in GTA 6",
+    "ce_qu_elle_dit": "Trinity Apartments, climatiseur, kit du toit avec caisse à outils contenant de l'argent, Lure Predator façon Slice of Life, kill room de Surfside Drive."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Toit avec aiguilles tranquillisantes ; bateau rappelant Slice of Life au ponton voisin."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Garage sous une maison sur pilotis avec pièce du fond et piqûre d'adrénaline."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-003 « Dexter's Apartment » et easter-egg-016 « Garage de Dexter » ; le bateau et la caisse à outils ne sont pas mentionnés)"
+ },
+ {
+  "nom_fr": "La traque du Skunk Ape (quête de Kirk)",
+  "nom_vo": "Skunk Ape questline (Kirk / Mister Mangrove)",
+  "type": "secret",
+  "emplacement": "Marais de Leonida : Pelican River / Pelican Valley (Grassrivers), environs de Cottonmouth Lake et de Gullet Marsh.",
+  "prerequis": "VGC indique Jason. Rencontres de nuit.",
+  "procedure": [
+   "Trouve un prospectus « Skunk Ape » et appelle le numéro de Kirk (461-555-0139 selon MeowDB) : il devient un contact.",
+   "Enchaîne ses trois missions de traque dans les marais.",
+   "Pendant les rencontres, suis les grognements avec le Focus et évite le gaz qui t'assomme.",
+   "À la fin, choisis : tirer sur Kirk, sur Mister Mangrove ou sur aucun des deux."
+  ],
+  "recompense": "Jusqu'à 10 000 $ selon la fin, et un fusil de précision à fléchettes tranquillisantes (Mister Mangrove Laird 350 selon Beebom).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+    "titre": "VGC – All Paranormal, Hidden and Secret missions in GTA 6",
+    "ce_qu_elle_dit": "Trois missions avec Kirk, Jason, choix final ; fusil tranquillisant et jusqu'à 10 000 $."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Prospectus, numéro de Kirk, jusqu'à 10 000 $, Mister Mangrove Laird 350."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Numéro 461-555-0139, retour de nuit."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Trois missions, choix à 10 000 $."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier secrets + carte-ogm easter-egg-140, 047, 162, random-event-017… : départ de la quête, sans le déroulé, le choix ni les récompenses)"
+ },
+ {
+  "nom_fr": "Le Skunk Ape qui surgit dans les jumelles",
+  "nom_vo": "Skunk Ape binoculars jumpscare",
+  "type": "easter-egg",
+  "emplacement": "Emerald Springs (comté de Kelly), à des jumelles fixes (point exact non donné).",
+  "prerequis": "Aucun indiqué.",
+  "procedure": [
+   "Regarde dans les jumelles fixes d'Emerald Springs.",
+   "Le Skunk Ape bondit vers toi dans l'image."
+  ],
+  "recompense": "Aucune (jump scare). Distinct des rencontres de Cottonmouth Lake et de la quête de Kirk.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Jumpscare aux jumelles d'Emerald Springs, séparé des autres rencontres."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "L'OVNI et le sauvetage de l'extraterrestre",
+  "nom_vo": "UFO abduction / Alien rescue (Alien Dreams)",
+  "type": "secret",
+  "emplacement": "Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret du comté de Mariana, au sud de Hamlet.",
+  "prerequis": "Chapitre 2. De nuit (heure variable selon les sources : vers 2 h pour GTAside, « après 14 h » pour Dexerto). Seul, sans ton partenaire.",
+  "procedure": [
+   "Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent.",
+   "Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles plusieurs jours plus tard.",
+   "Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base.",
+   "Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (2134, 2314, 1324… selon les joueurs).",
+   "Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console au vert, refais l'énigme de la bouteille de lait.",
+   "Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police."
+  ],
+  "recompense": "Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-ovni-gta-6-1664644/",
+    "titre": "Dexerto.fr – Où trouver l'OVNI dans GTA 6",
+    "ce_qu_elle_dit": "Déroulé complet en 4 parties, bouteille de lait, code 2134, bonus santé/endurance/concentration."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Chapitre 2, vers 2 h, trophée The Truth Is Out There, boost permanent."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Le code varie (2314 ou 1324 vus)."
+   },
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Le code change d'une sauvegarde à l'autre."
+   },
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 2, voiture près du Starlet Motel tard la nuit."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier secrets + carte-ogm random-event-063, 006, 016, 599, easter-egg-019 : rencontres listées, mais sans la procédure complète du rêve ni le fait que le code varie)"
+ },
+ {
+  "nom_fr": "Satan et les cercles de l'enfer",
+  "nom_vo": "Circles of Hell (Dave & Beelzebub, Hell / Satan fight)",
+  "type": "secret",
+  "emplacement": "Nord de Port Gellhorn, Gellhorn Avenue près de Draper Bay : maison d'angle « Welcome to the Hell hole », juste au nord de la planque de Kolt & Associates.",
+  "prerequis": "Chapitre 2. La nuit (entre minuit et 4 h selon Dexerto ; 22 h-4 h selon Beebom). Seul : le garage reste fermé si ton partenaire t'accompagne.",
+  "procedure": [
+   "Attends que le garage soit éclairé en rouge avec du metal qui en sort (sinon éloigne-toi et reviens).",
+   "Parle à Dave et Beelzebub (L2) et réponds positivement sur leur musique.",
+   "Monte à l'arrière de leur camionnette jusqu'au campement en forêt.",
+   "Fixe le feu près du trône sculpté : tu te réveilles en enfer avec un fusil à pompe.",
+   "Traverse les portes vertes jusqu'à l'arène. Satan n'est vulnérable que quand sa barre de vie est rouge ; il invoque des créatures explosives et des chèvres noires.",
+   "Si tu meurs, recommence depuis le trône, sans quitter la zone.",
+   "Après la victoire, ramasse le fusil appuyé contre le trône : il n'est pas ajouté tout seul."
+  ],
+  "recompense": "Vie maximale augmentée pour de bon, fusil à pompe unique Hellspawn Comshot 12, haut « Circles of Hell » et un nouveau motif de tatouage.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/satan-gta-6-1664974/",
+    "titre": "Dexerto.fr – Comment trouver Satan dans GTA 6",
+    "ce_qu_elle_dit": "Lieu, horaires, dialogue, combat, récompenses dont haut Circles of Hell et tatouage ; ramasser le fusil manuellement."
+   },
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "22 h-4 h, seul, recommencer tout de suite après une mort."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Hellspawn Comshot 12 et vie max."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-005 et unique-weapon-006 : déclenchement et fusil, sans le haut, le tatouage ni les conseils de combat)"
+ },
+ {
+  "nom_fr": "L'homme immortel de Key Lento",
+  "nom_vo": "Immortal Man",
+  "type": "easter-egg",
+  "emplacement": "Sud de Key Lento : tour qui domine le quartier résidentiel près de la caravane de Donnie ; il est sur une terrasse.",
+  "prerequis": "Un fusil de précision avec lunette.",
+  "procedure": [
+   "Monte en haut de la tour près de la caravane de Donnie.",
+   "Observe les terrasses à la lunette : cherche un homme en chemise bleu clair et short blanc.",
+   "Dès qu'il est visé, il mime un égorgement et vient te chercher. Les balles ne le tuent pas.",
+   "Selon GTAside, tu peux le battre à mains nues ; selon MeowDB, bloque l'échelle jusqu'à ce que la musique s'arrête ou fais-le tomber."
+  ],
+  "recompense": "Environ 2 000 $ sur son corps (GTAside, MeowDB). Dexerto ne cite aucune récompense.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/homme-immortel-gta-6-1664903/",
+    "titre": "Dexerto.fr – Comment trouver l'homme immortel dans GTA 6",
+    "ce_qu_elle_dit": "Lieu, tenue, geste d'égorgement, survit aux balles ; non confirmé par Rockstar."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Le battre au poing : environ 2 000 $."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Bloquer l'échelle ou le faire tomber : 2 000 $."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Le tue d'un coup de poing s'il t'atteint."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-050 « Le harceleur invincible » : sans la méthode pour le vaincre ni la récompense)"
+ },
+ {
+  "nom_fr": "La voiture hantée (fantôme dans le brouillard)",
+  "nom_vo": "Haunted car / Roadside ghost (La Llorona)",
+  "type": "easter-egg",
+  "emplacement": "Six routes de Leonida (positions seulement sur les captures de Dexerto) ; notamment les routes autour de Mount Kalaga (ex. Sassafrass Rd) et la route au nord de Killtelligence Provisions (comté de Lummox).",
+  "prerequis": "De nuit (1 h-4 h pour GTAside), en roulant seul. Événement aléatoire : recharge ou reviens une autre nuit.",
+  "procedure": [
+   "Roule de nuit sur l'une des routes concernées jusqu'à ce qu'un brouillard épais (vert selon MeowDB) se lève.",
+   "Une femme fantôme s'approche de la voiture puis disparaît.",
+   "Sors du véhicule et interpelle-la.",
+   "Quand des bruits étranges sortent de l'autoradio, remonte en voiture et attends sa dernière apparition : la voiture est hantée."
+  ],
+  "recompense": "Trophée « The Truth Is Out There » selon plusieurs joueurs (MeowDB). Dexerto ne cite pas de récompense.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-voiture-hantee-gta-6-1666118/",
+    "titre": "Dexerto.fr – Comment déclencher l'easter egg de la voiture hantée",
+    "ce_qu_elle_dit": "Six emplacements, de nuit, brouillard, femme fantôme, autoradio, voiture hantée."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Routes de Mount Kalaga, brouillard vert, trophée The Truth Is Out There."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "La Llorona, 1 h-4 h, seul, au nord de Killtelligence Provisions."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier secrets « La femme fantôme », carte-ogm random-event-092, 290, 233, easter-egg-042)"
+ },
+ {
+  "nom_fr": "L'entrepôt des poupées robotiques",
+  "nom_vo": "Robot doll warehouse (Vice Noveltease)",
+  "type": "secret",
+  "emplacement": "Decoy District, nord de Vice City, au nord-est du Stockyard Speedshop : bâtiment à l'enseigne « Vice Noveltease ».",
+  "prerequis": "De nuit, quand une lumière rose est visible à l'intérieur.",
+  "procedure": [
+   "Entre dans l'entrepôt : les poupées, rappelées pour défaut, s'animent et te parlent.",
+   "Repousse-les à mains nues ou avec les marteaux et pieds-de-biche au sol.",
+   "Près de la sortie, plusieurs poupées t'agrippent : martèle Carré (PS5) / X (Xbox) pour te libérer."
+  ],
+  "recompense": "Carte à collectionner « America's Next Top Hooker: Chastity », sur le bureau près de la sortie.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/entrepot-poupees-robotiques-gta-6-1665509/",
+    "titre": "Dexerto.fr – L'entrepôt terrifiant des poupées robotiques",
+    "ce_qu_elle_dit": "Lieu, nuit + lumière rose, combat, carte Chastity."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Entrepôt de robots dans un garage à moitié ouvert en bord de Vice City ; un joueur y a eu une carte."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-008 « entrepôt de poupées sexuelles » et easter-egg-147 « Robots sexuels (conteneur) » : sans l'événement de nuit ni la carte)"
+ },
+ {
+  "nom_fr": "Scarface au Sunlite Motel",
+  "nom_vo": "Scarface motel (Little Friend W-10)",
+  "type": "easter-egg",
+  "emplacement": "Sunlite Motel, Shore Drive, Ocean Beach (en face de Sandy Muscles Gym).",
+  "prerequis": "Entre 12 h et 13 h (heure du jeu).",
+  "procedure": [
+   "Monte à l'étage et essaie d'ouvrir la porte de la première chambre (3C).",
+   "Longe le balcon, redescends et reviens devant le motel : la scène se joue (trois hommes s'enfuient en voiture).",
+   "Remonte et entre dans la chambre : ramasse la Little Friend W-10.",
+   "Selon GTAside, la chemise hawaïenne rouge de Tony est dans le coffre du cabriolet rouge (Waxman Island)."
+  ],
+  "recompense": "Mitraillette silencieuse Little Friend W-10, de l'argent et de la drogue à revendre ; chemise rouge de Tony (GTAside).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-scarface-gta-6-1664998/",
+    "titre": "Dexerto.fr – Easter egg de Scarface",
+    "ce_qu_elle_dit": "Créneau 12 h-13 h, étapes, W-10, argent et drogue."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Chambre 3C, vers midi, chemise de Tony dans le coffre du cabriolet rouge (Waxman Island)."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Scène de la tronçonneuse à une certaine heure ; W-10."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-039 et unique-weapon-011 : sans le créneau horaire ni la chemise)"
+ },
+ {
+  "nom_fr": "Les Tortues Ninja dans l'égout",
+  "nom_vo": "Ninja Turtles (four turtles and a rat)",
+  "type": "easter-egg",
+  "emplacement": "Station d'épuration / déversoir au nord de Millport, vers le lac Tallaloko.",
+  "prerequis": "De nuit.",
+  "procedure": [
+   "Approche de nuit, sans trop t'avancer (le rat s'enfuit).",
+   "Aux jumelles ou à la lunette : quatre tortues et un rat (Splinter) près de boîtes à pizza, et un liquide vert (le mutagène).",
+   "Scanne la fissure du mur avec WAiNK ; ramasse la carte à collectionner ; note les espèces."
+  ],
+  "recompense": "Découverte WAiNK « Substance intrigante », une carte à collectionner et trois espèces animales (rat brun, tortue-boîte, tortue-boîte de la côte du Golfe).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-tortues-ninja-gta-6-1665028/",
+    "titre": "Dexerto.fr – Easter egg des Tortues Ninja",
+    "ce_qu_elle_dit": "Nuit, jumelles, tortues + rat + pizzas + mutagène, récompenses de collection."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Soir ou nuit, scanner l'ooze lumineux."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Quatre tortues et un rat vus à la lunette."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-095 « Référence aux Tortues Ninja », sans description)"
+ },
+ {
+  "nom_fr": "L'hôtel Marbelle façon Silent Hill",
+  "nom_vo": "Marbelle Hotel (Silent Hill easter egg)",
+  "type": "easter-egg",
+  "emplacement": "Crosstown sud, NW 8th Street près du Nine1Nine : hôtel abandonné et barricadé, panneau « For Sale ».",
+  "prerequis": "Aucun indiqué.",
+  "procedure": [
+   "Entre par la porte arrière (l'entrée principale est bloquée).",
+   "Monte les étages : mannequins tournés vers les coins, portes qui s'ouvrent seules.",
+   "Près de l'escalier du toit, franchis la porte qui s'ouvre d'elle-même : lumières qui s'éteignent, symboles rouges, chuchotements. Si la porte du toit reste fermée, redescends quelques étages et remonte.",
+   "Sur le toit, une note donne le code du coffre ; Vice City est alors plongée dans le noir et le brouillard.",
+   "Ouvre le coffre du rez-de-chaussée (955214). Pour chasser le brouillard : ouvrir le coffre, t'éloigner, ou changer de personnage s'ils sont dans des régions différentes."
+  ],
+  "recompense": "Argent et montre Crowex Ambassador « Breakfast » ; carte « Death of Swallo » sur un meuble face à l'escalier ; trophée « The Truth Is Out There » si pas déjà obtenu.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-silent-hill-gta-6-1664833/",
+    "titre": "Dexerto.fr – Easter egg de Silent Hill",
+    "ce_qu_elle_dit": "Procédure, code 955214, 3 façons d'enlever le brouillard, trophée."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Carte Death of Swallo, montre, 351 $, trophée."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Code 955214."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-010, safe-102, luxury-watch-008 : code et ambiance, sans la façon de déclencher ni de chasser le brouillard)"
+ },
+ {
+  "nom_fr": "La cabane Evergreen et le couteau de Tallaloko",
+  "nom_vo": "Evergreen Cabin / Tallaloko Knife (code 7304)",
+  "type": "secret",
+  "emplacement": "Rive ouest du lac Tallaloko (est du comté de Lummox), résidence fermée Tallaloko Lakeside Resort près de l'amphithéâtre.",
+  "prerequis": "Chapitre 2 terminé. Avoir PHOTOGRAPHIÉ (pas seulement lu) deux e-mails. Y aller de nuit (moins de gardes).",
+  "procedure": [
+   "E-mail 1 : à l'ouest de Mile Zero Air Station, plonge sous la bouée jaune (équipement de plongée, bateau de Kenton) jusqu'à la station BURG engloutie ; sur l'ordinateur près du logo BURG, photographie l'e-mail de Zanda Burg.",
+   "E-mail 2 : au Poppers de Watson Bay, passe la porte « Employees Only » et photographie l'e-mail de Marcus Fielding sur l'ordinateur du bureau.",
+   "De nuit, entre dans la cabane Evergreen, monte l'escalier en bois jusqu'à la porte à digicode.",
+   "Tape 7304 (7 Blanco Memorial, 3 Big Entrance de Dalton Island, 0 cloche de l'amphithéâtre, 4 Monument of Leonidan Supremacy).",
+   "La pièce secrète contient un cercle d'invocation, un projecteur, un coffret à bijoux et le couteau."
+  ],
+  "recompense": "Couteau unique de Tallaloko et des bijoux pour plus de 60 000 $ (67 200 $ selon GTAside). La Beast Chino apparaît dans l'allée une fois l'énigme résolue (site).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+    "titre": "VGC – How to Open the Evergreen Cabin and Get the Tallaloko Knife",
+    "ce_qu_elle_dit": "Prérequis, 2 e-mails à photographier, lieux, code 7304 et sa logique, bijoux 60 000 $+, couteau."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Monument et code 7304, coffret de 67 200 $, Tallaloko Knife ; coffre BURG 80085."
+   },
+   {
+    "url": "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife",
+    "titre": "Beebom – This Secret GTA 6 Cabin Holds $70,000 and a Legendary Knife",
+    "ce_qu_elle_dit": "Cabane secrète, environ 70 000 $ et couteau légendaire. [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm standout-vehicle-306 Beast Chino mentionne l'énigme des deux e-mails ; le couteau et le code ne sont pas décrits)"
+ },
+ {
+  "nom_fr": "Le bunker des îles Frampton",
+  "nom_vo": "Frampton Islands Bunker (code 3612)",
+  "type": "secret",
+  "emplacement": "Îles Frampton, au large du nord-est de Leonida, près de Hyde Island : porte métallique verte dans la colline.",
+  "prerequis": "Une lampe torche. Le contenu change selon que tu as fini « The Final Flush » ou non.",
+  "procedure": [
+   "Rejoins les îles Frampton en avion ou à la nage.",
+   "Tape 3612 sur le clavier à côté de la porte.",
+   "Suis le long couloir « Water Analysis and Testing » puis descends les escaliers.",
+   "Si tu as terminé The Final Flush : trois corps (Dr Merle, ton personnage et un inconnu). Sinon : un seul corps."
+  ],
+  "recompense": "Aucune trouvée. Attention : abîmer le corps de Dr Merle pénalise ton profil criminel.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+    "titre": "VGC – GTA 6 Frampton Islands Bunker Code",
+    "ce_qu_elle_dit": "Code 3612, couloir, corps selon The Final Flush, pas de récompense."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Code 3612, escalier sombre, homme mort."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-064 code 3612 et easter-egg-068 corps clonés)"
+ },
+ {
+  "nom_fr": "Le trip aux champignons (parcours dans les conteneurs)",
+  "nom_vo": "Mushroom Trip (Mind Maze)",
+  "type": "secret",
+  "emplacement": "Chantier de la rive sud-est du lac Tallaloko, au nord de Millport (comté de Lummox) : campement avec trois conteneurs, celui du milieu est orange et ouvert.",
+  "prerequis": "Chapitre 1 ou plus. Jason ou Lucia, mais seul celui qui mange le paquet profite du bonus.",
+  "procedure": [
+   "Dans le conteneur orange, mange le paquet sur l'établi (invite « ??? »).",
+   "Dans le couloir gris qui boucle, tire le levier au bout pour allumer une lumière rouge, puis fais demi-tour.",
+   "Traverse les salles aux troncs suspendus, prends le couloir rose à droite, puis le couloir rouge.",
+   "Dans la salle des conteneurs flottants, saute vers l'ouverture bleue (tu retombes au même endroit, c'est normal), puis pars à gauche vers la sortie.",
+   "Plonge dans le tunnel inondé (ton souffle ne baisse pas) jusqu'aux lumières rouges et vertes.",
+   "Après les salles verte et orange et le feu, arrive au bord où ton personnage danse dans un conteneur : attends la fin de la danse et saute dedans."
+  ],
+  "recompense": "Endurance maximale augmentée pour de bon et tatouage « Mind Maze » (jambe gauche).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+    "titre": "VGC – GTA 6 Mushroom Trip secret mission",
+    "ce_qu_elle_dit": "Lieu, parcours étape par étape, tatouage et endurance pour le personnage qui mange."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Tatouage Mind Maze Left Leg Award."
+   },
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 1, conteneur du milieu, parcours en 8 étapes."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-312 « Trip of a Lifetime » parle d'un conteneur jaune et d'une boîte à œufs, easter-egg-098 « Lèche un champignon » : description différente, sans le parcours)"
+ },
+ {
+  "nom_fr": "La panthère du gang (animal unique)",
+  "nom_vo": "Gang Panther (Beaded Leonida Panther)",
+  "type": "secret",
+  "emplacement": "La plus grande des îles Frampton, au nord-est du comté de Lummox : prairies du sud-est.",
+  "prerequis": "Un gros 4x4 avec snorkel (Riata améliorée, Karin Rebel…), un fusil Shrewsbury et du Focus en réserve.",
+  "procedure": [
+   "Depuis le bar The Steel Drop, traverse l'eau en véhicule jusqu'à l'île.",
+   "Arme ton fusil : la bête peut attaquer avant que tu la voies.",
+   "Suis sa piste au Focus et abats-la.",
+   "Charge-la dans le véhicule, va chez Bret (RydeMe puis Scooter Bros pour le véhicule) et livre-la."
+  ],
+  "recompense": "Bret paie « une bonne somme » (montant non donné). Au centre de l'île, un conteneur jaune de drogue (dégager avec les bonbonnes de propane, ouvrir à la disqueuse).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+    "titre": "VGC – Gang Panther location, secret Unique Animal",
+    "ce_qu_elle_dit": "Lieu, véhicule et arme requis, étapes, livraison à Bret, conteneur au centre de l'île."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm hunting-042 « Panthère légendaire du gang », sans procédure)"
+ },
+ {
+  "nom_fr": "Les bunkers du président Russo",
+  "nom_vo": "President's Bunker questline (Joe S. Russo)",
+  "type": "secret",
+  "emplacement": "Mémorial Friends of Freedom (Catalan Boulevard, centre de Vice City) → appartement de Jose Bermudez (Little Cuba, NW 4th Avenue) → Sharktooth Island (Grassrivers) → site noir de l'IAA (forêt près de Big Pine, nord du comté de Mariana).",
+  "prerequis": "Lampe torche. Beebom situe la suite (Project Rumba) au chapitre 3.",
+  "procedure": [
+   "Parle à Jose Bermudez, le vieil homme assis près du mur du mémorial, et pose les questions sur Russo.",
+   "Dans son appartement (immeuble saumon aux drapeaux cubains), examine le plan du bunker, écoute l'enregistrement présidentiel et la photo de Sharktooth Island.",
+   "Sur la rive nord de Sharktooth Island, tape 010317, rétablis le courant à droite du couloir, puis explore le bunker.",
+   "Au bureau : téléphone, tiroir, cigares ; écoute la radio (4 chiffres) et lis le document du tiroir (protocole n° 2) pour les réordonner : coffre 2975.",
+   "Prends le pistolet 1922 de Russo et la photo (« OBSESS » au dos).",
+   "Au site noir de l'IAA, le clavier est sur un arbre : 085355 (OBSESS en afficheur 7 segments). Rétablis le courant, écoute les enregistrements, passe accroupi par l'ouverture étroite et appuie sur le gros bouton rouge du hangar."
+  ],
+  "recompense": "Pistolet 1922 de Russo, fusil d'assaut Cold War 556 et tank Ridgeway (non immatriculable, réapparaît au bunker si tu le perds).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/",
+    "titre": "VGC – President's Bunker questline walkthrough",
+    "ce_qu_elle_dit": "Déroulé complet, codes 010317 / 2975 / 085355, récompenses."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Codes 010317, 2975, 085355 ; pistolet, Cold War 556, tank."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Clavier sur un arbre, 085355."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-149, easter-egg-151, unique-weapon-040 : étapes 2 et 3 seulement)"
+ },
+ {
+  "nom_fr": "Le lavage de cerveau (Project Rumba)",
+  "nom_vo": "Brainwashing questline / Project Rumba",
+  "type": "secret",
+  "emplacement": "Site noir de l'IAA, nord du comté de Mariana (2e bunker de Russo) : pièce avec une chaise face à une télé.",
+  "prerequis": "Avoir fini les bunkers de Russo (chapitre 3 selon Beebom). Sauvegarde manuelle conseillée.",
+  "procedure": [
+   "Assieds-toi face à la télé allumée : tu te retrouves en vue subjective dans un couloir qui boucle.",
+   "Réponds au téléphone rouge près de ton point de réveil ; on te conseille de retirer l'horloge de l'accueil.",
+   "Interagis avec l'horloge (L2) : tu passes dans la version en ruine du complexe.",
+   "Dans le bureau d'avant l'accueil (par la fenêtre cassée), réponds au téléphone : on décrit trois candidats. Dans la salle des lits, le Focus montre leurs traces.",
+   "Reviens au passé par l'horloge et tape 090607 au clavier de l'accueil.",
+   "Dans la nouvelle salle, réponds au téléphone et connecte-toi : President / Russo / 0612, puis « Find the Source ».",
+   "Dans le futur, au laboratoire, examine ta photo au mur et prends le pistolet Duke 1922.",
+   "Dans le passé, choisis « Break the Cycle » : les portes rouges s'ouvrent, Russo disparaît (GTAside dit qu'on l'abat)."
+  ],
+  "recompense": "Focus maximum augmenté pour de bon, pistolet Brainwasher 1922 près de la télé et tatouage « Brainwashed ».",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/",
+    "titre": "VGC – Brainwashing questline walkthrough",
+    "ce_qu_elle_dit": "Déroulé, codes 090607 et 0612, Find the Source / Break the Cycle, récompenses."
+   },
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 3, code 085355, sauvegarde avant la chaise, Focus."
+   },
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Focus max + pistolet."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm unique-weapon-071 Brainwasher 1922 seulement)"
+ },
+ {
+  "nom_fr": "The Final Flush (le mouvement #NoFlushers)",
+  "nom_vo": "The Final Flush (#NoFlushers / Dr. Merle)",
+  "type": "secret",
+  "emplacement": "Toilettes publiques des hommes de Corsair Key (au nord de Key Lento), aussi Ajax Gym, salle de pause Globe Oil de Hamlet, NINE1NINE → Frank's Waffles (Vice City) → station d'épuration de Gloriana Key.",
+  "prerequis": "Dès le chapitre 1. Appli WAiNK.",
+  "procedure": [
+   "Dans la cabine de gauche, scanne le QR code du prospectus avec WAiNK et réponds « TRUTH ».",
+   "Va au Frank's Waffles retrouver le Dr Merle (code de rendez-vous 00-00-02 selon MeowDB).",
+   "Conduis son van à la station d'épuration, infiltre-toi, passe les voyants du pupitre de l'étage au vert et appuie sur le bouton rouge pour l'évacuer dans le tuyau.",
+   "Après l'avertissement sur l'eau toxique, saute à ton tour dans la chambre."
+  ],
+  "recompense": "Endurance maximale augmentée pour de bon. Débloque aussi la scène des corps du bunker de Frampton.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Cabine de gauche, TRUTH, Frank's Waffles, voyants verts, sauter après l'avertissement."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Autres toilettes, code 00-00-02, dès le chapitre 1."
+   },
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 1, bouton rouge, se flusher soi-même."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-037, 048, 059, 077, 089, 090, 097 : QR codes ; pas de déroulé)"
+ },
+ {
+  "nom_fr": "Le rhum de Shirley (bonus de Focus à ne pas rater)",
+  "nom_vo": "Get Shirley's Rum (Salty Squid Rum)",
+  "type": "secret",
+  "emplacement": "Maison rose de Shirley près de celle de Jason (Key Lento) et magasin Three Sheets Liquor.",
+  "prerequis": "Chapitre 1, AVANT de lancer « Tourist Trap » : l'activité disparaît définitivement ensuite.",
+  "procedure": [
+   "Parle à Shirley.",
+   "Va à Three Sheets Liquor et demande au vendeur son rhum Salty Squid.",
+   "Rapporte la bouteille à Shirley."
+  ],
+  "recompense": "Focus maximum augmenté pour de bon (et accès à sa voiture selon le site).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 1, avant Tourist Trap, rhum Salty Squid, bonus de Focus."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-075 « Shirley, la voisine » : le bonus permanent et le caractère ratable ne sont pas dits)"
+ },
+ {
+  "nom_fr": "Le défi des iguanes des « écologistes » (bonus de Focus)",
+  "nom_vo": "Iguana Shooting Challenge (The Ecologists)",
+  "type": "secret",
+  "emplacement": "Bois à l'est de Port Gellhorn, près d'un chantier routier (on entend des tirs).",
+  "prerequis": "Chapitre 2.",
+  "procedure": [
+   "Ramasse le fusil (Duke 556) posé près du groupe.",
+   "Termine leur manche d'entraînement.",
+   "Accepte le pari de 250 $ et abats plus d'iguanes qu'eux quand ils sont lâchés de la cage. L'entraînement seul ne suffit pas."
+  ],
+  "recompense": "Focus maximum augmenté pour de bon, plus le pari.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Lieu, chapitre 2, pari de 250 $ à gagner pour le bonus."
+   },
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Duke 556, Focus max."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-062/419/684 : le défi est listé, pas le bonus permanent)"
+ },
+ {
+  "nom_fr": "La fraise mutante de Kyle (bonus d'endurance)",
+  "nom_vo": "Mutated Strawberry (Hazardous Materials, McKittrick Farm)",
+  "type": "secret",
+  "emplacement": "Ferme McKittrick, Frogswater (comté de Kelly). Offre d'emploi devant l'accueil du Starlet Motel.",
+  "prerequis": "Chapitre 2. Faire d'abord le travail d'épandage (Aerial Application).",
+  "procedure": [
+   "Lis l'offre « Pilot Wanted » devant l'accueil du Starlet Motel et fais le travail d'épandage de Kyle.",
+   "Reviens pour « Hazardous Materials » : aide Kyle à récupérer les produits chimiques.",
+   "À la fin, il propose une fraise mutante : choisis « Manger » tout de suite."
+  ],
+  "recompense": "Endurance maximale augmentée pour de bon et 1 000 $. Plus tard, la quête de Kyle mène à sa transformation façon Hulk rouge (5 000 $ si tu aides la police à le tuer, un câlin si tu l'épargnes, selon Beebom).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+    "titre": "Beebom – All GTA 6 Permanent Stat Boost Missions",
+    "ce_qu_elle_dit": "Chapitre 2, ordre des missions, manger tout de suite, 1 000 $."
+   },
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Message « Max stamina increased »."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Red Hulk : 5 000 $ ou câlin selon le choix."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-105, easter-egg-107, random-event-420 : la fraise et le bonus n'apparaissent pas)"
+ },
+ {
+  "nom_fr": "La drogue expérimentale de la base radar (bonus de vie)",
+  "nom_vo": "Experimental drug (Mill Station Radar Base)",
+  "type": "secret",
+  "emplacement": "Base radar de Mill Station, Grassrivers, au nord de Watson Bay.",
+  "prerequis": "Lieu très surveillé : approche par le nord.",
+  "procedure": [
+   "Grimpe sur le toit du poste de contrôle, puis prends l'échelle jusqu'au toit principal.",
+   "Laisse-toi tomber par la trappe ouverte.",
+   "Dans le labo, prends la drogue sur le plateau à côté du fauteuil d'examen."
+  ],
+  "recompense": "Vie maximale augmentée pour de bon.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Procédure et bonus de vie ; la page précise que plusieurs entrées viennent de témoignages de joueurs."
+   }
+  ],
+  "deja_sur_le_site": "non (le site a l'opération des Criminels de Mill Station, pas ce bonus)"
+ },
+ {
+  "nom_fr": "L'injection de Lucia (choix du chapitre 4)",
+  "nom_vo": "Lucia's gym injection (Making Gainz)",
+  "type": "secret",
+  "emplacement": "Mission « Making Gainz », chapitre 4.",
+  "prerequis": "Proposée une seule fois pendant la mission.",
+  "procedure": [
+   "Pendant la mission, quand on propose l'injection à Lucia, accepte."
+  ],
+  "recompense": "La Force de Lucia peut monter à 5/5 au lieu de 4. Refuser ne change rien d'autre.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://meowdb.com/gta6/stat-boosts",
+    "titre": "MeowDB – GTA 6 Permanent Stat Boosts: All 9 Missions",
+    "ce_qu_elle_dit": "Choix unique dans Making Gainz : Force de Lucia à 5/5."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Comment obtenir le trophée « La vérité est ailleurs »",
+  "nom_vo": "The Truth Is Out There (trophy)",
+  "type": "secret",
+  "emplacement": "Plusieurs rencontres paranormales.",
+  "prerequis": "Aucun particulier.",
+  "procedure": [
+   "Le plus courant : vivre l'enlèvement par l'OVNI près du Starlet Motel (chapitre 2).",
+   "Autres moyens rapportés : brûler le démon du rituel de Capri, finir l'événement de l'hôtel Marbelle et ouvrir son coffre, ou la voiture hantée / le fantôme de la route (selon des joueurs)."
+  ],
+  "recompense": "Trophée bronze « The Truth Is Out There ».",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Trophée lié à l'enlèvement OVNI."
+   },
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/secret-altar-location-and-puzzle-solution-in-gta-6/",
+    "titre": "games.gg – Secret Altar Location and Puzzle Solution",
+    "ce_qu_elle_dit": "Brûler le démon et s'échapper donne le trophée ; l'OVNI peut aussi le donner."
+   },
+   {
+    "url": "https://www.dexerto.fr/gta/easter-egg-silent-hill-gta-6-1664833/",
+    "titre": "Dexerto.fr – Easter egg de Silent Hill",
+    "ce_qu_elle_dit": "Le coffre du Marbelle peut le débloquer si pas déjà obtenu."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Fantôme de la route : trophée selon plusieurs joueurs."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier trophées : nom et description officielle sans méthode ; carte-ogm random-event-233)"
+ },
+ {
+  "nom_fr": "Le rituel de l'autel (démon de Capri)",
+  "nom_vo": "Satanic Ritual / Secret Altar",
+  "type": "secret",
+  "emplacement": "Entrepôt abandonné du nord de Capri, un peu à l'ouest de Top Fun Drones, près de Tortoise Lake.",
+  "prerequis": "Sauvegarde conseillée.",
+  "procedure": [
+   "Assomme un passant dehors et porte-le dans la salle du rituel.",
+   "Jette-le sur le contour au centre du pentagramme : la pièce s'assombrit et les bougies s'allument (sinon, replace le corps).",
+   "Suis la voix de ton partenaire à l'étage, à la lampe : Jason voit une scène avec Lucia et Cal ; Lucia voit sa mère puis Jason attaché.",
+   "Redescends : le corps s'est relevé en démon. Seul le feu le tue : deux cocktails Molotov au fond à droite de la salle, un dans les tiroirs de l'étage, ou le bidon d'essence près de l'autel."
+  ],
+  "recompense": "Trophée « The Truth Is Out There ».",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/secret-altar-location-and-puzzle-solution-in-gta-6/",
+    "titre": "games.gg – Secret Altar Location and Puzzle Solution",
+    "ce_qu_elle_dit": "Lieu, déroulé, visions de Jason/Lucia, emplacements des Molotov, trophée."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Poser un PNJ sur le pentagramme puis le brûler au Molotov."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Séquence d'horreur terminée seulement par le feu."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier secrets « Le rituel du sacrifice », carte-ogm random-event-074)"
+ },
+ {
+  "nom_fr": "Les touristes disparus de Port Gellhorn (tueur Alvan West)",
+  "nom_vo": "Gellhorn's Missing Tourists / Missing Persons (Alvan West)",
+  "type": "secret",
+  "emplacement": "Starlet Motel (Port Gellhorn), entrepôt en face du garage de Moses, casse près du Pay 'n' Spray, parc de mobil-homes au nord du château d'eau, lac entre Port Gellhorn et Wild Hog Point.",
+  "prerequis": "Chapitre 2 ou plus, Lucia débloquée.",
+  "procedure": [
+   "Examine l'avis de recherche dans le bureau d'accueil du Starlet Motel : le Kelly County Tip Line s'ajoute à tes contacts.",
+   "Dans l'entrepôt en face de chez Moses (rideau bloqué), passe sous l'ouverture du côté droit, puis par les rideaux jusqu'à la salle des trophées : photographie les trois indices des casiers.",
+   "Trouve les corps et signale-les : Susanne Keeble (coffre de la voiture rose PRTYGRL), Patrick Murray (sous une latte d'une caravane), Donald Miller (voiture à moitié immergée près d'un arbre penché).",
+   "Le tueur est Alvan West, qui tient la ligne. Reviens à l'entrepôt : seul, il t'enlève dans une mine et tu dois sauver ton partenaire ; à deux, ton partenaire le tue (meilleure relation, pas d'armes bonus)."
+  ],
+  "recompense": "Lunettes d'Alvan West sur son corps. Beebom ajoute des armes (dont un Mason and Keen Longshot par la voie de la mine) : à vérifier, certaines sont aussi vendues ailleurs.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-serial-killer-missing-persons-quest/",
+    "titre": "Beebom – How to Find the Serial Killer in GTA 6 (Missing Persons Quest)",
+    "ce_qu_elle_dit": "Départ, trophy room, trois victimes, Alvan West, deux fins, récompenses."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Affiche, photos dans les casiers, trois corps, interlocuteur de la ligne."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-044 et 687 ; missions.json mentionne la ligne)"
+ },
+ {
+  "nom_fr": "Killer Karen, la tueuse du lotissement",
+  "nom_vo": "Killer Karen (Lake Bonner HOA killer)",
+  "type": "secret",
+  "emplacement": "Lake Bonner, près de Waning Sands ; dernière victime sur un chantier à l'extérieur du lotissement.",
+  "prerequis": "Après minuit. Jason ou Lucia. Outil de découpe (Cut-Off Tool) pour le conteneur.",
+  "procedure": [
+   "Après minuit, un carillon retentit près de chaque corps.",
+   "« White Wash » : au sud, derrière une maison, mur peint en rouge ; lis la note.",
+   "« Garden Waste » : au nord, garage d'où coule du sang.",
+   "« Filthy Fornicator » : au sud-ouest, maison avec piscine ; ramasse le carnet.",
+   "« Noise Pollution » : conteneur SCOOP sur le chantier, à ouvrir à l'outil de découpe.",
+   "Maison de Karen au nord-ouest : entre par la porte latérale, puis arme-toi AVANT de prendre le carnet du règlement de copropriété : elle attaque au gaz poivré puis au couteau."
+  ],
+  "recompense": "Pas de récompense précisée ; tu peux piller la pièce et voler sa moto.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
+    "titre": "VGC – Killer Karen mission guide",
+    "ce_qu_elle_dit": "Lieu, horaire, quatre victimes, maison de Karen, combat."
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+    "titre": "VGC – All Paranormal, Hidden and Secret missions in GTA 6",
+    "ce_qu_elle_dit": "Mission secrète Killer Karen à Lake Bonner."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-123 à 127 « tueur en série de Waning Sands »)"
+ },
+ {
+  "nom_fr": "La chasse à l'homme de Hyde Island",
+  "nom_vo": "Hyde Island hunt (Manhunt)",
+  "type": "secret",
+  "emplacement": "Hyde Island, tout au nord de la carte (près de la rivière Moreau, comté de Lummox) ; hangar à bateaux de la rive ouest.",
+  "prerequis": "Y aller seul.",
+  "procedure": [
+   "Pose le pied sur l'île : une fléchette t'endort et tu te réveilles dans un conteneur, un collier explosif au cou.",
+   "Récupère des armes, élimine le chasseur blindé à vision nocturne et son chien.",
+   "Rejoins le hangar à bateaux de la rive ouest.",
+   "Pour retirer le collier : change de tenue, ou fais retirer le collier dans une bijouterie."
+  ],
+  "recompense": "Fusil de précision Island Poacher FF-50 et de l'argent (15 000 $ liquide + 15 000 $ sur BuckMe selon MeowDB ; 25 000 $ selon Beebom).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Déroulé, FF-50, 15 000 $ + 15 000 $, retrait du collier."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Chasseur, hangar à bateaux ouest, 25 000 $."
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+    "titre": "VGC – All Paranormal, Hidden and Secret missions in GTA 6",
+    "ce_qu_elle_dit": "Manhunt à Hyde Island, Island Poacher."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-043, unique-weapon-072, random-event-387)"
+ },
+ {
+  "nom_fr": "Tony le perroquet et la planque du magasin d'alcool",
+  "nom_vo": "Tony the Parrot (Kingfisher's stash, Three Sheets Liquor)",
+  "type": "secret",
+  "emplacement": "Arrière de Three Sheets Liquor, Key Lento.",
+  "prerequis": "Chapitre 1 (course du rhum de Shirley).",
+  "procedure": [
+   "Élimine les gardes armés à l'arrière du magasin.",
+   "Interroge le perroquet rouge sur la planque de Kingfisher jusqu'à ce qu'il répète « Generator ».",
+   "Derrière le générateur, ouvre la bouche d'aération du mur."
+  ],
+  "recompense": "Environ 1 300 $ dans le conduit, plus de 2 000 $ avec le coffre et la caisse.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Gardes, perroquet, « generator », 1 300 $ / plus de 2 000 $."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Demander la planque de Kingfisher, « Generator. Generator. »"
+   }
+  ],
+  "deja_sur_le_site": "partiel (astuce caches-argent et carte-ogm safe-061)"
+ },
+ {
+  "nom_fr": "Cool Dog, le chien en jet-ski",
+  "nom_vo": "Cool Dog (Dog on a jet ski / Dog Island)",
+  "type": "easter-egg",
+  "emplacement": "En pleine mer, par exemple Gambit Bay au large de Key Lento.",
+  "prerequis": "Être perdu loin du rivage, à la nage.",
+  "procedure": [
+   "Quitte ton bateau loin des côtes et nage plusieurs minutes jusqu'à entendre aboyer.",
+   "Monte derrière le chien sur son jet-ski et reste à bord après la première plage.",
+   "Sur Dog Island, joue à la balle avec un chien."
+  ],
+  "recompense": "Portefeuille d'environ 1 200 $ et lunettes de soleil (Cool Glasses).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Dog Island, 1 200 $ et lunettes après la partie de balle."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Nager jusqu'aux aboiements, île avec portefeuille caché."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Environ 1 200 $ à déterrer."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier secrets + carte-ogm random-event-038, 564, easter-egg-072, 096)"
+ },
+ {
+  "nom_fr": "Le bloc « ? » de Super Mario",
+  "nom_vo": "Super Mario « ? » block (J & L caps)",
+  "type": "easter-egg",
+  "emplacement": "Ruines de la papeterie Lawton Co. Paper Mill, au sud de Moreau, au nord de Mount Kalaga.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Dans les ruines, utilise le bang / la bâche violette du coin méditation et attends les effets : la fumée révèle un bloc invisible.",
+   "Grimpe sur le plus haut mur sous le bloc et saute pour le frapper de la tête, comme dans Mario."
+  ],
+  "recompense": "Casquette rouge « J » pour Jason (rose selon games.gg) et verte « L » pour Lucia.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Bong dans les ruines, sauter dans le bloc par en dessous."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Bâche violette, bloc révélé par la fumée."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Bloc lumineux au parc de Mount Kalaga, casquettes aux initiales."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-044)"
+ },
+ {
+  "nom_fr": "Le vaisseau fantôme et le couteau maudit",
+  "nom_vo": "Ghost Ship / Cursed Knife (St. Lucia Lighthouse)",
+  "type": "secret",
+  "emplacement": "Phare St. Lucia, nord de Little Hardin Island (comté de Leonard).",
+  "prerequis": "La nuit (après 22 h pour VGC, vers minuit pour GTAside) ; plongée vers 1 h 30.",
+  "procedure": [
+   "Monte au phare la nuit : deux fantômes de gardiens se disputent et l'un tombe.",
+   "Lis le journal du gardien et suis la piste vers l'épave.",
+   "Plonge vers 1 h 30 sur la petite embarcation coulée à l'est de l'île pour trouver le couteau.",
+   "Avec le couteau, remonte au phare face à l'océan à minuit : aux jumelles, le vaisseau fantôme apparaît."
+  ],
+  "recompense": "Couteau maudit (arme unique).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Vers minuit, 1 h 30 en mer, couteau maudit."
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+    "titre": "VGC – All Paranormal, Hidden and Secret missions in GTA 6",
+    "ce_qu_elle_dit": "Après 22 h, photo et journal comme indices."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Minuit aux jumelles."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-093, easter-egg-073 à 075, unique-weapon-076 : déjà bien décrit)"
+ },
+ {
+  "nom_fr": "Le catcheur du jardin et le masque de luchador",
+  "nom_vo": "Backyard Wrestling (The Gentrifier, Luchador Mask)",
+  "type": "secret",
+  "emplacement": "Ouest de Hamlet, ring derrière des maisons juste à l'est du Boone Speedway, caravane à côté.",
+  "prerequis": "Avec Jason. Mange des barres protéinées avant (conseil VGC).",
+  "procedure": [
+   "Frappe à la porte de la caravane ; s'il ne répond pas, lance des bouteilles ou canettes contre la porte (ne tire pas : la police interromprait l'activité), puis refrappe.",
+   "Pendant le combat en QTE : contre la clé de bras, la prise de tête et le suplex.",
+   "Quand il monte sur la troisième corde pour un Swanton Bomb, contre-le absolument, sinon Jason meurt.",
+   "Monte toi-même sur la corde pour le finir.",
+   "Fouille sa caravane."
+  ],
+  "recompense": "Masque de luchador (cache ton visage pendant les braquages de magasins), de la drogue, et une carte à collectionner sur les gradins.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-wrestling-how-to-become-a-backyard-wrestler-in-gta-6/",
+    "titre": "VGC – How to become a backyard wrestler in GTA 6",
+    "ce_qu_elle_dit": "Déroulé du combat, objets à lancer, masque et drogue."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Comme Jason, masque qui cache le visage, carte sur les gradins."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm card-backyard-wrestling-001 : la carte seulement, pas le combat ni le masque)"
+ },
+ {
+  "nom_fr": "Le couteau de l'explorateur (grotte de Selkie Hole)",
+  "nom_vo": "Explorer's Knife (Selkie Hole cave dive)",
+  "type": "secret",
+  "emplacement": "Selkie Hole, bord ouest d'Emerald Springs (comté de Kelly).",
+  "prerequis": "Lampe et équipement de plongée (gratuits à la cabane de plongée).",
+  "procedure": [
+   "À la cabane en bois au bord du bassin bleu, prends l'équipement de plongée et la lampe.",
+   "Plonge, prends l'ouverture nord (passe le panneau « STOP, Prevent Your Own Death ») et suis la corde jaune.",
+   "Le couteau est au fond de la grotte. Attention : certains tunnels n'ont pas de corde pour revenir."
+  ],
+  "recompense": "Couteau de l'explorateur (unique, non personnalisable) et une météorite.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Équipement et lampe à la cabane, corde jaune vers le nord, couteau et météorite."
+   },
+   {
+    "url": "https://gtascoop.com/guides/gta-6-selkie-hole-cave-diving/",
+    "titre": "GTAScoop – Selkie Hole: Cave Diving Location & Explorer's Knife",
+    "ce_qu_elle_dit": "Ouverture nord, panneau STOP, corde jaune, risque de se perdre. [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm waink-curiosity-015 et météorites de Selkie Hole ; le couteau n'est pas mentionné)"
+ },
+ {
+  "nom_fr": "Le garage de Nancy (code 6156)",
+  "nom_vo": "Nancy's Garage / Nancy's Crawler",
+  "type": "secret",
+  "emplacement": "Bureau de l'antenne-relais de Manifest Canyon, puis garage-box sur la rive au nord-est de Grayson (vers Moreau).",
+  "prerequis": "Revenir au moins deux nuits de jeu après la première visite (dormir dans une planque aide).",
+  "procedure": [
+   "Visite le bureau de l'antenne de Manifest Canyon : il est fermé la première fois.",
+   "Reviens deux jours de jeu plus tard : le code 6156 est sur un écran.",
+   "Va au garage de Nancy et tape 6156."
+  ],
+  "recompense": "Nancy's Crawler (tout-terrain Canis blanc) gratuit. Un second code, 7522, près du corps de Nancy, n'a pas encore d'usage connu.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Dormir deux nuits, code 6156, Crawler blanc."
+   },
+   {
+    "url": "https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/",
+    "titre": "GameRant – Manifest Canyon cell tower / Nancy's garage",
+    "ce_qu_elle_dit": "Le code de l'antenne ouvre le garage de Nancy. [lu via extrait de recherche : site non accessible depuis la session]"
+   },
+   {
+    "url": "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/",
+    "titre": "Hold to Reset – How to Get Nancy's Crawler",
+    "ce_qu_elle_dit": "Garage au nord-est de Grayson ; code 7522 sans usage connu. [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm standout-vehicle-006 « Canis Nancy's Crawler », sans description)"
+ },
+ {
+  "nom_fr": "Le mystère des tours de guet (l'homme planeur)",
+  "nom_vo": "Gliding Man / Fire tower logbooks (Stone Hills shed, code 69185)",
+  "type": "secret",
+  "emplacement": "Tours de guet anti-incendie autour de Mount Kalaga ; remise de la tour Stone Hills ; sommet du Kalaga.",
+  "prerequis": "La nuit pour la scène du sommet.",
+  "procedure": [
+   "Lis les registres des tours de guet.",
+   "En haut de la tour Stone Hills, une note donne le code de la remise : 69185.",
+   "Ouvre la remise : un croquis dans le registre.",
+   "Va au sommet du Mount Kalaga de nuit."
+  ],
+  "recompense": "Inconnue : aucune fin trouvée pour l'instant.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Code 69185 à la remise de Stone Hills, croquis, sens inconnu."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Registres Firewatch, visite de nuit au sommet, pas de fin trouvée."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-011 Moreau Watchtower, easter-egg-173 photo d'Ulfsstaðr)"
+ },
+ {
+  "nom_fr": "Le cimetière des animaux de Grayson",
+  "nom_vo": "Grayson pet cemetery",
+  "type": "easter-egg",
+  "emplacement": "Bois au sud de Grayson / bâtiment du littoral.",
+  "prerequis": "La nuit.",
+  "procedure": [
+   "Suis le chat fantôme ou va directement au cimetière.",
+   "Trouve le cercle de pierres et allume la bougie éteinte (MeowDB) ; scanne l'autel avec WAiNK (GTAside)."
+  ],
+  "recompense": "Un chat ressuscité que tu peux caresser ; une curiosité WAiNK.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Cercle de pierres, bougie, chat ressuscité (« Reported »)."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Autel scanné avec WAiNK : curiosité."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-101, 133, 134, 135 : chat fantôme qui mène au cimetière)"
+ },
+ {
+  "nom_fr": "La voyante qui voit Jason (quatrième mur)",
+  "nom_vo": "4th Wall Break (medium / guardian angel)",
+  "type": "easter-egg",
+  "emplacement": "Station-service à l'est de Tallaloko.",
+  "prerequis": "Aucun indiqué.",
+  "procedure": [
+   "Assieds-toi à la table de la médium pour qu'elle contacte ton ange gardien.",
+   "La caméra passe sur Jason ; elle hurle et supplie qu'on la laisse tranquille."
+  ],
+  "recompense": "Scène unique.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Table de la médium, ange gardien, caméra sur Jason, cris."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Les sosies de Jason et Lucia",
+  "nom_vo": "Lucia and Jason Copycats",
+  "type": "easter-egg",
+  "emplacement": "Événement aléatoire.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Au hasard, deux braqueurs qui ressemblent à Jason et Lucia te dépouillent, à bord d'une Tulip (clin d'œil au premier trailer)."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Braquage par deux sosies de Lucia et Jason dans la Tulip."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le bout du monde en mer",
+  "nom_vo": "Edge of the map",
+  "type": "secret",
+  "emplacement": "Très loin au large.",
+  "prerequis": "Un bateau.",
+  "procedure": [
+   "Navigue droit vers le large sans t'arrêter.",
+   "Le moteur finit par lâcher et le personnage se noie."
+  ],
+  "recompense": "Aucune : rien n'a été trouvé au-delà.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Le moteur tombe en panne, le personnage se noie, rien au-delà."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le panneau de Carcer City",
+  "nom_vo": "Carcer City signpost",
+  "type": "easter-egg",
+  "emplacement": "Petit îlot des Shoeless Keys, à l'ouest de Key Lento, celui du piano à queue sur la plage.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Passe le piano sur la plage et entre dans les arbres.",
+   "Lis le panneau indicateur."
+  ],
+  "recompense": "Aucune (clin d'œil à la ville de Manhunt et de GTA III).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Îlot des Shoeless Keys, derrière le piano, dans les arbres."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Îlot du piano, chercher dans la lisière."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm waink-curiosity-029 « Le piano de l'île déserte », sans le panneau)"
+ },
+ {
+  "nom_fr": "The Undaunted, le yacht caché",
+  "nom_vo": "The Undaunted",
+  "type": "secret",
+  "emplacement": "Pelican Valley (Grassrivers) puis une crique de Bobcat Key.",
+  "prerequis": "Chapitre de la mission « Swamped ».",
+  "procedure": [
+   "Lis le bloc-notes du pilote à Pelican Valley.",
+   "Prends le petit bateau jaune et pars plein ouest jusqu'au yacht."
+  ],
+  "recompense": "Environ 650 $ et trois briques de cocaïne (environ 1 200 $).",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Bloc-notes du pilote, bateau jaune vers l'ouest, 650 $ + 3 briques."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Christine, la voiture tueuse",
+  "nom_vo": "Christine (plate P05 ESD)",
+  "type": "easter-egg",
+  "emplacement": "Garage face à une ferme, nord du comté de Leonard.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Ouvre le garage et prends la voiture (plaque P05 ESD, « possessed »)."
+  ],
+  "recompense": "Voiture gratuite.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Garage face à une ferme, plaque P05 ESD, voiture gratuite."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "La voiture de Brian (Fast & Furious)",
+  "nom_vo": "Brian's Eclipse / Paul Walker tribute",
+  "type": "easter-egg",
+  "emplacement": "Garage d'une villa de Vespucci Island, à l'ouest de Vice Beach.",
+  "prerequis": "Avant le rendez-vous du chapitre 2 avec Moses pour l'immatriculation gratuite.",
+  "procedure": [
+   "Entre par la porte latérale du garage et ouvre-le de l'intérieur.",
+   "Pars avec la sportive verte (attention : un serpent peut être dans le coffre selon GTAside)."
+  ],
+  "recompense": "Sportive verte gratuite ; Moses l'immatricule gratuitement si tu l'as avant le chapitre 2.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Garage de Vespucci Island, immatriculation gratuite chez Moses avant le chapitre 2."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Porte latérale puis ouverture du garage."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Tuner verte, serpent dans le coffre."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Voiture façon premier Fast & Furious."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm standout-vehicle-086 « Maibatsu Penumbra FF (Paul Walker tribute) », sans procédure)"
+ },
+ {
+  "nom_fr": "La Jurassic Park Explorer",
+  "nom_vo": "Jurassic Park Explorer (plate RAWWRR)",
+  "type": "easter-egg",
+  "emplacement": "Pelouse d'une maison de Millport.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Ouvre-la au Slim Jim ou entre par une vitre."
+  ],
+  "recompense": "Voiture gratuite, plaque RAWWRR.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Millport, Slim Jim ou fenêtre, plaque RAWWRR."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-131)"
+ },
+ {
+  "nom_fr": "La Parkland des Ghosts Exposed et la livrée Spooked Out",
+  "nom_vo": "Ghosts Exposed Parkland (Spooked Out livery)",
+  "type": "secret",
+  "emplacement": "Fortuna Street, Capri : maison au squelette géant.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Prends le break non verrouillé devant la maison.",
+   "Passe chez Vice Vinyl pour la livrée."
+  ],
+  "recompense": "Voiture gratuite et livrée « Spooked Out » chez Vice Vinyl.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Break non verrouillé, livrée Spooked Out chez Vice Vinyl."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm standout-vehicle-055 et hidden-package-097 « débloque une livrée Halloween »)"
+ },
+ {
+  "nom_fr": "La Gutter Ball et le trophée du bowling",
+  "nom_vo": "Let's Go Bowling (trophy) / Gutterball shotgun",
+  "type": "easter-egg",
+  "emplacement": "Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates).",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (indiqué sur une carte chez Brooks Boatworks, selon Dexerto)."
+  ],
+  "recompense": "Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Raid du bowling, trophée, fusil Gutter Ball."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Trophée en référence à Roman de GTA IV."
+   },
+   {
+    "url": "https://www.dexerto.fr/gta/comment-ouvrir-coffre-fort-bowling-kingpin-gta-6-1664665/",
+    "titre": "Dexerto.fr – Coffre du bowling Kingpin",
+    "ce_qu_elle_dit": "Code 0300, trouvé sur une carte à Brooks Boatworks. [lu via extrait de recherche : site non accessible depuis la session]"
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm gang-operation-004, unique-weapon-002 ; dossier trophées)"
+ },
+ {
+  "nom_fr": "Le trophée du tank de Mile Zero",
+  "nom_vo": "Challenging Tank (trophy) – Mile Zero Air Station",
+  "type": "secret",
+  "emplacement": "Mile Zero Air Station, Goose Key.",
+  "prerequis": "Dès le chapitre 1. Sauvegarde avant (véhicules avec traceur).",
+  "procedure": [
+   "Entre par le saut de cascade de l'entrée sud-est.",
+   "Vole un tank (ou un avion de chasse)."
+  ],
+  "recompense": "Trophée « Challenging Tank » pour le tank ; un avion de chasse.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Saut au sud-est, tank ou jet, trophée Challenging Tank, sauvegarder avant."
+   }
+  ],
+  "deja_sur_le_site": "partiel (dossier trophées et carte-ogm vehicle-spawn-044 « Tanks »)"
+ },
+ {
+  "nom_fr": "Le chapeau d'Arthur Morgan au vide-grenier",
+  "nom_vo": "Arthur Morgan's Hat (Genuine Cowboy Hat)",
+  "type": "easter-egg",
+  "emplacement": "Vide-grenier au sud de Port Gellhorn : maison bleue clôturée près d'Orchard Avenue et de Dirt Merchants Mod Shop.",
+  "prerequis": "Chapitre 2 ou plus.",
+  "procedure": [
+   "Va au canapé blanc du vide-grenier et achète le « Genuine Cowboy Hat »."
+  ],
+  "recompense": "Le chapeau d'Arthur Morgan (Red Dead Redemption 2) pour 35 $.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Maison bleue, canapé blanc, 35 $."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Chapitre 2, ~35 $."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Yard sale au sud de Port Gellhorn."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-028 et clothing-pickups-017)"
+ },
+ {
+  "nom_fr": "La maison de Bob l'éponge (l'ananas)",
+  "nom_vo": "SpongeBob's Pineapple House",
+  "type": "easter-egg",
+  "emplacement": "Cicada Avenue, près de Bluegrass, à côté d'un arrêt de bus.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Trouve l'ananas à côté du panneau d'arrêt de bus et entre."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Ananas près d'un arrêt de bus, Cicada Avenue, on peut entrer."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le tueur de Collateral",
+  "nom_vo": "Collateral hitman (Tom Cruise's Vincent)",
+  "type": "easter-egg",
+  "emplacement": "Routes de Vice Beach, jusqu'à Harborside Park.",
+  "prerequis": "Avec Jason.",
+  "procedure": [
+   "Un tueur monte comme passager et t'oblige à le conduire à Harborside Park.",
+   "Ensuite, pille la planque voisine."
+  ],
+  "recompense": "Argent et marchandise ; tu prends 2 étoiles.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Passager tueur, Harborside Park, planque, 2 étoiles."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Little Sam, le sosie de Sam Houser",
+  "nom_vo": "Little Sam (Sam Houser cameo)",
+  "type": "easter-egg",
+  "emplacement": "Mission 25 « Boobie Time », chapitre 3, club de Vice City.",
+  "prerequis": "Chapitre 3.",
+  "procedure": [
+   "Pendant que Jason conduit Boobie Ike pour ses encaissements, repère l'agent d'entretien : un homme âgé et muet en t-shirt Rockstar, « Little Sam »."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Little Sam ressemble à Sam Houser, t-shirt Rockstar."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Janitor pendant Boobie Time."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Jimmy De Santa sur la liste VIP",
+  "nom_vo": "Jimmy De Santa (Jack of Hearts VIP list)",
+  "type": "easter-egg",
+  "emplacement": "Club Jack of Hearts, mission « Headliners » (chapitre 4) ; aussi un article du Vice City Horn sur le téléphone.",
+  "prerequis": "Chapitre 4.",
+  "procedure": [
+   "Pendant la gestion de la sécurité, vérifie la liste VIP : Jimmy (fils de Michael, GTA V) propose 35 000 $ pour entrer. Tu choisis de le laisser entrer ou non."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Headliners, chapitre 4, VIP à 35 000 $."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "File du club et article du Vice City Horn."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Fabien LaRouche dans un magazine",
+  "nom_vo": "Fabien LaRouche (Body Copy magazine)",
+  "type": "easter-egg",
+  "emplacement": "Planque de Jason (Key Lento), table du patio près du banc de musculation.",
+  "prerequis": "Chapitre 1 seulement.",
+  "procedure": [
+   "Lis la page 3 du magazine Body Copy."
+  ],
+  "recompense": "Aucune (le gourou du yoga de GTA V).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Page 3 de Body Copy, patio de Jason."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Chapitre 1 uniquement."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "La plaque « ASSMAN » (Seinfeld)",
+  "nom_vo": "ASSMAN license plate",
+  "type": "easter-egg",
+  "emplacement": "Fourrière, mission « Unwanted Attention » (chapitre 1, mission 5).",
+  "prerequis": "Pendant la mission.",
+  "procedure": [
+   "Regarde la plaque de la Phoenix rouge volée à la fourrière."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Plaque ASSMAN dans Unwanted Attention."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Voiture de sport rouge de la fourrière."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Phoenix, chapitre 1 mission 5."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Les livres et tableaux Red Dead",
+  "nom_vo": "Red Dead references (Flaco Hernández novel, Jade Mask & Undead Nightmare paintings, Duke Arms)",
+  "type": "easter-egg",
+  "emplacement": "Livre : Brian's Marina (Key Lento) selon Beebom, Jacob's Tavern à Millport selon GTA Wiki. Tableau du masque de jade : garage de Vespucci Island. Tableau Undead Nightmare : garage du bâtiment le plus au nord des Rialto Islands.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Lis le roman qui parle de Flaco Hernández.",
+   "Regarde les tableaux dans les garages indiqués."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Roman citant Flaco Hernández à Jacob's Tavern, tableau du masque de jade à Vespucci."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Livre RDR2 à Brian's Marina."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Tableau Undead Nightmare aux Rialto Islands."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Clins d'œil à The Last of Us",
+  "nom_vo": "The Last of Us references (We Came Together box, Ellie's jacket & guitar)",
+  "type": "easter-egg",
+  "emplacement": "Boutique Game Horde de Port Gellhorn ; refuge du sud-ouest du comté de Lummox.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Chez Game Horde, regarde les rayons : boîte « We Came Together » (non jouable).",
+   "Dans le refuge, trouve la guitare, le champignon et la veste verte."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Boîte We Came Together chez Game Horde."
+   },
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Veste et guitare d'Ellie dans un refuge du sud-ouest de Lummox."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Les numéros de série des revolvers Morgan",
+  "nom_vo": "Morgan revolvers serial numbers",
+  "type": "easter-egg",
+  "emplacement": "Armes de l'édition Ultimate.",
+  "prerequis": "Édition Ultimate.",
+  "procedure": [
+   "Examine les revolvers : 291002 (Lucia) et 311006 (Jason), les dates de sortie de Vice City (29/10/2002) et Vice City Stories (31/10/2006)."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Numéros 291002 et 311006 = dates de sortie de Vice City et Vice City Stories."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Petits clins d'œil aux anciens GTA",
+  "nom_vo": "Big Smoke Cigar Co., Area 69 stickers, North Fort Law, Mount Gordo photo, Love Fist, Phil Cassidy ad",
+  "type": "easter-egg",
+  "emplacement": "Big Smoke Cigar Co. à Ocean Beach ; autocollants Area 69 au Thrillbilly Mud Club ; base North Fort Law (entraînement de Jason) ; photo du phare de Mount Gordo dans des intérieurs du comté de Lummox ; autocollant Love Fist au Starlet Motel et affiche au Rusty Anchor ; pub Ammu-Nation avec un manchot.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Repère ces enseignes, autocollants et cadres en explorant."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Big Smoke Cigar Co., Area 69, North Fort Law, photo du phare de GTA V."
+   },
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Affiche Love Fist au Rusty Anchor, autocollant Area 69."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Autocollant Love Fist au Starlet Motel."
+   },
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-easter-eggs-and-secrets-known-clues/",
+    "titre": "games.gg – GTA 6 Easter Eggs and Secrets: Known Clues",
+    "ce_qu_elle_dit": "Pub Ammu-Nation avec un manchot façon Phil Cassidy."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Race and Chase 7 et la sonnerie Wind Chimes",
+  "nom_vo": "Race and Chase posts / Wind Chimes ringtone",
+  "type": "easter-egg",
+  "emplacement": "Téléphone : fil Snapmatic et réglages.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Lis les posts Snapmatic sur « Race and Chase », qui se moquent des retards du jeu.",
+   "Dans Réglages > Sonnerie, choisis « Wind Chimes »."
+  ],
+  "recompense": "Aucune (sonnerie utilisable).",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-easter-eggs-and-secrets-known-clues/",
+    "titre": "games.gg – GTA 6 Easter Eggs and Secrets: Known Clues",
+    "ce_qu_elle_dit": "Posts Race and Chase sur les retards ; sonnerie Wind Chimes."
+   },
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Race and Chase 7 sur Snapmatic ; Wind Chimes."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le globe qui cache les États-Unis",
+  "nom_vo": "World Globe stickers",
+  "type": "easter-egg",
+  "emplacement": "Globes posés un peu partout.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Regarde un globe : les États côtiers des États-Unis sont couverts d'un autocollant."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Autocollant sur les États côtiers des globes."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le mémorial Deep Roots",
+  "nom_vo": "Deep Roots Memorial",
+  "type": "easter-egg",
+  "emplacement": "Non précisé par la source.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Lis les noms du mémorial : ce sont ceux de proches disparus des développeurs."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Mémorial avec les noms de proches décédés des développeurs."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le tatouage Piggsy de Cal et la borne CAMHEDZ",
+  "nom_vo": "Cal Hampton's Piggsy tattoo / CAMHEDZ (Manhunt)",
+  "type": "easter-egg",
+  "emplacement": "Jambe droite de Cal ; borne d'arcade CAMHEDZ.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Regarde la jambe droite de Cal : tatouage de Piggsy (Manhunt).",
+   "Sur la borne CAMHEDZ, les sprites de cow-boys sont remplacés par des sprites façon Manhunt."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "titre": "GTA Wiki – Secrets and Easter Eggs in GTA VI",
+    "ce_qu_elle_dit": "Tatouage Piggsy de Cal Hampton ; CAMHEDZ avec sprites Manhunt."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Niko Bellic dans l'histoire (spoiler)",
+  "nom_vo": "Niko Bellic cameo",
+  "type": "easter-egg",
+  "emplacement": "Mission du chapitre 5 « Taking Liberties » et une cinématique à Vice City ; livre « Lethal by Design » chez Jason.",
+  "prerequis": "Chapitre 5 (spoiler).",
+  "procedure": [
+   "Pendant la mission, Niko fait pression sur Giorgio Gallo."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Niko Bellic dans Taking Liberties face à Giorgio Gallo ; livre Lethal by Design."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Le Breaking Bad du répondeur et l'avocat de la poubelle",
+  "nom_vo": "Breaking Bad / Better Call Saul references",
+  "type": "easter-egg",
+  "emplacement": "Répondeur de la caravane de Donnie ; rencontre aléatoire avec un avocat qui fouille une poubelle.",
+  "prerequis": "Pendant le nettoyage de la caravane de Donnie (début du jeu).",
+  "procedure": [
+   "Écoute le message du répondeur de Donnie.",
+   "Donne des médicaments à l'avocat de la poubelle."
+  ],
+  "recompense": "Des conseils juridiques de l'avocat.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Répondeur de Donnie et avocat de la poubelle contre médicaments."
+   }
+  ],
+  "deja_sur_le_site": "partiel (site : maison sous bâche, pizza sur le toit, camping-car ; pas le répondeur ni l'avocat)"
+ },
+ {
+  "nom_fr": "L'influenceur du haut de l'antenne",
+  "nom_vo": "Tower-climbing influencer (Kelly Explores)",
+  "type": "easter-egg",
+  "emplacement": "Sommet d'une autre tour radio.",
+  "prerequis": "Grimper la tour.",
+  "procedure": [
+   "Au sommet, l'influenceur parle de « Kelly Explores » ; une option NARGUER est disponible."
+  ],
+  "recompense": "Non précisée.",
+  "fiabilite": "à confirmer",
+  "sources": [
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-easter-eggs-and-secrets-known-clues/",
+    "titre": "games.gg – GTA 6 Easter Eggs and Secrets: Known Clues",
+    "ce_qu_elle_dit": "Influenceur en haut d'une tour qui mentionne Kelly Explores."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-151 « Influencer (antenna) »)"
+ },
+ {
+  "nom_fr": "Filmer la police : attention à l'étoile",
+  "nom_vo": "Police filming response / police planting drugs",
+  "type": "secret",
+  "emplacement": "N'importe quelle arrestation.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo.",
+   "Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile."
+  ],
+  "recompense": "Le suspect est libéré.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://meowdb.com/gta6/easter-eggs",
+    "titre": "MeowDB – GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Filmer de loin : suspect relâché, s'approcher rend hostile."
+   },
+   {
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-easter-eggs-and-secrets-known-clues/",
+    "titre": "games.gg – GTA 6 Easter Eggs and Secrets: Known Clues",
+    "ce_qu_elle_dit": "Filmer une arrestation : 1 étoile."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-535 et 625 ; la pénalité d'une étoile n'est pas dite)"
+ },
+ {
+  "nom_fr": "L'iguane en chemise de Tommy (boutiques souvenirs)",
+  "nom_vo": "Souvenir shop iguana in Tommy's shirt",
+  "type": "easter-egg",
+  "emplacement": "Boutiques de souvenirs des Leonida Keys.",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Dans une boutique de souvenirs, cherche la figurine d'iguane vêtue de la chemise de Tommy Vercetti, Mr. Raspberry Jam et des nains de jardin."
+  ],
+  "recompense": "Aucune.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Figurine d'iguane en chemise de Tommy, Mr. Raspberry Jam, nains de jardin."
+   }
+  ],
+  "deja_sur_le_site": "non"
+ },
+ {
+  "nom_fr": "Tootsie, la vache qui parle",
+  "nom_vo": "Tootsie the Talking Cow",
+  "type": "easter-egg",
+  "emplacement": "Ouest d'Ambrosia, sud de Frogswater (verger d'agrumes).",
+  "prerequis": "Aucun.",
+  "procedure": [
+   "Poursuis la vache échappée de l'éleveur et calme-la.",
+   "Caresse-la : elle murmure « Save me ».",
+   "Choisis : la laisser filer, ou la faire monter en voiture en sachant qu'elle sera abattue."
+  ],
+  "recompense": "500 $ optionnels si tu assommes l'éleveur.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "« Save me », choix, 500 $ en assommant l'éleveur."
+   },
+   {
+    "url": "https://gtaside.com/tips/gta6/easter-eggs/",
+    "titre": "GTAside – GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+    "ce_qu_elle_dit": "Calmer et caresser, choix de la ramener ou non."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm random-event-459 « Capturer Tootsie la vache », sans le « Save me » ni le choix)"
+ },
+ {
+  "nom_fr": "Le Monument of Leonidan Supremacy (Mont Chiliad version Leonida)",
+  "nom_vo": "Monument of Leonidan Supremacy (Mount Chiliad mystery)",
+  "type": "secret",
+  "emplacement": "Juste à l'ouest de la SR-73, nord de Manifest Canyon (comté de Kelly).",
+  "prerequis": "Une nuit d'orage pour la flamme.",
+  "procedure": [
+   "Inspecte les symboles du socle (un chiffre pour le code 7304 de la cabane Evergreen).",
+   "Viens pendant un orage nocturne : la foudre allume une flamme qui reste.",
+   "Scanne la sculpture avec WAiNK. GTAside : regarde le globe par la lentille pendant l'orage et entre dans le globe en avion."
+  ],
+  "recompense": "Entrée WAiNK de la sculpture ; indice « 4 » de la cabane Evergreen.",
+  "fiabilite": "confirmé",
+  "sources": [
+   {
+    "url": "https://beebom.com/gta-6-easter-eggs/",
+    "titre": "Beebom – All 50+ GTA 6 Easter Eggs and Secrets",
+    "ce_qu_elle_dit": "Lieu, symboles, foudre pendant un orage de nuit, scan WAiNK."
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+    "titre": "VGC – How to Open the Evergreen Cabin and Get the Tallaloko Knife",
+    "ce_qu_elle_dit": "Monument of Leonidan Supremacy = chiffre 4 du code 7304."
+   }
+  ],
+  "deja_sur_le_site": "partiel (carte-ogm easter-egg-099 « Monument des quatre chevaux (globe) »)"
+ }
+]
