@@ -1,0 +1,1391 @@
+{
+ "info": "Lot 6 – commandes et fonctionnalités cachées. Recherche du 07/12/2026 via moteur de recherche ; les pages Rockstar Support, GameSpot, Mobalytics et Shacknews n'étaient pas accessibles directement depuis l'environnement. Schéma Par défaut sauf mention. Aucune touche inventée : vide si non trouvée.",
+ "commandes": {
+  "ps5": [
+   {
+    "contexte": "À pied",
+    "action_fr": "Se déplacer",
+    "touche": "Stick gauche",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Regarder / caméra",
+    "touche": "Stick droit",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Courir (1er clic) puis sprinter (2e clic)",
+    "touche": "L3",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note": "Schéma Par défaut. Le schéma Classique remettrait la course sur Croix (appuis répétés) selon plusieurs guides."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Sauter / escalader",
+    "touche": "Croix",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "La majorité des guides donnent Croix ; une copie du tableau GTABase indique Carré : à vérifier dans le menu Schéma de commandes."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "S'accroupir",
+    "touche": "Rond",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "S'adosser / se reposer (maintenir)",
+    "touche": "Rond (maintenir)",
+    "source": "RockstarINTEL – 30 hidden controls https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Interagir avec une personne (menu de dialogue)",
+    "touche": "L2 (maintenir, arme rangée)",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne",
+    "note": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Faire un doigt d'honneur à un PNJ ciblé",
+    "touche": "L2 maintenu + R1",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Danser près d'une radio/juke-box qui joue",
+    "touche": "R2 (maintenir)",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Viser",
+    "touche": "L2",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Tirer",
+    "touche": "R2",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Se mettre à couvert / quitter le couvert",
+    "touche": "R1",
+    "source": "TheClick – couverture https://www.theclick.gg/gta-6-how-to-take-cover/",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Corps à corps",
+    "touche": "Carré",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Une source isolée indique Rond : à vérifier en jeu."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Changer d'épaule de visée",
+    "touche": "Croix directionnelle gauche (en visant)",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "moyenne",
+    "note": "GameSpot parle de maintenir gauche ; la caméra revient à droite quand on arrête de viser."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Lampe torche de l'arme (allumer/éteindre)",
+    "touche": "Croix directionnelle haut (en visant)",
+    "source": "How To Video Game – commandes absentes de l'écran https://howtovideogame.com/gta-6-secret-controls/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Siffler pour attirer un garde (si l'option s'affiche)",
+    "touche": "L2 sur la cible + Triangle",
+    "source": "Gamer Tweak – siffler https://gamertweak.com/how-to-whistle-in-gta-6/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
+    "touche": "L1",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Choisir un emplacement",
+    "touche": "Stick droit",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Basculer entre onglets Armes et Objets",
+    "touche": "R1 (roue ouverte)",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Jeter l'arme sélectionnée au sol",
+    "touche": "Rond (roue ouverte)",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Focus",
+    "action_fr": "Activer le Focus (ralenti en combat, éléments surlignés hors combat)",
+    "touche": "L3 + R3 simultanément",
+    "source": "Gfinity – activer le Focus https://www.gfinityesports.com/article/gta-6-how-to-activate-focus",
+    "fiabilite": "haute",
+    "note": "Si rien ne se passe : vérifier Réglages > Jeu > actions de la croix directionnelle."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Ouvrir le téléphone",
+    "touche": "Croix directionnelle haut",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Ouvrir directement l'appli WAiNK (scanner)",
+    "touche": "Croix directionnelle haut (maintenir)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Valider une appli",
+    "touche": "Croix",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Appareil photo : passer en selfie",
+    "touche": "R3",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Appareil photo : prendre la photo",
+    "touche": "R2",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Selfie : changer de pose / d'expression",
+    "touche": "Croix directionnelle haut-bas / gauche-droite",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Carte",
+    "touche": "Pavé tactile",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Pause",
+    "touche": "Options",
+    "source": "iGeeksBlog – Auto-Drive https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Objectif et mini-carte (appui) / options de caméra (maintenir)",
+    "touche": "Croix directionnelle bas",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Menu partenaire (Jason et Lucia ensemble)",
+    "touche": "Croix directionnelle droite (maintenir)",
+    "source": "AllThings.how – menu partenaire https://allthings.how/gta-6-partner-menu/",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Explosifs (appui)",
+    "touche": "Croix directionnelle droite",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Accélérer",
+    "touche": "R2",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Freiner / marche arrière",
+    "touche": "L2",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Frein à main",
+    "touche": "Croix",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Grand changement par rapport à GTA V."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Klaxon (ou nitro sur les véhicules équipés)",
+    "touche": "L3",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Phares (appui) / se baisser dans le siège (maintenir)",
+    "touche": "Rond",
+    "source": "MP1st – Hidden controls https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Clignotant gauche / droit (appui bref)",
+    "touche": "Croix directionnelle gauche / droite",
+    "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Menu radio et véhicule (warnings, ancre…)",
+    "touche": "Croix directionnelle gauche (maintenir)",
+    "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Allumer/éteindre la radio",
+    "touche": "Croix directionnelle gauche (double appui)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Tirer depuis le véhicule",
+    "touche": "R1",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Insulter les conducteurs proches (clic)",
+    "touche": "R3",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Maintenir R3 sert à regarder derrière."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Frapper avec la portière en roulant",
+    "touche": "Carré",
+    "source": "GameSpot – Secret controls https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Sortir / sortir en laissant le moteur tourner",
+    "touche": "Triangle / double appui Triangle",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Pédaler",
+    "touche": "Croix (maintenir)",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note": "Une autre source donne R2 : à vérifier."
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Freiner",
+    "touche": "Carré",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Bunny hop",
+    "touche": "R1",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Sonnette",
+    "touche": "L3",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Moto",
+    "action_fr": "Wheelie",
+    "touche": "Stick gauche vers l'arrière (avec R2 selon certains guides)",
+    "source": "How To Video Game – commandes absentes de l'écran https://howtovideogame.com/gta-6-secret-controls/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Nager plus vite (2e clic = encore plus vite)",
+    "touche": "L3",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Plonger",
+    "touche": "R1 (maintenir)",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne",
+    "note": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Remonter à la surface",
+    "touche": "Croix",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Sous l'eau : se déplacer latéralement / reculer",
+    "touche": "L2 (maintenir)",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Bateau",
+    "action_fr": "Pousser à l'eau un bateau ou jet-ski échoué",
+    "touche": "L1 (maintenir)",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Gaz (augmenter / réduire)",
+    "touche": "R2 / L2",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Tangage et roulis",
+    "touche": "Stick gauche",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Lacet gauche / droite",
+    "touche": "Carré / Rond",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Train d'atterrissage",
+    "touche": "L3",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Hélicoptère",
+    "action_fr": "Monter / descendre",
+    "touche": "R2 / L2",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute"
+   },
+   {
+    "contexte": "Hélicoptère",
+    "action_fr": "Pivoter à gauche / droite",
+    "touche": "Carré / Rond",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Aéronef armé",
+    "action_fr": "Tirer / choisir l'arme (maintenir)",
+    "touche": "R1 / L1",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Aéronef",
+    "action_fr": "Sortir",
+    "touche": "Triangle",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne"
+   },
+   {
+    "contexte": "Codes de triche",
+    "action_fr": "Ouvrir la saisie (téléphone sorti)",
+    "touche": "L1 maintenu + R1, puis flèches",
+    "source": "RockstarINTEL – 30 hidden controls https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/",
+    "fiabilite": "haute",
+    "note": "Déjà sur le site (astuce entrer-un-code)."
+   }
+  ],
+  "xbox": [
+   {
+    "contexte": "À pied",
+    "action_fr": "Se déplacer",
+    "touche": "Stick gauche",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Regarder / caméra",
+    "touche": "Stick droit",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Courir (1er clic) puis sprinter (2e clic)",
+    "touche": "LS (clic stick gauche)",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note": "Schéma Par défaut. Le schéma Classique remettrait la course sur A (appuis répétés) selon plusieurs guides.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Sauter / escalader",
+    "touche": "A",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "La majorité des guides donnent A ; une copie du tableau GTABase indique X : à vérifier dans le menu Schéma de commandes.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "S'accroupir",
+    "touche": "B",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "S'adosser / se reposer (maintenir)",
+    "touche": "B (maintenir)",
+    "source": "RockstarINTEL – 30 hidden controls https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Interagir avec une personne (menu de dialogue)",
+    "touche": "LT (maintenir, arme rangée)",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne",
+    "note": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…).",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Faire un doigt d'honneur à un PNJ ciblé",
+    "touche": "LT maintenu + RB",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "À pied",
+    "action_fr": "Danser près d'une radio/juke-box qui joue",
+    "touche": "RT (maintenir)",
+    "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Viser",
+    "touche": "LT",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Tirer",
+    "touche": "RT",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Se mettre à couvert / quitter le couvert",
+    "touche": "RB",
+    "source": "TheClick – couverture https://www.theclick.gg/gta-6-how-to-take-cover/",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Corps à corps",
+    "touche": "X",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Une source isolée indique B : à vérifier en jeu.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Changer d'épaule de visée",
+    "touche": "Croix directionnelle gauche (en visant)",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "moyenne",
+    "note": "GameSpot parle de maintenir gauche ; la caméra revient à droite quand on arrête de viser.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Lampe torche de l'arme (allumer/éteindre)",
+    "touche": "Croix directionnelle haut (en visant)",
+    "source": "How To Video Game – commandes absentes de l'écran https://howtovideogame.com/gta-6-secret-controls/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Combat",
+    "action_fr": "Siffler pour attirer un garde (si l'option s'affiche)",
+    "touche": "LT sur la cible + Y",
+    "source": "Gamer Tweak – siffler https://gamertweak.com/how-to-whistle-in-gta-6/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
+    "touche": "LB",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Choisir un emplacement",
+    "touche": "Stick droit",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Basculer entre onglets Armes et Objets",
+    "touche": "RB (roue ouverte)",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Roue d'armes",
+    "action_fr": "Jeter l'arme sélectionnée au sol",
+    "touche": "B (roue ouverte)",
+    "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Focus",
+    "action_fr": "Activer le Focus (ralenti en combat, éléments surlignés hors combat)",
+    "touche": "LS (clic stick gauche) + RS (clic stick droit) simultanément",
+    "source": "Gfinity – activer le Focus https://www.gfinityesports.com/article/gta-6-how-to-activate-focus",
+    "fiabilite": "haute",
+    "note": "Si rien ne se passe : vérifier Réglages > Jeu > actions de la croix directionnelle.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Ouvrir le téléphone",
+    "touche": "Croix directionnelle haut",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Ouvrir directement l'appli WAiNK (scanner)",
+    "touche": "Croix directionnelle haut (maintenir)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Valider une appli",
+    "touche": "A",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Appareil photo : passer en selfie",
+    "touche": "RS (clic stick droit)",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Appareil photo : prendre la photo",
+    "touche": "RT",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Téléphone",
+    "action_fr": "Selfie : changer de pose / d'expression",
+    "touche": "Croix directionnelle haut-bas / gauche-droite",
+    "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Carte",
+    "touche": "View (Affichage)",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Pause",
+    "touche": "Menu",
+    "source": "iGeeksBlog – Auto-Drive https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Objectif et mini-carte (appui) / options de caméra (maintenir)",
+    "touche": "Croix directionnelle bas",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Menu partenaire (Jason et Lucia ensemble)",
+    "touche": "Croix directionnelle droite (maintenir)",
+    "source": "AllThings.how – menu partenaire https://allthings.how/gta-6-partner-menu/",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Menus",
+    "action_fr": "Explosifs (appui)",
+    "touche": "Croix directionnelle droite",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Accélérer",
+    "touche": "RT",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Freiner / marche arrière",
+    "touche": "LT",
+    "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Frein à main",
+    "touche": "A",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Grand changement par rapport à GTA V.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Klaxon (ou nitro sur les véhicules équipés)",
+    "touche": "LS (clic stick gauche)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Phares (appui) / se baisser dans le siège (maintenir)",
+    "touche": "B",
+    "source": "MP1st – Hidden controls https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Clignotant gauche / droit (appui bref)",
+    "touche": "Croix directionnelle gauche / droite",
+    "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Menu radio et véhicule (warnings, ancre…)",
+    "touche": "Croix directionnelle gauche (maintenir)",
+    "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Allumer/éteindre la radio",
+    "touche": "Croix directionnelle gauche (double appui)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Tirer depuis le véhicule",
+    "touche": "RB",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Insulter les conducteurs proches (clic)",
+    "touche": "RS (clic stick droit)",
+    "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+    "fiabilite": "moyenne",
+    "note": "Maintenir RS (clic stick droit) sert à regarder derrière.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Frapper avec la portière en roulant",
+    "touche": "X",
+    "source": "GameSpot – Secret controls https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Véhicule",
+    "action_fr": "Sortir / sortir en laissant le moteur tourner",
+    "touche": "Y / double appui Y",
+    "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Pédaler",
+    "touche": "A (maintenir)",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note": "Une autre source donne RT : à vérifier.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Freiner",
+    "touche": "X",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Bunny hop",
+    "touche": "RB",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Vélo",
+    "action_fr": "Sonnette",
+    "touche": "LS (clic stick gauche)",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Moto",
+    "action_fr": "Wheelie",
+    "touche": "Stick gauche vers l'arrière (avec RT selon certains guides)",
+    "source": "How To Video Game – commandes absentes de l'écran https://howtovideogame.com/gta-6-secret-controls/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Nager plus vite (2e clic = encore plus vite)",
+    "touche": "LS (clic stick gauche)",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Plonger",
+    "touche": "RB (maintenir)",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne",
+    "note": "Schémas Classique/Gaucher : plongée sur LB et nage rapide sur RS (clic stick droit) selon games.gg.",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Remonter à la surface",
+    "touche": "A",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Nage",
+    "action_fr": "Sous l'eau : se déplacer latéralement / reculer",
+    "touche": "LT (maintenir)",
+    "source": "games.gg – Swim faster https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Bateau",
+    "action_fr": "Pousser à l'eau un bateau ou jet-ski échoué",
+    "touche": "LB (maintenir)",
+    "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Gaz (augmenter / réduire)",
+    "touche": "RT / LT",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Tangage et roulis",
+    "touche": "Stick gauche",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Lacet gauche / droite",
+    "touche": "X / B",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Avion",
+    "action_fr": "Train d'atterrissage",
+    "touche": "LS (clic stick gauche)",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Hélicoptère",
+    "action_fr": "Monter / descendre",
+    "touche": "RT / LT",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "haute",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Hélicoptère",
+    "action_fr": "Pivoter à gauche / droite",
+    "touche": "X / B",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Aéronef armé",
+    "action_fr": "Tirer / choisir l'arme (maintenir)",
+    "touche": "RB / LB",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Aéronef",
+    "action_fr": "Sortir",
+    "touche": "Y",
+    "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+    "fiabilite": "moyenne",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   },
+   {
+    "contexte": "Codes de triche",
+    "action_fr": "Ouvrir la saisie (téléphone sorti)",
+    "touche": "LB maintenu + RB, puis flèches",
+    "source": "RockstarINTEL – 30 hidden controls https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/",
+    "fiabilite": "haute",
+    "note": "Déjà sur le site (astuce entrer-un-code).",
+    "note_equivalence": "Schéma Par défaut identique sur PS5 et Xbox selon les guides cités ; touche transposée (Croix=A, Rond=B, Carré=X, Triangle=Y)."
+   }
+  ]
+ },
+ "raccourcis": [
+  {
+   "action_fr": "Laisser le moteur (et la radio) tourner en sortant",
+   "geste": "Double appui",
+   "ps5": "Triangle ×2",
+   "xbox": "Y ×2",
+   "source": "PC Gamer – 15 hidden GTA 6 controls https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+   "fiabilite": "haute"
+  },
+  {
+   "action_fr": "Laisser un bateau avancer seul en quittant la barre",
+   "geste": "Double appui",
+   "ps5": "Triangle ×2",
+   "xbox": "Y ×2",
+   "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Couper/rallumer la radio",
+   "geste": "Double appui",
+   "ps5": "Croix dir. gauche ×2",
+   "xbox": "Croix dir. gauche ×2",
+   "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Menu radio et commandes du véhicule (feux de détresse, ancre)",
+   "geste": "Pression longue",
+   "ps5": "Croix dir. gauche",
+   "xbox": "Croix dir. gauche",
+   "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Ouvrir directement WAiNK",
+   "geste": "Pression longue",
+   "ps5": "Croix dir. haut",
+   "xbox": "Croix dir. haut",
+   "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Options de caméra (dont mode cinéma)",
+   "geste": "Pression longue",
+   "ps5": "Croix dir. bas",
+   "xbox": "Croix dir. bas",
+   "source": "iGeeksBlog – Auto-Drive https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Menu partenaire (Rejoindre, Tu conduis, Se séparer, Accélère, Gare-toi, relation)",
+   "geste": "Pression longue",
+   "ps5": "Croix dir. droite",
+   "xbox": "Croix dir. droite",
+   "source": "AllThings.how – menu partenaire https://allthings.how/gta-6-partner-menu/",
+   "fiabilite": "haute"
+  },
+  {
+   "action_fr": "Pilote automatique : point de passage posé, maintenir Croix dir. bas, Options pour le mode cinéma, puis maintenir Rond",
+   "geste": "Combinaison",
+   "ps5": "Croix dir. bas (maintenir) > Options > Rond (maintenir)",
+   "xbox": "Croix dir. bas (maintenir) > Menu > B (maintenir)",
+   "source": "iGeeksBlog – Auto-Drive https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/",
+   "fiabilite": "haute",
+   "note": "3 vitesses réglables avec L2/R2 (LT/RT). Réglage Restreint/Non restreint dans les options de jeu."
+  },
+  {
+   "action_fr": "Roue d'armes (maintenir) ou dégainer/ranger (appui bref)",
+   "geste": "Appui bref / pression longue",
+   "ps5": "L1",
+   "xbox": "LB",
+   "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+   "fiabilite": "haute"
+  },
+  {
+   "action_fr": "Course puis sprint",
+   "geste": "Clic / double clic",
+   "ps5": "L3 puis L3",
+   "xbox": "LS puis LS",
+   "source": "GTABase – Controls Guide https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+   "fiabilite": "haute"
+  },
+  {
+   "action_fr": "Phares (appui) / se cacher dans le siège (maintenir)",
+   "geste": "Appui / pression longue",
+   "ps5": "Rond",
+   "xbox": "B",
+   "source": "MP1st – Hidden controls https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Regarder derrière (maintenir) / insulter les conducteurs (clic)",
+   "geste": "Clic / pression longue",
+   "ps5": "R3",
+   "xbox": "RS",
+   "source": "Push Square – Secret controls https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+   "fiabilite": "moyenne"
+  },
+  {
+   "action_fr": "Ressentir la limite de vitesse dans la gâchette (PS5 uniquement)",
+   "geste": "Pression partielle",
+   "ps5": "R2 à mi-course (gâchettes adaptatives)",
+   "xbox": "",
+   "source": "TheGamer – 21 hidden features https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/",
+   "fiabilite": "moyenne"
+  }
+ ],
+ "interactions": [
+  {
+   "nom_fr": "Saluer ou provoquer un passant",
+   "comment": "Arme rangée, maintiens L2/LT face à la personne puis appuie sur la touche affichée à côté de l'option. Les touches changent selon le contexte.",
+   "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Doigt d'honneur",
+   "comment": "À pied : L2/LT sur un PNJ puis R1/RB. En voiture, sans arme : maintenir R1/RB.",
+   "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Danser",
+   "comment": "Pas de roue d'emotes. Près d'une radio ou d'un juke-box qui joue, maintiens R2/RT.",
+   "source": "Game8 – How to Emote https://game8.co/games/GTA-6/archives/639265",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Poses et expressions en selfie",
+   "comment": "Appareil photo du téléphone, R3/RS pour le selfie, croix directionnelle haut/bas pour la pose et gauche/droite pour l'expression (6 poses, 7 expressions par personnage selon Game8).",
+   "source": "GTABase – Photos with your phone https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Caresser un chien",
+   "comment": "Cible le chien avec L2/LT, choisis Féliciter puis Caresser quand l'option apparaît. Les chats sont incertains selon les guides.",
+   "source": "Gfinity – caresser les chiens https://www.gfinityesports.com/article/can-you-pet-the-dog-in-gta-6",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Friandises pour animaux",
+   "comment": "Vendues aux caisses des épiceries ; une friandise lancée calmerait un temps un chien de garde de repaire. Une seule source.",
+   "source": "gta6-life.com https://gta6-life.com/en/guides/gta-6-dog/",
+   "fiabilite": "basse"
+  },
+  {
+   "nom_fr": "Faire conduire son partenaire",
+   "comment": "Jason et Lucia ensemble : maintiens croix directionnelle droite puis Croix/A (« Tu conduis »). En route : Accélère, Gare-toi.",
+   "source": "GameRant – Have Jason or Lucia drive https://gamerant.com/gta-6-how-to-have-jason-or-lucia-drive-for-you/",
+   "fiabilite": "haute"
+  },
+  {
+   "nom_fr": "Se retrouver ou se séparer",
+   "comment": "Menu partenaire (maintenir croix dir. droite) : Triangle/Y pour « Rejoindre », ou Se séparer. Push Square signale qu'on peut ainsi prendre deux voitures.",
+   "source": "AllThings.how – menu partenaire https://allthings.how/gta-6-partner-menu/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Améliorer la relation Jason-Lucia",
+   "comment": "Téléphone > message au partenaire > « Prendre des nouvelles ». Le niveau de relation se consulte dans le menu partenaire.",
+   "source": "AllThings.how – menu partenaire https://allthings.how/gta-6-partner-menu/",
+   "fiabilite": "basse"
+  },
+  {
+   "nom_fr": "Siffler un garde",
+   "comment": "L2/LT sur un garde puis Triangle/Y si « Siffler » s'affiche : il vient vers toi (utile en infiltration).",
+   "source": "Gamer Tweak – siffler https://gamertweak.com/how-to-whistle-in-gta-6/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Lancer sa cigarette",
+   "comment": "Une cigarette allumée peut être jetée sur quelqu'un ou enflammer de l'essence répandue.",
+   "source": "TheGamer – 21 hidden features https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Frapper avec la portière",
+   "comment": "En roulant, Carré/X ouvre la portière contre un motard ou un piéton. Déjà sur le site (commandes-cachees).",
+   "source": "GameSpot – Secret controls https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Remettre une voiture sur ses roues",
+   "comment": "Contre une voiture retournée, maintiens Carré/X (Nerdzap mentionne un clic L3 avant). Déjà évoqué sur le site.",
+   "source": "MP1st – Hidden controls https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Atteler une remorque à bateau",
+   "comment": "Recule un pick-up ou un SUV compatible vers la remorque.",
+   "source": "KeenGamer – Hidden controls https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+   "fiabilite": "basse"
+  }
+ ],
+ "fonctions_cachees": [
+  {
+   "nom_fr": "Pilote automatique",
+   "detail": "Caché dans le mode cinéma : il faut un point de passage et être sur la route. 3 vitesses (L2/R2). Option Restreint/Non restreint dans les réglages de jeu.",
+   "source": "iGeeksBlog – Auto-Drive https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/",
+   "fiabilite": "haute"
+  },
+  {
+   "nom_fr": "Gilet pare-balles à équiper soi-même",
+   "detail": "Un gilet acheté ou ramassé n'est pas porté automatiquement : roue (L1/LB), onglet Objets, choisis le gilet.",
+   "source": "TheGamer – 21 hidden features https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Coffre d'armes limité",
+   "detail": "La roue a 8 emplacements : 2 armes de poing et 2 armes longues au maximum. Le reste va dans le coffre du véhicule, les garages ou certaines armureries.",
+   "source": "AllThings.how – roue d'armes https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Coffres-forts à l'explosif",
+   "detail": "Grenades, bonbonnes de propane ou lance-roquettes ouvrent aussi les coffres, pas seulement les bombes collantes.",
+   "source": "TheGamer – 21 hidden features https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/",
+   "fiabilite": "basse"
+  },
+  {
+   "nom_fr": "Clignotants qui s'éteignent seuls",
+   "detail": "Les clignotants se coupent après le virage. Aucun effet connu sur le trafic.",
+   "source": "GTABase – Turn signals and headlights https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Limiteur de vitesse adaptatif (PS5)",
+   "detail": "La gâchette R2 de la DualSense fait sentir la limite de vitesse. Activable/désactivable dans le menu des fonctions DualSense.",
+   "source": "HeistIntel – schémas et DualSense https://heistintel.com/gta-6/controller/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Focus : rouge = mortel, jaune = neutralisant",
+   "detail": "En Focus de combat, les zones rouges tuent, les jaunes neutralisent. Débloqué au chapitre 1 (mission « Down to Earth » selon Gfinity).",
+   "source": "Gfinity – activer le Focus https://www.gfinityesports.com/article/gta-6-how-to-activate-focus",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Commandes absentes de l'écran des commandes",
+   "detail": "Recharger, lampe torche, siffler, wheelie et parade marchent mais n'apparaissent pas dans le menu Schéma de commandes.",
+   "source": "How To Video Game – commandes absentes de l'écran https://howtovideogame.com/gta-6-secret-controls/",
+   "fiabilite": "basse"
+  },
+  {
+   "nom_fr": "Schémas de commandes",
+   "detail": "Trois schémas : Par défaut, Classique, Gaucher. Pas de remappage complet, mais course/sprint en Maintenir ou Bascule.",
+   "source": "HeistIntel – schémas et DualSense https://heistintel.com/gta-6/controller/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Aides d'appui (accessibilité)",
+   "detail": "Aide aux appuis courts/longs, délai de maintien, choix Maintenir/Bascule pour le Focus, la visée, l'interaction, la roue et la croix directionnelle. Utile si une action se lance par erreur.",
+   "source": "AllThings.how – accessibilité PS5 https://allthings.how/gta-6-accessibility-options/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Sous-titres",
+   "detail": "Par défaut limités aux missions selon plusieurs guides : passe-les sur Activé pour tout voir. Taille réglable.",
+   "source": "AllThings.how – accessibilité PS5 https://allthings.how/gta-6-accessibility-options/",
+   "fiabilite": "moyenne",
+   "note": "Les guides divergent sur la valeur par défaut."
+  },
+  {
+   "nom_fr": "Confort visuel",
+   "detail": "Shaders à contraste élevé, réduction de luminosité, mode daltonien pour la piste du Focus (chasse), curseur de flou de mouvement, réduction des secousses et du balancement de la caméra, vitesse de suivi de la caméra à pied/en véhicule.",
+   "source": "Player.One – réglages confort https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Aide à la visée",
+   "detail": "Force de l'aide réglable (0 = visée libre) et type de verrouillage modifiable.",
+   "source": "AllThings.how – accessibilité PS5 https://allthings.how/gta-6-accessibility-options/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Commandes d'aéronef inversées",
+   "detail": "Une option Commandes inversées existe dans Réglages > Manette ; un guide dit que le vol est inversé par défaut.",
+   "source": "GTABase – How to Fly Planes & Helicopters https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6",
+   "fiabilite": "basse"
+  },
+  {
+   "nom_fr": "Fonctions DualSense",
+   "detail": "Vibration/haptique (10 par défaut), gâchettes adaptatives, barre lumineuse et haut-parleur de la manette.",
+   "source": "HeistIntel – schémas et DualSense https://heistintel.com/gta-6/controller/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "nom_fr": "Vérifier sa version du jeu (PS5)",
+   "detail": "Sur l'écran d'accueil : vignette GTA VI > Options > Informations > Version.",
+   "source": "games.gg – PS5 software update https://games.gg/news/gta-6-ps5-software-update/",
+   "fiabilite": "moyenne"
+  }
+ ],
+ "plateformes": [
+  {
+   "console": "PS5 Pro",
+   "resolution": "Environ 1440p en interne, reconstruit par PSSR",
+   "fps": "30 fps, quasi stable (creux vers 24 fps en tests extrêmes)",
+   "modes": "Aucun mode Performance/Qualité",
+   "particularites": "Seule version avec ombres en ray tracing ; classée meilleure version par Digital Foundry.",
+   "source": "TechPowerUp (d'après Digital Foundry) https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles",
+   "fiabilite": "moyenne"
+  },
+  {
+   "console": "Xbox Series X",
+   "resolution": "1440p en interne, sortie 4K",
+   "fps": "30 fps, plus stable que la PS5",
+   "modes": "Aucun mode Performance/Qualité",
+   "particularites": "Conteneur 120 Hz avec VRR (activer 120 Hz et VRR dans les réglages Xbox) : les chutes se sentent moins, sans dépasser 30 fps. Deuxième selon Digital Foundry.",
+   "source": "TweakTown (d'après Digital Foundry) https://tweaktown.com/news/114880/gta-6-runs-better-on-xbox-series-x-than-ps5-despite-sony-declaring-it-plays-best-on-ps5",
+   "fiabilite": "moyenne"
+  },
+  {
+   "console": "PS5",
+   "resolution": "1440p en interne, sortie 4K ; image très proche de la Series X",
+   "fps": "30 fps, chutes plus fréquentes (fin des 20 fps en conduite rapide et combat)",
+   "modes": "Aucun mode Performance/Qualité",
+   "particularites": "Pas de VRR 120 Hz pour ce jeu. Seule plateforme avec gâchettes adaptatives et haut-parleur de manette.",
+   "source": "Notebookcheck – PS5 vs Series X https://www.notebookcheck.net/Benchmark-finds-GTA-6-PS5-performance-inferior-to-Xbox-Series-X-with-more-framerate-drops.1459106.0.html",
+   "fiabilite": "moyenne"
+  },
+  {
+   "console": "Xbox Series S",
+   "resolution": "Environ 720p en interne, reconstruit vers ~1080p (FSR)",
+   "fps": "Souvent sous 30 fps (milieu des 20, ~20 fps dans les grosses fusillades)",
+   "modes": "Aucun mode Performance/Qualité",
+   "particularites": "Éclairage, reflets, ombres et textures réduits, apparition tardive d'éléments ; coupures audio signalées.",
+   "source": "TechPowerUp (d'après Digital Foundry) https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles",
+   "fiabilite": "moyenne"
+  },
+  {
+   "console": "Toutes",
+   "resolution": "",
+   "fps": "30 fps visés partout, pas de mode 40/60 fps",
+   "modes": "",
+   "particularites": "Le processeur serait le facteur limitant selon Digital Foundry. Rockstar n'a annoncé aucun mode 60 fps.",
+   "source": "TechRadar – 30 fps https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit",
+   "fiabilite": "haute"
+  }
+ ],
+ "patchs": [
+  {
+   "version": "01.002.000 (PS5)",
+   "date": "2026-11-13",
+   "changements_fr": [
+    "Mise à jour d'environ 1,07 Go à installer avant de jouer.",
+    "Aucune note de mise à jour publiée par Rockstar."
+   ],
+   "source": "games.gg – PS5 software update https://games.gg/news/gta-6-ps5-software-update/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "version": "01.002.001 (PS5)",
+   "date": "2026-11-16",
+   "changements_fr": [
+    "Mise à jour d'environ 602 Mo avant la sortie, déployée par vagues.",
+    "Aucune note publiée."
+   ],
+   "source": "games.gg – PS5 software update https://games.gg/news/gta-6-ps5-software-update/",
+   "fiabilite": "moyenne"
+  },
+  {
+   "version": "01.002.002 (PS5) / 1.0.2.2 (Xbox)",
+   "date": "2026-11-23",
+   "changements_fr": [
+    "Corrige plusieurs causes de plantage.",
+    "La météo ne restait plus bloquée longtemps.",
+    "Corrige un problème de sauvegarde automatique.",
+    "Les appels téléphoniques nécessaires à l'histoire ou aux déblocages se déclenchent de nouveau.",
+    "On peut de nouveau perdre son niveau de recherche quand il restait bloqué.",
+    "Corrige la barre de soulevé de terre de la salle de sport.",
+    "Les partenaires remettent de nouveau les sacs de butin à revendre.",
+    "Environ 604 Mo sur PS5 et 1,6 Go sur Xbox ; aucun nouveau contenu."
+   ],
+   "source": "RockstarINTEL – Update 01.002.002 https://rockstarintel.com/new-gta-vi-update-01-002-002-patch-notes-released/",
+   "fiabilite": "haute",
+   "note": "Déjà résumé dans data/versions-jeu.json."
+  },
+  {
+   "version": "01.003.000 (PS5) / 1.0.3.0 (Xbox), Title Update 930.087.001",
+   "date": "2026-11-30",
+   "changements_fr": [
+    "Environ 117 correctifs répartis en 10 catégories (le total varie selon les médias).",
+    "Corrige de nombreux blocages de progression dans tous les chapitres, dont des missions principales qui n'apparaissaient pas.",
+    "Chapitre 3 : le changement de personnage refonctionne après la mission « Missing Tourists ».",
+    "Corrige la météo bloquée ou qui changeait trop vite, et l'heure figée au chapitre 2.",
+    "Corrige de nombreux plantages et écrans noirs, ainsi que des sons désynchronisés.",
+    "Supprime le faux avertissement « Impossible de sauvegarder automatiquement ».",
+    "Xbox : corrige la fréquence d'images dégradée après la reprise d'une partie (Quick Resume).",
+    "Les intérêts du compte BuckMe sont de nouveau versés.",
+    "Corrige certains prix affichés incorrectement en magasin.",
+    "Routes moins floues ; moins d'apparition tardive de l'herbe, de l'eau et de l'éclairage.",
+    "Corrige un problème de vue à la première personne (détails non précisés).",
+    "Ne corrige pas la duplication de butin (glitch d'argent), absente des notes."
+   ],
+   "source": "Forbes (Paul Tassi) – 30/11 patch notes https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/",
+   "fiabilite": "haute",
+   "note": "Sources complémentaires : KeenGamer – TU 930.087.001 https://www.keengamer.com/articles/news/gta-6-title-update-930-087-001-fixes-progress-blockers-and-missing-story-missions/ ; GamingBible – 930.087.001 https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130"
+  },
+  {
+   "version": "01.004.000",
+   "date": "",
+   "changements_fr": [
+    "Aucune annonce ni note officielle au 06/12/2026 : ne pas publier de contenu sur ce patch."
+   ],
+   "source": "Playfront – 01.004.000 pas encore annoncé https://playfront.de/en/gta-6-patch-01-004-000-wetter-polizei-outfits-stehen-auf-der-to-do-liste/",
+   "fiabilite": "haute"
+  }
+ ],
+ "ecarte": [
+  "Combinaisons de sprint en tapotant Croix (ancien GTA V) pour le schéma Par défaut.",
+  "Échelle accélérée avec L3 : une seule mention non retrouvée.",
+  "Gestes tendres Jason-Lucia (main dans la main, bisou) : aucune source.",
+  "Patch 1.004 : non sorti.",
+  "Mode 60 fps : n'existe pas."
+ ]
+}

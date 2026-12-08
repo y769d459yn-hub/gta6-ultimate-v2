@@ -1039,7 +1039,8 @@ ${p === 'astuces/billets-marques/' ? `<style>.actions-billets-v1991 > .btn{flex:
 <link rel="icon" href="${R}favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}manifest.webmanifest">
 <link rel="apple-touch-icon" href="${R}assets/apple-touch-icon.png">
-${v2 ? `<link rel="preload" href="${R}assets/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>${cls === 'home' ? '' : `\n<link rel="preload" href="${R}assets/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin>`}` : `<link rel="preload" href="${R}assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+${p === 'carte/' ? `<link rel="preload" href="${R}data/carte.json" as="fetch" crossorigin>
+` : ''}${v2 ? `<link rel="preload" href="${R}assets/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>${cls === 'home' ? '' : `\n<link rel="preload" href="${R}assets/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin>`}` : `<link rel="preload" href="${R}assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${R}assets/anton-latin.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${R}assets/app.css">${v2 ? `\n<link rel="stylesheet" href="${R}assets/home.css">` : ''}${styles.map((f) => `\n<link rel="stylesheet" href="${R}assets/${f}">`).join('')}
 <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('ready-fallback')},1600);try{var P=JSON.parse(localStorage.getItem('lg:prefs')||'{}');var t=P.theme||'auto';if(t==='auto')t=matchMedia('(prefers-color-scheme: light)').matches?'day':'night';document.documentElement.dataset.theme=t;if(P.motion==='off')document.documentElement.dataset.motion='off';if(P.size)document.documentElement.dataset.size=P.size;if(P.spoil==='off')document.documentElement.dataset.spoil='off'}catch(e){}</script>
@@ -2060,8 +2061,10 @@ for (const x of CATALOGUE.vehicules) {
 }
 
 // ---------- OBJETS À COLLECTIONNER (une page par type ; repères communautaires Open GTA 6 Map, CC BY 4.0) ----------
+// pages de collection : 6 autres collections proches (même famille d'abord, puis les plus fournies) au lieu de toutes, pour limiter le contenu répété d'une page à l'autre
+const autresColl = (T) => COLL.filter((x) => x !== T).slice(0, 6);
 const COLL = (() => {
-  const PLURIEL = { 'Flamant à cocaïne': 'Flamants roses à cocaïne', 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
+  const PLURIEL = { 'Flamant à cocaïne': 'Flamants roses à cocaïne', 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010', 'Doublon': 'Doublons', 'Magazine de style': 'Magazines de style', 'Tenue à récupérer': 'Tenues à récupérer', 'Pièce de voiture (Wyman)': 'Pièces de voitures (Wyman)' };
   const objets = features.filter((f) => (f.properties.cat === 'collection' || f.properties.service === 'Méditation') && !f.properties.repere);
   const zones = features.filter((f) => f.properties.zone);
   // secteur : celui de la source, sinon le repère nommé le plus proche (à moins de 500 m), signalé comme estimé
@@ -2076,7 +2079,7 @@ const COLL = (() => {
     const t = f.properties.service;
     (types[t] ||= { nom: t, pluriel: PLURIEL[t] || t, slug: t === FLAM_S && FLAM ? FLAM.guide.slug : norm(t).replace(/ /g, '-'), icon: f.properties.icon, items: [] }).items.push({ f, ...secteur(f) });
   }
-  return Object.values(types).sort((a, b) => b.items.length - a.items.length);
+  return Object.values(types).filter((t) => t.items.length >= 5).sort((a, b) => b.items.length - a.items.length); // pas de page pour moins de 5 emplacements (page trop mince)
 })();
 {
   const OGM_SRC = '<a href="https://github.com/fbritoferreira/gta6" rel="noopener nofollow" target="_blank">Open GTA 6 Map</a> (licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener nofollow" target="_blank">CC BY 4.0</a>)';
@@ -2146,7 +2149,7 @@ const COLL = (() => {
     <li>${OGM_SRC} : positions, descriptions et photos des joueurs</li>
   </ul><p class="muted">Relevé du ${CARTES.date.split('-').reverse().join('/')}. La liste vient de GTA Wiki. GTABase rattache chaque carte à un repère d’Open GTA 6 Map : ces deux sites utilisent la même base de positions. Ils ne comptent donc que pour une source. ${nFi('recoupe')} emplacements sont recoupés par une seconde source indépendante (guides Beebom des collections Flamingos et Narcos, signalement d’un lecteur), ${nFi('photo')} ont une photo de joueur, ${nFi('approx')} restent approximatifs. Descriptions rédigées ou traduites par GTA 6 Facile (celles qui viennent de GTABase sont signalées). Images des cartes non reproduites (droits de Rockstar Games).</p></details>
   <p class="note">${icon('info')}<span>Une carte mal placée, une couleur erronée ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a> avec une capture si possible.</span></p>
-  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
+  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
     emit(p, layout({
       p, title: titreSEO('Cartes à collectionner GTA 6 : les 480 cartes et emplacements', 'Cartes à collectionner GTA 6 : 480 emplacements'),
@@ -2162,7 +2165,7 @@ const COLL = (() => {
     const ordre = Object.keys(groupes).sort((a, b) => (a === '~') - (b === '~') || groupes[b].length - groupes[a].length || a.localeCompare(b, 'fr'));
     const G = FLAM && T.nom === FLAM_S ? FLAM.guide : null;
     const nbF = (pr) => (FLAM && FLAM.nb[pr.id.replace(/^o-/, '')]) || 1;
-    const fiab = (pr) => (pr.ph ? `<small class="col-fi col-fi--ok">${icon('check')}Photo d’un joueur : <a href="${pr.ext}" target="_blank" rel="noopener nofollow">voir</a></small>` : `<small class="col-fi">${icon('info')}Position approximative, sans photo</small>`);
+    const fiab = (pr) => (pr.ph ? `<small class="col-fi col-fi--ok">${icon('check')}Photo d’un joueur : <a href="${pr.ext}" target="_blank" rel="noopener nofollow">voir</a></small>` : `<small class="col-fi">${icon('info')}Position indicative (sans photo)</small>`);
     const ligne = (it) => `<li class="col-it" data-id="${it.f.properties.id}"${G && nbF(it.f.properties) > 1 ? ` data-nb="${nbF(it.f.properties)}"` : ''} data-text="${esc(norm(it.f.properties.nom + ' ' + it.z + ' ' + (it.f.properties.desc || '')))}">
       <button class="col-ok" type="button" data-trouve="${it.f.properties.id}" aria-pressed="false" aria-label="Marquer « ${esc(it.f.properties.nom)} » comme trouvé">${icon('check')}</button>
       <span class="col-t"><b>${esc(it.f.properties.nom)}</b>${it.f.properties.desc ? `<small>${esc(it.f.properties.desc)}</small>` : ''}${G ? fiab(it.f.properties) : ''}</span>
@@ -2192,7 +2195,7 @@ const COLL = (() => {
   <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${G.faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
   <details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du ${FLAM.source.date}, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
-  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
+  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
     emit(p, layout({
       p, title: G ? titreSEO(G.seo, G.h1) : titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: G ? descSEO(G.desc) : descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
@@ -2609,7 +2612,9 @@ for (const g of GLITCHS) {
 // statuts de fiabilité de la carte (mêmes libellés dans la légende et dans carte.js)
 const STATUTS_CARTE = [
   { id: 'verifie', n: 'Confirmé', ic: 'check', c: '#4da3ff', t: 'Vérifié en jeu, ou établi par une source officielle et une source indépendante.' },
-  { id: 'probable', n: 'Probable', ic: 'info', c: '#ffa53a', t: 'Position précise donnée par une carte de joueurs, ou appuyée par une capture prise en jeu sur place : pas encore vérifiée en jeu par notre équipe.' },
+  { id: 'capture', n: 'Capture en jeu', ic: 'eye', c: '#39dca0', t: 'Emplacement documenté par une capture d’écran prise en jeu par un joueur (lien vers la photo).' },
+  { id: 'probable', n: 'Probable', ic: 'info', c: '#ffa53a', t: 'Position précise donnée par un guide ou une carte de joueurs, appuyée par une photo du lieu ou un indice concordant : pas encore vérifiée en jeu par notre équipe.' },
+  { id: 'releve', n: 'Position indicative', ic: 'pin', c: '#c9a7ff', t: 'Relevé par des joueurs sur une carte communautaire, sans capture : la position peut être légèrement décalée.' },
   { id: 'nonconf', n: 'Approximatif', ic: 'compass', c: '#ffd23f', t: 'Secteur connu, position exacte inconnue : le repère indique une zone de recherche.' },
   { id: 'nonverif', n: 'Non vérifié', ic: 'question', c: '#b3aec4', t: 'Une seule source sans preuve, ou information provisoire : masqué par défaut.' },
   { id: 'officiel', n: 'Confirmé', ic: 'badge', c: '#39ff88', t: 'Confirmé par Rockstar Games.' },
@@ -2657,11 +2662,11 @@ const STATUTS_CARTE = [
     <p>Choisis ce que tu recherches pour afficher les lieux sur la carte.</p>
     <details class="atp-leg-d"><summary>Catégories de la carte</summary><ul class="atp-leg-c">${CC.map((c) => `<li><span class="hl-dot" style="--c:${c.color}">${icon(c.icon)}</span><span><b>${esc(c.nom)}</b>${esc(c.sens)}</span></li>`).join('')}</ul></details>
     <ul class="atp-leg-b"><li><span class="atp-leg-ring"></span>Bordure pleine : emplacement vérifié en jeu</li><li><span class="atp-leg-ring atp-leg-ring--d"></span>Pointillés : approximatif ou à confirmer</li></ul>
-    <details class="atp-leg-d"><summary>Statuts de fiabilité</summary><ul class="atp-leg-s">${STATUTS_CARTE.slice(0, 4).map((x) => `<li><span class="pn-st" style="--c:${x.c}">${icon(x.ic)}${esc(x.n)}</span><span>${esc(x.t)}</span></li>`).join('')}</ul></details>
+    <details class="atp-leg-d"><summary>Statuts de fiabilité</summary><ul class="atp-leg-s">${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `<li><span class="pn-st" style="--c:${x.c}">${icon(x.ic)}${esc(x.n)}</span><span>${esc(x.t)}</span></li>`).join('')}</ul></details>
     <details class="atp-leg-d"><summary><h2>Recherches fréquentes sur la carte</h2></summary><ul class="atp-leg-g">${GUIDES.map(([u, t, ic, c]) => `<li><a href="${R}${u}" style="--c:${c}">${icon(ic)}${esc(t)}</a></li>`).join('')}</ul></details>
     <details class="atp-leg-d"><summary><h2>Ce que montre la carte de GTA 6</h2></summary><p>Cette carte (map) interactive de Leonida réunit ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions (${CARTE.regions.map((r) => esc(r.nom)).join(', ')}).</p><ul class="atp-leg-n">${CC.map((c) => [c, parCat(c.id)]).filter(([, n]) => n).map(([c, n]) => `<li><b>${n}</b> ${esc(c.nom.toLowerCase())}</li>`).join('')}</ul></details>
     <details class="atp-leg-d"><summary><h2>Comment utiliser la carte</h2></summary><ol class="atp-leg-o"><li>Choisis une catégorie, une recherche populaire ou tape ce que tu cherches.</li><li>Touche un repère pour lire sa fiche : emplacement, comment l'obtenir et lien vers le guide complet.</li><li>Filtre par région avec le bouton Régions et suis ta progression avec le bouton Progression.</li><li>Regarde la bordure du repère : pleine, l'emplacement est vérifié en jeu ; en pointillés, il est approximatif ou à confirmer.</li></ol></details>
-    <details class="atp-leg-d"><summary><h2>Questions fréquentes</h2></summary><h3>Existe-t-il une map de GTA 6 en français&nbsp;?</h3><p>Oui : cette carte est entièrement en français. Elle regroupe ${nbRep.toLocaleString('fr-FR')} repères relevés par les joueurs et par nos guides, avec un niveau de fiabilité pour chaque point.</p><h3>Les emplacements de la carte sont-ils fiables&nbsp;?</h3><p>Chaque repère indique sa fiabilité : ${STATUTS_CARTE.slice(0, 4).map((x) => `${esc(x.n.toLowerCase())} (${esc(x.t.charAt(0).toLowerCase() + x.t.slice(1).replace(/[.:].*$/, '').trim())})`).join(', ')}.</p><h3>La carte est-elle gratuite&nbsp;?</h3><p>Oui, la carte est gratuite et s'utilise directement dans le navigateur, sur mobile comme sur ordinateur.</p></details>
+    <details class="atp-leg-d"><summary><h2>Questions fréquentes</h2></summary><h3>Existe-t-il une map de GTA 6 en français&nbsp;?</h3><p>Oui : cette carte est entièrement en français. Elle regroupe ${nbRep.toLocaleString('fr-FR')} repères relevés par les joueurs et par nos guides, avec un niveau de fiabilité pour chaque point.</p><h3>Les emplacements de la carte sont-ils fiables&nbsp;?</h3><p>Chaque repère indique sa fiabilité : ${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `${esc(x.n.toLowerCase())} (${esc(x.t.charAt(0).toLowerCase() + x.t.slice(1).replace(/[.:].*$/, '').trim())})`).join(', ')}.</p><h3>La carte est-elle gratuite&nbsp;?</h3><p>Oui, la carte est gratuite et s'utilise directement dans le navigateur, sur mobile comme sur ordinateur.</p></details>
   </div>
   <div class="atp-regions" role="group" aria-label="Liste, régions et progression"><button type="button" class="atp-list" data-list>${icon('list')}Liste<small data-n="vue"></small></button><button type="button" class="atp-regb" data-reg-btn aria-haspopup="menu" aria-expanded="false">${icon('map')}<span data-reg-nom>Régions</span>${icon('chevron')}</button><button type="button" class="atp-progb" data-prog aria-label="Ma progression">${icon('progress')}<span>Progression</span></button>
     <div class="atp-regm" data-reg-menu role="menu" hidden><button type="button" role="menuitem" data-reg="">${icon('expand')}Toutes les régions</button>${CARTE.regions.map((r) => `<button type="button" role="menuitem" data-reg="${r.id}" style="--c:${r.couleur}"><i></i>${esc(r.nom)}</button>`).join('')}</div></div>
@@ -3513,7 +3518,8 @@ function noterVehicules(lie) {
     if (kind === 'guide') fi = ['confirme', 'teste'].includes(p.statut) && p.precision === 'exacte' ? 'confirme' : p.precision !== 'exacte' ? 'approx' : 'probable';
     else {
       const concorde = slug && proche(f, (g) => (g.properties.vs === slug) && !/^o-/.test(g.properties.id), 400);
-      fi = CAPTURE_SUR_PLACE.has(id) || concorde ? 'probable' : 'nonverif';
+      // capture en jeu d'Open GTA 6 Map (photo liée) : apparition observée ; sans capture : relevé de joueurs, position indicative (pas de « fi »)
+      fi = CAPTURE_SUR_PLACE.has(id) || concorde || p.ph ? 'probable' : null;
     }
     // capture prise en jeu sur place (GTABase) : le véhicule et le lieu sont visibles → fortement probable
     const gb = id.startsWith('o-') ? GBV.reperes[id.slice(2)] : null;
@@ -3534,8 +3540,8 @@ function noterVehicules(lie) {
       if (p.img) { p.imgT = MEME_VERSION[id] ? 'exacte' : 'modele'; if (!MEME_VERSION[id]) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
     }
     if (kind !== 'guide') p.precision = 'exacte'; // repère posé au point précis par la source (pas une zone)
-    p.nt = note; p.ntc = classe; p.fi = fi; p.dv = VERIF_DATE;
-    p.nat = fi === 'nonverif' ? 'Information communautaire non confirmée' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
+    p.nt = note; p.ntc = classe; if (fi) p.fi = fi; p.dv = VERIF_DATE;
+    p.nat = !fi ? 'Apparition possible : relevée par des joueurs, sans capture' : p.ph && !p.cap && kind !== 'guide' && !CAPTURE_SUR_PLACE.has(id) ? 'Apparition observée en jeu (capture d’un joueur) : pas un emplacement garanti' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
     if (e) { p.et = e; if (sel.nom !== p.vn) p.selNom = sel.nom; }
     p.ntx = [`Rareté ${rar}/25`, `Intérêt ${inter}/25`, `Performances ${perf}/20${grp ? ' (estimées d’après la catégorie)' : ' (inconnues)'}`, `Unicité ${uniq}/15`, `Personnalisation ${perso}/10 (inconnue)`, `Intérêt stratégique ${strat}/5`].join(' · ');
     // masqué par défaut : emplacement non vérifié, ou véhicule noté sous 60 (exception : les demandes, missions rémunérées)
@@ -3543,7 +3549,8 @@ function noterVehicules(lie) {
     // pour un véhicule de la sélection noté 2 ou 3 étoiles, ou une version unique (livrée spéciale) prouvée ; le reste reste dans les données
     const prouve = fi === 'probable' || fi === 'confirme';
     const ordinaire = ['vans', 'utilitaires', 'velos', 'service', 'industriels', 'berlines'].includes(grp) || /scorcher|bmx|\bbike\b|v[ée]lo/i.test(`${p.vo || ''} ${p.nom}`);
-    const garde = (prouve && (e >= 2 || (!sel && kind === 'unique' && p.cap && !ordinaire))) || (fi === 'approx' && e >= 2);
+    // depuis le 08/12 (décision du propriétaire) : tout véhicule observé en jeu (capture) est affiché ; les relevés sans capture restent dans « Afficher tous les véhicules »
+    const garde = prouve || (fi === 'approx' && e >= 2);
     if (!garde && kind !== 'demande') p.hv = 1; // les demandes (Randy, Moses, Wyman) restent visibles : missions rémunérées
     // « Véhicules rares et uniques » : versions uniques prouvées, et véhicules 3 étoiles à l'emplacement prouvé
     if (!p.hv && prouve && ((kind === 'unique' && p.cap) || e === 3)) { p.ru = 1; p.icon = 'diamond'; }

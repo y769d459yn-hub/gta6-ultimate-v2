@@ -267,7 +267,7 @@
      "items": [
       {
        "t": "Vider les opérations illégales des gangs",
-       "d": "Environ 40 planques (39 à 41 selon les guides) : argent du coffre et drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
+       "d": "39 planques de gangs (40 avec l'édition Ultimate) : argent du coffre et drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
        "lien": "astuces/operations-gangs/"
       },
       {
@@ -382,10 +382,41 @@
    "couleur": "#9d7bff",
    "court": "Secrets et Easter eggs",
    "titre": "Secrets et Easter eggs de GTA 6",
-   "seo": "Secrets et Easter eggs GTA 6 : Bigfoot, OVNI, fantômes et clins d'œil",
-   "desc": "Les secrets et Easter eggs de GTA 6 repérés par les joueurs : Bigfoot, OVNI, monstre des marais, fantômes, clins d'œil cachés. Avec leur position sur la carte.",
-   "reponse": "Leonida cache des rencontres étranges (Bigfoot, OVNI, monstre des marais, fantômes, homme-sirène) et des clins d'œil de Rockstar. La plupart sont des événements aléatoires : il faut passer au bon endroit, parfois la nuit. Le mode Focus aide à les repérer.",
+   "seo": "Secrets et Easter eggs GTA 6 : Casa de Papel, portail Vice City, OVNI, Satan",
+   "desc": "Tous les secrets et Easter eggs de GTA 6 avec la marche à suivre : tenue « Casa de Papel », portail Vice City 2002, radios cachées, OVNI, Satan, bonus permanents et clins d'œil.",
+   "reponse": "Leonida cache des rencontres étranges (Bigfoot, OVNI, Satan, fantômes), des quêtes secrètes qui donnent des bonus permanents, une tenue rouge surnommée « Casa de Papel », un portail vers le Vice City de 2002 et des dizaines de clins d'œil. Beaucoup se déclenchent seul, de nuit ou à partir d'un chapitre précis : chaque fiche donne l'endroit, les conditions, les étapes et la récompense.",
    "sections": [
+    {
+     "titre": "Les secrets les plus recherchés",
+     "icon": "star",
+     "intro": "La tenue rouge surnommée « Casa de Papel », le portail vers le Vice City de 2002 et les deux radios cachées, avec la marche à suivre complète.",
+     "items": [
+      {
+       "t": "La combinaison rouge « Casa de Papel » (gobelet violet de Big House Storage)",
+       "d": "Où : Vice City, Crosstown (sud) : Big House Storage, centre de box de stockage. Prends l'ascenseur ; le box piégé est à droite en sortant. Rideau bleu avec un petit autocollant rouge « SCARED SHIT » au-dessus du digicode. Avant : Y aller seul : le box ne s'ouvre pas si ton partenaire t'accompagne. Aucun chapitre précis n'est indiqué par les sources. 1) Va à Big House Storage, dans le sud de Crosstown, sans ton partenaire. 2) Monte par l'ascenseur jusqu'aux box et tourne à droite. 3) Repère le rideau métallique bleu avec l'autocollant rouge « SCARED SHIT » au-dessus du clavier : c'est le box piégé. 4) À l'intérieur, sous une pancarte « Smile, you're on camera », bois le gobelet de liquide violet. 5) Ton personnage perd connaissance et se réveille en chute libre, jeté d'un appareil, avec un parachute sur le dos : ouvre-le et atterris. 6) La combinaison est ajoutée à ta garde-robe (catégorie combinaisons/salopettes), même si l'atterrissage se passe mal. Récompense : Combinaison rouge « Scared Shit Coveralls », le nom de l'émission de caméra cachée imprimé dans le dos. Pas de masque fourni : c'est juste la combinaison. « Casa de Papel » est un surnom de joueurs dû à la couleur ; il n'y a ni masque de Dalí ni braquage associé dans le jeu.",
+       "carte": "o-easter-egg-038"
+      },
+      {
+       "t": "Le portail vers le Vice City de 2002 (énigme des 12 sous-stations)",
+       "d": "Où : Départ : tour radio Badger R&D, Key Lento. 12 sous-stations LPL dans tout Leonida. Arrivée : Réacteur 2 de la centrale T.H. (Turtle/Tortoise Head), sur une île à l'est de Hamlet. Avant : Tout faire en moins de 24 h de jeu. Pas de voyage rapide (RydeMe), pas de conduite automatique, ne pas mourir ni se faire arrêter, ne pas changer de personnage. Réacteur entre 19 h et 6 h. VGC conseille d'y aller seul avec Jason (pas sûr que Lucia marche) ; GTA Wiki indique Jason ou Lucia. 1) Monte dans la pièce haute de la tour Badger R&D : abaisse le levier du boîtier électrique, puis appuie sur le bouton à gauche de la télé. Un son de Vice City retentit et le néon du Malibu s'affiche : l'énigme est active. 2) Les lettres bleues peintes sur les 12 sous-stations LPL forment « LIFEISPASSINGMEBY », le code de saut de temps de GTA Vice City. Visite-les dans cet ordre, en n'actionnant que la commande indiquée. 3) 1 « L » centre de Vice City sous l'échangeur (D) ; 2 « iF » Balsero près de la station Ron (D) ; 3 « Ei » Key Lento au nord du magasin de plongée de Kenton (« . », effraction = alarme) ; 4 « S » nord de Penmarch Isle (A) ; 5 « P » Crosstown au nord-est de chez Tyrone (levier « . ») ; 6 « A » Port Gellhorn à deux rues au nord de chez Moses (levier A) ; 7 « Ss » est de Hamlet derrière Big Shots (A) ; 8 « iN » station d'épuration de Gloriana Key (A) ; 9 « G » ouest de Hamlet au nord du Boone Speedway (levier « . ») ; 10 « Me » devant le Gellhorn Raceway (levier W) ; 11 « B » sud de Hamlet à l'ouest de Hamlet Thrift/Pawn (levier D) ; 12 « Y » nord du comté de Mariana au sud de la carrière de Breakwater (levier W). 4) Après la 12e, un SMS d'« Unknown » arrive : « U-235 REACTOR2 19-06 ». Pas de SMS = une étape ratée, il faut recommencer. 5) Va à la centrale T.H. entre 19 h et 6 h (hélicoptère, ou par-dessus la clôture est à l'arrière). Repère les étincelles du Réacteur 2 et tire le levier à gauche de la grande porte : le portail s'ouvre. 6) Tu arrives au Malibu Club du Vice City de 1986, en graphismes façon PS2 et dans la tenue de Tommy. Lance Vance danse sur scène ; Kent Paul est à l'étage, dans le bureau de préparation des coups (VGC le place derrière le bar). 7) Un portail te ramène à Leonida. Plus tard, « Unknown » appelle : Kent Paul a lui aussi été transporté à Leonida et s'y plaît. Récompense : Chemise hawaïenne de Tommy Vercetti (style « Teal Palms ») et moto Malibu Zombie Bobber (inspirée de l'Angel de Vice City) avec la livrée « American Glory ». Immatriculée au Pay 'n' Spray, elle devient « Zombie Bobber » mais garde son drapeau américain.",
+       "carte": "o-vice-city-portal-001"
+      },
+      {
+       "t": "Astuce : semer 6 étoiles avec le portail ou le bunker du tank",
+       "d": "Où : Réacteur 2 de la centrale T.H. (portail) ou bunker du tank (quête des bunkers du président Russo). Avant : Avoir préparé l'énigme du portail (SMS reçu) ou débloqué le bunker du tank. Méthode rapportée par des joueurs, non garantie. 1) Avec 6 étoiles de recherche, rejoins le Réacteur 2 pendant le créneau 19 h-6 h et entre dans le portail : comme il t'envoie hors de Leonida, la police arrête de te chercher. 2) Variante rapportée : entrer dans le bunker du tank efface aussi les 6 étoiles (la base sous-marine, elle, ne marche pas). Récompense : Plus aucune étoile de recherche. (à confirmer)"
+      },
+      {
+       "t": "La radio secrète de Kodak Black : The Sniper of La Perle",
+       "d": "Où : La Perle (Vice City) pour 3 affiches, club Jack of Hearts pour la 4e. Avant : Chapitre 3 atteint pour pouvoir monter à l'étage du Jack of Hearts. Appli WAiNK. 1) Scanne avec WAiNK l'affiche posée sur le comptoir de la boutique Drip Drops (La Perle, façade de San4San). 2) Scanne celle de Twa Ponya Tattoo, sur une petite table à droite en entrant. 3) Scanne celle d'Aunt Zola's Soul Food (au sud-ouest de chez Tyrone), sur le mur de gauche. 4) Au chapitre 3, monte dans la cabine d'enregistrement à l'étage du Jack of Hearts (là où se trouve Dre'Quan) : l'affiche est sur une caisse. 5) Une fois les 4 scannées, la mixtape est disponible en « à la demande » sur la plupart des radios du jeu. Récompense : Playlist « The Sniper of La Perle » (22 titres selon MeowDB, dont des morceaux de Kodak Black). Compte dans le suivi des Playlists uniques (x/4).",
+       "carte": "o-playlist-001"
+      },
+      {
+       "t": "La radio secrète du Vault",
+       "d": "Où : Club The Vault, centre de Vice City, un pâté de maisons à l'ouest du Nine1Nine. Avant : Accès au club. 1) Entre dans The Vault. 2) Dans la première volée d'escaliers, deux affiches sont devant toi : scanne celle de « The Vault » avec WAiNK. 3) La station (club/dance) devient écoutable en voiture et sur les autres radios. Récompense : Station The Vault.",
+       "carte": "o-playlist-005"
+      }
+     ]
+    },
     {
      "titre": "Créatures et légendes",
      "icon": "eye",
@@ -407,7 +438,7 @@
       },
       {
        "t": "Skunk Apeology 101",
-       "d": "Parle à l'inconnu qui fait voler des drones.",
+       "d": "Où : Marais de Leonida : Pelican River / Pelican Valley (Grassrivers), environs de Cottonmouth Lake et de Gullet Marsh. Avant : VGC indique Jason. Rencontres de nuit. 1) Trouve un prospectus « Skunk Ape » et appelle le numéro de Kirk (461-555-0139 selon MeowDB) : il devient un contact. 2) Enchaîne ses trois missions de traque dans les marais. 3) Pendant les rencontres, suis les grognements avec le Focus et évite le gaz qui t'assomme. 4) À la fin, choisis : tirer sur Kirk, sur Mister Mangrove ou sur aucun des deux. Récompense : Jusqu'à 10 000 $ selon la fin, et un fusil de précision à fléchettes tranquillisantes (Mister Mangrove Laird 350 selon Beebom).",
        "carte": "o-random-event-017"
       },
       {
@@ -424,6 +455,10 @@
        "t": "La carcasse d'Abismo Key",
        "d": "Sur une plage d'Abismo Key, le squelette d'une créature inconnue (crâne de reptile, côtes et membres presque humains). Scanne-le avec WAiNK : il compte comme une curiosité.",
        "carte": "o-waink-curiosity-035"
+      },
+      {
+       "t": "Le Skunk Ape qui surgit dans les jumelles",
+       "d": "Où : Emerald Springs (comté de Kelly), à des jumelles fixes (point exact non donné). 1) Regarde dans les jumelles fixes d'Emerald Springs. 2) Le Skunk Ape bondit vers toi dans l'image. (à confirmer)"
       }
      ]
     },
@@ -433,7 +468,7 @@
      "items": [
       {
        "t": "Rencontre extraterrestre",
-       "d": "Une voiture abandonnée phares allumés, puis une lumière vive dans un champ.",
+       "d": "Où : Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret du comté de Mariana, au sud de Hamlet. Avant : Chapitre 2. De nuit (heure variable selon les sources : vers 2 h pour GTAside, « après 14 h » pour Dexerto). Seul, sans ton partenaire. 1) Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent. 2) Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles plusieurs jours plus tard. 3) Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base. 4) Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (2134, 2314, 1324… selon les joueurs). 5) Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console au vert, refais l'énigme de la bouteille de lait. 6) Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police. Récompense : Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
        "carte": "o-random-event-063"
       },
       {
@@ -464,7 +499,7 @@
      "items": [
       {
        "t": "La femme fantôme",
-       "d": "La nuit, ta voiture s'éteint et une femme rampe vers toi.",
+       "d": "Où : Six routes de Leonida (positions seulement sur les captures de Dexerto) ; notamment les routes autour de Mount Kalaga (ex. Sassafrass Rd) et la route au nord de Killtelligence Provisions (comté de Lummox). Avant : De nuit (1 h-4 h pour GTAside), en roulant seul. Événement aléatoire : recharge ou reviens une autre nuit. 1) Roule de nuit sur l'une des routes concernées jusqu'à ce qu'un brouillard épais (vert selon MeowDB) se lève. 2) Une femme fantôme s'approche de la voiture puis disparaît. 3) Sors du véhicule et interpelle-la. 4) Quand des bruits étranges sortent de l'autoradio, remonte en voiture et attends sa dernière apparition : la voiture est hantée. Récompense : Trophée « The Truth Is Out There » selon plusieurs joueurs (MeowDB). Dexerto ne cite pas de récompense.",
        "carte": "o-random-event-092"
       },
       {
@@ -474,7 +509,7 @@
       },
       {
        "t": "Le rituel du sacrifice",
-       "d": "Apporte un corps devant le symbole pour lancer une petite quête.",
+       "d": "Où : Entrepôt abandonné du nord de Capri, un peu à l'ouest de Top Fun Drones, près de Tortoise Lake. Avant : Sauvegarde conseillée. 1) Assomme un passant dehors et porte-le dans la salle du rituel. 2) Jette-le sur le contour au centre du pentagramme : la pièce s'assombrit et les bougies s'allument (sinon, replace le corps). 3) Suis la voix de ton partenaire à l'étage, à la lampe : Jason voit une scène avec Lucia et Cal ; Lucia voit sa mère puis Jason attaché. 4) Redescends : le corps s'est relevé en démon. Seul le feu le tue : deux cocktails Molotov au fond à droite de la salle, un dans les tiroirs de l'étage, ou le bidon d'essence près de l'autel. Récompense : Trophée « The Truth Is Out There ».",
        "carte": "o-random-event-074"
       },
       {
@@ -484,7 +519,7 @@
       },
       {
        "t": "Les fantômes du phare",
-       "d": "Viens la nuit au phare du nord de Hardin Island : tu entends des voix et tu vois des fantômes.",
+       "d": "Où : Phare St. Lucia, nord de Little Hardin Island (comté de Leonard). Avant : La nuit (après 22 h pour VGC, vers minuit pour GTAside) ; plongée vers 1 h 30. 1) Monte au phare la nuit : deux fantômes de gardiens se disputent et l'un tombe. 2) Lis le journal du gardien et suis la piste vers l'épave. 3) Plonge vers 1 h 30 sur la petite embarcation coulée à l'est de l'île pour trouver le couteau. 4) Avec le couteau, remonte au phare face à l'océan à minuit : aux jumelles, le vaisseau fantôme apparaît. Récompense : Couteau maudit (arme unique).",
        "carte": "o-random-event-093"
       }
      ]
@@ -500,7 +535,7 @@
       },
       {
        "t": "Le QR code « Stop ! Ne tirez pas la chasse »",
-       "d": "Il mène à une page du FIB sur le site de Rockstar.",
+       "d": "Où : Toilettes publiques des hommes de Corsair Key (au nord de Key Lento), aussi Ajax Gym, salle de pause Globe Oil de Hamlet, NINE1NINE → Frank's Waffles (Vice City) → station d'épuration de Gloriana Key. Avant : Dès le chapitre 1. Appli WAiNK. 1) Dans la cabine de gauche, scanne le QR code du prospectus avec WAiNK et réponds « TRUTH ». 2) Va au Frank's Waffles retrouver le Dr Merle (code de rendez-vous 00-00-02 selon MeowDB). 3) Conduis son van à la station d'épuration, infiltre-toi, passe les voyants du pupitre de l'étage au vert et appuie sur le bouton rouge pour l'évacuer dans le tuyau. 4) Après l'avertissement sur l'eau toxique, saute à ton tour dans la chambre. Récompense : Endurance maximale augmentée pour de bon. Débloque aussi la scène des corps du bunker de Frampton.",
        "carte": "o-hidden-package-022"
       },
       {
@@ -510,7 +545,7 @@
       },
       {
        "t": "Le nid d'oiseau sur le mât",
-       "d": "Tout en haut du mât : un nid avec un œuf.",
+       "d": "Où : Grand mât radio rouge et blanc au nord de Hamlet (sud du comté de Vice-Dale, secteur Bluegrass). 1) Passe la clôture du mât et grimpe toutes les échelles jusqu'au sommet. 2) Inspecte le nid : appuie sur Triangle/Y pour prendre un œuf. 3) Vise avec L2/LT et lance avec R2/RT, de préférence vers la route. Récompense : Courte cinématique : l'œuf s'écrase sur le pare-brise d'une voiture en contrebas. Rien à garder.",
        "carte": "o-hidden-package-076"
       },
       {
@@ -530,18 +565,346 @@
       },
       {
        "t": "Le chien en jet-ski",
-       "d": "Perdu en pleine mer au large de Key Lento, nage un moment : un chien à lunettes vertes, sur un jet-ski, vient te chercher. Monte derrière lui.",
+       "d": "Où : En pleine mer, par exemple Gambit Bay au large de Key Lento. Avant : Être perdu loin du rivage, à la nage. 1) Quitte ton bateau loin des côtes et nage plusieurs minutes jusqu'à entendre aboyer. 2) Monte derrière le chien sur son jet-ski et reste à bord après la première plage. 3) Sur Dog Island, joue à la balle avec un chien. Récompense : Portefeuille d'environ 1 200 $ et lunettes de soleil (Cool Glasses).",
        "carte": "o-random-event-038"
+      },
+      {
+       "t": "La voyante qui voit Jason (quatrième mur)",
+       "d": "Où : Station-service à l'est de Tallaloko. 1) Assieds-toi à la table de la médium pour qu'elle contacte ton ange gardien. 2) La caméra passe sur Jason ; elle hurle et supplie qu'on la laisse tranquille. Récompense : Scène unique."
+      },
+      {
+       "t": "Les sosies de Jason et Lucia",
+       "d": "Où : Événement aléatoire. Au hasard, deux braqueurs qui ressemblent à Jason et Lucia te dépouillent, à bord d'une Tulip (clin d'œil au premier trailer)."
+      },
+      {
+       "t": "L'influenceur du haut de l'antenne",
+       "d": "Où : Sommet d'une autre tour radio. Avant : Grimper la tour. Au sommet, l'influenceur parle de « Kelly Explores » ; une option NARGUER est disponible. Récompense : Non précisée. (à confirmer)",
+       "carte": "o-random-event-151"
+      },
+      {
+       "t": "Filmer la police : attention à l'étoile",
+       "d": "Où : N'importe quelle arrestation. 1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo. 2) Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile. Récompense : Le suspect est libéré.",
+       "carte": "o-random-event-535"
+      },
+      {
+       "t": "Tootsie, la vache qui parle",
+       "d": "Où : Ouest d'Ambrosia, sud de Frogswater (verger d'agrumes). 1) Poursuis la vache échappée de l'éleveur et calme-la. 2) Caresse-la : elle murmure « Save me ». 3) Choisis : la laisser filer, ou la faire monter en voiture en sachant qu'elle sera abattue. Récompense : 500 $ optionnels si tu assommes l'éleveur.",
+       "carte": "o-random-event-459"
       }
      ]
+    },
+    {
+     "titre": "Bonus permanents cachés",
+     "icon": "bolt",
+     "intro": "Ces secrets augmentent pour de bon la vie, l'endurance, le Focus ou la force. Certains se ratent si tu avances trop dans l'histoire.",
+     "items": [
+      {
+       "t": "Le rhum de Shirley (bonus de Focus à ne pas rater)",
+       "d": "Où : Maison rose de Shirley près de celle de Jason (Key Lento) et magasin Three Sheets Liquor. Avant : Chapitre 1, AVANT de lancer « Tourist Trap » : l'activité disparaît définitivement ensuite. 1) Parle à Shirley. 2) Va à Three Sheets Liquor et demande au vendeur son rhum Salty Squid. 3) Rapporte la bouteille à Shirley. Récompense : Focus maximum augmenté pour de bon (et accès à sa voiture selon le site).",
+       "carte": "o-random-event-075"
+      },
+      {
+       "t": "Le défi des iguanes des « écologistes » (bonus de Focus)",
+       "d": "Où : Bois à l'est de Port Gellhorn, près d'un chantier routier (on entend des tirs). Avant : Chapitre 2. 1) Ramasse le fusil (Duke 556) posé près du groupe. 2) Termine leur manche d'entraînement. 3) Accepte le pari de 250 $ et abats plus d'iguanes qu'eux quand ils sont lâchés de la cage. L'entraînement seul ne suffit pas. Récompense : Focus maximum augmenté pour de bon, plus le pari.",
+       "carte": "o-random-event-062"
+      },
+      {
+       "t": "La fraise mutante de Kyle (bonus d'endurance)",
+       "d": "Où : Ferme McKittrick, Frogswater (comté de Kelly). Offre d'emploi devant l'accueil du Starlet Motel. Avant : Chapitre 2. Faire d'abord le travail d'épandage (Aerial Application). 1) Lis l'offre « Pilot Wanted » devant l'accueil du Starlet Motel et fais le travail d'épandage de Kyle. 2) Reviens pour « Hazardous Materials » : aide Kyle à récupérer les produits chimiques. 3) À la fin, il propose une fraise mutante : choisis « Manger » tout de suite. Récompense : Endurance maximale augmentée pour de bon et 1 000 $. Plus tard, la quête de Kyle mène à sa transformation façon Hulk rouge (5 000 $ si tu aides la police à le tuer, un câlin si tu l'épargnes, selon Beebom).",
+       "carte": "o-random-event-105"
+      },
+      {
+       "t": "La drogue expérimentale de la base radar (bonus de vie)",
+       "d": "Où : Base radar de Mill Station, Grassrivers, au nord de Watson Bay. Avant : Lieu très surveillé : approche par le nord. 1) Grimpe sur le toit du poste de contrôle, puis prends l'échelle jusqu'au toit principal. 2) Laisse-toi tomber par la trappe ouverte. 3) Dans le labo, prends la drogue sur le plateau à côté du fauteuil d'examen. Récompense : Vie maximale augmentée pour de bon. (à confirmer)"
+      },
+      {
+       "t": "L'injection de Lucia (choix du chapitre 4)",
+       "d": "Où : Mission « Making Gainz », chapitre 4. Avant : Proposée une seule fois pendant la mission. Pendant la mission, quand on propose l'injection à Lucia, accepte. Récompense : La Force de Lucia peut monter à 5/5 au lieu de 4. Refuser ne change rien d'autre. (à confirmer)"
+      }
+     ]
+    },
+    {
+     "titre": "Quêtes et rencontres cachées",
+     "icon": "target",
+     "items": [
+      {
+       "t": "Satan et les cercles de l'enfer",
+       "d": "Où : Nord de Port Gellhorn, Gellhorn Avenue près de Draper Bay : maison d'angle « Welcome to the Hell hole », juste au nord de la planque de Kolt & Associates. Avant : Chapitre 2. La nuit (entre minuit et 4 h selon Dexerto ; 22 h-4 h selon Beebom). Seul : le garage reste fermé si ton partenaire t'accompagne. 1) Attends que le garage soit éclairé en rouge avec du metal qui en sort (sinon éloigne-toi et reviens). 2) Parle à Dave et Beelzebub (L2) et réponds positivement sur leur musique. 3) Monte à l'arrière de leur camionnette jusqu'au campement en forêt. 4) Fixe le feu près du trône sculpté : tu te réveilles en enfer avec un fusil à pompe. 5) Traverse les portes vertes jusqu'à l'arène. Satan n'est vulnérable que quand sa barre de vie est rouge ; il invoque des créatures explosives et des chèvres noires. 6) Si tu meurs, recommence depuis le trône, sans quitter la zone. 7) Après la victoire, ramasse le fusil appuyé contre le trône : il n'est pas ajouté tout seul. Récompense : Vie maximale augmentée pour de bon, fusil à pompe unique Hellspawn Comshot 12, haut « Circles of Hell » et un nouveau motif de tatouage.",
+       "carte": "o-easter-egg-005"
+      },
+      {
+       "t": "L'homme immortel de Key Lento",
+       "d": "Où : Sud de Key Lento : tour qui domine le quartier résidentiel près de la caravane de Donnie ; il est sur une terrasse. Avant : Un fusil de précision avec lunette. 1) Monte en haut de la tour près de la caravane de Donnie. 2) Observe les terrasses à la lunette : cherche un homme en chemise bleu clair et short blanc. 3) Dès qu'il est visé, il mime un égorgement et vient te chercher. Les balles ne le tuent pas. 4) Selon GTAside, tu peux le battre à mains nues ; selon MeowDB, bloque l'échelle jusqu'à ce que la musique s'arrête ou fais-le tomber. Récompense : Environ 2 000 $ sur son corps (GTAside, MeowDB). Dexerto ne cite aucune récompense.",
+       "carte": "o-easter-egg-050"
+      },
+      {
+       "t": "L'entrepôt des poupées robotiques",
+       "d": "Où : Decoy District, nord de Vice City, au nord-est du Stockyard Speedshop : bâtiment à l'enseigne « Vice Noveltease ». Avant : De nuit, quand une lumière rose est visible à l'intérieur. 1) Entre dans l'entrepôt : les poupées, rappelées pour défaut, s'animent et te parlent. 2) Repousse-les à mains nues ou avec les marteaux et pieds-de-biche au sol. 3) Près de la sortie, plusieurs poupées t'agrippent : martèle Carré (PS5) / X (Xbox) pour te libérer. Récompense : Carte à collectionner « America's Next Top Hooker: Chastity », sur le bureau près de la sortie.",
+       "carte": "o-easter-egg-008"
+      },
+      {
+       "t": "L'hôtel Marbelle façon Silent Hill",
+       "d": "Où : Crosstown sud, NW 8th Street près du Nine1Nine : hôtel abandonné et barricadé, panneau « For Sale ». 1) Entre par la porte arrière (l'entrée principale est bloquée). 2) Monte les étages : mannequins tournés vers les coins, portes qui s'ouvrent seules. 3) Près de l'escalier du toit, franchis la porte qui s'ouvre d'elle-même : lumières qui s'éteignent, symboles rouges, chuchotements. Si la porte du toit reste fermée, redescends quelques étages et remonte. 4) Sur le toit, une note donne le code du coffre ; Vice City est alors plongée dans le noir et le brouillard. 5) Ouvre le coffre du rez-de-chaussée (955214). Pour chasser le brouillard : ouvrir le coffre, t'éloigner, ou changer de personnage s'ils sont dans des régions différentes. Récompense : Argent et montre Crowex Ambassador « Breakfast » ; carte « Death of Swallo » sur un meuble face à l'escalier ; trophée « The Truth Is Out There » si pas déjà obtenu.",
+       "carte": "o-easter-egg-010"
+      },
+      {
+       "t": "Le trip aux champignons (parcours dans les conteneurs)",
+       "d": "Où : Chantier de la rive sud-est du lac Tallaloko, au nord de Millport (comté de Lummox) : campement avec trois conteneurs, celui du milieu est orange et ouvert. Avant : Chapitre 1 ou plus. Jason ou Lucia, mais seul celui qui mange le paquet profite du bonus. 1) Dans le conteneur orange, mange le paquet sur l'établi (invite « ??? »). 2) Dans le couloir gris qui boucle, tire le levier au bout pour allumer une lumière rouge, puis fais demi-tour. 3) Traverse les salles aux troncs suspendus, prends le couloir rose à droite, puis le couloir rouge. 4) Dans la salle des conteneurs flottants, saute vers l'ouverture bleue (tu retombes au même endroit, c'est normal), puis pars à gauche vers la sortie. 5) Plonge dans le tunnel inondé (ton souffle ne baisse pas) jusqu'aux lumières rouges et vertes. 6) Après les salles verte et orange et le feu, arrive au bord où ton personnage danse dans un conteneur : attends la fin de la danse et saute dedans. Récompense : Endurance maximale augmentée pour de bon et tatouage « Mind Maze » (jambe gauche).",
+       "carte": "o-random-event-312"
+      },
+      {
+       "t": "La panthère du gang (animal unique)",
+       "d": "Où : La plus grande des îles Frampton, au nord-est du comté de Lummox : prairies du sud-est. Avant : Un gros 4x4 avec snorkel (Riata améliorée, Karin Rebel…), un fusil Shrewsbury et du Focus en réserve. 1) Depuis le bar The Steel Drop, traverse l'eau en véhicule jusqu'à l'île. 2) Arme ton fusil : la bête peut attaquer avant que tu la voies. 3) Suis sa piste au Focus et abats-la. 4) Charge-la dans le véhicule, va chez Bret (RydeMe puis Scooter Bros pour le véhicule) et livre-la. Récompense : Bret paie « une bonne somme » (montant non donné). Au centre de l'île, un conteneur jaune de drogue (dégager avec les bonbonnes de propane, ouvrir à la disqueuse).",
+       "carte": "o-hunting-042"
+      },
+      {
+       "t": "Les touristes disparus de Port Gellhorn (tueur Alvan West)",
+       "d": "Où : Starlet Motel (Port Gellhorn), entrepôt en face du garage de Moses, casse près du Pay 'n' Spray, parc de mobil-homes au nord du château d'eau, lac entre Port Gellhorn et Wild Hog Point. Avant : Chapitre 2 ou plus, Lucia débloquée. 1) Examine l'avis de recherche dans le bureau d'accueil du Starlet Motel : le Kelly County Tip Line s'ajoute à tes contacts. 2) Dans l'entrepôt en face de chez Moses (rideau bloqué), passe sous l'ouverture du côté droit, puis par les rideaux jusqu'à la salle des trophées : photographie les trois indices des casiers. 3) Trouve les corps et signale-les : Susanne Keeble (coffre de la voiture rose PRTYGRL), Patrick Murray (sous une latte d'une caravane), Donald Miller (voiture à moitié immergée près d'un arbre penché). 4) Le tueur est Alvan West, qui tient la ligne. Reviens à l'entrepôt : seul, il t'enlève dans une mine et tu dois sauver ton partenaire ; à deux, ton partenaire le tue (meilleure relation, pas d'armes bonus). Récompense : Lunettes d'Alvan West sur son corps. Beebom ajoute des armes (dont un Mason and Keen Longshot par la voie de la mine) : à vérifier, certaines sont aussi vendues ailleurs.",
+       "carte": "o-random-event-044"
+      },
+      {
+       "t": "Killer Karen, la tueuse du lotissement",
+       "d": "Où : Lake Bonner, près de Waning Sands ; dernière victime sur un chantier à l'extérieur du lotissement. Avant : Après minuit. Jason ou Lucia. Outil de découpe (Cut-Off Tool) pour le conteneur. 1) Après minuit, un carillon retentit près de chaque corps. 2) « White Wash » : au sud, derrière une maison, mur peint en rouge ; lis la note. 3) « Garden Waste » : au nord, garage d'où coule du sang. 4) « Filthy Fornicator » : au sud-ouest, maison avec piscine ; ramasse le carnet. 5) « Noise Pollution » : conteneur SCOOP sur le chantier, à ouvrir à l'outil de découpe. 6) Maison de Karen au nord-ouest : entre par la porte latérale, puis arme-toi AVANT de prendre le carnet du règlement de copropriété : elle attaque au gaz poivré puis au couteau. Récompense : Pas de récompense précisée ; tu peux piller la pièce et voler sa moto.",
+       "carte": "o-easter-egg-123"
+      },
+      {
+       "t": "La chasse à l'homme de Hyde Island",
+       "d": "Où : Hyde Island, tout au nord de la carte (près de la rivière Moreau, comté de Lummox) ; hangar à bateaux de la rive ouest. Avant : Y aller seul. 1) Pose le pied sur l'île : une fléchette t'endort et tu te réveilles dans un conteneur, un collier explosif au cou. 2) Récupère des armes, élimine le chasseur blindé à vision nocturne et son chien. 3) Rejoins le hangar à bateaux de la rive ouest. 4) Pour retirer le collier : change de tenue, ou fais retirer le collier dans une bijouterie. Récompense : Fusil de précision Island Poacher FF-50 et de l'argent (15 000 $ liquide + 15 000 $ sur BuckMe selon MeowDB ; 25 000 $ selon Beebom).",
+       "carte": "o-easter-egg-043"
+      },
+      {
+       "t": "Le mystère des tours de guet (l'homme planeur)",
+       "d": "Où : Tours de guet anti-incendie autour de Mount Kalaga ; remise de la tour Stone Hills ; sommet du Kalaga. Avant : La nuit pour la scène du sommet. 1) Lis les registres des tours de guet. 2) En haut de la tour Stone Hills, une note donne le code de la remise : 69185. 3) Ouvre la remise : un croquis dans le registre. 4) Va au sommet du Mount Kalaga de nuit. Récompense : Inconnue : aucune fin trouvée pour l'instant. (à confirmer)",
+       "carte": "o-easter-egg-011"
+      },
+      {
+       "t": "Le cimetière des animaux de Grayson",
+       "d": "Où : Bois au sud de Grayson / bâtiment du littoral. Avant : La nuit. 1) Suis le chat fantôme ou va directement au cimetière. 2) Trouve le cercle de pierres et allume la bougie éteinte (MeowDB) ; scanne l'autel avec WAiNK (GTAside). Récompense : Un chat ressuscité que tu peux caresser ; une curiosité WAiNK. (à confirmer)",
+       "carte": "o-easter-egg-101"
+      },
+      {
+       "t": "Le bout du monde en mer",
+       "d": "Où : Très loin au large. Avant : Un bateau. 1) Navigue droit vers le large sans t'arrêter. 2) Le moteur finit par lâcher et le personnage se noie."
+      }
+     ]
+    },
+    {
+     "titre": "Codes, cachettes et objets uniques",
+     "icon": "secret",
+     "items": [
+      {
+       "t": "La cabane Evergreen et le couteau de Tallaloko",
+       "d": "Où : Rive ouest du lac Tallaloko (est du comté de Lummox), résidence fermée Tallaloko Lakeside Resort près de l'amphithéâtre. Avant : Chapitre 2 terminé. Avoir PHOTOGRAPHIÉ (pas seulement lu) deux e-mails. Y aller de nuit (moins de gardes). 1) E-mail 1 : à l'ouest de Mile Zero Air Station, plonge sous la bouée jaune (équipement de plongée, bateau de Kenton) jusqu'à la station BURG engloutie ; sur l'ordinateur près du logo BURG, photographie l'e-mail de Zanda Burg. 2) E-mail 2 : au Poppers de Watson Bay, passe la porte « Employees Only » et photographie l'e-mail de Marcus Fielding sur l'ordinateur du bureau. 3) De nuit, entre dans la cabane Evergreen, monte l'escalier en bois jusqu'à la porte à digicode. 4) Tape 7304 (7 Blanco Memorial, 3 Big Entrance de Dalton Island, 0 cloche de l'amphithéâtre, 4 Monument of Leonidan Supremacy). 5) La pièce secrète contient un cercle d'invocation, un projecteur, un coffret à bijoux et le couteau. Récompense : Couteau unique de Tallaloko et des bijoux pour plus de 60 000 $ (67 200 $ selon GTAside). La Beast Chino apparaît dans l'allée une fois l'énigme résolue (site).",
+       "carte": "o-standout-vehicle-306"
+      },
+      {
+       "t": "Le bunker des îles Frampton",
+       "d": "Où : Îles Frampton, au large du nord-est de Leonida, près de Hyde Island : porte métallique verte dans la colline. Avant : Une lampe torche. Le contenu change selon que tu as fini « The Final Flush » ou non. 1) Rejoins les îles Frampton en avion ou à la nage. 2) Tape 3612 sur le clavier à côté de la porte. 3) Suis le long couloir « Water Analysis and Testing » puis descends les escaliers. 4) Si tu as terminé The Final Flush : trois corps (Dr Merle, ton personnage et un inconnu). Sinon : un seul corps.",
+       "carte": "o-easter-egg-064"
+      },
+      {
+       "t": "Les bunkers du président Russo",
+       "d": "Où : Mémorial Friends of Freedom (Catalan Boulevard, centre de Vice City) → appartement de Jose Bermudez (Little Cuba, NW 4th Avenue) → Sharktooth Island (Grassrivers) → site noir de l'IAA (forêt près de Big Pine, nord du comté de Mariana). Avant : Lampe torche. Beebom situe la suite (Project Rumba) au chapitre 3. 1) Parle à Jose Bermudez, le vieil homme assis près du mur du mémorial, et pose les questions sur Russo. 2) Dans son appartement (immeuble saumon aux drapeaux cubains), examine le plan du bunker, écoute l'enregistrement présidentiel et la photo de Sharktooth Island. 3) Sur la rive nord de Sharktooth Island, tape 010317, rétablis le courant à droite du couloir, puis explore le bunker. 4) Au bureau : téléphone, tiroir, cigares ; écoute la radio (4 chiffres) et lis le document du tiroir (protocole n° 2) pour les réordonner : coffre 2975. 5) Prends le pistolet 1922 de Russo et la photo (« OBSESS » au dos). 6) Au site noir de l'IAA, le clavier est sur un arbre : 085355 (OBSESS en afficheur 7 segments). Rétablis le courant, écoute les enregistrements, passe accroupi par l'ouverture étroite et appuie sur le gros bouton rouge du hangar. Récompense : Pistolet 1922 de Russo, fusil d'assaut Cold War 556 et tank Ridgeway (non immatriculable, réapparaît au bunker si tu le perds).",
+       "carte": "o-easter-egg-149"
+      },
+      {
+       "t": "Le lavage de cerveau (Project Rumba)",
+       "d": "Où : Site noir de l'IAA, nord du comté de Mariana (2e bunker de Russo) : pièce avec une chaise face à une télé. Avant : Avoir fini les bunkers de Russo (chapitre 3 selon Beebom). Sauvegarde manuelle conseillée. 1) Assieds-toi face à la télé allumée : tu te retrouves en vue subjective dans un couloir qui boucle. 2) Réponds au téléphone rouge près de ton point de réveil ; on te conseille de retirer l'horloge de l'accueil. 3) Interagis avec l'horloge (L2) : tu passes dans la version en ruine du complexe. 4) Dans le bureau d'avant l'accueil (par la fenêtre cassée), réponds au téléphone : on décrit trois candidats. Dans la salle des lits, le Focus montre leurs traces. 5) Reviens au passé par l'horloge et tape 090607 au clavier de l'accueil. 6) Dans la nouvelle salle, réponds au téléphone et connecte-toi : President / Russo / 0612, puis « Find the Source ». 7) Dans le futur, au laboratoire, examine ta photo au mur et prends le pistolet Duke 1922. 8) Dans le passé, choisis « Break the Cycle » : les portes rouges s'ouvrent, Russo disparaît (GTAside dit qu'on l'abat). Récompense : Focus maximum augmenté pour de bon, pistolet Brainwasher 1922 près de la télé et tatouage « Brainwashed ».",
+       "carte": "o-unique-weapon-071"
+      },
+      {
+       "t": "Tony le perroquet et la planque du magasin d'alcool",
+       "d": "Où : Arrière de Three Sheets Liquor, Key Lento. Avant : Chapitre 1 (course du rhum de Shirley). 1) Élimine les gardes armés à l'arrière du magasin. 2) Interroge le perroquet rouge sur la planque de Kingfisher jusqu'à ce qu'il répète « Generator ». 3) Derrière le générateur, ouvre la bouche d'aération du mur. Récompense : Environ 1 300 $ dans le conduit, plus de 2 000 $ avec le coffre et la caisse.",
+       "carte": "o-safe-061"
+      },
+      {
+       "t": "Le catcheur du jardin et le masque de luchador",
+       "d": "Où : Ouest de Hamlet, ring derrière des maisons juste à l'est du Boone Speedway, caravane à côté. Avant : Avec Jason. Mange des barres protéinées avant (conseil VGC). 1) Frappe à la porte de la caravane ; s'il ne répond pas, lance des bouteilles ou canettes contre la porte (ne tire pas : la police interromprait l'activité), puis refrappe. 2) Pendant le combat en QTE : contre la clé de bras, la prise de tête et le suplex. 3) Quand il monte sur la troisième corde pour un Swanton Bomb, contre-le absolument, sinon Jason meurt. 4) Monte toi-même sur la corde pour le finir. 5) Fouille sa caravane. Récompense : Masque de luchador (cache ton visage pendant les braquages de magasins), de la drogue, et une carte à collectionner sur les gradins.",
+       "carte": "o-card-backyard-wrestling-001"
+      },
+      {
+       "t": "Le couteau de l'explorateur (grotte de Selkie Hole)",
+       "d": "Où : Selkie Hole, bord ouest d'Emerald Springs (comté de Kelly). Avant : Lampe et équipement de plongée (gratuits à la cabane de plongée). 1) À la cabane en bois au bord du bassin bleu, prends l'équipement de plongée et la lampe. 2) Plonge, prends l'ouverture nord (passe le panneau « STOP, Prevent Your Own Death ») et suis la corde jaune. 3) Le couteau est au fond de la grotte. Attention : certains tunnels n'ont pas de corde pour revenir. Récompense : Couteau de l'explorateur (unique, non personnalisable) et une météorite.",
+       "carte": "o-waink-curiosity-015"
+      },
+      {
+       "t": "Le garage de Nancy (code 6156)",
+       "d": "Où : Bureau de l'antenne-relais de Manifest Canyon, puis garage-box sur la rive au nord-est de Grayson (vers Moreau). Avant : Revenir au moins deux nuits de jeu après la première visite (dormir dans une planque aide). 1) Visite le bureau de l'antenne de Manifest Canyon : il est fermé la première fois. 2) Reviens deux jours de jeu plus tard : le code 6156 est sur un écran. 3) Va au garage de Nancy et tape 6156. Récompense : Nancy's Crawler (tout-terrain Canis blanc) gratuit. Un second code, 7522, près du corps de Nancy, n'a pas encore d'usage connu.",
+       "carte": "o-standout-vehicle-006"
+      },
+      {
+       "t": "The Undaunted, le yacht caché",
+       "d": "Où : Pelican Valley (Grassrivers) puis une crique de Bobcat Key. Avant : Chapitre de la mission « Swamped ». 1) Lis le bloc-notes du pilote à Pelican Valley. 2) Prends le petit bateau jaune et pars plein ouest jusqu'au yacht. Récompense : Environ 650 $ et trois briques de cocaïne (environ 1 200 $). (à confirmer)"
+      },
+      {
+       "t": "La Parkland des Ghosts Exposed et la livrée Spooked Out",
+       "d": "Où : Fortuna Street, Capri : maison au squelette géant. 1) Prends le break non verrouillé devant la maison. 2) Passe chez Vice Vinyl pour la livrée. Récompense : Voiture gratuite et livrée « Spooked Out » chez Vice Vinyl.",
+       "carte": "o-standout-vehicle-055"
+      },
+      {
+       "t": "Comment obtenir le trophée « La vérité est ailleurs »",
+       "d": "Où : Plusieurs rencontres paranormales. 1) Le plus courant : vivre l'enlèvement par l'OVNI près du Starlet Motel (chapitre 2). 2) Autres moyens rapportés : brûler le démon du rituel de Capri, finir l'événement de l'hôtel Marbelle et ouvrir son coffre, ou la voiture hantée / le fantôme de la route (selon des joueurs). Récompense : Trophée bronze « The Truth Is Out There ».",
+       "carte": "o-random-event-233"
+      },
+      {
+       "t": "La Gutter Ball et le trophée du bowling",
+       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (indiqué sur une carte chez Brooks Boatworks, selon Dexerto). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+       "carte": "o-gang-operation-004"
+      },
+      {
+       "t": "Le trophée du tank de Mile Zero",
+       "d": "Où : Mile Zero Air Station, Goose Key. Avant : Dès le chapitre 1. Sauvegarde avant (véhicules avec traceur). 1) Entre par le saut de cascade de l'entrée sud-est. 2) Vole un tank (ou un avion de chasse). Récompense : Trophée « Challenging Tank » pour le tank ; un avion de chasse.",
+       "carte": "o-vehicle-spawn-044"
+      }
+     ]
+    },
+    {
+     "titre": "Clins d’œil au cinéma et aux séries",
+     "icon": "eye",
+     "items": [
+      {
+       "t": "Le clown de l'ascenseur (Pennywise)",
+       "d": "Où : Immeuble Haymarket, Ocean Beach (Vice Beach), près de la baie de Starfish Island : hall des ascenseurs à gauche de l'accueil. Avant : GTAside indique après minuit ; les autres sources ne donnent pas d'heure. 1) Entre dans le Haymarket et va vers les ascenseurs à gauche de l'accueil. 2) Appelle le deuxième ascenseur, celui avec la lumière qui clignote au-dessus (il est rempli de ballons). 3) Monte : les lumières s'éteignent, une musique de cirque joue et un clown surgit puis disparaît. 4) Attends que tous les ballons éclatent, puis sors.",
+       "carte": "o-random-event-186"
+      },
+      {
+       "t": "L'appartement de Dexter, son kit sur le toit et son bateau",
+       "d": "Où : Trinity Apartments, nord de Washington Island (Vice Beach) ; bateau au ponton ouest derrière l'immeuble ; salle de mise à mort dans un garage de Surfside Drive, sud de Key Lento. 1) Va aux Trinity Apartments (petit immeuble bleu clair avec escalier en colimaçon côté sud). Au 1er étage, tout à l'ouest, la porte bleue est fermée : regarde le climatiseur à gauche, où Dexter cachait ses lames de sang. 2) Fais le tour et prends l'échelle arrière jusqu'au toit : près du dôme, seringue, couteau, film plastique, ruban adhésif, corde, gants et une caisse à outils. 3) Au ponton ouest derrière l'immeuble, le premier bateau est un Lure Predator inspiré du « Slice of Life » : tu peux le voler (évite les témoins). 4) Pour la salle de mise à mort : maison avec garage attenant et ballon de plage, Surfside Drive (Key Lento) ; force le garage. Récompense : De l'argent dans la caisse à outils du toit ; le bateau peut être volé. Le garage contient une piqûre d'adrénaline selon MeowDB.",
+       "carte": "o-easter-egg-003"
+      },
+      {
+       "t": "Scarface au Sunlite Motel",
+       "d": "Où : Sunlite Motel, Shore Drive, Ocean Beach (en face de Sandy Muscles Gym). Avant : Entre 12 h et 13 h (heure du jeu). 1) Monte à l'étage et essaie d'ouvrir la porte de la première chambre (3C). 2) Longe le balcon, redescends et reviens devant le motel : la scène se joue (trois hommes s'enfuient en voiture). 3) Remonte et entre dans la chambre : ramasse la Little Friend W-10. 4) Selon GTAside, la chemise hawaïenne rouge de Tony est dans le coffre du cabriolet rouge (Waxman Island). Récompense : Mitraillette silencieuse Little Friend W-10, de l'argent et de la drogue à revendre ; chemise rouge de Tony (GTAside).",
+       "carte": "o-easter-egg-039"
+      },
+      {
+       "t": "Les Tortues Ninja dans l'égout",
+       "d": "Où : Station d'épuration / déversoir au nord de Millport, vers le lac Tallaloko. Avant : De nuit. 1) Approche de nuit, sans trop t'avancer (le rat s'enfuit). 2) Aux jumelles ou à la lunette : quatre tortues et un rat (Splinter) près de boîtes à pizza, et un liquide vert (le mutagène). 3) Scanne la fissure du mur avec WAiNK ; ramasse la carte à collectionner ; note les espèces. Récompense : Découverte WAiNK « Substance intrigante », une carte à collectionner et trois espèces animales (rat brun, tortue-boîte, tortue-boîte de la côte du Golfe).",
+       "carte": "o-easter-egg-095"
+      },
+      {
+       "t": "Le bloc « ? » de Super Mario",
+       "d": "Où : Ruines de la papeterie Lawton Co. Paper Mill, au sud de Moreau, au nord de Mount Kalaga. 1) Dans les ruines, utilise le bang / la bâche violette du coin méditation et attends les effets : la fumée révèle un bloc invisible. 2) Grimpe sur le plus haut mur sous le bloc et saute pour le frapper de la tête, comme dans Mario. Récompense : Casquette rouge « J » pour Jason (rose selon games.gg) et verte « L » pour Lucia.",
+       "carte": "o-easter-egg-044"
+      },
+      {
+       "t": "Christine, la voiture tueuse",
+       "d": "Où : Garage face à une ferme, nord du comté de Leonard. Ouvre le garage et prends la voiture (plaque P05 ESD, « possessed »). Récompense : Voiture gratuite. (à confirmer)"
+      },
+      {
+       "t": "La voiture de Brian (Fast & Furious)",
+       "d": "Où : Garage d'une villa de Vespucci Island, à l'ouest de Vice Beach. Avant : Avant le rendez-vous du chapitre 2 avec Moses pour l'immatriculation gratuite. 1) Entre par la porte latérale du garage et ouvre-le de l'intérieur. 2) Pars avec la sportive verte (attention : un serpent peut être dans le coffre selon GTAside). Récompense : Sportive verte gratuite ; Moses l'immatricule gratuitement si tu l'as avant le chapitre 2.",
+       "carte": "o-standout-vehicle-086"
+      },
+      {
+       "t": "La Jurassic Park Explorer",
+       "d": "Où : Pelouse d'une maison de Millport. Ouvre-la au Slim Jim ou entre par une vitre. Récompense : Voiture gratuite, plaque RAWWRR.",
+       "carte": "o-easter-egg-131"
+      },
+      {
+       "t": "La maison de Bob l'éponge (l'ananas)",
+       "d": "Où : Cicada Avenue, près de Bluegrass, à côté d'un arrêt de bus. Trouve l'ananas à côté du panneau d'arrêt de bus et entre."
+      },
+      {
+       "t": "Le tueur de Collateral",
+       "d": "Où : Routes de Vice Beach, jusqu'à Harborside Park. Avant : Avec Jason. 1) Un tueur monte comme passager et t'oblige à le conduire à Harborside Park. 2) Ensuite, pille la planque voisine. Récompense : Argent et marchandise ; tu prends 2 étoiles."
+      },
+      {
+       "t": "La plaque « ASSMAN » (Seinfeld)",
+       "d": "Où : Fourrière, mission « Unwanted Attention » (chapitre 1, mission 5). Avant : Pendant la mission. Regarde la plaque de la Phoenix rouge volée à la fourrière."
+      },
+      {
+       "t": "Clins d'œil à The Last of Us",
+       "d": "Où : Boutique Game Horde de Port Gellhorn ; refuge du sud-ouest du comté de Lummox. 1) Chez Game Horde, regarde les rayons : boîte « We Came Together » (non jouable). 2) Dans le refuge, trouve la guitare, le champignon et la veste verte."
+      },
+      {
+       "t": "Le Breaking Bad du répondeur et l'avocat de la poubelle",
+       "d": "Où : Répondeur de la caravane de Donnie ; rencontre aléatoire avec un avocat qui fouille une poubelle. Avant : Pendant le nettoyage de la caravane de Donnie (début du jeu). 1) Écoute le message du répondeur de Donnie. 2) Donne des médicaments à l'avocat de la poubelle. Récompense : Des conseils juridiques de l'avocat."
+      }
+     ]
+    },
+    {
+     "titre": "Clins d’œil à Rockstar et aux anciens GTA",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "Le panneau de Carcer City",
+       "d": "Où : Petit îlot des Shoeless Keys, à l'ouest de Key Lento, celui du piano à queue sur la plage. 1) Passe le piano sur la plage et entre dans les arbres. 2) Lis le panneau indicateur.",
+       "carte": "o-waink-curiosity-029"
+      },
+      {
+       "t": "Le chapeau d'Arthur Morgan au vide-grenier",
+       "d": "Où : Vide-grenier au sud de Port Gellhorn : maison bleue clôturée près d'Orchard Avenue et de Dirt Merchants Mod Shop. Avant : Chapitre 2 ou plus. Va au canapé blanc du vide-grenier et achète le « Genuine Cowboy Hat ». Récompense : Le chapeau d'Arthur Morgan (Red Dead Redemption 2) pour 35 $.",
+       "carte": "o-random-event-028"
+      },
+      {
+       "t": "Little Sam, le sosie de Sam Houser",
+       "d": "Où : Mission 25 « Boobie Time », chapitre 3, club de Vice City. Avant : Chapitre 3. Pendant que Jason conduit Boobie Ike pour ses encaissements, repère l'agent d'entretien : un homme âgé et muet en t-shirt Rockstar, « Little Sam »."
+      },
+      {
+       "t": "Jimmy De Santa sur la liste VIP",
+       "d": "Où : Club Jack of Hearts, mission « Headliners » (chapitre 4) ; aussi un article du Vice City Horn sur le téléphone. Avant : Chapitre 4. Pendant la gestion de la sécurité, vérifie la liste VIP : Jimmy (fils de Michael, GTA V) propose 35 000 $ pour entrer. Tu choisis de le laisser entrer ou non."
+      },
+      {
+       "t": "Fabien LaRouche dans un magazine",
+       "d": "Où : Planque de Jason (Key Lento), table du patio près du banc de musculation. Avant : Chapitre 1 seulement. Lis la page 3 du magazine Body Copy."
+      },
+      {
+       "t": "Les livres et tableaux Red Dead",
+       "d": "Où : Livre : Brian's Marina (Key Lento) selon Beebom, Jacob's Tavern à Millport selon GTA Wiki. Tableau du masque de jade : garage de Vespucci Island. Tableau Undead Nightmare : garage du bâtiment le plus au nord des Rialto Islands. 1) Lis le roman qui parle de Flaco Hernández. 2) Regarde les tableaux dans les garages indiqués."
+      },
+      {
+       "t": "Les numéros de série des revolvers Morgan",
+       "d": "Où : Armes de l'édition Ultimate. Avant : Édition Ultimate. Examine les revolvers : 291002 (Lucia) et 311006 (Jason), les dates de sortie de Vice City (29/10/2002) et Vice City Stories (31/10/2006)."
+      },
+      {
+       "t": "Petits clins d'œil aux anciens GTA",
+       "d": "Où : Big Smoke Cigar Co. à Ocean Beach ; autocollants Area 69 au Thrillbilly Mud Club ; base North Fort Law (entraînement de Jason) ; photo du phare de Mount Gordo dans des intérieurs du comté de Lummox ; autocollant Love Fist au Starlet Motel et affiche au Rusty Anchor ; pub Ammu-Nation avec un manchot. Repère ces enseignes, autocollants et cadres en explorant."
+      },
+      {
+       "t": "Race and Chase 7 et la sonnerie Wind Chimes",
+       "d": "Où : Téléphone : fil Snapmatic et réglages. 1) Lis les posts Snapmatic sur « Race and Chase », qui se moquent des retards du jeu. 2) Dans Réglages > Sonnerie, choisis « Wind Chimes »."
+      },
+      {
+       "t": "Le globe qui cache les États-Unis",
+       "d": "Où : Globes posés un peu partout. Regarde un globe : les États côtiers des États-Unis sont couverts d'un autocollant."
+      },
+      {
+       "t": "Le mémorial Deep Roots",
+       "d": "Où : Non précisé par la source. Lis les noms du mémorial : ce sont ceux de proches disparus des développeurs. (à confirmer)"
+      },
+      {
+       "t": "Le tatouage Piggsy de Cal et la borne CAMHEDZ",
+       "d": "Où : Jambe droite de Cal ; borne d'arcade CAMHEDZ. 1) Regarde la jambe droite de Cal : tatouage de Piggsy (Manhunt). 2) Sur la borne CAMHEDZ, les sprites de cow-boys sont remplacés par des sprites façon Manhunt."
+      },
+      {
+       "t": "Niko Bellic dans l'histoire (spoiler)",
+       "d": "Où : Mission du chapitre 5 « Taking Liberties » et une cinématique à Vice City ; livre « Lethal by Design » chez Jason. Avant : Chapitre 5 (spoiler). Pendant la mission, Niko fait pression sur Giorgio Gallo. (à confirmer)"
+      },
+      {
+       "t": "L'iguane en chemise de Tommy (boutiques souvenirs)",
+       "d": "Où : Boutiques de souvenirs des Leonida Keys. Dans une boutique de souvenirs, cherche la figurine d'iguane vêtue de la chemise de Tommy Vercetti, Mr. Raspberry Jam et des nains de jardin."
+      },
+      {
+       "t": "Le Monument of Leonidan Supremacy (Mont Chiliad version Leonida)",
+       "d": "Où : Juste à l'ouest de la SR-73, nord de Manifest Canyon (comté de Kelly). Avant : Une nuit d'orage pour la flamme. 1) Inspecte les symboles du socle (un chiffre pour le code 7304 de la cabane Evergreen). 2) Viens pendant un orage nocturne : la foudre allume une flamme qui reste. 3) Scanne la sculpture avec WAiNK. GTAside : regarde le globe par la lentille pendant l'orage et entre dans le globe en avion. Récompense : Entrée WAiNK de la sculpture ; indice « 4 » de la cabane Evergreen.",
+       "carte": "o-easter-egg-099"
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui varie selon les sources",
+     "icon": "info",
+     "warn": true,
+     "texte": "Quelques détails diffèrent d'un guide à l'autre, nous les donnons tous sans trancher : le code de la base OVNI change d'une partie à l'autre (2134, 2314, 1324…) ; Satan apparaît entre minuit et 4 h (Dexerto) ou entre 22 h et 4 h (Beebom) ; la prime de Hyde Island vaut 15 000 $ en liquide + 15 000 $ sur BuckMe (MeowDB) ou 25 000 $ (Beebom) ; certaines armes données par Alvan West selon Beebom sont aussi vendues ailleurs ; pour la radio du Vault, VGC parle d'une seule affiche alors que la carte compte 3 repères."
     },
     {
      "titre": "Trésors et messages",
      "icon": "map",
      "items": [
       {
-       "t": "Les épaves espagnoles",
-       "d": "7 trésors sous-marins, débloqués avec les demandes de Kenton.",
+       "t": "Les trésors de Kenton (5 épaves et 2 sites en pleine mer)",
+       "d": "7 séries de trésors à remonter pour Kenton (41 objets en tout), débloquées au fil de ses demandes après « Island Dreams ».",
        "carte": "o-treasure-001"
       },
       {
@@ -555,7 +918,9 @@
    "liens": [
     "astuces/mode-focus/",
     "carte/?cat=activites",
-    "carte/?cat=collection"
+    "carte/?cat=collection",
+    "dossiers/100-pour-cent/",
+    "dossiers/trophees/"
    ],
    "faq": [
     [
@@ -565,6 +930,18 @@
     [
      "Comment trouver les OVNI ?",
      "Ce sont des événements aléatoires : passe aux endroits indiqués sur la carte, surtout la nuit, et active le mode Focus."
+    ],
+    [
+     "Comment avoir la tenue « Casa de Papel » dans GTA 6 ?",
+     "Où : Vice City, Crosstown (sud) : Big House Storage, centre de box de stockage. Prends l'ascenseur ; le box piégé est à droite en sortant. Rideau bleu avec un petit autocollant rouge « SCARED SHIT » au-dessus du digicode. Avant : Y aller seul : le box ne s'ouvre pas si ton partenaire t'accompagne. Aucun chapitre précis n'est indiqué par les sources. 1) Va à Big House Storage, dans le sud de Crosstown, sans ton partenaire. 2) Monte par l'ascenseur jusqu'aux box et tourne à droite. 3) Repère le rideau métallique bleu avec l'autocollant rouge « SCARED SHIT » au-dessus du clavier : c'est le box piégé. 4) À l'intérieur, sous une pancarte « Smile, you're on camera », bois le gobelet de liquide violet. 5) Ton personnage perd connaissance et se réveille en chute libre, jeté d'un appareil, avec un parachute sur le dos : ouvre-le et atterris. 6) La combinaison est ajoutée à ta garde-robe (catégorie combinaisons/salopettes), même si l'atterrissage se passe mal."
+    ],
+    [
+     "Où est le portail vers le Vice City de 2002 ?",
+     "Il s'ouvre au Réacteur 2 de la centrale T.H. après l'énigme des 12 sous-stations ; la marche à suivre complète est dans la section « Les secrets les plus recherchés »."
+    ],
+    [
+     "Quels secrets donnent des bonus permanents ?",
+     "Le combat contre Satan (vie), le sauvetage de l'extraterrestre (vie, endurance et Focus), le rhum de Shirley et le défi des iguanes (Focus), la fraise mutante de Kyle (endurance), plus deux bonus encore à confirmer."
     ]
    ],
    "sources": [
@@ -579,8 +956,193 @@
     [
      "GTA Wiki",
      "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"
+    ],
+    [
+     "Hold to Reset : How to Get the Scared Shit Coveralls in GTA 6 (consulté via un extrait de recherche)",
+     "https://holdtoreset.com/how-to-get-the-scared-shit-coveralls-in-gta-6/"
+    ],
+    [
+     "gta6.house : Scared Shit Coveralls (consulté via un extrait de recherche)",
+     "https://gta6.house/library/items/scared-shit-coveralls"
+    ],
+    [
+     "LeonidaHub : Money Heist (La Casa de Papel) outfit in GTA 6 (consulté via un extrait de recherche)",
+     "https://leonidahub.org/en/news/money-heist-la-casa-de-papel-outfit-in-gta-6-how-to-get-the-red-scared-shit-coveralls-at-big-house-storage"
+    ],
+    [
+     "XboxPlay : GTA 6 Big House Storage Cup (consulté via un extrait de recherche)",
+     "https://xboxplay.games/gta-6/gta-6-should-you-drink-the-cup-in-big-house-storage-77735"
+    ],
+    [
+     "YouTube (Mizly) : Secret Heist Outfit in GTA 6 (consulté via un extrait de recherche)",
+     "https://www.youtube.com/watch?v=tyXx17htfx4"
+    ],
+    [
+     "YouTube (CODY-SEVEN2) : THIS SECRET RED OUTFIT IS FREE IN GTA 6! (consulté via un extrait de recherche)",
+     "https://www.youtube.com/shorts/fd7LcYSNZCw"
+    ],
+    [
+     "GTA Wiki : 3D Universe Portal",
+     "https://gta.wiki/w/3D_Universe_Portal"
+    ],
+    [
+     "VGC : Full Vice City retro easter egg walkthrough, all rewards",
+     "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/"
+    ],
+    [
+     "Dexerto.fr : Easter egg de Tommy Vercetti",
+     "https://www.dexerto.fr/gta/easter-egg-tommy-vercetti-gta-6-1664851/"
+    ],
+    [
+     "Beebom : How to Find the Secret 2002 Vice City Portal in GTA 6",
+     "https://beebom.com/gta-6-old-vice-city-portal-easter-egg/"
+    ],
+    [
+     "Beebom : GTA 6 Players Abuse Vice City Easter Egg to Escape Six-Star Wanted Level",
+     "https://beebom.com/gta-6-players-escape-six-star-wanted-level/amp/"
+    ],
+    [
+     "VGC : GTA 6: All Secret Radio Stations and how to unlock them",
+     "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/"
+    ],
+    [
+     "PC Gamer : GTA 6 has secret playlists (consulté via un extrait de recherche)",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/"
+    ],
+    [
+     "MeowDB : The Sniper of La Perle Songs (22 Tracks) (consulté via un extrait de recherche)",
+     "https://meowdb.com/gta6/radio/the-sniper-of-la-perle"
+    ],
+    [
+     "GTAside : GTA 6 Easter Eggs and Secrets: All 66 Found So Far",
+     "https://gtaside.com/tips/gta6/easter-eggs/"
+    ],
+    [
+     "Beebom : All 50+ GTA 6 Easter Eggs and Secrets",
+     "https://beebom.com/gta-6-easter-eggs/"
+    ],
+    [
+     "Nerds Chalk : GTA 6 Pennywise The Killer Clown Easter Egg Location",
+     "https://nerdschalk.com/pennywise-easter-egg-location-gta-6"
+    ],
+    [
+     "Beebom : How to Find All Dexter Easter Eggs in GTA 6",
+     "https://beebom.com/gta-6-dexter-easter-eggs/"
+    ],
+    [
+     "MeowDB : GTA 6 Easter Eggs and Secrets",
+     "https://meowdb.com/gta6/easter-eggs"
+    ],
+    [
+     "VGC : All Paranormal, Hidden and Secret missions in GTA 6",
+     "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+    ],
+    [
+     "Dexerto.fr : Où trouver l'OVNI dans GTA 6",
+     "https://www.dexerto.fr/gta/easter-egg-ovni-gta-6-1664644/"
+    ],
+    [
+     "MeowDB : GTA 6 Permanent Stat Boosts: All 9 Missions",
+     "https://meowdb.com/gta6/stat-boosts"
+    ],
+    [
+     "Beebom : All GTA 6 Permanent Stat Boost Missions",
+     "https://beebom.com/all-gta-6-permanent-stat-boost-missions/"
+    ],
+    [
+     "Dexerto.fr : Comment trouver Satan dans GTA 6",
+     "https://www.dexerto.fr/gta/satan-gta-6-1664974/"
+    ],
+    [
+     "Dexerto.fr : Comment trouver l'homme immortel dans GTA 6",
+     "https://www.dexerto.fr/gta/homme-immortel-gta-6-1664903/"
+    ],
+    [
+     "Dexerto.fr : Comment déclencher l'easter egg de la voiture hantée",
+     "https://www.dexerto.fr/gta/easter-egg-voiture-hantee-gta-6-1666118/"
+    ],
+    [
+     "Dexerto.fr : L'entrepôt terrifiant des poupées robotiques",
+     "https://www.dexerto.fr/gta/entrepot-poupees-robotiques-gta-6-1665509/"
+    ],
+    [
+     "Dexerto.fr : Easter egg de Scarface",
+     "https://www.dexerto.fr/gta/easter-egg-scarface-gta-6-1664998/"
+    ],
+    [
+     "Dexerto.fr : Easter egg des Tortues Ninja",
+     "https://www.dexerto.fr/gta/easter-egg-tortues-ninja-gta-6-1665028/"
+    ],
+    [
+     "Dexerto.fr : Easter egg de Silent Hill",
+     "https://www.dexerto.fr/gta/easter-egg-silent-hill-gta-6-1664833/"
+    ],
+    [
+     "VGC : How to Open the Evergreen Cabin and Get the Tallaloko Knife",
+     "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+    ],
+    [
+     "Beebom : This Secret GTA 6 Cabin Holds $70,000 and a Legendary Knife (consulté via un extrait de recherche)",
+     "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife"
+    ],
+    [
+     "VGC : GTA 6 Frampton Islands Bunker Code",
+     "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/"
+    ],
+    [
+     "VGC : GTA 6 Mushroom Trip secret mission",
+     "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/"
+    ],
+    [
+     "VGC : Gang Panther location, secret Unique Animal",
+     "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/"
+    ],
+    [
+     "VGC : President's Bunker questline walkthrough",
+     "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/"
+    ],
+    [
+     "VGC : Brainwashing questline walkthrough",
+     "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/"
+    ],
+    [
+     "games.gg : Secret Altar Location and Puzzle Solution",
+     "https://games.gg/grand-theft-auto-vi/guides/secret-altar-location-and-puzzle-solution-in-gta-6/"
+    ],
+    [
+     "Beebom : How to Find the Serial Killer in GTA 6 (Missing Persons Quest)",
+     "https://beebom.com/gta-6-serial-killer-missing-persons-quest/"
+    ],
+    [
+     "VGC : Killer Karen mission guide",
+     "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/"
+    ],
+    [
+     "VGC : How to become a backyard wrestler in GTA 6",
+     "https://www.videogameschronicle.com/guide/gta-6-wrestling-how-to-become-a-backyard-wrestler-in-gta-6/"
+    ],
+    [
+     "GTAScoop : Selkie Hole: Cave Diving Location & Explorer's Knife (consulté via un extrait de recherche)",
+     "https://gtascoop.com/guides/gta-6-selkie-hole-cave-diving/"
+    ],
+    [
+     "GameRant : Manifest Canyon cell tower / Nancy's garage (consulté via un extrait de recherche)",
+     "https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/"
+    ],
+    [
+     "Hold to Reset : How to Get Nancy's Crawler (consulté via un extrait de recherche)",
+     "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"
+    ],
+    [
+     "Dexerto.fr : Coffre du bowling Kingpin (consulté via un extrait de recherche)",
+     "https://www.dexerto.fr/gta/comment-ouvrir-coffre-fort-bowling-kingpin-gta-6-1664665/"
+    ],
+    [
+     "games.gg : GTA 6 Easter Eggs and Secrets: Known Clues",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-easter-eggs-and-secrets-known-clues/"
     ]
-   ]
+   ],
+   "maj": "2026-12-08"
   },
   {
    "slug": "100-pour-cent",
@@ -1130,6 +1692,1484 @@
     ]
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "slug": "commandes",
+   "icon": "gamepad",
+   "couleur": "#2de2e6",
+   "court": "Commandes PS5 et Xbox",
+   "titre": "Toutes les commandes de GTA 6 sur PS5 et Xbox",
+   "seo": "Commandes GTA 6 PS5 et Xbox : touches, raccourcis et fonctions cachées",
+   "desc": "Les commandes de GTA 6 sur PS5 et Xbox : à pied, en voiture, en combat, à la nage et en vol, plus les raccourcis cachés, les interactions et les différences entre consoles.",
+   "reponse": "Le schéma « Par défaut » est le même sur PS5 et Xbox : Croix = A, Rond = B, Carré = X, Triangle = Y. Les nouveautés qui surprennent le plus : la course sur L3/LS, le frein à main sur Croix/A, le Focus avec les deux sticks enfoncés, et beaucoup d'actions en pression longue sur la croix directionnelle. Tu peux choisir un autre schéma (Classique, Gaucher) dans Réglages > Manette, mais pas réattribuer chaque touche.",
+   "sections": [
+    {
+     "titre": "Commandes : à pied",
+     "icon": "user",
+     "items": [
+      {
+       "t": "Se déplacer",
+       "code": "PS5 : Stick gauche · Xbox : Stick gauche"
+      },
+      {
+       "t": "Regarder / caméra",
+       "code": "PS5 : Stick droit · Xbox : Stick droit"
+      },
+      {
+       "t": "Courir (1er clic) puis sprinter (2e clic)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)",
+       "d": "Schéma Par défaut. Le schéma Classique remettrait la course sur Croix (appuis répétés) selon plusieurs guides."
+      },
+      {
+       "t": "Sauter / escalader",
+       "code": "PS5 : Croix · Xbox : A",
+       "d": "La majorité des guides donnent Croix ; une copie du tableau GTABase indique Carré : à vérifier dans le menu Schéma de commandes."
+      },
+      {
+       "t": "S'accroupir",
+       "code": "PS5 : Rond · Xbox : B"
+      },
+      {
+       "t": "S'adosser / se reposer (maintenir)",
+       "code": "PS5 : Rond (maintenir) · Xbox : B (maintenir)"
+      },
+      {
+       "t": "Interagir avec une personne (menu de dialogue)",
+       "code": "PS5 : L2 (maintenir, arme rangée) · Xbox : LT (maintenir, arme rangée)",
+       "d": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…)."
+      },
+      {
+       "t": "Faire un doigt d'honneur à un PNJ ciblé",
+       "code": "PS5 : L2 maintenu + R1 · Xbox : LT maintenu + RB"
+      },
+      {
+       "t": "Danser près d'une radio/juke-box qui joue",
+       "code": "PS5 : R2 (maintenir) · Xbox : RT (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : combat et focus",
+     "icon": "target",
+     "items": [
+      {
+       "t": "Viser",
+       "code": "PS5 : L2 · Xbox : LT"
+      },
+      {
+       "t": "Tirer",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Se mettre à couvert / quitter le couvert",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Corps à corps",
+       "code": "PS5 : Carré · Xbox : X",
+       "d": "Une source isolée indique Rond : à vérifier en jeu."
+      },
+      {
+       "t": "Changer d'épaule de visée",
+       "code": "PS5 : Croix directionnelle gauche (en visant) · Xbox : Croix directionnelle gauche (en visant)",
+       "d": "GameSpot parle de maintenir gauche ; la caméra revient à droite quand on arrête de viser."
+      },
+      {
+       "t": "Lampe torche de l'arme (allumer/éteindre)",
+       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)"
+      },
+      {
+       "t": "Siffler pour attirer un garde (si l'option s'affiche)",
+       "code": "PS5 : L2 sur la cible + Triangle · Xbox : LT sur la cible + Y"
+      },
+      {
+       "t": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
+       "code": "PS5 : L1 · Xbox : LB"
+      },
+      {
+       "t": "Choisir un emplacement",
+       "code": "PS5 : Stick droit · Xbox : Stick droit"
+      },
+      {
+       "t": "Basculer entre onglets Armes et Objets",
+       "code": "PS5 : R1 (roue ouverte) · Xbox : RB (roue ouverte)"
+      },
+      {
+       "t": "Jeter l'arme sélectionnée au sol",
+       "code": "PS5 : Rond (roue ouverte) · Xbox : B (roue ouverte)"
+      },
+      {
+       "t": "Activer le Focus (ralenti en combat, éléments surlignés hors combat)",
+       "code": "PS5 : L3 + R3 simultanément · Xbox : LS (clic stick gauche) + RS (clic stick droit) simultanément",
+       "d": "Si rien ne se passe : vérifier Réglages > Jeu > actions de la croix directionnelle."
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : téléphone",
+     "icon": "phone",
+     "items": [
+      {
+       "t": "Ouvrir le téléphone",
+       "code": "PS5 : Croix directionnelle haut · Xbox : Croix directionnelle haut"
+      },
+      {
+       "t": "Ouvrir directement l'appli WAiNK (scanner)",
+       "code": "PS5 : Croix directionnelle haut (maintenir) · Xbox : Croix directionnelle haut (maintenir)"
+      },
+      {
+       "t": "Valider une appli",
+       "code": "PS5 : Croix · Xbox : A"
+      },
+      {
+       "t": "Appareil photo : passer en selfie",
+       "code": "PS5 : R3 · Xbox : RS (clic stick droit)"
+      },
+      {
+       "t": "Appareil photo : prendre la photo",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Selfie : changer de pose / d'expression",
+       "code": "PS5 : Croix directionnelle haut-bas / gauche-droite · Xbox : Croix directionnelle haut-bas / gauche-droite"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : menus",
+     "icon": "menu",
+     "items": [
+      {
+       "t": "Carte",
+       "code": "PS5 : Pavé tactile · Xbox : View (Affichage)"
+      },
+      {
+       "t": "Pause",
+       "code": "PS5 : Options · Xbox : Menu"
+      },
+      {
+       "t": "Objectif et mini-carte (appui) / options de caméra (maintenir)",
+       "code": "PS5 : Croix directionnelle bas · Xbox : Croix directionnelle bas"
+      },
+      {
+       "t": "Menu partenaire (Jason et Lucia ensemble)",
+       "code": "PS5 : Croix directionnelle droite (maintenir) · Xbox : Croix directionnelle droite (maintenir)"
+      },
+      {
+       "t": "Explosifs (appui)",
+       "code": "PS5 : Croix directionnelle droite · Xbox : Croix directionnelle droite"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : véhicule",
+     "icon": "car",
+     "items": [
+      {
+       "t": "Accélérer",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Freiner / marche arrière",
+       "code": "PS5 : L2 · Xbox : LT"
+      },
+      {
+       "t": "Frein à main",
+       "code": "PS5 : Croix · Xbox : A",
+       "d": "Grand changement par rapport à GTA V."
+      },
+      {
+       "t": "Klaxon (ou nitro sur les véhicules équipés)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Phares (appui) / se baisser dans le siège (maintenir)",
+       "code": "PS5 : Rond · Xbox : B"
+      },
+      {
+       "t": "Clignotant gauche / droit (appui bref)",
+       "code": "PS5 : Croix directionnelle gauche / droite · Xbox : Croix directionnelle gauche / droite"
+      },
+      {
+       "t": "Menu radio et véhicule (warnings, ancre…)",
+       "code": "PS5 : Croix directionnelle gauche (maintenir) · Xbox : Croix directionnelle gauche (maintenir)"
+      },
+      {
+       "t": "Allumer/éteindre la radio",
+       "code": "PS5 : Croix directionnelle gauche (double appui) · Xbox : Croix directionnelle gauche (double appui)"
+      },
+      {
+       "t": "Tirer depuis le véhicule",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Insulter les conducteurs proches (clic)",
+       "code": "PS5 : R3 · Xbox : RS (clic stick droit)",
+       "d": "Maintenir R3 sert à regarder derrière."
+      },
+      {
+       "t": "Frapper avec la portière en roulant",
+       "code": "PS5 : Carré · Xbox : X"
+      },
+      {
+       "t": "Sortir / sortir en laissant le moteur tourner",
+       "code": "PS5 : Triangle / double appui Triangle · Xbox : Y / double appui Y"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : vélo, moto et bateau",
+     "icon": "moto",
+     "items": [
+      {
+       "t": "Pédaler",
+       "code": "PS5 : Croix (maintenir) · Xbox : A (maintenir)",
+       "d": "Une autre source donne R2 : à vérifier."
+      },
+      {
+       "t": "Freiner",
+       "code": "PS5 : Carré · Xbox : X"
+      },
+      {
+       "t": "Bunny hop",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Sonnette",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Wheelie",
+       "code": "PS5 : Stick gauche vers l'arrière (avec R2 selon certains guides) · Xbox : Stick gauche vers l'arrière (avec RT selon certains guides)"
+      },
+      {
+       "t": "Pousser à l'eau un bateau ou jet-ski échoué",
+       "code": "PS5 : L1 (maintenir) · Xbox : LB (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : nage",
+     "icon": "dive",
+     "items": [
+      {
+       "t": "Nager plus vite (2e clic = encore plus vite)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Plonger",
+       "code": "PS5 : R1 (maintenir) · Xbox : RB (maintenir)",
+       "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
+      },
+      {
+       "t": "Remonter à la surface",
+       "code": "PS5 : Croix · Xbox : A"
+      },
+      {
+       "t": "Sous l'eau : se déplacer latéralement / reculer",
+       "code": "PS5 : L2 (maintenir) · Xbox : LT (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : avion et hélicoptère",
+     "icon": "plane",
+     "items": [
+      {
+       "t": "Gaz (augmenter / réduire)",
+       "code": "PS5 : R2 / L2 · Xbox : RT / LT"
+      },
+      {
+       "t": "Tangage et roulis",
+       "code": "PS5 : Stick gauche · Xbox : Stick gauche"
+      },
+      {
+       "t": "Lacet gauche / droite",
+       "code": "PS5 : Carré / Rond · Xbox : X / B"
+      },
+      {
+       "t": "Train d'atterrissage",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Monter / descendre",
+       "code": "PS5 : R2 / L2 · Xbox : RT / LT"
+      },
+      {
+       "t": "Pivoter à gauche / droite",
+       "code": "PS5 : Carré / Rond · Xbox : X / B"
+      },
+      {
+       "t": "Tirer / choisir l'arme (maintenir)",
+       "code": "PS5 : R1 / L1 · Xbox : RB / LB"
+      },
+      {
+       "t": "Sortir",
+       "code": "PS5 : Triangle · Xbox : Y"
+      }
+     ]
+    },
+    {
+     "titre": "Raccourcis et pressions longues",
+     "icon": "bolt",
+     "items": [
+      {
+       "t": "Laisser le moteur (et la radio) tourner en sortant",
+       "code": "PS5 : Triangle ×2 · Xbox : Y ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Laisser un bateau avancer seul en quittant la barre",
+       "code": "PS5 : Triangle ×2 · Xbox : Y ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Couper/rallumer la radio",
+       "code": "PS5 : Croix dir. gauche ×2 · Xbox : Croix dir. gauche ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Menu radio et commandes du véhicule (feux de détresse, ancre)",
+       "code": "PS5 : Croix dir. gauche · Xbox : Croix dir. gauche",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Ouvrir directement WAiNK",
+       "code": "PS5 : Croix dir. haut · Xbox : Croix dir. haut",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Options de caméra (dont mode cinéma)",
+       "code": "PS5 : Croix dir. bas · Xbox : Croix dir. bas",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Menu partenaire (Rejoindre, Tu conduis, Se séparer, Accélère, Gare-toi, relation)",
+       "code": "PS5 : Croix dir. droite · Xbox : Croix dir. droite",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Pilote automatique : point de passage posé, maintenir Croix dir. bas, Options pour le mode cinéma, puis maintenir Rond",
+       "code": "PS5 : Croix dir. bas (maintenir) > Options > Rond (maintenir) · Xbox : Croix dir. bas (maintenir) > Menu > B (maintenir)",
+       "d": "Combinaison."
+      },
+      {
+       "t": "Roue d'armes (maintenir) ou dégainer/ranger (appui bref)",
+       "code": "PS5 : L1 · Xbox : LB",
+       "d": "Appui bref / pression longue."
+      },
+      {
+       "t": "Course puis sprint",
+       "code": "PS5 : L3 puis L3 · Xbox : LS puis LS",
+       "d": "Clic / double clic."
+      },
+      {
+       "t": "Phares (appui) / se cacher dans le siège (maintenir)",
+       "code": "PS5 : Rond · Xbox : B",
+       "d": "Appui / pression longue."
+      },
+      {
+       "t": "Regarder derrière (maintenir) / insulter les conducteurs (clic)",
+       "code": "PS5 : R3 · Xbox : RS",
+       "d": "Clic / pression longue."
+      },
+      {
+       "t": "Ressentir la limite de vitesse dans la gâchette (PS5 uniquement)",
+       "code": "PS5 : R2 à mi-course (gâchettes adaptatives) (PS5 uniquement)",
+       "d": "Pression partielle."
+      }
+     ]
+    },
+    {
+     "titre": "Interactions méconnues",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "Saluer ou provoquer un passant",
+       "d": "Arme rangée, maintiens L2/LT face à la personne puis appuie sur la touche affichée à côté de l'option. Les touches changent selon le contexte."
+      },
+      {
+       "t": "Doigt d'honneur",
+       "d": "À pied : L2/LT sur un PNJ puis R1/RB. En voiture, sans arme : maintenir R1/RB."
+      },
+      {
+       "t": "Danser",
+       "d": "Pas de roue d'emotes. Près d'une radio ou d'un juke-box qui joue, maintiens R2/RT."
+      },
+      {
+       "t": "Poses et expressions en selfie",
+       "d": "Appareil photo du téléphone, R3/RS pour le selfie, croix directionnelle haut/bas pour la pose et gauche/droite pour l'expression (6 poses, 7 expressions par personnage selon Game8)."
+      },
+      {
+       "t": "Caresser un chien",
+       "d": "Cible le chien avec L2/LT, choisis Féliciter puis Caresser quand l'option apparaît. Les chats sont incertains selon les guides."
+      },
+      {
+       "t": "Friandises pour animaux",
+       "d": "Vendues aux caisses des épiceries ; une friandise lancée calmerait un temps un chien de garde de repaire. Une seule source. Information à confirmer."
+      },
+      {
+       "t": "Faire conduire son partenaire",
+       "d": "Jason et Lucia ensemble : maintiens croix directionnelle droite puis Croix/A (« Tu conduis »). En route : Accélère, Gare-toi."
+      },
+      {
+       "t": "Se retrouver ou se séparer",
+       "d": "Menu partenaire (maintenir croix dir. droite) : Triangle/Y pour « Rejoindre », ou Se séparer. Push Square signale qu'on peut ainsi prendre deux voitures."
+      },
+      {
+       "t": "Améliorer la relation Jason-Lucia",
+       "d": "Téléphone > message au partenaire > « Prendre des nouvelles ». Le niveau de relation se consulte dans le menu partenaire. Information à confirmer."
+      },
+      {
+       "t": "Siffler un garde",
+       "d": "L2/LT sur un garde puis Triangle/Y si « Siffler » s'affiche : il vient vers toi (utile en infiltration)."
+      },
+      {
+       "t": "Lancer sa cigarette",
+       "d": "Une cigarette allumée peut être jetée sur quelqu'un ou enflammer de l'essence répandue."
+      },
+      {
+       "t": "Frapper avec la portière",
+       "d": "En roulant, Carré/X ouvre la portière contre un motard ou un piéton. Déjà sur le site (commandes-cachees)."
+      },
+      {
+       "t": "Remettre une voiture sur ses roues",
+       "d": "Contre une voiture retournée, maintiens Carré/X (Nerdzap mentionne un clic L3 avant). Déjà évoqué sur le site."
+      },
+      {
+       "t": "Atteler une remorque à bateau",
+       "d": "Recule un pick-up ou un SUV compatible vers la remorque. Information à confirmer."
+      }
+     ]
+    },
+    {
+     "titre": "Fonctions cachées et réglages utiles",
+     "icon": "sliders",
+     "items": [
+      {
+       "t": "Pilote automatique",
+       "d": "Caché dans le mode cinéma : il faut un point de passage et être sur la route. 3 vitesses (L2/R2). Option Restreint/Non restreint dans les réglages de jeu."
+      },
+      {
+       "t": "Gilet pare-balles à équiper soi-même",
+       "d": "Un gilet acheté ou ramassé n'est pas porté automatiquement : roue (L1/LB), onglet Objets, choisis le gilet."
+      },
+      {
+       "t": "Coffre d'armes limité",
+       "d": "La roue a 8 emplacements : 2 armes de poing et 2 armes longues au maximum. Le reste va dans le coffre du véhicule, les garages ou certaines armureries."
+      },
+      {
+       "t": "Coffres-forts à l'explosif",
+       "d": "Grenades, bonbonnes de propane ou lance-roquettes ouvrent aussi les coffres, pas seulement les bombes collantes. Information à confirmer."
+      },
+      {
+       "t": "Clignotants qui s'éteignent seuls",
+       "d": "Les clignotants se coupent après le virage. Aucun effet connu sur le trafic."
+      },
+      {
+       "t": "Limiteur de vitesse adaptatif (PS5)",
+       "d": "La gâchette R2 de la DualSense fait sentir la limite de vitesse. Activable/désactivable dans le menu des fonctions DualSense."
+      },
+      {
+       "t": "Focus : rouge = mortel, jaune = neutralisant",
+       "d": "En Focus de combat, les zones rouges tuent, les jaunes neutralisent. Débloqué au chapitre 1 (mission « Down to Earth » selon Gfinity)."
+      },
+      {
+       "t": "Commandes absentes de l'écran des commandes",
+       "d": "Recharger, lampe torche, siffler, wheelie et parade marchent mais n'apparaissent pas dans le menu Schéma de commandes. Information à confirmer."
+      },
+      {
+       "t": "Schémas de commandes",
+       "d": "Trois schémas : Par défaut, Classique, Gaucher. Pas de remappage complet, mais course/sprint en Maintenir ou Bascule."
+      },
+      {
+       "t": "Aides d'appui (accessibilité)",
+       "d": "Aide aux appuis courts/longs, délai de maintien, choix Maintenir/Bascule pour le Focus, la visée, l'interaction, la roue et la croix directionnelle. Utile si une action se lance par erreur."
+      },
+      {
+       "t": "Sous-titres",
+       "d": "Par défaut limités aux missions selon plusieurs guides : passe-les sur Activé pour tout voir. Taille réglable. Les guides divergent sur la valeur par défaut."
+      },
+      {
+       "t": "Confort visuel",
+       "d": "Shaders à contraste élevé, réduction de luminosité, mode daltonien pour la piste du Focus (chasse), curseur de flou de mouvement, réduction des secousses et du balancement de la caméra, vitesse de suivi de la caméra à pied/en véhicule."
+      },
+      {
+       "t": "Aide à la visée",
+       "d": "Force de l'aide réglable (0 = visée libre) et type de verrouillage modifiable."
+      },
+      {
+       "t": "Commandes d'aéronef inversées",
+       "d": "Une option Commandes inversées existe dans Réglages > Manette ; un guide dit que le vol est inversé par défaut. Information à confirmer."
+      },
+      {
+       "t": "Fonctions DualSense",
+       "d": "Vibration/haptique (10 par défaut), gâchettes adaptatives, barre lumineuse et haut-parleur de la manette."
+      },
+      {
+       "t": "Vérifier sa version du jeu (PS5)",
+       "d": "Sur l'écran d'accueil : vignette GTA VI > Options > Informations > Version."
+      }
+     ]
+    },
+    {
+     "titre": "PS5, PS5 Pro, Xbox Series X et S : les différences",
+     "icon": "console",
+     "items": [
+      {
+       "t": "PS5 Pro",
+       "d": "Environ 1440p en interne, reconstruit par PSSR. 30 fps, quasi stable (creux vers 24 fps en tests extrêmes). Seule version avec ombres en ray tracing ; classée meilleure version par Digital Foundry."
+      },
+      {
+       "t": "Xbox Series X",
+       "d": "1440p en interne, sortie 4K. 30 fps, plus stable que la PS5. Conteneur 120 Hz avec VRR (activer 120 Hz et VRR dans les réglages Xbox) : les chutes se sentent moins, sans dépasser 30 fps. Deuxième selon Digital Foundry."
+      },
+      {
+       "t": "PS5",
+       "d": "1440p en interne, sortie 4K ; image très proche de la Series X. 30 fps, chutes plus fréquentes (fin des 20 fps en conduite rapide et combat). Pas de VRR 120 Hz pour ce jeu. Seule plateforme avec gâchettes adaptatives et haut-parleur de manette."
+      },
+      {
+       "t": "Xbox Series S",
+       "d": "Environ 720p en interne, reconstruit vers ~1080p (FSR). Souvent sous 30 fps (milieu des 20, ~20 fps dans les grosses fusillades). Éclairage, reflets, ombres et textures réduits, apparition tardive d'éléments ; coupures audio signalées."
+      },
+      {
+       "t": "Toutes",
+       "d": "30 fps visés partout, pas de mode 40/60 fps. Le processeur serait le facteur limitant selon Digital Foundry. Rockstar n'a annoncé aucun mode 60 fps."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "astuces/commandes-cachees/",
+    "codes/",
+    "dossiers/secrets/",
+    "carte/"
+   ],
+   "faq": [
+    [
+     "Peut-on changer les touches dans GTA 6 ?",
+     "Pas une par une : il y a trois schémas (Par défaut, Classique, Gaucher) et quelques options Maintenir/Bascule (course, Focus, visée)."
+    ],
+    [
+     "Y a-t-il un mode 60 fps sur PS5 Pro ou Xbox Series X ?",
+     "Non : le jeu tourne à 30 fps sur toutes les consoles, sans mode Performance. La PS5 Pro a la meilleure image selon Digital Foundry."
+    ],
+    [
+     "Comment courir dans GTA 6 ?",
+     "Clique sur le stick gauche (L3/LS) pour courir, puis une deuxième fois pour sprinter. Le schéma Classique remet la course sur Croix/A."
+    ]
+   ],
+   "sources": [
+    [
+     "GTABase – Controls Guide",
+     "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    ],
+    [
+     "Push Square – Secret controls",
+     "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you"
+    ],
+    [
+     "RockstarINTEL – 30 hidden controls",
+     "https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/"
+    ],
+    [
+     "Game8 – How to Emote",
+     "https://game8.co/games/GTA-6/archives/639265"
+    ],
+    [
+     "TheClick – couverture",
+     "https://www.theclick.gg/gta-6-how-to-take-cover/"
+    ],
+    [
+     "PC Gamer – 15 hidden GTA 6 controls",
+     "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/"
+    ],
+    [
+     "How To Video Game – commandes absentes de l'écran",
+     "https://howtovideogame.com/gta-6-secret-controls/"
+    ],
+    [
+     "Gamer Tweak – siffler",
+     "https://gamertweak.com/how-to-whistle-in-gta-6/"
+    ],
+    [
+     "AllThings.how – roue d'armes",
+     "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/"
+    ],
+    [
+     "Gfinity – activer le Focus",
+     "https://www.gfinityesports.com/article/gta-6-how-to-activate-focus"
+    ],
+    [
+     "GTABase – Photos with your phone",
+     "https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6"
+    ],
+    [
+     "iGeeksBlog – Auto-Drive",
+     "https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/"
+    ],
+    [
+     "AllThings.how – menu partenaire",
+     "https://allthings.how/gta-6-partner-menu/"
+    ],
+    [
+     "MP1st – Hidden controls",
+     "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about"
+    ],
+    [
+     "GTABase – Turn signals and headlights",
+     "https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6"
+    ],
+    [
+     "GameSpot – Secret controls",
+     "https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/"
+    ],
+    [
+     "KeenGamer – Hidden controls",
+     "https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/"
+    ],
+    [
+     "games.gg – Swim faster",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/"
+    ],
+    [
+     "GTABase – How to Fly Planes & Helicopters",
+     "https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6"
+    ],
+    [
+     "TheGamer – 21 hidden features",
+     "https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/"
+    ],
+    [
+     "Gfinity – caresser les chiens",
+     "https://www.gfinityesports.com/article/can-you-pet-the-dog-in-gta-6"
+    ],
+    [
+     "gta6-life.com",
+     "https://gta6-life.com/en/guides/gta-6-dog/"
+    ],
+    [
+     "GameRant – Have Jason or Lucia drive",
+     "https://gamerant.com/gta-6-how-to-have-jason-or-lucia-drive-for-you/"
+    ],
+    [
+     "HeistIntel – schémas et DualSense",
+     "https://heistintel.com/gta-6/controller/"
+    ],
+    [
+     "AllThings.how – accessibilité PS5",
+     "https://allthings.how/gta-6-accessibility-options/"
+    ],
+    [
+     "Player.One – réglages confort",
+     "https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539"
+    ],
+    [
+     "games.gg – PS5 software update",
+     "https://games.gg/news/gta-6-ps5-software-update/"
+    ],
+    [
+     "TechPowerUp (d'après Digital Foundry)",
+     "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles"
+    ],
+    [
+     "TweakTown (d'après Digital Foundry)",
+     "https://tweaktown.com/news/114880/gta-6-runs-better-on-xbox-series-x-than-ps5-despite-sony-declaring-it-plays-best-on-ps5"
+    ],
+    [
+     "Notebookcheck – PS5 vs Series X",
+     "https://www.notebookcheck.net/Benchmark-finds-GTA-6-PS5-performance-inferior-to-Xbox-Series-X-with-more-framerate-drops.1459106.0.html"
+    ],
+    [
+     "TechRadar – 30 fps",
+     "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit"
+    ]
+   ],
+   "maj": "2026-12-08"
+  },
+  {
+   "slug": "missions-secondaires",
+   "icon": "compass",
+   "couleur": "#ff9a1f",
+   "court": "Missions secondaires",
+   "titre": "Missions secondaires et inconnus de GTA 6",
+   "seo": "Missions secondaires GTA 6 : inconnus, missions secrètes et récompenses",
+   "desc": "Les 67 missions secondaires de GTA 6 hors histoire : inconnus (Skunk Ape, Pilot Pete, Cellerica, Papa Audacity…), missions secrètes (bunkers Russo, Satan, OVNI), déblocage, déroulé et récompenses.",
+   "reponse": "En plus des missions de l'histoire, Leonida compte des dizaines de missions d'« inconnus » : un personnage (Kirk et le Skunk Ape, Pilot Pete, Andy et Cellerica, Papa Audacity…) te contacte ou t'attend quelque part, souvent après une condition précise (chapitre, prospectus, appel). Certaines missions secrètes n'ont aucun marqueur : bunkers du président Russo, Satan, enlèvement par un OVNI. Pour chacune : déblocage, déroulé et récompense, avec le lien vers la carte quand le point de départ est connu.",
+   "sections": [
+    {
+     "titre": "Missions de Papa Audacity",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Le cascadeur inconnu (The Unknown Stuntman)",
+       "d": "Chapitre 3. Déblocage : Lire l'affiche du spectacle de cascades dans le hall du Bayside Apartment, puis aller au parc au sud d'Ocean Beach. Départ : Parc au sud d'Ocean Beach. Déroulé : 1) Trouve l'événement du cascadeur. 2) Répare la bonbonne de gaz. 3) Allume la mèche (la cascade finit en explosion). 4) Parle à l'ingénieur d'AudaCity. Récompense : Pas d'argent ; un SMS de l'ingénieur ouvre la suite.",
+       "carte": "o-random-event-091"
+      },
+      {
+       "t": "L'épreuve du pneu (Trial by Tire)",
+       "d": "Chapitre 3. Déblocage : Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe. Départ : Vice City (lieu fixé par l'ingénieur). Déroulé : 1) Retrouve l'ingénieur d'AudaCity. 2) Termine le parcours. 3) Atteins le multiplicateur x50. 4) Fais le « saut de la foi ». 5) Reviens à la nage vers l'ingénieur. Récompense : Aucune indiquée."
+      },
+      {
+       "t": "Quitte ton job, vends ta maison (Quit Your Job, Sell Your House)",
+       "d": "Chapitre 3. Déblocage : Terminer Trial by Tire, attendre le contact de Papa Audacity, puis aller aux Peacock Bay Condominiums avec Jason ET Lucia. Départ : Peacock Bay Condominiums (toit). Déroulé : 1) Retrouve Papa Audacity sur le toit. 2) Vole l'hélicoptère (Jason). 3) Vole jusqu'au point de saut. 4) Saut en parachute dans le stade (Courtland Park Tennis Complex) pendant l'interview de Leaf Olen. 5) Filme le grand saut. 6) Conduis Papa, jambe cassée, au centre médical. 7) Garde ou vends le Sandking. Récompense : Véhicule AudaCity Sandking ; comptes « founder » d'AudaCity."
+      },
+      {
+       "t": "Cascades AudaCity (AudaCity Stunts)",
+       "d": "Chapitre 3. Déblocage : Terminer Quit Your Job, Sell Your House et attendre que l'équipe envoie les lieux de cascade. Départ : Vice City (7 lieux). Déroulé : 1) Dalton Island : la statue dorée sert de tremplin (accès en ferry, bateau ou hélico). 2) Leonida Power and Light : saute la rivière. 3) Parking d'Ocean Beach : saut depuis le toit, vise le milieu de l'allée. 4) St. Vitus Medical Center : tremplin au nord-est du toit du parking. 5) Mastadon Sand Mill : passe dans le trou du panneau et atterris sur l'autoroute. 6) Downtown (débloqué après les 5 premières) : saut en parachute à travers les anneaux. 7) VCIA : enchaîne les sauts sur les bateaux puis saute au-dessus du panneau VICE CITY. Récompense : Aucune ; ces 7 cascades ne comptent pas pour le trophée des 250 sauts."
+      },
+      {
+       "t": "Pêcher la baleine (Catching a Whale)",
+       "d": "Chapitre 3. Déblocage : Terminer les 7 AudaCity Stunts puis aller à Sundown Airfield (Waning Sands) quand Papa appelle. Départ : Sundown Airfield, Waning Sands. Déroulé : 1) Monte dans l'avion avec Papa Audacity. 2) Survole dans l'ordre : golf Leaf Links, port, Tequesta Retreat, palais de justice, paquebot, plage d'Ocean Beach (vers le nord). 3) Garde l'avion stable pendant que Papa marche sur l'aile, puis prends de l'altitude. 4) Saute en parachute sur le yacht du « gros poisson ». Récompense : Pas d'argent ; invitation à la soirée de lancement le lendemain.",
+       "carte": "o-public-transport-018"
+      },
+      {
+       "t": "L'AudaCity (The Audacity)",
+       "d": "Chapitre 3. Déblocage : Terminer Catching a Whale, attendre environ un jour l'invitation, puis aller aux Neo Paloma Apartments (Tequesta). Départ : Neo Paloma Apartments, Tequesta. Déroulé : 1) Va à la soirée de lancement. 2) Suis l'ingénieur ; Papa te confie son casque pour le saut final. 3) En haut de la rampe, vends tes DacityCoin (avant le saut). 4) Saute à moto-fusée et atterris dans la piscine : Papa déclenche le « rug pull ». 5) Fuis la soirée et les investisseurs armés. 6) Sème la police et appelle Papa (son numéro renvoie vers une arnaque). Récompense : Environ 25 000 $ si tu vends tes DacityCoin avant le saut final."
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Pilot Pete",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Le Dernier Kilomètre : passage de témoin (The Last Mile: Passing the Torch)",
+       "d": "Chapitre 4. Déblocage : Appel de Pilot Pete au début du chapitre 4, peu après la mission Pool Day. Jason uniquement. Départ : Sundown Private Airfield, Waning Sands (Leonard County). Déroulé : 1) Dans le hangar, passe la porte rouge vers l'arrière-salle. 2) Prends le KZ-59 unique de Pete sur la table et ouvre le coffre (code 3718). 3) Monte dans l'avion de Pete. 4) Survole les trois points de largage et lâche un colis de cocaïne sur chacun. 5) Atterris sur la piste au sud de Port Gellhorn et rends l'avion au hangar. Récompense : 12 000 $ (BuckMe) ; fusil d'assaut unique KZ-59 de Pete.",
+       "carte": "o-public-transport-018"
+      },
+      {
+       "t": "Le Dernier Kilomètre : copilote (The Last Mile: Backseat Pilot)",
+       "d": "Chapitre 4. Déblocage : Terminer Passing the Torch et attendre environ une demi-journée le SMS de Pete. Départ : Aérodrome (avion à récupérer). Déroulé : 1) Récupère l'avion. 2) Atterris près du fournisseur. 3) Livre les colis dans le temps imparti. 4) Rends l'avion. Récompense : 20 000 $ si tous les colis sont livrés à temps."
+      },
+      {
+       "t": "Livraisons de Pete : Southpoint Airfield (Pete's Deliveries: Southpoint Airfield)",
+       "d": "Chapitre 4. Déblocage : Terminer Backseat Pilot et attendre le contact de Pete ; proposée en même temps que Avery Allen & Co. (ordre libre). Départ : Mariana County (champ du fournisseur). Déroulé : 1) Atterris dans le champ du fournisseur. 2) Largue les sept colis avant la limite de temps. Récompense : 20 000 $ si tous les colis sont livrés à temps. Titre anglais à confirmer."
+      },
+      {
+       "t": "Livraisons de Pete : Avery Allen & Co. (Pete's Deliveries: Avery Allen & Co.)",
+       "d": "Chapitre 4. Déblocage : Terminer Backseat Pilot ; proposée en même temps que Southpoint Airfield (ordre libre). Départ : Piste de Kelly County (départ en hydravion). Déroulé : 1) Pars de la piste de Kelly County. 2) Largue les sept colis dans le temps imparti. Récompense : 20 000 $ si tous les colis sont livrés à temps. Titre anglais à confirmer."
+      },
+      {
+       "t": "Le Dernier Kilomètre : fin de transmission (Deliver Packages (Pilot Pete, finale))",
+       "d": "Chapitre 4. Déblocage : Terminer les deux missions « Pete's Deliveries » ; quelques jours plus tard, SMS de Pete. Départ : Leonard County. Déroulé : 1) Atterris près du fournisseur. 2) Largue les sept colis avant 8 h (environ deux heures de jeu). Récompense : 20 000 $ si tous les colis sont livrés à temps ; termine la série de Pete. Titre anglais à confirmer."
+      }
+     ]
+    },
+    {
+     "titre": "Missions d'Andy",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Gravir la Cellerichaîne (Climbing the Cellerichain)",
+       "d": "Chapitre 3. Déblocage : Appel d'Andy en jouant Lucia au chapitre 3 (souvent après Mami Knows Best et Car Service). Lucia uniquement. Départ : Maison d'Andy à Belville (Leonard County). Déroulé : 1) Va chez Andy ; prends le kit de bienvenue (casquette Cellerica et Manifestick). 2) Livraison 1 : dépose le colis sur la table du jardin à Waning Sands. 3) Livraison 2 : photographie Andy pour sa promo puis dépose le colis au stand Cellerica du marché de North Vice City. 4) Livraison 3 : prends le colis dans le garage et va à Ambrosia ; un drogué se fait passer pour le proprio (donne-lui et rattrape-le, ou refuse). 5) Dépose le colis dans le garage ouvert par le vrai propriétaire. Récompense : Pure Manifestick et casquette Cellerica."
+      },
+      {
+       "t": "Payer les frais Cellerica (Pay the Cellerica Fee)",
+       "d": "Chapitre 3. Déblocage : Terminer Climbing the Cellerichain et attendre l'appel d'Andy (Lucia). Départ : Téléphone (BuckMe). Déroulé : 1) Attends l'appel d'Andy. 2) Envoie les 5 000 $ d'inscription via BuckMe. Récompense : Aucune (coûte 5 000 $, remboursés à la fin de la série)."
+      },
+      {
+       "t": "Pêche ! (Peach!)",
+       "d": "Chapitre 3. Déblocage : Terminer Pay the Cellerica Fee et attendre le SMS d'Andy (Lucia). Départ : Campus Cellerica, Belville. Déroulé : 1) Retrouve Andy au campus. 2) Visite le complexe. 3) Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »). 4) Va au manoir de Cecilia (qui ne parle qu'en visio). 5) Retourne voir Andy. Récompense : Aucune indiquée."
+      },
+      {
+       "t": "Lis l'étiquette (Read the Label)",
+       "d": "Chapitre 3. Déblocage : Terminer Peach! et continuer avec Lucia jusqu'à ce que Cecilia appelle (peut être long). Départ : Vice City / Belville (camionnette volée). Déroulé : 1) Retrouve la camionnette Cellerica volée. 2) Livre-la à l'entrepôt de Cellerica. Récompense : 1 800 $."
+      },
+      {
+       "t": "Tourne, tourne (Puff Puff Pass)",
+       "d": "Chapitre 3. Déblocage : Terminer Read the Label et jouer Lucia jusqu'à ce que Cecilia te convoque à l'entrepôt de Belville. Départ : Entrepôt Cellerica, Belville. Déroulé : 1) Suis Felix dans l'entrepôt. 2) Entre dans la pièce de l'étage : les Manifesticks contiennent du crack. 3) Échappe-toi de l'entrepôt. 4) Affronte Cecilia, défigurée par la drogue, et abats-la. 5) Conclus avec Andy : elles reprennent Cellerica pour sevrer les clients. Récompense : 10 000 $ + remboursement des 5 000 $ ; trophée « Road to Rehabilitation ».",
+       "carte": "o-standout-vehicle-197"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Randy",
+     "icon": "person",
+     "items": [
+      {
+       "t": "La liste de Randy (Randy's Wish List)",
+       "d": "Chapitre 3. Déblocage : Terminer Clonin' Keys, Makin' Gs (vol de la Zorrusso) et livrer la Zorrusso à Randy. Départ : Vice City (voitures dispersées). Déroulé : 1) Vole et livre les 15 voitures de la liste : Vitello, Infernus '96, Paragon, Furia, Tempesta, Gauntlet Hellfire, Banshee, Itali RSX, Windsor Drop, Toros, Jugular, Growler, Baller ST-D, Dubsta, Jubilee. Récompense : Paiement par voiture livrée (selon l'état).",
+       "carte": "o-fence-009",
+       "lien": "astuces/liste-randy/"
+      },
+      {
+       "t": "Dale Mamba",
+       "d": "Chapitre 3. Déblocage : Livrer environ cinq voitures de la liste de Randy puis attendre son contact. Départ : Leaf Links (golf). Déroulé : 1) Va à Leaf Links. 2) Trouve la clé. 3) Livre la Declasse Mamba GT '64. Récompense : 12 110 $ + bonus d'état ; débloque l'immatriculation et la revente des voitures à traceur avancé. Titre anglais à confirmer."
+      },
+      {
+       "t": "Thrax au manoir (Mansion Thrax)",
+       "d": "Chapitre 3. Déblocage : Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy. Départ : Dalton Island (spa). Déroulé : 1) Va à Dalton Island. 2) Trouve et vole la Truffade Thrax. 3) Fuis jusqu'au ferry. 4) Livre la Thrax. Récompense : 31 510 $."
+      },
+      {
+       "t": "Jour de livraison (Delivery Day)",
+       "d": "Chapitre 3. Déblocage : Terminer Randy's Wish List, Dale Mamba et Mansion Thrax, puis attendre le contact de Randy. Départ : Showroom de Randy, Vice City. Déroulé : 1) Retrouve Randy au showroom. 2) Monte dans une des voitures et suis Randy. 3) Défends les voitures. 4) Atteins le port. Récompense : 25 000 $ ; trophée « Supply & Demand »."
+      },
+      {
+       "t": "Récupérer la Tempesta (Collect the Tempesta)",
+       "d": "Chapitre 3. Déblocage : Terminer Delivery Day et attendre l'appel de Randy. Départ : Garage de Balsero, Vice City. Déroulé : 1) Va au garage indiqué à Balsero. 2) Prends la voiture (aucun ennemi). Récompense : Pegassi Raul's Tempesta ; garage Domestic Timbers (1 place)."
+      }
+     ]
+    },
+    {
+     "titre": "Missions Dodos Rising",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Sœurs de la mer (Sisters of the Sea)",
+       "d": "Chapitre 3. Déblocage : Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud. Départ : Oceanarium de Vice City, Catalan Key. Déroulé : 1) Trouve la manifestation à l'Oceanarium. 2) Rejoins Rosebud. 3) Infiltre l'Oceanarium. 4) Récupère le cristal. 5) Rejoins l'orque. 6) Conduis l'orque jusqu'à la mer. 7) Sème la police. Récompense : Aucune.",
+       "carte": "o-random-event-166"
+      },
+      {
+       "t": "Libérez le chimpanzé (Bring Out the Chimp)",
+       "d": "Chapitre 3. Déblocage : Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah. Départ : Sud du VCIA (manifestation sous un auvent jaune), bateau sous un pont. Déroulé : 1) Parle à Noah (mégaphone). 2) Rejoins-le au bateau, départ de nuit vers le labo. 3) Photographie les sept cages de singes (étrangle les gardes). 4) Photographie les chimpanzés. 5) Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur. 6) Retourne au bateau. Récompense : Aucune indiquée.",
+       "carte": "o-random-event-187"
+      },
+      {
+       "t": "Flammes jumelles (Twin Flames)",
+       "d": "Chapitre 3. Déblocage : Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler. Départ : Watson Bay (site de fracturation). Déroulé : 1) Retrouve Tyler à Watson Bay. 2) Entre dans le site de fracturation. 3) Déclenche l'alarme incendie. 4) Manipule la tête de puits (« Christmas tree »). 5) Remonte le foret. 6) Fuis le site. Récompense : Aucune indiquée."
+      },
+      {
+       "t": "Dodo, envole-toi ! (Dodo, Rise!)",
+       "d": "Chapitre 3. Déblocage : Terminer Twin Flames puis attendre un message d'un numéro inconnu. Jouée avec Lucia. Départ : Emerald Springs. Déroulé : 1) Va à Emerald Springs. 2) Trouve puis vole l'œuf. 3) Fais éclore et nourris le dodo. 4) Récupère le dodo. 5) Passe chez le vétérinaire de Capri. 6) Atteins la tour de guet. Récompense : 5 000 $ envoyés par Yvonne quelque temps après."
+      }
+     ]
+    },
+    {
+     "titre": "Missions d'Yasmani Cabrera",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Les distributeurs de Yasmani (Yasmani's ATM Jobs)",
+       "d": "Chapitre 3. Déblocage : Terminer Yasmani's Jewelry Jobs et la mission Credit Check, puis attendre le contact de Yasmani. Départ : Vice City (3 distributeurs). Déroulé : 1) Procure-toi une dépanneuse ou un treuil. 2) Va aux distributeurs indiqués. 3) Arrache chaque distributeur. 4) Fuis et revends les billets marqués. Récompense : Environ 30 000 à 40 000 $ en billets marqués pour les trois.",
+       "carte": "o-fence-013"
+      },
+      {
+       "t": "Les prêts sur salaire de Yasmani (Yasmani's Payday Loans Jobs)",
+       "d": "Chapitre 3. Déblocage : Terminer Yasmani's Jewelry Jobs et Credit Check, puis acheter le tuyau à 1 000 $ dans la boutique de Yasmani (Little Cuba). Départ : Vice City (deux agences de prêt). Déroulé : 1) Achète le tuyau à Yasmani. 2) Braque le comptoir. 3) Ouvre le coffre. 4) Sème la police et braque la seconde agence. 5) Revends les billets marqués. Récompense : Environ 12 000 $ en billets marqués par coffre.",
+       "carte": "o-fence-013"
+      },
+      {
+       "t": "Voler le Gold Blammer (Steal the Gold Blammer)",
+       "d": "Chapitre 3. Déblocage : Faire au moins une fois Yasmani's Payday Loans Jobs puis demander un nouveau tuyau à Yasmani. Départ : Boutique de Yasmani, Little Cuba. Déroulé : 1) Récupère le tuyau. 2) Trouve le Gold Blammer (collier volé). 3) Revends-le. Récompense : 15 000 $.",
+       "carte": "o-fence-013"
+      },
+      {
+       "t": "Filer le fourgon blindé (Tail the Security Van)",
+       "d": "Chapitre 3. Déblocage : Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau. Départ : Vice City. Déroulé : 1) Débloque le tuyau. 2) Trouve le fourgon. 3) File-le jusqu'à la banque. 4) Suis le convoyeur dans la salle forte. 5) Pille la salle forte. 6) Fuis et revends l'argent. Récompense : Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
+       "carte": "o-fence-013"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Kirk",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Skunk Apeology 101 (À la recherche du Skunk Ape) (Skunk Apeology 101 (Search for the Skunk Ape))",
+       "d": "Chapitre 1. Déblocage : Lire un prospectus de Kirk sur le Skunk Ape (il y en a un au bar Skeeter's à Hamlet), puis appeler Kirk depuis les contacts du téléphone. Jouable uniquement de nuit, avec Jason ou Lucia. Départ : Grassrivers / marais (Kirk attend près de son pick-up). Déroulé : 1) Trouve un prospectus de Kirk et appelle-le. 2) Rejoins Kirk de nuit (dors pour faire passer le temps si besoin). 3) Suis le drone de Kirk à travers les bois (lampe torche conseillée). 4) Fouille la zone : site de nourrissage au sol et marques de griffes sur un arbre. 5) Poursuis Mr. Mangrove (impossible à rattraper) et inspecte l'effigie sculptée sur un arbre. 6) Un sanglier géant surgit : reviens au pick-up de Kirk (point rose), Kirk te sauve. Récompense : 1 000 $.",
+       "carte": "o-random-event-017"
+      },
+      {
+       "t": "Chercher les effigies dans les arbres (Search for Tree Effigies)",
+       "d": "Chapitre 1. Déblocage : Terminer Skunk Apeology 101 et attendre un SMS de Kirk (peut prendre du temps). Départ : Pelican Valley (marais, grande zone de recherche). Déroulé : 1) Attends le message de Kirk : une grande zone est marquée dans les marais de Pelican Valley. 2) Trouve et inspecte 3 effigies sculptées sur des arbres, dans n'importe quel ordre. 3) La mission se termine dès la 3e effigie inspectée (il existe plus d'effigies que nécessaire). Récompense : Aucune récompense en argent indiquée ; débloque Help Kirk Find Mr. Mangrove.",
+       "carte": "o-random-event-055"
+      },
+      {
+       "t": "Aider Kirk à trouver Mr. Mangrove (Help Kirk Find Mr. Mangrove)",
+       "d": "Chapitre 1. Déblocage : Terminer Search for Tree Effigies et attendre quelques jours le SMS de Kirk. Jason ou Lucia, uniquement de nuit. Départ : Cottonmouth Lake. Déroulé : 1) Rejoins Kirk à Cottonmouth Lake et monte dans son hélicoptère : il te donne le fusil tranquillisant Mister Mangrove Laird 350. 2) Tire sur Mr. Mangrove depuis l'hélico (il s'échappe toujours vers une cabane). 3) À pied, entre dans la cabane et ramasse Mr. Mangrove : tu respires ses spores et perds connaissance. 4) Hallucination : en grenouille, mange les mouches ; puis en mouche, pose-toi sur l'hélico de Kirk et surprends sa conversation (Mr. Mangrove serait Harry Sherrick, Kirk veut t'écarter du marché). 5) À ton réveil, Mr. Mangrove attaque Kirk : choisis qui aider. Récompense : 10 000 $ (seulement si tu abats Mr. Mangrove) ; fusil unique Mister Mangrove Laird 350.",
+       "carte": "o-unique-weapon-073"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Kyle McKittrick",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Visite à la ferme McKittrick (Check Out McKittrick Farm)",
+       "d": "Chapitre 2. Déblocage : Lire un prospectus de Kyle (par exemple sur le mur devant la réception du Starlet Motel). Départ : Ferme McKittrick, piste juste à l'est du Starlet Motel (Kelly County). Déroulé : 1) Lis l'offre d'emploi de Kyle. 2) Va à la piste : Kyle, blessé à la main, te demande d'épandre ses cultures. 3) Décolle avec l'avion d'épandage, équipe « Spray Chemicals » dans la roue des armes et pulvérise le champ indiqué. 4) Atterris, gare l'avion à sa place et parle à Kyle. Récompense : 400 $ ; Kyle ajouté aux contacts.",
+       "carte": "o-random-event-105"
+      },
+      {
+       "t": "Les produits chimiques de Kyle (Collect Chemicals for Kyle)",
+       "d": "Chapitre 2. Déblocage : Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle. Départ : Entrepôt du Final Chapter MC, Leonard County. Déroulé : 1) Parle à la femme au portail pour entrer dans le complexe. 2) Au fond, parle aux membres du Final Chapter près de la camionnette blanche : ils veulent 5 000 $ (négociables à 3 000 $). 3) Paie, ou refuse et vole la camionnette (fusillade, poursuite et 2 étoiles). 4) Ramène la camionnette dans la grange de Kyle : il révèle ses fraises mutantes (produit Mutandis). 5) Accepte la fraise : hausse permanente de l'endurance maximale. Récompense : 1 000 $ ; endurance maximale augmentée en mangeant la fraise."
+      },
+      {
+       "t": "Mon pote ? (Buddy?)",
+       "d": "Chapitre 2 (déclenchement souvent au chapitre 3). Déblocage : Terminer Collect Chemicals for Kyle et attendre un SMS étrange de Kyle (délai long, parfois jusqu'au milieu du chapitre 3). Départ : Ferme McKittrick (bouclée par la police). Déroulé : 1) Retourne à la ferme, encerclée par la police et un agent de Mutandis. 2) Choix 1 : ne parle pas à la police, observe de loin ; Kyle, devenu mutant, sort de la grange et élimine les policiers, puis tu peux l'enlacer avant qu'il parte. 3) Choix 2 : présente-toi comme ami de Kyle, enfile une combinaison et va à la grange ; Kyle mutant attaque : abats-le. Récompense : 5 000 $ si tu aides la police ; rien si tu laisses Kyle partir (mais il vide plus tard l'entrepôt des bikers, butin facile, et peut réapparaître avec la vache Tootsie).",
+       "carte": "o-easter-egg-107"
+      }
+     ]
+    },
+    {
+     "titre": "Missions d'Yago",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Participer à une course de rue (Join a Street Race)",
+       "d": "Chapitre 3. Déblocage : Terminer Dealer's Choice et attendre quelques minutes le SMS de Manuel. Départ : Vice City (rendez-vous Hit 'n' Run VC). Déroulé : 1) Lis le message de Manuel. 2) Choisis un véhicule. 3) Termine la course. Récompense : Jusqu'à 3 000 $ selon ta place."
+      },
+      {
+       "t": "Pare-chocs contre pare-chocs (Bumper to Bumper)",
+       "d": "Chapitre 3. Déblocage : Terminer Join a Street Race et attendre quelques jours (icône à cadenas : dors et reviens l'après-midi ou le soir). Jason. Départ : Restaurant de Yago, Little Cuba. Déroulé : 1) Retrouve Yago dans son restaurant. 2) Améliore sa voiture au garage (kit Custom Street Racing Build + nitro, payé par Yago). 3) Rejoins le rassemblement et suis Yago. 4) Termine la course. 5) Sème la police puis rejoins Yago au nord de Vice City. Récompense : 500 $."
+      },
+      {
+       "t": "De frère à frère (Brother to Brother)",
+       "d": "Chapitre 3. Déblocage : Terminer Bumper to Bumper et Race Against Yago, puis attendre quelques jours le message de Yago. Jason uniquement. Départ : Porte arrière du restaurant El Rincon Notorio, Little Cuba. Déroulé : 1) Conduis jusqu'au deal dans l'ouest de Vice City. 2) Suis Yago et Manuel : Yago abat le Guardia Brother, fusillade. 3) Ramasse le sac et regagne la voiture en protégeant Yago. 4) Poursuis Yago jusqu'à son accident : il avoue être un flic infiltré. 5) Tente de le sauver ou pars (Yago meurt dans les deux cas). Récompense : Voiture Yago's Elegy ; argent du sac à revendre à un receleur."
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Billy",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Rats de centre commercial (Mall Rats)",
+       "d": "Chapitre 3. Déblocage : Terminer Twist Wrist, Smash, Grab et attendre l'appel de Billy au chapitre 3 (souvent vers Credit Check). En solo uniquement. Départ : Derrière le Malibu (Vice City). Déroulé : 1) Retrouve Billy derrière le Malibu. 2) Traverse le centre commercial à moto. 3) Braque la bijouterie. 4) Échappe à la police. 5) Monte dans la camionnette. Récompense : 12 000 $."
+      },
+      {
+       "t": "L'Impaler (The Impaler)",
+       "d": "Chapitre 3. Déblocage : Terminer Mall Rats, attendre l'appel de Billy et le SMS de Wyman, puis répondre à Wyman. Départ : Fourrière de la police d'Ambrosia. Déroulé : 1) Entre dans la fourrière de police d'Ambrosia. 2) Vole l'Impaler de police. 3) Sème la police. 4) Livre l'Impaler. Récompense : Aucune indiquée."
+      },
+      {
+       "t": "Héros du coin (Hometown Heroes)",
+       "d": "Chapitre 3. Déblocage : Terminer The Impaler et attendre quelques jours le SMS de Billy. Départ : Thrillbilly Mud Club (Ambrosia). Déroulé : 1) Retrouve l'équipe au Mud Club. 2) Suis Billy jusqu'au circuit. 3) Pille le coffre du circuit. 4) Protège Billy. 5) Rejoins la sucrerie. 6) Fuis et partagez l'argent. Récompense : 10 000 $ ; trophée « The Lone Rider ».",
+       "carte": "o-landmark-022"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Bret Vogel",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Vétéran à l'affût (Veteran Hunted)",
+       "d": "Chapitre 2. Déblocage : SMS de Bret reçu par Jason quelque temps après Coffee Break. Jason seul, sans Lucia. Départ : Cabane Killtelligence Provisions, nord de Lummox County (près du mont Kalaga). Déroulé : 1) Retrouve Bret à sa boutique. 2) Rejoins le coin de chasse. 3) Suis les traces et étudie le cerf (Focus). 4) Abats le cerf. 5) Dépose la carcasse dans la zone de traitement. Récompense : 500 $ (BuckMe) ; fusil unique Killtelligence SM-69.",
+       "carte": "o-fence-010"
+      },
+      {
+       "t": "Les contrats de chasse de Bret (Bret's Hunting Decks (Target Decks))",
+       "d": "Chapitre 2 (faisable après l'histoire). Déblocage : Terminer Veteran Hunted avec Jason puis suivre les SMS de Bret. Jason uniquement. Départ : Toute la carte (zones violettes ; menu Activités > Target Deck). Déroulé : 1) 15 contrats successifs, chacun demandant quelques animaux précis en état Parfait ou Bon. 2) Contrats 1 à 12 : cerfs, sanglier, crapaud buffle, serpents, panthère noire, crocodile, raton laveur albinos, ours noir, alligator albinos, etc. 3) Contrats 13 à 15 : animaux uniques (panthère de Belpoint Island, coyote du nord de Belville, renard blanc d'Emerald Springs). 4) Les gros animaux sont récupérés par l'équipe de Bret (photo) ; les petits se transportent en pick-up. Récompense : Paiement par contrat (environ 1 100 $ à 18 250 $) ; tenue de chasse camouflage (contrat 4) ; arme SMS-01 (contrat 9) ; pick-up Bret's Rebel à la fin ; trophée « Fair Game ».",
+       "carte": "o-fence-010"
+      }
+     ]
+    },
+    {
+     "titre": "Missions d'Alvan West",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Les touristes disparus de Gellhorn (Gellhorn's Missing Tourists)",
+       "d": "Chapitre 2. Déblocage : Examiner une affiche de personne disparue à Port Gellhorn (bureau de Linda au Starlet Motel, mur de la supérette 24/7 au sud de Delights). Départ : Entrepôt abandonné en face de l'atelier de Moses, Port Gellhorn. Déroulé : 1) Examine une affiche : la ligne d'info est ajoutée aux contacts. 2) Entre dans l'entrepôt par le passage à l'arrière, entre deux barils rouges. 3) Dans la salle des trophées, examine les trois photos (Focus). 4) Retrouve les lieux des photos : casse auto, parc de caravanes, arbre. Récompense : Aucune indiquée ; débloque Missing Persons.",
+       "carte": "o-random-event-027"
+      },
+      {
+       "t": "Personnes disparues (Missing Persons)",
+       "d": "Chapitre 2. Déblocage : Terminer Gellhorn's Missing Tourists, puis retourner SEUL à la salle des trophées de l'entrepôt. Départ : Entrepôt en face de chez Moses (Port Gellhorn), puis mine abandonnée de Kalaga. Déroulé : 1) Retourne seul à la salle des trophées (à deux, la mission s'arrête). 2) Rencontre l'informateur : c'est Alvan, le tueur, qui enlève ton personnage. 3) Avec l'autre protagoniste, rejoins la mine. 4) Libère ton partenaire. 5) Traque le kidnappeur. 6) Sors de la mine. Récompense : Relation Jason-Lucia renforcée (seulement si tu y vas seul).",
+       "carte": "o-random-event-687"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Moses Watkins",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Voler des véhicules pour Moses (Steal Vehicles for Moses)",
+       "d": "Chapitre 2. Déblocage : Terminer la mission principale Daily Driver et attendre que Moses envoie le premier véhicule. Départ : Port Gellhorn (atelier de Moses) ; voitures dans le secteur. Déroulé : 1) Vole et livre les six véhicules demandés un par un : Declasse Yosemite 1500, Karin Futo '85, Annis Hellion '95, BF Bandito '77, Declasse Vamos '74, Western Nightblade. Récompense : 18 610 $ au total + bonus d'état.",
+       "carte": "o-fence-007"
+      },
+      {
+       "t": "Récupérer le cadeau de Moses (Collect Moses' Gift)",
+       "d": "Chapitre 2. Déblocage : Livrer tous les véhicules de Steal Vehicles for Moses ; Moses envoie un SMS. Départ : Atelier de Moses, Port Gellhorn. Déroulé : 1) Va à l'atelier. 2) Ouvre le petit garage à côté du principal : la Sultan de Moses t'attend. Récompense : Voiture unique Moses' Sultan.",
+       "carte": "o-fence-007"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Tyrone",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Récupérer le cadeau de Tyrone (Collect Tyrone's Gift)",
+       "d": "Chapitre 3. Déblocage : Terminer Spin On This. Jason uniquement. Départ : Appartement de Tyrone, La Perle (Vice City). Déroulé : 1) Va au marqueur violet chez Tyrone. 2) Récupère le cadeau : la W-10 dorée de Tyrone. Récompense : Mitraillette unique Tyrone's W-10.",
+       "carte": "o-unique-weapon-094"
+      },
+      {
+       "t": "Les tuyaux de Tyrone (Tyrone's Robbery Tips)",
+       "d": "Chapitre 3. Déblocage : Terminer les missions de Tyrone et Collect Tyrone's Gift. Départ : Vice City. Déroulé : 1) Récupère les pistes de Tyrone. 2) Vole l'acide. 3) Vole l'ecstasy. 4) Vole les anabolisants. 5) Vole la cocaïne. 6) Revends le tout à un receleur. Récompense : Valeur de la drogue revendue.",
+       "carte": "o-fence-012"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Kenton Rees",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Fouiller les sites de plongée (Search the Dive Sites)",
+       "d": "Chapitre 1 (suite sur plusieurs chapitres). Déblocage : Terminer Island Dreams. Jason uniquement. Départ : Key Lento et côtes (icônes de coffre violettes). Déroulé : 1) Kenton marque les sites quelques-uns à la fois (7 épaves, 41 trésors). 2) Va au site en bateau avec équipement de plongée. 3) Utilise le détecteur de métaux jaune et déterre chaque trésor. 4) Revends les trésors à Kenton. Récompense : Argent de la revente des 41 trésors.",
+       "carte": "o-fence-014"
+      },
+      {
+       "t": "Litiges maritimes (Maritime Disputes)",
+       "d": "Chapitre 3. Déblocage : Avoir fait Island Dreams, vidé au moins trois sites de Kenton et vu la scène « Check in with Kenton », puis attendre son appel au chapitre 3. Jason uniquement. Départ : Boutique de Kenton, Key Lento ; puis Gambit Bay. Déroulé : 1) À la boutique, Todd (rival de Kenton) t'attend avec Cameron. 2) Prends le bateau de Kenton vers Gambit Bay et cherche le cargo aux jumelles. 3) Monte à bord et enfile l'équipement. 4) Trouve l'avion coulé et remonte les caisses. 5) Remonte à bord et trouve la soute D. 6) Libère Kenton et fuis. Récompense : Kenton marque ses deux derniers sites ; trophée « This Was No Boat Accident ».",
+       "carte": "o-fence-014"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Freddie",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Retester les défenses de Freddie (Retest Freddie's Defenses)",
+       "d": "Chapitre 1. Déblocage : S'être introduit une première fois dans le complexe de Freddie au nord du lac Leonida, puis attendre quelques jours son SMS. Départ : North Leonard County, au nord du lac Leonida (complexe clôturé vert). Déroulé : 1) Première visite : pousse le conteneur orange avec la chargeuse, prends le tunnel, évite les mines (Focus) et abats les deux drones explosifs. 2) Attends le SMS de Freddie. 3) Trouve un nouveau moyen d'entrer dans le bunker. 4) Suis Freddie. 5) Choisis de rester ou de partir. Récompense : 5 000 $ ; débloque la météo « ouragan ».",
+       "carte": "o-random-event-110"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Scarlet Sun",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Scarlet Sun (lecture d'aura) (Scarlet Sun (Aura Reading))",
+       "d": "Chapitre 2. Déblocage : Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS. Départ : Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop). Déroulé : 1) Trouve le stand (enseigne violette, parasol arc-en-ciel). 2) Fais ta première lecture d'aura. 3) Attends son SMS. 4) Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit. Récompense : Aucune récompense indiquée.",
+       "carte": "o-random-event-315"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Dunk",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Les tuyaux de Dunk (Dunk's Robbery Tips)",
+       "d": "Chapitre 3 (selon GTABase). Déblocage : Disponibles via Dunk (petit dealer de Port Gellhorn) ; GTABase indique le chapitre 3 sans condition précise. Départ : Kelly County. Déroulé : 1) Scattered Pines (Port Gellhorn, au sud de Wild Hog Point) : cristal dans une caravane de dealer. 2) Lost Vista (Kelly County) : pilules cachées dans le parc de caravanes. 3) Revends à la caravane de Dunk. 4) Station-service 24/7. 5) Starlet Motel. Récompense : Valeur de la drogue revendue (bas prix chez Dunk).",
+       "carte": "o-fence-008"
+      }
+     ]
+    },
+    {
+     "titre": "Missions de Wyman",
+     "icon": "person",
+     "items": [
+      {
+       "t": "La collection de voitures classiques de Wyman (Wyman's Classic Car Collection)",
+       "d": "Chapitre 2. Déblocage : Posséder l'édition Ultimate, terminer Thrillbillies et récupérer le Dominator Buggy de Wyman. Départ : Wyman's World Auto Salvage, près de Capri (Port Gellhorn). Déroulé : 1) Scanne avec WAiNK les épaves de voitures dans 5 zones (Port Gellhorn, Keys, Ambrosia et environs, Vice City). 2) Rapporte les voitures/pièces à Wyman pour les restaurer. Récompense : Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free."
+      }
+     ]
+    },
+    {
+     "titre": "Missions secrètes (sans marqueur)",
+     "icon": "secret",
+     "items": [
+      {
+       "t": "Les bunkers du président Russo (President Russo's Bunkers)",
+       "d": "Chapitre 3. Avec : Jose Bermudez. Déblocage : Parler à Jose Bermudez (homme ivre assis contre le mur) au mémorial Friends of Freedom, est de Downtown Vice City, et lui demander ce qui s'est vraiment passé. Départ : Mémorial Friends of Freedom, Downtown Vice City. Déroulé : 1) Parle à Jose Bermudez : il te donne l'adresse de son appartement. 2) Fouille sa chambre (immeuble saumon aux drapeaux cubains, NW 4th Avenue, Little Cuba) : plans d'abri, photo de Sharktooth Island, date de naissance de Russo (3 janvier 1917). 3) À Sharktooth Island (au nord de Waning Sands), tape 010317 sur le clavier du bunker, rétablis le courant. 4) Ouvre le coffre. 5) Trouve la trappe de Big Pine. 6) Explore le site secret de l'IAA. 7) Récupère le char et le fusil. Récompense : Pistolet Russo's 1922, carabine Cold War 556, char Ridgway.",
+       "carte": "o-easter-egg-149"
+      },
+      {
+       "t": "Projet Rumba (lavage de cerveau) (Project Rumba (Brainwashing))",
+       "d": "Chapitre 3. Avec : Jose Bermudez. Déblocage : Terminer President Russo's Bunkers, puis appuyer sur le nouveau bouton de la salle de contrôle du bunker de Big Pine. Départ : Site secret de l'IAA, Big Pine. Déroulé : 1) Écoute le nouvel enregistrement, appuie sur le 2e bouton, puis assieds-toi dans le fauteuil devant l'écran hypnotique. 2) Boucle 1 : réponds au téléphone rouge ; Russo bloque la sortie. 3) Boucles 2 à 4 : utilise l'horloge de l'accueil pour passer du passé (centre propre) au présent (ruines) et résoudre les énigmes. 4) Boucle 5 : brise le cycle et sors. Récompense : Arme Brainwasher 1922 ; Focus maximal augmenté ; tatouage Brainwash.",
+       "carte": "o-unique-weapon-071"
+      },
+      {
+       "t": "Vaincre Satan (Defeat Satan)",
+       "d": "Chapitre 2. Avec : Dave et Beelzebub (deux métalleux). Déblocage : Aller tard le soir (environ 22 h à 1 h) à la maison « Circles of Hell » au nord de Port Gellhorn, quand le garage est ouvert (lumière rouge). Jason ou Lucia, idéalement au chapitre 2. Départ : Nord de Port Gellhorn, un pâté de maisons au sud du château d'eau (maison brun-jaune « Welcome to the Hellhole! »). Déroulé : 1) Trouve la maison quand le garage est ouvert (sinon reviens plus tard, déplace ta voiture). 2) Discute amicalement avec Dave et Beelzebub, prends une bière, ne les provoque pas. 3) Participe au rituel. 4) Traverse les démons. 5) Affronte et vaincs Satan. 6) Récupère tes récompenses. Récompense : Fusil à pompe Hellspawn Comshot 12 ; santé maximale augmentée ; haut Circles of Hell ; tatouage sataniste.",
+       "carte": "o-easter-egg-005"
+      },
+      {
+       "t": "Enlèvement extraterrestre (UFO Abduction)",
+       "d": "Chapitre 2. Déblocage : Trouver de nuit (après 22 h, à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille). Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn). Déroulé : 1) Trouve la voiture abandonnée (vérifie avec le Focus). 2) Suis la piste de vêtements jusqu'à une femme à aider. 3) Retourne à la voiture. 4) Va dormir : tu te réveilles dans le vaisseau. 5) Salle des œufs, globe, porte à code, panneau lumineux, trois portes. 6) Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau. 7) Sors du complexe. Récompense : Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
+       "carte": "o-random-event-016"
+      },
+      {
+       "t": "La chasse d'eau finale (The Final Flush)",
+       "d": "Chapitre 1. Avec : Dr Merle (mouvement No Flushers). Déblocage : Scanner avec WAiNK le QR code d'une affiche « Stop, Don't Flush! » dans des toilettes publiques, puis répondre « TRUTH ». Départ : Affiches : nord de Corsair Key, camping est de Watson Bay, toilettes femmes du NINE1NINE (Salton) ; rendez-vous au Frank's Waffles de Tequesta. Déroulé : 1) Scanne une affiche No Flushers et réponds « TRUTH » ; note le code reçu (00-00-02). 2) Rejoins de nuit le No Flusher au Frank's Waffles (Tequesta). 3) Suis les indications du Dr Merle. 4) Fais le guet au portail. 5) Entre dans l'usine et trouve un moyen de descendre. 6) Atteins la chambre. Récompense : Endurance maximale augmentée (pour le seul personnage qui joue la mission).",
+       "carte": "o-random-event-137"
+      },
+      {
+       "t": "Chasse à l'homme (Hyde Island) (Manhunt (Hyde Island))",
+       "d": "Chapitre 2. Avec : Le Chasseur (anonyme). Déblocage : Débarquer sur Hyde Island (nord de Lummox County, bateau depuis la rivière Moreau) ou aider une femme à charger un canapé dans son pick-up à Vice City (elle et ses amis t'enlèvent). Départ : Hyde Island (Lummox County) ou Vice City (piège du canapé). Déroulé : 1) Fais-toi endormir et emmener sur l'île (collier explosif, sans équipement). 2) Tu as 10 s pour atteindre la tente éclairée et prendre le pistolet (2 balles). 3) Suis les lumières pour trouver les ravitaillements. 4) Abats le chien Caesar. 5) Tue le Chasseur, sniper en armure. 6) Fuis par le hangar à bateaux. Récompense : Environ 15 000 $ dans le sac du hangar ; fusil unique Island Poacher FF-50.",
+       "carte": "o-easter-egg-043"
+      },
+      {
+       "t": "Trip aux champignons (parcours d'obstacles) (Mushroom Trip (Obstacle Course))",
+       "d": "Chapitre 2 (Jason dès le début, Lucia dès sa sortie de prison). Déblocage : Manger le colis mystérieux dans le conteneur orange de la rive sud-est du lac Tallaloko, au nord de Millport. Départ : Lac Tallaloko, nord de Millport (Lummox County). Déroulé : 1) Dans le conteneur orange, interagis avec le colis « ??? » (ne choisis pas « Give Up »). 2) Tire le levier au fond du couloir gris. 3) Traverse les rondins et le couloir rose. 4) Grimpe sur les conteneurs flottants. 5) Nage dans le tunnel inondé. 6) Sors du trip. Récompense : Endurance maximale augmentée (personnage qui mange le colis) ; tatouage Mind Maze Left Leg Award.",
+       "carte": "o-random-event-174"
+      },
+      {
+       "t": "Clause anti-pattes (No Paws Clause)",
+       "d": "Chapitre 3. Avec : Chase (furry). Déblocage : La nuit (21 h à 4 h), à partir du chapitre 3, trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter. Départ : Miramar Drive, Crosstown (parfois Bayside, à l'est du Jack of Hearts). Déroulé : 1) Propose vite à Chase de monter (sinon la police l'abat). 2) Avec 3 étoiles, file au parking indiqué : ses amis furries effacent ta recherche. 3) Un ami emmène ta voiture pour attirer la police. 4) Raccompagne les furries chez eux. 5) Choisis ta récompense. Récompense : Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
+       "carte": "o-random-event-065"
+      },
+      {
+       "t": "Les flics de Capri (sur invitation) (Capri Cops (By Invitation Only))",
+       "d": "Chapitre 3. Déblocage : Se faire arrêter par la police corrompue au pavillon de Beacon Circle (Capri), ou se rendre avec 1 ou 2 étoiles après avoir été repéré par elle. Départ : Pavillon de Beacon Circle, centre de Capri (statue vivante dorée devant le Bean Machine). Déroulé : 1) Laisse un policier t'arrêter (ne résiste pas) : tu te réveilles dans une cage. 2) Casse la porte de la cage quand l'agent sort. 3) Neutralise l'agent du garage, prends les clés, récupère ton équipement et le fusil CPD Moreland 850 dans le coffre de la voiture. 4) Élimine les policiers corrompus un par un (l'artiste dorée ne peut pas être sauvée). 5) Libère les autres prisonniers et fuis en voiture ou en bateau. Récompense : Fusil à pompe unique CPD Moreland 850 (à prendre dans le coffre).",
+       "carte": "o-random-event-319"
+      }
+     ]
+    },
+    {
+     "titre": "Rencontres aléatoires récurrentes",
+     "icon": "eye",
+     "items": [
+      {
+       "t": "Tootsie, la vache de concours (Tootsie (runaway pageant cow))",
+       "d": "Non précisé. Avec : Un fermier. Déblocage : Rencontre aléatoire. Départ : Campagne (repère carte). Déroulé : 1) Un homme cherche Tootsie, sa vache de concours échappée de sa remorque. 2) Retrouve-la : elle te souffle « save me ». 3) Rends-la à son propriétaire (destinée à l'abattoir) ou laisse-la partir. Récompense : Aucune indiquée. Si tu épargnes Tootsie et Kyle, tu peux les croiser ensemble plus tard.",
+       "carte": "o-random-event-459"
+      },
+      {
+       "t": "Le fan du paléo (Paleo Bro)",
+       "d": "Non précisé. Avec : Paleo Bro. Déblocage : Rencontre aléatoire. Départ : Sud-ouest de Lummox County. Déroulé : 1) Un homme provoque une panthère réfugiée dans un arbre ; il la fait fuir en urinant dessus. 2) Si Jason tue la panthère, l'homme fait des squats avec le cadavre. 3) Il peut ensuite défier Jason à la course à pied. Récompense : Aucune indiquée.",
+       "carte": "o-random-event-156"
+      },
+      {
+       "t": "L'avocat de la benne (Dumpster Lawyer)",
+       "d": "Non précisé. Avec : Dumpster Lawyer. Déblocage : Rencontre aléatoire, parfois pendant une poursuite policière. Départ : Ruelles de Vice City (nombreux emplacements). Déroulé : 1) Un « avocat » sort d'une benne, réclame une cigarette ou de la drogue et peut te cacher dans sa benne pendant une poursuite. Récompense : Variable (conseils, cachette, parfois une arme selon les repères de la carte).",
+       "carte": "o-random-event-197"
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "missions/",
+    "dossiers/secrets/",
+    "carte/",
+    "astuces/liste-randy/"
+   ],
+   "faq": [
+    [
+     "Comment débloquer les missions d'inconnus dans GTA 6 ?",
+     "La plupart apparaissent au fil des chapitres ; d'autres se lancent en lisant un prospectus, en répondant à un appel ou en passant au bon endroit (parfois la nuit). Le déblocage de chaque mission est indiqué ci-dessus."
+    ],
+    [
+     "Les missions secondaires comptent-elles pour le 100 % ?",
+     "Une partie oui : consulte le menu Progression du jeu et notre dossier 100 %."
+    ],
+    [
+     "Quelle mission secondaire rapporte le plus ?",
+     "Les livraisons aériennes de Pilot Pete (chapitre 4) paient environ 20 000 $ chacune selon GTABase."
+    ]
+   ],
+   "sources": [
+    [
+     "GTABase : search for the skunk ape",
+     "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape"
+    ],
+    [
+     "GTA Wiki (Fandom) : Mr. Mangrove",
+     "https://gta.fandom.com/wiki/Mr._Mangrove"
+    ],
+    [
+     "GTABase : search for tree effigies",
+     "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies"
+    ],
+    [
+     "GTABase : help kirk find mr mangrove",
+     "https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove"
+    ],
+    [
+     "GTABase : check out mckittrick farm",
+     "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
+    ],
+    [
+     "GTA Wiki (Fandom) : Kyle McKittrick",
+     "https://gta.fandom.com/wiki/Kyle_McKittrick"
+    ],
+    [
+     "GTABase : collect chemicals for kyle",
+     "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle"
+    ],
+    [
+     "GTABase : buddy",
+     "https://www.gtabase.com/gta-6/strangers/buddy"
+    ],
+    [
+     "GTABase : veteran hunted",
+     "https://www.gtabase.com/gta-6/strangers/veteran-hunted"
+    ],
+    [
+     "GTA Wiki (Fandom) : Bret Vogel",
+     "https://gta.fandom.com/wiki/Bret_Vogel"
+    ],
+    [
+     "GTABase : brets hunting decks",
+     "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
+    ],
+    [
+     "GTABase : the last mile passing the torch",
+     "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch"
+    ],
+    [
+     "GTA Wiki (Fandom) : Pilot Pete",
+     "https://gta.fandom.com/wiki/Pilot_Pete"
+    ],
+    [
+     "GTABase : the last mile backseat pilot",
+     "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
+    ],
+    [
+     "GTABase : petes deliveries southpoint airfield",
+     "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield"
+    ],
+    [
+     "GTABase : petes deliveries avery allen co",
+     "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co"
+    ],
+    [
+     "GTABase : deliver packages pilot pete",
+     "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete"
+    ],
+    [
+     "GTABase : climbing the cellerichain",
+     "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
+    ],
+    [
+     "GTA Wiki (Fandom) : Cellerica",
+     "https://gta.fandom.com/wiki/Cellerica"
+    ],
+    [
+     "GTABase : pay the cellerica fee",
+     "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee"
+    ],
+    [
+     "GTABase : peach",
+     "https://www.gtabase.com/gta-6/strangers/peach"
+    ],
+    [
+     "GTABase : read the label",
+     "https://www.gtabase.com/gta-6/strangers/read-the-label"
+    ],
+    [
+     "GTABase : puff puff pass",
+     "https://www.gtabase.com/gta-6/strangers/puff-puff-pass"
+    ],
+    [
+     "GTABase : president russos bunkers",
+     "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+    ],
+    [
+     "GTABase : project rumba brainwashing",
+     "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+    ],
+    [
+     "GTABase : defeat satan",
+     "https://www.gtabase.com/gta-6/strangers/defeat-satan"
+    ],
+    [
+     "GTABase : ufo abduction",
+     "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+    ],
+    [
+     "GTABase : the final flush",
+     "https://www.gtabase.com/gta-6/strangers/the-final-flush"
+    ],
+    [
+     "GTABase : retest freddies defenses",
+     "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
+    ],
+    [
+     "GTABase : manhunt hyde island",
+     "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island"
+    ],
+    [
+     "GTABase : mushroom trip",
+     "https://www.gtabase.com/gta-6/strangers/mushroom-trip"
+    ],
+    [
+     "GTABase : scarlet sun",
+     "https://www.gtabase.com/gta-6/strangers/scarlet-sun"
+    ],
+    [
+     "GTA Wiki (Fandom) : Scarlet Sun",
+     "https://gta.fandom.com/wiki/Scarlet_Sun"
+    ],
+    [
+     "GTABase : gellhorns missing tourists",
+     "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
+    ],
+    [
+     "GTABase : missing person",
+     "https://www.gtabase.com/gta-6/strangers/missing-person"
+    ],
+    [
+     "GTABase : no paws clause",
+     "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
+    ],
+    [
+     "GTA Wiki (Fandom) : Spirit",
+     "https://gta.fandom.com/wiki/Spirit"
+    ],
+    [
+     "GTABase : by invitation only",
+     "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
+    ],
+    [
+     "GTABase : sisters of the sea",
+     "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea"
+    ],
+    [
+     "GTABase : bring out the chimp",
+     "https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp"
+    ],
+    [
+     "GTABase : twin flames",
+     "https://www.gtabase.com/gta-6/strangers/twin-flames"
+    ],
+    [
+     "GTABase : dodo rise",
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise"
+    ],
+    [
+     "GTABase : the unknown stuntman",
+     "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman"
+    ],
+    [
+     "GTA Wiki (Fandom) : Papa Audacity",
+     "https://gta.fandom.com/wiki/Papa_Audacity"
+    ],
+    [
+     "GTABase : trial by tire",
+     "https://www.gtabase.com/gta-6/strangers/trial-by-tire"
+    ],
+    [
+     "GTABase : quit your job sell your house",
+     "https://www.gtabase.com/gta-6/strangers/quit-your-job-sell-your-house"
+    ],
+    [
+     "GTABase : audacity stunts",
+     "https://www.gtabase.com/gta-6/strangers/audacity-stunts"
+    ],
+    [
+     "GTABase : catching a whale",
+     "https://www.gtabase.com/gta-6/strangers/catching-a-whale"
+    ],
+    [
+     "GTABase : the audacity",
+     "https://www.gtabase.com/gta-6/strangers/the-audacity"
+    ],
+    [
+     "GTABase : join a street race",
+     "https://www.gtabase.com/gta-6/strangers/join-a-street-race"
+    ],
+    [
+     "GTABase : bumper to bumper",
+     "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper"
+    ],
+    [
+     "GTABase : brother to brother",
+     "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+    ],
+    [
+     "GTABase : mall rats",
+     "https://www.gtabase.com/gta-6/strangers/mall-rats"
+    ],
+    [
+     "GTA Wiki (Fandom) : Billy (GTA VI)",
+     "https://gta.fandom.com/wiki/Billy_(GTA_VI)"
+    ],
+    [
+     "GTABase : the impaler",
+     "https://www.gtabase.com/gta-6/strangers/the-impaler"
+    ],
+    [
+     "GTABase : hometown heroes",
+     "https://www.gtabase.com/gta-6/strangers/hometown-heroes"
+    ],
+    [
+     "GTABase : randys wish list",
+     "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+    ],
+    [
+     "GTABase : dale mamba",
+     "https://www.gtabase.com/gta-6/strangers/dale-mamba"
+    ],
+    [
+     "GTABase : mansion thrax",
+     "https://www.gtabase.com/gta-6/strangers/mansion-thrax"
+    ],
+    [
+     "GTABase : delivery day",
+     "https://www.gtabase.com/gta-6/strangers/delivery-day"
+    ],
+    [
+     "GTABase : collect the tempesta",
+     "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta"
+    ],
+    [
+     "GTABase : steal vehicles for moses",
+     "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+    ],
+    [
+     "GTABase : collect moses gift",
+     "https://www.gtabase.com/gta-6/strangers/collect-moses-gift"
+    ],
+    [
+     "GTABase : collect tyrones gift",
+     "https://www.gtabase.com/gta-6/strangers/collect-tyrones-gift"
+    ],
+    [
+     "GTABase : tyrones robbery tips",
+     "https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips"
+    ],
+    [
+     "GTABase : dunks robbery tips",
+     "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips"
+    ],
+    [
+     "GTABase : yasmanis atm jobs",
+     "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs"
+    ],
+    [
+     "GTABase : yasmanis payday loans jobs",
+     "https://www.gtabase.com/gta-6/strangers/yasmanis-payday-loans-jobs"
+    ],
+    [
+     "GTABase : steal the gold blammer",
+     "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+    ],
+    [
+     "GTABase : tail the security van",
+     "https://www.gtabase.com/gta-6/strangers/tail-the-security-van"
+    ],
+    [
+     "GTABase : search the dive sites",
+     "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites"
+    ],
+    [
+     "GTABase : maritime disputes",
+     "https://www.gtabase.com/gta-6/strangers/maritime-disputes"
+    ],
+    [
+     "GTABase : wymans classic car collection",
+     "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+    ],
+    [
+     "GTA Wiki (Fandom) : Wyman",
+     "https://gta.fandom.com/wiki/Wyman"
+    ],
+    [
+     "GTA Wiki (Fandom) : Missions in Grand Theft Auto VI",
+     "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI"
+    ],
+    [
+     "GTA Wiki (Fandom) : Tootsie",
+     "https://gta.fandom.com/wiki/Tootsie"
+    ],
+    [
+     "GTA Wiki (Fandom) : Paleo Bro",
+     "https://gta.fandom.com/wiki/Paleo_Bro"
+    ],
+    [
+     "GTA Wiki (Fandom) : Dumpster Lawyer",
+     "https://gta.fandom.com/wiki/Dumpster_Lawyer"
+    ]
+   ],
+   "maj": "2026-12-08"
   },
   {
    "slug": "fins-et-choix",
