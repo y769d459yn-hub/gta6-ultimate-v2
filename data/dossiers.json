@@ -267,7 +267,7 @@
      "items": [
       {
        "t": "Vider les opérations illégales des gangs",
-       "d": "Environ 40 planques (39 à 41 selon les guides) : argent du coffre et drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
+       "d": "39 planques de gangs (40 avec l'édition Ultimate) : argent du coffre et drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
        "lien": "astuces/operations-gangs/"
       },
       {
@@ -540,8 +540,8 @@
      "icon": "map",
      "items": [
       {
-       "t": "Les épaves espagnoles",
-       "d": "7 trésors sous-marins, débloqués avec les demandes de Kenton.",
+       "t": "Les trésors de Kenton (5 épaves et 2 sites en pleine mer)",
+       "d": "7 séries de trésors à remonter pour Kenton (41 objets en tout), débloquées au fil de ses demandes après « Island Dreams ».",
        "carte": "o-treasure-001"
       },
       {
