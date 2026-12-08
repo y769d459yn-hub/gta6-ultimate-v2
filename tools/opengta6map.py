@@ -1,6 +1,10 @@
 """Emplacements de « Open GTA 6 Map » (fbritoferreira, CC BY 4.0) → data/carte-ogm.json.
 
-Usage : python3 tools/opengta6map.py <dossier du dépôt fbritoferreira/gta6>
+Usage : python3 tools/opengta6map.py <dossier du dépôt fbritoferreira/gta6> [--ajout]
+  --ajout : garde tels quels les emplacements déjà importés (identifiants, retouches, compléments, progression des joueurs)
+            et ajoute les nouveaux emplacements (sans capture en jeu, la position est affichée comme indicative)
+            (labos Kitty Litter, parkings, pièces Wyman, concessions, épaves, découvertes sous-marines).
+            Les cartes à collectionner (data/cartes.json) et les flamants (data/flamants.json) ont leur propre outil.
 Garde les emplacements utiles (objets, armes, véhicules, braquages, commerces, services, activités),
 convertit les coordonnées dans le repère monde de GTADB (calage exact sur les 1 021 lieux communs : x = 32·x − 16385, y = 16385 − 32·y),
 traduit en français les types, les noms génériques et les indications des joueurs (tools/traduction_carte.py)."""
@@ -93,6 +97,22 @@ add('BASE jump', 'activites', 'Saut BASE', 'mountain')
 add('Parachuting', 'activites', 'Saut en parachute', 'mountain')
 add('Meditation spot', 'activites', 'Méditation', 'sun')
 add('Hunting', 'activites', 'Chasse', 'paw')
+# types apparus après la révision 8e1c0aa (import du 07/12/2026)
+add('Underwater discovery', 'collection', 'Découverte sous-marine', 'anchor')
+add('Shipwreck', 'collection', 'Trésor', 'diamond')
+add('Doubloon', 'collection', 'Doublon', 'dollar')
+add('Style Magazine', 'collection', 'Magazine de style', 'book')
+add('Clothing Pickups', 'collection', 'Tenue à récupérer', 'user')
+add('Wyman Car', 'collection', 'Pièce de voiture (Wyman)', 'wrench')
+add('Waink Noflusher', 'collection', 'Scan WAiNK', 'eye')
+add('Easter Egg', 'lieux', 'Easter egg', 'secret')
+add('Vice City Portal', 'lieux', 'Énigme du portail de Vice City', 'question')
+add('Kitty Litter Lab', 'argent', 'Labo Kitty Litter', 'flame')
+add('Parking Garage', 'services', 'Parking', 'garage')
+add('Armor Spawn', 'armes', 'Gilet pare-balles', 'shield')
+add('Phone Store', 'commerces', 'Électronique', 'phone')
+add('Car Dealership', 'vehicules', 'Concession automobile', 'store')
+add('Clothing Sportswear', 'commerces', 'Vêtements', 'user')
 
 # formules répétées → français ; le reste reste en anglais
 CHAMPS = {'Security': 'Sécurité', 'Take value': 'Butin', 'Inventory': 'Stock', 'Style': 'Style', 'Robbery': 'Braquage'}
@@ -137,23 +157,47 @@ def fr(desc):
         elif p: out.append(p); en = True
     return ' · '.join(out), en
 
-EXCLUS = {'Bus stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad'}
+EXCLUS = {'Bus stop', 'Bus Stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad', 'Cocaine Flamingo'}
+AJOUT = '--ajout' in sys.argv
+DOUBLONS = json.load(open(os.path.join(ROOT, 'tools', 'carte-doublons.json')))['doublons'] if AJOUT else {}
+FIXES = set()  # plus utilisé : depuis le 08/12, les emplacements sans capture sont importés comme « position indicative »
+OUT = os.path.join(ROOT, 'data', 'carte-ogm.json')
+FLAM_IDS = {a['id'] for a in json.load(open(os.path.join(ROOT, 'data', 'flamants.json')))['ajouts']}
+FINITION = json.load(open(os.path.join(ROOT, 'tools', 'traductions', 'noms-finition.json')))
+AVANT = json.load(open(OUT)) if AJOUT else None
+DEJA = {o['id'] for o in AVANT['lieux']} if AJOUT else set()
+CARTES_IDS = {r['id'].removeprefix('o-') for k in ('cartes', 'reperes') for r in json.load(open(os.path.join(ROOT, 'data', 'cartes.json')))[k]} if AJOUT else set()
+ecartes = __import__('collections').Counter()
 out, manque = [], set()
 for l in L:
     t = l.get('type', '')
     if t in EXCLUS: continue
     if t not in T: manque.add(t); continue
+    if AJOUT:
+        if l['id'] in DEJA or l['id'] in CARTES_IDS: continue
+        if T[t][1] == 'Carte à collectionner': ecartes['carte (tools/cartes.py)'] += 1; continue
+        if l['id'] in FLAM_IDS: ecartes['flamant (data/flamants.json)'] += 1; continue
+        if l['id'] in DOUBLONS: ecartes['doublon probable (tools/carte-doublons.json)'] += 1; continue
     cat, lab, ic = T[t]
     d, en = fr(l.get('description', ''))
     if en:
         t = traduire_desc(d)
         if t: d, en = t, False
     nom = traduire_nom(l['name'].strip())
+    nom = FINITION.get(nom, nom)  # noms restés partiellement en anglais (tools/traductions/noms-finition.json)
     out.append({'id': l['id'], 'c': cat, 's': lab, 'i': ic, 'n': nom, 'x': round(32 * l['x'] - 16385), 'y': round(16385 - 32 * l['y']),
                 **({'d': d} if d else {}), **({'en': 1} if en else {}), **({'ph': 1} if l.get('screenshot') else {}), **({'a': l['area']} if l.get('area') else {})})
 assert not manque, manque
-json.dump({'source': 'Open GTA 6 Map (fbritoferreira), https://github.com/fbritoferreira/gta6', 'licence': 'CC BY 4.0', 'revision': REV,
-           'modifications': 'Sélection des emplacements utiles, coordonnées converties dans le repère GTADB, types, noms et indications traduits en français.', 'lieux': out},
-          open(os.path.join(ROOT, 'data', 'carte-ogm.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+if AJOUT:
+    for o in out: o['aj'] = REV[:7]
+    res = dict(AVANT); res['lieux'] = AVANT['lieux'] + out
+    res['revisionAjout'] = REV
+    res['ajout'] = (f"Révision {REV[:7]} : {len(out)} emplacements ajoutés (avec ou sans capture en jeu : sans capture, la position est affichée comme indicative), "
+                    f"anciens emplacements conservés tels quels ; écartés : {dict(ecartes)}.")
+    print('écartés', dict(ecartes))
+else:
+    res = {'source': 'Open GTA 6 Map (fbritoferreira), https://github.com/fbritoferreira/gta6', 'licence': 'CC BY 4.0', 'revision': REV,
+           'modifications': 'Sélection des emplacements utiles, coordonnées converties dans le repère GTADB, types, noms et indications traduits en français.', 'lieux': out}
+json.dump(res, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
 import collections
 print(len(out), 'emplacements ·', dict(collections.Counter(o['c'] for o in out)), '·', sum(1 for o in out if o.get('en')), 'descriptions en anglais')
