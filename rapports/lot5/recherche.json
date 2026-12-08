@@ -1,0 +1,1799 @@
+[
+ {
+  "nom_vo": "Skunk Apeology 101 (Search for the Skunk Ape)",
+  "nom_fr": "Skunk Apeology 101 (À la recherche du Skunk Ape)",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kirk",
+  "deblocage": "Lire un prospectus de Kirk sur le Skunk Ape (il y en a un au bar Skeeter's à Hamlet), puis appeler Kirk depuis les contacts du téléphone. Jouable uniquement de nuit, avec Jason ou Lucia.",
+  "chapitre": "Chapitre 1",
+  "depart": "Grassrivers / marais (Kirk attend près de son pick-up)",
+  "repere_carte": [
+   "random-event-017",
+   "easter-egg-140",
+   "easter-egg-047",
+   "easter-egg-162",
+   "random-event-469"
+  ],
+  "etapes": [
+   "Trouve un prospectus de Kirk et appelle-le.",
+   "Rejoins Kirk de nuit (dors pour faire passer le temps si besoin).",
+   "Suis le drone de Kirk à travers les bois (lampe torche conseillée).",
+   "Fouille la zone : site de nourrissage au sol et marques de griffes sur un arbre.",
+   "Poursuis Mr. Mangrove (impossible à rattraper) et inspecte l'effigie sculptée sur un arbre.",
+   "Un sanglier géant surgit : reviens au pick-up de Kirk (point rose), Kirk te sauve."
+  ],
+  "recompenses": "1 000 $",
+  "fiabilite": "moyenne (une source détaillée, recoupée par la page GTA Wiki de Mr. Mangrove)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+   "https://gta.fandom.com/wiki/Mr._Mangrove"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Première mission de Kirk. La page GTA Wiki décrit aussi une rencontre préalable (cris, poursuite, évanouissement près d'une effigie)."
+ },
+ {
+  "nom_vo": "Search for Tree Effigies",
+  "nom_fr": "Chercher les effigies dans les arbres",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kirk",
+  "deblocage": "Terminer Skunk Apeology 101 et attendre un SMS de Kirk (peut prendre du temps).",
+  "chapitre": "Chapitre 1",
+  "depart": "Pelican Valley (marais, grande zone de recherche)",
+  "repere_carte": [
+   "random-event-055",
+   "random-event-056",
+   "random-event-057",
+   "random-event-077",
+   "random-event-097",
+   "random-event-130",
+   "random-event-131",
+   "random-event-132",
+   "random-event-133",
+   "random-event-134",
+   "random-event-441"
+  ],
+  "etapes": [
+   "Attends le message de Kirk : une grande zone est marquée dans les marais de Pelican Valley.",
+   "Trouve et inspecte 3 effigies sculptées sur des arbres, dans n'importe quel ordre.",
+   "La mission se termine dès la 3e effigie inspectée (il existe plus d'effigies que nécessaire)."
+  ],
+  "recompenses": "Aucune récompense en argent indiquée ; débloque Help Kirk Find Mr. Mangrove.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Help Kirk Find Mr. Mangrove",
+  "nom_fr": "Aider Kirk à trouver Mr. Mangrove",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kirk",
+  "deblocage": "Terminer Search for Tree Effigies et attendre quelques jours le SMS de Kirk. Jason ou Lucia, uniquement de nuit.",
+  "chapitre": "Chapitre 1",
+  "depart": "Cottonmouth Lake",
+  "repere_carte": [
+   "unique-weapon-073"
+  ],
+  "etapes": [
+   "Rejoins Kirk à Cottonmouth Lake et monte dans son hélicoptère : il te donne le fusil tranquillisant Mister Mangrove Laird 350.",
+   "Tire sur Mr. Mangrove depuis l'hélico (il s'échappe toujours vers une cabane).",
+   "À pied, entre dans la cabane et ramasse Mr. Mangrove : tu respires ses spores et perds connaissance.",
+   "Hallucination : en grenouille, mange les mouches ; puis en mouche, pose-toi sur l'hélico de Kirk et surprends sa conversation (Mr. Mangrove serait Harry Sherrick, Kirk veut t'écarter du marché).",
+   "À ton réveil, Mr. Mangrove attaque Kirk : choisis qui aider."
+  ],
+  "recompenses": "10 000 $ (seulement si tu abats Mr. Mangrove) ; fusil unique Mister Mangrove Laird 350.",
+  "fiabilite": "élevée (GTABase + GTA Wiki concordants)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove",
+   "https://gta.fandom.com/wiki/Mr._Mangrove"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Choix final : aider Mr. Mangrove (il emporte Kirk) ou l'abattre."
+ },
+ {
+  "nom_vo": "Check Out McKittrick Farm",
+  "nom_fr": "Visite à la ferme McKittrick",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kyle McKittrick",
+  "deblocage": "Lire un prospectus de Kyle (par exemple sur le mur devant la réception du Starlet Motel).",
+  "chapitre": "Chapitre 2",
+  "depart": "Ferme McKittrick, piste juste à l'est du Starlet Motel (Kelly County)",
+  "repere_carte": [
+   "random-event-105"
+  ],
+  "etapes": [
+   "Lis l'offre d'emploi de Kyle.",
+   "Va à la piste : Kyle, blessé à la main, te demande d'épandre ses cultures.",
+   "Décolle avec l'avion d'épandage, équipe « Spray Chemicals » dans la roue des armes et pulvérise le champ indiqué.",
+   "Atterris, gare l'avion à sa place et parle à Kyle."
+  ],
+  "recompenses": "400 $ ; Kyle ajouté aux contacts.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+   "https://gta.fandom.com/wiki/Kyle_McKittrick"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Collect Chemicals for Kyle",
+  "nom_fr": "Les produits chimiques de Kyle",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kyle McKittrick",
+  "deblocage": "Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle.",
+  "chapitre": "Chapitre 2",
+  "depart": "Entrepôt du Final Chapter MC, Leonard County",
+  "repere_carte": [],
+  "etapes": [
+   "Parle à la femme au portail pour entrer dans le complexe.",
+   "Au fond, parle aux membres du Final Chapter près de la camionnette blanche : ils veulent 5 000 $ (négociables à 3 000 $).",
+   "Paie, ou refuse et vole la camionnette (fusillade, poursuite et 2 étoiles).",
+   "Ramène la camionnette dans la grange de Kyle : il révèle ses fraises mutantes (produit Mutandis).",
+   "Accepte la fraise : hausse permanente de l'endurance maximale."
+  ],
+  "recompenses": "1 000 $ ; endurance maximale augmentée en mangeant la fraise.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle",
+   "https://gta.fandom.com/wiki/Kyle_McKittrick"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Buddy?",
+  "nom_fr": "Mon pote ?",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kyle McKittrick",
+  "deblocage": "Terminer Collect Chemicals for Kyle et attendre un SMS étrange de Kyle (délai long, parfois jusqu'au milieu du chapitre 3).",
+  "chapitre": "Chapitre 2 (déclenchement souvent au chapitre 3)",
+  "depart": "Ferme McKittrick (bouclée par la police)",
+  "repere_carte": [
+   "easter-egg-107",
+   "random-event-420",
+   "random-event-521"
+  ],
+  "etapes": [
+   "Retourne à la ferme, encerclée par la police et un agent de Mutandis.",
+   "Choix 1 : ne parle pas à la police, observe de loin ; Kyle, devenu mutant, sort de la grange et élimine les policiers, puis tu peux l'enlacer avant qu'il parte.",
+   "Choix 2 : présente-toi comme ami de Kyle, enfile une combinaison et va à la grange ; Kyle mutant attaque : abats-le."
+  ],
+  "recompenses": "5 000 $ si tu aides la police ; rien si tu laisses Kyle partir (mais il vide plus tard l'entrepôt des bikers, butin facile, et peut réapparaître avec la vache Tootsie).",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/buddy",
+   "https://gta.fandom.com/wiki/Kyle_McKittrick"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Veteran Hunted",
+  "nom_fr": "Vétéran à l'affût",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Bret Vogel",
+  "deblocage": "SMS de Bret reçu par Jason quelque temps après Coffee Break. Jason seul, sans Lucia.",
+  "chapitre": "Chapitre 2",
+  "depart": "Cabane Killtelligence Provisions, nord de Lummox County (près du mont Kalaga)",
+  "repere_carte": [
+   "fence-010",
+   "unique-weapon-085"
+  ],
+  "etapes": [
+   "Retrouve Bret à sa boutique.",
+   "Rejoins le coin de chasse.",
+   "Suis les traces et étudie le cerf (Focus).",
+   "Abats le cerf.",
+   "Dépose la carcasse dans la zone de traitement."
+  ],
+  "recompenses": "500 $ (BuckMe) ; fusil unique Killtelligence SM-69.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+   "https://gta.fandom.com/wiki/Bret_Vogel"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Bret's Hunting Decks (Target Decks)",
+  "nom_fr": "Les contrats de chasse de Bret",
+  "nom_fr_officiel": false,
+  "type": "activité / contrats de chasse (Strangers & Freaks)",
+  "donneur": "Bret Vogel",
+  "deblocage": "Terminer Veteran Hunted avec Jason puis suivre les SMS de Bret. Jason uniquement.",
+  "chapitre": "Chapitre 2 (faisable après l'histoire)",
+  "depart": "Toute la carte (zones violettes ; menu Activités > Target Deck)",
+  "repere_carte": [
+   "fence-010"
+  ],
+  "etapes": [
+   "15 contrats successifs, chacun demandant quelques animaux précis en état Parfait ou Bon.",
+   "Contrats 1 à 12 : cerfs, sanglier, crapaud buffle, serpents, panthère noire, crocodile, raton laveur albinos, ours noir, alligator albinos, etc.",
+   "Contrats 13 à 15 : animaux uniques (panthère de Belpoint Island, coyote du nord de Belville, renard blanc d'Emerald Springs).",
+   "Les gros animaux sont récupérés par l'équipe de Bret (photo) ; les petits se transportent en pick-up."
+  ],
+  "recompenses": "Paiement par contrat (environ 1 100 $ à 18 250 $) ; tenue de chasse camouflage (contrat 4) ; arme SMS-01 (contrat 9) ; pick-up Bret's Rebel à la fin ; trophée « Fair Game ».",
+  "fiabilite": "moyenne (une source détaillée)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Les 15 contrats comptent pour le 100 %. Le site a déjà une astuce générale sur la chasse (astuces.json : chasse) mais pas ces contrats."
+ },
+ {
+  "nom_vo": "The Last Mile: Passing the Torch",
+  "nom_fr": "Le Dernier Kilomètre : passage de témoin",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Pilot Pete (Pete Wozniak)",
+  "deblocage": "Appel de Pilot Pete au début du chapitre 4, peu après la mission Pool Day. Jason uniquement.",
+  "chapitre": "Chapitre 4",
+  "depart": "Sundown Private Airfield, Waning Sands (Leonard County)",
+  "repere_carte": [
+   "public-transport-018",
+   "safe-307",
+   "unique-weapon-074"
+  ],
+  "etapes": [
+   "Dans le hangar, passe la porte rouge vers l'arrière-salle.",
+   "Prends le KZ-59 unique de Pete sur la table et ouvre le coffre (code 3718).",
+   "Monte dans l'avion de Pete.",
+   "Survole les trois points de largage et lâche un colis de cocaïne sur chacun.",
+   "Atterris sur la piste au sud de Port Gellhorn et rends l'avion au hangar."
+  ],
+  "recompenses": "12 000 $ (BuckMe) ; fusil d'assaut unique KZ-59 de Pete.",
+  "fiabilite": "élevée (GTABase + GTA Wiki concordants)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
+   "https://gta.fandom.com/wiki/Pilot_Pete"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "The Last Mile: Backseat Pilot",
+  "nom_fr": "Le Dernier Kilomètre : copilote",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Pilot Pete",
+  "deblocage": "Terminer Passing the Torch et attendre environ une demi-journée le SMS de Pete.",
+  "chapitre": "Chapitre 4",
+  "depart": "Aérodrome (avion à récupérer)",
+  "repere_carte": [],
+  "etapes": [
+   "Récupère l'avion.",
+   "Atterris près du fournisseur.",
+   "Livre les colis dans le temps imparti.",
+   "Rends l'avion."
+  ],
+  "recompenses": "20 000 $ si tous les colis sont livrés à temps.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot",
+   "https://gta.fandom.com/wiki/Pilot_Pete"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Pete's Deliveries: Southpoint Airfield",
+  "nom_fr": "Livraisons de Pete : Southpoint Airfield",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire / livraisons aériennes (Strangers & Freaks)",
+  "donneur": "Pilot Pete",
+  "deblocage": "Terminer Backseat Pilot et attendre le contact de Pete ; proposée en même temps que Avery Allen & Co. (ordre libre).",
+  "chapitre": "Chapitre 4",
+  "depart": "Mariana County (champ du fournisseur)",
+  "repere_carte": [],
+  "etapes": [
+   "Atterris dans le champ du fournisseur.",
+   "Largue les sept colis avant la limite de temps."
+  ],
+  "recompenses": "20 000 $ si tous les colis sont livrés à temps.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield",
+   "https://gta.fandom.com/wiki/Pilot_Pete"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Titre in-game incertain : les versions traduites de GTABase la nomment « The Last Mile: Hostile Takeover » (FR « Le dernier kilomètre : OPA hostile »)."
+ },
+ {
+  "nom_vo": "Pete's Deliveries: Avery Allen & Co.",
+  "nom_fr": "Livraisons de Pete : Avery Allen & Co.",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire / livraisons aériennes (Strangers & Freaks)",
+  "donneur": "Pilot Pete",
+  "deblocage": "Terminer Backseat Pilot ; proposée en même temps que Southpoint Airfield (ordre libre).",
+  "chapitre": "Chapitre 4",
+  "depart": "Piste de Kelly County (départ en hydravion)",
+  "repere_carte": [],
+  "etapes": [
+   "Pars de la piste de Kelly County.",
+   "Largue les sept colis dans le temps imparti."
+  ],
+  "recompenses": "20 000 $ si tous les colis sont livrés à temps.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co",
+   "https://gta.fandom.com/wiki/Pilot_Pete"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Les versions traduites de GTABase la nomment « Le dernier kilomètre : de l'orage dans l'air » (DE « Sturmwetter ») ; titre in-game anglais à confirmer."
+ },
+ {
+  "nom_vo": "Deliver Packages (Pilot Pete, finale)",
+  "nom_fr": "Le Dernier Kilomètre : fin de transmission",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire / livraisons aériennes (Strangers & Freaks)",
+  "donneur": "Pilot Pete",
+  "deblocage": "Terminer les deux missions « Pete's Deliveries » ; quelques jours plus tard, SMS de Pete.",
+  "chapitre": "Chapitre 4",
+  "depart": "Leonard County",
+  "repere_carte": [],
+  "etapes": [
+   "Atterris près du fournisseur.",
+   "Largue les sept colis avant 8 h (environ deux heures de jeu)."
+  ],
+  "recompenses": "20 000 $ si tous les colis sont livrés à temps ; termine la série de Pete.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete",
+   "https://gta.fandom.com/wiki/Pilot_Pete"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Les versions traduites de GTABase la titrent « The Last Mile: Over and Out » (FR « Le dernier kilomètre : rideau ») : titre exact à confirmer."
+ },
+ {
+  "nom_vo": "Climbing the Cellerichain",
+  "nom_fr": "Gravir la Cellerichaîne",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Andy (Andy Lee-Scott)",
+  "deblocage": "Appel d'Andy en jouant Lucia au chapitre 3 (souvent après Mami Knows Best et Car Service). Lucia uniquement.",
+  "chapitre": "Chapitre 3",
+  "depart": "Maison d'Andy à Belville (Leonard County)",
+  "repere_carte": [],
+  "etapes": [
+   "Va chez Andy ; prends le kit de bienvenue (casquette Cellerica et Manifestick).",
+   "Livraison 1 : dépose le colis sur la table du jardin à Waning Sands.",
+   "Livraison 2 : photographie Andy pour sa promo puis dépose le colis au stand Cellerica du marché de North Vice City.",
+   "Livraison 3 : prends le colis dans le garage et va à Ambrosia ; un drogué se fait passer pour le proprio (donne-lui et rattrape-le, ou refuse).",
+   "Dépose le colis dans le garage ouvert par le vrai propriétaire."
+  ],
+  "recompenses": "Pure Manifestick et casquette Cellerica.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+   "https://gta.fandom.com/wiki/Cellerica"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Pay the Cellerica Fee",
+  "nom_fr": "Payer les frais Cellerica",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Andy",
+  "deblocage": "Terminer Climbing the Cellerichain et attendre l'appel d'Andy (Lucia).",
+  "chapitre": "Chapitre 3",
+  "depart": "Téléphone (BuckMe)",
+  "repere_carte": [],
+  "etapes": [
+   "Attends l'appel d'Andy.",
+   "Envoie les 5 000 $ d'inscription via BuckMe."
+  ],
+  "recompenses": "Aucune (coûte 5 000 $, remboursés à la fin de la série).",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee",
+   "https://gta.fandom.com/wiki/Cellerica"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Peach!",
+  "nom_fr": "Pêche !",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Andy",
+  "deblocage": "Terminer Pay the Cellerica Fee et attendre le SMS d'Andy (Lucia).",
+  "chapitre": "Chapitre 3",
+  "depart": "Campus Cellerica, Belville",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Andy au campus.",
+   "Visite le complexe.",
+   "Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »).",
+   "Va au manoir de Cecilia (qui ne parle qu'en visio).",
+   "Retourne voir Andy."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/peach",
+   "https://gta.fandom.com/wiki/Cellerica"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "« Peach » désigne une infraction dans le jargon de Cellerica (pas le fruit) : à garder tel quel en FR."
+ },
+ {
+  "nom_vo": "Read the Label",
+  "nom_fr": "Lis l'étiquette",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Cecilia Richardson (série d'Andy)",
+  "deblocage": "Terminer Peach! et continuer avec Lucia jusqu'à ce que Cecilia appelle (peut être long).",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City / Belville (camionnette volée)",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve la camionnette Cellerica volée.",
+   "Livre-la à l'entrepôt de Cellerica."
+  ],
+  "recompenses": "1 800 $.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/read-the-label",
+   "https://gta.fandom.com/wiki/Cellerica"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Puff Puff Pass",
+  "nom_fr": "Tourne, tourne",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Cecilia Richardson (série d'Andy)",
+  "deblocage": "Terminer Read the Label et jouer Lucia jusqu'à ce que Cecilia te convoque à l'entrepôt de Belville.",
+  "chapitre": "Chapitre 3",
+  "depart": "Entrepôt Cellerica, Belville",
+  "repere_carte": [
+   "standout-vehicle-197"
+  ],
+  "etapes": [
+   "Suis Felix dans l'entrepôt.",
+   "Entre dans la pièce de l'étage : les Manifesticks contiennent du crack.",
+   "Échappe-toi de l'entrepôt.",
+   "Affronte Cecilia, défigurée par la drogue, et abats-la.",
+   "Conclus avec Andy : elles reprennent Cellerica pour sevrer les clients."
+  ],
+  "recompenses": "10 000 $ + remboursement des 5 000 $ ; trophée « Road to Rehabilitation ».",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/puff-puff-pass",
+   "https://gta.fandom.com/wiki/Cellerica"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "President Russo's Bunkers",
+  "nom_fr": "Les bunkers du président Russo",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks, sans marqueur)",
+  "donneur": "Jose Bermudez",
+  "deblocage": "Parler à Jose Bermudez (homme ivre assis contre le mur) au mémorial Friends of Freedom, est de Downtown Vice City, et lui demander ce qui s'est vraiment passé.",
+  "chapitre": "Chapitre 3",
+  "depart": "Mémorial Friends of Freedom, Downtown Vice City",
+  "repere_carte": [
+   "easter-egg-149",
+   "easter-egg-151",
+   "unique-weapon-040",
+   "unique-weapon-012",
+   "standout-vehicle-063"
+  ],
+  "etapes": [
+   "Parle à Jose Bermudez : il te donne l'adresse de son appartement.",
+   "Fouille sa chambre (immeuble saumon aux drapeaux cubains, NW 4th Avenue, Little Cuba) : plans d'abri, photo de Sharktooth Island, date de naissance de Russo (3 janvier 1917).",
+   "À Sharktooth Island (au nord de Waning Sands), tape 010317 sur le clavier du bunker, rétablis le courant.",
+   "Ouvre le coffre.",
+   "Trouve la trappe de Big Pine.",
+   "Explore le site secret de l'IAA.",
+   "Récupère le char et le fusil."
+  ],
+  "recompenses": "Pistolet Russo's 1922, carabine Cold War 556, char Ridgway.",
+  "fiabilite": "moyenne (une source détaillée ; étapes recoupées par les repères de la carte du site)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Project Rumba (Brainwashing)",
+  "nom_fr": "Projet Rumba (lavage de cerveau)",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks)",
+  "donneur": "Jose Bermudez",
+  "deblocage": "Terminer President Russo's Bunkers, puis appuyer sur le nouveau bouton de la salle de contrôle du bunker de Big Pine.",
+  "chapitre": "Chapitre 3",
+  "depart": "Site secret de l'IAA, Big Pine",
+  "repere_carte": [
+   "unique-weapon-071"
+  ],
+  "etapes": [
+   "Écoute le nouvel enregistrement, appuie sur le 2e bouton, puis assieds-toi dans le fauteuil devant l'écran hypnotique.",
+   "Boucle 1 : réponds au téléphone rouge ; Russo bloque la sortie.",
+   "Boucles 2 à 4 : utilise l'horloge de l'accueil pour passer du passé (centre propre) au présent (ruines) et résoudre les énigmes.",
+   "Boucle 5 : brise le cycle et sors."
+  ],
+  "recompenses": "Arme Brainwasher 1922 ; Focus maximal augmenté ; tatouage Brainwash.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Defeat Satan",
+  "nom_fr": "Vaincre Satan",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks, sans marqueur ni donneur)",
+  "donneur": "Dave et Beelzebub (deux métalleux)",
+  "deblocage": "Aller tard le soir (environ 22 h à 1 h) à la maison « Circles of Hell » au nord de Port Gellhorn, quand le garage est ouvert (lumière rouge). Jason ou Lucia, idéalement au chapitre 2.",
+  "chapitre": "Chapitre 2",
+  "depart": "Nord de Port Gellhorn, un pâté de maisons au sud du château d'eau (maison brun-jaune « Welcome to the Hellhole! »)",
+  "repere_carte": [
+   "easter-egg-005",
+   "standout-vehicle-024",
+   "magazine-042"
+  ],
+  "etapes": [
+   "Trouve la maison quand le garage est ouvert (sinon reviens plus tard, déplace ta voiture).",
+   "Discute amicalement avec Dave et Beelzebub, prends une bière, ne les provoque pas.",
+   "Participe au rituel.",
+   "Traverse les démons.",
+   "Affronte et vaincs Satan.",
+   "Récupère tes récompenses."
+  ],
+  "recompenses": "Fusil à pompe Hellspawn Comshot 12 ; santé maximale augmentée ; haut Circles of Hell ; tatouage sataniste.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/defeat-satan"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Le repère easter-egg-005 est au bon endroit mais sa description (bikers, portail) diffère et contient un reste d'anglais ; le repère unique-weapon-006 place le Hellspawn Comshot 12 ailleurs, comme récompense d'un défi de campement : à vérifier."
+ },
+ {
+  "nom_vo": "UFO Abduction",
+  "nom_fr": "Enlèvement extraterrestre",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks, sans marqueur)",
+  "donneur": "Aucun (rencontre ; Bud peut servir d'indice)",
+  "deblocage": "Trouver de nuit (après 22 h, à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille).",
+  "chapitre": "Chapitre 2",
+  "depart": "Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn)",
+  "repere_carte": [
+   "random-event-016",
+   "random-event-063",
+   "random-event-291",
+   "random-event-405",
+   "random-event-599",
+   "random-event-178",
+   "random-event-729"
+  ],
+  "etapes": [
+   "Trouve la voiture abandonnée (vérifie avec le Focus).",
+   "Suis la piste de vêtements jusqu'à une femme à aider.",
+   "Retourne à la voiture.",
+   "Va dormir : tu te réveilles dans le vaisseau.",
+   "Salle des œufs, globe, porte à code, panneau lumineux, trois portes.",
+   "Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau.",
+   "Sors du complexe."
+  ],
+  "recompenses": "Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Les rencontres avec Bud (passionné d'OVNI, chute de satellite) sont des événements aléatoires distincts, déjà sur la carte ; Bud peut mener à la voiture."
+ },
+ {
+  "nom_vo": "The Final Flush",
+  "nom_fr": "La chasse d'eau finale",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks)",
+  "donneur": "Dr Merle (mouvement No Flushers)",
+  "deblocage": "Scanner avec WAiNK le QR code d'une affiche « Stop, Don't Flush! » dans des toilettes publiques, puis répondre « TRUTH ».",
+  "chapitre": "Chapitre 1",
+  "depart": "Affiches : nord de Corsair Key, camping est de Watson Bay, toilettes femmes du NINE1NINE (Salton) ; rendez-vous au Frank's Waffles de Tequesta",
+  "repere_carte": [
+   "random-event-137",
+   "random-event-122",
+   "easter-egg-037",
+   "easter-egg-068"
+  ],
+  "etapes": [
+   "Scanne une affiche No Flushers et réponds « TRUTH » ; note le code reçu (00-00-02).",
+   "Rejoins de nuit le No Flusher au Frank's Waffles (Tequesta).",
+   "Suis les indications du Dr Merle.",
+   "Fais le guet au portail.",
+   "Entre dans l'usine et trouve un moyen de descendre.",
+   "Atteins la chambre."
+  ],
+  "recompenses": "Endurance maximale augmentée (pour le seul personnage qui joue la mission).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-final-flush"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Retest Freddie's Defenses",
+  "nom_fr": "Retester les défenses de Freddie",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Freddie (survivaliste, podcasteur)",
+  "deblocage": "S'être introduit une première fois dans le complexe de Freddie au nord du lac Leonida, puis attendre quelques jours son SMS.",
+  "chapitre": "Chapitre 1",
+  "depart": "North Leonard County, au nord du lac Leonida (complexe clôturé vert)",
+  "repere_carte": [
+   "random-event-110"
+  ],
+  "etapes": [
+   "Première visite : pousse le conteneur orange avec la chargeuse, prends le tunnel, évite les mines (Focus) et abats les deux drones explosifs.",
+   "Attends le SMS de Freddie.",
+   "Trouve un nouveau moyen d'entrer dans le bunker.",
+   "Suis Freddie.",
+   "Choisis de rester ou de partir."
+  ],
+  "recompenses": "5 000 $ ; débloque la météo « ouragan ».",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Manhunt (Hyde Island)",
+  "nom_fr": "Chasse à l'homme (Hyde Island)",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks)",
+  "donneur": "Le Chasseur (anonyme)",
+  "deblocage": "Débarquer sur Hyde Island (nord de Lummox County, bateau depuis la rivière Moreau) ou aider une femme à charger un canapé dans son pick-up à Vice City (elle et ses amis t'enlèvent).",
+  "chapitre": "Chapitre 2",
+  "depart": "Hyde Island (Lummox County) ou Vice City (piège du canapé)",
+  "repere_carte": [
+   "easter-egg-043",
+   "random-event-335",
+   "random-event-387",
+   "unique-weapon-072"
+  ],
+  "etapes": [
+   "Fais-toi endormir et emmener sur l'île (collier explosif, sans équipement).",
+   "Tu as 10 s pour atteindre la tente éclairée et prendre le pistolet (2 balles).",
+   "Suis les lumières pour trouver les ravitaillements.",
+   "Abats le chien Caesar.",
+   "Tue le Chasseur, sniper en armure.",
+   "Fuis par le hangar à bateaux."
+  ],
+  "recompenses": "Environ 15 000 $ dans le sac du hangar ; fusil unique Island Poacher FF-50.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Mushroom Trip (Obstacle Course)",
+  "nom_fr": "Trip aux champignons (parcours d'obstacles)",
+  "nom_fr_officiel": false,
+  "type": "mission secrète / mini-jeu (Strangers & Freaks)",
+  "donneur": "Aucun",
+  "deblocage": "Manger le colis mystérieux dans le conteneur orange de la rive sud-est du lac Tallaloko, au nord de Millport.",
+  "chapitre": "Chapitre 2 (Jason dès le début, Lucia dès sa sortie de prison)",
+  "depart": "Lac Tallaloko, nord de Millport (Lummox County)",
+  "repere_carte": [
+   "random-event-174"
+  ],
+  "etapes": [
+   "Dans le conteneur orange, interagis avec le colis « ??? » (ne choisis pas « Give Up »).",
+   "Tire le levier au fond du couloir gris.",
+   "Traverse les rondins et le couloir rose.",
+   "Grimpe sur les conteneurs flottants.",
+   "Nage dans le tunnel inondé.",
+   "Sors du trip."
+  ],
+  "recompenses": "Endurance maximale augmentée (personnage qui mange le colis) ; tatouage Mind Maze Left Leg Award.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/mushroom-trip"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Scarlet Sun (Aura Reading)",
+  "nom_fr": "Scarlet Sun (lecture d'aura)",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Scarlet Sun",
+  "deblocage": "Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS.",
+  "chapitre": "Chapitre 2",
+  "depart": "Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop)",
+  "repere_carte": [
+   "random-event-315",
+   "random-event-633",
+   "random-event-265"
+  ],
+  "etapes": [
+   "Trouve le stand (enseigne violette, parasol arc-en-ciel).",
+   "Fais ta première lecture d'aura.",
+   "Attends son SMS.",
+   "Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit."
+  ],
+  "recompenses": "Aucune récompense indiquée.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+   "https://gta.fandom.com/wiki/Scarlet_Sun"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Gellhorn's Missing Tourists",
+  "nom_fr": "Les touristes disparus de Gellhorn",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Alvan West (ligne d'info du Kelly County)",
+  "deblocage": "Examiner une affiche de personne disparue à Port Gellhorn (bureau de Linda au Starlet Motel, mur de la supérette 24/7 au sud de Delights).",
+  "chapitre": "Chapitre 2",
+  "depart": "Entrepôt abandonné en face de l'atelier de Moses, Port Gellhorn",
+  "repere_carte": [
+   "random-event-027",
+   "random-event-035",
+   "random-event-043",
+   "random-event-044"
+  ],
+  "etapes": [
+   "Examine une affiche : la ligne d'info est ajoutée aux contacts.",
+   "Entre dans l'entrepôt par le passage à l'arrière, entre deux barils rouges.",
+   "Dans la salle des trophées, examine les trois photos (Focus).",
+   "Retrouve les lieux des photos : casse auto, parc de caravanes, arbre."
+  ],
+  "recompenses": "Aucune indiquée ; débloque Missing Persons.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Missing Persons",
+  "nom_fr": "Personnes disparues",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Alvan West",
+  "deblocage": "Terminer Gellhorn's Missing Tourists, puis retourner SEUL à la salle des trophées de l'entrepôt.",
+  "chapitre": "Chapitre 2",
+  "depart": "Entrepôt en face de chez Moses (Port Gellhorn), puis mine abandonnée de Kalaga",
+  "repere_carte": [
+   "random-event-687"
+  ],
+  "etapes": [
+   "Retourne seul à la salle des trophées (à deux, la mission s'arrête).",
+   "Rencontre l'informateur : c'est Alvan, le tueur, qui enlève ton personnage.",
+   "Avec l'autre protagoniste, rejoins la mine.",
+   "Libère ton partenaire.",
+   "Traque le kidnappeur.",
+   "Sors de la mine."
+  ],
+  "recompenses": "Relation Jason-Lucia renforcée (seulement si tu y vas seul).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/missing-person"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "No Paws Clause",
+  "nom_fr": "Clause anti-pattes",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks)",
+  "donneur": "Chase (furry)",
+  "deblocage": "La nuit (21 h à 4 h), à partir du chapitre 3, trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter.",
+  "chapitre": "Chapitre 3",
+  "depart": "Miramar Drive, Crosstown (parfois Bayside, à l'est du Jack of Hearts)",
+  "repere_carte": [
+   "random-event-065",
+   "random-event-336",
+   "random-event-357",
+   "random-event-337",
+   "unique-weapon-088"
+  ],
+  "etapes": [
+   "Propose vite à Chase de monter (sinon la police l'abat).",
+   "Avec 3 étoiles, file au parking indiqué : ses amis furries effacent ta recherche.",
+   "Un ami emmène ta voiture pour attirer la police.",
+   "Raccompagne les furries chez eux.",
+   "Choisis ta récompense."
+  ],
+  "recompenses": "Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
+  "fiabilite": "élevée (GTABase + GTA Wiki : Spirit)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+   "https://gta.fandom.com/wiki/Spirit"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Capri Cops (By Invitation Only)",
+  "nom_fr": "Les flics de Capri (sur invitation)",
+  "nom_fr_officiel": false,
+  "type": "mission secrète (Strangers & Freaks)",
+  "donneur": "Aucun (police corrompue de Capri)",
+  "deblocage": "Se faire arrêter par la police corrompue au pavillon de Beacon Circle (Capri), ou se rendre avec 1 ou 2 étoiles après avoir été repéré par elle.",
+  "chapitre": "Chapitre 3",
+  "depart": "Pavillon de Beacon Circle, centre de Capri (statue vivante dorée devant le Bean Machine)",
+  "repere_carte": [
+   "random-event-319",
+   "random-event-446",
+   "unique-weapon-078"
+  ],
+  "etapes": [
+   "Laisse un policier t'arrêter (ne résiste pas) : tu te réveilles dans une cage.",
+   "Casse la porte de la cage quand l'agent sort.",
+   "Neutralise l'agent du garage, prends les clés, récupère ton équipement et le fusil CPD Moreland 850 dans le coffre de la voiture.",
+   "Élimine les policiers corrompus un par un (l'artiste dorée ne peut pas être sauvée).",
+   "Libère les autres prisonniers et fuis en voiture ou en bateau."
+  ],
+  "recompenses": "Fusil à pompe unique CPD Moreland 850 (à prendre dans le coffre).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Sisters of the Sea",
+  "nom_fr": "Sœurs de la mer",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Rosebud (Dodos Rising)",
+  "deblocage": "Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud.",
+  "chapitre": "Chapitre 3",
+  "depart": "Oceanarium de Vice City, Catalan Key",
+  "repere_carte": [
+   "random-event-166"
+  ],
+  "etapes": [
+   "Trouve la manifestation à l'Oceanarium.",
+   "Rejoins Rosebud.",
+   "Infiltre l'Oceanarium.",
+   "Récupère le cristal.",
+   "Rejoins l'orque.",
+   "Conduis l'orque jusqu'à la mer.",
+   "Sème la police."
+  ],
+  "recompenses": "Aucune.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Bring Out the Chimp",
+  "nom_fr": "Libérez le chimpanzé",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Noah (Dodos Rising)",
+  "deblocage": "Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah.",
+  "chapitre": "Chapitre 3",
+  "depart": "Sud du VCIA (manifestation sous un auvent jaune), bateau sous un pont",
+  "repere_carte": [
+   "random-event-187"
+  ],
+  "etapes": [
+   "Parle à Noah (mégaphone).",
+   "Rejoins-le au bateau, départ de nuit vers le labo.",
+   "Photographie les sept cages de singes (étrangle les gardes).",
+   "Photographie les chimpanzés.",
+   "Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur.",
+   "Retourne au bateau."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Twin Flames",
+  "nom_fr": "Flammes jumelles",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Tyler (Dodos Rising)",
+  "deblocage": "Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler.",
+  "chapitre": "Chapitre 3",
+  "depart": "Watson Bay (site de fracturation)",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Tyler à Watson Bay.",
+   "Entre dans le site de fracturation.",
+   "Déclenche l'alarme incendie.",
+   "Manipule la tête de puits (« Christmas tree »).",
+   "Remonte le foret.",
+   "Fuis le site."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/twin-flames"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Dodo, Rise!",
+  "nom_fr": "Dodo, envole-toi !",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yvonne (Dodos Rising)",
+  "deblocage": "Terminer Twin Flames puis attendre un message d'un numéro inconnu. Jouée avec Lucia.",
+  "chapitre": "Chapitre 3",
+  "depart": "Emerald Springs",
+  "repere_carte": [],
+  "etapes": [
+   "Va à Emerald Springs.",
+   "Trouve puis vole l'œuf.",
+   "Fais éclore et nourris le dodo.",
+   "Récupère le dodo.",
+   "Passe chez le vétérinaire de Capri.",
+   "Atteins la tour de guet."
+  ],
+  "recompenses": "5 000 $ envoyés par Yvonne quelque temps après.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/dodo-rise"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "The Unknown Stuntman",
+  "nom_fr": "Le cascadeur inconnu",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Papa Audacity",
+  "deblocage": "Lire l'affiche du spectacle de cascades dans le hall du Bayside Apartment, puis aller au parc au sud d'Ocean Beach.",
+  "chapitre": "Chapitre 3",
+  "depart": "Parc au sud d'Ocean Beach",
+  "repere_carte": [
+   "random-event-091"
+  ],
+  "etapes": [
+   "Trouve l'événement du cascadeur.",
+   "Répare la bonbonne de gaz.",
+   "Allume la mèche (la cascade finit en explosion).",
+   "Parle à l'ingénieur d'AudaCity."
+  ],
+  "recompenses": "Pas d'argent ; un SMS de l'ingénieur ouvre la suite.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Trial by Tire",
+  "nom_fr": "L'épreuve du pneu",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Papa Audacity (équipe AudaCity)",
+  "deblocage": "Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (lieu fixé par l'ingénieur)",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve l'ingénieur d'AudaCity.",
+   "Termine le parcours.",
+   "Atteins le multiplicateur x50.",
+   "Fais le « saut de la foi ».",
+   "Reviens à la nage vers l'ingénieur."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/trial-by-tire",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "GTA Wiki : les épreuves s'appellent Trial of Interoperability, Trial of Market Cap et Trial of Unruggability (version Jason)."
+ },
+ {
+  "nom_vo": "Quit Your Job, Sell Your House",
+  "nom_fr": "Quitte ton job, vends ta maison",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Papa Audacity",
+  "deblocage": "Terminer Trial by Tire, attendre le contact de Papa Audacity, puis aller aux Peacock Bay Condominiums avec Jason ET Lucia.",
+  "chapitre": "Chapitre 3",
+  "depart": "Peacock Bay Condominiums (toit)",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Papa Audacity sur le toit.",
+   "Vole l'hélicoptère (Jason).",
+   "Vole jusqu'au point de saut.",
+   "Saut en parachute dans le stade (Courtland Park Tennis Complex) pendant l'interview de Leaf Olen.",
+   "Filme le grand saut.",
+   "Conduis Papa, jambe cassée, au centre médical.",
+   "Garde ou vends le Sandking."
+  ],
+  "recompenses": "Véhicule AudaCity Sandking ; comptes « founder » d'AudaCity.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "AudaCity Stunts",
+  "nom_fr": "Cascades AudaCity",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire / cascades (Strangers & Freaks)",
+  "donneur": "Papa Audacity",
+  "deblocage": "Terminer Quit Your Job, Sell Your House et attendre que l'équipe envoie les lieux de cascade.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (7 lieux)",
+  "repere_carte": [],
+  "etapes": [
+   "Dalton Island : la statue dorée sert de tremplin (accès en ferry, bateau ou hélico).",
+   "Leonida Power and Light : saute la rivière.",
+   "Parking d'Ocean Beach : saut depuis le toit, vise le milieu de l'allée.",
+   "St. Vitus Medical Center : tremplin au nord-est du toit du parking.",
+   "Mastadon Sand Mill : passe dans le trou du panneau et atterris sur l'autoroute.",
+   "Downtown (débloqué après les 5 premières) : saut en parachute à travers les anneaux.",
+   "VCIA : enchaîne les sauts sur les bateaux puis saute au-dessus du panneau VICE CITY."
+  ],
+  "recompenses": "Aucune ; ces 7 cascades ne comptent pas pour le trophée des 250 sauts.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/audacity-stunts",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Catching a Whale",
+  "nom_fr": "Pêcher la baleine",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Papa Audacity",
+  "deblocage": "Terminer les 7 AudaCity Stunts puis aller à Sundown Airfield (Waning Sands) quand Papa appelle.",
+  "chapitre": "Chapitre 3",
+  "depart": "Sundown Airfield, Waning Sands",
+  "repere_carte": [
+   "public-transport-018"
+  ],
+  "etapes": [
+   "Monte dans l'avion avec Papa Audacity.",
+   "Survole dans l'ordre : golf Leaf Links, port, Tequesta Retreat, palais de justice, paquebot, plage d'Ocean Beach (vers le nord).",
+   "Garde l'avion stable pendant que Papa marche sur l'aile, puis prends de l'altitude.",
+   "Saute en parachute sur le yacht du « gros poisson »."
+  ],
+  "recompenses": "Pas d'argent ; invitation à la soirée de lancement le lendemain.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/catching-a-whale",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "The Audacity",
+  "nom_fr": "L'AudaCity",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Papa Audacity",
+  "deblocage": "Terminer Catching a Whale, attendre environ un jour l'invitation, puis aller aux Neo Paloma Apartments (Tequesta).",
+  "chapitre": "Chapitre 3",
+  "depart": "Neo Paloma Apartments, Tequesta",
+  "repere_carte": [],
+  "etapes": [
+   "Va à la soirée de lancement.",
+   "Suis l'ingénieur ; Papa te confie son casque pour le saut final.",
+   "En haut de la rampe, vends tes DacityCoin (avant le saut).",
+   "Saute à moto-fusée et atterris dans la piscine : Papa déclenche le « rug pull ».",
+   "Fuis la soirée et les investisseurs armés.",
+   "Sème la police et appelle Papa (son numéro renvoie vers une arnaque)."
+  ],
+  "recompenses": "Environ 25 000 $ si tu vends tes DacityCoin avant le saut final.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-audacity",
+   "https://gta.fandom.com/wiki/Papa_Audacity"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Join a Street Race",
+  "nom_fr": "Participer à une course de rue",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yago (via Manuel)",
+  "deblocage": "Terminer Dealer's Choice et attendre quelques minutes le SMS de Manuel.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (rendez-vous Hit 'n' Run VC)",
+  "repere_carte": [],
+  "etapes": [
+   "Lis le message de Manuel.",
+   "Choisis un véhicule.",
+   "Termine la course."
+  ],
+  "recompenses": "Jusqu'à 3 000 $ selon ta place.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/join-a-street-race"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Bumper to Bumper",
+  "nom_fr": "Pare-chocs contre pare-chocs",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yago",
+  "deblocage": "Terminer Join a Street Race et attendre quelques jours (icône à cadenas : dors et reviens l'après-midi ou le soir). Jason.",
+  "chapitre": "Chapitre 3",
+  "depart": "Restaurant de Yago, Little Cuba",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Yago dans son restaurant.",
+   "Améliore sa voiture au garage (kit Custom Street Racing Build + nitro, payé par Yago).",
+   "Rejoins le rassemblement et suis Yago.",
+   "Termine la course.",
+   "Sème la police puis rejoins Yago au nord de Vice City."
+  ],
+  "recompenses": "500 $.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Race Against Yago (déjà sur le site) suit cette mission."
+ },
+ {
+  "nom_vo": "Brother to Brother",
+  "nom_fr": "De frère à frère",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yago",
+  "deblocage": "Terminer Bumper to Bumper et Race Against Yago, puis attendre quelques jours le message de Yago. Jason uniquement.",
+  "chapitre": "Chapitre 3",
+  "depart": "Porte arrière du restaurant El Rincon Notorio, Little Cuba",
+  "repere_carte": [],
+  "etapes": [
+   "Conduis jusqu'au deal dans l'ouest de Vice City.",
+   "Suis Yago et Manuel : Yago abat le Guardia Brother, fusillade.",
+   "Ramasse le sac et regagne la voiture en protégeant Yago.",
+   "Poursuis Yago jusqu'à son accident : il avoue être un flic infiltré.",
+   "Tente de le sauver ou pars (Yago meurt dans les deux cas)."
+  ],
+  "recompenses": "Voiture Yago's Elegy ; argent du sac à revendre à un receleur.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Mall Rats",
+  "nom_fr": "Rats de centre commercial",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Billy",
+  "deblocage": "Terminer Twist Wrist, Smash, Grab et attendre l'appel de Billy au chapitre 3 (souvent vers Credit Check). En solo uniquement.",
+  "chapitre": "Chapitre 3",
+  "depart": "Derrière le Malibu (Vice City)",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Billy derrière le Malibu.",
+   "Traverse le centre commercial à moto.",
+   "Braque la bijouterie.",
+   "Échappe à la police.",
+   "Monte dans la camionnette."
+  ],
+  "recompenses": "12 000 $.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/mall-rats",
+   "https://gta.fandom.com/wiki/Billy_(GTA_VI)"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "The Impaler",
+  "nom_fr": "L'Impaler",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Billy et Wyman",
+  "deblocage": "Terminer Mall Rats, attendre l'appel de Billy et le SMS de Wyman, puis répondre à Wyman.",
+  "chapitre": "Chapitre 3",
+  "depart": "Fourrière de la police d'Ambrosia",
+  "repere_carte": [],
+  "etapes": [
+   "Entre dans la fourrière de police d'Ambrosia.",
+   "Vole l'Impaler de police.",
+   "Sème la police.",
+   "Livre l'Impaler."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-impaler",
+   "https://gta.fandom.com/wiki/Billy_(GTA_VI)"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Hometown Heroes",
+  "nom_fr": "Héros du coin",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Billy",
+  "deblocage": "Terminer The Impaler et attendre quelques jours le SMS de Billy.",
+  "chapitre": "Chapitre 3",
+  "depart": "Thrillbilly Mud Club (Ambrosia)",
+  "repere_carte": [
+   "landmark-022"
+  ],
+  "etapes": [
+   "Retrouve l'équipe au Mud Club.",
+   "Suis Billy jusqu'au circuit.",
+   "Pille le coffre du circuit.",
+   "Protège Billy.",
+   "Rejoins la sucrerie.",
+   "Fuis et partagez l'argent."
+  ],
+  "recompenses": "10 000 $ ; trophée « The Lone Rider ».",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/hometown-heroes",
+   "https://gta.fandom.com/wiki/Billy_(GTA_VI)"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Randy's Wish List",
+  "nom_fr": "La liste de Randy",
+  "nom_fr_officiel": false,
+  "type": "activité / vols de voitures sur commande (Strangers & Freaks)",
+  "donneur": "Randy (Randy Kozlov)",
+  "deblocage": "Terminer Clonin' Keys, Makin' Gs (vol de la Zorrusso) et livrer la Zorrusso à Randy.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (voitures dispersées)",
+  "repere_carte": [
+   "fence-009"
+  ],
+  "etapes": [
+   "Vole et livre les 15 voitures de la liste : Vitello, Infernus '96, Paragon, Furia, Tempesta, Gauntlet Hellfire, Banshee, Itali RSX, Windsor Drop, Toros, Jugular, Growler, Baller ST-D, Dubsta, Jubilee."
+  ],
+  "recompenses": "Paiement par voiture livrée (selon l'état).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Partiellement déjà sur le site : astuces.json « liste-randy » et repères « Véhicule à commander » sur la carte. À compléter si besoin."
+ },
+ {
+  "nom_vo": "Dale Mamba",
+  "nom_fr": "Dale Mamba",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Randy",
+  "deblocage": "Livrer environ cinq voitures de la liste de Randy puis attendre son contact.",
+  "chapitre": "Chapitre 3",
+  "depart": "Leaf Links (golf)",
+  "repere_carte": [],
+  "etapes": [
+   "Va à Leaf Links.",
+   "Trouve la clé.",
+   "Livre la Declasse Mamba GT '64."
+  ],
+  "recompenses": "12 110 $ + bonus d'état ; débloque l'immatriculation et la revente des voitures à traceur avancé.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/dale-mamba"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Titre VO tel que donné par GTABase (jeu de mots)."
+ },
+ {
+  "nom_vo": "Mansion Thrax",
+  "nom_fr": "Thrax au manoir",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Randy",
+  "deblocage": "Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy.",
+  "chapitre": "Chapitre 3",
+  "depart": "Dalton Island (spa)",
+  "repere_carte": [],
+  "etapes": [
+   "Va à Dalton Island.",
+   "Trouve et vole la Truffade Thrax.",
+   "Fuis jusqu'au ferry.",
+   "Livre la Thrax."
+  ],
+  "recompenses": "31 510 $.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/mansion-thrax"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Delivery Day",
+  "nom_fr": "Jour de livraison",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Randy",
+  "deblocage": "Terminer Randy's Wish List, Dale Mamba et Mansion Thrax, puis attendre le contact de Randy.",
+  "chapitre": "Chapitre 3",
+  "depart": "Showroom de Randy, Vice City",
+  "repere_carte": [],
+  "etapes": [
+   "Retrouve Randy au showroom.",
+   "Monte dans une des voitures et suis Randy.",
+   "Défends les voitures.",
+   "Atteins le port."
+  ],
+  "recompenses": "25 000 $ ; trophée « Supply & Demand ».",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/delivery-day"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Collect the Tempesta",
+  "nom_fr": "Récupérer la Tempesta",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Randy",
+  "deblocage": "Terminer Delivery Day et attendre l'appel de Randy.",
+  "chapitre": "Chapitre 3",
+  "depart": "Garage de Balsero, Vice City",
+  "repere_carte": [],
+  "etapes": [
+   "Va au garage indiqué à Balsero.",
+   "Prends la voiture (aucun ennemi)."
+  ],
+  "recompenses": "Pegassi Raul's Tempesta ; garage Domestic Timbers (1 place).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Steal Vehicles for Moses",
+  "nom_fr": "Voler des véhicules pour Moses",
+  "nom_fr_officiel": false,
+  "type": "activité / vols de voitures sur commande (Strangers & Freaks)",
+  "donneur": "Moses Watkins",
+  "deblocage": "Terminer la mission principale Daily Driver et attendre que Moses envoie le premier véhicule.",
+  "chapitre": "Chapitre 2",
+  "depart": "Port Gellhorn (atelier de Moses) ; voitures dans le secteur",
+  "repere_carte": [
+   "fence-007"
+  ],
+  "etapes": [
+   "Vole et livre les six véhicules demandés un par un : Declasse Yosemite 1500, Karin Futo '85, Annis Hellion '95, BF Bandito '77, Declasse Vamos '74, Western Nightblade."
+  ],
+  "recompenses": "18 610 $ au total + bonus d'état.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Le site a une astuce « vendre-voitures-moses » et des repères « Véhicule à commander (demande de Moses) », mais pas la mission."
+ },
+ {
+  "nom_vo": "Collect Moses' Gift",
+  "nom_fr": "Récupérer le cadeau de Moses",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Moses Watkins",
+  "deblocage": "Livrer tous les véhicules de Steal Vehicles for Moses ; Moses envoie un SMS.",
+  "chapitre": "Chapitre 2",
+  "depart": "Atelier de Moses, Port Gellhorn",
+  "repere_carte": [
+   "fence-007"
+  ],
+  "etapes": [
+   "Va à l'atelier.",
+   "Ouvre le petit garage à côté du principal : la Sultan de Moses t'attend."
+  ],
+  "recompenses": "Voiture unique Moses' Sultan.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/collect-moses-gift"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Take Out Kitty Litter",
+  "nom_fr": "Labos de litière",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Tyrone",
+  "deblocage": "Terminer Here, Kitty Kitty.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (labos)",
+  "repere_carte": [],
+  "etapes": [
+   "Détruis les labos Kitty Litter."
+  ],
+  "recompenses": "2 000 ou 2 500 $ par labo.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Déjà sur le site (missions.json : take-out-kitty-litter)."
+ },
+ {
+  "nom_vo": "Spin On This",
+  "nom_fr": "Spin On This",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Tyrone",
+  "deblocage": "Détruire assez de labos Kitty Litter.",
+  "chapitre": "Chapitre 3",
+  "depart": "Diner à la sortie de Grayson (Lummox County)",
+  "repere_carte": [],
+  "etapes": [
+   "Voir la fiche existante."
+  ],
+  "recompenses": "10 000 $ ; trophée « Spin On This! ».",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/spin-on-this"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Déjà sur le site (missions.json : spin-on-this)."
+ },
+ {
+  "nom_vo": "Collect Tyrone's Gift",
+  "nom_fr": "Récupérer le cadeau de Tyrone",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Tyrone",
+  "deblocage": "Terminer Spin On This. Jason uniquement.",
+  "chapitre": "Chapitre 3",
+  "depart": "Appartement de Tyrone, La Perle (Vice City)",
+  "repere_carte": [
+   "unique-weapon-094",
+   "fence-012"
+  ],
+  "etapes": [
+   "Va au marqueur violet chez Tyrone.",
+   "Récupère le cadeau : la W-10 dorée de Tyrone."
+  ],
+  "recompenses": "Mitraillette unique Tyrone's W-10.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/collect-tyrones-gift"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Le repère unique-weapon-094 cite déjà cette mission, mais elle n'a pas de fiche."
+ },
+ {
+  "nom_vo": "Tyrone's Robbery Tips",
+  "nom_fr": "Les tuyaux de Tyrone",
+  "nom_fr_officiel": false,
+  "type": "activité / vols de drogue (Strangers & Freaks)",
+  "donneur": "Tyrone",
+  "deblocage": "Terminer les missions de Tyrone et Collect Tyrone's Gift.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City",
+  "repere_carte": [
+   "fence-012"
+  ],
+  "etapes": [
+   "Récupère les pistes de Tyrone.",
+   "Vole l'acide.",
+   "Vole l'ecstasy.",
+   "Vole les anabolisants.",
+   "Vole la cocaïne.",
+   "Revends le tout à un receleur."
+  ],
+  "recompenses": "Valeur de la drogue revendue.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Dunk's Robbery Tips",
+  "nom_fr": "Les tuyaux de Dunk",
+  "nom_fr_officiel": false,
+  "type": "activité / vols de drogue (Strangers & Freaks)",
+  "donneur": "Dunk (Dunk Porter)",
+  "deblocage": "Disponibles via Dunk (petit dealer de Port Gellhorn) ; GTABase indique le chapitre 3 sans condition précise.",
+  "chapitre": "Chapitre 3 (selon GTABase)",
+  "depart": "Kelly County",
+  "repere_carte": [
+   "fence-008"
+  ],
+  "etapes": [
+   "Scattered Pines (Port Gellhorn, au sud de Wild Hog Point) : cristal dans une caravane de dealer.",
+   "Lost Vista (Kelly County) : pilules cachées dans le parc de caravanes.",
+   "Revends à la caravane de Dunk.",
+   "Station-service 24/7.",
+   "Starlet Motel."
+  ],
+  "recompenses": "Valeur de la drogue revendue (bas prix chez Dunk).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Yasmani's ATM Jobs",
+  "nom_fr": "Les distributeurs de Yasmani",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yasmani Cabrera",
+  "deblocage": "Terminer Yasmani's Jewelry Jobs et la mission Credit Check, puis attendre le contact de Yasmani.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (3 distributeurs)",
+  "repere_carte": [
+   "fence-013"
+  ],
+  "etapes": [
+   "Procure-toi une dépanneuse ou un treuil.",
+   "Va aux distributeurs indiqués.",
+   "Arrache chaque distributeur.",
+   "Fuis et revends les billets marqués."
+  ],
+  "recompenses": "Environ 30 000 à 40 000 $ en billets marqués pour les trois.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Le site a une astuce générale « distributeurs », mais pas cette série."
+ },
+ {
+  "nom_vo": "Yasmani's Payday Loans Jobs",
+  "nom_fr": "Les prêts sur salaire de Yasmani",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yasmani Cabrera",
+  "deblocage": "Terminer Yasmani's Jewelry Jobs et Credit Check, puis acheter le tuyau à 1 000 $ dans la boutique de Yasmani (Little Cuba).",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City (deux agences de prêt)",
+  "repere_carte": [
+   "fence-013"
+  ],
+  "etapes": [
+   "Achète le tuyau à Yasmani.",
+   "Braque le comptoir.",
+   "Ouvre le coffre.",
+   "Sème la police et braque la seconde agence.",
+   "Revends les billets marqués."
+  ],
+  "recompenses": "Environ 12 000 $ en billets marqués par coffre.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/yasmanis-payday-loans-jobs"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Steal the Gold Blammer",
+  "nom_fr": "Voler le Gold Blammer",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yasmani Cabrera",
+  "deblocage": "Faire au moins une fois Yasmani's Payday Loans Jobs puis demander un nouveau tuyau à Yasmani.",
+  "chapitre": "Chapitre 3",
+  "depart": "Boutique de Yasmani, Little Cuba",
+  "repere_carte": [
+   "fence-013"
+  ],
+  "etapes": [
+   "Récupère le tuyau.",
+   "Trouve le Gold Blammer (collier volé).",
+   "Revends-le."
+  ],
+  "recompenses": "15 000 $.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Tail the Security Van",
+  "nom_fr": "Filer le fourgon blindé",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Yasmani Cabrera",
+  "deblocage": "Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau.",
+  "chapitre": "Chapitre 3",
+  "depart": "Vice City",
+  "repere_carte": [
+   "fence-013"
+  ],
+  "etapes": [
+   "Débloque le tuyau.",
+   "Trouve le fourgon.",
+   "File-le jusqu'à la banque.",
+   "Suis le convoyeur dans la salle forte.",
+   "Pille la salle forte.",
+   "Fuis et revends l'argent."
+  ],
+  "recompenses": "Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/tail-the-security-van"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "That's Where the Money Is… est déjà sur le site ; le site a aussi une astuce générale « fourgons-blindes »."
+ },
+ {
+  "nom_vo": "Search the Dive Sites",
+  "nom_fr": "Fouiller les sites de plongée",
+  "nom_fr_officiel": false,
+  "type": "activité / chasse au trésor (Strangers & Freaks)",
+  "donneur": "Kenton Rees",
+  "deblocage": "Terminer Island Dreams. Jason uniquement.",
+  "chapitre": "Chapitre 1 (suite sur plusieurs chapitres)",
+  "depart": "Key Lento et côtes (icônes de coffre violettes)",
+  "repere_carte": [
+   "fence-014"
+  ],
+  "etapes": [
+   "Kenton marque les sites quelques-uns à la fois (7 épaves, 41 trésors).",
+   "Va au site en bateau avec équipement de plongée.",
+   "Utilise le détecteur de métaux jaune et déterre chaque trésor.",
+   "Revends les trésors à Kenton."
+  ],
+  "recompenses": "Argent de la revente des 41 trésors.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Partiellement sur le site : astuce « plongees-kenton » et repères Trésor de la carte ; pas de fiche mission."
+ },
+ {
+  "nom_vo": "Maritime Disputes",
+  "nom_fr": "Litiges maritimes",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (Inconnus et détraqués / Strangers & Freaks)",
+  "donneur": "Kenton Rees",
+  "deblocage": "Avoir fait Island Dreams, vidé au moins trois sites de Kenton et vu la scène « Check in with Kenton », puis attendre son appel au chapitre 3. Jason uniquement.",
+  "chapitre": "Chapitre 3",
+  "depart": "Boutique de Kenton, Key Lento ; puis Gambit Bay",
+  "repere_carte": [
+   "fence-014"
+  ],
+  "etapes": [
+   "À la boutique, Todd (rival de Kenton) t'attend avec Cameron.",
+   "Prends le bateau de Kenton vers Gambit Bay et cherche le cargo aux jumelles.",
+   "Monte à bord et enfile l'équipement.",
+   "Trouve l'avion coulé et remonte les caisses.",
+   "Remonte à bord et trouve la soute D.",
+   "Libère Kenton et fuis."
+  ],
+  "recompenses": "Kenton marque ses deux derniers sites ; trophée « This Was No Boat Accident ».",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/maritime-disputes"
+  ],
+  "deja_sur_le_site": false
+ },
+ {
+  "nom_vo": "Wyman's Classic Car Collection",
+  "nom_fr": "La collection de voitures classiques de Wyman",
+  "nom_fr_officiel": false,
+  "type": "mission secondaire (édition Ultimate)",
+  "donneur": "Wyman",
+  "deblocage": "Posséder l'édition Ultimate, terminer Thrillbillies et récupérer le Dominator Buggy de Wyman.",
+  "chapitre": "Chapitre 2",
+  "depart": "Wyman's World Auto Salvage, près de Capri (Port Gellhorn)",
+  "repere_carte": [],
+  "etapes": [
+   "Scanne avec WAiNK les épaves de voitures dans 5 zones (Port Gellhorn, Keys, Ambrosia et environs, Vice City).",
+   "Rapporte les voitures/pièces à Wyman pour les restaurer."
+  ],
+  "recompenses": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+  "fiabilite": "élevée (GTABase + GTA Wiki)",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection",
+   "https://gta.fandom.com/wiki/Wyman",
+   "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI"
+  ],
+  "deja_sur_le_site": false,
+  "remarques": "Vérifier si le site couvre déjà les bonus Ultimate (astuce « bonus-ultimate », repères « Pièce de voiture (Wyman) »)."
+ },
+ {
+  "nom_vo": "Tootsie (runaway pageant cow)",
+  "nom_fr": "Tootsie, la vache de concours",
+  "nom_fr_officiel": false,
+  "type": "rencontre aléatoire",
+  "donneur": "Un fermier",
+  "deblocage": "Rencontre aléatoire.",
+  "chapitre": "Non précisé",
+  "depart": "Campagne (repère carte)",
+  "repere_carte": [
+   "random-event-459",
+   "random-event-521"
+  ],
+  "etapes": [
+   "Un homme cherche Tootsie, sa vache de concours échappée de sa remorque.",
+   "Retrouve-la : elle te souffle « save me ».",
+   "Rends-la à son propriétaire (destinée à l'abattoir) ou laisse-la partir."
+  ],
+  "recompenses": "Aucune indiquée. Si tu épargnes Tootsie et Kyle, tu peux les croiser ensemble plus tard.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://gta.fandom.com/wiki/Tootsie"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Déjà sur la carte (événements aléatoires), sans fiche."
+ },
+ {
+  "nom_vo": "Paleo Bro",
+  "nom_fr": "Le fan du paléo",
+  "nom_fr_officiel": false,
+  "type": "rencontre aléatoire",
+  "donneur": "Paleo Bro",
+  "deblocage": "Rencontre aléatoire.",
+  "chapitre": "Non précisé",
+  "depart": "Sud-ouest de Lummox County",
+  "repere_carte": [
+   "random-event-156",
+   "random-event-201",
+   "random-event-510"
+  ],
+  "etapes": [
+   "Un homme provoque une panthère réfugiée dans un arbre ; il la fait fuir en urinant dessus.",
+   "Si Jason tue la panthère, l'homme fait des squats avec le cadavre.",
+   "Il peut ensuite défier Jason à la course à pied."
+  ],
+  "recompenses": "Aucune indiquée.",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://gta.fandom.com/wiki/Paleo_Bro"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Déjà sur la carte, sans fiche."
+ },
+ {
+  "nom_vo": "Dumpster Lawyer",
+  "nom_fr": "L'avocat de la benne",
+  "nom_fr_officiel": false,
+  "type": "rencontre aléatoire (récurrente)",
+  "donneur": "Dumpster Lawyer",
+  "deblocage": "Rencontre aléatoire, parfois pendant une poursuite policière.",
+  "chapitre": "Non précisé",
+  "depart": "Ruelles de Vice City (nombreux emplacements)",
+  "repere_carte": [
+   "random-event-197",
+   "random-event-293",
+   "random-event-408"
+  ],
+  "etapes": [
+   "Un « avocat » sort d'une benne, réclame une cigarette ou de la drogue et peut te cacher dans sa benne pendant une poursuite."
+  ],
+  "recompenses": "Variable (conseils, cachette, parfois une arme selon les repères de la carte).",
+  "fiabilite": "moyenne",
+  "sources": [
+   "https://gta.fandom.com/wiki/Dumpster_Lawyer"
+  ],
+  "deja_sur_le_site": true,
+  "remarques": "Déjà largement sur la carte (34 repères), sans fiche."
+ }
+]
