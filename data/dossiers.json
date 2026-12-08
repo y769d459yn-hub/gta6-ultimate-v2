@@ -1692,6 +1692,700 @@
     ]
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "slug": "commandes",
+   "icon": "gamepad",
+   "couleur": "#2de2e6",
+   "court": "Commandes PS5 et Xbox",
+   "titre": "Toutes les commandes de GTA 6 sur PS5 et Xbox",
+   "seo": "Commandes GTA 6 PS5 et Xbox : touches, raccourcis et fonctions cachées",
+   "desc": "Les commandes de GTA 6 sur PS5 et Xbox : à pied, en voiture, en combat, à la nage et en vol, plus les raccourcis cachés, les interactions et les différences entre consoles.",
+   "reponse": "Le schéma « Par défaut » est le même sur PS5 et Xbox : Croix = A, Rond = B, Carré = X, Triangle = Y. Les nouveautés qui surprennent le plus : la course sur L3/LS, le frein à main sur Croix/A, le Focus avec les deux sticks enfoncés, et beaucoup d'actions en pression longue sur la croix directionnelle. Tu peux choisir un autre schéma (Classique, Gaucher) dans Réglages > Manette, mais pas réattribuer chaque touche.",
+   "sections": [
+    {
+     "titre": "Commandes : à pied",
+     "icon": "user",
+     "items": [
+      {
+       "t": "Se déplacer",
+       "code": "PS5 : Stick gauche · Xbox : Stick gauche"
+      },
+      {
+       "t": "Regarder / caméra",
+       "code": "PS5 : Stick droit · Xbox : Stick droit"
+      },
+      {
+       "t": "Courir (1er clic) puis sprinter (2e clic)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)",
+       "d": "Schéma Par défaut. Le schéma Classique remettrait la course sur Croix (appuis répétés) selon plusieurs guides."
+      },
+      {
+       "t": "Sauter / escalader",
+       "code": "PS5 : Croix · Xbox : A",
+       "d": "La majorité des guides donnent Croix ; une copie du tableau GTABase indique Carré : à vérifier dans le menu Schéma de commandes."
+      },
+      {
+       "t": "S'accroupir",
+       "code": "PS5 : Rond · Xbox : B"
+      },
+      {
+       "t": "S'adosser / se reposer (maintenir)",
+       "code": "PS5 : Rond (maintenir) · Xbox : B (maintenir)"
+      },
+      {
+       "t": "Interagir avec une personne (menu de dialogue)",
+       "code": "PS5 : L2 (maintenir, arme rangée) · Xbox : LT (maintenir, arme rangée)",
+       "d": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…)."
+      },
+      {
+       "t": "Faire un doigt d'honneur à un PNJ ciblé",
+       "code": "PS5 : L2 maintenu + R1 · Xbox : LT maintenu + RB"
+      },
+      {
+       "t": "Danser près d'une radio/juke-box qui joue",
+       "code": "PS5 : R2 (maintenir) · Xbox : RT (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : combat et focus",
+     "icon": "target",
+     "items": [
+      {
+       "t": "Viser",
+       "code": "PS5 : L2 · Xbox : LT"
+      },
+      {
+       "t": "Tirer",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Se mettre à couvert / quitter le couvert",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Corps à corps",
+       "code": "PS5 : Carré · Xbox : X",
+       "d": "Une source isolée indique Rond : à vérifier en jeu."
+      },
+      {
+       "t": "Changer d'épaule de visée",
+       "code": "PS5 : Croix directionnelle gauche (en visant) · Xbox : Croix directionnelle gauche (en visant)",
+       "d": "GameSpot parle de maintenir gauche ; la caméra revient à droite quand on arrête de viser."
+      },
+      {
+       "t": "Lampe torche de l'arme (allumer/éteindre)",
+       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)"
+      },
+      {
+       "t": "Siffler pour attirer un garde (si l'option s'affiche)",
+       "code": "PS5 : L2 sur la cible + Triangle · Xbox : LT sur la cible + Y"
+      },
+      {
+       "t": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
+       "code": "PS5 : L1 · Xbox : LB"
+      },
+      {
+       "t": "Choisir un emplacement",
+       "code": "PS5 : Stick droit · Xbox : Stick droit"
+      },
+      {
+       "t": "Basculer entre onglets Armes et Objets",
+       "code": "PS5 : R1 (roue ouverte) · Xbox : RB (roue ouverte)"
+      },
+      {
+       "t": "Jeter l'arme sélectionnée au sol",
+       "code": "PS5 : Rond (roue ouverte) · Xbox : B (roue ouverte)"
+      },
+      {
+       "t": "Activer le Focus (ralenti en combat, éléments surlignés hors combat)",
+       "code": "PS5 : L3 + R3 simultanément · Xbox : LS (clic stick gauche) + RS (clic stick droit) simultanément",
+       "d": "Si rien ne se passe : vérifier Réglages > Jeu > actions de la croix directionnelle."
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : téléphone",
+     "icon": "phone",
+     "items": [
+      {
+       "t": "Ouvrir le téléphone",
+       "code": "PS5 : Croix directionnelle haut · Xbox : Croix directionnelle haut"
+      },
+      {
+       "t": "Ouvrir directement l'appli WAiNK (scanner)",
+       "code": "PS5 : Croix directionnelle haut (maintenir) · Xbox : Croix directionnelle haut (maintenir)"
+      },
+      {
+       "t": "Valider une appli",
+       "code": "PS5 : Croix · Xbox : A"
+      },
+      {
+       "t": "Appareil photo : passer en selfie",
+       "code": "PS5 : R3 · Xbox : RS (clic stick droit)"
+      },
+      {
+       "t": "Appareil photo : prendre la photo",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Selfie : changer de pose / d'expression",
+       "code": "PS5 : Croix directionnelle haut-bas / gauche-droite · Xbox : Croix directionnelle haut-bas / gauche-droite"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : menus",
+     "icon": "menu",
+     "items": [
+      {
+       "t": "Carte",
+       "code": "PS5 : Pavé tactile · Xbox : View (Affichage)"
+      },
+      {
+       "t": "Pause",
+       "code": "PS5 : Options · Xbox : Menu"
+      },
+      {
+       "t": "Objectif et mini-carte (appui) / options de caméra (maintenir)",
+       "code": "PS5 : Croix directionnelle bas · Xbox : Croix directionnelle bas"
+      },
+      {
+       "t": "Menu partenaire (Jason et Lucia ensemble)",
+       "code": "PS5 : Croix directionnelle droite (maintenir) · Xbox : Croix directionnelle droite (maintenir)"
+      },
+      {
+       "t": "Explosifs (appui)",
+       "code": "PS5 : Croix directionnelle droite · Xbox : Croix directionnelle droite"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : véhicule",
+     "icon": "car",
+     "items": [
+      {
+       "t": "Accélérer",
+       "code": "PS5 : R2 · Xbox : RT"
+      },
+      {
+       "t": "Freiner / marche arrière",
+       "code": "PS5 : L2 · Xbox : LT"
+      },
+      {
+       "t": "Frein à main",
+       "code": "PS5 : Croix · Xbox : A",
+       "d": "Grand changement par rapport à GTA V."
+      },
+      {
+       "t": "Klaxon (ou nitro sur les véhicules équipés)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Phares (appui) / se baisser dans le siège (maintenir)",
+       "code": "PS5 : Rond · Xbox : B"
+      },
+      {
+       "t": "Clignotant gauche / droit (appui bref)",
+       "code": "PS5 : Croix directionnelle gauche / droite · Xbox : Croix directionnelle gauche / droite"
+      },
+      {
+       "t": "Menu radio et véhicule (warnings, ancre…)",
+       "code": "PS5 : Croix directionnelle gauche (maintenir) · Xbox : Croix directionnelle gauche (maintenir)"
+      },
+      {
+       "t": "Allumer/éteindre la radio",
+       "code": "PS5 : Croix directionnelle gauche (double appui) · Xbox : Croix directionnelle gauche (double appui)"
+      },
+      {
+       "t": "Tirer depuis le véhicule",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Insulter les conducteurs proches (clic)",
+       "code": "PS5 : R3 · Xbox : RS (clic stick droit)",
+       "d": "Maintenir R3 sert à regarder derrière."
+      },
+      {
+       "t": "Frapper avec la portière en roulant",
+       "code": "PS5 : Carré · Xbox : X"
+      },
+      {
+       "t": "Sortir / sortir en laissant le moteur tourner",
+       "code": "PS5 : Triangle / double appui Triangle · Xbox : Y / double appui Y"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : vélo, moto et bateau",
+     "icon": "moto",
+     "items": [
+      {
+       "t": "Pédaler",
+       "code": "PS5 : Croix (maintenir) · Xbox : A (maintenir)",
+       "d": "Une autre source donne R2 : à vérifier."
+      },
+      {
+       "t": "Freiner",
+       "code": "PS5 : Carré · Xbox : X"
+      },
+      {
+       "t": "Bunny hop",
+       "code": "PS5 : R1 · Xbox : RB"
+      },
+      {
+       "t": "Sonnette",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Wheelie",
+       "code": "PS5 : Stick gauche vers l'arrière (avec R2 selon certains guides) · Xbox : Stick gauche vers l'arrière (avec RT selon certains guides)"
+      },
+      {
+       "t": "Pousser à l'eau un bateau ou jet-ski échoué",
+       "code": "PS5 : L1 (maintenir) · Xbox : LB (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : nage",
+     "icon": "dive",
+     "items": [
+      {
+       "t": "Nager plus vite (2e clic = encore plus vite)",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Plonger",
+       "code": "PS5 : R1 (maintenir) · Xbox : RB (maintenir)",
+       "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
+      },
+      {
+       "t": "Remonter à la surface",
+       "code": "PS5 : Croix · Xbox : A"
+      },
+      {
+       "t": "Sous l'eau : se déplacer latéralement / reculer",
+       "code": "PS5 : L2 (maintenir) · Xbox : LT (maintenir)"
+      }
+     ]
+    },
+    {
+     "titre": "Commandes : avion et hélicoptère",
+     "icon": "plane",
+     "items": [
+      {
+       "t": "Gaz (augmenter / réduire)",
+       "code": "PS5 : R2 / L2 · Xbox : RT / LT"
+      },
+      {
+       "t": "Tangage et roulis",
+       "code": "PS5 : Stick gauche · Xbox : Stick gauche"
+      },
+      {
+       "t": "Lacet gauche / droite",
+       "code": "PS5 : Carré / Rond · Xbox : X / B"
+      },
+      {
+       "t": "Train d'atterrissage",
+       "code": "PS5 : L3 · Xbox : LS (clic stick gauche)"
+      },
+      {
+       "t": "Monter / descendre",
+       "code": "PS5 : R2 / L2 · Xbox : RT / LT"
+      },
+      {
+       "t": "Pivoter à gauche / droite",
+       "code": "PS5 : Carré / Rond · Xbox : X / B"
+      },
+      {
+       "t": "Tirer / choisir l'arme (maintenir)",
+       "code": "PS5 : R1 / L1 · Xbox : RB / LB"
+      },
+      {
+       "t": "Sortir",
+       "code": "PS5 : Triangle · Xbox : Y"
+      }
+     ]
+    },
+    {
+     "titre": "Raccourcis et pressions longues",
+     "icon": "bolt",
+     "items": [
+      {
+       "t": "Laisser le moteur (et la radio) tourner en sortant",
+       "code": "PS5 : Triangle ×2 · Xbox : Y ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Laisser un bateau avancer seul en quittant la barre",
+       "code": "PS5 : Triangle ×2 · Xbox : Y ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Couper/rallumer la radio",
+       "code": "PS5 : Croix dir. gauche ×2 · Xbox : Croix dir. gauche ×2",
+       "d": "Double appui."
+      },
+      {
+       "t": "Menu radio et commandes du véhicule (feux de détresse, ancre)",
+       "code": "PS5 : Croix dir. gauche · Xbox : Croix dir. gauche",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Ouvrir directement WAiNK",
+       "code": "PS5 : Croix dir. haut · Xbox : Croix dir. haut",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Options de caméra (dont mode cinéma)",
+       "code": "PS5 : Croix dir. bas · Xbox : Croix dir. bas",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Menu partenaire (Rejoindre, Tu conduis, Se séparer, Accélère, Gare-toi, relation)",
+       "code": "PS5 : Croix dir. droite · Xbox : Croix dir. droite",
+       "d": "Pression longue."
+      },
+      {
+       "t": "Pilote automatique : point de passage posé, maintenir Croix dir. bas, Options pour le mode cinéma, puis maintenir Rond",
+       "code": "PS5 : Croix dir. bas (maintenir) > Options > Rond (maintenir) · Xbox : Croix dir. bas (maintenir) > Menu > B (maintenir)",
+       "d": "Combinaison."
+      },
+      {
+       "t": "Roue d'armes (maintenir) ou dégainer/ranger (appui bref)",
+       "code": "PS5 : L1 · Xbox : LB",
+       "d": "Appui bref / pression longue."
+      },
+      {
+       "t": "Course puis sprint",
+       "code": "PS5 : L3 puis L3 · Xbox : LS puis LS",
+       "d": "Clic / double clic."
+      },
+      {
+       "t": "Phares (appui) / se cacher dans le siège (maintenir)",
+       "code": "PS5 : Rond · Xbox : B",
+       "d": "Appui / pression longue."
+      },
+      {
+       "t": "Regarder derrière (maintenir) / insulter les conducteurs (clic)",
+       "code": "PS5 : R3 · Xbox : RS",
+       "d": "Clic / pression longue."
+      },
+      {
+       "t": "Ressentir la limite de vitesse dans la gâchette (PS5 uniquement)",
+       "code": "PS5 : R2 à mi-course (gâchettes adaptatives) (PS5 uniquement)",
+       "d": "Pression partielle."
+      }
+     ]
+    },
+    {
+     "titre": "Interactions méconnues",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "Saluer ou provoquer un passant",
+       "d": "Arme rangée, maintiens L2/LT face à la personne puis appuie sur la touche affichée à côté de l'option. Les touches changent selon le contexte."
+      },
+      {
+       "t": "Doigt d'honneur",
+       "d": "À pied : L2/LT sur un PNJ puis R1/RB. En voiture, sans arme : maintenir R1/RB."
+      },
+      {
+       "t": "Danser",
+       "d": "Pas de roue d'emotes. Près d'une radio ou d'un juke-box qui joue, maintiens R2/RT."
+      },
+      {
+       "t": "Poses et expressions en selfie",
+       "d": "Appareil photo du téléphone, R3/RS pour le selfie, croix directionnelle haut/bas pour la pose et gauche/droite pour l'expression (6 poses, 7 expressions par personnage selon Game8)."
+      },
+      {
+       "t": "Caresser un chien",
+       "d": "Cible le chien avec L2/LT, choisis Féliciter puis Caresser quand l'option apparaît. Les chats sont incertains selon les guides."
+      },
+      {
+       "t": "Friandises pour animaux",
+       "d": "Vendues aux caisses des épiceries ; une friandise lancée calmerait un temps un chien de garde de repaire. Une seule source. Information à confirmer."
+      },
+      {
+       "t": "Faire conduire son partenaire",
+       "d": "Jason et Lucia ensemble : maintiens croix directionnelle droite puis Croix/A (« Tu conduis »). En route : Accélère, Gare-toi."
+      },
+      {
+       "t": "Se retrouver ou se séparer",
+       "d": "Menu partenaire (maintenir croix dir. droite) : Triangle/Y pour « Rejoindre », ou Se séparer. Push Square signale qu'on peut ainsi prendre deux voitures."
+      },
+      {
+       "t": "Améliorer la relation Jason-Lucia",
+       "d": "Téléphone > message au partenaire > « Prendre des nouvelles ». Le niveau de relation se consulte dans le menu partenaire. Information à confirmer."
+      },
+      {
+       "t": "Siffler un garde",
+       "d": "L2/LT sur un garde puis Triangle/Y si « Siffler » s'affiche : il vient vers toi (utile en infiltration)."
+      },
+      {
+       "t": "Lancer sa cigarette",
+       "d": "Une cigarette allumée peut être jetée sur quelqu'un ou enflammer de l'essence répandue."
+      },
+      {
+       "t": "Frapper avec la portière",
+       "d": "En roulant, Carré/X ouvre la portière contre un motard ou un piéton. Déjà sur le site (commandes-cachees)."
+      },
+      {
+       "t": "Remettre une voiture sur ses roues",
+       "d": "Contre une voiture retournée, maintiens Carré/X (Nerdzap mentionne un clic L3 avant). Déjà évoqué sur le site."
+      },
+      {
+       "t": "Atteler une remorque à bateau",
+       "d": "Recule un pick-up ou un SUV compatible vers la remorque. Information à confirmer."
+      }
+     ]
+    },
+    {
+     "titre": "Fonctions cachées et réglages utiles",
+     "icon": "sliders",
+     "items": [
+      {
+       "t": "Pilote automatique",
+       "d": "Caché dans le mode cinéma : il faut un point de passage et être sur la route. 3 vitesses (L2/R2). Option Restreint/Non restreint dans les réglages de jeu."
+      },
+      {
+       "t": "Gilet pare-balles à équiper soi-même",
+       "d": "Un gilet acheté ou ramassé n'est pas porté automatiquement : roue (L1/LB), onglet Objets, choisis le gilet."
+      },
+      {
+       "t": "Coffre d'armes limité",
+       "d": "La roue a 8 emplacements : 2 armes de poing et 2 armes longues au maximum. Le reste va dans le coffre du véhicule, les garages ou certaines armureries."
+      },
+      {
+       "t": "Coffres-forts à l'explosif",
+       "d": "Grenades, bonbonnes de propane ou lance-roquettes ouvrent aussi les coffres, pas seulement les bombes collantes. Information à confirmer."
+      },
+      {
+       "t": "Clignotants qui s'éteignent seuls",
+       "d": "Les clignotants se coupent après le virage. Aucun effet connu sur le trafic."
+      },
+      {
+       "t": "Limiteur de vitesse adaptatif (PS5)",
+       "d": "La gâchette R2 de la DualSense fait sentir la limite de vitesse. Activable/désactivable dans le menu des fonctions DualSense."
+      },
+      {
+       "t": "Focus : rouge = mortel, jaune = neutralisant",
+       "d": "En Focus de combat, les zones rouges tuent, les jaunes neutralisent. Débloqué au chapitre 1 (mission « Down to Earth » selon Gfinity)."
+      },
+      {
+       "t": "Commandes absentes de l'écran des commandes",
+       "d": "Recharger, lampe torche, siffler, wheelie et parade marchent mais n'apparaissent pas dans le menu Schéma de commandes. Information à confirmer."
+      },
+      {
+       "t": "Schémas de commandes",
+       "d": "Trois schémas : Par défaut, Classique, Gaucher. Pas de remappage complet, mais course/sprint en Maintenir ou Bascule."
+      },
+      {
+       "t": "Aides d'appui (accessibilité)",
+       "d": "Aide aux appuis courts/longs, délai de maintien, choix Maintenir/Bascule pour le Focus, la visée, l'interaction, la roue et la croix directionnelle. Utile si une action se lance par erreur."
+      },
+      {
+       "t": "Sous-titres",
+       "d": "Par défaut limités aux missions selon plusieurs guides : passe-les sur Activé pour tout voir. Taille réglable. Les guides divergent sur la valeur par défaut."
+      },
+      {
+       "t": "Confort visuel",
+       "d": "Shaders à contraste élevé, réduction de luminosité, mode daltonien pour la piste du Focus (chasse), curseur de flou de mouvement, réduction des secousses et du balancement de la caméra, vitesse de suivi de la caméra à pied/en véhicule."
+      },
+      {
+       "t": "Aide à la visée",
+       "d": "Force de l'aide réglable (0 = visée libre) et type de verrouillage modifiable."
+      },
+      {
+       "t": "Commandes d'aéronef inversées",
+       "d": "Une option Commandes inversées existe dans Réglages > Manette ; un guide dit que le vol est inversé par défaut. Information à confirmer."
+      },
+      {
+       "t": "Fonctions DualSense",
+       "d": "Vibration/haptique (10 par défaut), gâchettes adaptatives, barre lumineuse et haut-parleur de la manette."
+      },
+      {
+       "t": "Vérifier sa version du jeu (PS5)",
+       "d": "Sur l'écran d'accueil : vignette GTA VI > Options > Informations > Version."
+      }
+     ]
+    },
+    {
+     "titre": "PS5, PS5 Pro, Xbox Series X et S : les différences",
+     "icon": "console",
+     "items": [
+      {
+       "t": "PS5 Pro",
+       "d": "Environ 1440p en interne, reconstruit par PSSR. 30 fps, quasi stable (creux vers 24 fps en tests extrêmes). Seule version avec ombres en ray tracing ; classée meilleure version par Digital Foundry."
+      },
+      {
+       "t": "Xbox Series X",
+       "d": "1440p en interne, sortie 4K. 30 fps, plus stable que la PS5. Conteneur 120 Hz avec VRR (activer 120 Hz et VRR dans les réglages Xbox) : les chutes se sentent moins, sans dépasser 30 fps. Deuxième selon Digital Foundry."
+      },
+      {
+       "t": "PS5",
+       "d": "1440p en interne, sortie 4K ; image très proche de la Series X. 30 fps, chutes plus fréquentes (fin des 20 fps en conduite rapide et combat). Pas de VRR 120 Hz pour ce jeu. Seule plateforme avec gâchettes adaptatives et haut-parleur de manette."
+      },
+      {
+       "t": "Xbox Series S",
+       "d": "Environ 720p en interne, reconstruit vers ~1080p (FSR). Souvent sous 30 fps (milieu des 20, ~20 fps dans les grosses fusillades). Éclairage, reflets, ombres et textures réduits, apparition tardive d'éléments ; coupures audio signalées."
+      },
+      {
+       "t": "Toutes",
+       "d": "30 fps visés partout, pas de mode 40/60 fps. Le processeur serait le facteur limitant selon Digital Foundry. Rockstar n'a annoncé aucun mode 60 fps."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "astuces/commandes-cachees/",
+    "codes/",
+    "dossiers/secrets/",
+    "carte/"
+   ],
+   "faq": [
+    [
+     "Peut-on changer les touches dans GTA 6 ?",
+     "Pas une par une : il y a trois schémas (Par défaut, Classique, Gaucher) et quelques options Maintenir/Bascule (course, Focus, visée)."
+    ],
+    [
+     "Y a-t-il un mode 60 fps sur PS5 Pro ou Xbox Series X ?",
+     "Non : le jeu tourne à 30 fps sur toutes les consoles, sans mode Performance. La PS5 Pro a la meilleure image selon Digital Foundry."
+    ],
+    [
+     "Comment courir dans GTA 6 ?",
+     "Clique sur le stick gauche (L3/LS) pour courir, puis une deuxième fois pour sprinter. Le schéma Classique remet la course sur Croix/A."
+    ]
+   ],
+   "sources": [
+    [
+     "GTABase – Controls Guide",
+     "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    ],
+    [
+     "Push Square – Secret controls",
+     "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you"
+    ],
+    [
+     "RockstarINTEL – 30 hidden controls",
+     "https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/"
+    ],
+    [
+     "Game8 – How to Emote",
+     "https://game8.co/games/GTA-6/archives/639265"
+    ],
+    [
+     "TheClick – couverture",
+     "https://www.theclick.gg/gta-6-how-to-take-cover/"
+    ],
+    [
+     "PC Gamer – 15 hidden GTA 6 controls",
+     "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/"
+    ],
+    [
+     "How To Video Game – commandes absentes de l'écran",
+     "https://howtovideogame.com/gta-6-secret-controls/"
+    ],
+    [
+     "Gamer Tweak – siffler",
+     "https://gamertweak.com/how-to-whistle-in-gta-6/"
+    ],
+    [
+     "AllThings.how – roue d'armes",
+     "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/"
+    ],
+    [
+     "Gfinity – activer le Focus",
+     "https://www.gfinityesports.com/article/gta-6-how-to-activate-focus"
+    ],
+    [
+     "GTABase – Photos with your phone",
+     "https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6"
+    ],
+    [
+     "iGeeksBlog – Auto-Drive",
+     "https://www.igeeksblog.com/how-to-use-auto-drive-in-gta-6/"
+    ],
+    [
+     "AllThings.how – menu partenaire",
+     "https://allthings.how/gta-6-partner-menu/"
+    ],
+    [
+     "MP1st – Hidden controls",
+     "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about"
+    ],
+    [
+     "GTABase – Turn signals and headlights",
+     "https://www.gtabase.com/gta-6/articles/how-to-use-turn-signals-and-headlights-in-gta-6"
+    ],
+    [
+     "GameSpot – Secret controls",
+     "https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/"
+    ],
+    [
+     "KeenGamer – Hidden controls",
+     "https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/"
+    ],
+    [
+     "games.gg – Swim faster",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-swim-faster/"
+    ],
+    [
+     "GTABase – How to Fly Planes & Helicopters",
+     "https://www.gtabase.com/gta-6/articles/how-to-fly-planes-helicopters-in-gta-6"
+    ],
+    [
+     "TheGamer – 21 hidden features",
+     "https://www.thegamer.com/grand-theft-auto-6-best-hidden-features/"
+    ],
+    [
+     "Gfinity – caresser les chiens",
+     "https://www.gfinityesports.com/article/can-you-pet-the-dog-in-gta-6"
+    ],
+    [
+     "gta6-life.com",
+     "https://gta6-life.com/en/guides/gta-6-dog/"
+    ],
+    [
+     "GameRant – Have Jason or Lucia drive",
+     "https://gamerant.com/gta-6-how-to-have-jason-or-lucia-drive-for-you/"
+    ],
+    [
+     "HeistIntel – schémas et DualSense",
+     "https://heistintel.com/gta-6/controller/"
+    ],
+    [
+     "AllThings.how – accessibilité PS5",
+     "https://allthings.how/gta-6-accessibility-options/"
+    ],
+    [
+     "Player.One – réglages confort",
+     "https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539"
+    ],
+    [
+     "games.gg – PS5 software update",
+     "https://games.gg/news/gta-6-ps5-software-update/"
+    ],
+    [
+     "TechPowerUp (d'après Digital Foundry)",
+     "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles"
+    ],
+    [
+     "TweakTown (d'après Digital Foundry)",
+     "https://tweaktown.com/news/114880/gta-6-runs-better-on-xbox-series-x-than-ps5-despite-sony-declaring-it-plays-best-on-ps5"
+    ],
+    [
+     "Notebookcheck – PS5 vs Series X",
+     "https://www.notebookcheck.net/Benchmark-finds-GTA-6-PS5-performance-inferior-to-Xbox-Series-X-with-more-framerate-drops.1459106.0.html"
+    ],
+    [
+     "TechRadar – 30 fps",
+     "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit"
+    ]
+   ],
+   "maj": "2026-12-08"
   }
  ]
 }
