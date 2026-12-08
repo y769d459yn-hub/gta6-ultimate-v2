@@ -910,13 +910,13 @@
   "icon": "garage",
   "titre": "Comment garder plus de véhicules ?",
   "court": "Acheter un garage",
-  "reponse": "Achète des garages avec l'appli Vice City Real Estate. Elle se débloque au chapitre 2, après la mission « Daily Driver ». Il y a 8 garages à vendre, de 4 000 à 40 000 $ ; d'autres sont offerts par l'histoire ou certaines éditions.",
+  "reponse": "Achète des garages avec l'appli Vice City Real Estate. Elle se débloque au chapitre 2, après la mission « Daily Driver ». Il y a 8 garages à vendre, de 5 000 à 50 000 $ (20 % de moins avec 100 000 $ sur l'épargne familiale) ; d'autres sont offerts par l'histoire ou certaines éditions.",
   "etapes": [
    "Termine la mission « Daily Driver » (chapitre 2).",
    "Ouvre l'appli Vice City Real Estate.",
-   "Achète un garage près de ta zone de jeu (le moins cher est autour de 4 000 $)."
+   "Achète un garage près de ta zone de jeu (le moins cher est autour de 5 000 $, 4 000 $ avec la réduction de l'épargne)."
   ],
-  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages. Les prix varient selon les sources.",
+  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages. Prix relevés sur une seule sauvegarde : à confirmer.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
