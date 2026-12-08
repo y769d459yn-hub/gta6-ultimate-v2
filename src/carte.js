@@ -40,11 +40,16 @@
   // jamais « vérifié » à cause des seules coordonnées ; jamais « officiel » pour une donnée communautaire
   // véhicules : fiabilité de l'emplacement évaluée à la génération (confirmé, fortement probable, approximatif, non vérifié)
   const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
-  function statutDe(f) {
+  // mémorisé sur le repère (ne dépend que de ses propres champs) : appelé des dizaines de milliers de fois aux tris et filtres
+  const ST_MEMO = new WeakMap();
+  function statutDe(f) { let v = ST_MEMO.get(f); if (v === undefined) { v = statutCalc(f); ST_MEMO.set(f, v); } return v; }
+  function statutCalc(f) {
     if (f.fi) return FI_ST[f.fi];
     if (f.statut === 'teste') return 'verifie';
     if (f.statut === 'confirme' && !/^[osw]-/.test(f.id)) return 'verifie';
     if (approx(f) || /^v-/.test(f.id)) return 'nonconf';
+    // repères d'Open GTA 6 Map sans évaluation propre : capture en jeu (photo liée) ou simple relevé de joueurs
+    if (/^o-/.test(f.id) && STATUTS.capture) return f.ph ? 'capture' : 'releve';
     return 'probable';
   }
   const precisionTxt = (f) => (f.precision === 'exacte' ? 'Position précise selon la source (pas vérifiée en jeu)' : f.precision === 'region' ? 'Zone seulement : position non précise' : f.precision === 'inconnue' ? 'Position inconnue' : 'Position approximative');
@@ -147,7 +152,7 @@
     // doublon (zone approximative d'une fiche au même endroit qu'un repère précis) : jamais affiché, sauf s'il est visé
     if (f.dbl && f.id !== state.cible && f.id !== state.spot) return false;
     // emplacements prouvés : capture prise en jeu sur place, deux sources concordantes, ou vérifié en jeu
-    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme')) return false;
+    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme' || (f.ph && !f.fi))) return false;
     if (f.hv && !opt.tousv && f.id !== state.cible && f.id !== state.spot && f.id !== state.solo) return false;
     if (state.glitch && !(f.gl || []).some((x) => x.s === state.glitch)) return false;
     // approximatif : zone seulement ; non vérifié : masqué par défaut, affiché à la demande
@@ -403,7 +408,7 @@
   const ligne = (f) => {
     const t = trouves.has(f.id), fv = estFav(f), st = statutDe(f), S = STATUTS[st] || {};
     const lieuNom = nomsListe[f.nom] > 1 ? (f.zone || f.lieuNom || secteur(f) || '') : '';
-    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', st !== 'probable' ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
+    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', !['probable', 'capture', 'releve'].includes(st) ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
     return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${vignette(f)}<span class="pn-r-b"><b>${escH(f.nom)}${lieuNom ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
   };
   function bindPick(from, racine = panel) {
@@ -425,7 +430,7 @@
     };
     ul.innerHTML = ''; plus();
   }
-  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, nonconf: 2, nonverif: 3 };
+  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, capture: 1, releve: 2, nonconf: 2, nonverif: 3 };
   function trier(list) {
     const L = [...list], az = (a, b) => COLL(a.nom, b.nom);
     const ch = state.choisi && !state.choisi.commu ? state.choisi : null;

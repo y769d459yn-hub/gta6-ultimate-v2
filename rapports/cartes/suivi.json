@@ -7293,7 +7293,7 @@
     "Open GTA 6 Map (position)"
    ],
    "fiabilite": "photo",
-   "description_originale": "Inside the shed, on the table next to the red car.",
+   "description_originale": "On the workbench next to the Albany DriveShaft Devanity.",
    "deja_sur_le_site": true
   },
   "Right Wing: America's Hero n° 13": {
@@ -8932,15 +8932,6 @@
    ],
    "distance": 6668
   },
-  "collectible-card-115": {
-   "nom": "Collectible Card",
-   "type": "Collectible card",
-   "description": "On the roof of the gas station.",
-   "photo": false,
-   "publie": true,
-   "classe": "inconnu",
-   "carte": []
-  },
   "card-liberty-city-penetrators-005": {
    "nom": "Liberty City Penetrators card: Wenyen Deng",
    "type": "Liberty City Penetrators card",
@@ -9430,7 +9421,7 @@
    "type": "Yellow Loot Box",
    "description": "Random contents (a card, cash, jewelry...). A member found the Los Santos Pounders: Granian Beach card here. At the top of the tower, in the phone box.",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "boite",
    "carte": []
   },
@@ -9451,7 +9442,7 @@
    "type": "Yellow Loot Box",
    "description": "Random contents (a card, cash, jewelry...). A member found the Crystal card (America's Next Top Hooker) here. In a yellow box at the top of the tower.",
    "photo": true,
-   "publie": false,
+   "publie": true,
    "classe": "boite",
    "carte": []
   },
@@ -9556,7 +9547,7 @@
    "type": "Delights card",
    "description": "",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "alternatif",
    "carte": [
     "o-collectible-card-035"
@@ -9580,7 +9571,7 @@
    "type": "Americas Next Top Hooker card",
    "description": "In the bathroom next to toilet",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "ambigu",
    "carte": [
     "o-card-americas-next-top-hooker-037",
@@ -9592,7 +9583,7 @@
    "type": "Vice City Flamingos card",
    "description": "",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "alternatif",
    "carte": [
     "o-card-vice-city-flamingos-003"
@@ -9604,7 +9595,7 @@
    "type": "Vice City Manatees card",
    "description": "At the tower, in a box next to the sniper rifle. Climb the ladders.",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "inconnu",
    "carte": []
   },
@@ -9613,7 +9604,7 @@
    "type": "Nine1nine card",
    "description": "Inside the small transformer station on the ground, opposite the yellow box.",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "ambigu",
    "carte": [
     "o-collectible-card-026",
@@ -9650,7 +9641,7 @@
    "type": "Vice City Manatees card",
    "description": "",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "alternatif",
    "carte": [
     "o-card-vice-city-manatees-014"
@@ -9674,7 +9665,7 @@
    "type": "Vice City Manatees card",
    "description": "",
    "photo": false,
-   "publie": false,
+   "publie": true,
    "classe": "alternatif",
    "carte": [
     "o-card-vice-city-manatees-030"
@@ -9722,7 +9713,7 @@
    "type": "Americas Next Top Hooker card",
    "description": "found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
    "photo": true,
-   "publie": false,
+   "publie": true,
    "classe": "ambigu",
    "carte": [
     "o-card-americas-next-top-hooker-037",
@@ -9734,7 +9725,7 @@
    "type": "Vice City Narcos card",
    "description": "if you break in the yellow shipping container here, you’re find a collectible card, some cash",
    "photo": true,
-   "publie": false,
+   "publie": true,
    "classe": "inconnu",
    "carte": []
   },
@@ -9743,7 +9734,7 @@
    "type": "Vice City Flamingos card",
    "description": "Inside Scoops Container.",
    "photo": true,
-   "publie": false,
+   "publie": true,
    "classe": "boite",
    "carte": [
     "o-card-vice-city-flamingos-023"
@@ -9767,15 +9758,29 @@
    "type": "Backyard Wrestling card",
    "description": "In a Scoop cargo container",
    "photo": true,
-   "publie": false,
+   "publie": true,
    "classe": "boite",
    "carte": [
     "o-card-backyard-wrestling-013"
    ],
    "distance": 6661
+  },
+  "collectible-card-115": {
+   "nom": "Carte à collectionner",
+   "classe": "inconnu",
+   "publie": true,
+   "retire_amont": true
   }
  },
- "a_traduire": {},
+ "a_traduire": {
+  "card-americas-next-top-hooker-022": "In the bathroom next to toilet",
+  "card-vice-city-manatees-017": "At the tower, in a box next to the sniper rifle. Climb the ladders.",
+  "card-nine1nine-001": "Inside the small transformer station on the ground, opposite the yellow box.",
+  "card-americas-next-top-hooker-038": "found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
+  "card-vice-city-narcos-030": "if you break in the yellow shipping container here, you’re find a collectible card, some cash",
+  "card-vice-city-flamingos-033": "Inside Scoops Container.",
+  "card-backyard-wrestling-025": "In a Scoop cargo container"
+ },
  "resume": {
   "collections": 18,
   "cartes": 480,
@@ -9791,11 +9796,11 @@
    "approx": 11
   },
   "reperes_publies_par_classe": {
-   "alternatif": 38,
+   "alternatif": 42,
    "doublon": 2,
-   "boite": 53,
-   "inconnu": 15,
-   "ambigu": 2
+   "boite": 55,
+   "inconnu": 17,
+   "ambigu": 5
   },
   "reperes_amont_par_classe": {
    "alternatif": 42,
@@ -9808,9 +9813,9 @@
   "anciens_reperes": 371,
   "anciens_reperes_attribues": 272,
   "anciens_reperes_non_attribues": 99,
-  "nouveaux_reperes_publies": 11,
-  "reperes_amont": 604,
-  "reperes_amont_non_attribues": 124,
+  "nouveaux_reperes_publies": 22,
+  "reperes_amont": 603,
+  "reperes_amont_non_attribues": 123,
   "par_variante": {
    "Standard": 94,
    "Argent": 83,
