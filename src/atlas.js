@@ -143,15 +143,25 @@
       let cl = [];
       const vis = st.feats.filter((f) => !f.label && st.filter(f));
       const [vx0, vy1] = toWorld(-80, -80), [vx1, vy0] = toWorld(W + 80, H + 80); // hors écran : regroupé sans calcul fin
+      // grille d'écran (cases de 3R) : chaque repère ne compare que les groupes des 9 cases voisines, au lieu de tous
+      // les groupes (même résultat : le premier groupe créé à portée est retenu)
+      const G = R * 3, grille = new Map();
       vis.forEach((f) => {
         const [sx, sy] = toScreen(f.x, f.y);
         if (f.id === st.active) { cl.push({ sx, sy, m: [f], p: [[sx, sy]], solo: 1 }); return; }
-        const loin = f.x < vx0 || f.x > vx1 || f.y < vy0 || f.y > vy1;
-        const c = cl.find((c) => !c.solo && Math.hypot(c.sx - sx, c.sy - sy) < (loin ? R * 3 : R));
-        if (c) { c.m.push(f); c.p.push([sx, sy]); } else cl.push({ sx, sy, m: [f], p: [[sx, sy]] });
+        const loin = f.x < vx0 || f.x > vx1 || f.y < vy0 || f.y > vy1, r = loin ? R * 3 : R;
+        const gx = Math.floor(sx / G), gy = Math.floor(sy / G);
+        let c = null;
+        for (let i = gx - 1; i <= gx + 1; i++) for (let j = gy - 1; j <= gy + 1; j++) {
+          const b = grille.get(i * 1e5 + j); if (b) for (const k of b) if ((!c || k.n < c.n) && Math.hypot(k.sx - sx, k.sy - sy) < r) c = k;
+        }
+        if (c) { c.m.push(f); c.p.push([sx, sy]); } else { const k = { sx, sy, m: [f], p: [[sx, sy]], n: cl.length }; cl.push(k); const g = gx * 1e5 + gy; if (grille.has(g)) grille.get(g).push(k); else grille.set(g, [k]); }
       });
       const centre = (c) => { c.sx = c.p.reduce((t, q) => t + q[0], 0) / c.p.length; c.sy = c.p.reduce((t, q) => t + q[1], 0) / c.p.length; };
       cl.forEach(centre);
+      // seuls les groupes à moins d'un écran du bord sont fusionnés et dessinés : les autres le seront au prochain arrêt
+      // de la carte (aucun repère n'est perdu, il n'est simplement pas encore dessiné tant qu'il est loin de l'écran)
+      cl = cl.filter((c) => c.solo || (c.sx > -W && c.sx < 2 * W && c.sy > -H && c.sy < 2 * H));
       for (let pass = 0, chg = true; chg && pass < 8; pass++) {
         chg = false;
         for (let i = 0; i < cl.length; i++) {
