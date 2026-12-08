@@ -30,6 +30,7 @@ GBD = {k: v for k, v in json.load(open(os.path.join(ICI, 'traductions/cartes-des
 GBZ = {k: v for k, v in json.load(open(os.path.join(ROOT, 'rapports/cartes/gtabase-secteurs.json'))).items() if not k.startswith('_')}
 GBP = {k: v for k, v in json.load(open(os.path.join(ICI, 'traductions/cartes-photos-gtabase.json'))).items() if not k.startswith('_')}
 UP = {x['id']: x for x in json.load(open(sys.argv[1])) if x.get('kind') == 'card'}
+DEJA_CARTE = {x['id'] for x in json.load(open(os.path.join(ROOT, 'data/carte-ogm.json')))['lieux'] if x.get('s') != 'Carte à collectionner'}
 ANC = {x['id']: x for x in json.load(open(os.path.join(ROOT, 'data/carte-ogm.json')))['lieux'] if x.get('s') == 'Carte à collectionner'}
 
 COLS = [  # ordre de la liste GTA Wiki ; repère GTABase ; slug interne
@@ -77,10 +78,14 @@ def coupe(x):
 def slug(t): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower())).strip('-')
 def pos(u): return round(32 * u['x'] - 16385), round(16385 - 32 * u['y'])
 
+def deplace(oid):
+    """Repère déplacé en amont (plus de 200 unités) : l'ancienne description et l'ancien secteur ne valent plus."""
+    a, u = ANC.get(oid), UP.get(oid)
+    return bool(a and u and ((a['x'] - pos(u)[0]) ** 2 + (a['y'] - pos(u)[1]) ** 2) ** .5 > 200)
 def desc(oid):
     """Description française : traduction propre aux cartes, sinon celle déjà publiée, sinon le traducteur de la carte."""
     if oid in FR: return FR[oid], 'fr'
-    if oid in ANC and ANC[oid].get('d') and not ANC[oid].get('en'): return ANC[oid]['d'], 'fr'
+    if oid in ANC and ANC[oid].get('d') and not ANC[oid].get('en') and not deplace(oid): return ANC[oid]['d'], 'fr'
     d = (UP.get(oid) or {}).get('description') or ''
     if not d: return '', 'aucune'
     t = traduire_desc(d)
@@ -108,7 +113,7 @@ for nom_col, feat in COLS:
         if v not in COULEURS: raise SystemExit(f'variante inconnue : {v}')
         coul, hexa = COULEURS[v]
         cartes.append({'id': 'o-' + oid, 'col': slug(nom_col), 'num': num, 'nom': titre or b, **({'alias': b} if titre else {}), 'var': coul, 'fi': fi, 'hex': hexa, 'x': x, 'y': y,
-                       **({'zone': u['area']} if u.get('area') else ({'zone': ANC[oid]['a']} if oid in ANC and ANC[oid].get('a') else ({'zone': GBZ[oid]} if oid in GBZ else {}))),
+                       **({'zone': u['area']} if u.get('area') else ({'zone': ANC[oid]['a']} if oid in ANC and ANC[oid].get('a') and not deplace(oid) else ({'zone': GBZ[oid]} if oid in GBZ and not deplace(oid) else {}))),
                        **({'d': d} if d else {}), **({'ph': 1} if u.get('screenshot') else {}), **({'gb': feat} if gb else {}), **({'ds': ds} if ds else {}), **({'conf': conf} if conf != 'ok' else {}),
                        **({'nouveau': 1} if oid not in ANC else {})})
         suivi['cartes'][f'{nom_col} n° {num}'] = {
@@ -127,7 +132,7 @@ for nom_col, feat in COLS:
 #  ambigu      : personne identifiée mais variante inconnue (plusieurs couleurs possibles) ;
 #  boite       : boîte jaune (cadenas, caisse à outils, cabine) dont le contenu peut être aléatoire ;
 #  inconnu     : carte hors liste, nom générique.
-# Les anciens repères restent tous publiés (progression conservée) ; parmi les nouveaux, seuls les « alternatif » décrits ou photographiés le sont.
+# Les anciens repères restent tous publiés (progression conservée) ; les nouveaux aussi, sauf les doublons.
 PAR_NOM = {}
 for k in cartes: PAR_NOM.setdefault(n(k.get('alias') or k['nom']), []).append(k); PAR_NOM.setdefault(n(k['nom']), [])
 for k in cartes:
@@ -155,17 +160,25 @@ for oid, u in UP.items():
     # boîte jaune (cadenas, caisse à outils, cabine) : le contenu peut être aléatoire, ce n'est pas un emplacement fixe de la carte
     if classe in ('alternatif', 'doublon') and (u.get('type') == 'Yellow Loot Box' or re.search(r'yellow|lock ?box|toolbox|phone ?box|loot|\bcase\b|\bbox\b|container', u.get('description') or '', re.I)): classe = 'boite'
     if u.get('type') == 'Yellow Loot Box': classe = 'boite'
-    suivi['reperes'][oid] = {'nom': u['name'], 'type': u.get('type'), 'description': u.get('description') or '', 'photo': bool(u.get('screenshot')), 'publie': oid in ANC or (classe == 'alternatif' and bool(u.get('description') or u.get('screenshot'))),
+    suivi['reperes'][oid] = {'nom': u['name'], 'type': u.get('type'), 'description': u.get('description') or '', 'photo': bool(u.get('screenshot')), 'publie': oid in ANC or classe != 'doublon',
                              'classe': classe, 'carte': [c['id'] for c in cands][:6], **({'distance': dist} if dist is not None else {})}
-    if oid not in ANC and not (classe == 'alternatif' and (u.get('description') or u.get('screenshot'))): continue
+    # depuis le 08/12 (nouvelle méthode du propriétaire) : tous les nouveaux repères sont publiés, sauf les doublons (moins de 60 unités de la carte)
+    if oid not in ANC and (classe == 'doublon' or oid in DEJA_CARTE): continue  # déjà sur la carte sous un autre type (ex. caisse jaune)
     a = ANC.get(oid, {})
     d = a.get('d') if a.get('d') and not a.get('en') else (FR.get(oid) or traduire_desc(u.get('description') or '') or '')
     if oid not in ANC and u.get('description') and not d: suivi['a_traduire'][oid] = u['description']
     reperes.append({'id': 'o-' + oid, 'n': a.get('n') or u['name'], 'x': x, 'y': y, 'classe': classe, **({'carte': cands[0]['id']} if classe in ('doublon', 'alternatif') else {}),
                     **({'cands': [c['id'] for c in cands][:6]} if classe == 'ambigu' else {}),
                     **({'zone': a['a']} if a.get('a') else ({'zone': u['area']} if u.get('area') else {})), **({'d': d} if d else {}), **({'ph': 1} if u.get('screenshot') else {}), **({'nouveau': 1} if oid not in ANC else {})})
+# ancien repère retiré en amont : jamais supprimé (il porte la progression des joueurs) ; il reste publié tel quel, signalé dans le suivi
+PREC = {r['id']: r for r in json.load(open(os.path.join(ROOT, 'data/cartes.json')))['reperes']}
 for oid in ANC:
-    if oid not in UP: raise SystemExit(f'ancien repère disparu en amont : {oid}')
+    if oid in UP: continue
+    if oid in pris: raise SystemExit(f'carte attribuée à un repère disparu en amont : {oid}')
+    r = PREC.get('o-' + oid)
+    if not r: raise SystemExit(f'ancien repère disparu en amont : {oid}')
+    reperes.append({**r, 'retire_amont': 1})
+    suivi['reperes'][oid] = {'nom': ANC[oid].get('n', ''), 'classe': r['classe'], 'publie': True, 'retire_amont': True}
 
 cols = [{'id': slug(c), 'nom': c, 'n': sum(1 for k in cartes if k['col'] == slug(c))} for c, _ in COLS]
 out = {
