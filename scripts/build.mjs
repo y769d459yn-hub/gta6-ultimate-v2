@@ -2421,7 +2421,15 @@ const COLL = (() => {
         ['vehicules/', 'vehicules', 'Tous les véhicules', 'car', 'voiture moto bateau avion'],
         ['dossiers/secrets/', 'exploration', 'Secrets et Easter eggs', 'sparkle', 'bigfoot ovni fantome'],
         ['dossiers/100-pour-cent/', 'exploration', 'Obtenir 100 %', 'trophy', 'cent pour cent checklist'],
-        ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement']
+        ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement'],
+        ['dossiers/missions-secondaires/', 'missions', 'Missions secondaires', 'flag', 'mission annexe secondaire inconnu personnage'],
+        ['dossiers/fins-et-choix/', 'missions', 'Fins et choix de l\'histoire', 'flag', 'fin ending choix relation profil criminel jason lucia'],
+        ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
+        ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
+        ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
+        ['dossiers/argent-et-proprietes/', 'argent', 'Argent et propriétés', 'wallet', 'banque epargne buckme garage maison renovation essence'],
+        ['dossiers/animaux-et-chasse/', 'exploration', 'Animaux et chasse', 'eye', 'animaux chasse bret especes'],
+        ['dossiers/radios/', 'exploration', 'Radios', 'sparkle', 'radio station musique podcast playlist']
       ];
       const PRIO = ['code-argent', 'argent-debut', 'voiture-rare', 'voitures-gratuites', 'semer-la-police', 'armes-gratuites', 'meilleures-armes-debut', 'trouver-helicoptere', 'premier-avion', 'caches-argent', 'braquer-bijouteries', 'vendre-voitures-moses', 'operations-gangs', 'braquer-magasin', 'voler-voiture', 'garder-voiture-volee', 'entrer-un-code', 'code-focus-infini', 'codes-connus', 'codes-coffres', 'sauvegarder', 'se-soigner', 'augmenter-stats', 'voyage-rapide', 'fourgons-blindes', 'distributeurs', 'mode-focus', 'changer-de-look', 'personnaliser-voiture', 'stocker-vehicules'];
       const rang = (a) => { const k = PRIO.indexOf(a.slug); return k < 0 ? 100 + ASTUCES.indexOf(a) : k; };
