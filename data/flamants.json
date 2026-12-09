@@ -1,11 +1,11 @@
 {
- "info": "Flamants roses à cocaïne : guide et repères complémentaires d'Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0 ; données recopiées automatiquement sur la carte « Hidden Packages » de GTA Wiki). Noms et indications traduits en français par GTA 6 Facile. « ph » : une capture d'écran de joueur montre le flamant. Relevé du 06/12/2026 (révision b2815363).",
+ "info": "Flamants roses à cocaïne : guide et repères complémentaires d'Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0 ; données recopiées automatiquement sur la carte « Hidden Packages » de GTA Wiki). Noms et indications traduits en français par GTA 6 Facile. « ph » : une capture d'écran de joueur montre le flamant. Relevé du 08/12/2026 (révision 0ff21776).",
  "source": {
   "nom": "Open GTA 6 Map",
   "url": "https://github.com/fbritoferreira/gta6",
   "licence": "CC BY 4.0",
-  "revision": "b2815363",
-  "date": "06/12/2026"
+  "revision": "0ff21776",
+  "date": "08/12/2026"
  },
  "ajouts": [
   {
@@ -817,7 +817,8 @@
   "cocaine-flamingo-020": "doublon de cocaine-flamingo-022 (même position)",
   "cocaine-flamingo-055": "doublon de cocaine-flamingo-054 (même position)",
   "cocaine-flamingo-061": "doublon de hidden-package-029, déjà sur la carte",
-  "hidden-package-110": "doublon des deux flamants de l'épave (hidden-package-143 et cocaine-flamingo-064, ce dernier avec photo)"
+  "hidden-package-110": "doublon des deux flamants de l'épave (hidden-package-143 et cocaine-flamingo-064, ce dernier avec photo)",
+  "cocaine-flamingo-066": "probable doublon du flamant du conteneur de l'épave (hidden-package-143, à 41 unités), révision 0ff2177"
  },
  "nb": {
   "hidden-package-051": 3,

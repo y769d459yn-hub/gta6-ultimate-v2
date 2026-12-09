@@ -57,7 +57,7 @@ for l in L:
     elif a.get('capture_depuis'): e['capture_depuis'] = a['capture_depuis']
     out.append(e)
 for i, a in avant.items():
-    if i not in vus and i not in sur_carte:
+    if i not in vus and i not in sur_carte and i not in cartes:  # publié entre-temps (carte ou cartes à collectionner) : sort de la base
         a = dict(a); a['raison'] = 'retire_amont'; out.append(a)
 
 par_type = collections.Counter(e['type'] for e in out if e['raison'] == 'sans capture en jeu')
