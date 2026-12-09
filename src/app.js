@@ -156,6 +156,7 @@
       if (ts === qs) s += 12;
       else if (ts.startsWith(qs + ' ')) s += 6;
       else if (it._tn === qn || it._tn.startsWith(qn + ' ')) s += 1;
+      if (it.e) s += it.e === 'v' ? 0.5 : it.e === 'r' || it.e === 'f' ? -1 : 0; // à pertinence égale : méthodes fonctionnelles d’abord, patchées/fausses en dernier
       out.push({ it, s, tout: hit >= toks.length });
     }
     // réponses directes : « 100 % », « jetski », « online »… passent en premier
