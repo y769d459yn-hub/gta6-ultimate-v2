@@ -113,10 +113,12 @@ add('Armor Spawn', 'armes', 'Gilet pare-balles', 'shield')
 add('Phone Store', 'commerces', 'Électronique', 'phone')
 add('Car Dealership', 'vehicules', 'Concession automobile', 'store')
 add('Clothing Sportswear', 'commerces', 'Vêtements', 'user')
+add('Side Mission', 'activites', 'Mission secondaire', 'flag')
+add('Clothing Souvenir', 'commerces', 'Vêtements', 'user')
 
 # formules répétées → français ; le reste reste en anglais
-CHAMPS = {'Security': 'Sécurité', 'Take value': 'Butin', 'Inventory': 'Stock', 'Style': 'Style', 'Robbery': 'Braquage'}
-VALS = {'Low': 'faible', 'Medium': 'moyenne', 'High': 'élevée', 'Standard': 'standard', 'Expanded': 'étendu', 'Casual': 'décontracté', 'Sportswear': 'sport',
+CHAMPS = {'Unlocked': 'Débloqué', 'Security': 'Sécurité', 'Take value': 'Butin', 'Inventory': 'Stock', 'Style': 'Style', 'Robbery': 'Braquage'}
+VALS = {'Final Chapter': 'Final Chapter', 'Chapter': 'chapitre', 'Low': 'faible', 'Medium': 'moyenne', 'High': 'élevée', 'Standard': 'standard', 'Expanded': 'étendu', 'Casual': 'décontracté', 'Sportswear': 'sport',
         'Formal': 'habillé', 'Thrift': 'friperie', 'Teller': 'au guichet', 'Vault': 'chambre forte'}
 PHRASES = {
     'Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.': "Garage : réparations et nouvelle peinture pour être moins reconnu. Rachète et enregistre les véhicules à traceur standard.",
