@@ -240,7 +240,9 @@ const MESURE = (site.mesure && /^[a-z0-9-]{2,40}$/.test(site.mesure.goatcounter 
 const CORR = fs.existsSync(path.join(ROOT, 'data', 'corrections.json')) ? read('corrections.json') : { corrections: [] };
 // Partenaires (page /partenaires/ et encarts « Pour aller plus loin » sur des pages convenues)
 const PARTENAIRES = read('partenaires.json');
-const encartPartenaire = (p) => PARTENAIRES.encarts.filter((e) => e.page === p).map((e) => `<aside class="part-encart" aria-label="${esc(e.titre)}"><p class="part-encart-t">${icon('handshake')}${esc(e.titre)}</p><p>${esc(e.avant)}<a href="${e.url}" target="_blank" rel="noopener">${esc(e.lien)}</a>${esc(e.apres)}</p></aside>`).join('');
+// liens partenaires : mêmes attributs que le partenariat d'origine ; un seul encadré par page même avec plusieurs partenaires
+const REL_PART = 'noopener';
+const encartPartenaire = (p) => { const E = PARTENAIRES.encarts.filter((e) => e.page === p); return E.length ? `<aside class="part-encart" aria-label="${esc(E[0].titre)}"><p class="part-encart-t">${icon('handshake')}${esc(E[0].titre)}</p>${E.map((e) => `<p>${esc(e.avant)}<a href="${e.url}" target="_blank" rel="${REL_PART}">${esc(e.lien)}</a>${esc(e.apres)}</p>`).join('')}</aside>` : ''; };
 const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date));
 // date de mise à jour affichée (pied de page, plan du site) : la plus récente entre site.json, les actualités et l'administration
 site.majLe = [site.majLe, ...ACTUS.map((x) => x.date), ...ADMIN_ROWS.map((r) => String(r.maj || '').slice(0, 10))].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= new Date().toISOString().slice(0, 10)).sort().pop();
@@ -3067,7 +3069,7 @@ function emitActuArticle(a, p, R, src, similar) {
   const carte = (x) => `<li class="part-card" style="--c:${x.couleur || '#ff2bd6'}">
       <div class="part-logo">${x.logo ? `<img src="${R}${x.logo}" alt="Logo ${esc(x.nom)}" loading="lazy" decoding="async"${wh('img/' + x.logo.replace(/^assets\//, ''))}>` : `<span aria-hidden="true">${icon('handshake')}</span>`}</div>
       <div class="part-txt"><h2>${esc(x.nom)}</h2><p>${esc(x.description)}</p></div>
-      <a class="btn btn--primary part-btn" href="${x.url}" target="_blank" rel="noopener">${esc(x.bouton)}${icon('arrow-right')}</a>
+      <a class="btn btn--primary part-btn" href="${x.url}" target="_blank" rel="${REL_PART}">${esc(x.bouton)}${icon('arrow-right')}</a>
     </li>`;
   const body = `<section class="wrap fiche part" style="--c:#ffb547">
   <header class="fiche-head"><div class="fiche-tags"><span class="pill pill--cat">${icon('handshake')}Partenaires</span></div><h1 class="h1 h1--fiche">Nos partenaires</h1></header>
