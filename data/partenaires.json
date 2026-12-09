@@ -8,6 +8,15 @@
    "bouton": "Découvrir GTAsix.fr",
    "logo": "",
    "couleur": "#ff2bd6"
+  },
+  {
+   "id": "ffr",
+   "nom": "FFR Community",
+   "url": "https://ffr.community",
+   "description": "Communauté francophone proposant des actualités, des guides et des informations autour de GTA 6 et de l’univers Grand Theft Auto.",
+   "bouton": "Découvrir FFR Community",
+   "logo": "",
+   "couleur": "#ff2bd6"
   }
  ],
  "encarts": [
@@ -19,6 +28,15 @@
    "lien": "codes GTA 6",
    "apres": " sur GTAsix.fr.",
    "url": "https://www.gtasix.fr/codes-gta-6/"
+  },
+  {
+   "page": "dossiers/100-pour-cent/",
+   "partenaire": "ffr",
+   "titre": "Pour aller plus loin",
+   "avant": "Retrouvez également le ",
+   "lien": "guide complet GTA 6",
+   "apres": " sur FFR Community.",
+   "url": "https://ffr.community/gta-6-guide-complet-faq/"
   }
  ]
 }
