@@ -1,6 +1,7 @@
 import json, re, sys
 S, REPO = sys.argv[1], sys.argv[2]
 d = json.load(open(f'{S}/lots/lot5.json')); d = d if isinstance(d, list) else d[list(d)[0]]
+FUSIONNES = {'o-fence-007': 'moses-watkins'}  # atelier de Moses : doublon (6 unités) du repère « Moses · Watkins Auto Parts »
 ids = {'o-' + l['id'] for l in json.load(open(f'{REPO}/data/carte-ogm.json'))['lieux']}
 DEJA_COMPLET = {'Take Out Kitty Litter', 'Spin On This'}
 def base(x):
@@ -27,6 +28,8 @@ for x in d:
     it = {'t': nom, 'd': ' '.join(parts)}
     rc = [r if r.startswith('o-') else 'o-' + r for r in (x.get('repere_carte') or [])] if isinstance(x.get('repere_carte'), list) else (['o-' + x['repere_carte'].removeprefix('o-')] if x.get('repere_carte') else [])
     rc = [r for r in rc if r in ids]
+    # repères amont fusionnés à l'import avec un repère du site (même lieu) : on pointe vers le repère conservé
+    rc = [FUSIONNES.get(r, r) for r in rc]
     if rc: it['carte'] = rc[0]
     if x['nom_vo'] == "Randy's Wish List": it['lien'] = 'astuces/liste-randy/'
     groupes[g].append(it)

@@ -736,7 +736,7 @@ function gCarte(g, R, grand = false) {
 // astuce → repères carte liés
 const astuceMap = {};
 for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= []).push(l.id);
-const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=o-fence-007', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
+const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
 const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
@@ -1605,7 +1605,7 @@ function guideMosesV201(R) {
     const kept = point && DOUBLONS.doublons[point.properties.id]?.garde;
     return kept && exact(mapIndex[kept]) ? mapIndex[kept] : point;
   };
-  const garage = resoudre('fence-007');
+  const garage = resoudre('fence-007') || mapIndex['moses-watkins']; // fence-007 fusionné à l'import avec le repère du site
   const carte = (f, label='Carte') => f ? `<a href="${R}carte/?focus=${encodeURIComponent(f.properties.id)}">${icon('pin')} ${esc(label)}</a>` : '';
   const rendu = ([slug,nom,gain,zone,id,note]) => {
     const v = catalogue.find(x => x.slug === slug);

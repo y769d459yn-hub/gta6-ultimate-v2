@@ -2678,12 +2678,12 @@
       {
        "t": "Voler des véhicules pour Moses (Steal Vehicles for Moses)",
        "d": "Chapitre 2. Déblocage : Terminer la mission principale Daily Driver et attendre que Moses envoie le premier véhicule. Départ : Port Gellhorn (atelier de Moses) ; voitures dans le secteur. Déroulé : 1) Vole et livre les six véhicules demandés un par un : Declasse Yosemite 1500, Karin Futo '85, Annis Hellion '95, BF Bandito '77, Declasse Vamos '74, Western Nightblade. Récompense : 18 610 $ au total + bonus d'état.",
-       "carte": "o-fence-007"
+       "carte": "moses-watkins"
       },
       {
        "t": "Récupérer le cadeau de Moses (Collect Moses' Gift)",
        "d": "Chapitre 2. Déblocage : Livrer tous les véhicules de Steal Vehicles for Moses ; Moses envoie un SMS. Départ : Atelier de Moses, Port Gellhorn. Déroulé : 1) Va à l'atelier. 2) Ouvre le petit garage à côté du principal : la Sultan de Moses t'attend. Récompense : Voiture unique Moses' Sultan.",
-       "carte": "o-fence-007"
+       "carte": "moses-watkins"
       }
      ]
     },
