@@ -240,8 +240,8 @@ const MESURE = (site.mesure && /^[a-z0-9-]{2,40}$/.test(site.mesure.goatcounter 
 const CORR = fs.existsSync(path.join(ROOT, 'data', 'corrections.json')) ? read('corrections.json') : { corrections: [] };
 // Partenaires (page /partenaires/ et encarts « Pour aller plus loin » sur des pages convenues)
 const PARTENAIRES = read('partenaires.json');
-// liens d'échange entre partenaires : rel « nofollow » (recommandation Google), un seul encadré par page même avec plusieurs partenaires
-const REL_PART = 'noopener nofollow';
+// liens partenaires : mêmes attributs que le partenariat d'origine ; un seul encadré par page même avec plusieurs partenaires
+const REL_PART = 'noopener';
 const encartPartenaire = (p) => { const E = PARTENAIRES.encarts.filter((e) => e.page === p); return E.length ? `<aside class="part-encart" aria-label="${esc(E[0].titre)}"><p class="part-encart-t">${icon('handshake')}${esc(E[0].titre)}</p>${E.map((e) => `<p>${esc(e.avant)}<a href="${e.url}" target="_blank" rel="${REL_PART}">${esc(e.lien)}</a>${esc(e.apres)}</p>`).join('')}</aside>` : ''; };
 const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date));
 // date de mise à jour affichée (pied de page, plan du site) : la plus récente entre site.json, les actualités et l'administration
