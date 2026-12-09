@@ -105,7 +105,7 @@ const ETAT = {
   vert: { e: '🟢', n: 'FONCTIONNEL', c: '#3ddc84' },
   orange: { e: '🟠', n: 'À VÉRIFIER — FONCTIONNEMENT NON GARANTI', c: '#ffa53a' },
   rouge: { e: '🔴', n: 'PATCHÉ — NE FONCTIONNE PLUS', c: '#ff5a5a' },
-  faux: { e: '🔴', n: 'NE FONCTIONNE PAS — MÉTHODE FAUSSE', c: '#ff5a5a' }
+  faux: { e: '⛔', n: 'MÉTHODE FAUSSE — N’A JAMAIS FONCTIONNÉ', c: '#b3aec4' }
 };
 const etatDe = (id) => ETAT[GSTATUTS[id].niv];
 const etatTxt = (id) => `${etatDe(id).e} ${etatDe(id).n}`;
@@ -114,9 +114,9 @@ const estPatche = (id) => ['corrige', 'faux'].includes(id);
 // { date, version, plateformes: [], quoi, pourquoi, alternative: { lien (chemin du site), texte } }
 const bandeauPatch = (x, R, faux = false) => { const P = x.patch || {}, alt = P.alternative;
   const meta = [P.date ? `Depuis le ${fmtDate(P.date)}` : '', P.version ? `version ${esc(P.version)}` : '', (P.plateformes || []).length ? esc(P.plateformes.join(', ')) : ''].filter(Boolean).join(' · ');
-  return `<section class="patch-alerte" role="note" aria-label="Ne fonctionne plus">
-    <p class="patch-t">${faux ? '🔴 NE FONCTIONNE PAS — MÉTHODE FAUSSE' : '🔴 PATCHÉ — NE FONCTIONNE PLUS'}</p>
-    <p class="patch-m">${meta || (faux ? 'Méthode trompeuse ou résultat démontré inexistant.' : 'Correction confirmée par une mise à jour du jeu.')}</p>
+  return `<section class="patch-alerte${faux ? ' faux' : ''}" role="note" aria-label="${faux ? 'Méthode fausse' : 'Ne fonctionne plus'}">
+    <p class="patch-t">${faux ? '⛔ MÉTHODE FAUSSE — N’A JAMAIS FONCTIONNÉ' : '🔴 PATCHÉ — NE FONCTIONNE PLUS'}</p>
+    <p class="patch-m">${meta || (faux ? 'Ce n’est pas un patch : cette méthode n’a jamais fonctionné (résultat démontré inexistant ou trompeur).' : 'Correction confirmée par une mise à jour du jeu.')}</p>
     ${P.quoi ? `<p><b>Ce qui ne fonctionne plus :</b> ${esc(P.quoi)}</p>` : ''}${P.pourquoi ? `<p><b>Pourquoi :</b> ${esc(P.pourquoi)}</p>` : ''}
     <p>${alt ? `<b>Alternative qui fonctionne :</b> <a href="${R}${alt.lien}">${esc(alt.texte)}</a>` : 'Les instructions ci-dessous sont conservées pour information uniquement.'}</p>
   </section>`; };
@@ -711,7 +711,7 @@ const vehOnMap = (slug) => !!mapIndex['v-' + slug];
 // onglets de la rubrique Astuces (sans nouveau bouton dans la barre du bas)
 const ongletsAstuces = (R, actif) => `<nav class="ast-tabs" aria-label="Rubriques Astuces">${[['tous', 'Tous', 'astuces/'], ['astuces', 'Astuces', 'astuces/#astuces-liste'], ['glitchs', 'Glitchs', 'glitchs/'], ['secrets', 'Secrets', 'dossiers/secrets/'], ['trophees', 'Trophées', 'dossiers/trophees/'], ['guides', 'Guides', 'dossiers/']].map(([id, t, u]) => `<a href="${R}${u}"${id === actif ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('')}</nav>`;
 const gVign = (id, R) => (VIGN.has(id) ? `${R}vignettes/${id}.webp` : null);
-const gPill = (g, explique = false) => { const st = gStatut(g), S = GSTATUTS[st.id], E = etatDe(st.id); return `<span class="gl-st" style="--s:${E.c}" title="${esc(S.t)}"><span aria-hidden="true">${E.e}</span>${esc(E.n)}${st.id === 'fonctionnel' && g.version ? ` · v${esc(g.version)}` : ''}</span>${explique ? `<small class="gl-st-t">${esc(S.t)}${st.avant ? ` Dernier statut connu : ${esc(GSTATUTS[st.avant].n.toLowerCase())}, avant la mise à jour ${esc(st.depuis.id)} du ${fmtDate(st.depuis.date)}.` : ''}</small>` : ''}`; };
+const gPill = (g, explique = false) => { const st = gStatut(g), S = GSTATUTS[st.id], E = etatDe(st.id); return `<span class="gl-st" style="--s:${E.c}" title="${esc(S.t)}"><span aria-hidden="true">${E.e}</span>${esc(E.n)}${st.id === 'fonctionnel' ? [g.version ? ` · v${esc(g.version)}` : '', g.verifieLe ? ` · vérifié le ${g.verifieLe.split('-').reverse().join('/')}` : ''].join('') : ''}</span>${explique ? `<small class="gl-st-t">${esc(S.t)}${st.avant ? ` Dernier statut connu : ${esc(GSTATUTS[st.avant].n.toLowerCase())}, avant la mise à jour ${esc(st.depuis.id)} du ${fmtDate(st.depuis.date)}.` : ''}</small>` : ''}`; };
 const gLieux = (g) => (g.emplacements || []).filter((e) => mapIndex[e.carte]);
 const gVisuel = (g, R) => { const e = gLieux(g)[0], C = GCATS[g.cat], vg = e && gVign(e.carte, R); return g.image ? `<img src="${R}${g.image}" alt="" loading="lazy" decoding="async">` : vg ? `<span class="gl-vis-map" style="background-image:url(${vg})"></span><i class="gl-vis-pin" style="--c:${C.c}">${icon(C.ic)}</i>` : `<span class="gl-vis-ico">${icon(C.ic)}</span>`; };
 const gFav = (g, mini) => `<button class="${mini ? 'card-cta fav fav--mini' : 'gl-fav fav'}" type="button" data-fav='${esc(JSON.stringify({ id: g.slug, type: 'glitch', t: g.titre, u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c }))}' aria-pressed="false" aria-label="Favori : ${esc(g.titre)}">${icon('heart')}</button>`;
@@ -3356,7 +3356,7 @@ if (site.editeur && site.editeur.nom) {
 // ---------- index de recherche ----------
 const index = [];
 const push = (o) => index.push(o);
-for (const a of ASTUCES) { const c = cat('astuces', a.cat); push({ t: (a.statut === 'obsolete' ? '🔴 Patché : ' : '') + a.court, q: a.titre, k: norm([a.kw.join(' '), c.nom].join(' ')), d: extrait(a.reponse), ...(['confirme', 'teste'].includes(a.statut) ? { r: extrait(a.reponse, 260), rs: site.statuts[a.statut].nom || a.statut } : {}), u: `astuces/${a.slug}/`, i: a.icon, c: c.color, g: 'astuce', s: a.cat, l: c.nom, m: (astuceMap[a.slug] || []).length ? 1 : 0 }); }
+for (const a of ASTUCES) { const c = cat('astuces', a.cat); push({ t: (a.statut === 'obsolete' ? '🔴 Patché : ' : '') + a.court, ...(a.statut === 'obsolete' ? { e: 'r' } : ['confirme', 'teste'].includes(a.statut) ? { e: 'v' } : {}), q: a.titre, k: norm([a.kw.join(' '), c.nom].join(' ')), d: extrait(a.reponse), ...(['confirme', 'teste'].includes(a.statut) ? { r: extrait(a.reponse, 260), rs: site.statuts[a.statut].nom || a.statut } : {}), u: `astuces/${a.slug}/`, i: a.icon, c: c.color, g: 'astuce', s: a.cat, l: c.nom, m: (astuceMap[a.slug] || []).length ? 1 : 0 }); }
 for (const x of CATALOGUE.vehicules) { const c = cat('vehicules', x.type); push({ t: x.nom, q: x.classe, k: norm([x.nom, x.fabricant || '', x.classe, c.nom, x.inspiration || '', 'vehicule'].join(' ')), d: x.inspiration ? `Inspiré de ${x.inspiration}` : x.classe, u: `vehicules/${x.slug}/`, i: c.icon, c: c.color, g: 'vehicule', s: x.type, l: 'Véhicule · ' + x.classe, m: 0, f: '' }); }
 for (const v of VEHICULES) { const c = cat('vehicules', v.type); const l = L[v.lieu]; push({ t: v.nom, q: v.sous, k: norm([v.kw.join(' '), c.nom, 'vehicule voiture', l ? l.nom : ''].join(' ')), d: extrait(v.emplacement), u: `vehicules/${v.slug}/`, i: c.icon, c: v.color || c.color, g: 'vehicule', s: v.type, l: 'Véhicule · ' + c.nom, m: vehOnMap(v.slug) ? 1 : 0, f: vehOnMap(v.slug) ? 'v-' + v.slug : '' }); }
 for (const l of LIEUX) { const c = cat('lieux', l.type); const act = l.mapcat === 'activites'; push({ t: l.nom, q: '', k: norm([l.kw.join(' '), c.nom, act ? 'activite' : 'lieu', l.region && REG[l.region] ? REG[l.region].nom : ''].join(' ')), d: extrait(l.desc), u: `lieux/${l.id}/`, i: l.icon, c: c.color, g: act ? 'activite' : 'lieu', s: l.type, l: act ? 'Activité' : 'Lieu · ' + c.nom, m: onMap(l.id) ? 1 : 0, f: onMap(l.id) ? l.id : '' }); }
@@ -3423,7 +3423,7 @@ push({ t: 'Missions et solutions', q: 'missions', k: 'missions mission solution 
 for (const m of MISSIONS.missions) push({ t: `Mission : ${m.nom}`, q: '', k: norm(['mission solution soluce', m.nom, m.nomEn, ...(Array.isArray(m.aliasRecherche) ? m.aliasRecherche : []), m.donneur, m.resume].join(' ')), d: extrait(m.resume), u: `missions/${m.id}/`, i: 'flag', c: '#ff3d6e', g: 'astuce', s: '', l: m.chapitre === 'prologue' ? 'Mission · Prologue' : `Mission · Chapitre ${m.chapitre}`, m: 0 });
 push({ t: 'Trophées et succès GTA 6', q: 'trophee', k: 'trophee trophees succes achievement platine liste 55 trophees comment obtenir', d: '55 trophées et succès : conditions, grade et platine', u: 'dossiers/trophees/', i: 'trophy', c: '#f5c542', g: 'page', s: '', l: 'Page', m: 0 });
 push({ t: 'Glitchs GTA 6', q: 'glitch', k: 'glitch glitchs bug bugs exploit astuce argent infini meilleurs glitch qui fonctionne encore apres mise a jour', d: `${GLITCHS.length} glitchs documentés, avec leur état de fonctionnement`, u: 'glitchs/', i: 'bolt', c: '#19d3e3', g: 'page', s: '', l: 'Page', m: 0 });
-for (const g of GLITCHS) push({ t: `${estPatche(gStatut(g).id) ? '🔴 ' : ''}Glitch : ${g.titre}`, q: '', k: norm(['glitch bug exploit', g.titre, g.court, g.resume, GCATS[g.cat].n, g.cat === 'argent' ? 'argent infini facile rapide money' : '', g.cat === 'gameplay' ? 'fps premiere personne camera vue' : ''].join(' ')), d: g.resume.split('. ')[0], u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c, g: 'astuce', s: '', l: `Glitch · ${etatTxt(gStatut(g).id)}`, m: 0 });
+for (const g of GLITCHS) push({ t: `${estPatche(gStatut(g).id) ? etatDe(gStatut(g).id).e + ' ' : ''}Glitch : ${g.titre}`, e: GSTATUTS[gStatut(g).id].niv[0], q: '', k: norm(['glitch bug exploit', g.titre, g.court, g.resume, GCATS[g.cat].n, g.cat === 'argent' ? 'argent infini facile rapide money' : '', g.cat === 'gameplay' ? 'fps premiere personne camera vue' : ''].join(' ')), d: g.resume.split('. ')[0], u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c, g: 'astuce', s: '', l: `Glitch · ${etatTxt(gStatut(g).id)}`, m: 0 });
 push({ t: 'Codes de triche', q: 'cheat', k: 'codes triche cheat cheats astuce code argent munitions tank', d: `${CODES.codes.length} codes relevés et comment les débloquer`, u: 'codes/', i: 'code', c: '#9b6bff', g: 'page', s: '', l: 'Page', m: 0 });
 for (const d of DOSSIERS.filter((x) => x.slug !== 'trophees')) push({ t: d.titre, q: d.court, k: norm([d.titre, d.court, d.seo, d.desc, d.reponse, ...d.sections.map((x) => x.titre)].join(' ')), d: extrait(d.reponse), u: `dossiers/${d.slug}/`, i: d.icon, c: d.couleur, g: 'page', s: '', l: 'Dossier', m: 0 });
 for (const c of CODES.codes) push({ t: `Code : ${c.nom}`, q: '', k: norm(['code triche cheat', c.nom, c.nomEn, c.effet].join(' ')), d: c.effet, ...(c.confirme && c.sources.length >= 2 ? { r: `${c.effet} Combinaison : ${c.sequence.map((x) => ({ haut: 'Haut', bas: 'Bas', gauche: 'Gauche', droite: 'Droite' }[x] || x)).join(', ')}.`, rs: 'Confirmé' } : {}), u: `codes/#${c.id}`, i: 'code', c: '#9b6bff', g: 'astuce', s: '', l: 'Code', m: 0 });
@@ -3595,7 +3595,7 @@ const ATTRIBUTION = { carte: TUILES.source, lieux: { nom: 'GTA VI Landmarks Data
 const TRAD_C = (CO.traductions || []);
 const traduit = (t) => TRAD_C.reduce((a, [en, fr]) => a.split(en).join(fr), t || '');
 // repères utilisés par un glitch publié : lien vers le tutoriel (et numéro de l'étape)
-const GL_LIEUX = {}; for (const g of GLITCHS) for (const e of g.emplacements || []) (GL_LIEUX[e.carte] ||= []).push({ s: g.slug, t: g.court || g.titre, n: e.n || 0, e: etatDe(gStatut(g).id).e, ...(estPatche(gStatut(g).id) ? { p: 1 } : {}) });
+const GL_LIEUX = {}; for (const g of GLITCHS) for (const e of g.emplacements || []) (GL_LIEUX[e.carte] ||= []).push({ s: g.slug, t: g.court || g.titre, n: e.n || 0, e: etatDe(gStatut(g).id).e, ...(estPatche(gStatut(g).id) ? { p: gStatut(g).id === 'faux' ? 2 : 1 } : {}) });
 const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json')) ? read('photos-lieux.json').lieux : {};
 // vérifications faites en jeu par l'équipe (data/verifications-en-jeu.json) : le repère devient « Confirmé », avec la date
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
