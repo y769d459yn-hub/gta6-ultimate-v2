@@ -705,13 +705,14 @@
     const glx = (f.gl || []).length ? `<div class="pn-gl">${f.gl.map((x) => `<a class="pn-full${x.s === state.glitch ? ' pn-full--gl' : ''}" href="${ROOT}glitchs/${escH(x.s)}/">${ic('bolt')}<span>${x.e ? x.e + ' ' : ''}${x.s === state.glitch ? 'Retour au tutoriel' : 'Glitch ici'} : ${escH(x.t)}${x.n ? ` <small>· étape ${x.n}</small>` : ''}${x.p ? ` <small>· ${x.p === 2 ? 'méthode fausse' : 'patché, ne fonctionne plus'}</small>` : ''}</span>${ic('arrow-right')}</a>`).join('')}</div>` : '';
     // véhicule avec fiche : l'ajouter à « Mon garage » (même liste trouves, entrée « possede:veh:<slug> » ignorée par le compteur)
     const gvS = veh && f.url && (f.url.match(/^vehicules\/([^/]+)\/$/) || [])[1], gvId = gvS ? 'possede:veh:' + gvS : '';
-    const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${trouves.has(gvId) ? ' is-on' : ''}" data-gv-add aria-pressed="${trouves.has(gvId)}">${ic('car')}<span>${trouves.has(gvId) ? 'Dans mon garage' : 'Ajouter à mon garage'}</span></button>` : '';
+    const gvN = () => [...trouves].filter((x) => x === gvId || x.startsWith(gvId + '~')).length, gvTxt = (n) => n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage';
+    const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${gvN() ? ' is-on' : ''}" data-gv-add aria-pressed="${gvN() > 0}">${ic('car')}<span>${gvTxt(gvN())}</span></button>` : '';
     showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
     panel.classList.add('pn-fiche'); panel.classList.toggle('pn-veh', veh); if (veh) taillePanneau('compact');
     bindNav();
     const bt = $('[data-found]', panel);
     const gvB = $('[data-gv-add]', panel);
-    if (gvB) gvB.addEventListener('click', () => { const on = !trouves.has(gvId); on ? trouves.add(gvId) : (trouves.delete(gvId), trouves.delete('possede:vsouhait:' + gvS)); if (on) trouves.delete('possede:vsouhait:' + gvS); saveT(); gvB.setAttribute('aria-pressed', on); gvB.classList.toggle('is-on', on); $('span', gvB).textContent = on ? 'Dans mon garage' : 'Ajouter à mon garage'; LG.toast && LG.toast(on ? 'Ajouté à ton garage' : 'Retiré de ton garage', 'check'); });
+    if (gvB) gvB.addEventListener('click', () => { if (gvN()) { location.href = ((window.LG && LG.ROOT) || '../') + 'mon-garage/'; return; } trouves.add(gvId); trouves.delete('possede:vsouhait:' + gvS); saveT(); gvB.setAttribute('aria-pressed', true); gvB.classList.add('is-on'); $('span', gvB).textContent = gvTxt(gvN()); LG.toast && LG.toast('Ajouté à ton garage', 'check'); });
     const majT = () => { const on = trouves.has(f.id); bt.setAttribute('aria-pressed', on); bt.classList.toggle('is-on', on); $('span', bt).textContent = foundTxt(f, on); };
     bt.addEventListener('click', () => {
       const on = !trouves.has(f.id); marquer(f, on); majT();
