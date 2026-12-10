@@ -1917,9 +1917,11 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   const genre = (f) => (base(f.properties.nom) === v.nom ? ['ok', unique(f) ? 'Même modèle, version unique' : 'Même modèle'] : unique(f) ? ['var', 'Variante : livrée spéciale'] : ['doute', 'Modèle à confirmer : peut-être un autre véhicule']);
   const statutF = (f) => `Repère ${(FI_TXT[f.properties.fi] || 'Non vérifié').toLowerCase()}${f.properties.cap ? ' (capture prise en jeu)' : ''}`;
   const pas = sur ? v.obtenir : v.chercher || [`Va dans la zone signalée : ${l ? l.nom : 'voir la carte'}${reg && (!l || reg !== l.nom) ? `, à ${reg}` : ''}.`, `Vérifie cet emplacement : ${minDebut(v.emplacement)}`, `Si ${elle} n'y est pas, consulte les autres signalements ci-dessus.`];
+  // photos retirées le 10/12 (droits incertains) : l'ordre des « Véhicules similaires » est gardé tel quel pendant le test SEO (data/seo-test.json)
+  const PHOTO_RETIREE_GEL = new Set(['maibatsu-penumbra-ff', 'jets-militaires']);
   // véhicules similaires : même type, même catégorie, même marque ou même famille (pas de bateau pour une voiture)
   const score = (x) => { const fy = CATALOGUE.fiches[x.slug] || {}; return (x.sous === v.sous ? 3 : 0) + (fy.fabricant && fy.fabricant === fx.fabricant ? 2 : 0) + (fy.groupe && fy.groupe === fx.groupe ? 2 : 0); };
-  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
+  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] || PHOTO_RETIREE_GEL.has(x.slug) ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
   // même région : véhicules du même type (pas de bateau pour une voiture) ; les autres types seulement s'il n'y en a aucun
   const regTous = l ? VEHICULES.filter((x) => x.slug !== v.slug && !sim.includes(x) && L[x.lieu] && (L[x.lieu].region || L[x.lieu].id) === (l.region || l.id)) : [];
   const memeReg = (regTous.some((x) => x.type === v.type) ? regTous.filter((x) => x.type === v.type) : regTous).slice(0, 3);
