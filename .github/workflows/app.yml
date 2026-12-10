@@ -122,16 +122,18 @@ jobs:
   ios:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
-    # Mac Intel (les Mac Apple Silicon de GitHub sont souvent indisponibles) avec Xcode 26 s'il est installé
-    runs-on: macos-15-intel
+    # macOS 15 Apple Silicon (image macos-15 : Xcode 16.x et 26.x installés) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
       - name: Choisir le Xcode le plus récent (26 exigé par Apple pour TestFlight et l'App Store)
         run: |
           ls -d /Applications/Xcode*.app
           x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
-          if [ -n "$x" ]; then sudo xcode-select -s "$x/Contents/Developer"; else echo "::warning::Xcode 26 absent de cette machine"; fi
+          if [ -z "$x" ]; then echo "::error::Xcode 26 absent de cette machine (exigé par Capacitor 8)"; exit 1; fi
+          sudo xcode-select -s "$x/Contents/Developer"
           xcodebuild -version
+          xcodebuild -showsdks | grep -i iphone
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -170,7 +172,7 @@ jobs:
     name: TestFlight (sur demande)
     needs: [contenu, ios]
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
