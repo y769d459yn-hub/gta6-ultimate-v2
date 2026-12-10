@@ -1009,6 +1009,674 @@
   },
   "garage-015": {
    "d": "Garage signalé comme achetable par une seule source (carte des joueurs) : statut à confirmer. Les autres guides ne comptent que 8 garages à vendre, et celui-ci n'en fait pas partie."
+  },
+  "random-event-849": {
+   "n": "Rendre visite à Raph avec Shayna",
+   "d": "Emmène Shayna au centre pénitentiaire de Hamlet pour voir Raph.",
+   "en": 0
+  },
+  "standout-vehicle-314": {
+   "d": "Garée sur une place près de la marina, à Ocean Beach.",
+   "en": 0
+  },
+  "unique-weapon-095": {
+   "d": "Fusil de précision unique, à l'étage, juste après la porte. Il n'apparaîtrait ici que si tu l'as manqué dans les Keys.",
+   "en": 0
+  },
+  "hidden-package-361": {
+   "n": "Caisse à billets (derrière la moto)",
+   "d": "Caisse métallique vert foncé posée sur un baril, près des boîtiers électriques, dans la zone arrière derrière l'emplacement de la moto.",
+   "en": 0
+  },
+  "unique-weapon-097": {
+   "d": "C'est ici que tu récupères le fusil à pompe, à la sortie des cellules cachées. Déclenche d'abord la mission secrète By Invitation Only (la police de Capri t'enlève) : prends 1 ou 2 étoiles de recherche par la police de Capri dans le centre-ville (l'autre repère CPD Moreland 850) et rends-toi. Après l'évasion, prends-le dans le coffre ouvert d'une voiture de police à droite de la sortie, avant de fuir. · À ne pas manquer : By Invitation Only (chapitre 3), avant de t'échapper",
+   "en": 0
+  },
+  "easter-egg-217": {
+   "n": "QR code (Antichasse)",
+   "d": "QR code de la quête « Antichasse » (protéger l'ADN).",
+   "en": 0
+  },
+  "hunting-058": {
+   "n": "Gomez (chat unique)",
+   "d": "Fais d'abord l'easter egg du chat noir, tout près.",
+   "en": 0
+  },
+  "hidden-package-362": {
+   "n": "Drogue (lit, près de la carte)",
+   "d": "Sur le lit ou juste à côté, tout près de la carte à collectionner.",
+   "en": 0
+  },
+  "random-event-851": {
+   "n": "Zeke et Pimple : séance de tir",
+   "d": "Deux types tirent à côté de leur pick-up.",
+   "en": 0
+  },
+  "clothing-pickups-034": {
+   "d": "Dehors, à l'arrière de la maison, contre le mur à l'angle sud-est, sous la terrasse du haut.",
+   "en": 0
+  },
+  "yellow-loot-box-872": {
+   "n": "Caisse jaune (poteau en bois)",
+   "d": "Sur un poteau en bois. Un joueur y a trouvé la carte Chip (Delights).",
+   "en": 0
+  },
+  "yellow-loot-box-875": {
+   "n": "Caisse jaune (haut de l'escalier)",
+   "d": "Dans la cabine téléphonique en haut de l'escalier. Un joueur y a trouvé la carte Thelma (Delights).",
+   "en": 0
+  },
+  "easter-egg-220": {
+   "n": "QR code (#NoFlushers, toilettes du mini-golf)",
+   "d": "Le QR code #NoFlushers est dans les toilettes du King Gator Adventure Golf.",
+   "en": 0
+  },
+  "vehicle-spawn-392": {
+   "d": "Verte, garée au bord de la route près de la sculpture « Gimme All Your Oil », dans le Decor District.",
+   "en": 0
+  },
+  "random-event-852": {
+   "n": "Interview sur les revenus",
+   "d": "Un homme te demande combien tu gagnes en direct sur Snapmatic.",
+   "en": 0
+  },
+  "clothing-pickups-035": {
+   "n": "Casquette Hollow Earth",
+   "d": "Offerte après avoir parlé au partisan de la Terre creuse.",
+   "en": 0
+  },
+  "clothing-pickups-036": {
+   "d": "Équipement de plongée près de la table de la tente Seashark.",
+   "en": 0
+  },
+  "random-event-853": {
+   "n": "La police plaque un homme nu",
+   "d": "La police s'arrête devant un homme nu couvert de boue et le plaque au sol. Il s'enfuit en hurlant.",
+   "en": 0
+  },
+  "vehicle-spawn-393": {
+   "d": "Grise, sur le parking du stade du Vice City Casino, à Belville.",
+   "en": 0
+  },
+  "clothing-pickups-037": {
+   "d": "Équipement de plongée au milieu du ponton.",
+   "en": 0
+  },
+  "easter-egg-221": {
+   "n": "Couleurs de la borne d'arcade",
+   "d": "Joue à la borne d'arcade de la boutique : les murs noir et blanc deviennent très colorés un moment. La pièce s'éclaire à la lumière noire, avec des affiches de street art, un homme au masque de loup et une femme au masque de pyramide.",
+   "en": 0
+  },
+  "yellow-loot-box-878": {
+   "n": "Caisse jaune (cabane réservée au personnel)",
+   "d": "Sur un baril, près de la cabane blanche réservée au personnel, à côté d'un bateau.",
+   "en": 0
+  },
+  "easter-egg-222": {
+   "n": "Saut BASE en plus (château d'eau de Watson Bay)",
+   "d": "En haut du château d'eau de Watson Bay, à côté du nid d'oiseau avec une carte. Il a une lumière rouge de saut BASE mais ne compte pas dans les sauts BASE.",
+   "en": 0
+  },
+  "hidden-package-364": {
+   "n": "Champignons (dans l'eau)",
+   "d": "Dans l'eau peu profonde.",
+   "en": 0
+  },
+  "random-event-854": {
+   "n": "Le drogué au crystal",
+   "d": "Un drogué t'aborde aux terrains de basket et te propose des conseils, contre de l'argent.",
+   "en": 0
+  },
+  "easter-egg-223": {
+   "n": "Un proche du président Russo",
+   "d": "Une personne proche du président Russo, assassiné, se trouve au bar.",
+   "en": 0
+  },
+  "vehicle-spawn-395": {
+   "d": "Un Youga XL vert et jaune dans le garage, avec aussi de l'argent et de la cocaïne.",
+   "en": 0
+  },
+  "safe-321": {
+   "n": "Coffre-fort (bureau derrière le rideau métallique)",
+   "d": "Pas besoin de code : ouvre le rideau métallique à l'arrière et passe par la porte du bureau.",
+   "en": 0
+  },
+  "vehicle-spawn-396": {
+   "d": "Ouvert, au bord de la route près de l'eau.",
+   "en": 0
+  },
+  "vehicle-spawn-397": {
+   "d": "Vert, garé devant l'immeuble près du salon de tatouage Hyper Ink, à Little Cuba.",
+   "en": 0
+  },
+  "vehicle-spawn-398": {
+   "d": "Gris, sur le parking d'un motel près de l'Aleja's Cafe, à Little Cuba.",
+   "en": 0
+  },
+  "hidden-package-365": {
+   "n": "Cannabis (panneau publicitaire)",
+   "d": "En haut du panneau publicitaire, à côté de la carte à collectionner.",
+   "en": 0
+  },
+  "vehicle-spawn-399": {
+   "d": "En haut de la colline, derrière le panneau publicitaire.",
+   "en": 0
+  },
+  "easter-egg-224": {
+   "n": "Salle de sport naturiste",
+   "d": "En face du bar de la piscine : une salle de sport utilisée par des naturistes, que tu peux utiliser aussi.",
+   "en": 0
+  },
+  "hidden-package-366": {
+   "n": "Cannabis (à côté du canapé)",
+   "d": "Par terre, juste à côté du canapé.",
+   "en": 0
+  },
+  "vehicle-spawn-400": {
+   "d": "Dans le garage Victor's Autocare. Verrouillée, avec alarme, sans traceur.",
+   "en": 0
+  },
+  "hidden-package-367": {
+   "n": "Cocaïne (caravane)",
+   "d": "Une demi-brique de cocaïne près de la carte à collectionner et deux à l'autre bout de la caravane, sous la boîte à pizza.",
+   "en": 0
+  },
+  "random-event-855": {
+   "n": "L'homme sous cocaïne",
+   "d": "Vole l'Escalade noir : le propriétaire se bat avec toi en parlant sans arrêt. À un moment, il s'arrête pour sniffer de la cocaïne.",
+   "en": 0
+  },
+  "hidden-package-368": {
+   "n": "Caisse à billets (bureau du garage)",
+   "d": "Une caisse noire dans le bureau, accessible par le garage derrière le camion garé.",
+   "en": 0
+  },
+  "hidden-package-369": {
+   "n": "Crystal meth (maison aux chats)",
+   "d": "Un paquet de crystal dans la maison délabrée pleine de chats.",
+   "en": 0
+  },
+  "parking-garage-033": {
+   "d": "Trois niveaux, pas d'accès au toit en voiture. Ascenseur à l'intérieur. Sur Portside Ln.",
+   "en": 0
+  },
+  "easter-egg-225": {
+   "n": "Pièce secrète des photos de pieds",
+   "d": "Une pièce secrète avec des photos de pieds aux murs et un ordinateur protégé par un mot de passe.",
+   "en": 0
+  },
+  "standout-vehicle-315": {
+   "d": "La nuit, au début de la piste (côté est). Immatriculation BD2410.",
+   "en": 0
+  },
+  "random-event-856": {
+   "d": "Deux policiers font partir un homme qui joue de la batterie.",
+   "en": 0
+  },
+  "random-event-857": {
+   "n": "Un inconnu monte dans ta voiture (mémorial Russo)",
+   "d": "Un homme assis près du mémorial du président Russo monte à l'arrière de ta voiture.",
+   "en": 0
+  },
+  "random-event-858": {
+   "d": "Une femme tente de te voler ta voiture. Mets-la au tapis : elle lâche un sac de billets marqués.",
+   "en": 0
+  },
+  "vehicle-spawn-402": {
+   "d": "Bleue, au niveau 4 du parking couvert de Rockridge.",
+   "en": 0
+  },
+  "easter-egg-226": {
+   "n": "Flamant en cage",
+   "d": "Un flamant enfermé dans une cage sur le toit, avec de la nourriture et de l'eau.",
+   "en": 0
+  },
+  "vehicle-spawn-404": {
+   "d": "Noire, sur le parking de l'immeuble Harper Simmons Legal Services, à Rockridge.",
+   "en": 0
+  },
+  "hidden-package-370": {
+   "n": "Argent et drogue (box Lock'N'Store)",
+   "d": "De l'argent et de la drogue dans un box de garde-meubles Lock'N'Store. Un joueur a trouvé la drogue dans un autre box, de l'autre côté : 1 800 $ d'anabolisants, plus une dose d'adrénaline et un rack à squat utilisable.",
+   "en": 0
+  },
+  "random-event-861": {
+   "n": "Un conducteur ivre vole la voiture de police",
+   "d": "Après l'alcootest, un homme ivre part avec la voiture de police.",
+   "en": 0
+  },
+  "easter-egg-227": {
+   "n": "Mémorial de Yago",
+   "d": "Un mémorial pour Yago, après sa dernière mission.",
+   "en": 0
+  },
+  "vehicle-spawn-405": {
+   "d": "Noire.",
+   "en": 0
+  },
+  "hidden-package-371": {
+   "n": "Cachets (salon)",
+   "d": "Sur la table basse du salon, juste en entrant.",
+   "en": 0
+  },
+  "weapon-spawn-245": {
+   "d": "Au deuxième étage, dans une des petites pièces.",
+   "en": 0
+  },
+  "scoop-container-365": {
+   "n": "Conteneur SCOOP (entrée du hangar)",
+   "d": "Caisse verte à ouvrir à l'entrée droite du hangar.",
+   "en": 0
+  },
+  "scoop-container-366": {
+   "n": "Conteneur SCOOP (Cuban Hermes)",
+   "d": "Le conteneur SCOOP à côté de l'Albany Cuban Hermes.",
+   "en": 0
+  },
+  "vehicle-spawn-406": {
+   "d": "Rouge et jaune, entièrement débloqué. Donne une friandise au chien : il te mène jusqu'au véhicule.",
+   "en": 0
+  },
+  "random-event-863": {
+   "d": "Un inconnu te demande une cigarette, puis te dit où opère le gang San4San, un endroit que tu peux braquer.",
+   "en": 0
+  },
+  "weapon-spawn-246": {
+   "n": "Cache d'armes (armurerie)",
+   "d": "Gilet pare-balles et cache d'armes avec viseurs, pistolets et un établi d'armes.",
+   "en": 0
+  },
+  "random-event-864": {
+   "d": "Peu avant le lever du soleil, Bud se tient sur un pick-up avec une lampe frontale et appelle les extraterrestres.",
+   "en": 0
+  },
+  "yellow-loot-box-885": {
+   "n": "Caisse jaune (36e étage)",
+   "d": "Prends l'ascenseur jusqu'au dernier étage (36e) et tourne à gauche : elle est sur la table.",
+   "en": 0
+  },
+  "yellow-loot-box-886": {
+   "n": "Caisse jaune (jardin)",
+   "d": "Dans le jardin, derrière la maison.",
+   "en": 0
+  },
+  "yellow-loot-box-887": {
+   "n": "Caisse jaune (garage près du saut de cascade)",
+   "d": "Dans le garage à côté du saut de cascade.",
+   "en": 0
+  },
+  "hunting-059": {
+   "d": "Dans le village de mannequins.",
+   "en": 0
+  },
+  "easter-egg-228": {
+   "n": "Graffiti LISTEN + LOOK UP",
+   "d": "Bombe de peinture sur le côté d'une guérite de sécurité, près d'un portail verrouillé (tire sur le cadenas pour l'ouvrir). Peut-être lié aux indices du culte des oiseaux.",
+   "en": 0
+  },
+  "clothing-pickups-038": {
+   "d": "Il y a deux équipements de plongée ici.",
+   "en": 0
+  },
+  "random-event-867": {
+   "d": "Un avocat dans une benne te demande des cachets. Si tu lui en donnes, il te donne un conseil juridique.",
+   "en": 0
+  },
+  "random-event-868": {
+   "n": "Cerfs aux bois emmêlés",
+   "d": "Deux cerfs ont les bois emmêlés et l'un d'eux est mort. Tire dans la tête du cerf mort pour libérer l'autre.",
+   "en": 0
+  },
+  "vehicle-spawn-410": {
+   "d": "Ocelot Jugular grise sur un parking de Southside.",
+   "en": 0
+  },
+  "hidden-package-372": {
+   "n": "Cachets et Purple Drank (étagères du magasin)",
+   "d": "3 cachets et 1 Purple Drank sur l'étagère du fond, et 1 cachet de plus sur la table.",
+   "en": 0
+  },
+  "vehicle-spawn-411": {
+   "d": "Declasse Bobcat XL avec une livrée spéciale.",
+   "en": 0
+  },
+  "yellow-loot-box-889": {
+   "n": "Caisse jaune (rivage du Chomp Stop)",
+   "d": "Sur le rivage près du Chomp Stop. Un joueur y a trouvé 1 338 $.",
+   "en": 0
+  },
+  "hidden-package-374": {
+   "n": "Boîte aux lettres (à tirer)",
+   "d": "Utilise le mode Focus : la boîte aux lettres brille en blanc. Tire dessus pour obtenir une carte à collectionner.",
+   "en": 0
+  },
+  "magazine-158": {
+   "d": "Sur la table du porche.",
+   "en": 0
+  },
+  "yellow-loot-box-890": {
+   "d": "Sur le côté gauche du porche.",
+   "en": 0
+  },
+  "yellow-loot-box-891": {
+   "n": "Caisse jaune (ferme rouge 2)",
+   "d": "Sur l'étagère du porche de la ferme rouge.",
+   "en": 0
+  },
+  "weapon-spawn-247": {
+   "n": "Marteau et masse",
+   "d": "Deux sortes de marteaux ici : un marteau arrache-clou et une masse.",
+   "en": 0
+  },
+  "vehicle-spawn-412": {
+   "d": "Pegassi Toros grise sur un parking d'Abismo Key.",
+   "en": 0
+  },
+  "weapon-spawn-248": {
+   "d": "Cocktails Molotov et adrénaline dans la cabane.",
+   "en": 0
+  },
+  "hidden-package-375": {
+   "n": "Sac de drogue (hangar)",
+   "d": "Un sac plein de drogue dans le hangar.",
+   "en": 0
+  },
+  "hidden-package-376": {
+   "n": "Cocaïne dans une voiture coulée",
+   "d": "Trois paquets de cocaïne dans le coffre d'une voiture au fond de l'eau.",
+   "en": 0
+  },
+  "random-event-869": {
+   "n": "Arrestation au taser",
+   "d": "Un homme saute sur une voiture de police et se fait taser.",
+   "en": 0
+  },
+  "yellow-loot-box-892": {
+   "n": "Caisse jaune (toilettes de chantier, dernier étage)",
+   "d": "Dans les toilettes de chantier, au dernier étage de l'immeuble en construction.",
+   "en": 0
+  },
+  "clothing-pickups-039": {
+   "d": "À côté de la piscine.",
+   "en": 0
+  },
+  "magazine-159": {
+   "d": "Numéro « Pump Action America », sur le présentoir à magazines de la station-service.",
+   "en": 0
+  },
+  "hidden-package-377": {
+   "n": "Argent (bateau semi-rigide)",
+   "d": "Des billets à l'avant du bateau semi-rigide posé sur sa remorque (pas de caisse jaune).",
+   "en": 0
+  },
+  "magazine-160": {
+   "d": "Dans la supérette Ron Stop'N'Snack, à Little Cuba.",
+   "en": 0
+  },
+  "random-event-866": {
+   "n": "De l'argent pour partir",
+   "d": "Un vieux Cubain prend Jason pour un sans-abri du quartier et lui offre 100 $ pour partir et ne jamais revenir.",
+   "en": 0
+  },
+  "safe-323": {
+   "n": "Coffre-fort (bureau du hangar à bateaux)",
+   "d": "En haut de l'escalier, dans le bureau du hangar à bateaux.",
+   "en": 0
+  },
+  "random-event-871": {
+   "n": "Le discours de vente de Jackson",
+   "d": "Jackson, un apprenti entrepreneur, t'aborde pendant que tu tires et te demande de l'aide pour présenter sa nouvelle invention.",
+   "en": 0
+  },
+  "random-event-872": {
+   "n": "Accident des PTT Youngin$",
+   "d": "Un gang poursuivi par la police plante son SUV et s'enfuit dans la panique en laissant un sac de butin.",
+   "en": 0
+  },
+  "yellow-loot-box-894": {
+   "d": "Sur le toit de la maison.",
+   "en": 0
+  },
+  "random-event-874": {
+   "d": "Filmer la scène te donne aussitôt 2 étoiles de recherche. Neutralise les policiers pour laisser une chance au conducteur de s'enfuir.",
+   "en": 0
+  },
+  "easter-egg-229": {
+   "n": "Studio de pole dance (garage)",
+   "d": "Entre dans le garage par la porte : un studio de pole dance avec des miroirs et une caméra.",
+   "en": 0
+  },
+  "golf-004": {
+   "n": "Club et balle de golf (toit)",
+   "d": "Un club et une balle sur le toit : de quoi taper quelques balles.",
+   "en": 0
+  },
+  "random-event-875": {
+   "n": "Un drogué tue un dealer",
+   "d": "Un drogué va derrière le garage acheter de la drogue, et la situation dégénère : il abat le dealer.",
+   "en": 0
+  },
+  "hunting-060": {
+   "d": "Dans le lac, aperçu au lever du jour.",
+   "en": 0
+  },
+  "landmark-065": {
+   "n": "Complexe de tennis de Courtland Park",
+   "d": "Entrée du complexe de tennis de Courtland Park.",
+   "en": 0
+  },
+  "easter-egg-230": {
+   "n": "Drogue expérimentale (santé maximale)",
+   "d": "Une drogue expérimentale qui augmenterait définitivement ta santé maximale (signalé par les joueurs, à confirmer).",
+   "en": 0
+  },
+  "random-event-877": {
+   "n": "Un agent immobilier vole ta voiture",
+   "d": "Un agent immobilier t'interpelle : si tu sors de ta voiture, il court la prendre, et elle apparaît ensuite à la fourrière.",
+   "en": 0
+  },
+  "random-event-878": {
+   "d": "Si tu portes un sac de butin, il te demande des bijoux et te donne le pistolet K17 MCD de la benne.",
+   "en": 0
+  },
+  "random-event-879": {
+   "n": "On essaie de te voler ta voiture",
+   "d": "Trois personnes sautent de leur camion blanc et tentent de voler ton véhicule.",
+   "en": 0
+  },
+  "meteorite-331": {
+   "d": "Trouve le grand bateau coulé, puis nage vers le fond dans la direction de sa proue : la grotte est en bas.",
+   "en": 0
+  },
+  "easter-egg-231": {
+   "n": "Victime d'un tueur en série (voiture rose, casse)",
+   "d": "Un corps à l'arrière de la voiture rose, dans la casse.",
+   "en": 0
+  },
+  "scoop-container-371": {
+   "d": "Contient un fusil d'assaut Duke 556.",
+   "en": 0
+  },
+  "scoop-container-372": {
+   "d": "Surtout des bombes collantes.",
+   "en": 0
+  },
+  "scoop-container-373": {
+   "n": "Conteneur SCOOP (munitions de sniper)",
+   "d": "Des munitions de fusil de précision.",
+   "en": 0
+  },
+  "yellow-loot-box-898": {
+   "n": "Caisse jaune (hangar)",
+   "d": "Dans le hangar. Contient de l'argent.",
+   "en": 0
+  },
+  "scoop-container-374": {
+   "n": "Conteneur SCOOP (hangar à bateaux)",
+   "d": "Derrière le troisième emplacement du hangar à bateaux.",
+   "en": 0
+  },
+  "yellow-loot-box-900": {
+   "n": "Caisse jaune (dépôt de carburant)",
+   "d": "Au dépôt de carburant.",
+   "en": 0
+  },
+  "scoop-container-375": {
+   "d": "Sur le côté d'un hangar.",
+   "en": 0
+  },
+  "weapon-spawn-249": {
+   "d": "Dans la caravane sous le pont, sur le lit.",
+   "en": 0
+  },
+  "yellow-loot-box-901": {
+   "n": "Caisse jaune (hangar du blindé)",
+   "d": "Dans le hangar du véhicule blindé.",
+   "en": 0
+  },
+  "parachuting-035": {
+   "d": "Tout en haut de la tour, un parachute te permet de sauter.",
+   "en": 0
+  },
+  "vehicle-spawn-417": {
+   "n": "Camion-benne MTL",
+   "d": "Dans la carrière.",
+   "en": 0
+  },
+  "vehicle-spawn-418": {
+   "n": "Emperor Sultan (tout-terrain)",
+   "d": "Emperor Sultan préparée pour le tout-terrain, ouverte.",
+   "en": 0
+  },
+  "safe-324": {
+   "n": "Coffre-fort (arrière-boutique de la supérette)",
+   "d": "Dans l'arrière-boutique de la supérette.",
+   "en": 0
+  },
+  "random-event-883": {
+   "n": "Crise de panique du caissier",
+   "d": "Tente de braquer le magasin : le caissier fait une crise de panique et te demande d'aller chercher sa vapoteuse au CBD.",
+   "en": 0
+  },
+  "random-event-884": {
+   "n": "Homme attaqué par un alligator",
+   "d": "Un homme se fait attaquer par un alligator dans l'eau.",
+   "en": 0
+  },
+  "hidden-package-381": {
+   "n": "Cannabis (table)",
+   "d": "Un sachet de cannabis sur la table, dans la maison.",
+   "en": 0
+  },
+  "vehicle-spawn-419": {
+   "d": "Garé près des conteneurs.",
+   "en": 0
+  },
+  "safe-325": {
+   "n": "Coffre-fort (arrière-boutique de la supérette)",
+   "d": "Dans l'arrière-boutique de la supérette.",
+   "en": 0
+  },
+  "treasure-062": {
+   "n": "Trésor de Kenton (installation Burg)",
+   "d": "Au fond de l'eau, à côté d'un extincteur, près d'un des piliers de l'installation sous-marine Burg.",
+   "en": 0
+  },
+  "vehicle-spawn-420": {
+   "d": "Un bateau rapide amarré au ponton de la Vice Beach Marina.",
+   "en": 0
+  },
+  "clothing-pickups-049": {
+   "d": "Sur un bateau qui apparaît parfois au bout du côté nord du ponton.",
+   "en": 0
+  },
+  "hidden-package-382": {
+   "n": "Cocaïne (deux demi-briques)",
+   "d": "Sur une étagère du garage, à côté du Bravado Youga.",
+   "en": 0
+  },
+  "yellow-loot-box-902": {
+   "d": "Dans les toilettes de chantier.",
+   "en": 0
+  },
+  "vehicle-spawn-421": {
+   "d": "Garée dans l'allée de la maison.",
+   "en": 0
+  },
+  "scoop-container-376": {
+   "n": "Conteneur SCOOP (bière)",
+   "d": "Un conteneur SCOOP rempli de bière.",
+   "en": 0
+  },
+  "yellow-loot-box-903": {
+   "n": "Caisse jaune (tour radar)",
+   "d": "Sur la plateforme du haut de la tour radar.",
+   "en": 0
+  },
+  "hidden-package-383": {
+   "n": "Caisse noire (bureau)",
+   "d": "Sur le bureau, dans le bureau.",
+   "en": 0
+  },
+  "random-event-886": {
+   "d": "Gare-toi ici (par exemple pendant la mission secondaire pour sauver le chimpanzé) : à ton retour, un homme dort sur le siège conducteur. Réveille-le et choisis de l'aider ou non.",
+   "en": 0
+  },
+  "weapon-spawn-251": {
+   "n": "Raquette de tennis",
+   "d": "Sur le mur droit du garage, à côté de la Comet S2 décapotable, avec des balles de tennis.",
+   "en": 0
+  },
+  "yellow-loot-box-904": {
+   "d": "Dans la cabine téléphonique fixée au mur de l'immeuble, en haut de l'escalier. Un joueur y a trouvé de l'argent.",
+   "en": 0
+  },
+  "hidden-package-385": {
+   "n": "Caisse à billets (bureau de la station-service)",
+   "d": "Dans l'arrière-boutique de la station-service Xero. Un joueur y a trouvé 1 810 $.",
+   "en": 0
+  },
+  "hidden-package-386": {
+   "n": "Champignons (eau peu profonde)",
+   "d": "Un paquet de champignons dans l'eau peu profonde, juste après la chaise en plastique.",
+   "en": 0
+  },
+  "easter-egg-232": {
+   "n": "Scott Storch au piano",
+   "d": "Le producteur de musique Scott Storch joue du piano ici.",
+   "en": 0
+  },
+  "hidden-package-380": {
+   "n": "Purple Drank (garage)",
+   "d": "Dans le coin arrière gauche du garage : entre par la porte latérale ouverte.",
+   "en": 0
+  },
+  "safe-326": {
+   "n": "Coffre-fort (Eager Beaver, Port Gellhorn)",
+   "d": "Dans l'arrière-boutique d'Eager Beaver, sur le bureau à gauche de l'ordinateur. Pas besoin de code.",
+   "en": 0
+  },
+  "easter-egg-233": {
+   "n": "Studio vidéo amateur (garage)",
+   "d": "Un studio vidéo amateur complet dans le garage : caméra, éclairages et parapluie réflecteur. Une dose d'adrénaline est posée sur la table avec les sachets de protéines.",
+   "en": 0
+  },
+  "clothing-pickups-051": {
+   "d": "Plusieurs équipements de plongée près de la cabane, pour les grottes voisines.",
+   "en": 0
+  },
+  "yellow-loot-box-906": {
+   "d": "En haut du château d'eau : tire sur la planche qui la retient pour la faire tomber, ou atteins-la par les airs. Un joueur y a trouvé des bijoux.",
+   "en": 0
+  },
+  "scoop-container-364": {
+   "n": "Conteneur SCOOP (sur des conteneurs)"
+  },
+  "scoop-container-370": {
+   "n": "Conteneur SCOOP (aéroport)"
+  },
+  "scoop-container-378": {
+   "n": "Conteneur SCOOP (bombes collantes)"
   }
  }
 }
