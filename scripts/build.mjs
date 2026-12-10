@@ -933,6 +933,8 @@ const SEO_CIBLE = {
     "desc": "Guide de la Transgressor 67 dans GTA 6 : piste des épaves de Port Gellhorn et restauration pour Wyman. Conditions à confirmer."
   }
 };
+// Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
+const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
   if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
@@ -1095,7 +1097,7 @@ ${schema.map(ld).join('\n')}
     <div class="drawer-h"><b>Menu</b><button class="ibtn" type="button" data-menu-close aria-label="Fermer le menu">${icon('x')}</button></div>
     ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['armes/', 'Armes', 'shield', '#ff6b3d'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
-      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['mon-garage/', 'Mon garage', 'car', '#ffb84d'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
+      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ...(GEL_SEO.has(p) ? [] : [['mon-garage/', 'Mon garage', 'car', '#ffb84d']]), ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
       ['', [['partenaires/', 'Partenaires', 'handshake', '#ffb547'], ['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
   </nav>
 </div>
@@ -3912,7 +3914,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
 const appJs = path.join(OUT, 'assets', 'app.js');
-fs.writeFileSync(appJs, `window.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
+fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
 
 // comptes visiteurs : configuration publique de Supabase injectée en tête de compte.js
 const compteJs = path.join(OUT, 'assets', 'compte.js');

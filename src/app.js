@@ -660,6 +660,7 @@ document.addEventListener('click', (e) => {
 // « Ajouter à mon garage » sur la fiche d'un véhicule : même liste synchronisée que la page Mon garage (« possede:veh:<slug> »)
 (() => {
   if (!document.body.classList.contains('p-vehicle-detail')) return;
+  if ((window.LG_GEL || []).some((u) => location.pathname.endsWith('/' + u))) return; // fiche du test SEO : inchangée pendant le test
   const fav = document.querySelector('[data-fav]'); let d; try { d = JSON.parse(fav.dataset.fav); } catch (e) { return; }
   if (!d || d.type !== 'vehicule') return;
   // Modèle « exemplaires » : premier exemplaire « possede:veh:<slug> », suivants « possede:veh:<slug>~<suffixe> ».
