@@ -1,0 +1,53 @@
+# Sauvegarde complète et durable, indépendante de toute session de travail :
+# une « release » GitHub (brouillon, non publiée sur le site) contenant
+#   - le dépôt entier avec tout son historique, ses branches et ses tags (fichier .bundle, restaurable avec « git clone ») ;
+#   - le site construit, prêt à remettre en ligne (docs.zip).
+# Se lance à la main (onglet Actions → « Sauvegarde complète » → Run workflow) et chaque lundi.
+# Aucun secret utilisé ; rien n'est publié ni modifié sur le site.
+name: Sauvegarde complète
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Version à sauvegarder (branche, tag ou commit)"
+        default: main
+  schedule:
+    - cron: '17 3 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  sauvegarde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || 'main' }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Toutes les branches et tous les tags
+        run: git fetch --force --tags origin '+refs/heads/*:refs/remotes/origin/*'
+      - name: Construire le site et le vérifier
+        run: node scripts/build.mjs && node scripts/verifier.mjs
+      - name: Préparer les fichiers
+        run: |
+          jour=$(date -u +%Y-%m-%d-%H%M)
+          echo "JOUR=$jour" >> "$GITHUB_ENV"
+          git bundle create "depot-complet-$jour.bundle" --all
+          git bundle verify "depot-complet-$jour.bundle"
+          (cd docs && zip -qr "../site-construit-$jour.zip" .)
+          sha256sum depot-complet-*.bundle site-construit-*.zip > "empreintes-$jour.txt"
+          ls -la depot-complet-*.bundle site-construit-*.zip
+      - name: Créer la sauvegarde (release en brouillon)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commit=$(git rev-parse HEAD)
+          gh release create "sauvegarde-$JOUR" --draft --target "$commit" \
+            --title "Sauvegarde complète du $JOUR" \
+            --notes "Version sauvegardée : ${{ inputs.ref || 'main' }} ($commit). Restauration du dépôt : git clone depot-complet-$JOUR.bundle. Site : contenu de site-construit-$JOUR.zip à remettre dans docs/." \
+            "depot-complet-$JOUR.bundle" "site-construit-$JOUR.zip" "empreintes-$JOUR.txt"
