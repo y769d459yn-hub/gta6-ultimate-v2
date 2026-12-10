@@ -64,6 +64,10 @@ function traiterHtml(t, rel) {
   if (IMAGES === 'originales') t = sansCreditRockstar(t);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
   t = t.replace(/<script[^>]*(?:adsbygoogle|pagead2)[^>]*>(?:<\/script>)?\n?/g, ''); // pas d'AdSense dans l'appli
+  t = t.replace(/<button class="foot-cmp"[^>]*>[^<]*<\/button>/g, ''); // ni le bouton de consentement AdSense (l'appli a son propre consentement AdMob)
+  t = t.replace(/<meta name="google-adsense-account"[^>]*>\n?/g, '');
+  t = t.replace(/(http-equiv="refresh" content="0; url=|location\.replace\(")([^"]*\/)"/g, '$1$2index.html"'); // redirections des fiches regroupées : vers le fichier, pas le dossier
+  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, ''); // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
   t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
@@ -99,6 +103,10 @@ if (IMAGES === 'originales') {
 }
 // contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
 const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
+// Mon garage : dans l'appli, le lien de partage doit viser le site (l'adresse locale de l'appli ne s'ouvre pas ailleurs)
+{ const g = path.join(OUT, 'assets', 'garage.js'); if (fs.existsSync(g)) { const t = fs.readFileSync(g, 'utf8'), v = "location.origin + location.pathname + '#v='";
+  if (!t.includes(v)) { console.error('garage.js : lien de partage introuvable'); process.exit(1); }
+  fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
 fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('commerce.js')].join('\n'));
 // annonces natives : Capacitor + module AdMob (licence MIT, copiés dans app/vendor), chargés seulement par les pages de listes
 fs.writeFileSync(path.join(OUT, 'assets', 'natif-admob.js'), [lire('vendor', 'capacitor-core.js'), lire('vendor', 'admob.js'), ';window.natifAdMob=capacitorStripe;'].join('\n'));

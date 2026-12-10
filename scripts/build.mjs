@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { icon, iconDefs } from './icons.mjs';
+const ICONE_PAR_TRACE = new Map(Object.entries(iconDefs).map(([n, d]) => [d[1], n]).reverse());
 import { validate } from './validate.mjs';
 import { silhouette } from './silhouettes.mjs';
 
@@ -83,19 +84,42 @@ const billetsV199 = ASTUCES.find(a => a.slug === "billets-marques");
 if (billetsV199) Object.assign(billetsV199, {"titre": "Billets marqués GTA 6 : où les vendre ?", "reponse": "Dans GTA 6, privilégie Yasmani à Little Cuba, dans Vice City, après son déblocage au chapitre 3 : les guides concordent sur sa rémunération avantageuse pour les billets marqués.", "etapes": ["Avance dans le chapitre 3 jusqu’à la mission Vérification de crédit (Credit Check), qui fournit le brouilleur de packs d’encre.", "Termine L’heure de Boobie (Boobie Time) pour débloquer Yasmani.", "Consulte le tarif affiché sur la carte du jeu et apporte les billets à un receleur disponible."], "asavoir": "Les conditions de revente avant le chapitre 3 ne sont pas clairement établies. Brian et Donnie deviennent indisponibles au cours de l’histoire. Aucun taux fixe de revente n’est garanti. Informations recoupées dans des guides, non testées en jeu par GTA6Facile.", "statut": "a-verifier", "sources": ["v199-pcgamer", "v199-gtabase", "v199-gamesradar", "ogm-carte"], "carteLibelle": "Brian : repère communautaire"});
 // ---------- GLITCHS : données (data/glitchs.json, data/versions-jeu.json, modifiables depuis l'administration) ----------
 const GLX = read('glitchs.json');
-// V2.6 : conserver la miniature de la grange malgré une ancienne surcharge admin.
-const grangeV26 = GLX.glitchs.find(g => g.slug === 'argent-infini-grange-rouge');
-if (grangeV26) grangeV26.image = 'assets/glitch-grange-rouge-v25.webp';
+// Droits d'image (audit du 06/12/2026) : images d'origine non vérifiable ou ne venant pas de GTA 6
+// (dont une illustration de GTA V) retirées ; la fiche affiche alors la carte du lieu ou l'icône.
+// Les captures officielles de GTA 6 restent, avec leur crédit.
+const GL_IMG_RETIREES = ['assets/glitch-g7.webp', 'assets/glitch-g3.webp', 'assets/glitch-g12.webp', 'assets/glitch-g13.webp', 'assets/glitch-g14.webp', 'assets/glitch-grange-rouge-v25.webp'];
+const GL_IMG_ROCKSTAR = ['assets/glitch-g5.webp', 'assets/glitch-g9.webp', 'assets/glitch-g10.webp', 'assets/glitch-g11.webp'];
+for (const g of GLX.glitchs) if (GL_IMG_RETIREES.includes(g.image)) g.image = '';
 const VERSIONS = read('versions-jeu.json').slice().sort((a, b) => a.date.localeCompare(b.date));
 const VDERN = VERSIONS[VERSIONS.length - 1] || null;
 const GSTATUTS = {
-  fonctionnel: { n: 'Fonctionnel', ic: 'check', c: '#3ddc84', t: 'Reproduit de façon documentée sur une version identifiée du jeu.', poids: 100 },
-  documente: { n: 'Bien documenté', ic: 'book', c: '#4da3ff', t: 'Plusieurs sources indépendantes concordent, mais le fonctionnement sur la dernière version n’est pas entièrement établi.', poids: 70 },
-  'a-reverifier': { n: 'À revérifier', ic: 'clock', c: '#ffa53a', t: 'Une mise à jour est sortie depuis les derniers témoignages, ou ceux-ci se contredisent.', poids: 40 },
-  'non-confirme': { n: 'Non confirmé', ic: 'question', c: '#b3aec4', t: 'Les preuves disponibles sont insuffisantes.', poids: 10 },
-  corrige: { n: 'Corrigé', ic: 'x', c: '#ff5a5a', t: 'Corrigé par une mise à jour, ou ne fonctionne plus de façon établie.', poids: -50 },
-  faux: { n: 'Faux', ic: 'alert', c: '#8f8aa3', t: 'Méthode trompeuse, ou résultat démontré inexistant.', poids: -100 }
+  fonctionnel: { niv: 'vert', n: 'Fonctionnel', ic: 'check', c: '#3ddc84', t: 'Reproduit de façon documentée sur une version identifiée du jeu.', poids: 100 },
+  documente: { niv: 'orange', n: 'Bien documenté', ic: 'book', c: '#4da3ff', t: 'Plusieurs sources indépendantes concordent, mais le fonctionnement sur la dernière version n’est pas entièrement établi.', poids: 70 },
+  'a-reverifier': { niv: 'orange', n: 'À revérifier', ic: 'clock', c: '#ffa53a', t: 'Une mise à jour est sortie depuis les derniers témoignages, ou ceux-ci se contredisent.', poids: 40 },
+  'non-confirme': { niv: 'orange', n: 'Non confirmé', ic: 'question', c: '#b3aec4', t: 'Les preuves disponibles sont insuffisantes.', poids: 10 },
+  corrige: { niv: 'rouge', n: 'Corrigé', ic: 'x', c: '#ff5a5a', t: 'Corrigé par une mise à jour, ou ne fonctionne plus de façon établie.', poids: -50 },
+  faux: { niv: 'faux', n: 'Faux', ic: 'alert', c: '#8f8aa3', t: 'Méthode trompeuse, ou résultat démontré inexistant.', poids: -100 }
 };
+// statut affiché au visiteur (3 niveaux) : 🔴 patché, 🟠 à vérifier, 🟢 fonctionnel ; le statut détaillé reste dans l'historique
+const ETAT = {
+  vert: { e: '🟢', n: 'FONCTIONNEL', c: '#3ddc84' },
+  orange: { e: '🟠', n: 'À VÉRIFIER — FONCTIONNEMENT NON GARANTI', c: '#ffa53a' },
+  rouge: { e: '🔴', n: 'PATCHÉ — NE FONCTIONNE PLUS', c: '#ff5a5a' },
+  faux: { e: '⛔', n: 'MÉTHODE FAUSSE — N’A JAMAIS FONCTIONNÉ', c: '#b3aec4' }
+};
+const etatDe = (id) => ETAT[GSTATUTS[id].niv];
+const etatTxt = (id) => `${etatDe(id).e} ${etatDe(id).n}`;
+const estPatche = (id) => ['corrige', 'faux'].includes(id);
+// contenu patché (glitch, astuce, méthode) : encadré rouge en tête de fiche, avant les instructions. Données facultatives « patch » :
+// { date, version, plateformes: [], quoi, pourquoi, alternative: { lien (chemin du site), texte } }
+const bandeauPatch = (x, R, faux = false) => { const P = x.patch || {}, alt = P.alternative;
+  const meta = [P.date ? `Depuis le ${fmtDate(P.date)}` : '', P.version ? `version ${esc(P.version)}` : '', (P.plateformes || []).length ? esc(P.plateformes.join(', ')) : ''].filter(Boolean).join(' · ');
+  return `<section class="patch-alerte${faux ? ' faux' : ''}" role="note" aria-label="${faux ? 'Méthode fausse' : 'Ne fonctionne plus'}">
+    <p class="patch-t">${faux ? '⛔ MÉTHODE FAUSSE — N’A JAMAIS FONCTIONNÉ' : '🔴 PATCHÉ — NE FONCTIONNE PLUS'}</p>
+    <p class="patch-m">${meta || (faux ? 'Ce n’est pas un patch : cette méthode n’a jamais fonctionné (résultat démontré inexistant ou trompeur).' : 'Correction confirmée par une mise à jour du jeu.')}</p>
+    ${P.quoi ? `<p><b>Ce qui ne fonctionne plus :</b> ${esc(P.quoi)}</p>` : ''}${P.pourquoi ? `<p><b>Pourquoi :</b> ${esc(P.pourquoi)}</p>` : ''}
+    <p>${alt ? `<b>Alternative qui fonctionne :</b> <a href="${R}${alt.lien}">${esc(alt.texte)}</a>` : 'Les instructions ci-dessous sont conservées pour information uniquement.'}</p>
+  </section>`; };
 const GCATS = {
   argent: { n: 'Argent', ic: 'money', c: '#39ff88' }, vehicules: { n: 'Véhicules', ic: 'car', c: '#ff9a1f' }, armes: { n: 'Armes', ic: 'gun', c: '#ff3048' },
   secrets: { n: 'Secrets', ic: 'secret', c: '#ff2d87' }, gameplay: { n: 'Gameplay', ic: 'gamepad', c: '#19d3e3' }, duplication: { n: 'Duplication', ic: 'layers', c: '#b36bff' }
@@ -116,6 +140,30 @@ const VEHICULES = read('vehicules.json');
 const PATCH_VEH_F = path.join(ROOT, 'data', 'vehicules-complements.json');
 const PATCH_VEH = fs.existsSync(PATCH_VEH_F) ? JSON.parse(fs.readFileSync(PATCH_VEH_F, 'utf8')) : {};
 const PATCH_VEH_OBS = new Map((PATCH_VEH.correctifs || []).map(x => [x.slug, x.observation_exemplaire]));
+// V203 : réponse directe en tête de certaines fiches véhicules (data/reponses-vehicules.json + data/randy.json).
+const RANDY = fs.existsSync(path.join(ROOT, 'data', 'randy.json')) ? read('randy.json') : null;
+const REPONSES_VEH = fs.existsSync(path.join(ROOT, 'data', 'reponses-vehicules.json')) ? read('reponses-vehicules.json').fiches : {};
+function reponseVehicule(slug, R) {
+  const m = REPONSES_VEH[slug] || null;
+  const ri = RANDY ? RANDY.indices.find((x) => x.slug === slug) : null;
+  const rx = ri || (RANDY ? RANDY.libres.find((x) => x.slug === slug) : null);
+  if (!m && !rx) return '';
+  const gain = rx ? `≈ ${rx.gain.toLocaleString('fr-FR')} $ selon GTABase${rx.gain_pcg ? `, ${rx.gain_pcg.toLocaleString('fr-FR')} $ selon PC Gamer` : ''}` : '';
+  const lignes = [];
+  lignes.push(['pin', 'Où', m && m.ou ? m.ou : rx.ou]);
+  if (m && m.randy) lignes.push(['car', 'Liste de Randy', m.randy]);
+  if (m && m.comment) lignes.push(['list', 'Comment', m.comment]);
+  else if (rx && !(m && m.randy)) lignes.push(['list', 'Comment', `Voiture de la liste de Randy (${gain}) : vole-la avec le cloneur de clés du chapitre 3${ri ? ', après l’indice de Randy' : ''}, puis livre-la vite et sans dégâts à son showroom de Balsero.`]);
+  const plus = [m && m.autres, !m && rx && rx.detail, !m && rx && rx.autres].filter(Boolean);
+  if (plus.length) lignes.push(['layers', 'À savoir', plus.join(' ')]);
+  if (m && m.condition) lignes.push(['alert', 'Condition', m.condition]);
+  const src = m && m.sources ? m.sources.map((id) => SRC[id] && SRC[id].n).filter(Boolean) : rx ? ['GTABase', 'VGC', 'PC Gamer'] : [];
+  return `<section class="veh-rep" aria-labelledby="veh-rep-t"><style>.veh-rep{margin:4px 0 18px;padding:14px 16px;border:1px solid rgba(57,220,160,.35);border-radius:14px;background:rgba(57,220,160,.06)}.veh-rep h2{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1rem}.veh-rep dl{display:grid;gap:8px;margin:0}.veh-rep dl div{display:grid;grid-template-columns:22px minmax(0,1fr);gap:2px 8px}.veh-rep dt{grid-column:2;font-size:.75rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7}.veh-rep dt .ic{position:absolute;margin-left:-30px;width:18px;height:18px}.veh-rep dt{position:relative}.veh-rep dd{grid-column:2;margin:0;line-height:1.45}.veh-rep-s{margin:10px 0 0;font-size:.82rem;opacity:.75}.veh-rep-s a{font-weight:650}</style>
+  <h2 id="veh-rep-t">${icon('bolt')}Réponse rapide</h2>
+  <dl>${lignes.map(([ic, k, v]) => `<div><dt>${icon(ic)}${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+  <p class="veh-rep-s">${m && !m.sources && rx ? 'D’après les sources de cette fiche (en bas de page) et, pour la liste de Randy, GTABase, VGC et PC Gamer ; non vérifié en jeu par notre équipe.' : src.length ? `D’après ${esc(src.length > 2 ? src.slice(0, -1).join(', ') + ' et ' + src.at(-1) : src.join(' et '))}, non vérifié en jeu par notre équipe.` : 'D’après les sources de cette fiche (en bas de page).'}${rx ? ` <a href="${R}astuces/liste-randy/">Toute la liste de Randy</a>` : ''}</p>
+</section>`;
+}
 const PATCH_VEH_SEO = new Map((PATCH_VEH.seo_brouillon || []).map(x => [x.slug, x]));
 const PATCH_WYMAN = new Map((PATCH_VEH.collection_wyman || []).map(x => [x.slug_parent, x]));
 function complementVehicule(slug, partie) {
@@ -139,6 +187,8 @@ function complementVehicule(slug, partie) {
 // Vérification de présence dans GTA 6 (tools/verification.py : site officiel, GTA Wiki, GTABase, gta6guide.fr)
 const VERIF = fs.existsSync(path.join(ROOT, 'data', 'verification.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'verification.json'), 'utf8')).vehicules : {};
 const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'; };
+// pages pauvres exclues de l'index (noindex, follow) jusqu'à leur enrichissement : liste revue à la main, voir data/seo-exclusions.json
+const SEO_EXCL = fs.existsSync(path.join(ROOT, 'data', 'seo-exclusions.json')) ? read('seo-exclusions.json').pages : {};
 const MISSIONS = fs.existsSync(path.join(ROOT, 'data', 'missions.json')) ? read('missions.json') : { chapitres: [], missions: [] };
 // Ordre des missions : position selon chaque source ; « ecart » = les sources ne donnent pas le même ordre dans le chapitre
 const MORDRE = fs.existsSync(path.join(ROOT, 'data', 'missions-ordre.json')) ? read('missions-ordre.json').missions : {};
@@ -189,10 +239,30 @@ const frInsp = (s) => {
 for (const v of CATALOGUE.vehicules) v.inspiration = frInsp(v.inspiration);
 for (const f of Object.values(CATALOGUE.fiches)) if (f.inspiration) f.inspiration = frInsp(f.inspiration);
 const LIEUX = read('lieux.json');
-const ENC = read('encyclopedie.json');
+// Fiches encyclopédie regroupées : contenu repris sur la page cible, ancienne adresse = redirection immédiate (meta refresh 0 + canonique).
+// Regroupements de fiches (redirection vers la page la plus complète), décidés le 06/12/2026 d'après
+// Search Console (3 derniers mois). Regroupées : fiches quasi invisibles ou moins bien placées que leur cible
+// (sauvegarde 5 impr. pos. 20 ; telephone 2 impr. ; mode-focus-ency 7 impr. pos. 16 contre pos. 8 pour la cible ;
+// gangs 11 impr. pos. 20 contre 61 impr. pos. 9 ; grassrivers 3 impr. pos. 28).
+// Conservées (meilleur potentiel que la cible) : deplacements (15 impr. pos. 9,7), edition-ultimate (6 impr., cible sans impression),
+// vehicules-remarquables (2 clics, requête « véhicule remarquable »), leonida-keys (pos. 7,5 sur « leonida keys »).
+const ENC_FUSION_ACTIVE = true;
+const ENC_FUSION_PREVUE = { sauvegarde: 'sauvegarder', telephone: 'telephone-apps', 'mode-focus-ency': 'mode-focus', gangs: 'operations-gangs', grassrivers: 'lieu:grassrivers' };
+const ENC_FUSION = ENC_FUSION_ACTIVE ? ENC_FUSION_PREVUE : {};
+const ENC_TOUTES = read('encyclopedie.json');
+const ENC = ENC_TOUTES.filter((e) => !ENC_FUSION[e.slug]);
+const ENC_FUSIONNEES = ENC_TOUTES.filter((e) => ENC_FUSION[e.slug]);
 const PERSO_ENC = Object.fromEntries(ENC.filter((e) => e.cat === 'personnages').map((e) => [e.nom, e.slug]));
+// Publicité Google AdSense : préparée, inactive tant que data/site.json « publicite.actif » vaut false (aucun script, aucun cookie)
+const PUB = site.publicite && site.publicite.actif === true && /^ca-pub-\d{10,20}$/.test(site.publicite.client || '') ? site.publicite : null;
+const pubSur = (p) => !!PUB && !(PUB.pagesSansPub || []).some((x) => p.startsWith(x));
 const MESURE = (site.mesure && /^[a-z0-9-]{2,40}$/.test(site.mesure.goatcounter || '') && site.mesure.goatcounter) || '';
 const CORR = fs.existsSync(path.join(ROOT, 'data', 'corrections.json')) ? read('corrections.json') : { corrections: [] };
+// Partenaires (page /partenaires/ et encarts « Pour aller plus loin » sur des pages convenues)
+const PARTENAIRES = read('partenaires.json');
+// liens partenaires : mêmes attributs que le partenariat d'origine ; un seul encadré par page même avec plusieurs partenaires
+const REL_PART = 'noopener';
+const encartPartenaire = (p) => { const E = PARTENAIRES.encarts.filter((e) => e.page === p); return E.length ? `<aside class="part-encart" aria-label="${esc(E[0].titre)}"><p class="part-encart-t">${icon('handshake')}${esc(E[0].titre)}</p>${E.map((e) => `<p>${esc(e.avant)}<a href="${e.url}" target="_blank" rel="${REL_PART}">${esc(e.lien)}</a>${esc(e.apres)}</p>`).join('')}</aside>` : ''; };
 const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date));
 // date de mise à jour affichée (pied de page, plan du site) : la plus récente entre site.json, les actualités et l'administration
 site.majLe = [site.majLe, ...ACTUS.map((x) => x.date), ...ADMIN_ROWS.map((r) => String(r.maj || '').slice(0, 10))].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= new Date().toISOString().slice(0, 10)).sort().pop();
@@ -200,6 +270,9 @@ const CARTE = read('carte.json');
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
+const CO = site.carteOptions;
+const SECRETS_D = {}; // repère -> sections du dossier « secrets » qui le citent
+for (const d of DOSSIERS.filter((x) => x.slug === 'secrets')) d.sections.forEach((s, i) => (s.items || []).forEach((it) => { if (it.carte) (SECRETS_D[it.carte] ||= []).push('secrets:' + i); }));
 const dossierArgentV200 = DOSSIERS.find(d => d.slug === "argent-rapide");
 if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner de l’argent rapidement dans GTA 6 ?", "seo": "GTA 6 : comment gagner de l’argent rapidement ?", "desc": "Comment gagner de l’argent dans GTA 6 : activités par chapitre, revente de véhicules, trésors, billets marqués et méthodes à confirmer.", "reponse": "Compare les activités selon ton chapitre, les conditions d’accès et les gains réellement obtenus. Les déblocages, montants et méthodes présentés ci-dessous restent à vérifier indépendamment.", "sections": [{"titre": "Chapitre 1 : bien débuter", "icon": "bolt", "items": [{"t": "Progresser dans l’histoire", "d": "Évite d’accumuler inutilement des économies avant la fin du chapitre.", "lien": "astuces/argent-debut/"}, {"t": "Plongées au trésor", "d": "Découvre les épaves avec Kenton.", "lien": "astuces/plongees-kenton/"}, {"t": "Cachettes et opérations de gangs", "d": "Le butin varie selon le lieu.", "lien": "astuces/caches-argent/"}]}, {"titre": "Chapitre 2 : vendre des véhicules", "icon": "car", "items": [{"t": "Moses", "d": "Montant indicatif signalé : environ 1 000 $ ou davantage selon le véhicule sans traceur, à confirmer.", "lien": "astuces/vendre-voitures-moses/"}, {"t": "Chasse", "d": "Les récompenses varient selon les animaux.", "lien": "astuces/chasse/"}]}, {"titre": "Chapitre 3 et après", "icon": "trophy", "items": [{"t": "Randy", "d": "Les véhicules recherchés peuvent être mieux rémunérés.", "lien": "astuces/vendre-voitures-randy/"}, {"t": "Bijouteries et grandes banques", "d": "Déblocage des grandes banques signalé vers la fin du chapitre 4, à confirmer.", "lien": "astuces/braquer-bijouteries/"}, {"t": "Receleurs", "d": "Compare les spécialités et la valeur réelle du butin.", "lien": "astuces/ou-vendre-butin/"}, {"t": "Distributeurs", "d": "Gains variables et billets marqués possibles.", "lien": "astuces/distributeurs/"}, {"t": "Fourgons blindés", "d": "Vérifie les activités proposées par Yasmani.", "lien": "astuces/fourgons-blindes/"}]}, {"titre": "Protéger ses économies", "icon": "shield", "items": [{"t": "Compte et épargne", "d": "Le compte courant ne garantit pas une protection intégrale.", "lien": "astuces/garder-son-argent/"}, {"t": "Billets marqués", "d": "Vérifie les conditions de revente selon ton chapitre.", "lien": "astuces/billets-marques/"}]}, {"titre": "Codes et glitchs", "icon": "code", "items": [{"t": "Code argent", "d": "Vérifie le déblocage et les effets sur la sauvegarde.", "lien": "astuces/code-argent/"}, {"t": "Glitchs", "d": "Vérifie la compatibilité avec la version actuelle du jeu.", "lien": "glitchs/"}]}], "liens": ["astuces/garder-son-argent/", "astuces/ou-vendre-butin/", "astuces/billets-marques/", "codes/"], "faq": [["Comment gagner de l’argent au début ?", "Privilégie la progression et les activités accessibles dans ton chapitre."], ["Où vendre les véhicules ?", "Les déblocages de Moses au chapitre 2 et de Randy au chapitre 3 sont signalés mais restent à confirmer."], ["Les gains sont-ils garantis ?", "Non, ils varient selon les objets, véhicules et conditions de jeu."], ["Le code argent permet-il de conserver ses gains ?", "Les codes peuvent empêcher la sauvegarde : ne compte pas sur eux pour ta progression."], ["Quelle méthode rapporte le plus ?", "Aucun classement fiable des gains par minute n’a encore été établi. Compare les gains nets, le temps nécessaire et les conditions de déblocage."], ["Que faire des billets marqués ?", "Consulte le guide dédié pour les conditions de revente signalées et leur niveau de confirmation."]], "sources": [["PowerPyx", "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"], ["GTABase", "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"], ["PC Gamer", "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"], ["GamesRadar+", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"]]});
 {
@@ -260,6 +333,7 @@ const ld = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).re
 function badge(st) {
   const s = statut(st);
   const ic = st === 'confirme' || st === 'teste' ? 'check' : st === 'provisoire' ? 'clock' : st === 'obsolete' ? 'x' : 'question';
+  if (st === 'obsolete') return `<span class="badge b-${st}" title="${esc(s.desc)}">🔴 Patché — ne fonctionne plus</span>`;
   return `<span class="badge b-${st}" title="${esc(s.desc)}">${icon(ic)}${esc(s.nom)}</span>`;
 }
 const niveauNom = (n) => (n === 'facile' ? 'Facile' : 'Intermédiaire');
@@ -296,6 +370,8 @@ function dimImg(rel) {
 const wh = (rel) => { const d = dimImg(rel); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
 
 function ref(slug) {
+  if (ENC_FUSION[slug]) return ref(ENC_FUSION[slug]);
+  if (slug.startsWith('lieu:') && L[slug.slice(5)]) { const l = L[slug.slice(5)], c = cat('lieux', l.type); return { t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: c.color, k: 'Lieu' }; }
   if (A[slug]) { const c = cat('astuces', A[slug].cat); return { t: A[slug].court, u: `astuces/${slug}/`, i: A[slug].icon, c: c.color, k: 'Astuce' }; }
   if (V[slug]) { const c = cat('vehicules', V[slug].type); return { t: V[slug].nom, u: `vehicules/${slug}/`, i: c.icon, c: c.color, k: 'Véhicule' }; }
   if (E[slug]) { const c = cat('encyclopedie', E[slug].cat); return { t: E[slug].nom, u: `encyclopedie/${slug}/`, i: E[slug].icon, c: c.color, k: c.nom }; }
@@ -446,6 +522,11 @@ for (const g of GTADB) {
 }
 // Open GTA 6 Map (CC BY 4.0) : objets à collectionner, armes au sol, véhicules, braquages, commerces, activités
 const OGM = fs.existsSync(path.join(ROOT, 'data', 'carte-ogm.json')) ? read('carte-ogm.json') : { lieux: [] };
+// retouches (noms, descriptions traduites ou complétées) gardées à part : une nouvelle importation ne les efface pas
+if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
+  const RT = read('carte-ogm-retouches.json').retouches;
+  for (const o of OGM.lieux) { const r = RT[o.id]; if (!r) continue; if (r.n) o.n = r.n; if (r.d) o.d = r.d; if (r.en === 0) delete o.en; }
+}
 {
   const pres = (f, x, y, r) => Math.hypot(f.geometry.coordinates[0] - x, f.geometry.coordinates[1] - y) < r;
   const retirer = new Set();
@@ -470,6 +551,69 @@ const OGM = fs.existsSync(path.join(ROOT, 'data', 'carte-ogm.json')) ? read('car
   for (let i = features.length - 1; i >= 0; i--) { const f = features[i]; if (f.properties.id.startsWith('s-') && features.some((g) => L[g.properties.id] && pres(g, ...f.geometry.coordinates, 90) && proches(g.properties.nom, f.properties.nom))) features.splice(i, 1); }
   features.push(...out);
 }
+// Flamants roses à cocaïne : rangés à part des autres paquets cachés (identifiants inchangés : la progression cochée est conservée),
+// complétés par les entrées plus récentes d'Open GTA 6 Map (data/flamants.json : traduites, doublons écartés)
+const FLAM = fs.existsSync(path.join(ROOT, 'data', 'flamants.json')) ? read('flamants.json') : null;
+const FLAM_S = 'Flamant à cocaïne';
+if (FLAM) {
+  for (const f of features) if (f.properties.service === 'Paquet caché' && /^Flamants? à cocaïne/.test(f.properties.nom)) { f.properties.service = FLAM_S; f.properties.sous = FLAM_S; }
+  for (const o of FLAM.ajouts) {
+    if (features.some((f) => f.properties.service === FLAM_S && Math.hypot(f.geometry.coordinates[0] - o.x, f.geometry.coordinates[1] - o.y) < 15)) continue;
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [o.x, o.y] }, properties: { id: 'o-' + o.id, nom: o.n, cat: 'collection', sous: FLAM_S, service: FLAM_S, region: null, statut: 'a-verifier', precision: 'zone', icon: 'chest', desc: o.d || '', ...(o.a ? { zone: o.a } : {}), ...(o.ph || o.d ? { ext: `https://fbritoferreira.github.io/gta6/l/${o.id}/`, ph: o.ph ? 1 : undefined } : {}), src: 'ogm' } });
+  }
+  // chaque flamant de la carte renvoie vers le guide (liste, paliers, progression)
+  for (const f of features) if (f.properties.service === FLAM_S) f.properties.url = `collection/${FLAM.guide.slug}/`;
+  const idsF = new Set(features.filter((f) => f.properties.service === FLAM_S).map((f) => f.properties.id.replace(/^o-/, '')));
+  for (const id of Object.keys(FLAM.nb)) if (!idsF.has(id)) throw new Error(`flamants.json : poids « nb » pour ${id}, absent de la carte`);
+  if ([...idsF].reduce((n, id) => n + (FLAM.nb[id] || 1), 0) > 125) throw new Error('flamants.json : plus de 125 flamants comptés, vérifier les doublons');
+}
+// Cartes à collectionner (data/cartes.json, tools/cartes.py) : 18 collections, 480 cartes, une variante = un repère.
+// Identifiants inchangés (« o-<id Open GTA 6 Map> ») : les cases cochées restent valables. Les anciens repères non rattachés
+// à une carte précise restent sur la carte comme « autres repères signalés », sans compter dans les 480.
+const CARTES_S = 'Carte à collectionner';
+// jeton de progression d'un objet : « carte|autre emplacement|… » (un autre emplacement coché compte pour sa carte)
+const ALT_CARTE = {};
+const jeton = (id) => [id, ...(ALT_CARTE[id] || [])].join('|');
+const CARTES = fs.existsSync(path.join(ROOT, 'data', 'cartes.json')) ? read('cartes.json') : null;
+if (CARTES) {
+  const anciens = new Set(features.filter((f) => f.properties.service === CARTES_S).map((f) => f.properties.id));
+  for (let i = features.length - 1; i >= 0; i--) if (features[i].properties.service === CARTES_S) features.splice(i, 1);
+  const colNom = Object.fromEntries(CARTES.collections.map((c) => [c.id, c]));
+  // région estimée : celle du lieu du guide le plus proche
+  const lieuxR = features.filter((f) => L[f.properties.id] && f.properties.region);
+  const regionDe = (x, y) => { let best = null, d = Infinity; for (const g of lieuxR) { const e = Math.hypot(g.geometry.coordinates[0] - x, g.geometry.coordinates[1] - y); if (e < d) { d = e; best = g; } } return best ? best.properties.region : null; };
+  // photo du lieu : capture Open GTA 6 Map, sinon capture GTABase classée « lieu visible » (lien externe, jamais hébergée)
+  const ext = (k) => (k.ph ? { ext: `https://fbritoferreira.github.io/gta6/l/${k.id.replace(/^o-/, '')}/`, ph: 1 } : k.gb ? { ext: `https://www.gtabase.com/gta-6/map/?feature=${k.gb}#${k.id.replace(/^o-/, '')}`, ph: 1, phs: 'GTABase' } : k.d ? { ext: `https://fbritoferreira.github.io/gta6/l/${k.id.replace(/^o-/, '')}/` } : {});
+  const ids = new Set();
+  for (const k of CARTES.cartes) {
+    const c = colNom[k.col];
+    if (ids.has(k.id)) throw new Error(`cartes.json : identifiant en double ${k.id}`);
+    ids.add(k.id);
+    const FI = { recoupe: 'probable', photo: 'probable', approx: 'approx' }[k.fi];
+    const fiTxt = { recoupe: 'Emplacement recoupé par deux sources indépendantes.', photo: 'Emplacement relevé par un joueur, avec photo du lieu.', approx: 'Position approximative relevée par un joueur, sans photo.' }[k.fi];
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [k.x, k.y] }, properties: { id: k.id, nom: `${k.nom} (${k.var.toLowerCase()}) · ${c.nom} n° ${k.num}`, cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: k.fi === 'approx' ? 'zone' : 'exacte', fi: FI, icon: 'badge', desc: `Collection « ${c.nom} », carte n° ${k.num} sur ${c.n}, variante ${k.var.toLowerCase()}${k.alias ? ` (personnages : ${k.alias})` : ''}. ${k.d ? k.d + (k.ds ? ' (description GTABase)' : '') : 'Emplacement relevé par les joueurs, sans indication détaillée.'} ${fiTxt}`, ...(k.zone ? { zone: k.zone } : {}), ...ext(k), url: `collection/carte-a-collectionner/#${k.id}`, src: 'ogm', carte: { col: k.col, num: k.num, nom: k.nom, alias: k.alias || '', var: k.var, hex: k.hex, d: k.d || '', ...(k.ds ? { ds: 1 } : {}), fi: k.fi, reg: regionDe(k.x, k.y) } } });
+  }
+  const carteDe = Object.fromEntries(CARTES.cartes.map((k) => [k.id, k]));
+  const libK = (id) => { const k = carteDe[id]; return k ? `${k.nom} (${k.var.toLowerCase()}), ${colNom[k.col].nom} n° ${k.num}` : ''; };
+  for (let r of CARTES.reperes) {
+    if (ids.has(r.id)) throw new Error(`cartes.json : repère ${r.id} à la fois carte et autre repère`);
+    const K = r.carte ? carteDe[r.carte] : null;
+    const T = {
+      alternatif: [`Autre emplacement : ${K && libK(r.carte)}`, `Autre emplacement signalé par les joueurs pour la carte ${K && libK(r.carte)}. GTA Wiki indique que certaines cartes se trouvent à plusieurs endroits. Non recoupé.`, 'approx'],
+      doublon: [`Doublon : ${K && libK(r.carte)}`, `Repère en double de la carte ${K && libK(r.carte)}, au même endroit.`, 'nonverif'],
+      boite: [`${r.n} (boîte jaune)`, 'Boîte jaune signalée par les joueurs avec une carte dedans. Son contenu peut être aléatoire : ce n’est pas un emplacement fixe de la carte.', 'nonverif'],
+      ambigu: [`${r.n} (variante à identifier)`, 'Repère de carte signalé par les joueurs : la personne est identifiée, mais pas la couleur. Il ne compte pour aucune variante.', 'nonverif'],
+      inconnu: [`${r.n} (repère à identifier)`, 'Repère de carte signalé par les joueurs, qui ne correspond à aucune carte de la liste des 480.', 'nonverif'],
+    }[r.classe];
+    const douteux = /^Emplacement douteux/.test(r.d || ''); // retiré par la carte des joueurs : la mention passe en tête
+    if (douteux) { T[0] += ' (emplacement douteux)'; T[1] = r.d; r = { ...r, d: '' }; T[2] = 'nonverif'; }
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [r.x, r.y] }, properties: { id: r.id, nom: T[0], cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: 'zone', fi: T[2], icon: 'badge', desc: `${T[1]}${r.d ? ' ' + r.d : ''}`, ...(r.zone ? { zone: r.zone } : {}), ...ext(r), url: `collection/carte-a-collectionner/#${K && ['alternatif', 'doublon'].includes(r.classe) ? r.carte : 'autres-reperes'}`, src: 'ogm', repere: 1, rc: { classe: r.classe, carte: r.carte || '', n: r.n, cands: r.cands || [] } } });
+  }
+  for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (ALT_CARTE[f.properties.rc.carte] ||= []).push(f.properties.id);
+  // aucune case déjà cochée ne doit disparaître : chaque ancien repère est encore une carte ou un « autre repère »
+  for (const id of anciens) if (!features.some((f) => f.properties.id === id)) throw new Error(`cartes.json : ancien repère ${id} perdu (progression des joueurs)`);
+  if (CARTES.cartes.length !== CARTES.collections.reduce((n, c) => n + c.n, 0)) throw new Error('cartes.json : total des collections incohérent');
+}
 // Véhicules du catalogue : emplacements relevés sur GTA Wiki (texte + repères aux coordonnées du wiki, même repère que la carte)
 const WIKI_V = fs.existsSync(path.join(ROOT, 'data', 'catalogue-wiki.json')) ? read('catalogue-wiki.json') : { vehicules: {} };
 for (const [slug, w] of Object.entries(WIKI_V.vehicules)) {
@@ -488,6 +632,15 @@ for (const [slug, w] of Object.entries(WIKI_V.vehicules)) {
   if (ids.length) CAT_CARTE[slug] = [...ids, ...(CAT_CARTE[slug] || [])];
 }
 
+// Apparitions officielles (bandes-annonces, captures Rockstar) relevées par GTA Wiki ; jamais de fuites ni de données GTA V / Online
+const APPAR = fs.existsSync(path.join(ROOT, 'data', 'vehicules-apparitions.json')) ? read('vehicules-apparitions.json') : { vehicules: {} };
+for (const [slug, w] of Object.entries(APPAR.vehicules)) {
+  const x = CATALOGUE.vehicules.find((v) => v.slug === slug);
+  if (!x) { console.warn(`vehicules-apparitions : véhicule inconnu « ${slug} », ignoré`); continue; }
+  const src = { nom: `GTA Wiki (${w.page})`, url: APPAR.source.url + encodeURIComponent(w.page.replace(/ /g, '_')) };
+  if (w.ou && !x.obtenir) { x.obtenir = w.ou; x.obtenirMedias = true; } // titre SEO inchangé : il ne dépend que des emplacements d'origine
+  if (!(x.sources || []).some((s) => s.url === src.url)) x.sources = [...(x.sources || []), src];
+}
 // Missions : où elles se passent (repère du guide ou lieu GTADB)
 const MLIEUX = fs.existsSync(path.join(ROOT, 'data', 'carte-missions.json')) ? read('carte-missions.json').lieux : [];
 const MIS = Object.fromEntries(MISSIONS.missions.map((m) => [m.id, m]));
@@ -524,6 +677,18 @@ function secteurDe(f) {
 const LISTES_ASTUCE = {
   'armes-gratuites': { titre: 'armes uniques signalées', filtre: (f) => f.properties.cat === 'armes' && f.properties.service === 'Arme unique' },
   'voiture-rare': { titre: 'véhicules remarquables signalés', filtre: (f) => /^o-standout-vehicle-/.test(f.properties.id) },
+  'ou-vendre-butin': { titre: "receleurs repérés", filtre: (f) => ["Receleur"].includes(f.properties.service) },
+  'acheter-silencieux': { titre: "armureries repérées", filtre: (f) => ["Armurerie"].includes(f.properties.service) },
+  'stands-de-tir': { titre: "stands de tir repérés", filtre: (f) => ["Stand de tir"].includes(f.properties.service) },
+  'pay-n-spray': { titre: "Pay 'n' Spray repérés", filtre: (f) => ["Pay 'n' Spray"].includes(f.properties.service) },
+  'personnaliser-voiture': { titre: "ateliers de personnalisation repérés", filtre: (f) => ["Garage auto"].includes(f.properties.service) },
+  'essence': { titre: "stations-service repérées", filtre: (f) => ["Station-service"].includes(f.properties.service) },
+  'peche': { titre: "coins de pêche repérés", filtre: (f) => ["Coin de pêche"].includes(f.properties.service) },
+  'operations-gangs': { titre: "opérations de gangs repérées", filtre: (f) => ["Opération de gang"].includes(f.properties.service) },
+  'distributeurs': { titre: "distributeurs à arracher repérés", filtre: (f) => ["Distributeur à arracher"].includes(f.properties.service) },
+  'braquer-magasin': { titre: "magasins à braquer repérés", filtre: (f) => ["Magasin à braquer"].includes(f.properties.service) },
+  'se-soigner': { titre: "hôpitaux repérés", filtre: (f) => ["Hôpital"].includes(f.properties.service) },
+  'augmenter-stats': { titre: "salles de sport repérées", filtre: (f) => ["Salle de sport"].includes(f.properties.service) },
 };
 function listeRepères(slug, R) {
   const L = LISTES_ASTUCE[slug]; if (!L) return '';
@@ -551,7 +716,7 @@ const vehOnMap = (slug) => !!mapIndex['v-' + slug];
 // onglets de la rubrique Astuces (sans nouveau bouton dans la barre du bas)
 const ongletsAstuces = (R, actif) => `<nav class="ast-tabs" aria-label="Rubriques Astuces">${[['tous', 'Tous', 'astuces/'], ['astuces', 'Astuces', 'astuces/#astuces-liste'], ['glitchs', 'Glitchs', 'glitchs/'], ['secrets', 'Secrets', 'dossiers/secrets/'], ['trophees', 'Trophées', 'dossiers/trophees/'], ['guides', 'Guides', 'dossiers/']].map(([id, t, u]) => `<a href="${R}${u}"${id === actif ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('')}</nav>`;
 const gVign = (id, R) => (VIGN.has(id) ? `${R}vignettes/${id}.webp` : null);
-const gPill = (g, explique = false) => { const st = gStatut(g), S = GSTATUTS[st.id]; return `<span class="gl-st" style="--s:${S.c}" title="${esc(S.t)}">${icon(S.ic)}${esc(S.n)}</span>${explique ? `<small class="gl-st-t">${esc(S.t)}${st.avant ? ` Dernier statut connu : ${esc(GSTATUTS[st.avant].n.toLowerCase())}, avant la mise à jour ${esc(st.depuis.id)} du ${fmtDate(st.depuis.date)}.` : ''}</small>` : ''}`; };
+const gPill = (g, explique = false) => { const st = gStatut(g), S = GSTATUTS[st.id], E = etatDe(st.id); return `<span class="gl-st" style="--s:${E.c}" title="${esc(S.t)}"><span aria-hidden="true">${E.e}</span>${esc(E.n)}${st.id === 'fonctionnel' ? [g.version ? ` · v${esc(g.version)}` : '', g.verifieLe ? ` · vérifié le ${g.verifieLe.split('-').reverse().join('/')}` : ''].join('') : ''}</span>${explique ? `<small class="gl-st-t">${esc(S.t)}${st.avant ? ` Dernier statut connu : ${esc(GSTATUTS[st.avant].n.toLowerCase())}, avant la mise à jour ${esc(st.depuis.id)} du ${fmtDate(st.depuis.date)}.` : ''}</small>` : ''}`; };
 const gLieux = (g) => (g.emplacements || []).filter((e) => mapIndex[e.carte]);
 const gVisuel = (g, R) => { const e = gLieux(g)[0], C = GCATS[g.cat], vg = e && gVign(e.carte, R); return g.image ? `<img src="${R}${g.image}" alt="" loading="lazy" decoding="async">` : vg ? `<span class="gl-vis-map" style="background-image:url(${vg})"></span><i class="gl-vis-pin" style="--c:${C.c}">${icon(C.ic)}</i>` : `<span class="gl-vis-ico">${icon(C.ic)}</span>`; };
 const gFav = (g, mini) => `<button class="${mini ? 'card-cta fav fav--mini' : 'gl-fav fav'}" type="button" data-fav='${esc(JSON.stringify({ id: g.slug, type: 'glitch', t: g.titre, u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c }))}' aria-pressed="false" aria-label="Favori : ${esc(g.titre)}">${icon('heart')}</button>`;
@@ -576,7 +741,7 @@ function gCarte(g, R, grand = false) {
 // astuce → repères carte liés
 const astuceMap = {};
 for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= []).push(l.id);
-const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=o-fence-007', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'stocker-vehicules': 'cat=vehicules' };
+const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
 const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
@@ -588,7 +753,7 @@ const SEO_V198 = {
   "astuces/fourgons-blindes/": {title: "Fourgons blindés GTA 6 : guide et déblocage", desc: "Fourgons blindés dans GTA 6 : activité de Yasmani, conditions de déblocage et méthode signalée. Prix et gains à confirmer."},
   "astuces/billets-marques/": {
     "title": "Que faire des billets marqués dans GTA 6 : solution pas à pas",
-    "desc": "Billets marqués dans GTA 6 : receleurs signalés, missions de déblocage, brouilleur et conditions de revente restant à confirmer."
+    "desc": "Billets marqués GTA 6 : vends-les chez Yasmani à Little Cuba (chapitre 3), le receleur le mieux payé selon les guides. Étapes, brouilleur et autres receleurs."
   },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : emplacements et variantes",
@@ -644,9 +809,17 @@ const SEO_V202 = {
 };
 // SEO ciblé : trente fiches, sans modification de l’indexation.
 const SEO_CIBLE = {
+  "astuces/fourgons-blindes/": {
+    "title": "Fourgons blindés GTA 6 : comment les braquer",
+    "desc": "Braquer un fourgon blindé dans GTA 6 : activité liée à Yasmani après les missions Payday Loan, renseignement signalé à 10 000 $. Étapes et précautions."
+  },
+  "astuces/liste-randy/": {
+    "title": "Liste de Randy GTA 6 : les 15 voitures et lieux",
+    "desc": "La liste de Randy dans GTA 6 : les 15 voitures à voler, où trouver chacune, indices de Randy, récompenses, traceurs et suite de la quête."
+  },
   "vehicules/benefactor-dubsta/": {
     "title": "Benefactor Dubsta GTA 6 : où le trouver ?",
-    "desc": "Six emplacements signalés du Dubsta dans GTA 6, dont des variantes spéciales : carte, photos et caractéristiques. Apparitions à vérifier."
+    "desc": "Où trouver le Dubsta dans GTA 6 : 6 emplacements sur la carte, dont le Gilded Dubsta doré, le Red Queen et le Fatstaks. Photos, prix (20 750 $) et fiche."
   },
   "vehicules/obey-tailgater-s/": {
     "title": "Obey Tailgater S GTA 6 : photo et fiche",
@@ -658,11 +831,11 @@ const SEO_CIBLE = {
   },
   "vehicules/maibatsu-manchez/": {
     "title": "Maibatsu Manchez GTA 6 : où la trouver ?",
-    "desc": "Trois emplacements signalés de la moto Manchez dans GTA 6, notamment à Vice City : carte, photo et caractéristiques. À vérifier en jeu."
+    "desc": "Manchez GTA 6 : 3 versions uniques à récupérer (MyWays, Tropical, rose et bleu) avec carte, photo, prix (2 700 $) et accès au garage."
   },
   "vehicules/vapid-stanier-55/": {
-    "title": "Vapid Stanier '55 GTA 6 : emplacement",
-    "desc": "Un repère signalé à l’Ocean View Hotel, à Ocean Beach, pour la Stanier 55 dans GTA 6. Conditions de récupération et apparition à vérifier."
+    "title": "Vapid Stanier '55 (1955) GTA 6 : où la trouver",
+    "desc": "Stanier 1955 dans GTA 6 : à l’Ocean View Hotel d’Ocean Beach, au chapitre 3, avec l’édition Ultimate. Étapes pour la récupérer et garage de Bonita Court."
   },
   "vehicules/declasse-vigero-zx-convertible/": {
     "title": "Vigero ZX Convertible GTA 6 : photo et fiche",
@@ -685,12 +858,12 @@ const SEO_CIBLE = {
     "desc": "Deux repères signalés pour le Canis Mesa dans GTA 6 : carte, variante skull, photo et caractéristiques du SUV. Apparitions à vérifier."
   },
   "vehicules/principe-lectro/": {
-    "title": "Principe Lectro GTA 6 : emplacement et photo",
-    "desc": "Un repère communautaire pour la moto Lectro dans GTA 6 : carte, photo et caractéristiques. Apparition et récupération à confirmer."
+    "title": "Principe Lectro GTA 6 : la moto d’Emilio",
+    "desc": "Où trouver la Lectro dans GTA 6 : la version d’Emilio est dans le garage arrière d’Emilio’s Auto Center, à Rockridge (Vice City). Carte, photo et fiche."
   },
   "vehicules/piccia-furia/": {
-    "title": "Piccia Furia GTA 6 : emplacements et photo",
-    "desc": "Trois repères signalés pour la Piccia Furia dans GTA 6, notamment à Vice City. Carte, photo et caractéristiques. Apparitions à confirmer."
+    "title": "Piccia Furia GTA 6 : où la trouver",
+    "desc": "Où trouver la Piccia Furia dans GTA 6 : garage d’une villa gardée pour la liste de Randy, et Dragon Gate Furia d’un client de l’hôtel Y. Carte et photo."
   },
   "vehicules/bravado-sojourn/": {
     "title": "Bravado Sojourn GTA 6 : photo et fiche",
@@ -713,12 +886,12 @@ const SEO_CIBLE = {
     "desc": "Découvrez la Dinka Sugoi dans GTA 6, inspirée de la Honda Civic Type R FK8 : photo et caractéristiques. Emplacement à confirmer."
   },
   "vehicules/pegassi-tempesta/": {
-    "title": "Pegassi Tempesta GTA 6 : où le trouver et comment l'obtenir",
-    "desc": "Onze repères signalés pour la Tempesta dans GTA 6, dont Eden Grove Marina à Vice Beach. Carte, variantes et photo. Apparitions à confirmer."
+    "title": "Pegassi Tempesta GTA 6 : où la trouver",
+    "desc": "Pegassi Tempesta GTA 6 : devant les hôtels Eden Grove Marina à Vice Beach, et à Tallaloko pour la liste de Randy. 11 repères, variantes et photo."
   },
   "vehicules/declasse-tulip-72/": {
-    "title": "Declasse Tulip '72 GTA 6 : variante Pink Gin",
-    "desc": "Découvrez la Tulip 72 dans GTA 6 : photo et repère signalé de la variante Pink Gin à Vice City. Emplacement du modèle de série inconnu."
+    "title": "Declasse Tulip '72 (1972) GTA 6 : Pink Gin",
+    "desc": "Tulip 1972 dans GTA 6 : la Pink Gin Tulip, version unique repérée à Vice City, avec sa position sur la carte, sa photo et ses caractéristiques."
   },
   "vehicules/karin-contender/": {
     "title": "Karin Contender GTA 6 : emplacement et photo",
@@ -765,7 +938,10 @@ const SEO_CIBLE = {
     "desc": "Guide de la Transgressor 67 dans GTA 6 : piste des épaves de Port Gellhorn et restauration pour Wyman. Conditions à confirmer."
   }
 };
+// Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
+const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
+  if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
   const vehSlug = /^vehicules\/([^/]+)\/$/.exec(p)?.[1];
   if (vehSlug && fs.existsSync(PATCH_VEH_F)) {
@@ -794,6 +970,8 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
     };
     insererAvant(complementVehicule(vehSlug, 'prix'), ['<section class="ou-veh" id="ou"', '<section class="vf-ou" id="ou"']);
     insererAvant(complementVehicule(vehSlug, 'variantes'), ['<section class="veh-tech" aria-labelledby="veh-tech-t"', '<dl class="facts">', '<section class="vf-bloc" aria-labelledby="in-t"', '<section class="related"', '<section class="vf-bloc" aria-labelledby="si-t"']);
+    // V203 : réponse directe juste sous l’en-tête, avant les avertissements (qui restent en place).
+    { const rep = reponseVehicule(vehSlug, R_(p)); const h = body.indexOf('</header>'); if (rep && h >= 0) body = body.slice(0, h + 9) + rep + body.slice(h + 9); }
     cls += ' p-vehicle-detail';
     const palette = {'Marque':'identity','Catégorie':'identity','Type':'identity','Inspiré de':'identity','Inspirée de':'identity','Places':'technical','Transmission':'technical','Poids':'technical','Caractéristiques':'technical','Fiche technique':'technical','Déjà présent dans':'history','Ancien GTA':'history','Prix d’immatriculation':'price','Type de traceur':'tracker','Alarme':'alarm','État d’accès':'access','Outil d’accès':'tool'};
     body = body.replace(/<dl class="(?:facts(?: veh-tech-grid)?|vf-infos)">[\s\S]*?<\/dl>/g, block => block.replace(/<dt>([\s\S]*?)<\/dt>/g, (whole, content) => {
@@ -802,15 +980,38 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
     }));
   }
   // V200.1 : disposition mobile des actions et cartes Randy.
-  if (['astuces/vendre-voitures-randy/','astuces/vendre-voitures-moses/'].includes(p)) {
+  if (['astuces/vendre-voitures-randy/','astuces/vendre-voitures-moses/','astuces/liste-randy/'].includes(p)) {
     body += `<style>.randy-v2001-grid{display:grid;gap:12px}.randy-v2001-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.randy-v2001-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.randy-v2001-img img{width:100%;height:100%;object-fit:contain}.randy-v2001-info{min-width:0;display:grid;gap:6px}.randy-v2001-info small{opacity:.8}.randy-v2004-gain{color:#39dca0;font-size:.9rem;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}.randy-v2004-unknown{color:inherit;font-size:.78rem;font-weight:500;opacity:.75}.randy-v2001 h2{margin:16px 0 10px}.randy-v2001-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.randy-v2001-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#39dca0;min-height:44px;padding:8px 12px;border:1px solid rgba(57,220,160,.38);border-radius:10px;background:rgba(57,220,160,.065);font-size:.875rem;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}.randy-v2001-links a[href*="/vehicules/"]{color:#83dce9;border-color:rgba(131,220,233,.35);background:rgba(131,220,233,.055)}.randy-v2001-links a:hover,.randy-v2001-links a:active{background:rgba(57,220,160,.15);border-color:currentColor}.randy-v2001-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}.randy-v2001-links svg{width:16px;height:16px;flex-shrink:0}.randy-v2001 p .btn{margin-top:8px}@media(max-width:600px){.fiche .actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fiche .actions .btn{width:100%;min-width:0;min-height:48px;white-space:normal;text-align:center;justify-content:center}.fiche .actions [data-copy]{grid-column:1/-1}.randy-v2001-card{grid-template-columns:88px minmax(0,1fr)}}@media(min-width:850px){.randy-v2001-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>`;
     if (p === 'astuces/vendre-voitures-randy/') {
       title = 'Randy GTA 6 : 15 voitures recherchées, prix et emplacements';
       desc = 'Les 15 voitures recherchées par Randy dans GTA 6 : récompenses indicatives, photos, emplacements et liens vers les fiches véhicules.';
-    } else {
+    } else if (p === 'astuces/liste-randy/') {
+      body += `<style>.lr-bref{display:grid;gap:6px;margin:0 0 14px;padding:12px 14px;border:1px solid rgba(57,220,160,.3);border-radius:12px;background:rgba(57,220,160,.05);list-style:none}.lr-bref li{line-height:1.45}.lr-h{display:flex;align-items:center;gap:8px;margin:22px 0 6px;font-size:1.05rem}.lr-list{display:grid;gap:12px;margin:10px 0 0;padding:0;list-style:none}.lr-car{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:start;padding:12px;border:1px solid #39313f;border-radius:14px;background:rgba(255,255,255,.035)}.lr-img{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#15141d}.lr-img img{width:100%;height:100%;object-fit:contain}.lr-info{min-width:0;display:grid;gap:6px}.lr-info p{margin:0}.lr-t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.lr-n{font-size:.75rem;opacity:.6;font-variant-numeric:tabular-nums}.lr-gain{color:#39dca0;font-weight:750;font-variant-numeric:tabular-nums}.lr-ou{line-height:1.45}.lr-badge{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:999px;background:rgba(57,220,160,.14);color:#39dca0;font-size:.72rem;font-weight:700;vertical-align:1px}.lr-badge--var{background:rgba(255,190,90,.14);color:#ffbe5a}.lr-d,.lr-obs{font-size:.86rem;opacity:.82;line-height:1.45}.lr-obs .ic,.lr-autres .ic{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:4px}.lr-suite{display:grid;gap:6px;padding-left:18px}@media(max-width:420px){.lr-car{grid-template-columns:1fr}.lr-img{max-width:220px}}</style>`;
+    } else if (p === 'astuces/vendre-voitures-moses/') {
       title = 'Où vendre des voitures volées dans GTA 6 : solution pas à pas';
       desc = 'Retrouve les six véhicules recherchés par Moses dans GTA 6, leurs récompenses, leurs emplacements et le code du garage de la Vamos.';
     }
+  }
+  // V203 : trois pages proches sur les planques, chacune pour une question différente (adresses inchangées).
+  const PLANQUES_V203 = [['astuces/planques/', 'Où sont les planques ?', 'l’emplacement de chaque planque, chapitre par chapitre, et la mission qui la débloque.'], ['astuces/planque-perdue/', 'Planque perdue ou plus accessible', 'pourquoi une planque disparaît avec l’histoire, et quoi faire avant.'], ['encyclopedie/planques-ency/', 'Ce qu’on sait des planques', 'ce qui est confirmé, ce qui reste incertain, et les sources.']];
+  if (PLANQUES_V203.some(([u]) => u === p)) {
+    const Rp = R_(p);
+    const nav = `<nav class="related pq-v203" aria-labelledby="pq-v203-t"><h2 class="h3" id="pq-v203-t">${icon('home')}Planques : quelle page pour quelle question ?</h2><ul style="display:grid;gap:8px;padding-left:18px;margin:0">${PLANQUES_V203.map(([u, n, d]) => `<li>${u === p ? `<b aria-current="page">${esc(n)}</b> (cette page)` : `<a href="${Rp}${u}"><b>${esc(n)}</b></a>`} : ${esc(d)}</li>`).join('')}</ul></nav>`;
+    const i = body.indexOf('<section class="related"');
+    if (i >= 0) body = body.slice(0, i) + nav + body.slice(i);
+  }
+  // V203 (performance) : page Missions, icônes répétées remplacées par des références à un seul exemplaire (<use>).
+  // Même rendu, mêmes classes et animations ; le texte des missions reste dans le HTML (indexable).
+  if (p === 'missions/') {
+    const utilisees = new Map();
+    body = body.replace(/<svg class="(ic[^"]*)" data-anim="([^"]*)" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">([\s\S]*?)<\/svg>/g, (m, cls, anim, dedans) => {
+      const n = ICONE_PAR_TRACE.get(dedans);
+      if (!n) return m;
+      utilisees.set(n, dedans);
+      return `<svg class="${cls}" data-anim="${anim}" aria-hidden="true"><use href="#ic-${n}"/></svg>`;
+    });
+    // :where() = priorité nulle, comme les attributs d’origine : les règles existantes (.v2 .ic, .fav .ic…) gardent la main.
+    if (utilisees.size) body = `<style>:where(svg.ic){fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>${[...utilisees].map(([n, d]) => `<symbol id="ic-${n}" viewBox="0 0 24 24">${d}</symbol>`).join('')}</defs></svg>` + body;
   }
   // V200 : ne pas afficher les références des guides argent.
   if (p === 'dossiers/argent-rapide/' || ASTUCES.some(a => a.cat === 'argent' && p === `astuces/${a.slug}/`)) {
@@ -851,7 +1052,7 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">${p === '' && site.verification.google ? `\n<meta name="google-site-verification" content="${esc(site.verification.google)}">` : ''}${p === '' && site.verification.bing ? `\n<meta name="msvalidate.01" content="${esc(site.verification.bing)}">` : ''}
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">${PUB ? `\n<meta name="google-adsense-account" content="${PUB.client}">` : ''}${pubSur(p) ? `\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${PUB.client}" crossorigin="anonymous"></script>` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex, follow">' : `<meta name="robots" content="max-image-preview:large">\n<link rel="canonical" href="${canon}">`}
@@ -868,7 +1069,8 @@ ${p === 'astuces/billets-marques/' ? `<style>.actions-billets-v1991 > .btn{flex:
 <link rel="icon" href="${R}favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}manifest.webmanifest">
 <link rel="apple-touch-icon" href="${R}assets/apple-touch-icon.png">
-${v2 ? `<link rel="preload" href="${R}assets/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>${cls === 'home' ? '' : `\n<link rel="preload" href="${R}assets/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin>`}` : `<link rel="preload" href="${R}assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+${p === 'carte/' ? `<link rel="preload" href="${R}data/carte.json" as="fetch" crossorigin>
+` : ''}${v2 ? `<link rel="preload" href="${R}assets/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>${cls === 'home' ? '' : `\n<link rel="preload" href="${R}assets/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin>`}` : `<link rel="preload" href="${R}assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${R}assets/anton-latin.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${R}assets/app.css">${v2 ? `\n<link rel="stylesheet" href="${R}assets/home.css">` : ''}${styles.map((f) => `\n<link rel="stylesheet" href="${R}assets/${f}">`).join('')}
 <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('ready-fallback')},1600);try{var P=JSON.parse(localStorage.getItem('lg:prefs')||'{}');var t=P.theme||'auto';if(t==='auto')t=matchMedia('(prefers-color-scheme: light)').matches?'day':'night';document.documentElement.dataset.theme=t;if(P.motion==='off')document.documentElement.dataset.motion='off';if(P.size)document.documentElement.dataset.size=P.size;if(P.spoil==='off')document.documentElement.dataset.spoil='off'}catch(e){}</script>
@@ -898,10 +1100,10 @@ ${schema.map(ld).join('\n')}
   <div class="drawer-bg" data-menu-close></div>
   <nav class="drawer-in" aria-label="Menu">
     <div class="drawer-h"><b>Menu</b><button class="ibtn" type="button" data-menu-close aria-label="Fermer le menu">${icon('x')}</button></div>
-    ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
+    ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['armes/', 'Armes', 'shield', '#ff6b3d'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
-      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
-      ['', [['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
+      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ...(GEL_SEO.has(p) ? [] : [['mon-garage/', 'Mon garage', 'car', '#ffb84d']]), ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
+      ['', [['partenaires/', 'Partenaires', 'handshake', '#ffb547'], ['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
   </nav>
 </div>
 <div class="inst-ios" data-install-ios hidden role="dialog" aria-modal="true" aria-labelledby="inst-t"><div class="inst-box"><p class="h3" id="inst-t">${icon('download')}Installer GTA 6 Facile</p><ol><li>Touche le bouton <b>Partager</b> ${icon('share')} en bas de Safari.</li><li>Choisis <b>Sur l’écran d’accueil</b>.</li><li>Touche <b>Ajouter</b> : l’appli apparaît avec tes autres applis.</li></ol><button class="btn btn--primary btn--wide" type="button" data-install-close>J’ai compris</button></div></div>
@@ -915,7 +1117,7 @@ ${(cls === 'p-fiche' || cls === 'p-fiche p-vfiche') && site.editeur && site.edit
   <div class="foot-in">
     <a class="brand brand--foot" href="${R}">${v2 ? BRAND_PALM.replace(/pm-g/g, 'pm-f') : '<span class="brand-sun" aria-hidden="true"></span>'}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
     <nav aria-label="Pied de page">
-      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>
+      <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>${PUB ? `<button class="foot-cmp" type="button" data-cmp>Gérer mes cookies</button>` : ''}
       <a class="foot-instagram" href="https://www.instagram.com/gta6facile/" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
       <button class="foot-inst" type="button" data-install data-install-zone hidden>${icon('download')}Installer l’appli</button>
     </nav>
@@ -994,6 +1196,17 @@ function sourcesBlock(ids) {
 // Encyclopédie : références numérotées par affirmation, détail dans un bloc dépliable en bas de fiche
 // v = oui (citation relue), partiel (ne confirme qu'une partie), non (page inaccessible lors de la vérification : non revérifiée)
 const REFS_DATE = '25/11/2026';
+// contenu d'une fiche encyclopédie regroupée, affiché sur sa page cible (rien n'est perdu)
+function encFusionBloc(cible, R) {
+  return ENC_FUSIONNEES.filter((e) => ENC_FUSION[e.slug] === cible).map((e) => {
+    const refs = encyRefs(e);
+    return `<section class="related enc-fusion" id="enc-${e.slug}" aria-labelledby="encf-${e.slug}"><h2 id="encf-${e.slug}" class="h3">${icon('book')}${esc(e.nom)} : l’essentiel</h2>
+  <p>${esc(e.bref)}</p>
+  <div class="split"><section class="known"><h3 class="h4">${icon('check')}Ce qu'on sait</h3><ul>${e.sait.map((t, i) => `<li>${esc(t)}${refs.marque(i)}</li>`).join('')}</ul></section>
+  <section class="unknown"><h3 class="h4">${icon('question')}Ce qui reste incertain</h3><ul>${e.incertain.map((t) => `<li>${esc(t)}</li>`).join('') || '<li>Rien de notable.</li>'}</ul></section></div>
+  ${refs.bloc}</section>`;
+  }).join('');
+}
 function encyRefs(e) {
   const ordre = [];
   (e.refs || []).flat().forEach((x) => { if (SRC[x.s] && !ordre.includes(x.s)) ordre.push(x.s); });
@@ -1163,18 +1376,32 @@ function homePalms() {
   const CATS5 = [['codes/', 'Codes', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Argent', 'dollar', '#3ddc84'], ['carte/', 'Carte', 'map', '#2de2e6'], ['missions/', 'Missions', 'flag', '#b44dff'], ['vehicules/', 'Véhicules', 'car', '#ffb547'], ['glitchs/', 'Glitchs', 'bolt', '#ff5c70']];
   const UNE = D_('argent-rapide');
   const POP = [
-    ['codes/', 'Codes', `Codes de triche GTA 6 (PS5 et Xbox)`, 'm-codes', '#ff2bd6', `${CODES.codes.length} codes avec leurs flèches`],
-    ['dossiers/secrets/', 'Secrets', 'Secrets et Easter eggs de Leonida', 'm-secrets', '#9d7bff', 'Bigfoot, OVNI, fantômes…'],
-    ['dossiers/codes-coffres/', 'Coffres', 'Les codes de coffres connus', 'vapid-stanier-55', '#ffb547', 'Repaires de gangs et lieux secrets'],
-    ['dossiers/trophees/', 'Trophées', 'Les 55 trophées et succès', 'grotti-cheetah-95', '#f5c542', 'Liste complète et platine'],
-    ['dossiers/100-pour-cent/', '100 %', 'Finir GTA 6 à 100 %', 'kayak-crest', '#2de2e6', 'La checklist complète'],
-    ['astuces/voiture-rare/', 'Véhicules', 'Trouver une voiture rare', 'progen-emerus-royal-ruby', '#ffb547', 'Où sont garées les plus belles'],
-    ['carte/?cat=armes', 'Armes', 'Où trouver les armes', 'jets-militaires', '#ff5a5a', 'Armes au sol et armes uniques']
+    ['codes/', 'Codes', `Codes de triche GTA 6 (PS5 et Xbox)`, 'codes-triche-gta-6-manette-ps5', '#ff2bd6', `${CODES.codes.length} codes avec leurs flèches`],
+    ['dossiers/secrets/', 'Secrets', 'Secrets et Easter eggs de Leonida', 'secrets-easter-eggs-gta-6', '#9d7bff', 'Bigfoot, OVNI, fantômes…'],
+    ['dossiers/codes-coffres/', 'Coffres', 'Les codes de coffres connus', 'codes-coffres-gta-6', '#ffb547', 'Repaires de gangs et lieux secrets'],
+    ['dossiers/trophees/', 'Trophées', 'Les 55 trophées et succès', 'trophees-gta-6', '#f5c542', 'Liste complète et platine'],
+    ['dossiers/100-pour-cent/', '100 %', 'Finir GTA 6 à 100 %', 'gta-6-100-pour-cent', '#2de2e6', 'La checklist complète'],
+    ['astuces/voiture-rare/', 'Véhicules', 'Trouver une voiture rare', 'voiture-rare-gta-6', '#ffb547', 'Où sont garées les plus belles'],
+    ['carte/?cat=armes', 'Armes', 'Où trouver les armes', 'armes-gta-6', '#ff5a5a', 'Armes au sol et armes uniques']
   ];
+  // Illustrations du carrousel : texte alternatif et point de cadrage (object-position)
+  const POP_IMG = {
+    'codes-triche-gta-6-manette-ps5': ['Manette PS5 aux couleurs de Vice City pour les codes de triche GTA 6', '50% 45%'],
+    'secrets-easter-eggs-gta-6': ['Enquêteur devant un tableau d’indices sur les secrets de GTA 6', '68% 45%'],
+    'codes-coffres-gta-6': ['Coffre-fort avec billets et plans pour les codes de coffres GTA 6', '50% 50%'],
+    'trophees-gta-6': ['Manette PS5 blanche et trophée doré pour les trophées GTA 6', '50% 45%'],
+    'gta-6-100-pour-cent': ['Couple face à Vice City au coucher du soleil pour finir GTA 6 à 100 %', '38% 40%'],
+    'voiture-rare-gta-6': ['Voiture de sport dans les rues de Vice City pour trouver une voiture rare', '55% 60%'],
+    'armes-gta-6': ['Armurerie aux néons roses et bleus pour trouver les armes de GTA 6', '50% 50%']
+  };
+  const popImg = (img) => {
+    const [alt, pos] = POP_IMG[img];
+    return `<img class="hx-card-img" src="${R}assets/hx-${img}-640.webp" srcset="${R}assets/hx-${img}-640.webp 640w, ${R}assets/hx-${img}.webp 960w" sizes="(min-width: 900px) 360px, 46vw" width="960" height="600" alt="${esc(alt)}" loading="lazy" decoding="async" style="object-position:${pos}">`;
+  };
   const body = `
 <section class="hx" aria-labelledby="h-title">
   <div class="hx-banner hx-banner--img">
-    <img src="${R}assets/m-banniere-titre-1320.webp" srcset="${R}assets/m-banniere-titre-828.webp 828w, ${R}assets/m-banniere-titre-1320.webp 1320w, ${R}assets/m-banniere-titre.webp 2640w" sizes="(min-width: 1600px) 1600px, 100vw" width="2640" height="516" alt="" fetchpriority="high" decoding="async">
+    <img src="${R}assets/m-banniere-titre-1320.webp" srcset="${R}assets/m-banniere-titre-828.webp 828w, ${R}assets/m-banniere-titre-1320.webp 1320w, ${R}assets/m-banniere-titre.webp 2640w, ${R}assets/m-banniere-titre-3200.webp 3200w" sizes="(min-width: 1600px) 1600px, 100vw" width="2640" height="516" alt="" fetchpriority="high" decoding="async">
     <h1 class="sr-only" id="h-title">GTA 6 : guides, astuces, codes de triche et carte interactive</h1>
   </div>
   <div class="wrap hx-in">
@@ -1205,7 +1432,7 @@ function homePalms() {
   <header class="hx-h"><h2 id="pop-t">${icon('stack')}Guides populaires</h2><a href="${R}dossiers/">Tout voir${icon('arrow-right')}</a></header>
   <div class="hx-car">
     <button class="hx-arr hx-arr--l" type="button" data-car="-1" aria-label="Guides précédents">${icon('chevron-left')}</button>
-    <ul class="hx-track" data-track>${POP.map(([u, tag, t, img, c, sub]) => `<li><a class="hx-card" href="${R}${u}" style="--c:${c};--img:url(${ph(img)})"><span class="hx-tag">${esc(tag)}</span><b>${esc(t)}</b><small>${esc(sub)}</small></a></li>`).join('')}</ul>
+    <ul class="hx-track" data-track>${POP.map(([u, tag, t, img, c, sub]) => `<li><a class="hx-card" href="${R}${u}" style="--c:${c}">${popImg(img)}<span class="hx-tag">${esc(tag)}</span><b>${esc(t)}</b><small>${esc(sub)}</small></a></li>`).join('')}</ul>
     <button class="hx-arr hx-arr--r" type="button" data-car="1" aria-label="Guides suivants">${icon('chevron')}</button>
   </div>
   <div class="hx-dots" data-dots aria-hidden="true"></div>
@@ -1214,12 +1441,24 @@ function homePalms() {
 <section class="wrap hx-sec">
   <a class="hx-map" href="${R}carte/">
     <span class="hx-map-t"><b>${icon('pin')}Carte interactive de Leonida</b><small>Explore la carte de GTA 6 : missions, véhicules, lieux secrets, objets à collectionner et bien plus.</small><span class="hx-btn">${icon('map')}Ouvrir la carte${icon('arrow-right')}</span></span>
-    <span class="hx-map-img" aria-hidden="true"><img src="${R}assets/m-carte.webp" srcset="${R}assets/m-carte-480.webp 480w, ${R}assets/m-carte.webp 872w" sizes="(min-width: 900px) 440px, 40vw" alt=""${wh('img/m-carte.webp')} loading="lazy" decoding="async"></span>
+    <span class="hx-map-img" aria-hidden="true"><picture><source media="(max-width: 600px)" srcset="${R}assets/m-carte-mobile-360.webp 360w, ${R}assets/m-carte-mobile-720.webp 720w, ${R}assets/m-carte-mobile-1080.webp 1080w" sizes="44vw"><img src="${R}assets/m-carte.webp" srcset="${R}assets/m-carte-480.webp 480w, ${R}assets/m-carte.webp 872w, ${R}assets/m-carte-1744.webp 1744w, ${R}assets/m-carte-2616.webp 2616w" sizes="(min-width: 900px) 440px, 40vw" alt=""${wh('img/m-carte.webp')} loading="lazy" decoding="async"></picture></span>
   </a>
 </section>
 
 <section class="wrap hx-sec">
   <a class="hx-all" href="${R}dossiers/"><span class="hx-all-ico">${icon('book')}</span><span><b>Tous les guides GTA 6</b><small>Retrouve l'ensemble des guides : astuces, secrets, codes, collection…</small></span><span class="hx-go">${icon('arrow-right')}</span></a>
+</section>
+
+<section class="wrap hx-sec hx-about" aria-labelledby="about-t">
+  <header class="hx-h"><h2 id="about-t">${icon('shield')}Un guide GTA 6 vérifié, en français</h2></header>
+  <p>${M} rassemble ce qui est utile pour avancer dans GTA 6 : la solution des ${vraiesM} missions de l’histoire étape par étape, ${CODES.codes.length} codes de triche avec leurs combinaisons PS5 et Xbox, ${counts.vehicules} fiches de véhicules et une carte interactive de Leonida avec ${counts.reperes} repères.</p>
+  <p>Chaque information affiche son niveau de fiabilité : <b>confirmée</b> seulement si elle est officielle ou si au moins deux sources indépendantes concordent, sinon <b>à vérifier</b>. Les sources sont listées en bas de chaque fiche, et les erreurs signalées sont corrigées publiquement (<a href="${R}a-propos/">notre méthode</a>).</p>
+  <ul class="hx-about-l">
+    <li>${icon('map')}<span><b>Une carte qui retient ta progression</b> : coche les objets trouvés, garde tes favoris, et retrouve-les sur ton téléphone avec un compte gratuit.</span></li>
+    <li>${icon('search')}<span><b>Une recherche qui comprend les fautes de frappe</b> et les surnoms des véhicules et des lieux.</span></li>
+    <li>${icon('badge')}<span><b>Les objets à collectionner classés par secteur</b>, avec leur position sur la carte (<a href="${R}collection/">voir la collection</a>).</span></li>
+  </ul>
+  <p class="muted small">Site de fan indépendant, non affilié à Rockstar Games ni à Take-Two Interactive. Une question ou une erreur ? <a href="${R}contact/">Contacte-nous</a>.</p>
 </section>`;
   emit(p, layout({
     p, title: H.meta.title, desc: H.meta.description, cls: 'home', body, v2: true, scripts: ['home.js'],
@@ -1264,7 +1503,7 @@ function palms() {
   const glBande = GL_RECO.length ? `<a class="gl-bande" href="${R}glitchs/">${icon('bolt')}<span><b>Meilleurs glitchs GTA 6</b><small>${esc(GL_RECO.slice(0, 2).map((g) => g.court || g.titre).join(' · '))}</small></span>${icon('arrow-right')}</a>` : '';
   const body = `<section class="wrap section" data-list>
   ${ongletsAstuces(R, 'tous')}
-  <h1 class="h1">De quoi as-tu besoin ?</h1>
+  <h1 class="h1">Astuces GTA 6</h1>
   ${glBande}
   <span id="astuces-liste"></span>
   ${fieldFilter('Trouver une astuce')}
@@ -1297,6 +1536,32 @@ function guideBilletsV199(R) {
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
+// ---------- RECELEURS (data/receleurs.json) : comparatif et choix du receleur, dans l'astuce « ou-vendre-butin » ----------
+const RECELEURS = fs.existsSync(path.join(ROOT, 'data', 'receleurs.json')) ? read('receleurs.json') : null;
+function guideReceleurs(R) {
+  const D = RECELEURS; if (!D) return '';
+  const srcs = (ids) => [...new Set(ids)].filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const niv = (n) => `<span class="rc-niv rc-niv--${n}">${esc(D.niveaux[n])}</span>`;
+  const periode = (r) => `chapitre ${r.debut}${r.fin ? (r.fin === r.debut ? ' seulement' : ` à ${r.fin}`) : ' et après'}`;
+  return `<link rel="stylesheet" href="${R}assets/receleurs.css">
+<section class="rc" data-rc='${esc(JSON.stringify(D.receleurs.map((r) => ({ n: r.nom, d: r.debut, f: r.fin, t: r.taux, a: r.statut !== 'confirme', c: r.carte && mapIndex[r.carte] ? r.carte : '' }))))}' data-niveaux='${esc(JSON.stringify(D.niveaux))}' aria-labelledby="rc-t">
+  <h2 class="h3" id="rc-t">${icon('money')}Quel receleur choisir ?</h2>
+  <div class="rc-choix">
+    <label>Ton chapitre <select data-rc-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+    <label>Ton butin <select data-rc-b>${Object.entries(D.butins).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+  </div>
+  <p class="rc-res" data-rc-res aria-live="polite"></p>
+  <div class="rc-table" role="region" aria-label="Comparatif des receleurs" tabindex="0"><table>
+    <thead><tr><th>Receleur</th><th>Disponible</th>${Object.values(D.butins).map((n) => `<th>${esc(n)}</th>`).join('')}</tr></thead>
+    <tbody>${D.receleurs.map((r) => `<tr><th scope="row">${esc(r.nom)}${r.statut === 'confirme' ? '' : ' <span class="rc-ac">à confirmer</span>'}<small>${esc(r.lieu)}</small>${r.carte && mapIndex[r.carte] ? `<a href="${R}carte/?focus=${r.carte}">${icon('map')}Carte</a>` : ''}</th><td>${periode(r)}${r.mission && MIS[r.mission] ? `<small>après <a href="${R}missions/${r.mission}/">${esc(MIS[r.mission].nom)}</a></small>` : ''}</td>${Object.keys(D.butins).map((k) => `<td>${niv(r.taux[k])}</td>`).join('')}</tr>${r.note ? `<tr class="rc-note"><td colspan="${2 + Object.keys(D.butins).length}">${esc(r.nom)} : ${esc(r.note)}</td></tr>` : ''}`).join('')}</tbody>
+  </table></div>
+  <ul class="rc-regles">${D.regles.map((x) => `<li>${esc(x.t)}</li>`).join('')}</ul>
+  <h3 class="rc-h">${icon('car')}Et pour les véhicules volés ?</h3>
+  <ul class="rc-regles">${D.vehicules.map((v) => `<li><a href="${R}${v.lien}"><b>${esc(v.nom)}</b></a> : ${esc(v.t)}</li>`).join('')}</ul>
+  <p class="rc-src">Pas de calculateur de prix : les sommes payées varient d’une partie à l’autre, et aucun prix fixe n’est vérifié. Niveaux de rachat relevés en jeu, vérifiés le ${D.verifie.split('-').reverse().join('/')}. Sources : ${srcs(D.receleurs.flatMap((r) => r.sources))}.</p>
+</section>
+<script src="${R}assets/receleurs.js" defer></script>`;
+}
 function guideRandyV2001(R) {
   const slugs = {'vehicle-request-002':'pegassi-tempesta','vehicle-request-006':'pegassi-vitello','vehicle-request-008':'ascot-paragon','vehicle-request-011':'pegassi-infernus','vehicle-request-012':'invetero-coquette-d10','vehicle-request-013':'granforma-zorrusso','vehicle-request-014':'bravado-banshee','vehicle-request-015':'piccia-furia','vehicle-request-016':'bravado-gauntlet-hellfire','vehicle-request-017':'benefactor-dubsta'};
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
@@ -1345,10 +1610,42 @@ function guideRandyV2001(R) {
     const prix = gain === null ? 'Montant à confirmer' : `${gain.toLocaleString('fr-FR')} $`;
     return `<article class="randy-v2001-card"><div class="randy-v2001-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(nom)}" loading="lazy" decoding="async">` : icon('car')}</div><div class="randy-v2001-info"><b>${esc(nom)}</b><small>${esc(zone)}</small><span class="randy-v2004-gain${gain === null ? ' randy-v2004-unknown' : ''}">${gain === null ? esc(prix) : `≈ ${esc(prix)}`}</span><div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}"${cataloguePoint ? ' title="Autre position signalée pour ce modèle"' : ''}>${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>${variante ? '<small>Carte : variante du modèle, livraison non confirmée</small>' : cataloguePoint ? '<small>Carte : autre position signalée</small>' : ''}</div></article>`;
   };
-  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
+  return `<section class="related randy-v2001" aria-labelledby="randy-v2001-title"><p class="muted small">${icon('pin')}Où trouver chaque voiture, avec les indices de Randy : <a href="${R}astuces/liste-randy/">guide de la liste de Randy</a>.</p><p>Randy se trouve à Balsero, Vice City. ${randy ? `<a class="btn" href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">${icon('map')} Localiser Randy</a>` : ''}</p><p class="muted small">Récompenses indicatives avant bonus d’état. Les dégâts peuvent réduire le paiement. Les emplacements restent à vérifier en jeu ; la fiche peut indiquer d’autres lieux.</p><h2 class="h3" id="randy-v2001-title">${icon('car')} Véhicules recherchés par Randy (15)</h2><div class="randy-v2001-grid">${liste.map(rendu).join('')}</div><h2 class="h3">Autres missions de Randy</h2><div class="randy-v2001-grid">${autres.map(rendu).join('')}</div></section>`;
 }
 
 // V201 : cartes compactes de Moses, avec liens uniquement vers des repères réels.
+// ---------- BUCKME (data/buckme.json) : statuts, règles et simulateur, dans l'astuce « garder-son-argent » ----------
+const BUCKME = fs.existsSync(path.join(ROOT, 'data', 'buckme.json')) ? read('buckme.json') : null;
+function guideBuckme(R) {
+  const B = BUCKME; if (!B) return '';
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const marque = (x) => (x.statut === 'confirme' ? '' : ' <span class="bk-ac">à confirmer</span>');
+  const srcs = B.sources.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  return `<link rel="stylesheet" href="${R}assets/buckme.css">
+<section class="bk" data-bk data-statuts='${esc(JSON.stringify(B.statuts.map((s) => ({ c: s.chapitre, p: s.plafond, n: s.nom }))))}' data-paliers="${B.epargne_paliers.join(',')}" data-liquide="${B.liquide_max}" aria-labelledby="bk-t">
+  <h2 class="h3" id="bk-t">${icon('bank')}BuckMe : comptes, plafonds et épargne</h2>
+  <div class="bk-table" role="region" aria-label="Statuts BuckMe" tabindex="0"><table>
+    <thead><tr><th>Statut</th><th>Plafond du compte</th><th>Déblocage</th><th>Avantage</th></tr></thead>
+    <tbody>${B.statuts.map((s) => `<tr><th scope="row">${esc(s.nom)}${marque(s)}</th><td>${$f(s.plafond)}</td><td>${esc(s.deblocage)}</td><td>${s.avantage ? esc(s.avantage) : '—'}${s.note ? `<small>${esc(s.note)}</small>` : ''}</td></tr>`).join('')}</tbody>
+  </table></div>
+  <ul class="bk-regles">${B.regles.map((r) => `<li>${esc(r.t)}${marque(r)}${r.note ? ` <small>(${esc(r.note)})</small>` : ''}</li>`).join('')}</ul>
+  <p>Paliers de l’épargne familiale : ${B.epargne_paliers.map($f).join(' · ')}.</p>
+  <div class="bk-sim">
+    <h3 class="bk-h">${icon('sliders')}Simulateur : où mettre ton argent ?</h3>
+    <div class="bk-champs">
+      <label>Chapitre <select data-bk-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+      <label>Liquide sur toi <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-liq> $</label>
+      <label>Sur le compte courant <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cpt> $</label>
+      <label>Épargne familiale <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-ep> $</label>
+      <label>Cachette de Jason (chapitre 1) <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cache> $</label>
+    </div>
+    <ul class="bk-res" data-bk-res aria-live="polite"></ul>
+    <p class="bk-note">Le simulateur applique les règles ci-dessus. Il ne remplace pas ce que l’appli BuckMe affiche dans ta partie.</p>
+  </div>
+  <p class="bk-src">Vérifié le ${B.verifie.split('-').reverse().join('/')}. Sources : ${srcs}.</p>
+</section>
+<script src="${R}assets/buckme.js" defer></script>`;
+}
 function guideMosesV201(R) {
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
   const liste = [
@@ -1373,7 +1670,7 @@ function guideMosesV201(R) {
     const kept = point && DOUBLONS.doublons[point.properties.id]?.garde;
     return kept && exact(mapIndex[kept]) ? mapIndex[kept] : point;
   };
-  const garage = resoudre('fence-007');
+  const garage = resoudre('fence-007') || mapIndex['moses-watkins']; // fence-007 fusionné à l'import avec le repère du site
   const carte = (f, label='Carte') => f ? `<a href="${R}carte/?focus=${encodeURIComponent(f.properties.id)}">${icon('pin')} ${esc(label)}</a>` : '';
   const rendu = ([slug,nom,gain,zone,id,note]) => {
     const v = catalogue.find(x => x.slug === slug);
@@ -1387,6 +1684,61 @@ function guideMosesV201(R) {
 }
 
 // Maillage ciblé : liens contextuels, sans doublons dans Voir aussi.
+// V203 — Guide de référence de la liste de Randy (données recoupées : data/randy.json).
+function guideListeRandyV203(R) {
+  if (!RANDY) return '';
+  const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
+  const fiche = (slug) => slug && catalogue.find((x) => x.slug === slug);
+  const randy = mapIndex['o-fence-009'];
+  const obs = (slug) => {
+    const o = PATCH_VEH_OBS.get(slug); if (!o) return '';
+    const t = [o.traceur && `traceur ${o.traceur}`, o.alarme && `alarme ${o.alarme}`].filter(Boolean).join(' · ');
+    return t ? `<p class="lr-obs">${icon('shield')}Relevé sur un exemplaire : ${esc(t)}</p>` : '';
+  };
+  const carte = (x, n) => {
+    const v = fiche(x.slug), photo = v && vehImagePath(v);
+    // repère de la demande, ou repère principal de la fiche quand la demande y a été fusionnée (même lieu)
+    const point = x.repere ? (mapIndex[x.repere] || mapIndex['v-' + x.slug]) : null;
+    return `<li class="lr-car" id="lr-${esc(x.slug)}">
+      <div class="lr-img">${photo ? `<img src="${R}${esc(photo)}" alt="${esc(x.nom)}"${wh(photo)} loading="lazy" decoding="async">` : icon('car')}</div>
+      <div class="lr-info">
+        <p class="lr-t"><span class="lr-n" aria-hidden="true">${String(n).padStart(2, '0')}</span><b>${esc(x.nom)}</b><span class="lr-gain">≈ ${x.gain.toLocaleString('fr-FR')} $</span></p>
+        ${x.gain_pcg ? `<p class="lr-d">Montant selon GTABase ; PC Gamer indique ${x.gain_pcg.toLocaleString('fr-FR')} $.</p>` : ''}
+        ${x.photo ? `<p class="lr-d">${esc(x.photo)}</p>` : ''}
+        <p class="lr-ou"><span class="lr-badge${x.recoupe ? '' : ' lr-badge--var'}">${x.recoupe ? 'Lieu recoupé' : 'Lieux variables'}</span>${esc(x.ou)}</p>
+        ${x.detail ? `<p class="lr-d">${esc(x.detail)}</p>` : ''}
+        ${x.autres ? `<p class="lr-d lr-autres">${icon('pin')}${esc(x.autres)}</p>` : ''}
+        ${obs(x.slug)}
+        <div class="randy-v2001-links">${point ? `<a href="${R}carte/?focus=${encodeURIComponent(point.properties.id)}">${icon('pin')} Carte</a>` : ''}${v ? `<a href="${R}vehicules/${v.slug}/">${icon('arrow-right')} Fiche</a>` : ''}</div>
+      </div></li>`;
+  };
+  const petit = (x) => { const v = fiche(x.slug); return `<li><b>${v ? `<a href="${R}vehicules/${v.slug}/">${esc(x.nom)}</a>` : esc(x.nom)}</b> : ${esc(x.texte)}</li>`; };
+  const tous = [...RANDY.indices, ...RANDY.libres];
+  return `<section class="related lr" aria-labelledby="lr-t">
+  <h2 class="h3" id="lr-t">${icon('car')}Les ${tous.length} voitures de la liste de Randy</h2>
+  <ul class="lr-bref">
+    <li><b>Où livrer :</b> au showroom de Randy, à Balsero (Vice City).${randy ? ` <a href="${R}carte/?focus=${encodeURIComponent(randy.properties.id)}">Voir sur la carte</a>` : ''}</li>
+    <li><b>Outil :</b> le cloneur de clés, donné par Randy au chapitre 3.</li>
+    <li><b>Récompense :</b> quelques milliers à environ 20 000 $ par voiture, plus 5 000 $ si elle est intacte (PC Gamer). Les montants diffèrent selon les guides : ceux affichés viennent de GTABase.</li>
+    <li><b>Suivi :</b> le jeu affiche ta progression dans la carte, avec les braquages (selon GTABase).</li>
+  </ul>
+  <h3 class="lr-h">${icon('phone')}Avec un indice de Randy (${RANDY.indices.length})</h3>
+  <p class="muted small">Ces voitures n’apparaissent qu’après l’indice de Randy : repasse le voir après chaque livraison.</p>
+  <ol class="lr-list">${RANDY.indices.map((x, i) => carte(x, i + 1)).join('')}</ol>
+  <h3 class="lr-h">${icon('search')}À trouver toi-même (${RANDY.libres.length})</h3>
+  <p class="muted small">Disponibles dès que tu as la liste : concessions, villas, rassemblements de voitures ou circulation.</p>
+  <ol class="lr-list" start="${RANDY.indices.length + 1}">${RANDY.libres.map((x, i) => carte(x, RANDY.indices.length + i + 1)).join('')}</ol>
+  <h3 class="lr-h">${icon('info')}Pourquoi 15 voitures, et pas 20 ou 22 ?</h3>
+  <p>La liste affichée dans le jeu compte 15 voitures (GTABase et GamesRadar+). Les guides qui en annoncent 20 ou 22, comme VGC, y ajoutent la Zorrusso de la mission d’ouverture, la Coquette D10 (demande séparée), les missions de suivi (Mamba GT, Thrax) et des voitures écrites sur le tableau de Randy mais absentes de la liste du jeu (Cypher, Carbonizzare, Neon).</p>
+  <h3 class="lr-h">${icon('shield')}Alarmes, traceurs et état</h3>
+  <p>La plupart de ces voitures ont un traceur avancé : roule vite et sans t’arrêter jusqu’à Randy, sinon la police te retrouve. Les dégâts réduisent le paiement ; une station-service, juste au nord du showroom, permet de réparer avant de livrer (GTABase). Les relevés « traceur » et « alarme » ci-dessus viennent d’un exemplaire et peuvent varier.</p>
+  <h3 class="lr-h">${icon('flag')}Après la liste</h3>
+  <ul class="lr-suite">${RANDY.suite.map(petit).join('')}</ul>
+  <h3 class="lr-h">${icon('info')}Voitures citées ailleurs, hors liste</h3>
+  <ul class="lr-suite">${RANDY.hors_liste.map(petit).join('')}</ul>
+  <p class="muted small">${icon('info')}Lieux recoupés entre GTABase, VGC et PC Gamer le ${fmtDate(RANDY.verifie)}, non vérifiés en jeu par notre équipe. « Lieu recoupé » : au moins deux de ces guides donnent le même endroit ; « Lieux variables » : ils citent des endroits différents. Pour vendre ou livrer, voir aussi <a href="${R}astuces/vendre-voitures-randy/">Vendre à Randy</a>.</p>
+</section>`;
+}
 const liensArgentSEO = {
   'billets-marques': ['dossier:argent-rapide', 'fourgons-blindes'],
   'fourgons-blindes': ['dossier:argent-rapide', 'billets-marques'],
@@ -1403,7 +1755,7 @@ for (const a of ASTUCES) {
   const p = `astuces/${a.slug}/`, R = R_(p);
   const c = cat('astuces', a.cat);
   const mapIds = astuceMap[a.slug] || [];
-  const mapHref = a.slug === 'billets-marques' ? null : ['vendre-voitures-moses','vendre-voitures-randy','plongees-kenton'].includes(a.slug) && ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
+  const mapHref = a.slug === 'billets-marques' ? null : ['vendre-voitures-moses','vendre-voitures-randy','plongees-kenton','ou-vendre-butin','liste-randy'].includes(a.slug) && ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : mapIds.length ? `${R}carte/?focus=${mapIds[0]}` : ASTUCE_MAP_EXTRA[a.slug] ? `${R}carte/?${ASTUCE_MAP_EXTRA[a.slug]}` : null;
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head" data-reveal-group>
     <div class="fiche-ico">${icon(a.icon, 'ic-xl')}</div>
@@ -1411,6 +1763,7 @@ for (const a of ASTUCES) {
     <h1 class="h1 h1--fiche">${esc(a.titre)}</h1>
     ${a.verifie ? `<p class="fiche-date">${icon('check')}Dernière vérification : <time datetime="${a.verifie}">${fmtDate(a.verifie)}</time></p>` : ''}
   </header>
+  ${a.statut === 'obsolete' ? bandeauPatch(a, R) : ''}
   ${mapIds.length && vign(mapIds[0], R) ? `<a class="map-banner" href="${R}carte/?focus=${mapIds[0]}" style="--img:url(${vign(mapIds[0], R)})"><i></i><span>${icon('map')}Voir l'endroit sur la carte</span><small>Position approximative</small></a>` : ''}
   <section class="answer" id="solution" aria-label="Réponse">
     <span class="answer-k">${icon('bolt')}Réponse</span>
@@ -1429,9 +1782,13 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
-  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}
+  ${['armes-gratuites', 'meilleures-armes-debut', 'armes-perdues'].includes(a.slug) && fs.existsSync(path.join(ROOT, 'data', 'armes.json')) ? `<p class="wrap"><a class="mini" href="${R}armes/" style="--c:#ff6b3d"><span class="mini-ico">${icon('shield')}</span><span><small>Catalogue</small><b>Toutes les armes : prix, boutiques et suivi</b></span>${icon('arrow-right')}</a></p>` : ''}
+  ${a.slug === 'ou-vendre-butin' ? guideReceleurs(R) : ''}
+  ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}${a.slug === 'liste-randy' ? guideListeRandyV203(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
+  ${a.slug === 'garder-son-argent' ? guideBuckme(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
+  ${encFusionBloc(a.slug, R)}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
   ${listeRepères(a.slug, R)}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${liensAstuceSEO(a).map((s) => relCard(s, R)).join('')}${ENC.filter((e) => e.liens.includes(a.slug)).slice(0, 2).map((e) => `<a class="mini" href="${R}encyclopedie/${e.slug}/" style="--c:${cat('encyclopedie', e.cat).color}"><span class="mini-ico">${icon(e.icon)}</span><span><small>Encyclopédie</small><b>${esc(e.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
@@ -1560,9 +1917,11 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   const genre = (f) => (base(f.properties.nom) === v.nom ? ['ok', unique(f) ? 'Même modèle, version unique' : 'Même modèle'] : unique(f) ? ['var', 'Variante : livrée spéciale'] : ['doute', 'Modèle à confirmer : peut-être un autre véhicule']);
   const statutF = (f) => `Repère ${(FI_TXT[f.properties.fi] || 'Non vérifié').toLowerCase()}${f.properties.cap ? ' (capture prise en jeu)' : ''}`;
   const pas = sur ? v.obtenir : v.chercher || [`Va dans la zone signalée : ${l ? l.nom : 'voir la carte'}${reg && (!l || reg !== l.nom) ? `, à ${reg}` : ''}.`, `Vérifie cet emplacement : ${minDebut(v.emplacement)}`, `Si ${elle} n'y est pas, consulte les autres signalements ci-dessus.`];
+  // photos retirées le 10/12 (droits incertains) : l'ordre des « Véhicules similaires » est gardé tel quel pendant le test SEO (data/seo-test.json)
+  const PHOTO_RETIREE_GEL = new Set(['maibatsu-penumbra-ff', 'jets-militaires']);
   // véhicules similaires : même type, même catégorie, même marque ou même famille (pas de bateau pour une voiture)
   const score = (x) => { const fy = CATALOGUE.fiches[x.slug] || {}; return (x.sous === v.sous ? 3 : 0) + (fy.fabricant && fy.fabricant === fx.fabricant ? 2 : 0) + (fy.groupe && fy.groupe === fx.groupe ? 2 : 0); };
-  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
+  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] || PHOTO_RETIREE_GEL.has(x.slug) ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
   // même région : véhicules du même type (pas de bateau pour une voiture) ; les autres types seulement s'il n'y en a aucun
   const regTous = l ? VEHICULES.filter((x) => x.slug !== v.slug && !sim.includes(x) && L[x.lieu] && (L[x.lieu].region || L[x.lieu].id) === (l.region || l.id)) : [];
   const memeReg = (regTous.some((x) => x.type === v.type) ? regTous.filter((x) => x.type === v.type) : regTous).slice(0, 3);
@@ -1667,6 +2026,72 @@ for (const v of VEHICULES) {
   else emit(p, layout(argsV));
 }
 
+// ---------- COMPARATIF DU CATALOGUE : uniquement des valeurs calculées à partir des données de la fiche (aucun avis inventé) ----------
+// Les résumés produits automatiquement (« … recensé dans le catalogue GTA 6. Consultez les indications… ») répétaient les mêmes phrases
+// sur des centaines de pages : ils sont remplacés par ce comparatif chiffré ; les résumés rédigés à la main restent affichés.
+const RESUME_GENERIQUE = [/recensée? dans le catalogue GTA 6\.$/, /^Consultez les indications/, /^Les apparitions et les conditions/, /^Déjà présent dans/, /^\d+ places?\b/, /^La carte communautaire recense/, /^Inspiration réelle/, /^Propulsion, \d+ rapports/, /^[\d  ]+ kg\.$/];
+const resumeGenerique = (r) => String(r || '').split(/(?<=[.!?])\s+|\n+/).filter((t) => t.trim()).every((t) => RESUME_GENERIQUE.some((re) => re.test(t.trim())));
+const kgNum = (t) => { const n = Number(String(t || '').replace(/[^\d]/g, '')); return n > 0 ? n : null; };
+const MARQUE_REELLE = (() => {
+  const alias = { Chevy: 'Chevrolet', VW: 'Volkswagen', Harley: 'Harley-Davidson' }, exclus = new Set(['Fourth', 'First', 'Second', 'Third', '2nd', '3rd', 'Sea', 'Generic', 'Custom', 'Modified']);
+  const m = new Map();
+  for (const y of CATALOGUE.vehicules) {
+    const t = String(y.inspiration || '').replace(/^((\d{4}s?|\d{4}\s*[-–]\s*\d{2,4}|Early|Late|Mid|Late-|Early-)\s+)+/i, '').split(/[\s,/]+/)[0] || '';
+    if (/^[A-Z][A-Za-z-]+$/.test(t) && !exclus.has(t)) m.set(y.slug, alias[t] || t);
+  }
+  return m;
+})();
+const VEH_LIEN = (y, R) => `<a href="${R}vehicules/${y.slug}/">${esc(y.nom)}</a>`;
+const fmtFr = (n) => n.toLocaleString('fr-FR').replace(/ /g, ' ');
+// Test SEO du 10/12 (data/seo-test.json) : sur les fiches du groupe « test », seul le conseil pratique (modèles proches plus faciles à trouver) est gardé ;
+// les rangs calculés (poids, prix, marque d'inspiration, part de repères) sont retirés. Les fiches témoins restent inchangées.
+const SEO_TEST = fs.existsSync(path.join(ROOT, 'data', 'seo-test.json')) ? read('seo-test.json') : { test: [], temoins: [] };
+const SEO_TEST_SET = new Set(SEO_TEST.test || []);
+function comparatifCatalogue(x, R, nbReperes) {
+  const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
+  const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
+  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe);
+  const lignes = [];
+  const pk = kgNum(x.poids);
+  const pesés = pairs.map((y) => [y, kgNum(y.poids)]).filter(([, n]) => n);
+  if (pk && pesés.length >= 4) {
+    const tri = [...pesés].sort((a, b) => b[1] - a[1]);
+    const rang = tri.findIndex(([y]) => y === x) + 1;
+    const leger = tri[tri.length - 1], lourd = tri[0];
+    const med = tri.map(([, n]) => n).sort((a, b) => a - b)[Math.floor(tri.length / 2)];
+    lignes.push(['shield', 'Poids', `${esc(x.poids)} : ${rang === 1 ? 'le plus lourd' : rang === tri.length ? 'le plus léger' : `${rang}<sup>e</sup> plus lourd`} des ${tri.length} modèles de la catégorie « ${esc(nomGrp)} » dont le poids est connu (médiane ${fmtFr(med)} kg).${rang !== 1 ? ` Plus lourd : ${VEH_LIEN(lourd[0], R)} (${esc(lourd[0].poids)}).` : ''}${rang !== tri.length ? ` Plus léger : ${VEH_LIEN(leger[0], R)} (${esc(leger[0].poids)}).` : ''}`]);
+  }
+  const o = PATCH_VEH_OBS.get(x.slug);
+  if (o && Number.isFinite(o.immatriculation_affichee)) {
+    const prix = pairs.map((y) => [y, (PATCH_VEH_OBS.get(y.slug) || {}).immatriculation_affichee]).filter(([, n]) => Number.isFinite(n)).sort((a, b) => b[1] - a[1]);
+    if (prix.length >= 3) { const r = prix.findIndex(([y]) => y === x) + 1; lignes.push(['money', 'Prix relevé', `${fmtFr(o.immatriculation_affichee)} $ : ${r === 1 ? 'le plus élevé' : r === prix.length ? 'le plus bas' : `${r}<sup>e</sup> plus élevé`} des ${prix.length} modèles de la catégorie dont un prix d’immatriculation a été relevé (valeurs indicatives, selon l’exemplaire).`]); }
+  }
+  {
+    // conseil pratique : les modèles de la même catégorie qui ont le plus de repères sur la carte (plus simples à trouver)
+    const alt = pairs.filter((y) => y !== x && (CAT_CARTE[y.slug] || []).length).sort((a, b) => (CAT_CARTE[b.slug].length - CAT_CARTE[a.slug].length) || a.nom.localeCompare(b.nom, 'fr')).slice(0, 4);
+    if (alt.length && (CAT_CARTE[x.slug] || []).length < CAT_CARTE[alt[0].slug].length) lignes.push(['locate', nbReperes ? 'Plus souvent repérés' : 'Plus faciles à trouver', `${nbReperes ? 'Dans la même catégorie, ces modèles ont plus de repères sur la carte' : 'Aucun repère pour ce modèle ; dans la même catégorie, ces modèles en ont'} : ${alt.map((y) => `${VEH_LIEN(y, R)} (${CAT_CARTE[y.slug].length})`).join(', ')}.`]);
+  }
+  if (nbReperes) {
+    const avec = pairs.filter((y) => (CAT_CARTE[y.slug] || []).length).length;
+    lignes.push(['pin', 'Sur la carte', `${nbReperes} repère${nbReperes > 1 ? 's' : ''} pour ce modèle ; ${avec} des ${pairs.length} modèles de la catégorie ont au moins un repère sur la <a href="${R}carte/">carte interactive</a>.`]);
+  }
+  const mq = MARQUE_REELLE.get(x.slug);
+  if (mq) {
+    const autres = CATALOGUE.vehicules.filter((y) => y !== x && MARQUE_REELLE.get(y.slug) === mq).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+    if (autres.length) lignes.push(['car', `Inspirés de ${esc(mq)}`, `${autres.slice(0, 6).map((y) => `${VEH_LIEN(y, R)} (${esc(y.inspiration)})`).join(', ')}${autres.length > 6 ? ` et ${autres.length - 6} autre${autres.length - 6 > 1 ? 's' : ''}` : ''}.`]);
+  }
+  if (SEO_TEST_SET.has(x.slug)) {
+    const utile = lignes.filter(([i]) => i === 'locate');
+    if (!utile.length) return '';
+    return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('locate')}Plus faciles à trouver dans la même catégorie</h2>
+  <p>${utile[0][2]}</p></section>`;
+  }
+  if (!lignes.length) return '';
+  return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('progress')}Face aux autres modèles « ${esc(grp ? grp.nom : x.classe)} »</h2>
+  <dl class="facts veh-tech-grid">${lignes.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+  <p class="muted small">Calculé à partir des ${pairs.length} fiches de la catégorie dans notre catalogue (données GTABase et gta6guide.fr, voir les sources).</p></section>`;
+}
+
 // ---------- FICHES DU CATALOGUE (une page indexable par véhicule ; fiabilité affichée séparément) ----------
 for (const x of CATALOGUE.vehicules) {
   const p = `vehicules/${x.slug}/`, R = R_(p);
@@ -1701,7 +2126,7 @@ for (const x of CATALOGUE.vehicules) {
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>
-    ${x.resume ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
+    ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
   </header>
   ${(() => {
     const srcL = [...new Set(lo.map(sourceLieu))];
@@ -1717,14 +2142,17 @@ for (const x of CATALOGUE.vehicules) {
   <dl class="facts veh-tech-grid">
     ${faits.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}
   </dl></section>
+  ${comparatifCatalogue(x, R, lo.length)}
+  ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
+    return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
   ${memeMarque.length ? `<section class="related"><h2 class="h3">${icon('badge')}Autres véhicules ${esc(x.fabricant)}</h2><div class="minis">${memeMarque.map(mini).join('')}</div></section>` : ''}
   ${x.sources && x.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.nom)}</a></li>`).join('')}</ul></details>` : ''}
 </article>`;
   const argsC = {
-    p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || x.obtenir ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
-    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
+    p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
+    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
     body, cls: 'p-fiche', ogType: 'article', noindex: false, image: x.img ? `catalogue/${x.img}` : '',
     // la page décrit un véhicule du jeu : WebPage + image principale avec son crédit (pas de « Product », ce n'est pas un objet à vendre)
     schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${x.nom} dans GTA 6`, url: `${site.url}/${p}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(x.img ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/catalogue/${x.img}`, ...(x.credit ? { creditText: x.credit } : {}) } } : {}) }],
@@ -1737,9 +2165,11 @@ for (const x of CATALOGUE.vehicules) {
 }
 
 // ---------- OBJETS À COLLECTIONNER (une page par type ; repères communautaires Open GTA 6 Map, CC BY 4.0) ----------
+// pages de collection : 6 autres collections proches (même famille d'abord, puis les plus fournies) au lieu de toutes, pour limiter le contenu répété d'une page à l'autre
+const autresColl = (T) => COLL.filter((x) => x !== T).slice(0, 6);
 const COLL = (() => {
-  const PLURIEL = { 'Méditation': 'Points de méditation', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010' };
-  const objets = features.filter((f) => f.properties.cat === 'collection' || f.properties.service === 'Méditation');
+  const PLURIEL = { 'Flamant à cocaïne': 'Flamants roses à cocaïne', 'Méditation': 'Points de méditation', 'Découverte sous-marine': 'Découvertes sous-marines', 'Carte à collectionner': 'Cartes à collectionner', 'Scan WAiNK': 'Scans WAiNK', 'Caisse jaune': 'Caisses jaunes', 'Paquet caché': 'Paquets cachés', 'Magazine ou BD': 'Magazines et BD', 'Météorite': 'Météorites', 'Street art Ahol': 'Street art Ahol', 'Montre de luxe': 'Montres de luxe', 'Boîte à livres': 'Boîtes à livres', 'Playlist unique': 'Playlists uniques', 'Message dans une bouteille': 'Messages dans une bouteille', 'Conteneur SCOOP': 'Conteneurs SCOOP', 'Trésor': 'Trésors', 'Fresque 1010': 'Fresques 1010', 'Doublon': 'Doublons', 'Magazine de style': 'Magazines de style', 'Tenue à récupérer': 'Tenues à récupérer', 'Pièce de voiture (Wyman)': 'Pièces de voitures (Wyman)' };
+  const objets = features.filter((f) => (f.properties.cat === 'collection' || f.properties.service === 'Méditation') && !f.properties.repere);
   const zones = features.filter((f) => f.properties.zone);
   // secteur : celui de la source, sinon le repère nommé le plus proche (à moins de 500 m), signalé comme estimé
   const secteur = (f) => {
@@ -1751,44 +2181,137 @@ const COLL = (() => {
   const types = {};
   for (const f of objets) {
     const t = f.properties.service;
-    (types[t] ||= { nom: t, pluriel: PLURIEL[t] || t, slug: norm(t).replace(/ /g, '-'), icon: f.properties.icon, items: [] }).items.push({ f, ...secteur(f) });
+    (types[t] ||= { nom: t, pluriel: PLURIEL[t] || t, slug: t === FLAM_S && FLAM ? FLAM.guide.slug : norm(t).replace(/ /g, '-'), icon: f.properties.icon, items: [] }).items.push({ f, ...secteur(f) });
   }
-  return Object.values(types).sort((a, b) => b.items.length - a.items.length);
+  return Object.values(types).filter((t) => t.items.length >= 5).sort((a, b) => b.items.length - a.items.length); // pas de page pour moins de 5 emplacements (page trop mince)
 })();
 {
   const OGM_SRC = '<a href="https://github.com/fbritoferreira/gta6" rel="noopener nofollow" target="_blank">Open GTA 6 Map</a> (licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener nofollow" target="_blank">CC BY 4.0</a>)';
   const total = COLL.reduce((n, t) => n + t.items.length, 0);
+  // Cartes à collectionner : 18 collections repliables, compteurs, filtres (collection, couleur, région, statut), recherche
+  function pageCartes(T, p, R) {
+    const REG = Object.fromEntries(CARTE.regions.map((r) => [r.id, r.nom]));
+    const FIAB = { recoupe: ['ok', 'check', 'Emplacement recoupé (2 sources)'], photo: ['ok', 'eye', 'Relevé d’un joueur'], approx: ['', 'info', 'Position approximative, sans photo'] };
+    const fiab = (pr) => { const [c, i, t] = FIAB[pr.carte.fi]; return `<small class="col-fi${c ? ' col-fi--' + c : ''}">${icon(i)}${t}${pr.ph ? ` · <a href="${pr.ext}" target="_blank" rel="noopener nofollow">photo du lieu${pr.phs ? ` (${pr.phs})` : ''}</a>` : ''}${pr.carte.ds ? ' · description GTABase' : ''}</small>`; };
+    const parCol = Object.fromEntries(CARTES.collections.map((c) => [c.id, []]));
+    for (const it of T.items) parCol[it.f.properties.carte.col].push(it);
+    // autres emplacements identifiés sans ambiguïté (même carte, ailleurs ou en double) : comptent pour la carte s'ils ont été cochés
+    const altDe = {};
+    for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (altDe[f.properties.rc.carte] ||= []).push(f);
+    const ligne = (it) => {
+      const pr = it.f.properties, k = pr.carte, alts = altDe[pr.id] || [];
+      return `<li class="col-it col-carte" id="${pr.id}" data-id="${pr.id}"${alts.length ? ` data-alt="${alts.map((f) => f.properties.id).join(' ')}"` : ''} data-c="${k.col}" data-v="${esc(norm(k.var))}" data-r="${k.reg || ''}" data-fi="${k.fi}" data-text="${esc(norm(`${k.nom} ${k.alias} ${k.var} ${k.num} ${it.z} ${k.d}`))}">
+      <button class="col-ok" type="button" data-trouve="${pr.id}" aria-pressed="false" aria-label="Marquer la carte ${esc(k.nom)} (${esc(k.var.toLowerCase())}) comme récupérée">${icon('check')}</button>
+      <span class="col-t"><b><i class="cv" style="--v:${k.hex}" aria-hidden="true"></i>n° ${k.num} · ${esc(k.nom)} <span class="cv-n">${esc(k.var)}</span></b>${k.alias ? `<small>Personnages : ${esc(k.alias)}</small>` : ''}${it.z ? `<small class="col-lieu">${icon('pin')}${esc(it.z)}${it.estime ? ' (secteur estimé)' : ''}</small>` : ''}${k.d ? `<small>${esc(k.d)}</small>` : ''}${fiab(pr)}${alts.filter((f) => f.properties.rc.classe === 'alternatif').map((f) => `<small class="col-fi">${icon('pin')}Autre emplacement signalé${f.properties.zone ? ` (${esc(f.properties.zone)})` : ''} : <a href="${R}carte/?focus=${f.properties.id}">voir sur la carte</a></small>`).join('')}</span>
+      <a class="col-map" href="${R}carte/?focus=${pr.id}" aria-label="Voir la carte ${esc(k.nom)} (${esc(k.var.toLowerCase())}) sur la carte">${icon('map')}<span>Carte</span></a></li>`;
+    };
+    const couleurs = [...new Map(T.items.map((it) => [it.f.properties.carte.var, it.f.properties.carte.hex])).entries()].sort((a, b) => a[0].localeCompare(b[0], 'fr'));
+    const regs = [...new Set(T.items.map((it) => it.f.properties.carte.reg).filter(Boolean))].sort((a, b) => REG[a].localeCompare(REG[b], 'fr'));
+    const nPh = T.items.filter((it) => it.f.properties.ph).length, nFi = (x) => T.items.filter((it) => it.f.properties.carte.fi === x).length;
+    const autres = features.filter((f) => f.properties.service === CARTES_S && f.properties.repere).sort((a, b) => a.properties.nom.localeCompare(b.properties.nom, 'fr'));
+    const NOTE_COL = { 'right-wing-america-s-hero': 'Cartes n° 31 à 36 : GTA Wiki les nomme d’après leurs personnages (« Flamer & Right Wing », « Great Uncle Sam & President Blunt »). Le titre imprimé sur la carte, que nous affichons, est « Burning Desire » et « Red White & Boom ».' };
+    const faq = [
+      { q: 'Combien y a-t-il de cartes à collectionner dans GTA 6 ?', r: '480 cartes, réparties en 18 collections de 12 à 36 cartes. Une même personne peut figurer sur plusieurs cartes de couleurs différentes : chaque couleur est une carte distincte, cachée à un endroit différent.' },
+      { q: 'Quand peut-on commencer à les ramasser ?', r: 'Après la mission « Gone Fishing » du chapitre 1, d’après GTA Wiki.' },
+      { q: 'Combien de collections faut-il pour le 100 % ?', r: '15 collections complètes sur 18. Les guides consultés concordent sur ce chiffre ; GTA Wiki précise que cela représente au moins 372 cartes.' },
+      { q: 'Quel trophée débloquent les cartes ?', r: 'Le trophée « Don’t Touch My Deck » demande de compléter 3 collections entières, et non de ramasser 3 cartes. N’importe quelles collections conviennent : les plus courtes sont Backyard Wrestling (12 cartes) et Delights Dancers (18 cartes).' },
+      { q: 'Faut-il vendre les cartes ? Est-ce qu’on les perd en les vendant ?', r: 'Les cartes se revendent chez les prêteurs sur gages. Plusieurs guides indiquent qu’une carte vendue reste comptée dans Progression, puis Collections. GTA Wiki va plus loin et indique qu’une carte doit être vendue pour compter. Dans les deux cas, la vente ne fait pas perdre la progression. Vérifie ton total dans le menu Progression du jeu.' },
+      { q: 'Combien valent les cartes ?', r: 'La valeur dépend de la rareté, indiquée par la couleur. Les montants publiés par les guides ne concordent pas encore : nous ne les affichons pas tant qu’ils ne sont pas confirmés par au moins deux sources.' },
+      { q: 'J’avais coché des cartes avant la mise à jour de cette liste : sont-elles conservées ?', r: 'Oui. Chaque carte garde l’identifiant de son repère sur la carte interactive. Un ancien repère sans couleur compte seulement pour la carte précise qui s’y trouve. Il n’est jamais réparti sur les autres variantes. Les repères que nous n’avons pas pu rattacher à une carte restent cochés dans « Autres repères signalés ».' },
+    ];
+    const body = `<section class="wrap section col col-cartes" data-col data-cartes style="--c:#ff2bd6">
+  <h1 class="h1">Cartes à collectionner GTA 6 : les 480 cartes et leurs emplacements</h1>
+  <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>GTA 6 compte 480 cartes à collectionner, réparties en 18 collections. Chaque variante de couleur est une carte à part, avec son propre emplacement. Il faut compléter 15 collections pour le 100 %. Coche chaque carte récupérée : ta progression est partagée avec la carte interactive et ton compte.</p></section>
+  <div class="col-prog" aria-live="polite" data-col-total="${T.items.length}"><span><b data-col-n>0</b> / ${T.items.length} cartes récupérées · <b data-col-sets>0</b> / ${CARTES.collections.length} collections complètes</span><i class="col-bar"><i data-col-bar></i></i></div>
+  <ol class="col-paliers" data-col-paliers data-paliers-sets>${[[3, 'Trophée « Don’t Touch My Deck »'], [15, 'Objectif du 100 %'], [18, 'Toutes les collections']].map(([n, t]) => `<li data-palier="${n}"><b>${n}</b><span>${t}</span></li>`).join('')}</ol>
+  <div class="col-filtres">
+    ${fieldFilter('Chercher un nom, un numéro ou un lieu')}
+    <div class="col-sels">
+      <label class="sort">${icon('badge')}<select data-f="c" aria-label="Collection"><option value="">Toutes les collections</option>${CARTES.collections.map((c) => `<option value="${c.id}">${esc(c.nom)}</option>`).join('')}</select></label>
+      <label class="sort">${icon('sparkle')}<select data-f="v" aria-label="Couleur"><option value="">Toutes les couleurs</option>${couleurs.map(([v]) => `<option value="${esc(norm(v))}">${esc(v)}</option>`).join('')}</select></label>
+      <label class="sort">${icon('map')}<select data-f="r" aria-label="Région (estimée)"><option value="">Toutes les régions</option>${regs.map((r) => `<option value="${r}">${esc(REG[r])}</option>`).join('')}</select></label>
+      <label class="sort">${icon('check')}<select data-f="s" aria-label="Statut"><option value="">Toutes</option><option value="non">À récupérer</option><option value="oui">Récupérées</option></select></label>
+      <label class="sort">${icon('shield')}<select data-f="fi" aria-label="Fiabilité de l’emplacement"><option value="">Toute fiabilité</option><option value="recoupe">Recoupé (2 sources) : ${nFi('recoupe')}</option><option value="photo">Avec photo : ${nFi('photo')}</option><option value="approx">Approximatif : ${nFi('approx')}</option></select></label>
+    </div>
+    <div class="filterbar"><button class="chip chip--toggle" type="button" data-col-cacher aria-pressed="false">${icon('eye')}Masquer les cartes récupérées</button><button class="chip" type="button" data-col-tout>${icon('expand')}Tout déplier</button></div>
+  </div>
+  ${CARTES.collections.map((c) => `<details class="col-set" data-set="${c.id}" data-col-z><summary><span class="col-set-t"><b>${esc(c.nom)}</b><small><span data-set-n>0</span> / ${c.n} cartes</small></span><i class="col-bar"><i data-set-bar></i></i></summary>${NOTE_COL[c.id] ? `<p class="note">${icon('alert')}<span>${esc(NOTE_COL[c.id])}</span></p>` : ''}<ul class="col-l">${parCol[c.id].sort((a, b) => a.f.properties.carte.num - b.f.properties.carte.num).map(ligne).join('')}</ul></details>`).join('')}
+  <p class="empty" data-col-vide hidden>${icon('search')}Aucune carte ne correspond.</p>
+  <p class="muted small">${icon('info')}Fiabilité : ${nFi('recoupe')} emplacements recoupés par deux sources, ${nFi('photo')} relevés avec photo du lieu prise par un joueur (Open GTA 6 Map ou GTABase ; une photo montrant seulement la carte en main n’est pas retenue), ${nFi('approx')} approximatifs. Le secteur et la région sont parfois estimés d’après le lieu le plus proche.</p>
+  <details class="more" id="autres-reperes"><summary>${icon('pin')}Autres repères signalés par les joueurs (${autres.length})</summary><p>Ces repères ne comptent pas dans les 480 et ne sont pas des cartes supplémentaires. Nous les gardons pour ne rien effacer de ce que tu avais déjà coché. Un autre emplacement ou un doublon coché compte pour sa carte. Les autres groupes ne comptent pour aucune carte.</p>${[
+      ['alternatif', 'Autres emplacements d’une carte identifiée', 'GTA Wiki indique que certaines cartes se trouvent à plusieurs endroits. Ces emplacements ne sont pas recoupés.'],
+      ['doublon', 'Doublons', 'Même carte, au même endroit que son repère principal.'],
+      ['boite', 'Boîtes jaunes', 'Une carte y a été trouvée, mais le contenu de ces boîtes peut être aléatoire.'],
+      ['ambigu', 'Variante à identifier', 'La personne est connue, pas la couleur : ces repères ne comptent pour aucune variante.'],
+      ['inconnu', 'Repères à identifier', 'Nom générique ou carte absente de la liste des 480.'],
+    ].map(([cl, h, t]) => { const l = autres.filter((f) => f.properties.rc.classe === cl); return l.length ? `<h3 class="h4">${h} (${l.length})</h3><p class="muted small">${t}</p><ul class="col-l">${l.map((f) => `<li class="col-it" id="${f.properties.id}" data-id="${f.properties.id}" data-hors data-text="${esc(norm(f.properties.nom + ' ' + (f.properties.zone || '')))}"><button class="col-ok" type="button" data-trouve="${f.properties.id}" aria-pressed="false" aria-label="Marquer ce repère comme vu">${icon('check')}</button><span class="col-t"><b>${esc(f.properties.nom)}</b>${f.properties.zone ? `<small class="col-lieu">${icon('pin')}${esc(f.properties.zone)}</small>` : ''}${cl === 'alternatif' || cl === 'doublon' ? `<small><a href="#${f.properties.rc.carte}">Voir la carte dans la liste</a></small>` : ''}</span><a class="col-map" href="${R}carte/?focus=${f.properties.id}" aria-label="Voir ce repère sur la carte">${icon('map')}<span>Carte</span></a></li>`).join('')}</ul>` : ''; }).join('')}</details>
+  <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
+  <details class="sources"><summary>${icon('shield')}Sources et méthode</summary><ul>
+    <li><a href="https://gta.wiki/w/Collectible_Card_Sets" rel="nofollow noopener" target="_blank">GTA Wiki : liste des 18 collections et des 480 cartes</a></li>
+    <li><a href="https://www.gtabase.com/gta-6/map/" rel="nofollow noopener" target="_blank">GTABase : attribution de chaque carte à un repère, captures et descriptions des joueurs</a></li>
+    <li><a href="https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/" rel="nofollow noopener" target="_blank">Beebom : cartes Vice City Flamingos</a> et <a href="https://beebom.com/gta-6-vice-city-narcos-basketball-collectible-card-locations/" rel="nofollow noopener" target="_blank">Vice City Narcos</a></li>
+    <li>${OGM_SRC} : positions, descriptions et photos des joueurs</li>
+  </ul><p class="muted">Relevé du ${CARTES.date.split('-').reverse().join('/')}. La liste vient de GTA Wiki. GTABase rattache chaque carte à un repère d’Open GTA 6 Map : ces deux sites utilisent la même base de positions. Ils ne comptent donc que pour une source. ${nFi('recoupe')} emplacements sont recoupés par une seconde source indépendante (guides Beebom des collections Flamingos et Narcos, signalement d’un lecteur), ${nFi('photo')} ont une photo de joueur, ${nFi('approx')} restent approximatifs. Descriptions rédigées ou traduites par GTA 6 Facile (celles qui viennent de GTABase sont signalées). Images des cartes non reproduites (droits de Rockstar Games).</p></details>
+  <p class="note">${icon('info')}<span>Une carte mal placée, une couleur erronée ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a> avec une capture si possible.</span></p>
+  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
+</section>`;
+    emit(p, layout({
+      p, title: titreSEO('Cartes à collectionner GTA 6 : les 480 cartes et emplacements', 'Cartes à collectionner GTA 6 : 480 emplacements'),
+      desc: descSEO('Les 480 cartes à collectionner de GTA 6 en 18 collections : emplacement de chaque variante, photos des lieux, carte interactive et suivi de ta progression.'),
+      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [T.pluriel, p]],
+      schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) }],
+    }));
+  }
   for (const T of COLL) {
     const p = `collection/${T.slug}/`, R = R_(p);
     const groupes = {};
     for (const it of T.items) (groupes[it.z || '~'] ||= []).push(it);
     const ordre = Object.keys(groupes).sort((a, b) => (a === '~') - (b === '~') || groupes[b].length - groupes[a].length || a.localeCompare(b, 'fr'));
-    const ligne = (it) => `<li class="col-it" data-id="${it.f.properties.id}" data-text="${esc(norm(it.f.properties.nom + ' ' + it.z + ' ' + (it.f.properties.desc || '')))}">
+    const G = FLAM && T.nom === FLAM_S ? FLAM.guide : null;
+    const nbF = (pr) => (FLAM && FLAM.nb[pr.id.replace(/^o-/, '')]) || 1;
+    const fiab = (pr) => (pr.ph ? `<small class="col-fi col-fi--ok">${icon('check')}Photo d’un joueur : <a href="${pr.ext}" target="_blank" rel="noopener nofollow">voir</a></small>` : `<small class="col-fi">${icon('info')}Position indicative (sans photo)</small>`);
+    const ligne = (it) => `<li class="col-it" data-id="${it.f.properties.id}"${G && nbF(it.f.properties) > 1 ? ` data-nb="${nbF(it.f.properties)}"` : ''} data-text="${esc(norm(it.f.properties.nom + ' ' + it.z + ' ' + (it.f.properties.desc || '')))}">
       <button class="col-ok" type="button" data-trouve="${it.f.properties.id}" aria-pressed="false" aria-label="Marquer « ${esc(it.f.properties.nom)} » comme trouvé">${icon('check')}</button>
-      <span class="col-t"><b>${esc(it.f.properties.nom)}</b>${it.f.properties.desc ? `<small>${esc(it.f.properties.desc)}</small>` : ''}</span>
+      <span class="col-t"><b>${esc(it.f.properties.nom)}</b>${it.f.properties.desc ? `<small>${esc(it.f.properties.desc)}</small>` : ''}${G ? fiab(it.f.properties) : ''}</span>
       <a class="col-map" href="${R}carte/?focus=${it.f.properties.id}" aria-label="Voir « ${esc(it.f.properties.nom)} » sur la carte">${icon('map')}<span>Carte</span></a></li>`;
+    const totF = G ? T.items.reduce((n, it) => n + nbF(it.f.properties), 0) : 0, nPh = G ? T.items.filter((it) => it.f.properties.ph).length : 0;
+    const recap = G ? [...G.recap.slice(0, 3), { n: String(totF), t: 'signalés sur notre carte', d: `${T.items.length} emplacements, dont ${nPh} confirmés par une photo de joueur. Les autres sont approximatifs.` }, ...G.recap.slice(3)] : [];
+    const dosIt = (it) => `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${it.lien ? `<a class="dos-go" href="${R}${it.lien}" aria-label="Voir : ${esc(it.t)}">${icon('arrow-right')}<span>Voir</span></a>` : ''}</li>`;
+    if (CARTES && T.nom === CARTES_S) { pageCartes(T, p, R); continue; }
     const body = `<section class="wrap section col" data-col style="--c:#ff2bd6">
-  <h1 class="h1">${esc(T.pluriel)} GTA 6 : les emplacements</h1>
-  <p class="lead">${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}, rangé${T.items.length > 1 ? 's' : ''} par secteur. Touche <b>Carte</b> pour voir la position relevée par les joueurs (approximative), et coche ce que tu as trouvé.</p>
+  <h1 class="h1">${G ? esc(G.h1) : `${esc(T.pluriel)} GTA 6 : les emplacements`}</h1>
+  ${G ? `<figure class="gl-hero flam-hero"><img src="${R}assets/flamant-rose.svg" alt="Illustration : un flamant rose en plastique au bec blanc et noir" width="1280" height="720"></figure>
+  <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(G.bref)}</p></section>
+  <section class="dos-sec" aria-labelledby="obj-t"><h2 class="h3" id="obj-t">${icon('trophy')}Objectifs et récompenses</h2><ul class="dos-list">${recap.map(dosIt).join('')}</ul></section>
+  <section class="dos-sec" aria-labelledby="how-t"><h2 class="h3" id="how-t">${icon('check')}Comment les récupérer</h2><ol class="steps">${G.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol></section>
+  <h2 class="h3" id="liste-t">${icon('pin')}Emplacements des flamants roses</h2>` : ''}
+  ${G ? `<p class="lead">${totF} des 125 flamants sont signalés sur notre carte, sur ${T.items.length} emplacements rangés par secteur. <b>${nPh}</b> sont confirmés par une photo de joueur ; les autres, marqués « approximative », restent à vérifier. Coche ceux que tu as détruits.</p>` : `<p class="lead">${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}, rangé${T.items.length > 1 ? 's' : ''} par secteur. Touche <b>Carte</b> pour voir la position relevée par les joueurs (approximative), et coche ce que tu as trouvé.</p>`}
+  ${G ? `<p><a class="btn btn--primary" href="${R}carte/?cat=collection&amp;sc=collection:flamants">${icon('map')}Voir tous les flamants sur la carte</a></p>` : ''}
   ${COLL_NOTES[T.slug] ? `<p class="note">${icon('alert')}<span>${esc(COLL_NOTES[T.slug])}</span></p>` : ''}
-  <div class="col-prog" aria-live="polite"><span><b data-col-n>0</b> / ${T.items.length} trouvés</span><i class="col-bar"><i data-col-bar></i></i></div>
+  ${G ? `<div class="col-prog" aria-live="polite" data-col-total="125"><span><b data-col-n>0</b> / 125 flamants cochés</span><i class="col-bar col-bar--paliers"><i data-col-bar></i></i></div>
+  <ol class="col-paliers" data-col-paliers>${[[50, 'Code « Flamant rose gonflable »'], [100, 'Objectif du 100 %'], [125, 'Tous les flamants']].map(([n, t]) => `<li data-palier="${n}"><b>${n}</b><span>${t}</span></li>`).join('')}</ol>
+  <p class="muted small">${icon('info')}Le compteur suit les flamants cochés sur cette page et sur la carte. Ton total réel est dans le menu Progression du jeu.</p>` : `<div class="col-prog" aria-live="polite"><span><b data-col-n>0</b> / ${T.items.length} trouvés</span><i class="col-bar"><i data-col-bar></i></i></div>`}
   ${fieldFilter('Chercher un nom ou un secteur')}
   <div class="filterbar"><button class="chip chip--toggle" type="button" data-col-cacher aria-pressed="false">${icon('eye')}Masquer les objets trouvés</button></div>
   ${ordre.map((z) => `<section class="col-z" data-col-z><h2 class="vgrp-h">${z === '~' ? 'Secteur non indiqué' : esc(z)} <small>${groupes[z].length}</small></h2>${groupes[z].some((i) => i.estime) ? '<p class="muted small">Secteur estimé d’après les repères voisins pour certains objets : la position sur la carte est celle relevée par la communauté.</p>' : ''}<ul class="col-l">${groupes[z].sort((a, b) => a.f.properties.nom.localeCompare(b.f.properties.nom, 'fr')).map(ligne).join('')}</ul></section>`).join('')}
   <p class="empty" data-col-vide hidden>${icon('search')}Aucun objet ne correspond.</p>
-  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
-  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${COLL.filter((x) => x !== T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
+  ${G ? `<section class="dos-sec" aria-labelledby="tips-t"><h2 class="h3" id="tips-t">${icon('sparkle')}Astuces</h2><ul class="dos-list">${G.astuces.map(dosIt).join('')}</ul></section>
+  <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${G.faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
+  <details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}
+  <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du ${FLAM.source.date}, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
+  <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
     emit(p, layout({
-      p, title: titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
-      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [T.pluriel, p]]
+      p, title: G ? titreSEO(G.seo, G.h1) : titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: G ? descSEO(G.desc) : descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
+      body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [G ? 'Flamants roses' : T.pluriel, p]],
+      ...(G ? { schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: G.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) }] } : {})
     }));
   }
   const p = 'collection/', R = R_(p);
   const body = `<section class="wrap section" data-col-index>
   <h1 class="h1">Objets à collectionner dans GTA 6</h1>
   <p class="lead">${total} emplacements repérés, en ${COLL.length} types. Choisis un type pour voir la liste par secteur et ouvrir chaque emplacement sur la carte.</p>
-  <div class="minis">${COLL.map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6" data-col-type="${x.items.map((i) => i.f.properties.id).join(' ')}"><span class="mini-ico">${icon(x.icon)}</span><span><small data-col-compte="${x.items.length}">${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div>
+  <div class="minis">${COLL.map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6" data-col-type="${x.items.map((i) => jeton(i.f.properties.id)).join(' ')}"><span class="mini-ico">${icon(x.icon)}</span><span><small data-col-compte="${x.items.length}">${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div>
   <a class="btn btn--wide" href="${R}carte/?cat=collection">${icon('map')}Voir tous les objets sur la carte</a>
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}. Ils ne sont pas encore tous vérifiés en jeu.</span></p>
 </section>`;
@@ -1944,6 +2467,14 @@ const COLL = (() => {
 }
 
 // ---------- DOSSIERS (pages piliers) ----------
+// chiffres exacts des événements aléatoires, calculés sur les repères de la carte (jamais écrits à la main)
+{
+  const ev = features.filter((f) => f.properties.sous === 'Événement aléatoire');
+  const noms = new Set(ev.map((f) => norm(f.properties.nom))).size, ph = ev.filter((f) => f.properties.ph).length, conf = ev.filter((f) => f.properties.statut === 'confirme').length;
+  const fr = (n) => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
+  const txt = `${fr(ev.length)} emplacements d'événements aléatoires relevés par les joueurs, pour ${fr(noms)} noms différents (un même événement a souvent plusieurs emplacements) : ${fr(ph)} avec une capture du jeu, ${fr(ev.length - ph)} sans capture, ${conf ? fr(conf) + ' confirmés' : 'aucun encore confirmé par deux sources indépendantes'}`;
+  for (const D of DOSSIERS) for (const sec of D.sections) for (const it of sec.items || []) if (it.d && it.d.includes('{{EVENEMENTS}}')) it.d = it.d.replace('{{EVENEMENTS}}', txt);
+}
 {
   const lienItem = (it, R) => it.carte && mapIndex[it.carte] ? `${R}carte/?focus=${it.carte}` : it.lien ? `${R}${it.lien}` : null;
   const libItem = (it) => it.carte && mapIndex[it.carte] ? 'Voir sur la carte' : it.lien && it.lien.startsWith('carte/') ? 'Voir sur la carte' : 'Voir';
@@ -1977,6 +2508,7 @@ const COLL = (() => {
     ${sec.items ? `<ul class="dos-list">${sec.items.map((it) => item(it, R)).join('')}</ul>` : ''}
     ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
   </section>`).join('')}
+  ${encartPartenaire(p)}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
   ${D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}
@@ -2001,10 +2533,20 @@ const COLL = (() => {
         ['vehicules/', 'vehicules', 'Tous les véhicules', 'car', 'voiture moto bateau avion'],
         ['dossiers/secrets/', 'exploration', 'Secrets et Easter eggs', 'sparkle', 'bigfoot ovni fantome'],
         ['dossiers/100-pour-cent/', 'exploration', 'Obtenir 100 %', 'trophy', 'cent pour cent checklist'],
-        ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement']
+        ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement'],
+        ['dossiers/missions-secondaires/', 'missions', 'Missions secondaires', 'flag', 'mission annexe secondaire inconnu personnage'],
+        ['dossiers/fins-et-choix/', 'missions', 'Fins et choix de l\'histoire', 'flag', 'fin ending choix relation profil criminel jason lucia'],
+        ['dossiers/evenements-aleatoires/', 'exploration', 'Événements aléatoires', 'sparkle', 'evenement aleatoire rencontre random event tigre ours choix'],
+        ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
+        ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
+        ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
+        ['dossiers/vetements-et-personnalisation/', 'gameplay', 'Vêtements et personnalisation', 'spray', 'vetements tenue boutique tatouage coiffeur atelier tuning personnaliser voiture'],
+        ['dossiers/argent-et-proprietes/', 'argent', 'Argent et propriétés', 'wallet', 'banque epargne buckme garage maison renovation essence'],
+        ['dossiers/animaux-et-chasse/', 'exploration', 'Animaux et chasse', 'eye', 'animaux chasse bret especes'],
+        ['dossiers/radios/', 'exploration', 'Radios', 'sparkle', 'radio station musique podcast playlist']
       ];
       const PRIO = ['code-argent', 'argent-debut', 'voiture-rare', 'voitures-gratuites', 'semer-la-police', 'armes-gratuites', 'meilleures-armes-debut', 'trouver-helicoptere', 'premier-avion', 'caches-argent', 'braquer-bijouteries', 'vendre-voitures-moses', 'operations-gangs', 'braquer-magasin', 'voler-voiture', 'garder-voiture-volee', 'entrer-un-code', 'code-focus-infini', 'codes-connus', 'codes-coffres', 'sauvegarder', 'se-soigner', 'augmenter-stats', 'voyage-rapide', 'fourgons-blindes', 'distributeurs', 'mode-focus', 'changer-de-look', 'personnaliser-voiture', 'stocker-vehicules'];
-      const rang = (a) => { const k = PRIO.indexOf(a.slug); return k < 0 ? 100 + ASTUCES.indexOf(a) : k; };
+      const rang = (a) => { const k = PRIO.indexOf(a.slug); return (a.statut === 'obsolete' ? 1000 : 0) + (k < 0 ? 100 + ASTUCES.indexOf(a) : k); }; // méthodes patchées : jamais parmi les recommandées
       const items = [...TOP.map(([u, c, t, i, k]) => ({ u, c, t, i, k })), ...[...ASTUCES].sort((a, b) => rang(a) - rang(b)).map((a) => ({ u: `astuces/${a.slug}/`, c: a.cat, t: a.court, i: a.icon, k: [a.titre, ...(a.kw || [])].join(' ') }))];
       const F = [['', 'Tous'], ['argent', 'Argent'], ['vehicules', 'Véhicules'], ['gameplay', 'Gameplay'], ['missions', 'Missions'], ['debuter', 'Débutants'], ['exploration', 'Exploration']];
       return `<section class="wrap section tg" data-tg>
@@ -2101,6 +2643,23 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   const aRevoir = actifs.filter((g) => gStatut(g).avant);
   const sec = (id, titre, ic, list, grand) => (list.length ? `<section class="gl-sec" data-gl-sec aria-labelledby="gl-${id}"><h2 class="gl-h" id="gl-${id}">${icon(ic)}${titre}</h2><div class="gl-grid${grand ? ' gl-grid--une' : ''}">${list.map((g) => gCarte(g, R, grand)).join('')}</div></section>` : '');
   const cats = Object.entries(GCATS).filter(([id]) => actifs.some((g) => g.cat === id));
+  // Guide et FAQ (chiffres calculés depuis les données, rien d'écrit en dur)
+  const nDoc = actifs.filter((g) => gStatut(g).id === 'documente').length;
+  const nCorr = corriges.length;
+  const glFaq = [
+    ['Les glitchs de GTA 6 fonctionnent-ils encore après les mises à jour ?', `Pas toujours : une mise à jour peut corriger un glitch sans le signaler, et Rockstar ne publie pas toujours de notes de patch détaillées. C’est pourquoi chaque glitch affiche un statut et la date de vérification de ses sources. Aujourd’hui, ${actifs.length} glitch${actifs.length > 1 ? 's sont recensés' : ' est recensé'}${nCorr ? `, et ${nCorr} glitch${nCorr > 1 ? 's corrigés sont regroupés' : ' corrigé est regroupé'} en bas de page` : ''}.`],
+    ['Risque-t-on un bannissement en utilisant un glitch dans GTA 6 ?', 'GTA 6 se joue pour l’instant uniquement en solo, en mode Histoire. À notre connaissance, Rockstar n’a annoncé aucune sanction liée aux glitchs du mode Histoire. Un glitch peut en revanche bloquer une mission ou abîmer une sauvegarde : sauvegarde ta partie sur un emplacement séparé avant d’essayer.'],
+    ...(moment ? [['Quel est le meilleur glitch de GTA 6 en ce moment ?', `Notre glitch du moment est « ${moment.court || moment.titre} », avec le statut « ${GSTATUTS[gStatut(moment).id].n} ». Le classement tient compte de la fiabilité des sources, de l’utilité et de la date de vérification ; il change après chaque mise à jour.`]] : []),
+    ['Comment savoir si un glitch est fiable ?', `Regarde son statut. « Fonctionnel » signifie reproduit de façon documentée sur une version identifiée du jeu ; « Bien documenté » signifie que plusieurs sources indépendantes concordent${nDoc ? ` (c’est le cas de ${nDoc} glitch${nDoc > 1 ? 's' : ''} aujourd’hui)` : ''}. « Non confirmé » ou « À revérifier » invitent à la prudence.`],
+    ['Les glitchs marchent-ils sur PS5 et Xbox Series ?', 'GTA 6 n’est disponible que sur PS5 et Xbox Series X|S. Chaque fiche indique les plateformes concernées quand les sources le précisent, car un glitch peut fonctionner sur une console et pas sur l’autre.']
+  ];
+  const glGuide = `<section class="gl-guide" aria-labelledby="gl-guide-t">
+    <h2 class="gl-h" id="gl-guide-t">${icon('book')}Bien utiliser les glitchs de GTA 6</h2>
+    <p>Un glitch est un bug du jeu exploité volontairement : dupliquer un butin, gagner de l’argent plus vite ou garder un véhicule rare. Dans GTA 6, sorti le 19 novembre 2026 sans mode en ligne, ils se font tous en mode Histoire.</p>
+    <p>Avant d’essayer, <a href="${R}astuces/sauvegarder/">sauvegarde ta partie</a> sur un emplacement séparé, suis les étapes dans l’ordre et vérifie le statut du glitch : il est mis à jour après chaque patch. Pour gagner de l’argent sans bug, consulte aussi <a href="${R}dossiers/argent-rapide/">notre guide de l’argent rapide</a>.</p>
+    <h2 class="gl-h">${icon('question')}Questions fréquentes</h2>
+    <div class="gl-faq">${glFaq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div>
+  </section>`;
   const body = `<section class="wrap section gl-page" data-gl>
   ${ongletsAstuces(R, 'glitchs')}
   <header class="gl-head">
@@ -2118,12 +2677,195 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   ${sec('meilleurs', 'Meilleurs glitchs', 'star', meilleurs)}
   ${sec('nouveaux', 'Nouveaux glitchs', 'sparkle', nouveaux)}
   ${sec('tous', 'Tous les glitchs', 'list', autres)}
-  ${corriges.length ? `<details class="gl-corr"><summary>${icon('x')}Glitchs corrigés (${corriges.length})</summary><div class="gl-grid">${corriges.map((g) => gCarte(g, R)).join('')}</div></details>` : ''}
-  <details class="gl-statuts"><summary>${icon('shield')}Comment nous évaluons un glitch</summary><ul>${Object.values(GSTATUTS).map((S) => `<li><span class="gl-st" style="--s:${S.c}">${icon(S.ic)}${esc(S.n)}</span><span>${esc(S.t)}</span></li>`).join('')}</ul>
+  ${corriges.length ? `<details class="gl-corr"><summary>🔴 Glitchs patchés — ne fonctionnent plus (${corriges.length})</summary><div class="gl-grid">${corriges.map((g) => gCarte(g, R)).join('')}</div></details>` : ''}
+  ${glGuide}
+  <details class="gl-statuts"><summary>${icon('shield')}Comment nous évaluons un glitch</summary><ul>${Object.values(GSTATUTS).map((S) => { const E = ETAT[S.niv]; return `<li><span class="gl-st" style="--s:${E.c}"><span aria-hidden="true">${E.e}</span>${esc(E.n)}</span><span><b>${esc(S.n)} :</b> ${esc(S.t)}</span></li>`; }).join('')}</ul>
     <p>Un glitch n'est publié que si au moins une source a été lue par notre équipe. Une vidéo populaire ou des commentaires enthousiastes ne suffisent jamais à le déclarer fonctionnel. Les votes des joueurs sont un indicateur : ils ne changent pas le statut sans nouvelle vérification.</p></details>
 </section>`;
   emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
-    schema: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: glFaq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }, { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
+}
+// ---------- ARMES (data/armes.json) : catalogue, boutiques et prix, variantes uniques de la carte, suivi des armes obtenues ----------
+// Arme obtenue : « possede:arme:<id> » dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte l'ignore).
+if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
+  const D = read('armes.json'), p = 'armes/', R = R_(p);
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const srcs = (ids) => ids.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const familles = [...new Set(D.armes.map((a) => a.famille))];
+  const conf = D.armes.filter((a) => a.statut === 'confirme');
+  const nUniq = D.armes.reduce((s, a) => s + (a.uniques_carte || []).length, 0) + D.autres_uniques.length;
+  const prixMin = (a) => (a.achat ? Math.min(...a.achat.map((x) => x.prix)) : 0);
+  const carte = (a) => `<li class="ar-it" data-ar-item data-id="${esc(a.id)}" data-fam="${esc(a.famille)}" data-prix="${prixMin(a)}" data-conf="${a.statut === 'confirme' ? 1 : 0}" data-text="${esc(norm([a.nom, a.famille, ...(a.uniques_carte || []).map((u) => u.nom), ...(a.achat || []).map((x) => x.boutique)].join(' ')))}">
+    <div class="ar-top"><span class="ar-fam">${esc(a.famille)}</span>${a.statut === 'confirme' ? '' : '<span class="ar-ac">présence à confirmer</span>'}</div>
+    <h3 class="ar-n">${esc(a.nom)}</h3>
+    ${a.achat ? `<ul class="ar-shops">${a.achat.map((x) => `<li><b>${$f(x.prix)}</b> · ${x.carte && mapIndex[x.carte] ? `<a href="${R}carte/?focus=${x.carte}">${esc(x.boutique)}</a>` : esc(x.boutique || 'boutique non précisée')}</li>`).join('')}</ul>` : '<p class="ar-muted">Prix en boutique non relevé.</p>'}
+    ${a.condition ? `<p class="ar-cond">${icon('alert')}${esc(a.condition)}</p>` : ''}
+    ${a.uniques_carte ? `<details class="ar-uniq"><summary>${a.uniques_carte.length} variante${a.uniques_carte.length > 1 ? 's' : ''} unique${a.uniques_carte.length > 1 ? 's' : ''} sur la carte</summary><ul>${a.uniques_carte.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul></details>` : ''}
+    <button type="button" class="btn btn--ghost ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>
+  </li>`;
+  const faq = [
+    ['Combien y a-t-il d’armes dans GTA 6 ?', `Notre catalogue recense ${D.armes.length} modèles, dont ${conf.length} confirmés en jeu, et ${nUniq} armes uniques placées sur la carte. Les totaux annoncés par les guides varient, car ils comptent différemment les variantes.`],
+    ['Où acheter des armes dans GTA 6 ?', `Dans les armureries et magasins de chasse de Leonida. Chaque fiche indique la boutique et le prix relevés (Iron & Oak, Big Shots, Chuck’s Tackle & Shot…). Ces prix viennent d’une seule source et restent à confirmer.`],
+    ['Combien d’armes peut-on porter ?', D.regles[0]]
+  ];
+  const body = `<section class="wrap section ar-page" data-ar data-total="${conf.length}">
+  <header class="ar-head">
+    <p class="kicker">${icon('shield')}Guide pratique</p>
+    <h1 class="h1">Armes de GTA 6</h1>
+    <p class="lead">Tous les modèles d’armes connus, classés par famille : où les acheter, à quel prix, et où trouver leurs ${nUniq} variantes uniques sur la carte. Coche celles que tu as déjà.</p>
+  </header>
+  <div class="ar-suivi" aria-live="polite"><p><b data-ar-n>0</b> / ${conf.length} armes confirmées obtenues</p><div class="ar-bar"><span data-ar-bar style="width:0%"></span></div><p class="ar-sync">Ta progression est sauvegardée avec ton compte.</p></div>
+  <label class="field ar-q">${icon('search')}<span class="sr-only">Rechercher une arme</span><input type="search" placeholder="Rechercher une arme, une boutique…" data-ar-q autocomplete="off" enterkeyhint="search"></label>
+  <div class="ar-filtres" role="group" aria-label="Filtrer les armes">
+    <div class="ar-chips"><button type="button" class="chip" data-ar-fam="" aria-pressed="true">Toutes <small>${D.armes.length}</small></button>${familles.map((f) => `<button type="button" class="chip" data-ar-fam="${esc(f)}" aria-pressed="false">${esc(f)} <small>${D.armes.filter((a) => a.famille === f).length}</small></button>`).join('')}</div>
+    <div class="ar-sel">
+      <label>Budget <input type="number" inputmode="numeric" min="0" step="100" placeholder="illimité" data-ar-budget> $</label>
+      <label>Trier <select data-ar-tri><option value="">Par famille</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option></select></label>
+      <label class="ar-check"><input type="checkbox" data-ar-masq> Masquer celles que j’ai</label>
+      <label class="ar-check"><input type="checkbox" data-ar-conf> Confirmées seulement</label>
+    </div>
+  </div>
+  <p class="ar-vide" data-ar-vide hidden>Aucune arme ne correspond.</p>
+  <ul class="ar-grid" data-ar-list>${D.armes.map(carte).join('')}</ul>
+  <section class="ar-sec"><h2 class="h3">${icon('eye')}Autres armes uniques de la carte</h2>
+    <ul class="ar-autres">${D.autres_uniques.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul>
+    <p>La liste complète des ${nUniq} armes uniques, rangée par secteur, est dans <a href="${R}astuces/armes-gratuites/">notre guide des armes gratuites</a>.</p></section>
+  <section class="ar-sec"><h2 class="h3">${icon('info')}À savoir</h2><ul>${D.regles.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></section>
+  <section class="gl-guide"><h2 class="h3">${icon('question')}Questions fréquentes</h2><div class="gl-faq">${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div></section>
+  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Un modèle est « confirmé » quand il est relevé dans le jeu sorti (NiaMeowDB) ou par une arme unique de notre carte ; la liste de GTA Wiki mêle jeu et anciennes fuites. Les prix et boutiques ne viennent que de NiaMeowDB : à confirmer. Sources : ${srcs(D.sources)}.</p>
+</section>`;
+  emit(p, layout({ p, title: 'Armes GTA 6 : liste complète, prix et boutiques', desc: descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`), body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] }));
+}
+
+// ---------- GARAGES ET PROPRIÉTÉS (data/garages.json) : comparateur placé dans la fiche encyclopedie/garages/ ----------
+// Garage possédé : « possede:<id du repère> » dans lg:carte-trouves (liste déjà synchronisée avec le compte) ; « visité » = l'id seul, coché sur la carte.
+const GARAGES = fs.existsSync(path.join(ROOT, 'data', 'garages.json')) ? read('garages.json') : null;
+let GV_JSON = null; // écrit avec data/carte.json, une fois write() disponible
+// ---------- MON GARAGE (outil personnel, noindex) : véhicules possédés, recherchés, rangement et valeur ----------
+// Stockage : « possede:veh:<slug> », « possede:vsouhait:<slug> », « possede:vinfo:<slug>|<garage>|<valeur>|<horodatage> »
+// dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte ignore les entrées « possede: »). Aucune donnée nouvelle côté serveur.
+{
+  const p = 'mon-garage/', R = R_(p);
+  const TYPES = Object.fromEntries(site.categories.vehicules.map((c) => [c.id, c.nom]));
+  const GAIN = {}; if (RANDY) for (const x of [...(RANDY.indices || []), ...(RANDY.libres || [])]) if (x.gain) GAIN[x.slug] = x.gain;
+  const vus = new Set(), liste = [];
+  for (const v of [...VEHICULES.map((v) => ({ ...v, u: 1 })), ...CATALOGUE.vehicules]) {
+    if (vus.has(v.slug)) continue; vus.add(v.slug);
+    liste.push({ s: v.slug, n: v.nom, t: v.type || 'autres', c: v.classe || v.sous || '', im: vehImagePath(v) || undefined, u: v.u || undefined, g: GAIN[v.slug] || undefined });
+  }
+  liste.sort((a, b) => a.n.localeCompare(b.n, 'fr'));
+  const gar = GARAGES ? GARAGES.proprietes.filter((g) => g.carte && Number.isInteger(g.places)).map((g) => ({ id: g.carte, n: g.nom, pl: g.places })) : [];
+  GV_JSON = JSON.stringify({ types: TYPES, garages: gar, vehicules: liste });
+  const body = `<section class="wrap section gv" data-gv>
+  <header class="gv-head">
+    <p class="kicker">${icon('car')}Outil personnel</p>
+    <h1 class="h1">Mon garage</h1>
+    <p class="lead">Note les véhicules que tu possèdes dans GTA 6, range-les dans tes garages et garde une liste de ceux que tu cherches. Tout est sauvegardé avec ton compte.</p>
+  </header>
+  <div class="gv-share-banner" data-gv-shared hidden><p>${icon('eye')}<span>Garage partagé par un joueur : lecture seule.</span></p><button type="button" class="btn btn--ghost" data-gv-mine>Voir mon garage</button></div>
+  <div class="gv-stats" aria-live="polite">
+    <div><b data-gv-n>0</b><span>véhicules</span></div>
+    <div><b data-gv-val>0 $</b><span data-gv-val-note>valeur notée</span></div>
+    <div><b data-gv-pl>–</b><span data-gv-pl-note>places libres</span></div>
+    <div><b data-gv-w>0</b><span>recherchés</span></div>
+  </div>
+  <div class="gv-tabs" role="tablist">
+    <button type="button" role="tab" class="chip" data-gv-tab="own" aria-selected="true">Mes véhicules</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="want" aria-selected="false">Recherchés</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="add" aria-selected="false">${icon('plus')}Ajouter</button>
+  </div>
+  <div class="gv-filtres">
+    <label class="field gv-q">${icon('search')}<span class="sr-only">Rechercher un véhicule</span><input type="search" placeholder="Rechercher un véhicule…" data-gv-q autocomplete="off" enterkeyhint="search"></label>
+    <div class="gv-sel">
+      <label>Catégorie <select data-gv-type><option value="">Toutes</option>${Object.entries(TYPES).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+      <label>Rareté <select data-gv-rar><option value="">Tous</option><option value="u">Emplacement unique connu</option><option value="g">Demandé par Randy</option></select></label>
+      <label>Trier <select data-gv-tri><option value="">Nom</option><option value="-v">Valeur décroissante</option><option value="g">Garage</option></select></label>
+    </div>
+  </div>
+  <p class="gv-vide" data-gv-vide hidden></p>
+  <ul class="gv-grid" data-gv-list></ul>
+  <button type="button" class="btn btn--ghost btn--wide" data-gv-more hidden>Afficher plus</button>
+  <div class="gv-actions"><button type="button" class="btn btn--ghost" data-gv-share>${icon('share')}Partager mon garage</button></div>
+  <section class="ar-sec gv-info"><h2 class="h3">${icon('info')}Comment ça marche</h2><ul>
+    <li>La valeur d'un véhicule n'est publiée par aucune source fiable pour tous les modèles : dans le jeu, l'appli WAiNK du téléphone affiche la valeur de revente quand tu scannes une voiture. Note-la ici. Pour les voitures de la <a href="${R}astuces/liste-randy/">liste de Randy</a>, le gain qu'il paie est proposé par défaut.</li>
+    <li>Les places libres viennent des garages que tu as cochés comme possédés sur la page <a href="${R}encyclopedie/garages/">Garages</a> (une place par véhicule).</li>
+    <li>« Emplacement unique connu » : véhicule dont une fiche détaille un emplacement précis. « Demandé par Randy » : modèle de sa liste.</li>
+    <li>Le partage crée un lien qui contient seulement la liste des modèles : ni nom, ni compte, ni valeur, ni garage.</li>
+  </ul></section>
+</section>`;
+  emit(p, layout({ p, title: `Mon garage | ${M}`, desc: 'Ton garage virtuel GTA 6 : véhicules possédés, garages, valeur et véhicules recherchés.', body, noindex: true, cls: 'p-list p-gv', scripts: ['garage.js'], styles: ['armes.css', 'garage.css'], crumbs: [['Accueil', ''], ['Mon garage', p]] }));
+}
+
+function garagesBloc(R) {
+  const G = GARAGES;
+  const SECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers', 'leonida-keys': 'Leonida Keys' };
+  const TYPES = { achat: ['À acheter', 'dollar', '#3ddc84'], histoire: ['Gratuit (histoire)', 'flag', '#ff3d6e'], secret: ['Secret', 'secret', '#b388ff'], bonus: ['Bonus (édition, GTA+)', 'star', '#ffb300'], nc: ['Non confirmé', 'question', '#8a8f98'] };
+  const typeDe = (x) => (x.type === 'edition' || x.type === 'gtaplus' ? 'bonus' : x.type);
+  const prix = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const srcs = (ids) => (ids || []).filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const mis = (id) => (id && MIS[id] ? `<a href="${R}missions/${id}/">${esc(MIS[id].nom)}</a>` : '');
+  const achats = G.proprietes.filter((x) => x.type === 'achat');
+  const total = achats.reduce((s, x) => s + x.prix, 0), totalR = achats.reduce((s, x) => s + x.prixReduit, 0);
+  const red = Math.round(G.achat.reduction.taux * 100);
+  const nc = G.non_confirmes.map((x) => ({ ...x, type: 'nc', secteur: x.secteur || '', deblocage: x.signale, statut: 'a-confirmer' }));
+  const liste = [...G.proprietes, ...nc];
+  const carte = (x) => {
+    const t = typeDe(x), [tn, ti, tc] = TYPES[t], f = x.carte && mapIndex[x.carte];
+    const comment = x.type === 'achat' ? `Achat dans l’appli ${esc(G.achat.app)}, disponible après ${mis(G.achat.deblocage_mission) || 'Daily Driver'} (chapitre 2).` : `${esc(x.deblocage || 'Non précisé par les sources.')}${x.mission ? ` Mission : ${mis(x.mission)}.` : ''}`;
+    const infos = [
+      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : 'Gratuit'}</dd></div>`,
+      `<div><dt>Places</dt><dd>${x.places || 'non précisé'}</dd></div>`,
+      x.type === 'achat' ? '' : `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
+      `<div class="gar-wide"><dt>${t === 'nc' ? 'Pourquoi non confirmé' : 'Comment l’obtenir'}</dt><dd>${comment}</dd></div>`,
+      x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
+      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
+    ].join('');
+    return `<li class="gar-it" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
+    <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
+    <h3 class="gar-n">${esc(x.nom)}</h3>${x.variantes ? `<p class="gar-var">Aussi écrit : ${x.variantes.map(esc).join(', ')}</p>` : ''}
+    <p class="gar-lieu">${icon('pin')}${esc(x.zone)}</p>
+    <dl class="gar-dl">${infos}</dl>
+    ${x.note ? `<p class="gar-note">${icon('alert')}${esc(x.note)}</p>` : ''}
+    <p class="gar-vu" data-gar-vu hidden>${icon('eye')}Visité sur la carte</p>
+    <div class="gar-act">${f ? `<a class="btn btn--ghost" href="${R}carte/?focus=${esc(x.carte)}">${icon('map')}Voir le repère</a>` : ''}${t === 'nc' ? '' : `<button type="button" class="btn btn--ghost gar-own" data-gar-own aria-pressed="false">${icon('check')}<span>Je le possède</span></button>`}</div>
+    ${x.sources ? `<p class="gar-src">Sources : ${srcs(x.sources)}</p>` : '<p class="gar-src">Une seule source (carte des joueurs) : à confirmer.</p>'}
+  </li>`;
+  };
+  const sects = [...new Set(liste.map((x) => x.secteur).filter(Boolean))];
+  return `<section class="gar-page" data-gar data-total="${achats.length}" aria-labelledby="gar-t">
+  <h2 class="h3" id="gar-t">${icon('garage')}Comparateur des garages</h2>
+  <p>${G.proprietes.length} garages connus et ${nc.length} signalés mais non confirmés. Les ${achats.length} garages à vendre coûtent ${prix(total)} au total, ou ${prix(totalR)} avec la réduction de ${red} %. ${esc(G.achat.capacite)}</p>
+  <div class="gar-suivi" aria-live="polite">
+    <div class="gar-prog"><p><b data-gar-n>0</b> / ${achats.length} garages à vendre possédés <small>Trophée « ${esc(G.achat.trophee.nom)} » : ${esc(G.achat.trophee.condition)}</small></p><div class="gar-bar"><span data-gar-bar style="width:0%"></span></div><p class="gar-trophee" data-gar-trophee hidden>${icon('trophy')}Les 8 garages sont cochés : le trophée ${esc(G.achat.trophee.nom)} devrait être débloqué.</p></div>
+    <div class="gar-budget"><p>Reste à payer : <b data-gar-reste>${prix(total)}</b></p>
+      <label class="gar-red"><input type="checkbox" data-gar-red> J’ai la réduction de ${red} % (BuckMe Gold)</label>
+      <label class="gar-cash">Mon argent : <input type="number" inputmode="numeric" min="0" step="1000" placeholder="0" data-gar-cash> $</label>
+      <p class="gar-apres" data-gar-apres hidden></p></div>
+    <p class="gar-sync">« Je le possède » est sauvegardé avec ton compte. C’est distinct de « visité », que tu coches sur la carte.</p>
+  </div>
+  <div class="gar-filtres" role="group" aria-label="Filtrer les garages">
+    <div class="gar-chips"><button type="button" class="chip" data-gar-type="" aria-pressed="true">Tous <small>${liste.length}</small></button>${Object.entries(TYPES).map(([id, [n, ic, c]]) => `<button type="button" class="chip" data-gar-type="${id}" aria-pressed="false" style="--c:${c}">${icon(ic)}${n} <small>${liste.filter((x) => typeDe(x) === id).length}</small></button>`).join('')}</div>
+    <div class="gar-sel">
+      <label>Secteur <select data-gar-sect><option value="">Tous</option>${sects.map((s) => `<option value="${s}">${esc(SECT[s] || s)}</option>`).join('')}</select></label>
+      <label>Places <select data-gar-places><option value="0">Toutes</option><option value="2">2 ou plus</option><option value="3">3 ou plus</option></select></label>
+      <label>Trier <select data-gar-tri><option value="">Par type</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option><option value="-places">Plus de places</option></select></label>
+      <label class="gar-cache"><input type="checkbox" data-gar-budget> Dans mon budget</label>
+      <label class="gar-cache"><input type="checkbox" data-gar-masq> Masquer ceux que je possède</label>
+    </div>
+  </div>
+  <p class="gar-vide" data-gar-vide hidden>Aucun garage ne correspond à ces filtres.</p>
+  <ul class="gar-grid" data-gar-list>${liste.map(carte).join('')}</ul>
+  <section class="gar-sec" aria-labelledby="gar-gold"><h2 class="h3" id="gar-gold">${icon('wallet')}Réduction BuckMe Gold : comment l’obtenir</h2>
+    ${G.buckme_gold ? G.buckme_gold.etapes.map((t) => `<p>${esc(t)}</p>`).join('') : `<p>${esc(G.achat.reduction.condition)}</p>`}
+    <p class="gar-src">Sources : ${srcs(G.buckme_gold ? G.buckme_gold.sources : G.achat.reduction.sources)}</p></section>
+  <section class="gar-sec" aria-labelledby="gar-planques"><h2 class="h3" id="gar-planques">${icon('home')}Planques de l’histoire</h2>
+    <p>${esc(G.planques_note)}</p>
+    <ul class="gar-pl">${G.planques.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} · chapitre ${x.chapitre}<br><small>De ${mis(x.debut) || '?'}${x.fin ? ` à ${mis(x.fin)}` : ' jusqu’à la fin'}</small>${x.carte && mapIndex[x.carte] ? ` <a href="${R}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>
+    <p class="gar-src">Sources : ${srcs(G.planques_sources)}</p></section>
+  <p class="gar-pas">${icon('info')}${esc(G.pas_des_garages)}</p>
+  <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec deux sources indépendantes ou une source officielle Rockstar ; les autres sont marquées « à confirmer ».</p>
+</section>`;
 }
 // ---------- FICHE GLITCH ----------
 for (const g of GLITCHS) {
@@ -2136,8 +2878,8 @@ for (const g of GLITCHS) {
   const carteLien = (e) => `${R}carte/?glitch=${g.slug}&focus=${e.carte}`;
   const body = `<article class="wrap fiche gl-fiche" style="--c:${C.c}" data-gl-fiche="${g.slug}">
   ${ongletsAstuces(R, 'glitchs')}
-  ${['corrige', 'faux'].includes(st.id) ? `<p class="gl-alerte">${icon('alert')}<span>Ce glitch ${st.id === 'faux' ? 'est faux ou trompeur' : 'ne fonctionne plus'} : la page reste en ligne pour information.</span></p>` : ''}
-  <figure class="gl-hero">${gVisuel(g, R)}</figure>
+  ${estPatche(st.id) ? bandeauPatch(g, R, st.id === 'faux') : ''}
+  <figure class="gl-hero">${gVisuel(g, R)}${GL_IMG_ROCKSTAR.includes(g.image) ? '<figcaption class="gl-credit">Image officielle : Rockstar Games</figcaption>' : ''}</figure>
   <header class="gl-fh">
     <p class="gl-cat">${icon(C.ic)}${esc(C.n)} · Glitch</p>
     <div class="gl-fh-t"><h1 class="h1">${esc(g.titre)}</h1>${gFav(g)}</div>
@@ -2165,7 +2907,7 @@ for (const g of GLITCHS) {
     <p class="gl-note">Les votes sont un indicateur : ils ne changent pas le statut sans nouvelle vérification de notre équipe. Un vote par compte et par glitch.</p>
   </section>
   ${(g.historique || []).length ? `<details class="gl-hist"><summary>${icon('clock')}Historique du statut</summary><ul>${g.historique.map((h) => `<li><b>${fmtDate(h.date)}</b> · ${esc(GSTATUTS[h.statut] ? GSTATUTS[h.statut].n : h.statut)} · ${esc(h.note)}</li>`).join('')}${st.avant ? `<li><b>${fmtDate(st.depuis.date)}</b> · À revérifier · Mise à jour ${esc(st.depuis.id)} sortie depuis les dernières sources (calculé automatiquement).</li>` : ''}</ul></details>` : ''}
-  ${GLITCHS.length > 1 ? `<section class="gl-s"><h2 class="h3">${icon('bolt')}Autres glitchs</h2><div class="gl-grid">${GLITCHS.filter((x) => x !== g).sort((a,b) => Number(b.cat === g.cat) - Number(a.cat === g.cat)).slice(0, 3).map((x) => gCarte(x, R)).join('')}</div><p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p></section>` : `<p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p>`}
+  ${GLITCHS.length > 1 ? `<section class="gl-s"><h2 class="h3">${icon('bolt')}Autres glitchs</h2><div class="gl-grid">${GLITCHS.filter((x) => x !== g && !estPatche(gStatut(x).id)).sort((a,b) => Number(b.cat === g.cat) - Number(a.cat === g.cat)).slice(0, 3).map((x) => gCarte(x, R)).join('')}</div><p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p></section>` : `<p><a class="btn" href="${R}glitchs/">${icon('list')}Tous les glitchs</a></p>`}
 </article>`;
   const howto = { '@context': 'https://schema.org', '@type': 'HowTo', name: g.titre, description: g.resume, inLanguage: 'fr', dateModified: g.verifieLe, datePublished: g.publieLe, step: g.etapes.map((e, i) => ({ '@type': 'HowToStep', position: i + 1, text: e.t })) };
   emit(p, layout({ p, title: titreSEO(g.slug === 'argent-infini-grange-rouge' ? 'Glitch argent infini GTA 6 : grange rouge et emplacement' : '', g.titre.includes('GTA 6') ? g.titre : `${g.titre} : glitch GTA 6`, `Glitch GTA 6 : ${g.court || g.titre}`), desc: descSEO(`Glitch GTA 6 : ${g.court || g.titre}.`, `${GSTATUTS[st.id].n}.`, g.resume), body, cls: 'p-fiche p-glitch', ogType: 'article', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/'], [g.court || g.titre, p]], schema: [howto] }));
@@ -2174,7 +2916,9 @@ for (const g of GLITCHS) {
 // statuts de fiabilité de la carte (mêmes libellés dans la légende et dans carte.js)
 const STATUTS_CARTE = [
   { id: 'verifie', n: 'Confirmé', ic: 'check', c: '#4da3ff', t: 'Vérifié en jeu, ou établi par une source officielle et une source indépendante.' },
-  { id: 'probable', n: 'Probable', ic: 'info', c: '#ffa53a', t: 'Position précise donnée par une carte de joueurs, ou appuyée par une capture prise en jeu sur place : pas encore vérifiée en jeu par notre équipe.' },
+  { id: 'capture', n: 'Capture en jeu', ic: 'eye', c: '#39dca0', t: 'Emplacement documenté par une capture d’écran prise en jeu par un joueur (lien vers la photo).' },
+  { id: 'probable', n: 'Probable', ic: 'info', c: '#ffa53a', t: 'Position précise donnée par un guide ou une carte de joueurs, appuyée par une photo du lieu ou un indice concordant : pas encore vérifiée en jeu par notre équipe.' },
+  { id: 'releve', n: 'Position indicative', ic: 'pin', c: '#c9a7ff', t: 'Relevé par des joueurs sur une carte communautaire, sans capture : la position peut être légèrement décalée.' },
   { id: 'nonconf', n: 'Approximatif', ic: 'compass', c: '#ffd23f', t: 'Secteur connu, position exacte inconnue : le repère indique une zone de recherche.' },
   { id: 'nonverif', n: 'Non vérifié', ic: 'question', c: '#b3aec4', t: 'Une seule source sans preuve, ou information provisoire : masqué par défaut.' },
   { id: 'officiel', n: 'Confirmé', ic: 'badge', c: '#39ff88', t: 'Confirmé par Rockstar Games.' },
@@ -2186,10 +2930,17 @@ const STATUTS_CARTE = [
   const CC = site.categories.carte, CO2 = site.carteOptions;
   const cc = (id) => CC.find((c) => c.id === id);
   const nbRep = features.filter((f) => !f.properties.label).length;
+  // même classement que les filtres de la carte (carteCat), pour que les chiffres du texte correspondent aux puces
+  const parCat = (id, sv) => features.filter((f) => !f.properties.label && carteCat(f.properties) === id && (!sv || (f.properties.service || f.properties.sous) === sv)).length;
   // guides liés (pages existantes seulement) : maillage interne visible, lisible par les moteurs de recherche
   const GUIDES = [['dossiers/argent-rapide/', "Gagner de l'argent rapidement", 'money', '#39ff88'], ['dossiers/codes-coffres/', 'Codes des coffres-forts', 'code', '#39ff88'], ['astuces/voiture-rare/', 'Emplacement des voitures rares', 'car', '#ff9a1f'], ['astuces/trouver-helicoptere/', 'Où trouver un hélicoptère', 'heli', '#ff9a1f'], ['astuces/armes-gratuites/', 'Armes gratuites', 'gun', '#ff3048'], ['dossiers/secrets/', 'Secrets et Easter Eggs', 'secret', '#ff2d87'], ['collection/tresor/', 'Emplacement des trésors', 'chest', '#b36bff'], ['collection/', 'Objets à collectionner', 'chest', '#b36bff'], ['dossiers/100-pour-cent/', 'Guide 100 %', 'trophy', '#19d3e3']]
     .filter(([u]) => pages.some((x) => x.p === u));
-  const body = `<h1 class="sr-only">Carte interactive de GTA 6 : argent, voitures rares, armes, secrets et objets</h1>
+  // SEO carte (10/12) : nombre de lieux arrondi au millier inférieur, pour que titre et description ne changent pas à chaque import
+  const nbArrondi = (Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
+  // carte par thème : pages de collection existantes, avec leur titre (aucune nouvelle page)
+  const THEMES = pages.filter((x) => /^collection\/[^/]+\/$/.test(x.p) && !/<meta name="robots" content="noindex/.test(x.html)).map((x) => { const m = x.html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/); return [x.p, m ? m[1].replace(/<[^>]+>/g, '').trim() : x.p]; })
+    .filter(([, t]) => t).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
+  const body = `<h1 class="sr-only">Carte interactive de GTA 6 en français : map de Leonida avec plus de ${nbArrondi} lieux</h1>
 <section class="atp" data-atlas-page>
   <div class="atp-stage" tabindex="0" role="application" aria-label="Carte de Leonida : glisse pour naviguer, pince ou molette pour zoomer"></div>
   <div class="atp-top">
@@ -2204,7 +2955,7 @@ const STATUTS_CARTE = [
       </div>
       <button type="button" class="atp-fbtn" data-filtres aria-haspopup="dialog">${icon('filter')}<span>Filtres</span><b class="atp-nf" data-nf hidden></b></button>
     </div>
-    <div class="atp-pop" data-pop-box role="group" aria-label="Recherches populaires"><button type="button" class="atp-pop-k" data-pop-tog aria-expanded="true" aria-controls="atp-pop-l">${icon('flame')}<span>Populaires</span>${icon('chevron')}</button><div class="atp-pop-l" id="atp-pop-l">${CO2.populaires.map((x, i) => `<button type="button" class="atp-popb" data-pop="${x.id}" aria-pressed="false" style="--c:${cc(x.cat).color}"${i >= 6 ? ' data-pop-extra hidden' : ''}>${icon(x.icon)}${esc(x.nom)}</button>`).join('')}${CO2.populaires.length > 6 ? `<button type="button" class="atp-popb atp-popb--plus" data-pop-plus aria-expanded="false">${icon('plus')}<span>Plus de recherches</span></button>` : ''}</div></div>
+    <div class="atp-pop" data-pop-box role="group" aria-label="Raccourcis de recherche"><button type="button" class="atp-pop-k" data-pop-tog aria-expanded="true" aria-controls="atp-pop-l">${icon('flame')}<span>Raccourcis</span>${icon('chevron')}</button><div class="atp-pop-l" id="atp-pop-l">${CO2.populaires.map((x, i) => `<button type="button" class="atp-popb" data-pop="${x.id}" aria-pressed="false" style="--c:${cc(x.cat).color}"${i >= 6 ? ' data-pop-extra hidden' : ''}>${icon(x.icon)}${esc(x.nom)}</button>`).join('')}${CO2.populaires.length > 6 ? `<button type="button" class="atp-popb atp-popb--plus" data-pop-plus aria-expanded="false">${icon('plus')}<span>Plus de recherches</span></button>` : ''}</div></div>
     <div class="atp-vide" data-vide hidden role="status">${icon('search')}<span>Choisis ce que tu recherches pour afficher les lieux sur la carte.</span></div>
     <div class="atp-solo atp-keep" data-keep hidden role="status">${icon('pin')}<span>Repère choisi : <b data-keep-nom></b></span><button type="button" data-keep-voir>${icon('arrow-right')}Voir</button><button type="button" class="atp-keep-x" data-keep-off aria-label="Effacer le repère choisi">${icon('x')}</button></div>
     <div class="atp-solo" data-solo hidden role="status">${icon('flag')}<span>Seul le lieu de ta mission est affiché : <b data-solo-nom></b>.<i class="atp-solo-more"> Choisis ce que tu cherches pour voir le reste.</i></span><button type="button" data-solo-off>${icon('map')}Tout afficher</button></div>
@@ -2218,20 +2969,38 @@ const STATUTS_CARTE = [
   </div>
   <div class="atp-leg" id="atp-leg" hidden>
     <div class="atp-leg-h"><b>Légende</b><button type="button" data-leg-x aria-label="Fermer la légende">${icon('x')}</button></div>
+    <p class="atp-leg-info"><a href="#carte-infos" data-infos>${icon('info')}À propos de la carte : contenu, filtres et progression</a></p>
     <p>Choisis ce que tu recherches pour afficher les lieux sur la carte.</p>
     <details class="atp-leg-d"><summary>Catégories de la carte</summary><ul class="atp-leg-c">${CC.map((c) => `<li><span class="hl-dot" style="--c:${c.color}">${icon(c.icon)}</span><span><b>${esc(c.nom)}</b>${esc(c.sens)}</span></li>`).join('')}</ul></details>
     <ul class="atp-leg-b"><li><span class="atp-leg-ring"></span>Bordure pleine : emplacement vérifié en jeu</li><li><span class="atp-leg-ring atp-leg-ring--d"></span>Pointillés : approximatif ou à confirmer</li></ul>
-    <details class="atp-leg-d"><summary>Statuts de fiabilité</summary><ul class="atp-leg-s">${STATUTS_CARTE.slice(0, 4).map((x) => `<li><span class="pn-st" style="--c:${x.c}">${icon(x.ic)}${esc(x.n)}</span><span>${esc(x.t)}</span></li>`).join('')}</ul></details>
-    <details class="atp-leg-d"><summary>Guides liés</summary><ul class="atp-leg-g">${GUIDES.map(([u, t, ic, c]) => `<li><a href="${R}${u}" style="--c:${c}">${icon(ic)}${esc(t)}</a></li>`).join('')}</ul></details>
+    <details class="atp-leg-d"><summary>Statuts de fiabilité</summary><ul class="atp-leg-s">${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `<li><span class="pn-st" style="--c:${x.c}">${icon(x.ic)}${esc(x.n)}</span><span>${esc(x.t)}</span></li>`).join('')}</ul></details>
+    <details class="atp-leg-d"><summary><h2>Recherches fréquentes sur la carte</h2></summary><ul class="atp-leg-g">${GUIDES.map(([u, t, ic, c]) => `<li><a href="${R}${u}" style="--c:${c}">${icon(ic)}${esc(t)}</a></li>`).join('')}</ul></details>
+    <details class="atp-leg-d"><summary><h2>Ce que montre la carte de GTA 6</h2></summary><p>Cette carte (map) interactive de Leonida réunit ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions (${CARTE.regions.map((r) => esc(r.nom)).join(', ')}).</p><ul class="atp-leg-n">${CC.map((c) => [c, parCat(c.id)]).filter(([, n]) => n).map(([c, n]) => `<li><b>${n}</b> ${esc(c.nom.toLowerCase())}</li>`).join('')}</ul></details>
+    ${THEMES.length ? `<details class="atp-leg-d"><summary><h2>Carte par thème : collections de GTA 6</h2></summary><ul class="atp-leg-g">${THEMES.map(([u, t]) => `<li><a href="${R}${u}" style="--c:#b36bff">${icon('chest')}${t}</a></li>`).join('')}</ul></details>` : ''}
+    <details class="atp-leg-d"><summary><h2>Comment utiliser la carte</h2></summary><ol class="atp-leg-o"><li>Choisis une catégorie, une recherche populaire ou tape ce que tu cherches.</li><li>Touche un repère pour lire sa fiche : emplacement, comment l'obtenir et lien vers le guide complet.</li><li>Filtre par région avec le bouton Régions et suis ta progression avec le bouton Progression.</li><li>Regarde la bordure du repère : pleine, l'emplacement est vérifié en jeu ; en pointillés, il est approximatif ou à confirmer.</li></ol></details>
+    <details class="atp-leg-d"><summary><h2>Questions fréquentes</h2></summary><h3>Existe-t-il une map de GTA 6 en français&nbsp;?</h3><p>Oui : cette carte est entièrement en français. Elle regroupe ${nbRep.toLocaleString('fr-FR')} repères relevés par les joueurs et par nos guides, avec un niveau de fiabilité pour chaque point.</p><h3>Les emplacements de la carte sont-ils fiables&nbsp;?</h3><p>Chaque repère indique sa fiabilité : ${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `${esc(x.n.toLowerCase())} (${esc(x.t.charAt(0).toLowerCase() + x.t.slice(1).replace(/[.:].*$/, '').trim())})`).join(', ')}.</p><h3>La carte est-elle gratuite&nbsp;?</h3><p>Oui, la carte est gratuite et s'utilise directement dans le navigateur, sur mobile comme sur ordinateur.</p></details>
   </div>
   <div class="atp-regions" role="group" aria-label="Liste, régions et progression"><button type="button" class="atp-list" data-list>${icon('list')}Liste<small data-n="vue"></small></button><button type="button" class="atp-regb" data-reg-btn aria-haspopup="menu" aria-expanded="false">${icon('map')}<span data-reg-nom>Régions</span>${icon('chevron')}</button><button type="button" class="atp-progb" data-prog aria-label="Ma progression">${icon('progress')}<span>Progression</span></button>
     <div class="atp-regm" data-reg-menu role="menu" hidden><button type="button" role="menuitem" data-reg="">${icon('expand')}Toutes les régions</button>${CARTE.regions.map((r) => `<button type="button" role="menuitem" data-reg="${r.id}" style="--c:${r.couleur}"><i></i>${esc(r.nom)}</button>`).join('')}</div></div>
   <div class="atp-snack" data-snack role="status" aria-live="polite" hidden><span data-snack-t></span><button type="button" data-snack-undo>Annuler</button></div>
   <div class="atp-panel" data-panel role="region" aria-label="Détails" hidden aria-live="polite"></div>
   <details class="at-attrib at-attrib--page"><summary>${icon('info')}Sources</summary><p>${ATTRIB_HTML(R)} Lieux : GTADB, CC BY 4.0. Objets, armes, véhicules, braquages, commerces et activités : <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira et contributeurs), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, positions converties et textes traduits.</p></details>
+</section>
+<section class="atp-info" id="carte-infos" aria-labelledby="carte-infos-t">
+  <h2 id="carte-infos-t">La carte interactive GTA 6 en bref</h2>
+  <p>Cette map GTA 6 en français couvre tout l'État de Leonida : ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions. Chaque repère indique son niveau de fiabilité, du lieu confirmé à la position indicative.</p>
+  <ul>
+    <li><b>Véhicules</b> : ${parCat('vehicules').toLocaleString('fr-FR')} emplacements de voitures, motos et versions uniques, avec un lien vers la <a href="${R}vehicules/">fiche du véhicule</a> quand elle existe.</li>
+    <li><b>Collections</b> : ${parCat('collection').toLocaleString('fr-FR')} objets à collectionner, dont les flamants roses et les cartes à collectionner (<a href="${R}collection/">toutes les collections</a>).</li>
+    <li><b>Secrets et Easter Eggs</b> : ${parCat('secrets') ? `${parCat('secrets').toLocaleString('fr-FR')} lieux insolites et clins d'œil (<a href="${R}dossiers/secrets/">dossier des secrets</a>)` : `les secrets déjà documentés sont réunis dans le <a href="${R}dossiers/secrets/">dossier des secrets</a> ; leurs repères arrivent sur la carte une fois l'emplacement vérifié`}.</li>
+    <li><b>Missions</b> : ${parCat('missions').toLocaleString('fr-FR')} repères, dont ${(parCat('missions') - parCat('missions', 'Événement aléatoire')).toLocaleString('fr-FR')} lieux de missions et ${parCat('missions', 'Événement aléatoire').toLocaleString('fr-FR')} événements aléatoires ; les solutions sont dans le <a href="${R}missions/">guide des missions</a>.</li>
+    <li><b>Filtres</b> : recherche, catégories et sous-catégories, région ou quartier, niveau de fiabilité, éléments rares, masquage des spoilers.</li>
+    <li><b>Progression</b> : marque les lieux trouvés et masque-les ; ta progression reste sur cet appareil, se synchronise avec ton compte si tu en as un et peut être exportée.</li>
+  </ul>
+  <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
-  emit(p, layout({ p, title: 'Carte GTA 6 interactive : lieux et véhicules', desc: `Carte GTA 6 en français : voitures rares (Penumbra FF, supercars), codes des coffres, armes gratuites, trésors et objets du 100 %, avec la fiabilité.`, body, schema, cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
+  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 en français : plus de ${nbArrondi} lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
 }
 
 // ---------- LIEUX ----------
@@ -2252,7 +3021,7 @@ const STATUTS_CARTE = [
     <span class="card-body"><span class="card-kicker">${esc(c.nom.replace(/s$/, '').replace("Points d'intérêt", "Point d'intérêt"))}${reg && l.type !== 'region' ? ` · ${esc(reg.nom)}` : ''}</span><b class="card-title"><a href="${R}lieux/${l.id}/">${esc(l.nom)}</a></b>
     <span class="card-desc">${esc(l.desc)}${l.acces ? ` <i>${icon('compass')}${esc(l.acces)}</i>` : ''}</span>
     <span class="card-meta">${badge(l.statut)}</span></span>
-    <span class="card-actions">${m ? `<a class="card-cta" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="card-cta card-cta--off">${icon('question')}Position non vérifiée</span>`}${l.enc ? `<a class="card-cta" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche</a>` : ''}<button class="card-cta fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: l.id, type: 'lieu', t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: color }))}' aria-pressed="false" aria-label="Favori : ${esc(l.nom)}">${icon('heart')}</button></span>
+    <span class="card-actions">${m ? `<a class="card-cta" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="card-cta card-cta--off">${icon('question')}Position non vérifiée</span>`}${l.enc && E[l.enc] ? `<a class="card-cta" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche</a>` : ''}<button class="card-cta fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: l.id, type: 'lieu', t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: color }))}' aria-pressed="false" aria-label="Favori : ${esc(l.nom)}">${icon('heart')}</button></span>
   </article>`;
   };
   const body = `<section class="wrap section" data-list>
@@ -2282,6 +3051,37 @@ function misSrc(m) {
   const ex = ind.length >= 2 ? `Existence de la mission recoupée par ${esc(ind.join(' et '))}.` : `Mission listée par ${esc(ind.join(', ') || m.sources[0])}${agr.length ? ` (et ${esc(agr.join(', '))}, qui reprend d'autres guides)` : ''} : pas encore recoupée par une source indépendante.`;
   return `${ex} Étapes, récompense et aide rédigées par ${M} d'après les guides cités, pas encore vérifiées en jeu.`;
 }
+// ---------- AUTOUR D'UN LIEU : repères de la carte dans un rayon donné (comptés, jamais estimés à la main) ----------
+const minus1 = (t) => (/^[A-ZÀ-Ý][a-zà-ÿ]/.test(t) && !/'n'/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t);
+const CAT_AUTOUR = { collection: 'Objets à collectionner', armes: 'Armes', argent: 'Argent et braquages', commerces: 'Commerces', services: 'Services', activites: 'Activités', vehicules: 'Véhicules', missions: 'Missions' };
+function autourDuLieu(l, R) {
+  if (l.type === 'region' || !['exacte', 'zone'].includes(l.precision)) return '';
+  const f0 = mapIndex[l.id]; if (!f0) return '';
+  const [x0, y0] = f0.geometry.coordinates, rayon = l.type === 'quartier' ? 900 : 450;
+  const pres = features.filter((f) => f !== f0 && CAT_AUTOUR[f.properties.cat] && Math.hypot(f.geometry.coordinates[0] - x0, f.geometry.coordinates[1] - y0) <= rayon);
+  if (pres.length < 3) return '';
+  const parCat = new Map();
+  for (const f of pres) { const c = f.properties.cat, t = f.properties.service || f.properties.sous || 'Autre'; if (!parCat.has(c)) parCat.set(c, new Map()); const m = parCat.get(c); m.set(t, (m.get(t) || 0) + 1); }
+  const lignes = Object.keys(CAT_AUTOUR).filter((c) => parCat.has(c)).map((c) => {
+    const m = [...parCat.get(c)].sort((a, b) => b[1] - a[1]);
+    const tot = m.reduce((n, [, k]) => n + k, 0);
+    const detail = c === 'vehicules' || c === 'missions' ? '' : ` : ${m.slice(0, 5).map(([t, k]) => `${k} × ${esc(minus1(String(t)))}`).join(', ')}${m.length > 5 ? '…' : ''}`;
+    return `<div><dt><a href="${R}carte/?cat=${c}">${esc(CAT_AUTOUR[c])}</a></dt><dd>${tot} repère${tot > 1 ? 's' : ''}${detail}</dd></div>`;
+  });
+  const nommes = pres.filter((f) => ['commerces', 'services', 'argent', 'armes'].includes(f.properties.cat) && f.properties.nom && !/^(Coffre|Distributeur|Arme au sol|Vitrine)/i.test(f.properties.nom))
+    .map((f) => [f, Math.round(Math.hypot(f.geometry.coordinates[0] - x0, f.geometry.coordinates[1] - y0) / 10) * 10]).sort((a, b) => a[1] - b[1]).slice(0, 6);
+  // véhicules du catalogue repérés autour : liens vers leurs fiches (maillage lieux → véhicules)
+  const vehDe = (autourDuLieu.vehDe ||= Object.fromEntries(Object.entries(CAT_CARTE).flatMap(([sl, ids]) => (Array.isArray(ids) ? ids : []).map((i) => [i, sl]))));
+  const vehProches = [...new Set(pres.filter((f) => f.properties.cat === 'vehicules').map((f) => (f.properties.id.startsWith('v-') ? f.properties.id.slice(2) : vehDe[f.properties.id])).filter(Boolean))]
+    .map((sl) => VEHICULES.find((x) => x.slug === sl) || CATALOGUE.vehicules.find((x) => x.slug === sl)).filter((v) => v && !Object.hasOwn(SEO_EXCL, `vehicules/${v.slug}/`)).slice(0, 8);
+  return `<section class="veh-tech lieu-autour" aria-labelledby="autour-t"><h2 id="autour-t" class="h3">${icon('locate')}Autour de ${esc(l.nom)} sur la carte</h2>
+  <p class="muted small">${pres.length} repères de la carte interactive à moins de ${rayon} m environ du repère de ce lieu.</p>
+  <dl class="facts veh-tech-grid">${lignes.join('')}</dl>
+  ${nommes.length ? `<h3 class="h4">Le plus proche</h3><ul class="autour-liste">${nommes.map(([f, d]) => `<li><a href="${R}carte/?focus=${esc(f.properties.id)}">${esc(f.properties.nom)}</a> <span class="muted">· ${esc(minus1(String(f.properties.service || f.properties.sous || '')))} · ~${d} m</span></li>`).join('')}</ul>` : ''}
+  ${vehProches.length ? `<h3 class="h4">Véhicules repérés autour</h3><ul class="autour-liste">${vehProches.map((v) => `<li><a href="${R}vehicules/${v.slug}/">${esc(v.nom)}</a></li>`).join('')}</ul>` : ''}
+  <p class="muted small">Repères issus de la carte communautaire Open GTA 6 Map (CC BY 4.0) et de GTADB, à vérifier en jeu.</p></section>`;
+}
+
 // ---------- PAGES DES LIEUX (une URL par lieu) ----------
 for (const l of LIEUX) {
   const p = `lieux/${l.id}/`, R = R_(p);
@@ -2291,6 +3091,8 @@ for (const l of LIEUX) {
   const m = onMap(l.id);
   const vg = vign(l.id, R);
   const vehs = VEHICULES.filter((v) => v.lieu === l.id || (l.type === 'region' && L[v.lieu] && L[v.lieu].region === l.id));
+  // véhicules du catalogue dont la fiche (texte GTA Wiki « Où le trouver ») cite ce lieu : ex. Rhino Tank → Base aérienne de Mile Zero
+  if (l.type !== 'region' && l.nom.length >= 8) for (const [sl, w] of Object.entries(WIKI_V.vehicules || {})) if (w.obtenir && w.obtenir.toLowerCase().includes(l.nom.toLowerCase()) && !vehs.some((v) => v.slug === sl) && !Object.hasOwn(SEO_EXCL, `vehicules/${sl}/`)) { const v = CATALOGUE.vehicules.find((x) => x.slug === sl); if (v) vehs.push(v); }
   const mis = [...new Set(MLIEUX.filter((e) => e.lieu === l.id).flatMap((e) => e.missions))].map((id) => MIS[id]).filter(Boolean).sort((a, b) => (a.num || 999) - (b.num || 999));
   const dedans = l.type === 'region' ? LIEUX.filter((x) => x.id !== l.id && x.region === l.id).slice(0, 24) : zone ? voisinsDe(LIEUX.filter((x) => x.region === zone && x.type !== 'region'), l, 6) : [];
   const similaires = LIEUX.filter(x => x.type === l.type);
@@ -2307,6 +3109,7 @@ for (const l of LIEUX) {
   </header>
   ${vg && m ? `<a class="map-banner" href="${R}carte/?focus=${l.id}" style="--img:url(${vg})"><i></i><span>${icon('map')}Voir sur la carte</span><small>${l.precision === 'exacte' ? 'Position vérifiée' : 'Position approximative'}</small></a>` : ''}
   <section class="answer"><span class="answer-k">${icon('pin')}${l.type === 'region' ? 'La région' : 'Le lieu'}</span><p>${esc(l.desc)}</p></section>
+  ${l.wiki ? `<section class="known lieu-wiki"><h2 class="h3">${icon('book')}Ce qu'en dit GTA Wiki</h2><ul>${l.wiki.faits.map((f) => `<li>${esc(f)}</li>`).join('')}</ul><p class="muted small">Source : <a href="https://gta.wiki/wiki/${encodeURIComponent(l.wiki.page.replace(/ /g, '_'))}" target="_blank" rel="nofollow noopener">GTA Wiki, ${esc(l.wiki.page)}</a> (CC BY-SA 3.0), résumé en français par GTA 6 Facile.</p></section>` : ''}
   <div class="actions">
     ${m ? `<a class="btn btn--primary" href="${R}carte/?focus=${l.id}">${icon('map')}Voir sur la carte</a>` : `<span class="btn btn--off" aria-disabled="true">${icon('map')}Position non vérifiée</span>`}
     ${l.enc && E[l.enc] ? `<a class="btn" href="${R}encyclopedie/${l.enc}/">${icon('book')}Fiche encyclopédie</a>` : ''}
@@ -2318,9 +3121,11 @@ for (const l of LIEUX) {
     ${l.service ? `<div><dt>${icon('bolt')}On y trouve</dt><dd>${esc(l.service)}</dd></div>` : ''}
     <div><dt>${icon('shield')}Fiabilité</dt><dd>${esc(statut(l.statut).nom)}${l.precision ? ` · position ${l.precision === 'exacte' ? 'vérifiée' : l.precision === 'zone' ? 'à l’échelle de la zone' : 'approximative'}` : ''}</dd></div>
   </dl>
+  ${autourDuLieu(l, R)}
+  ${encFusionBloc('lieu:' + l.id, R)}
   ${astuce ? `<section class="related"><h2 class="h3">${icon('bolt')}Le guide pour ce lieu</h2><div class="minis">${relCard(l.astuce, R)}</div></section>` : ''}
   ${mis.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions ici</h2><div class="minis">${mis.slice(0, 8).map((x) => mini(`missions/${x.id}/`, 'flag', x.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${x.chapitre}`, x.nom, '#ff3d6e')).join('')}</div></section>` : ''}
-  ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R)).join('')}</div></section>` : ''}
+  ${vehs.length ? `<section class="related"><h2 class="h3">${icon('car')}Véhicules à trouver ${l.type === 'region' ? 'dans la région' : 'ici'}</h2><div class="minis">${vehs.slice(0, 8).map((v) => relCard(v.slug, R) || mini(`vehicules/${v.slug}/`, 'car', v.classe || 'Véhicule', v.nom, '#ff9a1f')).join('')}</div></section>` : ''}
   ${dedans.length ? `<section class="related"><h2 class="h3">${icon('pin')}${l.type === 'region' ? 'Dans cette région' : 'À proximité, dans la même région'}</h2><div class="minis">${dedans.map((x) => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom.replace(/s$/, ''), x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
   ${autresLieux.length ? `<section class="related"><h2 class="h3">${icon('pin')}Autres lieux de cette catégorie</h2><div class="minis">${autresLieux.map(x => mini(`lieux/${x.id}/`, x.icon, cat('lieux', x.type).nom, x.nom, cat('lieux', x.type).color)).join('')}</div></section>` : ''}
   ${sourcesBlock(l.sources)}
@@ -2333,6 +3138,102 @@ for (const l of LIEUX) {
   }));
 }
 
+// ---------- ENCYCLOPÉDIE : DOSSIERS APPROFONDIS (data/encyclopedie-dossiers.json) ----------
+// Textes rédigés à partir des fiches déjà sourcées du site ; les sections « auto » sont calculées ici à partir des données
+// (catalogue, lieux, carte communautaire, statuts). Les sources de chaque dossier = celles des fiches qu'il cite.
+const ENC_DOS = fs.existsSync(path.join(ROOT, 'data', 'encyclopedie-dossiers.json')) ? read('encyclopedie-dossiers.json').dossiers : [];
+for (const D of ENC_DOS) if (ENC_TOUTES.some((e) => e.slug === D.slug)) throw new Error(`dossier encyclopédie : « ${D.slug} » existe déjà comme fiche`);
+{
+  const fr = (n) => n.toLocaleString('fr-FR').replace(/ | /g, ' ');
+  const pl = (n, s, p) => `${fr(n)} ${n > 1 ? (p || s + 's') : s}`;
+  const groupeNom = Object.fromEntries((CATALOGUE.groupes || []).map((g) => [g.id, g.nom.toLowerCase()]));
+  const MARQUES_REELLES = ['Acura', 'Alfa', 'AMC', 'Aston', 'Audi', 'Bell', 'Bentley', 'BMW', 'Brabus', 'Bugatti', 'Buick', 'Cadillac', 'Caterpillar', 'Chevrolet', 'Chrysler', 'Corvette', 'Dodge', 'Ducati', 'Eurocopter', 'Ferrari', 'Fiat', 'Ford', 'Freightliner', 'GMC', 'Harley-Davidson', 'Honda', 'Hummer', 'Infiniti', 'International', 'Isuzu', 'Jaguar', 'Jeep', 'Kawasaki', 'Kenworth', 'Lamborghini', 'Land', 'Learjet', 'Lexus', 'Lincoln', 'Lotus', 'Maserati', 'Mazda', 'McLaren', 'Mercedes-Benz', 'Mercury', 'Mitsubishi', 'Nissan', 'Oldsmobile', 'Peterbilt', 'Plymouth', 'Pontiac', 'Porsche', 'Ram', 'Rolls-Royce', 'Shelby', 'Subaru', 'Suzuki', 'Tesla', 'Toyota', 'Triumph', 'Volkswagen', 'Volvo', 'Yamaha'];
+  const ALIAS_R = { Chevy: 'Chevrolet', VW: 'Volkswagen', Harley: 'Harley-Davidson', Mercedes: 'Mercedes-Benz', RAM: 'Ram', Land: 'Land Rover', Alfa: 'Alfa Romeo', Aston: 'Aston Martin' };
+  const reel = (y) => { const t = String(y.inspiration || '').replace(/^((\d{4}s?|\d{4}\s*[-–]\s*\d{2,4})\s+)+/i, '').split(/[\s,/;]+/)[0] || ''; const k = MARQUES_REELLES.includes(t) || ALIAS_R[t] ? (ALIAS_R[t] || t) : null; return k; };
+  const top = (m, n) => [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+  const compte = (arr, f) => { const m = new Map(); for (const x of arr) { const k = f(x); if (k) m.set(k, (m.get(k) || 0) + 1); } return m; };
+  const V = CATALOGUE.vehicules || [];
+  const parMarque = new Map(); for (const y of V) if (y.fabricant) (parMarque.get(y.fabricant) || parMarque.set(y.fabricant, []).get(y.fabricant)).push(y);
+  const marquesTri = [...parMarque.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  const OGM = features.map((f) => f.properties).filter((p) => p.src === 'ogm');
+  const carteLien = (id) => (mapIndex[id] ? `carte/?focus=${id}` : null);
+  const SRC_CATALOGUE = [['GTABase — véhicules de GTA 6', 'https://www.gtabase.com/fr/gta-6/vehicules/'], ['gta6guide.fr — véhicules', 'https://gta6guide.fr/gta-6/vehicules'], ['GTA Wiki — Vehicles in GTA VI', 'https://gta.wiki/w/Vehicles_in_GTA_VI']];
+  const AUTO = {
+    'marques-principales': () => ({ titre: 'Les grandes marques', icon: 'car', intro: 'Les marques qui comptent au moins quatre modèles dans notre catalogue, de la plus fournie à la moins fournie.', items: marquesTri.filter(([, L]) => L.length >= 4).map(([m, L]) => {
+      const r = top(compte(L, reel), 3), g = top(compte(L, (y) => groupeNom[y.groupe]), 3), ex = L.find((y) => CATALOGUE.fiches[y.slug] && reel(y)) || L[0];
+      return { t: m, n: String(L.length), d: `${pl(L.length, 'modèle')}, surtout ${g.map(([k]) => k.replace(/^suv$/i, 'SUV')).join(', ')}.${r.length ? ` Inspirations réelles : ${r.map(([k, n]) => `${k} (${n})`).join(', ')}.` : ''} Exemple : ${ex.nom}.`, lien: `vehicules/${ex.slug}/` };
+    }) }),
+    'marques-secondaires': () => { const L = marquesTri.filter(([, x]) => x.length < 4); return { titre: 'Les autres marques', icon: 'list', intro: `${pl(L.length, 'autre marque', 'autres marques')} ne comptent qu'un à trois modèles. Leurs modèles réels, quand ils sont connus :`, items: L.map(([m, x]) => { const r = top(compte(x, reel), 2); return { t: m, n: String(x.length), d: `${x.map((y) => y.modele || y.nom).join(', ')}${r.length ? ` · ${r.map(([k]) => k).join(', ')}` : ''}`, lien: `vehicules/${x[0].slug}/` }; }) }; },
+    'marques-heritage': () => { const h = compte(V, (y) => y.aussi); const sans = V.filter((y) => !y.aussi).length; return { titre: 'Des modèles déjà vus dans la série', icon: 'clock', intro: 'Pour chaque modèle, les guides indiquent s\'il existait déjà dans un ancien GTA. Un modèle sans mention n\'est pas forcément nouveau : l\'information manque simplement.', items: [...top(h, 6).map(([k, n]) => ({ t: `Déjà dans ${k}`, n: String(n), d: `${pl(n, 'modèle')} de notre catalogue.` })), { t: 'Sans antécédent indiqué', n: String(sans), d: `${pl(sans, 'modèle')} : nouveaux, ou antécédent non renseigné par les sources.` }] }; },
+    'constructeurs-reels': () => { const r = compte(V, reel); const n = V.filter(reel).length; return { titre: 'Les constructeurs réels les plus imités', icon: 'car', intro: `Sur ${pl(V.length, 'véhicule')} de notre catalogue, ${fr(n)} ont un constructeur réel identifiable dans leur inspiration. Voici les plus repris.`, items: top(r, 10).map(([k, c]) => { const L = V.filter((y) => reel(y) === k); const mq = top(compte(L, (y) => y.fabricant), 2).map(([x]) => x); return { t: k, n: String(c), d: `${pl(c, 'modèle')}, surtout chez ${mq.join(' et ')}. Exemple : ${L[0].nom} (${L[0].inspiration}).`, lien: `vehicules/${L[0].slug}/` }; }) }; },
+    'vehicules-miami': () => { const L = V.filter((y) => /Miami|Florida/.test(y.inspiration || '') || /Miami|Florida/.test((CATALOGUE.fiches[y.slug] || {}).inspiration || '')); return L.length ? { titre: 'Des véhicules typiques de Miami', icon: 'compass', intro: 'Certains véhicules reprennent directement des modèles ou des livrées de Miami, selon les guides.', items: L.map((y) => ({ t: y.nom, d: `Inspiration : ${(CATALOGUE.fiches[y.slug] || {}).inspiration || y.inspiration}.`, lien: `vehicules/${y.slug}/` })) } : null; },
+    'lieux-inspires': () => { const L = OGM.filter((p) => /inspir|version du jeu/i.test(p.desc || '') && (p.service === 'Lieu remarquable')); return { titre: 'Des monuments reconnaissables', icon: 'star', intro: `${pl(L.length, 'lieu remarquable', 'lieux remarquables')} de la carte de joueurs Open GTA 6 Map sont rapprochés d'un lieu réel. Touche « Voir sur la carte » pour les situer.`, items: L.map((p) => ({ t: p.nom, d: p.desc, carte: p.id })) }; },
+    'regions': () => ({ titre: 'Les six régions', icon: 'map', items: LIEUX.filter((l) => l.type === 'region').map((l) => { const q = LIEUX.filter((x) => x.region === l.id && x.type === 'quartier').map((x) => x.nom); const b = LIEUX.filter((x) => x.region === l.id && x.type !== 'quartier' && x.type !== 'region').length; const e = ENC_TOUTES.find((x) => x.slug === l.id); return { t: l.nom, d: `${l.desc}${e && e.sait[0] ? ` ${e.sait.find((s) => /Rockstar/.test(s)) || ''}` : ''}${q.length ? ` Quartiers cités : ${q.join(', ')}.` : ''}${b ? ` ${pl(b, 'lieu détaillé', 'lieux détaillés')} sur le site.` : ''}`.replace(/\s+/g, ' ').trim(), lien: `lieux/${l.id}/` }; }) }),
+    'zones-carte': () => { const z = compte(OGM, (p) => p.zone); const L = top(z, 10); const cat = (zn) => top(compte(OGM.filter((p) => p.zone === zn), (p) => p.service), 3).map(([k, n]) => `${k.toLowerCase()} (${n})`).join(', '); return { titre: 'Les secteurs les plus fournis sur la carte', icon: 'pin', intro: 'Nombre de repères de la carte de joueurs (Open GTA 6 Map) par secteur. Ces repères sont communautaires : ils donnent une idée de ce qu\'on trouve où, pas un inventaire officiel.', items: L.map(([k, n]) => ({ t: k, n: fr(n), d: `Surtout : ${cat(k)}.`, lien: 'carte/' })) }; },
+    'lieux-sans-region': () => { const L = LIEUX.filter((l) => !l.region && l.type !== 'region' && !l.id.startsWith('act-')); return { titre: 'Lieux dont la région reste à préciser', icon: 'question', intro: 'Ces lieux sont cités par les guides, mais leur région n\'est pas encore établie avec certitude.', items: L.map((l) => ({ t: l.nom, d: l.desc, lien: `lieux/${l.id}/` })) }; },
+    'receleurs': () => { const L = OGM.filter((p) => p.service === 'Receleur'); const z = top(compte(L, (p) => p.zone || 'secteur non précisé'), 8); return { titre: 'Où revendre : les receleurs de la carte', icon: 'pin', intro: `La carte de joueurs recense ${pl(L.length, 'receleur')}. Répartition par secteur :`, items: z.map(([k, n]) => ({ t: k, n: String(n), d: L.filter((p) => (p.zone || 'secteur non précisé') === k).map((p) => p.nom).slice(0, 4).join(', '), lien: 'astuces/ou-vendre-butin/' })) }; },
+    'butin-commerces': () => { const L = OGM.filter((p) => /Butin : [\d  ]+ à [\d  ]+ \$/.test(p.desc || '')); const val = (p) => { const m = p.desc.match(/Butin : ([\d  ]+) à ([\d  ]+) \$/); return [+m[1].replace(/\D/g, ''), +m[2].replace(/\D/g, '')]; }; const parType = new Map(); for (const p of L) (parType.get(p.service) || parType.set(p.service, []).get(p.service)).push(val(p)); return { titre: 'Le butin des commerces, d\'après la carte de joueurs', icon: 'money', intro: `${pl(L.length, 'cible')} de la carte Open GTA 6 Map indiquent une fourchette de butin. Valeurs relevées par les joueurs, non vérifiées.`, items: [...parType.entries()].sort((a, b) => b[1].length - a[1].length).map(([k, v]) => ({ t: k, n: String(v.length), d: `De ${fr(Math.min(...v.map((x) => x[0])))} $ à ${fr(Math.max(...v.map((x) => x[1])))} $ selon l'adresse.` })) }; },
+    'prix-vehicules': () => { const P = V.map((y) => [y, (PATCH_VEH_OBS.get(y.slug) || {}).immatriculation_affichee]).filter(([, n]) => Number.isFinite(n) && n > 0).sort((a, b) => a[1] - b[1]); if (P.length < 5) return null; const med = P[Math.floor(P.length / 2)][1]; return { titre: "Ce que coûte l'immatriculation d'un véhicule", icon: 'car', intro: `Prix d'immatriculation affiché en jeu, relevé pour ${pl(P.length, 'véhicule')} de notre catalogue. Valeur médiane : ${fr(med)} $. Selon les guides, plus la voiture est récente, plus l'immatriculation coûte cher.`, items: [...P.slice(0, 3), ...P.slice(-3).reverse()].map(([y, n], i) => ({ t: `${i < 3 ? 'Parmi les moins chers' : 'Parmi les plus chers'} : ${y.nom}`, d: `${fr(n)} $`, lien: `vehicules/${y.slug}/` })) }; },
+    'remarquables-zones': () => { const L = OGM.filter((p) => p.service === 'Véhicule remarquable'); const Z = L.filter((p) => p.zone); return { titre: 'Où se concentrent les véhicules remarquables', icon: 'pin', intro: `Notre carte place ${pl(L.length, 'véhicule remarquable', 'véhicules remarquables')}, d'après la carte de joueurs Open GTA 6 Map. Le secteur n'est indiqué que pour ${fr(Z.length)} d'entre eux ; voici ceux qui en comptent le plus.`, items: top(compte(Z, (p) => p.zone), 8).map(([k, n]) => ({ t: k, n: String(n), d: `Par exemple : ${Z.filter((p) => p.zone === k).slice(0, 3).map((p) => p.nom).join(', ')}.`, lien: 'astuces/voiture-rare/' })) }; },
+    'remarquables-modeles': () => { const L = OGM.filter((p) => p.service === 'Véhicule remarquable'); const m = compte(L, (p) => { const c = V.filter((v) => p.nom && v.fabricant && v.modele && p.nom.startsWith(v.fabricant + ' ') && new RegExp(`(^| )${v.modele.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}( |$)`).test(p.nom.slice(v.fabricant.length + 1))).sort((a, b) => b.modele.length - a.modele.length); return c[0] ? c[0].slug : null; }); const T = top(m, 8); return T.length ? { titre: 'Les modèles qui reviennent le plus', icon: 'star', intro: 'Les modèles dont on a relevé le plus de versions uniques sur la carte :', items: T.map(([s, n]) => { const y = V.find((v) => v.slug === s); return { t: y.nom, n: String(n), d: `${pl(n, 'version unique', 'versions uniques')} repérées.`, lien: `vehicules/${s}/` }; }) } : null; },
+    'statuts': () => { const st = (arr, f) => compte(arr, f); const A = st(ASTUCES, (a) => a.statut), E = st(ENC, (e) => e.statut), Lx = st(LIEUX, (l) => l.statut), Vv = st(Object.values(VERIF), (v) => v.statut); const lib = { confirme: 'confirmées', 'a-verifier': 'à vérifier', provisoire: 'provisoires', 'a-confirmer': 'à confirmer', 'non-confirme': 'non confirmées' }; const ligne = (m) => [...m.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${lib[k] || k}`).join(', '); return { titre: 'Où en est la vérification aujourd\'hui', icon: 'shield', intro: 'Le statut de chaque type de fiche, compté au moment de la publication de cette page. Une majorité d\'informations « à vérifier » est normale : beaucoup viennent de guides, sans confirmation officielle.', items: [{ t: 'Astuces', n: String(ASTUCES.length), d: ligne(A) + '.', lien: 'astuces/' }, { t: 'Fiches de l\'encyclopédie', n: String(ENC.length), d: ligne(E) + '.', lien: 'encyclopedie/' }, { t: 'Lieux', n: String(LIEUX.length), d: ligne(Lx) + '.', lien: 'lieux/' }, { t: 'Présence des véhicules dans GTA 6', n: String(Object.keys(VERIF).length), d: ligne(Vv) + ', d\'après le site officiel, GTA Wiki, GTABase et gta6guide.fr.', lien: 'vehicules/' }] }; },
+    'chiffres': () => ({ titre: 'Nos sources en chiffres', icon: 'book', items: [{ t: 'Sources référencées', n: String(Object.keys(SRC).length), d: `Dont ${Object.values(SRC).filter((s) => s.official).length} officielles (Rockstar). Toutes sont listées sur la page « À propos ».`, lien: 'a-propos/' }, { t: 'Repères sur la carte', n: fr(features.length), d: 'Issus de cartes communautaires sous licence CC BY 4.0, avec leurs auteurs cités.', lien: 'carte/' }, { t: 'Véhicules au catalogue', n: String(V.length), d: 'Chacun avec ses sources et son statut de présence dans GTA 6.', lien: 'vehicules/' }] }),
+    'corrections': () => (CORR.corrections.length ? { titre: 'Les dernières corrections', icon: 'clock', intro: `${pl(CORR.corrections.length, 'correction publiée', 'corrections publiées')} à ce jour, toutes détaillées dans le journal de la page « À propos et fiabilité ». Les dernières pages corrigées :`, items: CORR.corrections.slice(0, 5).map((x) => ({ t: x.titre, d: `Corrigée le ${fmtDate(x.date)}.`, lien: x.page })) } : null)
+  };
+  const FAQ_AUTO = { 'Quelle marque compte le plus de véhicules dans GTA 6 ?': () => { const [m, L] = marquesTri[0]; const r = top(compte(L, reel), 1)[0]; return `${m}, avec ${pl(L.length, 'modèle')} dans notre catalogue${r ? `, surtout inspirés de ${r[0]}` : ''}. Suivent ${marquesTri.slice(1, 3).map(([k, x]) => `${k} (${x.length})`).join(' et ')}.`; } };
+  const REPONSE_AUTO = { 'marques-automobiles': () => { const n = V.filter(reel).length; return `GTA 6 compte ${pl(marquesTri.length, 'marque')} de véhicules dans notre catalogue. Les plus fournies sont ${marquesTri.slice(0, 3).map(([k, L]) => `${k} (${L.length} modèles)`).join(', ')}. Chacune parodie de vrais constructeurs : Vapid reprend surtout Ford, Declasse Chevrolet, Bravado Dodge. ${fr(n)} modèles sur ${fr(V.length)} ont un constructeur réel identifiable.`; } };
+  // sources : celles des fiches citées (astuces, encyclopédie, lieux) + celles déclarées par le dossier
+  const sourcesDe = (D, sections) => {
+    const ids = new Set(D.sources || []), autres = [];
+    for (const sec of sections) for (const it of [...(sec.items || []), ...(sec.voir || []).map((lien) => ({ lien }))]) {
+      const u = it.lien || '';
+      let m;
+      if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); (a ? a.sources : []).forEach((s) => ids.add(s)); }
+      else if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC_TOUTES.find((x) => x.slug === m[1]); (e ? e.sources : []).forEach((s) => ids.add(s)); }
+      else if ((m = u.match(/^lieux\/([^/]+)\/$/))) { const l = LIEUX.find((x) => x.id === m[1]); (l ? l.sources : []).forEach((s) => ids.add(s)); }
+    }
+    if (sections.some((s) => /^(marques|constructeurs|vehicules-miami|prix|remarquables-modeles)/.test(s._auto || ''))) autres.push(...SRC_CATALOGUE);
+    return [...[...ids].filter((i) => SRC[i]).map((i) => [SRC[i].n, SRC[i].u]), ...autres].filter((x, i, a) => a.findIndex((y) => y[1] === x[1]) === i);
+  };
+  const lienItem = (it, R) => it.carte ? (carteLien(it.carte) ? `${R}${carteLien(it.carte)}` : null) : it.lien ? `${R}${it.lien}` : null;
+  const item = (it, R) => { const href = lienItem(it, R), surCarte = !!it.carte || (it.lien || '').startsWith('carte/'); return `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${href ? `<a class="dos-go" href="${href}" aria-label="${surCarte ? 'Voir sur la carte' : 'Voir'} : ${esc(it.t)}">${icon(surCarte ? 'map' : 'arrow-right')}<span>${surCarte ? 'Voir sur la carte' : 'Voir'}</span></a>` : ''}</li>`; };
+  const LIB_PAGE = (u) => { let m; const D = ENC_DOS.find((d) => `encyclopedie/${d.slug}/` === u); if (D) return [D.court, D.icon, D.couleur, 'Dossier']; const D2 = DOSSIERS.find((d) => `dossiers/${d.slug}/` === u); if (D2) return [D2.court, D2.icon, D2.couleur, 'Dossier']; if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC.find((x) => x.slug === m[1]); if (e) return [e.nom, e.icon, '#c3a6ff', 'Encyclopédie']; } if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); if (a) return [a.court, a.icon, '#ff2bd6', 'Astuce']; } return ({ 'vehicules/': ['Tous les véhicules', 'car', '#ff9a1f', 'Catalogue'], 'armes/': ['Toutes les armes', 'shield', '#ff6b3d', 'Catalogue'], 'lieux/': ['Tous les lieux', 'pin', '#9d7bff', 'Lieux'], 'carte/': ['La carte interactive', 'map', '#2de2e6', 'Carte'], 'missions/': ['Missions et solutions', 'flag', '#ff3d6e', 'Missions'], 'codes/': ['Codes de triche', 'code', '#9b6bff', 'Codes'], 'encyclopedie/': ['Toute l\'encyclopédie', 'book', '#c3a6ff', 'Encyclopédie'], 'a-propos/': ['À propos et fiabilité', 'shield', '#b3aec4', 'Le site'], 'contact/': ['Nous contacter', 'mail', '#b3aec4', 'Le site'], 'actualites/': ['Actualités', 'news', '#b8ff3d', 'Actus'] })[u] || null; };
+  const rel = (u, R) => { const l = LIB_PAGE(u); return l ? `<a class="mini" href="${R}${u}" style="--c:${l[2]}"><span class="mini-ico">${icon(l[1])}</span><span><small>${esc(l[3])}</small><b>${esc(l[0])}</b></span>${icon('arrow-right')}</a>` : ''; };
+  for (const D of ENC_DOS) {
+    const p = `encyclopedie/${D.slug}/`, R = R_(p);
+    const sections = D.sections.map((s) => { if (!s.auto) return s; const g = AUTO[s.auto] && AUTO[s.auto](); if (g === undefined) throw new Error(`dossier ${D.slug} : section auto inconnue ${s.auto}`); return g ? { ...g, _auto: s.auto } : null; }).filter((s) => s && ((s.items && s.items.length) || s.etapes || s.texte));
+    const reponse = D.reponse === 'auto' ? REPONSE_AUTO[D.slug]() : D.reponse;
+    const faq = D.faq.map(([q, r]) => [q, r === 'auto' ? FAQ_AUTO[q]() : r]);
+    const sources = sourcesDe(D, sections);
+    const autres = ENC_DOS.filter((d) => d !== D).map((d) => `encyclopedie/${d.slug}/`);
+    const body = `<article class="wrap fiche dos" style="--c:${D.couleur}">
+  <header class="fiche-head">
+    <div class="fiche-ico">${icon(D.icon, 'ic-xl')}</div>
+    <div class="fiche-tags"><span class="pill pill--cat">${icon('book')}Dossier de l'encyclopédie</span><span class="pill">${icon('clock')}Mis à jour le ${fmtDate(D.maj || '2026-12-06')}</span></div>
+    <h1 class="h1 h1--fiche">${esc(D.titre)}</h1>
+  </header>
+  <section class="answer" aria-label="Réponse"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(reponse)}</p></section>
+  <nav class="dos-toc" aria-label="Sommaire">${sections.map((sec, i) => `<a href="#s${i + 1}">${icon(sec.icon)}${esc(sec.titre)}</a>`).join('')}</nav>
+  ${sections.map((sec, i) => `<section class="dos-sec${sec.warn ? ' dos-sec--warn' : ''}" id="s${i + 1}" aria-labelledby="s${i + 1}-t">
+    <h2 class="h3" id="s${i + 1}-t">${icon(sec.icon)}${esc(sec.titre)}</h2>
+    ${sec.intro ? `<p class="dos-intro">${esc(sec.intro)}</p>` : ''}
+    ${sec.texte ? `<aside class="note">${icon('info')}<p>${esc(sec.texte)}</p></aside>` : ''}
+    ${sec.items ? `<ul class="dos-list">${sec.items.map((it) => item(it, R)).join('')}</ul>` : ''}
+    ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
+    ${sec.voir ? `<p class="dos-intro">Détails : ${[...new Set(sec.voir)].map((u) => { const l = LIB_PAGE(u); return l ? `<a href="${R}${u}">${esc(l[0])}</a>` : ''; }).filter(Boolean).join(', ')}.</p>` : ''}
+  </section>`).join('')}
+  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...autres])].filter((u) => u !== p).map((u) => rel(u, R)).join('')}</div></section>
+  ${faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
+  ${sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${sources.length})</summary><ul>${sources.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Sources des fiches citées dans ce dossier. Textes rédigés par GTA 6 Facile ; chiffres calculés à partir des données du site le ${fmtDate(D.maj || '2026-12-06')}.</p></details>` : ''}
+</article>`;
+    emit(p, layout({
+      p, title: titreSEO(D.seo, D.titre), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
+      crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [D.court, p]],
+      schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: D.titre, description: D.desc, inLanguage: 'fr', dateModified: D.maj || '2026-12-06', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }, ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] : [])]
+    }));
+  }
+}
+
 // ---------- ENCYCLOPEDIE ----------
 {
   const p = 'encyclopedie/', R = R_(p);
@@ -2341,6 +3242,7 @@ for (const l of LIEUX) {
     const c = cat('encyclopedie', e.cat);
     return `<a class="card card--row" href="${R}encyclopedie/${e.slug}/" style="--c:${c.color}" data-cat="${e.cat}" data-ver="${e.statut}" data-alpha="${esc(norm(e.nom))}" data-text="${esc(norm([e.nom, e.bref, c.nom].join(' ')))}"><span class="card-ico">${icon(e.icon)}</span><span class="card-body"><b class="card-title">${esc(e.nom)}</b><span class="card-desc">${esc(e.bref)}</span></span>${badge(e.statut)}${icon('arrow-right', 'go')}</a>`;
   };
+  const dossiersEnc = ENC_DOS.length ? `<section class="related" aria-labelledby="enc-dos-t"><h2 id="enc-dos-t" class="h3">${icon('book')}Les grands dossiers</h2><div class="minis">${fs.existsSync(path.join(ROOT, 'data', 'armes.json')) ? `<a class="mini" href="${R}armes/" style="--c:#ff6b3d"><span class="mini-ico">${icon('shield')}</span><span><small>Catalogue</small><b>Armes de GTA 6</b></span>${icon('arrow-right')}</a>` : ''}${ENC_DOS.map((d) => `<a class="mini" href="${R}encyclopedie/${d.slug}/" style="--c:${d.couleur}"><span class="mini-ico">${icon(d.icon)}</span><span><small>Dossier</small><b>${esc(d.court)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : '';
   const body = `<section class="wrap section" data-list data-require-filter>
   <h1 class="h1">Que veux-tu comprendre ?</h1>
   ${fieldFilter('Chercher une information')}
@@ -2355,6 +3257,7 @@ for (const l of LIEUX) {
   <div class="list" data-items>${ENC.map(card).join('')}</div>
   ${emptyState('Rien trouvé. Essaie un autre mot.', R)}
   ${moreBtn}
+  ${dossiersEnc}
 </section>`;
   emit(p, layout({ p, title: 'Encyclopédie GTA 6 : personnages, lieux et gameplay', desc: 'Une encyclopédie GTA 6 claire pour comprendre les personnages, le monde du jeu et ses mécanismes.', body, cls: 'p-list', crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/']] }));
 }
@@ -2376,18 +3279,20 @@ for (const e of ENC) {
   <div class="actions">
     ${lieu ? `<a class="btn btn--primary" href="${R}carte/?focus=${e.lieu}">${icon('map')}Voir sur la carte</a>` : ''}
     ${guides.length ? `<a class="btn${lieu ? '' : ' btn--primary'}" href="#guides">${icon('bolt')}Voir les guides liés</a>` : ''}
+    ${(() => { const rg = REG[e.slug] || (e.lieu && REG[e.lieu]); return rg ? `<a class="btn" href="${R}lieux/${rg.id}/">${icon('pin')}Lieux et missions de ${esc(rg.nom)}</a>` : ''; })()}
     <a class="btn btn--ghost" href="${R}encyclopedie/?cat=${e.cat}">${icon('arrow-left')}Retour à la catégorie</a>
   </div>
   <div class="split">
     <section class="known"><h2 class="h3">${icon('check')}Ce qu'on sait</h2><ul>${e.sait.map((s, i) => `<li>${esc(s)}${refs.marque(i)}</li>`).join('')}</ul></section>
     <section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste incertain</h2><ul>${e.incertain.map((s) => `<li>${esc(s)}</li>`).join('') || '<li>Rien de notable.</li>'}</ul></section>
   </div>
+  ${e.slug === 'garages' && GARAGES ? garagesBloc(R) : ''}
   ${guides.length ? `<section class="related" id="guides"><h2 class="h3">${icon('bolt')}Guides liés</h2><div class="minis">${guides.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${fiches.length ? `<section class="related"><h2 class="h3">${icon('link')}Liens utiles</h2><div class="minis">${fiches.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${(() => { const ms = e.cat === 'personnages' ? MISSIONS.missions.filter((m) => (m.donneur || '').split(', ').includes(e.nom)) : []; return ms.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions données par ${esc(e.nom.split(' ')[0])} (${ms.length})</h2><div class="minis">${ms.map((m) => `<a class="mini" href="${R}missions/${m.id}/" style="--c:#ff3d6e"><span class="mini-ico">${icon('flag')}</span><span><small>${m.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${m.chapitre}`}</small><b>${esc(m.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : ''; })()}
   ${refs.bloc}
 </article>`;
-  emit(p, layout({ p, title: `${e.nom} dans GTA 6 : informations et guide`, desc: descSEO(`${e.nom} dans GTA 6 :`, e.bref, 'Ce qui est confirmé et ce qui reste incertain, avec les sources.'), body, cls: 'p-fiche', ogType: 'article', crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [c.nom, `encyclopedie/?cat=${e.cat}`], [e.nom, p]], schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${e.nom} dans GTA 6`, description: e.bref, inLanguage: 'fr', dateModified: site.majLe, about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }] }));
+  emit(p, layout({ p, title: `${e.nom} dans GTA 6 : informations et guide`, desc: descSEO(`${e.nom} dans GTA 6 :`, e.bref, 'Ce qui est confirmé et ce qui reste incertain, avec les sources.'), body, cls: 'p-fiche', ogType: 'article', ...(e.slug === 'garages' && GARAGES ? { scripts: ['garages.js'], styles: ['garages.css'] } : {}), crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [c.nom, `encyclopedie/?cat=${e.cat}`], [e.nom, p]], schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${e.nom} dans GTA 6`, description: e.bref, inLanguage: 'fr', dateModified: site.majLe, about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }] }));
 }
 
 // ---------- ACTUALITES ----------
@@ -2421,6 +3326,7 @@ for (const a of ACTUS) {
   const off = a.statut === 'officiel';
   const src = SRC[a.sources[0]];
   const similar = ACTUS.filter((x) => x.slug !== a.slug && x.theme === a.theme).slice(0, 2);
+  if (a.article) { emitActuArticle(a, p, R, src, similar); continue; }
   const body = `<article class="wrap fiche" style="--c:${off ? '#3ddc84' : '#ffd23f'}">
   <header class="fiche-head" data-reveal-group>
     <div class="fiche-tags"><time class="pill" datetime="${a.date}">${icon('clock')}${fmtDate(a.date)}</time><span class="badge ${off ? 'b-confirme' : 'b-a-verifier'}">${icon(off ? 'badge' : 'question')}${off ? 'Officiel' : 'À vérifier'}</span>${src ? `<a class="pill" href="${src.u}" rel="nofollow noopener" target="_blank">${icon('shield')}${esc(src.n)}</a>` : ''}</div>
@@ -2442,6 +3348,52 @@ for (const a of ACTUS) {
   ${src ? `<p class="muted small">${icon('shield')}Source : <a href="${src.u}" rel="nofollow noopener" target="_blank">${esc(src.u)}</a> — information du ${fmtDate(a.date)}.</p>` : ''}
 </article>`;
   emit(p, layout({ p, title: titreSEO(...(/GTA 6/.test(a.titre) ? [`${a.titre} : l'essentiel`, a.titre] : [`${a.titre} – GTA 6 : l'essentiel`, `${a.titre} – GTA 6`, `GTA 6 : ${a.titre}`])), desc: descSEO(a.bref, a.change), body, cls: 'p-fiche', ogType: 'article', crumbs: [['Accueil', ''], ['Actualités', 'actualites/'], [a.titre, p]], schema: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.titre, datePublished: a.date, dateModified: site.majLe, description: a.bref, inLanguage: 'fr', isBasedOn: src ? src.u : undefined }] }));
+}
+
+// Actualité rédigée (article long, ex. rumeurs) : couverture, encadré « rumeur », officiel / spéculations séparés, toutes les sources
+function emitActuArticle(a, p, R, src, similar) {
+  const x = a.article;
+  const lien = (t) => esc(t).replace(/\[([^\]]+)\]\(([a-z0-9\-/]+\/)\)/g, (_, txt, u) => `<a href="${R}${u}">${txt}</a>`);
+  const srcs = a.sources.map((k) => SRC[k]).filter(Boolean);
+  const body = `<article class="wrap fiche actu-art" style="--c:#ffd23f">
+  <header class="fiche-head" data-reveal-group>
+    <div class="fiche-tags"><time class="pill" datetime="${a.date}">${icon('clock')}${fmtDate(a.date)}</time><span class="badge b-a-verifier">${icon('question')}Rumeur</span></div>
+    <h1 class="h1 h1--fiche">${esc(a.titre)}</h1>
+  </header>
+  <figure class="actu-couv"><img src="${R}${x.image}" srcset="${R}${x.image800} 800w, ${R}${x.image} 1600w" sizes="(min-width: 900px) 860px, 100vw" width="1600" height="900" alt="${esc(x.imageAlt)}" fetchpriority="high" decoding="async"></figure>
+  <aside class="actu-rumeur" role="note">${icon('alert')}<p><b>Rumeurs non confirmées.</b> ${esc(x.rumeur)}</p></aside>
+  <section class="answer"><span class="answer-k">${icon('bolt')}En bref</span><p>${esc(a.bref)}</p></section>
+  <div class="actu-txt">${x.intro.map((t) => `<p>${lien(t)}</p>`).join('')}</div>
+  <section class="known"><h2 class="h3">${icon('badge')}Ce qui est officiel</h2><ul>${a.annonce.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
+  <section class="actu-fuite"><h2 class="h2">Les ${x.fonctions.length} fonctionnalités évoquées par la fuite</h2>
+    <ol class="actu-fx">${x.fonctions.map((f, i) => `<li><h3>${icon(f.ic)}<span>${i + 1}. ${esc(f.h)}</span></h3><p>${lien(f.p)}</p><span class="actu-tag">${icon('question')}Rumeur</span></li>`).join('')}</ol>
+  </section>
+  ${x.sections.map((t) => `<section class="actu-txt"><h2 class="h2">${esc(t.h)}</h2>${t.p.map((q) => `<p>${lien(q)}</p>`).join('')}</section>`).join('')}
+  ${a.inconnu.length ? `<section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste inconnu</h2><ul>${a.inconnu.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+  ${a.liens.length ? `<section class="related" id="guides"><h2 class="h3">${icon('bolt')}Guides associés</h2><div class="minis">${a.liens.map((t) => relCard(t, R)).join('')}</div></section>` : ''}
+  ${similar.length ? `<section class="related"><h2 class="h3">${icon('news')}Sur le même thème</h2><div class="minis">${similar.map((t) => relCard(t.slug, R)).join('')}</div></section>` : ''}
+  <section class="actu-src" id="sources"><h2 class="h3">${icon('shield')}Sources</h2><ul>${srcs.map((t) => `<li><a href="${t.u}" rel="nofollow noopener" target="_blank">${esc(t.n)}</a></li>`).join('')}</ul><p class="muted small">Article publié le ${fmtDate(a.date)}. Aucune de ces informations n'est officielle tant que Rockstar Games ne l'a pas annoncée.</p></section>
+  <a class="btn btn--ghost" href="${R}actualites/">${icon('arrow-left')}Toutes les actualités</a>
+</article>`;
+  emit(p, layout({ p, title: x.titreSeo, desc: x.description, body, cls: 'p-fiche', ogType: 'article', image: x.imageOg, crumbs: [['Accueil', ''], ['Actualités', 'actualites/'], [a.titre, p]], schema: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.titre, description: x.description, image: [`${site.url}/${x.image}`, `${site.url}/${x.imageOg}`], datePublished: a.date, dateModified: a.date, inLanguage: 'fr', mainEntityOfPage: `${site.url}/${p}`, author: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url }, publisher: { '@type': 'Organization', name: 'GTA 6 Facile', url: site.url, logo: { '@type': 'ImageObject', url: `${site.url}/assets/og.png` } }, citation: srcs.map((t) => t.u) }] }));
+}
+
+// ---------- PARTENAIRES ----------
+{
+  const p = 'partenaires/', R = R_(p);
+  const mail = site.editeur && site.editeur.email;
+  const carte = (x) => `<li class="part-card" style="--c:${x.couleur || '#ff2bd6'}">
+      <div class="part-logo">${x.logo ? `<img src="${R}${x.logo}" alt="Logo ${esc(x.nom)}" loading="lazy" decoding="async"${wh('img/' + x.logo.replace(/^assets\//, ''))}>` : `<span aria-hidden="true">${icon('handshake')}</span>`}</div>
+      <div class="part-txt"><h2>${esc(x.nom)}</h2><p>${esc(x.description)}</p></div>
+      <a class="btn btn--primary part-btn" href="${x.url}" target="_blank" rel="${REL_PART}">${esc(x.bouton)}${icon('arrow-right')}</a>
+    </li>`;
+  const body = `<section class="wrap fiche part" style="--c:#ffb547">
+  <header class="fiche-head"><div class="fiche-tags"><span class="pill pill--cat">${icon('handshake')}Partenaires</span></div><h1 class="h1 h1--fiche">Nos partenaires</h1></header>
+  <p class="part-intro">Découvrez les partenaires de GTA6Facile.fr et retrouvez encore plus de contenus autour de GTA 6.</p>
+  <ul class="part-list">${PARTENAIRES.partenaires.map(carte).join('')}</ul>
+  <section class="part-devenir" aria-labelledby="part-dev"><h2 class="h3" id="part-dev">${icon('sparkle')}Devenir partenaire</h2><p>Vous êtes créateur de contenu ou propriétaire d’un site consacré à GTA 6 ? Vous souhaitez collaborer avec GTA6Facile.fr ? Contactez-nous pour discuter d’un éventuel partenariat.</p>${mail ? `<a class="btn" href="mailto:${mail}?subject=${encodeURIComponent('Partenariat avec GTA6Facile.fr')}">${icon('mail')}${esc(mail)}</a>` : ''}</section>
+</section>`;
+  emit(p, layout({ p, title: 'Partenaires de GTA 6 Facile : sites GTA 6 recommandés', desc: 'Découvrez les partenaires de GTA6Facile.fr : des sites recommandés pour retrouver encore plus d’actualités, de guides et d’astuces sur GTA 6.', body, cls: 'p-part', crumbs: [['Accueil', ''], ['Partenaires', p]] }));
 }
 
 // ---------- FAVORIS ----------
@@ -2508,6 +3460,7 @@ for (const a of ACTUS) {
   <div class="acc-grid">
     <div class="acc-card" style="--c:#ffd23f"><span class="tile-ico">${icon('flag')}</span><b>Missions terminées</b><div class="ring" data-ring-mis style="--p:0"><span data-acc-mis>0</span><small>/ ${MISSIONS.missions.length}</small></div><a class="link-btn" href="${R}missions/">Voir les missions</a></div>
     <div class="acc-card" style="--c:#ff2bd6"><span class="tile-ico">${icon('badge')}</span><b>Objets trouvés</b><div class="ring" data-ring-obj style="--p:0"><span data-acc-obj>0</span><small>/ ${COLL.reduce((n, t) => n + t.items.length, 0)}</small></div><a class="link-btn" href="${R}collection/">Voir les objets</a></div>
+    <a class="acc-card" href="${R}mon-garage/" style="--c:#ffb84d"><span class="tile-ico">${icon('car')}</span><b>Mon garage</b><span class="acc-big" data-acc-gv>0</span><small>véhicules possédés · voir →</small></a>
     <a class="acc-card" href="${R}favoris/" style="--c:#ff2d87"><span class="tile-ico">${icon('heart')}</span><b>Mes favoris</b><span class="acc-big" data-acc-favs>0</span><small>Voir mes favoris →</small></a>
     <div class="acc-card" style="--c:#3ddc84"><span class="tile-ico">${icon('trophy')}</span><b>Astuces réalisées</b><div class="ring" data-ring style="--p:0"><span data-acc-done>0</span><small>/ ${ASTUCES.length}</small></div><small>astuces marquées « fait »</small><a class="link-btn" href="${R}astuces/">Voir les astuces</a></div>
     </div>
@@ -2522,7 +3475,7 @@ for (const a of ACTUS) {
     <p class="muted small">Tu peux télécharger tes données locales, les importer sur un autre appareil ou les effacer. Avec un compte, tes favoris et ta progression sont synchronisés selon l’état affiché plus haut.</p>
     <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div><div class="acc-reset"><button class="link-btn" type="button" data-reset-done>Remettre les astuces à zéro</button></div>
   </details>
-  <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => i.f.properties.id)) })}</script>
+  <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => jeton(i.f.properties.id))) })}</script>
 </section>
 <style>
 .p-account [data-account] .acc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -2603,6 +3556,31 @@ for (const a of ACTUS) {
   emit(p, layout({ p, title: `À propos : méthode et fiabilité | ${M}`, desc: 'Découvrez comment les informations GTA 6 sont vérifiées et comment reconnaître les contenus confirmés.', body, cls: 'p-about', crumbs: [['Accueil', ''], ['À propos', 'a-propos/']] }));
 }
 
+// ---------- CONTACT ----------
+if (site.editeur && site.editeur.email) {
+  const p = 'contact/', R = R_(p);
+  const E = site.editeur, mail = `<a href="mailto:${E.email}">${E.email}</a>`;
+  const sujet = (t) => `mailto:${E.email}?subject=${encodeURIComponent(t)}`;
+  const body = `<article class="wrap fiche legal">
+  <h1 class="h1">Contacter ${M}</h1>
+  <p class="answer"><span class="answer-k">${icon('mail')}Par e-mail</span>Écris à ${mail}. Chaque message est lu par l’éditeur du site${E.nom ? `, ${esc(E.nom)}` : ''}.</p>
+  <div class="actions"><a class="btn btn--primary" href="${sujet('Erreur sur le site')}">${icon('alert')}Signaler une erreur</a><a class="btn" href="${sujet('Emplacement à ajouter ou corriger')}">${icon('pin')}Proposer un emplacement</a><a class="btn btn--ghost" href="${sujet('Question')}">${icon('question')}Autre question</a></div>
+  <section class="related"><h2 class="h3">${icon('alert')}Signaler une erreur ou un emplacement</h2>
+    <p>Le plus utile : l’adresse de la page concernée, ce qui est faux ou manquant, et une source (lien vers une vidéo, une capture ou un guide). Sur chaque fiche, le bouton « Signaler une erreur sur cette page » prépare ce message pour toi.</p>
+    <p>Une information n’est corrigée ou ajoutée qu’après vérification, selon la règle expliquée dans <a href="${R}a-propos/#statuts">notre méthode</a> : officielle, ou confirmée par au moins deux sources indépendantes. Les corrections faites sont listées dans <a href="${R}a-propos/#corrections">Corrections récentes</a>.</p>
+    <p>Tu peux aussi ouvrir un signalement public sur <a href="https://github.com/y769d459yn-hub/gta6-ultimate-v2/issues" rel="noopener" target="_blank">GitHub</a>.</p>
+  </section>
+  <section class="related"><h2 class="h3">${icon('user')}Compte et données personnelles</h2>
+    <p>Pour exercer tes droits (accès, rectification, suppression), écris à ${mail}. Tu peux aussi supprimer ton compte toi-même dans <a href="${R}compte/">Mon espace</a>. Détails : <a href="${R}mentions-legales/#confidentialite">mentions légales et confidentialité</a>.</p>
+  </section>
+  <section class="related"><h2 class="h3">${icon('handshake')}Partenariats</h2>
+    <p>Pour un partenariat, même adresse : ${mail}. Les partenaires actuels sont présentés sur la page <a href="${R}partenaires/">Partenaires</a>.</p>
+  </section>
+  <p class="note">${icon('info')}<span>${M} est un site indépendant, non affilié à Rockstar Games ni à Take-Two Interactive : nous ne pouvons pas répondre aux questions sur ton compte Rockstar, tes achats ou le support du jeu. Pour cela, contacte le <a href="https://support.rockstargames.com" rel="noopener" target="_blank">support de Rockstar Games</a>.</span></p>
+</article>`;
+  emit(p, layout({ p, title: `Contact | ${M}`, desc: `Contacter ${M} : signaler une erreur, proposer un emplacement GTA 6 ou poser une question sur tes données.`, body, cls: 'p-about', crumbs: [['Accueil', ''], ['Contact', p]] }));
+}
+
 // ---------- MENTIONS LÉGALES ET CONFIDENTIALITÉ (générée seulement quand l'éditeur est renseigné dans data/site.json) ----------
 if (site.editeur && site.editeur.nom) {
   const p = 'mentions-legales/', R = R_(p);
@@ -2620,11 +3598,18 @@ if (site.editeur && site.editeur.nom) {
   </section>
   <section class="related" id="confidentialite"><h2 class="h3">${icon('user')}Données personnelles</h2>
     <p><b>Responsable du traitement :</b> ${esc(E.nom)} — ${mail}.</p>
-    <p><b>Sans compte</b>, le site n'enregistre rien sur toi : tes favoris, ta progression et tes préférences restent dans la mémoire de ton navigateur (stockage local), sur ton appareil. Le site n'utilise ni cookie, ni publicité, ni bouton de réseau social${MESURE ? '' : ", ni outil de mesure d'audience"}.</p>
+    <p><b>Sans compte</b>, le site n'enregistre rien sur toi : tes favoris, ta progression et tes préférences restent dans la mémoire de ton navigateur (stockage local), sur ton appareil. ${PUB ? `Le site n'utilise aucun bouton de réseau social. Les seuls cookies sont ceux de la publicité, décrits ci-dessous, et seulement avec ton accord.` : `Le site n'utilise ni cookie, ni publicité, ni bouton de réseau social${MESURE ? '' : ", ni outil de mesure d'audience"}.`}</p>
     ${MESURE ? `<div id="mesure" class="mesure-box"><p><b>Mesure d'audience.</b> Pour savoir quelles pages sont utiles, on compte les visites avec <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">GoatCounter</a> (exploitant : Martin Tournoij, Irlande ; données sur des serveurs situés en Finlande et en Allemagne, dans l'Union européenne). <b>Aucun cookie</b> et rien n'est enregistré sur ton appareil. Sont transmis : la page vue, la page d'où tu viens, la taille de l'écran, le navigateur et le pays (déduit de l'adresse IP, qui n'est pas conservée). Sont aussi comptés, de façon anonyme, les recherches du site et de la carte qui ne donnent aucun résultat (le texte cherché, pour savoir quels guides manquent), les raccourcis « Recherches populaires » de la carte utilisés (pour les classer un jour selon les vrais usages) et les combinaisons de codes copiées. Si tu votes sur un glitch (« Ce glitch fonctionne-t-il encore ? »), ton vote est enregistré avec ton compte : ta réponse et ta console. Seuls des totaux sont affichés publiquement ; le détail n'est visible que par l'administrateur du site. On n'obtient que des statistiques globales et anonymes, utilisées uniquement par ${M}, jamais croisées avec d'autres données ni utilisées pour de la publicité. Elles sont conservées ${site.mesure.conservationMois} mois au maximum. Rien n'est compté si ton navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »).</p>
       <p><b>Tu peux refuser à tout moment</b> : <button class="btn btn--ghost" type="button" data-mesure-refus aria-pressed="false">${icon('eye')}<span data-on="Tes visites ne sont plus comptées (annuler)" data-off="Ne pas compter mes visites">Ne pas compter mes visites</span></button></p></div>` : ''}
     <p><b>Avec un compte</b>, on enregistre ton adresse e-mail, ton mot de passe (chiffré, illisible même pour nous ; aucun mot de passe si tu te connectes avec Google ou Apple), tes favoris et ta progression, dans le seul but de te les rendre sur tous tes appareils. Avec <b>Google</b> ou <b>Apple</b>, on reçoit seulement ton adresse e-mail (avec Apple, éventuellement une adresse relais qui masque la tienne), ton nom si tu acceptes de le partager, et un identifiant technique. Base légale : l'exécution du service que tu demandes en créant ton compte. Ces données ne sont ni vendues, ni partagées, ni utilisées pour de la publicité. Elles sont conservées tant que ton compte existe et effacées quand tu le supprimes depuis <a href="${R}compte/">Mon espace</a>.</p>
-    <p><b>Prestataires :</b> Supabase héberge les comptes ; GitHub héberge les pages et, comme tout hébergeur, peut conserver des journaux techniques (dont l'adresse IP) pour la sécurité du service.</p>
+    <div id="publicite"><p><b>Publicité.</b> ${PUB ? `Certaines pages affichent des annonces fournies par <b>Google AdSense</b> (Google Ireland Limited). Aucune annonce n'est affichée sur la carte interactive ni dans Mon espace.` : `Aucune publicité n'est affichée aujourd'hui. Si des annonces Google AdSense (Google Ireland Limited) sont ajoutées, voici comment elles fonctionneront, et cette page sera mise à jour avant leur activation :`}</p>
+    <ul>
+      <li>Des fournisseurs tiers, dont Google, utilisent des cookies pour diffuser des annonces en fonction de tes visites précédentes sur ce site ou sur d'autres sites.</li>
+      <li>Les cookies publicitaires permettent à Google et à ses partenaires de diffuser ces annonces. Détails : <a href="https://policies.google.com/technologies/partner-sites?hl=fr" rel="noopener" target="_blank">comment Google utilise les données des sites partenaires</a> et <a href="https://policies.google.com/technologies/ads?hl=fr" rel="noopener" target="_blank">cookies publicitaires de Google</a>.</li>
+      <li>Ton accord est demandé avant tout cookie publicitaire, par le message de consentement de Google (plateforme de gestion du consentement certifiée, conforme au cadre IAB TCF). Tu peux refuser : tu verras alors des annonces non personnalisées, ou aucune.</li>
+      <li>Tu peux changer d'avis à tout moment${PUB ? ` avec le bouton « Gérer mes cookies » en bas de chaque page` : ''}, et désactiver la personnalisation des annonces dans <a href="https://myadcenter.google.com/?hl=fr" rel="noopener" target="_blank">Mon Centre publicités</a> de Google.</li>
+    </ul></div>
+    <p><b>Prestataires :</b> Supabase héberge les comptes ;${PUB ? ' Google diffuse les annonces et le message de consentement ;' : ''} GitHub héberge les pages et, comme tout hébergeur, peut conserver des journaux techniques (dont l'adresse IP) pour la sécurité du service.</p>
     <p><b>Tes droits :</b> accès, rectification, effacement, portabilité, limitation et opposition. Écris à ${mail}. Tu peux aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">CNIL</a>.</p>
   </section>
   <section class="related" id="appli"><h2 class="h3">${icon('user')}Application mobile ${M}</h2>
@@ -2666,7 +3651,7 @@ if (site.editeur && site.editeur.nom) {
 // ---------- index de recherche ----------
 const index = [];
 const push = (o) => index.push(o);
-for (const a of ASTUCES) { const c = cat('astuces', a.cat); push({ t: a.court, q: a.titre, k: norm([a.kw.join(' '), c.nom].join(' ')), d: extrait(a.reponse), ...(['confirme', 'teste'].includes(a.statut) ? { r: extrait(a.reponse, 260), rs: site.statuts[a.statut].nom || a.statut } : {}), u: `astuces/${a.slug}/`, i: a.icon, c: c.color, g: 'astuce', s: a.cat, l: c.nom, m: (astuceMap[a.slug] || []).length ? 1 : 0 }); }
+for (const a of ASTUCES) { const c = cat('astuces', a.cat); push({ t: (a.statut === 'obsolete' ? '🔴 Patché : ' : '') + a.court, ...(a.statut === 'obsolete' ? { e: 'r' } : ['confirme', 'teste'].includes(a.statut) ? { e: 'v' } : {}), q: a.titre, k: norm([a.kw.join(' '), c.nom].join(' ')), d: extrait(a.reponse), ...(['confirme', 'teste'].includes(a.statut) ? { r: extrait(a.reponse, 260), rs: site.statuts[a.statut].nom || a.statut } : {}), u: `astuces/${a.slug}/`, i: a.icon, c: c.color, g: 'astuce', s: a.cat, l: c.nom, m: (astuceMap[a.slug] || []).length ? 1 : 0 }); }
 for (const x of CATALOGUE.vehicules) { const c = cat('vehicules', x.type); push({ t: x.nom, q: x.classe, k: norm([x.nom, x.fabricant || '', x.classe, c.nom, x.inspiration || '', 'vehicule'].join(' ')), d: x.inspiration ? `Inspiré de ${x.inspiration}` : x.classe, u: `vehicules/${x.slug}/`, i: c.icon, c: c.color, g: 'vehicule', s: x.type, l: 'Véhicule · ' + x.classe, m: 0, f: '' }); }
 for (const v of VEHICULES) { const c = cat('vehicules', v.type); const l = L[v.lieu]; push({ t: v.nom, q: v.sous, k: norm([v.kw.join(' '), c.nom, 'vehicule voiture', l ? l.nom : ''].join(' ')), d: extrait(v.emplacement), u: `vehicules/${v.slug}/`, i: c.icon, c: v.color || c.color, g: 'vehicule', s: v.type, l: 'Véhicule · ' + c.nom, m: vehOnMap(v.slug) ? 1 : 0, f: vehOnMap(v.slug) ? 'v-' + v.slug : '' }); }
 for (const l of LIEUX) { const c = cat('lieux', l.type); const act = l.mapcat === 'activites'; push({ t: l.nom, q: '', k: norm([l.kw.join(' '), c.nom, act ? 'activite' : 'lieu', l.region && REG[l.region] ? REG[l.region].nom : ''].join(' ')), d: extrait(l.desc), u: `lieux/${l.id}/`, i: l.icon, c: c.color, g: act ? 'activite' : 'lieu', s: l.type, l: act ? 'Activité' : 'Lieu · ' + c.nom, m: onMap(l.id) ? 1 : 0, f: onMap(l.id) ? l.id : '' }); }
@@ -2675,9 +3660,6 @@ for (const a of ACTUS) push({ t: a.titre, q: '', k: norm('actualite news info ' 
 const CCAT = Object.fromEntries(site.categories.carte.map((c) => [c.id, c]));
 // ---------- carte : 10 catégories et leurs sous-catégories (configuration : site.json « categories.carte » et « carteOptions ») ----------
 // Chaque repère garde ses données et sa provenance ; on calcule seulement où le ranger. Aucune position n'est ajoutée ni déplacée.
-const CO = site.carteOptions;
-const SECRETS_D = {}; // repère -> sections du dossier « secrets » qui le citent
-for (const d of DOSSIERS.filter((x) => x.slug === 'secrets')) d.sections.forEach((s, i) => (s.items || []).forEach((it) => { if (it.carte) (SECRETS_D[it.carte] ||= []).push('secrets:' + i); }));
 const COFFRES_CODE = new Set(DOSSIERS.filter((x) => x.slug === 'codes-coffres').flatMap((d) => d.sections.flatMap((s) => (s.items || []).filter((it) => it.carte && it.code).map((it) => it.carte))));
 const MIS_FAC = Object.fromEntries(MISSIONS.missions.map((m) => [m.id, !!m.facultative]));
 const vClasse = (slug) => { if (!slug) return ''; const v = VEHICULES.find((x) => x.slug === slug); if (v) return v.sous || ''; const c = CATALOGUE.vehicules.find((x) => x.slug === slug); return c ? c.classe || '' : ''; };
@@ -2733,7 +3715,7 @@ push({ t: 'Missions et solutions', q: 'missions', k: 'missions mission solution 
 for (const m of MISSIONS.missions) push({ t: `Mission : ${m.nom}`, q: '', k: norm(['mission solution soluce', m.nom, m.nomEn, ...(Array.isArray(m.aliasRecherche) ? m.aliasRecherche : []), m.donneur, m.resume].join(' ')), d: extrait(m.resume), u: `missions/${m.id}/`, i: 'flag', c: '#ff3d6e', g: 'astuce', s: '', l: m.chapitre === 'prologue' ? 'Mission · Prologue' : `Mission · Chapitre ${m.chapitre}`, m: 0 });
 push({ t: 'Trophées et succès GTA 6', q: 'trophee', k: 'trophee trophees succes achievement platine liste 55 trophees comment obtenir', d: '55 trophées et succès : conditions, grade et platine', u: 'dossiers/trophees/', i: 'trophy', c: '#f5c542', g: 'page', s: '', l: 'Page', m: 0 });
 push({ t: 'Glitchs GTA 6', q: 'glitch', k: 'glitch glitchs bug bugs exploit astuce argent infini meilleurs glitch qui fonctionne encore apres mise a jour', d: `${GLITCHS.length} glitchs documentés, avec leur état de fonctionnement`, u: 'glitchs/', i: 'bolt', c: '#19d3e3', g: 'page', s: '', l: 'Page', m: 0 });
-for (const g of GLITCHS) push({ t: `Glitch : ${g.titre}`, q: '', k: norm(['glitch bug exploit', g.titre, g.court, g.resume, GCATS[g.cat].n, g.cat === 'argent' ? 'argent infini facile rapide money' : '', g.cat === 'gameplay' ? 'fps premiere personne camera vue' : ''].join(' ')), d: g.resume.split('. ')[0], u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c, g: 'astuce', s: '', l: `Glitch · ${GSTATUTS[gStatut(g).id].n}`, m: 0 });
+for (const g of GLITCHS) push({ t: `${estPatche(gStatut(g).id) ? etatDe(gStatut(g).id).e + ' ' : ''}Glitch : ${g.titre}`, e: GSTATUTS[gStatut(g).id].niv[0], q: '', k: norm(['glitch bug exploit', g.titre, g.court, g.resume, GCATS[g.cat].n, g.cat === 'argent' ? 'argent infini facile rapide money' : '', g.cat === 'gameplay' ? 'fps premiere personne camera vue' : ''].join(' ')), d: g.resume.split('. ')[0], u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c, g: 'astuce', s: '', l: `Glitch · ${etatTxt(gStatut(g).id)}`, m: 0 });
 push({ t: 'Codes de triche', q: 'cheat', k: 'codes triche cheat cheats astuce code argent munitions tank', d: `${CODES.codes.length} codes relevés et comment les débloquer`, u: 'codes/', i: 'code', c: '#9b6bff', g: 'page', s: '', l: 'Page', m: 0 });
 for (const d of DOSSIERS.filter((x) => x.slug !== 'trophees')) push({ t: d.titre, q: d.court, k: norm([d.titre, d.court, d.seo, d.desc, d.reponse, ...d.sections.map((x) => x.titre)].join(' ')), d: extrait(d.reponse), u: `dossiers/${d.slug}/`, i: d.icon, c: d.couleur, g: 'page', s: '', l: 'Dossier', m: 0 });
 for (const c of CODES.codes) push({ t: `Code : ${c.nom}`, q: '', k: norm(['code triche cheat', c.nom, c.nomEn, c.effet].join(' ')), d: c.effet, ...(c.confirme && c.sources.length >= 2 ? { r: `${c.effet} Combinaison : ${c.sequence.map((x) => ({ haut: 'Haut', bas: 'Bas', gauche: 'Gauche', droite: 'Droite' }[x] || x)).join(', ')}.`, rs: 'Confirmé' } : {}), u: `codes/#${c.id}`, i: 'code', c: '#9b6bff', g: 'astuce', s: '', l: 'Code', m: 0 });
@@ -2749,6 +3731,26 @@ fs.rmSync(OUT, { recursive: true, force: true });
 // CSS allégé : commentaires et espaces inutiles retirés (aucune chaîne « content » du site ne contient ces caractères ; vérifié)
 const miniCSS = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/;}/g, '}');
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
+for (const k of Object.keys(SEO_EXCL)) if (!pages.some((x) => x.p === k)) throw new Error(`seo-exclusions.json : ${k} n'existe pas`);
+// Maillage : une mission citée entre guillemets (« Nom ») dans le contenu d'une autre page devient un lien vers sa fiche (une fois par page)
+{
+  const MIS_NOMS = new Map(MISSIONS.missions.map((m) => [m.nom.toLowerCase(), m]));
+  const lierMissions = (p, html) => {
+    if (p.endsWith('.html') || p.startsWith('missions/') || html.includes('content="noindex')) return html;
+    const a = html.indexOf('<main'), b = html.indexOf('</main>'); if (a < 0 || b < 0) return html;
+    const R = R_(p), vus = new Set(); let dansA = 0, dansH = 0;
+    const main = html.slice(a, b).split(/(<[^>]+>)/).map((x) => {
+      if (x.startsWith('<')) { if (/^<a[\s>]/.test(x)) dansA++; else if (x === '</a>') dansA = Math.max(0, dansA - 1); else if (/^<h[1-6][\s>]/.test(x)) dansH++; else if (/^<\/h[1-6]>/.test(x)) dansH = Math.max(0, dansH - 1); return x; }
+      if (dansA || dansH) return x;
+      return x.replace(/«((?:&nbsp;|\s| )?)([^«»<]{3,60}?)((?:&nbsp;|\s| )?)»/g, (t, g1, nom, g2) => {
+        const m = MIS_NOMS.get(nom.trim().toLowerCase()); if (!m || vus.has(m.id)) return t; vus.add(m.id);
+        return `«${g1}<a href="${R}missions/${m.id}/">${nom}</a>${g2}»`;
+      });
+    }).join('');
+    return html.slice(0, a) + main + html.slice(b);
+  };
+  for (const pg of pages) pg.html = lierMissions(pg.p, pg.html);
+}
 for (const { p, html } of pages) write(p.endsWith('.html') ? p : p + 'index.html', html);
 // pas deux résultats au même nom : on garde la page la plus complète (astuce, page, encyclopédie, véhicule, puis repère de carte)
 {
@@ -2840,7 +3842,8 @@ function noterVehicules(lie) {
     if (kind === 'guide') fi = ['confirme', 'teste'].includes(p.statut) && p.precision === 'exacte' ? 'confirme' : p.precision !== 'exacte' ? 'approx' : 'probable';
     else {
       const concorde = slug && proche(f, (g) => (g.properties.vs === slug) && !/^o-/.test(g.properties.id), 400);
-      fi = CAPTURE_SUR_PLACE.has(id) || concorde ? 'probable' : 'nonverif';
+      // capture en jeu d'Open GTA 6 Map (photo liée) : apparition observée ; sans capture : relevé de joueurs, position indicative (pas de « fi »)
+      fi = CAPTURE_SUR_PLACE.has(id) || concorde || p.ph ? 'probable' : null;
     }
     // capture prise en jeu sur place (GTABase) : le véhicule et le lieu sont visibles → fortement probable
     const gb = id.startsWith('o-') ? GBV.reperes[id.slice(2)] : null;
@@ -2861,8 +3864,8 @@ function noterVehicules(lie) {
       if (p.img) { p.imgT = MEME_VERSION[id] ? 'exacte' : 'modele'; if (!MEME_VERSION[id]) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
     }
     if (kind !== 'guide') p.precision = 'exacte'; // repère posé au point précis par la source (pas une zone)
-    p.nt = note; p.ntc = classe; p.fi = fi; p.dv = VERIF_DATE;
-    p.nat = fi === 'nonverif' ? 'Information communautaire non confirmée' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
+    p.nt = note; p.ntc = classe; if (fi) p.fi = fi; p.dv = VERIF_DATE;
+    p.nat = !fi ? 'Apparition possible : relevée par des joueurs, sans capture' : p.ph && !p.cap && kind !== 'guide' && !CAPTURE_SUR_PLACE.has(id) ? 'Apparition observée en jeu (capture d’un joueur) : pas un emplacement garanti' : p.cap ? (kind === 'unique' ? 'Version unique stationnée ici : capture prise en jeu sur place' : 'Point d’apparition : capture prise en jeu sur place') : NAT;
     if (e) { p.et = e; if (sel.nom !== p.vn) p.selNom = sel.nom; }
     p.ntx = [`Rareté ${rar}/25`, `Intérêt ${inter}/25`, `Performances ${perf}/20${grp ? ' (estimées d’après la catégorie)' : ' (inconnues)'}`, `Unicité ${uniq}/15`, `Personnalisation ${perso}/10 (inconnue)`, `Intérêt stratégique ${strat}/5`].join(' · ');
     // masqué par défaut : emplacement non vérifié, ou véhicule noté sous 60 (exception : les demandes, missions rémunérées)
@@ -2870,8 +3873,9 @@ function noterVehicules(lie) {
     // pour un véhicule de la sélection noté 2 ou 3 étoiles, ou une version unique (livrée spéciale) prouvée ; le reste reste dans les données
     const prouve = fi === 'probable' || fi === 'confirme';
     const ordinaire = ['vans', 'utilitaires', 'velos', 'service', 'industriels', 'berlines'].includes(grp) || /scorcher|bmx|\bbike\b|v[ée]lo/i.test(`${p.vo || ''} ${p.nom}`);
-    const garde = (prouve && (e >= 2 || (!sel && kind === 'unique' && p.cap && !ordinaire))) || (fi === 'approx' && e >= 2);
-    if (!garde) p.hv = 1;
+    // depuis le 08/12 (décision du propriétaire) : tout véhicule observé en jeu (capture) est affiché ; les relevés sans capture restent dans « Afficher tous les véhicules »
+    const garde = prouve || (fi === 'approx' && e >= 2);
+    if (!garde && kind !== 'demande') p.hv = 1; // les demandes (Randy, Moses, Wyman) restent visibles : missions rémunérées
     // « Véhicules rares et uniques » : versions uniques prouvées, et véhicules 3 étoiles à l'emplacement prouvé
     if (!p.hv && prouve && ((kind === 'unique' && p.cap) || e === 3)) { p.ru = 1; p.icon = 'diamond'; }
   }
@@ -2883,18 +3887,19 @@ const ATTRIBUTION = { carte: TUILES.source, lieux: { nom: 'GTA VI Landmarks Data
 const TRAD_C = (CO.traductions || []);
 const traduit = (t) => TRAD_C.reduce((a, [en, fr]) => a.split(en).join(fr), t || '');
 // repères utilisés par un glitch publié : lien vers le tutoriel (et numéro de l'étape)
-const GL_LIEUX = {}; for (const g of GLITCHS) for (const e of g.emplacements || []) (GL_LIEUX[e.carte] ||= []).push({ s: g.slug, t: g.court || g.titre, n: e.n || 0 });
+const GL_LIEUX = {}; for (const g of GLITCHS) for (const e of g.emplacements || []) (GL_LIEUX[e.carte] ||= []).push({ s: g.slug, t: g.court || g.titre, n: e.n || 0, e: etatDe(gStatut(g).id).e, ...(estPatche(gStatut(g).id) ? { p: gStatut(g).id === 'faux' ? 2 : 1 } : {}) });
 const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json')) ? read('photos-lieux.json').lieux : {};
 // vérifications faites en jeu par l'équipe (data/verifications-en-jeu.json) : le repère devient « Confirmé », avec la date
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
-const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) };
+const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
   const db = DOUBLONS.doublons[p.id]; if (db) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id]; const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
+if (GV_JSON) write('data/garage-vehicules.json', GV_JSON);
 write('data/carte.json', JSON.stringify({
   type: 'FeatureCollection', version: 2, info: CARTE.info, attribution: ATTRIBUTION,
   tuiles: { tileSize: TUILES.tileSize, monde: TUILES.monde, zero: TUILES.zero, fond: TUILES.fond, niveaux: TUILES.niveaux },
@@ -2917,14 +3922,14 @@ write('data/communaute.json', JSON.stringify({ version: 1, attribution: ATTRIBUT
 for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   const full = path.join(ROOT, 'src', f);
   if (!fs.statSync(full).isFile()) continue;
+  if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
   write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
-// V2.6 : publier la miniature même si le fichier source est absent.
-write('assets/glitch-grange-rouge-v25.webp', Buffer.from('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', 'base64'));
+// (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
 const appJs = path.join(OUT, 'assets', 'app.js');
-fs.writeFileSync(appJs, `window.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
+fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
 
 // comptes visiteurs : configuration publique de Supabase injectée en tête de compte.js
 const compteJs = path.join(OUT, 'assets', 'compte.js');
@@ -3048,4 +4053,9 @@ write('assets/publication.json', JSON.stringify({ sha: process.env.CONTENU_SHA |
 if (!site.url.includes('github.io')) write('CNAME', new URL(site.url).hostname + '\n');
 
 console.log(`✓ ${pages.length} pages · ${index.length} entrées de recherche · ${features.length} repères carte → docs/`);
+for (const e of ENC_FUSIONNEES) {
+  const c = ref(ENC_FUSION[e.slug]); if (!c) throw new Error(`fusion encyclopédie : cible introuvable pour « ${e.slug} »`);
+  const rel = `../../${c.u}`, abs = `${site.url}/${c.u}`;
+  write(`encyclopedie/${e.slug}/index.html`, `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>${esc(e.nom)} : page déplacée | ${M}</title><link rel="canonical" href="${abs}"><meta http-equiv="refresh" content="0; url=${rel}"><meta name="viewport" content="width=device-width, initial-scale=1"><script>location.replace(${JSON.stringify(rel)} + location.hash)</script></head>\n<body><p>Cette fiche a été regroupée avec <a href="${rel}">${esc(c.t)}</a>.</p></body></html>\n`);
+}
 write('ads.txt', 'google.com, pub-5400900635133774, DIRECT, f08c47fec0942fa0\n');

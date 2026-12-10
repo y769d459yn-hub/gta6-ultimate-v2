@@ -1,0 +1,32 @@
+{
+ "_note": "Test SEO validé par le propriétaire le 10/12/2026. Fiches « test » : réponse sourcée en tête (data/reponses-vehicules.json) et comparatif calculé réduit au conseil pratique ; titres, descriptions, URL et fonctions inchangés. Fiches « temoins » : aucune modification pendant le test. Bilans à J+7, J+14 et J+28 après la mise en ligne, comptés depuis la date de réexploration de chaque fiche.",
+ "debut": null,
+ "test": [
+  "benefactor-dubsta",
+  "maibatsu-manchez",
+  "obey-tailgater-s",
+  "piccia-furia",
+  "principe-lectro",
+  "declasse-vigero-zx-convertible",
+  "canis-mesa",
+  "vapid-aleutian",
+  "annis-hellion-95",
+  "ubermacht-rebla-gts"
+ ],
+ "temoins": [
+  "pegassi-infernus",
+  "vapid-stanier-55",
+  "declasse-tulip-72",
+  "bravado-gauntlet-hellfire",
+  "bravado-banshee",
+  "bravado-sojourn",
+  "albany-manana-77",
+  "pfister-comet-88",
+  "canis-crawler-82",
+  "vapid-montagne-xl"
+ ],
+ "hors_test": {
+  "ocelot-jugular": "déjà conforme (réponse en tête, sans comparatif calculé) : ni test ni témoin",
+  "pegassi-tempesta": "déjà conforme : ni test ni témoin"
+ }
+}

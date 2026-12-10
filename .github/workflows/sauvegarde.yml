@@ -1,0 +1,28 @@
+# Sauvegarde permanente : à chaque fusion sur main, la version qui était en ligne
+# juste avant reçoit un tag Git (ex. « production-avant-167 »).
+# Retour arrière possible à tout moment vers ce tag. Aucun secret utilisé.
+name: Sauvegarde avant mise en ligne
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tag de la version précédente
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVANT: ${{ github.event.before }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          case "$AVANT" in ''|0000000000000000000000000000000000000000) echo "Rien à sauvegarder"; exit 0;; esac
+          num=$(printf '%s' "$MESSAGE" | head -1 | grep -oE '#[0-9]+' | tail -1 | tr -d '#')
+          if [ -n "$num" ]; then nom="production-avant-$num"; else nom="production-avant-$(date -u +%Y%m%d-%H%M)"; fi
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$nom" >/dev/null 2>&1; then echo "$nom existe déjà"; exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/git/refs" -X POST -f ref="refs/tags/$nom" -f sha="$AVANT"
+          echo "Tag $nom -> $AVANT"

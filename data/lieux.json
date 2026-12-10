@@ -407,7 +407,14 @@
   "monde": [
    -3307,
    -5045
-  ]
+  ],
+  "wiki": {
+   "page": "Pelican Valley",
+   "faits": [
+    "Pelican Valley est une zone des Grassrivers, dans le comté de Mariana : elle couvre le nord et le centre des marais.",
+    "Elle s'inspire de Shark Valley, la partie des Everglades située dans le comté de Miami-Dade."
+   ]
+  }
  },
  {
   "id": "permit-keys",
@@ -450,7 +457,16 @@
   "monde": [
    495,
    1214
-  ]
+  ],
+  "wiki": {
+   "page": "Rialto Islands",
+   "faits": [
+    "Elle fait partie des Rialto Islands, un chapelet de trois îles artificielles (Catalan Island, Vespucci Island et Casanova Island) dans la baie de Catalan, entre Vice City et Vice Beach.",
+    "Ces îles sont surtout résidentielles : villas, grandes maisons et résidences de luxe.",
+    "On y accède par la Rialto Causeway, une route à péage gérée par Vice Pass, reliée au continent par le pont Rivo.",
+    "Les Rialto Islands s'inspirent des Venetian Islands de Miami."
+   ]
+  }
  },
  {
   "id": "casanova-island",
@@ -471,7 +487,16 @@
   "monde": [
    1253,
    1460
-  ]
+  ],
+  "wiki": {
+   "page": "Rialto Islands",
+   "faits": [
+    "Elle fait partie des Rialto Islands, un chapelet de trois îles artificielles (Catalan Island, Vespucci Island et Casanova Island) dans la baie de Catalan, entre Vice City et Vice Beach.",
+    "Ces îles sont surtout résidentielles : villas, grandes maisons et résidences de luxe.",
+    "On y accède par la Rialto Causeway, une route à péage gérée par Vice Pass, reliée au continent par le pont Rivo.",
+    "Les Rialto Islands s'inspirent des Venetian Islands de Miami."
+   ]
+  }
  },
  {
   "id": "watson-bay",
@@ -648,7 +673,14 @@
   ],
   "sources": [
    "gamesradar-activities"
-  ]
+  ],
+  "wiki": {
+   "page": "Basketball in GTA VI",
+   "faits": [
+    "Une capture officielle montre Jason et Cal Hampton en train de tirer au panier sur le terrain de la terrasse de l'hôtel Y Vice City, à Vice Beach.",
+    "Vice City possède aussi une salle de basket, la Sahara Arena, visible sur une capture officielle."
+   ]
+  }
  },
  {
   "id": "act-chasse",
@@ -783,7 +815,15 @@
    "gtadb"
   ],
   "gtadb": "Mile Zero Air Station, Goose Key",
-  "astuce": "premier-avion"
+  "astuce": "premier-avion",
+  "wiki": {
+   "page": "Mile Zero Air Station",
+   "faits": [
+    "Son nom officiel est Mile Zero Air Station : une installation de l'US Navy sur Goose Key, seule base militaire du jeu.",
+    "Elle abrite de nombreux véhicules militaires et soldats, ce qui rend difficile d'y passer inaperçu.",
+    "Elle s'inspire de la Naval Air Station Key West, sur Boca Chica Key, en Floride."
+   ]
+  }
  },
  {
   "id": "southwind",

@@ -1,0 +1,9198 @@
+{
+ "date": "2026-12-07",
+ "note": "Référence du suivi SEO après la mise en production #171. Sources : exports Search Console du 07/12/2026 (rapport Pages) et du 06/12/2026 (Performances, 3 derniers mois), contrôle en ligne du 07/12/2026.",
+ "gsc": {
+  "decouvertes_non_indexees": [
+   "astuces/bonus-ultimate/",
+   "astuces/code-focus-infini/",
+   "astuces/preteurs-sur-gages/",
+   "collection/fresque-1010/",
+   "collection/message-dans-une-bouteille/",
+   "collection/playlist-unique/",
+   "collection/scan-waink/",
+   "lieux/act-airboat/",
+   "lieux/act-basket/",
+   "lieux/act-chasse/",
+   "lieux/act-jetski/",
+   "lieux/act-kayak/",
+   "lieux/act-peche/",
+   "lieux/act-plongee/",
+   "lieux/adelphila-jewelry/",
+   "lieux/aeroport-vci/",
+   "lieux/ajax-gym/",
+   "lieux/ambrosia/",
+   "lieux/ammu-phil/",
+   "lieux/boone-speedway/",
+   "lieux/brian-marina/",
+   "lieux/cache-jason/",
+   "lieux/capri/",
+   "lieux/casanova-island/",
+   "lieux/commissariat-crosstown/",
+   "lieux/crimson-palms/",
+   "lieux/downtown/",
+   "lieux/electric-fang/",
+   "lieux/euroform/",
+   "lieux/gellhorn-raceway/",
+   "lieux/grand-majestic/",
+   "lieux/grassrivers/",
+   "lieux/hamlet/",
+   "lieux/hopital-vc/",
+   "lieux/kalaga-reservoir/",
+   "lieux/kenton/",
+   "lieux/key-lento/",
+   "lieux/la-perle/",
+   "lieux/lac-leonida/",
+   "lieux/leonida-keys/",
+   "lieux/little-cuba/",
+   "lieux/little-gems/",
+   "lieux/lombank-ocean/",
+   "lieux/lombank-tequesta/",
+   "lieux/manifest-canyon/",
+   "lieux/mile-zero/",
+   "lieux/moses-watkins/",
+   "lieux/mount-kalaga/",
+   "lieux/ocean-beach/",
+   "lieux/panos-plaza/",
+   "lieux/pawn-gun/",
+   "lieux/pawn-salton/",
+   "lieux/pelican-valley/",
+   "lieux/permit-keys/",
+   "lieux/planque-jason/",
+   "lieux/planque-lucia/",
+   "lieux/planque-starlet/",
+   "lieux/planque-y/",
+   "lieux/port-gellhorn/",
+   "lieux/port-vice-city/",
+   "lieux/prison-hamlet/",
+   "lieux/raffinerie-allied-crystal/",
+   "lieux/rideout-customs/",
+   "lieux/salton/",
+   "lieux/sara-salon/",
+   "lieux/southwind/",
+   "lieux/stock-305/",
+   "lieux/stockyard/",
+   "lieux/tequesta/",
+   "lieux/vespucci-island/",
+   "lieux/vice-beach-marina/",
+   "lieux/vice-city-pawn/",
+   "lieux/vice-city/",
+   "lieux/visitor-center/",
+   "lieux/washington-beach/",
+   "lieux/wasteland-offroad/",
+   "lieux/watson-bay/",
+   "lieux/wonder-whale/",
+   "missions/adventures-in-babysitting/",
+   "missions/afternoon-delight/",
+   "missions/amateur-hour/",
+   "missions/ambulance-chaser/",
+   "missions/another-life/",
+   "missions/attend-eddie-acostas-party/",
+   "missions/bad-driver/",
+   "missions/behind-on-payments/",
+   "missions/bird-in-the-hand/",
+   "missions/breakfast-run/",
+   "missions/bricked-up/",
+   "missions/buck-me/",
+   "missions/building-a-life/",
+   "missions/buy-flowers/",
+   "missions/buy-lucia-a-necklace/",
+   "missions/car-service/",
+   "missions/cash-injections/",
+   "missions/catch-a-bigger-fish/",
+   "missions/caught-slipping/",
+   "missions/checking-out/",
+   "missions/childs-play/",
+   "missions/clean-up-after-donnie/",
+   "missions/clear-skies/",
+   "missions/clock-out/",
+   "missions/close-surveillance/",
+   "missions/coffee-break/",
+   "missions/coming-home/",
+   "missions/company-cars/",
+   "missions/company-property/",
+   "missions/cooties/",
+   "missions/crosstown-traffic/",
+   "missions/daily-driver/",
+   "missions/day-release/",
+   "missions/dealers-choice/",
+   "missions/delivery-method/",
+   "missions/deposit-cash-into-buckme/",
+   "missions/dirty-work/",
+   "missions/discharge-time/",
+   "missions/doggie-bag/",
+   "missions/don-gone/",
+   "missions/donnies-lost-drugs/",
+   "missions/down-to-earth/",
+   "missions/dubious-provenance/",
+   "missions/feng-shui/",
+   "missions/find-the-lost-drugs/",
+   "missions/first-impressions/",
+   "missions/fresh-evidence/",
+   "missions/fully-catered/",
+   "missions/gear-up/",
+   "missions/get-lucias-clothes/",
+   "missions/get-shirleys-rum/",
+   "missions/get-the-chop/",
+   "missions/get-your-wheels/",
+   "missions/girls-trip/",
+   "missions/gone-fishing/",
+   "missions/headliners/",
+   "missions/heavy-lifting/",
+   "missions/heist-planning/",
+   "missions/here-kitty-kitty/",
+   "missions/hey-arnold/",
+   "missions/hidden-charges/",
+   "missions/hit-avery-pawn/",
+   "missions/hit-kingpin-bowling/",
+   "missions/home-sweet-home/",
+   "missions/honest-abe/",
+   "missions/how-do-i-look/",
+   "missions/impounded-vehicle/",
+   "missions/island-dreams/",
+   "missions/its-a-date/",
+   "missions/just-a-scratch/",
+   "missions/just-moved-in/",
+   "missions/lab-fees/",
+   "missions/lawyer-up/",
+   "missions/making-gainz/",
+   "missions/mami-knows-best/",
+   "missions/meditate-with-lucia/",
+   "missions/meet-the-heders/",
+   "missions/moses/",
+   "missions/new-look/",
+   "missions/ocean-beach/",
+   "missions/operation-savage-glory/",
+   "missions/overnight-charges/",
+   "missions/painkiller-supplier/",
+   "missions/party-hard/",
+   "missions/photo-shoot/",
+   "missions/pick-up-a-gun/",
+   "missions/pick-up-groceries/",
+   "missions/pipework/",
+   "missions/pool-day/",
+   "missions/power-play/",
+   "missions/prepare-for-vice-city/",
+   "missions/prologue/",
+   "missions/protective-custody/",
+   "missions/race-against-yago/",
+   "missions/recalibration/",
+   "missions/ride-or-die/",
+   "missions/ring-the-bell/",
+   "missions/safe-word/",
+   "missions/save-for-the-future/",
+   "missions/security-expert/",
+   "missions/send-money-to-lorena/",
+   "missions/send-more-money-to-lorena/",
+   "missions/sinfrontera-national-bank/",
+   "missions/slam-dunk/",
+   "missions/south-leonida-real-estate/",
+   "missions/starting-from-zero/",
+   "missions/steal-the-scooter/",
+   "missions/steal-the-zorrusso-for-randy/",
+   "missions/sunset/",
+   "missions/swamped/",
+   "missions/take-care-of-jason/",
+   "missions/take-out-kitty-litter/",
+   "missions/taking-liberties/",
+   "missions/team-building/",
+   "missions/thats-where-the-money-is/",
+   "missions/the-cartel-heist/",
+   "missions/the-end-of-the-road/",
+   "missions/the-missing-link/",
+   "missions/this-is-a-free-call-from/",
+   "missions/thrillbillies/",
+   "missions/tie-up-loose-ends/",
+   "missions/too-much-baggage/",
+   "missions/top-billing/",
+   "missions/tourist-trap/",
+   "missions/twist-wrist-smash-grab/",
+   "missions/unfinished-business/",
+   "missions/unwanted-attention/",
+   "missions/vc-baby/",
+   "missions/vcia-takedown/",
+   "missions/watch-it/",
+   "missions/welcome-to-vice-city/",
+   "missions/whats-in-the-bag/",
+   "missions/yasmanis-jewelry-jobs/",
+   "vehicules/airgator-airboat-09/",
+   "vehicules/ascot-paragon/",
+   "vehicules/benefactor-schafter-v12/",
+   "vehicules/bf-injection-73/",
+   "vehicules/bravado-bison-1800-police/",
+   "vehicules/bravado-bison-900-95/",
+   "vehicules/bravado-sojourn-taxi/",
+   "vehicules/brute-rental-bus/",
+   "vehicules/cartwright-biff/",
+   "vehicules/classique-stallion-68/",
+   "vehicules/declasse-impaler-80/",
+   "vehicules/declasse-impaler-sz-95/",
+   "vehicules/declasse-mamba-gt/",
+   "vehicules/dinka-b3000-excavator/",
+   "vehicules/dinka-marquis/",
+   "vehicules/dundreary-arcturus-93/",
+   "vehicules/emperor-vectre/",
+   "vehicules/grotti-carbonizzare/",
+   "vehicules/jobuilt-phantom/",
+   "vehicules/lampadati-novak/",
+   "vehicules/maibatsu-boomazoom/",
+   "vehicules/maibatsu-mule/",
+   "vehicules/mtl-wastelander/",
+   "vehicules/principe-esskey/",
+   "vehicules/schyster-deviant-72/",
+   "vehicules/taci-ragno/",
+   "vehicules/ubermacht-fcr-1000/",
+   "vehicules/vapid-dominator-buggy/",
+   "vehicules/vapid-dominator-gt/",
+   "vehicules/vapid-marshall/",
+   "vehicules/vapid-montagne/",
+   "vehicules/vapid-sandking-xt/",
+   "vehicules/vapid-shuttle/",
+   "vehicules/vapid-stanier-98/",
+   "vehicules/walter-cruiser/",
+   "vehicules/whiffler-airport-bus/",
+   "vehicules/willard-moocher-83/"
+  ],
+  "explorees_non_indexees": [
+   "actualites/gta-6-online-nouveautes/",
+   "collection/decouverte-sous-marine/",
+   "glitchs/duplication-sacs-butin/",
+   "glitchs/randy-sans-traceur/",
+   "vehicules/hauners-rhino-tank/"
+  ],
+  "noindex_volontaires": [
+   "compte/",
+   "recherche/",
+   "recherche/?q=%7Bsearch_term_string%7D"
+  ],
+  "vehicules_ex_noindex": [
+   "vehicules/benefactor-schafter/",
+   "vehicules/bf-surfer/",
+   "vehicules/brute-camper/",
+   "vehicules/brute-tipper-6-wheels/",
+   "vehicules/buckingham-windsor/",
+   "vehicules/canis-seminole-frontier/",
+   "vehicules/cruise-ship/",
+   "vehicules/declasse-tornado/",
+   "vehicules/declasse-walton-81/",
+   "vehicules/dingus-como/",
+   "vehicules/fishing-boat/",
+   "vehicules/grotti-bestia-gts/",
+   "vehicules/hvy-lifta/",
+   "vehicules/interstate-stockade-99/",
+   "vehicules/jobuilt-flatbed/",
+   "vehicules/kellison-j4/",
+   "vehicules/mammoth-patriot-92/",
+   "vehicules/obey-omnis-e-gt/",
+   "vehicules/pegassi-speeder/",
+   "vehicules/seashark-hydroblast/",
+   "vehicules/shitzu-tropic/",
+   "vehicules/ubermacht-apoc/",
+   "vehicules/ubermacht-sentinel-xs/",
+   "vehicules/vapid-caracara/",
+   "vehicules/vapid-dominator-gtx/",
+   "vehicules/vapid-liberator/",
+   "vehicules/vysser-neo/",
+   "vehicules/water-taxi/",
+   "vehicules/western-sovereign-107-police/"
+  ]
+ },
+ "exclusions_voulues": [
+  "lieux/act-airboat/",
+  "lieux/act-chasse/",
+  "lieux/act-jetski/",
+  "lieux/act-kayak/",
+  "lieux/act-peche/",
+  "lieux/act-plongee/",
+  "lieux/crimson-palms/",
+  "vehicules/rb-s/"
+ ],
+ "noindex_attendus": [
+  "admin/",
+  "compte/",
+  "favoris/",
+  "lieux/act-airboat/",
+  "lieux/act-chasse/",
+  "lieux/act-jetski/",
+  "lieux/act-kayak/",
+  "lieux/act-peche/",
+  "lieux/act-plongee/",
+  "lieux/crimson-palms/",
+  "recherche/",
+  "vehicules/rb-s/"
+ ],
+ "redirections": [
+  "encyclopedie/gangs/",
+  "encyclopedie/grassrivers/",
+  "encyclopedie/mode-focus-ency/",
+  "encyclopedie/sauvegarde/",
+  "encyclopedie/telephone/"
+ ],
+ "production": {
+  "urls_sitemap": 675,
+  "urls_depot": 673,
+  "dossiers_admin": [
+   "dossiers/caches-argent/",
+   "dossiers/operations-gangs/"
+  ],
+  "anomalies": 0,
+  "reperes_carte": 3872
+ },
+ "performances": {
+  "periode": "3 mois au 06/12/2026",
+  "colonnes": [
+   "clics",
+   "impressions",
+   "position"
+  ],
+  "pages": {
+   "vehicules/benefactor-dubsta/": [
+    17.0,
+    1583.0,
+    7.8
+   ],
+   "astuces/billets-marques/": [
+    29.0,
+    1406.0,
+    8.23
+   ],
+   "vehicules/maibatsu-manchez/": [
+    23.0,
+    903.0,
+    5.32
+   ],
+   "vehicules/obey-tailgater-s/": [
+    6.0,
+    836.0,
+    8.56
+   ],
+   "vehicules/ocelot-jugular/": [
+    5.0,
+    584.0,
+    8.18
+   ],
+   "vehicules/pegassi-tempesta/": [
+    8.0,
+    550.0,
+    7.99
+   ],
+   "vehicules/principe-lectro/": [
+    11.0,
+    489.0,
+    7.08
+   ],
+   "vehicules/pegassi-infernus/": [
+    34.0,
+    485.0,
+    7.06
+   ],
+   "vehicules/vapid-stanier-55/": [
+    0.0,
+    485.0,
+    5.69
+   ],
+   "vehicules/piccia-furia/": [
+    9.0,
+    468.0,
+    7.66
+   ],
+   "dossiers/codes-coffres/": [
+    5.0,
+    456.0,
+    27.48
+   ],
+   "missions/": [
+    3.0,
+    431.0,
+    9.05
+   ],
+   "vehicules/declasse-vigero-zx-convertible/": [
+    1.0,
+    356.0,
+    5.92
+   ],
+   "vehicules/declasse-tulip-72/": [
+    1.0,
+    350.0,
+    8.73
+   ],
+   "vehicules/bravado-gauntlet-hellfire/": [
+    18.0,
+    346.0,
+    8.93
+   ],
+   "vehicules/bravado-banshee/": [
+    4.0,
+    307.0,
+    9.67
+   ],
+   "vehicules/canis-mesa/": [
+    1.0,
+    305.0,
+    8.39
+   ],
+   "vehicules/pfister-growler/": [
+    9.0,
+    298.0,
+    13.35
+   ],
+   "collection/conteneur-scoop/": [
+    7.0,
+    291.0,
+    8.09
+   ],
+   "vehicules/vapid-aleutian/": [
+    0.0,
+    280.0,
+    8.97
+   ],
+   "vehicules/bravado-sojourn/": [
+    6.0,
+    278.0,
+    5.73
+   ],
+   "vehicules/albany-manana-77/": [
+    0.0,
+    277.0,
+    6.99
+   ],
+   "vehicules/pfister-comet-88/": [
+    16.0,
+    265.0,
+    6.17
+   ],
+   "vehicules/canis-crawler-82/": [
+    7.0,
+    238.0,
+    8.17
+   ],
+   "astuces/fourgons-blindes/": [
+    7.0,
+    225.0,
+    8.09
+   ],
+   "vehicules/vapid-montagne-xl/": [
+    5.0,
+    220.0,
+    6.11
+   ],
+   "vehicules/annis-hellion-95/": [
+    2.0,
+    210.0,
+    5.53
+   ],
+   "": [
+    139.0,
+    205.0,
+    3.27
+   ],
+   "vehicules/moto-sportive/": [
+    12.0,
+    204.0,
+    8.37
+   ],
+   "vehicules/ubermacht-rebla-gts/": [
+    1.0,
+    201.0,
+    8.53
+   ],
+   "vehicules/bravado-dorado/": [
+    1.0,
+    195.0,
+    8.88
+   ],
+   "vehicules/": [
+    5.0,
+    188.0,
+    10.24
+   ],
+   "vehicules/shifter/": [
+    4.0,
+    184.0,
+    8.52
+   ],
+   "vehicules/progen-emerus-royal-ruby/": [
+    1.0,
+    180.0,
+    3.91
+   ],
+   "astuces/etoiles-clignotantes/": [
+    3.0,
+    179.0,
+    7.16
+   ],
+   "vehicules/karin-contender/": [
+    1.0,
+    177.0,
+    7.85
+   ],
+   "vehicules/western-nightblade/": [
+    12.0,
+    168.0,
+    8.07
+   ],
+   "vehicules/dinka-sugoi/": [
+    3.0,
+    168.0,
+    8.12
+   ],
+   "vehicules/maibatsu-sanchez/": [
+    13.0,
+    163.0,
+    7.32
+   ],
+   "vehicules/vapid-sandking-xl/": [
+    2.0,
+    158.0,
+    7.46
+   ],
+   "missions/credit-check/": [
+    0.0,
+    155.0,
+    7.63
+   ],
+   "vehicules/vapid-caracara-4x4/": [
+    0.0,
+    154.0,
+    8.37
+   ],
+   "vehicules/vapid-dominator/": [
+    7.0,
+    151.0,
+    9.91
+   ],
+   "vehicules/sirius-transgressor-67/": [
+    3.0,
+    146.0,
+    7.22
+   ],
+   "vehicules/hauners-ridgway/": [
+    4.0,
+    143.0,
+    5.03
+   ],
+   "vehicules/granforma-zorrusso/": [
+    2.0,
+    143.0,
+    7.38
+   ],
+   "vehicules/canis-kamacho/": [
+    1.0,
+    142.0,
+    10.13
+   ],
+   "astuces/voitures-gratuites/": [
+    10.0,
+    141.0,
+    8.21
+   ],
+   "vehicules/ubermacht-sentinel-85/": [
+    2.0,
+    141.0,
+    7.87
+   ],
+   "vehicules/western-cliffhanger/": [
+    7.0,
+    133.0,
+    6.56
+   ],
+   "astuces/stands-de-tir/": [
+    1.0,
+    133.0,
+    8.3
+   ],
+   "dossiers/100-pour-cent/": [
+    4.0,
+    126.0,
+    11.57
+   ],
+   "vehicules/karin-futo-85/": [
+    2.0,
+    122.0,
+    8.12
+   ],
+   "astuces/armes-perdues/": [
+    1.0,
+    119.0,
+    7.82
+   ],
+   "astuces/planques/": [
+    12.0,
+    118.0,
+    7.75
+   ],
+   "vehicules/albany-emperor-85/": [
+    2.0,
+    117.0,
+    7.21
+   ],
+   "vehicules/karin-rebel-84/": [
+    4.0,
+    114.0,
+    6.57
+   ],
+   "vehicules/grotti-cheetah-95/": [
+    3.0,
+    113.0,
+    10.17
+   ],
+   "vehicules/bombora-s23/": [
+    4.0,
+    112.0,
+    5.63
+   ],
+   "vehicules/dundreary-chino-65/": [
+    1.0,
+    112.0,
+    5.6
+   ],
+   "vehicules/benefactor-xls/": [
+    0.0,
+    112.0,
+    5.72
+   ],
+   "vehicules/invetero-coquette/": [
+    5.0,
+    110.0,
+    8.31
+   ],
+   "vehicules/jet-ski/": [
+    6.0,
+    108.0,
+    7.22
+   ],
+   "vehicules/dinka-chavos-xs/": [
+    1.0,
+    104.0,
+    7.62
+   ],
+   "vehicules/fathom-fr36/": [
+    7.0,
+    101.0,
+    6.79
+   ],
+   "vehicules/emperor-sultan/": [
+    2.0,
+    101.0,
+    7.29
+   ],
+   "vehicules/declasse-rancher-86/": [
+    2.0,
+    100.0,
+    7.07
+   ],
+   "vehicules/buckingham-jubilee/": [
+    1.0,
+    100.0,
+    8.3
+   ],
+   "vehicules/mer-can-outlaw/": [
+    0.0,
+    99.0,
+    6.06
+   ],
+   "vehicules/declasse-tulip-m-100-78/": [
+    0.0,
+    99.0,
+    8.91
+   ],
+   "lieux/": [
+    1.0,
+    97.0,
+    8.73
+   ],
+   "vehicules/obey-animus/": [
+    0.0,
+    95.0,
+    8.52
+   ],
+   "vehicules/buckingham-windsor-drop/": [
+    0.0,
+    87.0,
+    7.86
+   ],
+   "vehicules/shitzu-squalo/": [
+    8.0,
+    86.0,
+    6.91
+   ],
+   "vehicules/declasse-akane/": [
+    1.0,
+    86.0,
+    6.65
+   ],
+   "astuces/ce-que-sait-la-police/": [
+    4.0,
+    83.0,
+    6.63
+   ],
+   "vehicules/imponte-ruiner/": [
+    3.0,
+    83.0,
+    11.35
+   ],
+   "vehicules/interstate-yankee-80/": [
+    0.0,
+    83.0,
+    6.96
+   ],
+   "vehicules/bravado-gresley-xt/": [
+    0.0,
+    83.0,
+    7.17
+   ],
+   "astuces/acheter-silencieux/": [
+    5.0,
+    81.0,
+    7.79
+   ],
+   "vehicules/mammoth-dodo/": [
+    1.0,
+    80.0,
+    8.9
+   ],
+   "vehicules/dinka-enduro/": [
+    3.0,
+    77.0,
+    7.1
+   ],
+   "astuces/": [
+    3.0,
+    77.0,
+    10.6
+   ],
+   "dossiers/secrets/": [
+    2.0,
+    77.0,
+    10.01
+   ],
+   "vehicules/canis-terminus/": [
+    13.0,
+    76.0,
+    6.18
+   ],
+   "collection/meteorite/": [
+    2.0,
+    76.0,
+    6.05
+   ],
+   "vehicules/lcc-avarus/": [
+    0.0,
+    76.0,
+    8.89
+   ],
+   "astuces/voiture-tracee/": [
+    0.0,
+    74.0,
+    7.03
+   ],
+   "vehicules/pegassi-toros/": [
+    0.0,
+    74.0,
+    7.93
+   ],
+   "vehicules/grotti-itali-gto/": [
+    3.0,
+    73.0,
+    9.82
+   ],
+   "vehicules/mer-can-blast/": [
+    4.0,
+    70.0,
+    5.61
+   ],
+   "astuces/stocker-vehicules/": [
+    1.0,
+    70.0,
+    10.96
+   ],
+   "vehicules/pfister-neon/": [
+    1.0,
+    69.0,
+    8.71
+   ],
+   "vehicules/sirius-sungrazer-61/": [
+    1.0,
+    68.0,
+    6.76
+   ],
+   "vehicules/nagasaki-nimbe/": [
+    0.0,
+    68.0,
+    7.63
+   ],
+   "astuces/courir-plus-vite/": [
+    0.0,
+    68.0,
+    7.96
+   ],
+   "vehicules/sea-sparrow/": [
+    3.0,
+    67.0,
+    8.27
+   ],
+   "vehicules/vapid-ganado/": [
+    4.0,
+    66.0,
+    9.15
+   ],
+   "dossiers/": [
+    2.0,
+    64.0,
+    5.81
+   ],
+   "carte/": [
+    1.0,
+    64.0,
+    8.08
+   ],
+   "codes/": [
+    0.0,
+    63.0,
+    53.4
+   ],
+   "vehicules/benefactor-spritz/": [
+    2.0,
+    62.0,
+    6.37
+   ],
+   "vehicules/pegassi-vitello/": [
+    1.0,
+    62.0,
+    8.52
+   ],
+   "astuces/operations-gangs/": [
+    0.0,
+    61.0,
+    8.66
+   ],
+   "vehicules/willard-lasso-90/": [
+    4.0,
+    60.0,
+    6.53
+   ],
+   "astuces/codes-coffres/": [
+    0.0,
+    60.0,
+    74.35
+   ],
+   "vehicules/willard-grouse-92/": [
+    1.0,
+    59.0,
+    7.47
+   ],
+   "vehicules/bf-greta/": [
+    0.0,
+    57.0,
+    8.86
+   ],
+   "astuces/trouver-helicoptere/": [
+    0.0,
+    57.0,
+    10.77
+   ],
+   "astuces/ou-vendre-butin/": [
+    0.0,
+    57.0,
+    11.72
+   ],
+   "vehicules/maibatsu-penumbra-shirley/": [
+    2.0,
+    56.0,
+    6.62
+   ],
+   "vehicules/willard-transient/": [
+    0.0,
+    56.0,
+    8.0
+   ],
+   "vehicules/pfister-astron/": [
+    0.0,
+    55.0,
+    12.93
+   ],
+   "vehicules/ubermacht-cypher/": [
+    1.0,
+    54.0,
+    9.69
+   ],
+   "astuces/personnaliser-voiture/": [
+    0.0,
+    54.0,
+    9.37
+   ],
+   "vehicules/vapid-montagne-pickup/": [
+    5.0,
+    53.0,
+    6.38
+   ],
+   "vehicules/vapid-lowline/": [
+    0.0,
+    52.0,
+    7.6
+   ],
+   "astuces/eviter-arrestation/": [
+    0.0,
+    51.0,
+    7.65
+   ],
+   "vehicules/maibatsu-penumbra-ff/": [
+    2.0,
+    50.0,
+    11.86
+   ],
+   "vehicules/bravado-bogan/": [
+    0.0,
+    50.0,
+    7.84
+   ],
+   "dossiers/caches-argent/": [
+    4.0,
+    49.0,
+    10.59
+   ],
+   "vehicules/declasse-parkland-71/": [
+    0.0,
+    48.0,
+    7.21
+   ],
+   "astuces/liste-randy/": [
+    3.0,
+    47.0,
+    8.91
+   ],
+   "vehicules/invetero-coquette-64/": [
+    0.0,
+    47.0,
+    8.06
+   ],
+   "vehicules/dinka-blista-85/": [
+    0.0,
+    46.0,
+    7.98
+   ],
+   "astuces/voiture-rare/": [
+    0.0,
+    45.0,
+    20.62
+   ],
+   "vehicules/karin-allander/": [
+    0.0,
+    44.0,
+    6.55
+   ],
+   "collection/street-art-ahol/": [
+    1.0,
+    43.0,
+    7.21
+   ],
+   "vehicules/bravado-bison-1800/": [
+    1.0,
+    43.0,
+    7.4
+   ],
+   "vehicules/truffade-thrax/": [
+    2.0,
+    41.0,
+    27.88
+   ],
+   "astuces/garder-son-argent/": [
+    0.0,
+    41.0,
+    10.05
+   ],
+   "collection/paquet-cache/": [
+    0.0,
+    39.0,
+    9.03
+   ],
+   "vehicules/hauners-apc/": [
+    0.0,
+    38.0,
+    6.26
+   ],
+   "vehicules/declasse-yosemite-67/": [
+    2.0,
+    37.0,
+    6.68
+   ],
+   "encyclopedie/gta-vi/": [
+    2.0,
+    37.0,
+    7.51
+   ],
+   "vehicules/western-zombie-chopper/": [
+    0.0,
+    37.0,
+    6.68
+   ],
+   "vehicules/albany-hermes-50/": [
+    2.0,
+    36.0,
+    6.56
+   ],
+   "vehicules/bravado-buffalo-07/": [
+    2.0,
+    35.0,
+    11.2
+   ],
+   "vehicules/dinka-verus/": [
+    0.0,
+    35.0,
+    8.23
+   ],
+   "vehicules/obey-8f-drafter/": [
+    0.0,
+    35.0,
+    15.63
+   ],
+   "astuces/distributeurs/": [
+    0.0,
+    34.0,
+    9.88
+   ],
+   "astuces/livrer-vehicule/": [
+    0.0,
+    34.0,
+    10.15
+   ],
+   "astuces/voler-voiture/": [
+    0.0,
+    34.0,
+    12.88
+   ],
+   "vehicules/imponte-phoenix-bloodbath/": [
+    1.0,
+    33.0,
+    9.03
+   ],
+   "vehicules/coil-raiden/": [
+    1.0,
+    33.0,
+    10.09
+   ],
+   "vehicules/albany-devanity-59/": [
+    0.0,
+    33.0,
+    6.55
+   ],
+   "vehicules/karin-vivanite/": [
+    0.0,
+    33.0,
+    7.12
+   ],
+   "collection/magazine-ou-bd/": [
+    0.0,
+    33.0,
+    8.45
+   ],
+   "astuces/vendre-voitures-moses/": [
+    1.0,
+    32.0,
+    8.84
+   ],
+   "vehicules/albany-cavalcade-xl/": [
+    0.0,
+    32.0,
+    7.94
+   ],
+   "vehicules/vapid-slamvan-56/": [
+    1.0,
+    31.0,
+    6.06
+   ],
+   "vehicules/vedette/": [
+    0.0,
+    30.0,
+    7.73
+   ],
+   "vehicules/declasse-impaler-20/": [
+    1.0,
+    29.0,
+    5.34
+   ],
+   "vehicules/schyster-pmp-700/": [
+    0.0,
+    29.0,
+    8.0
+   ],
+   "vehicules/clarion/": [
+    0.0,
+    29.0,
+    9.52
+   ],
+   "vehicules/annis-elegy-90/": [
+    1.0,
+    28.0,
+    8.64
+   ],
+   "astuces/caches-argent/": [
+    1.0,
+    28.0,
+    9.32
+   ],
+   "vehicules/tuff-bmx/": [
+    2.0,
+    27.0,
+    7.22
+   ],
+   "vehicules/zirconium-stratum/": [
+    2.0,
+    27.0,
+    9.22
+   ],
+   "vehicules/karin-feroci-98/": [
+    1.0,
+    27.0,
+    6.11
+   ],
+   "vehicules/hydroglisseur/": [
+    0.0,
+    27.0,
+    16.89
+   ],
+   "astuces/preparer-installation/": [
+    1.0,
+    26.0,
+    7.38
+   ],
+   "astuces/collection/": [
+    1.0,
+    26.0,
+    7.54
+   ],
+   "vehicules/vapid-hustler-32/": [
+    0.0,
+    26.0,
+    7.46
+   ],
+   "astuces/ouvrir-compte-bancaire/": [
+    0.0,
+    26.0,
+    10.35
+   ],
+   "vehicules/principe-alvino-v1/": [
+    0.0,
+    25.0,
+    7.8
+   ],
+   "vehicules/helicoptere-toits/": [
+    0.0,
+    25.0,
+    10.6
+   ],
+   "actualites/": [
+    0.0,
+    24.0,
+    6.62
+   ],
+   "vehicules/willard-faction-custom-donk/": [
+    0.0,
+    24.0,
+    7.88
+   ],
+   "astuces/augmenter-stats/": [
+    0.0,
+    24.0,
+    9.21
+   ],
+   "vehicules/albany-v-str/": [
+    0.0,
+    24.0,
+    15.62
+   ],
+   "astuces/sauvegarder/": [
+    0.0,
+    24.0,
+    49.67
+   ],
+   "collection/tresor/": [
+    1.0,
+    23.0,
+    8.65
+   ],
+   "vehicules/obey-tailgater/": [
+    1.0,
+    23.0,
+    9.61
+   ],
+   "encyclopedie/planques-ency/": [
+    1.0,
+    23.0,
+    10.48
+   ],
+   "vehicules/western-sovereign-107/": [
+    0.0,
+    23.0,
+    6.3
+   ],
+   "astuces/garder-voiture-volee/": [
+    0.0,
+    23.0,
+    7.35
+   ],
+   "vehicules/declasse-granger-3600lx/": [
+    0.0,
+    23.0,
+    10.26
+   ],
+   "vehicules/vulcar-ingot/": [
+    3.0,
+    22.0,
+    4.86
+   ],
+   "lieux/entrepot-vice-dale/": [
+    2.0,
+    22.0,
+    6.91
+   ],
+   "astuces/batiments-accessibles/": [
+    1.0,
+    22.0,
+    15.82
+   ],
+   "astuces/semer-la-police/": [
+    0.0,
+    22.0,
+    10.91
+   ],
+   "encyclopedie/lucia-caminos/": [
+    0.0,
+    22.0,
+    22.73
+   ],
+   "vehicules/vapid-riata-classic/": [
+    1.0,
+    21.0,
+    7.67
+   ],
+   "vehicules/bravado-rumpo-custom/": [
+    1.0,
+    21.0,
+    7.86
+   ],
+   "astuces/chasse/": [
+    0.0,
+    21.0,
+    8.76
+   ],
+   "encyclopedie/le-pitch/": [
+    1.0,
+    20.0,
+    5.1
+   ],
+   "vehicules/pegassi-bati-801/": [
+    1.0,
+    20.0,
+    8.05
+   ],
+   "encyclopedie/liste-des-codes/": [
+    0.0,
+    20.0,
+    54.6
+   ],
+   "dossiers/operations-gangs/": [
+    2.0,
+    19.0,
+    7.79
+   ],
+   "a-propos/": [
+    2.0,
+    19.0,
+    7.95
+   ],
+   "vehicules/vapid-sadler/": [
+    1.0,
+    19.0,
+    6.42
+   ],
+   "vehicules/nagasaki-blazer/": [
+    1.0,
+    19.0,
+    7.26
+   ],
+   "astuces/planque-perdue/": [
+    0.0,
+    19.0,
+    5.63
+   ],
+   "astuces/activites-eau/": [
+    0.0,
+    19.0,
+    6.95
+   ],
+   "vehicules/vapid-golfer/": [
+    0.0,
+    19.0,
+    8.05
+   ],
+   "vehicules/bravado-buffalo-19/": [
+    0.0,
+    19.0,
+    21.95
+   ],
+   "vehicules/dundreary-regina/": [
+    2.0,
+    18.0,
+    6.22
+   ],
+   "vehicules/declasse-granger/": [
+    1.0,
+    18.0,
+    10.44
+   ],
+   "encyclopedie/chapitres/": [
+    1.0,
+    18.0,
+    17.22
+   ],
+   "vehicules/declasse-d7700/": [
+    0.0,
+    18.0,
+    7.89
+   ],
+   "vehicules/declasse-yosemite-1500/": [
+    0.0,
+    18.0,
+    10.94
+   ],
+   "vehicules/dinka-double-t/": [
+    0.0,
+    18.0,
+    12.28
+   ],
+   "vehicules/interstate-benson-97/": [
+    1.0,
+    17.0,
+    6.35
+   ],
+   "vehicules/bravado-gauntlet-custom-69/": [
+    1.0,
+    17.0,
+    7.35
+   ],
+   "missions/boobie-time/": [
+    0.0,
+    17.0,
+    6.53
+   ],
+   "vehicules/mtl-pumper/": [
+    0.0,
+    17.0,
+    7.53
+   ],
+   "vehicules/calder-yakuruna/": [
+    0.0,
+    17.0,
+    8.0
+   ],
+   "vehicules/karin-intruder/": [
+    0.0,
+    17.0,
+    9.29
+   ],
+   "vehicules/amloco/": [
+    1.0,
+    16.0,
+    4.69
+   ],
+   "vehicules/vapid-tow-truck/": [
+    1.0,
+    16.0,
+    6.38
+   ],
+   "vehicules/albany-alpha/": [
+    0.0,
+    16.0,
+    6.56
+   ],
+   "encyclopedie/real-dimez/": [
+    0.0,
+    16.0,
+    6.62
+   ],
+   "astuces/changer-de-personnage/": [
+    0.0,
+    16.0,
+    7.81
+   ],
+   "vehicules/albany-buccaneer-65/": [
+    0.0,
+    16.0,
+    7.88
+   ],
+   "encyclopedie/vehicules-remarquables/": [
+    2.0,
+    15.0,
+    19.33
+   ],
+   "vehicules/swamp-blaster/": [
+    0.0,
+    15.0,
+    7.53
+   ],
+   "vehicules/vapid-reclaimer/": [
+    0.0,
+    15.0,
+    7.73
+   ],
+   "astuces/mode-focus/": [
+    0.0,
+    15.0,
+    8.27
+   ],
+   "vehicules/jobuilt-rubble/": [
+    0.0,
+    15.0,
+    9.2
+   ],
+   "encyclopedie/deplacements/": [
+    0.0,
+    15.0,
+    9.73
+   ],
+   "vehicules/vapid-minivan/": [
+    0.0,
+    15.0,
+    18.8
+   ],
+   "vehicules/schyster-woodland-85/": [
+    0.0,
+    14.0,
+    6.5
+   ],
+   "vehicules/lapwing-mammatus/": [
+    0.0,
+    14.0,
+    6.86
+   ],
+   "vehicules/grotti-itali-rsx/": [
+    0.0,
+    14.0,
+    10.07
+   ],
+   "vehicules/albany-primo/": [
+    0.0,
+    14.0,
+    11.64
+   ],
+   "vehicules/bottcher-buzzard-attack-chopper/": [
+    0.0,
+    14.0,
+    19.71
+   ],
+   "astuces/sauvegarde-par-chapitre/": [
+    0.0,
+    13.0,
+    6.54
+   ],
+   "vehicules/interstate-ambulance/": [
+    0.0,
+    13.0,
+    7.31
+   ],
+   "vehicules/nagasaki-carbon-rs/": [
+    0.0,
+    13.0,
+    14.92
+   ],
+   "vehicules/buckingham-swift/": [
+    0.0,
+    13.0,
+    19.08
+   ],
+   "vehicules/ped-scorcher/": [
+    1.0,
+    12.0,
+    8.17
+   ],
+   "encyclopedie/": [
+    0.0,
+    12.0,
+    6.42
+   ],
+   "astuces/pay-n-spray/": [
+    0.0,
+    12.0,
+    6.67
+   ],
+   "vehicules/declasse-bobcat-xl-84/": [
+    0.0,
+    12.0,
+    8.58
+   ],
+   "astuces/reparer-voiture-gratuit/": [
+    0.0,
+    12.0,
+    9.58
+   ],
+   "glitchs/": [
+    0.0,
+    12.0,
+    13.08
+   ],
+   "collection/": [
+    0.0,
+    12.0,
+    58.0
+   ],
+   "astuces/braquer-magasin/": [
+    2.0,
+    11.0,
+    16.55
+   ],
+   "vehicules/lapwing-nimbus/": [
+    1.0,
+    11.0,
+    6.45
+   ],
+   "encyclopedie/gangs/": [
+    1.0,
+    11.0,
+    19.91
+   ],
+   "vehicules/buckingham-valkyrie/": [
+    0.0,
+    11.0,
+    6.27
+   ],
+   "vehicules/nagasaki-tao/": [
+    0.0,
+    11.0,
+    10.45
+   ],
+   "encyclopedie/garages/": [
+    0.0,
+    11.0,
+    17.09
+   ],
+   "astuces/plongees-kenton/": [
+    0.0,
+    10.0,
+    6.1
+   ],
+   "vehicules/bottcher-police-buzzard/": [
+    0.0,
+    10.0,
+    7.7
+   ],
+   "vehicules/karin-asterope-gz/": [
+    0.0,
+    10.0,
+    8.2
+   ],
+   "collection/meditation/": [
+    0.0,
+    10.0,
+    11.8
+   ],
+   "vehicules/freight-train/": [
+    1.0,
+    9.0,
+    6.33
+   ],
+   "vehicules/dundreary-landstalker-xl/": [
+    0.0,
+    9.0,
+    7.78
+   ],
+   "dossiers/trophees/": [
+    0.0,
+    9.0,
+    8.89
+   ],
+   "astuces/rejouer-mission/": [
+    0.0,
+    9.0,
+    9.11
+   ],
+   "encyclopedie/cal-hampton/": [
+    0.0,
+    9.0,
+    16.67
+   ],
+   "astuces/argent-debut/": [
+    0.0,
+    9.0,
+    30.22
+   ],
+   "astuces/commandes-cachees/": [
+    1.0,
+    8.0,
+    7.75
+   ],
+   "vehicules/maibatsu-iota/": [
+    0.0,
+    8.0,
+    4.12
+   ],
+   "astuces/peche/": [
+    0.0,
+    8.0,
+    7.62
+   ],
+   "vehicules/bravado-police-buffalo-stx-pursuit/": [
+    0.0,
+    8.0,
+    8.5
+   ],
+   "astuces/essence/": [
+    0.0,
+    8.0,
+    9.5
+   ],
+   "vehicules/gallivanter-baller-st-d/": [
+    0.0,
+    8.0,
+    10.75
+   ],
+   "vehicules/lure-predator-l35p/": [
+    0.0,
+    8.0,
+    18.0
+   ],
+   "astuces/premier-avion/": [
+    0.0,
+    8.0,
+    20.25
+   ],
+   "dossiers/argent-rapide/": [
+    0.0,
+    8.0,
+    30.62
+   ],
+   "mentions-legales/": [
+    1.0,
+    7.0,
+    6.14
+   ],
+   "vehicules/declasse-moonbeam/": [
+    1.0,
+    7.0,
+    7.86
+   ],
+   "vehicules/buckingham-luxor/": [
+    0.0,
+    7.0,
+    6.86
+   ],
+   "vehicules/mallard-flammes/": [
+    0.0,
+    7.0,
+    7.0
+   ],
+   "vehicules/bravado-police-gauntlet-interceptor/": [
+    0.0,
+    7.0,
+    16.14
+   ],
+   "encyclopedie/mode-focus-ency/": [
+    0.0,
+    7.0,
+    16.43
+   ],
+   "vehicules/lapwing-stolen-valor/": [
+    0.0,
+    6.0,
+    4.83
+   ],
+   "vehicules/imponte-df8-90/": [
+    0.0,
+    6.0,
+    7.67
+   ],
+   "vehicules/dundreary-police-landstalker-xl/": [
+    0.0,
+    6.0,
+    8.33
+   ],
+   "collection/carte-a-collectionner/": [
+    0.0,
+    6.0,
+    9.33
+   ],
+   "vehicules/ocelot-locust/": [
+    0.0,
+    6.0,
+    11.17
+   ],
+   "encyclopedie/edition-ultimate/": [
+    0.0,
+    6.0,
+    14.83
+   ],
+   "encyclopedie/vice-city/": [
+    0.0,
+    6.0,
+    27.33
+   ],
+   "encyclopedie/niveau-de-recherche/": [
+    0.0,
+    6.0,
+    31.33
+   ],
+   "vehicules/seashark-sedna/": [
+    0.0,
+    5.0,
+    3.0
+   ],
+   "vehicules/bravado-bison-900-95-lifted/": [
+    0.0,
+    5.0,
+    4.8
+   ],
+   "vehicules/endurex-race-bike/": [
+    0.0,
+    5.0,
+    8.6
+   ],
+   "encyclopedie/sauvegarde/": [
+    0.0,
+    5.0,
+    20.4
+   ],
+   "collection/boite-a-livres/": [
+    0.0,
+    4.0,
+    5.0
+   ],
+   "vehicules/vapid-dominator-65/": [
+    0.0,
+    4.0,
+    8.75
+   ],
+   "astuces/se-soigner/": [
+    0.0,
+    4.0,
+    9.0
+   ],
+   "encyclopedie/ambrosia/": [
+    0.0,
+    4.0,
+    9.5
+   ],
+   "vehicules/declasse-granger-police/": [
+    0.0,
+    4.0,
+    9.5
+   ],
+   "vehicules/jet/": [
+    0.0,
+    4.0,
+    14.25
+   ],
+   "vehicules/albany-buccaneer-custom/": [
+    0.0,
+    4.0,
+    14.75
+   ],
+   "encyclopedie/statistiques/": [
+    0.0,
+    4.0,
+    24.0
+   ],
+   "vehicules/vapid-police-cruiser-stanier-le/": [
+    1.0,
+    3.0,
+    16.67
+   ],
+   "astuces/entrer-un-code/": [
+    0.0,
+    3.0,
+    3.33
+   ],
+   "vehicules/mtl-packer/": [
+    0.0,
+    3.0,
+    4.0
+   ],
+   "vehicules/vapid-stanier-taxi/": [
+    0.0,
+    3.0,
+    6.67
+   ],
+   "vehicules/vapid-police-montagne/": [
+    0.0,
+    3.0,
+    7.33
+   ],
+   "vehicules/brute-police-riot/": [
+    0.0,
+    3.0,
+    8.33
+   ],
+   "vehicules/buckingham-police-maverick/": [
+    0.0,
+    3.0,
+    8.67
+   ],
+   "carte/?focus=m-planque-starlet&mission=checking-out": [
+    0.0,
+    3.0,
+    9.0
+   ],
+   "vehicules/shasa/": [
+    0.0,
+    3.0,
+    9.33
+   ],
+   "vehicules/hvy-airtug/": [
+    0.0,
+    3.0,
+    10.0
+   ],
+   "astuces/meilleures-armes-debut/": [
+    0.0,
+    3.0,
+    10.33
+   ],
+   "encyclopedie/boobie-ike/": [
+    0.0,
+    3.0,
+    10.33
+   ],
+   "encyclopedie/mount-kalaga/": [
+    0.0,
+    3.0,
+    14.33
+   ],
+   "astuces/defis-cascades/": [
+    0.0,
+    3.0,
+    27.33
+   ],
+   "encyclopedie/grassrivers/": [
+    0.0,
+    3.0,
+    28.33
+   ],
+   "encyclopedie/raul-bautista/": [
+    0.0,
+    3.0,
+    29.67
+   ],
+   "vehicules/calder-cb69/": [
+    1.0,
+    2.0,
+    2.0
+   ],
+   "vehicules/declasse-granger-taxi/": [
+    1.0,
+    2.0,
+    4.5
+   ],
+   "vehicules/rb-s-ii/": [
+    1.0,
+    2.0,
+    8.0
+   ],
+   "astuces/?cat=vehicules": [
+    0.0,
+    2.0,
+    4.0
+   ],
+   "vehicules/brute-utility-truck/": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "vehicules/declasse-ambulance-90s/": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "astuces/codes-connus/": [
+    0.0,
+    2.0,
+    6.5
+   ],
+   "vehicules/jobuilt-hauler/": [
+    0.0,
+    2.0,
+    6.5
+   ],
+   "vehicules/rugger-rhode/": [
+    0.0,
+    2.0,
+    7.0
+   ],
+   "encyclopedie/leonida-keys/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "vehicules/vapid-montagne-pickup-lifeguard/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "vehicules/vapid-police-ghost-stanier-le/": [
+    0.0,
+    2.0,
+    7.5
+   ],
+   "encyclopedie/plateformes/": [
+    0.0,
+    2.0,
+    9.5
+   ],
+   "vehicules/jets-militaires/": [
+    0.0,
+    2.0,
+    9.5
+   ],
+   "vehicules/lure-predator-l35p-police-boat/": [
+    0.0,
+    2.0,
+    10.0
+   ],
+   "astuces/voyage-rapide/": [
+    0.0,
+    2.0,
+    11.5
+   ],
+   "encyclopedie/telephone/": [
+    0.0,
+    2.0,
+    23.5
+   ],
+   "actualites/pas-de-mode-en-ligne/": [
+    0.0,
+    2.0,
+    27.0
+   ],
+   "encyclopedie/dre-quan-priest/": [
+    0.0,
+    2.0,
+    31.0
+   ],
+   "actualites/mise-a-jour-1-002-002/": [
+    0.0,
+    2.0,
+    44.5
+   ],
+   "astuces/armes-gratuites/": [
+    0.0,
+    2.0,
+    44.5
+   ],
+   "vehicules/buckingham-supervolito/": [
+    0.0,
+    2.0,
+    50.0
+   ],
+   "vehicules/buckingham-shamal/": [
+    0.0,
+    2.0,
+    84.5
+   ],
+   "encyclopedie/brian-heder/": [
+    0.0,
+    1.0,
+    3.0
+   ],
+   "vehicules/buckingham-maverick/": [
+    0.0,
+    1.0,
+    4.0
+   ],
+   "actualites/precharge-212-go/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "vehicules/hvy-mixer/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "vehicules/pfister-comet-s2/": [
+    0.0,
+    1.0,
+    5.0
+   ],
+   "actualites/bande-annonce-1/": [
+    0.0,
+    1.0,
+    6.0
+   ],
+   "vehicules/maibatsu-caddy-82/": [
+    0.0,
+    1.0,
+    6.0
+   ],
+   "actualites/sortie-19-novembre-2026/": [
+    0.0,
+    1.0,
+    7.0
+   ],
+   "vehicules/bravado-youga-74/": [
+    0.0,
+    1.0,
+    8.0
+   ],
+   "vehicules/ferry/": [
+    0.0,
+    1.0,
+    8.0
+   ],
+   "vehicules/lombike/": [
+    0.0,
+    1.0,
+    9.0
+   ],
+   "vehicules/vapid-dominator-asp/": [
+    0.0,
+    1.0,
+    11.0
+   ],
+   "encyclopedie/leonida/": [
+    0.0,
+    1.0,
+    17.0
+   ],
+   "vehicules/bravado-police-cruiser-buffalo/": [
+    0.0,
+    1.0,
+    35.0
+   ],
+   "astuces/?cat=exploration": [
+    0.0,
+    1.0,
+    54.0
+   ],
+   "vehicules/western-company-duster/": [
+    0.0,
+    1.0,
+    68.0
+   ]
+  }
+ },
+ "performances_detail": {
+  "source": "Export Search Console « Performances » du 06/12/2026, recherche Web, tous pays, filtre « 3 derniers mois » (données réelles du 22/11 au 04/12/2026, site lancé le 23/11).",
+  "periode": {
+   "debut": "2026-11-23",
+   "fin": "2026-12-04",
+   "jours": 12
+  },
+  "totaux": {
+   "clics": 680,
+   "impressions": 25160,
+   "ctr": 0.027,
+   "position_moyenne": 8.77
+  },
+  "france": {
+   "clics": 629,
+   "impressions": 23604,
+   "ctr": 0.0266,
+   "position": 8.42
+  },
+  "requetes_par_position": {
+   "top3": 57,
+   "top10": 822,
+   "top20": 883,
+   "total": 1000
+  },
+  "requetes_par_position_avec_clic_ou_10_impressions": {
+   "top3": 23,
+   "top10": 256,
+   "top20": 271,
+   "total": 280
+  },
+  "par_jour": [
+   {
+    "date": "2026-11-22",
+    "clics": 0,
+    "impressions": 0,
+    "ctr": null,
+    "position": null
+   },
+   {
+    "date": "2026-11-23",
+    "clics": 2,
+    "impressions": 4,
+    "ctr": 0.5,
+    "position": 4.5
+   },
+   {
+    "date": "2026-11-24",
+    "clics": 76,
+    "impressions": 1161,
+    "ctr": 0.0655,
+    "position": 7.3
+   },
+   {
+    "date": "2026-11-25",
+    "clics": 71,
+    "impressions": 2154,
+    "ctr": 0.033,
+    "position": 9.8
+   },
+   {
+    "date": "2026-11-26",
+    "clics": 98,
+    "impressions": 4425,
+    "ctr": 0.0221,
+    "position": 7.9
+   },
+   {
+    "date": "2026-11-27",
+    "clics": 116,
+    "impressions": 4793,
+    "ctr": 0.0242,
+    "position": 7.9
+   },
+   {
+    "date": "2026-11-28",
+    "clics": 33,
+    "impressions": 1706,
+    "ctr": 0.0193,
+    "position": 9.8
+   },
+   {
+    "date": "2026-11-29",
+    "clics": 77,
+    "impressions": 3584,
+    "ctr": 0.0215,
+    "position": 8.2
+   },
+   {
+    "date": "2026-11-30",
+    "clics": 56,
+    "impressions": 2565,
+    "ctr": 0.0218,
+    "position": 8.8
+   },
+   {
+    "date": "2026-12-01",
+    "clics": 47,
+    "impressions": 1864,
+    "ctr": 0.0252,
+    "position": 9.4
+   },
+   {
+    "date": "2026-12-02",
+    "clics": 55,
+    "impressions": 1326,
+    "ctr": 0.0415,
+    "position": 8.9
+   },
+   {
+    "date": "2026-12-03",
+    "clics": 36,
+    "impressions": 1039,
+    "ctr": 0.0346,
+    "position": 11.1
+   },
+   {
+    "date": "2026-12-04",
+    "clics": 13,
+    "impressions": 539,
+    "ctr": 0.0241,
+    "position": 16.3
+   }
+  ],
+  "requetes": [
+   {
+    "q": "pegassi infernus gta 6",
+    "clics": 27,
+    "impressions": 196,
+    "ctr": 0.1378,
+    "position": 4.17
+   },
+   {
+    "q": "gta 6 facile",
+    "clics": 17,
+    "impressions": 38,
+    "ctr": 0.4474,
+    "position": 6.0
+   },
+   {
+    "q": "gta6facile",
+    "clics": 17,
+    "impressions": 18,
+    "ctr": 0.9444,
+    "position": 3.39
+   },
+   {
+    "q": "bravado gauntlet hellfire gta 6",
+    "clics": 10,
+    "impressions": 77,
+    "ctr": 0.1299,
+    "position": 6.17
+   },
+   {
+    "q": "manchez gta 6",
+    "clics": 9,
+    "impressions": 587,
+    "ctr": 0.0153,
+    "position": 4.88
+   },
+   {
+    "q": "benefactor dubsta gta 6",
+    "clics": 6,
+    "impressions": 285,
+    "ctr": 0.0211,
+    "position": 7.52
+   },
+   {
+    "q": "billets marques gta 6",
+    "clics": 5,
+    "impressions": 130,
+    "ctr": 0.0385,
+    "position": 7.93
+   },
+   {
+    "q": "billet marque gta 6",
+    "clics": 4,
+    "impressions": 192,
+    "ctr": 0.0208,
+    "position": 8.69
+   },
+   {
+    "q": "bravado sojourn gta 6",
+    "clics": 4,
+    "impressions": 115,
+    "ctr": 0.0348,
+    "position": 6.11
+   },
+   {
+    "q": "gta 6 canis terminus",
+    "clics": 4,
+    "impressions": 18,
+    "ctr": 0.2222,
+    "position": 4.39
+   },
+   {
+    "q": "canis terminus gta 6",
+    "clics": 4,
+    "impressions": 18,
+    "ctr": 0.2222,
+    "position": 4.67
+   },
+   {
+    "q": "gta6facile.fr",
+    "clics": 4,
+    "impressions": 4,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "gta 6 billets marques",
+    "clics": 3,
+    "impressions": 42,
+    "ctr": 0.0714,
+    "position": 6.24
+   },
+   {
+    "q": "gta 6 billets marqués",
+    "clics": 3,
+    "impressions": 37,
+    "ctr": 0.0811,
+    "position": 8.86
+   },
+   {
+    "q": "willard lasso",
+    "clics": 3,
+    "impressions": 15,
+    "ctr": 0.2,
+    "position": 6.07
+   },
+   {
+    "q": "vapid montagne pick up",
+    "clics": 3,
+    "impressions": 3,
+    "ctr": 1.0,
+    "position": 1.67
+   },
+   {
+    "q": "ocelot jugular gta 6",
+    "clics": 2,
+    "impressions": 175,
+    "ctr": 0.0114,
+    "position": 8.32
+   },
+   {
+    "q": "vapid montagne xl",
+    "clics": 2,
+    "impressions": 78,
+    "ctr": 0.0256,
+    "position": 5.5
+   },
+   {
+    "q": "billets marqués gta 6",
+    "clics": 2,
+    "impressions": 75,
+    "ctr": 0.0267,
+    "position": 7.81
+   },
+   {
+    "q": "vapid sandking xl gta 6",
+    "clics": 2,
+    "impressions": 71,
+    "ctr": 0.0282,
+    "position": 6.97
+   },
+   {
+    "q": "dinka sugoi gta 6",
+    "clics": 2,
+    "impressions": 70,
+    "ctr": 0.0286,
+    "position": 8.16
+   },
+   {
+    "q": "gta 6 benefactor dubsta",
+    "clics": 2,
+    "impressions": 54,
+    "ctr": 0.037,
+    "position": 7.26
+   },
+   {
+    "q": "principe lectro gta 6",
+    "clics": 2,
+    "impressions": 29,
+    "ctr": 0.069,
+    "position": 6.41
+   },
+   {
+    "q": "übermacht sentinel '85",
+    "clics": 2,
+    "impressions": 27,
+    "ctr": 0.0741,
+    "position": 6.67
+   },
+   {
+    "q": "maibatsu manchez gta 6",
+    "clics": 2,
+    "impressions": 22,
+    "ctr": 0.0909,
+    "position": 4.41
+   },
+   {
+    "q": "western cliffhanger gta 6",
+    "clics": 2,
+    "impressions": 16,
+    "ctr": 0.125,
+    "position": 5.62
+   },
+   {
+    "q": "gta 6 jet ski",
+    "clics": 2,
+    "impressions": 14,
+    "ctr": 0.1429,
+    "position": 6.0
+   },
+   {
+    "q": "pfister growler rose",
+    "clics": 2,
+    "impressions": 13,
+    "ctr": 0.1538,
+    "position": 4.92
+   },
+   {
+    "q": "albany hermes '50",
+    "clics": 2,
+    "impressions": 9,
+    "ctr": 0.2222,
+    "position": 3.56
+   },
+   {
+    "q": "vulcar ingot gta 6",
+    "clics": 2,
+    "impressions": 7,
+    "ctr": 0.2857,
+    "position": 2.57
+   },
+   {
+    "q": "nightblade gta 6",
+    "clics": 2,
+    "impressions": 7,
+    "ctr": 0.2857,
+    "position": 4.86
+   },
+   {
+    "q": "bombora s23 gta 6",
+    "clics": 2,
+    "impressions": 6,
+    "ctr": 0.3333,
+    "position": 4.0
+   },
+   {
+    "q": "gta 6 pegassi infernus",
+    "clics": 2,
+    "impressions": 6,
+    "ctr": 0.3333,
+    "position": 5.0
+   },
+   {
+    "q": "stratum gta 6",
+    "clics": 2,
+    "impressions": 6,
+    "ctr": 0.3333,
+    "position": 6.67
+   },
+   {
+    "q": "gta vi 100%",
+    "clics": 2,
+    "impressions": 6,
+    "ctr": 0.3333,
+    "position": 8.17
+   },
+   {
+    "q": "terminus gta 6",
+    "clics": 2,
+    "impressions": 5,
+    "ctr": 0.4,
+    "position": 2.0
+   },
+   {
+    "q": "tailgater s gta 6",
+    "clics": 1,
+    "impressions": 270,
+    "ctr": 0.0037,
+    "position": 8.95
+   },
+   {
+    "q": "dubsta gta 6",
+    "clics": 1,
+    "impressions": 258,
+    "ctr": 0.0039,
+    "position": 8.38
+   },
+   {
+    "q": "billet marqué gta 6",
+    "clics": 1,
+    "impressions": 139,
+    "ctr": 0.0072,
+    "position": 8.22
+   },
+   {
+    "q": "bravado sojourn",
+    "clics": 1,
+    "impressions": 101,
+    "ctr": 0.0099,
+    "position": 5.03
+   },
+   {
+    "q": "karin contender gta 6",
+    "clics": 1,
+    "impressions": 79,
+    "ctr": 0.0127,
+    "position": 7.9
+   },
+   {
+    "q": "montagne xl gta 6",
+    "clics": 1,
+    "impressions": 61,
+    "ctr": 0.0164,
+    "position": 6.72
+   },
+   {
+    "q": "emperor 1985 gta 6",
+    "clics": 1,
+    "impressions": 49,
+    "ctr": 0.0204,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 manchez",
+    "clics": 1,
+    "impressions": 48,
+    "ctr": 0.0208,
+    "position": 6.58
+   },
+   {
+    "q": "bravado dorado gta 6",
+    "clics": 1,
+    "impressions": 41,
+    "ctr": 0.0244,
+    "position": 5.95
+   },
+   {
+    "q": "gta 6 billet marqué",
+    "clics": 1,
+    "impressions": 37,
+    "ctr": 0.027,
+    "position": 8.7
+   },
+   {
+    "q": "declasse vigero zx gta 6",
+    "clics": 1,
+    "impressions": 27,
+    "ctr": 0.037,
+    "position": 6.89
+   },
+   {
+    "q": "canis nancy's crawler",
+    "clics": 1,
+    "impressions": 24,
+    "ctr": 0.0417,
+    "position": 8.88
+   },
+   {
+    "q": "benefactor spritz",
+    "clics": 1,
+    "impressions": 23,
+    "ctr": 0.0435,
+    "position": 6.48
+   },
+   {
+    "q": "bravado driveshaft banshee",
+    "clics": 1,
+    "impressions": 23,
+    "ctr": 0.0435,
+    "position": 7.91
+   },
+   {
+    "q": "hauners ridgway",
+    "clics": 1,
+    "impressions": 21,
+    "ctr": 0.0476,
+    "position": 5.24
+   },
+   {
+    "q": "dinka chavos xs",
+    "clics": 1,
+    "impressions": 21,
+    "ctr": 0.0476,
+    "position": 6.67
+   },
+   {
+    "q": "obey tailgater gta 6",
+    "clics": 1,
+    "impressions": 20,
+    "ctr": 0.05,
+    "position": 5.7
+   },
+   {
+    "q": "cliffhanger gta 6",
+    "clics": 1,
+    "impressions": 20,
+    "ctr": 0.05,
+    "position": 6.75
+   },
+   {
+    "q": "sea sparrow gta 6",
+    "clics": 1,
+    "impressions": 19,
+    "ctr": 0.0526,
+    "position": 4.21
+   },
+   {
+    "q": "grotti itali gto gta 6",
+    "clics": 1,
+    "impressions": 18,
+    "ctr": 0.0556,
+    "position": 7.94
+   },
+   {
+    "q": "ocelot jugular gta 6 ou la trouver",
+    "clics": 1,
+    "impressions": 15,
+    "ctr": 0.0667,
+    "position": 7.67
+   },
+   {
+    "q": "pfister comet 88",
+    "clics": 1,
+    "impressions": 14,
+    "ctr": 0.0714,
+    "position": 7.14
+   },
+   {
+    "q": "bati 801 gta 6",
+    "clics": 1,
+    "impressions": 11,
+    "ctr": 0.0909,
+    "position": 5.0
+   },
+   {
+    "q": "vapid montagne pickup",
+    "clics": 1,
+    "impressions": 10,
+    "ctr": 0.1,
+    "position": 5.5
+   },
+   {
+    "q": "hauners ridgeway",
+    "clics": 1,
+    "impressions": 8,
+    "ctr": 0.125,
+    "position": 5.5
+   },
+   {
+    "q": "vapid tow truck gta 6",
+    "clics": 1,
+    "impressions": 8,
+    "ctr": 0.125,
+    "position": 6.0
+   },
+   {
+    "q": "vehicule remarquable gta 6 que faire",
+    "clics": 1,
+    "impressions": 8,
+    "ctr": 0.125,
+    "position": 14.88
+   },
+   {
+    "q": "benefactor spritz gta 6",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 5.0
+   },
+   {
+    "q": "gta 6 grotti itali gto",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 5.0
+   },
+   {
+    "q": "gta 6 sea sparrow",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 5.17
+   },
+   {
+    "q": "maibatsu sanchez gta 6",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 6.17
+   },
+   {
+    "q": "gta 6 principe lectro",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 6.33
+   },
+   {
+    "q": "sugoi gta6",
+    "clics": 1,
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 6.67
+   },
+   {
+    "q": "pegasi infernus gta 6",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 5.2
+   },
+   {
+    "q": "gta bravado gauntlet hellfire",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 5.8
+   },
+   {
+    "q": "pfister 88 comet",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 6.2
+   },
+   {
+    "q": "emplacement moto gta 6",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 6.6
+   },
+   {
+    "q": "fathom gta 6",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 8.0
+   },
+   {
+    "q": "gta 6 rumpo custom",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 8.4
+   },
+   {
+    "q": "mer-can",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 2.25
+   },
+   {
+    "q": "dundreary chino",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 2.75
+   },
+   {
+    "q": "regina gta 6",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 3.5
+   },
+   {
+    "q": "amloco gta 6",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 4.0
+   },
+   {
+    "q": "gta 6 pitch",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 4.25
+   },
+   {
+    "q": "vapid montagne pickup gta 6",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 5.25
+   },
+   {
+    "q": "comet 88 gta6",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 5.5
+   },
+   {
+    "q": "gta 6 fathom fr36",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 6.25
+   },
+   {
+    "q": "ubermacht rebla gts",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 6.25
+   },
+   {
+    "q": "benefactor dubsta gta vi",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 6.5
+   },
+   {
+    "q": "vapid 65 dominator",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 6.5
+   },
+   {
+    "q": "fr 36 gta 6",
+    "clics": 1,
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 8.0
+   },
+   {
+    "q": "western cliffhanger gta6",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 5.0
+   },
+   {
+    "q": "bravado hellfire gta6",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 5.33
+   },
+   {
+    "q": "gta 6 fathom fr36 location",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 6.0
+   },
+   {
+    "q": "liste randy",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 6.0
+   },
+   {
+    "q": "pfister comet 88 gta6",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 7.33
+   },
+   {
+    "q": "pfister hornet growler",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 7.33
+   },
+   {
+    "q": "canis crawler 1982 gta 6",
+    "clics": 1,
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 8.67
+   },
+   {
+    "q": "calder cb69",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 2.0
+   },
+   {
+    "q": "lapwing nimbus gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 2.0
+   },
+   {
+    "q": "crawler 82",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 4.5
+   },
+   {
+    "q": "pfister 88 gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 4.5
+   },
+   {
+    "q": "buffalo 07 gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 5.0
+   },
+   {
+    "q": "freight train gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 5.0
+   },
+   {
+    "q": "canis terminus gta6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 6.0
+   },
+   {
+    "q": "code coffre opportunité de cambriolage gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 7.5
+   },
+   {
+    "q": "imponte bloodbath phoenix gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 7.5
+   },
+   {
+    "q": "imponte ruiner gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 8.0
+   },
+   {
+    "q": "acheter silencieux gta 6",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 11.0
+   },
+   {
+    "q": "bombora s23 gta vi",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "gta 6 karin '84 rebel",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "nagasaki racing jacket gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "shifter gt6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "where to buy truffade thrax",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 1.0
+   },
+   {
+    "q": "annis ’90 elegy",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 2.0
+   },
+   {
+    "q": "hellion 1995 gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 2.0
+   },
+   {
+    "q": "pister neon",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 2.0
+   },
+   {
+    "q": "gta 6 tuff bmx",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 3.0
+   },
+   {
+    "q": "best free car gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 4.0
+   },
+   {
+    "q": "gta 6 obey",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 4.0
+   },
+   {
+    "q": "moonbeam gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 5.0
+   },
+   {
+    "q": "gta 6 ped",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 6.0
+   },
+   {
+    "q": "gto gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 6.0
+   },
+   {
+    "q": "jet ski gta vi",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 6.0
+   },
+   {
+    "q": "sirius gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 ridgway",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 7.0
+   },
+   {
+    "q": "emplacement conteneur gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 12.0
+   },
+   {
+    "q": "code coffre avery pawn gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 53.0
+   },
+   {
+    "q": "astuce gta 6",
+    "clics": 1,
+    "impressions": 1,
+    "ctr": 1.0,
+    "position": 82.0
+   },
+   {
+    "q": "tulip 1972",
+    "clics": 0,
+    "impressions": 244,
+    "ctr": 0.0,
+    "position": 8.63
+   },
+   {
+    "q": "lectro gta 6",
+    "clics": 0,
+    "impressions": 219,
+    "ctr": 0.0,
+    "position": 7.44
+   },
+   {
+    "q": "aleutian gta 6",
+    "clics": 0,
+    "impressions": 199,
+    "ctr": 0.0,
+    "position": 9.01
+   },
+   {
+    "q": "benefactor dubsta",
+    "clics": 0,
+    "impressions": 167,
+    "ctr": 0.0,
+    "position": 8.47
+   },
+   {
+    "q": "obey tailgater s",
+    "clics": 0,
+    "impressions": 149,
+    "ctr": 0.0,
+    "position": 8.31
+   },
+   {
+    "q": "manana 1977 gta 6",
+    "clics": 0,
+    "impressions": 117,
+    "ctr": 0.0,
+    "position": 6.94
+   },
+   {
+    "q": "canis mesa gta 6",
+    "clics": 0,
+    "impressions": 113,
+    "ctr": 0.0,
+    "position": 8.45
+   },
+   {
+    "q": "vapid caracara 4x4 gta 6",
+    "clics": 0,
+    "impressions": 111,
+    "ctr": 0.0,
+    "position": 7.78
+   },
+   {
+    "q": "rebla gts gta 6",
+    "clics": 0,
+    "impressions": 102,
+    "ctr": 0.0,
+    "position": 7.97
+   },
+   {
+    "q": "obey tailgater s gta 6",
+    "clics": 0,
+    "impressions": 90,
+    "ctr": 0.0,
+    "position": 7.58
+   },
+   {
+    "q": "conteneur scoop gta 6",
+    "clics": 0,
+    "impressions": 86,
+    "ctr": 0.0,
+    "position": 8.51
+   },
+   {
+    "q": "dorado gta 6",
+    "clics": 0,
+    "impressions": 82,
+    "ctr": 0.0,
+    "position": 6.21
+   },
+   {
+    "q": "canis crawler 1982",
+    "clics": 0,
+    "impressions": 82,
+    "ctr": 0.0,
+    "position": 8.39
+   },
+   {
+    "q": "bravado gauntlet hellfire",
+    "clics": 0,
+    "impressions": 81,
+    "ctr": 0.0,
+    "position": 9.47
+   },
+   {
+    "q": "gta 6 manana 1977",
+    "clics": 0,
+    "impressions": 76,
+    "ctr": 0.0,
+    "position": 6.28
+   },
+   {
+    "q": "vigero zx gta 6",
+    "clics": 0,
+    "impressions": 72,
+    "ctr": 0.0,
+    "position": 6.96
+   },
+   {
+    "q": "tailgater s",
+    "clics": 0,
+    "impressions": 70,
+    "ctr": 0.0,
+    "position": 9.21
+   },
+   {
+    "q": "buckingham windsor drop",
+    "clics": 0,
+    "impressions": 69,
+    "ctr": 0.0,
+    "position": 7.38
+   },
+   {
+    "q": "manchez gta6",
+    "clics": 0,
+    "impressions": 59,
+    "ctr": 0.0,
+    "position": 5.85
+   },
+   {
+    "q": "ou trouver la ocelot jugular gta 6",
+    "clics": 0,
+    "impressions": 59,
+    "ctr": 0.0,
+    "position": 7.73
+   },
+   {
+    "q": "sugoi gta 6",
+    "clics": 0,
+    "impressions": 54,
+    "ctr": 0.0,
+    "position": 7.59
+   },
+   {
+    "q": "ou trouver benefactor dubsta gta 6",
+    "clics": 0,
+    "impressions": 52,
+    "ctr": 0.0,
+    "position": 7.83
+   },
+   {
+    "q": "canis mesa",
+    "clics": 0,
+    "impressions": 50,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "manchez gta",
+    "clics": 0,
+    "impressions": 49,
+    "ctr": 0.0,
+    "position": 7.84
+   },
+   {
+    "q": "code coffre quai des kingfishers",
+    "clics": 0,
+    "impressions": 48,
+    "ctr": 0.0,
+    "position": 10.1
+   },
+   {
+    "q": "ou trouver ocelot jugular gta 6",
+    "clics": 0,
+    "impressions": 47,
+    "ctr": 0.0,
+    "position": 7.43
+   },
+   {
+    "q": "growler",
+    "clics": 0,
+    "impressions": 47,
+    "ctr": 0.0,
+    "position": 37.49
+   },
+   {
+    "q": "piccia furia gta 6",
+    "clics": 0,
+    "impressions": 46,
+    "ctr": 0.0,
+    "position": 8.54
+   },
+   {
+    "q": "stanier 1955",
+    "clics": 0,
+    "impressions": 42,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "chavos xs gta 6",
+    "clics": 0,
+    "impressions": 42,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta 6 dubsta",
+    "clics": 0,
+    "impressions": 37,
+    "ctr": 0.0,
+    "position": 7.81
+   },
+   {
+    "q": "avarus gta 6",
+    "clics": 0,
+    "impressions": 37,
+    "ctr": 0.0,
+    "position": 8.38
+   },
+   {
+    "q": "xls gta 6",
+    "clics": 0,
+    "impressions": 36,
+    "ctr": 0.0,
+    "position": 4.64
+   },
+   {
+    "q": "bravado banshee gta 6",
+    "clics": 0,
+    "impressions": 36,
+    "ctr": 0.0,
+    "position": 7.08
+   },
+   {
+    "q": "ou trouver la benefactor dubsta gta 6",
+    "clics": 0,
+    "impressions": 36,
+    "ctr": 0.0,
+    "position": 7.31
+   },
+   {
+    "q": "canis kamacho gta 6",
+    "clics": 0,
+    "impressions": 35,
+    "ctr": 0.0,
+    "position": 9.91
+   },
+   {
+    "q": "pfister growler gta 6",
+    "clics": 0,
+    "impressions": 33,
+    "ctr": 0.0,
+    "position": 8.58
+   },
+   {
+    "q": "ou se trouve la pegassi tempesta gta 6",
+    "clics": 0,
+    "impressions": 31,
+    "ctr": 0.0,
+    "position": 6.35
+   },
+   {
+    "q": "bombora s23",
+    "clics": 0,
+    "impressions": 31,
+    "ctr": 0.0,
+    "position": 7.32
+   },
+   {
+    "q": "bison 1800",
+    "clics": 0,
+    "impressions": 31,
+    "ctr": 0.0,
+    "position": 7.45
+   },
+   {
+    "q": "shifter gta 6",
+    "clics": 0,
+    "impressions": 31,
+    "ctr": 0.0,
+    "position": 8.13
+   },
+   {
+    "q": "pfister neon gta 6",
+    "clics": 0,
+    "impressions": 31,
+    "ctr": 0.0,
+    "position": 8.74
+   },
+   {
+    "q": "karin allander",
+    "clics": 0,
+    "impressions": 30,
+    "ctr": 0.0,
+    "position": 6.63
+   },
+   {
+    "q": "outlaw gta 6",
+    "clics": 0,
+    "impressions": 30,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "billets marqués",
+    "clics": 0,
+    "impressions": 30,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "pegassi tempesta gta 6",
+    "clics": 0,
+    "impressions": 28,
+    "ctr": 0.0,
+    "position": 7.86
+   },
+   {
+    "q": "shifter gta",
+    "clics": 0,
+    "impressions": 27,
+    "ctr": 0.0,
+    "position": 6.78
+   },
+   {
+    "q": "nimbe gta 6",
+    "clics": 0,
+    "impressions": 26,
+    "ctr": 0.0,
+    "position": 8.85
+   },
+   {
+    "q": "tulip m 100 1978",
+    "clics": 0,
+    "impressions": 26,
+    "ctr": 0.0,
+    "position": 8.96
+   },
+   {
+    "q": "ou trouver la banshee gta 6",
+    "clics": 0,
+    "impressions": 26,
+    "ctr": 0.0,
+    "position": 9.81
+   },
+   {
+    "q": "mesa gta 6",
+    "clics": 0,
+    "impressions": 26,
+    "ctr": 0.0,
+    "position": 9.92
+   },
+   {
+    "q": "annis hellion",
+    "clics": 0,
+    "impressions": 25,
+    "ctr": 0.0,
+    "position": 8.48
+   },
+   {
+    "q": "ou trouver la pegassi tempesta gta 6",
+    "clics": 0,
+    "impressions": 25,
+    "ctr": 0.0,
+    "position": 9.8
+   },
+   {
+    "q": "hauners apc",
+    "clics": 0,
+    "impressions": 24,
+    "ctr": 0.0,
+    "position": 5.71
+   },
+   {
+    "q": "fr36 gta 6",
+    "clics": 0,
+    "impressions": 24,
+    "ctr": 0.0,
+    "position": 6.71
+   },
+   {
+    "q": "benefactor xls gta 6",
+    "clics": 0,
+    "impressions": 23,
+    "ctr": 0.0,
+    "position": 4.57
+   },
+   {
+    "q": "vapid aleutian gta 6",
+    "clics": 0,
+    "impressions": 23,
+    "ctr": 0.0,
+    "position": 8.65
+   },
+   {
+    "q": "ou trouver la pfister growler gta 6",
+    "clics": 0,
+    "impressions": 23,
+    "ctr": 0.0,
+    "position": 8.78
+   },
+   {
+    "q": "ou trouver bravado banshee gta 6",
+    "clics": 0,
+    "impressions": 23,
+    "ctr": 0.0,
+    "position": 9.43
+   },
+   {
+    "q": "dubsta gta",
+    "clics": 0,
+    "impressions": 23,
+    "ctr": 0.0,
+    "position": 9.48
+   },
+   {
+    "q": "tulip m100 1978",
+    "clics": 0,
+    "impressions": 22,
+    "ctr": 0.0,
+    "position": 8.77
+   },
+   {
+    "q": "ubermacht cypher gta 6",
+    "clics": 0,
+    "impressions": 22,
+    "ctr": 0.0,
+    "position": 8.95
+   },
+   {
+    "q": "greta gta 6",
+    "clics": 0,
+    "impressions": 22,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "pfister growler",
+    "clics": 0,
+    "impressions": 22,
+    "ctr": 0.0,
+    "position": 9.27
+   },
+   {
+    "q": "aleutian gta",
+    "clics": 0,
+    "impressions": 22,
+    "ctr": 0.0,
+    "position": 9.68
+   },
+   {
+    "q": "pegassi toros gta 6",
+    "clics": 0,
+    "impressions": 21,
+    "ctr": 0.0,
+    "position": 6.1
+   },
+   {
+    "q": "principe lectro",
+    "clics": 0,
+    "impressions": 21,
+    "ctr": 0.0,
+    "position": 8.71
+   },
+   {
+    "q": "gta 6 billet marquer",
+    "clics": 0,
+    "impressions": 20,
+    "ctr": 0.0,
+    "position": 8.85
+   },
+   {
+    "q": "dinka verus",
+    "clics": 0,
+    "impressions": 20,
+    "ctr": 0.0,
+    "position": 9.55
+   },
+   {
+    "q": "sirus transgressor",
+    "clics": 0,
+    "impressions": 19,
+    "ctr": 0.0,
+    "position": 5.63
+   },
+   {
+    "q": "lectro gta6",
+    "clics": 0,
+    "impressions": 19,
+    "ctr": 0.0,
+    "position": 6.95
+   },
+   {
+    "q": "8f drafter gta 6",
+    "clics": 0,
+    "impressions": 19,
+    "ctr": 0.0,
+    "position": 9.95
+   },
+   {
+    "q": "vapid stanier de 1955",
+    "clics": 0,
+    "impressions": 18,
+    "ctr": 0.0,
+    "position": 1.83
+   },
+   {
+    "q": "declasse akane",
+    "clics": 0,
+    "impressions": 18,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 tailgater s",
+    "clics": 0,
+    "impressions": 18,
+    "ctr": 0.0,
+    "position": 9.72
+   },
+   {
+    "q": "emerus royal ruby",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "bombora s23 gta6",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "ruiner gta 6",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 6.29
+   },
+   {
+    "q": "gta 6 western cliffhanger",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 7.24
+   },
+   {
+    "q": "lowline gta 6",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 9.06
+   },
+   {
+    "q": "coffre de la chambre du lieutenant code",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 9.82
+   },
+   {
+    "q": "tempesta",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 11.94
+   },
+   {
+    "q": "coffre fort",
+    "clics": 0,
+    "impressions": 17,
+    "ctr": 0.0,
+    "position": 76.88
+   },
+   {
+    "q": "bravado bogan",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 4.94
+   },
+   {
+    "q": "emplacement ocelot jugular gta 6",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 7.88
+   },
+   {
+    "q": "benefactor pubsta",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 8.81
+   },
+   {
+    "q": "billet marque gta6",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "obey animus gta 6",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 9.94
+   },
+   {
+    "q": "tulip 1972 gta 6",
+    "clics": 0,
+    "impressions": 16,
+    "ctr": 0.0,
+    "position": 12.38
+   },
+   {
+    "q": "gta 6 canis mesa",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "ou trouver banshee gta 6",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "crawler de 82 gta 6",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 8.93
+   },
+   {
+    "q": "bravado",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 10.53
+   },
+   {
+    "q": "pegassi tempesta",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 12.67
+   },
+   {
+    "q": "code coffre fort",
+    "clics": 0,
+    "impressions": 15,
+    "ctr": 0.0,
+    "position": 64.33
+   },
+   {
+    "q": "gta 6 shifter",
+    "clics": 0,
+    "impressions": 14,
+    "ctr": 0.0,
+    "position": 6.43
+   },
+   {
+    "q": "pegassi toros",
+    "clics": 0,
+    "impressions": 14,
+    "ctr": 0.0,
+    "position": 6.86
+   },
+   {
+    "q": "clarion gta 6",
+    "clics": 0,
+    "impressions": 14,
+    "ctr": 0.0,
+    "position": 9.71
+   },
+   {
+    "q": "cypher gta 6",
+    "clics": 0,
+    "impressions": 14,
+    "ctr": 0.0,
+    "position": 9.93
+   },
+   {
+    "q": "contender gta 6",
+    "clics": 0,
+    "impressions": 14,
+    "ctr": 0.0,
+    "position": 10.07
+   },
+   {
+    "q": "bravado gresley xt",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 6.08
+   },
+   {
+    "q": "gta 6 vigero zx",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 6.23
+   },
+   {
+    "q": "vapid lowline",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 6.38
+   },
+   {
+    "q": "ou trouver une ocelot jugular gta 6",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 7.69
+   },
+   {
+    "q": "benefactor xls",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 7.77
+   },
+   {
+    "q": "gta 6 ou trouver la ocelot jugular",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 7.77
+   },
+   {
+    "q": "transient gta 6",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 8.62
+   },
+   {
+    "q": "ou trouver pegassi tempesta gta 6",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 9.62
+   },
+   {
+    "q": "ou trouver une banshee gta 6",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 9.92
+   },
+   {
+    "q": "code coffre-fort",
+    "clics": 0,
+    "impressions": 13,
+    "ctr": 0.0,
+    "position": 58.54
+   },
+   {
+    "q": "stanier 55",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 1.42
+   },
+   {
+    "q": "stanier 1955 gta",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 2.83
+   },
+   {
+    "q": "mer-can outlaw",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 4.75
+   },
+   {
+    "q": "annis '95 hellion",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "pegassi vitello gta 6",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 8.17
+   },
+   {
+    "q": "cavalcade xl gta 6",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 8.25
+   },
+   {
+    "q": "montagne pickup gta 6",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 8.42
+   },
+   {
+    "q": "parkland gta 6",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 8.75
+   },
+   {
+    "q": "canis crawler",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "benefactor pursta",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "mesa gta",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "ou trouver une pegassi tempesta gta 6",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 10.42
+   },
+   {
+    "q": "rebla gts",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 11.5
+   },
+   {
+    "q": "coffre fort hartmann tresore",
+    "clics": 0,
+    "impressions": 12,
+    "ctr": 0.0,
+    "position": 68.33
+   },
+   {
+    "q": "rebel 1984 gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 2.82
+   },
+   {
+    "q": "albany v str gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "mer can blast gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "montagne xl gta",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 6.45
+   },
+   {
+    "q": "buckingham jubiler",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "karin futo '85",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 7.27
+   },
+   {
+    "q": "benefactor dubsta gta6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 7.91
+   },
+   {
+    "q": "karin rebel",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "ou trouver la piccia furia gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 8.36
+   },
+   {
+    "q": "ou trouver piccia furia gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 8.36
+   },
+   {
+    "q": "ou trouver une ocelot jugular",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "tulipe 1972 gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "growler gta 6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 9.09
+   },
+   {
+    "q": "billet marqué gta6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 9.45
+   },
+   {
+    "q": "billets marqués gta6",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 9.64
+   },
+   {
+    "q": "code coffre de la chambre du lieutenant",
+    "clics": 0,
+    "impressions": 11,
+    "ctr": 0.0,
+    "position": 10.27
+   },
+   {
+    "q": "gta 6 maibatsu manchez",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 4.4
+   },
+   {
+    "q": "sirius transgressir",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 4.6
+   },
+   {
+    "q": "fathom fr36 gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 5.1
+   },
+   {
+    "q": "western zombie chopper gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 5.4
+   },
+   {
+    "q": "hellion de 95",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 5.7
+   },
+   {
+    "q": "picchia furia gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "vapid sandking xl",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "gresley xt gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 8.2
+   },
+   {
+    "q": "rancher 1986 gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 8.8
+   },
+   {
+    "q": "gta 6 avarus",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 9.7
+   },
+   {
+    "q": "sentinel 1985 gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 10.3
+   },
+   {
+    "q": "pfister astron gta 6",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 11.2
+   },
+   {
+    "q": "bravado dorado",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 14.2
+   },
+   {
+    "q": "coffre-fort code",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 71.6
+   },
+   {
+    "q": "coffre code",
+    "clics": 0,
+    "impressions": 10,
+    "ctr": 0.0,
+    "position": 78.5
+   },
+   {
+    "q": "hellion 95 gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 2.44
+   },
+   {
+    "q": "hauners ridgway gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 4.44
+   },
+   {
+    "q": "karin vivanite gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 5.11
+   },
+   {
+    "q": "vapid montagne xl gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 6.44
+   },
+   {
+    "q": "pfister neon",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "pegassi vitello",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 6.78
+   },
+   {
+    "q": "gta 6 rebla gts",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 6.89
+   },
+   {
+    "q": "gta 6 billet marque",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 7.11
+   },
+   {
+    "q": "cliffhanger gta",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "granforma zorrusso gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 8.11
+   },
+   {
+    "q": "sandking xl gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "aleutian gta6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 8.89
+   },
+   {
+    "q": "grouse 1992 gta 6",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 8.89
+   },
+   {
+    "q": "voiture gratuite",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 26.22
+   },
+   {
+    "q": "coffre-fort hartmann tresore",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 69.67
+   },
+   {
+    "q": "coffre-fort de dépôt",
+    "clics": 0,
+    "impressions": 9,
+    "ctr": 0.0,
+    "position": 85.56
+   },
+   {
+    "q": "progen royal ruby emerus",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "tulip 72",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 3.75
+   },
+   {
+    "q": "buckingham jusilee",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "pegassi tempesta gta6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 5.75
+   },
+   {
+    "q": "declasse granger 3600lx gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "nagasaki nimbe gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "western nightblade",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 7.25
+   },
+   {
+    "q": "declasse d7700",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 7.38
+   },
+   {
+    "q": "gta 6 pegassi tempesta",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 7.75
+   },
+   {
+    "q": "gta 6 rancher 1986",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 8.62
+   },
+   {
+    "q": "calder yakuruna",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 8.88
+   },
+   {
+    "q": "sultan gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 9.12
+   },
+   {
+    "q": "pmp 700 gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "comment courir sur gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "ou trouver la bravado banshee gta 6",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 10.38
+   },
+   {
+    "q": "coil raiden",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 13.38
+   },
+   {
+    "q": "coffre fort wanfercée baulet",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 72.5
+   },
+   {
+    "q": "coffre fort de dépôt",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 76.62
+   },
+   {
+    "q": "coffre fort lips",
+    "clics": 0,
+    "impressions": 8,
+    "ctr": 0.0,
+    "position": 79.62
+   },
+   {
+    "q": "hellion de 95 gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 3.14
+   },
+   {
+    "q": "sovereign 107 gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 4.14
+   },
+   {
+    "q": "stanier 1955 gta6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 4.14
+   },
+   {
+    "q": "mer can outlaw",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 4.29
+   },
+   {
+    "q": "maibatsu manchez gta6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 5.57
+   },
+   {
+    "q": "gta 6 vapid montagne xl",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 5.86
+   },
+   {
+    "q": "hauners apc gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 5.86
+   },
+   {
+    "q": "dubsta",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 6.57
+   },
+   {
+    "q": "hellion 95",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 6.57
+   },
+   {
+    "q": "sea sparrow gta",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "maibatsu myways manchez",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 7.57
+   },
+   {
+    "q": "vapid sandking xt gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 7.57
+   },
+   {
+    "q": "emperor sultan gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 7.71
+   },
+   {
+    "q": "comet 88 gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "gta benefactor dubsta",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "itali gto gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.29
+   },
+   {
+    "q": "interstate yankee gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.43
+   },
+   {
+    "q": "invetero coquette 64",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.57
+   },
+   {
+    "q": "gta 6 lectro",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.71
+   },
+   {
+    "q": "willard faction gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 8.86
+   },
+   {
+    "q": "gta6 100%",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 9.14
+   },
+   {
+    "q": "mission verification de credit",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 9.14
+   },
+   {
+    "q": "imponte bloodbath phoenix",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 9.43
+   },
+   {
+    "q": "bf greta",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 9.57
+   },
+   {
+    "q": "billet marquer gta 6",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta 6 ocelot",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 10.71
+   },
+   {
+    "q": "lucia caminos",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 14.43
+   },
+   {
+    "q": "bravado gauntlet",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 21.14
+   },
+   {
+    "q": "hydroglisseur",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 28.29
+   },
+   {
+    "q": "bravardo",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 47.0
+   },
+   {
+    "q": "coffre fort bijouterie",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 55.57
+   },
+   {
+    "q": "gta sauvegarde",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 56.29
+   },
+   {
+    "q": "truffade",
+    "clics": 0,
+    "impressions": 7,
+    "ctr": 0.0,
+    "position": 61.71
+   },
+   {
+    "q": "vivanite gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 2.67
+   },
+   {
+    "q": "mer can blast gta6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "gta 6 ubermacht rebla gts",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "interstate yankee",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "piccia furia gta 6 irl",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "voiture animus gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "image voiture gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 5.17
+   },
+   {
+    "q": "royal ruby emerus",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "vigero zx",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "coquette 64 gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "vapid lowline gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 comet 88",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.17
+   },
+   {
+    "q": "gta 6 declasse vigero zx",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "gta 6 bombora s23",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "dubsta benefactor",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "gta 6 emperor 1985",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "fr36 gta6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.83
+   },
+   {
+    "q": "vapid dominator gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 6.83
+   },
+   {
+    "q": "albany cavalcade xl",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 declasse vigero",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "vapid xl gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "declasse vigero zx convertible gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "lectro gta vi",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "gta 6 emperor sultan",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 7.83
+   },
+   {
+    "q": "gta 6 mesa",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.17
+   },
+   {
+    "q": "pfister comet '88",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.17
+   },
+   {
+    "q": "zorrusso gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.17
+   },
+   {
+    "q": "übermacht rebla gts gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "rancher 1986 gta6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "canis '82 crawler",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "fourgon blindé gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "sirius sungrazer gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "principe emilio's lectro",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 8.83
+   },
+   {
+    "q": "tulip m-100 1978",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "xls gta",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "conteneur scoop",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "puccia furia gta 6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "mtl pumper",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "cache gta",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 10.33
+   },
+   {
+    "q": "dubsta gta6",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 10.33
+   },
+   {
+    "q": "karin intruder",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "gauntlet hellfire",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 35.33
+   },
+   {
+    "q": "code de gta",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 54.33
+   },
+   {
+    "q": "code triches",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 67.5
+   },
+   {
+    "q": "coffre-fort technomax",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 71.0
+   },
+   {
+    "q": "codes triche",
+    "clics": 0,
+    "impressions": 6,
+    "ctr": 0.0,
+    "position": 73.67
+   },
+   {
+    "q": "chino 1965 gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "image",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 3.6
+   },
+   {
+    "q": "mer can outlaw gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 3.8
+   },
+   {
+    "q": "zirconium stratum gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 3.8
+   },
+   {
+    "q": "bravado sojurn",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 4.2
+   },
+   {
+    "q": "maibatsu iota",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 4.2
+   },
+   {
+    "q": "benefactor purista",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 4.4
+   },
+   {
+    "q": "gta 6 willard lasso",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 4.8
+   },
+   {
+    "q": "rancher 86 gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 5.6
+   },
+   {
+    "q": "willard lasso gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 5.6
+   },
+   {
+    "q": "bravado gresley stx",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 5.8
+   },
+   {
+    "q": "karin futo 85",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "declasse granger gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.2
+   },
+   {
+    "q": "albany manana",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.4
+   },
+   {
+    "q": "gta avarus",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.4
+   },
+   {
+    "q": "sirius '61 sungrazer",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.4
+   },
+   {
+    "q": "pegassi tempesta gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.6
+   },
+   {
+    "q": "gresley xt",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.8
+   },
+   {
+    "q": "obey animus",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 6.8
+   },
+   {
+    "q": "ped gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "78 tulip m100",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "gta 6 piccia furia",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "landstalker xl gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "rumpo custom gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.2
+   },
+   {
+    "q": "gauntlet hellfire gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.4
+   },
+   {
+    "q": "sandking xt gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.4
+   },
+   {
+    "q": "bravado buffalo '19",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "gta 6 interstate yankee",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "lectro gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "manana 1977 gta6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "ou trouver la ocelot jugular",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "übermacht cypher gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.6
+   },
+   {
+    "q": "nagasaki nimbe",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.8
+   },
+   {
+    "q": "piccoa furia gta6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 7.8
+   },
+   {
+    "q": "karin busted cheater rebel",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "picci furia gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.2
+   },
+   {
+    "q": "bogan gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.4
+   },
+   {
+    "q": "maibatsu pharaoh sanchez",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.4
+   },
+   {
+    "q": "sirius holdout sungrazer",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.4
+   },
+   {
+    "q": "caracara 4x4 gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.6
+   },
+   {
+    "q": "fantome gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.6
+   },
+   {
+    "q": "grouse gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 8.6
+   },
+   {
+    "q": "bf greta gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "coquette 1964 gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "sirius transgressors",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "chino 1965 gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.2
+   },
+   {
+    "q": "jobuilt rubble",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.4
+   },
+   {
+    "q": "western zombie chopper",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.4
+   },
+   {
+    "q": "declasse granger 3600lx",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 9.6
+   },
+   {
+    "q": "verification de credit gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta dubsta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 10.2
+   },
+   {
+    "q": "teleportation gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 10.4
+   },
+   {
+    "q": "karin futo gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "granger gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 13.8
+   },
+   {
+    "q": "dominatir",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 22.0
+   },
+   {
+    "q": "truffade thrax",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 24.6
+   },
+   {
+    "q": "sirius transgressor gta 6",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 30.2
+   },
+   {
+    "q": "coquette gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 37.4
+   },
+   {
+    "q": "voiture rare",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 52.6
+   },
+   {
+    "q": "buffalo gta",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 53.8
+   },
+   {
+    "q": "coffre fort schelle",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 84.0
+   },
+   {
+    "q": "des coffre fort",
+    "clics": 0,
+    "impressions": 5,
+    "ctr": 0.0,
+    "position": 98.2
+   },
+   {
+    "q": "voiture stanier",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 1.5
+   },
+   {
+    "q": "gta 6 voiture stanier",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "hellion 95 gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "declasse vigero gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "maibatsu penumbra ff '97",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "sirius transgresser",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "vapid 55 stanier",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "buckingham swift gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.75
+   },
+   {
+    "q": "pegasus infernus gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 3.75
+   },
+   {
+    "q": "albany alpha gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 4.25
+   },
+   {
+    "q": "gta 6 benefactor spritz",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 4.25
+   },
+   {
+    "q": "pitch gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "amloco",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 4.75
+   },
+   {
+    "q": "dinka verus gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "pfister 88",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "stanier 1955 gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "futo 85 gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.25
+   },
+   {
+    "q": "mer-can blast gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.25
+   },
+   {
+    "q": "sirius transgresor",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.25
+   },
+   {
+    "q": "bravado rumpo custom gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "gta6 pegassi tempesta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.75
+   },
+   {
+    "q": "karin contender",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 5.75
+   },
+   {
+    "q": "annis 95 hellion",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta chino 1965",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "canis crawler 82",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.25
+   },
+   {
+    "q": "maibatsu '97 penumbra ff",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.25
+   },
+   {
+    "q": "vapid 32 hulster",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.25
+   },
+   {
+    "q": "annis helion",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "gta shifter",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "sungrazer 1961",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "dinka chavos xs gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.75
+   },
+   {
+    "q": "déclassé akane",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.75
+   },
+   {
+    "q": "ruiner gta6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 6.75
+   },
+   {
+    "q": "karin '84 rebel",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "bottcher buzzard",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.25
+   },
+   {
+    "q": "interstate ambulance",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.25
+   },
+   {
+    "q": "ubermacht sentinel 85",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.25
+   },
+   {
+    "q": "maibatsu 97 penumbra ff",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "übermacht rebla gts",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "granforma zorrusso",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.75
+   },
+   {
+    "q": "pfister '88 comet",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 7.75
+   },
+   {
+    "q": "benefactor xls irl",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "billets marqué gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "dunsta gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "vapid minivan",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "vivanite gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "gta 6 stratum",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.25
+   },
+   {
+    "q": "gta6 benefactor spritz",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.25
+   },
+   {
+    "q": "lure predator l35p",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.25
+   },
+   {
+    "q": "verification credit gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.25
+   },
+   {
+    "q": "albany emperor",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta vi manana 1977",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "sentinel 85 gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "albany cavalcade xl gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.75
+   },
+   {
+    "q": "billets marques gta6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.75
+   },
+   {
+    "q": "dubsta gta vi",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.75
+   },
+   {
+    "q": "rebla gts gta6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 8.75
+   },
+   {
+    "q": "benefactir dubsta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "gta 6 vigero",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "impaler 2020",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "karin cheshire rebel",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "pmp 700 gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "vigero gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "67 gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "gta 6 karin contender",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "piccoa furia gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.25
+   },
+   {
+    "q": "gta manchez",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gta vi billet marqué",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "shifter gta6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "billet marque gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.75
+   },
+   {
+    "q": "coil raiden gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.75
+   },
+   {
+    "q": "primo gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.75
+   },
+   {
+    "q": "sirius transgressor",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 9.75
+   },
+   {
+    "q": "gta 6 tulip 1972",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "montagne xl gta6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 10.25
+   },
+   {
+    "q": "ubermacht rebla gts gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 10.25
+   },
+   {
+    "q": "tailgater s gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 13.0
+   },
+   {
+    "q": "western nightblade gta 6",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 13.5
+   },
+   {
+    "q": "obey tailgater",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 17.0
+   },
+   {
+    "q": "karin vivanite",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 17.75
+   },
+   {
+    "q": "pegassi infernus",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 19.0
+   },
+   {
+    "q": "pfister astron",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 29.75
+   },
+   {
+    "q": "nightblade",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 31.0
+   },
+   {
+    "q": "codes gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 37.25
+   },
+   {
+    "q": "imponte ruiner",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 42.5
+   },
+   {
+    "q": "sauvegarde gta sa",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 55.25
+   },
+   {
+    "q": "nightblade gta",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 55.75
+   },
+   {
+    "q": "coffre-fort",
+    "clics": 0,
+    "impressions": 4,
+    "ctr": 0.0,
+    "position": 65.5
+   },
+   {
+    "q": "voiture stanier 1955",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "willard grouse '92",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "übermacht sentinel 85",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 3.33
+   },
+   {
+    "q": "free cars gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 3.67
+   },
+   {
+    "q": "lapwing stolen valor 300-h",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 3.67
+   },
+   {
+    "q": "declasse vigero zx",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "mtl packer gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "vapid minivan gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "88 comet gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "avarus gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "canis terminus gta vi",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "gta 6 nagasaki nimbe",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "oney animus gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "pfister comet 88 gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "supra gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.33
+   },
+   {
+    "q": "gta 6 benefactor xls",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "gta 6 jetski",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "ruby emerus",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 4.67
+   },
+   {
+    "q": "82 canis crawler",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "comet '88",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "albany 85 emperor gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "crowler 82",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "gresley stx",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "gresley xt gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "ridgway gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "vapid slamvan '56",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.33
+   },
+   {
+    "q": "dinka chavos xs irl",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "gta 6 mer can outlaw",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "gta stanier 55",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "principe lectro gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 5.67
+   },
+   {
+    "q": "benefactor spritz gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "bombora gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "canis terminus",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 obey tailgater",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta6 montage",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "karim contender gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "shifter gta vi",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "declasse rancher",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "dorado gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "gta 6 invetero coquette ‘64",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "gta voiture gratuite",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "piccua furia gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.33
+   },
+   {
+    "q": "billet marqué gta vi",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "billet marqués gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "bravado gauntlet gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "jet ski gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "karin '84 rebel gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "karin asterope gz gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "mer-can outlaw gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "ou trouver pfister growler gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "vapid montagne xl irl",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 6.67
+   },
+   {
+    "q": "albany devanity",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "comet 1988 gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "df8-90",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 nimbe",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 obey tailgater s location",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "lapwing nimbus",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "moto zombie gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "pegasus tempesta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "western nightblade gta 6 mission",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "albany alpha",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "bottcher buzzard gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "buckingham luxor",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "declasse '86 rancher",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "grotti gto gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "gta 6 100%",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "gta emperor sultan",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "lcc avarus gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "mer-can blast",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "swamp blaster",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.33
+   },
+   {
+    "q": "canis mesa gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.67
+   },
+   {
+    "q": "manana 1977 gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.67
+   },
+   {
+    "q": "mer can blast",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.67
+   },
+   {
+    "q": "nimbus gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.67
+   },
+   {
+    "q": "pegasus inferno",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 7.67
+   },
+   {
+    "q": "akane gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "albany '77 manana",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "audi animus",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "declasse d7700 gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "hornet growler gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "sadler gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "canis nancy's crawler gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "declasse bobcat xl '84",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "grouse 1992 gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "gta 6 clarion",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "gta 6 willard faction",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "l'invetero coquette '64",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "picia furia gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "sentinel 85 gta vi",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.33
+   },
+   {
+    "q": "buffalo 2007 gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "grouse 1992 gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "invetero coquette '64",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "piccia furia irl",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "rancher 1986 gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "rebla gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "tulipe 1972 gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 8.67
+   },
+   {
+    "q": "canis",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "emperor 1985 gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "greta gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "gta 6 canis crawler",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "karin asterope gz",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "lowline gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "maibatsu manchez",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "pubsta gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "emplacement meteorite gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "ou trouver la puccia furia gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.33
+   },
+   {
+    "q": "fr36 gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "gta 6 billets marqué",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "gta 6 chavos xs",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "gta 6 teleportation",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "tailgator s",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "willard transient",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 9.67
+   },
+   {
+    "q": "argent rapide",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta 6 obey animus",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta 6 sentinel 1985",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "intruder gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "magazine gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "ou trouver une bravado banshee gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "willard lasso '90",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "zirconium stratum",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "transient gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.33
+   },
+   {
+    "q": "bogan gta6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.67
+   },
+   {
+    "q": "tailgator s gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 10.67
+   },
+   {
+    "q": "scorcher gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 12.0
+   },
+   {
+    "q": "gta 6 voiture randy",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 12.33
+   },
+   {
+    "q": "declasse vigero zx convertible",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 15.33
+   },
+   {
+    "q": "randy gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 17.67
+   },
+   {
+    "q": "gta 6 fourgon blindé",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 21.67
+   },
+   {
+    "q": "ocelot",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 22.33
+   },
+   {
+    "q": "vice city",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 22.33
+   },
+   {
+    "q": "buckingham windsor drop gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 23.0
+   },
+   {
+    "q": "lucia caminos gta 6",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 24.67
+   },
+   {
+    "q": "hydroglisseurs",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 30.67
+   },
+   {
+    "q": "bravado gauntlet hellfire where to buy",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 37.0
+   },
+   {
+    "q": "astron gta",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 43.67
+   },
+   {
+    "q": "maibatsu penumbra ff",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 51.0
+   },
+   {
+    "q": "l argent facile",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 64.67
+   },
+   {
+    "q": "coffre fort paturages",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 68.33
+   },
+   {
+    "q": "coffre fort technomax",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 68.33
+   },
+   {
+    "q": "code gra",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 76.67
+   },
+   {
+    "q": "vapid",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 78.33
+   },
+   {
+    "q": "stocker voiture",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 84.0
+   },
+   {
+    "q": "coffre fort neuf",
+    "clics": 0,
+    "impressions": 3,
+    "ctr": 0.0,
+    "position": 88.67
+   },
+   {
+    "q": "chapitre 2",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "stannier 1955",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "sur gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "vapid stanier del 55",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 1.5
+   },
+   {
+    "q": "declasse '71 parkland",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "declasse impaler '20 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "gta 6 rebel gts",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "gta 6 voiture stanier 1955",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "vapid sadler gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.0
+   },
+   {
+    "q": "dundreary regina gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.5
+   },
+   {
+    "q": "gta6 hauners ridgway",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.5
+   },
+   {
+    "q": "voiture gta 6 stanier",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 2.5
+   },
+   {
+    "q": "67 yosemite",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "dundreary chino 1965",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "gta 6 amloco",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "gta 6 car photo",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "mercan outlaw gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "rebel 84 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.0
+   },
+   {
+    "q": "emperador sultan gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "grotti cheetah gta 5 location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "gta 6 mer can blast",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "jet ski gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "karen contender gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "karin rebel '84",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "pegasi taurus",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 3.5
+   },
+   {
+    "q": "gta 6 bravado gauntlet hellfire",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "gta 6 vulcar",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "helicopter gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "lapwing mammatus gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "progen emerus ruby",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "stainer 1955 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.0
+   },
+   {
+    "q": "bravado buffalo 07 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "buckingham valkyrie gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "declasse 20 impaler gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "dinka enduro gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "eden grove marina hotels gta 6 location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "en image",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "gta 6 focus",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "lapwing mammatus",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "manchez gta vi",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "mer can outlaw gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "sojourn bravado",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "vapid stanier 1955 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 4.5
+   },
+   {
+    "q": "82 canis crawler gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "annis 95 hellion gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "declasse yosemite '67",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "emperor 85 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "gresley xt gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "gta 6 interstate benson",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "gta6 jet ski",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "karin busted cheater rebel gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "manchez gra 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "pfister 88 comet gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.0
+   },
+   {
+    "q": "albany 50 hermes",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "bravado buffalo 07",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "canis crawler de 1982",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "declasse akane gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "disqueuse gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "gta imponte ruiner",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "gta6 voiture gratuite",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "nagasaki nimbe gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "ou est la pegassi tempesta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "pegassi splattered vitello",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "vapor dominator",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "vice city jet ski",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 5.5
+   },
+   {
+    "q": "annis 95 helion",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "bf greta gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "fr36 gta vi",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 bravado gresley xt",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 coquette 64",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "gta 6 gto",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "luxor gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "mode focus gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "ocelot locust gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "western cliffhanger",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "willard faction custom donk gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "yakuruna gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.0
+   },
+   {
+    "q": "77 manana gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "chino 65 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "dundreary regina",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "gta 6 95 hellion",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "gta 6 gauntlet locations",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "gta manana 1977",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "sirius transgresseur '67",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "übermacht rebla gts gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 6.5
+   },
+   {
+    "q": "77 manana",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "benefactor spritzer",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "bravado gresley xt gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "cal de gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "canis crowler",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "dominator",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "eden grove marina hotels gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "fathom fr36 gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "grotti itali gto",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 dinka sugoi",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 gauntlet hellfire",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "gta 6 royal",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "mammoth dodo gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "montagne pickup gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "scoop container",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "shifter s gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "tulip m 100 1978 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.0
+   },
+   {
+    "q": "akane gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "annis hellion 1995",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "astron pfister gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "bravado sojourn gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "chino 65 gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "declasse impaler '20",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "gta 6 sungrazer",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "gta6 willard faction",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "leonida keys",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "machez gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "mercan blast gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "montagne xl",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "nimbus gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "ou trouver un helico gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "pfister neon gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "piccia furia gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "ridgway gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "vapid 4x4 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "vapid dominator 65",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "voiture gratuit gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "vulcar ingot",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 7.5
+   },
+   {
+    "q": "acheter un silencieux gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "albany devanity '59",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "bravado swamp blaster gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "chavos xs gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "comment changer de personnage sur gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "emperor 1985 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "gta 6 bravado gresley",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "gta 6 operation",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "karin allander gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "liste de randy",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "progen royal ruby emeru",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "sultan emperor gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "vapid montagne xl gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "vulcar gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "willard lasso gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.0
+   },
+   {
+    "q": "72 tulip m100",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "77 manana gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "albany primo gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "benefactor busta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "bombora gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "code coffre kingfisher",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "comment courir gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "coquette 1964 gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "declasse tulip 1972",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "emperor sultan gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta 6 montagne xl",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta 6 pfister 88",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta rebla gts",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta sadler",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "gta6 free cars",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "karin 84 rebel gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "maison jason chapitre 1 carte",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "obey tailgater s gta 6 location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "pegassi bati 801",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "piccia duria",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "pubsta gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "tulip m-100",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "ubermacht gts gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 8.5
+   },
+   {
+    "q": "100 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "benefactor pubstar gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "billets marque gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "blista 85 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "bravado sojourn gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "calder yakuruna gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "chino 65 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "declasse yosemite 1500",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "grotti italy rs",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "gta 6 gresley xt",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "gta chavos xs",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "mesa gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "meteorite gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "montagne pickup gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "picci furia gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "sentinel 1985 gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "sentinelle 1985 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "transgressor 67",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "ubermacht 85 gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "vapid caracara 4x4",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.0
+   },
+   {
+    "q": "albany emperor gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "bateau rapide gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "canis mesa gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "donk gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "dubsta gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "dundreary chino gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gresley gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gta 6 akane",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gta 6 dorado",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gta 6 obey tailgater s",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "gta 6 parkland",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "karin futo key lento",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "meteorite gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "ocelot jaguar gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "paccia furia gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "piccola furia gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "sentinel 85 gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "valkyrie gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "vigero zx decapotable",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "voler la pegassi infernus gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 9.5
+   },
+   {
+    "q": "annis hellion gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "crawler gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "declasse cousin carlo's akane",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "devanity 1959",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "emperor 85",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta 6 buffalo 2007",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta 6 transient",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "gta6 bravado banshee",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "hustler 1932",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "invetero coquette 1964",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "invetero coquette gta 5 online location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "karin allander gta vi",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "moonbeam gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "obey aminus",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "piccia furia",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "poccia furia gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "principe lectro gta 6 location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "san andreas infernus location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "schyster pmp 700",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "tailgater gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "taligater s gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "taligater s gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "vapid caracara 4x4 irl",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "vapid sandking gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "willard transient gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.0
+   },
+   {
+    "q": "dinka double t irl",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "double t gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "greta gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "imponte bloodbath",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "mission police gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "ocelot gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 10.5
+   },
+   {
+    "q": "bf gretta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "bf gretta gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "cal gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "gta 6 karin futo",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "gta6 thrax location",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "ou trouver bravado banshee gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "ou trouver une furia gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "transient gta vi",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.0
+   },
+   {
+    "q": "gta 6 conteneur scoop",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 11.5
+   },
+   {
+    "q": "obey 8f drafter gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 12.5
+   },
+   {
+    "q": "gta 6 stanier 1955",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 16.0
+   },
+   {
+    "q": "sea sparrow",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 17.0
+   },
+   {
+    "q": "gta 6 albany",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 19.0
+   },
+   {
+    "q": "chapitres gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 19.5
+   },
+   {
+    "q": "augmenter concentration gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 20.0
+   },
+   {
+    "q": "gta 6 argent caché",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 20.5
+   },
+   {
+    "q": "comment faire un braquage",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 21.0
+   },
+   {
+    "q": "comment sauvegarder vista",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 21.0
+   },
+   {
+    "q": "tailgater gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 21.5
+   },
+   {
+    "q": "willard '90 lasso",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 24.0
+   },
+   {
+    "q": "code gta6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "q": "dinka enduro",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "q": "grotti itali rsx gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "q": "kamacho gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "q": "ou trouver un hélicoptère gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 25.0
+   },
+   {
+    "q": "chapitre gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 27.5
+   },
+   {
+    "q": "nagasaki gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 27.5
+   },
+   {
+    "q": "cal gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 29.0
+   },
+   {
+    "q": "sparrow gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 29.0
+   },
+   {
+    "q": "imponte",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 30.0
+   },
+   {
+    "q": "grotti cheetah",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 30.5
+   },
+   {
+    "q": "mon butin",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 30.5
+   },
+   {
+    "q": "sandking xl",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 30.5
+   },
+   {
+    "q": "code coffre gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 32.5
+   },
+   {
+    "q": "tailgater",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 34.5
+   },
+   {
+    "q": "double t gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 37.0
+   },
+   {
+    "q": "bravado banshee gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 39.0
+   },
+   {
+    "q": "zirconium stratum gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 39.0
+   },
+   {
+    "q": "camion blindé gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 39.5
+   },
+   {
+    "q": "planque gta 4",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 41.0
+   },
+   {
+    "q": "albany vstr",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 44.0
+   },
+   {
+    "q": "8f drafter",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 46.0
+   },
+   {
+    "q": "sugoi gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 46.0
+   },
+   {
+    "q": "infernus gta san andreas",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 48.5
+   },
+   {
+    "q": "lure predator gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 49.5
+   },
+   {
+    "q": "argent facile",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 55.5
+   },
+   {
+    "q": "grand theft auto 100",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 59.0
+   },
+   {
+    "q": "gta code",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 59.0
+   },
+   {
+    "q": "les codes de gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 59.0
+   },
+   {
+    "q": "astuces gta 6",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 59.5
+   },
+   {
+    "q": "coffre fort bureau de tabac",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 60.5
+   },
+   {
+    "q": "jubilee gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 61.0
+   },
+   {
+    "q": "sparrow gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 62.0
+   },
+   {
+    "q": "vehicule gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 63.5
+   },
+   {
+    "q": "coffre fort saint-vit",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 64.5
+   },
+   {
+    "q": "codes de triches",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 65.5
+   },
+   {
+    "q": "comment sauvegarder",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 65.5
+   },
+   {
+    "q": "gta codes",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 66.5
+   },
+   {
+    "q": "le butin",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 67.5
+   },
+   {
+    "q": "coffre fort xotis",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 68.5
+   },
+   {
+    "q": "code de triche",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 69.5
+   },
+   {
+    "q": "thrax",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 72.5
+   },
+   {
+    "q": "codes codes gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 73.0
+   },
+   {
+    "q": "code gta vice city ps5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 73.5
+   },
+   {
+    "q": "coffre fort de depot",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 74.0
+   },
+   {
+    "q": "coffre fort mairie",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 75.0
+   },
+   {
+    "q": "100 gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 78.5
+   },
+   {
+    "q": "code de triche gta ps5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 78.5
+   },
+   {
+    "q": "coffre fort roselies",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 80.5
+   },
+   {
+    "q": "albany vstr gta",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 81.0
+   },
+   {
+    "q": "shifter",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 81.5
+   },
+   {
+    "q": "shiffter",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 82.0
+   },
+   {
+    "q": "buckingham swift gta 5",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 82.5
+   },
+   {
+    "q": "coffre fort hôpital",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 85.0
+   },
+   {
+    "q": "coffre fort vide",
+    "clics": 0,
+    "impressions": 2,
+    "ctr": 0.0,
+    "position": 85.0
+   },
+   {
+    "q": "55 stanier",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "65 chino car",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "annis hellion '95",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "annis hellion 95",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "bmw",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   },
+   {
+    "q": "bravado boga",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0.0,
+    "position": 1.0
+   }
+  ],
+  "limites": "Une seule période de 12 jours et des données tous pays : les bilans comparent des périodes de même durée avec le mode « Comparer » de Search Console (filtre France), et ces 12 jours ne servent que de point de départ."
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "_note": "Guide BuckMe. Sources lues le 10/12/2026 : NiaMeowDB (page BuckMe, mise à jour le 07/12) et games.gg (guides Family Savings du 10/12 et système d'argent du 09/12). Les deux guides de games.gg ne comptent que pour une source. « confirme » = NiaMeowDB et games.gg concordent.",
+ "verifie": "2026-12-10",
+ "liquide_max": 20000,
+ "statuts": [
+  {
+   "id": "standard",
+   "nom": "Standard",
+   "plafond": 15000,
+   "chapitre": 1,
+   "deblocage": "Mission « Buck Me » (chapitre 1)",
+   "avantage": null,
+   "statut": "confirme"
+  },
+  {
+   "id": "silver",
+   "nom": "Silver",
+   "plafond": 100000,
+   "chapitre": 2,
+   "deblocage": "Chapitre 2 (« Coffee Break » selon games.gg)",
+   "avantage": "20 % de réduction sur les trajets RydeMe",
+   "statut": "confirme",
+   "note": "Lien entre statut et avantage donné par games.gg seulement."
+  },
+  {
+   "id": "gold",
+   "nom": "Gold",
+   "plafond": 500000,
+   "chapitre": 3,
+   "deblocage": "Chapitre 3 (« Credit Check » selon games.gg)",
+   "avantage": "20 % de réduction sur les garages",
+   "statut": "confirme",
+   "note": "NiaMeowDB lie plutôt la réduction des garages à 100 000 $ d'épargne familiale : condition à confirmer."
+  },
+  {
+   "id": "premium",
+   "nom": "Premium (BuckMe Black)",
+   "plafond": 2000000,
+   "chapitre": 4,
+   "deblocage": "Début du chapitre 4 selon games.gg, « tard dans l'histoire » selon NiaMeowDB",
+   "avantage": "10 % de réduction sur les livrées",
+   "statut": "a-confirmer",
+   "note": "Moment du déblocage différent selon les sources."
+  }
+ ],
+ "epargne_paliers": [
+  5000,
+  100000,
+  500000,
+  1000000,
+  2000000
+ ],
+ "regles": [
+  {
+   "t": "Tu peux avoir au maximum 20 000 $ en liquide sur toi, pour Jason comme pour Lucia.",
+   "statut": "confirme"
+  },
+  {
+   "t": "L'argent placé sur l'épargne familiale (Family Savings) ne ressort jamais : impossible de le retirer.",
+   "statut": "confirme"
+  },
+  {
+   "t": "Atteindre le premier palier d'épargne (5 000 $) rapporte 2 000 $ d'intérêts.",
+   "statut": "confirme"
+  },
+  {
+   "t": "À la fin du chapitre 1, tu perds ton liquide, le solde de ton compte courant et la cachette sous le plancher de Jason. Seule l'épargne familiale est conservée, jusqu'à 5 000 $.",
+   "statut": "confirme"
+  },
+  {
+   "t": "Si tu meurs ou si tu es arrêté, tu perds ton liquide et BuckMe prélève de petits frais de gestion ; le compte courant et l'épargne sont conservés.",
+   "statut": "confirme"
+  },
+  {
+   "t": "Le plafond du compte courant monte avec l'histoire, pas avec l'argent gagné.",
+   "statut": "confirme",
+   "note": "games.gg ; NiaMeowDB donne les mêmes chapitres."
+  },
+  {
+   "t": "Un compte courant plein n'accepte plus de dépôt : l'argent qu'on t'envoie attend la prochaine amélioration du compte.",
+   "statut": "a-confirmer",
+   "note": "NiaMeowDB seulement."
+  }
+ ],
+ "sources": [
+  "meowdb-buckme",
+  "gamesgg-family-savings",
+  "gamesgg-money"
+ ]
+}

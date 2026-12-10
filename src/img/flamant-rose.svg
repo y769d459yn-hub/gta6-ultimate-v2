@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Illustration : un flamant rose en plastique au bec blanc et noir">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14062a"/>
+      <stop offset=".55" stop-color="#3a0b4a"/>
+      <stop offset="1" stop-color="#ff6a3d"/>
+    </linearGradient>
+    <linearGradient id="soleil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd35a"/>
+      <stop offset="1" stop-color="#ff2bd6"/>
+    </linearGradient>
+    <linearGradient id="corps" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8ad8"/>
+      <stop offset="1" stop-color="#ff2b9a"/>
+    </linearGradient>
+    <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b0a33"/>
+      <stop offset="1" stop-color="#07030f"/>
+    </linearGradient>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="bandes"><circle cx="890" cy="380" r="170"/></clipPath>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ciel)"/>
+  <!-- soleil rétro -->
+  <g clip-path="url(#bandes)">
+    <rect x="700" y="200" width="380" height="380" fill="url(#soleil)"/>
+    <g fill="#3a0b4a">
+      <rect x="700" y="420" width="380" height="8"/>
+      <rect x="700" y="448" width="380" height="12"/>
+      <rect x="700" y="480" width="380" height="16"/>
+      <rect x="700" y="516" width="380" height="22"/>
+    </g>
+  </g>
+  <!-- sol et grille -->
+  <rect y="540" width="1280" height="180" fill="url(#sol)"/>
+  <g stroke="#2de2e6" stroke-opacity=".45" stroke-width="2" fill="none">
+    <path d="M0 540H1280M0 566H1280M0 600H1280M0 646H1280M0 708H1280"/>
+    <path d="M640 540 120 720M640 540 380 720M640 540 640 720M640 540 900 720M640 540 1160 720M640 540-200 720M640 540 1480 720"/>
+  </g>
+  <!-- palmiers -->
+  <g fill="#0b0418">
+    <path d="M150 540c8-120 10-200 30-300l10 2c-16 100-18 180-24 298z"/>
+    <path d="M185 240c-60-20-120 0-160 40 50-20 100-25 150-10-40 10-80 40-100 80 40-40 90-60 115-62 5 30 0 70-20 110 40-40 50-80 45-110 40 10 80 40 105 80-10-50-50-90-95-105 50-5 100 10 140 40-30-50-90-70-150-60 20-30 60-50 100-55-50-5-100 15-130 50z"/>
+    <path d="M1170 540c-6-90-6-160-22-240l-10 2c12 80 12 150 16 238z"/>
+    <path d="M1144 300c-40-20-90-10-120 20 40-12 80-12 115 0-30 10-60 30-75 60 30-28 65-45 85-46 3 22 0 50-14 80 30-30 36-58 33-80 30 8 60 30 78 60-8-38-38-66-70-78 38-4 74 8 104 30-22-38-68-52-112-44 15-22 44-36 74-40-38-4-74 12-98 38z"/>
+  </g>
+  <!-- flamant en plastique -->
+  <g filter="url(#neon)">
+    <!-- pattes (tiges métalliques) -->
+    <path d="M560 470 548 610M600 470 612 610" stroke="#2de2e6" stroke-width="7" stroke-linecap="round"/>
+    <path d="M540 610h-30M620 610h30" stroke="#2de2e6" stroke-width="5" stroke-linecap="round"/>
+    <!-- corps -->
+    <path d="M440 400c0-70 70-110 160-105 70 4 120 30 140 60 10 16 2 26-18 24-30-3-40 12-50 30-30 60-120 85-180 70-35-9-52-40-52-79z" fill="url(#corps)" stroke="#ffd1f2" stroke-width="4"/>
+    <!-- aile -->
+    <path d="M500 380c40-30 110-36 160-14-30 6-50 20-62 40-30 30-80 30-98-26z" fill="#ff5ab8" stroke="#ffd1f2" stroke-width="3"/>
+    <!-- cou -->
+    <path d="M470 350c-40-40-50-100-20-150 30-50 100-50 120-10 14 28-4 56-30 56" fill="none" stroke="url(#corps)" stroke-width="30" stroke-linecap="round"/>
+    <path d="M470 350c-40-40-50-100-20-150 30-50 100-50 120-10 14 28-4 56-30 56" fill="none" stroke="#ffd1f2" stroke-width="3" stroke-linecap="round" stroke-opacity=".7"/>
+    <!-- tête -->
+    <circle cx="545" cy="180" r="34" fill="url(#corps)" stroke="#ffd1f2" stroke-width="3"/>
+    <circle cx="555" cy="170" r="6" fill="#14062a"/>
+    <circle cx="557" cy="168" r="2" fill="#fff"/>
+    <!-- bec blanc et noir -->
+    <path d="M575 175c30 2 52 14 62 34-20-8-40-10-58-6z" fill="#ffffff"/>
+    <path d="M626 194c8 6 12 12 11 16l-14-6z" fill="#111"/>
+  </g>
+  <!-- reflets d'eau -->
+  <g stroke="#ff2bd6" stroke-opacity=".5" stroke-width="3" stroke-linecap="round">
+    <path d="M470 630h90M590 640h120M520 656h60"/>
+  </g>
+</svg>

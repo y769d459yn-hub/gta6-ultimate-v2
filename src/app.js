@@ -156,6 +156,7 @@
       if (ts === qs) s += 12;
       else if (ts.startsWith(qs + ' ')) s += 6;
       else if (it._tn === qn || it._tn.startsWith(qn + ' ')) s += 1;
+      if (it.e) s += it.e === 'v' ? 0.5 : it.e === 'r' || it.e === 'f' ? -1 : 0; // à pertinence égale : méthodes fonctionnelles d’abord, patchées/fausses en dernier
       out.push({ it, s, tout: hit >= toks.length });
     }
     // réponses directes : « 100 % », « jetski », « online »… passent en premier
@@ -515,12 +516,13 @@
     try { ids = JSON.parse($('[data-acc-ids]', acc).textContent); } catch (e) { /* ignoré */ }
     const lireLS = (k) => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } };
     const anneau = (sel, ring, liste, cle) => {
-      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => fait.has(i)).length;
+      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => String(i).split('|').some((x) => fait.has(x))).length;
       $(sel, acc).textContent = n; $(ring, acc).style.setProperty('--p', liste.length ? Math.round((n / liste.length) * 100) : 0);
     };
     const refresh = () => {
       const d = store.get('done', []).length;
       $('[data-acc-favs]', acc).textContent = favs().length;
+      const gv = $('[data-acc-gv]', acc); if (gv) { let t = []; try { t = JSON.parse(localStorage.getItem('lg:carte-trouves') || '[]'); } catch (e) { /* ignoré */ } gv.textContent = (Array.isArray(t) ? t : []).filter((x) => typeof x === 'string' && x.startsWith('possede:veh:')).length; }
       $('[data-acc-done]', acc).textContent = d;
       $('[data-ring]', acc).style.setProperty('--p', Math.round((d / total) * 100));
       anneau('[data-acc-mis]', '[data-ring-mis]', ids.mis, 'lg:missions');
@@ -646,4 +648,34 @@
     if (invite) { invite.prompt(); const r = await invite.userChoice; if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true)); invite = null; }
     else if (ios) ios.hidden = false;
   });
+})();
+
+// Bouton « Gérer mes cookies » (présent seulement si la publicité est activée) : rouvre le message de consentement de Google
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('[data-cmp]')) return;
+  window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push(() => window.googlefc.showRevocationMessage && window.googlefc.showRevocationMessage());
+});
+
+// « Ajouter à mon garage » sur la fiche d'un véhicule : même liste synchronisée que la page Mon garage (« possede:veh:<slug> »)
+(() => {
+  if (!document.body.classList.contains('p-vehicle-detail')) return;
+  if ((window.LG_GEL || []).some((u) => location.pathname.endsWith('/' + u))) return; // fiche du test SEO : inchangée pendant le test
+  const fav = document.querySelector('[data-fav]'); let d; try { d = JSON.parse(fav.dataset.fav); } catch (e) { return; }
+  if (!d || d.type !== 'vehicule') return;
+  // Modèle « exemplaires » : premier exemplaire « possede:veh:<slug> », suivants « possede:veh:<slug>~<suffixe> ».
+  // Ici on ajoute seulement ; le retrait, les exemplaires et les garages se gèrent sur la page Mon garage.
+  const K = 'lg:carte-trouves', id = 'possede:veh:' + d.id, W = 'possede:vsouhait:' + d.id;
+  const lire = () => { try { const a = JSON.parse(localStorage.getItem(K) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+  const nb = () => lire().filter((x) => x === id || (typeof x === 'string' && x.startsWith(id + '~'))).length;
+  const b = document.createElement('button'); b.type = 'button'; b.className = fav.className.replace(/\bfav\b/, 'gv-add');
+  const maj = () => { const n = nb(); b.setAttribute('aria-pressed', n > 0); b.textContent = n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage'; };
+  b.addEventListener('click', () => {
+    if (nb()) { location.href = (window.LG.ROOT || './') + 'mon-garage/'; return; }
+    const a = lire().filter((x) => x !== W); a.push(id);
+    try { localStorage.setItem(K, JSON.stringify(a)); } catch (e) {}
+    maj(); window.LG.toast && window.LG.toast('Ajouté à ton garage', 'check');
+  });
+  fav.insertAdjacentElement('afterend', b); maj();
+  document.addEventListener('lg:remote', maj); window.addEventListener('storage', (e) => { if (e.key === K) maj(); });
 })();

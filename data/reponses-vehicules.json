@@ -1,0 +1,104 @@
+{
+  "_note": "Réponse rapide affichée en tête de certaines fiches véhicules (V203). Uniquement des faits déjà présents sur la fiche ou recoupés par deux sources ; les véhicules de la liste de Randy sont complétés automatiquement depuis data/randy.json. Les avertissements de la fiche restent en place, sous cette réponse.",
+  "fiches": {
+    "vapid-stanier-55": {
+      "ou": "À l'Ocean View Hotel, à Ocean Beach.",
+      "comment": "Au chapitre 3, suis la tâche « Exploration » jusqu'à l'hôtel et récupère la voiture : le garage de Bonita Court se débloque aussi.",
+      "condition": "Réservée à l'édition Ultimate du jeu."
+    },
+    "declasse-tulip-72": {
+      "ou": "La Pink Gin Tulip, une version unique, est repérée à Vice City : voir le repère sur la carte.",
+      "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
+    },
+    "principe-lectro": {
+      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City), selon games.gg et GamesDB.",
+      "comment": "Force une des portes du garage ; selon games.gg, pas besoin du cloneur de clés.",
+      "condition": "Le modèle de série apparaît garé au hasard, surtout à Ocean Beach, Vice Beach et Ambrosia : position indicative (GamesDB seulement).",
+      "sources": [
+        "gamesgg-lectro",
+        "gamesdb-lectro"
+      ]
+    },
+    "maibatsu-manchez": {
+      "ou": "Le plus sûr : pendant la mission Thrillbillies, on peut louer une moto chez Rooster's Rentals (games.gg et Nerdschalk). Selon games.gg, on y choisit une Manchez ou une Sanchez (Manchez à confirmer).",
+      "autres": "Versions uniques selon GamesDB : la Pacific Manchez, dans une station-service du sud de Kelly County, et la MyWays Manchez, abandonnée sur un pont près de Grayson.",
+      "condition": "Le modèle de série peut aussi apparaître garé, surtout à Frogswater, Ocean Beach et Port Gellhorn : position indicative (GamesDB seulement).",
+      "sources": [
+        "gamesgg-thrillbillies",
+        "nerdschalk-roosters",
+        "gamesdb-manchez"
+      ]
+    },
+    "pegassi-tempesta": {
+      "ou": "Sur le parking des hôtels Eden Grove Marina, à Vice Beach : elle y apparaît souvent, pas à chaque visite.",
+      "randy": "Pour la liste de Randy : dans l'allée d'une maison de la résidence de Tallaloko, après son indice (≈ 16 300 $). Randy offre aussi une Tempesta à la fin de sa quête."
+    },
+    "benefactor-dubsta": {
+      "ou": "Pas d'emplacement fixe pour le modèle de série : il peut apparaître garé à de nombreux endroits, surtout à Ocean Beach, Vice Beach et Watson Bay (GamesDB).",
+      "randy": "Il fait partie de la liste de Randy : ≈ 5 650 $ selon GTABase, 6 215 $ selon PC Gamer.",
+      "autres": "Versions uniques selon GamesDB : Fatstaks et Gilded (Starfish Island), Red Queen (près de Leaf Links) et le Dubsta de Freddie, caché dans son bunker (Ambrosia).",
+      "condition": "Lieux précis non concordants, à confirmer : parfois sur le parking du parc national de Grassrivers (VGC), devant Status Auto Imports à Bayside (GTABase).",
+      "sources": [
+        "gamesdb-dubsta",
+        "vgc-randy",
+        "gtabase-randy"
+      ]
+    },
+    "obey-tailgater-s": {
+      "ou": "Pas d'emplacement fixe : elle apparaît garée au hasard, surtout à Ocean Beach, Vice Beach et Watson Bay selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible ; d'autres guides citent plutôt le sud de Vice City. À confirmer.",
+      "sources": [
+        "gamesdb-tailgater"
+      ]
+    },
+    "declasse-vigero-zx-convertible": {
+      "ou": "Pas d'emplacement fixe : elle apparaît garée au hasard, surtout à Vice Beach, Ocean Beach et Washington Beach selon GamesDB.",
+      "autres": "Version unique : la Twinstripe Vigero, préparée pour la course, devant un club privé de Key Lento (GamesDB).",
+      "condition": "Position indicative : une seule source lisible pour l'instant.",
+      "sources": [
+        "gamesdb-vigero-zx"
+      ]
+    },
+    "canis-mesa": {
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Belville, au parc national du mont Kalaga et à Key Lento selon GamesDB.",
+      "condition": "Information à confirmer : une seule source lisible pour l'instant.",
+      "sources": [
+        "gamesdb-mesa"
+      ]
+    },
+    "vapid-aleutian": {
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Watson Bay, Vice Beach et Ocean Beach selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible ; d'autres guides citent Port Vice City. À confirmer.",
+      "sources": [
+        "gamesdb-aleutian"
+      ]
+    },
+    "annis-hellion-95": {
+      "ou": "Le '95 Hellion demandé par Moses est garé dans l'allée d'une maison bleue de plain-pied, sur Orchard Avenue, à Port Gellhorn (Nerdschalk ; GamesDB le situe aussi près de Gellhorn).",
+      "comment": "Un petit chien aboie à côté : Nerdschalk conseille de le distraire avec le mini ballon de football, puis d'apporter le véhicule à Moses.",
+      "condition": "Le modèle de série apparaît aussi garé ailleurs, surtout à Belville, au mont Kalaga et à Key Lento (GamesDB, position indicative).",
+      "sources": [
+        "nerdschalk-moses-hellion",
+        "gamesdb-hellion"
+      ]
+    },
+    "piccia-furia": {
+      "ou": "Celle de la liste de Randy est dans le garage d'une villa de Peacock Estates, près de Peacock Bay (VGC et GamesDB).",
+      "randy": "Voiture de la liste de Randy : ≈ 20 200 $ selon GTABase.",
+      "autres": "Versions uniques selon GamesDB : la Dragon Gate Furia d'un client de l'hôtel Y, près de Washington Beach, et la Big Cat Furia, à imprimé léopard, dans une villa de Starfish Island.",
+      "condition": "Selon GTABase, les gardes de la villa sont armés.",
+      "sources": [
+        "vgc-randy",
+        "gamesdb-furia",
+        "gtabase-randy"
+      ]
+    },
+    "ubermacht-rebla-gts": {
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Watson Bay, Vice Beach et Ocean Beach selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible pour l'instant.",
+      "sources": [
+        "gamesdb-rebla"
+      ]
+    }
+  }
+}

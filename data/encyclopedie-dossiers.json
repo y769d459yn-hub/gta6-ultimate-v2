@@ -1,0 +1,871 @@
+{
+  "info": "Dossiers de l'encyclopédie (rédigés le 06/12/2026). Chaque fait vient d'une fiche du site déjà sourcée (astuces, encyclopédie, lieux, catalogue, carte) : les sources de la page sont celles des fiches citées. Les sections « auto » sont calculées au build à partir des données du site.",
+  "dossiers": [
+    {
+      "slug": "marques-automobiles",
+      "icon": "car",
+      "couleur": "#ff9a1f",
+      "court": "Marques automobiles",
+      "titre": "Les marques automobiles de GTA 6 et leurs modèles réels",
+      "seo": "Marques de voitures GTA 6 : Vapid, Declasse, Bravado… et leurs équivalents réels",
+      "desc": "Toutes les marques de véhicules de GTA 6 : combien de modèles chacune compte, dans quelles catégories, et quels constructeurs réels elles parodient.",
+      "reponse": "auto",
+      "sections": [
+        {
+          "titre": "Comment lire ce dossier",
+          "icon": "info",
+          "texte": "GTA 6 utilise des marques inventées, déjà présentes dans les anciens GTA pour la plupart. Chaque modèle reprend le style d'une ou plusieurs vraies voitures : c'est ce que les guides appellent son « inspiration ». Les chiffres ci-dessous sont calculés à partir de notre catalogue, lui-même relevé sur GTABase et gta6guide.fr et recoupé avec GTA Wiki. Un modèle mélange parfois plusieurs voitures : on ne compte ici que le premier constructeur cité."
+        },
+        {
+          "auto": "marques-principales"
+        },
+        {
+          "auto": "marques-secondaires"
+        },
+        {
+          "auto": "marques-heritage"
+        }
+      ],
+      "liens": [
+        "vehicules/",
+        "encyclopedie/references-monde-reel/",
+        "encyclopedie/vehicules-rares/"
+      ],
+      "faq": [
+        [
+          "Quelle marque compte le plus de véhicules dans GTA 6 ?",
+          "auto"
+        ],
+        [
+          "Les marques de GTA 6 sont-elles de vraies marques ?",
+          "Non. Ce sont des marques inventées par Rockstar, qui parodient de vrais constructeurs : Vapid reprend surtout des Ford, Declasse des Chevrolet, Bravado des Dodge."
+        ]
+      ],
+      "sources": []
+    },
+    {
+      "slug": "references-monde-reel",
+      "icon": "compass",
+      "couleur": "#2de2e6",
+      "court": "Références au monde réel",
+      "titre": "GTA 6 et le monde réel : la Floride, Miami et les voitures qui ont inspiré Leonida",
+      "seo": "GTA 6 et le monde réel : Floride, Miami et vraies voitures",
+      "desc": "Les vrais lieux et les vraies voitures derrière GTA 6 : Vice City et Miami, les Keys, les Everglades, les monuments de la carte et les modèles réels.",
+      "reponse": "Leonida est la version de la Floride imaginée par Rockstar. Vice City reprend Miami, les Leonida Keys les Florida Keys, Grassrivers les Everglades. Sur la carte, des joueurs ont reconnu de vrais monuments, comme l'aéroport de Miami ou le Seven Mile Bridge. Et la plupart des voitures parodient de vrais modèles.",
+      "sections": [
+        {
+          "titre": "Un État calqué sur la Floride",
+          "icon": "map",
+          "intro": "Rockstar a confirmé les six régions de Leonida. Leur modèle réel est donné par Rockstar et par la carte publiée par PC Gamer.",
+          "items": [
+            {
+              "t": "Leonida = la Floride",
+              "d": "L'État fictif du jeu, avec six régions.",
+              "lien": "encyclopedie/leonida/"
+            },
+            {
+              "t": "Vice City = Miami",
+              "d": "La métropole de la côte sud-est. Rockstar la décrit comme « la capitale du soleil et de la fête » de l'Amérique.",
+              "lien": "lieux/vice-city/"
+            },
+            {
+              "t": "Leonida Keys = les Florida Keys",
+              "d": "Un chapelet d'îles reliées par des ponts, au sud.",
+              "lien": "encyclopedie/leonida-keys/"
+            },
+            {
+              "t": "Grassrivers = les Everglades",
+              "d": "Marais, mangroves et canaux, avec leur faune sauvage.",
+              "lien": "lieux/grassrivers/"
+            },
+            {
+              "t": "Lac Leonida = le lac Okeechobee",
+              "d": "Le grand lac au centre de l'État, à côté d'Ambrosia (selon la carte de joueurs Open GTA 6 Map).",
+              "lien": "lieux/lac-leonida/"
+            }
+          ]
+        },
+        {
+          "auto": "lieux-inspires"
+        },
+        {
+          "auto": "constructeurs-reels"
+        },
+        {
+          "auto": "vehicules-miami"
+        },
+        {
+          "titre": "À garder en tête",
+          "icon": "shield",
+          "warn": true,
+          "texte": "Hormis les régions, ces rapprochements viennent des joueurs et des guides, pas de Rockstar. Ils restent des ressemblances : aucun lieu du jeu n'est une copie exacte de la réalité."
+        }
+      ],
+      "liens": [
+        "lieux/",
+        "encyclopedie/regions-leonida/",
+        "encyclopedie/marques-automobiles/",
+        "dossiers/secrets/"
+      ],
+      "faq": [
+        [
+          "Quelle ville a inspiré Vice City ?",
+          "Miami. Rockstar présente Vice City comme la métropole de Leonida, et plusieurs de ses monuments reprennent des lieux de Miami : l'aéroport, le port de croisière ou la salle de basket du centre-ville."
+        ],
+        [
+          "Leonida, c'est la Floride ?",
+          "Oui, Leonida est la version fictive de la Floride. Ses régions reprennent Miami, les Florida Keys, les Everglades ou le lac Okeechobee."
+        ]
+      ],
+      "sources": [
+        "rockstar",
+        "pcgamer-map",
+        "ogm-carte"
+      ]
+    },
+    {
+      "slug": "regions-leonida",
+      "icon": "map",
+      "couleur": "#9d7bff",
+      "court": "Régions et quartiers",
+      "titre": "Les régions et quartiers de Leonida dans GTA 6",
+      "seo": "Régions et quartiers de GTA 6 : le guide de Leonida",
+      "desc": "Les six régions de Leonida et leurs quartiers : ce qu'on y trouve, ce qui est confirmé et ce qui reste approximatif, avec des liens vers la carte.",
+      "reponse": "Leonida compte six régions confirmées par Rockstar : Vice City, les Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia et Mount Kalaga. Vice City est la plus dense ; la première planque de Jason se trouve dans les Keys, à Key Lento. Les noms de quartiers viennent surtout des guides et de la carte des joueurs.",
+      "sections": [
+        {
+          "titre": "Ce qui est sûr, ce qui ne l'est pas",
+          "icon": "info",
+          "texte": "Les six régions sont confirmées par Rockstar. Leurs frontières exactes, elles, ne sont pas publiées : celles de notre carte sont approximatives. Les noms de quartiers sont cités par des guides ou par la carte communautaire, sans confirmation officielle : ils restent à vérifier."
+        },
+        {
+          "auto": "regions"
+        },
+        {
+          "auto": "zones-carte"
+        },
+        {
+          "auto": "lieux-sans-region"
+        }
+      ],
+      "liens": [
+        "lieux/",
+        "carte/",
+        "encyclopedie/references-monde-reel/",
+        "encyclopedie/debuter/"
+      ],
+      "faq": [
+        [
+          "Combien y a-t-il de régions dans GTA 6 ?",
+          "Six : Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia et Mount Kalaga."
+        ],
+        [
+          "Où se trouve la première planque de GTA 6 ?",
+          "Dans les Leonida Keys, à Key Lento : la maison sur pilotis de Jason sert de planque au chapitre 1."
+        ]
+      ],
+      "sources": [
+        "rockstar",
+        "pcgamer-map",
+        "gamesradar-locations",
+        "gtadb",
+        "ogm-carte"
+      ]
+    },
+    {
+      "slug": "economie",
+      "icon": "money",
+      "couleur": "#3ddc84",
+      "court": "Économie du jeu",
+      "titre": "L'économie de GTA 6 : banque, butin, receleurs et dépenses",
+      "seo": "Économie de GTA 6 : banque, butin, receleurs, prix et dépenses",
+      "desc": "Comment l'argent circule dans GTA 6 : liquide et banque BuckMe, butin à revendre, billets marqués, ce que rapportent les activités et ce qui coûte.",
+      "reponse": "Dans GTA 6, l'argent liquide se perd si tu meurs ou si tu es arrêté : dépose-le sur ton compte BuckMe. Le butin des braquages ne devient de l'argent qu'une fois revendu chez un receleur, et les billets marqués doivent être blanchis. On ne peut acheter ni planque ni entreprise : l'argent sert surtout aux garages, aux véhicules, aux armes et aux services.",
+      "sections": [
+        {
+          "titre": "Liquide et banque",
+          "icon": "bank",
+          "items": [
+            {
+              "t": "Ouvrir un compte BuckMe",
+              "d": "Avec la mission « Buck Me » du chapitre 1, à l'agence Fleeca de Key Lento : la banque refuse un compte classique à Jason et Lucia.",
+              "lien": "astuces/ouvrir-compte-bancaire/"
+            },
+            {
+              "t": "Le liquide n'est pas à l'abri",
+              "d": "Ce que tu as sur toi est perdu si tu meurs ou si tu es arrêté. L'argent déposé à un distributeur est protégé (certains guides parlent de petits frais, sans montant confirmé).",
+              "lien": "astuces/garder-son-argent/"
+            },
+            {
+              "t": "Une cachette à la maison",
+              "d": "Au chapitre 1, la cache sous le plancher de la chambre de Jason garde ton argent à l'abri.",
+              "lien": "lieux/cache-jason/"
+            }
+          ]
+        },
+        {
+          "titre": "Butin, receleurs et billets marqués",
+          "icon": "money",
+          "items": [
+            {
+              "t": "Le butin se revend",
+              "d": "Bijoux, objets volés : ils ne valent rien tant qu'ils ne sont pas vendus à un receleur. Si tu es arrêté, tu perds les sacs.",
+              "lien": "astuces/ou-vendre-butin/"
+            },
+            {
+              "t": "Les billets marqués",
+              "d": "Ils ne se dépensent pas tels quels. Le Lockup de Brian, à Key Lento, les rachète mal ; Yasmani paie mieux après « L'heure de Boobie » (chapitre 3), selon les guides.",
+              "lien": "astuces/billets-marques/"
+            },
+            {
+              "t": "Les packs d'encre",
+              "d": "Ils tachent le butin des banques et des prêteurs sur gages. Le brouilleur se récupère pendant la mission « Vérification de crédit » (chapitre 3).",
+              "lien": "astuces/preteurs-sur-gages/"
+            }
+          ]
+        },
+        {
+          "auto": "receleurs"
+        },
+        {
+          "titre": "Ce que rapportent les activités",
+          "icon": "trophy",
+          "intro": "Ordres de grandeur relevés par les guides, pas encore vérifiés en jeu par GTA 6 Facile. Pour un classement des méthodes, vois notre dossier « Argent rapide ».",
+          "items": [
+            {
+              "t": "Opérations illégales des gangs",
+              "d": "Environ 1 000 à 2 000 $ par site, plus la drogue à revendre (chapitres 1 et 2).",
+              "lien": "astuces/argent-debut/"
+            },
+            {
+              "t": "Voitures vendues à Moses",
+              "d": "Souvent 1 000 à 2 000 $ par voiture sans traceur, à Port Gellhorn (dès le chapitre 2). Une voiture abîmée rapporte moins.",
+              "lien": "astuces/vendre-voitures-moses/"
+            },
+            {
+              "t": "Prêteurs sur gages",
+              "d": "Environ 4 500 à 12 000 $, souvent en billets marqués.",
+              "lien": "astuces/preteurs-sur-gages/"
+            },
+            {
+              "t": "Bijouteries",
+              "d": "Environ 10 000 à 25 000 $ une fois les bijoux revendus (dès le chapitre 3).",
+              "lien": "astuces/braquer-bijouteries/"
+            },
+            {
+              "t": "Chambres fortes des banques",
+              "d": "Bien plus, plus tard dans l'histoire : un guide parle de 100 000 à 205 000 $.",
+              "lien": "astuces/braquer-bijouteries/"
+            },
+            {
+              "t": "Code argent",
+              "d": "250 000 $, une fois l'histoire terminée. Il bloque la sauvegarde et les trophées tant qu'il est actif.",
+              "lien": "astuces/code-argent/"
+            }
+          ]
+        },
+        {
+          "auto": "butin-commerces"
+        },
+        {
+          "titre": "Ce qui coûte",
+          "icon": "wallet",
+          "items": [
+            {
+              "t": "Les garages",
+              "d": "8 garages à vendre dans l'appli Vice City Real Estate, de 5 000 à 50 000 $ (20 % de moins avec 100 000 $ d'épargne familiale). C'est le seul bien immobilier à acheter.",
+              "lien": "astuces/stocker-vehicules/"
+            },
+            {
+              "t": "Garder une voiture volée",
+              "d": "L'immatriculation au Pay 'n' Spray est payante, et plus chère pour une voiture récente.",
+              "lien": "astuces/garder-voiture-volee/"
+            },
+            {
+              "t": "Se faire livrer un véhicule",
+              "d": "Avec Scooter Bros : le prix dépend de la distance et des dégâts.",
+              "lien": "astuces/livrer-vehicule/"
+            },
+            {
+              "t": "Se déplacer",
+              "d": "Taxi ou RydeMe : 100 $ de plus pour passer le trajet. Changer de personnage est gratuit.",
+              "lien": "astuces/voyage-rapide/"
+            },
+            {
+              "t": "S'entraîner",
+              "d": "Un abonnement en salle de sport coûte quelques centaines de dollars selon la salle.",
+              "lien": "astuces/augmenter-stats/"
+            },
+            {
+              "t": "Les armes",
+              "d": "Ammu-Nation vend armes, munitions et silencieux. Les armes achetées reviennent après une mort, pas celles ramassées.",
+              "lien": "astuces/armes-perdues/"
+            }
+          ]
+        },
+        {
+          "auto": "prix-vehicules"
+        },
+        {
+          "titre": "Ce que l'argent n'achète pas",
+          "icon": "x",
+          "items": [
+            {
+              "t": "Pas de planque ni d'entreprise",
+              "d": "Les planques viennent de l'histoire, une par chapitre. Seuls les garages s'achètent.",
+              "lien": "astuces/planques/"
+            },
+            {
+              "t": "Pas de vente de poissons",
+              "d": "La pêche sert aux défis de Cal. Pour gagner de l'argent dans la nature, chasse plutôt et vends tes prises à Bret.",
+              "lien": "astuces/peche/"
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "dossiers/argent-rapide/",
+        "astuces/billets-marques/",
+        "astuces/garder-son-argent/",
+        "encyclopedie/debuter/"
+      ],
+      "faq": [
+        [
+          "Perd-on son argent quand on meurt dans GTA 6 ?",
+          "Oui pour le liquide que tu as sur toi. L'argent déposé sur ton compte BuckMe est protégé."
+        ],
+        [
+          "Peut-on acheter des propriétés dans GTA 6 ?",
+          "Seulement des garages, avec l'appli Vice City Real Estate. Il n'y a ni planque ni entreprise à acheter."
+        ],
+        [
+          "Que faire des billets marqués ?",
+          "Les revendre à un receleur : le Lockup de Brian au début, puis Yasmani, qui paie mieux selon les guides."
+        ]
+      ],
+      "sources": [
+        "ogm-carte"
+      ]
+    },
+    {
+      "slug": "mecaniques-de-jeu",
+      "icon": "gamepad",
+      "couleur": "#4da3ff",
+      "court": "Mécaniques du jeu",
+      "titre": "Les mécaniques de GTA 6 expliquées : police, Focus, statistiques, sauvegarde",
+      "seo": "Mécaniques de GTA 6 : police, Focus, stats et sauvegarde",
+      "desc": "Les règles de GTA 6 en un seul endroit : comment fonctionne la police, le mode Focus, les statistiques, la santé, les deux personnages, la sauvegarde et les véhicules.",
+      "reponse": "Voici les règles principales de GTA 6. La police se base sur ce qu'elle sait de toi (visage, tenue, véhicule) : efface ces indices pour la semer. Le mode Focus ralentit le temps et révèle les secrets. Trois statistiques progressent jusqu'au niveau 4. Tu alternes entre Jason et Lucia, et tu peux sauvegarder partout hors mission.",
+      "sections": [
+        {
+          "titre": "La police et le niveau de recherche",
+          "icon": "siren",
+          "items": [
+            {
+              "t": "Des indices sous les étoiles",
+              "d": "Visage, tenue, véhicule, arme, caméra de surveillance, ou le fait que vous êtes deux : la police te reconnaît grâce à eux. Moins elle en a, plus tu lui échappes facilement.",
+              "lien": "astuces/ce-que-sait-la-police/"
+            },
+            {
+              "t": "Étoiles clignotantes, grises ou vides",
+              "d": "Clignotantes : on te cherche sans te voir. Grises : la police a ta description sans être sur place. Vides : un crime a été signalé, sans description de toi.",
+              "lien": "astuces/etoiles-clignotantes/"
+            },
+            {
+              "t": "Semer la police",
+              "d": "Casse la ligne de vue, sors de la zone de recherche affichée sur la carte, change de voiture ou de tenue.",
+              "lien": "astuces/semer-la-police/"
+            },
+            {
+              "t": "Le Pay 'n' Spray",
+              "d": "Repeindre la voiture efface l'indice « véhicule reconnu ».",
+              "lien": "astuces/pay-n-spray/"
+            },
+            {
+              "t": "Éviter l'arrestation",
+              "d": "Arme rangée, une option de dialogue pacifique peut apparaître (information d'un seul guide).",
+              "lien": "astuces/eviter-arrestation/"
+            }
+          ]
+        },
+        {
+          "titre": "Le mode Focus",
+          "icon": "eye",
+          "items": [
+            {
+              "t": "L'activer",
+              "d": "Appuie sur les deux sticks en même temps.",
+              "lien": "astuces/mode-focus/"
+            },
+            {
+              "t": "Ce qu'il révèle",
+              "d": "Rencontres cachées, ennemis derrière les murs, notes avec des codes de coffre, traces d'animaux. En combat, il ralentit le temps.",
+              "lien": "astuces/mode-focus/"
+            },
+            {
+              "t": "Le faire durer",
+              "d": "Sa durée augmente avec la statistique Focus.",
+              "lien": "astuces/augmenter-stats/"
+            }
+          ]
+        },
+        {
+          "titre": "Statistiques et santé",
+          "icon": "heart",
+          "items": [
+            {
+              "t": "Trois statistiques",
+              "d": "Force (vie maximale, musculation), Cardio (endurance : course, vélo, nage, kayak) et Focus (durée du ralenti). Chacune monte jusqu'au niveau 4.",
+              "lien": "astuces/augmenter-stats/"
+            },
+            {
+              "t": "La vie remonte en partie",
+              "d": "Seule, jusqu'à la ligne blanche de la barre. Au-delà : Zombix, nourriture, boisson ou sommeil.",
+              "lien": "astuces/se-soigner/"
+            },
+            {
+              "t": "Courir",
+              "d": "Un clic sur le stick gauche pour courir, un second pour sprinter. Sprinter vide l'endurance, qui dépend du Cardio.",
+              "lien": "astuces/courir-plus-vite/"
+            }
+          ]
+        },
+        {
+          "titre": "Jason, Lucia et les déplacements",
+          "icon": "user",
+          "items": [
+            {
+              "t": "Changer de personnage",
+              "d": "Libre à partir du milieu du chapitre 2, et gratuit. L'option « Se retrouver » réunit les deux.",
+              "lien": "astuces/changer-de-personnage/"
+            },
+            {
+              "t": "Pas de téléportation",
+              "d": "Pour aller vite : changer de personnage, taxi ou RydeMe, bus ou train (à horaires).",
+              "lien": "encyclopedie/deplacements/"
+            }
+          ]
+        },
+        {
+          "titre": "Sauvegarde et planques",
+          "icon": "save",
+          "items": [
+            {
+              "t": "Sauvegarder partout",
+              "d": "Hors mission : menu Pause, Jeu, Sauvegarder. 15 emplacements manuels et une sauvegarde automatique.",
+              "lien": "astuces/sauvegarder/"
+            },
+            {
+              "t": "Une planque par chapitre",
+              "d": "Certaines missions en retirent une pour toujours : garde une sauvegarde par chapitre.",
+              "lien": "astuces/sauvegarde-par-chapitre/"
+            },
+            {
+              "t": "Pas de rejeu de mission",
+              "d": "Il n'y a pas de menu pour rejouer une mission : seules tes anciennes sauvegardes le permettent.",
+              "lien": "astuces/rejouer-mission/"
+            }
+          ]
+        },
+        {
+          "titre": "Véhicules : vol, traceurs et essence",
+          "icon": "car",
+          "items": [
+            {
+              "t": "Scanner avant de voler",
+              "d": "L'appli WAiNK dit comment ouvrir la voiture : Slim Jim pour une simple alarme, cloneur de clés pour une voiture sans clé.",
+              "lien": "astuces/voler-voiture/"
+            },
+            {
+              "t": "Les traceurs",
+              "d": "Moses refuse les voitures à traceur standard ; un traceur avancé prévient la police si tu ralentis trop. Les guides ne sont pas tous d'accord sur leurs effets.",
+              "lien": "astuces/voiture-tracee/"
+            },
+            {
+              "t": "L'essence",
+              "d": "Les voitures consomment du carburant ; les électriques se rechargent aux bornes.",
+              "lien": "astuces/essence/"
+            }
+          ]
+        },
+        {
+          "titre": "Les codes de triche",
+          "icon": "code",
+          "items": [
+            {
+              "t": "Comment les taper",
+              "d": "Au téléphone : L1 maintenu + R1 (PS5) ou LB + RB (Xbox), puis la suite de flèches. Un code doit d'abord être débloqué par un défi.",
+              "lien": "astuces/entrer-un-code/"
+            },
+            {
+              "t": "Le prix à payer",
+              "d": "Un code actif bloque la sauvegarde et les trophées jusqu'à ce que tu quittes le jeu.",
+              "lien": "codes/"
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "encyclopedie/niveau-de-recherche/",
+        "encyclopedie/statistiques/",
+        "encyclopedie/debuter/",
+        "codes/"
+      ],
+      "faq": [
+        [
+          "Comment perdre la police dans GTA 6 ?",
+          "Casse la ligne de vue, sors de la zone de recherche affichée sur la carte et fais disparaître les indices qu'elle a sur toi : tenue, véhicule (Pay 'n' Spray), visage."
+        ],
+        [
+          "À quoi sert le mode Focus ?",
+          "À repérer ce qui est caché (ennemis, notes de codes de coffre, traces d'animaux) et, en combat, à ralentir le temps."
+        ],
+        [
+          "Peut-on rejouer une mission dans GTA 6 ?",
+          "Non, il n'y a pas de menu de rejeu : garde une sauvegarde par chapitre."
+        ]
+      ],
+      "sources": []
+    },
+    {
+      "slug": "debuter",
+      "icon": "flag",
+      "couleur": "#ff2bd6",
+      "court": "Bien débuter",
+      "titre": "Bien débuter dans GTA 6 : le guide chapitre par chapitre",
+      "seo": "Débuter dans GTA 6 : conseils pour bien commencer, chapitre par chapitre",
+      "desc": "Les bons réflexes pour commencer GTA 6 : quoi faire avant de jouer, puis aux chapitres 1, 2 et 3, avec les pièges à éviter et les liens vers nos guides.",
+      "reponse": "Avant de jouer, libère environ 210 Go. Au chapitre 1, ouvre ton compte BuckMe et prends l'habitude de déposer ton liquide. Garde une sauvegarde par chapitre : certaines planques disparaissent. Au chapitre 2 arrivent Moses, les garages et le changement libre de personnage ; au chapitre 3, les gros braquages.",
+      "sections": [
+        {
+          "titre": "Avant de lancer le jeu",
+          "icon": "download",
+          "items": [
+            {
+              "t": "Prévoir la place",
+              "d": "Environ 210 Go relevés sur PS5 (taille non officielle), plus une marge pour les mises à jour.",
+              "lien": "astuces/preparer-installation/"
+            },
+            {
+              "t": "Édition physique",
+              "d": "Le code fourni dans la boîte remplace le disque et reste lié à ton compte.",
+              "lien": "astuces/preparer-installation/"
+            }
+          ]
+        },
+        {
+          "titre": "Chapitre 1 : Key Lento",
+          "icon": "flag",
+          "etapes": [
+            "Fais la mission « Buck Me » : elle ouvre ton compte BuckMe. Dépose ensuite ton liquide à chaque distributeur.",
+            "Récupère les véhicules offerts : une Imponte Turbo Ruiner avec nitro près des Cove Condominiums, et la Penumbra rose de Shirley via deux missions facultatives.",
+            "Après « Island Dreams », plonge pour Kenton : il revend les trésors des épaves pour toi.",
+            "Pille les opérations illégales des gangs et revends la drogue à Brian ou Donnie.",
+            "Sauvegarde avant « Douce maison » : la maison de Jason n'est plus accessible ensuite."
+          ],
+          "voir": [
+            "astuces/ouvrir-compte-bancaire/",
+            "astuces/voitures-gratuites/",
+            "astuces/plongees-kenton/",
+            "astuces/argent-debut/",
+            "astuces/planque-perdue/"
+          ]
+        },
+        {
+          "titre": "Chapitre 2 : Port Gellhorn",
+          "icon": "flag",
+          "etapes": [
+            "Vers le milieu du chapitre, le changement libre entre Jason et Lucia se débloque : c'est le voyage rapide gratuit.",
+            "Vends les voitures sans traceur à Moses, chez Watkins Auto Parts.",
+            "Après « Daily Driver », achète un garage avec l'appli Vice City Real Estate pour garder tes véhicules.",
+            "La chasse se débloque : vends tes prises intactes à Bret, près de Mount Kalaga.",
+            "Sauvegarde avant « Départ » : le Starlet Motel disparaît après."
+          ],
+          "voir": [
+            "astuces/changer-de-personnage/",
+            "astuces/vendre-voitures-moses/",
+            "astuces/stocker-vehicules/",
+            "astuces/chasse/",
+            "astuces/planque-perdue/"
+          ]
+        },
+        {
+          "titre": "Chapitre 3 : Vice City",
+          "icon": "flag",
+          "etapes": [
+            "Les bijouteries deviennent rentables (environ 10 000 à 25 000 $ selon les guides).",
+            "Récupère le brouilleur de packs d'encre pendant « Vérification de crédit » avant de braquer banques et prêteurs.",
+            "Après « L'heure de Boobie », revends tes billets marqués à Yasmani plutôt qu'à Brian."
+          ],
+          "voir": [
+            "astuces/braquer-bijouteries/",
+            "astuces/preteurs-sur-gages/",
+            "astuces/billets-marques/"
+          ]
+        },
+        {
+          "titre": "Les réflexes qui évitent les ennuis",
+          "icon": "shield",
+          "items": [
+            {
+              "t": "Fuir plutôt que se battre",
+              "d": "Tirer sur la police fait monter la pression. Casse la ligne de vue et quitte la zone de recherche.",
+              "lien": "astuces/semer-la-police/"
+            },
+            {
+              "t": "Acheter ses armes",
+              "d": "Les armes achetées chez Ammu-Nation reviennent après une mort, pas celles ramassées.",
+              "lien": "astuces/armes-perdues/"
+            },
+            {
+              "t": "Un silencieux",
+              "d": "Il rend les combats bien plus simples.",
+              "lien": "astuces/acheter-silencieux/"
+            },
+            {
+              "t": "Ne pas abandonner une voiture volée près d'une mission",
+              "d": "Elle peut alerter la police.",
+              "lien": "astuces/voiture-tracee/"
+            },
+            {
+              "t": "Pas de code avant de sauvegarder",
+              "d": "Un code actif bloque la sauvegarde et les trophées.",
+              "lien": "astuces/entrer-un-code/"
+            }
+          ]
+        },
+        {
+          "titre": "Les commandes que le jeu n'explique pas",
+          "icon": "gamepad",
+          "items": [
+            {
+              "t": "Sprinter",
+              "d": "Un clic sur le stick gauche, puis un second : plus besoin de marteler une touche.",
+              "lien": "astuces/courir-plus-vite/"
+            },
+            {
+              "t": "Pousser une voiture",
+              "d": "Marche contre elle (et maintiens) : utile aussi pour remettre un bateau à l'eau.",
+              "lien": "astuces/commandes-cachees/"
+            },
+            {
+              "t": "Le téléphone",
+              "d": "BuckMe (banque), RydeMe (taxi), WAiNK (scanner), Scooter Bros (livraison), Vice City Real Estate (garages)…",
+              "lien": "astuces/telephone-apps/"
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "missions/",
+        "encyclopedie/economie/",
+        "encyclopedie/mecaniques-de-jeu/",
+        "dossiers/argent-rapide/"
+      ],
+      "faq": [
+        [
+          "Que faire en premier dans GTA 6 ?",
+          "Avancer jusqu'à la mission « Buck Me » pour ouvrir ton compte en banque, puis déposer ton liquide régulièrement et garder une sauvegarde par chapitre."
+        ],
+        [
+          "Faut-il une planque pour sauvegarder ?",
+          "Non : hors mission, tu sauvegardes depuis le menu Pause, n'importe où."
+        ]
+      ],
+      "sources": []
+    },
+    {
+      "slug": "vehicules-rares",
+      "icon": "trophy",
+      "couleur": "#ffd23f",
+      "court": "Véhicules rares",
+      "titre": "Les véhicules rares de GTA 6 : où les trouver et comment les garder",
+      "seo": "Véhicules rares GTA 6 : versions uniques, véhicules offerts et comment les garder",
+      "desc": "Versions uniques garées sur la carte, véhicules offerts, avions et hélicoptères : comment trouver les véhicules rares de GTA 6, les voler et les garder.",
+      "reponse": "Les véhicules rares de GTA 6 sont surtout des « véhicules remarquables » : des versions uniques garées à un endroit fixe. Repère-les sur la carte, scanne-les avec WAiNK, vole-les, puis fais-les immatriculer au Pay 'n' Spray pour les ranger dans un garage. Quelques véhicules sont aussi offerts par l'histoire ou par l'édition Ultimate.",
+      "sections": [
+        {
+          "titre": "Trois sortes de véhicules rares",
+          "icon": "sparkle",
+          "items": [
+            {
+              "t": "Les véhicules remarquables",
+              "d": "Des versions uniques (couleurs, décorations) garées à un endroit fixe : garages, docks, aéroports. GTABase en recense 251 sur sa carte (relevé du 25/11/2026).",
+              "lien": "encyclopedie/vehicules-remarquables/"
+            },
+            {
+              "t": "Les véhicules offerts",
+              "d": "Une Imponte Turbo Ruiner à Key Lento, la Penumbra rose de Shirley au chapitre 1, et les bonus de l'édition Ultimate, débloqués au fil des chapitres.",
+              "lien": "astuces/voitures-gratuites/"
+            },
+            {
+              "t": "Les véhicules cachés",
+              "d": "Certaines opérations illégales de gangs cachent un véhicule unique, qui ne revient pas.",
+              "lien": "astuces/operations-gangs/"
+            }
+          ]
+        },
+        {
+          "titre": "Les garder",
+          "icon": "garage",
+          "etapes": [
+            "Scanne le véhicule avec l'appli WAiNK pour savoir comment l'ouvrir.",
+            "Vole-le loin du départ d'une mission, et sors de la zone de recherche si la police arrive.",
+            "Fais-le immatriculer au Pay 'n' Spray : il devient à toi et part dans ton garage. Une voiture à traceur ne peut pas l'être avant d'avoir avancé dans l'histoire.",
+            "Range-le dans un garage acheté avec Vice City Real Estate ; Scooter Bros te le livre ensuite où tu veux."
+          ],
+          "voir": [
+            "astuces/voler-voiture/",
+            "astuces/garder-voiture-volee/",
+            "astuces/stocker-vehicules/",
+            "astuces/livrer-vehicule/"
+          ]
+        },
+        {
+          "auto": "remarquables-zones"
+        },
+        {
+          "auto": "remarquables-modeles"
+        },
+        {
+          "titre": "Avions et hélicoptères",
+          "icon": "plane",
+          "items": [
+            {
+              "t": "Un hélicoptère tôt dans l'histoire",
+              "d": "Un Maverick est posé sur le ponton de Southwind, près de Key Lento.",
+              "lien": "astuces/trouver-helicoptere/"
+            },
+            {
+              "t": "Un premier avion",
+              "d": "Les hydravions Mammoth Dodo du hangar de Southwind. Évite les jets de l'aéroport de Vice City : ils ont un traceur.",
+              "lien": "astuces/premier-avion/"
+            },
+            {
+              "t": "La base de Mile Zero",
+              "d": "Jets militaires et hélicoptères d'attaque, mais très surveillée.",
+              "lien": "lieux/mile-zero/"
+            }
+          ]
+        },
+        {
+          "titre": "Positions à confirmer",
+          "icon": "shield",
+          "warn": true,
+          "texte": "Les emplacements des véhicules remarquables viennent de cartes de joueurs : ils sont approximatifs et pas encore vérifiés en jeu. Un véhicule remarquable est une version unique : le modèle de série peut se trouver ailleurs."
+        }
+      ],
+      "liens": [
+        "astuces/voiture-rare/",
+        "vehicules/",
+        "carte/",
+        "encyclopedie/marques-automobiles/"
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qu'un véhicule remarquable dans GTA 6 ?",
+          "Une version unique d'un véhicule, garée à un endroit fixe de la carte. Ce n'est pas forcément un modèle rare : c'est sa version (couleur, décoration) qui est unique."
+        ],
+        [
+          "Comment garder un véhicule volé ?",
+          "En le faisant immatriculer au Pay 'n' Spray (c'est payant) : il devient à toi et va dans ton garage."
+        ]
+      ],
+      "sources": [
+        "gtabase-map",
+        "ogm-carte"
+      ]
+    },
+    {
+      "slug": "methode-verification",
+      "icon": "shield",
+      "couleur": "#b3aec4",
+      "court": "Notre méthode de vérification",
+      "titre": "Comment GTA 6 Facile vérifie ses informations",
+      "seo": "Notre méthode : comment GTA 6 Facile vérifie chaque information",
+      "desc": "Comment nous vérifions chaque information sur GTA 6 : sources, statuts de fiabilité, recoupements, contrôles automatiques, corrections publiées. Chiffres à l'appui.",
+      "reponse": "Chaque information du site affiche un statut et ses sources. Elle n'est « confirmée » que si elle est officielle ou si deux sources indépendantes concordent. Un contrôle automatique bloque la publication d'une information mal sourcée, et nous n'utilisons jamais les données de GTA 5 ou de GTA Online comme si elles valaient pour GTA 6.",
+      "sections": [
+        {
+          "titre": "Nos règles",
+          "icon": "check",
+          "items": [
+            {
+              "t": "Deux sources indépendantes",
+              "d": "Une information passe « confirmée » si elle est officielle (Rockstar), ou si deux sources indépendantes concordent sans contradiction. Un site qui recopie d'autres guides ne compte pas."
+            },
+            {
+              "t": "Rien sans source",
+              "d": "Chaque fiche liste ses sources, avec un lien. Les fiches de l'encyclopédie citent, quand c'est possible, la phrase exacte de la source."
+            },
+            {
+              "t": "Pas de mélange avec GTA 5",
+              "d": "Les données de GTA 5 ou de GTA Online ne sont jamais présentées comme valables pour GTA 6, même pour un véhicule ou un lieu du même nom."
+            },
+            {
+              "t": "Les rumeurs restent des rumeurs",
+              "d": "Une information non confirmée est marquée « à vérifier » ou « provisoire », jamais présentée comme sûre."
+            },
+            {
+              "t": "« Testé en jeu » exige une preuve",
+              "d": "Date, plateforme et capture ou vidéo. Sans preuve, pas de mention « testé »."
+            }
+          ]
+        },
+        {
+          "auto": "statuts"
+        },
+        {
+          "auto": "chiffres"
+        },
+        {
+          "titre": "Les contrôles automatiques",
+          "icon": "bolt",
+          "items": [
+            {
+              "t": "À chaque publication",
+              "d": "Le site refuse une astuce, un code ou un emplacement « confirmé » sans deux sources indépendantes, un code contradictoire noté « confirmé », un lien cassé ou une page sans description."
+            },
+            {
+              "t": "Chaque jour",
+              "d": "Une vérification automatique compare notre catalogue de véhicules aux sources de référence (site officiel, GTA Wiki, GTABase, gta6guide.fr) et signale les écarts. Elle ne publie rien seule : chaque changement est relu."
+            },
+            {
+              "t": "La carte",
+              "d": "Les repères viennent de cartes communautaires sous licence CC BY 4.0 (GTADB, Open GTA 6 Map), dont nous citons les auteurs. Un repère communautaire reste « à vérifier » tant qu'il n'a pas été confirmé."
+            }
+          ]
+        },
+        {
+          "auto": "corrections"
+        },
+        {
+          "titre": "Nous signaler une erreur",
+          "icon": "mail",
+          "texte": "Tu as vu une erreur, ou tu as vérifié une information en jeu ? Écris-nous depuis la page Contact : chaque correction publiée est datée et listée sur la page « À propos et fiabilité »."
+        }
+      ],
+      "liens": [
+        "a-propos/",
+        "contact/",
+        "encyclopedie/",
+        "actualites/"
+      ],
+      "faq": [
+        [
+          "Les informations de GTA 6 Facile sont-elles officielles ?",
+          "Seules celles marquées « Confirmé » avec une source Rockstar le sont. Les autres viennent de guides spécialisés recoupés, et leur statut l'indique."
+        ],
+        [
+          "Que veut dire « à vérifier » ?",
+          "Que l'information vient de sources insuffisantes ou contradictoires : elle n'a pas encore pu être recoupée."
+        ]
+      ],
+      "sources": [
+        "rockstar",
+        "gtadb",
+        "ogm-carte"
+      ]
+    }
+  ]
+}

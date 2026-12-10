@@ -26,6 +26,8 @@
   // points marqués « trouvé » (gardés sur cet appareil, synchronisés par le compte s'il existe : même clé qu'avant)
   const KEY_T = 'lg:carte-trouves';
   let trouves = new Set(); try { trouves = new Set(JSON.parse(store.get(KEY_T) || '[]')); } catch (e) { /* */ }
+  // « possede:… » (garages possédés, page Garages) partage cette liste synchronisée sans être un repère trouvé
+  const nT = () => [...trouves].filter((id) => !id.startsWith('possede:')).length;
   const saveT = () => store.set(KEY_T, JSON.stringify([...trouves]));
   let dernier = null; // dernière action « trouvé », pour pouvoir l'annuler
   // clics sur les recherches populaires : comptés sur cet appareil (et en compteur anonyme s'il est actif), jamais affichés comme des statistiques
@@ -40,11 +42,16 @@
   // jamais « vérifié » à cause des seules coordonnées ; jamais « officiel » pour une donnée communautaire
   // véhicules : fiabilité de l'emplacement évaluée à la génération (confirmé, fortement probable, approximatif, non vérifié)
   const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
-  function statutDe(f) {
+  // mémorisé sur le repère (ne dépend que de ses propres champs) : appelé des dizaines de milliers de fois aux tris et filtres
+  const ST_MEMO = new WeakMap();
+  function statutDe(f) { let v = ST_MEMO.get(f); if (v === undefined) { v = statutCalc(f); ST_MEMO.set(f, v); } return v; }
+  function statutCalc(f) {
     if (f.fi) return FI_ST[f.fi];
     if (f.statut === 'teste') return 'verifie';
     if (f.statut === 'confirme' && !/^[osw]-/.test(f.id)) return 'verifie';
     if (approx(f) || /^v-/.test(f.id)) return 'nonconf';
+    // repères d'Open GTA 6 Map sans évaluation propre : capture en jeu (photo liée) ou simple relevé de joueurs
+    if (/^o-/.test(f.id) && STATUTS.capture) return f.ph ? 'capture' : 'releve';
     return 'probable';
   }
   const precisionTxt = (f) => (f.precision === 'exacte' ? 'Position précise selon la source (pas vérifiée en jeu)' : f.precision === 'region' ? 'Zone seulement : position non précise' : f.precision === 'inconnue' ? 'Position inconnue' : 'Position approximative');
@@ -71,6 +78,7 @@
     atlas = window.Atlas(stage, {
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
+      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .tabbar')],
       onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
     });
     atlas.setCommu(commu); atlas.markFound(trouves);
@@ -146,7 +154,7 @@
     // doublon (zone approximative d'une fiche au même endroit qu'un repère précis) : jamais affiché, sauf s'il est visé
     if (f.dbl && f.id !== state.cible && f.id !== state.spot) return false;
     // emplacements prouvés : capture prise en jeu sur place, deux sources concordantes, ou vérifié en jeu
-    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme')) return false;
+    if (opt.prouve && !(f.statut === 'teste' || f.fi === 'probable' || f.fi === 'confirme' || (f.ph && !f.fi))) return false;
     if (f.hv && !opt.tousv && f.id !== state.cible && f.id !== state.spot && f.id !== state.solo) return false;
     if (state.glitch && !(f.gl || []).some((x) => x.s === state.glitch)) return false;
     // approximatif : zone seulement ; non vérifié : masqué par défaut, affiché à la demande
@@ -167,7 +175,8 @@
   }
   const nbOpts = () => ['verif', 'cacheT', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]).length + (state.glitch ? 1 : 0) + (!opt.approx ? 1 : 0) + (opt.nonconf ? 1 : 0) + (opt.sect ? 1 : 0) + (state.commu ? 1 : 0);
   const filtresActifs = () => !state.vide || nbOpts() > 0;
-  const nPop = (p) => atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length;
+  // un raccourci peut afficher aussi les emplacements non vérifiés (signalés comme tels sur chaque fiche)
+  const nPop = (p) => { const av = opt.nonconf; if (p.nonverif) opt.nonconf = true; try { return atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length; } finally { opt.nonconf = av; } };
   // nombres affichés sur les boutons : repères de la catégorie (options comprises)
   function comptes() {
     lireFavs();
@@ -184,7 +193,7 @@
     const n = nbOpts() + (state.vide || tt ? 0 : [...sel].filter((c) => !(OPT.rapides || []).includes(c) || (subs[c] && subs[c].size)).length);
     const nf = $('[data-nf]'); nf.hidden = !n; nf.textContent = n;
     $('[data-reset]').hidden = !filtresActifs();
-    const hv = $('[data-vide]'); if (hv) hv.hidden = !state.vide || !panel.hidden || !!state.solo;
+    const hv = $('[data-vide]'); if (hv) { const avant = hv.hidden; hv.hidden = !state.vide || !panel.hidden || !!state.solo; if (avant !== hv.hidden && atlas && atlas.relabel) atlas.relabel(); }
     ecrireURL();
   }
   // ---------- choisir ----------
@@ -201,6 +210,7 @@
   }
   function appliquerPop(p, init) {
     state.pop = p.id;
+    if (p.nonverif) opt.nonconf = true;
     if (init) { sel.add(p.cat); if (p.sc && p.sc.length) subs[p.cat] = new Set(p.sc.filter((x) => subNoms[p.cat + ':' + x])); state.vide = false; return; }
     choisirCats([p.cat], p.sc && p.sc.length ? { [p.cat]: p.sc } : null); state.pop = p.id; sync();
     try { const m = JSON.parse(store.get(KEY_POP) || '{}'); m[p.id] = (m[p.id] || 0) + 1; store.set(KEY_POP, JSON.stringify(m)); } catch (e) { /* */ }
@@ -400,7 +410,7 @@
   const ligne = (f) => {
     const t = trouves.has(f.id), fv = estFav(f), st = statutDe(f), S = STATUTS[st] || {};
     const lieuNom = nomsListe[f.nom] > 1 ? (f.zone || f.lieuNom || secteur(f) || '') : '';
-    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', st !== 'probable' ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
+    const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', !['probable', 'capture', 'releve'].includes(st) ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
     return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${vignette(f)}<span class="pn-r-b"><b>${escH(f.nom)}${lieuNom ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
   };
   function bindPick(from, racine = panel) {
@@ -422,7 +432,7 @@
     };
     ul.innerHTML = ''; plus();
   }
-  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, nonconf: 2, nonverif: 3 };
+  const RANG_ST = { verifie: 0, officiel: 0, probable: 1, capture: 1, releve: 2, nonconf: 2, nonverif: 3 };
   function trier(list) {
     const L = [...list], az = (a, b) => COLL(a.nom, b.nom);
     const ch = state.choisi && !state.choisi.commu ? state.choisi : null;
@@ -474,7 +484,7 @@
     const chips = seule ? [`<button type="button" class="pn-chip" data-sub="" aria-pressed="${!(subs[seule] && subs[seule].size)}">Tous</button>`, ...c.sous.map((s) => { const n = base.filter((f) => dans(f, seule) && scDe(f, seule).includes(s.id)).length; return n ? `<button type="button" class="pn-chip" data-sub="${s.id}" aria-pressed="${!!(subs[seule] && subs[seule].has(s.id))}">${escH(s.nom)} <small>${n}</small></button>` : ''; })]
       : [...sel].map((k) => `<button type="button" class="pn-chip" data-only="${k}" style="--c:${cats[k].color}">${ic(cats[k].icon)}${escH(cats[k].court || cats[k].nom)}</button>`);
     const t = panel.dataset.taille, c0 = $('.pn-c', panel), y = garderTaille && c0 ? c0.scrollTop : 0;
-    showPanel(`${head(pop ? pop.icon : c.icon, c.color, pop ? 'Recherche populaire' : seule ? 'Catégorie' : 'Résultats', pop ? pop.nom : seule && !(subs[seule] && subs[seule].size) ? c.nom : resume() || 'Tous les repères', `<span class="pn-count"><b>${list.length}</b><small>${nf ? `${nf} trouvé${nf > 1 ? 's' : ''}` : `résultat${list.length > 1 ? 's' : ''}`}</small></span>`)}
+    showPanel(`${head(pop ? pop.icon : c.icon, c.color, pop ? 'Raccourci' : seule ? 'Catégorie' : 'Résultats', pop ? pop.nom : seule && !(subs[seule] && subs[seule].size) ? c.nom : resume() || 'Tous les repères', `<span class="pn-count"><b>${list.length}</b><small>${nf ? `${nf} trouvé${nf > 1 ? 's' : ''}` : `résultat${list.length > 1 ? 's' : ''}`}</small></span>`)}
       <div class="pn-chips" role="group" aria-label="Sous-catégories" style="--c:${c.color}">${chips.join('')}</div>
       ${outilsListe(list.length)}
       <div class="pn-ra pn-more"><button type="button" class="pn-lnk" data-open-f>${ic('filter')}Tous les filtres</button><button type="button" class="pn-lnk" data-fit>${ic('locate')}Voir sur la carte</button>${pop && pop.page ? `<a class="pn-lnk" href="${ROOT}${pop.page}">${ic('guide')}Le guide</a>` : ''}</div>
@@ -516,7 +526,7 @@
           ${c.sous.length ? `<div class="pn-fsub" data-fsub="${c.id}"${on && s && s.size ? '' : ' hidden'}>${c.sous.map((x) => `<button type="button" class="pn-chip" data-fs="${c.id}:${x.id}" aria-pressed="${!!(on && s && s.has(x.id))}">${escH(x.nom)} <small>${nS(c.id, x.id)}</small></button>`).join('')}</div>` : ''}</li>`;
       }).join('')}</ul>`)}
       ${sects.length ? sect('Localisation', `<label class="pn-sect"><span class="sr-only">Région ou quartier</span><select data-sect><option value="">Toutes les régions</option>${sects.map((x) => `<option value="${escH(x)}"${x === opt.sect ? ' selected' : ''}>${escH(x)} (${secteurs[x]})</option>`).join('')}</select></label><p class="pn-fs-n">Seuls les repères dont le quartier est connu sont filtrés.</p>`) : ''}
-      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', trouves.size ? `N’affiche que les non trouvés (${trouves.size} marqué${trouves.size > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
+      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
       ${sect('Fiabilité', `${nVerif ? tog('verif', 'Confirmés uniquement', `${nVerif} repère${nVerif > 1 ? 's' : ''} confirmé${nVerif > 1 ? 's' : ''}`) : ''}${nApprox ? tog('approx', 'Afficher les emplacements approximatifs', `Zone seulement (${nApprox})`) : ''}${nNc ? tog('nonconf', 'Afficher les informations non vérifiées', `${nNc} repères masqués par défaut`) : ''}${nPr ? tog('prouve', 'Uniquement les emplacements prouvés', `${nPr} repères : capture prise en jeu sur place ou deux sources concordantes`) : ''}${nHv ? tog('tousv', 'Afficher tous les véhicules', `${nHv} masqués par défaut : véhicules ordinaires (note sous 60) et emplacements non vérifiés`) : ''}<p class="pn-fs-n">Aucun emplacement n’est encore vérifié en jeu par notre équipe : « Confirmé » s’appuie sur une source officielle et une source indépendante.</p>`)}
       ${sect('Autres options', `${nSp ? tog('spoil', 'Masquer les spoilers', 'Cache les lieux des missions de l’histoire') : ''}${nRar ? tog('rares', 'Uniquement les éléments rares', 'Véhicules et armes uniques, objets rares') : ''}${nGl ? tog('gl', 'Uniquement les lieux de glitchs', `${nGl} lieux utilisés dans un tutoriel de glitch`) : ''}${commu.length ? tog('commu', 'Lieux de la communauté (GTADB)', 'Non vérifiés, visibles en zoomant') : ''}`)}
       <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
@@ -665,7 +675,7 @@
     const mis = f.missions && !opt.spoil ? `<div class="pn-mis pn-more"><h3>${ic('flag')}Les missions ici</h3><ul>${[...f.missions].sort((a, b) => (b.id === params.get('mission')) - (a.id === params.get('mission'))).map((m) => `<li${m.id === params.get('mission') ? ' class="is-cur"' : ''}><a href="${ROOT}missions/${escH(m.id)}/">${m.id === params.get('mission') ? '<em class="pn-mis-cur">Ta mission</em>' : ''}<span class="pn-mis-n">${m.n || '+'}</span><span><b>${escH(m.t)}</b><small>${m.c === 'prologue' ? 'Prologue' : 'Chapitre ' + m.c} · ${escH(m.r)}</small></span>${ic('arrow-right')}</a></li>`).join('')}</ul></div>` : '';
     // deux actions principales
     const cta = `<div class="pn-cta" style="--c:${c.color}"><button type="button" class="pn-cta-1" data-center>${ic('locate')}<span>Centrer sur le lieu</span></button><button type="button" class="pn-cta-2${isT ? ' is-on' : ''}" data-found aria-pressed="${isT}">${ic('check')}<span>${foundTxt(f, isT)}</span></button></div>`;
-    const lien = f.url ? `<a class="pn-full pn-more" href="${ROOT}${f.url}">${ic('guide')}<span>${veh ? 'Fiche complète du véhicule' : /^dossiers\//.test(f.url) ? 'Voir le dossier' : 'Voir la fiche complète'}</span>${ic('arrow-right')}</a>` : t && t.lien ? `<a class="pn-full pn-more" href="${ROOT}${t.lien}">${ic('guide')}<span>${escH(t.libelle)}</span>${ic('arrow-right')}</a>` : '';
+    const lien = f.url ? `<a class="pn-full pn-more" href="${ROOT}${f.url}">${ic('guide')}<span>${veh ? 'Fiche complète du véhicule' : /^dossiers\//.test(f.url) ? 'Voir le dossier' : /^collection\//.test(f.url) ? 'Guide, liste et progression' : 'Voir la fiche complète'}</span>${ic('arrow-right')}</a>` : t && t.lien ? `<a class="pn-full pn-more" href="${ROOT}${t.lien}">${ic('guide')}<span>${escH(t.libelle)}</span>${ic('arrow-right')}</a>` : '';
     // actions secondaires, discrètes
     const mail = window.LG_CONTACT;
     const signal = mail ? `mailto:${mail}?subject=${encodeURIComponent('Erreur sur la carte : ' + f.nom)}&body=${encodeURIComponent(`Repère : ${f.nom} (${f.id})\nLien : ${location.origin}${location.pathname}?focus=${f.id}\n\nCe qui ne va pas :\n`)}` : '';
@@ -692,11 +702,17 @@
     const variante = veh && f.vn && /^o-standout-vehicle-/.test(f.id) && norm(f.nom) !== norm(f.vn);
     const ouMini = ou.length ? ou : secteur(f) ? [secteur(f)] : [];
     const mini = veh ? `<div class="pn-vmini">${variante ? `<span class="pn-vmini-v">${ic('diamond')}Variante à livrée spéciale du modèle ${escH(f.vn)}</span>` : ''}${ouMini.length ? `<span class="pn-vmini-l">${ic('pin')}${escH(ouMini.join(' · '))}</span>` : ''}${f.url ? `<a class="pn-vmini-a" href="${ROOT}${f.url}${/^v-/.test(f.id) ? '' : '#sig-' + encodeURIComponent(f.id)}">${ic('guide')}<span>${variante ? 'Fiche du modèle' : 'Voir la fiche complète'}</span></a>` : ''}</div>` : '';
-    const glx = (f.gl || []).length ? `<div class="pn-gl">${f.gl.map((x) => `<a class="pn-full${x.s === state.glitch ? ' pn-full--gl' : ''}" href="${ROOT}glitchs/${escH(x.s)}/">${ic('bolt')}<span>${x.s === state.glitch ? 'Retour au tutoriel' : 'Glitch ici'} : ${escH(x.t)}${x.n ? ` <small>· étape ${x.n}</small>` : ''}</span>${ic('arrow-right')}</a>`).join('')}</div>` : '';
-    showPanel(`${veh ? enTete + mini + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
+    const glx = (f.gl || []).length ? `<div class="pn-gl">${f.gl.map((x) => `<a class="pn-full${x.s === state.glitch ? ' pn-full--gl' : ''}" href="${ROOT}glitchs/${escH(x.s)}/">${ic('bolt')}<span>${x.e ? x.e + ' ' : ''}${x.s === state.glitch ? 'Retour au tutoriel' : 'Glitch ici'} : ${escH(x.t)}${x.n ? ` <small>· étape ${x.n}</small>` : ''}${x.p ? ` <small>· ${x.p === 2 ? 'méthode fausse' : 'patché, ne fonctionne plus'}</small>` : ''}</span>${ic('arrow-right')}</a>`).join('')}</div>` : '';
+    // véhicule avec fiche : l'ajouter à « Mon garage » (même liste trouves, entrée « possede:veh:<slug> » ignorée par le compteur)
+    const gvS = veh && f.url && (f.url.match(/^vehicules\/([^/]+)\/$/) || [])[1], gvId = gvS ? 'possede:veh:' + gvS : '';
+    const gvN = () => [...trouves].filter((x) => x === gvId || x.startsWith(gvId + '~')).length, gvTxt = (n) => n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage';
+    const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${gvN() ? ' is-on' : ''}" data-gv-add aria-pressed="${gvN() > 0}">${ic('car')}<span>${gvTxt(gvN())}</span></button>` : '';
+    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
     panel.classList.add('pn-fiche'); panel.classList.toggle('pn-veh', veh); if (veh) taillePanneau('compact');
     bindNav();
     const bt = $('[data-found]', panel);
+    const gvB = $('[data-gv-add]', panel);
+    if (gvB) gvB.addEventListener('click', () => { if (gvN()) { location.href = ((window.LG && LG.ROOT) || '../') + 'mon-garage/'; return; } trouves.add(gvId); trouves.delete('possede:vsouhait:' + gvS); saveT(); gvB.setAttribute('aria-pressed', true); gvB.classList.add('is-on'); $('span', gvB).textContent = gvTxt(gvN()); LG.toast && LG.toast('Ajouté à ton garage', 'check'); });
     const majT = () => { const on = trouves.has(f.id); bt.setAttribute('aria-pressed', on); bt.classList.toggle('is-on', on); $('span', bt).textContent = foundTxt(f, on); };
     bt.addEventListener('click', () => {
       const on = !trouves.has(f.id); marquer(f, on); majT();
@@ -754,12 +770,16 @@
     return SYN[t] || [t];
   }
   // un mot de la requête correspond-il à un mot du texte ? (exact, début de mot, synonyme, ou une faute de frappe sur les mots longs)
+  // distances déjà calculées (les mêmes mots reviennent dans des milliers de fiches)
+  const LEVC = new Map();
+  const levC = (a, b) => { const k = a + '|' + b; let r = LEVC.get(k); if (r === undefined) { if (LEVC.size > 60000) LEVC.clear(); r = lev(a, b); LEVC.set(k, r); } return r; };
   function motOk(t, mots) {
     let best = 0;
     for (const v of synonymes(t)) for (const w of mots) {
       if (w === v) return 3;
       if (v.length >= 2 && w.startsWith(v)) best = Math.max(best, 2);
-      else if (v.length >= 5 && w.length >= 4 && Math.abs(w.length - v.length) <= 2 && lev(v, w) <= (v.length >= 8 ? 2 : 1)) best = Math.max(best, 1);
+      // faute de frappe : seulement sur le mot tapé (les synonymes sont des mots exacts)
+      else if (v === t && best < 1 && v.length >= 5 && w.length >= 4 && Math.abs(w.length - v.length) <= 2 && levC(v, w) <= (v.length >= 8 ? 2 : 1)) best = 1;
     }
     return best;
   }
@@ -835,7 +855,7 @@
         const a = `role="option" data-i="${i}" aria-selected="${i === 0}"`;
         if (r.info) return `<div class="sg-info" role="option" data-i="${i}" aria-selected="${i === 0}">${ic('info')}<span><b>${escH(r.info)}</b><small>Les données sont ajoutées dès qu’une source fiable les publie. Voir toute la catégorie « ${escH(r.cat.nom)} ».</small></span></div>`;
         if (r.action === 'progression') return `<button type="button" ${a} style="--c:#39ff88" class="sg-cat">${ic('progress')}<span><b>Ma progression</b><small>Objets trouvés et restants, collection par collection</small></span></button>`;
-        if (r.pop) { const c = cats[r.pop.cat]; return `<button type="button" ${a} style="--c:${c.color}" class="sg-cat">${ic(r.pop.icon)}<span><b>${escH(r.pop.nom)}</b><small>Recherche populaire · ${nPop(r.pop)} emplacements</small></span></button>`; }
+        if (r.pop) { const c = cats[r.pop.cat]; return `<button type="button" ${a} style="--c:${c.color}" class="sg-cat">${ic(r.pop.icon)}<span><b>${escH(r.pop.nom)}</b><small>Raccourci · ${nPop(r.pop)} emplacements</small></span></button>`; }
         if (r.cat) return `<button type="button" ${a} style="--c:${r.cat.color}" class="sg-cat">${ic(r.cat.icon)}<span><b>${escH(r.sub ? r.sub.nom : r.cat.nom)}</b><small>${r.sub ? 'Sous-catégorie · ' + escH(r.cat.nom) : 'Catégorie'} · ${nCat(r.cat.id, r.sub && r.sub.id)} emplacements</small></span></button>`;
         if (r.f) return `<button type="button" ${a} style="--c:${(cats[r.f.cat] || {}).color || '#ff2bd6'}"><i></i><span><b>${escH(r.f.nom)}</b><small>${r.f.label ? 'Région' : escH(sousNom(r.f))}${secteur(r.f) ? ' · ' + escH(secteur(r.f)) : ''}</small></span></button>`;
         return `<button type="button" ${a} style="--c:#c7c2e0"><i></i><span><b>${escH(r.p.n)}</b><small>Communauté${r.p.z ? ' · ' + escH(r.p.z) : ''}</small></span></button>`;
@@ -896,7 +916,7 @@
     });
     // recherches populaires repliables (choix gardé sur cet appareil)
     const pt = $('[data-pop-tog]'), pb = $('[data-pop-box]');
-    const replier = (on) => { pb.classList.toggle('is-replie', on); pt.setAttribute('aria-expanded', !on); pt.setAttribute('aria-label', on ? 'Afficher les recherches populaires' : 'Masquer les recherches populaires'); store.set(KEY_POPR, on ? '1' : ''); setTimeout(() => { atlas.setPad(padding()); majCtrl(); }, 260); };
+    const replier = (on) => { pb.classList.toggle('is-replie', on); pt.setAttribute('aria-expanded', !on); pt.setAttribute('aria-label', on ? 'Afficher les raccourcis' : 'Masquer les raccourcis'); store.set(KEY_POPR, on ? '1' : ''); setTimeout(() => { atlas.setPad(padding()); majCtrl(); }, 260); };
     replier(store.get(KEY_POPR) === '1');
     pt.addEventListener('click', () => replier(!pb.classList.contains('is-replie')));
     $('[data-solo-off]').addEventListener('click', () => { unsolo(); tout(); closePanel(); });
@@ -919,6 +939,10 @@
     $('[data-prog]').addEventListener('click', openProgression);
     $('[data-leg-btn]').addEventListener('click', () => legende($('#atp-leg').hidden));
     $('[data-leg-x]').addEventListener('click', () => legende(false));
+    const inf = $('[data-infos]'); if (inf) inf.addEventListener('click', () => legende(false));
+    // bloc « À propos » sous la carte : la molette sur les commandes de la carte ne fait pas défiler la page (listes internes exceptées)
+    page.addEventListener('wheel', (e) => { if (!e.target.closest('.atp-sugg, .atp-leg, .atp-panel, .atp-regm, .atp-pop-l')) e.preventDefault(); }, { passive: false });
+    const hautInfo = document.querySelector('.atp-info-top'); if (hautInfo) hautInfo.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
     $('[data-explore]').addEventListener('click', () => explorer(!expl));
     const src = $('.at-attrib--page'); if (src && innerWidth >= 900) src.open = true;
     countView();

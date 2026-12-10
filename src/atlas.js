@@ -100,7 +100,14 @@
     }
 
     // ---------- repères ----------
-    let nodes = [], builtS = 0, builtKey = '';
+    let nodes = [], builtS = 0, builtKey = '', obs = [], obsT = 0;
+    // zones d'écran couvertes par l'interface (boutons, encarts) : les noms de régions les évitent (relu au plus 2 fois par seconde)
+    function lireObs() {
+      const t = Date.now(); if (t - obsT < 500) return; obsT = t; obs = [];
+      if (!o.obstacles) return;
+      const sr = stage.getBoundingClientRect();
+      for (const e of o.obstacles()) { if (!e || e.hidden || !e.offsetParent) continue; const b = e.getBoundingClientRect(); if (b.width && b.height) obs.push([b.left - sr.left, b.top - sr.top, b.right - sr.left, b.bottom - sr.top]); }
+    }
     function build() {
       builtS = cam.s; layer.innerHTML = ''; nodes = [];
       const frag = document.createDocumentFragment();
@@ -112,7 +119,7 @@
         el.style.setProperty('--c', r.couleur);
         el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); o.onRegion && o.onRegion(r); });
         if (cam.s > .1) return;
-        add(el, r.label[0], r.label[1]);
+        add(el, r.label[0], r.label[1]); nodes[nodes.length - 1].lbl = 1;
       });
       // couche communautaire (seulement à partir d'un certain zoom)
       if (st.showCommu && cam.s >= .07) {
@@ -136,15 +143,25 @@
       let cl = [];
       const vis = st.feats.filter((f) => !f.label && st.filter(f));
       const [vx0, vy1] = toWorld(-80, -80), [vx1, vy0] = toWorld(W + 80, H + 80); // hors écran : regroupé sans calcul fin
+      // grille d'écran (cases de 3R) : chaque repère ne compare que les groupes des 9 cases voisines, au lieu de tous
+      // les groupes (même résultat : le premier groupe créé à portée est retenu)
+      const G = R * 3, grille = new Map();
       vis.forEach((f) => {
         const [sx, sy] = toScreen(f.x, f.y);
         if (f.id === st.active) { cl.push({ sx, sy, m: [f], p: [[sx, sy]], solo: 1 }); return; }
-        const loin = f.x < vx0 || f.x > vx1 || f.y < vy0 || f.y > vy1;
-        const c = cl.find((c) => !c.solo && Math.hypot(c.sx - sx, c.sy - sy) < (loin ? R * 3 : R));
-        if (c) { c.m.push(f); c.p.push([sx, sy]); } else cl.push({ sx, sy, m: [f], p: [[sx, sy]] });
+        const loin = f.x < vx0 || f.x > vx1 || f.y < vy0 || f.y > vy1, r = loin ? R * 3 : R;
+        const gx = Math.floor(sx / G), gy = Math.floor(sy / G);
+        let c = null;
+        for (let i = gx - 1; i <= gx + 1; i++) for (let j = gy - 1; j <= gy + 1; j++) {
+          const b = grille.get(i * 1e5 + j); if (b) for (const k of b) if ((!c || k.n < c.n) && Math.hypot(k.sx - sx, k.sy - sy) < r) c = k;
+        }
+        if (c) { c.m.push(f); c.p.push([sx, sy]); } else { const k = { sx, sy, m: [f], p: [[sx, sy]], n: cl.length }; cl.push(k); const g = gx * 1e5 + gy; if (grille.has(g)) grille.get(g).push(k); else grille.set(g, [k]); }
       });
       const centre = (c) => { c.sx = c.p.reduce((t, q) => t + q[0], 0) / c.p.length; c.sy = c.p.reduce((t, q) => t + q[1], 0) / c.p.length; };
       cl.forEach(centre);
+      // seuls les groupes à moins d'un écran du bord sont fusionnés et dessinés : les autres le seront au prochain arrêt
+      // de la carte (aucun repère n'est perdu, il n'est simplement pas encore dessiné tant qu'il est loin de l'écran)
+      cl = cl.filter((c) => c.solo || (c.sx > -W && c.sx < 2 * W && c.sy > -H && c.sy < 2 * H));
       for (let pass = 0, chg = true; chg && pass < 8; pass++) {
         chg = false;
         for (let i = 0; i < cl.length; i++) {
@@ -201,7 +218,33 @@
       layer.appendChild(frag);
       place();
     }
-    function place() { for (const n of nodes) { const [sx, sy] = toScreen(n.x, n.y); n.el.style.transform = `translate3d(${sx}px,${sy}px,0)`; } }
+    // noms de régions : jamais l'un sur l'autre ni sous un bouton ; placés du haut vers le bas, chacun à la position libre
+    // la plus proche (6 étiquettes : calcul négligeable). Sans place libre à proximité, le nom est masqué à ce niveau de zoom.
+    function place() {
+      const lb = [], etq = [];
+      for (const n of nodes) {
+        const [sx, sy] = toScreen(n.x, n.y);
+        if (n.lbl) { etq.push([n, sx, sy]); continue; }
+        n.el.style.transform = `translate3d(${sx}px,${sy}px,0)`;
+      }
+      if (!etq.length) return;
+      lireObs();
+      etq.sort((a, b) => a[2] - b[2]);
+      for (const [n, sx, sy0] of etq) {
+        if (!n.w) { n.w = n.el.offsetWidth; n.h = n.el.offsetHeight; }
+        let sy = sy0, ok = !n.w;
+        if (n.w) {
+          const libre = (y) => { const x0 = sx - n.w / 2 - 2, x1 = sx + n.w / 2 + 2, y0 = y - 1.6 * n.h - 2, y1 = y - .6 * n.h + 2;
+            if (y0 < 0 || y1 > H) return false;
+            return !obs.some((r) => x0 < r[2] && x1 > r[0] && y0 < r[3] && y1 > r[1]) && !lb.some((q) => x0 < q.x + q.w / 2 && x1 > q.x - q.w / 2 && y0 < q.y - .6 * q.h && y1 > q.y - 1.6 * q.h); };
+          const pas = n.h / 2;
+          for (let k = 0; k <= 8; k++) { const y = sy0 + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * pas; if (libre(y)) { sy = y; ok = true; break; } }
+        }
+        n.el.style.visibility = ok ? '' : 'hidden';
+        if (ok && n.w) lb.push({ x: sx, y: sy, w: n.w, h: n.h });
+        n.el.style.transform = `translate3d(${sx}px,${sy}px,0)`;
+      }
+    }
     let lastCenter = '';
     function render(force) {
       clamp(); drawTiles(anim > 0);
@@ -327,6 +370,7 @@
       setBadge(fn) { st.badge = fn; render(true); },
       spot(on) { if (!!st.spot === !!on) return; st.spot = !!on; layer.classList.toggle('has-spot', !!on); render(true); },
       feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen,
+      relabel() { obsT = 0; requestAnimationFrame(place); },
       inView() {
         const [x0, y1] = toWorld(pad.left, pad.top), [x1, y0] = toWorld(W - pad.right, H - pad.bottom);
         return st.feats.filter((f) => !f.label && st.filter(f) && f.x >= x0 && f.x <= x1 && f.y >= y0 && f.y <= y1);
