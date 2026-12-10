@@ -1973,6 +1973,10 @@ const MARQUE_REELLE = (() => {
 })();
 const VEH_LIEN = (y, R) => `<a href="${R}vehicules/${y.slug}/">${esc(y.nom)}</a>`;
 const fmtFr = (n) => n.toLocaleString('fr-FR').replace(/ /g, ' ');
+// Test SEO du 10/12 (data/seo-test.json) : sur les fiches du groupe « test », seul le conseil pratique (modèles proches plus faciles à trouver) est gardé ;
+// les rangs calculés (poids, prix, marque d'inspiration, part de repères) sont retirés. Les fiches témoins restent inchangées.
+const SEO_TEST = fs.existsSync(path.join(ROOT, 'data', 'seo-test.json')) ? read('seo-test.json') : { test: [], temoins: [] };
+const SEO_TEST_SET = new Set(SEO_TEST.test || []);
 function comparatifCatalogue(x, R, nbReperes) {
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
   const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
@@ -2005,6 +2009,12 @@ function comparatifCatalogue(x, R, nbReperes) {
   if (mq) {
     const autres = CATALOGUE.vehicules.filter((y) => y !== x && MARQUE_REELLE.get(y.slug) === mq).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
     if (autres.length) lignes.push(['car', `Inspirés de ${esc(mq)}`, `${autres.slice(0, 6).map((y) => `${VEH_LIEN(y, R)} (${esc(y.inspiration)})`).join(', ')}${autres.length > 6 ? ` et ${autres.length - 6} autre${autres.length - 6 > 1 ? 's' : ''}` : ''}.`]);
+  }
+  if (SEO_TEST_SET.has(x.slug)) {
+    const utile = lignes.filter(([i]) => i === 'locate');
+    if (!utile.length) return '';
+    return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('locate')}Plus faciles à trouver dans la même catégorie</h2>
+  <p>${utile[0][2]}</p></section>`;
   }
   if (!lignes.length) return '';
   return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('progress')}Face aux autres modèles « ${esc(grp ? grp.nom : x.classe)} »</h2>

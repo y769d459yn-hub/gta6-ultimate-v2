@@ -1,0 +1,1395 @@
+{
+ "_note": "Performances initiales des 20 fiches du test SEO, enregistrées le 10/12/2026 AVANT toute modification. Source : exports Search Console du propriétaire (06/12 et 10/12, recherche Web, tous pays). « avant » = 23/11-04/12 (export du 06/12) ; « apres_chute » = 05/12-07/12 (différence des deux exports, exacte pour les pages ; positions arrondies, voir limites) ; « total_28j » = export du 10/12. Requêtes : celles du top 1000 contenant le nom du modèle.",
+ "limites": [
+  "Requêtes limitées aux 1 000 premières lignes et anonymisées en partie (environ 45 % des impressions couvertes).",
+  "Position de la période après chute recalculée à partir de positions arrondies à 2 décimales : marge de ±0,005 × impressions avant / impressions après (ex. ±1 place pour Dubsta).",
+  "Fenêtre après chute très courte (3 jours) : à comparer sur des fenêtres de même durée."
+ ],
+ "fiches": {
+  "benefactor-dubsta": {
+   "groupe": "test",
+   "avant": {
+    "clics": 17.0,
+    "impressions": 1583.0,
+    "position": 7.8
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 7.0,
+    "position": 60.0
+   },
+   "total_28j": {
+    "clics": 17.0,
+    "impressions": 1590.0,
+    "ctr": 0.0107,
+    "position": 8.03
+   },
+   "page_avant_test": {
+    "titre": "Benefactor Dubsta GTA 6 : où le trouver ?",
+    "description": "Où trouver le Dubsta dans GTA 6 : 6 emplacements sur la carte, dont le Gilded Dubsta doré, le Red Queen et le Fatstaks. Photos, prix (20 750 $) et fiche.",
+    "h1": "Benefactor Dubsta",
+    "mots_page": 797
+   },
+   "requetes": [
+    {
+     "q": "benefactor dubsta gta 6",
+     "impressions_avant": 285.0,
+     "position_avant": 7.52,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "dubsta gta 6",
+     "impressions_avant": 258.0,
+     "position_avant": 8.38,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "benefactor dubsta",
+     "impressions_avant": 167.0,
+     "position_avant": 8.47,
+     "impressions_apres": 1.0,
+     "position_apres": 58.9
+    },
+    {
+     "q": "gta 6 benefactor dubsta",
+     "impressions_avant": 54.0,
+     "position_avant": 7.26,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver benefactor dubsta gta 6",
+     "impressions_avant": 52.0,
+     "position_avant": 7.83,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 dubsta",
+     "impressions_avant": 37.0,
+     "position_avant": 7.81,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "maibatsu-manchez": {
+   "groupe": "test",
+   "avant": {
+    "clics": 23.0,
+    "impressions": 903.0,
+    "position": 5.32
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 2.0,
+    "position": 59.6
+   },
+   "total_28j": {
+    "clics": 23.0,
+    "impressions": 905.0,
+    "ctr": 0.0254,
+    "position": 5.44
+   },
+   "page_avant_test": {
+    "titre": "Maibatsu Manchez GTA 6 : où la trouver ?",
+    "description": "Manchez GTA 6 : 3 versions uniques à récupérer (MyWays, Tropical, rose et bleu) avec carte, photo, prix (2 700 $) et accès au garage.",
+    "h1": "Maibatsu Manchez",
+    "mots_page": 562
+   },
+   "requetes": [
+    {
+     "q": "manchez gta 6",
+     "impressions_avant": 587.0,
+     "position_avant": 4.88,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "manchez gta6",
+     "impressions_avant": 59.0,
+     "position_avant": 5.85,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "manchez gta",
+     "impressions_avant": 49.0,
+     "position_avant": 7.84,
+     "impressions_apres": 1.0,
+     "position_apres": 31.8
+    },
+    {
+     "q": "gta 6 manchez",
+     "impressions_avant": 48.0,
+     "position_avant": 6.58,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "maibatsu manchez gta 6",
+     "impressions_avant": 22.0,
+     "position_avant": 4.41,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 maibatsu manchez",
+     "impressions_avant": 10.0,
+     "position_avant": 4.4,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "obey-tailgater-s": {
+   "groupe": "test",
+   "avant": {
+    "clics": 6.0,
+    "impressions": 836.0,
+    "position": 8.56
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 4.0,
+    "position": 31.7
+   },
+   "total_28j": {
+    "clics": 6.0,
+    "impressions": 840.0,
+    "ctr": 0.0071,
+    "position": 8.67
+   },
+   "page_avant_test": {
+    "titre": "Obey Tailgater S GTA 6 : photo et fiche",
+    "description": "Découvrez la Tailgater S dans GTA 6, inspirée de l’Audi RS3 Sedan : photo et caractéristiques. Aucun emplacement précis confirmé.",
+    "h1": "Obey Tailgater S",
+    "mots_page": 262
+   },
+   "requetes": [
+    {
+     "q": "tailgater s gta 6",
+     "impressions_avant": 270.0,
+     "position_avant": 8.95,
+     "impressions_apres": 2.0,
+     "position_apres": 7.6
+    },
+    {
+     "q": "obey tailgater s",
+     "impressions_avant": 149.0,
+     "position_avant": 8.31,
+     "impressions_apres": 2.0,
+     "position_apres": 54.4
+    },
+    {
+     "q": "obey tailgater s gta 6",
+     "impressions_avant": 90.0,
+     "position_avant": 7.58,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tailgater s",
+     "impressions_avant": 70.0,
+     "position_avant": 9.21,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "obey tailgater gta 6",
+     "impressions_avant": 20.0,
+     "position_avant": 5.7,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 tailgater s",
+     "impressions_avant": 18.0,
+     "position_avant": 9.72,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "piccia-furia": {
+   "groupe": "test",
+   "avant": {
+    "clics": 9.0,
+    "impressions": 468.0,
+    "position": 7.66
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 9.0,
+    "impressions": 468.0,
+    "ctr": 0.0192,
+    "position": 7.66
+   },
+   "page_avant_test": {
+    "titre": "Piccia Furia GTA 6 : où la trouver",
+    "description": "Où trouver la Piccia Furia dans GTA 6 : garage d’une villa gardée pour la liste de Randy, et Dragon Gate Furia d’un client de l’hôtel Y. Carte et photo.",
+    "h1": "Piccia Furia",
+    "mots_page": 525
+   },
+   "requetes": [
+    {
+     "q": "piccia furia gta 6",
+     "impressions_avant": 46.0,
+     "position_avant": 8.54,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver piccia furia gta 6",
+     "impressions_avant": 11.0,
+     "position_avant": 8.36,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver la piccia furia gta 6",
+     "impressions_avant": 11.0,
+     "position_avant": 8.36,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "picchia furia gta 6",
+     "impressions_avant": 10.0,
+     "position_avant": 6.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "puccia furia gta 6",
+     "impressions_avant": 6.0,
+     "position_avant": 9.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "piccia furia gta 6 irl",
+     "impressions_avant": 6.0,
+     "position_avant": 4.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "principe-lectro": {
+   "groupe": "test",
+   "avant": {
+    "clics": 11.0,
+    "impressions": 489.0,
+    "position": 7.08
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 1.0,
+    "position": 12.0
+   },
+   "total_28j": {
+    "clics": 11.0,
+    "impressions": 490.0,
+    "ctr": 0.0224,
+    "position": 7.09
+   },
+   "page_avant_test": {
+    "titre": "Principe Lectro GTA 6 : la moto d’Emilio",
+    "description": "Où trouver la Lectro dans GTA 6 : la version d’Emilio est dans le garage arrière d’Emilio’s Auto Center, à Rockridge (Vice City). Carte, photo et fiche.",
+    "h1": "Principe Lectro",
+    "mots_page": 466
+   },
+   "requetes": [
+    {
+     "q": "lectro gta 6",
+     "impressions_avant": 219.0,
+     "position_avant": 7.44,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "principe lectro gta 6",
+     "impressions_avant": 29.0,
+     "position_avant": 6.41,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "principe lectro",
+     "impressions_avant": 21.0,
+     "position_avant": 8.71,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "lectro gta6",
+     "impressions_avant": 19.0,
+     "position_avant": 6.95,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 lectro",
+     "impressions_avant": 7.0,
+     "position_avant": 8.71,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "lectro gta vi",
+     "impressions_avant": 6.0,
+     "position_avant": 7.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "declasse-vigero-zx-convertible": {
+   "groupe": "test",
+   "avant": {
+    "clics": 1.0,
+    "impressions": 356.0,
+    "position": 5.92
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 1.0,
+    "impressions": 356.0,
+    "ctr": 0.0028,
+    "position": 5.92
+   },
+   "page_avant_test": {
+    "titre": "Vigero ZX Convertible GTA 6 : photo et fiche",
+    "description": "Découvrez la Vigero ZX Convertible dans GTA 6, inspirée de la Chevrolet Camaro : photo et caractéristiques. Emplacement à confirmer.",
+    "h1": "Declasse Vigero ZX Convertible",
+    "mots_page": 479
+   },
+   "requetes": [
+    {
+     "q": "vigero zx gta 6",
+     "impressions_avant": 72.0,
+     "position_avant": 6.96,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "declasse vigero zx gta 6",
+     "impressions_avant": 27.0,
+     "position_avant": 6.89,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 vigero zx",
+     "impressions_avant": 13.0,
+     "position_avant": 6.23,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 declasse vigero zx",
+     "impressions_avant": 6.0,
+     "position_avant": 6.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "declasse vigero zx convertible gta 6",
+     "impressions_avant": 6.0,
+     "position_avant": 7.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 declasse vigero",
+     "impressions_avant": 6.0,
+     "position_avant": 7.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "canis-mesa": {
+   "groupe": "test",
+   "avant": {
+    "clics": 1.0,
+    "impressions": 305.0,
+    "position": 8.39
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 1.0,
+    "impressions": 305.0,
+    "ctr": 0.0033,
+    "position": 8.39
+   },
+   "page_avant_test": {
+    "titre": "Canis Mesa GTA 6 : emplacements et photo",
+    "description": "Deux repères signalés pour le Canis Mesa dans GTA 6 : carte, variante skull, photo et caractéristiques du SUV. Apparitions à vérifier.",
+    "h1": "Canis Mesa",
+    "mots_page": 451
+   },
+   "requetes": [
+    {
+     "q": "canis mesa gta 6",
+     "impressions_avant": 113.0,
+     "position_avant": 8.45,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "canis mesa",
+     "impressions_avant": 50.0,
+     "position_avant": 9.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "mesa gta 6",
+     "impressions_avant": 26.0,
+     "position_avant": 9.92,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 canis mesa",
+     "impressions_avant": 15.0,
+     "position_avant": 6.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "mesa gta",
+     "impressions_avant": 12.0,
+     "position_avant": 9.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 mesa",
+     "impressions_avant": 6.0,
+     "position_avant": 8.17,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "vapid-aleutian": {
+   "groupe": "test",
+   "avant": {
+    "clics": 0.0,
+    "impressions": 280.0,
+    "position": 8.97
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 0.0,
+    "impressions": 280.0,
+    "ctr": 0.0,
+    "position": 8.97
+   },
+   "page_avant_test": {
+    "titre": "Vapid Aleutian GTA 6 : photo et caractéristiques",
+    "description": "Découvrez le SUV Vapid Aleutian dans GTA 6, inspiré du Ford Expedition : photo, transmission et caractéristiques. Emplacement à confirmer.",
+    "h1": "Vapid Aleutian",
+    "mots_page": 483
+   },
+   "requetes": [
+    {
+     "q": "aleutian gta 6",
+     "impressions_avant": 199.0,
+     "position_avant": 9.01,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "vapid aleutian gta 6",
+     "impressions_avant": 23.0,
+     "position_avant": 8.65,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "aleutian gta",
+     "impressions_avant": 22.0,
+     "position_avant": 9.68,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "aleutian gta6",
+     "impressions_avant": 9.0,
+     "position_avant": 8.89,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "annis-hellion-95": {
+   "groupe": "test",
+   "avant": {
+    "clics": 2.0,
+    "impressions": 210.0,
+    "position": 5.53
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 1.0,
+    "position": 5.5
+   },
+   "total_28j": {
+    "clics": 2.0,
+    "impressions": 211.0,
+    "ctr": 0.0095,
+    "position": 5.53
+   },
+   "page_avant_test": {
+    "titre": "Annis Hellion '95 GTA 6 : emplacements",
+    "description": "Deux repères signalés pour le Hellion 95 dans GTA 6, dont une demande de Moses à Port Gellhorn. Apparitions à vérifier.",
+    "h1": "Annis Hellion '95",
+    "mots_page": 489
+   },
+   "requetes": [
+    {
+     "q": "annis hellion",
+     "impressions_avant": 25.0,
+     "position_avant": 8.48,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "annis '95 hellion",
+     "impressions_avant": 12.0,
+     "position_avant": 5.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "hellion de 95",
+     "impressions_avant": 10.0,
+     "position_avant": 5.7,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "hellion 95 gta 6",
+     "impressions_avant": 9.0,
+     "position_avant": 2.44,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "hellion 95",
+     "impressions_avant": 7.0,
+     "position_avant": 6.57,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "hellion de 95 gta 6",
+     "impressions_avant": 7.0,
+     "position_avant": 3.14,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "ubermacht-rebla-gts": {
+   "groupe": "test",
+   "avant": {
+    "clics": 1.0,
+    "impressions": 201.0,
+    "position": 8.53
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 1.0,
+    "impressions": 201.0,
+    "ctr": 0.005,
+    "position": 8.53
+   },
+   "page_avant_test": {
+    "titre": "Übermacht Rebla GTS GTA 6 : photo et fiche",
+    "description": "Photo et caractéristiques du Rebla GTS dans GTA 6, SUV inspiré du BMW X5. Aucun emplacement fiable recensé.",
+    "h1": "Übermacht Rebla GTS",
+    "mots_page": 416
+   },
+   "requetes": [
+    {
+     "q": "rebla gts gta 6",
+     "impressions_avant": 102.0,
+     "position_avant": 7.97,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "rebla gts",
+     "impressions_avant": 12.0,
+     "position_avant": 11.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 rebla gts",
+     "impressions_avant": 9.0,
+     "position_avant": 6.89,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "übermacht rebla gts gta 6",
+     "impressions_avant": 6.0,
+     "position_avant": 8.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 ubermacht rebla gts",
+     "impressions_avant": 6.0,
+     "position_avant": 4.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ubermacht rebla gts gta 6",
+     "impressions_avant": 4.0,
+     "position_avant": 10.25,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "pegassi-infernus": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 34.0,
+    "impressions": 485.0,
+    "position": 7.06
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 1.0,
+    "position": 7.1
+   },
+   "total_28j": {
+    "clics": 34.0,
+    "impressions": 486.0,
+    "ctr": 0.07,
+    "position": 7.06
+   },
+   "page_avant_test": {
+    "titre": "Pegassi Infernus GTA 6 : où le trouver et comment l'obtenir",
+    "description": "Où trouver la Pegassi Infernus dans GTA 6 ? Parking du commissariat de Crosstown à Vice City : niveaux 7 à 9 signalés, carte et accès à vérifier.",
+    "h1": "Pegassi Infernus",
+    "mots_page": 606
+   },
+   "requetes": [
+    {
+     "q": "pegassi infernus gta 6",
+     "impressions_avant": 196.0,
+     "position_avant": 4.17,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 pegassi infernus",
+     "impressions_avant": 6.0,
+     "position_avant": 5.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "pegasi infernus gta 6",
+     "impressions_avant": 5.0,
+     "position_avant": 5.2,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "pegasus infernus gta 6",
+     "impressions_avant": 4.0,
+     "position_avant": 3.75,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "pegassi infernus",
+     "impressions_avant": 4.0,
+     "position_avant": 19.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "san andreas infernus location",
+     "impressions_avant": 2.0,
+     "position_avant": 10.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "vapid-stanier-55": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 0.0,
+    "impressions": 485.0,
+    "position": 5.69
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 0.0,
+    "impressions": 485.0,
+    "ctr": 0.0,
+    "position": 5.69
+   },
+   "page_avant_test": {
+    "titre": "Vapid Stanier '55 (1955) GTA 6 : où la trouver",
+    "description": "Stanier 1955 dans GTA 6 : à l’Ocean View Hotel d’Ocean Beach, au chapitre 3, avec l’édition Ultimate. Étapes pour la récupérer et garage de Bonita Court.",
+    "h1": "Vapid Stanier '55",
+    "mots_page": 374
+   },
+   "requetes": [
+    {
+     "q": "stanier 1955",
+     "impressions_avant": 42.0,
+     "position_avant": 1.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "vapid stanier de 1955",
+     "impressions_avant": 18.0,
+     "position_avant": 1.83,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "stanier 55",
+     "impressions_avant": 12.0,
+     "position_avant": 1.42,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "stanier 1955 gta",
+     "impressions_avant": 12.0,
+     "position_avant": 2.83,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "stanier 1955 gta6",
+     "impressions_avant": 7.0,
+     "position_avant": 4.14,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 voiture stanier",
+     "impressions_avant": 4.0,
+     "position_avant": 2.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "declasse-tulip-72": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 1.0,
+    "impressions": 350.0,
+    "position": 8.73
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 1.0,
+    "impressions": 350.0,
+    "ctr": 0.0029,
+    "position": 8.73
+   },
+   "page_avant_test": {
+    "titre": "Declasse Tulip '72 (1972) GTA 6 : Pink Gin",
+    "description": "Tulip 1972 dans GTA 6 : la Pink Gin Tulip, version unique repérée à Vice City, avec sa position sur la carte, sa photo et ses caractéristiques.",
+    "h1": "Declasse Tulip '72",
+    "mots_page": 471
+   },
+   "requetes": [
+    {
+     "q": "tulip 1972",
+     "impressions_avant": 244.0,
+     "position_avant": 8.63,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tulip m 100 1978",
+     "impressions_avant": 26.0,
+     "position_avant": 8.96,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tulip m100 1978",
+     "impressions_avant": 22.0,
+     "position_avant": 8.77,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tulip 1972 gta 6",
+     "impressions_avant": 16.0,
+     "position_avant": 12.38,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tulipe 1972 gta 6",
+     "impressions_avant": 11.0,
+     "position_avant": 9.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "tulip 72",
+     "impressions_avant": 8.0,
+     "position_avant": 3.75,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "bravado-gauntlet-hellfire": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 18.0,
+    "impressions": 346.0,
+    "position": 8.93
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 18.0,
+    "impressions": 346.0,
+    "ctr": 0.052,
+    "position": 8.93
+   },
+   "page_avant_test": {
+    "titre": "Bravado Gauntlet Hellfire GTA 6 : où le trouver",
+    "description": "Où trouver Bravado Gauntlet Hellfire dans GTA 6 (emplacement signalé, à vérifier) : au fond de la casse Nova Auto Junkyard, repaire du gang M7, à l'est du…",
+    "h1": "Bravado Gauntlet Hellfire",
+    "mots_page": 564
+   },
+   "requetes": [
+    {
+     "q": "bravado gauntlet hellfire",
+     "impressions_avant": 81.0,
+     "position_avant": 9.47,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado gauntlet hellfire gta 6",
+     "impressions_avant": 77.0,
+     "position_avant": 6.17,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gauntlet hellfire",
+     "impressions_avant": 6.0,
+     "position_avant": 35.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gauntlet hellfire gta 6",
+     "impressions_avant": 5.0,
+     "position_avant": 7.4,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta bravado gauntlet hellfire",
+     "impressions_avant": 5.0,
+     "position_avant": 5.8,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado hellfire gta6",
+     "impressions_avant": 3.0,
+     "position_avant": 5.33,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "bravado-banshee": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 4.0,
+    "impressions": 307.0,
+    "position": 9.67
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 4.0,
+    "impressions": 307.0,
+    "ctr": 0.013,
+    "position": 9.67
+   },
+   "page_avant_test": {
+    "titre": "Bravado Banshee GTA 6 : où la trouver ?",
+    "description": "Six repères signalés pour la Banshee dans GTA 6, dont Port Gellhorn et Hamlet. Carte, photo et variante DriveShaft. Apparitions à confirmer.",
+    "h1": "Bravado Banshee",
+    "mots_page": 761
+   },
+   "requetes": [
+    {
+     "q": "bravado banshee gta 6",
+     "impressions_avant": 36.0,
+     "position_avant": 7.08,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver la banshee gta 6",
+     "impressions_avant": 26.0,
+     "position_avant": 9.81,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver bravado banshee gta 6",
+     "impressions_avant": 23.0,
+     "position_avant": 9.43,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado driveshaft banshee",
+     "impressions_avant": 23.0,
+     "position_avant": 7.91,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver banshee gta 6",
+     "impressions_avant": 15.0,
+     "position_avant": 8.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "ou trouver une banshee gta 6",
+     "impressions_avant": 13.0,
+     "position_avant": 9.92,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "bravado-sojourn": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 6.0,
+    "impressions": 278.0,
+    "position": 5.73
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 6.0,
+    "impressions": 278.0,
+    "ctr": 0.0216,
+    "position": 5.73
+   },
+   "page_avant_test": {
+    "titre": "Bravado Sojourn GTA 6 : photo et fiche",
+    "description": "Découvrez le Bravado Sojourn dans GTA 6, un véhicule à quatre places inspiré du Dodge Grand Caravan. Emplacement à confirmer.",
+    "h1": "Bravado Sojourn",
+    "mots_page": 385
+   },
+   "requetes": [
+    {
+     "q": "bravado sojourn gta 6",
+     "impressions_avant": 115.0,
+     "position_avant": 6.11,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado sojourn",
+     "impressions_avant": 101.0,
+     "position_avant": 5.03,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado sojourn gta6",
+     "impressions_avant": 2.0,
+     "position_avant": 9.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "bravado sojourn gta",
+     "impressions_avant": 2.0,
+     "position_avant": 7.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "sojourn bravado",
+     "impressions_avant": 2.0,
+     "position_avant": 4.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "albany-manana-77": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 0.0,
+    "impressions": 277.0,
+    "position": 6.99
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 0.0,
+    "impressions": 277.0,
+    "ctr": 0.0,
+    "position": 6.99
+   },
+   "page_avant_test": {
+    "titre": "Albany Manana '77 GTA 6 : emplacements",
+    "description": "Quatre repères communautaires pour la Manana 77 dans GTA 6, notamment à Hamlet : carte, photo et caractéristiques. Apparitions à vérifier.",
+    "h1": "Albany Manana '77",
+    "mots_page": 490
+   },
+   "requetes": [
+    {
+     "q": "manana 1977 gta 6",
+     "impressions_avant": 117.0,
+     "position_avant": 6.94,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 manana 1977",
+     "impressions_avant": 76.0,
+     "position_avant": 6.28,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "albany manana",
+     "impressions_avant": 5.0,
+     "position_avant": 6.4,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "manana 1977 gta6",
+     "impressions_avant": 5.0,
+     "position_avant": 7.6,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta vi manana 1977",
+     "impressions_avant": 4.0,
+     "position_avant": 8.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "albany '77 manana",
+     "impressions_avant": 3.0,
+     "position_avant": 8.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "pfister-comet-88": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 16.0,
+    "impressions": 265.0,
+    "position": 6.17
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 16.0,
+    "impressions": 265.0,
+    "ctr": 0.0604,
+    "position": 6.17
+   },
+   "page_avant_test": {
+    "titre": "Pfister Comet '88 GTA 6 : où le trouver et caractéristiques",
+    "description": "Pfister Comet '88 dans GTA 6 (Pfister) : sportives, inspiré de Rauh-Welt Porsche 911 930, 2 places, propulsion, 1 200 kg. Repéré à 3 endroits sur la…",
+    "h1": "Pfister Comet '88",
+    "mots_page": 449
+   },
+   "requetes": [
+    {
+     "q": "pfister comet 88",
+     "impressions_avant": 14.0,
+     "position_avant": 7.14,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "comet 88 gta 6",
+     "impressions_avant": 7.0,
+     "position_avant": 8.0,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "gta 6 comet 88",
+     "impressions_avant": 6.0,
+     "position_avant": 6.17,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "pfister comet '88",
+     "impressions_avant": 6.0,
+     "position_avant": 8.17,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "pfister 88 comet",
+     "impressions_avant": 5.0,
+     "position_avant": 6.2,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "comet 88 gta6",
+     "impressions_avant": 4.0,
+     "position_avant": 5.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "canis-crawler-82": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 7.0,
+    "impressions": 238.0,
+    "position": 8.17
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 7.0,
+    "impressions": 238.0,
+    "ctr": 0.0294,
+    "position": 8.17
+   },
+   "page_avant_test": {
+    "titre": "Canis Crawler '82 GTA 6 : emplacements",
+    "description": "Deux repères communautaires pour le Canis Crawler 82 dans GTA 6, notamment à Port Gellhorn. Carte et photo. Apparitions à confirmer.",
+    "h1": "Canis Crawler '82",
+    "mots_page": 458
+   },
+   "requetes": [
+    {
+     "q": "canis crawler 1982",
+     "impressions_avant": 82.0,
+     "position_avant": 8.39,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "canis nancy's crawler",
+     "impressions_avant": 24.0,
+     "position_avant": 8.88,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "crawler de 82 gta 6",
+     "impressions_avant": 15.0,
+     "position_avant": 8.93,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "canis crawler",
+     "impressions_avant": 12.0,
+     "position_avant": 9.25,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "canis '82 crawler",
+     "impressions_avant": 6.0,
+     "position_avant": 8.67,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "canis crawler 82",
+     "impressions_avant": 4.0,
+     "position_avant": 6.25,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  },
+  "vapid-montagne-xl": {
+   "groupe": "temoins",
+   "avant": {
+    "clics": 5.0,
+    "impressions": 220.0,
+    "position": 6.11
+   },
+   "apres_chute": {
+    "clics": 0.0,
+    "impressions": 0.0,
+    "position": null
+   },
+   "total_28j": {
+    "clics": 5.0,
+    "impressions": 220.0,
+    "ctr": 0.0227,
+    "position": 6.11
+   },
+   "page_avant_test": {
+    "titre": "Vapid Montagne XL GTA 6 : photo et fiche",
+    "description": "Découvrez le SUV Vapid Montagne XL dans GTA 6, inspiré du Ford Explorer de deuxième génération. Photo et emplacement à confirmer.",
+    "h1": "Vapid Montagne XL",
+    "mots_page": 429
+   },
+   "requetes": [
+    {
+     "q": "vapid montagne xl",
+     "impressions_avant": 78.0,
+     "position_avant": 5.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "montagne xl gta 6",
+     "impressions_avant": 61.0,
+     "position_avant": 6.72,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "montagne pickup gta 6",
+     "impressions_avant": 12.0,
+     "position_avant": 8.42,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "montagne xl gta",
+     "impressions_avant": 11.0,
+     "position_avant": 6.45,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "vapid montagne pickup",
+     "impressions_avant": 10.0,
+     "position_avant": 5.5,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    },
+    {
+     "q": "vapid montagne xl gta 6",
+     "impressions_avant": 9.0,
+     "position_avant": 6.44,
+     "impressions_apres": 0.0,
+     "position_apres": null
+    }
+   ]
+  }
+ },
+ "groupes": {
+  "test": {
+   "avant": {
+    "clics": 71.0,
+    "impressions": 5631.0,
+    "position": 7.35
+   },
+   "apres_chute": {
+    "clics": 0,
+    "impressions": 15.0,
+    "position": 45.57
+   }
+  },
+  "temoins": {
+   "avant": {
+    "clics": 91.0,
+    "impressions": 3251.0,
+    "position": 7.31
+   },
+   "apres_chute": {
+    "clics": 0,
+    "impressions": 1.0,
+    "position": 7.1
+   }
+  }
+ }
+}
