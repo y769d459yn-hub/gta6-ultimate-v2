@@ -3658,7 +3658,7 @@
       },
       {
        "t": "Combien y en a-t-il ?",
-       "d": "Aucun total officiel n'est publié. timesaver.gg cite un concepteur de Rockstar évoquant « plus de 1 000 » rencontres de ce type (citation non vérifiée à la source). Notre carte réunit plusieurs centaines de repères relevés par les joueurs, avec souvent plusieurs emplacements pour un même événement."
+       "d": "Aucun total officiel n'est publié. timesaver.gg cite un concepteur de Rockstar évoquant « plus de 1 000 » rencontres de ce type (citation non vérifiée à la source). Notre carte réunit {{EVENEMENTS}}."
       },
       {
        "t": "Une seule fois ou plusieurs ?",
