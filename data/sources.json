@@ -653,5 +653,17 @@
  "gamesdb-rebla": {
   "n": "GamesDB",
   "u": "https://gamesdb.gg/gta-6/vehicles/ubermacht-rebla-gts"
+ },
+ "gtawiki-armes": {
+  "n": "GTA Wiki : Weapons in GTA VI (tableau)",
+  "u": "https://gta.wiki/w/Weapons_in_GTA_VI/table"
+ },
+ "meowdb-armes": {
+  "n": "NiaMeowDB : armes de GTA VI (prix et boutiques)",
+  "u": "https://meowdb.com/gta6/weapons"
+ },
+ "meowdb-armes-uniques": {
+  "n": "NiaMeowDB : armes uniques",
+  "u": "https://meowdb.com/gta6/unique-weapons"
  }
 }

@@ -1,0 +1,33 @@
+/* GTA 6 Facile — catalogue des armes */
+.v2 .ar-head { margin-bottom: 14px; }
+.v2 .ar-suivi { padding: 14px; margin: 0 0 14px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+.v2 .ar-suivi p { margin: 0; }
+.v2 .ar-bar { height: 8px; margin: 8px 0; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.v2 .ar-bar > span { display: block; height: 100%; background: linear-gradient(90deg, #ff2bd6, #2de2e6); transition: width .3s; }
+.v2 .ar-sync { font-size: .85rem; opacity: .7; }
+.v2 .ar-q { margin-bottom: 10px; }
+.v2 .ar-filtres { display: grid; gap: 10px; margin-bottom: 14px; }
+.v2 .ar-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.v2 .ar-chips .chip { flex: none; }
+.v2 .ar-sel { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.v2 .ar-sel label { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
+.v2 .ar-sel input[type=number], .v2 .ar-sel select { min-height: 40px; padding: 4px 8px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: #141420; color: inherit; font-size: 16px; width: 8.5em; }
+.v2 .ar-check input { width: 20px; height: 20px; }
+.v2 .ar-grid { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.v2 .ar-it { display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+.v2 .ar-it[hidden] { display: none; }
+.v2 .ar-it.is-own { background: rgba(61, 220, 132, .08); border-color: rgba(61, 220, 132, .35); }
+.v2 .ar-top { display: flex; justify-content: space-between; gap: 8px; font-size: .78rem; opacity: .8; }
+.v2 .ar-ac { padding: 1px 6px; border-radius: 99px; background: rgba(255, 207, 102, .15); color: #ffcf66; font-weight: 700; }
+.v2 .ar-n { margin: 0; font-size: 1.1rem; }
+.v2 .ar-shops { list-style: none; margin: 0; padding: 0; font-size: .9rem; display: grid; gap: 2px; }
+.v2 .ar-muted { margin: 0; font-size: .85rem; opacity: .6; }
+.v2 .ar-cond { display: flex; gap: 6px; margin: 0; font-size: .85rem; color: #ffcf66; }
+.v2 .ar-cond svg, .v2 .ar-uniq svg, .v2 .ar-autres svg { width: 14px; height: 14px; flex: none; }
+.v2 .ar-uniq summary { cursor: pointer; font-size: .88rem; min-height: 32px; display: flex; align-items: center; }
+.v2 .ar-uniq ul, .v2 .ar-autres { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 4px; font-size: .88rem; }
+.v2 .ar-uniq a, .v2 .ar-autres a { display: inline-flex; gap: 6px; align-items: center; }
+.v2 .ar-own { margin-top: auto; min-height: 44px; align-self: flex-start; }
+.v2 .ar-own[aria-pressed="true"] { background: #3ddc84; color: #06140c; border-color: #3ddc84; }
+.v2 .ar-sec { margin: 0 0 20px; }
+.v2 .ar-src { font-size: .8rem; opacity: .7; }
