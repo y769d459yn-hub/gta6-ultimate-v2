@@ -892,14 +892,14 @@
 },
 "carte/": {
 "canonical": "https://gta6facile.fr/carte/",
-"description": "Carte (map) GTA 6 en français : voitures rares (Penumbra FF, supercars), codes des coffres, armes gratuites, trésors et objets du 100 %, avec la fiabilité.",
-"empreinte": "eea32b422f52",
-"h1": "Carte interactive de GTA 6 : argent, voitures rares, armes, secrets et objets",
-"mots": 877,
+"description": "Map GTA 6 en français : plus de 7 000 lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.",
+"empreinte": "6fa63d25d4c8",
+"h1": "Carte interactive de GTA 6 en français : map de Leonida avec plus de 7 000 lieux",
+"mots": 1240,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
-"titre": "Carte GTA 6 interactive : lieux et véhicules"
+"titre": "Map GTA 6 : carte interactive en français"
 },
 "codes/": {
 "canonical": "https://gta6facile.fr/codes/",
