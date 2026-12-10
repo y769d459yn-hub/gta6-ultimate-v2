@@ -80,3 +80,40 @@ Références :
   - quelques exemples d'URL en 404 et 5XX tirés des statistiques d'exploration ;
   - la part de `carte/?focus=` dans les URL explorées ;
   - les dates de dernière exploration des 20 fiches du test.
+
+## F. Sélection préparatoire : 10 missions principales au meilleur potentiel (complétée le 10/12, NON appliquée)
+**Méthode et limites.**
+- **Demande** : vos exports Performances ne contiennent presque aucune requête sur une mission précise, ce qui est normal puisque ces pages ne sont pas indexées. La demande est donc estimée de façon indirecte, et cette estimation reste une hypothèse :
+  - nombre de guides concurrents publiés sur la mission ;
+  - type de mission (casse, fin, choix, gain d'argent, premières missions jouées par tous) ;
+  - signal du site : la mission voisine Credit Check est indexée et reçoit 165 impressions en position 7,6.
+- **Concurrence** : 4 recherches faites le 10/12 en anglais.
+  - Pages de résultats saturées en anglais : VGC, PowerPyx, games.gg, GamesFuze, GTA Wiki.
+  - En français : GTABase FR a des pages de missions, par exemple « La fin du chemin ».
+  - La concurrence française sera mesurée au relevé du lundi 14/12.
+- **Qualité** : nombre de sources, d'erreurs fréquentes traitées et d'étapes, longueur, liens internes reçus (build du 10/12).
+
+| # | Mission | Pourquoi | Qualité actuelle |
+|---|---|---|---|
+| 1 | the-cartel-heist (Le coup du cartel) | Casse principal, gain et choix ; très nombreux guides | 2 sources, 3 erreurs, 447 mots, 10 liens |
+| 2 | the-end-of-the-road (La fin du chemin) | Mission finale, choix des fins ; GTABase FR présent | 2 sources, 3 erreurs, 409 mots, 7 liens |
+| 3 | sinfrontera-national-bank | Repérage du casse, suit Credit Check (indexée, position 7,6) | 3 sources, 2 erreurs, 465 mots, 11 liens |
+| 4 | vcia-takedown (Trafic aérien) | Second casse | 2 sources, 3 erreurs, 421 mots, 12 liens |
+| 5 | gone-fishing (Partie de pêche) | Première vraie mission, jouée par tous ; argent facultatif à ne pas manquer | 3 sources, 3 erreurs, 433 mots, 9 liens |
+| 6 | prologue | Début du jeu | 3 sources, 3 erreurs, 342 mots, **5 liens** |
+| 7 | steal-the-zorrusso-for-randy (Clonin' Keys, Makin' Gs) | Lien avec la liste de Randy, page forte du site | 2 sources, 2 erreurs, 399 mots, 7 liens |
+| 8 | unwanted-attention (Attention indésirable) | Fiche la plus complète du chapitre 1 | 3 sources, 4 erreurs, 623 mots, 9 liens |
+| 9 | dubious-provenance (Origine douteuse) | Fiche complète, chapitre 3 | 3 sources, 3 erreurs, 554 mots, 12 liens |
+| 10 | lab-fees (Frais de labo) | Chapitre 1, atteint par la plupart des joueurs | 3 sources, 4 erreurs, 508 mots, 8 liens |
+
+**Usage proposé au 24/12, avec accord.**
+- Ces 10 missions serviraient en priorité pour d'éventuelles demandes d'indexation manuelles (A2) et pour des liens contextuels (A3).
+- Sur les 2 fiches à 2 sources (Cartel Heist et End of the Road), vérification des faits avant tout ajout, selon la règle de fiabilité. Les guides en ligne divergent sur le gain, la numérotation et le nombre de fins.
+- Aucun texte ajouté pour allonger les fiches.
+
+## G. Erreurs 404 de l'exploration (relevées par le propriétaire, revérifiées en ligne le 10/12)
+Les 4 adresses répondent toujours 404 le 10/12, mais aucune page visitée ne charge une ressource en erreur (accueil, glitchs/, fiche du glitch g7, astuces/ sur iPhone).
+- **`/favicon.ico`** : demandé par défaut par les navigateurs et les robots, alors que le site déclare `favicon.svg`. Proposition : ajouter un `favicon.ico`. Correction technique mineure, à faire avec accord.
+- **`/apple-app-site-association`** : demandé par les appareils Apple. Ce fichier sert aux liens universels de l'application iOS, qu'il est interdit de modifier. Proposition : aucune action, sauf décision du propriétaire sur l'application.
+- **`/assets/glitch-g7.webp`** : l'image est référencée dans `data/glitchs.json` (glitch g7, duplication du butin) mais le fichier n'existe pas. Elle est publiée dans `assets/glitchs.json`, d'où l'exploration par Google. Proposition : retirer la référence ou ajouter une image dont les droits sont sûrs. Correction factuelle, à faire avec accord.
+- **`/*`** : vient du motif `"href_matches":"/*"` des règles de préchargement (`speculationrules`) présentes sur les 699 pages. C'est un motif et non un lien. Proposition : aucune action, l'effet est négligeable (hypothèse).

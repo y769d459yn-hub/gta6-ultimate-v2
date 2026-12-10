@@ -44,7 +44,10 @@
    },
    "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
    "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
-  }
+  },
+  "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
+  "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
+  "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
  },
  "a_faire": [
   "pages courtes (7c)",
