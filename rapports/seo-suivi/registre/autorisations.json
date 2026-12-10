@@ -1,0 +1,4 @@
+{
+  "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
+  "autorisations": []
+}
