@@ -1,0 +1,66 @@
+{
+ "_note": "Garages et propriétés de GTA VI, relevé du 10/12/2026. Règle de fiabilité du 10/12 : « confirme » = au moins deux sources indépendantes lues ou une source officielle explicite ; sinon « a-confirmer ». GTA Wiki (carte des garages mise à jour automatiquement) et Open GTA 6 Map donnent les mêmes données : ils comptent pour UNE seule source. Aucune photo n'est publiée tant que ses droits ne sont pas vérifiés. Les champs « carte » renvoient aux repères déjà en ligne (identifiants o-… jamais renommés).",
+ "verifie": "2026-12-10",
+ "version_jeu": "non précisée par les sources (pages mises à jour du 24/11 au 10/12/2026)",
+ "achat": {
+  "app": "Vice City Real Estate",
+  "deblocage": "Mission « Daily Driver » (chapitre 2), donnée par Moses : l'appli Vice City Real Estate s'installe sur le téléphone.",
+  "deblocage_mission": "daily-driver",
+  "deblocage_sources": ["gamesgg-garages", "meowdb-garages", "beebom-garages"],
+  "reduction": {
+   "taux": 0.2,
+   "condition": "Statut BuckMe Gold (games.gg) ou 100 000 $ sur l'épargne familiale BuckMe (NiaMeowDB) : la réduction de 20 % est confirmée, sa condition exacte reste à confirmer. L'appli affiche directement le prix réduit.",
+   "sources": ["meowdb-garages", "gamesgg-garages"],
+   "statut": "confirme"
+  },
+  "trophee": {
+   "nom": "Little Boxes",
+   "condition": "Posséder les 8 garages à vendre. Les garages offerts par l'histoire, les éditions et GTA+ ne comptent pas.",
+   "niveau": "bronze",
+   "niveau_sources": ["meowdb-garages"],
+   "sources": ["gamesgg-garages", "meowdb-garages"],
+   "statut": "confirme"
+  },
+  "capacite": "Chaque garage à vendre a 1 place, quel que soit son prix.",
+  "capacite_sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]
+ },
+ "proprietes": [
+  {"id": "mitchel-auto-center", "nom": "Mitchel Auto Center", "variantes": ["Mitchell Auto Center"], "type": "achat", "zone": "Port Gellhorn (Kelly County)", "secteur": "kelly", "prix": 5000, "prixReduit": 4000, "places": 1, "chapitre": 2, "carte": "o-garage-002", "note": "Orthographe « Mitchel » chez NiaMeowDB et sur la carte des joueurs, « Mitchell » chez games.gg.", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "persistence-road", "nom": "Persistence Road Garage", "type": "achat", "zone": "Bellville (sud du Leonard County)", "secteur": "leonard", "prix": 9500, "prixReduit": 7600, "places": 1, "chapitre": 2, "carte": "o-garage-005", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "7th-avenue", "nom": "7th Avenue Garage", "type": "achat", "zone": "Vice-Dale County, à l'est de l'aéroport de Vice City", "secteur": "vice-city", "prix": 15000, "prixReduit": 12000, "places": 1, "chapitre": 2, "carte": "o-garage-003", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "store-n-bolt", "nom": "Store n' Bolt", "type": "achat", "zone": "Nord d'Ambrosia", "secteur": "ambrosia", "prix": 21000, "prixReduit": 16800, "places": 1, "chapitre": 2, "carte": "o-garage-009", "note": "Selon NiaMeowDB, il n'apparaît pas tout de suite dans l'appli au début du chapitre 2 (à confirmer).", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "wyatt-motors", "nom": "Wyatt Motors", "type": "achat", "zone": "Centre d'Ambrosia", "secteur": "ambrosia", "prix": 27000, "prixReduit": 21600, "places": 1, "chapitre": 2, "carte": "o-garage-006", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "vela-rota-drive", "nom": "Vela Rota Drive Garage", "type": "achat", "zone": "Capri", "secteur": "capri", "prix": 30000, "prixReduit": 24000, "places": 1, "chapitre": 2, "carte": "o-garage-004", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "bonita-court", "nom": "Bonita Court Garage", "type": "achat", "zone": "Washington Island (Vice Beach)", "secteur": "vice-beach", "prix": 42500, "prixReduit": 34000, "places": 1, "chapitre": 2, "carte": "o-garage-007", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "atlantic-court", "nom": "Atlantic Court Garage", "type": "achat", "zone": "Ocean Beach (Vice Beach)", "secteur": "vice-beach", "prix": 50000, "prixReduit": 40000, "places": 1, "chapitre": 2, "carte": "o-garage-008", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "gtawiki-planques"]},
+
+  {"id": "port-gellhorn-station", "nom": "Port Gellhorn Station Garage", "type": "histoire", "zone": "Port Gellhorn", "secteur": "kelly", "places": 1, "chapitre": 2, "deblocage": "Offert en terminant « Daily Driver » (missions de Moses).", "mission": "daily-driver", "carte": "o-garage-010", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "beebom-garages"]},
+  {"id": "thompson-court", "nom": "Thompson Court Garage", "type": "histoire", "zone": "Ocean Beach (Vice Beach)", "secteur": "vice-beach", "places": 2, "chapitre": 4, "deblocage": "Pendant « Company Cars » : parle au concierge.", "mission": "company-cars", "carte": "o-garage-011", "statut": "confirme", "sources": ["gamesgg-garages", "meowdb-garages", "beebom-garages"]},
+  {"id": "ne-15th-street", "nom": "NE 15th Street Garage", "type": "histoire", "zone": "Stockyard, Vice City", "secteur": "vice-city", "places": 2, "chapitre": 5, "deblocage": "Offert en terminant « Operation Savage Glory ».", "mission": "operation-savage-glory", "carte": "o-garage-012", "note": "Nombre de places selon games.gg seulement : à confirmer.", "statut": "confirme", "sources": ["gamesgg-garages", "beebom-garages"]},
+  {"id": "pegassi-residences-garage", "nom": "Pegassi Residences Garage", "type": "histoire", "zone": "Tequesta Retreat, Vice City", "secteur": "vice-city", "places": 3, "chapitre": 5, "deblocage": "Offert en terminant « Operation Savage Glory », avec la dernière planque.", "mission": "operation-savage-glory", "carte": "o-garage-013", "note": "Nombre de places selon games.gg seulement : à confirmer.", "statut": "confirme", "sources": ["gamesgg-garages", "beebom-garages"]},
+
+  {"id": "del-rio-boulevard", "nom": "Del Rio Boulevard Garage", "type": "secret", "zone": "La Perle, Vice City (à côté de l'ancien Auntie's Place)", "secteur": "vice-city", "chapitre": 3, "deblocage": "Dans l'appartement de Vice City, déverrouille l'ordinateur portable (mot de passe : Muffins, Queen, 15), lis les messages, puis tape 92665 sur le clavier à droite de la porte du garage. Il devient ta propriété, avec la Pfister Growler rose de Vanessa.", "services": ["Gestion des armes (selon games.gg)"], "places": null, "carte": "o-garage-016", "note": "Si le garage n'apparaît pas tout de suite dans tes propriétés, dors une fois (games.gg). Nombre de places non précisé.", "statut": "confirme", "sources": ["gamesgg-growler", "meowdb-garages", "gtawiki-planques"]},
+  {"id": "southside-storage", "nom": "Southside Storage", "type": "secret", "zone": "Vice City (emplacement indicatif)", "secteur": "vice-city", "places": 1, "chapitre": 3, "deblocage": "Photographie les 5 fresques 1010, puis tape 1010 sur le clavier à côté du rideau : le garage devient à toi avec la '95 Grotti Cheetah 1010.", "carte": "o-garage-017", "note": "Beebom le dit manquable (à faire avant le chapitre 4) : à confirmer. L'emplacement varie selon les guides.", "statut": "confirme", "sources": ["beebom-1010", "gtawiki-planques"]},
+  {"id": "domestic-timbers", "nom": "Domestic Timbers", "type": "secret", "zone": "Vice City (emplacement indicatif)", "secteur": "vice-city", "places": null, "chapitre": null, "deblocage": "Récompense de Randy une fois toutes ses missions de véhicules terminées (liste de souhaits puis « Delivery Day »), avec la Pegassi Tempesta.", "carte": "o-garage-018", "note": "Emplacement et nombre de places non concordants selon les guides : à confirmer.", "statut": "confirme", "sources": ["gamesgg-tempesta", "gtawiki-planques"]},
+
+  {"id": "paradise-garage", "nom": "Paradise Garage", "type": "edition", "edition": "Édition Ultimate", "zone": "Watson Bay (nord-est)", "secteur": "grassrivers", "places": null, "chapitre": 2, "deblocage": "Contenu de l'édition Ultimate, remis par Wyman au chapitre 2, avec la '67 Vapid Dominator Buggy.", "services": ["Casier d'armes", "Dépôt sécurisé du butin à revendre"], "carte": "o-garage-001", "statut": "confirme", "sources": ["rockstar-editions", "gamesgg-garages", "meowdb-garages"]},
+  {"id": "shore-court", "nom": "Shore Court Garage", "type": "edition", "edition": "Vintage Vice City Pack", "zone": "Près d'Ocean Beach (Vice Beach)", "secteur": "vice-beach", "places": null, "chapitre": 3, "deblocage": "Contenu du Vintage Vice City Pack, disponible au chapitre 3, avec la '55 Vapid Stanier.", "services": ["Casier d'armes", "Dépôt sécurisé du butin à revendre"], "carte": "o-garage-014", "statut": "confirme", "sources": ["rockstar-editions", "gamesgg-garages", "meowdb-garages"]},
+  {"id": "caledonia-boulevard", "nom": "Caledonia Boulevard Garage", "type": "gtaplus", "edition": "GTA+", "zone": "Crosstown, Vice City", "secteur": "vice-city", "places": 1, "chapitre": 3, "deblocage": "Pour les membres GTA+ : à récupérer dès le chapitre 3, avec la '90 Annis Venturas BLVD Elegy.", "restriction": "Abonnement GTA+ requis pour le récupérer.", "carte": "o-garage-019", "statut": "confirme", "sources": ["rockstar-gtaplus", "meowdb-garages"]}
+ ],
+ "planques": [
+  {"id": "maison-jason", "nom": "Maison de Jason", "zone": "Key Lento (Leonida Keys)", "chapitre": 1, "debut": "gone-fishing", "fin": "home-sweet-home", "carte": "planque-jason"},
+  {"id": "starlet-motel", "nom": "Starlet Motel", "zone": "Port Gellhorn", "chapitre": 2, "debut": "discharge-time", "fin": "checking-out", "carte": "planque-starlet"},
+  {"id": "bayside", "nom": "Appartement de Bayside", "zone": "Bayside, Vice City", "chapitre": 3, "debut": "welcome-to-vice-city", "fin": "the-cartel-heist", "carte": "planque-lucia"},
+  {"id": "y-hotel-701", "nom": "Hôtel Y, suite 701", "zone": "Ocean Beach (Vice Beach)", "chapitre": 4, "debut": "ocean-beach", "fin": "sunset", "carte": "planque-y"},
+  {"id": "pegassi-penthouse", "nom": "Penthouse des Pegassi Residences (tour est)", "zone": "Tequesta Retreat, Vice City", "chapitre": 5, "debut": "operation-savage-glory", "fin": null, "carte": null}
+ ],
+ "planques_note": "Les planques viennent de l'histoire : elles ne s'achètent pas. Débuts et fins selon GTA Wiki (missions à confirmer par une seconde source).",
+ "planques_sources": ["gtawiki-planques", "timesaver-safehouses", "gtabase-properties"],
+ "buckme_gold": {"etapes": ["La réduction de 20 % sur les 8 garages à vendre est confirmée par deux guides : les 200 000 $ passent à 160 000 $, et l'appli Vice City Real Estate affiche directement le prix réduit.", "La condition exacte diffère selon les sources. Pour games.gg, c'est un avantage du statut BuckMe Gold (chapitre 3, mission « Credit Check »). Pour NiaMeowDB, il faut placer 100 000 $ sur l'épargne familiale (Family Savings) de BuckMe. Les deux conditions peuvent coïncider dans une partie normale, mais ce point reste à confirmer.", "Attention : l'argent placé sur l'épargne familiale ne peut plus être retiré (NiaMeowDB). Ne le fais que si tu comptes acheter plusieurs garages : la réduction rapporte au maximum 40 000 $ sur les 8 garages.", "Les autres paliers de BuckMe donnent d'autres avantages (selon games.gg et NiaMeowDB) : 20 % de réduction sur les trajets RydeMe au statut Silver, 10 % sur les livrées au statut Premium."], "sources": ["gamesgg-family-savings", "meowdb-buckme", "gamesgg-garages", "meowdb-garages"]},
+ "non_confirmes": [
+  {"nom": "Scuttlebutt Drive Garage", "zone": "Key Lento", "secteur": "leonida-keys", "signale": "Présenté comme garage à acheter par une seule source (GTA Wiki / Open GTA 6 Map), alors que les autres guides comptent 8 garages à vendre.", "carte": "o-garage-015"},
+  {"nom": "Diablo Roofing Garage", "zone": "Vice City", "secteur": "vice-city", "signale": "Une seule source, prix et places inconnus.", "carte": "o-garage-020"},
+  {"nom": "McClane Garage", "zone": "Hamlet", "signale": "Une seule source, prix et places inconnus.", "carte": "o-garage-021"}
+ ],
+ "pas_des_garages": "Les ateliers de personnalisation (Garage auto), les Pay 'n' Spray, les stations de lavage et les garages d'opérations de gangs (ex. JanJak's) ne s'achètent pas et ne servent pas à ranger un véhicule."
+}
