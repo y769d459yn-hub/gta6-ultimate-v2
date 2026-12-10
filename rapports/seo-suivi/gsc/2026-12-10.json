@@ -2,10 +2,155 @@
  "_note": "Données Search Console transmises par le propriétaire le 10/12/2026 (captures). Faits constatés ; aucune cause n'en est déduite.",
  "actions_manuelles": "aucun problème",
  "securite": "aucun problème",
- "indexation": {"url_connues": 793, "indexees": 453, "non_indexees": 340, "canonical_correct": 71, "redirections": 37, "detectees_non_indexees": 191, "explorees_non_indexees": 13, "noindex": 28},
- "pages_indexees": {"2026-11-24": 355, "2026-11-28": 369, "2026-12-01": 382, "2026-12-05": 453, "2026-12-07": 453},
- "detectees_non_indexees_par_rubrique": {"missions": 132, "vehicules": 37, "lieux": 16, "collections": 4, "astuces": 2, "precedent": {"total": 248, "lieux": 71}},
- "explorees_non_indexees_visibles": {"exploration": "2026-12-08", "urls": ["dossiers/cambriolages-et-police/", "dossiers/animaux-et-chasse/", "dossiers/argent-et-proprietes/", "dossiers/commandes/", "dossiers/fins-et-choix/", "dossiers/missions-secondaires/", "dossiers/personnage-et-loisirs/", "dossiers/radios/", "missions/island-dreams/", "carte/?focus=o-unique-weapon-071"], "autres": "3 URL non visibles dans les captures"},
- "noindex_anciens": {"constat": "fiches véhicules explorées les 25 et 26/11, avant la correction du 01/12", "test_en_direct": {"url": "vehicules/grotti-bestia-gts/", "date": "2026-12-10T08:18", "resultat": "accessible, indexable, fil d'Ariane valide, métadonnées d'image valides (avertissements non critiques)"}},
- "exploration": {"demandes": 2970, "telecharge_mo": 52, "reponses": {"200": 0.99, "404": 0.01, "301": "<0,01", "5xx": "<0,01"}, "objectif": {"actualisation": 0.63, "decouverte": 0.37}, "types": {"html": 0.63, "image": 0.16, "javascript": 0.13, "css": 0.03, "json": 0.03}, "googlebot": {"smartphone": 0.31, "ordinateur": 0.08}, "temps_reponse_js_ms": 45, "tendance": "forte baisse après le lancement, point bas vers le 03/12, plusieurs reprises depuis", "manquant": "état de l'hôte et détail des erreurs"}
+ "indexation": {
+  "url_connues": 793,
+  "indexees": 453,
+  "non_indexees": 340,
+  "canonical_correct": 71,
+  "redirections": 37,
+  "detectees_non_indexees": 191,
+  "explorees_non_indexees": 13,
+  "noindex": 28
+ },
+ "pages_indexees": {
+  "2026-11-24": 355,
+  "2026-11-28": 369,
+  "2026-12-01": 382,
+  "2026-12-05": 453,
+  "2026-12-07": 453
+ },
+ "detectees_non_indexees_par_rubrique": {
+  "missions": 132,
+  "vehicules": 37,
+  "lieux": 16,
+  "collections": 4,
+  "astuces": 2,
+  "precedent": {
+   "total": 248,
+   "lieux": 71
+  }
+ },
+ "explorees_non_indexees_visibles": {
+  "exploration": "2026-12-08",
+  "urls": [
+   "dossiers/cambriolages-et-police/",
+   "dossiers/animaux-et-chasse/",
+   "dossiers/argent-et-proprietes/",
+   "dossiers/commandes/",
+   "dossiers/fins-et-choix/",
+   "dossiers/missions-secondaires/",
+   "dossiers/personnage-et-loisirs/",
+   "dossiers/radios/",
+   "missions/island-dreams/",
+   "carte/?focus=o-unique-weapon-071"
+  ],
+  "autres": "3 URL non visibles dans les captures"
+ },
+ "noindex_anciens": {
+  "constat": "fiches véhicules explorées les 25 et 26/11, avant la correction du 01/12",
+  "test_en_direct": {
+   "url": "vehicules/grotti-bestia-gts/",
+   "date": "2026-12-10T08:18",
+   "resultat": "accessible, indexable, fil d'Ariane valide, métadonnées d'image valides (avertissements non critiques)"
+  }
+ },
+ "exploration": {
+  "demandes": 2970,
+  "telecharge_mo": 52,
+  "reponses": {
+   "200": 0.99,
+   "404": 0.01,
+   "301": "<0,01",
+   "5xx": "<0,01"
+  },
+  "objectif": {
+   "actualisation": 0.63,
+   "decouverte": 0.37
+  },
+  "types": {
+   "html": 0.63,
+   "image": 0.16,
+   "javascript": 0.13,
+   "css": 0.03,
+   "json": 0.03
+  },
+  "googlebot": {
+   "smartphone": 0.31,
+   "ordinateur": 0.08
+  },
+  "temps_reponse_js_ms": 45,
+  "tendance": "forte baisse après le lancement, point bas vers le 03/12, plusieurs reprises depuis",
+  "manquant": "état de l'hôte et détail des erreurs 404 et 5XX (exemples d'URL)"
+ },
+ "verifications_manuelles_10_12": {
+  "_note": "Vérifications manuelles du propriétaire dans Search Console le 10/12/2026 (second envoi). Faits constatés ; aucune cause n'en est déduite.",
+  "sitemap": {
+   "etat": "traité avec succès",
+   "date": "2026-12-10",
+   "url_decouvertes": 687
+  },
+  "indexation_filtree_sitemap": {
+   "indexees": 428,
+   "non_indexees": 193,
+   "detectees_non_indexees": 191,
+   "explorees_non_indexees": [
+    {
+     "url": "missions/island-dreams/",
+     "derniere_exploration": "2026-12-08"
+    },
+    {
+     "url": "a-propos/",
+     "derniere_exploration": "2026-12-05"
+    }
+   ]
+  },
+  "ecart_rapports": {
+   "valeur": 66,
+   "lecture": "écart entre le rapport du sitemap et celui de l'indexation, possiblement lié à la synchronisation des rapports ; ce n'est pas une erreur technique confirmée"
+  },
+  "exploration": {
+   "demandes": 2970,
+   "reponses": {
+    "200": "99 %",
+    "404": "1 %",
+    "301": "<1 %",
+    "5xx": "<1 %"
+   }
+  },
+  "actions_manuelles": "aucune",
+  "securite": "aucun problème",
+  "liens_externes": "rapport encore en cours de traitement chez Google",
+  "inspections": [
+   {
+    "url": "vehicules/benefactor-dubsta/",
+    "groupe": "test",
+    "derniere_exploration": "2026-12-04T20:33:08",
+    "exploration_autorisee": true,
+    "indexation_autorisee": true,
+    "canonical": "correcte, acceptée par Google"
+   },
+   {
+    "url": "vehicules/maibatsu-manchez/",
+    "groupe": "test",
+    "etat": "indexée",
+    "derniere_exploration": "2026-12-08T06:32:16",
+    "canonical": "correcte"
+   },
+   {
+    "url": "carte/",
+    "etat": "indexée",
+    "derniere_exploration": "2026-12-05T14:55:17",
+    "canonical": "correcte"
+   },
+   {
+    "url": "vehicules/grotti-bestia-gts/",
+    "constat": "ancien noindex détecté le 25/11 ; test en ligne du 10/12 positif, indexation autorisée"
+   }
+  ],
+  "lecture": [
+   "Dubsta, Manchez et carte/ ont été explorées avant les mises en ligne du 10/12 (#187 et #188) : Google n'a pas encore vu les nouvelles versions ; le test démarre pour chaque fiche à sa réexploration.",
+   "Les erreurs temporaires de traitement du sitemap visibles dans certaines inspections ne sont pas une panne générale : le rapport principal confirme le traitement réussi.",
+   "Les 8 dossiers et carte/?focus=o-unique-weapon-071, vus en « explorées, non indexées » dans le rapport non filtré, n'apparaissent pas dans la vue filtrée par sitemap (carte/?focus n'est pas dans le sitemap) ; leur état d'indexation actuel n'est pas confirmé."
+  ]
+ }
 }
