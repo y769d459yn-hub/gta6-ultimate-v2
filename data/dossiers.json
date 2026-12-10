@@ -468,7 +468,7 @@
      "items": [
       {
        "t": "Rencontre extraterrestre",
-       "d": "Où : Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret du comté de Mariana, au sud de Hamlet. Avant : Chapitre 2. De nuit (heure variable selon les sources : vers 2 h pour GTAside, « après 14 h » pour Dexerto). Seul, sans ton partenaire. 1) Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent. 2) Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles plusieurs jours plus tard. 3) Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base. 4) Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (2134, 2314, 1324… selon les joueurs). 5) Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console au vert, refais l'énigme de la bouteille de lait. 6) Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police. Récompense : Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
+       "d": "Où : Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret près de l'aérodrome de Southpoint, au sud de Hamlet. Avant : Chapitre 2. De nuit uniquement : vers 2 h selon Beebom et games.gg (créneau de 2 h à 6 h), après 22 h selon GTA Wiki. Aucune source vérifiée ne signale d'apparition en journée. Seul, sans ton partenaire. 1) Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent. 2) Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles près du lieu, le lendemain ou quelques jours plus tard selon les sources. 3) Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base. 4) Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (3142, 3412, 3124, 2314, 1324… selon les guides et les joueurs). 5) Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console à la même couleur (bleu selon GTA Wiki, vert selon PC Gamer), refais l'énigme de la bouteille de lait. 6) Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police. Récompense : Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
        "carte": "o-random-event-063"
       },
       {
@@ -483,7 +483,7 @@
       },
       {
        "t": "Bud, chasseur d'extraterrestres",
-       "d": "Vers 19 h, debout sur sa voiture, il essaie d'attirer les extraterrestres.",
+       "d": "Debout sur sa voiture, il essaie d'attirer les extraterrestres (vers 19 h selon des joueurs, horaire à confirmer).",
        "carte": "o-random-event-178"
       },
       {
@@ -929,7 +929,7 @@
     ],
     [
      "Comment trouver les OVNI ?",
-     "Ce sont des événements aléatoires : passe aux endroits indiqués sur la carte, surtout la nuit, et active le mode Focus."
+     "L'enlèvement par l'OVNI se déclenche la nuit, vers 2 h selon plusieurs guides, à partir du chapitre 2, près du Starlet Motel (comté de Kelly). Aucune source vérifiée ne signale d'OVNI en journée. Passe aux endroits indiqués sur la carte et active le mode Focus."
     ],
     [
      "Comment avoir la tenue « Casa de Papel » dans GTA 6 ?",
@@ -1040,6 +1040,18 @@
     [
      "Dexerto.fr : Où trouver l'OVNI dans GTA 6",
      "https://www.dexerto.fr/gta/easter-egg-ovni-gta-6-1664644/"
+    ],
+    [
+     "Beebom : GTA 6 UFO location and trophy guide",
+     "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+    ],
+    [
+     "games.gg : Where to find the UFO in GTA 6",
+     "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/"
+    ],
+    [
+     "PC Gamer : GTA 6 alien and UFO location",
+     "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/"
     ],
     [
      "MeowDB : GTA 6 Permanent Stat Boosts: All 9 Missions",
@@ -2783,7 +2795,7 @@
       },
       {
        "t": "Enlèvement extraterrestre (UFO Abduction)",
-       "d": "Chapitre 2. Déblocage : Trouver de nuit (après 22 h, à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille). Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn). Déroulé : 1) Trouve la voiture abandonnée (vérifie avec le Focus). 2) Suis la piste de vêtements jusqu'à une femme à aider. 3) Retourne à la voiture. 4) Va dormir : tu te réveilles dans le vaisseau. 5) Salle des œufs, globe, porte à code, panneau lumineux, trois portes. 6) Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau. 7) Sors du complexe. Récompense : Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
+       "d": "Chapitre 2. Déblocage : Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ; à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille). Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn). Déroulé : 1) Trouve la voiture abandonnée (vérifie avec le Focus). 2) Suis la piste de vêtements jusqu'à une femme à aider. 3) Retourne à la voiture. 4) Va dormir : tu te réveilles dans le vaisseau. 5) Salle des œufs, globe, porte à code, panneau lumineux, trois portes. 6) Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau. 7) Sors du complexe. Récompense : Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
        "carte": "o-random-event-016"
       },
       {
