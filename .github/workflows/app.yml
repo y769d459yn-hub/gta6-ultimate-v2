@@ -123,7 +123,7 @@ jobs:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
     # macOS 15 Apple Silicon (image macos-15 : Xcode 16.x et 26.x installés) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - name: Choisir le Xcode le plus récent (26 exigé par Apple pour TestFlight et l'App Store)
@@ -172,7 +172,7 @@ jobs:
     name: TestFlight (sur demande)
     needs: [contenu, ios]
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
