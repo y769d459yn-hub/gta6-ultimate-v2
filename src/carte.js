@@ -26,6 +26,8 @@
   // points marqués « trouvé » (gardés sur cet appareil, synchronisés par le compte s'il existe : même clé qu'avant)
   const KEY_T = 'lg:carte-trouves';
   let trouves = new Set(); try { trouves = new Set(JSON.parse(store.get(KEY_T) || '[]')); } catch (e) { /* */ }
+  // « possede:… » (garages possédés, page Garages) partage cette liste synchronisée sans être un repère trouvé
+  const nT = () => [...trouves].filter((id) => !id.startsWith('possede:')).length;
   const saveT = () => store.set(KEY_T, JSON.stringify([...trouves]));
   let dernier = null; // dernière action « trouvé », pour pouvoir l'annuler
   // clics sur les recherches populaires : comptés sur cet appareil (et en compteur anonyme s'il est actif), jamais affichés comme des statistiques
@@ -524,7 +526,7 @@
           ${c.sous.length ? `<div class="pn-fsub" data-fsub="${c.id}"${on && s && s.size ? '' : ' hidden'}>${c.sous.map((x) => `<button type="button" class="pn-chip" data-fs="${c.id}:${x.id}" aria-pressed="${!!(on && s && s.has(x.id))}">${escH(x.nom)} <small>${nS(c.id, x.id)}</small></button>`).join('')}</div>` : ''}</li>`;
       }).join('')}</ul>`)}
       ${sects.length ? sect('Localisation', `<label class="pn-sect"><span class="sr-only">Région ou quartier</span><select data-sect><option value="">Toutes les régions</option>${sects.map((x) => `<option value="${escH(x)}"${x === opt.sect ? ' selected' : ''}>${escH(x)} (${secteurs[x]})</option>`).join('')}</select></label><p class="pn-fs-n">Seuls les repères dont le quartier est connu sont filtrés.</p>`) : ''}
-      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', trouves.size ? `N’affiche que les non trouvés (${trouves.size} marqué${trouves.size > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
+      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
       ${sect('Fiabilité', `${nVerif ? tog('verif', 'Confirmés uniquement', `${nVerif} repère${nVerif > 1 ? 's' : ''} confirmé${nVerif > 1 ? 's' : ''}`) : ''}${nApprox ? tog('approx', 'Afficher les emplacements approximatifs', `Zone seulement (${nApprox})`) : ''}${nNc ? tog('nonconf', 'Afficher les informations non vérifiées', `${nNc} repères masqués par défaut`) : ''}${nPr ? tog('prouve', 'Uniquement les emplacements prouvés', `${nPr} repères : capture prise en jeu sur place ou deux sources concordantes`) : ''}${nHv ? tog('tousv', 'Afficher tous les véhicules', `${nHv} masqués par défaut : véhicules ordinaires (note sous 60) et emplacements non vérifiés`) : ''}<p class="pn-fs-n">Aucun emplacement n’est encore vérifié en jeu par notre équipe : « Confirmé » s’appuie sur une source officielle et une source indépendante.</p>`)}
       ${sect('Autres options', `${nSp ? tog('spoil', 'Masquer les spoilers', 'Cache les lieux des missions de l’histoire') : ''}${nRar ? tog('rares', 'Uniquement les éléments rares', 'Véhicules et armes uniques, objets rares') : ''}${nGl ? tog('gl', 'Uniquement les lieux de glitchs', `${nGl} lieux utilisés dans un tutoriel de glitch`) : ''}${commu.length ? tog('commu', 'Lieux de la communauté (GTADB)', 'Non vérifiés, visibles en zoomant') : ''}`)}
       <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
@@ -701,10 +703,16 @@
     const ouMini = ou.length ? ou : secteur(f) ? [secteur(f)] : [];
     const mini = veh ? `<div class="pn-vmini">${variante ? `<span class="pn-vmini-v">${ic('diamond')}Variante à livrée spéciale du modèle ${escH(f.vn)}</span>` : ''}${ouMini.length ? `<span class="pn-vmini-l">${ic('pin')}${escH(ouMini.join(' · '))}</span>` : ''}${f.url ? `<a class="pn-vmini-a" href="${ROOT}${f.url}${/^v-/.test(f.id) ? '' : '#sig-' + encodeURIComponent(f.id)}">${ic('guide')}<span>${variante ? 'Fiche du modèle' : 'Voir la fiche complète'}</span></a>` : ''}</div>` : '';
     const glx = (f.gl || []).length ? `<div class="pn-gl">${f.gl.map((x) => `<a class="pn-full${x.s === state.glitch ? ' pn-full--gl' : ''}" href="${ROOT}glitchs/${escH(x.s)}/">${ic('bolt')}<span>${x.e ? x.e + ' ' : ''}${x.s === state.glitch ? 'Retour au tutoriel' : 'Glitch ici'} : ${escH(x.t)}${x.n ? ` <small>· étape ${x.n}</small>` : ''}${x.p ? ` <small>· ${x.p === 2 ? 'méthode fausse' : 'patché, ne fonctionne plus'}</small>` : ''}</span>${ic('arrow-right')}</a>`).join('')}</div>` : '';
-    showPanel(`${veh ? enTete + mini + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
+    // véhicule avec fiche : l'ajouter à « Mon garage » (même liste trouves, entrée « possede:veh:<slug> » ignorée par le compteur)
+    const gvS = veh && f.url && (f.url.match(/^vehicules\/([^/]+)\/$/) || [])[1], gvId = gvS ? 'possede:veh:' + gvS : '';
+    const gvN = () => [...trouves].filter((x) => x === gvId || x.startsWith(gvId + '~')).length, gvTxt = (n) => n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage';
+    const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${gvN() ? ' is-on' : ''}" data-gv-add aria-pressed="${gvN() > 0}">${ic('car')}<span>${gvTxt(gvN())}</span></button>` : '';
+    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
     panel.classList.add('pn-fiche'); panel.classList.toggle('pn-veh', veh); if (veh) taillePanneau('compact');
     bindNav();
     const bt = $('[data-found]', panel);
+    const gvB = $('[data-gv-add]', panel);
+    if (gvB) gvB.addEventListener('click', () => { if (gvN()) { location.href = ((window.LG && LG.ROOT) || '../') + 'mon-garage/'; return; } trouves.add(gvId); trouves.delete('possede:vsouhait:' + gvS); saveT(); gvB.setAttribute('aria-pressed', true); gvB.classList.add('is-on'); $('span', gvB).textContent = gvTxt(gvN()); LG.toast && LG.toast('Ajouté à ton garage', 'check'); });
     const majT = () => { const on = trouves.has(f.id); bt.setAttribute('aria-pressed', on); bt.classList.toggle('is-on', on); $('span', bt).textContent = foundTxt(f, on); };
     bt.addEventListener('click', () => {
       const on = !trouves.has(f.id); marquer(f, on); majT();

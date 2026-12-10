@@ -270,6 +270,9 @@ const CARTE = read('carte.json');
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
+const CO = site.carteOptions;
+const SECRETS_D = {}; // repère -> sections du dossier « secrets » qui le citent
+for (const d of DOSSIERS.filter((x) => x.slug === 'secrets')) d.sections.forEach((s, i) => (s.items || []).forEach((it) => { if (it.carte) (SECRETS_D[it.carte] ||= []).push('secrets:' + i); }));
 const dossierArgentV200 = DOSSIERS.find(d => d.slug === "argent-rapide");
 if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner de l’argent rapidement dans GTA 6 ?", "seo": "GTA 6 : comment gagner de l’argent rapidement ?", "desc": "Comment gagner de l’argent dans GTA 6 : activités par chapitre, revente de véhicules, trésors, billets marqués et méthodes à confirmer.", "reponse": "Compare les activités selon ton chapitre, les conditions d’accès et les gains réellement obtenus. Les déblocages, montants et méthodes présentés ci-dessous restent à vérifier indépendamment.", "sections": [{"titre": "Chapitre 1 : bien débuter", "icon": "bolt", "items": [{"t": "Progresser dans l’histoire", "d": "Évite d’accumuler inutilement des économies avant la fin du chapitre.", "lien": "astuces/argent-debut/"}, {"t": "Plongées au trésor", "d": "Découvre les épaves avec Kenton.", "lien": "astuces/plongees-kenton/"}, {"t": "Cachettes et opérations de gangs", "d": "Le butin varie selon le lieu.", "lien": "astuces/caches-argent/"}]}, {"titre": "Chapitre 2 : vendre des véhicules", "icon": "car", "items": [{"t": "Moses", "d": "Montant indicatif signalé : environ 1 000 $ ou davantage selon le véhicule sans traceur, à confirmer.", "lien": "astuces/vendre-voitures-moses/"}, {"t": "Chasse", "d": "Les récompenses varient selon les animaux.", "lien": "astuces/chasse/"}]}, {"titre": "Chapitre 3 et après", "icon": "trophy", "items": [{"t": "Randy", "d": "Les véhicules recherchés peuvent être mieux rémunérés.", "lien": "astuces/vendre-voitures-randy/"}, {"t": "Bijouteries et grandes banques", "d": "Déblocage des grandes banques signalé vers la fin du chapitre 4, à confirmer.", "lien": "astuces/braquer-bijouteries/"}, {"t": "Receleurs", "d": "Compare les spécialités et la valeur réelle du butin.", "lien": "astuces/ou-vendre-butin/"}, {"t": "Distributeurs", "d": "Gains variables et billets marqués possibles.", "lien": "astuces/distributeurs/"}, {"t": "Fourgons blindés", "d": "Vérifie les activités proposées par Yasmani.", "lien": "astuces/fourgons-blindes/"}]}, {"titre": "Protéger ses économies", "icon": "shield", "items": [{"t": "Compte et épargne", "d": "Le compte courant ne garantit pas une protection intégrale.", "lien": "astuces/garder-son-argent/"}, {"t": "Billets marqués", "d": "Vérifie les conditions de revente selon ton chapitre.", "lien": "astuces/billets-marques/"}]}, {"titre": "Codes et glitchs", "icon": "code", "items": [{"t": "Code argent", "d": "Vérifie le déblocage et les effets sur la sauvegarde.", "lien": "astuces/code-argent/"}, {"t": "Glitchs", "d": "Vérifie la compatibilité avec la version actuelle du jeu.", "lien": "glitchs/"}]}], "liens": ["astuces/garder-son-argent/", "astuces/ou-vendre-butin/", "astuces/billets-marques/", "codes/"], "faq": [["Comment gagner de l’argent au début ?", "Privilégie la progression et les activités accessibles dans ton chapitre."], ["Où vendre les véhicules ?", "Les déblocages de Moses au chapitre 2 et de Randy au chapitre 3 sont signalés mais restent à confirmer."], ["Les gains sont-ils garantis ?", "Non, ils varient selon les objets, véhicules et conditions de jeu."], ["Le code argent permet-il de conserver ses gains ?", "Les codes peuvent empêcher la sauvegarde : ne compte pas sur eux pour ta progression."], ["Quelle méthode rapporte le plus ?", "Aucun classement fiable des gains par minute n’a encore été établi. Compare les gains nets, le temps nécessaire et les conditions de déblocage."], ["Que faire des billets marqués ?", "Consulte le guide dédié pour les conditions de revente signalées et leur niveau de confirmation."]], "sources": [["PowerPyx", "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"], ["GTABase", "https://www.gtabase.com/fr/gta-6/articles/comment-gagner-de-largent-rapidement-dans-gta-6"], ["PC Gamer", "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"], ["GamesRadar+", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/"]]});
 {
@@ -592,7 +595,7 @@ if (CARTES) {
   }
   const carteDe = Object.fromEntries(CARTES.cartes.map((k) => [k.id, k]));
   const libK = (id) => { const k = carteDe[id]; return k ? `${k.nom} (${k.var.toLowerCase()}), ${colNom[k.col].nom} n° ${k.num}` : ''; };
-  for (const r of CARTES.reperes) {
+  for (let r of CARTES.reperes) {
     if (ids.has(r.id)) throw new Error(`cartes.json : repère ${r.id} à la fois carte et autre repère`);
     const K = r.carte ? carteDe[r.carte] : null;
     const T = {
@@ -602,6 +605,8 @@ if (CARTES) {
       ambigu: [`${r.n} (variante à identifier)`, 'Repère de carte signalé par les joueurs : la personne est identifiée, mais pas la couleur. Il ne compte pour aucune variante.', 'nonverif'],
       inconnu: [`${r.n} (repère à identifier)`, 'Repère de carte signalé par les joueurs, qui ne correspond à aucune carte de la liste des 480.', 'nonverif'],
     }[r.classe];
+    const douteux = /^Emplacement douteux/.test(r.d || ''); // retiré par la carte des joueurs : la mention passe en tête
+    if (douteux) { T[0] += ' (emplacement douteux)'; T[1] = r.d; r = { ...r, d: '' }; T[2] = 'nonverif'; }
     features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [r.x, r.y] }, properties: { id: r.id, nom: T[0], cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: 'zone', fi: T[2], icon: 'badge', desc: `${T[1]}${r.d ? ' ' + r.d : ''}`, ...(r.zone ? { zone: r.zone } : {}), ...ext(r), url: `collection/carte-a-collectionner/#${K && ['alternatif', 'doublon'].includes(r.classe) ? r.carte : 'autres-reperes'}`, src: 'ogm', repere: 1, rc: { classe: r.classe, carte: r.carte || '', n: r.n, cands: r.cands || [] } } });
   }
   for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (ALT_CARTE[f.properties.rc.carte] ||= []).push(f.properties.id);
@@ -933,6 +938,8 @@ const SEO_CIBLE = {
     "desc": "Guide de la Transgressor 67 dans GTA 6 : piste des épaves de Port Gellhorn et restauration pour Wyman. Conditions à confirmer."
   }
 };
+// Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
+const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
   if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
@@ -1093,9 +1100,9 @@ ${schema.map(ld).join('\n')}
   <div class="drawer-bg" data-menu-close></div>
   <nav class="drawer-in" aria-label="Menu">
     <div class="drawer-h"><b>Menu</b><button class="ibtn" type="button" data-menu-close aria-label="Fermer le menu">${icon('x')}</button></div>
-    ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
+    ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['armes/', 'Armes', 'shield', '#ff6b3d'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
-      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
+      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ...(GEL_SEO.has(p) ? [] : [['mon-garage/', 'Mon garage', 'car', '#ffb84d']]), ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
       ['', [['partenaires/', 'Partenaires', 'handshake', '#ffb547'], ['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
   </nav>
 </div>
@@ -1529,6 +1536,32 @@ function guideBilletsV199(R) {
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
+// ---------- RECELEURS (data/receleurs.json) : comparatif et choix du receleur, dans l'astuce « ou-vendre-butin » ----------
+const RECELEURS = fs.existsSync(path.join(ROOT, 'data', 'receleurs.json')) ? read('receleurs.json') : null;
+function guideReceleurs(R) {
+  const D = RECELEURS; if (!D) return '';
+  const srcs = (ids) => [...new Set(ids)].filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const niv = (n) => `<span class="rc-niv rc-niv--${n}">${esc(D.niveaux[n])}</span>`;
+  const periode = (r) => `chapitre ${r.debut}${r.fin ? (r.fin === r.debut ? ' seulement' : ` à ${r.fin}`) : ' et après'}`;
+  return `<link rel="stylesheet" href="${R}assets/receleurs.css">
+<section class="rc" data-rc='${esc(JSON.stringify(D.receleurs.map((r) => ({ n: r.nom, d: r.debut, f: r.fin, t: r.taux, a: r.statut !== 'confirme', c: r.carte && mapIndex[r.carte] ? r.carte : '' }))))}' data-niveaux='${esc(JSON.stringify(D.niveaux))}' aria-labelledby="rc-t">
+  <h2 class="h3" id="rc-t">${icon('money')}Quel receleur choisir ?</h2>
+  <div class="rc-choix">
+    <label>Ton chapitre <select data-rc-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+    <label>Ton butin <select data-rc-b>${Object.entries(D.butins).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+  </div>
+  <p class="rc-res" data-rc-res aria-live="polite"></p>
+  <div class="rc-table" role="region" aria-label="Comparatif des receleurs" tabindex="0"><table>
+    <thead><tr><th>Receleur</th><th>Disponible</th>${Object.values(D.butins).map((n) => `<th>${esc(n)}</th>`).join('')}</tr></thead>
+    <tbody>${D.receleurs.map((r) => `<tr><th scope="row">${esc(r.nom)}${r.statut === 'confirme' ? '' : ' <span class="rc-ac">à confirmer</span>'}<small>${esc(r.lieu)}</small>${r.carte && mapIndex[r.carte] ? `<a href="${R}carte/?focus=${r.carte}">${icon('map')}Carte</a>` : ''}</th><td>${periode(r)}${r.mission && MIS[r.mission] ? `<small>après <a href="${R}missions/${r.mission}/">${esc(MIS[r.mission].nom)}</a></small>` : ''}</td>${Object.keys(D.butins).map((k) => `<td>${niv(r.taux[k])}</td>`).join('')}</tr>${r.note ? `<tr class="rc-note"><td colspan="${2 + Object.keys(D.butins).length}">${esc(r.nom)} : ${esc(r.note)}</td></tr>` : ''}`).join('')}</tbody>
+  </table></div>
+  <ul class="rc-regles">${D.regles.map((x) => `<li>${esc(x.t)}</li>`).join('')}</ul>
+  <h3 class="rc-h">${icon('car')}Et pour les véhicules volés ?</h3>
+  <ul class="rc-regles">${D.vehicules.map((v) => `<li><a href="${R}${v.lien}"><b>${esc(v.nom)}</b></a> : ${esc(v.t)}</li>`).join('')}</ul>
+  <p class="rc-src">Pas de calculateur de prix : les sommes payées varient d’une partie à l’autre, et aucun prix fixe n’est vérifié. Niveaux de rachat relevés en jeu, vérifiés le ${D.verifie.split('-').reverse().join('/')}. Sources : ${srcs(D.receleurs.flatMap((r) => r.sources))}.</p>
+</section>
+<script src="${R}assets/receleurs.js" defer></script>`;
+}
 function guideRandyV2001(R) {
   const slugs = {'vehicle-request-002':'pegassi-tempesta','vehicle-request-006':'pegassi-vitello','vehicle-request-008':'ascot-paragon','vehicle-request-011':'pegassi-infernus','vehicle-request-012':'invetero-coquette-d10','vehicle-request-013':'granforma-zorrusso','vehicle-request-014':'bravado-banshee','vehicle-request-015':'piccia-furia','vehicle-request-016':'bravado-gauntlet-hellfire','vehicle-request-017':'benefactor-dubsta'};
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
@@ -1581,6 +1614,38 @@ function guideRandyV2001(R) {
 }
 
 // V201 : cartes compactes de Moses, avec liens uniquement vers des repères réels.
+// ---------- BUCKME (data/buckme.json) : statuts, règles et simulateur, dans l'astuce « garder-son-argent » ----------
+const BUCKME = fs.existsSync(path.join(ROOT, 'data', 'buckme.json')) ? read('buckme.json') : null;
+function guideBuckme(R) {
+  const B = BUCKME; if (!B) return '';
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const marque = (x) => (x.statut === 'confirme' ? '' : ' <span class="bk-ac">à confirmer</span>');
+  const srcs = B.sources.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  return `<link rel="stylesheet" href="${R}assets/buckme.css">
+<section class="bk" data-bk data-statuts='${esc(JSON.stringify(B.statuts.map((s) => ({ c: s.chapitre, p: s.plafond, n: s.nom }))))}' data-paliers="${B.epargne_paliers.join(',')}" data-liquide="${B.liquide_max}" aria-labelledby="bk-t">
+  <h2 class="h3" id="bk-t">${icon('bank')}BuckMe : comptes, plafonds et épargne</h2>
+  <div class="bk-table" role="region" aria-label="Statuts BuckMe" tabindex="0"><table>
+    <thead><tr><th>Statut</th><th>Plafond du compte</th><th>Déblocage</th><th>Avantage</th></tr></thead>
+    <tbody>${B.statuts.map((s) => `<tr><th scope="row">${esc(s.nom)}${marque(s)}</th><td>${$f(s.plafond)}</td><td>${esc(s.deblocage)}</td><td>${s.avantage ? esc(s.avantage) : '—'}${s.note ? `<small>${esc(s.note)}</small>` : ''}</td></tr>`).join('')}</tbody>
+  </table></div>
+  <ul class="bk-regles">${B.regles.map((r) => `<li>${esc(r.t)}${marque(r)}${r.note ? ` <small>(${esc(r.note)})</small>` : ''}</li>`).join('')}</ul>
+  <p>Paliers de l’épargne familiale : ${B.epargne_paliers.map($f).join(' · ')}.</p>
+  <div class="bk-sim">
+    <h3 class="bk-h">${icon('sliders')}Simulateur : où mettre ton argent ?</h3>
+    <div class="bk-champs">
+      <label>Chapitre <select data-bk-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+      <label>Liquide sur toi <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-liq> $</label>
+      <label>Sur le compte courant <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cpt> $</label>
+      <label>Épargne familiale <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-ep> $</label>
+      <label>Cachette de Jason (chapitre 1) <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cache> $</label>
+    </div>
+    <ul class="bk-res" data-bk-res aria-live="polite"></ul>
+    <p class="bk-note">Le simulateur applique les règles ci-dessus. Il ne remplace pas ce que l’appli BuckMe affiche dans ta partie.</p>
+  </div>
+  <p class="bk-src">Vérifié le ${B.verifie.split('-').reverse().join('/')}. Sources : ${srcs}.</p>
+</section>
+<script src="${R}assets/buckme.js" defer></script>`;
+}
 function guideMosesV201(R) {
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
   const liste = [
@@ -1717,8 +1782,11 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
+  ${['armes-gratuites', 'meilleures-armes-debut', 'armes-perdues'].includes(a.slug) && fs.existsSync(path.join(ROOT, 'data', 'armes.json')) ? `<p class="wrap"><a class="mini" href="${R}armes/" style="--c:#ff6b3d"><span class="mini-ico">${icon('shield')}</span><span><small>Catalogue</small><b>Toutes les armes : prix, boutiques et suivi</b></span>${icon('arrow-right')}</a></p>` : ''}
+  ${a.slug === 'ou-vendre-butin' ? guideReceleurs(R) : ''}
   ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}${a.slug === 'liste-randy' ? guideListeRandyV203(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
+  ${a.slug === 'garder-son-argent' ? guideBuckme(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${encFusionBloc(a.slug, R)}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
@@ -1849,9 +1917,11 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   const genre = (f) => (base(f.properties.nom) === v.nom ? ['ok', unique(f) ? 'Même modèle, version unique' : 'Même modèle'] : unique(f) ? ['var', 'Variante : livrée spéciale'] : ['doute', 'Modèle à confirmer : peut-être un autre véhicule']);
   const statutF = (f) => `Repère ${(FI_TXT[f.properties.fi] || 'Non vérifié').toLowerCase()}${f.properties.cap ? ' (capture prise en jeu)' : ''}`;
   const pas = sur ? v.obtenir : v.chercher || [`Va dans la zone signalée : ${l ? l.nom : 'voir la carte'}${reg && (!l || reg !== l.nom) ? `, à ${reg}` : ''}.`, `Vérifie cet emplacement : ${minDebut(v.emplacement)}`, `Si ${elle} n'y est pas, consulte les autres signalements ci-dessus.`];
+  // photos retirées le 10/12 (droits incertains) : l'ordre des « Véhicules similaires » est gardé tel quel pendant le test SEO (data/seo-test.json)
+  const PHOTO_RETIREE_GEL = new Set(['maibatsu-penumbra-ff', 'jets-militaires']);
   // véhicules similaires : même type, même catégorie, même marque ou même famille (pas de bateau pour une voiture)
   const score = (x) => { const fy = CATALOGUE.fiches[x.slug] || {}; return (x.sous === v.sous ? 3 : 0) + (fy.fabricant && fy.fabricant === fx.fabricant ? 2 : 0) + (fy.groupe && fy.groupe === fx.groupe ? 2 : 0); };
-  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
+  const sim = VEHICULES.filter((x) => x.slug !== v.slug && x.type === v.type).map((x) => [score(x) + (PHOTOS[x.slug] || PHOTO_RETIREE_GEL.has(x.slug) ? 0.5 : 0), x]).filter(([s]) => s >= 3).sort((a, b) => b[0] - a[0] || a[1].nom.localeCompare(b[1].nom, 'fr')).slice(0, 3).map(([, x]) => x);
   // même région : véhicules du même type (pas de bateau pour une voiture) ; les autres types seulement s'il n'y en a aucun
   const regTous = l ? VEHICULES.filter((x) => x.slug !== v.slug && !sim.includes(x) && L[x.lieu] && (L[x.lieu].region || L[x.lieu].id) === (l.region || l.id)) : [];
   const memeReg = (regTous.some((x) => x.type === v.type) ? regTous.filter((x) => x.type === v.type) : regTous).slice(0, 3);
@@ -2397,6 +2467,14 @@ const COLL = (() => {
 }
 
 // ---------- DOSSIERS (pages piliers) ----------
+// chiffres exacts des événements aléatoires, calculés sur les repères de la carte (jamais écrits à la main)
+{
+  const ev = features.filter((f) => f.properties.sous === 'Événement aléatoire');
+  const noms = new Set(ev.map((f) => norm(f.properties.nom))).size, ph = ev.filter((f) => f.properties.ph).length, conf = ev.filter((f) => f.properties.statut === 'confirme').length;
+  const fr = (n) => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
+  const txt = `${fr(ev.length)} emplacements d'événements aléatoires relevés par les joueurs, pour ${fr(noms)} noms différents (un même événement a souvent plusieurs emplacements) : ${fr(ph)} avec une capture du jeu, ${fr(ev.length - ph)} sans capture, ${conf ? fr(conf) + ' confirmés' : 'aucun encore confirmé par deux sources indépendantes'}`;
+  for (const D of DOSSIERS) for (const sec of D.sections) for (const it of sec.items || []) if (it.d && it.d.includes('{{EVENEMENTS}}')) it.d = it.d.replace('{{EVENEMENTS}}', txt);
+}
 {
   const lienItem = (it, R) => it.carte && mapIndex[it.carte] ? `${R}carte/?focus=${it.carte}` : it.lien ? `${R}${it.lien}` : null;
   const libItem = (it) => it.carte && mapIndex[it.carte] ? 'Voir sur la carte' : it.lien && it.lien.startsWith('carte/') ? 'Voir sur la carte' : 'Voir';
@@ -2458,9 +2536,11 @@ const COLL = (() => {
         ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement'],
         ['dossiers/missions-secondaires/', 'missions', 'Missions secondaires', 'flag', 'mission annexe secondaire inconnu personnage'],
         ['dossiers/fins-et-choix/', 'missions', 'Fins et choix de l\'histoire', 'flag', 'fin ending choix relation profil criminel jason lucia'],
+        ['dossiers/evenements-aleatoires/', 'exploration', 'Événements aléatoires', 'sparkle', 'evenement aleatoire rencontre random event tigre ours choix'],
         ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
         ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
         ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
+        ['dossiers/vetements-et-personnalisation/', 'gameplay', 'Vêtements et personnalisation', 'spray', 'vetements tenue boutique tatouage coiffeur atelier tuning personnaliser voiture'],
         ['dossiers/argent-et-proprietes/', 'argent', 'Argent et propriétés', 'wallet', 'banque epargne buckme garage maison renovation essence'],
         ['dossiers/animaux-et-chasse/', 'exploration', 'Animaux et chasse', 'eye', 'animaux chasse bret especes'],
         ['dossiers/radios/', 'exploration', 'Radios', 'sparkle', 'radio station musique podcast playlist']
@@ -2605,6 +2685,188 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: glFaq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }, { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
 }
+// ---------- ARMES (data/armes.json) : catalogue, boutiques et prix, variantes uniques de la carte, suivi des armes obtenues ----------
+// Arme obtenue : « possede:arme:<id> » dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte l'ignore).
+if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
+  const D = read('armes.json'), p = 'armes/', R = R_(p);
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const srcs = (ids) => ids.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const familles = [...new Set(D.armes.map((a) => a.famille))];
+  const conf = D.armes.filter((a) => a.statut === 'confirme');
+  const nUniq = D.armes.reduce((s, a) => s + (a.uniques_carte || []).length, 0) + D.autres_uniques.length;
+  const prixMin = (a) => (a.achat ? Math.min(...a.achat.map((x) => x.prix)) : 0);
+  const carte = (a) => `<li class="ar-it" data-ar-item data-id="${esc(a.id)}" data-fam="${esc(a.famille)}" data-prix="${prixMin(a)}" data-conf="${a.statut === 'confirme' ? 1 : 0}" data-text="${esc(norm([a.nom, a.famille, ...(a.uniques_carte || []).map((u) => u.nom), ...(a.achat || []).map((x) => x.boutique)].join(' ')))}">
+    <div class="ar-top"><span class="ar-fam">${esc(a.famille)}</span>${a.statut === 'confirme' ? '' : '<span class="ar-ac">présence à confirmer</span>'}</div>
+    <h3 class="ar-n">${esc(a.nom)}</h3>
+    ${a.achat ? `<ul class="ar-shops">${a.achat.map((x) => `<li><b>${$f(x.prix)}</b> · ${x.carte && mapIndex[x.carte] ? `<a href="${R}carte/?focus=${x.carte}">${esc(x.boutique)}</a>` : esc(x.boutique || 'boutique non précisée')}</li>`).join('')}</ul>` : '<p class="ar-muted">Prix en boutique non relevé.</p>'}
+    ${a.condition ? `<p class="ar-cond">${icon('alert')}${esc(a.condition)}</p>` : ''}
+    ${a.uniques_carte ? `<details class="ar-uniq"><summary>${a.uniques_carte.length} variante${a.uniques_carte.length > 1 ? 's' : ''} unique${a.uniques_carte.length > 1 ? 's' : ''} sur la carte</summary><ul>${a.uniques_carte.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul></details>` : ''}
+    <button type="button" class="btn btn--ghost ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>
+  </li>`;
+  const faq = [
+    ['Combien y a-t-il d’armes dans GTA 6 ?', `Notre catalogue recense ${D.armes.length} modèles, dont ${conf.length} confirmés en jeu, et ${nUniq} armes uniques placées sur la carte. Les totaux annoncés par les guides varient, car ils comptent différemment les variantes.`],
+    ['Où acheter des armes dans GTA 6 ?', `Dans les armureries et magasins de chasse de Leonida. Chaque fiche indique la boutique et le prix relevés (Iron & Oak, Big Shots, Chuck’s Tackle & Shot…). Ces prix viennent d’une seule source et restent à confirmer.`],
+    ['Combien d’armes peut-on porter ?', D.regles[0]]
+  ];
+  const body = `<section class="wrap section ar-page" data-ar data-total="${conf.length}">
+  <header class="ar-head">
+    <p class="kicker">${icon('shield')}Guide pratique</p>
+    <h1 class="h1">Armes de GTA 6</h1>
+    <p class="lead">Tous les modèles d’armes connus, classés par famille : où les acheter, à quel prix, et où trouver leurs ${nUniq} variantes uniques sur la carte. Coche celles que tu as déjà.</p>
+  </header>
+  <div class="ar-suivi" aria-live="polite"><p><b data-ar-n>0</b> / ${conf.length} armes confirmées obtenues</p><div class="ar-bar"><span data-ar-bar style="width:0%"></span></div><p class="ar-sync">Ta progression est sauvegardée avec ton compte.</p></div>
+  <label class="field ar-q">${icon('search')}<span class="sr-only">Rechercher une arme</span><input type="search" placeholder="Rechercher une arme, une boutique…" data-ar-q autocomplete="off" enterkeyhint="search"></label>
+  <div class="ar-filtres" role="group" aria-label="Filtrer les armes">
+    <div class="ar-chips"><button type="button" class="chip" data-ar-fam="" aria-pressed="true">Toutes <small>${D.armes.length}</small></button>${familles.map((f) => `<button type="button" class="chip" data-ar-fam="${esc(f)}" aria-pressed="false">${esc(f)} <small>${D.armes.filter((a) => a.famille === f).length}</small></button>`).join('')}</div>
+    <div class="ar-sel">
+      <label>Budget <input type="number" inputmode="numeric" min="0" step="100" placeholder="illimité" data-ar-budget> $</label>
+      <label>Trier <select data-ar-tri><option value="">Par famille</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option></select></label>
+      <label class="ar-check"><input type="checkbox" data-ar-masq> Masquer celles que j’ai</label>
+      <label class="ar-check"><input type="checkbox" data-ar-conf> Confirmées seulement</label>
+    </div>
+  </div>
+  <p class="ar-vide" data-ar-vide hidden>Aucune arme ne correspond.</p>
+  <ul class="ar-grid" data-ar-list>${D.armes.map(carte).join('')}</ul>
+  <section class="ar-sec"><h2 class="h3">${icon('eye')}Autres armes uniques de la carte</h2>
+    <ul class="ar-autres">${D.autres_uniques.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul>
+    <p>La liste complète des ${nUniq} armes uniques, rangée par secteur, est dans <a href="${R}astuces/armes-gratuites/">notre guide des armes gratuites</a>.</p></section>
+  <section class="ar-sec"><h2 class="h3">${icon('info')}À savoir</h2><ul>${D.regles.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></section>
+  <section class="gl-guide"><h2 class="h3">${icon('question')}Questions fréquentes</h2><div class="gl-faq">${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div></section>
+  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Un modèle est « confirmé » quand il est relevé dans le jeu sorti (NiaMeowDB) ou par une arme unique de notre carte ; la liste de GTA Wiki mêle jeu et anciennes fuites. Les prix et boutiques ne viennent que de NiaMeowDB : à confirmer. Sources : ${srcs(D.sources)}.</p>
+</section>`;
+  emit(p, layout({ p, title: 'Armes GTA 6 : liste complète, prix et boutiques', desc: descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`), body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] }));
+}
+
+// ---------- GARAGES ET PROPRIÉTÉS (data/garages.json) : comparateur placé dans la fiche encyclopedie/garages/ ----------
+// Garage possédé : « possede:<id du repère> » dans lg:carte-trouves (liste déjà synchronisée avec le compte) ; « visité » = l'id seul, coché sur la carte.
+const GARAGES = fs.existsSync(path.join(ROOT, 'data', 'garages.json')) ? read('garages.json') : null;
+let GV_JSON = null; // écrit avec data/carte.json, une fois write() disponible
+// ---------- MON GARAGE (outil personnel, noindex) : véhicules possédés, recherchés, rangement et valeur ----------
+// Stockage : « possede:veh:<slug> », « possede:vsouhait:<slug> », « possede:vinfo:<slug>|<garage>|<valeur>|<horodatage> »
+// dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte ignore les entrées « possede: »). Aucune donnée nouvelle côté serveur.
+{
+  const p = 'mon-garage/', R = R_(p);
+  const TYPES = Object.fromEntries(site.categories.vehicules.map((c) => [c.id, c.nom]));
+  const GAIN = {}; if (RANDY) for (const x of [...(RANDY.indices || []), ...(RANDY.libres || [])]) if (x.gain) GAIN[x.slug] = x.gain;
+  const vus = new Set(), liste = [];
+  for (const v of [...VEHICULES.map((v) => ({ ...v, u: 1 })), ...CATALOGUE.vehicules]) {
+    if (vus.has(v.slug)) continue; vus.add(v.slug);
+    liste.push({ s: v.slug, n: v.nom, t: v.type || 'autres', c: v.classe || v.sous || '', im: vehImagePath(v) || undefined, u: v.u || undefined, g: GAIN[v.slug] || undefined });
+  }
+  liste.sort((a, b) => a.n.localeCompare(b.n, 'fr'));
+  const gar = GARAGES ? GARAGES.proprietes.filter((g) => g.carte && Number.isInteger(g.places)).map((g) => ({ id: g.carte, n: g.nom, pl: g.places })) : [];
+  GV_JSON = JSON.stringify({ types: TYPES, garages: gar, vehicules: liste });
+  const body = `<section class="wrap section gv" data-gv>
+  <header class="gv-head">
+    <p class="kicker">${icon('car')}Outil personnel</p>
+    <h1 class="h1">Mon garage</h1>
+    <p class="lead">Note les véhicules que tu possèdes dans GTA 6, range-les dans tes garages et garde une liste de ceux que tu cherches. Tout est sauvegardé avec ton compte.</p>
+  </header>
+  <div class="gv-share-banner" data-gv-shared hidden><p>${icon('eye')}<span>Garage partagé par un joueur : lecture seule.</span></p><button type="button" class="btn btn--ghost" data-gv-mine>Voir mon garage</button></div>
+  <div class="gv-stats" aria-live="polite">
+    <div><b data-gv-n>0</b><span>véhicules</span></div>
+    <div><b data-gv-val>0 $</b><span data-gv-val-note>valeur notée</span></div>
+    <div><b data-gv-pl>–</b><span data-gv-pl-note>places libres</span></div>
+    <div><b data-gv-w>0</b><span>recherchés</span></div>
+  </div>
+  <div class="gv-tabs" role="tablist">
+    <button type="button" role="tab" class="chip" data-gv-tab="own" aria-selected="true">Mes véhicules</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="want" aria-selected="false">Recherchés</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="add" aria-selected="false">${icon('plus')}Ajouter</button>
+  </div>
+  <div class="gv-filtres">
+    <label class="field gv-q">${icon('search')}<span class="sr-only">Rechercher un véhicule</span><input type="search" placeholder="Rechercher un véhicule…" data-gv-q autocomplete="off" enterkeyhint="search"></label>
+    <div class="gv-sel">
+      <label>Catégorie <select data-gv-type><option value="">Toutes</option>${Object.entries(TYPES).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+      <label>Rareté <select data-gv-rar><option value="">Tous</option><option value="u">Emplacement unique connu</option><option value="g">Demandé par Randy</option></select></label>
+      <label>Trier <select data-gv-tri><option value="">Nom</option><option value="-v">Valeur décroissante</option><option value="g">Garage</option></select></label>
+    </div>
+  </div>
+  <p class="gv-vide" data-gv-vide hidden></p>
+  <ul class="gv-grid" data-gv-list></ul>
+  <button type="button" class="btn btn--ghost btn--wide" data-gv-more hidden>Afficher plus</button>
+  <div class="gv-actions"><button type="button" class="btn btn--ghost" data-gv-share>${icon('share')}Partager mon garage</button></div>
+  <section class="ar-sec gv-info"><h2 class="h3">${icon('info')}Comment ça marche</h2><ul>
+    <li>La valeur d'un véhicule n'est publiée par aucune source fiable pour tous les modèles : dans le jeu, l'appli WAiNK du téléphone affiche la valeur de revente quand tu scannes une voiture. Note-la ici. Pour les voitures de la <a href="${R}astuces/liste-randy/">liste de Randy</a>, le gain qu'il paie est proposé par défaut.</li>
+    <li>Les places libres viennent des garages que tu as cochés comme possédés sur la page <a href="${R}encyclopedie/garages/">Garages</a> (une place par véhicule).</li>
+    <li>« Emplacement unique connu » : véhicule dont une fiche détaille un emplacement précis. « Demandé par Randy » : modèle de sa liste.</li>
+    <li>Le partage crée un lien qui contient seulement la liste des modèles : ni nom, ni compte, ni valeur, ni garage.</li>
+  </ul></section>
+</section>`;
+  emit(p, layout({ p, title: `Mon garage | ${M}`, desc: 'Ton garage virtuel GTA 6 : véhicules possédés, garages, valeur et véhicules recherchés.', body, noindex: true, cls: 'p-list p-gv', scripts: ['garage.js'], styles: ['armes.css', 'garage.css'], crumbs: [['Accueil', ''], ['Mon garage', p]] }));
+}
+
+function garagesBloc(R) {
+  const G = GARAGES;
+  const SECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers', 'leonida-keys': 'Leonida Keys' };
+  const TYPES = { achat: ['À acheter', 'dollar', '#3ddc84'], histoire: ['Gratuit (histoire)', 'flag', '#ff3d6e'], secret: ['Secret', 'secret', '#b388ff'], bonus: ['Bonus (édition, GTA+)', 'star', '#ffb300'], nc: ['Non confirmé', 'question', '#8a8f98'] };
+  const typeDe = (x) => (x.type === 'edition' || x.type === 'gtaplus' ? 'bonus' : x.type);
+  const prix = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const srcs = (ids) => (ids || []).filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const mis = (id) => (id && MIS[id] ? `<a href="${R}missions/${id}/">${esc(MIS[id].nom)}</a>` : '');
+  const achats = G.proprietes.filter((x) => x.type === 'achat');
+  const total = achats.reduce((s, x) => s + x.prix, 0), totalR = achats.reduce((s, x) => s + x.prixReduit, 0);
+  const red = Math.round(G.achat.reduction.taux * 100);
+  const nc = G.non_confirmes.map((x) => ({ ...x, type: 'nc', secteur: x.secteur || '', deblocage: x.signale, statut: 'a-confirmer' }));
+  const liste = [...G.proprietes, ...nc];
+  const carte = (x) => {
+    const t = typeDe(x), [tn, ti, tc] = TYPES[t], f = x.carte && mapIndex[x.carte];
+    const comment = x.type === 'achat' ? `Achat dans l’appli ${esc(G.achat.app)}, disponible après ${mis(G.achat.deblocage_mission) || 'Daily Driver'} (chapitre 2).` : `${esc(x.deblocage || 'Non précisé par les sources.')}${x.mission ? ` Mission : ${mis(x.mission)}.` : ''}`;
+    const infos = [
+      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : 'Gratuit'}</dd></div>`,
+      `<div><dt>Places</dt><dd>${x.places || 'non précisé'}</dd></div>`,
+      x.type === 'achat' ? '' : `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
+      `<div class="gar-wide"><dt>${t === 'nc' ? 'Pourquoi non confirmé' : 'Comment l’obtenir'}</dt><dd>${comment}</dd></div>`,
+      x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
+      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
+    ].join('');
+    return `<li class="gar-it" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
+    <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
+    <h3 class="gar-n">${esc(x.nom)}</h3>${x.variantes ? `<p class="gar-var">Aussi écrit : ${x.variantes.map(esc).join(', ')}</p>` : ''}
+    <p class="gar-lieu">${icon('pin')}${esc(x.zone)}</p>
+    <dl class="gar-dl">${infos}</dl>
+    ${x.note ? `<p class="gar-note">${icon('alert')}${esc(x.note)}</p>` : ''}
+    <p class="gar-vu" data-gar-vu hidden>${icon('eye')}Visité sur la carte</p>
+    <div class="gar-act">${f ? `<a class="btn btn--ghost" href="${R}carte/?focus=${esc(x.carte)}">${icon('map')}Voir le repère</a>` : ''}${t === 'nc' ? '' : `<button type="button" class="btn btn--ghost gar-own" data-gar-own aria-pressed="false">${icon('check')}<span>Je le possède</span></button>`}</div>
+    ${x.sources ? `<p class="gar-src">Sources : ${srcs(x.sources)}</p>` : '<p class="gar-src">Une seule source (carte des joueurs) : à confirmer.</p>'}
+  </li>`;
+  };
+  const sects = [...new Set(liste.map((x) => x.secteur).filter(Boolean))];
+  return `<section class="gar-page" data-gar data-total="${achats.length}" aria-labelledby="gar-t">
+  <h2 class="h3" id="gar-t">${icon('garage')}Comparateur des garages</h2>
+  <p>${G.proprietes.length} garages connus et ${nc.length} signalés mais non confirmés. Les ${achats.length} garages à vendre coûtent ${prix(total)} au total, ou ${prix(totalR)} avec la réduction de ${red} %. ${esc(G.achat.capacite)}</p>
+  <div class="gar-suivi" aria-live="polite">
+    <div class="gar-prog"><p><b data-gar-n>0</b> / ${achats.length} garages à vendre possédés <small>Trophée « ${esc(G.achat.trophee.nom)} » : ${esc(G.achat.trophee.condition)}</small></p><div class="gar-bar"><span data-gar-bar style="width:0%"></span></div><p class="gar-trophee" data-gar-trophee hidden>${icon('trophy')}Les 8 garages sont cochés : le trophée ${esc(G.achat.trophee.nom)} devrait être débloqué.</p></div>
+    <div class="gar-budget"><p>Reste à payer : <b data-gar-reste>${prix(total)}</b></p>
+      <label class="gar-red"><input type="checkbox" data-gar-red> J’ai la réduction de ${red} % (BuckMe Gold)</label>
+      <label class="gar-cash">Mon argent : <input type="number" inputmode="numeric" min="0" step="1000" placeholder="0" data-gar-cash> $</label>
+      <p class="gar-apres" data-gar-apres hidden></p></div>
+    <p class="gar-sync">« Je le possède » est sauvegardé avec ton compte. C’est distinct de « visité », que tu coches sur la carte.</p>
+  </div>
+  <div class="gar-filtres" role="group" aria-label="Filtrer les garages">
+    <div class="gar-chips"><button type="button" class="chip" data-gar-type="" aria-pressed="true">Tous <small>${liste.length}</small></button>${Object.entries(TYPES).map(([id, [n, ic, c]]) => `<button type="button" class="chip" data-gar-type="${id}" aria-pressed="false" style="--c:${c}">${icon(ic)}${n} <small>${liste.filter((x) => typeDe(x) === id).length}</small></button>`).join('')}</div>
+    <div class="gar-sel">
+      <label>Secteur <select data-gar-sect><option value="">Tous</option>${sects.map((s) => `<option value="${s}">${esc(SECT[s] || s)}</option>`).join('')}</select></label>
+      <label>Places <select data-gar-places><option value="0">Toutes</option><option value="2">2 ou plus</option><option value="3">3 ou plus</option></select></label>
+      <label>Trier <select data-gar-tri><option value="">Par type</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option><option value="-places">Plus de places</option></select></label>
+      <label class="gar-cache"><input type="checkbox" data-gar-budget> Dans mon budget</label>
+      <label class="gar-cache"><input type="checkbox" data-gar-masq> Masquer ceux que je possède</label>
+    </div>
+  </div>
+  <p class="gar-vide" data-gar-vide hidden>Aucun garage ne correspond à ces filtres.</p>
+  <ul class="gar-grid" data-gar-list>${liste.map(carte).join('')}</ul>
+  <section class="gar-sec" aria-labelledby="gar-gold"><h2 class="h3" id="gar-gold">${icon('wallet')}Réduction BuckMe Gold : comment l’obtenir</h2>
+    ${G.buckme_gold ? G.buckme_gold.etapes.map((t) => `<p>${esc(t)}</p>`).join('') : `<p>${esc(G.achat.reduction.condition)}</p>`}
+    <p class="gar-src">Sources : ${srcs(G.buckme_gold ? G.buckme_gold.sources : G.achat.reduction.sources)}</p></section>
+  <section class="gar-sec" aria-labelledby="gar-planques"><h2 class="h3" id="gar-planques">${icon('home')}Planques de l’histoire</h2>
+    <p>${esc(G.planques_note)}</p>
+    <ul class="gar-pl">${G.planques.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} · chapitre ${x.chapitre}<br><small>De ${mis(x.debut) || '?'}${x.fin ? ` à ${mis(x.fin)}` : ' jusqu’à la fin'}</small>${x.carte && mapIndex[x.carte] ? ` <a href="${R}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>
+    <p class="gar-src">Sources : ${srcs(G.planques_sources)}</p></section>
+  <p class="gar-pas">${icon('info')}${esc(G.pas_des_garages)}</p>
+  <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec deux sources indépendantes ou une source officielle Rockstar ; les autres sont marquées « à confirmer ».</p>
+</section>`;
+}
 // ---------- FICHE GLITCH ----------
 for (const g of GLITCHS) {
   const p = `glitchs/${g.slug}/`, R = R_(p);
@@ -2668,7 +2930,8 @@ const STATUTS_CARTE = [
   const CC = site.categories.carte, CO2 = site.carteOptions;
   const cc = (id) => CC.find((c) => c.id === id);
   const nbRep = features.filter((f) => !f.properties.label).length;
-  const parCat = (id) => features.filter((f) => !f.properties.label && f.properties.cat === id).length;
+  // même classement que les filtres de la carte (carteCat), pour que les chiffres du texte correspondent aux puces
+  const parCat = (id, sv) => features.filter((f) => !f.properties.label && carteCat(f.properties) === id && (!sv || (f.properties.service || f.properties.sous) === sv)).length;
   // guides liés (pages existantes seulement) : maillage interne visible, lisible par les moteurs de recherche
   const GUIDES = [['dossiers/argent-rapide/', "Gagner de l'argent rapidement", 'money', '#39ff88'], ['dossiers/codes-coffres/', 'Codes des coffres-forts', 'code', '#39ff88'], ['astuces/voiture-rare/', 'Emplacement des voitures rares', 'car', '#ff9a1f'], ['astuces/trouver-helicoptere/', 'Où trouver un hélicoptère', 'heli', '#ff9a1f'], ['astuces/armes-gratuites/', 'Armes gratuites', 'gun', '#ff3048'], ['dossiers/secrets/', 'Secrets et Easter Eggs', 'secret', '#ff2d87'], ['collection/tresor/', 'Emplacement des trésors', 'chest', '#b36bff'], ['collection/', 'Objets à collectionner', 'chest', '#b36bff'], ['dossiers/100-pour-cent/', 'Guide 100 %', 'trophy', '#19d3e3']]
     .filter(([u]) => pages.some((x) => x.p === u));
@@ -2730,7 +2993,7 @@ const STATUTS_CARTE = [
     <li><b>Véhicules</b> : ${parCat('vehicules').toLocaleString('fr-FR')} emplacements de voitures, motos et versions uniques, avec un lien vers la <a href="${R}vehicules/">fiche du véhicule</a> quand elle existe.</li>
     <li><b>Collections</b> : ${parCat('collection').toLocaleString('fr-FR')} objets à collectionner, dont les flamants roses et les cartes à collectionner (<a href="${R}collection/">toutes les collections</a>).</li>
     <li><b>Secrets et Easter Eggs</b> : ${parCat('secrets') ? `${parCat('secrets').toLocaleString('fr-FR')} lieux insolites et clins d'œil (<a href="${R}dossiers/secrets/">dossier des secrets</a>)` : `les secrets déjà documentés sont réunis dans le <a href="${R}dossiers/secrets/">dossier des secrets</a> ; leurs repères arrivent sur la carte une fois l'emplacement vérifié`}.</li>
-    <li><b>Missions</b> : ${parCat('missions').toLocaleString('fr-FR')} lieux de missions ; les solutions sont dans le <a href="${R}missions/">guide des missions</a>.</li>
+    <li><b>Missions</b> : ${parCat('missions').toLocaleString('fr-FR')} repères, dont ${(parCat('missions') - parCat('missions', 'Événement aléatoire')).toLocaleString('fr-FR')} lieux de missions et ${parCat('missions', 'Événement aléatoire').toLocaleString('fr-FR')} événements aléatoires ; les solutions sont dans le <a href="${R}missions/">guide des missions</a>.</li>
     <li><b>Filtres</b> : recherche, catégories et sous-catégories, région ou quartier, niveau de fiabilité, éléments rares, masquage des spoilers.</li>
     <li><b>Progression</b> : marque les lieux trouvés et masque-les ; ta progression reste sur cet appareil, se synchronise avec ton compte si tu en as un et peut être exportée.</li>
   </ul>
@@ -2934,7 +3197,7 @@ for (const D of ENC_DOS) if (ENC_TOUTES.some((e) => e.slug === D.slug)) throw ne
   };
   const lienItem = (it, R) => it.carte ? (carteLien(it.carte) ? `${R}${carteLien(it.carte)}` : null) : it.lien ? `${R}${it.lien}` : null;
   const item = (it, R) => { const href = lienItem(it, R), surCarte = !!it.carte || (it.lien || '').startsWith('carte/'); return `<li class="dos-it">${it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${href ? `<a class="dos-go" href="${href}" aria-label="${surCarte ? 'Voir sur la carte' : 'Voir'} : ${esc(it.t)}">${icon(surCarte ? 'map' : 'arrow-right')}<span>${surCarte ? 'Voir sur la carte' : 'Voir'}</span></a>` : ''}</li>`; };
-  const LIB_PAGE = (u) => { let m; const D = ENC_DOS.find((d) => `encyclopedie/${d.slug}/` === u); if (D) return [D.court, D.icon, D.couleur, 'Dossier']; const D2 = DOSSIERS.find((d) => `dossiers/${d.slug}/` === u); if (D2) return [D2.court, D2.icon, D2.couleur, 'Dossier']; if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC.find((x) => x.slug === m[1]); if (e) return [e.nom, e.icon, '#c3a6ff', 'Encyclopédie']; } if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); if (a) return [a.court, a.icon, '#ff2bd6', 'Astuce']; } return ({ 'vehicules/': ['Tous les véhicules', 'car', '#ff9a1f', 'Catalogue'], 'lieux/': ['Tous les lieux', 'pin', '#9d7bff', 'Lieux'], 'carte/': ['La carte interactive', 'map', '#2de2e6', 'Carte'], 'missions/': ['Missions et solutions', 'flag', '#ff3d6e', 'Missions'], 'codes/': ['Codes de triche', 'code', '#9b6bff', 'Codes'], 'encyclopedie/': ['Toute l\'encyclopédie', 'book', '#c3a6ff', 'Encyclopédie'], 'a-propos/': ['À propos et fiabilité', 'shield', '#b3aec4', 'Le site'], 'contact/': ['Nous contacter', 'mail', '#b3aec4', 'Le site'], 'actualites/': ['Actualités', 'news', '#b8ff3d', 'Actus'] })[u] || null; };
+  const LIB_PAGE = (u) => { let m; const D = ENC_DOS.find((d) => `encyclopedie/${d.slug}/` === u); if (D) return [D.court, D.icon, D.couleur, 'Dossier']; const D2 = DOSSIERS.find((d) => `dossiers/${d.slug}/` === u); if (D2) return [D2.court, D2.icon, D2.couleur, 'Dossier']; if ((m = u.match(/^encyclopedie\/([^/]+)\/$/))) { const e = ENC.find((x) => x.slug === m[1]); if (e) return [e.nom, e.icon, '#c3a6ff', 'Encyclopédie']; } if ((m = u.match(/^astuces\/([^/]+)\/$/))) { const a = ASTUCES.find((x) => x.slug === m[1]); if (a) return [a.court, a.icon, '#ff2bd6', 'Astuce']; } return ({ 'vehicules/': ['Tous les véhicules', 'car', '#ff9a1f', 'Catalogue'], 'armes/': ['Toutes les armes', 'shield', '#ff6b3d', 'Catalogue'], 'lieux/': ['Tous les lieux', 'pin', '#9d7bff', 'Lieux'], 'carte/': ['La carte interactive', 'map', '#2de2e6', 'Carte'], 'missions/': ['Missions et solutions', 'flag', '#ff3d6e', 'Missions'], 'codes/': ['Codes de triche', 'code', '#9b6bff', 'Codes'], 'encyclopedie/': ['Toute l\'encyclopédie', 'book', '#c3a6ff', 'Encyclopédie'], 'a-propos/': ['À propos et fiabilité', 'shield', '#b3aec4', 'Le site'], 'contact/': ['Nous contacter', 'mail', '#b3aec4', 'Le site'], 'actualites/': ['Actualités', 'news', '#b8ff3d', 'Actus'] })[u] || null; };
   const rel = (u, R) => { const l = LIB_PAGE(u); return l ? `<a class="mini" href="${R}${u}" style="--c:${l[2]}"><span class="mini-ico">${icon(l[1])}</span><span><small>${esc(l[3])}</small><b>${esc(l[0])}</b></span>${icon('arrow-right')}</a>` : ''; };
   for (const D of ENC_DOS) {
     const p = `encyclopedie/${D.slug}/`, R = R_(p);
@@ -2979,7 +3242,7 @@ for (const D of ENC_DOS) if (ENC_TOUTES.some((e) => e.slug === D.slug)) throw ne
     const c = cat('encyclopedie', e.cat);
     return `<a class="card card--row" href="${R}encyclopedie/${e.slug}/" style="--c:${c.color}" data-cat="${e.cat}" data-ver="${e.statut}" data-alpha="${esc(norm(e.nom))}" data-text="${esc(norm([e.nom, e.bref, c.nom].join(' ')))}"><span class="card-ico">${icon(e.icon)}</span><span class="card-body"><b class="card-title">${esc(e.nom)}</b><span class="card-desc">${esc(e.bref)}</span></span>${badge(e.statut)}${icon('arrow-right', 'go')}</a>`;
   };
-  const dossiersEnc = ENC_DOS.length ? `<section class="related" aria-labelledby="enc-dos-t"><h2 id="enc-dos-t" class="h3">${icon('book')}Les grands dossiers</h2><div class="minis">${ENC_DOS.map((d) => `<a class="mini" href="${R}encyclopedie/${d.slug}/" style="--c:${d.couleur}"><span class="mini-ico">${icon(d.icon)}</span><span><small>Dossier</small><b>${esc(d.court)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : '';
+  const dossiersEnc = ENC_DOS.length ? `<section class="related" aria-labelledby="enc-dos-t"><h2 id="enc-dos-t" class="h3">${icon('book')}Les grands dossiers</h2><div class="minis">${fs.existsSync(path.join(ROOT, 'data', 'armes.json')) ? `<a class="mini" href="${R}armes/" style="--c:#ff6b3d"><span class="mini-ico">${icon('shield')}</span><span><small>Catalogue</small><b>Armes de GTA 6</b></span>${icon('arrow-right')}</a>` : ''}${ENC_DOS.map((d) => `<a class="mini" href="${R}encyclopedie/${d.slug}/" style="--c:${d.couleur}"><span class="mini-ico">${icon(d.icon)}</span><span><small>Dossier</small><b>${esc(d.court)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : '';
   const body = `<section class="wrap section" data-list data-require-filter>
   <h1 class="h1">Que veux-tu comprendre ?</h1>
   ${fieldFilter('Chercher une information')}
@@ -3023,12 +3286,13 @@ for (const e of ENC) {
     <section class="known"><h2 class="h3">${icon('check')}Ce qu'on sait</h2><ul>${e.sait.map((s, i) => `<li>${esc(s)}${refs.marque(i)}</li>`).join('')}</ul></section>
     <section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste incertain</h2><ul>${e.incertain.map((s) => `<li>${esc(s)}</li>`).join('') || '<li>Rien de notable.</li>'}</ul></section>
   </div>
+  ${e.slug === 'garages' && GARAGES ? garagesBloc(R) : ''}
   ${guides.length ? `<section class="related" id="guides"><h2 class="h3">${icon('bolt')}Guides liés</h2><div class="minis">${guides.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${fiches.length ? `<section class="related"><h2 class="h3">${icon('link')}Liens utiles</h2><div class="minis">${fiches.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${(() => { const ms = e.cat === 'personnages' ? MISSIONS.missions.filter((m) => (m.donneur || '').split(', ').includes(e.nom)) : []; return ms.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions données par ${esc(e.nom.split(' ')[0])} (${ms.length})</h2><div class="minis">${ms.map((m) => `<a class="mini" href="${R}missions/${m.id}/" style="--c:#ff3d6e"><span class="mini-ico">${icon('flag')}</span><span><small>${m.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${m.chapitre}`}</small><b>${esc(m.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : ''; })()}
   ${refs.bloc}
 </article>`;
-  emit(p, layout({ p, title: `${e.nom} dans GTA 6 : informations et guide`, desc: descSEO(`${e.nom} dans GTA 6 :`, e.bref, 'Ce qui est confirmé et ce qui reste incertain, avec les sources.'), body, cls: 'p-fiche', ogType: 'article', crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [c.nom, `encyclopedie/?cat=${e.cat}`], [e.nom, p]], schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${e.nom} dans GTA 6`, description: e.bref, inLanguage: 'fr', dateModified: site.majLe, about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }] }));
+  emit(p, layout({ p, title: `${e.nom} dans GTA 6 : informations et guide`, desc: descSEO(`${e.nom} dans GTA 6 :`, e.bref, 'Ce qui est confirmé et ce qui reste incertain, avec les sources.'), body, cls: 'p-fiche', ogType: 'article', ...(e.slug === 'garages' && GARAGES ? { scripts: ['garages.js'], styles: ['garages.css'] } : {}), crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [c.nom, `encyclopedie/?cat=${e.cat}`], [e.nom, p]], schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${e.nom} dans GTA 6`, description: e.bref, inLanguage: 'fr', dateModified: site.majLe, about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }] }));
 }
 
 // ---------- ACTUALITES ----------
@@ -3196,6 +3460,7 @@ function emitActuArticle(a, p, R, src, similar) {
   <div class="acc-grid">
     <div class="acc-card" style="--c:#ffd23f"><span class="tile-ico">${icon('flag')}</span><b>Missions terminées</b><div class="ring" data-ring-mis style="--p:0"><span data-acc-mis>0</span><small>/ ${MISSIONS.missions.length}</small></div><a class="link-btn" href="${R}missions/">Voir les missions</a></div>
     <div class="acc-card" style="--c:#ff2bd6"><span class="tile-ico">${icon('badge')}</span><b>Objets trouvés</b><div class="ring" data-ring-obj style="--p:0"><span data-acc-obj>0</span><small>/ ${COLL.reduce((n, t) => n + t.items.length, 0)}</small></div><a class="link-btn" href="${R}collection/">Voir les objets</a></div>
+    <a class="acc-card" href="${R}mon-garage/" style="--c:#ffb84d"><span class="tile-ico">${icon('car')}</span><b>Mon garage</b><span class="acc-big" data-acc-gv>0</span><small>véhicules possédés · voir →</small></a>
     <a class="acc-card" href="${R}favoris/" style="--c:#ff2d87"><span class="tile-ico">${icon('heart')}</span><b>Mes favoris</b><span class="acc-big" data-acc-favs>0</span><small>Voir mes favoris →</small></a>
     <div class="acc-card" style="--c:#3ddc84"><span class="tile-ico">${icon('trophy')}</span><b>Astuces réalisées</b><div class="ring" data-ring style="--p:0"><span data-acc-done>0</span><small>/ ${ASTUCES.length}</small></div><small>astuces marquées « fait »</small><a class="link-btn" href="${R}astuces/">Voir les astuces</a></div>
     </div>
@@ -3395,9 +3660,6 @@ for (const a of ACTUS) push({ t: a.titre, q: '', k: norm('actualite news info ' 
 const CCAT = Object.fromEntries(site.categories.carte.map((c) => [c.id, c]));
 // ---------- carte : 10 catégories et leurs sous-catégories (configuration : site.json « categories.carte » et « carteOptions ») ----------
 // Chaque repère garde ses données et sa provenance ; on calcule seulement où le ranger. Aucune position n'est ajoutée ni déplacée.
-const CO = site.carteOptions;
-const SECRETS_D = {}; // repère -> sections du dossier « secrets » qui le citent
-for (const d of DOSSIERS.filter((x) => x.slug === 'secrets')) d.sections.forEach((s, i) => (s.items || []).forEach((it) => { if (it.carte) (SECRETS_D[it.carte] ||= []).push('secrets:' + i); }));
 const COFFRES_CODE = new Set(DOSSIERS.filter((x) => x.slug === 'codes-coffres').flatMap((d) => d.sections.flatMap((s) => (s.items || []).filter((it) => it.carte && it.code).map((it) => it.carte))));
 const MIS_FAC = Object.fromEntries(MISSIONS.missions.map((m) => [m.id, !!m.facultative]));
 const vClasse = (slug) => { if (!slug) return ''; const v = VEHICULES.find((x) => x.slug === slug); if (v) return v.sous || ''; const c = CATALOGUE.vehicules.find((x) => x.slug === slug); return c ? c.classe || '' : ''; };
@@ -3637,6 +3899,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id]; const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
+if (GV_JSON) write('data/garage-vehicules.json', GV_JSON);
 write('data/carte.json', JSON.stringify({
   type: 'FeatureCollection', version: 2, info: CARTE.info, attribution: ATTRIBUTION,
   tuiles: { tileSize: TUILES.tileSize, monde: TUILES.monde, zero: TUILES.zero, fond: TUILES.fond, niveaux: TUILES.niveaux },
@@ -3666,7 +3929,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
 const appJs = path.join(OUT, 'assets', 'app.js');
-fs.writeFileSync(appJs, `window.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
+fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
 
 // comptes visiteurs : configuration publique de Supabase injectée en tête de compte.js
 const compteJs = path.join(OUT, 'assets', 'compte.js');

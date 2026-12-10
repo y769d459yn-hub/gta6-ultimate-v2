@@ -1,0 +1,81 @@
+{
+  "date_recherche": "2026-12-10",
+  "methode": "Lecture directe de l'API MediaWiki de gta.wiki (action=parse, action=query imageinfo/revisions). Aucun extrait Google utilisé comme preuve.",
+  "1_politique_rockstar": {
+    "statut": "NON LU — texte officiel inaccessible depuis cette session",
+    "urls_officielles_identifiees": [
+      "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material",
+      "https://support.rockstargames.com/articles/200153756/Policy-on-posting-copyrighted-Rockstar-Games-material",
+      "https://support.rockstargames.com/articles/115009494848/Policy-on-posting-copyrighted-Rockstar-Games-material"
+    ],
+    "acces": {
+      "support.rockstargames.com": "bloqué par le réseau de la session (proxy HTTP 403 / DNS)",
+      "www.rockstargames.com/legal": "HTTP 200 mais page entièrement rendue en JavaScript : seul le titre 'Legal - Rockstar Games' est lisible, aucun texte juridique",
+      "www.take2games.com/legal": "bloqué (proxy 403)",
+      "web.archive.org": "refusé (contournement non autorisé)",
+      "gamespot.com, insider-gaming.com": "bloqués (sources secondaires citant la politique)"
+    },
+    "indications_non_verifiees_a_ne_pas_citer": "Un résumé de moteur de recherche (non lu, donc non fiable selon la consigne) indique : version datée du 10/01/2025 ; usage toléré seulement s'il est 'non commercial' (ne pas gagner d'argent avec le contenu ni l'utiliser pour promouvoir un produit/service) ; contenus leakés et spoilers retirés ; Take-Two peut retirer tout contenu à tout moment ; contact copyright@take2games.com. À VÉRIFIER en lisant la page.",
+    "consequence_pratique": "Aucune autorisation explicite lue pour un site avec publicité ou des applications mobiles. Tant que le texte n'est pas lu, considérer que la monétisation (pub, apps) n'est PAS couverte par une tolérance officielle. Pour lire la page : autoriser support.rockstargames.com dans les réglages réseau de la session, ou la lire manuellement.",
+    "fan_content_policy_specifique": "Aucune trouvée/lue."
+  },
+  "2_vehicules": [
+    {
+      "vehicule": "Grotti Bestia GTS",
+      "statut_dans_gta6_selon_gta_wiki": "NON CONFIRMÉ comme véhicule de GTA VI : gta.wiki le classe en 'mentioned' (VI) — seulement visible sur une fresque chez Euroform Automotive dans les fuites d'octobre 2026 ('GTA 6: An Extended Leek', CYBERLEEK, 00:11:55). gta.wiki : 'It is currently unknown whether both of the vehicles will return'. Absent de la liste 'Vehicles in GTA VI'.",
+      "image_candidate": null,
+      "images_existantes": "Uniquement des captures GTA Online (ex. https://gta.wiki/images/BestiaGTS-GTAOee-FrontQuarter.png) — captures utilisateurs, licence 'fair use' gta.wiki, pas d'autorisation.",
+      "source_officielle_autorisee": "Aucune trouvée",
+      "alerte": "Fiche à vérifier sur le fond (présence dans GTA VI non confirmée ; seule source = fuite). Ne pas utiliser d'image issue de la fuite."
+    },
+    {
+      "vehicule": "Western Cliffhanger",
+      "statut_dans_gta6_selon_gta_wiki": "Présent dans GTA VI (catégorie Vehicles in GTA VI, Cliffhanger (1972)).",
+      "image_candidate": "https://gta.wiki/images/Cliffhanger-GTAVI-OfficialScreenshot-EdgeMagazine08.png",
+      "source_originale": "Capture d'écran OFFICIELLE Rockstar publiée dans Edge Magazine (numéro Noël 2026, octobre 2026) — original : OfficialScreenshots-GTAVI-EdgeMagazine08.jpg ; recadrage par l'utilisateur gta.wiki Monkeypolice188 (29/10/2026, 527x297).",
+      "licence": "Copyright Rockstar ; hébergée sur gta.wiki sous 'fair use' (modèle {{Gtavi screenshot}}). Aucune licence libre ni autorisation explicite.",
+      "officielle_ou_capture": "Asset officiel Rockstar (via presse), version gta.wiki recadrée",
+      "source_officielle_autorisee": "Aucune autorisation explicite lue"
+    },
+    {
+      "vehicule": "Vysser Neo",
+      "statut_dans_gta6_selon_gta_wiki": "NON CONFIRMÉ comme véhicule de GTA VI : même fresque de la fuite d'octobre 2026 que la Bestia GTS ('mentioned' seulement). Absent de 'Vehicles in GTA VI'.",
+      "image_candidate": null,
+      "images_existantes": "Uniquement GTA Online (ex. https://gta.wiki/images/Neo-GTAO-front.png), captures utilisateurs, fair use.",
+      "source_officielle_autorisee": "Aucune trouvée",
+      "alerte": "Fiche à vérifier sur le fond (présence dans GTA VI non confirmée)."
+    },
+    {
+      "vehicule": "Jets militaires (GTA VI : P-996 LAZER, fabricant Hauners Industries ; garé à Mile Zero Air Station selon gta.wiki)",
+      "statut_dans_gta6_selon_gta_wiki": "Présent dans GTA VI (seul jet militaire listé dans 'Military Vehicles' de Vehicles in GTA VI).",
+      "image_candidate": "https://gta.wiki/images/OfficialScreenshots-GTAVI-ReviewSite-Nov17th-34.jpg",
+      "source_originale": "Capture d'écran OFFICIELLE fournie par Rockstar aux sites de test (17/11/2026) : 'Jason in a dogfight with another P-996 LAZER'. Importée sur gta.wiki par Grade Echo (05/12/2026, 3397x1911).",
+      "licence": "Copyright Rockstar ; fair use gta.wiki. Pas d'autorisation explicite ; le kit presse d'origine (et ses conditions) n'a pas pu être consulté.",
+      "officielle_ou_capture": "Asset officiel Rockstar",
+      "autres_images": [
+        {"url": "https://gta.wiki/images/P996LAZER-GTAVI-FrontQuarter.png", "nature": "capture en jeu d'un utilisateur (Monkeypolice188, 23/11/2026, 3840x2160), fair use"},
+        {"url": "https://gta.wiki/images/P996LAZER-GTAVI-RearQuarter.png", "nature": "capture en jeu d'un utilisateur, fair use"}
+      ],
+      "source_officielle_autorisee": "Aucune autorisation explicite lue"
+    },
+    {
+      "vehicule": "Maibatsu Penumbra FF",
+      "statut_dans_gta6_selon_gta_wiki": "Présent dans GTA VI (Penumbra FF 1997).",
+      "image_candidate": "https://gta.wiki/images/PenumbraFF-GTAVI-AnExtendedLook.png",
+      "source_originale": "Image extraite de la vidéo OFFICIELLE Rockstar 'An Extended Look' (août 2026) — PenumbraFF chargée sur un plateau ; frame grab par l'utilisateur TheSecretPower (29/08/2026, 639x359). Attention : ne pas confondre avec la fuite 'An Extended Leek'.",
+      "licence": "Copyright Rockstar ; fair use gta.wiki.",
+      "officielle_ou_capture": "Extrait d'une vidéo officielle (capture d'image par un utilisateur)",
+      "autres_images": [
+        {"url": "https://gta.wiki/images/PenumbraFF-GTAVI-FrontQuarter.png", "nature": "capture en jeu d'un utilisateur (Gratedlemon, 07/12/2026, 1280x720), fair use"}
+      ],
+      "source_officielle_autorisee": "Aucune autorisation explicite lue"
+    }
+  ],
+  "licences_libres": "Wikimedia Commons inaccessible (proxy 403). Aucune image CC BY/CC0 de GTA VI trouvée ; s'agissant d'œuvres sous copyright Rockstar, une licence libre légitime est improbable.",
+  "conclusion": "Aucune des 5 images n'a de remplaçant dont l'usage est EXPLICITEMENT autorisé pour un site monétisé/apps. Les meilleures options 'les moins risquées' sont des assets officiels Rockstar (Cliffhanger : Edge08 ; LAZER : Review Site 17/11 n°34 ; Penumbra FF : frame de 'An Extended Look'), à récupérer idéalement à la source officielle (rockstargames.com/VI, Newswire, kit presse) et créditer '© Rockstar Games'. Bestia GTS et Vysser Neo : aucune image GTA VI légitime ; leur présence dans GTA VI repose sur une fuite — question de fond à valider par le propriétaire.",
+  "a_faire": [
+    "Autoriser support.rockstargames.com (et éventuellement commons.wikimedia.org) pour lire la politique officielle et chercher des images libres",
+    "Option sûre : pas d'image (visuel générique/placeholder maison) pour Bestia GTS et Neo",
+    "Pour une autorisation explicite (pub + apps) : demande écrite à Take-Two (copyright@take2games.com, adresse à confirmer sur la page officielle)"
+  ]
+}

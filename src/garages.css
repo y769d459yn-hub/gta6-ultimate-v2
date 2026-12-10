@@ -1,0 +1,47 @@
+/* GTA 6 Facile — page Garages et propriétés */
+.v2 .gar-head { margin-bottom: 14px; }
+.v2 .gar-suivi { display: grid; gap: 10px; padding: 14px; margin: 0 0 16px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+.v2 .gar-prog p, .v2 .gar-budget p { margin: 0; }
+.v2 .gar-prog small { display: block; opacity: .7; font-weight: 400; }
+.v2 .gar-bar { height: 8px; margin-top: 6px; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.v2 .gar-bar > span { display: block; height: 100%; background: linear-gradient(90deg, #3ddc84, #2de2e6); transition: width .3s; }
+.v2 .gar-budget { display: grid; gap: 8px; }
+.v2 .gar-budget label { display: flex; align-items: center; gap: 8px; font-size: .95rem; }
+.v2 .gar-cash input { width: 9em; min-height: 40px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: rgba(0, 0, 0, .3); color: inherit; font-size: 16px; }
+.v2 .gar-red input, .v2 .gar-cache input { width: 20px; height: 20px; flex: none; }
+.v2 .gar-sync { margin: 0; font-size: .85rem; opacity: .7; }
+.v2 .gar-filtres { display: grid; gap: 10px; margin-bottom: 14px; }
+.v2 .gar-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.v2 .gar-chips .chip { flex: none; }
+.v2 .gar-sel { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.v2 .gar-sel label { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
+.v2 .gar-sel select { min-height: 40px; padding: 4px 8px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: #141420; color: inherit; font-size: 16px; }
+.v2 .gar-grid { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.v2 .gar-it { display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid rgba(255, 255, 255, .1); border-left: 4px solid var(--c); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+.v2 .gar-it[hidden] { display: none; }
+.v2 .gar-it.is-own { background: rgba(61, 220, 132, .08); }
+.v2 .gar-top { display: flex; justify-content: space-between; gap: 8px; font-size: .8rem; }
+.v2 .gar-type { display: inline-flex; align-items: center; gap: 4px; color: var(--c); font-weight: 700; }
+.v2 .gar-type svg, .v2 .gar-lieu svg, .v2 .gar-note svg, .v2 .gar-pas svg { width: 16px; height: 16px; flex: none; }
+.v2 .gar-zone { opacity: .7; }
+.v2 .gar-n { margin: 0; font-size: 1.1rem; }
+.v2 .gar-var, .v2 .gar-src, .v2 .gar-verif { margin: 0; font-size: .8rem; opacity: .7; }
+.v2 .gar-lieu, .v2 .gar-note, .v2 .gar-pas { display: flex; gap: 6px; align-items: flex-start; margin: 0; font-size: .9rem; }
+.v2 .gar-note { color: #ffcf66; }
+.v2 .gar-dl { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin: 4px 0; }
+.v2 .gar-dl > div { min-width: 0; }
+.v2 .gar-dl .gar-wide { grid-column: 1 / -1; }
+.v2 .gar-dl dt { font-size: .75rem; opacity: .65; text-transform: uppercase; letter-spacing: .04em; }
+.v2 .gar-dl dd { margin: 0; font-size: .92rem; }
+.v2 .gar-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.v2 .gar-act .btn { min-height: 44px; }
+.v2 .gar-own[aria-pressed="true"] { background: #3ddc84; color: #06140c; border-color: #3ddc84; }
+.v2 .gar-sec { margin: 0 0 20px; }
+.v2 .gar-pl { list-style: none; padding: 0; display: grid; gap: 8px; }
+.v2 .gar-pl li { padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, .03); }
+.v2 .gar-nc summary { cursor: pointer; font-weight: 700; display: flex; gap: 8px; align-items: center; min-height: 44px; }
+.v2 .gar-pas { margin-bottom: 20px; opacity: .85; }
+.v2 .gar-vu, .v2 .gar-trophee { display: flex; gap: 6px; align-items: center; margin: 0; font-size: .85rem; color: #2de2e6; }
+.v2 .gar-vu[hidden], .v2 .gar-trophee[hidden], .v2 .gar-apres[hidden] { display: none; }
+.v2 .gar-vu svg, .v2 .gar-trophee svg { width: 16px; height: 16px; }
+.v2 .gar-page { margin: 24px 0; }

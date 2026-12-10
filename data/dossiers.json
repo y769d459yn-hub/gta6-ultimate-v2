@@ -468,7 +468,7 @@
      "items": [
       {
        "t": "Rencontre extraterrestre",
-       "d": "Où : Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret du comté de Mariana, au sud de Hamlet. Avant : Chapitre 2. De nuit (heure variable selon les sources : vers 2 h pour GTAside, « après 14 h » pour Dexerto). Seul, sans ton partenaire. 1) Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent. 2) Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles plusieurs jours plus tard. 3) Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base. 4) Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (2134, 2314, 1324… selon les joueurs). 5) Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console au vert, refais l'énigme de la bouteille de lait. 6) Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police. Récompense : Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
+       "d": "Où : Rencontre : route rurale au nord-ouest du Starlet Motel (Port Gellhorn, comté de Kelly). Base : complexe secret près de l'aérodrome de Southpoint, au sud de Hamlet. Avant : Chapitre 2. De nuit uniquement : vers 2 h selon Beebom et games.gg (créneau de 2 h à 6 h), après 22 h selon GTA Wiki. Aucune source vérifiée ne signale d'apparition en journée. Seul, sans ton partenaire. 1) Roule au nord-ouest du Starlet Motel jusqu'à une voiture abandonnée, phares qui clignotent. 2) Suis le sentier et la traînée de vêtements jusqu'à une femme qui lévite dans un faisceau ; approche-toi : elle retombe et ton personnage est enlevé. Tu te réveilles près du lieu, le lendemain ou quelques jours plus tard selon les sources. 3) Dors plusieurs fois dans une planque : tu rêves que tu es dans une pièce blanche (vaisseau). Explore, dont une salle pleine d'œufs ; la maquette du système solaire indique la base. 4) Dans le rêve : résous la porte, puis prends la bouteille de lait dans la salle des vaches et pose-la dans la console de la 3e salle. Note le code du clavier vu en rêve : il change selon la partie (3142, 3412, 3124, 2314, 1324… selon les guides et les joueurs). 5) Va à la base du comté de Mariana, entre le code, passe tous les voyants de la console à la même couleur (bleu selon GTA Wiki, vert selon PC Gamer), refais l'énigme de la bouteille de lait. 6) Un conteneur s'ouvre : porte l'extraterrestre inconscient jusqu'à la sortie. Un OVNI le récupère, puis neutralise la police. Récompense : Hausse permanente de la vie, de l'endurance et du Focus. La première partie donne le trophée « The Truth Is Out There ».",
        "carte": "o-random-event-063"
       },
       {
@@ -483,7 +483,7 @@
       },
       {
        "t": "Bud, chasseur d'extraterrestres",
-       "d": "Vers 19 h, debout sur sa voiture, il essaie d'attirer les extraterrestres.",
+       "d": "Debout sur sa voiture, il essaie d'attirer les extraterrestres (vers 19 h selon des joueurs, horaire à confirmer).",
        "carte": "o-random-event-178"
       },
       {
@@ -920,7 +920,8 @@
     "carte/?cat=activites",
     "carte/?cat=collection",
     "dossiers/100-pour-cent/",
-    "dossiers/trophees/"
+    "dossiers/trophees/",
+    "dossiers/evenements-aleatoires/"
    ],
    "faq": [
     [
@@ -929,7 +930,7 @@
     ],
     [
      "Comment trouver les OVNI ?",
-     "Ce sont des événements aléatoires : passe aux endroits indiqués sur la carte, surtout la nuit, et active le mode Focus."
+     "L'enlèvement par l'OVNI se déclenche la nuit, vers 2 h selon plusieurs guides, à partir du chapitre 2, près du Starlet Motel (comté de Kelly). Aucune source vérifiée ne signale d'OVNI en journée. Passe aux endroits indiqués sur la carte et active le mode Focus."
     ],
     [
      "Comment avoir la tenue « Casa de Papel » dans GTA 6 ?",
@@ -1040,6 +1041,18 @@
     [
      "Dexerto.fr : Où trouver l'OVNI dans GTA 6",
      "https://www.dexerto.fr/gta/easter-egg-ovni-gta-6-1664644/"
+    ],
+    [
+     "Beebom : GTA 6 UFO location and trophy guide",
+     "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+    ],
+    [
+     "games.gg : Where to find the UFO in GTA 6",
+     "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/"
+    ],
+    [
+     "PC Gamer : GTA 6 alien and UFO location",
+     "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/"
     ],
     [
      "MeowDB : GTA 6 Permanent Stat Boosts: All 9 Missions",
@@ -2783,7 +2796,7 @@
       },
       {
        "t": "Enlèvement extraterrestre (UFO Abduction)",
-       "d": "Chapitre 2. Déblocage : Trouver de nuit (après 22 h, à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille). Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn). Déroulé : 1) Trouve la voiture abandonnée (vérifie avec le Focus). 2) Suis la piste de vêtements jusqu'à une femme à aider. 3) Retourne à la voiture. 4) Va dormir : tu te réveilles dans le vaisseau. 5) Salle des œufs, globe, porte à code, panneau lumineux, trois portes. 6) Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau. 7) Sors du complexe. Récompense : Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
+       "d": "Chapitre 2. Déblocage : Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ; à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille). Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn). Déroulé : 1) Trouve la voiture abandonnée (vérifie avec le Focus). 2) Suis la piste de vêtements jusqu'à une femme à aider. 3) Retourne à la voiture. 4) Va dormir : tu te réveilles dans le vaisseau. 5) Salle des œufs, globe, porte à code, panneau lumineux, trois portes. 6) Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau. 7) Sors du complexe. Récompense : Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
        "carte": "o-random-event-016"
       },
       {
@@ -2839,7 +2852,8 @@
     "missions/",
     "dossiers/secrets/",
     "carte/",
-    "astuces/liste-randy/"
+    "astuces/liste-randy/",
+    "dossiers/evenements-aleatoires/"
    ],
    "faq": [
     [
@@ -3624,6 +3638,268 @@
    "maj": "2026-12-08"
   },
   {
+   "slug": "evenements-aleatoires",
+   "icon": "sparkle",
+   "couleur": "#ffb84d",
+   "court": "Événements aléatoires",
+   "titre": "Événements aléatoires de GTA 6 : choix, récompenses et emplacements",
+   "seo": "Événements aléatoires GTA 6 : choix, récompenses et lieux",
+   "desc": "Les événements aléatoires de GTA 6 qui comptent : tigre, ours polaire, homme brûlé, crash d'avion, chien en jet-ski… Les choix possibles, ce qu'ils rapportent et où les trouver sur la carte.",
+   "reponse": "Les événements aléatoires ne comptent pas pour le 100 %, mais certains rapportent de l'argent, une arme ou un bonus permanent, et plusieurs choix sont définitifs. Parmi les plus rentables : l'homme brûlé du camion Sahara (au moins 10 000 $ sur BuckMe après son procès, selon NiaDB et games.gg), le crash d'avion (environ 1 000 $ de marchandise) et le chien en jet-ski (environ 1 200 $), ces deux montants venant de Beebom et timesaver.gg.",
+   "sections": [
+    {
+     "titre": "Comment fonctionnent les événements aléatoires",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Facultatifs, hors 100 %",
+       "d": "Ce sont des scènes qui se déclenchent en parcourant Leonida : accident, demande d'aide, manifestation, rencontre étrange. Elles n'ont pas de ligne dans la liste du 100 % (games.gg, timesaver.gg) : aucune n'est obligatoire.",
+       "lien": "dossiers/100-pour-cent/"
+      },
+      {
+       "t": "Combien y en a-t-il ?",
+       "d": "Aucun total officiel n'est publié. timesaver.gg cite un concepteur de Rockstar évoquant « plus de 1 000 » rencontres de ce type (citation non vérifiée à la source). Notre carte réunit {{EVENEMENTS}}."
+      },
+      {
+       "t": "Une seule fois ou plusieurs ?",
+       "d": "Selon games.gg, un événement auquel tu as participé ne revient pas, alors qu'un événement seulement aperçu peut se représenter plus tard. NiaDB indique au contraire qu'un événement raté peut revenir. À confirmer : en attendant, considère chaque choix comme définitif."
+      },
+      {
+       "t": "Seul, c'est mieux",
+       "d": "NiaDB indique que beaucoup de rencontres ne se lancent que si le personnage est seul (à confirmer). Quelques-unes demandent au contraire Jason et Lucia ensemble, comme les sauteurs du pont."
+      }
+     ]
+    },
+    {
+     "titre": "Les choix qui comptent",
+     "icon": "flag",
+     "items": [
+      {
+       "t": "Le tigre dans la camionnette embourbée",
+       "d": "Deux hommes et une camionnette coincée sur une piste (GTA Wiki, NiaDB, games.gg). Pousse-la pour les aider, ou ouvre les portes arrière : un tigre volé en sort et attaque. Récompense de l'aide : 200 $ selon GTA Wiki ; games.gg évoque plutôt des objets de soin (à confirmer).",
+       "carte": "o-random-event-050"
+      },
+      {
+       "t": "L'ours polaire des militants",
+       "d": "Un camion de Leonida Animal Services est bloqué par des manifestants qui veulent libérer un ours polaire (GTA Wiki, games.gg). Foncer sur eux laisse l'ours enfermé ; ouvrir les portes le libère, et il s'en prend aux manifestants. Le choix est définitif ; aucune somme ni trophée n'est signalé.",
+       "carte": "o-random-event-037"
+      },
+      {
+       "t": "L'homme brûlé du camion Sahara",
+       "d": "Un camion Sahara percute une voiture qui prend feu, conducteur coincé (GTA Wiki, NiaDB, games.gg). Sors-le, puis témoigne pour sa plainte : l'argent arrive sur BuckMe quelques jours plus tard. Montant : 10 000 $ selon NiaDB ; games.gg indique 10 000 à 12 000 $, ou 18 750 $ en le faisant chanter pendant son appel. Laissé dans la voiture, il ne verse rien (games.gg).",
+       "carte": "o-random-event-269"
+      },
+      {
+       "t": "Tootsie, la vache en fuite",
+       "d": "Près de Howe Dairy, dans le Kelly County (NiaDB, games.gg). La charger dans le camion rapporte 1 000 $ selon games.gg, mais tu ne la revois plus ; la libérer rend le fermier hostile et peut mener plus tard à une scène avec Kyle.",
+       "carte": "o-random-event-459",
+       "lien": "dossiers/missions-secondaires/"
+      },
+      {
+       "t": "Gene, l'homme nu détroussé",
+       "d": "À Vice Beach : couvre-le ou dénonce-le (GTA Wiki, games.gg). Il peut te remettre une montre de luxe, qui compte dans la collection des montres (games.gg).",
+       "lien": "collection/montre-de-luxe/"
+      },
+      {
+       "t": "Le streamer caché dans le coffre",
+       "d": "Après le vol d'une voiture, un streamer est enfermé dans le coffre (GTA Wiki, NiaDB). Ouvre et discute avec lui, ou roule sans t'arrêter : ses spectateurs appellent la police."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qu'on peut y gagner",
+     "icon": "wallet",
+     "items": [
+      {
+       "t": "Le crash d'avion et sa cocaïne",
+       "d": "Un petit avion traîne de la fumée puis s'écrase, souvent dans les marais autour de Hamlet (GTA Wiki, NiaDB). Récupère la drogue, élimine les hommes armés et évite la police : environ 1 000 $ de marchandise (Beebom, timesaver.gg).",
+       "carte": "o-random-event-004"
+      },
+      {
+       "t": "Le chien en jet-ski",
+       "d": "Nage seul quelques minutes en pleine mer, autour de Key Lento et Gambit Bay : un chien arrive en jet-ski. Suis-le jusqu'à son île et lance-lui la balle : il déterre une cachette d'environ 1 200 $ (Beebom, timesaver.gg).",
+       "carte": "o-random-event-038"
+      },
+      {
+       "t": "L'homme déguisé en renard",
+       "d": "La police coince un homme en costume de renard ; propose-lui de monter et sème les policiers : il mène à la mission « No Paws Clause » (GTA Wiki, Beebom). Selon Beebom, de nuit (21 h à 4 h) à partir du chapitre 3, avec une récompense au choix de 12 500 $ ou d'un DW-9 unique ; timesaver.gg cite 15 000 $ ou une mitraillette personnalisée (à confirmer).",
+       "carte": "o-random-event-357",
+       "lien": "dossiers/missions-secondaires/"
+      },
+      {
+       "t": "Le concours de tir sur les iguanes",
+       "d": "Dans les bois à l'est de Port Gellhorn, des tireurs te proposent un pari (GTA Wiki, Beebom) : abats le plus d'iguanes. Selon Beebom, la victoire donne un bonus permanent de Focus, 200 $ et un fusil Duke 556 ; la mise est de 250 $ selon GTA Wiki, 100 $ selon Beebom.",
+       "carte": "o-random-event-062"
+      },
+      {
+       "t": "La Tempesta rose de la dépanneuse",
+       "d": "Un colosse frappe un dépanneur près d'une Pegassi Tempesta rose (GTA Wiki, timesaver.gg) : interviens et la voiture est à toi. Randy la recherche pour sa liste de souhaits à partir du chapitre 3 ; le montant annoncé (plus de 30 000 $) n'est repris que de seconde main : à confirmer.",
+       "carte": "o-random-event-424"
+      },
+      {
+       "t": "Jumbo l'alligator",
+       "d": "Dans la boutique de la station-service Alpha, face au Starlet Motel, un alligator entre (GTA Wiki, games.gg). Selon games.gg, lui donner un hot-dog accorde un bonus de Focus et des hot-dogs gratuits (à confirmer).",
+       "carte": "o-random-event-184"
+      },
+      {
+       "t": "L'avocat de la benne",
+       "d": "Un avocat caché dans une benne réclame des médicaments en échange de conseils juridiques (GTA Wiki, Beebom). Des joueurs signalent sur GTA Wiki un pistolet unique lors d'une rencontre suivante : à confirmer.",
+       "carte": "o-random-event-293"
+      }
+     ]
+    },
+    {
+     "titre": "Selon le personnage et le moment",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Les sauteurs du pont",
+       "d": "Sur le pont de Frogswater, dans le Kelly County (GTA Wiki, games.gg). Selon games.gg, au chapitre 2 avec Jason et Lucia ensemble : sauter avec eux améliore votre relation, mais un habitant en profite pour voler ta voiture.",
+       "carte": "o-random-event-102",
+       "lien": "dossiers/fins-et-choix/"
+      },
+      {
+       "t": "L'enlèvement extraterrestre",
+       "d": "De nuit, seul, sur un chemin de terre du Kelly County près du Starlet Motel : suis le linge jusqu'à la lumière. C'est le début de la quête liée au trophée « La vérité est ailleurs » (games.gg, Beebom, VGC) ; horaires et étapes dans le dossier des secrets.",
+       "carte": "o-random-event-006",
+       "lien": "dossiers/secrets/"
+      },
+      {
+       "t": "La police de Capri",
+       "d": "À Capri, rends-toi à la police locale avec 1 ou 2 étoiles et réponds-leur : tu finis enfermé et dois t'évader pour récupérer ton équipement (GTA Wiki, NiaDB, qui le situe au chapitre 3).",
+       "carte": "o-random-event-319"
+      },
+      {
+       "t": "Le chasseur blessé",
+       "d": "Près de Hamlet, un coup de feu : un chasseur a tiré sur son ami en le prenant pour un cerf. Accepte d'aider et conduis-les à l'hôpital (GTA Wiki ; NiaDB le mentionne sans détail).",
+       "carte": "o-random-event-051"
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui varie selon les sources",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Personnage de l'OVNI",
+       "d": "Lucia uniquement selon games.gg ; Jason ou Lucia selon Beebom et timesaver.gg."
+      },
+      {
+       "t": "Récompense du renard",
+       "d": "12 500 $ ou un DW-9 (Beebom) ; 15 000 $ ou une mitraillette personnalisée (timesaver.gg)."
+      },
+      {
+       "t": "Paiement de l'homme brûlé",
+       "d": "10 000 $ (NiaDB) ; 10 000 à 12 000 $, ou 18 750 $ avec le chantage (games.gg)."
+      },
+      {
+       "t": "Mise du concours d'iguanes",
+       "d": "250 $ (GTA Wiki) ; pari de 100 $ pour un gain de 200 $ (Beebom)."
+      },
+      {
+       "t": "Retour des événements",
+       "d": "Uniques une fois joués (games.gg) ; un événement raté peut revenir (NiaDB)."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/secrets/",
+    "dossiers/missions-secondaires/",
+    "dossiers/fins-et-choix/",
+    "dossiers/animaux-et-chasse/"
+   ],
+   "faq": [
+    [
+     "Les événements aléatoires comptent-ils pour le 100 % ?",
+     "Non : ils n'ont pas de ligne dans la liste du 100 % (games.gg, timesaver.gg). Certains rapportent toutefois un objet qui compte ailleurs, comme une montre de luxe."
+    ],
+    [
+     "Un trophée est-il lié aux événements aléatoires ?",
+     "Les guides ne relient qu'un trophée à un événement aléatoire : « La vérité est ailleurs », obtenu avec l'OVNI."
+    ],
+    [
+     "Où voir les événements aléatoires sur la carte ?",
+     "Dans la catégorie Missions de la carte interactive, filtre « Événements aléatoires ». Chaque repère peut être marqué comme visité, et cette progression est synchronisée avec ton compte."
+    ],
+    [
+     "Quel événement aléatoire rapporte le plus ?",
+     "Parmi ceux que deux guides confirment, l'homme brûlé du camion Sahara : au moins 10 000 $ versés sur BuckMe après son procès."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki — Random Events in GTA VI",
+     "https://gta.wiki/w/Random_Events_in_GTA_VI"
+    ],
+    [
+     "NiaDB — activities",
+     "https://meowdb.com/gta6/activities"
+    ],
+    [
+     "NiaDB — missables",
+     "https://meowdb.com/gta6/missables"
+    ],
+    [
+     "games.gg — all choices and consequences in GTA 6",
+     "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
+    ],
+    [
+     "games.gg — tiger in the van",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-tiger-in-the-van-should-you-push-the-van-or-open-the-back/"
+    ],
+    [
+     "games.gg — polar bear",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/"
+    ],
+    [
+     "games.gg — burned man",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-burned-man-should-you-accept-the-bribe-or-blackmail-him/"
+    ],
+    [
+     "games.gg — Tootsie",
+     "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/"
+    ],
+    [
+     "games.gg — bridge jumpers",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/"
+    ],
+    [
+     "games.gg — Jumbo the gator",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-jumbo-the-gator-location-hot-dog-and-gary-the-gator/"
+    ],
+    [
+     "games.gg — where to find the UFO",
+     "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/"
+    ],
+    [
+     "Beebom — furry mission and DW-9 reward",
+     "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
+    ],
+    [
+     "Beebom — iguana shooting challenge",
+     "https://beebom.com/gta-6-iguana-shooting-challenge/"
+    ],
+    [
+     "Beebom — best money spots",
+     "https://beebom.com/gta-6-best-money-spots/"
+    ],
+    [
+     "Beebom — easter eggs",
+     "https://beebom.com/gta-6-easter-eggs/"
+    ],
+    [
+     "VGC — paranormal and creepy missions",
+     "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+    ],
+    [
+     "timesaver.gg — GTA 6 random events",
+     "https://timesaver.gg/blog/gta-6-random-events"
+    ]
+   ],
+   "maj": "2026-12-10"
+  },
+  {
    "slug": "radios",
    "icon": "music",
    "couleur": "#ff2bd6",
@@ -3919,8 +4195,9 @@
        "d": "L'état de la carcasse fixe le prix : une arme trop puissante l'abîme, un tir propre la préserve. Armes conseillées par le jeu : Shrewsbury SM-69 (gros gibier, 1 850 $ chez Iron & Oak), Wortham W-22 (petit gibier), Hawk & Little Mediator (renards, lynx). (à confirmer)"
       },
       {
-       "t": "Exemples de prix",
-       "d": "Exemples de prix relevés : alligator albinos 2 100 à 3 650 $, alligator unique des marais 7 900 à 13 750 $. (à confirmer)"
+       "t": "Prix de vente",
+       "d": "Le prix dépend de l'état de la carcasse, d'abîmée à intacte. Fourchettes relevées par NiaDB, avec les mêmes maximums chez Beebom : alligator américain adulte 325 à 570 $, ours noir 480 à 840 $, sanglier 275 à 480 $, renard roux 260 à 450 $, coyote 240 à 420 $. Variantes rares, jusqu'à : alligator albinos 3 650 $, coyote argenté 2 850 $, sanglier tacheté 2 500 $, renard doré 2 300 $.",
+       "carte": "o-fence-010"
       }
      ]
     },
@@ -3947,6 +4224,10 @@
        "d": "En plus des commandes, Bret envoie des SMS sur des animaux uniques, sans marqueur sur la carte : cerf (nord-est de Grayson, près de la côte), alligator des marais (îles centrales de Buckskin Swamp), ours noir (au sud de Hamlet), sanglier (Wild Hog Point, à l'ouest de Port Gellhorn), crocodile blanc du golf de Leaf Links, crocodile noir (entre Wetman Bay et Cottonmouth Lake)."
       },
       {
+       "t": "Les plus rentables",
+       "d": "Ours noir unique, sur la boucle de terre au sud de Hamlet : 6 800 à 12 000 $ (GTA Wiki, PC Gamer, Beebom, NiaDB). Alligator blanc du golf de Leaf Links : 14 250 à 25 000 $ (NiaDB, Beebom). Crabe géant Karkinos : 20 250 $ (Beebom, NiaDB) ; selon Beebom, il vit sur une île de Wetman Bay, au nord de Key Lento, et se vend en envoyant sa photo à Bret (à confirmer). Alligator unique des marais : 7 900 à 13 750 $ selon NiaDB (à confirmer)."
+      },
+      {
        "t": "Trophée « Fair Game »",
        "d": "Rapporter le premier animal unique à Bret débloque le trophée « Fair Game ».",
        "lien": "dossiers/trophees/"
@@ -3954,6 +4235,34 @@
       {
        "t": "Les animaux secrets",
        "d": "Le crabe géant mutant et la panthère de gang perlée sont des animaux secrets non demandés par Bret. (à confirmer)"
+      }
+     ]
+    },
+    {
+     "titre": "La pêche",
+     "icon": "eye",
+     "items": [
+      {
+       "t": "35 poissons à découvrir",
+       "d": "Le journal compte 35 espèces de poissons (GTA Wiki, NiaDB), du bar rayé au thon jaune en passant par le tarpon et le mérou tigre. Chaque prise est étudiée automatiquement."
+      },
+      {
+       "t": "Coins de pêche et leurres",
+       "d": "Certains coins de pêche annoncent l'espèce qu'on y trouve, et chaque poisson demande un leurre de la bonne taille (petit, moyen…) pour l'eau douce ou l'eau de mer (GTA Wiki, NiaDB). Les leurres s'achètent dans certains Ammu-Nation (NiaDB)."
+      },
+      {
+       "t": "La canne à pêche",
+       "d": "Selon GTA Wiki, les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply (à confirmer). Aucun prix de canne ou de leurre n'est confirmé par deux sources."
+      },
+      {
+       "t": "Vendre ses poissons ?",
+       "d": "Aucune source fiable ne donne de prix de vente pour les poissons : pour gagner de l'argent, la chasse reste la valeur sûre.",
+       "lien": "astuces/peche/"
+      },
+      {
+       "t": "Trophée « Baited My Tackle »",
+       "d": "Battre Cal dans un défi de pêche débloque ce trophée de bronze (GTA Wiki, NiaDB).",
+       "lien": "dossiers/trophees/"
       }
      ]
     },
@@ -3974,6 +4283,18 @@
       {
        "t": "Emplacement du renard blanc",
        "d": "Emplacement du renard blanc : « près de Howe Dairy » (GTA Wiki) contre « ouest d'Emerald Springs, au nord de l'Emerald River » (VGC) : peut-être la même zone, à vérifier."
+      },
+      {
+       "t": "Nombre d'animaux uniques",
+       "d": "8 selon le défi « Legendary Hunter » de GTA Wiki et la collection de NiaDB ; 9 selon la page des commandes de GTA Wiki."
+      },
+      {
+       "t": "Prix du renard noir",
+       "d": "1 850 $ intact selon Beebom ; 1 350 à 2 300 $ selon NiaDB."
+      },
+      {
+       "t": "Défi de pêche de Cal",
+       "d": "GTA Wiki parle d'un poisson-perroquet de plus de 2 livres ; NiaDB décrit un autre défi : à vérifier en jeu."
       }
      ]
     }
@@ -3996,6 +4317,10 @@
     [
      "Qui peut chasser dans GTA 6 ?",
      "Seulement Jason, selon NiaDB (à confirmer)."
+    ],
+    [
+     "Combien rapporte la chasse dans GTA 6 ?",
+     "Quelques centaines de dollars par animal courant (325 à 570 $ pour un alligator adulte), quelques milliers pour une variante rare (jusqu'à 3 650 $ pour l'alligator albinos) et jusqu'à 25 000 $ pour un animal unique comme l'alligator blanc du golf, selon NiaDB et Beebom."
     ]
    ],
    "sources": [
@@ -4054,9 +4379,33 @@
     [
      "VGC — gta 6 gang panther location secret unique animal",
      "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/"
+    ],
+    [
+     "NiaDB — hunting",
+     "https://meowdb.com/gta6/wildlife/hunting"
+    ],
+    [
+     "NiaDB — fishing",
+     "https://meowdb.com/gta6/wildlife/fishing"
+    ],
+    [
+     "Beebom — best animals to hunt",
+     "https://beebom.com/best-animals-to-hunt-in-gta-6/"
+    ],
+    [
+     "PC Gamer — unique black bear",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/"
+    ],
+    [
+     "GTA Wiki — Fishing",
+     "https://gta.wiki/w/Fishing"
+    ],
+    [
+     "NiaDB — trophies",
+     "https://meowdb.com/gta6/trophies"
     ]
    ],
-   "maj": "2026-12-08"
+   "maj": "2026-12-10"
   },
   {
    "slug": "cambriolages-et-police",
@@ -4480,7 +4829,7 @@
       },
       {
        "t": "Prix des 8 garages",
-       "d": "Prix des 8 garages de Vice City Real Estate (1 place chacun) : Mitchel Auto Center 5 000 $, Persistence Road 9 500 $, 7th Avenue 15 000 $, Store n' Bolt 21 000 $, Wyatt Motors 27 000 $, Vela Rota Drive 30 000 $, Bonita Court 42 500 $, Atlantic Court 50 000 $. Avec 100 000 $ d'épargne familiale, tout est à -20 % (4 000 à 40 000 $). (à confirmer)",
+       "d": "Prix des 8 garages de Vice City Real Estate (1 place chacun) : Mitchel Auto Center 5 000 $, Persistence Road 9 500 $, 7th Avenue 15 000 $, Store n' Bolt 21 000 $, Wyatt Motors 27 000 $, Vela Rota Drive 30 000 $, Bonita Court 42 500 $, Atlantic Court 50 000 $. Avec 100 000 $ d'épargne familiale, tout est à -20 % (4 000 à 40 000 $). NiaDB donne les prix de base et GTA Wiki exactement les mêmes prix réduits de 20 %.",
        "lien": "astuces/stocker-vehicules/"
       }
      ]
@@ -4504,16 +4853,33 @@
       },
       {
        "t": "Immatriculer pour garder",
-       "d": "Une voiture non immatriculée est perdue si on la quitte ou la détruit, sauf garée dans un garage ou une place de planque. Moses immatricule la première gratuitement ; ensuite le prix dépend de la valeur de la voiture. Le Pay 'n' Spray immatricule à partir du chapitre 3. (à confirmer)",
+       "d": "Une voiture non immatriculée est perdue si on la quitte ou la détruit, avec ce qu'il y a dans le coffre. L'immatriculation s'ouvre au chapitre 2 avec Moses, qui fait la première gratuitement ; il faut d'abord repeindre la voiture, puis le prix dépend de sa valeur (affichée au scan WAiNK). Moses ne prend que les voitures sans traceur ; celles à traceur standard s'immatriculent au Pay 'n' Spray à partir du chapitre 3, celles à traceur avancé au chapitre 4, après la série de Randy (GTA Wiki, NiaDB, games.gg).",
        "lien": "astuces/garder-voiture-volee/"
       },
       {
        "t": "Une place par voiture",
-       "d": "Chaque voiture immatriculée doit avoir une place libre ; si tout est plein, l'immatriculation est bloquée jusqu'à ce qu'on vende une voiture ou achète un garage. (à confirmer)"
+       "d": "Chaque voiture immatriculée doit avoir une place libre ; si tout est plein, l'immatriculation est bloquée jusqu'à ce qu'on vende une voiture ou achète un garage. Chaque personnage a en plus une place gratuite pour son véhicule personnel."
       },
       {
        "t": "Les camions à treuil",
        "d": "Les camions à treuil (pour arracher les distributeurs) se volent ou s'ajoutent à n'importe quel pick-up dans un atelier de modification."
+      },
+      {
+       "t": "Scooter Bros : se faire livrer sa voiture",
+       "d": "L'appli Scooter Bros s'ouvre avec la mission « Moses » (chapitre 2) et ne montre que les véhicules immatriculés. Chaque livraison est payante ; l'abonnement Premium (12 500 $, une seule fois) offre 3 livraisons gratuites par jour (GTA Wiki, NiaDB, games.gg, Beebom).",
+       "lien": "astuces/livrer-vehicule/"
+      },
+      {
+       "t": "La fourrière",
+       "d": "Ta voiture part en fourrière si tu es arrêté ou tué à son bord, ou si tu la laisses dans une zone de recherche de la police ; la carte (onglet Personnel) indique la fourrière qui la garde. Fourrières connues : Hamlet, Port Gellhorn et Key Lento. Pas de frais fixes : soit tu t'introduis dans la fourrière (avec un niveau de recherche), soit tu paies Scooter Bros pour la récupérer (GTA Wiki, NiaDB, Beebom, games.gg)."
+      },
+      {
+       "t": "Louer un véhicule",
+       "d": "Les motos tout-terrain Sanchez et Manchez se louent chez Rooster's Rentals, utilisé dans les missions de Billy (GTA Wiki, NiaDB). Un véhicule loué ne peut être ni immatriculé, ni vendu, ni récupéré (aide du jeu relevée par NiaDB, à confirmer)."
+      },
+      {
+       "t": "Pas de concession",
+       "d": "Aucune source ne décrit l'achat d'une voiture en concession : on obtient ses véhicules en les volant puis en les immatriculant. Beebom l'écrit explicitement (à confirmer)."
       }
      ]
     },
@@ -4533,11 +4899,19 @@
       },
       {
        "t": "Prix des garages",
-       "d": "Les « 4 000 à 40 000 $ » souvent cités correspondent aux prix réduits de 20 % grâce à l’épargne familiale ; les prix de base vont de 5 000 à 50 000 $ (NiaDB, une seule sauvegarde)."
+       "d": "Les « 4 000 à 40 000 $ » souvent cités (GTA Wiki) sont les prix réduits de 20 % grâce à l'épargne familiale ; les prix de base vont de 5 000 à 50 000 $ (NiaDB). Les deux listes concordent."
       },
       {
        "t": "Une 5e planque ?",
        "d": "Le penthouse de Giorgio (chapitre 5) : NiaDB le compte comme planque, d’autres guides le classent parmi les garages."
+      },
+      {
+       "t": "Prix de la fourrière",
+       "d": "Récupération par Scooter Bros : 281 à 753 $ selon la distance (NiaDB), 550 à 700 $ environ (Beebom), 700 à 900 $ (games.gg)."
+      },
+      {
+       "t": "Étoiles en forçant la fourrière",
+       "d": "1 étoile (NiaDB), 1 ou 2 (Beebom), 2 (games.gg)."
       }
      ]
     }
@@ -4646,9 +5020,29 @@
     [
      "PC Gamer — gta 6 atm winched vehicle",
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+    ],
+    [
+     "NiaDB — register a car",
+     "https://meowdb.com/gta6/register-a-car"
+    ],
+    [
+     "NiaDB — owning cars",
+     "https://meowdb.com/gta6/owning-cars"
+    ],
+    [
+     "NiaDB — keep or sell",
+     "https://meowdb.com/gta6/keep-or-sell"
+    ],
+    [
+     "games.gg — how to register a car",
+     "https://games.gg/grand-theft-auto-vi/guides/how-to-register-a-car-in-gta-6/"
+    ],
+    [
+     "Beebom — register a car",
+     "https://beebom.com/gta-6-register-car/"
     ]
    ],
-   "maj": "2026-12-08"
+   "maj": "2026-12-10"
   },
   {
    "slug": "personnage-et-loisirs",
@@ -4938,7 +5332,8 @@
     "astuces/changer-de-look/",
     "astuces/telephone-apps/",
     "astuces/stands-de-tir/",
-    "astuces/activites-eau/"
+    "astuces/activites-eau/",
+    "dossiers/vetements-et-personnalisation/"
    ],
    "faq": [
     [
@@ -5053,6 +5448,241 @@
     ]
    ],
    "maj": "2026-12-08"
+  },
+  {
+   "slug": "vetements-et-personnalisation",
+   "icon": "spray",
+   "couleur": "#ff5c8a",
+   "court": "Vêtements et personnalisation",
+   "titre": "Vêtements, tatouages, coiffeurs et ateliers de GTA 6 : où personnaliser Jason, Lucia et leurs voitures",
+   "seo": "Vêtements, tatouages et tuning GTA 6 : boutiques et ateliers",
+   "desc": "Où acheter des vêtements dans GTA 6, ranger ses tenues, se faire tatouer ou coiffer, et personnaliser sa voiture : boutiques, 11 salons de tatouage, 18 coiffeurs, 14 ateliers et bonus de l'édition Ultimate.",
+   "reponse": "Les vêtements s'achètent en boutique et se changent à la garde-robe des planques. Le jeu compte 11 salons de tatouage, 18 coiffeurs et 14 ateliers de personnalisation, dont certains réservés à l'édition Ultimate : Electric Fang Tattoo, Sara's Unisex Salon, la boutique Stock 305, Rideout Customs et One-Eyed Willie's. Le premier atelier, Coastal Auto Care à Key Lento, s'ouvre avec la mission « Just a Scratch ».",
+   "sections": [
+    {
+     "titre": "Vêtements et garde-robe",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Acheter et se changer",
+       "d": "Les vêtements s'achètent en boutique et se changent à la garde-robe de la planque ; on peut aussi l'utiliser dans les boutiques de vêtements (games.gg, NiaDB, Beebom). Beebom recense 67 boutiques de vêtements sur la carte."
+      },
+      {
+       "t": "Des tenues de rechange dans le coffre",
+       "d": "L'option « Add to Trunk » range des tenues de rechange dans la voiture (NiaDB, games.gg) : pratique pour se changer loin de la planque. NiaDB indique une limite de 5 tenues (à confirmer)."
+      },
+      {
+       "t": "Changer de tenue pour la police",
+       "d": "La police reconnaît la tenue portée pendant un délit ; se changer ou acheter de nouveaux vêtements efface cet indice (NiaDB, games.gg).",
+       "lien": "astuces/pay-n-spray/"
+      },
+      {
+       "t": "Bargain World, la friperie bon marché",
+       "d": "Dans le sud de Port Gellhorn (Kelly County), des vêtements à petits prix, d'environ 5 à 50 $ (GTA Wiki, NiaDB, games.gg). Selon games.gg, la mission « How Do I Look? » de Lucia, au chapitre 2, demande d'y acheter un haut et un bas."
+      },
+      {
+       "t": "Les boutiques connues",
+       "d": "Noms relevés à la fois par GTA Wiki et NiaDB : Suburban, Slinger, Alpha Sports, Endzone, Eris, Key Lento Kahuna, Leroy's, Urban Legendz, Wonder Whale, Washed Ashore Souvenirs, Dr Froogal, Nifty Threads Island Wear. Les adresses et prix de chaque enseigne ne viennent que de GTA Wiki : à confirmer."
+      }
+     ]
+    },
+    {
+     "titre": "Tatoueurs et coiffeurs",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "11 salons de tatouage",
+       "d": "The Inked Mermaid, Inkomplete Tattoo Co., Hyper Ink, Dominion Ink, Twa Ponya, Blood Sugar, Layin' Ink, Cross My Heart, Black Spot, Freedom Tattoo et Electric Fang (NiaDB, games.gg). Les quartiers et styles de chacun ne sont donnés que par games.gg : à confirmer."
+      },
+      {
+       "t": "Les tatouages les plus chers",
+       "d": "Les plus chers coûtent autour de 13 500 à 14 700 $, chez Dominion Ink (NiaDB, games.gg), et beaucoup exigent un compte bancaire. Retirer un tatouage coûte 250 $ selon games.gg."
+      },
+      {
+       "t": "18 coiffeurs",
+       "d": "Le jeu compte 18 salons de coiffure (NiaDB, Beebom, games.gg), dont Barnacle Beauties, le premier accessible, près de la maison de Jason à Key Lento, Kurt's Barber Shop, Crosstown Cutz, Clip & Fade, Oomph!, Gabriel Wexler, Pearl House et Captain Starlings (GTA Wiki, NiaDB)."
+      },
+      {
+       "t": "Les magazines de styles et de tatouages",
+       "d": "Des magazines à scanner avec l'appli WAiNK débloquent coiffures et tatouages (GTA Wiki) ; les magazines de styles sont placés sur notre carte, catégorie Collections.",
+       "lien": "carte/"
+      }
+     ]
+    },
+    {
+     "titre": "Ateliers de personnalisation des véhicules",
+     "icon": "car",
+     "items": [
+      {
+       "t": "14 ateliers, 12 sans l'édition Ultimate",
+       "d": "Le jeu compte 14 ateliers de personnalisation, dont 2 réservés à l'édition Ultimate (games.gg, Beebom). Chacun a sa spécialité et ses kits complets « Pro Builds ».",
+       "lien": "astuces/personnaliser-voiture/"
+      },
+      {
+       "t": "Coastal Auto Care, le premier atelier",
+       "d": "Au sud-ouest de Key Lento, il s'ouvre avec la mission « Just a Scratch », avec le Ganado de Jason (GTA Wiki, games.gg, NiaDB)."
+      },
+      {
+       "t": "Euroform Automotive",
+       "d": "À Little Cuba, Vice City (GTA Wiki, games.gg). Sa spécialité varie selon les sources : luxe pour games.gg et NiaDB, plutôt tuning pour GTA Wiki."
+      },
+      {
+       "t": "Pay 'n' Spray",
+       "d": "Une peinture y coûte 200 $ et efface l'indice « véhicule reconnu » de la police (GTA Wiki, games.gg) ; NiaDB a relevé des prix de 100 à 400 $ selon la voiture.",
+       "lien": "astuces/pay-n-spray/"
+      },
+      {
+       "t": "Compte bancaire",
+       "d": "Beaucoup de pièces et de kits demandent un compte bancaire (NiaDB, games.gg).",
+       "lien": "dossiers/argent-et-proprietes/"
+      }
+     ]
+    },
+    {
+     "titre": "Réservé à l'édition Ultimate et aux bonus",
+     "icon": "star",
+     "items": [
+      {
+       "t": "Stock 305",
+       "d": "Boutique de vêtements de Stockyard (Vice City), pour Jason et Lucia, de 55 à 1 600 $ (GTA Wiki, NiaDB, Beebom, games.gg).",
+       "lien": "encyclopedie/edition-ultimate/"
+      },
+      {
+       "t": "Electric Fang Tattoo",
+       "d": "À Stockyard, dès le chapitre 1 : plus de 50 tatouages signés FAILE (GTA Wiki, NiaDB, games.gg, Beebom)."
+      },
+      {
+       "t": "Sara's Unisex Salon",
+       "d": "À Hamlet : barbe pour Jason, maquillage et ongles pour Lucia (GTA Wiki, NiaDB, games.gg, Beebom)."
+      },
+      {
+       "t": "Rideout Customs et One-Eyed Willie's",
+       "d": "Rideout Customs (jantes, intérieurs, « donks ») et One-Eyed Willie's au lac Leonida (tout-terrain, livrées peintes à la main) sont réservés à l'édition Ultimate (GTA Wiki, games.gg, Beebom, NiaDB)."
+      },
+      {
+       "t": "Le pack Vintage Vice City",
+       "d": "Bonus de précommande : un costume pastel et une coiffure pour Jason, une robe à sequins et une coiffure pour Lucia, une Vapid Stanier '55 et le garage Shore Court. Les tenues arrivent au chapitre 3 dans la garde-robe, les coiffures dans la section « Special » des salons (NiaDB, games.gg)."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui varie selon les sources",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Prix du Pay 'n' Spray",
+       "d": "200 $ fixes (GTA Wiki, games.gg) ; de 100 à 400 $ selon la voiture (NiaDB)."
+      },
+      {
+       "t": "Nombre de tatouages Electric Fang",
+       "d": "« Plus de 50 » (annonce reprise par GTA Wiki), 53 (games.gg), 54 (NiaDB)."
+      },
+      {
+       "t": "Emplacement de Rideout Customs",
+       "d": "Crosstown selon GTA Wiki et le guide des ateliers de games.gg ; « au nord de Key Lento » selon le guide de l'édition Ultimate du même site."
+      },
+      {
+       "t": "Vice Vinyl",
+       "d": "Atelier de covering pour games.gg, magasin de disques pour GTA Wiki : à confirmer."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/personnage-et-loisirs/",
+    "astuces/personnaliser-voiture/",
+    "astuces/pay-n-spray/",
+    "encyclopedie/edition-ultimate/"
+   ],
+   "faq": [
+    [
+     "Combien y a-t-il de tatoueurs et de coiffeurs dans GTA 6 ?",
+     "11 salons de tatouage (NiaDB, games.gg) et 18 coiffeurs (NiaDB, Beebom, games.gg), dont Electric Fang Tattoo et Sara's Unisex Salon réservés à l'édition Ultimate."
+    ],
+    [
+     "Où personnaliser sa voiture au début de GTA 6 ?",
+     "Chez Coastal Auto Care, à Key Lento : c'est le premier atelier, ouvert par la mission « Just a Scratch »."
+    ],
+    [
+     "Comment changer de tenue loin de la planque ?",
+     "Range des tenues de rechange dans le coffre de ta voiture avec l'option « Add to Trunk », ou passe à la garde-robe d'une boutique de vêtements."
+    ],
+    [
+     "Quels lieux sont réservés à l'édition Ultimate ?",
+     "La boutique Stock 305, Electric Fang Tattoo, Sara's Unisex Salon, et les ateliers Rideout Customs et One-Eyed Willie's."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki — Clothing",
+     "https://gta.wiki/w/Clothing"
+    ],
+    [
+     "GTA Wiki — Mod shops",
+     "https://gta.wiki/w/Mod_shops"
+    ],
+    [
+     "GTA Wiki — Barbers in GTA VI",
+     "https://gta.wiki/w/Barbers_in_GTA_VI"
+    ],
+    [
+     "GTA Wiki — Electric Fang Tattoo",
+     "https://gta.wiki/w/Electric_Fang_Tattoo"
+    ],
+    [
+     "GTA Wiki — Just a Scratch",
+     "https://gta.wiki/w/Just_a_Scratch"
+    ],
+    [
+     "NiaDB — outfits",
+     "https://meowdb.com/gta6/outfits"
+    ],
+    [
+     "NiaDB — clothes",
+     "https://meowdb.com/gta6/clothes"
+    ],
+    [
+     "NiaDB — tattoos",
+     "https://meowdb.com/gta6/tattoos"
+    ],
+    [
+     "NiaDB — barbers",
+     "https://meowdb.com/gta6/barbers"
+    ],
+    [
+     "NiaDB — mod shops",
+     "https://meowdb.com/gta6/mod-shops"
+    ],
+    [
+     "games.gg — mod shops locations and specialties",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/"
+    ],
+    [
+     "games.gg — all tattoo shop locations",
+     "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/"
+    ],
+    [
+     "games.gg — character customization",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-character-customization-what-you-can-change/"
+    ],
+    [
+     "games.gg — Ultimate Edition bonuses",
+     "https://games.gg/grand-theft-auto-vi/guides/how-to-get-all-ultimate-edition-bonuses-in-gta-6/"
+    ],
+    [
+     "games.gg — 20 things the game doesn't tell you",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/"
+    ],
+    [
+     "Beebom — locked shops (Ultimate Edition)",
+     "https://beebom.com/gta-6-locked-shops-ultimate-edition/"
+    ],
+    [
+     "Beebom — GTA 6 map",
+     "https://beebom.com/gta-6-map/"
+    ]
+   ],
+   "maj": "2026-12-10"
   }
  ]
 }

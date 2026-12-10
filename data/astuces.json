@@ -916,7 +916,7 @@
    "Ouvre l'appli Vice City Real Estate.",
    "Achète un garage près de ta zone de jeu (le moins cher est autour de 5 000 $, 4 000 $ avec la réduction de l'épargne)."
   ],
-  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages. Prix relevés sur une seule sauvegarde : à confirmer.",
+  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages, d'une place chacun. Prix recoupés : NiaDB donne les prix de base, GTA Wiki les mêmes prix réduits de 20 %. Moses prête aussi gratuitement le Port Gellhorn Station Garage.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
@@ -945,13 +945,13 @@
   "icon": "truck",
   "titre": "Comment faire livrer son véhicule ?",
   "court": "Faire livrer un véhicule",
-  "reponse": "Utilise l'appli Scooter Bros. Le prix dépend de la distance et des dégâts sur le véhicule.",
+  "reponse": "Utilise l'appli Scooter Bros, ouverte au chapitre 2 par la mission « Moses » : seuls tes véhicules immatriculés y apparaissent. Chaque livraison est payante, sauf avec l'abonnement Premium (12 500 $ une fois, 3 livraisons gratuites par jour).",
   "etapes": [
    "Ouvre Scooter Bros.",
    "Choisis un véhicule de ton garage.",
    "Paie, puis attends la livraison."
   ],
-  "asavoir": "Plus le véhicule est loin ou abîmé, plus la livraison coûte cher.",
+  "asavoir": "Scooter Bros sert aussi à récupérer une voiture en fourrière. Selon NiaDB, une livraison coûte 100 $ plus un supplément selon la distance (à confirmer).",
   "duree": 1,
   "niveau": "facile",
   "statut": "a-verifier",
@@ -1097,7 +1097,7 @@
    "Vise la tête ou le cœur pour un tir unique.",
    "Rapporte la carcasse à la cabane de Bret."
   ],
-  "asavoir": "La chasse se débloque au chapitre 2. Les montants payés ne sont pas encore confirmés.",
+  "asavoir": "La chasse se débloque au chapitre 2. Prix relevés par NiaDB et Beebom selon l'état de la bête : 325 à 570 $ pour un alligator adulte, 480 à 840 $ pour un ours noir, bien plus pour les variantes rares et les animaux uniques.",
   "duree": 5,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -1591,13 +1591,13 @@
   "icon": "spray",
   "titre": "Où personnaliser sa voiture ?",
   "court": "Personnaliser sa voiture",
-  "reponse": "Dans les ateliers de personnalisation : Rideout Customs à Crosstown, Euroform Automotive à Little Cuba, Wasteland Off-Road à Port Gellhorn. Le Pay 'n' Spray fait seulement la peinture et les réparations simples.",
+  "reponse": "Dans les ateliers de personnalisation : le premier est Coastal Auto Care à Key Lento, ouvert par la mission « Just a Scratch » ; Euroform Automotive est à Little Cuba. Rideout Customs (Crosstown) est réservé à l'édition Ultimate. Le Pay 'n' Spray fait seulement la peinture et les réparations simples.",
   "etapes": [
    "Choisis un atelier sur la carte (catégorie Points utiles).",
    "Entre avec la voiture : elle est d'abord réparée.",
    "Choisis tes modifications."
   ],
-  "asavoir": "Rideout Customs fait jantes et intérieurs, l'atelier tout-terrain fait les 4x4. Positions issues de la carte communautaire.",
+  "asavoir": "Le jeu compte 14 ateliers, dont 2 réservés à l'édition Ultimate : Rideout Customs (jantes, intérieurs) et One-Eyed Willie's (tout-terrain). Wasteland Off-Road, à Port Gellhorn, vient de la carte communautaire.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
@@ -1998,7 +1998,7 @@
    "Va dans un Pay ’n’ Spray et paie l’immatriculation.",
    "Range-la dans un garage pour ne pas la perdre."
   ],
-  "asavoir": "Plus la voiture est récente, plus l’immatriculation coûte cher (mais elle se revend aussi plus cher).",
+  "asavoir": "Le prix dépend de la valeur de la voiture, affiché quand tu la scannes avec WAiNK (exemple : 100 000 $ pour une Truffade Thrax). La première immatriculation, avec Moses au chapitre 2, est gratuite ; il faut repeindre la voiture avant. Traceur standard : Pay ’n’ Spray dès le chapitre 3 ; traceur avancé : chapitre 4.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
