@@ -10,3 +10,15 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - **Communication** : réponses courtes et directement exploitables ; pas d'introduction, pas d'étapes intermédiaires, ne pas répéter les instructions ; uniquement modifications, résultats, anomalies et décisions à valider.
 - **Méthode** : la méthode fiable la moins coûteuse ; modèle moins coûteux pour les tâches simples quand c'est possible ; analyses approfondies réservées aux tâches complexes ou à risque ; pas d'agent supplémentaire sans nécessité réelle.
 - **Non négociable** : l'économie de tokens ne compromet jamais la qualité du site et des applications, la fiabilité des informations et des sources, la sécurité et les sauvegardes, le SEO, les tests indispensables (`npm test`, `app-bundle` + `app-verifier`), l'expérience utilisateur ni les règles de validation avant fusion et publication (rien n'est fusionné ni publié sans l'accord du propriétaire).
+
+## Fiabilité des informations (décision du propriétaire, 10/12/2026 — remplace la règle du 08/12)
+- Idéalement trois sources concordantes ; **deux sources indépendantes et fiables** pour confirmer une information sur une fiche ; une source officielle suffisamment explicite peut suffire.
+- Une seule source communautaire permet seulement un **repère provisoire sur la carte**, avec la mention « indicatif » ou « à confirmer ».
+- Deux sites qui recopient la même information (ou la même carte de fréquence, ex. GTABase) ne sont pas deux sources indépendantes.
+- Aucune information incertaine n'est présentée comme confirmée : sur une fiche, nommer la source et marquer « indicatif » ou « à confirmer » tant que la règle n'est pas remplie. S'applique à toutes les catégories.
+
+## Gel des modifications SEO en série (décision du 10/12/2026, au moins 14 jours, jusqu'au 24/12 au plus tôt)
+- Suspendus : changements de titres et descriptions en série, modifications générales des modèles de fiches, ajouts automatiques de texte, création de pages en série, regroupements et suppressions non indispensables.
+- Autorisés : corrections d'erreurs avérées, mises à jour indispensables liées au jeu (versions, statuts, données de carte), corrections techniques critiques.
+- Test SEO en cours (data/seo-test.json) : ne jamais modifier les 10 fiches test ni les 10 fiches témoins pendant le test, sauf erreur avérée (à signaler).
+- Tout changement SEO important reste soumis à l'accord du propriétaire. Registre : `python3 tools/seo_registre.py` après chaque build.
