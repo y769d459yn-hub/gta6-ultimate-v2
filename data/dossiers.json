@@ -920,7 +920,8 @@
     "carte/?cat=activites",
     "carte/?cat=collection",
     "dossiers/100-pour-cent/",
-    "dossiers/trophees/"
+    "dossiers/trophees/",
+    "dossiers/evenements-aleatoires/"
    ],
    "faq": [
     [
@@ -2851,7 +2852,8 @@
     "missions/",
     "dossiers/secrets/",
     "carte/",
-    "astuces/liste-randy/"
+    "astuces/liste-randy/",
+    "dossiers/evenements-aleatoires/"
    ],
    "faq": [
     [
@@ -3634,6 +3636,268 @@
     ]
    ],
    "maj": "2026-12-08"
+  },
+  {
+   "slug": "evenements-aleatoires",
+   "icon": "sparkle",
+   "couleur": "#ffb84d",
+   "court": "Événements aléatoires",
+   "titre": "Événements aléatoires de GTA 6 : choix, récompenses et emplacements",
+   "seo": "Événements aléatoires GTA 6 : choix, récompenses et lieux",
+   "desc": "Les événements aléatoires de GTA 6 qui comptent : tigre, ours polaire, homme brûlé, crash d'avion, chien en jet-ski… Les choix possibles, ce qu'ils rapportent et où les trouver sur la carte.",
+   "reponse": "Les événements aléatoires ne comptent pas pour le 100 %, mais certains rapportent de l'argent, une arme ou un bonus permanent, et plusieurs choix sont définitifs. Parmi les plus rentables : l'homme brûlé du camion Sahara (au moins 10 000 $ sur BuckMe après son procès, selon NiaDB et games.gg), le crash d'avion (environ 1 000 $ de marchandise) et le chien en jet-ski (environ 1 200 $), ces deux montants venant de Beebom et timesaver.gg.",
+   "sections": [
+    {
+     "titre": "Comment fonctionnent les événements aléatoires",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Facultatifs, hors 100 %",
+       "d": "Ce sont des scènes qui se déclenchent en parcourant Leonida : accident, demande d'aide, manifestation, rencontre étrange. Elles n'ont pas de ligne dans la liste du 100 % (games.gg, timesaver.gg) : aucune n'est obligatoire.",
+       "lien": "dossiers/100-pour-cent/"
+      },
+      {
+       "t": "Combien y en a-t-il ?",
+       "d": "Aucun total officiel n'est publié. timesaver.gg cite un concepteur de Rockstar évoquant « plus de 1 000 » rencontres de ce type (citation non vérifiée à la source). Notre carte réunit plusieurs centaines de repères relevés par les joueurs, avec souvent plusieurs emplacements pour un même événement."
+      },
+      {
+       "t": "Une seule fois ou plusieurs ?",
+       "d": "Selon games.gg, un événement auquel tu as participé ne revient pas, alors qu'un événement seulement aperçu peut se représenter plus tard. NiaDB indique au contraire qu'un événement raté peut revenir. À confirmer : en attendant, considère chaque choix comme définitif."
+      },
+      {
+       "t": "Seul, c'est mieux",
+       "d": "NiaDB indique que beaucoup de rencontres ne se lancent que si le personnage est seul (à confirmer). Quelques-unes demandent au contraire Jason et Lucia ensemble, comme les sauteurs du pont."
+      }
+     ]
+    },
+    {
+     "titre": "Les choix qui comptent",
+     "icon": "flag",
+     "items": [
+      {
+       "t": "Le tigre dans la camionnette embourbée",
+       "d": "Deux hommes et une camionnette coincée sur une piste (GTA Wiki, NiaDB, games.gg). Pousse-la pour les aider, ou ouvre les portes arrière : un tigre volé en sort et attaque. Récompense de l'aide : 200 $ selon GTA Wiki ; games.gg évoque plutôt des objets de soin (à confirmer).",
+       "carte": "o-random-event-050"
+      },
+      {
+       "t": "L'ours polaire des militants",
+       "d": "Un camion de Leonida Animal Services est bloqué par des manifestants qui veulent libérer un ours polaire (GTA Wiki, games.gg). Foncer sur eux laisse l'ours enfermé ; ouvrir les portes le libère, et il s'en prend aux manifestants. Le choix est définitif ; aucune somme ni trophée n'est signalé.",
+       "carte": "o-random-event-037"
+      },
+      {
+       "t": "L'homme brûlé du camion Sahara",
+       "d": "Un camion Sahara percute une voiture qui prend feu, conducteur coincé (GTA Wiki, NiaDB, games.gg). Sors-le, puis témoigne pour sa plainte : l'argent arrive sur BuckMe quelques jours plus tard. Montant : 10 000 $ selon NiaDB ; games.gg indique 10 000 à 12 000 $, ou 18 750 $ en le faisant chanter pendant son appel. Laissé dans la voiture, il ne verse rien (games.gg).",
+       "carte": "o-random-event-269"
+      },
+      {
+       "t": "Tootsie, la vache en fuite",
+       "d": "Près de Howe Dairy, dans le Kelly County (NiaDB, games.gg). La charger dans le camion rapporte 1 000 $ selon games.gg, mais tu ne la revois plus ; la libérer rend le fermier hostile et peut mener plus tard à une scène avec Kyle.",
+       "carte": "o-random-event-459",
+       "lien": "dossiers/missions-secondaires/"
+      },
+      {
+       "t": "Gene, l'homme nu détroussé",
+       "d": "À Vice Beach : couvre-le ou dénonce-le (GTA Wiki, games.gg). Il peut te remettre une montre de luxe, qui compte dans la collection des montres (games.gg).",
+       "lien": "collection/montre-de-luxe/"
+      },
+      {
+       "t": "Le streamer caché dans le coffre",
+       "d": "Après le vol d'une voiture, un streamer est enfermé dans le coffre (GTA Wiki, NiaDB). Ouvre et discute avec lui, ou roule sans t'arrêter : ses spectateurs appellent la police."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qu'on peut y gagner",
+     "icon": "wallet",
+     "items": [
+      {
+       "t": "Le crash d'avion et sa cocaïne",
+       "d": "Un petit avion traîne de la fumée puis s'écrase, souvent dans les marais autour de Hamlet (GTA Wiki, NiaDB). Récupère la drogue, élimine les hommes armés et évite la police : environ 1 000 $ de marchandise (Beebom, timesaver.gg).",
+       "carte": "o-random-event-004"
+      },
+      {
+       "t": "Le chien en jet-ski",
+       "d": "Nage seul quelques minutes en pleine mer, autour de Key Lento et Gambit Bay : un chien arrive en jet-ski. Suis-le jusqu'à son île et lance-lui la balle : il déterre une cachette d'environ 1 200 $ (Beebom, timesaver.gg).",
+       "carte": "o-random-event-038"
+      },
+      {
+       "t": "L'homme déguisé en renard",
+       "d": "La police coince un homme en costume de renard ; propose-lui de monter et sème les policiers : il mène à la mission « No Paws Clause » (GTA Wiki, Beebom). Selon Beebom, de nuit (21 h à 4 h) à partir du chapitre 3, avec une récompense au choix de 12 500 $ ou d'un DW-9 unique ; timesaver.gg cite 15 000 $ ou une mitraillette personnalisée (à confirmer).",
+       "carte": "o-random-event-357",
+       "lien": "dossiers/missions-secondaires/"
+      },
+      {
+       "t": "Le concours de tir sur les iguanes",
+       "d": "Dans les bois à l'est de Port Gellhorn, des tireurs te proposent un pari (GTA Wiki, Beebom) : abats le plus d'iguanes. Selon Beebom, la victoire donne un bonus permanent de Focus, 200 $ et un fusil Duke 556 ; la mise est de 250 $ selon GTA Wiki, 100 $ selon Beebom.",
+       "carte": "o-random-event-062"
+      },
+      {
+       "t": "La Tempesta rose de la dépanneuse",
+       "d": "Un colosse frappe un dépanneur près d'une Pegassi Tempesta rose (GTA Wiki, timesaver.gg) : interviens et la voiture est à toi. Randy la recherche pour sa liste de souhaits à partir du chapitre 3 ; le montant annoncé (plus de 30 000 $) n'est repris que de seconde main : à confirmer.",
+       "carte": "o-random-event-424"
+      },
+      {
+       "t": "Jumbo l'alligator",
+       "d": "Dans la boutique de la station-service Alpha, face au Starlet Motel, un alligator entre (GTA Wiki, games.gg). Selon games.gg, lui donner un hot-dog accorde un bonus de Focus et des hot-dogs gratuits (à confirmer).",
+       "carte": "o-random-event-184"
+      },
+      {
+       "t": "L'avocat de la benne",
+       "d": "Un avocat caché dans une benne réclame des médicaments en échange de conseils juridiques (GTA Wiki, Beebom). Des joueurs signalent sur GTA Wiki un pistolet unique lors d'une rencontre suivante : à confirmer.",
+       "carte": "o-random-event-293"
+      }
+     ]
+    },
+    {
+     "titre": "Selon le personnage et le moment",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Les sauteurs du pont",
+       "d": "Sur le pont de Frogswater, dans le Kelly County (GTA Wiki, games.gg). Selon games.gg, au chapitre 2 avec Jason et Lucia ensemble : sauter avec eux améliore votre relation, mais un habitant en profite pour voler ta voiture.",
+       "carte": "o-random-event-102",
+       "lien": "dossiers/fins-et-choix/"
+      },
+      {
+       "t": "L'enlèvement extraterrestre",
+       "d": "De nuit, seul, sur un chemin de terre du Kelly County près du Starlet Motel : suis le linge jusqu'à la lumière. C'est le début de la quête liée au trophée « La vérité est ailleurs » (games.gg, Beebom, VGC) ; horaires et étapes dans le dossier des secrets.",
+       "carte": "o-random-event-006",
+       "lien": "dossiers/secrets/"
+      },
+      {
+       "t": "La police de Capri",
+       "d": "À Capri, rends-toi à la police locale avec 1 ou 2 étoiles et réponds-leur : tu finis enfermé et dois t'évader pour récupérer ton équipement (GTA Wiki, NiaDB, qui le situe au chapitre 3).",
+       "carte": "o-random-event-319"
+      },
+      {
+       "t": "Le chasseur blessé",
+       "d": "Près de Hamlet, un coup de feu : un chasseur a tiré sur son ami en le prenant pour un cerf. Accepte d'aider et conduis-les à l'hôpital (GTA Wiki ; NiaDB le mentionne sans détail).",
+       "carte": "o-random-event-051"
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui varie selon les sources",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Personnage de l'OVNI",
+       "d": "Lucia uniquement selon games.gg ; Jason ou Lucia selon Beebom et timesaver.gg."
+      },
+      {
+       "t": "Récompense du renard",
+       "d": "12 500 $ ou un DW-9 (Beebom) ; 15 000 $ ou une mitraillette personnalisée (timesaver.gg)."
+      },
+      {
+       "t": "Paiement de l'homme brûlé",
+       "d": "10 000 $ (NiaDB) ; 10 000 à 12 000 $, ou 18 750 $ avec le chantage (games.gg)."
+      },
+      {
+       "t": "Mise du concours d'iguanes",
+       "d": "250 $ (GTA Wiki) ; pari de 100 $ pour un gain de 200 $ (Beebom)."
+      },
+      {
+       "t": "Retour des événements",
+       "d": "Uniques une fois joués (games.gg) ; un événement raté peut revenir (NiaDB)."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/secrets/",
+    "dossiers/missions-secondaires/",
+    "dossiers/fins-et-choix/",
+    "dossiers/animaux-et-chasse/"
+   ],
+   "faq": [
+    [
+     "Les événements aléatoires comptent-ils pour le 100 % ?",
+     "Non : ils n'ont pas de ligne dans la liste du 100 % (games.gg, timesaver.gg). Certains rapportent toutefois un objet qui compte ailleurs, comme une montre de luxe."
+    ],
+    [
+     "Un trophée est-il lié aux événements aléatoires ?",
+     "Les guides ne relient qu'un trophée à un événement aléatoire : « La vérité est ailleurs », obtenu avec l'OVNI."
+    ],
+    [
+     "Où voir les événements aléatoires sur la carte ?",
+     "Dans la catégorie Missions de la carte interactive, filtre « Événements aléatoires ». Chaque repère peut être marqué comme visité, et cette progression est synchronisée avec ton compte."
+    ],
+    [
+     "Quel événement aléatoire rapporte le plus ?",
+     "Parmi ceux que deux guides confirment, l'homme brûlé du camion Sahara : au moins 10 000 $ versés sur BuckMe après son procès."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki — Random Events in GTA VI",
+     "https://gta.wiki/w/Random_Events_in_GTA_VI"
+    ],
+    [
+     "NiaDB — activities",
+     "https://meowdb.com/gta6/activities"
+    ],
+    [
+     "NiaDB — missables",
+     "https://meowdb.com/gta6/missables"
+    ],
+    [
+     "games.gg — all choices and consequences in GTA 6",
+     "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
+    ],
+    [
+     "games.gg — tiger in the van",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-tiger-in-the-van-should-you-push-the-van-or-open-the-back/"
+    ],
+    [
+     "games.gg — polar bear",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/"
+    ],
+    [
+     "games.gg — burned man",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-burned-man-should-you-accept-the-bribe-or-blackmail-him/"
+    ],
+    [
+     "games.gg — Tootsie",
+     "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/"
+    ],
+    [
+     "games.gg — bridge jumpers",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/"
+    ],
+    [
+     "games.gg — Jumbo the gator",
+     "https://games.gg/grand-theft-auto-vi/guides/gta-6-jumbo-the-gator-location-hot-dog-and-gary-the-gator/"
+    ],
+    [
+     "games.gg — where to find the UFO",
+     "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/"
+    ],
+    [
+     "Beebom — furry mission and DW-9 reward",
+     "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
+    ],
+    [
+     "Beebom — iguana shooting challenge",
+     "https://beebom.com/gta-6-iguana-shooting-challenge/"
+    ],
+    [
+     "Beebom — best money spots",
+     "https://beebom.com/gta-6-best-money-spots/"
+    ],
+    [
+     "Beebom — easter eggs",
+     "https://beebom.com/gta-6-easter-eggs/"
+    ],
+    [
+     "VGC — paranormal and creepy missions",
+     "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+    ],
+    [
+     "timesaver.gg — GTA 6 random events",
+     "https://timesaver.gg/blog/gta-6-random-events"
+    ]
+   ],
+   "maj": "2026-12-10"
   },
   {
    "slug": "radios",

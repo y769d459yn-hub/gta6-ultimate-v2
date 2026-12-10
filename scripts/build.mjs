@@ -2519,6 +2519,7 @@ const COLL = (() => {
         ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement'],
         ['dossiers/missions-secondaires/', 'missions', 'Missions secondaires', 'flag', 'mission annexe secondaire inconnu personnage'],
         ['dossiers/fins-et-choix/', 'missions', 'Fins et choix de l\'histoire', 'flag', 'fin ending choix relation profil criminel jason lucia'],
+        ['dossiers/evenements-aleatoires/', 'exploration', 'Événements aléatoires', 'sparkle', 'evenement aleatoire rencontre random event tigre ours choix'],
         ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
         ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
         ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
