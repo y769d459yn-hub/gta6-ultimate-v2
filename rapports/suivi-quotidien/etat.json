@@ -32,7 +32,19 @@
  "suivi_seo": {
   "anomalies": 0,
   "alertes": 0,
-  "plan_du_site": 687
+  "plan_du_site": 687,
+  "references_gsc": {
+   "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
+   "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
+   "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
+   "derniere_exploration_inspection": {
+    "vehicules/benefactor-dubsta/": "2026-12-04",
+    "vehicules/maibatsu-manchez/": "2026-12-08",
+    "carte/": "2026-12-05"
+   },
+   "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
+   "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+  }
  },
  "a_faire": [
   "pages courtes (7c)",

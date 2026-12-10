@@ -80,7 +80,7 @@
   },
   "temps_reponse_js_ms": 45,
   "tendance": "forte baisse après le lancement, point bas vers le 03/12, plusieurs reprises depuis",
-  "manquant": "état de l'hôte et détail des erreurs 404 et 5XX (exemples d'URL)"
+  "manquant": "détail des erreurs 404 et 5XX (exemples d'URL)"
  },
  "verifications_manuelles_10_12": {
   "_note": "Vérifications manuelles du propriétaire dans Search Console le 10/12/2026 (second envoi). Faits constatés ; aucune cause n'en est déduite.",
@@ -151,6 +151,9 @@
    "Dubsta, Manchez et carte/ ont été explorées avant les mises en ligne du 10/12 (#187 et #188) : Google n'a pas encore vu les nouvelles versions ; le test démarre pour chaque fiche à sa réexploration.",
    "Les erreurs temporaires de traitement du sitemap visibles dans certaines inspections ne sont pas une panne générale : le rapport principal confirme le traitement réussi.",
    "Les 8 dossiers et carte/?focus=o-unique-weapon-071, vus en « explorées, non indexées » dans le rapport non filtré, n'apparaissent pas dans la vue filtrée par sitemap (carte/?focus n'est pas dans le sitemap) ; leur état d'indexation actuel n'est pas confirmé."
-  ]
- }
+  ],
+  "etat_hote": "sain pour les deux domaines (avec et sans www) selon Search Console, constat du propriétaire le 10/12",
+  "redirection_www": "www.gta6facile.fr redirige vers https://gta6facile.fr/ : vérifié manuellement dans Safari par le propriétaire le 10/12 (non testable depuis l'environnement automatique)"
+ },
+ "detectees_non_indexees_export": "liste complète des 191 URL : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json"
 }
