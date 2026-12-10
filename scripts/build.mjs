@@ -2696,6 +2696,7 @@ const STATUTS_CARTE = [
   </div>
   <div class="atp-leg" id="atp-leg" hidden>
     <div class="atp-leg-h"><b>Légende</b><button type="button" data-leg-x aria-label="Fermer la légende">${icon('x')}</button></div>
+    <p class="atp-leg-info"><a href="#carte-infos" data-infos>${icon('info')}À propos de la carte : contenu, filtres et progression</a></p>
     <p>Choisis ce que tu recherches pour afficher les lieux sur la carte.</p>
     <details class="atp-leg-d"><summary>Catégories de la carte</summary><ul class="atp-leg-c">${CC.map((c) => `<li><span class="hl-dot" style="--c:${c.color}">${icon(c.icon)}</span><span><b>${esc(c.nom)}</b>${esc(c.sens)}</span></li>`).join('')}</ul></details>
     <ul class="atp-leg-b"><li><span class="atp-leg-ring"></span>Bordure pleine : emplacement vérifié en jeu</li><li><span class="atp-leg-ring atp-leg-ring--d"></span>Pointillés : approximatif ou à confirmer</li></ul>
@@ -2711,6 +2712,19 @@ const STATUTS_CARTE = [
   <div class="atp-snack" data-snack role="status" aria-live="polite" hidden><span data-snack-t></span><button type="button" data-snack-undo>Annuler</button></div>
   <div class="atp-panel" data-panel role="region" aria-label="Détails" hidden aria-live="polite"></div>
   <details class="at-attrib at-attrib--page"><summary>${icon('info')}Sources</summary><p>${ATTRIB_HTML(R)} Lieux : GTADB, CC BY 4.0. Objets, armes, véhicules, braquages, commerces et activités : <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira et contributeurs), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, positions converties et textes traduits.</p></details>
+</section>
+<section class="atp-info" id="carte-infos" aria-labelledby="carte-infos-t">
+  <h2 id="carte-infos-t">La carte interactive GTA 6 en bref</h2>
+  <p>Cette map GTA 6 en français couvre tout l'État de Leonida : ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions. Chaque repère indique son niveau de fiabilité, du lieu confirmé à la position indicative.</p>
+  <ul>
+    <li><b>Véhicules</b> : ${parCat('vehicules').toLocaleString('fr-FR')} emplacements de voitures, motos et versions uniques, avec un lien vers la <a href="${R}vehicules/">fiche du véhicule</a> quand elle existe.</li>
+    <li><b>Collections</b> : ${parCat('collection').toLocaleString('fr-FR')} objets à collectionner, dont les flamants roses et les cartes à collectionner (<a href="${R}collection/">toutes les collections</a>).</li>
+    <li><b>Secrets et Easter Eggs</b> : ${parCat('secrets') ? `${parCat('secrets').toLocaleString('fr-FR')} lieux insolites et clins d'œil (<a href="${R}dossiers/secrets/">dossier des secrets</a>)` : `les secrets déjà documentés sont réunis dans le <a href="${R}dossiers/secrets/">dossier des secrets</a> ; leurs repères arrivent sur la carte une fois l'emplacement vérifié`}.</li>
+    <li><b>Missions</b> : ${parCat('missions').toLocaleString('fr-FR')} lieux de missions ; les solutions sont dans le <a href="${R}missions/">guide des missions</a>.</li>
+    <li><b>Filtres</b> : recherche, catégories et sous-catégories, région ou quartier, niveau de fiabilité, éléments rares, masquage des spoilers.</li>
+    <li><b>Progression</b> : marque les lieux trouvés et masque-les ; ta progression reste sur cet appareil, se synchronise avec ton compte si tu en as un et peut être exportée.</li>
+  </ul>
+  <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
   emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 en français : plus de ${nbArrondi} lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));

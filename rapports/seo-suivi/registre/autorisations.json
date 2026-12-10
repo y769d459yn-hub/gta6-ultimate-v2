@@ -1,4 +1,19 @@
 {
   "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
-  "autorisations": []
+  "autorisations": [
+    {
+      "pr": 188,
+      "objet": "SEO ciblé de la carte : titre, description, H1, bloc descriptif visible sous la carte, liens vers les collections",
+      "accord": "amélioration validée le 10/12 ; effective à la fusion de la PR #188",
+      "pages": [
+        "carte/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1",
+        "mots"
+      ]
+    }
+  ]
 }
