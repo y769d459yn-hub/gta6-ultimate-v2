@@ -4829,7 +4829,7 @@
       },
       {
        "t": "Prix des 8 garages",
-       "d": "Prix des 8 garages de Vice City Real Estate (1 place chacun) : Mitchel Auto Center 5 000 $, Persistence Road 9 500 $, 7th Avenue 15 000 $, Store n' Bolt 21 000 $, Wyatt Motors 27 000 $, Vela Rota Drive 30 000 $, Bonita Court 42 500 $, Atlantic Court 50 000 $. Avec 100 000 $ d'épargne familiale, tout est à -20 % (4 000 à 40 000 $). (à confirmer)",
+       "d": "Prix des 8 garages de Vice City Real Estate (1 place chacun) : Mitchel Auto Center 5 000 $, Persistence Road 9 500 $, 7th Avenue 15 000 $, Store n' Bolt 21 000 $, Wyatt Motors 27 000 $, Vela Rota Drive 30 000 $, Bonita Court 42 500 $, Atlantic Court 50 000 $. Avec 100 000 $ d'épargne familiale, tout est à -20 % (4 000 à 40 000 $). NiaDB donne les prix de base et GTA Wiki exactement les mêmes prix réduits de 20 %.",
        "lien": "astuces/stocker-vehicules/"
       }
      ]
@@ -4853,16 +4853,33 @@
       },
       {
        "t": "Immatriculer pour garder",
-       "d": "Une voiture non immatriculée est perdue si on la quitte ou la détruit, sauf garée dans un garage ou une place de planque. Moses immatricule la première gratuitement ; ensuite le prix dépend de la valeur de la voiture. Le Pay 'n' Spray immatricule à partir du chapitre 3. (à confirmer)",
+       "d": "Une voiture non immatriculée est perdue si on la quitte ou la détruit, avec ce qu'il y a dans le coffre. L'immatriculation s'ouvre au chapitre 2 avec Moses, qui fait la première gratuitement ; il faut d'abord repeindre la voiture, puis le prix dépend de sa valeur (affichée au scan WAiNK). Moses ne prend que les voitures sans traceur ; celles à traceur standard s'immatriculent au Pay 'n' Spray à partir du chapitre 3, celles à traceur avancé au chapitre 4, après la série de Randy (GTA Wiki, NiaDB, games.gg).",
        "lien": "astuces/garder-voiture-volee/"
       },
       {
        "t": "Une place par voiture",
-       "d": "Chaque voiture immatriculée doit avoir une place libre ; si tout est plein, l'immatriculation est bloquée jusqu'à ce qu'on vende une voiture ou achète un garage. (à confirmer)"
+       "d": "Chaque voiture immatriculée doit avoir une place libre ; si tout est plein, l'immatriculation est bloquée jusqu'à ce qu'on vende une voiture ou achète un garage. Chaque personnage a en plus une place gratuite pour son véhicule personnel."
       },
       {
        "t": "Les camions à treuil",
        "d": "Les camions à treuil (pour arracher les distributeurs) se volent ou s'ajoutent à n'importe quel pick-up dans un atelier de modification."
+      },
+      {
+       "t": "Scooter Bros : se faire livrer sa voiture",
+       "d": "L'appli Scooter Bros s'ouvre avec la mission « Moses » (chapitre 2) et ne montre que les véhicules immatriculés. Chaque livraison est payante ; l'abonnement Premium (12 500 $, une seule fois) offre 3 livraisons gratuites par jour (GTA Wiki, NiaDB, games.gg, Beebom).",
+       "lien": "astuces/livrer-vehicule/"
+      },
+      {
+       "t": "La fourrière",
+       "d": "Ta voiture part en fourrière si tu es arrêté ou tué à son bord, ou si tu la laisses dans une zone de recherche de la police ; la carte (onglet Personnel) indique la fourrière qui la garde. Fourrières connues : Hamlet, Port Gellhorn et Key Lento. Pas de frais fixes : soit tu t'introduis dans la fourrière (avec un niveau de recherche), soit tu paies Scooter Bros pour la récupérer (GTA Wiki, NiaDB, Beebom, games.gg)."
+      },
+      {
+       "t": "Louer un véhicule",
+       "d": "Les motos tout-terrain Sanchez et Manchez se louent chez Rooster's Rentals, utilisé dans les missions de Billy (GTA Wiki, NiaDB). Un véhicule loué ne peut être ni immatriculé, ni vendu, ni récupéré (aide du jeu relevée par NiaDB, à confirmer)."
+      },
+      {
+       "t": "Pas de concession",
+       "d": "Aucune source ne décrit l'achat d'une voiture en concession : on obtient ses véhicules en les volant puis en les immatriculant. Beebom l'écrit explicitement (à confirmer)."
       }
      ]
     },
@@ -4882,11 +4899,19 @@
       },
       {
        "t": "Prix des garages",
-       "d": "Les « 4 000 à 40 000 $ » souvent cités correspondent aux prix réduits de 20 % grâce à l’épargne familiale ; les prix de base vont de 5 000 à 50 000 $ (NiaDB, une seule sauvegarde)."
+       "d": "Les « 4 000 à 40 000 $ » souvent cités (GTA Wiki) sont les prix réduits de 20 % grâce à l'épargne familiale ; les prix de base vont de 5 000 à 50 000 $ (NiaDB). Les deux listes concordent."
       },
       {
        "t": "Une 5e planque ?",
        "d": "Le penthouse de Giorgio (chapitre 5) : NiaDB le compte comme planque, d’autres guides le classent parmi les garages."
+      },
+      {
+       "t": "Prix de la fourrière",
+       "d": "Récupération par Scooter Bros : 281 à 753 $ selon la distance (NiaDB), 550 à 700 $ environ (Beebom), 700 à 900 $ (games.gg)."
+      },
+      {
+       "t": "Étoiles en forçant la fourrière",
+       "d": "1 étoile (NiaDB), 1 ou 2 (Beebom), 2 (games.gg)."
       }
      ]
     }
@@ -4995,9 +5020,29 @@
     [
      "PC Gamer — gta 6 atm winched vehicle",
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+    ],
+    [
+     "NiaDB — register a car",
+     "https://meowdb.com/gta6/register-a-car"
+    ],
+    [
+     "NiaDB — owning cars",
+     "https://meowdb.com/gta6/owning-cars"
+    ],
+    [
+     "NiaDB — keep or sell",
+     "https://meowdb.com/gta6/keep-or-sell"
+    ],
+    [
+     "games.gg — how to register a car",
+     "https://games.gg/grand-theft-auto-vi/guides/how-to-register-a-car-in-gta-6/"
+    ],
+    [
+     "Beebom — register a car",
+     "https://beebom.com/gta-6-register-car/"
     ]
    ],
-   "maj": "2026-12-08"
+   "maj": "2026-12-10"
   },
   {
    "slug": "personnage-et-loisirs",
