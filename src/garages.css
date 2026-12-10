@@ -41,3 +41,7 @@
 .v2 .gar-pl li { padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, .03); }
 .v2 .gar-nc summary { cursor: pointer; font-weight: 700; display: flex; gap: 8px; align-items: center; min-height: 44px; }
 .v2 .gar-pas { margin-bottom: 20px; opacity: .85; }
+.v2 .gar-vu, .v2 .gar-trophee { display: flex; gap: 6px; align-items: center; margin: 0; font-size: .85rem; color: #2de2e6; }
+.v2 .gar-vu[hidden], .v2 .gar-trophee[hidden], .v2 .gar-apres[hidden] { display: none; }
+.v2 .gar-vu svg, .v2 .gar-trophee svg { width: 16px; height: 16px; }
+.v2 .gar-page { margin: 24px 0; }
