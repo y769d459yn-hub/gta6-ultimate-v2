@@ -3,7 +3,8 @@
 #   - le dépôt entier avec tout son historique, ses branches et ses tags (fichier .bundle, restaurable avec « git clone ») ;
 #   - le site construit, prêt à remettre en ligne (docs.zip).
 # Se lance à la main (onglet Actions → « Sauvegarde complète » → Run workflow) et chaque lundi.
-# Aucun secret utilisé ; rien n'est publié ni modifié sur le site.
+# Aucun secret utilisé (seul le jeton automatique de GitHub) ; rien n’est publié ni modifié sur le site.
+# Coût : nul pour un dépôt public (minutes Actions et stockage des releases gratuits). Conservation : 12 sauvegardes.
 name: Sauvegarde complète
 
 on:
@@ -51,3 +52,12 @@ jobs:
             --title "Sauvegarde complète du $JOUR" \
             --notes "Version sauvegardée : ${{ inputs.ref || 'main' }} ($commit). Restauration du dépôt : git clone depot-complet-$JOUR.bundle. Site : contenu de site-construit-$JOUR.zip à remettre dans docs/." \
             "depot-complet-$JOUR.bundle" "site-construit-$JOUR.zip" "empreintes-$JOUR.txt"
+      # Conservation : les 12 sauvegardes les plus récentes (environ 3 mois au rythme hebdomadaire) ; les plus anciennes sont supprimées.
+      # Les étiquettes production-avant-N (posées à chaque mise en production) ne sont jamais touchées.
+      - name: Supprimer les sauvegardes au-delà des 12 plus récentes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("sauvegarde-"))] | sort_by(.createdAt) | reverse | .[12:] | .[].tagName' |
+          while read -r t; do echo "Suppression de $t"; gh release delete "$t" --yes; done
