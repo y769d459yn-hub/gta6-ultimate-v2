@@ -1,26 +1,4 @@
 {
   "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
-  "autorisations": [
-    {
-      "pr": 187,
-      "objet": "Test SEO : réponse sourcée en tête et comparatif allégé sur les 10 fiches test (titres, descriptions, H1 et canonicals inchangés)",
-      "accord": "à la fusion de la PR #187",
-      "pages": [
-        "vehicules/benefactor-dubsta/",
-        "vehicules/maibatsu-manchez/",
-        "vehicules/obey-tailgater-s/",
-        "vehicules/piccia-furia/",
-        "vehicules/principe-lectro/",
-        "vehicules/declasse-vigero-zx-convertible/",
-        "vehicules/canis-mesa/",
-        "vehicules/vapid-aleutian/",
-        "vehicules/annis-hellion-95/",
-        "vehicules/ubermacht-rebla-gts/"
-      ],
-      "champs": [
-        "texte (page protégée)",
-        "mots"
-      ]
-    }
-  ]
+  "autorisations": []
 }

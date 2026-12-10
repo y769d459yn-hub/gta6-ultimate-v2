@@ -1,0 +1,25 @@
+{
+  "autorisations": [
+    {
+      "pr": 187,
+      "objet": "Test SEO : réponse sourcée en tête et comparatif allégé sur les 10 fiches test (titres, descriptions, H1 et canonicals inchangés)",
+      "accord": "à la fusion de la PR #187",
+      "pages": [
+        "vehicules/benefactor-dubsta/",
+        "vehicules/maibatsu-manchez/",
+        "vehicules/obey-tailgater-s/",
+        "vehicules/piccia-furia/",
+        "vehicules/principe-lectro/",
+        "vehicules/declasse-vigero-zx-convertible/",
+        "vehicules/canis-mesa/",
+        "vehicules/vapid-aleutian/",
+        "vehicules/annis-hellion-95/",
+        "vehicules/ubermacht-rebla-gts/"
+      ],
+      "champs": [
+        "texte (page protégée)",
+        "mots"
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Usage : python3 tools/seo_registre.py [docs] [--enregistrer]
 - --enregistrer : met à jour etat-pages.json et ajoute une ligne datée par changement dans registre.jsonl
   (ce journal permet ensuite de dater toute variation Search Console).
 - Tout changement de titre, description, H1, canonical, robots, redirection ou page retirée qui ne figure pas dans
-  rapports/seo-suivi/registre/autorisations.json est signalé « non autorisé », même sur une seule page.
+  rapports/seo-suivi/registre/autorisations.json ni dans autorisations/*.json (un fichier par PR) est signalé « non autorisé », même sur une seule page.
 - Les pages protégées (data/seo-test.json : fiches test et témoins) sont signalées au moindre changement, texte visible compris.
 Code de sortie 0 ; n'écrit dans le dépôt qu'avec --enregistrer. Le relevé de référence est celui de la production (main) :
 ne l'enregistrer qu'à partir d'un build de main, après une fusion.
@@ -52,6 +52,18 @@ def releve(docs):
                 'mots': len(html.unescape(texte).split()),
                 'empreinte': hashlib.sha1(' '.join(html.unescape(texte).split()).encode()).hexdigest()[:12],
             }
+    return out
+
+
+def autorisations():
+    # autorisations.json, plus un fichier par PR dans autorisations/ (évite les conflits entre PR indépendantes)
+    fichiers = [AUTORISATIONS] if os.path.exists(AUTORISATIONS) else []
+    d = os.path.join(DOSSIER, 'autorisations')
+    if os.path.isdir(d):
+        fichiers += [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith('.json')]
+    out = []
+    for f in fichiers:
+        out += json.load(open(f, encoding='utf-8')).get('autorisations', [])
     return out
 
 
@@ -111,7 +123,7 @@ def main():
         print(f'{len(apres)} pages ; {len(lignes)} changement(s) SEO depuis le relevé précédent.')
         for k, v in sorted(par.items(), key=lambda x: -len(x[1])):
             print(f'  {k} : {len(v)} — ' + ', '.join(v[:8]) + (' …' if len(v) > 8 else ''))
-        autos = json.load(open(AUTORISATIONS, encoding='utf-8')).get('autorisations', []) if os.path.exists(AUTORISATIONS) else []
+        autos = autorisations()
         sensibles = ('titre', 'description', 'h1', 'canonical', 'robots', 'redirection', 'page retirée')
         non = [l for l in lignes if l['changement'] in sensibles and not autorise(l, autos)]
         for l in non:
