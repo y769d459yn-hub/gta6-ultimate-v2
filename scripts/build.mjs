@@ -2522,6 +2522,7 @@ const COLL = (() => {
         ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
         ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
         ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
+        ['dossiers/vetements-et-personnalisation/', 'gameplay', 'Vêtements et personnalisation', 'spray', 'vetements tenue boutique tatouage coiffeur atelier tuning personnaliser voiture'],
         ['dossiers/argent-et-proprietes/', 'argent', 'Argent et propriétés', 'wallet', 'banque epargne buckme garage maison renovation essence'],
         ['dossiers/animaux-et-chasse/', 'exploration', 'Animaux et chasse', 'eye', 'animaux chasse bret especes'],
         ['dossiers/radios/', 'exploration', 'Radios', 'sparkle', 'radio station musique podcast playlist']

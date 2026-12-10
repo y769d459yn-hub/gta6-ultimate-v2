@@ -1591,13 +1591,13 @@
   "icon": "spray",
   "titre": "Où personnaliser sa voiture ?",
   "court": "Personnaliser sa voiture",
-  "reponse": "Dans les ateliers de personnalisation : Rideout Customs à Crosstown, Euroform Automotive à Little Cuba, Wasteland Off-Road à Port Gellhorn. Le Pay 'n' Spray fait seulement la peinture et les réparations simples.",
+  "reponse": "Dans les ateliers de personnalisation : le premier est Coastal Auto Care à Key Lento, ouvert par la mission « Just a Scratch » ; Euroform Automotive est à Little Cuba. Rideout Customs (Crosstown) est réservé à l'édition Ultimate. Le Pay 'n' Spray fait seulement la peinture et les réparations simples.",
   "etapes": [
    "Choisis un atelier sur la carte (catégorie Points utiles).",
    "Entre avec la voiture : elle est d'abord réparée.",
    "Choisis tes modifications."
   ],
-  "asavoir": "Rideout Customs fait jantes et intérieurs, l'atelier tout-terrain fait les 4x4. Positions issues de la carte communautaire.",
+  "asavoir": "Le jeu compte 14 ateliers, dont 2 réservés à l'édition Ultimate : Rideout Customs (jantes, intérieurs) et One-Eyed Willie's (tout-terrain). Wasteland Off-Road, à Port Gellhorn, vient de la carte communautaire.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",

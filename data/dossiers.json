@@ -4950,7 +4950,8 @@
     "astuces/changer-de-look/",
     "astuces/telephone-apps/",
     "astuces/stands-de-tir/",
-    "astuces/activites-eau/"
+    "astuces/activites-eau/",
+    "dossiers/vetements-et-personnalisation/"
    ],
    "faq": [
     [
@@ -5065,6 +5066,241 @@
     ]
    ],
    "maj": "2026-12-08"
+  },
+  {
+   "slug": "vetements-et-personnalisation",
+   "icon": "spray",
+   "couleur": "#ff5c8a",
+   "court": "Vêtements et personnalisation",
+   "titre": "Vêtements, tatouages, coiffeurs et ateliers de GTA 6 : où personnaliser Jason, Lucia et leurs voitures",
+   "seo": "Vêtements, tatouages et tuning GTA 6 : boutiques et ateliers",
+   "desc": "Où acheter des vêtements dans GTA 6, ranger ses tenues, se faire tatouer ou coiffer, et personnaliser sa voiture : boutiques, 11 salons de tatouage, 18 coiffeurs, 14 ateliers et bonus de l'édition Ultimate.",
+   "reponse": "Les vêtements s'achètent en boutique et se changent à la garde-robe des planques. Le jeu compte 11 salons de tatouage, 18 coiffeurs et 14 ateliers de personnalisation, dont certains réservés à l'édition Ultimate : Electric Fang Tattoo, Sara's Unisex Salon, la boutique Stock 305, Rideout Customs et One-Eyed Willie's. Le premier atelier, Coastal Auto Care à Key Lento, s'ouvre avec la mission « Just a Scratch ».",
+   "sections": [
+    {
+     "titre": "Vêtements et garde-robe",
+     "icon": "person",
+     "items": [
+      {
+       "t": "Acheter et se changer",
+       "d": "Les vêtements s'achètent en boutique et se changent à la garde-robe de la planque ; on peut aussi l'utiliser dans les boutiques de vêtements (games.gg, NiaDB, Beebom). Beebom recense 67 boutiques de vêtements sur la carte."
+      },
+      {
+       "t": "Des tenues de rechange dans le coffre",
+       "d": "L'option « Add to Trunk » range des tenues de rechange dans la voiture (NiaDB, games.gg) : pratique pour se changer loin de la planque. NiaDB indique une limite de 5 tenues (à confirmer)."
+      },
+      {
+       "t": "Changer de tenue pour la police",
+       "d": "La police reconnaît la tenue portée pendant un délit ; se changer ou acheter de nouveaux vêtements efface cet indice (NiaDB, games.gg).",
+       "lien": "astuces/pay-n-spray/"
+      },
+      {
+       "t": "Bargain World, la friperie bon marché",
+       "d": "Dans le sud de Port Gellhorn (Kelly County), des vêtements à petits prix, d'environ 5 à 50 $ (GTA Wiki, NiaDB, games.gg). Selon games.gg, la mission « How Do I Look? » de Lucia, au chapitre 2, demande d'y acheter un haut et un bas."
+      },
+      {
+       "t": "Les boutiques connues",
+       "d": "Noms relevés à la fois par GTA Wiki et NiaDB : Suburban, Slinger, Alpha Sports, Endzone, Eris, Key Lento Kahuna, Leroy's, Urban Legendz, Wonder Whale, Washed Ashore Souvenirs, Dr Froogal, Nifty Threads Island Wear. Les adresses et prix de chaque enseigne ne viennent que de GTA Wiki : à confirmer."
+      }
+     ]
+    },
+    {
+     "titre": "Tatoueurs et coiffeurs",
+     "icon": "sparkle",
+     "items": [
+      {
+       "t": "11 salons de tatouage",
+       "d": "The Inked Mermaid, Inkomplete Tattoo Co., Hyper Ink, Dominion Ink, Twa Ponya, Blood Sugar, Layin' Ink, Cross My Heart, Black Spot, Freedom Tattoo et Electric Fang (NiaDB, games.gg). Les quartiers et styles de chacun ne sont donnés que par games.gg : à confirmer."
+      },
+      {
+       "t": "Les tatouages les plus chers",
+       "d": "Les plus chers coûtent autour de 13 500 à 14 700 $, chez Dominion Ink (NiaDB, games.gg), et beaucoup exigent un compte bancaire. Retirer un tatouage coûte 250 $ selon games.gg."
+      },
+      {
+       "t": "18 coiffeurs",
+       "d": "Le jeu compte 18 salons de coiffure (NiaDB, Beebom, games.gg), dont Barnacle Beauties, le premier accessible, près de la maison de Jason à Key Lento, Kurt's Barber Shop, Crosstown Cutz, Clip & Fade, Oomph!, Gabriel Wexler, Pearl House et Captain Starlings (GTA Wiki, NiaDB)."
+      },
+      {
+       "t": "Les magazines de styles et de tatouages",
+       "d": "Des magazines à scanner avec l'appli WAiNK débloquent coiffures et tatouages (GTA Wiki) ; les magazines de styles sont placés sur notre carte, catégorie Collections.",
+       "lien": "carte/"
+      }
+     ]
+    },
+    {
+     "titre": "Ateliers de personnalisation des véhicules",
+     "icon": "car",
+     "items": [
+      {
+       "t": "14 ateliers, 12 sans l'édition Ultimate",
+       "d": "Le jeu compte 14 ateliers de personnalisation, dont 2 réservés à l'édition Ultimate (games.gg, Beebom). Chacun a sa spécialité et ses kits complets « Pro Builds ».",
+       "lien": "astuces/personnaliser-voiture/"
+      },
+      {
+       "t": "Coastal Auto Care, le premier atelier",
+       "d": "Au sud-ouest de Key Lento, il s'ouvre avec la mission « Just a Scratch », avec le Ganado de Jason (GTA Wiki, games.gg, NiaDB)."
+      },
+      {
+       "t": "Euroform Automotive",
+       "d": "À Little Cuba, Vice City (GTA Wiki, games.gg). Sa spécialité varie selon les sources : luxe pour games.gg et NiaDB, plutôt tuning pour GTA Wiki."
+      },
+      {
+       "t": "Pay 'n' Spray",
+       "d": "Une peinture y coûte 200 $ et efface l'indice « véhicule reconnu » de la police (GTA Wiki, games.gg) ; NiaDB a relevé des prix de 100 à 400 $ selon la voiture.",
+       "lien": "astuces/pay-n-spray/"
+      },
+      {
+       "t": "Compte bancaire",
+       "d": "Beaucoup de pièces et de kits demandent un compte bancaire (NiaDB, games.gg).",
+       "lien": "dossiers/argent-et-proprietes/"
+      }
+     ]
+    },
+    {
+     "titre": "Réservé à l'édition Ultimate et aux bonus",
+     "icon": "star",
+     "items": [
+      {
+       "t": "Stock 305",
+       "d": "Boutique de vêtements de Stockyard (Vice City), pour Jason et Lucia, de 55 à 1 600 $ (GTA Wiki, NiaDB, Beebom, games.gg).",
+       "lien": "encyclopedie/edition-ultimate/"
+      },
+      {
+       "t": "Electric Fang Tattoo",
+       "d": "À Stockyard, dès le chapitre 1 : plus de 50 tatouages signés FAILE (GTA Wiki, NiaDB, games.gg, Beebom)."
+      },
+      {
+       "t": "Sara's Unisex Salon",
+       "d": "À Hamlet : barbe pour Jason, maquillage et ongles pour Lucia (GTA Wiki, NiaDB, games.gg, Beebom)."
+      },
+      {
+       "t": "Rideout Customs et One-Eyed Willie's",
+       "d": "Rideout Customs (jantes, intérieurs, « donks ») et One-Eyed Willie's au lac Leonida (tout-terrain, livrées peintes à la main) sont réservés à l'édition Ultimate (GTA Wiki, games.gg, Beebom, NiaDB)."
+      },
+      {
+       "t": "Le pack Vintage Vice City",
+       "d": "Bonus de précommande : un costume pastel et une coiffure pour Jason, une robe à sequins et une coiffure pour Lucia, une Vapid Stanier '55 et le garage Shore Court. Les tenues arrivent au chapitre 3 dans la garde-robe, les coiffures dans la section « Special » des salons (NiaDB, games.gg)."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui varie selon les sources",
+     "icon": "question",
+     "items": [
+      {
+       "t": "Prix du Pay 'n' Spray",
+       "d": "200 $ fixes (GTA Wiki, games.gg) ; de 100 à 400 $ selon la voiture (NiaDB)."
+      },
+      {
+       "t": "Nombre de tatouages Electric Fang",
+       "d": "« Plus de 50 » (annonce reprise par GTA Wiki), 53 (games.gg), 54 (NiaDB)."
+      },
+      {
+       "t": "Emplacement de Rideout Customs",
+       "d": "Crosstown selon GTA Wiki et le guide des ateliers de games.gg ; « au nord de Key Lento » selon le guide de l'édition Ultimate du même site."
+      },
+      {
+       "t": "Vice Vinyl",
+       "d": "Atelier de covering pour games.gg, magasin de disques pour GTA Wiki : à confirmer."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "dossiers/personnage-et-loisirs/",
+    "astuces/personnaliser-voiture/",
+    "astuces/pay-n-spray/",
+    "encyclopedie/edition-ultimate/"
+   ],
+   "faq": [
+    [
+     "Combien y a-t-il de tatoueurs et de coiffeurs dans GTA 6 ?",
+     "11 salons de tatouage (NiaDB, games.gg) et 18 coiffeurs (NiaDB, Beebom, games.gg), dont Electric Fang Tattoo et Sara's Unisex Salon réservés à l'édition Ultimate."
+    ],
+    [
+     "Où personnaliser sa voiture au début de GTA 6 ?",
+     "Chez Coastal Auto Care, à Key Lento : c'est le premier atelier, ouvert par la mission « Just a Scratch »."
+    ],
+    [
+     "Comment changer de tenue loin de la planque ?",
+     "Range des tenues de rechange dans le coffre de ta voiture avec l'option « Add to Trunk », ou passe à la garde-robe d'une boutique de vêtements."
+    ],
+    [
+     "Quels lieux sont réservés à l'édition Ultimate ?",
+     "La boutique Stock 305, Electric Fang Tattoo, Sara's Unisex Salon, et les ateliers Rideout Customs et One-Eyed Willie's."
+    ]
+   ],
+   "sources": [
+    [
+     "GTA Wiki — Clothing",
+     "https://gta.wiki/w/Clothing"
+    ],
+    [
+     "GTA Wiki — Mod shops",
+     "https://gta.wiki/w/Mod_shops"
+    ],
+    [
+     "GTA Wiki — Barbers in GTA VI",
+     "https://gta.wiki/w/Barbers_in_GTA_VI"
+    ],
+    [
+     "GTA Wiki — Electric Fang Tattoo",
+     "https://gta.wiki/w/Electric_Fang_Tattoo"
+    ],
+    [
+     "GTA Wiki — Just a Scratch",
+     "https://gta.wiki/w/Just_a_Scratch"
+    ],
+    [
+     "NiaDB — outfits",
+     "https://meowdb.com/gta6/outfits"
+    ],
+    [
+     "NiaDB — clothes",
+     "https://meowdb.com/gta6/clothes"
+    ],
+    [
+     "NiaDB — tattoos",
+     "https://meowdb.com/gta6/tattoos"
+    ],
+    [
+     "NiaDB — barbers",
+     "https://meowdb.com/gta6/barbers"
+    ],
+    [
+     "NiaDB — mod shops",
+     "https://meowdb.com/gta6/mod-shops"
+    ],
+    [
+     "games.gg — mod shops locations and specialties",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/"
+    ],
+    [
+     "games.gg — all tattoo shop locations",
+     "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-shop-locations-gta-6/"
+    ],
+    [
+     "games.gg — character customization",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-character-customization-what-you-can-change/"
+    ],
+    [
+     "games.gg — Ultimate Edition bonuses",
+     "https://games.gg/grand-theft-auto-vi/guides/how-to-get-all-ultimate-edition-bonuses-in-gta-6/"
+    ],
+    [
+     "games.gg — 20 things the game doesn't tell you",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/"
+    ],
+    [
+     "Beebom — locked shops (Ultimate Edition)",
+     "https://beebom.com/gta-6-locked-shops-ultimate-edition/"
+    ],
+    [
+     "Beebom — GTA 6 map",
+     "https://beebom.com/gta-6-map/"
+    ]
+   ],
+   "maj": "2026-12-10"
   }
  ]
 }
