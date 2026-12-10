@@ -3931,8 +3931,9 @@
        "d": "L'état de la carcasse fixe le prix : une arme trop puissante l'abîme, un tir propre la préserve. Armes conseillées par le jeu : Shrewsbury SM-69 (gros gibier, 1 850 $ chez Iron & Oak), Wortham W-22 (petit gibier), Hawk & Little Mediator (renards, lynx). (à confirmer)"
       },
       {
-       "t": "Exemples de prix",
-       "d": "Exemples de prix relevés : alligator albinos 2 100 à 3 650 $, alligator unique des marais 7 900 à 13 750 $. (à confirmer)"
+       "t": "Prix de vente",
+       "d": "Le prix dépend de l'état de la carcasse, d'abîmée à intacte. Fourchettes relevées par NiaDB, avec les mêmes maximums chez Beebom : alligator américain adulte 325 à 570 $, ours noir 480 à 840 $, sanglier 275 à 480 $, renard roux 260 à 450 $, coyote 240 à 420 $. Variantes rares, jusqu'à : alligator albinos 3 650 $, coyote argenté 2 850 $, sanglier tacheté 2 500 $, renard doré 2 300 $.",
+       "carte": "o-fence-010"
       }
      ]
     },
@@ -3959,6 +3960,10 @@
        "d": "En plus des commandes, Bret envoie des SMS sur des animaux uniques, sans marqueur sur la carte : cerf (nord-est de Grayson, près de la côte), alligator des marais (îles centrales de Buckskin Swamp), ours noir (au sud de Hamlet), sanglier (Wild Hog Point, à l'ouest de Port Gellhorn), crocodile blanc du golf de Leaf Links, crocodile noir (entre Wetman Bay et Cottonmouth Lake)."
       },
       {
+       "t": "Les plus rentables",
+       "d": "Ours noir unique, sur la boucle de terre au sud de Hamlet : 6 800 à 12 000 $ (GTA Wiki, PC Gamer, Beebom, NiaDB). Alligator blanc du golf de Leaf Links : 14 250 à 25 000 $ (NiaDB, Beebom). Crabe géant Karkinos : 20 250 $ (Beebom, NiaDB) ; selon Beebom, il vit sur une île de Wetman Bay, au nord de Key Lento, et se vend en envoyant sa photo à Bret (à confirmer). Alligator unique des marais : 7 900 à 13 750 $ selon NiaDB (à confirmer)."
+      },
+      {
        "t": "Trophée « Fair Game »",
        "d": "Rapporter le premier animal unique à Bret débloque le trophée « Fair Game ».",
        "lien": "dossiers/trophees/"
@@ -3966,6 +3971,34 @@
       {
        "t": "Les animaux secrets",
        "d": "Le crabe géant mutant et la panthère de gang perlée sont des animaux secrets non demandés par Bret. (à confirmer)"
+      }
+     ]
+    },
+    {
+     "titre": "La pêche",
+     "icon": "eye",
+     "items": [
+      {
+       "t": "35 poissons à découvrir",
+       "d": "Le journal compte 35 espèces de poissons (GTA Wiki, NiaDB), du bar rayé au thon jaune en passant par le tarpon et le mérou tigre. Chaque prise est étudiée automatiquement."
+      },
+      {
+       "t": "Coins de pêche et leurres",
+       "d": "Certains coins de pêche annoncent l'espèce qu'on y trouve, et chaque poisson demande un leurre de la bonne taille (petit, moyen…) pour l'eau douce ou l'eau de mer (GTA Wiki, NiaDB). Les leurres s'achètent dans certains Ammu-Nation (NiaDB)."
+      },
+      {
+       "t": "La canne à pêche",
+       "d": "Selon GTA Wiki, les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply (à confirmer). Aucun prix de canne ou de leurre n'est confirmé par deux sources."
+      },
+      {
+       "t": "Vendre ses poissons ?",
+       "d": "Aucune source fiable ne donne de prix de vente pour les poissons : pour gagner de l'argent, la chasse reste la valeur sûre.",
+       "lien": "astuces/peche/"
+      },
+      {
+       "t": "Trophée « Baited My Tackle »",
+       "d": "Battre Cal dans un défi de pêche débloque ce trophée de bronze (GTA Wiki, NiaDB).",
+       "lien": "dossiers/trophees/"
       }
      ]
     },
@@ -3986,6 +4019,18 @@
       {
        "t": "Emplacement du renard blanc",
        "d": "Emplacement du renard blanc : « près de Howe Dairy » (GTA Wiki) contre « ouest d'Emerald Springs, au nord de l'Emerald River » (VGC) : peut-être la même zone, à vérifier."
+      },
+      {
+       "t": "Nombre d'animaux uniques",
+       "d": "8 selon le défi « Legendary Hunter » de GTA Wiki et la collection de NiaDB ; 9 selon la page des commandes de GTA Wiki."
+      },
+      {
+       "t": "Prix du renard noir",
+       "d": "1 850 $ intact selon Beebom ; 1 350 à 2 300 $ selon NiaDB."
+      },
+      {
+       "t": "Défi de pêche de Cal",
+       "d": "GTA Wiki parle d'un poisson-perroquet de plus de 2 livres ; NiaDB décrit un autre défi : à vérifier en jeu."
       }
      ]
     }
@@ -4008,6 +4053,10 @@
     [
      "Qui peut chasser dans GTA 6 ?",
      "Seulement Jason, selon NiaDB (à confirmer)."
+    ],
+    [
+     "Combien rapporte la chasse dans GTA 6 ?",
+     "Quelques centaines de dollars par animal courant (325 à 570 $ pour un alligator adulte), quelques milliers pour une variante rare (jusqu'à 3 650 $ pour l'alligator albinos) et jusqu'à 25 000 $ pour un animal unique comme l'alligator blanc du golf, selon NiaDB et Beebom."
     ]
    ],
    "sources": [
@@ -4066,9 +4115,33 @@
     [
      "VGC — gta 6 gang panther location secret unique animal",
      "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/"
+    ],
+    [
+     "NiaDB — hunting",
+     "https://meowdb.com/gta6/wildlife/hunting"
+    ],
+    [
+     "NiaDB — fishing",
+     "https://meowdb.com/gta6/wildlife/fishing"
+    ],
+    [
+     "Beebom — best animals to hunt",
+     "https://beebom.com/best-animals-to-hunt-in-gta-6/"
+    ],
+    [
+     "PC Gamer — unique black bear",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/"
+    ],
+    [
+     "GTA Wiki — Fishing",
+     "https://gta.wiki/w/Fishing"
+    ],
+    [
+     "NiaDB — trophies",
+     "https://meowdb.com/gta6/trophies"
     ]
    ],
-   "maj": "2026-12-08"
+   "maj": "2026-12-10"
   },
   {
    "slug": "cambriolages-et-police",
