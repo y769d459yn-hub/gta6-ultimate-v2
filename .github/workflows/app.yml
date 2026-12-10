@@ -103,7 +103,23 @@ jobs:
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      # l'émulateur reste parfois bloqué au démarrage sur les machines GitHub (constaté 2 fois le 10/12, plus de 50 min) :
+      # 20 min maximum par essai, puis un second essai complet ; la tâche échoue si le second essai échoue aussi
       - name: Essai sur un téléphone Android virtuel
+        id: emu1
+        timeout-minutes: 20
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: bash app/scripts-ci/essai-android.sh
+      - name: Essai sur un téléphone Android virtuel (second essai)
+        if: steps.emu1.outcome != 'success'
+        timeout-minutes: 20
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 35
@@ -122,7 +138,7 @@ jobs:
   ios:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
-    # macOS 15 Apple Silicon (image macos-15 : Xcode 16.x et 26.x installés) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
+    # macOS 15 Intel (image macos-15-intel : Xcode 16.x et 26.x installés ; macos-15 arm64 non attribué 3 fois le 10/12) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
     runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
