@@ -2463,6 +2463,14 @@ const COLL = (() => {
 }
 
 // ---------- DOSSIERS (pages piliers) ----------
+// chiffres exacts des événements aléatoires, calculés sur les repères de la carte (jamais écrits à la main)
+{
+  const ev = features.filter((f) => f.properties.sous === 'Événement aléatoire');
+  const noms = new Set(ev.map((f) => norm(f.properties.nom))).size, ph = ev.filter((f) => f.properties.ph).length, conf = ev.filter((f) => f.properties.statut === 'confirme').length;
+  const fr = (n) => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
+  const txt = `${fr(ev.length)} emplacements d'événements aléatoires relevés par les joueurs, pour ${fr(noms)} noms différents (un même événement a souvent plusieurs emplacements) : ${fr(ph)} avec une capture du jeu, ${fr(ev.length - ph)} sans capture, ${conf ? fr(conf) + ' confirmés' : 'aucun encore confirmé par deux sources indépendantes'}`;
+  for (const D of DOSSIERS) for (const sec of D.sections) for (const it of sec.items || []) if (it.d && it.d.includes('{{EVENEMENTS}}')) it.d = it.d.replace('{{EVENEMENTS}}', txt);
+}
 {
   const lienItem = (it, R) => it.carte && mapIndex[it.carte] ? `${R}carte/?focus=${it.carte}` : it.lien ? `${R}${it.lien}` : null;
   const libItem = (it) => it.carte && mapIndex[it.carte] ? 'Voir sur la carte' : it.lien && it.lien.startsWith('carte/') ? 'Voir sur la carte' : 'Voir';
@@ -2524,6 +2532,7 @@ const COLL = (() => {
         ['dossiers/trophees/', 'exploration', 'Trophées et succès', 'trophy', 'trophee succes platine achievement'],
         ['dossiers/missions-secondaires/', 'missions', 'Missions secondaires', 'flag', 'mission annexe secondaire inconnu personnage'],
         ['dossiers/fins-et-choix/', 'missions', 'Fins et choix de l\'histoire', 'flag', 'fin ending choix relation profil criminel jason lucia'],
+        ['dossiers/evenements-aleatoires/', 'exploration', 'Événements aléatoires', 'sparkle', 'evenement aleatoire rencontre random event tigre ours choix'],
         ['dossiers/commandes/', 'gameplay', 'Commandes PS5 et Xbox', 'gamepad', 'commandes touches manette raccourci'],
         ['dossiers/cambriolages-et-police/', 'gameplay', 'Cambriolages et police', 'star', 'cambriolage police etoiles recherche arrestation'],
         ['dossiers/personnage-et-loisirs/', 'gameplay', 'Personnage et loisirs', 'person', 'stats statistiques tenues telephone meteo studio photo'],
