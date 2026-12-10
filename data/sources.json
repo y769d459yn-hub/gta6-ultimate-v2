@@ -653,5 +653,13 @@
  "gamesdb-rebla": {
   "n": "GamesDB",
   "u": "https://gamesdb.gg/gta-6/vehicles/ubermacht-rebla-gts"
+ },
+ "meowdb-robberies": {
+  "n": "NiaMeowDB : braquages et receleurs",
+  "u": "https://meowdb.com/gta6/robberies"
+ },
+ "meowdb-money": {
+  "n": "NiaMeowDB : gagner de l'argent (receleurs de véhicules)",
+  "u": "https://meowdb.com/gta6/money"
  }
 }
