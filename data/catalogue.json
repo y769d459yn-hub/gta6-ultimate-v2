@@ -3625,13 +3625,14 @@
         }
       ],
       "img": "declasse-granger-police.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/granger-police",
-      "nettete": 155,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:PoliceGranger-GTAVI-VDPD.png",
       "taille": [
-        832,
-        467
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/PoliceGranger-GTAVI-VDPD.png?1661c",
+      "hd": "declasse-granger-police.webp"
     },
     {
       "slug": "declasse-granger-taxi",

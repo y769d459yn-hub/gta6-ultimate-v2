@@ -127,6 +127,13 @@
    "hauteur": 720,
    "avant": 1170
   },
+  "declasse-granger-police": {
+   "fichier": "PoliceGranger-GTAVI-VDPD.png",
+   "source": "https://gta.wiki/images/PoliceGranger-GTAVI-VDPD.png?1661c",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": 832
+  },
   "declasse-granger-taxi": {
    "fichier": "TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png",
    "source": "https://gta.wiki/images/TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png?2461e",
