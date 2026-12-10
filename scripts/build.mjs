@@ -1529,6 +1529,32 @@ function guideBilletsV199(R) {
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
+// ---------- RECELEURS (data/receleurs.json) : comparatif et choix du receleur, dans l'astuce « ou-vendre-butin » ----------
+const RECELEURS = fs.existsSync(path.join(ROOT, 'data', 'receleurs.json')) ? read('receleurs.json') : null;
+function guideReceleurs(R) {
+  const D = RECELEURS; if (!D) return '';
+  const srcs = (ids) => [...new Set(ids)].filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const niv = (n) => `<span class="rc-niv rc-niv--${n}">${esc(D.niveaux[n])}</span>`;
+  const periode = (r) => `chapitre ${r.debut}${r.fin ? (r.fin === r.debut ? ' seulement' : ` à ${r.fin}`) : ' et après'}`;
+  return `<link rel="stylesheet" href="${R}assets/receleurs.css">
+<section class="rc" data-rc='${esc(JSON.stringify(D.receleurs.map((r) => ({ n: r.nom, d: r.debut, f: r.fin, t: r.taux, a: r.statut !== 'confirme', c: r.carte && mapIndex[r.carte] ? r.carte : '' }))))}' data-niveaux='${esc(JSON.stringify(D.niveaux))}' aria-labelledby="rc-t">
+  <h2 class="h3" id="rc-t">${icon('money')}Quel receleur choisir ?</h2>
+  <div class="rc-choix">
+    <label>Ton chapitre <select data-rc-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+    <label>Ton butin <select data-rc-b>${Object.entries(D.butins).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+  </div>
+  <p class="rc-res" data-rc-res aria-live="polite"></p>
+  <div class="rc-table" role="region" aria-label="Comparatif des receleurs" tabindex="0"><table>
+    <thead><tr><th>Receleur</th><th>Disponible</th>${Object.values(D.butins).map((n) => `<th>${esc(n)}</th>`).join('')}</tr></thead>
+    <tbody>${D.receleurs.map((r) => `<tr><th scope="row">${esc(r.nom)}${r.statut === 'confirme' ? '' : ' <span class="rc-ac">à confirmer</span>'}<small>${esc(r.lieu)}</small>${r.carte && mapIndex[r.carte] ? `<a href="${R}carte/?focus=${r.carte}">${icon('map')}Carte</a>` : ''}</th><td>${periode(r)}${r.mission && MIS[r.mission] ? `<small>après <a href="${R}missions/${r.mission}/">${esc(MIS[r.mission].nom)}</a></small>` : ''}</td>${Object.keys(D.butins).map((k) => `<td>${niv(r.taux[k])}</td>`).join('')}</tr>${r.note ? `<tr class="rc-note"><td colspan="${2 + Object.keys(D.butins).length}">${esc(r.nom)} : ${esc(r.note)}</td></tr>` : ''}`).join('')}</tbody>
+  </table></div>
+  <ul class="rc-regles">${D.regles.map((x) => `<li>${esc(x.t)}</li>`).join('')}</ul>
+  <h3 class="rc-h">${icon('car')}Et pour les véhicules volés ?</h3>
+  <ul class="rc-regles">${D.vehicules.map((v) => `<li><a href="${R}${v.lien}"><b>${esc(v.nom)}</b></a> : ${esc(v.t)}</li>`).join('')}</ul>
+  <p class="rc-src">Pas de calculateur de prix : les sommes payées varient d’une partie à l’autre, et aucun prix fixe n’est vérifié. Niveaux de rachat relevés en jeu, vérifiés le ${D.verifie.split('-').reverse().join('/')}. Sources : ${srcs(D.receleurs.flatMap((r) => r.sources))}.</p>
+</section>
+<script src="${R}assets/receleurs.js" defer></script>`;
+}
 function guideRandyV2001(R) {
   const slugs = {'vehicle-request-002':'pegassi-tempesta','vehicle-request-006':'pegassi-vitello','vehicle-request-008':'ascot-paragon','vehicle-request-011':'pegassi-infernus','vehicle-request-012':'invetero-coquette-d10','vehicle-request-013':'granforma-zorrusso','vehicle-request-014':'bravado-banshee','vehicle-request-015':'piccia-furia','vehicle-request-016':'bravado-gauntlet-hellfire','vehicle-request-017':'benefactor-dubsta'};
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
@@ -1749,6 +1775,7 @@ for (const a of ASTUCES) {
     <ol class="steps">${a.etapes.map((s, i) => `<li class="step"><span class="step-n">${i + 1}</span><span class="step-t">${esc(s)}</span></li>`).join('')}</ol>
   </section>
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
+  ${a.slug === 'ou-vendre-butin' ? guideReceleurs(R) : ''}
   ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}${a.slug === 'liste-randy' ? guideListeRandyV203(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
   ${a.slug === 'garder-son-argent' ? guideBuckme(R) : ''}

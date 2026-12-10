@@ -1,0 +1,23 @@
+/* GTA 6 Facile — comparatif des receleurs */
+.v2 .rc { margin: 24px 0; display: grid; gap: 12px; }
+.v2 .rc-choix { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.v2 .rc-choix label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; }
+.v2 .rc-choix select { min-height: 44px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: #141420; color: inherit; font-size: 16px; }
+.v2 .rc-res { margin: 0; padding: 12px 14px; border-radius: 12px; border-left: 4px solid #3ddc84; background: rgba(61, 220, 132, .07); }
+.v2 .rc-table { overflow-x: auto; border: 1px solid rgba(255, 255, 255, .1); border-radius: 14px; }
+.v2 .rc-table table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 560px; }
+.v2 .rc-table th, .v2 .rc-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(255, 255, 255, .07); }
+.v2 .rc-table thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+.v2 .rc-table small { display: block; opacity: .7; margin-top: 2px; font-weight: 400; }
+.v2 .rc-table th a { display: inline-flex; align-items: center; gap: 4px; font-size: .8rem; font-weight: 400; margin-top: 4px; }
+.v2 .rc-table th a svg { width: 14px; height: 14px; }
+.v2 .rc-note td { font-size: .8rem; opacity: .75; padding-top: 0; }
+.v2 .rc-niv { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.v2 .rc-niv--0 { background: rgba(255, 61, 110, .14); color: #ff7b9b; }
+.v2 .rc-niv--1 { background: rgba(255, 207, 102, .14); color: #ffcf66; }
+.v2 .rc-niv--2 { background: rgba(45, 226, 230, .12); color: #2de2e6; }
+.v2 .rc-niv--3 { background: rgba(61, 220, 132, .14); color: #3ddc84; }
+.v2 .rc-ac { display: inline-block; padding: 1px 6px; border-radius: 99px; background: rgba(255, 207, 102, .15); color: #ffcf66; font-size: .72rem; font-weight: 700; }
+.v2 .rc-h { display: flex; align-items: center; gap: 8px; margin: 6px 0 0; font-size: 1rem; }
+.v2 .rc-regles { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.v2 .rc-src { margin: 0; font-size: .8rem; opacity: .7; }
