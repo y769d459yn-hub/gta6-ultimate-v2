@@ -1,0 +1,20 @@
+/* GTA 6 Facile — guide et simulateur BuckMe */
+.v2 .bk { margin: 24px 0; display: grid; gap: 12px; }
+.v2 .bk-table { overflow-x: auto; border: 1px solid rgba(255, 255, 255, .1); border-radius: 14px; }
+.v2 .bk-table table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 520px; }
+.v2 .bk-table th, .v2 .bk-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(255, 255, 255, .07); }
+.v2 .bk-table thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+.v2 .bk-table small { display: block; opacity: .7; margin-top: 4px; }
+.v2 .bk-ac { display: inline-block; padding: 1px 6px; border-radius: 99px; background: rgba(255, 207, 102, .15); color: #ffcf66; font-size: .72rem; font-weight: 700; }
+.v2 .bk-regles { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.v2 .bk-regles small { opacity: .7; }
+.v2 .bk-sim { padding: 14px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+.v2 .bk-h { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 1rem; }
+.v2 .bk-champs { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+.v2 .bk-champs label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; }
+.v2 .bk-champs input, .v2 .bk-champs select { min-height: 44px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: #141420; color: inherit; font-size: 16px; }
+.v2 .bk-res { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.v2 .bk-res li { padding: 10px 12px; border-radius: 12px; border-left: 4px solid #2de2e6; background: rgba(45, 226, 230, .06); font-size: .92rem; }
+.v2 .bk-res .bk-ok { border-color: #3ddc84; background: rgba(61, 220, 132, .07); }
+.v2 .bk-res .bk-alerte { border-color: #ffcf66; background: rgba(255, 207, 102, .08); }
+.v2 .bk-note, .v2 .bk-src { margin: 8px 0 0; font-size: .8rem; opacity: .7; }
