@@ -1,0 +1,149 @@
+{
+ "_note": "Receleurs de butin. Niveaux de rachat relevés en jeu par NiaMeowDB (page braquages, 29/11) ; Brian et Dunk recoupés par Open GTA 6 Map (révision du 09/12). Les montants payés varient d'une partie à l'autre : aucun prix fixe n'est publié. Missions de déblocage : celles déjà affichées sur la carte.",
+ "verifie": "2026-12-10",
+ "niveaux": [
+  "très peu",
+  "peu",
+  "moyen",
+  "beaucoup"
+ ],
+ "butins": {
+  "drogue": "Drogue",
+  "bijoux": "Bijoux",
+  "billets": "Billets marqués"
+ },
+ "receleurs": [
+  {
+   "id": "brian",
+   "nom": "Brian",
+   "lieu": "Key Lento (son local)",
+   "carte": "o-fence-005",
+   "debut": 1,
+   "fin": 1,
+   "mission": "lab-fees",
+   "taux": {
+    "drogue": 0,
+    "bijoux": 0,
+    "billets": 0
+   },
+   "sources": [
+    "meowdb-robberies",
+    "ogm-carte"
+   ],
+   "statut": "confirme",
+   "note": "N'achète plus à partir du chapitre 2."
+  },
+  {
+   "id": "donnie",
+   "nom": "Donnie",
+   "lieu": "Key Lento (sa caravane, au nord)",
+   "carte": "o-fence-006",
+   "debut": 1,
+   "fin": 1,
+   "taux": {
+    "drogue": 1,
+    "bijoux": 0,
+    "billets": 0
+   },
+   "sources": [
+    "meowdb-robberies"
+   ],
+   "statut": "a-confirmer",
+   "note": "N'achète plus à partir du chapitre 2. Taux des bijoux et des billets : une seule source."
+  },
+  {
+   "id": "dunk",
+   "nom": "Dunk",
+   "lieu": "Port Gellhorn (sa caravane)",
+   "carte": "o-fence-008",
+   "debut": 2,
+   "fin": null,
+   "mission": "slam-dunk",
+   "taux": {
+    "drogue": 1,
+    "bijoux": 1,
+    "billets": 0
+   },
+   "sources": [
+    "meowdb-robberies",
+    "ogm-carte"
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "yasmani",
+   "nom": "Yasmani Cabrera",
+   "lieu": "Little Cuba, Vice City",
+   "carte": "o-fence-013",
+   "debut": 3,
+   "fin": null,
+   "mission": "boobie-time",
+   "taux": {
+    "drogue": 2,
+    "bijoux": 3,
+    "billets": 3
+   },
+   "sources": [
+    "meowdb-robberies"
+   ],
+   "statut": "a-confirmer",
+   "note": "Il peut récupérer le butin déposé dans ton garage, contre une commission supplémentaire."
+  },
+  {
+   "id": "tyrone",
+   "nom": "Tyrone Russo",
+   "lieu": "La Perle, Vice City",
+   "carte": "o-fence-012",
+   "debut": 3,
+   "fin": null,
+   "mission": "here-kitty-kitty",
+   "taux": {
+    "drogue": 3,
+    "bijoux": 2,
+    "billets": 2
+   },
+   "sources": [
+    "meowdb-robberies"
+   ],
+   "statut": "a-confirmer",
+   "note": "Le butin laissé dans ton coffre peut lui être vendu si tu es garé à proximité."
+  }
+ ],
+ "regles": [
+  {
+   "t": "Le butin d'un braquage ne devient de l'argent qu'une fois revendu à un receleur.",
+   "sources": [
+    "meowdb-robberies"
+   ]
+  },
+  {
+   "t": "Confier le sac à ton partenaire pour qu'il le livre rapporte un peu moins.",
+   "sources": [
+    "meowdb-robberies"
+   ]
+  },
+  {
+   "t": "Les prêteurs sur gages ne rachètent pas le butin des braquages : ils rachètent les objets de collection (doublons, météorites…). Voir l'astuce dédiée.",
+   "sources": [
+    "meowdb-robberies"
+   ]
+  }
+ ],
+ "vehicules": [
+  {
+   "nom": "Moses",
+   "t": "À partir du chapitre 2, il rachète les voitures sans traceur au prix affiché par le scanner, dans la limite d'un budget par jour. (selon NiaMeowDB)",
+   "lien": "astuces/vendre-voitures-moses/"
+  },
+  {
+   "nom": "Pay 'n' Spray",
+   "t": "À partir du chapitre 3, ils rachètent aussi les voitures à traceur standard, trois par jour. (selon NiaMeowDB)",
+   "lien": "astuces/pay-n-spray/"
+  },
+  {
+   "nom": "Randy Kozlov",
+   "t": "À partir du chapitre 3, il rachète les véhicules haut de gamme de sa liste. (selon NiaMeowDB)",
+   "lien": "astuces/vendre-voitures-randy/"
+  }
+ ]
+}
