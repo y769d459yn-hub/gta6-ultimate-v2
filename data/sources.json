@@ -601,5 +601,57 @@
  "pcgamer-baller": {
   "n": "PC Gamer",
   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
+ },
+ "gamesdb-vigero-zx": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/declasse-vigero-zx-convertible"
+ },
+ "gamesgg-thrillbillies": {
+  "n": "games.gg",
+  "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"
+ },
+ "nerdschalk-roosters": {
+  "n": "Nerdschalk",
+  "u": "https://nerdschalk.com/rent-vehicle-at-roosters-rentals-gta-6/"
+ },
+ "nerdschalk-moses-hellion": {
+  "n": "Nerdschalk",
+  "u": "https://nerdschalk.com/moses-95-hellion-location-theft-gta-6/"
+ },
+ "gamesdb-dubsta": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/benefactor-dubsta"
+ },
+ "gamesdb-manchez": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/maibatsu-manchez"
+ },
+ "gamesdb-tailgater": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/obey-tailgater-s"
+ },
+ "gamesdb-furia": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/piccia-furia"
+ },
+ "gamesdb-lectro": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/principe-lectro"
+ },
+ "gamesdb-mesa": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/canis-mesa"
+ },
+ "gamesdb-aleutian": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/vapid-aleutian"
+ },
+ "gamesdb-hellion": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/95-annis-hellion"
+ },
+ "gamesdb-rebla": {
+  "n": "GamesDB",
+  "u": "https://gamesdb.gg/gta-6/vehicles/ubermacht-rebla-gts"
  }
 }

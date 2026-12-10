@@ -1973,6 +1973,10 @@ const MARQUE_REELLE = (() => {
 })();
 const VEH_LIEN = (y, R) => `<a href="${R}vehicules/${y.slug}/">${esc(y.nom)}</a>`;
 const fmtFr = (n) => n.toLocaleString('fr-FR').replace(/ /g, ' ');
+// Test SEO du 10/12 (data/seo-test.json) : sur les fiches du groupe « test », seul le conseil pratique (modèles proches plus faciles à trouver) est gardé ;
+// les rangs calculés (poids, prix, marque d'inspiration, part de repères) sont retirés. Les fiches témoins restent inchangées.
+const SEO_TEST = fs.existsSync(path.join(ROOT, 'data', 'seo-test.json')) ? read('seo-test.json') : { test: [], temoins: [] };
+const SEO_TEST_SET = new Set(SEO_TEST.test || []);
 function comparatifCatalogue(x, R, nbReperes) {
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
   const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
@@ -2005,6 +2009,12 @@ function comparatifCatalogue(x, R, nbReperes) {
   if (mq) {
     const autres = CATALOGUE.vehicules.filter((y) => y !== x && MARQUE_REELLE.get(y.slug) === mq).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
     if (autres.length) lignes.push(['car', `Inspirés de ${esc(mq)}`, `${autres.slice(0, 6).map((y) => `${VEH_LIEN(y, R)} (${esc(y.inspiration)})`).join(', ')}${autres.length > 6 ? ` et ${autres.length - 6} autre${autres.length - 6 > 1 ? 's' : ''}` : ''}.`]);
+  }
+  if (SEO_TEST_SET.has(x.slug)) {
+    const utile = lignes.filter(([i]) => i === 'locate');
+    if (!utile.length) return '';
+    return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('locate')}Plus faciles à trouver dans la même catégorie</h2>
+  <p>${utile[0][2]}</p></section>`;
   }
   if (!lignes.length) return '';
   return `<section class="veh-tech veh-compare" aria-labelledby="veh-cmp-t"><h2 id="veh-cmp-t" class="h3">${icon('progress')}Face aux autres modèles « ${esc(grp ? grp.nom : x.classe)} »</h2>
@@ -2662,7 +2672,12 @@ const STATUTS_CARTE = [
   // guides liés (pages existantes seulement) : maillage interne visible, lisible par les moteurs de recherche
   const GUIDES = [['dossiers/argent-rapide/', "Gagner de l'argent rapidement", 'money', '#39ff88'], ['dossiers/codes-coffres/', 'Codes des coffres-forts', 'code', '#39ff88'], ['astuces/voiture-rare/', 'Emplacement des voitures rares', 'car', '#ff9a1f'], ['astuces/trouver-helicoptere/', 'Où trouver un hélicoptère', 'heli', '#ff9a1f'], ['astuces/armes-gratuites/', 'Armes gratuites', 'gun', '#ff3048'], ['dossiers/secrets/', 'Secrets et Easter Eggs', 'secret', '#ff2d87'], ['collection/tresor/', 'Emplacement des trésors', 'chest', '#b36bff'], ['collection/', 'Objets à collectionner', 'chest', '#b36bff'], ['dossiers/100-pour-cent/', 'Guide 100 %', 'trophy', '#19d3e3']]
     .filter(([u]) => pages.some((x) => x.p === u));
-  const body = `<h1 class="sr-only">Carte interactive de GTA 6 : argent, voitures rares, armes, secrets et objets</h1>
+  // SEO carte (10/12) : nombre de lieux arrondi au millier inférieur, pour que titre et description ne changent pas à chaque import
+  const nbArrondi = (Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
+  // carte par thème : pages de collection existantes, avec leur titre (aucune nouvelle page)
+  const THEMES = pages.filter((x) => /^collection\/[^/]+\/$/.test(x.p) && !/<meta name="robots" content="noindex/.test(x.html)).map((x) => { const m = x.html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/); return [x.p, m ? m[1].replace(/<[^>]+>/g, '').trim() : x.p]; })
+    .filter(([, t]) => t).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
+  const body = `<h1 class="sr-only">Carte interactive de GTA 6 en français : map de Leonida avec plus de ${nbArrondi} lieux</h1>
 <section class="atp" data-atlas-page>
   <div class="atp-stage" tabindex="0" role="application" aria-label="Carte de Leonida : glisse pour naviguer, pince ou molette pour zoomer"></div>
   <div class="atp-top">
@@ -2691,12 +2706,14 @@ const STATUTS_CARTE = [
   </div>
   <div class="atp-leg" id="atp-leg" hidden>
     <div class="atp-leg-h"><b>Légende</b><button type="button" data-leg-x aria-label="Fermer la légende">${icon('x')}</button></div>
+    <p class="atp-leg-info"><a href="#carte-infos" data-infos>${icon('info')}À propos de la carte : contenu, filtres et progression</a></p>
     <p>Choisis ce que tu recherches pour afficher les lieux sur la carte.</p>
     <details class="atp-leg-d"><summary>Catégories de la carte</summary><ul class="atp-leg-c">${CC.map((c) => `<li><span class="hl-dot" style="--c:${c.color}">${icon(c.icon)}</span><span><b>${esc(c.nom)}</b>${esc(c.sens)}</span></li>`).join('')}</ul></details>
     <ul class="atp-leg-b"><li><span class="atp-leg-ring"></span>Bordure pleine : emplacement vérifié en jeu</li><li><span class="atp-leg-ring atp-leg-ring--d"></span>Pointillés : approximatif ou à confirmer</li></ul>
     <details class="atp-leg-d"><summary>Statuts de fiabilité</summary><ul class="atp-leg-s">${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `<li><span class="pn-st" style="--c:${x.c}">${icon(x.ic)}${esc(x.n)}</span><span>${esc(x.t)}</span></li>`).join('')}</ul></details>
     <details class="atp-leg-d"><summary><h2>Recherches fréquentes sur la carte</h2></summary><ul class="atp-leg-g">${GUIDES.map(([u, t, ic, c]) => `<li><a href="${R}${u}" style="--c:${c}">${icon(ic)}${esc(t)}</a></li>`).join('')}</ul></details>
     <details class="atp-leg-d"><summary><h2>Ce que montre la carte de GTA 6</h2></summary><p>Cette carte (map) interactive de Leonida réunit ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions (${CARTE.regions.map((r) => esc(r.nom)).join(', ')}).</p><ul class="atp-leg-n">${CC.map((c) => [c, parCat(c.id)]).filter(([, n]) => n).map(([c, n]) => `<li><b>${n}</b> ${esc(c.nom.toLowerCase())}</li>`).join('')}</ul></details>
+    ${THEMES.length ? `<details class="atp-leg-d"><summary><h2>Carte par thème : collections de GTA 6</h2></summary><ul class="atp-leg-g">${THEMES.map(([u, t]) => `<li><a href="${R}${u}" style="--c:#b36bff">${icon('chest')}${t}</a></li>`).join('')}</ul></details>` : ''}
     <details class="atp-leg-d"><summary><h2>Comment utiliser la carte</h2></summary><ol class="atp-leg-o"><li>Choisis une catégorie, une recherche populaire ou tape ce que tu cherches.</li><li>Touche un repère pour lire sa fiche : emplacement, comment l'obtenir et lien vers le guide complet.</li><li>Filtre par région avec le bouton Régions et suis ta progression avec le bouton Progression.</li><li>Regarde la bordure du repère : pleine, l'emplacement est vérifié en jeu ; en pointillés, il est approximatif ou à confirmer.</li></ol></details>
     <details class="atp-leg-d"><summary><h2>Questions fréquentes</h2></summary><h3>Existe-t-il une map de GTA 6 en français&nbsp;?</h3><p>Oui : cette carte est entièrement en français. Elle regroupe ${nbRep.toLocaleString('fr-FR')} repères relevés par les joueurs et par nos guides, avec un niveau de fiabilité pour chaque point.</p><h3>Les emplacements de la carte sont-ils fiables&nbsp;?</h3><p>Chaque repère indique sa fiabilité : ${STATUTS_CARTE.filter((x) => !['officiel', 'avenir'].includes(x.id)).map((x) => `${esc(x.n.toLowerCase())} (${esc(x.t.charAt(0).toLowerCase() + x.t.slice(1).replace(/[.:].*$/, '').trim())})`).join(', ')}.</p><h3>La carte est-elle gratuite&nbsp;?</h3><p>Oui, la carte est gratuite et s'utilise directement dans le navigateur, sur mobile comme sur ordinateur.</p></details>
   </div>
@@ -2705,9 +2722,22 @@ const STATUTS_CARTE = [
   <div class="atp-snack" data-snack role="status" aria-live="polite" hidden><span data-snack-t></span><button type="button" data-snack-undo>Annuler</button></div>
   <div class="atp-panel" data-panel role="region" aria-label="Détails" hidden aria-live="polite"></div>
   <details class="at-attrib at-attrib--page"><summary>${icon('info')}Sources</summary><p>${ATTRIB_HTML(R)} Lieux : GTADB, CC BY 4.0. Objets, armes, véhicules, braquages, commerces et activités : <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira et contributeurs), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, positions converties et textes traduits.</p></details>
+</section>
+<section class="atp-info" id="carte-infos" aria-labelledby="carte-infos-t">
+  <h2 id="carte-infos-t">La carte interactive GTA 6 en bref</h2>
+  <p>Cette map GTA 6 en français couvre tout l'État de Leonida : ${nbRep.toLocaleString('fr-FR')} repères, classés en ${CC.length} catégories et répartis sur ${CARTE.regions.length} régions. Chaque repère indique son niveau de fiabilité, du lieu confirmé à la position indicative.</p>
+  <ul>
+    <li><b>Véhicules</b> : ${parCat('vehicules').toLocaleString('fr-FR')} emplacements de voitures, motos et versions uniques, avec un lien vers la <a href="${R}vehicules/">fiche du véhicule</a> quand elle existe.</li>
+    <li><b>Collections</b> : ${parCat('collection').toLocaleString('fr-FR')} objets à collectionner, dont les flamants roses et les cartes à collectionner (<a href="${R}collection/">toutes les collections</a>).</li>
+    <li><b>Secrets et Easter Eggs</b> : ${parCat('secrets') ? `${parCat('secrets').toLocaleString('fr-FR')} lieux insolites et clins d'œil (<a href="${R}dossiers/secrets/">dossier des secrets</a>)` : `les secrets déjà documentés sont réunis dans le <a href="${R}dossiers/secrets/">dossier des secrets</a> ; leurs repères arrivent sur la carte une fois l'emplacement vérifié`}.</li>
+    <li><b>Missions</b> : ${parCat('missions').toLocaleString('fr-FR')} lieux de missions ; les solutions sont dans le <a href="${R}missions/">guide des missions</a>.</li>
+    <li><b>Filtres</b> : recherche, catégories et sous-catégories, région ou quartier, niveau de fiabilité, éléments rares, masquage des spoilers.</li>
+    <li><b>Progression</b> : marque les lieux trouvés et masque-les ; ta progression reste sur cet appareil, se synchronise avec ton compte si tu en as un et peut être exportée.</li>
+  </ul>
+  <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
-  emit(p, layout({ p, title: 'Carte GTA 6 interactive : lieux et véhicules', desc: `Carte (map) GTA 6 en français : voitures rares (Penumbra FF, supercars), codes des coffres, armes gratuites, trésors et objets du 100 %, avec la fiabilité.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
+  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 en français : plus de ${nbArrondi} lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
 }
 
 // ---------- LIEUX ----------

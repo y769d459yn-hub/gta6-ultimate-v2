@@ -931,6 +931,10 @@
     $('[data-prog]').addEventListener('click', openProgression);
     $('[data-leg-btn]').addEventListener('click', () => legende($('#atp-leg').hidden));
     $('[data-leg-x]').addEventListener('click', () => legende(false));
+    const inf = $('[data-infos]'); if (inf) inf.addEventListener('click', () => legende(false));
+    // bloc « À propos » sous la carte : la molette sur les commandes de la carte ne fait pas défiler la page (listes internes exceptées)
+    page.addEventListener('wheel', (e) => { if (!e.target.closest('.atp-sugg, .atp-leg, .atp-panel, .atp-regm, .atp-pop-l')) e.preventDefault(); }, { passive: false });
+    const hautInfo = document.querySelector('.atp-info-top'); if (hautInfo) hautInfo.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
     $('[data-explore]').addEventListener('click', () => explorer(!expl));
     const src = $('.at-attrib--page'); if (src && innerWidth >= 900) src.open = true;
     countView();
