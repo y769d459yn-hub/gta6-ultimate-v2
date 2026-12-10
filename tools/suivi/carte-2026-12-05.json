@@ -1,0 +1,225 @@
+{
+ "info": "Suivi interne des vérifications de la carte (non publié sur le site). Une information n'est ajoutée que si au moins deux sources indépendantes concordent.",
+ "date": "2026-12-05",
+ "modifications": [
+  {
+   "reperes": [
+    "o-fence-005",
+    "o-fence-006",
+    "o-fence-008",
+    "o-fence-009",
+    "o-fence-012",
+    "o-fence-013"
+   ],
+   "objet": "Receleurs : conditions de déblocage, disponibilité et niveaux de prix (drogue, bijoux, billets marqués).",
+   "sources": [
+    "https://gta.wiki/w/Fences (liste des receleurs de GTA VI)",
+    "https://beebom.com/gta-6-fence-locations/ (19/11/2026)"
+   ],
+   "concordance": "Niveaux de prix identiques dans les deux sources pour Brian, Donnie, Dunk, Tyrone et Yasmani. Mission de déblocage de Donnie contradictoire entre les guides (Gone Fishing / Clean Up After Donnie) : seul « chapitre 1 » est publié. Mission de déblocage de Randy contradictoire (Car Service / Clonin' Keys) : seul « chapitre 3 » est publié."
+  },
+  {
+   "reperes": [
+    "o-waink-curiosity-035",
+    "o-random-event-093",
+    "o-random-event-038"
+   ],
+   "objet": "Secrets ajoutés au dossier Secrets (carcasse d'Abismo Key, fantômes du phare, chien en jet-ski).",
+   "sources": [
+    "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "Open GTA 6 Map (CC BY 4.0), relevé des joueurs avec position"
+   ],
+   "concordance": "Seule la partie commune aux deux sources est publiée. Pour le phare, la quête du couteau maudit et le vaisseau fantôme (une seule source) ne sont pas repris dans le dossier."
+  },
+  {
+   "reperes": [
+    "73 repères véhicules Open GTA 6 Map marqués « en »"
+   ],
+   "objet": "Traduction en français des descriptions restées en anglais (aucune information ajoutée).",
+   "sources": [
+    "Open GTA 6 Map (texte d'origine)"
+   ]
+  },
+  {
+   "reperes": [
+    "o-treasure-010 à o-treasure-050",
+    "o-shipwreck-003",
+    "o-shipwreck-007",
+    "o-treasure-051"
+   ],
+   "objet": "41 trésors de Kenton répartis dans 7 épaves, 2 épaves (Bobcat Dive Site, Belpoint Strait) et l'épave Nuestra Señora del Ocio.",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions, CC BY 4.0)",
+    "https://gta.wiki/w/Underwater_Discoveries (nombre de trésors par épave, d'après games.gg et PowerPyx)",
+    "https://thegameswiki.com/gta6/wiki/kentons-treasures (41 trésors sur 7 sites)",
+    "https://www.magicgameworld.com/?p=151742 (Belpoint Strait et Bobcat Dive Site)"
+   ],
+   "concordance": "Nombre par épave identique : Noche 7, Ética Laxa 5, Cinco Torres 6, Lujuriosa 6, Santa Sierra 6 ; total 41 sur 7 sites. Noms français des objets = traduction (nom anglais du jeu indiqué). Positions : relevé des joueurs uniquement."
+  },
+  {
+   "reperes": [
+    "75 coffres-forts o-safe-0xx"
+   ],
+   "objet": "Coffres-forts ajoutés : uniquement ceux avec une capture prise en jeu (72), et 3 dont le code est aussi donné par les guides du dossier Codes de coffres (labo de recherche abandonné 0072, Delights 2008, hangar de Pilot Pete 3718).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026",
+    "Dossier Codes de coffres (GameSpot, GamesRadar, Tracker.gg, Metaforge, bo3.gg)"
+   ],
+   "concordance": "Les codes signalés par un seul joueur sont marqués « non vérifié ». 3 coffres non ajoutés car un repère du guide existe déjà au même endroit."
+  },
+  {
+   "reperes": [
+    "dossier trophées"
+   ],
+   "objet": "6 trophées reliés au bon filtre de la carte (courses, WAiNK, aéroports, activités, commerces).",
+   "sources": [
+    "Dossier trophées existant"
+   ]
+  },
+  {
+   "reperes": [
+    "17 découvertes sous-marines o-underwater-0xx"
+   ],
+   "objet": "Nouveau type « Découverte sous-marine » (page collection/decouverte-sous-marine/) et filtre Découvertes sous-marines (17 + 6 épaves de Kenton).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides cités par recherche web : allthings.how, PowerPyx, gta.tech4gamers, theclick.gg, u7buy, playstationtrophies.org, gfinityesports (zones et profondeurs)",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/ (33 au total, 100 %, noms des trésors par épave)"
+   ],
+   "concordance": "Zone décrite par les guides cohérente avec la position relevée. Les noms des 41 trésors de Kenton sont identiques sur games.gg."
+  },
+  {
+   "reperes": [
+    "luxury-watch-031",
+    "luxury-watch-039",
+    "luxury-watch-030",
+    "luxury-watch-043",
+    "luxury-watch-036",
+    "luxury-watch-021",
+    "luxury-watch-023",
+    "luxury-watch-009"
+   ],
+   "objet": "8 montres de luxe ajoutées (16 au total sur 34).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides via recherche web : GTABase, bo3.gg, tracker.gg, beebom, gamer.org, playstationtrophies.org, theclick.gg, manofmany (lieux et modèles)"
+   ],
+   "concordance": "Lieu décrit identique (aéroport, Domestobot à Balsero, chien de la plage, yacht échoué de Belpoint, Palmer Fishing Warehouse, repaire de La Polilla Negra, Clovis Way à Capri). Codes de coffre d'une seule source marqués non vérifiés. Récompense 10/20 montres : PowerPyx (codes de triche) + autre guide, déjà dans codes.json."
+  },
+  {
+   "reperes": [
+    "luxury-watch-029",
+    "luxury-watch-032",
+    "luxury-watch-040",
+    "luxury-watch-041",
+    "luxury-watch-019",
+    "luxury-watch-010",
+    "luxury-watch-038",
+    "luxury-watch-008 (retouche)"
+   ],
+   "objet": "7 montres de luxe ajoutées (23 au total sur 34) ; montre du Marbelle Hotel précisée (modèle et code 955214).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions)",
+    "Guides via recherche web : manofmany, gamesfuze (Casa Guardia) ; xboxplay.games, nerdschalk (Kamar Devon) ; itemlevel.net, game8 (Southside Trap House) ; insider-gaming, beebom, mobalytics, xboxplay.games (Saber Shipping, code 1122) ; mobalytics, gtaboom, beebom (Leonida Carrier Warehouse) ; finalboss.io, manofmany, beebom (Kaleidoscope) ; games.gg, PowerPyx (Alcázar, Key Lento) ; videogameschronicle, beebom, gtaboom, playnews (Marbelle Hotel)"
+   ],
+   "concordance": "Lieu décrit identique à la position relevée. Modèle de la Leonida Carrier Warehouse contradictoire (Ark Royal Ashore / Octane Midas) : non précisé."
+  },
+  {
+   "reperes": [
+    "underwater-007",
+    "underwater-016"
+   ],
+   "objet": "2 découvertes sous-marines ajoutées (19 placées + 6 épaves de Kenton sur 33).",
+   "sources": [
+    "Open GTA 6 Map, révision du 05/12/2026 (positions, captures en jeu)",
+    "Guides via recherche web : allthings.how, PowerPyx, gaming.net, u7buy, theclick.gg (zones et profondeur ~5 m)"
+   ],
+   "concordance": "Bobcat Key Carcass : nord-ouest de Watson Bay, sud de la piste de Bobcat Key. Capri Sound Carcass : à l'est du sud de Belpoint, sud-ouest de Capri. Zones cohérentes avec les positions relevées."
+  },
+  {
+   "reperes": [
+    "safe-023",
+    "safe-026",
+    "safe-027",
+    "safe-034",
+    "safe-035",
+    "safe-102 (nouveau)",
+    "luxury-watch-021",
+    "dossier codes-coffres"
+   ],
+   "objet": "Codes fixes des coffres de 5 opérations illégales ajoutés (9256, 1122, 1965, 1819, 1886) ; coffre du Marbelle Hotel ajouté (955214). Saber Shipping Facility : 1122 confirmé, 1965 est le code de Casa Guardia affiché sur place.",
+   "sources": [
+    "beebom.com (pages code de coffre de chaque lieu)",
+    "mobalytics.gg, insider-gaming.com, xboxplay.games (Saber Shipping Facility)",
+    "games.gg, magicgameworld, itemlevel, xboxplay.games (Casa Guardia)",
+    "dexerto (tableau des codes), noobfeed, gamingdeputy (Leonida Carrier, Watson Bay)",
+    "games.gg, ofzenandcomputing, magicgameworld (Palmer Fishing)",
+    "videogameschronicle, gtaboom, playnews (Marbelle Hotel)",
+    "Open GTA 6 Map (positions)"
+   ],
+   "concordance": "Chaque code est donné à l'identique par au moins trois guides. Emplacement exact du coffre de Watson Bay contradictoire (cuisine / étage) : non précisé."
+  }
+ ],
+ "ecartes": [
+  {
+   "objet": "Montres de luxe : 34 au total, emplacements différents pour Jason et Lucia, déblocage après Gone Fishing",
+   "raison": "Total de 34 cité par GTA Wiki et des guides, mais emplacements non recoupables (GTABase, Dexerto, PowerPyx inaccessibles depuis l'environnement). Déblocage après Gone Fishing : GTA Wiki seul.",
+   "sources": [
+    "https://gta.wiki/w/Luxury_Watches"
+   ]
+  },
+  {
+   "objet": "Montres : codes de triche débloqués à 10 et 20 montres",
+   "raison": "Une seule source.",
+   "sources": []
+  },
+  {
+   "objet": "Receleurs « Pete », « Killtelligence Provisions » et prêteurs sur gages",
+   "raison": "Absents de la liste des receleurs de GTA Wiki et de Beebom : rôle non confirmé, repères laissés tels quels.",
+   "sources": []
+  },
+  {
+   "objet": "Voyante (4e mur) près de Tallaloco",
+   "raison": "Le repère « Fortune Teller » de la carte est à Key Lento : lieu différent, pas de rapprochement.",
+   "sources": [
+    "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"
+   ]
+  },
+  {
+   "objet": "177 autres coffres-forts d'Open GTA 6 Map",
+   "raison": "Pas de capture en jeu ni seconde source ; souvent sans description utile."
+  },
+  {
+   "objet": "Doublons d'or isolés (treasure-006, 055 à 061) et « Ancient Bracelet (under the sea base) »",
+   "raison": "Une seule source ; le bracelet est placé ailleurs par un guide."
+  },
+  {
+   "objet": "25 découvertes sous-marines (33 pour le 100 %)",
+   "raison": "Positions copiées d'une seule source (la liste de GTA Wiki reprend Open GTA 6 Map). À traiter avec une seconde source."
+  },
+  {
+   "objet": "Carcasses de Capri Sound et de Bobcat Key",
+   "raison": "Zone non confirmée par une seconde source. Recoupé le 05/12/2026 : ajoutées."
+  },
+  {
+   "objet": "27 autres montres d'Open GTA 6 Map",
+   "raison": "Lieu non recoupé, ou contradictoire avec les guides (Crowex Ambassador du meuble TV, Octane Pluto, Ashore Chrono, maison du joueur VR), ou doublon probable (luxury-watch-015 à côté du yacht échoué)."
+  },
+  {
+   "objet": "Montres restantes : Capri (014, 016, 027, 035, 044), joueur VR (011, 028), Little Cuba (018, 020), conteneur SCOOP (042), toits de Vice Beach (017, 034), garage du Brimstone Golfer (024), Kitty Litter Lab (025), 012, 013, 022, 033, doublon 015",
+   "raison": "Une seule source, ou guides contradictoires sur le modèle ou la maison (Capri, Key Lento), ou comté différent selon PowerPyx (Ratface)."
+  },
+  {
+   "objet": "8 découvertes sous-marines restantes (dont Freighter Wreck, Wrecked Submarine, Burg Facility 2 cités par des guides)",
+   "raison": "Aucune position relevée dans Open GTA 6 Map ; les guides n'indiquent qu'une zone. Pas de coordonnées inventées."
+  },
+  {
+   "objet": "Codes de coffres de magasins, prêteurs sur gages et bijouteries relevés par Open GTA 6 Map (3476, 5107, 1237, 9665…), coffre « Marina Warehouse » (0135)",
+   "raison": "Coffres de braquage dont le code change à chaque partie selon les guides, ou code contredit (Kowalski : 1282 chez un guide) ou introuvable ailleurs."
+  },
+  {
+   "objet": "174 autres coffres-forts d'Open GTA 6 Map (dont « No code needed » par quartier)",
+   "raison": "Ni capture en jeu ni seconde source : positions non recoupables."
+  }
+ ]
+}

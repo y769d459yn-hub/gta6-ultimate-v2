@@ -420,7 +420,9 @@ html.menu-open { overflow: hidden; }
 .hx-track { list-style: none; margin: 0; padding: 2px 2px 6px; display: grid; grid-auto-flow: column; grid-auto-columns: calc(50% - 6px); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .hx-track::-webkit-scrollbar { display: none; }
 .hx-track li { scroll-snap-align: start; }
-.hx-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; height: 132px; padding: 12px; border-radius: 16px; overflow: hidden; border: 1.5px solid rgba(255, 255, 255, .55); background: linear-gradient(180deg, rgba(5, 4, 14, .15), rgba(5, 4, 14, .85) 75%), var(--img) center / cover; box-shadow: 0 0 18px -8px var(--c); color: #fff; }
+.hx-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; height: 140px; padding: 12px; border-radius: 16px; overflow: hidden; isolation: isolate; border: 1.5px solid rgba(255, 255, 255, .55); background: #0b0a18; box-shadow: 0 0 18px -8px var(--c); color: #fff; }
+.hx-card-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.hx-card::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(5, 4, 14, .28) 0%, rgba(5, 4, 14, 0) 30%, rgba(5, 4, 14, .18) 50%, rgba(5, 4, 14, .82) 100%); }
 .hx-card b { font: 800 .98rem/1.2 var(--fd); text-shadow: 0 2px 8px rgba(0, 0, 0, .8); margin-top: auto; }
 .hx-card small { display: none; }
 .hx-card:hover { border-color: var(--c); }
@@ -472,7 +474,7 @@ html.menu-open { overflow: hidden; }
 @media (min-width: 900px) {
   .hx-banner { min-height: 440px; }
   .hx-track { grid-auto-columns: calc(33.33% - 8px); }
-  .hx-card { height: 170px; }
+  .hx-card { height: 180px; }
   .hx-card small { display: block; font: 500 .85rem var(--fd); color: rgba(255, 255, 255, .8); }
   .hx-map-img { max-height: 260px; }
 }
@@ -556,3 +558,13 @@ html.menu-open { overflow: hidden; }
 .foot-inst .ic { width: 15px; height: 15px; }
 .drawer-in button.drawer-a[hidden] { display: none; }
 .drawer-in button.drawer-a > span { flex: 1; }
+.hx-map-img picture { display: block; width: 100%; height: 100%; }
+@media (max-width: 600px) { .hx-map { grid-template-columns: 1fr 44%; } .hx-map-img { aspect-ratio: 1080 / 1416; } }
+
+/* Présentation du guide (accueil) */
+.hx-about p { color: var(--tx2, #cfc6e6); line-height: 1.6; margin: 0 0 10px; max-width: 75ch; }
+.hx-about a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.hx-about-l { list-style: none; margin: 4px 0 12px; padding: 0; display: grid; gap: 8px; }
+.hx-about-l li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; color: var(--tx2, #cfc6e6); }
+.hx-about-l .ic { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #2de2e6; }
+.hx-about-l b { color: var(--tx, #f5efff); }

@@ -1,0 +1,478 @@
+{
+ "_note": "Diagnostic préparatoire au bilan du 24/12 (décision du propriétaire du 10/12) : ces fiches ne sont PAS modifiées pendant le gel. Relevé sur le build de production du 10/12 (main 8bd143f) : liens internes entrants, profondeur depuis l'accueil, part de texte commune (fragments de 5 mots) avec la fiche la plus proche, gabarit inclus. Les propositions seront individualisées, présentées au propriétaire et appliquées seulement avec son accord. Aucune cause d'indexation n'en est déduite.",
+ "releve": "2026-12-10",
+ "build": "8bd143f",
+ "peu_de_liens_internes": [
+  {
+   "url": "vehicules/benefactor-schafter/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 216,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/bf-bandito-77/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 210,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/blimp/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 175,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/cruise-ship/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 197,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/declasse-sabre-turbo/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 262,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/declasse-tornado/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 260,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/declasse-vamos-74/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 231,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/dingus-como/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 181,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/fishing-boat/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 182,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/hvy-lifta/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 197,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/jobuilt-flatbed/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 172,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/jobuilt-hauler/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 115,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/kellison-j4/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 190,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/mammoth-patriot-92/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 228,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/metromule/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 166,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/moto-sportive/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 90,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/obey-tailgater-s/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 156,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": "test"
+  },
+  {
+   "url": "vehicules/pegassi-speeder/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 190,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/rb-s/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 131,
+   "plan_du_site": false,
+   "noindex": true,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/shitzu-tropic/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 184,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/vapid-dominator-buggy/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 116,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/vapid-dominator-gtx/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 276,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/vysser-neo/",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 193,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/water-taxi/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 208,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  },
+  {
+   "url": "vehicules/zoot/",
+   "liens_entrants": 1,
+   "profondeur": 2,
+   "mots": 220,
+   "plan_du_site": true,
+   "noindex": false,
+   "groupe_test": null
+  }
+ ],
+ "contenus_proches": {
+  "vehicules": [
+   {
+    "url": "vehicules/vapid-police-ghost-stanier-le/",
+    "part_commune": 0.89,
+    "plus_proche": "vehicules/vapid-police-cruiser-stanier-le/",
+    "mots": 276,
+    "liens_entrants": 6,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-police-cruiser-stanier-le/",
+    "part_commune": 0.87,
+    "plus_proche": "vehicules/vapid-police-ghost-stanier-le/",
+    "mots": 282,
+    "liens_entrants": 7,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/ubermacht-sentinel-xs/",
+    "part_commune": 0.81,
+    "plus_proche": "vehicules/ubermacht-apoc-cabrio/",
+    "mots": 250,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/whiffler-airport-bus/",
+    "part_commune": 0.8,
+    "plus_proche": "vehicules/whiffler-bus/",
+    "mots": 183,
+    "liens_entrants": 6,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/whiffler-bus/",
+    "part_commune": 0.78,
+    "plus_proche": "vehicules/whiffler-airport-bus/",
+    "mots": 186,
+    "liens_entrants": 5,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-police-montagne/",
+    "part_commune": 0.77,
+    "plus_proche": "vehicules/vapid-police-lowline-interceptor/",
+    "mots": 225,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/ubermacht-apoc-cabrio/",
+    "part_commune": 0.76,
+    "plus_proche": "vehicules/ubermacht-sentinel-xs/",
+    "mots": 266,
+    "liens_entrants": 6,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-dominator-gtx/",
+    "part_commune": 0.75,
+    "plus_proche": "vehicules/vapid-dominator-asp/",
+    "mots": 276,
+    "liens_entrants": 1,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/bravado-police-cruiser-buffalo/",
+    "part_commune": 0.75,
+    "plus_proche": "vehicules/bravado-police-buffalo-stx-pursuit/",
+    "mots": 290,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/bravado-police-buffalo-stx-pursuit/",
+    "part_commune": 0.75,
+    "plus_proche": "vehicules/bravado-police-cruiser-buffalo/",
+    "mots": 291,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-police-lowline-interceptor/",
+    "part_commune": 0.74,
+    "plus_proche": "vehicules/vapid-police-ghost-stanier-le/",
+    "mots": 285,
+    "liens_entrants": 7,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-montagne-pickup-lifeguard/",
+    "part_commune": 0.74,
+    "plus_proche": "vehicules/vapid-police-ghost-stanier-le/",
+    "mots": 224,
+    "liens_entrants": 8,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/dingus-como/",
+    "part_commune": 0.74,
+    "plus_proche": "vehicules/shitzu-tropic/",
+    "mots": 181,
+    "liens_entrants": 2,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/declasse-impaler-sz-95/",
+    "part_commune": 0.73,
+    "plus_proche": "vehicules/declasse-impaler-80/",
+    "mots": 275,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/bravado-police-gauntlet-interceptor/",
+    "part_commune": 0.73,
+    "plus_proche": "vehicules/bravado-police-cruiser-buffalo/",
+    "mots": 293,
+    "liens_entrants": 8,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/shitzu-tropic/",
+    "part_commune": 0.73,
+    "plus_proche": "vehicules/dingus-como/",
+    "mots": 184,
+    "liens_entrants": 2,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/grotti-itali-gto/",
+    "part_commune": 0.72,
+    "plus_proche": "vehicules/grotti-bestia-gts/",
+    "mots": 206,
+    "liens_entrants": 6,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/whiffler-dashound/",
+    "part_commune": 0.72,
+    "plus_proche": "vehicules/whiffler-bus/",
+    "mots": 190,
+    "liens_entrants": 5,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/interstate-ambulance/",
+    "part_commune": 0.71,
+    "plus_proche": "vehicules/declasse-granger-police/",
+    "mots": 260,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-montagne/",
+    "part_commune": 0.71,
+    "plus_proche": "vehicules/vapid-montagne-xl/",
+    "mots": 257,
+    "liens_entrants": 9,
+    "groupe_test": null,
+    "plus_proche_groupe_test": "temoins"
+   },
+   {
+    "url": "vehicules/declasse-moonbeam/",
+    "part_commune": 0.71,
+    "plus_proche": "vehicules/declasse-impaler-sz-95/",
+    "mots": 254,
+    "liens_entrants": 22,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/declasse-sabre-turbo/",
+    "part_commune": 0.71,
+    "plus_proche": "vehicules/declasse-tulip-m-100-78/",
+    "mots": 262,
+    "liens_entrants": 1,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/blimp/",
+    "part_commune": 0.7,
+    "plus_proche": "vehicules/western-company-duster/",
+    "mots": 175,
+    "liens_entrants": 1,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "vehicules/vapid-caracara-4x4/",
+    "part_commune": 0.7,
+    "plus_proche": "vehicules/vapid-sandking-xt/",
+    "mots": 310,
+    "liens_entrants": 16,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   }
+  ],
+  "missions": [
+   {
+    "url": "missions/send-money-to-lorena/",
+    "part_commune": 0.8,
+    "plus_proche": "missions/send-more-money-to-lorena/",
+    "mots": 355,
+    "liens_entrants": 7,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   },
+   {
+    "url": "missions/send-more-money-to-lorena/",
+    "part_commune": 0.8,
+    "plus_proche": "missions/send-money-to-lorena/",
+    "mots": 361,
+    "liens_entrants": 5,
+    "groupe_test": null,
+    "plus_proche_groupe_test": null
+   }
+  ]
+ },
+ "carte_parametres": {
+  "constat": "environ 4 650 URL carte/?focus=… et environ 34 carte/?cat=… liées depuis le site ; même page, canonical vers carte/ ; une seule (carte/?focus=o-unique-weapon-071) vue en « explorée, non indexée » dans le rapport non filtré du 10/12",
+  "hypothese_non_confirmee": "part de l'exploration consommée par ces URL",
+  "a_etudier": "part réelle dans les statistiques d'exploration (exemples d'URL par objectif), sans modifier leur fonctionnement, leurs canonicals ni robots.txt ; les liens profonds vers les repères doivent rester fonctionnels"
+ },
+ "propositions": []
+}

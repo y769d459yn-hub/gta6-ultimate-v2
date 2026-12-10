@@ -1,0 +1,19 @@
+{
+ "info": "Pages gardées en ligne (liens, carte, recherche, favoris) mais exclues de l'index Google (noindex, follow) et du plan du site. Revue page par page le 07/12/2026 : chacune a d'abord été recherchée sur GTA Wiki et dans les médias officiels ; seules restent celles qu'aucune source fiable ne permet d'enrichir. Critères de retour dans l'index : voir « criteres ».",
+ "criteres": [
+  "Au moins deux informations nouvelles, propres à cette page et propres à GTA VI, tirées d'une source fiable : médias officiels de Rockstar Games, section GTA VI de GTA Wiki, ou deux guides indépendants concordants.",
+  "Jamais de fuite, de rumeur, ni d'information de GTA V ou GTA Online.",
+  "Après ajout, le contenu propre à la page (hors menus, listes de liens et blocs communs) doit dépasser nettement une phrase : objectif indicatif d'environ 80 mots utiles.",
+  "Le contenu ajouté ne doit pas reprendre celui d'une autre page du site (sinon, renforcer le lien vers cette page plutôt que réindexer)."
+ ],
+ "pages": {
+  "lieux/act-plongee/": "Repère d'activité d'une phrase ; le sujet est traité en détail par l'astuce « Plongées au trésor », vers laquelle la fiche renvoie.",
+  "lieux/act-jetski/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Activités nautiques ».",
+  "lieux/act-kayak/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Activités nautiques ».",
+  "lieux/act-airboat/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Activités nautiques ».",
+  "lieux/act-peche/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Activités nautiques ».",
+  "lieux/act-chasse/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Chasse ».",
+  "lieux/crimson-palms/": "Une phrase, une seule source (Games.gg), position inconnue ; aucune page GTA Wiki ni média officiel trouvé.",
+  "vehicules/rb-s/": "Aucun emplacement, aucune condition d'obtention, aucune apparition officielle ni page GTA Wiki trouvée."
+ }
+}

@@ -156,6 +156,7 @@
       if (ts === qs) s += 12;
       else if (ts.startsWith(qs + ' ')) s += 6;
       else if (it._tn === qn || it._tn.startsWith(qn + ' ')) s += 1;
+      if (it.e) s += it.e === 'v' ? 0.5 : it.e === 'r' || it.e === 'f' ? -1 : 0; // à pertinence égale : méthodes fonctionnelles d’abord, patchées/fausses en dernier
       out.push({ it, s, tout: hit >= toks.length });
     }
     // réponses directes : « 100 % », « jetski », « online »… passent en premier
@@ -515,7 +516,7 @@
     try { ids = JSON.parse($('[data-acc-ids]', acc).textContent); } catch (e) { /* ignoré */ }
     const lireLS = (k) => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } };
     const anneau = (sel, ring, liste, cle) => {
-      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => fait.has(i)).length;
+      const fait = new Set(lireLS(cle)); const n = liste.filter((i) => String(i).split('|').some((x) => fait.has(x))).length;
       $(sel, acc).textContent = n; $(ring, acc).style.setProperty('--p', liste.length ? Math.round((n / liste.length) * 100) : 0);
     };
     const refresh = () => {
@@ -647,3 +648,10 @@
     else if (ios) ios.hidden = false;
   });
 })();
+
+// Bouton « Gérer mes cookies » (présent seulement si la publicité est activée) : rouvre le message de consentement de Google
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('[data-cmp]')) return;
+  window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push(() => window.googlefc.showRevocationMessage && window.googlefc.showRevocationMessage());
+});

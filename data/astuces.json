@@ -689,16 +689,16 @@
   "icon": "focus",
   "titre": "Quel est le code pour le focus infini ?",
   "court": "Code focus infini",
-  "reponse": "Bas, Haut, Haut, Bas, Haut, Bas, Haut, Bas, Haut, Droite, une fois l'histoire terminée.",
+  "reponse": "La combinaison rapportée est Bas, Haut, Haut, Bas, Haut, Bas, Haut, Bas, Haut, Droite, une fois l'histoire terminée. Des divergences entre guides ont été signalées : vérifie en jeu.",
   "etapes": [
    "Termine l'histoire principale.",
    "Sauvegarde ta partie.",
    "Saisis : ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →"
   ],
-  "asavoir": "Combinaison confirmée par GTABase, GTA Wiki et gta6guide.fr. La sauvegarde est bloquée tant que le code est actif.",
+  "asavoir": "Séquence donnée par GTABase, GTA Wiki, gta6guide.fr et PC Gamer, mais des divergences ont été signalées et elle n'a pas été testée par GTA 6 Facile. La sauvegarde est bloquée tant que le code est actif.",
   "duree": 1,
   "niveau": "facile",
-  "statut": "confirme",
+  "statut": "a-verifier",
   "sources": [
    "gtabase-cheats",
    "gtawiki-cheats",
@@ -910,13 +910,13 @@
   "icon": "garage",
   "titre": "Comment garder plus de véhicules ?",
   "court": "Acheter un garage",
-  "reponse": "Achète des garages avec l'appli Vice City Real Estate. Elle se débloque au chapitre 2, après la mission « Daily Driver ». Il y a 8 garages à vendre, de 4 000 à 40 000 $ ; d'autres sont offerts par l'histoire ou certaines éditions.",
+  "reponse": "Achète des garages avec l'appli Vice City Real Estate. Elle se débloque au chapitre 2, après la mission « Daily Driver ». Il y a 8 garages à vendre, de 5 000 à 50 000 $ (20 % de moins avec 100 000 $ sur l'épargne familiale) ; d'autres sont offerts par l'histoire ou certaines éditions.",
   "etapes": [
    "Termine la mission « Daily Driver » (chapitre 2).",
    "Ouvre l'appli Vice City Real Estate.",
-   "Achète un garage près de ta zone de jeu (le moins cher est autour de 4 000 $)."
+   "Achète un garage près de ta zone de jeu (le moins cher est autour de 5 000 $, 4 000 $ avec la réduction de l'épargne)."
   ],
-  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages. Les prix varient selon les sources.",
+  "asavoir": "Il n'y a pas de planque ni d'entreprise à acheter : seulement des garages. Prix relevés sur une seule sauvegarde : à confirmer.",
   "duree": 2,
   "niveau": "facile",
   "statut": "a-verifier",
@@ -975,19 +975,24 @@
   "slug": "liste-randy",
   "cat": "vehicules",
   "icon": "list",
-  "titre": "Qu'est-ce que la liste de Randy ?",
+  "titre": "Liste de Randy dans GTA 6 : quelles voitures et où les trouver ?",
   "court": "Liste de Randy",
-  "reponse": "C'est une liste de véhicules précis à trouver et à livrer. Les emplacements sont encore en cours de recensement.",
+  "reponse": "La liste de Randy compte 15 voitures de luxe à voler et à livrer à Randy, dans son showroom de Balsero, à Vice City. Elle se débloque au chapitre 3, après la mission « Voler la Zorrusso pour Randy », qui donne le cloneur de clés. Randy paie de quelques milliers à environ 20 000 $ par voiture selon le modèle, avec un bonus si elle est intacte.",
   "etapes": [
-   "Débloque la liste en jeu.",
-   "Cherche chaque modèle demandé.",
-   "Livre-le en bon état."
+   "Termine « Voler la Zorrusso pour Randy » au chapitre 3 : Randy te donne le cloneur de clés et sa liste.",
+   "Va voir Randy après chaque livraison : pour 7 voitures, il donne un indice sans lequel elles ne sont pas disponibles.",
+   "Cherche les 8 autres toi-même : concessions, villas et rassemblements de voitures.",
+   "Livre chaque voiture vite et sans dégâts : la plupart ont un traceur avancé, et les dégâts réduisent le paiement."
   ],
-  "asavoir": "Guide communautaire encore incomplet.",
+  "asavoir": "Les guides ne comptent pas tous les mêmes voitures : GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du jeu. Les montants payés diffèrent aussi selon les guides. Les lieux viennent de ces guides et n'ont pas été vérifiés en jeu par notre équipe.",
   "duree": 5,
   "niveau": "intermediaire",
-  "statut": "provisoire",
+  "statut": "a-verifier",
   "sources": [
+   "gtabase-randy",
+   "vgc-randy",
+   "gamesradar-randy",
+   "pcgamer-paragon",
    "pushsquare-randy"
   ],
   "kw": [
@@ -996,9 +1001,13 @@
    "wish list",
    "livrer",
    "collection",
-   "vehicules"
+   "vehicules",
+   "wishlist",
+   "voitures randy",
+   "liste de souhaits"
   ],
   "voir": [
+   "vendre-voitures-randy",
    "voiture-rare",
    "vendre-voitures-moses"
   ]
@@ -1297,7 +1306,7 @@
   "icon": "code",
   "titre": "Quels sont tous les codes connus ?",
   "court": "Tous les codes connus",
-  "reponse": "19 codes ont une combinaison connue, dont 16 recoupées par deux sources distinctes (une autre est contradictoire). Chaque code se débloque d'abord par un défi, puis se tape au téléphone.",
+  "reponse": "Les 61 codes ont une combinaison publiée : 24 sont recoupées par plusieurs sources, 3 diffèrent selon les guides et 34 restent à recouper. Chaque code se débloque d'abord par un défi, puis se tape au téléphone.",
   "etapes": [
    "250 000 $ : ↑ → ↓ ← ↑ ← ↓ → (après l'histoire).",
    "Focus illimité : ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ → (après l'histoire).",
@@ -1690,13 +1699,13 @@
   "icon": "target",
   "titre": "Que sont les opérations illégales des gangs ?",
   "court": "Opérations des gangs",
-  "reponse": "39 opérations, tenues par 8 gangs et des « autres criminels ». Neutralise les membres, prends l'argent du coffre et la drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
+  "reponse": "39 opérations (40 avec l'édition Ultimate), tenues par 8 gangs et des « autres criminels ». Pour le 100 %, tu dois toutes les piller. Neutralise les membres, prends l'argent du coffre et la drogue à revendre. Certaines cachent une arme ou un véhicule unique.",
   "etapes": [
    "Repère une opération sur la carte.",
    "Neutralise tous les membres du gang.",
    "Prends les objets de valeur et le coffre, puis revends la drogue."
   ],
-  "asavoir": "L'argent et la drogue reviennent avec le temps ; les objets uniques, non. Piller une opération de chaque gang débloque le trophée « Pest Control ».",
+  "asavoir": "L'argent et la drogue reviennent avec le temps ; les objets uniques, non. Piller une opération de chaque groupe débloque le trophée « Pest Control ». La carte affiche plus de 39 repères : certains sont des tuyaux de PNJ ou des repaires liés à une opération déjà comptée.",
   "duree": 5,
   "niveau": "intermediaire",
   "statut": "a-verifier",

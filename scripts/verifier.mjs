@@ -22,6 +22,19 @@ const pages = new Map();
   }
 })(OUT);
 
+// pages de redirection (fiches regroupées) : cible existante, page normale (pas de chaîne ni de boucle), canonique = cible, jamais de lien interne vers elles
+const redirs = new Map();
+for (const [p, h] of pages) {
+  const m = h.match(/<meta http-equiv="refresh" content="0; url=([^"]+)">/); if (!m) continue;
+  const cible = path.posix.normalize(path.posix.join(p, m[1])).replace(/^\.\//, '');
+  redirs.set(p, cible);
+  if (!pages.has(cible)) err(`redirection ${p} → ${cible} : cible introuvable`);
+  else if (/http-equiv="refresh"/.test(pages.get(cible))) err(`redirection en chaîne ou en boucle : ${p} → ${cible}`);
+  const can = (h.match(/<link rel="canonical" href="([^"]+)">/) || [])[1];
+  if (can !== BASE + cible) err(`redirection ${p} : canonique ${can} au lieu de ${BASE + cible}`);
+}
+for (const p of redirs.keys()) pages.delete(p);
+
 const titres = new Map(), descs = new Map();
 for (const [p, h] of pages) {
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(h);
