@@ -7,14 +7,19 @@ Usage : python3 tools/seo_registre.py [docs] [--enregistrer]
 - Affiche les pages dont un de ces éléments a changé (mots : écart de plus de 20 %), les pages ajoutées et retirées.
 - --enregistrer : met à jour etat-pages.json et ajoute une ligne datée par changement dans registre.jsonl
   (ce journal permet ensuite de dater toute variation Search Console).
-Code de sortie 0 ; n'écrit dans le dépôt qu'avec --enregistrer.
+- Tout changement de titre, description, H1, canonical, robots, redirection ou page retirée qui ne figure pas dans
+  rapports/seo-suivi/registre/autorisations.json est signalé « non autorisé », même sur une seule page.
+- Les pages protégées (data/seo-test.json : fiches test et témoins) sont signalées au moindre changement, texte visible compris.
+Code de sortie 0 ; n'écrit dans le dépôt qu'avec --enregistrer. Le relevé de référence est celui de la production (main) :
+ne l'enregistrer qu'à partir d'un build de main, après une fusion.
 """
-import os, re, sys, json, html, datetime
+import os, re, sys, json, html, datetime, hashlib
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOSSIER = os.path.join(RACINE, 'rapports', 'seo-suivi', 'registre')
 ETAT = os.path.join(DOSSIER, 'etat-pages.json')
 JOURNAL = os.path.join(DOSSIER, 'registre.jsonl')
+AUTORISATIONS = os.path.join(DOSSIER, 'autorisations.json')
 CHAMPS = ('titre', 'description', 'h1', 'canonical', 'robots', 'redirection', 'plan')
 
 
@@ -45,8 +50,24 @@ def releve(docs):
                 'redirection': g(r'http-equiv="refresh" content="([^"]*)"'),
                 'plan': url in plan,
                 'mots': len(html.unescape(texte).split()),
+                'empreinte': hashlib.sha1(' '.join(html.unescape(texte).split()).encode()).hexdigest()[:12],
             }
     return out
+
+
+def protegees():
+    f = os.path.join(RACINE, 'data', 'seo-test.json')
+    if not os.path.exists(f):
+        return set()
+    t = json.load(open(f, encoding='utf-8'))
+    return {f'vehicules/{x}/' for x in (t.get('test') or []) + (t.get('temoins') or [])}
+
+
+def autorise(l, autos):
+    for a in autos:
+        if l['page'] in a.get('pages', []) and l['changement'] in a.get('champs', []):
+            return True
+    return False
 
 
 def comparer(avant, apres):
@@ -62,9 +83,14 @@ def comparer(avant, apres):
         for k in CHAMPS:
             if a.get(k) != b.get(k):
                 lignes.append({'page': u, 'changement': k, 'avant': a.get(k), 'apres': b.get(k)})
-        if abs(b['mots'] - a['mots']) > 0.2 * max(a['mots'], 1):
+        if u in PROTEGEES and a.get('empreinte') and a.get('empreinte') != b.get('empreinte'):
+            lignes.append({'page': u, 'changement': 'texte (page protégée)', 'avant': a['mots'], 'apres': b['mots']})
+        elif abs(b['mots'] - a['mots']) > 0.2 * max(a['mots'], 1):
             lignes.append({'page': u, 'changement': 'mots', 'avant': a['mots'], 'apres': b['mots']})
     return lignes
+
+
+PROTEGEES = protegees()
 
 
 def main():
@@ -85,6 +111,13 @@ def main():
         print(f'{len(apres)} pages ; {len(lignes)} changement(s) SEO depuis le relevé précédent.')
         for k, v in sorted(par.items(), key=lambda x: -len(x[1])):
             print(f'  {k} : {len(v)} — ' + ', '.join(v[:8]) + (' …' if len(v) > 8 else ''))
+        autos = json.load(open(AUTORISATIONS, encoding='utf-8')).get('autorisations', []) if os.path.exists(AUTORISATIONS) else []
+        sensibles = ('titre', 'description', 'h1', 'canonical', 'robots', 'redirection', 'page retirée')
+        non = [l for l in lignes if l['changement'] in sensibles and not autorise(l, autos)]
+        for l in non:
+            print(f"  ⚠️ Non autorisé : {l['page']} — {l['changement']}" + (f" : « {l.get('avant')} » → « {l.get('apres')} »" if 'avant' in l else ''))
+        for l in [l for l in lignes if l['page'] in PROTEGEES]:
+            print(f"  ⚠️ Page du test SEO modifiée : {l['page']} — {l['changement']}")
         if len([l for l in lignes if l['changement'] in ('titre', 'description', 'h1')]) > 10:
             print('  ⚠️ Plus de 10 titres, descriptions ou H1 modifiés : contraire au gel des modifications en série (10/12).')
         if any(l['changement'] in ('canonical', 'robots', 'redirection', 'page retirée') for l in lignes):
