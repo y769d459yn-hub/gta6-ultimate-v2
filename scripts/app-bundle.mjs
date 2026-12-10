@@ -103,6 +103,10 @@ if (IMAGES === 'originales') {
 }
 // contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
 const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
+// Mon garage : dans l'appli, le lien de partage doit viser le site (l'adresse locale de l'appli ne s'ouvre pas ailleurs)
+{ const g = path.join(OUT, 'assets', 'garage.js'); if (fs.existsSync(g)) { const t = fs.readFileSync(g, 'utf8'), v = "location.origin + location.pathname + '#v='";
+  if (!t.includes(v)) { console.error('garage.js : lien de partage introuvable'); process.exit(1); }
+  fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
 fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('commerce.js')].join('\n'));
 // annonces natives : Capacitor + module AdMob (licence MIT, copiés dans app/vendor), chargés seulement par les pages de listes
 fs.writeFileSync(path.join(OUT, 'assets', 'natif-admob.js'), [lire('vendor', 'capacitor-core.js'), lire('vendor', 'admob.js'), ';window.natifAdMob=capacitorStripe;'].join('\n'));
