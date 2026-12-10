@@ -17,9 +17,11 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - Deux sites qui recopient la même information (ou la même carte de fréquence, ex. GTABase) ne sont pas deux sources indépendantes.
 - Aucune information incertaine n'est présentée comme confirmée : sur une fiche, nommer la source et marquer « indicatif » ou « à confirmer » tant que la règle n'est pas remplie. S'applique à toutes les catégories.
 
-## Gel des modifications SEO en série (décision du 10/12/2026, au moins 14 jours, jusqu'au 24/12 au plus tôt)
+## Gel des modifications SEO en série (décision du 10/12/2026, au moins jusqu'au bilan du 24/12)
 - Suspendus : changements de titres et descriptions en série, modifications générales des modèles de fiches, ajouts automatiques de texte, création de pages en série, regroupements et suppressions non indispensables.
 - Autorisés : corrections d'erreurs avérées, mises à jour indispensables liées au jeu (versions, statuts, données de carte), corrections techniques critiques.
+- Nouveaux repères de carte reportés au bilan du 24/12 (option C du 10/12) : aucun import publié ; vérification seulement dans `rapports/carte/report-24-12/` ; correction factuelle urgente possible après validation séparée.
+- Aucune demande d'indexation automatisée en série ; aucune activation publicitaire sur le site.
 - Test SEO en cours (data/seo-test.json) : ne jamais modifier les 10 fiches test ni les 10 fiches témoins pendant le test, sauf erreur avérée (à signaler).
 - Aucune modification SEO automatique, y compris en réponse à une fluctuation : proposer, puis attendre l'accord du propriétaire.
 - Registre : `python3 tools/seo_registre.py` après chaque build. Tout changement de titre, description, H1, canonical, robots, redirection ou page retirée absent de `rapports/seo-suivi/registre/autorisations.json` est signalé, même sur une seule page ; au-delà de 10, violation du gel. Les 20 fiches du test (data/seo-test.json) sont signalées au moindre changement.

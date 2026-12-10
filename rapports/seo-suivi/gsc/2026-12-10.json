@@ -1,0 +1,11 @@
+{
+ "_note": "Données Search Console transmises par le propriétaire le 10/12/2026 (captures). Faits constatés ; aucune cause n'en est déduite.",
+ "actions_manuelles": "aucun problème",
+ "securite": "aucun problème",
+ "indexation": {"url_connues": 793, "indexees": 453, "non_indexees": 340, "canonical_correct": 71, "redirections": 37, "detectees_non_indexees": 191, "explorees_non_indexees": 13, "noindex": 28},
+ "pages_indexees": {"2026-11-24": 355, "2026-11-28": 369, "2026-12-01": 382, "2026-12-05": 453, "2026-12-07": 453},
+ "detectees_non_indexees_par_rubrique": {"missions": 132, "vehicules": 37, "lieux": 16, "collections": 4, "astuces": 2, "precedent": {"total": 248, "lieux": 71}},
+ "explorees_non_indexees_visibles": {"exploration": "2026-12-08", "urls": ["dossiers/cambriolages-et-police/", "dossiers/animaux-et-chasse/", "dossiers/argent-et-proprietes/", "dossiers/commandes/", "dossiers/fins-et-choix/", "dossiers/missions-secondaires/", "dossiers/personnage-et-loisirs/", "dossiers/radios/", "missions/island-dreams/", "carte/?focus=o-unique-weapon-071"], "autres": "3 URL non visibles dans les captures"},
+ "noindex_anciens": {"constat": "fiches véhicules explorées les 25 et 26/11, avant la correction du 01/12", "test_en_direct": {"url": "vehicules/grotti-bestia-gts/", "date": "2026-12-10T08:18", "resultat": "accessible, indexable, fil d'Ariane valide, métadonnées d'image valides (avertissements non critiques)"}},
+ "exploration": {"demandes": 2970, "telecharge_mo": 52, "reponses": {"200": 0.99, "404": 0.01, "301": "<0,01", "5xx": "<0,01"}, "objectif": {"actualisation": 0.63, "decouverte": 0.37}, "types": {"html": 0.63, "image": 0.16, "javascript": 0.13, "css": 0.03, "json": 0.03}, "googlebot": {"smartphone": 0.31, "ordinateur": 0.08}, "temps_reponse_js_ms": 45, "tendance": "forte baisse après le lancement, point bas vers le 03/12, plusieurs reprises depuis", "manquant": "état de l'hôte et détail des erreurs"}
+}
