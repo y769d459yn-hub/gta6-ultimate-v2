@@ -1,11 +1,11 @@
 {
- "info": "Flamants roses à cocaïne : guide et repères complémentaires d'Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0 ; données recopiées automatiquement sur la carte « Hidden Packages » de GTA Wiki). Noms et indications traduits en français par GTA 6 Facile. « ph » : une capture d'écran de joueur montre le flamant. Relevé du 09/12/2026 (révision 4ac970d2).",
+ "info": "Flamants roses à cocaïne : guide et repères complémentaires d'Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0 ; données recopiées automatiquement sur la carte « Hidden Packages » de GTA Wiki). Noms et indications traduits en français par GTA 6 Facile. « ph » : une capture d'écran de joueur montre le flamant. Relevé du 08/12/2026 (révision 0ff21776).",
  "source": {
   "nom": "Open GTA 6 Map",
   "url": "https://github.com/fbritoferreira/gta6",
   "licence": "CC BY 4.0",
-  "revision": "4ac970d2",
-  "date": "09/12/2026"
+  "revision": "0ff21776",
+  "date": "08/12/2026"
  },
  "ajouts": [
   {
@@ -703,14 +703,6 @@
    "y": 4153,
    "n": "Flamant à cocaïne (parking)",
    "d": "Sur le parking.",
-   "ph": 1
-  },
-  {
-   "id": "cocaine-flamingo-067",
-   "x": -8006,
-   "y": -513,
-   "n": "Flamant à cocaïne (coin du bâtiment)",
-   "d": "Au coin du bâtiment.",
    "ph": 1
   }
  ],

@@ -2,11 +2,11 @@
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
  "date": "2026-12-09",
  "open_gta6_map_revision": "4ac970d2",
- "carte_reperes": 8161,
+ "carte_reperes": 7941,
  "flamants": {
   "annonces": 125,
-  "reperes": 119,
-  "revision": "4ac970d2"
+  "reperes": 118,
+  "revision": "0ff21776"
  },
  "cartes_a_collectionner": {
   "collections": 18,
@@ -38,5 +38,10 @@
   "pages courtes (7c)",
   "véhicules GTA Wiki (2)",
   "astuces à vérifier (3)"
- ]
+ ],
+ "report_24_12": {
+  "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
+  "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
+  "revision_amont_en_attente": "4ac970d2"
+ }
 }

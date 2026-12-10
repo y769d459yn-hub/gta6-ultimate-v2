@@ -9765,18 +9765,6 @@
    ],
    "distance": 6661
   },
-  "card-americas-next-top-hooker-039": {
-   "nom": "Kalvyn · America's Next Top Hooker card",
-   "type": "Americas Next Top Hooker card",
-   "description": "Inside a shipping container, next to a yellow loot box.",
-   "photo": true,
-   "publie": true,
-   "classe": "boite",
-   "carte": [
-    "o-card-americas-next-top-hooker-024"
-   ],
-   "distance": 8839
-  },
   "collectible-card-115": {
    "nom": "Carte à collectionner",
    "classe": "inconnu",
@@ -9791,8 +9779,7 @@
   "card-americas-next-top-hooker-038": "found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
   "card-vice-city-narcos-030": "if you break in the yellow shipping container here, you’re find a collectible card, some cash",
   "card-vice-city-flamingos-033": "Inside Scoops Container.",
-  "card-backyard-wrestling-025": "In a Scoop cargo container",
-  "card-americas-next-top-hooker-039": "Inside a shipping container, next to a yellow loot box."
+  "card-backyard-wrestling-025": "In a Scoop cargo container"
  },
  "resume": {
   "collections": 18,
@@ -9811,14 +9798,14 @@
   "reperes_publies_par_classe": {
    "alternatif": 42,
    "doublon": 2,
-   "boite": 56,
+   "boite": 55,
    "inconnu": 17,
    "ambigu": 5
   },
   "reperes_amont_par_classe": {
    "alternatif": 42,
    "doublon": 3,
-   "boite": 58,
+   "boite": 57,
    "inconnu": 17,
    "ambigu": 5
   },
@@ -9826,9 +9813,9 @@
   "anciens_reperes": 371,
   "anciens_reperes_attribues": 272,
   "anciens_reperes_non_attribues": 99,
-  "nouveaux_reperes_publies": 23,
-  "reperes_amont": 604,
-  "reperes_amont_non_attribues": 124,
+  "nouveaux_reperes_publies": 22,
+  "reperes_amont": 603,
+  "reperes_amont_non_attribues": 123,
   "par_variante": {
    "Standard": 94,
    "Argent": 83,
