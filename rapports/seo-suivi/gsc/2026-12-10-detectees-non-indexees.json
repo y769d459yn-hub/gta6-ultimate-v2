@@ -1,0 +1,2345 @@
+{
+ "_note": "Référence Search Console « Détectée, actuellement non indexée », périmètre « Toutes les pages connues » (rapport complet, pas la vue filtrée par sitemap), exportée par le propriétaire le 10/12/2026. Données jusqu'au 07/12. Dates d'exploration au 01/01/1970 = jamais explorée par Google (pas une vraie date). Une URL qui sort de cette catégorie n'est comptée comme indexée que si un relevé d'indexation ou une inspection d'URL le confirme.",
+ "source": "63214578-gta6facile.fr-Coverage-Drilldown-2026-12-10202.xlsx",
+ "perimetre": "Toutes les pages connues",
+ "donnees_jusqu_au": "2026-12-07",
+ "total": 191,
+ "par_rubrique": {
+  "astuces": 2,
+  "collection": 4,
+  "lieux": 16,
+  "missions": 132,
+  "vehicules": 37
+ },
+ "courbe": {
+  "2026-11-23": 0,
+  "2026-11-24": 256,
+  "2026-11-25": 256,
+  "2026-11-26": 256,
+  "2026-11-27": 256,
+  "2026-11-28": 251,
+  "2026-11-29": 251,
+  "2026-11-30": 251,
+  "2026-12-01": 248,
+  "2026-12-02": 248,
+  "2026-12-03": 248,
+  "2026-12-04": 248,
+  "2026-12-05": 191,
+  "2026-12-06": 191,
+  "2026-12-07": 191
+ },
+ "evolution": "256 le 24/11 → 191 du 05/12 au 07/12 (−65, −25,4 %)",
+ "derniere_exploration": "01/01/1970 pour les 191 : jamais explorées",
+ "releve_precedent": {
+  "export": "Coverage-Drilldown-2026-12-07_3 (données au 04/12)",
+  "total": 248,
+  "nouvelles_depuis": [],
+  "sorties_depuis": [
+   {
+    "url": "astuces/preteurs-sur-gages/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/adelphila-jewelry/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 2.0
+   },
+   {
+    "url": "lieux/aeroport-vci/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/ajax-gym/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/ammu-phil/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/boone-speedway/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/brian-marina/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/cache-jason/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/capri/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/commissariat-crosstown/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/downtown/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/electric-fang/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/euroform/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/gellhorn-raceway/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/grand-majestic/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 2.0
+   },
+   {
+    "url": "lieux/grassrivers/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/hamlet/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/hopital-vc/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/kalaga-reservoir/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/key-lento/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/la-perle/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/lac-leonida/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/little-cuba/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/little-gems/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/lombank-ocean/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/lombank-tequesta/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/manifest-canyon/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 3.0
+   },
+   {
+    "url": "lieux/mile-zero/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/moses-watkins/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/panos-plaza/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 17.0
+   },
+   {
+    "url": "lieux/pawn-gun/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/pawn-salton/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/pelican-valley/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/permit-keys/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 2.0
+   },
+   {
+    "url": "lieux/planque-jason/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/planque-lucia/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/planque-starlet/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/planque-y/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/port-vice-city/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/prison-hamlet/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 3.0
+   },
+   {
+    "url": "lieux/raffinerie-allied-crystal/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/rideout-customs/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 2.0
+   },
+   {
+    "url": "lieux/salton/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/sara-salon/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/southwind/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 4.0
+   },
+   {
+    "url": "lieux/stock-305/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 2.0
+   },
+   {
+    "url": "lieux/stockyard/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/tequesta/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/vespucci-island/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/vice-beach-marina/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/vice-city-pawn/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/visitor-center/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 3.0
+   },
+   {
+    "url": "lieux/washington-beach/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "lieux/wasteland-offroad/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/watson-bay/",
+    "etat": "sortie de la catégorie ; impressions dans l'export Performances du 10/12 (28 jours) : indice d'indexation, non confirmé par inspection",
+    "impressions_28j": 1.0
+   },
+   {
+    "url": "lieux/wonder-whale/",
+    "etat": "sortie de la catégorie ; indexation non confirmée"
+   },
+   {
+    "url": "missions/island-dreams/",
+    "etat": "passée en « explorée, actuellement non indexée » (exploration du 08/12, Search Console du 10/12)"
+   }
+  ]
+ },
+ "urls": [
+  {
+   "url": "astuces/bonus-ultimate/",
+   "rubrique": "astuces",
+   "liens_entrants": 3,
+   "profondeur": 2,
+   "mots": 171,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "astuces/code-focus-infini/",
+   "rubrique": "astuces",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 182,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "collection/fresque-1010/",
+   "rubrique": "collection",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 167,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "collection (objets à collectionner)"
+  },
+  {
+   "url": "collection/message-dans-une-bouteille/",
+   "rubrique": "collection",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 172,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "collection (objets à collectionner)"
+  },
+  {
+   "url": "collection/playlist-unique/",
+   "rubrique": "collection",
+   "liens_entrants": 3,
+   "profondeur": 2,
+   "mots": 197,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "collection (objets à collectionner)"
+  },
+  {
+   "url": "collection/scan-waink/",
+   "rubrique": "collection",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 1713,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "collection (objets à collectionner)"
+  },
+  {
+   "url": "lieux/act-airboat/",
+   "rubrique": "lieux",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 108,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/act-basket/",
+   "rubrique": "lieux",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 188,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/act-chasse/",
+   "rubrique": "lieux",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 88,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/act-jetski/",
+   "rubrique": "lieux",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 124,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/act-kayak/",
+   "rubrique": "lieux",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 105,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/act-peche/",
+   "rubrique": "lieux",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 132,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/act-plongee/",
+   "rubrique": "lieux",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 130,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/ambrosia/",
+   "rubrique": "lieux",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 116,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/casanova-island/",
+   "rubrique": "lieux",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 170,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/crimson-palms/",
+   "rubrique": "lieux",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 87,
+   "plan_du_site": false,
+   "canonical_ok": false,
+   "noindex": true,
+   "note": "exclusion volontaire (data/seo-exclusions.json) : sa présence ici est attendue"
+  },
+  {
+   "url": "lieux/kenton/",
+   "rubrique": "lieux",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 147,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/leonida-keys/",
+   "rubrique": "lieux",
+   "liens_entrants": 16,
+   "profondeur": 2,
+   "mots": 181,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/mount-kalaga/",
+   "rubrique": "lieux",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 111,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/ocean-beach/",
+   "rubrique": "lieux",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 409,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/port-gellhorn/",
+   "rubrique": "lieux",
+   "liens_entrants": 15,
+   "profondeur": 2,
+   "mots": 125,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "lieux/vice-city/",
+   "rubrique": "lieux",
+   "liens_entrants": 39,
+   "profondeur": 2,
+   "mots": 232,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/adventures-in-babysitting/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 380,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/afternoon-delight/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 371,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/amateur-hour/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 434,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/ambulance-chaser/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 412,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/another-life/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 292,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/attend-eddie-acostas-party/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 343,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/bad-driver/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 323,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/behind-on-payments/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 354,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/bird-in-the-hand/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 427,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/breakfast-run/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 330,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/bricked-up/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 508,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/buck-me/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 463,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/building-a-life/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 285,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/buy-flowers/",
+   "rubrique": "missions",
+   "liens_entrants": 15,
+   "profondeur": 2,
+   "mots": 285,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/buy-lucia-a-necklace/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 306,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/car-service/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 493,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/cash-injections/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 427,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/catch-a-bigger-fish/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 351,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/caught-slipping/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 400,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/checking-out/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 409,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/childs-play/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 362,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/clean-up-after-donnie/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 490,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/clear-skies/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 501,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/clock-out/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 316,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/close-surveillance/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 394,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/coffee-break/",
+   "rubrique": "missions",
+   "liens_entrants": 16,
+   "profondeur": 2,
+   "mots": 409,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/coming-home/",
+   "rubrique": "missions",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 435,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/company-cars/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 362,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/company-property/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 523,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/cooties/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 428,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/crosstown-traffic/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 484,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/daily-driver/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 470,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/day-release/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 524,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/dealers-choice/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 348,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/delivery-method/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 337,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/deposit-cash-into-buckme/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 447,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/dirty-work/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 449,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/discharge-time/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 332,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/doggie-bag/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 495,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/don-gone/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 353,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/donnies-lost-drugs/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 314,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/down-to-earth/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 418,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/dubious-provenance/",
+   "rubrique": "missions",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 554,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/feng-shui/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 309,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/find-the-lost-drugs/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 438,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/first-impressions/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 437,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/fresh-evidence/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 418,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/fully-catered/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 301,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/gear-up/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 425,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/get-lucias-clothes/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 334,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/get-shirleys-rum/",
+   "rubrique": "missions",
+   "liens_entrants": 17,
+   "profondeur": 2,
+   "mots": 361,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/get-the-chop/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 278,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/get-your-wheels/",
+   "rubrique": "missions",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 260,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/girls-trip/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 418,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/gone-fishing/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 433,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/headliners/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 373,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/heavy-lifting/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 392,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/heist-planning/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 415,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/here-kitty-kitty/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 456,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/hey-arnold/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 364,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/hidden-charges/",
+   "rubrique": "missions",
+   "liens_entrants": 3,
+   "profondeur": 2,
+   "mots": 494,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/hit-avery-pawn/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 348,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/hit-kingpin-bowling/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 345,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/home-sweet-home/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 332,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/honest-abe/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 260,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/how-do-i-look/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 261,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/impounded-vehicle/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 307,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/its-a-date/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 296,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/just-a-scratch/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 444,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/just-moved-in/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 308,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/lab-fees/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 508,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/lawyer-up/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 267,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/making-gainz/",
+   "rubrique": "missions",
+   "liens_entrants": 13,
+   "profondeur": 2,
+   "mots": 400,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/mami-knows-best/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 424,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/meditate-with-lucia/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 337,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/meet-the-heders/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 529,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/moses/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 427,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/new-look/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 278,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/ocean-beach/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 378,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/operation-savage-glory/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 396,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/overnight-charges/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 359,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/painkiller-supplier/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 337,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/party-hard/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 358,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/photo-shoot/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 342,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/pick-up-a-gun/",
+   "rubrique": "missions",
+   "liens_entrants": 13,
+   "profondeur": 2,
+   "mots": 311,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/pick-up-groceries/",
+   "rubrique": "missions",
+   "liens_entrants": 16,
+   "profondeur": 2,
+   "mots": 308,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/pipework/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 457,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/pool-day/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 346,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/power-play/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 405,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/prepare-for-vice-city/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 315,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/prologue/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 342,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/protective-custody/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 460,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/race-against-yago/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 342,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/recalibration/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 374,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/ride-or-die/",
+   "rubrique": "missions",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 515,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/ring-the-bell/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 391,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/safe-word/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 587,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/save-for-the-future/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 424,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/security-expert/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 433,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/send-money-to-lorena/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 355,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale",
+   "contenu_proche": {
+    "de": "missions/send-more-money-to-lorena/",
+    "part_commune": 0.8
+   }
+  },
+  {
+   "url": "missions/send-more-money-to-lorena/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 361,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale",
+   "contenu_proche": {
+    "de": "missions/send-money-to-lorena/",
+    "part_commune": 0.8
+   }
+  },
+  {
+   "url": "missions/sinfrontera-national-bank/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 465,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/slam-dunk/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 368,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/south-leonida-real-estate/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 445,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/starting-from-zero/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 369,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/steal-the-scooter/",
+   "rubrique": "missions",
+   "liens_entrants": 16,
+   "profondeur": 2,
+   "mots": 419,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/steal-the-zorrusso-for-randy/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 399,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/sunset/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 350,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/swamped/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 375,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/take-care-of-jason/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 340,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/take-out-kitty-litter/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 351,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/taking-liberties/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 276,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/team-building/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 310,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/thats-where-the-money-is/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 388,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/the-cartel-heist/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 447,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/the-end-of-the-road/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 409,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/the-missing-link/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 494,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/this-is-a-free-call-from/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 346,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission facultative manquable"
+  },
+  {
+   "url": "missions/thrillbillies/",
+   "rubrique": "missions",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 322,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/tie-up-loose-ends/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 317,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/too-much-baggage/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 482,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/top-billing/",
+   "rubrique": "missions",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 470,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/tourist-trap/",
+   "rubrique": "missions",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 364,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/twist-wrist-smash-grab/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 336,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "missions/unfinished-business/",
+   "rubrique": "missions",
+   "liens_entrants": 5,
+   "profondeur": 2,
+   "mots": 338,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/unwanted-attention/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 623,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/vc-baby/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 457,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/vcia-takedown/",
+   "rubrique": "missions",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 421,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/watch-it/",
+   "rubrique": "missions",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 404,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/welcome-to-vice-city/",
+   "rubrique": "missions",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 398,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/whats-in-the-bag/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 315,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "mission principale"
+  },
+  {
+   "url": "missions/yasmanis-jewelry-jobs/",
+   "rubrique": "missions",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 354,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/airgator-airboat-09/",
+   "rubrique": "vehicules",
+   "liens_entrants": 23,
+   "profondeur": 2,
+   "mots": 171,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/ascot-paragon/",
+   "rubrique": "vehicules",
+   "liens_entrants": 30,
+   "profondeur": 2,
+   "mots": 361,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "véhicule de la liste de Randy"
+  },
+  {
+   "url": "vehicules/benefactor-schafter-v12/",
+   "rubrique": "vehicules",
+   "liens_entrants": 30,
+   "profondeur": 2,
+   "mots": 316,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/bf-injection-73/",
+   "rubrique": "vehicules",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 309,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/bravado-bison-1800-police/",
+   "rubrique": "vehicules",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 249,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/bravado-bison-900-95/",
+   "rubrique": "vehicules",
+   "liens_entrants": 37,
+   "profondeur": 2,
+   "mots": 431,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/bravado-sojourn-taxi/",
+   "rubrique": "vehicules",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 211,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/brute-rental-bus/",
+   "rubrique": "vehicules",
+   "liens_entrants": 31,
+   "profondeur": 2,
+   "mots": 246,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/cartwright-biff/",
+   "rubrique": "vehicules",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 198,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/classique-stallion-68/",
+   "rubrique": "vehicules",
+   "liens_entrants": 26,
+   "profondeur": 2,
+   "mots": 382,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/declasse-impaler-80/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 324,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/declasse-impaler-sz-95/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 275,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "contenu_proche": {
+    "de": "vehicules/declasse-impaler-80/",
+    "part_commune": 0.73
+   }
+  },
+  {
+   "url": "vehicules/declasse-mamba-gt/",
+   "rubrique": "vehicules",
+   "liens_entrants": 12,
+   "profondeur": 2,
+   "mots": 285,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "strategique": "véhicule de la liste de Randy"
+  },
+  {
+   "url": "vehicules/dinka-b3000-excavator/",
+   "rubrique": "vehicules",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 161,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/dinka-marquis/",
+   "rubrique": "vehicules",
+   "liens_entrants": 15,
+   "profondeur": 2,
+   "mots": 188,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/dundreary-arcturus-93/",
+   "rubrique": "vehicules",
+   "liens_entrants": 11,
+   "profondeur": 2,
+   "mots": 228,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/emperor-vectre/",
+   "rubrique": "vehicules",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 294,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/grotti-carbonizzare/",
+   "rubrique": "vehicules",
+   "liens_entrants": 7,
+   "profondeur": 2,
+   "mots": 274,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/jobuilt-phantom/",
+   "rubrique": "vehicules",
+   "liens_entrants": 21,
+   "profondeur": 2,
+   "mots": 255,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/lampadati-novak/",
+   "rubrique": "vehicules",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 187,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/maibatsu-boomazoom/",
+   "rubrique": "vehicules",
+   "liens_entrants": 29,
+   "profondeur": 2,
+   "mots": 360,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/maibatsu-mule/",
+   "rubrique": "vehicules",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 205,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/mtl-wastelander/",
+   "rubrique": "vehicules",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 200,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/principe-esskey/",
+   "rubrique": "vehicules",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 231,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/schyster-deviant-72/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 256,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/taci-ragno/",
+   "rubrique": "vehicules",
+   "liens_entrants": 16,
+   "profondeur": 2,
+   "mots": 271,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/ubermacht-fcr-1000/",
+   "rubrique": "vehicules",
+   "liens_entrants": 20,
+   "profondeur": 2,
+   "mots": 343,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/vapid-dominator-buggy/",
+   "rubrique": "vehicules",
+   "liens_entrants": 2,
+   "profondeur": 2,
+   "mots": 116,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "peu_de_liens_internes": true
+  },
+  {
+   "url": "vehicules/vapid-dominator-gt/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 353,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/vapid-marshall/",
+   "rubrique": "vehicules",
+   "liens_entrants": 32,
+   "profondeur": 2,
+   "mots": 320,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/vapid-montagne/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 257,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "contenu_proche": {
+    "de": "vehicules/vapid-montagne-xl/",
+    "part_commune": 0.71
+   }
+  },
+  {
+   "url": "vehicules/vapid-sandking-xt/",
+   "rubrique": "vehicules",
+   "liens_entrants": 9,
+   "profondeur": 2,
+   "mots": 336,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/vapid-shuttle/",
+   "rubrique": "vehicules",
+   "liens_entrants": 8,
+   "profondeur": 2,
+   "mots": 203,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/vapid-stanier-98/",
+   "rubrique": "vehicules",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 319,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/walter-cruiser/",
+   "rubrique": "vehicules",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 212,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  },
+  {
+   "url": "vehicules/whiffler-airport-bus/",
+   "rubrique": "vehicules",
+   "liens_entrants": 6,
+   "profondeur": 2,
+   "mots": 183,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false,
+   "contenu_proche": {
+    "de": "vehicules/whiffler-bus/",
+    "part_commune": 0.8
+   }
+  },
+  {
+   "url": "vehicules/willard-moocher-83/",
+   "rubrique": "vehicules",
+   "liens_entrants": 10,
+   "profondeur": 2,
+   "mots": 248,
+   "plan_du_site": true,
+   "canonical_ok": true,
+   "noindex": false
+  }
+ ]
+}

@@ -858,3 +858,5 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .pn-vmini-v { display: flex; align-items: center; gap: 6px; flex: 1 1 100%; font-size: .82rem; font-weight: 700; color: #ffd23f; }
 .pn-vmini-v .ic { width: 15px; height: 15px; flex: none; }
 @media (max-width: 899px) { .atp-panel.pn-veh[data-taille="compact"] .pn-h h2 { -webkit-line-clamp: 2; } }
+.pn-vmini-a.pn-gv { border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: .88rem; }
+.pn-vmini-a.pn-gv.is-on { background: rgba(61, 220, 132, .2); color: #3ddc84; }

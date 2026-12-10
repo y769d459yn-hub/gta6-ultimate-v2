@@ -1677,6 +1677,646 @@
   },
   "scoop-container-378": {
    "n": "Conteneur SCOOP (bombes collantes)"
+  },
+  "random-event-010": {
+   "n": "Braquage en fauteuil roulant",
+   "d": "(Nom anglais sur la carte des joueurs : Wheelchair Robbery.)"
+  },
+  "random-event-011": {
+   "n": "Détourner un braquage",
+   "d": "Une mère et sa fille braquent le magasin d'alcool tard le soir. Tu peux leur prendre leur camionnette pleine et récupérer environ 1 500 $ à l'arrière. La camionnette a aussi des places de rangement en plus. (Nom anglais sur la carte des joueurs : Hijack a Robbery.)"
+  },
+  "random-event-019": {
+   "n": "Femme disparue",
+   "d": "Aide Alan Coleman à retrouver sa femme après un accident de voiture. (Nom anglais sur la carte des joueurs : Missing Wife.)"
+  },
+  "random-event-025": {
+   "n": "Vente de drogue",
+   "d": "La nuit, plusieurs voitures et un hydroglisseur garés autour d'un sac de marchandise et de jerricans d'essence, avec des fusées éclairantes au sol. Plusieurs armes à prendre et environ 1 800 $ de drogue, plus un peu d'argent. (Nom anglais sur la carte des joueurs : Drug Deal.)"
+  },
+  "random-event-029": {
+   "n": "Témoin d’extraterrestre",
+   "d": "Il dit avoir vu un extraterrestre à cet endroit. (Nom anglais sur la carte des joueurs : Alien Witness.)"
+  },
+  "random-event-030": {
+   "n": "Le camp du partisan de la Terre creuse",
+   "d": "(Nom anglais sur la carte des joueurs : Hollow Earther's Camp.)"
+  },
+  "random-event-035": {
+   "n": "Avis de disparition",
+   "d": "Un avis de disparition de Port Gellhorn, trouvé sous le plancher du camping-car, avec « no lives » tagué à côté de la porte. (Nom anglais sur la carte des joueurs : Missing Person Poster.)"
+  },
+  "random-event-036": {
+   "n": "Diseuse de bonne aventure",
+   "d": "Une voyante : un mauvais conseil pour 1 $, un bon pour 5 $, un excellent pour 10 $, un secret pour 100 $ et ton avenir pour 1 000 $. (Nom anglais sur la carte des joueurs : Fortune Teller.)"
+  },
+  "random-event-039": {
+   "n": "Le tour de la cigarette",
+   "d": "Un homme te montre un tour avec une cigarette si tu lui en donnes une. (Nom anglais sur la carte des joueurs : Cigarette Trick.)"
+  },
+  "random-event-040": {
+   "n": "Prisonniers évadés",
+   "d": "(Nom anglais sur la carte des joueurs : Escaped Prisoners.)"
+  },
+  "random-event-041": {
+   "n": "La fille du mobil-home (yacht)",
+   "d": "La femme de la bande-annonce de GTA 6, trouvée sur le yacht de Mattia. (Nom anglais sur la carte des joueurs : Trailer Girl (yacht).)"
+  },
+  "random-event-046": {
+   "n": "Saisie de drogue chez Kitty",
+   "d": "La police bloque la route pendant une descente dans une maison. (Nom anglais sur la carte des joueurs : Kitty Drug Bust.)"
+  },
+  "random-event-052": {
+   "n": "Mandy filme son voisin",
+   "d": "Retrouve Mandy devant une maison jaune, à côté d'un petit cottage bleu. Elle filme en cachette son voisin nu. (Nom anglais sur la carte des joueurs : Mandy Filming Her Neighbor.)"
+  },
+  "random-event-053": {
+   "n": "Photo de profil",
+   "d": "Trois gars qui boivent sur le Wonder Whale te demandent de les prendre en photo. (Nom anglais sur la carte des joueurs : Brofile Pic.)"
+  },
+  "random-event-059": {
+   "n": "Fouilleur de poubelles",
+   "d": "Au chapitre 2, une personne qui fouille les poubelles du motel où logent Jason et Lucia. (Nom anglais sur la carte des joueurs : Dumpster Diver.)"
+  },
+  "random-event-060": {
+   "n": "Le rêve d’un couple",
+   "d": "Un couple près de l'entrée de la réception du motel, qui rêve de son avenir. (Nom anglais sur la carte des joueurs : A Couple's Dream.)"
+  },
+  "random-event-062": {
+   "n": "Tir sur iguane",
+   "d": "Trois « écologistes » tirent sur des citrouilles. Ils te défient pour 250 $ : abattre le plus d'iguanes possible une fois lâchés de leur cage. (Nom anglais sur la carte des joueurs : Iguana Target Practice.)"
+  },
+  "random-event-064": {
+   "n": "Mécanicien du Mudslider",
+   "d": "Un mécanicien qui prépare sa voiture pour la course dans la boue te demande de t'asseoir au volant et d'accélérer plusieurs fois jusqu'à ce qu'elle soit réparée. (Nom anglais sur la carte des joueurs : Mudslider Mechanic.)"
+  },
+  "random-event-065": {
+   "n": "Un « furry » renard cerné par la police",
+   "d": "Un homme déguisé en renard, coincé par la police. (Nom anglais sur la carte des joueurs : Fox Furry Cornered by Police.)"
+  },
+  "random-event-067": {
+   "n": "Croyant aux OVNI (frère humain)",
+   "d": "Un homme debout sur le capot de son pick-up te parle d'OVNI. N'apparaît peut-être qu'après la rencontre OVNI toute proche. (Nom anglais sur la carte des joueurs : UFO Believer (Human Sibling).)"
+  },
+  "random-event-069": {
+   "n": "Policier infiltré torturé",
+   "d": "Dans cet entrepôt, deux hommes torturent un policier en civil ligoté. Écoute-les, ou élimine-les et détache le policier. (Nom anglais sur la carte des joueurs : Undercover Cop Torture.)"
+  },
+  "random-event-070": {
+   "n": "Militants pour l’ours polaire",
+   "d": "Des militants qui essaient de libérer des ours polaires. (Nom anglais sur la carte des joueurs : Polar Bear Activists.)"
+  },
+  "random-event-086": {
+   "n": "Ex-policier captif",
+   "d": "Libère l'ancien policier capturé. (Nom anglais sur la carte des joueurs : Captive Ex-Cop.)"
+  },
+  "random-event-089": {
+   "n": "Traqué",
+   "d": "Tu te fais endormir avec un tranquillisant et tu te réveilles dans un conteneur, où tu dois te battre pour survivre. (Nom anglais sur la carte des joueurs : Being Hunted.)"
+  },
+  "random-event-090": {
+   "n": "Policier interrogé par des criminels",
+   "d": "Des criminels interrogent un policier. (Nom anglais sur la carte des joueurs : Cop Interrogated by Criminals.)"
+  },
+  "random-event-100": {
+   "n": "Trafic de drogue dans la litière",
+   "d": "Une femme fabrique de la Kitty Litter, une drogue de synthèse. Si tu passes par là, tu dois attendre que la police termine son opération. (Nom anglais sur la carte des joueurs : Kitty Litter Drug Ring.)"
+  },
+  "random-event-101": {
+   "n": "L’ex-PDG de l’IA",
+   "d": "N'apparaît peut-être que la nuit. (Nom anglais sur la carte des joueurs : AI Ex-CEO.)"
+  },
+  "random-event-091": {
+   "n": "Cascadeur",
+   "d": "(Nom anglais sur la carte des joueurs : Stuntman.)"
+  },
+  "random-event-096": {
+   "n": "Vengeance de gang",
+   "d": "Assiste à une fusillade depuis une voiture : une vengeance entre gangs où un membre rival (une recrue de M7) est tué. (Nom anglais sur la carte des joueurs : Gang Revenge.)"
+  },
+  "random-event-103": {
+   "n": "Fraude à l’assurance",
+   "d": "Après un accident, un homme dans une voiture en feu : aide-le et l'histoire tourne à l'arnaque à l'assurance. (Nom anglais sur la carte des joueurs : Insurance Fraud.)"
+  },
+  "random-event-104": {
+   "n": "Militants pour les ours (transport d’animaux)",
+   "d": "Des manifestants bloquent un camion qui transporte un ours vivant. (Nom anglais sur la carte des joueurs : Bear Protesters (animal transport).)"
+  },
+  "random-event-105": {
+   "n": "Épandage agricole (ferme McKittrick)",
+   "d": "Une offre d'emploi au Starlet Motel dit d'appeler Kyle à la ferme McKittrick : il a un travail d'épandage par avion. (Nom anglais sur la carte des joueurs : Crop Dusting Job (McKittrick Farm).)"
+  },
+  "random-event-106": {
+   "n": "Arrestation au taser",
+   "d": "Un homme grimpe sur une voiture de police, se fait taser et arrêter. (Nom anglais sur la carte des joueurs : Taser Arrest.)"
+  },
+  "random-event-108": {
+   "n": "Échange entre gangs",
+   "d": "La nuit seulement : deux gangs se retrouvent pour échanger de la marchandise. Tends-leur une embuscade et prends le butin (environ 1 500 $). (Nom anglais sur la carte des joueurs : Gang Trade.)"
+  },
+  "random-event-110": {
+   "n": "Le bunker du survivaliste paranoïaque",
+   "d": "Déplace le conteneur pour atteindre le bunker, et attention aux mines : un homme paranoïaque te propose d'autres défis contre de l'argent. (Nom anglais sur la carte des joueurs : Paranoid Prepper's Bunker.)"
+  },
+  "random-event-111": {
+   "n": "Feu de forêt au bord de la route",
+   "d": "Sur le côté gauche de l'autoroute, un bosquet d'arbres est en feu. (Nom anglais sur la carte des joueurs : Roadside Forest Fire.)"
+  },
+  "random-event-113": {
+   "n": "Braquage raté",
+   "d": "Des braqueurs fuient la boutique de prêts en semant des liasses de billets sur le bitume, poursuivis par le propriétaire : l'argent reste éparpillé par terre. (Nom anglais sur la carte des joueurs : Botched Robbery.)"
+  },
+  "random-event-114": {
+   "n": "Tentative de vol de voiture",
+   "d": "La nuit, une muscle car bloque la route et son conducteur réclame de l'argent. (Nom anglais sur la carte des joueurs : Attempted Carjacking.)"
+  },
+  "random-event-121": {
+   "n": "Embuscade de Kolt & Associates sur l’autoroute",
+   "d": "Après la mission « Slam Dunk » (chapitre 2), quand tu peux attaquer leurs opérations de drogue, cette rencontre se débloque : ils tentent de se venger par une embuscade, te poussent hors de la route et essaient de te tuer. (Nom anglais sur la carte des joueurs : Kolt & Associates Highway Ambush.)"
+  },
+  "random-event-116": {
+   "n": "Un ancien membre de Final Chapter attaqué",
+   "d": "Un ancien membre de Final Chapter se fait frapper et menacer. Aide-le et détache-le pour terminer l'événement. (Nom anglais sur la carte des joueurs : Former Final Chapter Member Attacked.)"
+  },
+  "random-event-122": {
+   "n": "Réunion du mouvement #NoFlushers (Frank’s Waffle)",
+   "d": "Code : 00-00-02. (Nom anglais sur la carte des joueurs : Non-Flusher Movement Meeting (Frank's Waffle).)"
+  },
+  "random-event-118": {
+   "n": "Policier enlevé",
+   "d": "Deux personnes ont ligoté un policier. (Nom anglais sur la carte des joueurs : Kidnapped Cop.)"
+  },
+  "random-event-119": {
+   "n": "Flics ripoux (hangar)",
+   "d": "Dans le hangar à 3 h du matin : un policier attaché à une chaise est passé à tabac par deux policiers ripoux. (Nom anglais sur la carte des joueurs : Dirty Cops (hangar).)"
+  },
+  "random-event-115": {
+   "n": "Menace sur l’export de drogue",
+   "d": "Deux hommes menacent un autre homme. Interroge-les, ils te disent de partir : parle encore avec l'homme menacé. (Nom anglais sur la carte des joueurs : Drug Export Threat.)"
+  },
+  "random-event-124": {
+   "n": "Contrôle routier : clubs de golf",
+   "d": "Une femme est arrêtée et sa voiture fouillée : la police ne trouve que des clubs de golf. (Nom anglais sur la carte des joueurs : Traffic Stop: Golf Clubs.)"
+  },
+  "random-event-125": {
+   "n": "Des flics corrompus braquent un dealer",
+   "d": "Deux policiers ripoux frappent un dealer et lui volent sa cocaïne : cela ouvre un braquage possible. (Nom anglais sur la carte des joueurs : Corrupt Cops Rob a Dealer.)"
+  },
+  "random-event-126": {
+   "n": "Tigre domestique en liberté",
+   "d": "Des membres des Kingfishers se font attaquer par un tigre en liberté. Abats-le, puis affronte les membres du gang qui arrivent. (Nom anglais sur la carte des joueurs : Loose Pet Tiger.)"
+  },
+  "random-event-127": {
+   "n": "Linda craque pour un bon de réduction",
+   "d": "Linda, la réceptionniste du motel, essaie de faire accepter un bon de réduction au restaurant, se le fait refuser et s'emporte contre le personnel. (Nom anglais sur la carte des joueurs : Linda's Coupon Meltdown.)"
+  },
+  "random-event-138": {
+   "n": "Zach, le voisin inquiétant",
+   "d": "Zach donne des coups de bâton à un animal mort : interpelle-le et vois ce qui se passe. (Nom anglais sur la carte des joueurs : Creepy Neighbour Zach.)"
+  },
+  "random-event-135": {
+   "n": "Rallye en quad",
+   "d": "Une foule regarde des quads sauter sur un tremplin et on t'invite à participer : un gars te défie de sauter par-dessus la buvette pour 500 $. (Nom anglais sur la carte des joueurs : ATV Rally.)"
+  },
+  "random-event-142": {
+   "n": "Fermier délirant",
+   "d": "Un fermier qui tourne en rond avec son tracteur. (Nom anglais sur la carte des joueurs : Delirious Farmer.)"
+  },
+  "random-event-144": {
+   "n": "Homme des cavernes contre panthère",
+   "d": "Après que l'homme des cavernes s'est occupé d'une panthère, il te défie à la course. (Nom anglais sur la carte des joueurs : Caveman vs Panther.)"
+  },
+  "random-event-147": {
+   "n": "Livraison de colis",
+   "d": "Livre 3 colis pour un chauffeur Sahara en panne. (Nom anglais sur la carte des joueurs : Package Delivery.)"
+  },
+  "random-event-148": {
+   "n": "Passionné d’extraterrestres",
+   "d": "Un homme attend de voir quelque chose : continue la conversation. (Nom anglais sur la carte des joueurs : Alien Aficionado.)"
+  },
+  "random-event-151": {
+   "n": "Influenceur (antenne)",
+   "d": "En haut de l'antenne, une influenceuse prend des photos. (Nom anglais sur la carte des joueurs : Influencer (antenna).)"
+  },
+  "random-event-155": {
+   "n": "Employé mécontent",
+   "d": "Au Huck's Pump N Go, on te reconnaît comme l'un des membres du couple qui braque les magasins de Leonida. (Nom anglais sur la carte des joueurs : Disgruntled Employee.)"
+  },
+  "random-event-156": {
+   "n": "L’adepte du régime paléo",
+   "d": "Un homme qui veut se battre contre une panthère essaie de s'imposer face à elle. (Nom anglais sur la carte des joueurs : Paleo Bro.)"
+  },
+  "random-event-158": {
+   "n": "Influence fatale",
+   "d": "Deux péquenauds filment Jason ou Lucia pour se moquer. Si tu les confrontes, ils sortent leurs armes. (Nom anglais sur la carte des joueurs : Influencing Gone Fatal.)"
+  },
+  "random-event-159": {
+   "n": "Erreur sur la personne (2 000 $)",
+   "d": "Un homme te prend pour quelqu'un d'autre et te demande 2 000 $. (Nom anglais sur la carte des joueurs : Mistaken Identity (2 000 $).)"
+  },
+  "random-event-160": {
+   "n": "Manifestation pour l’ours polaire (autoroute)",
+   "d": "Des militants manifestent sur l'autoroute pour la libération d'un ours polaire. (Nom anglais sur la carte des joueurs : Polar Bear Protest (freeway).)"
+  },
+  "random-event-161": {
+   "n": "Le piège du canapé",
+   "d": "Aide une femme à porter son canapé, fais-toi assommer et réveille-toi dans un conteneur sur une île. (Nom anglais sur la carte des joueurs : Couch Trap.)"
+  },
+  "random-event-162": {
+   "n": "Zeke & Pimple : entraînement au tir",
+   "d": "Deux gars veulent tester ton adresse au tir. (Nom anglais sur la carte des joueurs : Zeke Pimple: Target Practice.)"
+  },
+  "random-event-165": {
+   "n": "Conversation aux toilettes",
+   "d": "Wyman parle des toilettes avec le plombier. (Nom anglais sur la carte des joueurs : Toilet Talk.)"
+  },
+  "random-event-166": {
+   "n": "Le réveil des dodos",
+   "d": "Des militants protestent contre la maltraitance animale : un ours polaire est enfermé dans le camion. (Nom anglais sur la carte des joueurs : Dodos Rising.)"
+  },
+  "random-event-170": {
+   "n": "Braqueur en scooter pour personnes âgées",
+   "d": "Une femme en scooter électrique vole le portefeuille d'un touriste, puis essaie de te dépouiller. (Nom anglais sur la carte des joueurs : Mobility Scooter Robber.)"
+  },
+  "random-event-172": {
+   "n": "Intimidation des Kingfishers",
+   "d": "Un pick-up camouflage des Kingfishers arrive pour harceler et menacer un homme sur le parking : il les aurait laissés tomber. Après leur départ, interroge l'homme : il te révèle un coup à faire chez les Kingfishers, sur une île à environ 2,7 km au nord du parking de l'Ammu-Nation. (Nom anglais sur la carte des joueurs : Kingfisher Intimidation.)"
+  },
+  "random-event-173": {
+   "n": "Descente de police",
+   "d": "Trois ou quatre voitures de police et une brigade anti-émeute font une descente dans le bâtiment. (Nom anglais sur la carte des joueurs : Police Raid.)"
+  },
+  "random-event-174": {
+   "n": "Trip aux champignons (endurance)",
+   "d": "Mange les champignons pour entrer en transe et faire un parcours d'obstacles. Le terminer améliore ton endurance. (Nom anglais sur la carte des joueurs : Mushroom Trip (stamina boost).)"
+  },
+  "random-event-176": {
+   "n": "Assassinat",
+   "d": "Un homme tire sur son adversaire et s'enfuit. (Nom anglais sur la carte des joueurs : Assassination.)"
+  },
+  "random-event-177": {
+   "n": "Avis de recherche (mission secondaire)",
+   "d": "Deux avis de recherche près de l'entrée du Xero Food Mart. Examine-les pour débloquer une mission secondaire. (Nom anglais sur la carte des joueurs : Wanted Posters (side mission).)"
+  },
+  "random-event-180": {
+   "n": "Braqueur drogué",
+   "d": "Un homme drogué braque son ami à la supérette. (Nom anglais sur la carte des joueurs : Drugged Robber.)"
+  },
+  "random-event-183": {
+   "n": "Bagarre à la caravane",
+   "d": "Frappe assez de fois à la porte de la caravane : l'homme à l'intérieur sort pour se battre. (Nom anglais sur la carte des joueurs : Caravan Fight.)"
+  },
+  "random-event-193": {
+   "n": "Des flics corrompus braquent un dealer",
+   "d": "Des flics corrompus confisquent la drogue d'un dealer. (Nom anglais sur la carte des joueurs : Corrupt Cops Rob a Dealer.)"
+  },
+  "random-event-198": {
+   "n": "Joueur en réalité virtuelle",
+   "d": "Un homme se croit seul avec son casque VR sur la tête. (Nom anglais sur la carte des joueurs : VR Gamer.)"
+  },
+  "random-event-202": {
+   "n": "Enlèvement à la sarbacane (mission secondaire)",
+   "d": "Uniquement avec Jason : approche-toi de la caisse en bois sur la plage, prends une fléchette de sarbacane, fais-toi enlever, puis survis. (Nom anglais sur la carte des joueurs : Blow Dart Kidnapping (side mission).)"
+  },
+  "random-event-212": {
+   "n": "Défi d’étranglement du sportif",
+   "d": "Un gars te parie 1 000 $ que tu n'arriveras pas à l'étrangler jusqu'à l'évanouissement. Étrangle-le jusqu'au bout pour récupérer l'argent, ou arrête-toi avant pour plus d'interactions. (Nom anglais sur la carte des joueurs : Gym Bro Choke Challenge.)"
+  },
+  "random-event-221": {
+   "n": "Arnaque au distributeur",
+   "d": "Après un retrait au distributeur, une femme te demande 500 $. (Nom anglais sur la carte des joueurs : ATM Scam.)"
+  },
+  "random-event-224": {
+   "n": "Braquage de Jimmy Figg",
+   "d": "Dans le dernier chapitre, Jimmy Figg peut être braqué ici. (Nom anglais sur la carte des joueurs : Jimmy Figg Robbery.)"
+  },
+  "random-event-227": {
+   "n": "Manifestation contre la fourrière animale",
+   "d": "Des manifestants arrêtent un camion de Leonida Animal Services pour libérer l'ours qui est à l'intérieur. (Nom anglais sur la carte des joueurs : Animal Services Protest.)"
+  },
+  "random-event-229": {
+   "n": "Enlèvement dans un van OVNI",
+   "d": "Un van flotte dans les airs sous un OVNI, puis retombe au sol après un éclair de lumière. (Nom anglais sur la carte des joueurs : UFO Van Abduction.)"
+  },
+  "random-event-233": {
+   "n": "Rencontre avec un fantôme",
+   "d": "Démolis la voiture pour obtenir le trophée The Truth Is Out There. (Nom anglais sur la carte des joueurs : Ghost Encounter.)"
+  },
+  "random-event-235": {
+   "n": "Vol de voiture d’un couple",
+   "d": "Un couple qui ressemble à Jason et Lucia tente de te voler ta voiture sous la menace d'une arme. (Nom anglais sur la carte des joueurs : Couple Carjacking.)"
+  },
+  "random-event-243": {
+   "n": "Braquage en bikini",
+   "d": "Deux femmes en bikini braquent le prêteur sur gages et passent à travers le plafond. Aide-les à sortir et braque la boutique toi-même. (Nom anglais sur la carte des joueurs : Bikini Robbery.)"
+  },
+  "random-event-248": {
+   "n": "Complotiste des extraterrestres",
+   "d": "Un homme sur un camion crie à propos des extraterrestres et de la Zone 69. (Nom anglais sur la carte des joueurs : Alien Conspiracy Ranter.)"
+  },
+  "random-event-253": {
+   "n": "Streameur en train de se noyer",
+   "d": "Un streamer a besoin d'aide : il se noie. (Nom anglais sur la carte des joueurs : Drowning Streamer.)"
+  },
+  "random-event-258": {
+   "n": "Vagabond informateur",
+   "d": "Près du feu de camp, un vagabond te court après avec des informations que tu peux payer. (Nom anglais sur la carte des joueurs : Vagrant Informant.)"
+  },
+  "random-event-283": {
+   "n": "Largage nocturne",
+   "d": "La nuit, un avion atterrit et fait un échange avec le gang local. (Nom anglais sur la carte des joueurs : Night Plane Drop.)"
+  },
+  "random-event-260": {
+   "n": "Rottweiler contre iguane",
+   "d": "Un Rottweiler en laisse aboie sur un iguane vert adulte. (Nom anglais sur la carte des joueurs : Rottweiler vs Iguana.)"
+  },
+  "random-event-275": {
+   "n": "Zeke & Pimple : entraînement au tir",
+   "d": "Deux rednecks au bord de l'eau tiennent des objets au-dessus de leur tête pour que tu tires dessus. (Nom anglais sur la carte des joueurs : Zeke & Pimple: Target Practice.)"
+  },
+  "random-event-279": {
+   "n": "Accro à la salle",
+   "d": "Un sans-abri fait la sieste dans ta voiture quand tu reviens de la salle de sport. (Nom anglais sur la carte des joueurs : Gym Junkie.)"
+  },
+  "random-event-280": {
+   "n": "Braquage de la Jacob’s Tavern",
+   "d": "Deux membres du Final Chapter MC braquent le bar et jettent un employé par la fenêtre de l'étage. (Nom anglais sur la carte des joueurs : Jacob's Tavern Robbery.)"
+  },
+  "random-event-282": {
+   "n": "Base d’hydravions de Jimmy Figg",
+   "d": "Un hydravion se pose et des bikers du Final Chapter MC récupèrent un sac de marchandise. (Nom anglais sur la carte des joueurs : Jimmy Figgs Seaplane Base.)"
+  },
+  "random-event-287": {
+   "n": "Défi d’étranglement (Lucia)",
+   "d": "Un homme demande à être étranglé. · you get $500. (Nom anglais sur la carte des joueurs : Choke Challenge (Lucia).)"
+  },
+  "random-event-288": {
+   "n": "Caissier endormi",
+   "d": "Le caissier fatigué peut être braqué en te faufilant derrière le comptoir. (Nom anglais sur la carte des joueurs : Sleeping Cashier.)"
+  },
+  "random-event-291": {
+   "n": "Rencontre avec un OVNI",
+   "d": "Une voiture aux feux de détresse allumés fait face à la forêt : marche dans la direction des phares. (Nom anglais sur la carte des joueurs : UFO Encounter.)"
+  },
+  "random-event-292": {
+   "n": "Demande de tracteur",
+   "d": "Un homme ivre a besoin de quelqu'un pour conduire son tracteur jusque chez sa copine. (Nom anglais sur la carte des joueurs : Tractor Request.)"
+  },
+  "random-event-311": {
+   "n": "Un streameur retourne son jet-ski",
+   "d": "Un streamer retourne son jet-ski. · help him steal a boat. (Nom anglais sur la carte des joueurs : Streamer Flips His Jet Ski.)"
+  },
+  "random-event-312": {
+   "n": "Le voyage d’une vie",
+   "d": "Trouve le conteneur jaune ouvert et mange ce qu'il y a dans la boîte à œufs. (Nom anglais sur la carte des joueurs : Trip of a Lifetime.)"
+  },
+  "random-event-314": {
+   "n": "Un streameur retourne son jet-ski",
+   "d": "WizzyJizz, un créateur de contenu, retourne son Seashark et te demande de le ramener pour 100 $, puis vole un bateau. (Nom anglais sur la carte des joueurs : Streamer Flips His Jet Ski.)"
+  },
+  "random-event-320": {
+   "n": "Vagabond voleur de voiture",
+   "d": "Une SDF essaie (sans succès) de voler une voiture. Tu peux l'aider ou intervenir. (Nom anglais sur la carte des joueurs : Vagrant Hijacker.)"
+  },
+  "random-event-325": {
+   "n": "Statue vivante",
+   "d": "En face de l'armurerie, un peu sur le côté : une femme fait la statue. Donne-lui de l'argent ou vole son bocal. · she asks you to warn her if the police show up. (Nom anglais sur la carte des joueurs : Living Statue.)"
+  },
+  "random-event-326": {
+   "n": "Équipe routière des Kingfishers",
+   "d": "Sur l'autoroute vers l'aéroport, trois camions Kingfisher se mettent à te poursuivre : ça finit en fusillade sur le pont. (Nom anglais sur la carte des joueurs : Kingfisher Road Crew.)"
+  },
+  "random-event-337": {
+   "n": "La maison du renard",
+   "d": "Après avoir sauvé l'homme en costume de renard, viens ici : plusieurs armes et un gilet pare-balles à récupérer. (Nom anglais sur la carte des joueurs : Fox House.)"
+  },
+  "random-event-338": {
+   "n": "Yoga nu",
+   "d": "Trois hommes nus qui font du yoga. (Nom anglais sur la carte des joueurs : Naked Yoga.)"
+  },
+  "random-event-340": {
+   "n": "Démonstration d’arme",
+   "d": "Après un stand de tir, un homme te demande de faire la démonstration d'une arme pour ses clients. (Nom anglais sur la carte des joueurs : Weapon Demo.)"
+  },
+  "random-event-341": {
+   "n": "Fumeurs au canon",
+   "d": "Des sans-abri fument de la weed dans le canon historique. (Nom anglais sur la carte des joueurs : Cannon Smokers.)"
+  },
+  "random-event-344": {
+   "n": "Accro à la méthamphétamine",
+   "d": "La nuit, un drogué au crystal apparaît à l'arrière du bâtiment et réclame de l'argent en échange de mauvais conseils. (Nom anglais sur la carte des joueurs : Meth Head.)"
+  },
+  "random-event-355": {
+   "n": "Avocat corrompu",
+   "d": "Apporte-lui un sachet de cocaïne. (Nom anglais sur la carte des joueurs : Corrupt Lawyer.)"
+  },
+  "random-event-356": {
+   "n": "Transport de détenus",
+   "d": "Une voiture de police transportant un criminel. (Nom anglais sur la carte des joueurs : Criminal Transport.)"
+  },
+  "random-event-364": {
+   "n": "Contrôle d’alcoolémie",
+   "d": "Une femme arrêtée pour conduite en état d'ivresse : sauve-la des flics et récupère de l'argent de son père plus tard. (Nom anglais sur la carte des joueurs : DUI Stop.)"
+  },
+  "random-event-366": {
+   "n": "Enlèvement",
+   "d": "Deux hommes kidnappent un homme. (Nom anglais sur la carte des joueurs : Kidnapping.)"
+  },
+  "random-event-368": {
+   "n": "Attaqué par Kolt & Associates",
+   "d": "Les Kolts t'attaquent à ta sortie du prêteur sur gages. (Nom anglais sur la carte des joueurs : Attacked by Kolts.)"
+  },
+  "random-event-369": {
+   "n": "La sorcière des marais",
+   "d": "La Swamp Witch fait des exercices de respiration et parle de la mère du marais, puis te demande de revenir dans quelques jours. (Nom anglais sur la carte des joueurs : Swamp Witch.)"
+  },
+  "random-event-371": {
+   "n": "Descente de la brigade anti-émeute",
+   "d": "La brigade antiémeute arrache une immense porte et fait une descente dans le labo. (Nom anglais sur la carte des joueurs : Riot Squad Raid.)"
+  },
+  "random-event-374": {
+   "n": "Vache en fuite",
+   "d": "Une vache s'échappe et fuit un fermier. (Nom anglais sur la carte des joueurs : Runaway Cow.)"
+  },
+  "random-event-390": {
+   "n": "Des motards tuent un ancien membre",
+   "d": "Deux bikers tuent un membre qui veut partir : attends les choix de dialogue, puis abats-les. (Nom anglais sur la carte des joueurs : Bikers Kill a Former Member.)"
+  },
+  "random-event-391": {
+   "n": "Braquage de banque",
+   "d": "Un braquage de banque en cours. (Nom anglais sur la carte des joueurs : Bank Robbery.)"
+  },
+  "random-event-402": {
+   "n": "Passage à tabac par M7",
+   "d": "Les M7 tabassent l'un des leurs. (Nom anglais sur la carte des joueurs : M7 Beating.)"
+  },
+  "random-event-405": {
+   "n": "Observation d’extraterrestre",
+   "d": "Une voiture arrêtée, portes et coffre ouverts : suis la piste jusqu'à une femme nue qui flotte. (Nom anglais sur la carte des joueurs : Alien Spotting.)"
+  },
+  "random-event-401": {
+   "n": "« Je te laisse rocker »",
+   "d": "Un homme demande 50 $. · depending on your answer he leaves peacefully. (Nom anglais sur la carte des joueurs : I'mma Let You Rock.)"
+  },
+  "random-event-396": {
+   "n": "Influenceur tombé de son jet-ski",
+   "d": "Dépose l'influenceuse près d'un pont pour gagner 100 $. (Nom anglais sur la carte des joueurs : Influencer Fell off a Jet Ski.)"
+  },
+  "random-event-420": {
+   "n": "Le retour de Kyle",
+   "d": "Si tu as terminé toutes les missions de Kyle et l'as laissé en vie, il apparaît ici après avoir tué tout le monde, laissant du butin facile. (Nom anglais sur la carte des joueurs : Kyle Returns.)"
+  },
+  "random-event-426": {
+   "n": "Flics ripoux",
+   "d": "Les flics arrêtent un homme soupçonné d'avoir de la drogue dans sa voiture (vers 20 h). (Nom anglais sur la carte des joueurs : Dirty Cops.)"
+  },
+  "random-event-773": {
+   "n": "La météorite de la bronzeuse",
+   "d": "Une femme en train de bronzer te donne une météorite, puis il se passe quelque chose d'étrange. (Nom anglais sur la carte des joueurs : Tanning Lady's Meteorite.)"
+  },
+  "random-event-775": {
+   "n": "Saut du pont",
+   "d": "Deux personnes sur le pont te mettent au défi de sauter. Si tu sautes et que ta voiture est à proximité, ils la volent et l'abandonnent à la station-service voisine. (Nom anglais sur la carte des joueurs : Bridge Jump.)"
+  },
+  "random-event-782": {
+   "n": "Interview d’influenceur",
+   "d": "Un influenceur te demande une interview. (Nom anglais sur la carte des joueurs : Influencer Interview.)"
+  },
+  "random-event-783": {
+   "n": "Voiture de police au bord de la route",
+   "d": "Une voiture de police au bord de la route se met à te suivre. Arrête-toi et elle te laisse partir, sinon elle peut lancer une poursuite. (Nom anglais sur la carte des joueurs : Roadside Police Cruiser.)"
+  },
+  "random-event-784": {
+   "n": "Homme qui a la gueule de bois",
+   "d": "Un sans-abri qui a la gueule de bois monte dans ta voiture. (Nom anglais sur la carte des joueurs : Hungover Man.)"
+  },
+  "random-event-785": {
+   "n": "Coupe de cheveux dans la rue",
+   "d": "Un type se fait faire une « coupe » par l'un des barbiers. (Nom anglais sur la carte des joueurs : Street Haircut.)"
+  },
+  "random-event-786": {
+   "n": "Voleur de sac",
+   "d": "Un habitant demande à voir ton sac. Tu peux refuser ou le lui donner · pull a gun and he runs away. (Nom anglais sur la carte des joueurs : Bag Thief.)"
+  },
+  "random-event-789": {
+   "n": "Vol de voiture (trois hommes)",
+   "d": "Trois hommes en voiture t'arrêtent, te menacent et prennent ton véhicule. Peut-être seulement la nuit. (Nom anglais sur la carte des joueurs : Carjacking (three men).)"
+  },
+  "random-event-779": {
+   "n": "Attaque au couteau",
+   "d": "Une femme court en hurlant jusqu'à ta vitre et t'attaque, puis continue d'essayer de te poignarder. Impossible de lui parler. (Nom anglais sur la carte des joueurs : Knife Attack.)"
+  },
+  "random-event-794": {
+   "n": "Embuscade de Kolt & Associates sur l’autoroute",
+   "d": "Un groupe de quatre personnes te coupe la route et t'attaque. (Nom anglais sur la carte des joueurs : Kolt & Associates Highway Ambush.)"
+  },
+  "random-event-796": {
+   "n": "Le chien de Gloriana",
+   "d": "Tu entends un chien aboyer : regarde-le et suis-le. (Nom anglais sur la carte des joueurs : Gloriana's Dog.)"
+  },
+  "random-event-797": {
+   "n": "Vicki danse au Delights",
+   "d": "Vicki danse au Delights. (Nom anglais sur la carte des joueurs : Vicki Dancing at Delights.)"
+  },
+  "random-event-799": {
+   "n": "Affaires en arrière-boutique",
+   "d": "(Nom anglais sur la carte des joueurs : Backroom Dealings.)"
+  },
+  "random-event-801": {
+   "n": "Homme qui a la gueule de bois",
+   "d": "Un homme qui a la gueule de bois monte dans ta voiture et veut à manger avant d'ouvrir les portières. (Nom anglais sur la carte des joueurs : Hungover Man.)"
+  },
+  "random-event-804": {
+   "n": "Coureur au drapeau américain",
+   "d": "Un homme court avec un drapeau américain. Vole-le et emporte-le au sommet de la montagne. (Nom anglais sur la carte des joueurs : USA Flag Runner.)"
+  },
+  "random-event-806": {
+   "n": "Beefslap a besoin d’être emmené",
+   "d": "Beefslap te demande de l'emmener : tu peux le déposer au Mudpark. (Nom anglais sur la carte des joueurs : Beefslap Needs a Ride.)"
+  },
+  "random-event-805": {
+   "n": "Feu d’artifice au drapeau américain",
+   "d": "Plante le drapeau américain volé au sommet du mont Kalaga et regarde le feu d'artifice (mieux de nuit). (Nom anglais sur la carte des joueurs : USA Flag Fireworks.)"
+  },
+  "random-event-808": {
+   "n": "Femme en pleine crise d’angoisse",
+   "d": "Parle-lui de sa belle vie à Waning Sands : elle te donne une météorite, puis vieillit à toute vitesse et meurt. (Nom anglais sur la carte des joueurs : Woman Having a Panic Attack.)"
+  },
+  "random-event-809": {
+   "n": "Homme ligoté",
+   "d": "Un homme attaché au lit. Le coffre-fort à côté de lui contient 1 200 $ : vole-le sans te faire prendre, ou libère-le pour un bonus de Focus et une conversation gênante. (Nom anglais sur la carte des joueurs : Tied Up Man.)"
+  },
+  "random-event-811": {
+   "n": "Homme qui promène sa poule",
+   "d": "La nuit, un homme promène sa poule déguisée. (Nom anglais sur la carte des joueurs : Man Walking His Chicken.)"
+  },
+  "random-event-817": {
+   "n": "Zeke & Pimple : entraînement au tir",
+   "d": "Deux personnes tirent sur des pastèques posées sur la tête l'une de l'autre. Demande à participer. (Nom anglais sur la carte des joueurs : Zeke & Pimple: Target Practice.)"
+  },
+  "random-event-820": {
+   "n": "Arrestation de San4San",
+   "d": "Deux flics arrêtent un membre de San4San. (Nom anglais sur la carte des joueurs : San4San Arrest.)"
+  },
+  "random-event-821": {
+   "n": "L’homme qui encaisse les coups bas",
+   "d": "Un homme sur le balcon face à l'eau aime se faire frapper. Il en redemande et finit par demander un coup de pied dans les parties. Si tu restes trop longtemps, il parle de sa thérapie et riposte. (Nom anglais sur la carte des joueurs : Nut Shot Man.)"
+  },
+  "random-event-823": {
+   "n": "Herbert le « tueur à gages » (3e rencontre)",
+   "d": "Devant Sipster. En solo uniquement, avec Lucia. (Nom anglais sur la carte des joueurs : \"Hitman\" Herbert (3rd encounter).)"
+  },
+  "random-event-828": {
+   "n": "Rassemblement naturiste",
+   "d": "Tous les jours du matin au soir, à tous les chapitres et avec les deux personnages. (Nom anglais sur la carte des joueurs : Nudist Gathering.)"
+  },
+  "random-event-829": {
+   "n": "Emmener Bifarrada",
+   "d": "Une voiture rouge sur un terre-plein en terre au bord de la route : Bifarrada se tient sur le toit, les bras écartés. Arrête-toi et emmène-le. (Nom anglais sur la carte des joueurs : A Ride for Bifarrada.)"
+  },
+  "random-event-830": {
+   "n": "Garde forestier qui promène un lynx",
+   "d": "Un garde forestier promène un lynx roux en laisse. (Nom anglais sur la carte des joueurs : Ranger Walking a Bobcat.)"
+  },
+  "random-event-831": {
+   "n": "Braquage du cousin de Bibi",
+   "d": "Un homme t'arrête, te demande si tu es le cousin de Bibi, puis exige ton argent. (Nom anglais sur la carte des joueurs : Bibi's Cousin Robbery.)"
+  },
+  "random-event-833": {
+   "n": "Homme qui reçoit une contravention",
+   "d": "La police arrête un homme qui roulait sur la mauvaise voie et lui met une amende. (Nom anglais sur la carte des joueurs : Man Gets a Ticket.)"
+  },
+  "random-event-834": {
+   "n": "Contrôle routier : bavure au taser",
+   "d": "Deux agents arrêtent un conducteur : l'un tase son collègue par erreur, puis l'autre embarque quand même le conducteur. (Nom anglais sur la carte des joueurs : Traffic Stop Taser Mishap.)"
+  },
+  "random-event-837": {
+   "n": "Livraison de la cache du club de motards",
+   "d": "Au Thirsty Wolf, pendant que tu commandes un verre, un membre de Final Chapter dépose un sac de planque : une occasion de braquage. (Nom anglais sur la carte des joueurs : MC Stash Delivery.)"
+  },
+  "random-event-839": {
+   "n": "La police arrête des dealers de San4San",
+   "d": "Des policiers arrêtent des membres de San4San, qui laissent de la drogue au sol et dans leur voiture. (Nom anglais sur la carte des joueurs : Cops Bust San4San Drug Dealers.)"
+  },
+  "random-event-840": {
+   "n": "Ours qui se battent",
+   "d": "Deux ours noirs d'Amérique qui se battent, visibles vers 2 h. (Nom anglais sur la carte des joueurs : Bears Fighting.)"
+  },
+  "random-event-841": {
+   "n": "Couple nu",
+   "d": "Un couple nu se promène dans la maison. (Nom anglais sur la carte des joueurs : Naked Couple.)"
+  },
+  "random-event-843": {
+   "n": "Le vagabond qui demande un mariachi",
+   "d": "Passer sur Jason ici peut déclencher une courte scène où un vagabond le supplie de chanter une chanson mariachi. (Nom anglais sur la carte des joueurs : Vagrant Mariachi Request.)"
+  },
+  "random-event-846": {
+   "n": "Caissier et faux braquage",
+   "d": "Le caissier reconnaît Lucia et Jason et propose un faux braquage. Frappe-le, et il te donne le code du coffre-fort dans l'arrière-boutique : 6943. Si tu ne l'assommes pas, il appelle les flics pour que ça ait l'air vrai. (Nom anglais sur la carte des joueurs : Staged Robbery Cashier.)"
+  },
+  "random-event-028": {
+   "n": "Vide-grenier (chapeau d’Arthur Morgan)",
+   "d": "Un vide-grenier ici, avec un chapeau d'Arthur Morgan. (Nom anglais sur la carte des joueurs : Yard Sale (Arthur Morgan hat).)"
   }
  }
 }

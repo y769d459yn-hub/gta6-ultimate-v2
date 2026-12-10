@@ -522,6 +522,7 @@
     const refresh = () => {
       const d = store.get('done', []).length;
       $('[data-acc-favs]', acc).textContent = favs().length;
+      const gv = $('[data-acc-gv]', acc); if (gv) { let t = []; try { t = JSON.parse(localStorage.getItem('lg:carte-trouves') || '[]'); } catch (e) { /* ignoré */ } gv.textContent = (Array.isArray(t) ? t : []).filter((x) => typeof x === 'string' && x.startsWith('possede:veh:')).length; }
       $('[data-acc-done]', acc).textContent = d;
       $('[data-ring]', acc).style.setProperty('--p', Math.round((d / total) * 100));
       anneau('[data-acc-mis]', '[data-ring-mis]', ids.mis, 'lg:missions');
@@ -655,3 +656,26 @@ document.addEventListener('click', (e) => {
   window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
   window.googlefc.callbackQueue.push(() => window.googlefc.showRevocationMessage && window.googlefc.showRevocationMessage());
 });
+
+// « Ajouter à mon garage » sur la fiche d'un véhicule : même liste synchronisée que la page Mon garage (« possede:veh:<slug> »)
+(() => {
+  if (!document.body.classList.contains('p-vehicle-detail')) return;
+  if ((window.LG_GEL || []).some((u) => location.pathname.endsWith('/' + u))) return; // fiche du test SEO : inchangée pendant le test
+  const fav = document.querySelector('[data-fav]'); let d; try { d = JSON.parse(fav.dataset.fav); } catch (e) { return; }
+  if (!d || d.type !== 'vehicule') return;
+  // Modèle « exemplaires » : premier exemplaire « possede:veh:<slug> », suivants « possede:veh:<slug>~<suffixe> ».
+  // Ici on ajoute seulement ; le retrait, les exemplaires et les garages se gèrent sur la page Mon garage.
+  const K = 'lg:carte-trouves', id = 'possede:veh:' + d.id, W = 'possede:vsouhait:' + d.id;
+  const lire = () => { try { const a = JSON.parse(localStorage.getItem(K) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+  const nb = () => lire().filter((x) => x === id || (typeof x === 'string' && x.startsWith(id + '~'))).length;
+  const b = document.createElement('button'); b.type = 'button'; b.className = fav.className.replace(/\bfav\b/, 'gv-add');
+  const maj = () => { const n = nb(); b.setAttribute('aria-pressed', n > 0); b.textContent = n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage'; };
+  b.addEventListener('click', () => {
+    if (nb()) { location.href = (window.LG.ROOT || './') + 'mon-garage/'; return; }
+    const a = lire().filter((x) => x !== W); a.push(id);
+    try { localStorage.setItem(K, JSON.stringify(a)); } catch (e) {}
+    maj(); window.LG.toast && window.LG.toast('Ajouté à ton garage', 'check');
+  });
+  fav.insertAdjacentElement('afterend', b); maj();
+  document.addEventListener('lg:remote', maj); window.addEventListener('storage', (e) => { if (e.key === K) maj(); });
+})();

@@ -1,0 +1,3638 @@
+{
+ "_note": "Repères importés le 09/12 (Open GTA 6 Map, révision 4ac970d2) et reportés au bilan du 24/12 (décision du propriétaire, option C du 10/12). Non publiés. À vérifier selon la règle de fiabilité du 10/12 avant toute publication.",
+ "total": 221,
+ "par_categorie": {
+  "activites": 6,
+  "missions": 38,
+  "vehicules": 34,
+  "armes": 13,
+  "collection": 103,
+  "secrets": 17,
+  "argent": 7,
+  "services": 3
+ },
+ "par_type": [
+  [
+   "Événement aléatoire",
+   38
+  ],
+  [
+   "Caisse jaune",
+   35
+  ],
+  [
+   "Véhicule remarquable",
+   34
+  ],
+  [
+   "Paquet caché",
+   27
+  ],
+  [
+   "Easter egg",
+   17
+  ],
+  [
+   "Tenue à récupérer",
+   16
+  ],
+  [
+   "Conteneur SCOOP",
+   15
+  ],
+  [
+   "Arme au sol",
+   8
+  ],
+  [
+   "Coffre-fort",
+   7
+  ],
+  [
+   "Arme unique",
+   5
+  ],
+  [
+   "Magazine ou BD",
+   5
+  ],
+  [
+   "Chasse",
+   3
+  ],
+  [
+   "Saut en parachute",
+   2
+  ],
+  [
+   "Parking",
+   2
+  ],
+  [
+   "Scan WAiNK",
+   1
+  ],
+  [
+   "Golf",
+   1
+  ],
+  [
+   "Lieu remarquable",
+   1
+  ],
+  [
+   "Météorite",
+   1
+  ],
+  [
+   "Trésor",
+   1
+  ],
+  [
+   "Flamant à cocaïne",
+   1
+  ],
+  [
+   "Carte à collectionner",
+   1
+  ]
+ ],
+ "reperes": [
+  {
+   "id": "o-parachuting-034",
+   "nom": "Parachute (tour radio)",
+   "categorie": "activites",
+   "type": "Saut en parachute",
+   "desc": "Au sommet de la tour radio.",
+   "x": -5412,
+   "y": 1002,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/parachuting-034/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-849",
+   "nom": "Rendre visite à Raph avec Shayna",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Emmène Shayna à la prison de Hamlet pour voir Raph.",
+   "x": -2712,
+   "y": -2969,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-849/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-standout-vehicle-314",
+   "nom": "Invetero Coquette Classic (de Raul)",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Garée sur une place près de la marina d'Ocean Beach.",
+   "x": 1459,
+   "y": -122,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/standout-vehicle-314/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-unique-weapon-095",
+   "nom": "SMS-01 du fana d'armes",
+   "categorie": "armes",
+   "type": "Arme unique",
+   "desc": "Fusil de précision unique, à l'étage juste après la porte. Il n'apparaît probablement ici que si tu l'as raté dans les Keys.",
+   "x": -4768,
+   "y": -3134,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/unique-weapon-095/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-unique-weapon-096",
+   "nom": "Gil's Kalinga .50",
+   "categorie": "armes",
+   "type": "Arme unique",
+   "desc": "Pistolet unique dans le coffre-fort que tu voles dans le bureau de Gil pendant la mission principale Safe Word. Ouvre le coffre ici, dans le garage de Raul, à la fin de la mission pour l'obtenir.",
+   "x": -341,
+   "y": 1665,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/unique-weapon-096/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-361",
+   "nom": "Caisse d'argent (derrière l'apparition de la moto)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Caisse d'argent en métal vert foncé posée sur un tonneau, à côté des boîtiers électriques, dans la zone arrière derrière l'apparition de la moto.",
+   "x": -1641,
+   "y": -1649,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-361/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-unique-weapon-097",
+   "nom": "CPD Moreland 850",
+   "categorie": "armes",
+   "type": "Arme unique",
+   "desc": "C'est ici que tu récupères vraiment le fusil à pompe, à la sortie des cellules cachées. Déclenche d'abord la mission secrète By Invitation Only (Capri Cops Kidnap You) : obtiens 1 ou 2 étoiles de recherche auprès de la police de Capri dans le centre-ville (l'autre repère CPD Moreland 850) et rends-toi. Après l'évasion, prends-le dans le coffre ouvert d'une voiture de police à droite de la sortie avant de t'échapper. · Manquable : By Invitation Only (Chapitre 3), avant de t'échapper",
+   "x": -6650,
+   "y": 802,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/unique-weapon-097/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-217",
+   "nom": "QR Code (Antichasse)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Code QR de la quête « Antichasse » (protéger l'ADN).",
+   "x": -2824,
+   "y": -3432,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-217/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hunting-058",
+   "nom": "Gomez (chat unique)",
+   "categorie": "activites",
+   "type": "Chasse",
+   "desc": "Fais d'abord l'easter egg du chat noir à proximité.",
+   "x": -5645,
+   "y": 6607,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hunting-058/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-882",
+   "nom": "Un chasseur tire sur son ami",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Emmène le chasseur blessé à l'hôpital : son partenaire le tue dans ta voiture, puis te donne le Hunter's Laird 350.",
+   "x": -4770,
+   "y": 577,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-882/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-218",
+   "nom": "Fermier du Leonida Gay Guide",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Lis d'abord le magazine dans la grange, puis va à la ferme : le fermier crie que sa ferme est une ferme hétéro et te demande si tu viens du Leonida Gay Guide.",
+   "x": -5870,
+   "y": 5235,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-218/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-250",
+   "nom": "Hauners H-AT",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Dans la baignoire de la maison du fana d'armes. Tu ne peux pas le prendre là où il se trouve : lance d'abord des bouteilles dessus pour le faire tomber.",
+   "x": -2236,
+   "y": -5381,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-250/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-390",
+   "nom": "Bravado Aphid",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Une petite moto roadster dans l'allée.",
+   "x": -1041,
+   "y": -2687,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-390/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-362",
+   "nom": "Drogue (lit, à côté de la carte)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur le lit ou à côté, juste à côté de la carte à collectionner.",
+   "x": -1347,
+   "y": 6527,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-362/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-850",
+   "nom": "Cochon en robe rose",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Une femme promène son cochon de compagnie en robe rose. Provoque-la et elle sort une arme.",
+   "x": -6423,
+   "y": 3615,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-850/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-851",
+   "nom": "Zeke & Pimple : tir à la cible",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Deux types tirent à côté de leur pick-up.",
+   "x": -2519,
+   "y": 7764,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-851/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-034",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Dehors, à l'arrière de la maison, près du mur d'angle sud-est, sous la terrasse du haut.",
+   "x": -4894,
+   "y": -2983,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-034/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-219",
+   "nom": "Affiche Glory Souls II",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Au 4e étage de l'ensemble résidentiel, un appartement a une affiche « Glory Souls II », parodie de Dark Souls II.",
+   "x": -828,
+   "y": 1403,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-219/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-872",
+   "nom": "Caisse jaune (poteau en bois)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur un poteau en bois. Un membre y a trouvé la carte Chip (Delights).",
+   "x": -2611,
+   "y": 7351,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-872/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-244",
+   "nom": "Club de golf",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Un jeu complet de clubs de golf dans la chambre avec un crâne sur l'une des commodes, derrière la dernière porte à droite.",
+   "x": -4966,
+   "y": -2911,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-244/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-873",
+   "nom": "Caisse jaune (toit)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le toit.",
+   "x": -1957,
+   "y": -2417,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-873/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-874",
+   "nom": "Caisse jaune (MacAlister Gold Mine)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans la mine, à côté du train, sur l'étagère dans le coin.",
+   "x": -3490,
+   "y": 7597,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-874/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-320",
+   "nom": "Caisse d'argent (bureau de Bang For Your Buck)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Caisse d'argent verrouillée, aucun code nécessaire. Dans le bureau, accessible depuis la ruelle arrière par une porte non verrouillée (pas le coffre de la banque voisine).",
+   "x": -389,
+   "y": 1574,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-320/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-391",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Violet foncé, dans le parking près du V-Rock Cafe à Downtown.",
+   "x": -37,
+   "y": 24,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-391/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-875",
+   "nom": "Caisse jaune (haut de l'escalier)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans la cabine téléphonique en haut de l'escalier. Un membre y a trouvé la carte Thelma (Delights).",
+   "x": -4258,
+   "y": -835,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-875/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-220",
+   "nom": "QR Code (#NoFlushers, Adventure Golf bathroom)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Le code QR #NoFlushers se trouve dans les toilettes du King Gator Adventure Golf.",
+   "x": -3868,
+   "y": 712,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-220/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-876",
+   "nom": "Caisse jaune (mur vert)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À l'étage supérieur du parking, monte à l'échelle sur le mur vert, près de l'antenne radio.",
+   "x": -172,
+   "y": 2101,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-876/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-392",
+   "nom": "Pegassi Toros",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Verte, garée au bord de la route près de la sculpture « Gimme All Your Oil » dans le Decor District.",
+   "x": -132,
+   "y": 2035,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-392/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-852",
+   "nom": "Interview sur les revenus",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme te demande combien tu gagnes en faisant du Snapmatic en direct.",
+   "x": 1653,
+   "y": -389,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-852/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-035",
+   "nom": "Casquette Hollow Earth",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Gratuite après avoir parlé au Hollow Earther.",
+   "x": 1677,
+   "y": 1843,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-035/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-363",
+   "nom": "Pilules (deuxième caisse)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans une caisse en bois, dans une autre réserve que l'autre caisse de pilules.",
+   "x": -7544,
+   "y": 2022,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-363/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-036",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Un équipement de plongée près de la table de la tente Seashark.",
+   "x": -5188,
+   "y": -3308,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-036/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-853",
+   "nom": "La police plaque un homme nu",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "La police arrive près d'un homme nu couvert de boue et le plaque au sol. Il s'enfuit en hurlant.",
+   "x": -5225,
+   "y": -3303,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-853/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-393",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Argentée, dans le parking du stade du Vice City Casino à Belville.",
+   "x": -274,
+   "y": 3067,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-393/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-037",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Un équipement de plongée au milieu du quai.",
+   "x": -5161,
+   "y": -3365,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-037/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-394",
+   "nom": "Buckingham Volatus",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Sur l'héliport des garde-côtes.",
+   "x": -7625,
+   "y": 1922,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-394/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-877",
+   "nom": "Caisse jaune (haut du mur)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Au sommet du mur, à côté de la cabine téléphonique du toit (une autre caisse).",
+   "x": -374,
+   "y": 1314,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-877/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-878",
+   "nom": "Caisse jaune (hangar réservé aux employés)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur un tonneau près du hangar blanc réservé aux employés, à côté d'un bateau.",
+   "x": -3518,
+   "y": -2948,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-878/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-222",
+   "nom": "Saut BASE bonus (château d'eau de Watson Bay)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Au sommet du château d'eau de Watson Bay, à côté du nid d'oiseau avec une carte. Il a un feu rouge de saut BASE mais ne compte pas dans les sauts BASE.",
+   "x": -4919,
+   "y": -3240,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-222/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-879",
+   "nom": "Caisse jaune (mur du silo)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Du côté sud-ouest, près du sommet, sous la caisse du parachute.",
+   "x": -1879,
+   "y": 774,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-879/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-364",
+   "nom": "Champignons (dans l'eau)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans l'eau peu profonde.",
+   "x": 290,
+   "y": 5617,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-364/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-880",
+   "nom": "Caisse jaune (réserve)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans la réserve.",
+   "x": -5276,
+   "y": 3592,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-880/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-854",
+   "nom": "Accro à la meth",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un accro à la meth t'aborde près des terrains de basket et te donne des conseils, moyennant finance.",
+   "x": -6432,
+   "y": 4228,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-854/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-223",
+   "nom": "Lien avec le président Russo",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Une personne proche du président Russo assassiné se trouve au bar.",
+   "x": -1895,
+   "y": 7984,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-223/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-395",
+   "nom": "Bravado Youga XL '79",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Une Youga XL verte et jaune dans le garage. Il y a aussi de l'argent et de la cocaïne dans le garage.",
+   "x": 1785,
+   "y": 734,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-395/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-321",
+   "nom": "Coffre-fort (bureau derrière le rideau métallique)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Aucun code nécessaire : ouvre le rideau métallique au fond et passe par la porte du bureau.",
+   "x": -5157,
+   "y": -3195,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-321/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-396",
+   "nom": "Karin Rebel '84",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Non verrouillée, au bord de la route près de l'eau.",
+   "x": -3282,
+   "y": -4309,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-396/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-397",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Verte, garée devant l'immeuble près du salon de tatouage Hyper Ink à Little Cuba.",
+   "x": -1398,
+   "y": 398,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-397/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-398",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Argentée, dans le parking d'un motel près du Aleja's Cafe à Little Cuba.",
+   "x": -1275,
+   "y": 206,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-398/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-365",
+   "nom": "Cannabis (panneau d'affichage)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur le panneau d'affichage, à côté de la carte à collectionner.",
+   "x": -6634,
+   "y": 1728,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-365/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-399",
+   "nom": "Del Perro Erode",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Au sommet de la colline, derrière le panneau d'affichage.",
+   "x": -6636,
+   "y": 1722,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-399/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-224",
+   "nom": "Salle de sport · Nudist",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "En face du bar de la piscine : une salle de sport fréquentée par des nudistes, que tu peux aussi utiliser.",
+   "x": 1910,
+   "y": 825,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-224/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-366",
+   "nom": "Cannabis (à côté du canapé)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Par terre, juste à côté du canapé.",
+   "x": -6766,
+   "y": 846,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-366/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-881",
+   "nom": "Caisse jaune (maison, entrée latérale)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À l'intérieur de la maison : l'entrée est sur le côté.",
+   "x": -4898,
+   "y": -3397,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-881/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-400",
+   "nom": "Vapid Dominator",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Dans le garage de Victor's Autocare. Verrouillée, avec alarme, sans traceur.",
+   "x": -1014,
+   "y": 1177,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-400/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-367",
+   "nom": "Cocaïne (caravane)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Une demi-brique de cocaïne près de la carte à collectionner et deux à l'autre bout de la caravane, sous la boîte de pizza.",
+   "x": -631,
+   "y": 1573,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-367/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-855",
+   "nom": "Homme sous cocaïne",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Vole le Escalade noir et le propriétaire se bat avec toi en parlant sans arrêt. À un moment, il s'arrête pour sniffer de la cocaïne.",
+   "x": -2144,
+   "y": 3404,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-855/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-368",
+   "nom": "Caisse d'argent (bureau du garage)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Une caisse d'argent noire dans le bureau, accessible depuis le garage derrière le camion garé.",
+   "x": 1934,
+   "y": 988,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-368/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-369",
+   "nom": "Meth cristal (maison aux chats)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Un sachet de cristal dans la maison délabrée aux chats.",
+   "x": -680,
+   "y": 1611,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-369/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-waink-curiosity-074",
+   "nom": "Flyer #NoFlushers (panneau de l'église)",
+   "categorie": "collection",
+   "type": "Scan WAiNK",
+   "desc": "Sur le panneau d'affichage de l'église à Gellhorn.",
+   "x": -6323,
+   "y": 4079,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/waink-curiosity-074/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-882",
+   "nom": "Caisse jaune (caisse près du garage rouge)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Une caisse à ouvrir devant un garage rouge.",
+   "x": -3707,
+   "y": 5572,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-882/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-parking-garage-033",
+   "nom": "Garage · Oceanwest Parking",
+   "categorie": "services",
+   "type": "Parking",
+   "desc": "Trois étages, pas d'accès au toit pour les voitures. Ascenseur à l'intérieur. Sur Portside Ln.",
+   "x": 1284,
+   "y": 429,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/parking-garage-033/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-225",
+   "nom": "Pièce secrète aux photos de pieds",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Une pièce secrète avec des photos de pieds sur les murs et un ordinateur protégé par mot de passe.",
+   "x": -423,
+   "y": 1285,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-225/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-standout-vehicle-315",
+   "nom": "Lapwing Black Dragon Mallard",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "La nuit, au début de la piste (côté est). Immatriculation BD2410.",
+   "x": -5689,
+   "y": -2657,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/standout-vehicle-315/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-standout-vehicle-316",
+   "nom": "Vapid Grady's Slamvan",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Bleue, avec une livrée « Grady's Store » usée, dans un garage d'une maison de l'île.",
+   "x": 647,
+   "y": 3775,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/standout-vehicle-316/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-856",
+   "nom": "Percussionniste de rue",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Deux policiers font circuler un homme qui joue de la batterie.",
+   "x": -6748,
+   "y": 147,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-856/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-401",
+   "nom": "Declasse Granger 3600LX",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Sur ce parking, parmi les autres voitures garées.",
+   "x": -2719,
+   "y": 4244,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-401/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-322",
+   "nom": "Caisse d'argent (bureau derrière le garage à motos)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Dans le bureau, accessible par le garage où se trouve la moto (pas le coffre du magasin de prêts sur salaire).",
+   "x": -6380,
+   "y": 3893,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-322/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-857",
+   "nom": "Un inconnu monte dans ta voiture (mémorial Russo)",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme qui était assis près du mémorial du président Russo monte à l'arrière de ta voiture.",
+   "x": -401,
+   "y": -76,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-857/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-858",
+   "nom": "Vol de voiture (femme avec un sac)",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Une femme essaie de te voler ta voiture. Frappe-la et elle laisse tomber un sac de billets marqués.",
+   "x": -6434,
+   "y": 4353,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-858/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-859",
+   "nom": "L'avocat de la benne",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Il te demande des pilules, de n'importe quel type.",
+   "x": -233,
+   "y": 1848,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-859/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-402",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Bleue, au niveau 4 du parking de Rockridge.",
+   "x": -1365,
+   "y": 1107,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-402/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-403",
+   "nom": "Willard Lasso '90",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Sous le balcon de la maison, prête à être restaurée.",
+   "x": -4972,
+   "y": -2951,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-403/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-226",
+   "nom": "Flamant rose captif",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Un flamant rose enfermé dans une cage sur le toit, avec de la nourriture et de l'eau.",
+   "x": 1439,
+   "y": 1986,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-226/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-883",
+   "nom": "Caisse jaune (maison de la Nude Party)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À la maison en bord de mer de l'événement aléatoire Nude Party, dans le sud du comté de Kelly.",
+   "x": -6762,
+   "y": 832,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-883/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-404",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Noire, dans le parking de l'immeuble Harper Simmons Legal Services à Rockridge.",
+   "x": -1474,
+   "y": 916,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-404/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-860",
+   "nom": "Homme affamé dans ta voiture",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme te demande de la nourriture et te récompense avec de la drogue.",
+   "x": -385,
+   "y": 1794,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-860/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-370",
+   "nom": "Argent et drogue (box Lock'N'Store)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Argent et drogue dans un box de stockage Lock'N'Store. Un membre a trouvé la drogue dans un autre box de l'autre côté : 1 800 $ d'anabolisants, plus une injection d'adrénaline et un rack à squat utilisable.",
+   "x": -924,
+   "y": 889,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-370/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-861",
+   "nom": "Un conducteur ivre vole la voiture de police",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Après l'alcootest, un homme ivre s'enfuit avec la voiture de police.",
+   "x": -2472,
+   "y": -5904,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-861/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-227",
+   "nom": "Mémorial de Yago",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Un mémorial pour Yago, après sa dernière mission.",
+   "x": -1164,
+   "y": 1488,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-227/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-405",
+   "nom": "Bravado Gauntlet Custom '69",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Noire.",
+   "x": -715,
+   "y": 1160,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-405/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-371",
+   "nom": "Pilules (salon)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur la table basse du salon, juste après l'entrée.",
+   "x": -4637,
+   "y": -3169,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-371/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-364",
+   "nom": "Conteneur SCOOP (sur la pile de conteneurs)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Sur d'autres conteneurs.",
+   "x": -5257,
+   "y": -853,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-364/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-245",
+   "nom": "Clé à tube",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Deuxième étage, dans l'une des minuscules pièces.",
+   "x": -7401,
+   "y": 536,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-245/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-365",
+   "nom": "Conteneur SCOOP (entrée du hangar)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Caisse verte à ouvrir à l'entrée côté droit du hangar.",
+   "x": -3713,
+   "y": 5574,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-365/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-366",
+   "nom": "Conteneur SCOOP (Cuban Hermes)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Le conteneur SCOOP à côté de l'Albany Cuban Hermes.",
+   "x": -7873,
+   "y": 4714,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-366/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-406",
+   "nom": "Canis '82 Crawler",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Rouge et jaune, entièrement déverrouillé. Donne une friandise au chien cool et il te guide jusqu'à lui.",
+   "x": -3756,
+   "y": -5168,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-406/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-407",
+   "nom": "Decker Crake",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Sur l'héliport.",
+   "x": -1187,
+   "y": -1409,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-407/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-862",
+   "nom": "Personne disparue : caravane",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Le corps de l'une des personnes disparues de l'affiche est sous le plancher de la caravane.",
+   "x": -6336,
+   "y": 4559,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-862/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-367",
+   "nom": "Conteneur SCOOP (scierie)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "",
+   "x": -4130,
+   "y": 6973,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-367/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-863",
+   "nom": "Le tuyau contre une cigarette",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un inconnu te demande une cigarette, puis te dit où opèrent les San4San, un endroit que tu peux braquer.",
+   "x": -828,
+   "y": 751,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-863/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-408",
+   "nom": "Vapid Montagne",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Un pick-up Vapid Montagne rose dans le garage.",
+   "x": -4516,
+   "y": -3084,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-408/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-409",
+   "nom": "Pfister Comet S2",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Cabriolet vert.",
+   "x": -300,
+   "y": 1736,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-409/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-246",
+   "nom": "Planque d'armes (armurerie)",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Armure et réserve d'armes avec viseurs, pistolets et un établi d'armes.",
+   "x": -3116,
+   "y": -2043,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-246/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-884",
+   "nom": "Caisse jaune (haut du parking)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur la table à ta droite, juste avant la rampe du dernier niveau du parking. Un membre y a trouvé une carte à collectionner.",
+   "x": 1465,
+   "y": 1218,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-884/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-864",
+   "nom": "Bud, le croyant aux OVNI",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Peu avant le lever du soleil, Bud se tient sur un pick-up avec une lampe frontale et appelle les extraterrestres.",
+   "x": -7389,
+   "y": 1725,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-864/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-885",
+   "nom": "Caisse jaune (36e étage)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Prends l'ascenseur jusqu'au dernier étage (le 36e) et tourne à gauche : elle est sur la table.",
+   "x": -154,
+   "y": -917,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-885/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-886",
+   "nom": "Caisse jaune (arrière-cour)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans l'arrière-cour.",
+   "x": 79,
+   "y": 3450,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-886/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-887",
+   "nom": "Caisse jaune (garage à côté du saut de cascade)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans le garage à côté du saut de cascade.",
+   "x": -1637,
+   "y": -1266,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-887/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hunting-059",
+   "nom": "Raton laveur albinos du Nord",
+   "categorie": "activites",
+   "type": "Chasse",
+   "desc": "Dans le village de mannequins.",
+   "x": -3815,
+   "y": 7453,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hunting-059/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-228",
+   "nom": "Graffiti LISTEN + LOOK UP",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Bombe de peinture sur le côté d'une guérite de sécurité à côté d'un portail verrouillé (tire sur le cadenas pour l'ouvrir). Peut-être lié aux indices de la secte des oiseaux.",
+   "x": -7963,
+   "y": -6737,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-228/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-888",
+   "nom": "Caisse jaune (par terre)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Par terre. Un membre y a trouvé la carte Judas Sterling (Backyard Wrestling).",
+   "x": -3057,
+   "y": 8389,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-888/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-865",
+   "nom": "Braquage de magasin (caisse bloquée)",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Une femme braque le supermarché mais n'arrive pas à ouvrir la caisse enregistreuse.",
+   "x": -1096,
+   "y": 1210,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-865/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-038",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Il y a ici deux équipements de plongée.",
+   "x": 1556,
+   "y": -1715,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-038/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-867",
+   "nom": "L'avocat de la benne",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un avocat dans une benne demande des pilules. Si tu lui en donnes, il te donne des conseils juridiques.",
+   "x": -1235,
+   "y": 991,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-867/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-868",
+   "nom": "Cerfs aux bois emmêlés",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Deux cerfs ont les bois emmêlés et l'un d'eux est mort. Tire dans la tête du cerf mort pour libérer l'autre.",
+   "x": -8777,
+   "y": 335,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-868/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-410",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Ocelot Jugular argentée dans un parking à Southside.",
+   "x": -1940,
+   "y": -2559,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-410/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-372",
+   "nom": "Pilules et Purple Drank (étagères du magasin)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "3 pilules et 1 Purple Drank sur l'étagère du fond, et 1 pilule de plus sur la table.",
+   "x": -2944,
+   "y": -2655,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-372/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-411",
+   "nom": "Declasse Bobcat XL '84",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Declasse Bobcat XL avec une livrée spéciale.",
+   "x": -2130,
+   "y": 7434,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-411/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-889",
+   "nom": "Caisse jaune (rivage du Chomp Stop)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le rivage près de The Chomp Stop. Un membre y a trouvé 1 338 $.",
+   "x": -3295,
+   "y": 1306,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-889/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-373",
+   "nom": "Pochette (garage)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans le même garage que le Purple Drank.",
+   "x": -7318,
+   "y": 724,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-373/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-374",
+   "nom": "Boîte aux lettres (tire dessus)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Utilise le Focus : la boîte aux lettres brille en blanc. Tire dessus pour obtenir une carte à collectionner.",
+   "x": -3589,
+   "y": 8013,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-374/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-magazine-158",
+   "nom": "Livre : The Cowboy's Prayer",
+   "categorie": "collection",
+   "type": "Magazine ou BD",
+   "desc": "Sur la table du porche.",
+   "x": -3242,
+   "y": -1808,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/magazine-158/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-890",
+   "nom": "Caisse jaune (porche)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le côté gauche du porche.",
+   "x": -3245,
+   "y": -1813,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-890/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-891",
+   "nom": "Caisse jaune (ferme rouge 2)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur l'étagère du porche de la ferme rouge.",
+   "x": -2427,
+   "y": 5758,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-891/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-247",
+   "nom": "Marteau et massette",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Deux types de marteau ici : un marteau à griffes et une massette.",
+   "x": -3364,
+   "y": 1480,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-247/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-412",
+   "nom": "Pegassi Toros",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Pegassi Toros argentée dans un parking d'Abismo Key.",
+   "x": -4943,
+   "y": -7316,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-412/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-248",
+   "nom": "Cocktails Molotov",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Cocktails Molotov et adrénaline dans le hangar.",
+   "x": -2955,
+   "y": -1698,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-248/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-375",
+   "nom": "Sac de drogue (hangar)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Un sac plein de drogue dans le hangar.",
+   "x": -6295,
+   "y": -6582,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-375/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-376",
+   "nom": "Cocaïne dans une voiture engloutie",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Trois paquets de cocaïne dans le coffre d'une voiture engloutie.",
+   "x": -3635,
+   "y": -6636,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-376/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-869",
+   "nom": "Arrestation au Taser",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme saute sur le toit d'une voiture de police et se fait taser.",
+   "x": -6429,
+   "y": -6351,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-869/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-892",
+   "nom": "Caisse jaune (toilettes chimiques, dernier étage)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans les toilettes chimiques à l'étage supérieur du bâtiment en construction.",
+   "x": 1633,
+   "y": -90,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-892/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-039",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "À côté de la piscine.",
+   "x": -6844,
+   "y": -287,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-039/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-magazine-159",
+   "nom": "Body Copy",
+   "categorie": "collection",
+   "type": "Magazine ou BD",
+   "desc": "Numéro « Pump Action America », sur le présentoir à magazines à l'intérieur de la station-service.",
+   "x": -1282,
+   "y": 998,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/magazine-159/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-377",
+   "nom": "Argent (bateau RHIB)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "De l'argent en liquide à l'avant du bateau RHIB sur la remorque (pas de caisse jaune).",
+   "x": -7946,
+   "y": -478,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-377/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-magazine-160",
+   "nom": "Legends of Ratface: Vermin Vigilante",
+   "categorie": "collection",
+   "type": "Magazine ou BD",
+   "desc": "À l'intérieur de la supérette Ron Stop'N'Snack à Little Cuba.",
+   "x": -1043,
+   "y": 225,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/magazine-160/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-magazine-161",
+   "nom": "¡Bombazo!",
+   "categorie": "collection",
+   "type": "Magazine ou BD",
+   "desc": "À l'intérieur de la supérette Ron Stop'N'Snack à Little Cuba.",
+   "x": -1049,
+   "y": 223,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/magazine-161/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-866",
+   "nom": "De l'argent pour partir",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un vieux Cubain prend Jason pour l'un des sans-abri du quartier et lui offre 100 $ pour qu'il parte et ne revienne jamais.",
+   "x": 101,
+   "y": 3337,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-866/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-323",
+   "nom": "Coffre-fort (bureau du hangar à bateaux)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "En haut de l'escalier, dans le bureau du hangar à bateaux.",
+   "x": -6655,
+   "y": 605,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-323/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-413",
+   "nom": "Ocelot Jugular",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Ocelot Jugular argentée dans un parking près du bar Fin & Farm à Ocean Beach.",
+   "x": 1867,
+   "y": -380,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-413/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-870",
+   "nom": "Combat d'alligators",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Deux alligators se battent : l'un mord l'autre, le soulève et le projette au sol avant de s'enfuir.",
+   "x": -3560,
+   "y": -3709,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-870/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-871",
+   "nom": "Le discours de vente de Jackson",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Jackson, un homme d'affaires en herbe, t'aborde pendant que tu tires et te demande de l'aide pour le discours de vente de sa nouvelle invention.",
+   "x": -2322,
+   "y": 1254,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-871/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-893",
+   "nom": "Caisse jaune (toit du parking, coin nord-ouest)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "La deuxième caisse jaune sur le toit du parking, dans le coin nord-ouest.",
+   "x": -155,
+   "y": 2318,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-893/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-378",
+   "nom": "Demi-brique de cocaïne",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Par terre, à côté de la carte à collectionner.",
+   "x": -5241,
+   "y": 8148,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-378/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-872",
+   "nom": "Accident de tonneau des PTT Youngin$",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un gang qui fuit la police fait un tonneau avec son SUV et se disperse en panique, laissant un sac de butin derrière lui.",
+   "x": -714,
+   "y": -473,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-872/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-873",
+   "nom": "Shaneese et Chester parlent du bunker",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Shaneese et Chester parlent d'un bunker et de quitter le motel, dans la cafétéria du motel.",
+   "x": -5330,
+   "y": 3442,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-873/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-894",
+   "nom": "Caisse jaune (toit de la maison)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le toit de la maison.",
+   "x": -1719,
+   "y": -1893,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-894/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-368",
+   "nom": "Conteneur SCOOP (explosifs)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "",
+   "x": 1523,
+   "y": 320,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-368/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-874",
+   "nom": "Flics véreux",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Essayer d'enregistrer cette scène te donne tout de suite 2 étoiles de recherche. Élimine les flics pour donner une chance au conducteur de s'échapper.",
+   "x": -2367,
+   "y": -3492,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-874/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-229",
+   "nom": "Studio de pole dance (garage)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Passe par la porte du garage pour trouver un studio de pole dance avec des miroirs et une caméra.",
+   "x": -7319,
+   "y": 739,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-229/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-369",
+   "nom": "Caisse SCOOP (entrepôt)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Dans l'entrepôt.",
+   "x": -2007,
+   "y": 344,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-369/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-golf-004",
+   "nom": "Club et balle de golf (toit)",
+   "categorie": "activites",
+   "type": "Golf",
+   "desc": "Un club de golf et une balle sur le toit : l'occasion de jouer au golf.",
+   "x": 553,
+   "y": -1180,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/golf-004/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-875",
+   "nom": "Un junkie tue un dealer",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un junkie va derrière le garage pour acheter de la drogue, et quelque chose le pousse à tirer sur le dealer.",
+   "x": -6640,
+   "y": 3678,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-875/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-876",
+   "nom": "Rage au volant contre un dépanneur",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme donne un coup de pied à un dépanneur pendant que sa voiture est remorquée. Bats-toi contre lui pour sauver le dépanneur.",
+   "x": 1629,
+   "y": 872,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-876/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hunting-060",
+   "nom": "Alligator d'Amérique albinos",
+   "categorie": "activites",
+   "type": "Chasse",
+   "desc": "Dans le lac, visible à l'aube.",
+   "x": -1122,
+   "y": 3141,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hunting-060/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-landmark-065",
+   "nom": "Courtland Park Tennis Complex",
+   "categorie": "services",
+   "type": "Lieu remarquable",
+   "desc": "Entrée du complexe de tennis de Courtland Park.",
+   "x": -80,
+   "y": -2137,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/landmark-065/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-230",
+   "nom": "Drogue expérimentale (amélioration de la santé max)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Une drogue expérimentale qui augmente définitivement ta santé maximale.",
+   "x": -4987,
+   "y": -2505,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-230/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-unique-weapon-098",
+   "nom": "Raul's CQB 556",
+   "categorie": "armes",
+   "type": "Arme unique",
+   "desc": "Fusil unique de la mission principale Sunset (Chapitre 4) : avant de t'échapper de la péniche de Raul, Jason le prend dans le coffre à armes de Raul, avec le Raul's Heist 556.",
+   "x": 1334,
+   "y": -151,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/unique-weapon-098/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-415",
+   "nom": "Airgator Airboat 09",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "",
+   "x": -4067,
+   "y": -4854,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-415/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-magazine-162",
+   "nom": "Pêche",
+   "categorie": "collection",
+   "type": "Magazine ou BD",
+   "desc": "Dans la supérette Righto Cash & Carry, sur le présentoir à magazines à droite en entrant par l'entrée principale.",
+   "x": -2767,
+   "y": -3353,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/magazine-162/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-370",
+   "nom": "Conteneur SCOOP (aéroport)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "",
+   "x": -2788,
+   "y": -788,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-370/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-877",
+   "nom": "Un agent immobilier vole ta voiture",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un agent immobilier t'interpelle : si tu sors de ta voiture, il accourt et la prend, puis la voiture apparaît comme mise en fourrière.",
+   "x": 1631,
+   "y": 2353,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-877/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-878",
+   "nom": "L'avocat de la benne",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "S'il te voit avec un sac de rangement, il te demande des bijoux et te donne le pistolet Dumpster K17 MCD.",
+   "x": 1311,
+   "y": 1859,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-878/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-879",
+   "nom": "Des gens essaient de voler ta voiture",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Trois personnes sortent de leur camion blanc et essaient de voler ton véhicule.",
+   "x": -4488,
+   "y": -219,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-879/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-meteorite-331",
+   "nom": "Fragment de météorite (grotte sous-marine)",
+   "categorie": "collection",
+   "type": "Météorite",
+   "desc": "Trouve la grande épave, puis nage vers le bas dans la direction où pointe le bateau : la grotte est là.",
+   "x": -1399,
+   "y": -5706,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/meteorite-331/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-231",
+   "nom": "Victime d'un tueur en série (voiture rose, casse)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Un corps à l'arrière de la voiture rose dans la casse.",
+   "x": -6541,
+   "y": 3928,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-231/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-371",
+   "nom": "Conteneur SCOOP (Duke 556)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Contient un fusil d'assaut Duke 556.",
+   "x": -7012,
+   "y": -6348,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-371/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-895",
+   "nom": "Caisse jaune (haut de la cuve)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "",
+   "x": -2488,
+   "y": 698,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-895/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-372",
+   "nom": "Conteneur SCOOP (sticky bombs)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Surtout des bombes collantes.",
+   "x": -7185,
+   "y": -6280,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-372/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-896",
+   "nom": "Caisse jaune (toit du centre commercial)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le toit du centre commercial, sur le pilier rond.",
+   "x": -1723,
+   "y": -2436,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-896/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-373",
+   "nom": "Caisse SCOOP (munitions de sniper)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Munitions de sniper.",
+   "x": -7217,
+   "y": -6413,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-373/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-parking-garage-034",
+   "nom": "Garage · Gator Plaza Parking",
+   "categorie": "services",
+   "type": "Parking",
+   "desc": "",
+   "x": -1908,
+   "y": -2454,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/parking-garage-034/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-897",
+   "nom": "Caisse jaune (toit)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le toit du bâtiment.",
+   "x": 1492,
+   "y": 1261,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-897/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-898",
+   "nom": "Caisse jaune (hangar)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À l'intérieur du hangar. Contient de l'argent.",
+   "x": -7291,
+   "y": -6380,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-898/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-899",
+   "nom": "Caisse jaune (table sur le toit)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le toit du bâtiment. Contient de l'argent liquide.",
+   "x": 1460,
+   "y": 1216,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-899/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-374",
+   "nom": "Caisse SCOOP (abri à bateaux)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Derrière le troisième abri à bateaux.",
+   "x": 402,
+   "y": 3316,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-374/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-880",
+   "nom": "Le tuyau contre une cigarette",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un PNJ te demande une cigarette quand tu sors de la supérette. Donne-lui-en une et il te parle d'une planque du gang San4San que tu peux braquer.",
+   "x": -1020,
+   "y": 1536,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-880/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-900",
+   "nom": "Caisse jaune (dépôt de carburant)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Au dépôt de carburant.",
+   "x": -7166,
+   "y": -6759,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-900/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-375",
+   "nom": "Conteneur SCOOP (munitions)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Sur le côté d'un hangar.",
+   "x": -7047,
+   "y": -6794,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-375/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-249",
+   "nom": "Clé à molette",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Dans la caravane sous le pont, sur le lit.",
+   "x": -690,
+   "y": 1516,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-249/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-901",
+   "nom": "Caisse jaune (hangar des APC)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À l'intérieur du hangar des APC.",
+   "x": -7288,
+   "y": -6934,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-901/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-379",
+   "nom": "Meth cristal (chambre aux chats)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans la chambre aux chats, en haut du lit.",
+   "x": -686,
+   "y": 1609,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-379/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-416",
+   "nom": "Albany Buccaneer '65",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "",
+   "x": -658,
+   "y": 1609,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-416/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-881",
+   "nom": "Renifleur d'essence",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme sniffe de l'essence dans un réservoir.",
+   "x": -5286,
+   "y": 3596,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-881/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-parachuting-035",
+   "nom": "Parachute (tour)",
+   "categorie": "activites",
+   "type": "Saut en parachute",
+   "desc": "Tout en haut de la tour, il y a un parachute : tu peux donc sauter.",
+   "x": -2669,
+   "y": -4179,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/parachuting-035/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-417",
+   "nom": "MTL Dump Truck",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Dans la carrière.",
+   "x": -5740,
+   "y": -582,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-417/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-418",
+   "nom": "Emperor Sultan (tout-terrain)",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Emperor Sultan tunée pour le tout-terrain, déverrouillée.",
+   "x": -4599,
+   "y": 4449,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-418/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-324",
+   "nom": "Coffre-fort (arrière-boutique de la supérette)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Dans l'arrière-boutique de la supérette.",
+   "x": 949,
+   "y": 2913,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-324/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-883",
+   "nom": "Crise de panique d'un caissier",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Essaie de braquer le magasin : le caissier fait une crise de panique et te demande d'aller chercher son vapoteur de CBD médicinal.",
+   "x": 938,
+   "y": 2918,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-883/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-884",
+   "nom": "Homme attaqué par un alligator",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Un homme est attaqué par un alligator dans l'eau.",
+   "x": -4438,
+   "y": -4446,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-884/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-381",
+   "nom": "Cannabis (table)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Un sachet de cannabis sur la table à l'intérieur de la maison.",
+   "x": -6424,
+   "y": 3806,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-381/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-885",
+   "nom": "Attaqué par les Kolts",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Dans le magasin, un membre des Kolts peut te repérer et appeler son gang : des Kolts à moto ouvrent le feu quand tu sors du magasin.",
+   "x": -6748,
+   "y": 4032,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-885/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-419",
+   "nom": "Chariot télescopique HVY TH42",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Garé près des conteneurs.",
+   "x": -5263,
+   "y": -854,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-419/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-325",
+   "nom": "Coffre-fort (arrière-boutique de la supérette)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Dans l'arrière-boutique de la supérette.",
+   "x": 1644,
+   "y": 1740,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-325/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-treasure-062",
+   "nom": "Trésor de Kenton (installation Burg)",
+   "categorie": "collection",
+   "type": "Trésor",
+   "desc": "Sur le fond marin, à côté d'un extincteur, près de l'un des supports de l'installation sous-marine Burg.",
+   "x": 868,
+   "y": 5476,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/treasure-062/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-420",
+   "nom": "Blade 500",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Un hors-bord amarré au quai de la Vice Beach Marina.",
+   "x": 1398,
+   "y": -148,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-420/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-049",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur un bateau qui apparaît parfois au bout du côté nord du quai.",
+   "x": 1366,
+   "y": 1639,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-049/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-382",
+   "nom": "Cocaïne (deux demi-briques)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur une étagère du garage, à côté de la Bravado Youga.",
+   "x": 1790,
+   "y": 738,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-382/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-902",
+   "nom": "Caisse jaune (toilettes de chantier)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "À l'intérieur des toilettes mobiles.",
+   "x": -4356,
+   "y": -3361,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-902/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-vehicle-spawn-421",
+   "nom": "Imponte Ruiner '82",
+   "categorie": "vehicules",
+   "type": "Véhicule remarquable",
+   "desc": "Garée dans l'allée de la maison.",
+   "x": -3027,
+   "y": -6392,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/vehicle-spawn-421/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-376",
+   "nom": "Conteneur SCOOP (bière)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Un conteneur SCOOP plein de bière.",
+   "x": -6626,
+   "y": -6711,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-376/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-903",
+   "nom": "Caisse jaune (tour radar)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur la plateforme supérieure de la tour radar.",
+   "x": -6631,
+   "y": -6612,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-903/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-383",
+   "nom": "Caisse noire (bureau)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur le bureau dans le bureau.",
+   "x": -2610,
+   "y": -1568,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-383/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-384",
+   "nom": "Purple Drank (cuisine du bureau)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans la cuisine du bureau.",
+   "x": -2612,
+   "y": -1562,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-384/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-random-event-886",
+   "nom": "Homme affamé dans ta voiture",
+   "categorie": "missions",
+   "type": "Événement aléatoire",
+   "desc": "Gare-toi ici (par exemple pendant la mission secondaire pour sauver le chimpanzé) : à ton retour, un homme dort sur le siège conducteur. Réveille-le et choisis si tu veux l'aider.",
+   "x": -2128,
+   "y": -1991,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/random-event-886/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-041",
+   "nom": "Casquette Cone Castle",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Accrochée à un parasol devant Cone Castle.",
+   "x": -4104,
+   "y": -2473,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-041/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-042",
+   "nom": "Casquette de baseball Tuff",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur une plateforme métallique à l'angle de la rampe de skate, reliée au toit de la maison.",
+   "x": -2590,
+   "y": -3129,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-042/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-043",
+   "nom": "Masque de luchador",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur une table dans la caravane près du ring de catch dans l'arrière-cour. Frappe deux fois à la porte et bats d'abord le catcheur.",
+   "x": -2829,
+   "y": -3348,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-043/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-044",
+   "nom": "Lunettes aviateur drapeau américain",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur une table dans le bar isolé qui flotte en pleine mer.",
+   "x": -5524,
+   "y": -5986,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-044/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-045",
+   "nom": "Lunettes Verdant",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur la poutre supérieure du pont, près des cordes de saut à l'élastique au milieu. Monte les échelles côté nord, en passant le niveau avec le parachute.",
+   "x": -6130,
+   "y": 389,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-045/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-046",
+   "nom": "Lunettes enveloppantes de sport",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Sur le dessus du frigo, à l'intérieur de la tour de guet anti-incendie.",
+   "x": -4250,
+   "y": 6547,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-046/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-047",
+   "nom": "Chemise hawaïenne",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Dans le monde alternatif auquel tu accèdes à la dernière étape de l'easter egg de la sous-station.",
+   "x": -1564,
+   "y": -3593,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-047/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-048",
+   "nom": "Chemise Circles of Hell",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Récompense du défi de ce camping de montagne : mange quelque chose sur le trône en bois sculpté, puis survis. Le Hellspawn Comshot 12 est appuyé contre le trône.",
+   "x": -4829,
+   "y": 5092,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-048/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-unique-weapon-099",
+   "nom": "Raul's Heist 556",
+   "categorie": "armes",
+   "type": "Arme unique",
+   "desc": "Fusil unique de la mission principale Sunset (Chapitre 4) : avant de t'échapper de la péniche de Raul, Jason le prend dans le coffre à armes de Raul, avec le Raul's CQB 556.",
+   "x": 1340,
+   "y": -151,
+   "photo_amont": false,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/unique-weapon-099/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-weapon-spawn-251",
+   "nom": "Raquette de tennis",
+   "categorie": "armes",
+   "type": "Arme au sol",
+   "desc": "Sur le mur de droite du garage, à côté du cabriolet Comet S2, avec quelques balles de tennis.",
+   "x": 151,
+   "y": 3556,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/weapon-spawn-251/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-377",
+   "nom": "Caisse SCOOP (premier étage)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Une caisse SCOOP en bois au premier étage : brise-la pour l'ouvrir.",
+   "x": -1100,
+   "y": -2421,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-377/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-904",
+   "nom": "Caisse jaune (cabine téléphonique murale)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Dans la cabine téléphonique sur le mur du bâtiment, en haut de l'escalier. Un membre y a trouvé de l'argent.",
+   "x": 1357,
+   "y": 556,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-904/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-scoop-container-378",
+   "nom": "Conteneur SCOOP (sticky bombs)",
+   "categorie": "collection",
+   "type": "Conteneur SCOOP",
+   "desc": "Un joueur y a trouvé des bombes collantes.",
+   "x": -1479,
+   "y": -3419,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/scoop-container-378/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-385",
+   "nom": "Caisse d'argent (bureau de la station-service)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans l'arrière-boutique de la station-service Xero. Un membre y a trouvé 1 810 $.",
+   "x": -1435,
+   "y": 2498,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-385/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-386",
+   "nom": "Champignons (eau peu profonde)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Un paquet de champignons dans l'eau peu profonde, juste après la chaise en plastique.",
+   "x": -1745,
+   "y": 7164,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-386/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-232",
+   "nom": "Scott Storch au piano",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Le producteur Scott Storch joue du piano ici.",
+   "x": 1958,
+   "y": 1137,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-232/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-387",
+   "nom": "Cannabis et Purple Drank (garage)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Sur l'étagère du fond du garage : la porte est sur le côté gauche de la maison.",
+   "x": -477,
+   "y": 4429,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-387/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-hidden-package-380",
+   "nom": "Purple Drank (garage)",
+   "categorie": "collection",
+   "type": "Paquet caché",
+   "desc": "Dans le coin arrière gauche du garage : entre par la porte latérale non verrouillée.",
+   "x": -14,
+   "y": 3529,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/hidden-package-380/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-safe-326",
+   "nom": "Coffre-fort (Eager Beaver, Port Gellhorn)",
+   "categorie": "argent",
+   "type": "Coffre-fort",
+   "desc": "Dans l'arrière-boutique d'Eager Beaver, sur le bureau à gauche de l'ordinateur. Aucun code nécessaire.",
+   "x": -6358,
+   "y": 2743,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/safe-326/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-233",
+   "nom": "Installation d'enregistrement vidéo (garage)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Un équipement vidéo amateur complet dans le garage : caméra, lumières et parapluie réflecteur. Une injection d'adrénaline traîne sur la table avec les sacs de protéines.",
+   "x": -20,
+   "y": 3523,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-233/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-905",
+   "nom": "Caisse jaune (carte Vice City Flamingos)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Un membre y a trouvé une carte Vice City Flamingos.",
+   "x": -3462,
+   "y": 7565,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-905/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-clothing-pickups-051",
+   "nom": "Équipement de plongée",
+   "categorie": "collection",
+   "type": "Tenue à récupérer",
+   "desc": "Plusieurs équipements de plongée près de la cabane, pour les grottes voisines.",
+   "x": -4520,
+   "y": 2655,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/clothing-pickups-051/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-easter-egg-234",
+   "nom": "Tapis de course utilisable (garage)",
+   "categorie": "secrets",
+   "type": "Easter egg",
+   "desc": "Un tapis de course utilisable dans le garage. La porte du garage est déverrouillée et une porte à l'intérieur mène au reste de la maison.",
+   "x": -20,
+   "y": 3512,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/easter-egg-234/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-yellow-loot-box-906",
+   "nom": "Caisse jaune (château d'eau)",
+   "categorie": "collection",
+   "type": "Caisse jaune",
+   "desc": "Sur le dessus du château d'eau : tire sur la planche qui le retient pour le faire tomber, ou rejoins-le par les airs. Un membre y a trouvé des bijoux.",
+   "x": -5010,
+   "y": -2499,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/yellow-loot-box-906/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-cocaine-flamingo-067",
+   "nom": "Flamant à cocaïne (coin du bâtiment)",
+   "categorie": "collection",
+   "type": "Flamant à cocaïne",
+   "desc": "Au coin du bâtiment.",
+   "x": -8006,
+   "y": -513,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/cocaine-flamingo-067/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  },
+  {
+   "id": "o-card-americas-next-top-hooker-039",
+   "nom": "Kalvyn · America's Next Top Hooker card (boîte jaune)",
+   "categorie": "collection",
+   "type": "Carte à collectionner",
+   "desc": "Boîte jaune signalée par les joueurs avec une carte dedans. Son contenu peut être aléatoire : ce n’est pas un emplacement fixe de la carte.",
+   "x": -3686,
+   "y": 6944,
+   "photo_amont": true,
+   "lien_amont": "https://fbritoferreira.github.io/gta6/l/card-americas-next-top-hooker-039/",
+   "sources_lues": [
+    "Open GTA 6 Map (révision 4ac970d2)"
+   ],
+   "statut_verification": "une seule source communautaire : repère provisoire « indicatif » au mieux",
+   "a_faire": "chercher une seconde source indépendante (GamesDB, GTA Wiki, guide fiable) avant publication ; doublon à moins de 60 unités ?"
+  }
+ ]
+}
