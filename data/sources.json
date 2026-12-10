@@ -653,5 +653,31 @@
  "gamesdb-rebla": {
   "n": "GamesDB",
   "u": "https://gamesdb.gg/gta-6/vehicles/ubermacht-rebla-gts"
+ },
+ "rockstar-editions": {
+  "n": "Rockstar Games : éditions de GTA VI (officiel)",
+  "u": "https://www.rockstargames.com/VI/editions",
+  "official": true
+ },
+ "rockstar-gtaplus": {
+  "n": "Rockstar Games : GTA+ (officiel)",
+  "u": "https://www.rockstargames.com/VI/gta-plus",
+  "official": true
+ },
+ "gamesgg-garages": {
+  "n": "games.gg : All Garage Locations and Their Prices",
+  "u": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+ },
+ "meowdb-garages": {
+  "n": "NiaMeowDB : garages de GTA VI",
+  "u": "https://meowdb.com/gta6/garages"
+ },
+ "beebom-garages": {
+  "n": "Beebom : All GTA 6 Garage Locations",
+  "u": "https://beebom.com/gta-6-garage-locations/"
+ },
+ "beebom-1010": {
+  "n": "Beebom : 1010 Mural Locations",
+  "u": "https://beebom.com/gta-6-1010-mural-locations/"
  }
 }

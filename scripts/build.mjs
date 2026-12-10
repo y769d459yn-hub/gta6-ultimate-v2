@@ -2605,6 +2605,83 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: glFaq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }, { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] }));
 }
+// ---------- GARAGES ET PROPRIÉTÉS (data/garages.json) : comparateur, suivi des garages possédés, budget ----------
+if (fs.existsSync(path.join(ROOT, 'data', 'garages.json'))) {
+  const G = read('garages.json'), p = 'garages/', R = R_(p);
+  const SECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers' };
+  const TYPES = { achat: ['À acheter', 'dollar', '#3ddc84'], histoire: ['Offert par l’histoire', 'flag', '#ff3d6e'], secret: ['Secret', 'secret', '#b388ff'], edition: ['Édition', 'star', '#ffb300'], gtaplus: ['GTA+', 'badge', '#19d3e3'] };
+  const prix = (n) => (n == null ? '' : `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`);
+  const srcs = (ids) => (ids || []).filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const mis = (id) => (id && MIS[id] ? `<a href="${R}missions/${id}/">${esc(MIS[id].nom)}</a>` : '');
+  const achats = G.proprietes.filter((x) => x.type === 'achat');
+  const total = achats.reduce((s, x) => s + x.prix, 0), totalR = achats.reduce((s, x) => s + x.prixReduit, 0);
+  const carte = (x) => {
+    const [tn, ti, tc] = TYPES[x.type], f = x.carte && mapIndex[x.carte];
+    const infos = [
+      x.type === 'achat' ? `<div><dt>Prix</dt><dd><b>${prix(x.prix)}</b> · ${prix(x.prixReduit)} avec la réduction</dd></div>` : `<div><dt>Prix</dt><dd>Gratuit</dd></div>`,
+      `<div><dt>Places</dt><dd>${x.places ? x.places : 'non précisé'}</dd></div>`,
+      `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
+      x.deblocage ? `<div class="gar-wide"><dt>Comment l’obtenir</dt><dd>${esc(x.deblocage)}${x.mission ? ` (mission ${mis(x.mission)})` : ''}</dd></div>` : '',
+      x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
+      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
+    ].join('');
+    return `<li class="gar-it" data-gar-item data-type="${x.type}" data-secteur="${x.secteur}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
+    <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
+    <h3 class="gar-n">${esc(x.nom)}</h3>${x.variantes ? `<p class="gar-var">Aussi écrit : ${x.variantes.map(esc).join(', ')}</p>` : ''}
+    <p class="gar-lieu">${icon('pin')}${esc(x.zone)}</p>
+    <dl class="gar-dl">${infos}</dl>
+    ${x.note ? `<p class="gar-note">${icon('alert')}${esc(x.note)}</p>` : ''}
+    <div class="gar-act">${f ? `<a class="btn btn--ghost" href="${R}carte/?focus=${esc(x.carte)}">${icon('map')}Sur la carte</a>` : ''}<button type="button" class="btn btn--ghost gar-own" data-gar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button></div>
+    <p class="gar-src">Sources : ${srcs(x.sources)}</p>
+  </li>`;
+  };
+  const sects = [...new Set(G.proprietes.map((x) => x.secteur))];
+  const faq = [
+    ['Combien coûtent tous les garages de GTA 6 ?', `Les ${achats.length} garages à vendre coûtent ${prix(total)} au total, ou ${prix(totalR)} avec la réduction de ${Math.round(G.achat.reduction.taux * 100)} %. Le moins cher est à ${prix(Math.min(...achats.map((x) => x.prix)))}, le plus cher à ${prix(Math.max(...achats.map((x) => x.prix)))}.`],
+    ['Comment acheter un garage dans GTA 6 ?', `${G.achat.deblocage} Les garages s’achètent ensuite depuis cette appli.`],
+    ['Comment avoir la réduction sur les garages ?', G.achat.reduction.condition],
+    ['Quel trophée pour les garages ?', `${G.achat.trophee.nom} : ${G.achat.trophee.condition}`],
+    ['Combien de voitures dans un garage ?', `${G.achat.capacite} Les garages offerts par l’histoire peuvent en avoir plus : jusqu’à 3 places au Pegassi Residences.`]
+  ];
+  const body = `<section class="wrap section gar-page" data-gar data-total="${achats.length}">
+  <header class="gar-head">
+    <p class="kicker">${icon('garage')}Guide pratique</p>
+    <h1 class="h1">Garages et propriétés de GTA 6</h1>
+    <p class="lead">Tous les garages connus : prix normal et réduit, nombre de places, déblocage et emplacement sur la carte. Coche ceux que tu possèdes pour suivre ton budget et le trophée ${esc(G.achat.trophee.nom)}.</p>
+  </header>
+  <div class="gar-suivi" aria-live="polite">
+    <div class="gar-prog"><p><b data-gar-n>0</b> / ${achats.length} garages à vendre possédés <small>trophée ${esc(G.achat.trophee.nom)}</small></p><div class="gar-bar"><span data-gar-bar style="width:0%"></span></div></div>
+    <div class="gar-budget"><p>Reste à payer : <b data-gar-reste>${prix(total)}</b></p>
+      <label class="gar-red"><input type="checkbox" data-gar-red> Réduction de ${Math.round(G.achat.reduction.taux * 100)} % (épargne BuckMe)</label>
+      <label class="gar-cash">Mon argent : <input type="number" inputmode="numeric" min="0" step="1000" placeholder="0" data-gar-cash> $</label>
+      <p class="gar-apres" data-gar-apres hidden></p></div>
+    <p class="gar-sync">Tes garages cochés apparaissent comme « visités » sur la carte et sont sauvegardés avec ton compte.</p>
+  </div>
+  <div class="gar-filtres" role="group" aria-label="Filtrer les garages">
+    <div class="gar-chips"><button type="button" class="chip" data-gar-type="" aria-pressed="true">Tous <small>${G.proprietes.length}</small></button>${Object.entries(TYPES).map(([id, [n, ic, c]]) => `<button type="button" class="chip" data-gar-type="${id}" aria-pressed="false" style="--c:${c}">${icon(ic)}${n} <small>${G.proprietes.filter((x) => x.type === id).length}</small></button>`).join('')}</div>
+    <div class="gar-sel">
+      <label>Secteur <select data-gar-sect><option value="">Tous</option>${sects.map((s) => `<option value="${s}">${esc(SECT[s] || s)}</option>`).join('')}</select></label>
+      <label>Places <select data-gar-places><option value="0">Toutes</option><option value="2">2 ou plus</option><option value="3">3 ou plus</option></select></label>
+      <label>Trier <select data-gar-tri><option value="">Par type</option><option value="prix">Prix croissant</option><option value="-places">Plus de places</option></select></label>
+      <label class="gar-cache"><input type="checkbox" data-gar-masq> Masquer ceux que j’ai</label>
+    </div>
+  </div>
+  <p class="gar-vide" data-gar-vide hidden>Aucun garage ne correspond à ces filtres.</p>
+  <ul class="gar-grid" data-gar-list>${G.proprietes.map(carte).join('')}</ul>
+  <section class="gar-sec" aria-labelledby="gar-planques"><h2 class="gl-h" id="gar-planques">${icon('home')}Planques de l’histoire</h2>
+    <p>${esc(G.planques_note)}</p>
+    <ul class="gar-pl">${G.planques.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} · chapitre ${x.chapitre}<br><small>De ${mis(x.debut) || '?'}${x.fin ? ` à ${mis(x.fin)}` : ' jusqu’à la fin'}</small>${x.carte && mapIndex[x.carte] ? ` <a href="${R}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>
+    <p class="gar-src">Sources : ${srcs(G.planques_sources)}</p></section>
+  <details class="gar-sec gar-nc"><summary>${icon('question')}Garages signalés, non confirmés (${G.non_confirmes.length})</summary>
+    <ul>${G.non_confirmes.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} — ${esc(x.signale)}</li>`).join('')}</ul></details>
+  <p class="gar-pas">${icon('info')}${esc(G.pas_des_garages)}</p>
+  <section class="gl-guide"><h2 class="gl-h">${icon('question')}Questions fréquentes</h2>
+    <div class="gl-faq">${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div>
+    <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est marquée confirmée qu’avec au moins deux sources indépendantes ou une source officielle Rockstar.</p></section>
+</section>`;
+  emit(p, layout({ p, title: 'Garages GTA 6 : prix, places, emplacements et trophée', desc: descSEO(`Les ${G.proprietes.length} garages de GTA 6 : prix normal et réduit, places, déblocage, carte, suivi des garages possédés et budget pour le trophée ${G.achat.trophee.nom}.`), body, cls: 'p-list p-garages', scripts: ['garages.js'], styles: ['garages.css'], crumbs: [['Accueil', ''], ['Dossiers', 'dossiers/'], ['Garages', p]],
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] }));
+}
 // ---------- FICHE GLITCH ----------
 for (const g of GLITCHS) {
   const p = `glitchs/${g.slug}/`, R = R_(p);
