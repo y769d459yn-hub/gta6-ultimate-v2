@@ -699,5 +699,17 @@
  "gamesgg-money": {
   "n": "games.gg : GTA 6, le système d'argent expliqué",
   "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/"
+ },
+ "gtawiki-armes": {
+  "n": "GTA Wiki : Weapons in GTA VI (tableau)",
+  "u": "https://gta.wiki/w/Weapons_in_GTA_VI/table"
+ },
+ "meowdb-armes": {
+  "n": "NiaMeowDB : armes de GTA VI (prix et boutiques)",
+  "u": "https://meowdb.com/gta6/weapons"
+ },
+ "meowdb-armes-uniques": {
+  "n": "NiaMeowDB : armes uniques",
+  "u": "https://meowdb.com/gta6/unique-weapons"
  }
 }

@@ -1,0 +1,1620 @@
+{
+ "_note": "Catalogue des armes. Liste des modèles : GTA Wiki (Weapons in GTA VI/table, révision du 09/12/2026 ; la liste du wiki mêle jeu et anciennes fuites) recoupée avec NiaMeowDB (page des armes, 29/11). Un modèle est « confirmé » s'il apparaît chez NiaMeowDB ou dans une arme unique de notre carte. Prix et boutiques : NiaMeowDB seulement, à confirmer. Variantes uniques : repères de notre carte.",
+ "verifie": "2026-12-10",
+ "sources": [
+  "gtawiki-armes",
+  "meowdb-armes",
+  "meowdb-armes-uniques"
+ ],
+ "armes": [
+  {
+   "id": "baseball-bat",
+   "nom": "Batte de baseball",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "bushcraft-knife",
+   "nom": "Couteau de bushcraft",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 230,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "combat-knife",
+   "nom": "Couteau de combat",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 285,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "diving-knife",
+   "nom": "Couteau de plongée",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "edc-knife",
+   "nom": "Couteau EDC",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 275,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "knuckle-dusters",
+   "nom": "Poing américain",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 95,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "pipe-wrench",
+   "nom": "Clé à molette",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "hammer",
+   "nom": "Marteau",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "hunting-knife",
+   "nom": "Couteau de chasse",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "pool-cue",
+   "nom": "Queue de billard",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "switchblade",
+   "nom": "Cran d'arrêt",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "mini-golf-club",
+   "nom": "Club de mini-golf",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "38",
+   "nom": ".38",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1075,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Cargo H&L .38",
+     "carte": "o-weapon-spawn-071"
+    },
+    {
+     "nom": "Lyle's H&L .38",
+     "carte": "o-unique-weapon-009"
+    },
+    {
+     "nom": "Ride Free H&L .38",
+     "carte": "o-unique-weapon-022"
+    },
+    {
+     "nom": "H&L .38 de Donnie",
+     "carte": "o-unique-weapon-039"
+    },
+    {
+     "nom": "Jack Sheepe H&L .38",
+     "carte": "o-unique-weapon-045"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "1922",
+   "nom": "1922",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 1050,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Pistolets 1922 Money Bag et Deadringer",
+     "carte": "o-weapon-spawn-066"
+    },
+    {
+     "nom": "Pistolet 1922 de Martha",
+     "carte": "o-weapon-spawn-067"
+    },
+    {
+     "nom": "The Silver 1922",
+     "carte": "o-unique-weapon-067"
+    },
+    {
+     "nom": "Brainwasher 1922",
+     "carte": "o-unique-weapon-071"
+    },
+    {
+     "nom": "Deadringer 1922",
+     "carte": "o-unique-weapon-077"
+    },
+    {
+     "nom": "1922 de Brian",
+     "carte": "o-unique-weapon-087"
+    },
+    {
+     "nom": "1922 de Raul",
+     "carte": "o-unique-weapon-086"
+    },
+    {
+     "nom": "1922 de Monty",
+     "carte": "o-unique-weapon-091"
+    },
+    {
+     "nom": "President Russo's Pistol",
+     "carte": "o-unique-weapon-040"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "akulus",
+   "nom": "Akulus",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3000,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Swamp Bait Akulus",
+     "carte": "o-weapon-spawn-055"
+    },
+    {
+     "nom": "Kingfishers Akulus",
+     "carte": "o-weapon-spawn-073"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "drx",
+   "nom": "DRX",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Prestige Firearms",
+     "prix": 2100,
+     "carte": "o-ammu-nation-021"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "The Patriarch DRX",
+     "carte": "o-unique-weapon-008"
+    },
+    {
+     "nom": "Rogue Alpha DRX",
+     "carte": "o-unique-weapon-064"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "es9",
+   "nom": "ES9",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 700,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Quarter Mile ES9",
+     "carte": "o-unique-weapon-003"
+    },
+    {
+     "nom": "Sand Storm ES9",
+     "carte": "o-unique-weapon-066"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "es18",
+   "nom": "ES18",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Prestige Firearms",
+     "prix": 1550,
+     "carte": "o-ammu-nation-021"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "The Guardian ES18",
+     "carte": "o-unique-weapon-044"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "flasher",
+   "nom": "Flasher",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "k17",
+   "nom": "K17",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 975,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "PTT Youngin$ K17",
+     "carte": "o-unique-weapon-004"
+    },
+    {
+     "nom": "San4San K17",
+     "carte": "o-unique-weapon-005"
+    },
+    {
+     "nom": "Nite Raptor K17",
+     "carte": "o-unique-weapon-065"
+    },
+    {
+     "nom": "K17 d'EJ",
+     "carte": "o-unique-weapon-084"
+    },
+    {
+     "nom": "K17 de DWNPLY",
+     "carte": "o-unique-weapon-092"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "k17-mcd",
+   "nom": "K17 MCD",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Prestige Firearms",
+     "prix": 1700,
+     "carte": "o-ammu-nation-021"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Stoner K17 MCD",
+     "carte": "o-unique-weapon-007"
+    },
+    {
+     "nom": "K17 MCD de la benne",
+     "carte": "o-unique-weapon-089"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "kalinga-50",
+   "nom": "Kalinga .50",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Prestige Firearms",
+     "prix": 3100,
+     "carte": "o-ammu-nation-021"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "morgan",
+   "nom": "Morgan",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "mustang-357",
+   "nom": "Mustang .357",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1800,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Couch Potato Mustang .357",
+     "carte": "o-weapon-spawn-078"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "nipper-38",
+   "nom": "Nipper .38",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 550,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Zodiac Nipper .38",
+     "carte": "o-weapon-spawn-064"
+    },
+    {
+     "nom": "Turnt Nipper .38",
+     "carte": "o-weapon-spawn-076"
+    },
+    {
+     "nom": "Mahi Nipper .38",
+     "carte": "o-unique-weapon-047"
+    },
+    {
+     "nom": "Low Point Nipper .38",
+     "carte": "o-unique-weapon-083"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "shocker",
+   "nom": "Shocker",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "wcr1",
+   "nom": "WCR1",
+   "famille": "Pistolets et revolvers",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Martez Empeños",
+     "prix": 600,
+     "carte": "o-ammu-nation-014"
+    }
+   ],
+   "statut": "confirme",
+   "uniques_carte": [
+    {
+     "nom": "Iron & Oak WCR-1",
+     "carte": "o-unique-weapon-063"
+    }
+   ]
+  },
+  {
+   "id": "moreland-850",
+   "nom": "Moreland 850",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 700,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Gutterball Moreland 850",
+     "carte": "o-unique-weapon-002"
+    },
+    {
+     "nom": "Watcher Pro Moreland 850",
+     "carte": "o-unique-weapon-059"
+    },
+    {
+     "nom": "CPD Moreland 850",
+     "carte": "o-unique-weapon-078"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "gorse-425",
+   "nom": "Gorse 425",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 850,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "San4San Gorse 425",
+     "carte": "o-unique-weapon-026"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "longshot",
+   "nom": "Longshot",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1425,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Woodhatch Longshot",
+     "carte": "o-unique-weapon-046"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "shortstraw",
+   "nom": "Shortstraw",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1625,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Final Chapter Shortstraw",
+     "carte": "o-unique-weapon-027"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "drifter",
+   "nom": "Drifter",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 1150,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Dirty Drifter",
+     "carte": "o-unique-weapon-010"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "hobo",
+   "nom": "Hobo",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 1325,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Backdoor Hobo",
+     "carte": "o-unique-weapon-058"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "az1200",
+   "nom": "AZ1200",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2300,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Nitepower AZ1200",
+     "carte": "o-unique-weapon-057"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "verro",
+   "nom": "Verro",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2700,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Throttler Verro",
+     "carte": "o-unique-weapon-028"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "super400",
+   "nom": "Super400",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2825,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Hostile Super400",
+     "carte": "o-unique-weapon-029"
+    },
+    {
+     "nom": "Bruiser Super400",
+     "carte": "o-unique-weapon-056"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "kvga-12",
+   "nom": "KVGA-12",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3650,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Final Chapter KVGA-12",
+     "carte": "o-unique-weapon-030"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "comshot-12",
+   "nom": "Comshot 12",
+   "famille": "Fusils à pompe",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3825,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Hellspawn Comshot 12",
+     "carte": "o-unique-weapon-006"
+    },
+    {
+     "nom": "Comshot",
+     "carte": "o-unique-weapon-070"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "type-9",
+   "nom": "Type 9",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1100,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Marabunta Grande Type 9",
+     "carte": "o-unique-weapon-023"
+    },
+    {
+     "nom": "Neon Sunset Type 9",
+     "carte": "o-unique-weapon-060"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "vf5",
+   "nom": "VF5",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2325,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Guardia Brothers VF5",
+     "carte": "o-weapon-spawn-060"
+    },
+    {
+     "nom": "Midlife Crisis VF5",
+     "carte": "o-unique-weapon-080"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "vf5c",
+   "nom": "VF5C",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2600,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "w-10",
+   "nom": "W-10",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 825,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Chromium W-10",
+     "carte": "o-weapon-spawn-057"
+    },
+    {
+     "nom": "Little Friend W-10",
+     "carte": "o-unique-weapon-011"
+    },
+    {
+     "nom": "Moneymaker W-10",
+     "carte": "o-unique-weapon-061"
+    },
+    {
+     "nom": "W-10 de Tyrone",
+     "carte": "o-unique-weapon-094"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "dsg",
+   "nom": "DSG",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1950,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Eris Fresh DSG",
+     "carte": "o-unique-weapon-024"
+    },
+    {
+     "nom": "Pocketblast DSG",
+     "carte": "o-unique-weapon-049"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "dw9",
+   "nom": "DW9",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1750,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme",
+   "uniques_carte": [
+    {
+     "nom": "Dazzler DW-9",
+     "carte": "o-unique-weapon-068"
+    },
+    {
+     "nom": "Furry DW-9",
+     "carte": "o-unique-weapon-088"
+    }
+   ]
+  },
+  {
+   "id": "vatra",
+   "nom": "Vatra",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1200,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Spangled Vatra",
+     "carte": "o-weapon-spawn-059"
+    },
+    {
+     "nom": "Kolt & Associates Vatra",
+     "carte": "o-weapon-spawn-062"
+    },
+    {
+     "nom": "Double Cross Vatra (Heavy SMG)",
+     "carte": "o-weapon-spawn-069"
+    },
+    {
+     "nom": "Chronic Vatra",
+     "carte": "o-unique-weapon-025"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "pd-90",
+   "nom": "PD-90",
+   "famille": "Mitraillettes",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3350,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "556",
+   "nom": "556",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 1450,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Kolt & Associates 556",
+     "carte": "o-weapon-spawn-070"
+    },
+    {
+     "nom": "Cold War 556",
+     "carte": "o-unique-weapon-012"
+    },
+    {
+     "nom": "Clunker 556",
+     "carte": "o-unique-weapon-031"
+    },
+    {
+     "nom": "GRX 556",
+     "carte": "o-unique-weapon-032"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "heathen",
+   "nom": "Heathen",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 2450,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Kingpin Heathen",
+     "carte": "o-weapon-spawn-075"
+    },
+    {
+     "nom": "Vice City Heathen",
+     "carte": "o-unique-weapon-037"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "vf-g1",
+   "nom": "VF-G1",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3700,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "La Polilla Negra VF-G1",
+     "carte": "o-unique-weapon-043"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "kz-59",
+   "nom": "KZ-59",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 1250,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "La Polilla Negra KZ-59",
+     "carte": "o-weapon-spawn-063"
+    },
+    {
+     "nom": "Marabunta Grande KZ-59",
+     "carte": "o-unique-weapon-033"
+    },
+    {
+     "nom": "San4San KZ-59",
+     "carte": "o-unique-weapon-034"
+    },
+    {
+     "nom": "Nightmare KZ-59",
+     "carte": "o-unique-weapon-050"
+    },
+    {
+     "nom": "KZ-59 de Pete",
+     "carte": "o-unique-weapon-074"
+    },
+    {
+     "nom": "Pete's KZ-59 Assault Rifle",
+     "carte": "o-unique-weapon-081"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "hind",
+   "nom": "Hind",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 1700,
+     "carte": null
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Little Cuba Hind",
+     "carte": "o-unique-weapon-048"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "fra",
+   "nom": "FRA",
+   "famille": "Fusils d'assaut",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 2900,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes (selon NiaMeowDB).",
+   "uniques_carte": [
+    {
+     "nom": "Guardia Brothers FRA",
+     "carte": "o-unique-weapon-035"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "mediator",
+   "nom": "Mediator",
+   "famille": "Fusils tactiques",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Martez Empeños",
+     "prix": 900,
+     "carte": "o-ammu-nation-014"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Mossy Mediator",
+     "carte": "o-unique-weapon-054"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "w-14",
+   "nom": "W-14",
+   "famille": "Fusils tactiques",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 1400,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Shack Attack W-14",
+     "carte": "o-unique-weapon-051"
+    },
+    {
+     "nom": "W-14 des Copperheads",
+     "carte": "o-weapon-spawn-105"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "m306",
+   "nom": "M306",
+   "famille": "Fusils tactiques",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Big Shots",
+     "prix": 2375,
+     "carte": "o-ammu-nation-010"
+    }
+   ],
+   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes (selon NiaMeowDB).",
+   "statut": "confirme"
+  },
+  {
+   "id": "m306-tmr",
+   "nom": "M306 TMR",
+   "famille": "Fusils tactiques",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2550,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "condition": "Débloqué avec l'or dans tous les stands de tir (selon NiaMeowDB).",
+   "statut": "confirme"
+  },
+  {
+   "id": "w-22",
+   "nom": "W-22",
+   "famille": "Fusils tactiques",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "laird-350",
+   "nom": "Laird 350",
+   "famille": "Fusils de précision",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Chuck’s Tackle & Shot",
+     "prix": 950,
+     "carte": "o-ammu-nation-006"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Twin's Laird 350",
+     "carte": "o-unique-weapon-013"
+    },
+    {
+     "nom": "Fincredible Laird 350",
+     "carte": "o-unique-weapon-053"
+    },
+    {
+     "nom": "Laird 350 du chasseur",
+     "carte": "o-unique-weapon-079"
+    },
+    {
+     "nom": "Mister Mangrove Laird 350",
+     "carte": "o-unique-weapon-073"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "sm-69",
+   "nom": "SM-69",
+   "famille": "Fusils de précision",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 1850,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "FIB SM-69",
+     "carte": "o-unique-weapon-016"
+    },
+    {
+     "nom": "SM-69 du chasseur cruel",
+     "carte": "o-unique-weapon-036"
+    },
+    {
+     "nom": "Firebreak SM-69",
+     "carte": "o-unique-weapon-052"
+    },
+    {
+     "nom": "Killtelligence SM-69",
+     "carte": "o-unique-weapon-085"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "sms-01",
+   "nom": "SMS-01",
+   "famille": "Fusils de précision",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2150,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "IAA SMS-01",
+     "carte": "o-unique-weapon-014"
+    },
+    {
+     "nom": "SMS-01 du fana d'armes",
+     "carte": "o-unique-weapon-038"
+    },
+    {
+     "nom": "SMS-01 du fana d'armes",
+     "carte": "o-unique-weapon-069"
+    },
+    {
+     "nom": "SMS-01 du fana d'armes",
+     "carte": "o-unique-weapon-090"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "ff-sr",
+   "nom": "FF-SR",
+   "famille": "Fusils de précision",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 2950,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Internal Affairs FF-SR",
+     "carte": "o-unique-weapon-015"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "ff-50",
+   "nom": "FF-50",
+   "famille": "Fusils de précision",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 3975,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "uniques_carte": [
+    {
+     "nom": "FF-50 du braconnier de l'île",
+     "carte": "o-unique-weapon-072"
+    },
+    {
+     "nom": "Hunter's Sniper Rifle (reward)",
+     "carte": "o-unique-weapon-041"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "m350",
+   "nom": "M350",
+   "famille": "Mitrailleuses légères",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 10000,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "lmg-6",
+   "nom": "LMG 6",
+   "famille": "Mitrailleuses légères",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Mercenary LMG 6",
+     "carte": "o-unique-weapon-020"
+    },
+    {
+     "nom": "LMG 6 de Francisco",
+     "carte": "o-unique-weapon-093"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "glr40",
+   "nom": "GLR40",
+   "famille": "Lance-projectiles",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "uniques_carte": [
+    {
+     "nom": "Deever Tech GLR40",
+     "carte": "o-unique-weapon-017"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "boomer",
+   "nom": "Boomer",
+   "famille": "Lance-projectiles",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 12000,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "h-at",
+   "nom": "H-AT",
+   "famille": "Lance-projectiles",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "bullhead",
+   "nom": "Bullhead",
+   "famille": "Lance-projectiles",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "flashbangs",
+   "nom": "Grenades aveuglantes",
+   "famille": "Armes de jet",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "frag-grenade",
+   "nom": "Grenade à fragmentation",
+   "famille": "Armes de jet",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "sticky-bombs",
+   "nom": "Bombes collantes",
+   "famille": "Armes de jet",
+   "sources_existence": [
+    "gtawiki-armes",
+    "meowdb-armes"
+   ],
+   "achat": [
+    {
+     "boutique": "Iron & Oak",
+     "prix": 185,
+     "carte": "o-ammu-nation-004"
+    }
+   ],
+   "statut": "confirme"
+  },
+  {
+   "id": "molotovs",
+   "nom": "Cocktails Molotov",
+   "famille": "Armes de jet",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  },
+  {
+   "id": "jerry-can",
+   "nom": "Bidon d'essence",
+   "famille": "Bidon",
+   "sources_existence": [
+    "gtawiki-armes"
+   ],
+   "statut": "a-confirmer"
+  }
+ ],
+ "autres_uniques": [
+  {
+   "nom": "Couteau d'explorateur",
+   "carte": "o-weapon-spawn-077"
+  },
+  {
+   "nom": "Couteau de Tallaloko",
+   "carte": "o-unique-weapon-018"
+  },
+  {
+   "nom": "Couteau requin",
+   "carte": "o-unique-weapon-019"
+  },
+  {
+   "nom": "Couteau de combat du soldat",
+   "carte": "o-unique-weapon-021"
+  },
+  {
+   "nom": "Couteau de Donnie",
+   "carte": "o-unique-weapon-042"
+  },
+  {
+   "nom": "Candy Suxxx Bat",
+   "carte": "o-unique-weapon-082"
+  },
+  {
+   "nom": "Cursed Knife",
+   "carte": "o-unique-weapon-076"
+  }
+ ],
+ "regles": [
+  "Tu peux porter deux armes de poing cachées et deux armes longues, dont une dans le dos ; les autres restent dans le coffre du véhicule (NiaMeowDB, à confirmer).",
+  "La plupart des armes et variantes vendues en boutique ne se modifient pas (NiaMeowDB, à confirmer).",
+  "Une arme perdue peut se récupérer au casier d'armes d'un garage qui en possède un (NiaMeowDB, à confirmer)."
+ ]
+}
