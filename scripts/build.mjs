@@ -1294,6 +1294,9 @@ function blocFiab({ presence, emplacement, obtention }) {
   </dl></details>`;
 }
 // présence : une page de wiki ou de base de données de joueurs n'est pas une confirmation officielle de Rockstar
+// fiabilité revue le 11/12 : les 20 fiches du test SEO gardent leurs voisins calculés avec l'ancien statut (data/verification.json : ancien_statut)
+const estConf = (slug, gel) => { const v = VERIF[slug] || {}; return (gel && v.ancien_statut ? v.ancien_statut : v.statut) === 'confirme'; };
+const alerteNC = (slug, p) => (VERIF[slug] || {}).statut === 'non-confirme' && !GEL_SEO.has(p) ? `\n    <p class="vf-alerte">${icon('alert')}Présence dans le jeu non confirmée</p><p class="vf-resume">${esc(presenceTxt(slug))}</p>` : '';
 const presenceTxt = (slug, srcIds = []) => {
   const v = VERIF[slug] || {};
   const preuves = (v.preuves || []), off = preuves.filter((x) => /rockstar/i.test(x));
@@ -1302,6 +1305,8 @@ const presenceTxt = (slug, srcIds = []) => {
   if (off.length || srcIds.some((id) => SRC[id] && SRC[id].official)) return `Confirmée par Rockstar Games (source officielle)${joueurs.length ? `, et relevée par ${joueurs.join(', ')}` : ''}.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'confirme' && joueurs.length >= 2) return `Recoupée par ${joueurs.join(' et ')} (bases de données de joueurs), pas par une annonce officielle de Rockstar.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'confirme') return `Signalée par ${joueurs.join(', ') || 'une base de joueurs'} seulement, pas encore recoupée.${v.note ? ' ' + v.note : ''}`;
+  if (v.statut === 'non-confirme') return `Non confirmée : depuis la sortie du jeu, ce véhicule ne figure plus dans les bases spécialisées (GTABase, GTA Wiki). Il peut s’agir d’un véhicule vu seulement dans des fuites ou dans un ancien jeu.${v.note ? ' ' + v.note : ''}`;
+  if (v.controle_11_12) return `À confirmer : les bases spécialisées ne listent que le modèle de base ou une autre variante.${v.note ? ' ' + v.note : ''}`;
   return `À confirmer : vue seulement sur GTABase ou gta6guide.fr.${v.note ? ' ' + v.note : ''}`;
 };
 function favBtn(o) {
@@ -1834,7 +1839,7 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
       : `<span class="vc-ou vc-ou--off">${icon('question')}Emplacement à vérifier</span>`;
     return `<article class="card card--veh card--v" style="--c:${c.color}" data-cat="${type}" data-grp="${groupe}" data-known="${known ? 1 : 0}" data-sur="${sur ? 1 : 0}" data-text="${esc(txt)}">
   <a class="vc-link" href="${R}vehicules/${slug}/"><span class="veh-art">${visu}<span class="veh-type">${esc(UN[classe] || classe)}</span></span>
-  <span class="card-body"><span class="card-kicker">${esc(kicker)}</span><b class="card-title">${esc(nom)}</b>${sur ? '' : `<span class="vc-warn">${icon('alert')}Présence à confirmer</span>`}</span></a>
+  <span class="card-body"><span class="card-kicker">${esc(kicker)}</span><b class="card-title">${esc(nom)}</b>${sur ? '' : `<span class="vc-warn">${icon('alert')}${(VERIF[slug] || {}).statut === 'non-confirme' ? 'Présence non confirmée' : 'Présence à confirmer'}</span>`}</span></a>
   ${bouton}
 </article>`;
   };
@@ -1932,7 +1937,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
     <div class="veh-hero vf-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${!PHOTOS[v.slug] && v.catImg ? `<img class="veh-photo" src="${R}catalogue/${v.catImg}" alt="${esc(v.nom)}"${wh('catalogue/' + v.catImg)} fetchpriority="high" decoding="async">` : vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${lieuT ? `<span class="veh-pin">${icon('pin')}${esc(lieuT)}</span>` : ''}</div>
     ${!PHOTOS[v.slug] && v.catImg ? (v.catCredit ? `<p class="veh-credit">Image : ${v.catCreditUrl ? `<a href="${esc(v.catCreditUrl)}" target="_blank" rel="noopener">${esc(v.catCredit)}</a>` : esc(v.catCredit)}</p>` : '') : vehCredit(v)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a></div>
-    <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>
+    <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>${alerteNC(v.slug, p)}
     <p class="vf-resume">${l || principal ? `Emplacement principal signalé à ${esc(reg || (l ? l.nom : ''))}${sur ? '.' : ', encore à vérifier.'}` : `Aucun emplacement fixe connu pour l'instant.`}</p>
   </header>
   <nav class="vf-bref" aria-label="En bref">
@@ -2100,11 +2105,11 @@ for (const x of CATALOGUE.vehicules) {
   const sur = vf.statut === 'confirme';
   const lo = (CAT_CARTE[x.slug] || []).map((id) => mapIndex[id]).filter(Boolean);
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
-  const voisins = (l) => l.filter((y) => y.slug !== x.slug && (VERIF[y.slug] || {}).statut === 'confirme');
+  const voisins = (l) => l.filter((y) => y.slug !== x.slug && estConf(y.slug, GEL_SEO.has(p)));
   const parNom = (l) => [...l].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
-  const grpListe = parNom(CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && (y === x || (VERIF[y.slug] || {}).statut === 'confirme')));
+  const grpListe = parNom(CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && (y === x || estConf(y.slug, GEL_SEO.has(p)))));
   const memeGroupe = voisinsDe(grpListe, x, 4);
-  const mqListe = x.fabricant ? parNom(CATALOGUE.vehicules.filter((y) => y.fabricant === x.fabricant && (y === x || (VERIF[y.slug] || {}).statut === 'confirme'))) : [];
+  const mqListe = x.fabricant ? parNom(CATALOGUE.vehicules.filter((y) => y.fabricant === x.fabricant && (y === x || estConf(y.slug, GEL_SEO.has(p))))) : [];
   const memeMarque = x.fabricant ? voisinsDe(mqListe, x, 6).filter((y) => !memeGroupe.includes(y)).slice(0, 4) : [];
   const mini = (y) => vehRelatedCard(y, R);
   const faits = [
@@ -2125,7 +2130,7 @@ for (const x of CATALOGUE.vehicules) {
       return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)} dans GTA 6"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}</figcaption>` : ''}</figure>`;
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
-    <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>
+    <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>${alerteNC(x.slug, p)}
     ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
   </header>
   ${(() => {

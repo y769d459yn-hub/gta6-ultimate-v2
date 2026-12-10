@@ -1,5 +1,5 @@
 {
- "info": "Vérification de présence dans GTA 6 (22/11/2026) : site officiel Rockstar, GTA Wiki, GTABase, gta6guide.fr. Généré par tools/verification.py.",
+ "info": "Vérification de présence dans GTA 6 (22/11/2026) : site officiel Rockstar, GTA Wiki, GTABase, gta6guide.fr. Généré par tools/verification.py. Contrôle du 11/12/2026 (méthode : une source reconnue avec une preuve claire suffit) : GTABase (pages GTA 6 et données du jeu) et GTA Wiki (catégorie « Vehicles in GTA VI »).",
  "vehicules": {
   "obey-8f-drafter": {
    "statut": "confirme",
@@ -66,12 +66,17 @@
    "note": null
   },
   "albany-alpha": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Alpha",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "principe-alvino-v1": {
    "statut": "confirme",
@@ -114,16 +119,29 @@
    "note": null
   },
   "ubermacht-apoc": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "ubermacht-apoc-cabrio": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI »"
+   }
   },
   "dundreary-arcturus-93": {
    "statut": "confirme",
@@ -174,10 +192,17 @@
    "note": null
   },
   "gallivanter-baller-ii": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "non listé"
+   }
   },
   "gallivanter-baller-st-d": {
    "statut": "confirme",
@@ -196,10 +221,15 @@
    "note": null
   },
   "pegassi-bati-801": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "interstate-benson-97": {
    "statut": "confirme",
@@ -210,10 +240,15 @@
    "note": null
   },
   "grotti-bestia-gts": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": "Vue seulement sur une fresque, dans des images de fuite (octobre 2026) : aucune preuve dans le jeu.",
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "cartwright-biff": {
    "statut": "confirme",
@@ -342,12 +377,17 @@
    "note": null
   },
   "albany-buccaneer-custom": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Buccaneer",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "seul le modèle de base ou une autre variante est listé"
+   }
   },
   "bravado-buffalo-07": {
    "statut": "confirme",
@@ -366,10 +406,17 @@
    "note": null
   },
   "hvy-bulldozer": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "non listé"
+   }
   },
   "declasse-burrito-98": {
    "statut": "confirme",
@@ -412,16 +459,26 @@
    "note": null
   },
   "brute-camper": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "vapid-caracara": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": "Le jeu final contient la Caracara 4x4 (fiche séparée).",
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "vapid-caracara-4x4": {
    "statut": "confirme",
@@ -496,10 +553,18 @@
    "note": null
   },
   "dingus-como": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "karin-contender": {
    "statut": "confirme",
@@ -572,12 +637,17 @@
    "note": null
   },
   "imponte-df8-90": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "DF8-90",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "whiffler-dashound": {
    "statut": "confirme",
@@ -636,10 +706,15 @@
    "note": null
   },
   "vapid-dominator-gtx": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": "Vue dans la première bande-annonce, mais absente du jeu final selon GTA Wiki.",
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "bravado-dorado": {
    "statut": "confirme",
@@ -722,12 +797,17 @@
    "note": null
   },
   "willard-faction-custom-donk": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Faction",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "seul le modèle de base ou une autre variante est listé"
+   }
   },
   "karin-feroci-98": {
    "statut": "confirme",
@@ -760,10 +840,15 @@
    "note": null
   },
   "jobuilt-flatbed": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "freight-train": {
    "statut": "confirme",
@@ -894,10 +979,18 @@
    "note": null
   },
   "seashark-hydroblast": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "declasse-impaler-20": {
    "statut": "confirme",
@@ -924,12 +1017,17 @@
    "note": null
   },
   "vulcar-ingot": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Ingot",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "bf-injection-73": {
    "statut": "confirme",
@@ -1012,10 +1110,18 @@
    "note": null
   },
   "kellison-j4": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "lure-predator-l35p": {
    "statut": "confirme",
@@ -1058,24 +1164,42 @@
    "note": null
   },
   "vapid-liberator": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "hvy-lifta": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "ocelot-locust": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Locust",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "lombike": {
    "statut": "confirme",
@@ -1094,12 +1218,17 @@
    "note": null
   },
   "buckingham-luxor": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Luxor",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "declasse-mamba-gt": {
    "statut": "confirme",
@@ -1180,12 +1309,17 @@
    "note": null
   },
   "hvy-mixer": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Mixer (4-axle)",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "vapid-montagne": {
    "statut": "confirme",
@@ -1244,10 +1378,15 @@
    "note": null
   },
   "vysser-neo": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": "Vue seulement sur une fresque, dans des images de fuite (octobre 2026) : aucune preuve dans le jeu.",
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "pfister-neon": {
    "statut": "confirme",
@@ -1290,10 +1429,15 @@
    "note": null
   },
   "obey-omnis-e-gt": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "mer-can-outlaw": {
    "statut": "confirme",
@@ -1336,18 +1480,31 @@
    "note": null
   },
   "mammoth-patriot-92": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "jobuilt-phantom": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Phantom Custom",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "seul le modèle de base ou une autre variante est listé"
+   }
   },
   "jobuilt-phantom-custom-81": {
    "statut": "confirme",
@@ -1462,18 +1619,30 @@
    "note": null
   },
   "rb-s": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : Sell Value",
+    "gtawiki": "non listé"
+   }
   },
   "rb-s-ii": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Unnamed GTA VI RB-S II-inspired coast guard boat",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "seul le modèle de base ou une autre variante est listé"
+   }
   },
   "taci-ragno": {
    "statut": "confirme",
@@ -1524,12 +1693,17 @@
    "note": null
   },
   "dundreary-regina": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Regina",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "brute-rental-bus": {
    "statut": "confirme",
@@ -1588,18 +1762,28 @@
    "note": null
   },
   "bravado-rumpo-custom": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Rumpo",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "declasse-sabre-turbo": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "vapid-sadler": {
    "statut": "confirme",
@@ -1634,10 +1818,18 @@
    "note": null
   },
   "benefactor-schafter": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "benefactor-schafter-v12": {
    "statut": "confirme",
@@ -1672,10 +1864,15 @@
    "note": null
   },
   "canis-seminole-frontier": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "ubermacht-sentinel-85": {
    "statut": "confirme",
@@ -1686,10 +1883,15 @@
    "note": null
   },
   "ubermacht-sentinel-xs": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "buckingham-shamal": {
    "statut": "confirme",
@@ -1756,16 +1958,28 @@
    "note": null
   },
   "western-sovereign-107-police": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page présente",
+    "gtawiki": "rendu studio GTA VI (PoliceSovereign107-GTAVI-FrontQuarter)"
+   }
   },
   "pegassi-speeder": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "vapid-speedo": {
    "statut": "confirme",
@@ -1808,10 +2022,18 @@
    "note": null
   },
   "interstate-stockade-99": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "zirconium-stratum": {
    "statut": "confirme",
@@ -1862,10 +2084,15 @@
    "note": null
   },
   "bf-surfer": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "swamp-blaster": {
    "statut": "confirme",
@@ -1884,12 +2111,17 @@
    "note": null
   },
   "obey-tailgater": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Tailgater",
-   "note": null
+   "note": "Une Tailgater apparaît dans la première bande-annonce ; le jeu final contient la Tailgater S (fiche séparée).",
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "nagasaki-tao": {
    "statut": "confirme",
@@ -1916,16 +2148,26 @@
    "note": null
   },
   "brute-tipper-6-wheels": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI »"
+   }
   },
   "declasse-tornado": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "pegassi-toros": {
    "statut": "confirme",
@@ -1960,10 +2202,15 @@
    "note": null
   },
   "shitzu-tropic": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "willard-trotter-95": {
    "statut": "confirme",
@@ -1990,12 +2237,17 @@
    "note": null
   },
   "brute-utility-truck": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Utility Truck",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "albany-v-str": {
    "statut": "confirme",
@@ -2060,10 +2312,18 @@
    "note": null
   },
   "declasse-walton-81": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "listé dans GTA VI"
+   }
   },
   "mtl-wastelander": {
    "statut": "confirme",
@@ -2074,16 +2334,28 @@
    "note": null
   },
   "water-taxi": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "non listé"
+   }
   },
   "buckingham-windsor": {
-   "statut": "a-confirmer",
+   "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": null
+   "note": "Le jeu final contient la Windsor Drop (fiche séparée).",
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "buckingham-windsor-drop": {
    "statut": "confirme",
@@ -2142,12 +2414,17 @@
    "note": null
   },
   "bravado-youga": {
-   "statut": "confirme",
+   "statut": "non-confirme",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Youga",
-   "note": null
+   "note": null,
+   "ancien_statut": "confirme",
+   "controle_11_12": {
+    "gtabase": "page GTA 6 retirée (404)",
+    "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
+   }
   },
   "bravado-youga-74": {
    "statut": "confirme",
@@ -2174,10 +2451,17 @@
    "note": null
   },
   "zoot": {
-   "statut": "a-confirmer",
-   "preuves": [],
+   "statut": "confirme",
+   "preuves": [
+    "GTABase"
+   ],
    "wiki": null,
-   "note": null
+   "note": null,
+   "ancien_statut": "a-confirmer",
+   "controle_11_12": {
+    "gtabase": "données du jeu : carte thermique, Sell Value",
+    "gtawiki": "non listé"
+   }
   },
   "pegassi-infernus": {
    "statut": "confirme",
