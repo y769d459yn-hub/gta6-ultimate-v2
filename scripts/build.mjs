@@ -1581,6 +1581,38 @@ function guideRandyV2001(R) {
 }
 
 // V201 : cartes compactes de Moses, avec liens uniquement vers des repères réels.
+// ---------- BUCKME (data/buckme.json) : statuts, règles et simulateur, dans l'astuce « garder-son-argent » ----------
+const BUCKME = fs.existsSync(path.join(ROOT, 'data', 'buckme.json')) ? read('buckme.json') : null;
+function guideBuckme(R) {
+  const B = BUCKME; if (!B) return '';
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  const marque = (x) => (x.statut === 'confirme' ? '' : ' <span class="bk-ac">à confirmer</span>');
+  const srcs = B.sources.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  return `<link rel="stylesheet" href="${R}assets/buckme.css">
+<section class="bk" data-bk data-statuts='${esc(JSON.stringify(B.statuts.map((s) => ({ c: s.chapitre, p: s.plafond, n: s.nom }))))}' data-paliers="${B.epargne_paliers.join(',')}" data-liquide="${B.liquide_max}" aria-labelledby="bk-t">
+  <h2 class="h3" id="bk-t">${icon('bank')}BuckMe : comptes, plafonds et épargne</h2>
+  <div class="bk-table" role="region" aria-label="Statuts BuckMe" tabindex="0"><table>
+    <thead><tr><th>Statut</th><th>Plafond du compte</th><th>Déblocage</th><th>Avantage</th></tr></thead>
+    <tbody>${B.statuts.map((s) => `<tr><th scope="row">${esc(s.nom)}${marque(s)}</th><td>${$f(s.plafond)}</td><td>${esc(s.deblocage)}</td><td>${s.avantage ? esc(s.avantage) : '—'}${s.note ? `<small>${esc(s.note)}</small>` : ''}</td></tr>`).join('')}</tbody>
+  </table></div>
+  <ul class="bk-regles">${B.regles.map((r) => `<li>${esc(r.t)}${marque(r)}${r.note ? ` <small>(${esc(r.note)})</small>` : ''}</li>`).join('')}</ul>
+  <p>Paliers de l’épargne familiale : ${B.epargne_paliers.map($f).join(' · ')}.</p>
+  <div class="bk-sim">
+    <h3 class="bk-h">${icon('sliders')}Simulateur : où mettre ton argent ?</h3>
+    <div class="bk-champs">
+      <label>Chapitre <select data-bk-ch>${[1, 2, 3, 4, 5, 6].map((c) => `<option value="${c}">${c}</option>`).join('')}</select></label>
+      <label>Liquide sur toi <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-liq> $</label>
+      <label>Sur le compte courant <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cpt> $</label>
+      <label>Épargne familiale <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-ep> $</label>
+      <label>Cachette de Jason (chapitre 1) <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-bk-cache> $</label>
+    </div>
+    <ul class="bk-res" data-bk-res aria-live="polite"></ul>
+    <p class="bk-note">Le simulateur applique les règles ci-dessus. Il ne remplace pas ce que l’appli BuckMe affiche dans ta partie.</p>
+  </div>
+  <p class="bk-src">Vérifié le ${B.verifie.split('-').reverse().join('/')}. Sources : ${srcs}.</p>
+</section>
+<script src="${R}assets/buckme.js" defer></script>`;
+}
 function guideMosesV201(R) {
   const catalogue = [...VEHICULES, ...CATALOGUE.vehicules];
   const liste = [
@@ -1719,6 +1751,7 @@ for (const a of ASTUCES) {
   ${a.slug === 'billets-marques' ? guideBilletsV199(R) : ''}
   ${a.slug === 'vendre-voitures-randy' ? guideRandyV2001(R) : ''}${a.slug === 'liste-randy' ? guideListeRandyV203(R) : ''}
   ${a.slug === 'vendre-voitures-moses' ? guideMosesV201(R) : ''}
+  ${a.slug === 'garder-son-argent' ? guideBuckme(R) : ''}
   ${a.asavoir ? `<aside class="note">${icon('alert')}<p><b>À savoir :</b> ${esc(a.asavoir)}</p></aside>` : ''}
   ${encFusionBloc(a.slug, R)}
   ${a.slug === 'collection' ? `<a class="btn btn--primary btn--wide" href="${R}collection/">${icon('badge')}Voir les listes d'objets à collectionner</a>` : ''}
