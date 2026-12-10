@@ -1,0 +1,41 @@
+/* GTA 6 Facile — Mon garage (outil personnel) */
+.v2 .gv-share-banner { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px; margin: 0 0 14px; border-radius: 14px; background: rgba(45, 226, 230, .08); border: 1px solid rgba(45, 226, 230, .35); }
+.v2 .gv-share-banner[hidden] { display: none; }
+.v2 .gv-share-banner p { margin: 0; display: flex; gap: 8px; align-items: center; }
+.v2 .gv-share-banner svg { width: 18px; height: 18px; flex: none; }
+.v2 .gv-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 0 0 14px; }
+@media (min-width: 700px) { .v2 .gv-stats { grid-template-columns: repeat(4, 1fr); } }
+.v2 .gv-stats > div { padding: 10px 12px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, .1); background: rgba(255, 255, 255, .03); display: flex; flex-direction: column; gap: 2px; }
+.v2 .gv-stats b { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.v2 .gv-stats span { font-size: .8rem; opacity: .7; }
+.v2 .gv-tabs { display: flex; gap: 6px; margin: 0 0 12px; overflow-x: auto; }
+.v2 .gv-tabs .chip { flex: none; display: inline-flex; gap: 6px; align-items: center; }
+.v2 .gv-tabs .chip[aria-selected="true"] { background: #fff; color: #0b0b14; }
+.v2 .gv-tabs svg { width: 14px; height: 14px; }
+.v2 .gv-filtres { display: grid; gap: 10px; margin-bottom: 14px; }
+.v2 .gv-sel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 640px; }
+.v2 .gv-sel label { display: flex; flex-direction: column; gap: 3px; font-size: .75rem; opacity: .9; min-width: 0; }
+.v2 .gv-sel select { width: 100%; }
+.v2 .gv-sel select, .v2 .gv-it select, .v2 .gv-it input { min-height: 40px; padding: 4px 8px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .2); background: #141420; color: inherit; font-size: 16px; max-width: 100%; }
+.v2 .gv-vide { opacity: .75; }
+.v2 .gv-grid { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.v2 .gv-it { display: flex; flex-direction: column; border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; background: rgba(255, 255, 255, .03); overflow: hidden; }
+.v2 .gv-it.is-own { border-color: rgba(61, 220, 132, .4); }
+.v2 .gv-img { aspect-ratio: 16 / 9; background: #10101a; display: grid; place-items: center; }
+.v2 .gv-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.v2 .gv-img svg { width: 40px; height: 40px; opacity: .35; }
+.v2 .gv-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; }
+.v2 .gv-n { margin: 0; font-size: 1.05rem; }
+.v2 .gv-n a { color: inherit; text-decoration: none; }
+.v2 .gv-tags { display: flex; flex-wrap: wrap; gap: 4px; font-size: .75rem; }
+.v2 .gv-tags span { padding: 2px 8px; border-radius: 99px; background: rgba(255, 255, 255, .08); }
+.v2 .gv-tags .t-u { background: rgba(255, 184, 77, .15); color: #ffb84d; }
+.v2 .gv-tags .t-g { background: rgba(61, 220, 132, .15); color: #3ddc84; }
+.v2 .gv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.v2 .gv-row label { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; opacity: .9; }
+.v2 .gv-row select, .v2 .gv-row input { width: 100%; }
+.v2 .gv-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.v2 .gv-btns .btn { flex: 1 1 auto; min-height: 44px; }
+.v2 .gv-btns .btn[aria-pressed="true"] { background: rgba(61, 220, 132, .15); border-color: rgba(61, 220, 132, .5); }
+.v2 .gv-actions { display: flex; justify-content: center; margin: 6px 0 20px; }
+.v2 .gv-actions svg, .v2 .gv-btns svg { width: 16px; height: 16px; }

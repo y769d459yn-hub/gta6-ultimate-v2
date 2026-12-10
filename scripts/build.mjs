@@ -938,6 +938,8 @@ const SEO_CIBLE = {
     "desc": "Guide de la Transgressor 67 dans GTA 6 : piste des épaves de Port Gellhorn et restauration pour Wyman. Conditions à confirmer."
   }
 };
+// Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
+const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
   if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
@@ -1100,7 +1102,7 @@ ${schema.map(ld).join('\n')}
     <div class="drawer-h"><b>Menu</b><button class="ibtn" type="button" data-menu-close aria-label="Fermer le menu">${icon('x')}</button></div>
     ${[['Explorer GTA 6', [['', 'Accueil', 'home', '#f4f1ff'], ['codes/', 'Codes de triche', 'gamepad', '#ff2bd6'], ['dossiers/argent-rapide/', 'Gagner de l\'argent', 'wallet', '#39ff88'], ['dossiers/', 'Astuces et guides', 'bolt', '#ff9a1f'], ['missions/', 'Missions et solutions', 'flag', '#ff4d6d'], ['vehicules/', 'Véhicules', 'car', '#4da3ff'], ['armes/', 'Armes', 'shield', '#ff6b3d'], ['collection/', 'Objets à collectionner', 'badge', '#b44dff'], ['dossiers/trophees/', 'Trophées et succès', 'trophy', '#ffd23f'], ['carte/', 'Carte interactive', 'map', '#2de2e6']]],
       ['Découvrir', [['encyclopedie/', 'Encyclopédie et lieux', 'book', '#c3a6ff'], ['actualites/', 'Actualités', 'news', '#b8ff3d']]],
-      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
+      ['Personnel', [['favoris/', 'Mes favoris', 'heart', '#ff5c8a'], ...(GEL_SEO.has(p) ? [] : [['mon-garage/', 'Mon garage', 'car', '#ffb84d']]), ['compte/', 'Mon espace', 'user', '#7cc4ff']]],
       ['', [['partenaires/', 'Partenaires', 'handshake', '#ffb547'], ['a-propos/', 'À propos et fiabilité', 'shield', '#5fe3df']]]].map(([titre, liens]) => `<div class="drawer-sec">${titre ? `<p class="drawer-t">${titre}</p>` : ''}${liens.map(([u, t, i, c]) => `<a class="drawer-a" style="--ic:${c}" href="${R}${u}"${(u === '' ? p === '' : u && p.startsWith(u) && !(u === 'dossiers/' && p.startsWith('dossiers/argent'))) ? ' aria-current="page"' : ''}>${icon(i)}<span>${t}</span>${icon('chevron')}</a>`).join('')}${titre === 'Personnel' ? `<button class="drawer-a" type="button" data-install data-install-zone hidden style="--ic:#39ff88">${icon('download')}<span>Installer l’appli</span>${icon('chevron')}</button>` : ''}</div>`).join('')}
   </nav>
 </div>
@@ -2736,6 +2738,62 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
 // ---------- GARAGES ET PROPRIÉTÉS (data/garages.json) : comparateur placé dans la fiche encyclopedie/garages/ ----------
 // Garage possédé : « possede:<id du repère> » dans lg:carte-trouves (liste déjà synchronisée avec le compte) ; « visité » = l'id seul, coché sur la carte.
 const GARAGES = fs.existsSync(path.join(ROOT, 'data', 'garages.json')) ? read('garages.json') : null;
+let GV_JSON = null; // écrit avec data/carte.json, une fois write() disponible
+// ---------- MON GARAGE (outil personnel, noindex) : véhicules possédés, recherchés, rangement et valeur ----------
+// Stockage : « possede:veh:<slug> », « possede:vsouhait:<slug> », « possede:vinfo:<slug>|<garage>|<valeur>|<horodatage> »
+// dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte ignore les entrées « possede: »). Aucune donnée nouvelle côté serveur.
+{
+  const p = 'mon-garage/', R = R_(p);
+  const TYPES = Object.fromEntries(site.categories.vehicules.map((c) => [c.id, c.nom]));
+  const GAIN = {}; if (RANDY) for (const x of [...(RANDY.indices || []), ...(RANDY.libres || [])]) if (x.gain) GAIN[x.slug] = x.gain;
+  const vus = new Set(), liste = [];
+  for (const v of [...VEHICULES.map((v) => ({ ...v, u: 1 })), ...CATALOGUE.vehicules]) {
+    if (vus.has(v.slug)) continue; vus.add(v.slug);
+    liste.push({ s: v.slug, n: v.nom, t: v.type || 'autres', c: v.classe || v.sous || '', im: vehImagePath(v) || undefined, u: v.u || undefined, g: GAIN[v.slug] || undefined });
+  }
+  liste.sort((a, b) => a.n.localeCompare(b.n, 'fr'));
+  const gar = GARAGES ? GARAGES.proprietes.filter((g) => g.carte && Number.isInteger(g.places)).map((g) => ({ id: g.carte, n: g.nom, pl: g.places })) : [];
+  GV_JSON = JSON.stringify({ types: TYPES, garages: gar, vehicules: liste });
+  const body = `<section class="wrap section gv" data-gv>
+  <header class="gv-head">
+    <p class="kicker">${icon('car')}Outil personnel</p>
+    <h1 class="h1">Mon garage</h1>
+    <p class="lead">Note les véhicules que tu possèdes dans GTA 6, range-les dans tes garages et garde une liste de ceux que tu cherches. Tout est sauvegardé avec ton compte.</p>
+  </header>
+  <div class="gv-share-banner" data-gv-shared hidden><p>${icon('eye')}<span>Garage partagé par un joueur : lecture seule.</span></p><button type="button" class="btn btn--ghost" data-gv-mine>Voir mon garage</button></div>
+  <div class="gv-stats" aria-live="polite">
+    <div><b data-gv-n>0</b><span>véhicules</span></div>
+    <div><b data-gv-val>0 $</b><span data-gv-val-note>valeur notée</span></div>
+    <div><b data-gv-pl>–</b><span data-gv-pl-note>places libres</span></div>
+    <div><b data-gv-w>0</b><span>recherchés</span></div>
+  </div>
+  <div class="gv-tabs" role="tablist">
+    <button type="button" role="tab" class="chip" data-gv-tab="own" aria-selected="true">Mes véhicules</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="want" aria-selected="false">Recherchés</button>
+    <button type="button" role="tab" class="chip" data-gv-tab="add" aria-selected="false">${icon('plus')}Ajouter</button>
+  </div>
+  <div class="gv-filtres">
+    <label class="field gv-q">${icon('search')}<span class="sr-only">Rechercher un véhicule</span><input type="search" placeholder="Rechercher un véhicule…" data-gv-q autocomplete="off" enterkeyhint="search"></label>
+    <div class="gv-sel">
+      <label>Catégorie <select data-gv-type><option value="">Toutes</option>${Object.entries(TYPES).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>
+      <label>Rareté <select data-gv-rar><option value="">Tous</option><option value="u">Emplacement unique connu</option><option value="g">Demandé par Randy</option></select></label>
+      <label>Trier <select data-gv-tri><option value="">Nom</option><option value="-v">Valeur décroissante</option><option value="g">Garage</option></select></label>
+    </div>
+  </div>
+  <p class="gv-vide" data-gv-vide hidden></p>
+  <ul class="gv-grid" data-gv-list></ul>
+  <button type="button" class="btn btn--ghost btn--wide" data-gv-more hidden>Afficher plus</button>
+  <div class="gv-actions"><button type="button" class="btn btn--ghost" data-gv-share>${icon('share')}Partager mon garage</button></div>
+  <section class="ar-sec gv-info"><h2 class="h3">${icon('info')}Comment ça marche</h2><ul>
+    <li>La valeur d'un véhicule n'est publiée par aucune source fiable pour tous les modèles : dans le jeu, l'appli WAiNK du téléphone affiche la valeur de revente quand tu scannes une voiture. Note-la ici. Pour les voitures de la <a href="${R}astuces/liste-randy/">liste de Randy</a>, le gain qu'il paie est proposé par défaut.</li>
+    <li>Les places libres viennent des garages que tu as cochés comme possédés sur la page <a href="${R}encyclopedie/garages/">Garages</a> (une place par véhicule).</li>
+    <li>« Emplacement unique connu » : véhicule dont une fiche détaille un emplacement précis. « Demandé par Randy » : modèle de sa liste.</li>
+    <li>Le partage crée un lien qui contient seulement la liste des modèles : ni nom, ni compte, ni valeur, ni garage.</li>
+  </ul></section>
+</section>`;
+  emit(p, layout({ p, title: `Mon garage | ${M}`, desc: 'Ton garage virtuel GTA 6 : véhicules possédés, garages, valeur et véhicules recherchés.', body, noindex: true, cls: 'p-list p-gv', scripts: ['garage.js'], styles: ['armes.css', 'garage.css'], crumbs: [['Accueil', ''], ['Mon garage', p]] }));
+}
+
 function garagesBloc(R) {
   const G = GARAGES;
   const SECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers', 'leonida-keys': 'Leonida Keys' };
@@ -3399,6 +3457,7 @@ function emitActuArticle(a, p, R, src, similar) {
   <div class="acc-grid">
     <div class="acc-card" style="--c:#ffd23f"><span class="tile-ico">${icon('flag')}</span><b>Missions terminées</b><div class="ring" data-ring-mis style="--p:0"><span data-acc-mis>0</span><small>/ ${MISSIONS.missions.length}</small></div><a class="link-btn" href="${R}missions/">Voir les missions</a></div>
     <div class="acc-card" style="--c:#ff2bd6"><span class="tile-ico">${icon('badge')}</span><b>Objets trouvés</b><div class="ring" data-ring-obj style="--p:0"><span data-acc-obj>0</span><small>/ ${COLL.reduce((n, t) => n + t.items.length, 0)}</small></div><a class="link-btn" href="${R}collection/">Voir les objets</a></div>
+    <a class="acc-card" href="${R}mon-garage/" style="--c:#ffb84d"><span class="tile-ico">${icon('car')}</span><b>Mon garage</b><span class="acc-big" data-acc-gv>0</span><small>véhicules possédés · voir →</small></a>
     <a class="acc-card" href="${R}favoris/" style="--c:#ff2d87"><span class="tile-ico">${icon('heart')}</span><b>Mes favoris</b><span class="acc-big" data-acc-favs>0</span><small>Voir mes favoris →</small></a>
     <div class="acc-card" style="--c:#3ddc84"><span class="tile-ico">${icon('trophy')}</span><b>Astuces réalisées</b><div class="ring" data-ring style="--p:0"><span data-acc-done>0</span><small>/ ${ASTUCES.length}</small></div><small>astuces marquées « fait »</small><a class="link-btn" href="${R}astuces/">Voir les astuces</a></div>
     </div>
@@ -3837,6 +3896,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id]; const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
+if (GV_JSON) write('data/garage-vehicules.json', GV_JSON);
 write('data/carte.json', JSON.stringify({
   type: 'FeatureCollection', version: 2, info: CARTE.info, attribution: ATTRIBUTION,
   tuiles: { tileSize: TUILES.tileSize, monde: TUILES.monde, zero: TUILES.zero, fond: TUILES.fond, niveaux: TUILES.niveaux },
@@ -3866,7 +3926,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
 const appJs = path.join(OUT, 'assets', 'app.js');
-fs.writeFileSync(appJs, `window.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
+fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.LG_CONTACT=${JSON.stringify(site.editeur.email || '')};\nwindow.LG_ICONS=${JSON.stringify(Object.fromEntries(Object.entries(iconDefs).map(([n, d]) => [n, d[1]])))};\n` + fs.readFileSync(appJs, 'utf8'));
 
 // comptes visiteurs : configuration publique de Supabase injectée en tête de compte.js
 const compteJs = path.join(OUT, 'assets', 'compte.js');
