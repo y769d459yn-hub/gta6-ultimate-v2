@@ -12,21 +12,75 @@
     },
     "principe-lectro": {
       "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City).",
-      "condition": "Aucun emplacement fiable du modèle de série pour l'instant.",
-      "sources": ["gamesgg-lectro", "insider-lectro"]
+      "autres": "Le modèle de série apparaît au hasard, le plus souvent près du circuit de Gellhorn, puis à Stockyard et Rockridge (carte de fréquence de GTABase, à confirmer).",
+      "sources": [
+        "gamesgg-lectro",
+        "insider-lectro",
+        "gtabase-lectro"
+      ]
     },
     "maibatsu-manchez": {
-      "ou": "Trois versions uniques sont repérées : la MyWays, la Tropical (Vice City) et une rose et bleu au fond d'un garage.",
-      "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
+      "ou": "Le plus simple : la louer chez Roostere's Rentals, au Thrillbilly Mud Club (Kelly County), pendant la mission Thrillbillies de Billy (chapitre 2), où l'on choisit une Manchez ou une Sanchez.",
+      "autres": "Trois versions uniques sont aussi repérées : la MyWays, la Tropical (Vice City) et une rose et bleu au fond d'un garage.",
+      "condition": "Aucun emplacement fixe du modèle de série dans les rues pour l'instant ; prix de location non publié.",
+      "sources": [
+        "gamesgg-thrillbillies",
+        "nerdschalk-roosters"
+      ]
     },
     "pegassi-tempesta": {
       "ou": "Sur le parking des hôtels Eden Grove Marina, à Vice Beach : elle y apparaît souvent, pas à chaque visite.",
       "randy": "Pour la liste de Randy : dans l'allée d'une maison de la résidence de Tallaloko, après son indice (≈ 16 300 $). Randy offre aussi une Tempesta à la fin de sa quête."
     },
     "benefactor-dubsta": {
-      "ou": "Lieux variables selon les guides : Status Auto Imports à Bayside (GTABase), parking du parc national de Grassrivers (VGC).",
-      "comment": "Il faut le cloneur de clés. Le Dubsta fait partie de la liste de Randy (≈ 5 650 $).",
-      "autres": "Variantes uniques : Gilded Dubsta, Red Queen, Fatstaks et Dubsta de Freddie (liste ci-dessous)."
+      "ou": "Deux Dubsta sont garés à gauche de l'entrée de Status Auto Imports, à Bayside (selon GTABase). Sinon, cherche dans les quartiers aisés : Capri, Vice Beach, Peacock Bay (selon PC Gamer, sans lieu garanti).",
+      "comment": "Il faut le cloneur de clés. Le Dubsta fait partie de la liste de Randy (≈ 5 650 $ selon GTABase).",
+      "autres": "Variantes uniques : Gilded Dubsta, Red Queen, Fatstaks et Dubsta de Freddie (liste ci-dessous).",
+      "sources": [
+        "gtabase-randy",
+        "pcgamer-dubsta"
+      ]
+    },
+    "obey-tailgater-s": {
+      "ou": "Pas d'emplacement fixe : elle apparaît au hasard, surtout au sud de Vice City (Southside, Stockyard, Belville selon la carte de fréquence de GTABase). Game8 en signale plusieurs sur le parking d'une résidence du sud de Belville.",
+      "condition": "Position indicative : les apparitions changent d'une partie à l'autre.",
+      "sources": [
+        "gtabase-tailgater",
+        "game8-tailgater"
+      ]
+    },
+    "declasse-vigero-zx-convertible": {
+      "ou": "Pas d'emplacement fixe : elle circule au hasard. Zones signalées : Leonida Keys, Salton et Ocean Beach (GTABase) ; Vice Beach, Ocean Beach et Washington Beach (GamesDB).",
+      "condition": "Position indicative : Ocean Beach est la seule zone citée par les deux sources.",
+      "sources": [
+        "gtabase-vigero-zx",
+        "gamesdb-vigero-zx"
+      ]
+    },
+    "canis-mesa": {
+      "ou": "Pas d'emplacement fixe. Zones où elle apparaît le plus souvent selon la carte de fréquence de GTABase : Mariana County, puis Mount Kalaga et Capri.",
+      "condition": "Information à confirmer : une seule source pour l'instant.",
+      "sources": [
+        "gtabase-mesa"
+      ]
+    },
+    "vapid-aleutian": {
+      "ou": "Pas d'emplacement fixe. Le plus souvent à Port Vice City, puis près de l'aéroport international de Vice City (carte de fréquence de GTABase) ; Game8 en signale parfois sur le parking de la clinique Hamilton.",
+      "condition": "Position indicative : les deux sources ne citent pas les mêmes lieux.",
+      "sources": [
+        "gtabase-aleutian",
+        "game8-aleutian"
+      ]
+    },
+    "annis-hellion-95": {
+      "ou": "Dans l'allée d'une maison d'Orchard Avenue, à Port Gellhorn : c'est le '95 Hellion demandé par Moses (vol de véhicules).",
+      "comment": "Ouvre-le discrètement ; un chien garde la maison selon certains guides. Pour le garder, fais-le immatriculer avant de le livrer à Moses.",
+      "condition": "Gaming Deputy le place plutôt devant le restaurant Bountiful Hunt, au lac Tallaloko : les sources ne concordent pas encore.",
+      "sources": [
+        "nerdschalk-moses-hellion",
+        "libertycity-moses-hellion",
+        "gamingdeputy-hellion"
+      ]
     }
   }
 }

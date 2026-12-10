@@ -601,5 +601,18 @@
  "pcgamer-baller": {
   "n": "PC Gamer",
   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
- }
+ },
+  "gtabase-tailgater": {"n": "GTABase", "u": "https://www.gtabase.com/vehicles/gta-6/tailgater-s"},
+  "game8-tailgater": {"n": "Game8", "u": "https://game8.co/games/GTA-6/archives/639244"},
+  "gtabase-vigero-zx": {"n": "GTABase", "u": "https://www.gtabase.com/vehicles/gta-6/vigero-zx-convertible"},
+  "gamesdb-vigero-zx": {"n": "GamesDB", "u": "https://gamesdb.gg/gta-6/vehicles/declasse-vigero-zx-convertible"},
+  "gtabase-mesa": {"n": "GTABase", "u": "https://www.gtabase.com/vehicles/gta-6/mesa"},
+  "gtabase-aleutian": {"n": "GTABase", "u": "https://www.gtabase.com/vehicles/gta-6/aleutian"},
+  "game8-aleutian": {"n": "Game8", "u": "https://game8.co/games/GTA-6/archives/638566"},
+  "gamesgg-thrillbillies": {"n": "games.gg", "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"},
+  "nerdschalk-roosters": {"n": "Nerdschalk", "u": "https://nerdschalk.com/rent-vehicle-at-roosters-rentals-gta-6/"},
+  "gtabase-lectro": {"n": "GTABase", "u": "https://www.gtabase.com/vehicles/gta-6/lectro"},
+  "nerdschalk-moses-hellion": {"n": "Nerdschalk", "u": "https://nerdschalk.com/moses-95-hellion-location-theft-gta-6/"},
+  "libertycity-moses-hellion": {"n": "libertycity.net (carte)", "u": "https://libertycity.net/map/gta6/3385-moses-vehicle-annis-hellion.html"},
+  "gamingdeputy-hellion": {"n": "Gaming Deputy", "u": "https://www.gamingdeputy.com/france/gta-6-annis-95-hellion-emplacement/"}
 }
