@@ -592,7 +592,7 @@ if (CARTES) {
   }
   const carteDe = Object.fromEntries(CARTES.cartes.map((k) => [k.id, k]));
   const libK = (id) => { const k = carteDe[id]; return k ? `${k.nom} (${k.var.toLowerCase()}), ${colNom[k.col].nom} n° ${k.num}` : ''; };
-  for (const r of CARTES.reperes) {
+  for (let r of CARTES.reperes) {
     if (ids.has(r.id)) throw new Error(`cartes.json : repère ${r.id} à la fois carte et autre repère`);
     const K = r.carte ? carteDe[r.carte] : null;
     const T = {
@@ -602,6 +602,8 @@ if (CARTES) {
       ambigu: [`${r.n} (variante à identifier)`, 'Repère de carte signalé par les joueurs : la personne est identifiée, mais pas la couleur. Il ne compte pour aucune variante.', 'nonverif'],
       inconnu: [`${r.n} (repère à identifier)`, 'Repère de carte signalé par les joueurs, qui ne correspond à aucune carte de la liste des 480.', 'nonverif'],
     }[r.classe];
+    const douteux = /^Emplacement douteux/.test(r.d || ''); // retiré par la carte des joueurs : la mention passe en tête
+    if (douteux) { T[0] += ' (emplacement douteux)'; T[1] = r.d; r = { ...r, d: '' }; T[2] = 'nonverif'; }
     features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [r.x, r.y] }, properties: { id: r.id, nom: T[0], cat: 'collection', sous: CARTES_S, service: CARTES_S, region: null, statut: 'a-verifier', precision: 'zone', fi: T[2], icon: 'badge', desc: `${T[1]}${r.d ? ' ' + r.d : ''}`, ...(r.zone ? { zone: r.zone } : {}), ...ext(r), url: `collection/carte-a-collectionner/#${K && ['alternatif', 'doublon'].includes(r.classe) ? r.carte : 'autres-reperes'}`, src: 'ogm', repere: 1, rc: { classe: r.classe, carte: r.carte || '', n: r.n, cands: r.cands || [] } } });
   }
   for (const f of features) if (f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)) (ALT_CARTE[f.properties.rc.carte] ||= []).push(f.properties.id);
