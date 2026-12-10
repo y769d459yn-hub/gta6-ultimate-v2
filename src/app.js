@@ -655,3 +655,22 @@ document.addEventListener('click', (e) => {
   window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
   window.googlefc.callbackQueue.push(() => window.googlefc.showRevocationMessage && window.googlefc.showRevocationMessage());
 });
+
+// « Ajouter à mon garage » sur la fiche d'un véhicule : même liste synchronisée que la page Mon garage (« possede:veh:<slug> »)
+(() => {
+  if (!document.body.classList.contains('p-vehicle-detail')) return;
+  const fav = document.querySelector('[data-fav]'); let d; try { d = JSON.parse(fav.dataset.fav); } catch (e) { return; }
+  if (!d || d.type !== 'vehicule') return;
+  const K = 'lg:carte-trouves', id = 'possede:veh:' + d.id, W = 'possede:vsouhait:' + d.id;
+  const lire = () => { try { const a = JSON.parse(localStorage.getItem(K) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+  const b = document.createElement('button'); b.type = 'button'; b.className = fav.className.replace(/\bfav\b/, 'gv-add');
+  const maj = () => { const on = lire().includes(id); b.setAttribute('aria-pressed', on); b.textContent = on ? 'Dans mon garage ✓' : 'Ajouter à mon garage'; };
+  b.addEventListener('click', () => {
+    let a = lire(); const on = !a.includes(id);
+    a = a.filter((x) => x !== id && x !== W && !(on ? false : typeof x === 'string' && x.startsWith('possede:vinfo:' + d.id + '|'))); if (on) a.push(id);
+    try { localStorage.setItem(K, JSON.stringify(a)); } catch (e) {}
+    maj(); window.LG.toast && window.LG.toast(on ? 'Ajouté à ton garage' : 'Retiré de ton garage', 'check');
+  });
+  fav.insertAdjacentElement('afterend', b); maj();
+  document.addEventListener('lg:remote', maj);
+})();
