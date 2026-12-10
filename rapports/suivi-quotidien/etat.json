@@ -1,12 +1,62 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-08",
- "open_gta6_map_revision": "0ff21776",
+ "date": "2026-12-09",
+ "open_gta6_map_revision": "4ac970d2",
  "carte_reperes": 7941,
- "flamants": {"annonces": 125, "reperes": 118, "revision": "0ff21776"},
- "cartes_a_collectionner": {"collections": 18, "cartes": 480, "a_rattacher": 1},
- "base_en_attente": 779,
+ "flamants": {
+  "annonces": 125,
+  "reperes": 118,
+  "revision": "0ff21776"
+ },
+ "cartes_a_collectionner": {
+  "collections": 18,
+  "cartes": 480,
+  "a_rattacher": 2
+ },
+ "statuts": {
+  "glitchs_publies": {
+   "vert": 0,
+   "orange": 10,
+   "rouge": 0,
+   "faux": 0
+  },
+  "detail": {
+   "documente": 1,
+   "a-reverifier": 1,
+   "non-confirme": 8
+  },
+  "derniere_version_jeu": "01.003.000"
+ },
+ "base_en_attente": 801,
  "pages_courtes": 113,
- "suivi_seo": {"anomalies": 0, "alertes": 0, "plan_du_site": 687},
- "a_faire": ["pages courtes (7c)", "véhicules GTA Wiki (2)", "astuces à vérifier (3)"]
+ "suivi_seo": {
+  "anomalies": 0,
+  "alertes": 0,
+  "plan_du_site": 687,
+  "references_gsc": {
+   "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
+   "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
+   "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
+   "derniere_exploration_inspection": {
+    "vehicules/benefactor-dubsta/": "2026-12-04",
+    "vehicules/maibatsu-manchez/": "2026-12-08",
+    "carte/": "2026-12-05"
+   },
+   "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
+   "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+  },
+  "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
+  "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
+  "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
+ },
+ "a_faire": [
+  "pages courtes (7c)",
+  "véhicules GTA Wiki (2)",
+  "astuces à vérifier (3)"
+ ],
+ "report_24_12": {
+  "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
+  "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
+  "revision_amont_en_attente": "4ac970d2"
+ }
 }
