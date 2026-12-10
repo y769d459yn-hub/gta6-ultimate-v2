@@ -646,13 +646,13 @@
         }
       ],
       "img": "dundreary-arcturus-93.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/lincoln-mark-viii",
-      "nettete": 37,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Arcturus-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
-      ]
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/Arcturus-GTAVI-FrontQuarter.png?355bd"
     },
     {
       "slug": "karin-asterope-gz",
@@ -2098,14 +2098,13 @@
         }
       ],
       "img": "dundreary-chino-65.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/chino",
-      "nettete": 31,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Chino-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
+        1280,
+        720
       ],
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/muscle/chino-65.jpg"
+      "source": "https://gta.wiki/images/Chino-GTAVI-FrontQuarter.png?57fa7"
     },
     {
       "slug": "clarion",
@@ -2656,11 +2655,13 @@
       ],
       "img": "schyster-deviant-72.webp",
       "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:Deviant-GTAVI-OfficialScreenshot-UltimateEdition-WymanCarCollection01.png",
+      "creditUrl": "https://gta.wiki/w/File:Deviant-GTAVI-FrontQuarter.png",
       "taille": [
-        993,
-        559
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Deviant-GTAVI-FrontQuarter.png?7d5c8",
+      "hd": "schyster-deviant-72.webp"
     },
     {
       "slug": "vapid-dominator",
@@ -3457,13 +3458,13 @@
         }
       ],
       "img": "karin-futo-85.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/futo",
-      "nettete": 61,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Futo-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
-      ]
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/Futo-GTAVI-FrontQuarter.png?8626f"
     },
     {
       "slug": "bravado-gauntlet-custom-69",
@@ -3659,13 +3660,13 @@
         }
       ],
       "img": "declasse-granger-taxi.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/granger-taxi",
-      "nettete": 84,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png",
       "taille": [
-        832,
-        468
-      ]
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png?2461e"
     },
     {
       "slug": "bravado-gresley-xt",
@@ -6080,13 +6081,14 @@
         }
       ],
       "img": "dundreary-police-landstalker-xl.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/police-landstalker-xl",
-      "nettete": 76,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:PoliceLandstalker-GTAVI-FrontQuarter-BPD.png",
       "taille": [
-        832,
-        468
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/PoliceLandstalker-GTAVI-FrontQuarter-BPD.png?d09e6",
+      "hd": "dundreary-police-landstalker-xl.webp"
     },
     {
       "slug": "vapid-police-lowline-interceptor",
@@ -6206,14 +6208,13 @@
         }
       ],
       "img": "brute-police-riot.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/police-riot",
-      "nettete": 78,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Riot-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
+        1920,
+        1080
       ],
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/emergency/brute-police-riot.jpg"
+      "source": "https://gta.wiki/images/Riot-GTAVI-FrontQuarter.png?0c431"
     },
     {
       "slug": "albany-primo",
@@ -7031,13 +7032,14 @@
         }
       ],
       "img": "benefactor-schafter.webp",
-      "credit": "Rockstar Games, via Tracker.gg",
-      "creditUrl": "https://tracker.gg/gta6/vehicles",
-      "nettete": 660,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SchafterS-GTAVI-FrontQuarter.jpg",
       "taille": [
-        960,
-        540
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SchafterS-GTAVI-FrontQuarter.jpg?54c2a",
+      "hd": "benefactor-schafter.webp"
     },
     {
       "slug": "benefactor-schafter-v12",
@@ -7227,13 +7229,13 @@
         }
       ],
       "img": "ubermacht-sentinel-85.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/sentinel-classic",
-      "nettete": 265,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SentinelClassic-GTAVI-FrontQuarter.jpg",
       "taille": [
-        830,
-        468
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SentinelClassic-GTAVI-FrontQuarter.jpg?288b4"
     },
     {
       "slug": "ubermacht-sentinel-xs",
@@ -7743,13 +7745,13 @@
         }
       ],
       "img": "vapid-stanier-taxi.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/taxi",
-      "nettete": 124,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TaxiStanier-GTAVI-FrontQuarter-KaufmanCabs.png",
       "taille": [
-        832,
-        457
-      ]
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/TaxiStanier-GTAVI-FrontQuarter-KaufmanCabs.png?6ef52"
     },
     {
       "slug": "interstate-stockade-99",
@@ -7837,12 +7839,12 @@
         }
       ],
       "img": "mammoth-streamer216.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/vehicles/gta-6/streamer216",
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/planes/streamer-216-c.jpg",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Streamer216C-GTAVI-FrontQuarter.png",
+      "source": "https://gta.wiki/images/Streamer216C-GTAVI-FrontQuarter.png?41a61",
       "taille": [
-        832,
-        468
+        1920,
+        1080
       ]
     },
     {
@@ -8361,13 +8363,12 @@
       ],
       "img": "sirius-transgressor-67.webp",
       "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-WymanCarCollection02.jpg",
-      "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-WymanCarCollection02.jpg",
+      "creditUrl": "https://gta.wiki/w/File:Transgressor-GTAVI-FrontQuarter.jpg",
+      "source": "https://gta.wiki/images/Transgressor-GTAVI-FrontQuarter.jpg?09143",
       "taille": [
         1920,
         1080
-      ],
-      "hd": "sirius-transgressor-67.webp"
+      ]
     },
     {
       "slug": "willard-transient",
@@ -8523,12 +8524,12 @@
       ],
       "img": "declasse-tulip-m-100-78.webp",
       "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:TulipM100-GTAVI-Trailer1.png",
+      "creditUrl": "https://gta.wiki/w/File:TulipM100-GTAVI-FrontQuarter.jpg",
       "taille": [
-        1515,
-        852
+        1920,
+        1080
       ],
-      "source": "https://gta.wiki/images/TulipM100-GTAVI-Trailer1.png"
+      "source": "https://gta.wiki/images/TulipM100-GTAVI-FrontQuarter.jpg?da2d7"
     },
     {
       "slug": "brute-utility-truck",
@@ -9017,13 +9018,14 @@
         }
       ],
       "img": "schyster-woodland-85.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/vehicles/gta-6/chrysler-lebaron-town-country",
-      "nettete": 335,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Woodland-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        467
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Woodland-GTAVI-FrontQuarter.png?05911",
+      "hd": "schyster-woodland-85.webp"
     },
     {
       "slug": "benefactor-xls",

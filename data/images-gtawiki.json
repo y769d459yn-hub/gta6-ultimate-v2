@@ -22,6 +22,13 @@
    "hauteur": 2160,
    "avant": 832
   },
+  "benefactor-schafter": {
+   "fichier": "SchafterS-GTAVI-FrontQuarter.jpg",
+   "source": "https://gta.wiki/images/SchafterS-GTAVI-FrontQuarter.jpg?54c2a",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": 960
+  },
   "benefactor-spritz": {
    "fichier": "Spritz-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/Spritz-GTAVI-FrontQuarter.png?09e6a",
@@ -55,6 +62,13 @@
    "source": "https://gta.wiki/images/74Youga-GTAVI-FrontQuarter.png?b22c2",
    "largeur": 3840,
    "hauteur": 2160,
+   "avant": 832
+  },
+  "brute-police-riot": {
+   "fichier": "Riot-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Riot-GTAVI-FrontQuarter.png?0c431",
+   "largeur": 1920,
+   "hauteur": 1080,
    "avant": 832
   },
   "buckingham-jubilee": {
@@ -113,6 +127,13 @@
    "hauteur": 720,
    "avant": 1170
   },
+  "declasse-granger-taxi": {
+   "fichier": "TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png",
+   "source": "https://gta.wiki/images/TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png?2461e",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": 832
+  },
   "declasse-impaler-sz-95": {
    "fichier": "ImpalerSZ1995-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/ImpalerSZ1995-GTAVI-FrontQuarter.png?da44e",
@@ -126,6 +147,13 @@
    "largeur": 1920,
    "hauteur": 1080,
    "avant": 1920
+  },
+  "declasse-tulip-m-100-78": {
+   "fichier": "TulipM100-GTAVI-FrontQuarter.jpg",
+   "source": "https://gta.wiki/images/TulipM100-GTAVI-FrontQuarter.jpg?da2d7",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": 1515
   },
   "dingus-como": {
    "fichier": "Como-GTAVI-FrontQuarter.png",
@@ -148,11 +176,32 @@
    "hauteur": 720,
    "avant": 832
   },
+  "dundreary-arcturus-93": {
+   "fichier": "Arcturus-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Arcturus-GTAVI-FrontQuarter.png?355bd",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": 832
+  },
+  "dundreary-chino-65": {
+   "fichier": "Chino-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Chino-GTAVI-FrontQuarter.png?57fa7",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": 832
+  },
   "dundreary-landstalker-xl": {
    "fichier": "LandstalkerXL-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/LandstalkerXL-GTAVI-FrontQuarter.png?1e86c",
    "largeur": 1280,
    "hauteur": 720,
+   "avant": 832
+  },
+  "dundreary-police-landstalker-xl": {
+   "fichier": "PoliceLandstalker-GTAVI-FrontQuarter-BPD.png",
+   "source": "https://gta.wiki/images/PoliceLandstalker-GTAVI-FrontQuarter-BPD.png?d09e6",
+   "largeur": 3840,
+   "hauteur": 2160,
    "avant": 832
   },
   "emperor-vectre": {
@@ -218,6 +267,13 @@
    "hauteur": 2160,
    "avant": 0
   },
+  "karin-futo-85": {
+   "fichier": "Futo-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Futo-GTAVI-FrontQuarter.png?8626f",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": 832
+  },
   "karin-intruder": {
    "fichier": "Intruder-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/Intruder-GTAVI-FrontQuarter.png?f0428",
@@ -281,6 +337,13 @@
    "hauteur": 2160,
    "avant": 832
   },
+  "mammoth-streamer216": {
+   "fichier": "Streamer216C-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Streamer216C-GTAVI-FrontQuarter.png?41a61",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": 832
+  },
   "nagasaki-nimbe": {
    "fichier": "Nimbe-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/Nimbe-GTAVI-FrontQuarter.png?5d1e0",
@@ -337,6 +400,20 @@
    "hauteur": 1080,
    "avant": 433
   },
+  "schyster-deviant-72": {
+   "fichier": "Deviant-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Deviant-GTAVI-FrontQuarter.png?7d5c8",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": 993
+  },
+  "schyster-woodland-85": {
+   "fichier": "Woodland-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Woodland-GTAVI-FrontQuarter.png?05911",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": 832
+  },
   "sea-sparrow": {
    "fichier": "SeaSparrow-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/SeaSparrow-GTAVI-FrontQuarter.png?a03ac",
@@ -357,6 +434,13 @@
    "largeur": 3840,
    "hauteur": 2160,
    "avant": 1424
+  },
+  "sirius-transgressor-67": {
+   "fichier": "Transgressor-GTAVI-FrontQuarter.jpg",
+   "source": "https://gta.wiki/images/Transgressor-GTAVI-FrontQuarter.jpg?09143",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": 1920
   },
   "swamp-blaster": {
    "fichier": "SwampBlaster-GTAVI-FrontQuarter.png",
@@ -386,6 +470,13 @@
    "hauteur": 1713,
    "avant": 832
   },
+  "ubermacht-sentinel-85": {
+   "fichier": "SentinelClassic-GTAVI-FrontQuarter.jpg",
+   "source": "https://gta.wiki/images/SentinelClassic-GTAVI-FrontQuarter.jpg?288b4",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": 830
+  },
   "vapid-dominator-gt": {
    "fichier": "DominatorGT-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/DominatorGT-GTAVI-FrontQuarter.png?62a69",
@@ -406,6 +497,13 @@
    "largeur": 1920,
    "hauteur": 1080,
    "avant": 1920
+  },
+  "vapid-stanier-taxi": {
+   "fichier": "TaxiStanier-GTAVI-FrontQuarter-KaufmanCabs.png",
+   "source": "https://gta.wiki/images/TaxiStanier-GTAVI-FrontQuarter-KaufmanCabs.png?6ef52",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": 832
   },
   "walter-cruiser": {
    "fichier": "Cruiser-GTAVI-FrontQuarter.png",
