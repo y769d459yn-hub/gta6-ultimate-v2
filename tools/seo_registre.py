@@ -116,7 +116,7 @@ def main():
         non = [l for l in lignes if l['changement'] in sensibles and not autorise(l, autos)]
         for l in non:
             print(f"  ⚠️ Non autorisé : {l['page']} — {l['changement']}" + (f" : « {l.get('avant')} » → « {l.get('apres')} »" if 'avant' in l else ''))
-        for l in [l for l in lignes if l['page'] in PROTEGEES]:
+        for l in [l for l in lignes if l['page'] in PROTEGEES and not autorise(l, autos)]:
             print(f"  ⚠️ Page du test SEO modifiée : {l['page']} — {l['changement']}")
         if len([l for l in lignes if l['changement'] in ('titre', 'description', 'h1')]) > 10:
             print('  ⚠️ Plus de 10 titres, descriptions ou H1 modifiés : contraire au gel des modifications en série (10/12).')

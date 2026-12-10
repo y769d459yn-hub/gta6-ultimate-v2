@@ -10,7 +10,7 @@ Lecture seule : n'écrit rien. Rappels : écarter les 2-3 derniers jours (donné
 compter J+7/J+14/J+28 depuis la date de réexploration de chaque fiche (inspection d'URL), et ne conclure
 qu'avec un écart net et durable entre groupes, pas sur une fluctuation d'un jour.
 """
-import json, sys, os
+import json, sys, os, statistics
 try:
     import openpyxl
 except ImportError:
@@ -67,6 +67,22 @@ def main():
             c, i, p = groupe(d, TEST[g])
             parjour = f' ({i / jours:.0f}/jour)' if jours else ''
             print(f"  {g:8} clics {c:>5.0f}  impressions {i:>6.0f}{parjour}  position {p:.2f}" if p else f"  {g:8} aucune impression")
+        if jours:
+            # comparaison robuste : variation par fiche (impressions par jour, position), médiane par groupe,
+            # puis sans les 3 fiches test les plus vues (Dubsta, Manchez, Tailgater S), sans équivalent chez les témoins
+            grandes = set(sorted(TEST['test'], key=lambda s: -REF['fiches'][s]['avant']['impressions'])[:3])
+            for titre, exclure in (('Médiane par fiche', set()), ('Médiane sans les 3 fiches test les plus vues', grandes)):
+                print(f'  {titre} :')
+                for g in ('test', 'temoins'):
+                    ratios, dpos = [], []
+                    for s in TEST[g]:
+                        if s in exclure:
+                            continue
+                        ref, x = REF['fiches'][s]['avant'], d.get(s)
+                        ratios.append(((x['impressions'] / jours) if x else 0) / (ref['impressions'] / 12) if ref['impressions'] else 0)
+                        if x and x['position']:
+                            dpos.append(x['position'] - ref['position'])
+                    print(f"    {g:8} impressions/jour = {statistics.median(ratios):.2f} × la référence ; écart de position médian {statistics.median(dpos):+.1f} ({len(dpos)} fiches avec impressions)" if dpos else f"    {g:8} impressions/jour = {statistics.median(ratios):.2f} × la référence ; aucune position")
         print('  Détail :')
         for g in ('test', 'temoins'):
             for s in TEST[g]:

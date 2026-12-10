@@ -11,21 +11,22 @@
       "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
     },
     "principe-lectro": {
-      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City).",
-      "autres": "Le modèle de série apparaît au hasard, le plus souvent près du circuit de Gellhorn, puis à Stockyard et Rockridge (carte de fréquence de GTABase, à confirmer).",
+      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City), selon games.gg et GamesDB.",
+      "comment": "Force une des portes du garage ; selon games.gg, pas besoin du cloneur de clés.",
+      "condition": "Le modèle de série apparaît garé au hasard, surtout à Ocean Beach, Vice Beach et Ambrosia : position indicative (GamesDB seulement).",
       "sources": [
         "gamesgg-lectro",
-        "insider-lectro",
-        "gtabase-lectro"
+        "gamesdb-lectro"
       ]
     },
     "maibatsu-manchez": {
-      "ou": "Le plus simple : la louer chez Roostere's Rentals, au Thrillbilly Mud Club (Kelly County), pendant la mission Thrillbillies de Billy (chapitre 2), où l'on choisit une Manchez ou une Sanchez.",
-      "autres": "Trois versions uniques sont aussi repérées : la MyWays, la Tropical (Vice City) et une rose et bleu au fond d'un garage.",
-      "condition": "Aucun emplacement fixe du modèle de série dans les rues pour l'instant ; prix de location non publié.",
+      "ou": "Le plus sûr : pendant la mission Thrillbillies, on peut louer une moto chez Rooster's Rentals (games.gg et Nerdschalk). Selon games.gg, on y choisit une Manchez ou une Sanchez (Manchez à confirmer).",
+      "autres": "Versions uniques selon GamesDB : la Pacific Manchez, dans une station-service du sud de Kelly County, et la MyWays Manchez, abandonnée sur un pont près de Grayson.",
+      "condition": "Le modèle de série peut aussi apparaître garé, surtout à Frogswater, Ocean Beach et Port Gellhorn : position indicative (GamesDB seulement).",
       "sources": [
         "gamesgg-thrillbillies",
-        "nerdschalk-roosters"
+        "nerdschalk-roosters",
+        "gamesdb-manchez"
       ]
     },
     "pegassi-tempesta": {
@@ -33,53 +34,70 @@
       "randy": "Pour la liste de Randy : dans l'allée d'une maison de la résidence de Tallaloko, après son indice (≈ 16 300 $). Randy offre aussi une Tempesta à la fin de sa quête."
     },
     "benefactor-dubsta": {
-      "ou": "Deux Dubsta sont garés à gauche de l'entrée de Status Auto Imports, à Bayside (selon GTABase). Sinon, cherche dans les quartiers aisés : Capri, Vice Beach, Peacock Bay (selon PC Gamer, sans lieu garanti).",
-      "comment": "Il faut le cloneur de clés. Le Dubsta fait partie de la liste de Randy (≈ 5 650 $ selon GTABase).",
-      "autres": "Variantes uniques : Gilded Dubsta, Red Queen, Fatstaks et Dubsta de Freddie (liste ci-dessous).",
+      "ou": "Pas d'emplacement fixe pour le modèle de série : il peut apparaître garé à de nombreux endroits, surtout à Ocean Beach, Vice Beach et Watson Bay (GamesDB).",
+      "randy": "Il fait partie de la liste de Randy : ≈ 5 650 $ selon GTABase, 6 215 $ selon PC Gamer.",
+      "autres": "Versions uniques selon GamesDB : Fatstaks et Gilded (Starfish Island), Red Queen (près de Leaf Links) et le Dubsta de Freddie, caché dans son bunker (Ambrosia).",
+      "condition": "Lieux précis non concordants, à confirmer : parfois sur le parking du parc national de Grassrivers (VGC), devant Status Auto Imports à Bayside (GTABase).",
       "sources": [
-        "gtabase-randy",
-        "pcgamer-dubsta"
+        "gamesdb-dubsta",
+        "vgc-randy",
+        "gtabase-randy"
       ]
     },
     "obey-tailgater-s": {
-      "ou": "Pas d'emplacement fixe : elle apparaît au hasard, surtout au sud de Vice City (Southside, Stockyard, Belville selon la carte de fréquence de GTABase). Game8 en signale plusieurs sur le parking d'une résidence du sud de Belville.",
-      "condition": "Position indicative : les apparitions changent d'une partie à l'autre.",
+      "ou": "Pas d'emplacement fixe : elle apparaît garée au hasard, surtout à Ocean Beach, Vice Beach et Watson Bay selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible ; d'autres guides citent plutôt le sud de Vice City. À confirmer.",
       "sources": [
-        "gtabase-tailgater",
-        "game8-tailgater"
+        "gamesdb-tailgater"
       ]
     },
     "declasse-vigero-zx-convertible": {
-      "ou": "Pas d'emplacement fixe : elle circule au hasard. Zones signalées : Leonida Keys, Salton et Ocean Beach (GTABase) ; Vice Beach, Ocean Beach et Washington Beach (GamesDB).",
-      "condition": "Position indicative : Ocean Beach est la seule zone citée par les deux sources.",
+      "ou": "Pas d'emplacement fixe : elle apparaît garée au hasard, surtout à Vice Beach, Ocean Beach et Washington Beach selon GamesDB.",
+      "autres": "Version unique : la Twinstripe Vigero, préparée pour la course, devant un club privé de Key Lento (GamesDB).",
+      "condition": "Position indicative : une seule source lisible pour l'instant.",
       "sources": [
-        "gtabase-vigero-zx",
         "gamesdb-vigero-zx"
       ]
     },
     "canis-mesa": {
-      "ou": "Pas d'emplacement fixe. Zones où elle apparaît le plus souvent selon la carte de fréquence de GTABase : Mariana County, puis Mount Kalaga et Capri.",
-      "condition": "Information à confirmer : une seule source pour l'instant.",
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Belville, au parc national du mont Kalaga et à Key Lento selon GamesDB.",
+      "condition": "Information à confirmer : une seule source lisible pour l'instant.",
       "sources": [
-        "gtabase-mesa"
+        "gamesdb-mesa"
       ]
     },
     "vapid-aleutian": {
-      "ou": "Pas d'emplacement fixe. Le plus souvent à Port Vice City, puis près de l'aéroport international de Vice City (carte de fréquence de GTABase) ; Game8 en signale parfois sur le parking de la clinique Hamilton.",
-      "condition": "Position indicative : les deux sources ne citent pas les mêmes lieux.",
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Watson Bay, Vice Beach et Ocean Beach selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible ; d'autres guides citent Port Vice City. À confirmer.",
       "sources": [
-        "gtabase-aleutian",
-        "game8-aleutian"
+        "gamesdb-aleutian"
       ]
     },
     "annis-hellion-95": {
-      "ou": "Dans l'allée d'une maison d'Orchard Avenue, à Port Gellhorn : c'est le '95 Hellion demandé par Moses (vol de véhicules).",
-      "comment": "Ouvre-le discrètement ; un chien garde la maison selon certains guides. Pour le garder, fais-le immatriculer avant de le livrer à Moses.",
-      "condition": "Gaming Deputy le place plutôt devant le restaurant Bountiful Hunt, au lac Tallaloko : les sources ne concordent pas encore.",
+      "ou": "Le '95 Hellion demandé par Moses est garé dans l'allée d'une maison bleue de plain-pied, sur Orchard Avenue, à Port Gellhorn (Nerdschalk ; GamesDB le situe aussi près de Gellhorn).",
+      "comment": "Un petit chien aboie à côté : Nerdschalk conseille de le distraire avec le mini ballon de football, puis d'apporter le véhicule à Moses.",
+      "condition": "Le modèle de série apparaît aussi garé ailleurs, surtout à Belville, au mont Kalaga et à Key Lento (GamesDB, position indicative).",
       "sources": [
         "nerdschalk-moses-hellion",
-        "libertycity-moses-hellion",
-        "gamingdeputy-hellion"
+        "gamesdb-hellion"
+      ]
+    },
+    "piccia-furia": {
+      "ou": "Celle de la liste de Randy est dans le garage d'une villa de Peacock Estates, près de Peacock Bay (VGC et GamesDB).",
+      "randy": "Voiture de la liste de Randy : ≈ 20 200 $ selon GTABase.",
+      "autres": "Versions uniques selon GamesDB : la Dragon Gate Furia d'un client de l'hôtel Y, près de Washington Beach, et la Big Cat Furia, à imprimé léopard, dans une villa de Starfish Island.",
+      "condition": "Selon GTABase, les gardes de la villa sont armés.",
+      "sources": [
+        "vgc-randy",
+        "gamesdb-furia",
+        "gtabase-randy"
+      ]
+    },
+    "ubermacht-rebla-gts": {
+      "ou": "Pas d'emplacement fixe : il apparaît garé au hasard, surtout à Watson Bay, Vice Beach et Ocean Beach selon GamesDB.",
+      "condition": "Position indicative : une seule source lisible pour l'instant.",
+      "sources": [
+        "gamesdb-rebla"
       ]
     }
   }
