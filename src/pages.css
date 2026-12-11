@@ -1044,3 +1044,6 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .v2 .vvar-f img, .v2 .vvar-nophoto { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; background: rgba(255, 255, 255, .06); display: grid; place-items: center; }
 @media (min-width: 900px) { .v2 .vvar-f ul { grid-template-columns: repeat(3, 1fr); } }
 .v2 .vvar-f a small { display: block; color: var(--tx2); font-size: .72rem; margin-top: 2px; }
+
+.note-confirmer { display: flex; gap: 8px; align-items: flex-start; margin: 14px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255, 181, 71, .45); background: rgba(255, 181, 71, .08); font-size: .9rem; }
+.note-confirmer .ic { width: 18px; height: 18px; flex: none; color: #ffb547; margin-top: 2px; }

@@ -734,6 +734,13 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 .code-var + .code-var { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
 
 /* Liens Instagram et Facebook, sans script externe. */
+.drawer-soc { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 359px) { .drawer-soc { grid-template-columns: 1fr; } }
+.drawer-soc-a { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--tx); }
+.drawer-soc-a:hover, .drawer-soc-a:focus-visible { background: var(--card2); }
+.drawer-soc-a svg { width: 28px; height: 28px; flex: none; }
+.drawer-soc-a b { display: block; font-size: .88rem; }
+.drawer-soc-a small { display: block; font-size: .74rem; color: var(--tx2, var(--muted)); }
 .ibtn--facebook .ic { width: 21px; height: 21px; }
 .foot-social { grid-column: 1 / -1; display: grid; gap: 10px; }
 .social-card { display: flex; align-items: center; gap: 12px; min-height: 72px; padding: 12px 14px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); color: var(--tx); transition: transform .2s var(--ease), border-color .2s, background .2s; }

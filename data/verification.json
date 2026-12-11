@@ -391,7 +391,8 @@
    "controle_11_12": {
     "gtabase": "page GTA 6 retirée (404)",
     "gtawiki": "seul le modèle de base ou une autre variante est listé"
-   }
+   },
+   "controle_doublons_11_12": "GTA Wiki : la page Buccaneer Custom n'indique pas GTA VI ; GTABase ne recense que Buccaneer '65 et Verdant Buccaneer. Reste à confirmer ; pas de fusion."
   },
   "bravado-buffalo-07": {
    "statut": "confirme",
@@ -471,7 +472,8 @@
    "controle_11_12": {
     "gtabase": "page GTA 6 retirée (404)",
     "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
-   }
+   },
+   "controle_doublons_11_12": "distinct du Rental Bus (autre véhicule) ; statut inchangé"
   },
   "vapid-caracara": {
    "statut": "non-confirme",
@@ -1178,12 +1180,13 @@
    "statut": "non-confirme",
    "preuves": [],
    "wiki": null,
-   "note": "GTABase a retiré sa fiche Liberator et recense désormais la Vapid Marshall, de même inspiration (Ford Super Duty) : il s’agit probablement du même véhicule, renommé.",
+   "note": "GTA Wiki : le Liberator est seulement mentionné dans GTA VI (champ « mentioned »), il n'y est pas conduisible ; GTABase ne le recense pas. Ce n'est pas le Vapid Marshall, qui est un autre véhicule bien présent.",
    "ancien_statut": "a-confirmer",
    "controle_11_12": {
     "gtabase": "page GTA 6 retirée (404)",
     "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
-   }
+   },
+   "controle_doublons_11_12": "distinct du Marshall et du Sandking XT (pages GTA Wiki séparées, présentes dans GTA VI) ; pas de fusion"
   },
   "hvy-lifta": {
    "statut": "confirme",
@@ -1239,7 +1242,8 @@
    "controle_11_12": {
     "gtabase": "page GTA 6 retirée (404)",
     "gtawiki": "absent de la catégorie « Vehicles in GTA VI » (fuites de 2022 seulement)"
-   }
+   },
+   "controle_doublons_11_12": "distinct du Shamal (version de luxe dans les anciens GTA) ; statut inchangé"
   },
   "declasse-mamba-gt": {
    "statut": "confirme",
@@ -1529,7 +1533,8 @@
    "controle_11_12": {
     "gtabase": "page GTA 6 retirée (404)",
     "gtawiki": "seul le modèle de base ou une autre variante est listé"
-   }
+   },
+   "controle_doublons_11_12": "Doublon probable de jobuilt-phantom-custom-81 : la page GTA Wiki « Phantom » n'indique pas GTA VI, la fiche est rattachée à « Phantom Custom » (GMC General), et GTABase ne recense que Phantom Custom '81 et Phantom 1776. L'inspiration « Peterbilt 359 EXHD » est celle du Rubble selon GTABase. Pas de fusion sans preuve ; décision du propriétaire."
   },
   "jobuilt-phantom-custom-81": {
    "statut": "confirme",
@@ -1739,7 +1744,8 @@
     "GTA Wiki"
    ],
    "wiki": "Rental Shuttle Bus",
-   "note": null
+   "note": null,
+   "controle_doublons_11_12": "Fabricant corrigé : Declasse dans GTA VI selon GTA Wiki (page Rental Shuttle Bus : « manufactured by Brute in GTA V and GTA Online, and Declasse in GTA VI ») et GTABase (Declasse Rental Bus). Distinct du Brute Camper."
   },
   "hauners-rhino-tank": {
    "statut": "confirme",
@@ -2315,7 +2321,8 @@
    "wiki": null,
    "note": null,
    "ancien_statut": "a-confirmer",
-   "controle_12_12": "contrôle du 12/12 : règle « une source fiable suffit »"
+   "controle_12_12": "contrôle du 12/12 : règle « une source fiable suffit »",
+   "controle_doublons_11_12": "Version unique de l'Elegy '90 recensée séparément par GTABase (comme Pixel, Yago's, Chameleon et Drifter Elegy) : pas un doublon."
   },
   "dinka-verus": {
    "statut": "confirme",
@@ -2957,7 +2964,8 @@
    "wiki": "Stanier G2",
    "note": null,
    "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
-   "ancien_statut": "absent"
+   "ancien_statut": "absent",
+   "controle_doublons_11_12": "distinct du Stanier '98 : GTABase recense les deux berlines séparément"
   },
   "seashark-azure": {
    "statut": "confirme",
