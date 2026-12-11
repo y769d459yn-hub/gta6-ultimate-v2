@@ -38,6 +38,18 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": 233,
+      "date_accord": "2026-12-11",
+      "note": "Exception validée par le propriétaire : H1 « Comment ouvrir un coffre-fort ? » → « Comment ouvrir un coffre-fort dans GTA 6 ? ». URL et canonical inchangés ; balise title déjà « …dans GTA 6 : solution pas à pas », inchangée.",
+      "pages": [
+        "astuces/codes-coffres/"
+      ],
+      "champs": [
+        "titre",
+        "h1"
+      ]
     }
   ]
 }
