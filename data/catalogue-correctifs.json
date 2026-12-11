@@ -1,0 +1,31 @@
+{
+ "_note": "Corrections des caractéristiques du catalogue (relevé GTABase du 22/11, valeurs provisoires reprises de GTA V/Online : ex. Furia 1 898 kg / 6 rapports = fiche GTA Online du GTA Wiki). Valeurs actuelles de la fiche GTABase avec données du jeu, relevées le 11/12/2026. Appliquées au build (scripts/build.mjs).",
+ "vehicules": {
+  "bravado-banshee": {
+   "poids": "1 565 kg",
+   "rapports": "6"
+  },
+  "benefactor-dubsta": {
+   "poids": "2 600 kg",
+   "rapports": "6"
+  },
+  "ocelot-jugular": {
+   "rapports": "7"
+  },
+  "vapid-stanier-55": {
+   "poids": "1 530 kg"
+  },
+  "piccia-furia": {
+   "poids": "1 465 kg"
+  },
+  "declasse-tulip-72": {
+   "poids": "1 700 kg",
+   "rapports": "3"
+  },
+  "progen-emerus-royal-ruby": {
+   "poids": "1 374 kg"
+  }
+ },
+ "source": "GTABase (fiches véhicules GTA 6, données du jeu)",
+ "verifie": "2026-12-11"
+}
