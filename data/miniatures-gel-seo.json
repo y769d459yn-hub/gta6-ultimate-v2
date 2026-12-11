@@ -1,0 +1,389 @@
+{
+ "info": "Miniatures « véhicules similaires » figées sur les 20 fiches du test SEO (data/seo-test.json) : balisage d'avant le remplacement des images du 11/12/2026, pour ne rien changer au HTML de ces fiches pendant le test.",
+ "miniatures": {
+  "amloco": {
+   "rel": "catalogue/amloco.webp",
+   "w": 588,
+   "h": 330
+  },
+  "annis-elegy-90": {
+   "rel": "catalogue/annis-elegy-90.webp",
+   "w": 832,
+   "h": 468
+  },
+  "ascot-paragon": {
+   "rel": "catalogue/ascot-paragon.webp",
+   "w": 832,
+   "h": 468
+  },
+  "benefactor-spritz": {
+   "rel": "catalogue/benefactor-spritz.webp",
+   "w": 832,
+   "h": 468
+  },
+  "benefactor-xls": {
+   "rel": "catalogue/benefactor-xls.webp",
+   "w": 828,
+   "h": 468
+  },
+  "bf-greta": {
+   "rel": "catalogue/bf-greta.webp",
+   "w": 960,
+   "h": 540
+  },
+  "bravado-dorado": {
+   "rel": "catalogue/bravado-dorado.webp",
+   "w": 832,
+   "h": 468
+  },
+  "bravado-youga-74": {
+   "rel": "catalogue/bravado-youga-74.webp",
+   "w": 832,
+   "h": 468
+  },
+  "buckingham-jubilee": {
+   "rel": "catalogue/buckingham-jubilee.webp",
+   "w": 832,
+   "h": 468
+  },
+  "buckingham-police-maverick": {
+   "rel": "catalogue/buckingham-police-maverick.webp",
+   "w": 493,
+   "h": 360
+  },
+  "buckingham-swift": {
+   "rel": "catalogue/buckingham-swift.webp",
+   "w": 832,
+   "h": 468
+  },
+  "buckingham-valkyrie": {
+   "rel": "catalogue/buckingham-valkyrie.webp",
+   "w": 832,
+   "h": 468
+  },
+  "buckingham-windsor-drop": {
+   "rel": "catalogue-mini/buckingham-windsor-drop.webp",
+   "w": 960,
+   "h": 540
+  },
+  "calder-yakuruna": {
+   "rel": "catalogue-mini/calder-yakuruna.webp",
+   "w": 960,
+   "h": 540
+  },
+  "clarion": {
+   "rel": "catalogue-mini/clarion.webp",
+   "w": 960,
+   "h": 448
+  },
+  "coil-raiden": {
+   "rel": "catalogue-mini/coil-raiden.webp",
+   "w": 960,
+   "h": 540
+  },
+  "declasse-impaler-sz-95": {
+   "rel": "catalogue/declasse-impaler-sz-95.webp",
+   "w": 832,
+   "h": 468
+  },
+  "declasse-mamba-gt": {
+   "rel": "catalogue-mini/declasse-mamba-gt.webp",
+   "w": 960,
+   "h": 540
+  },
+  "dingus-como": {
+   "rel": "catalogue/dingus-como.webp",
+   "w": 832,
+   "h": 468
+  },
+  "dinka-marquis": {
+   "rel": "catalogue/dinka-marquis.webp",
+   "w": 336,
+   "h": 360
+  },
+  "dinka-sugoi": {
+   "rel": "catalogue/dinka-sugoi.webp",
+   "w": 832,
+   "h": 456
+  },
+  "dundreary-landstalker-xl": {
+   "rel": "catalogue/dundreary-landstalker-xl.webp",
+   "w": 832,
+   "h": 468
+  },
+  "emperor-vectre": {
+   "rel": "catalogue/emperor-vectre.webp",
+   "w": 832,
+   "h": 468
+  },
+  "fathom-fr36": {
+   "rel": "catalogue/fathom-fr36.webp",
+   "w": 832,
+   "h": 468
+  },
+  "gallivanter-baller-st-d": {
+   "rel": "catalogue/gallivanter-baller-st-d.webp",
+   "w": 832,
+   "h": 468
+  },
+  "hauners-apc": {
+   "rel": "catalogue/hauners-apc.webp",
+   "w": 832,
+   "h": 468
+  },
+  "hauners-rhino-tank": {
+   "rel": "catalogue/hauners-rhino-tank.webp",
+   "w": 832,
+   "h": 468
+  },
+  "hvy-bulldozer": {
+   "rel": "catalogue/hvy-bulldozer.webp",
+   "w": 832,
+   "h": 468
+  },
+  "interstate-yankee-80": {
+   "rel": "catalogue/interstate-yankee-80.webp",
+   "w": 960,
+   "h": 540
+  },
+  "invetero-coquette-d10": {
+   "rel": "catalogue/invetero-coquette-d10.webp",
+   "w": 960,
+   "h": 540
+  },
+  "jets-militaires": {
+   "icone": true
+  },
+  "karin-intruder": {
+   "rel": "catalogue/karin-intruder.webp",
+   "w": 923,
+   "h": 519
+  },
+  "karin-vivanite": {
+   "rel": "catalogue/karin-vivanite.webp",
+   "w": 832,
+   "h": 467
+  },
+  "kellison-j4": {
+   "rel": "catalogue/kellison-j4.webp",
+   "w": 739,
+   "h": 415
+  },
+  "lcc-avarus": {
+   "rel": "catalogue/lcc-avarus.webp",
+   "w": 832,
+   "h": 468
+  },
+  "lombike": {
+   "rel": "catalogue/lombike.webp",
+   "w": 832,
+   "h": 467
+  },
+  "lure-predator-l35p": {
+   "rel": "catalogue-mini/lure-predator-l35p.webp",
+   "w": 960,
+   "h": 540
+  },
+  "maibatsu-penumbra-ff": {
+   "icone": true
+  },
+  "maibatsu-sanchez": {
+   "rel": "catalogue/maibatsu-sanchez.webp",
+   "w": 832,
+   "h": 468
+  },
+  "mammoth-patriot-92": {
+   "rel": "catalogue/mammoth-patriot-92.webp",
+   "w": 832,
+   "h": 468
+  },
+  "nagasaki-nimbe": {
+   "rel": "catalogue/nagasaki-nimbe.webp",
+   "w": 831,
+   "h": 468
+  },
+  "nagasaki-tao": {
+   "rel": "catalogue/nagasaki-tao.webp",
+   "w": 832,
+   "h": 468
+  },
+  "ocelot-jugular": {
+   "rel": "catalogue/ocelot-jugular.webp",
+   "w": 832,
+   "h": 468
+  },
+  "ped-scorcher": {
+   "rel": "catalogue/ped-scorcher.webp",
+   "w": 832,
+   "h": 468
+  },
+  "pegassi-toros": {
+   "rel": "catalogue/pegassi-toros.webp",
+   "w": 832,
+   "h": 468
+  },
+  "pfister-neon": {
+   "rel": "catalogue/pfister-neon.webp",
+   "w": 832,
+   "h": 468
+  },
+  "principe-alvino-v1": {
+   "rel": "catalogue-mini/principe-alvino-v1.webp",
+   "w": 960,
+   "h": 540
+  },
+  "rugger-rhode-police": {
+   "rel": "catalogue/rugger-rhode-police.webp",
+   "w": 433,
+   "h": 265
+  },
+  "sea-sparrow": {
+   "rel": "catalogue/sea-sparrow.webp",
+   "w": 832,
+   "h": 468
+  },
+  "seashark-hydroblast": {
+   "rel": "catalogue-mini/seashark-hydroblast.webp",
+   "w": 960,
+   "h": 540
+  },
+  "shasa": {
+   "rel": "catalogue-mini/shasa.webp",
+   "w": 960,
+   "h": 428
+  },
+  "swamp-blaster": {
+   "rel": "catalogue/swamp-blaster.webp",
+   "w": 832,
+   "h": 468
+  },
+  "truffade-thrax": {
+   "rel": "catalogue-mini/truffade-thrax.webp",
+   "w": 960,
+   "h": 540
+  },
+  "ubermacht-apoc": {
+   "rel": "catalogue/ubermacht-apoc.webp",
+   "w": 832,
+   "h": 468
+  },
+  "ubermacht-fcr-1000": {
+   "rel": "catalogue/ubermacht-fcr-1000.webp",
+   "w": 832,
+   "h": 468
+  },
+  "vapid-dominator-gt": {
+   "rel": "catalogue/vapid-dominator-gt.webp",
+   "w": 832,
+   "h": 467
+  },
+  "vapid-marshall": {
+   "rel": "catalogue/vapid-marshall.webp",
+   "w": 832,
+   "h": 468
+  },
+  "vapid-riata-classic": {
+   "rel": "catalogue-mini/vapid-riata-classic.webp",
+   "w": 960,
+   "h": 540
+  },
+  "walter-cruiser": {
+   "rel": "catalogue/walter-cruiser.webp",
+   "w": 832,
+   "h": 468
+  },
+  "western-company-duster": {
+   "rel": "catalogue-mini/western-company-duster.webp",
+   "w": 960,
+   "h": 540
+  },
+  "western-sovereign-107-police": {
+   "icone": true
+  },
+  "whiffler-airport-bus": {
+   "rel": "catalogue/whiffler-airport-bus.webp",
+   "w": 832,
+   "h": 468
+  },
+  "willard-lasso-90": {
+   "rel": "catalogue/willard-lasso-90.webp",
+   "w": 832,
+   "h": 468
+  },
+  "willard-transient": {
+   "rel": "catalogue/willard-transient.webp",
+   "w": 832,
+   "h": 468
+  },
+  "dundreary-arcturus-93": {
+   "rel": "catalogue/dundreary-arcturus-93.webp",
+   "w": 832,
+   "h": 468
+  },
+  "dundreary-chino-65": {
+   "rel": "catalogue/dundreary-chino-65.webp",
+   "w": 832,
+   "h": 468
+  },
+  "karin-futo-85": {
+   "rel": "catalogue/karin-futo-85.webp",
+   "w": 832,
+   "h": 468
+  },
+  "declasse-granger-taxi": {
+   "rel": "catalogue/declasse-granger-taxi.webp",
+   "w": 832,
+   "h": 468
+  },
+  "dundreary-police-landstalker-xl": {
+   "rel": "catalogue/dundreary-police-landstalker-xl.webp",
+   "w": 832,
+   "h": 468
+  },
+  "brute-police-riot": {
+   "rel": "catalogue/brute-police-riot.webp",
+   "w": 832,
+   "h": 468
+  },
+  "benefactor-schafter": {
+   "rel": "catalogue/benefactor-schafter.webp",
+   "w": 960,
+   "h": 540
+  },
+  "ubermacht-sentinel-85": {
+   "rel": "catalogue/ubermacht-sentinel-85.webp",
+   "w": 830,
+   "h": 468
+  },
+  "vapid-stanier-taxi": {
+   "rel": "catalogue/vapid-stanier-taxi.webp",
+   "w": 832,
+   "h": 457
+  },
+  "mammoth-streamer216": {
+   "rel": "catalogue/mammoth-streamer216.webp",
+   "w": 832,
+   "h": 468
+  },
+  "sirius-transgressor-67": {
+   "rel": "catalogue-mini/sirius-transgressor-67.webp",
+   "w": 960,
+   "h": 540
+  },
+  "declasse-tulip-m-100-78": {
+   "rel": "catalogue-mini/declasse-tulip-m-100-78.webp",
+   "w": 960,
+   "h": 540
+  },
+  "schyster-woodland-85": {
+   "rel": "catalogue/schyster-woodland-85.webp",
+   "w": 832,
+   "h": 467
+  },
+  "schyster-deviant-72": {
+   "rel": "catalogue-mini/schyster-deviant-72.webp",
+   "w": 960,
+   "h": 540
+  }
+ }
+}

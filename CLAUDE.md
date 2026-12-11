@@ -11,11 +11,15 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - **Méthode** : la méthode fiable la moins coûteuse ; modèle moins coûteux pour les tâches simples quand c'est possible ; analyses approfondies réservées aux tâches complexes ou à risque ; pas d'agent supplémentaire sans nécessité réelle.
 - **Non négociable** : l'économie de tokens ne compromet jamais la qualité du site et des applications, la fiabilité des informations et des sources, la sécurité et les sauvegardes, le SEO, les tests indispensables (`npm test`, `app-bundle` + `app-verifier`), l'expérience utilisateur ni les règles de validation avant fusion et publication (rien n'est fusionné ni publié sans l'accord du propriétaire).
 
-## Fiabilité des informations (décision du propriétaire, 10/12/2026 — remplace la règle du 08/12)
-- Idéalement trois sources concordantes ; **deux sources indépendantes et fiables** pour confirmer une information sur une fiche ; une source officielle suffisamment explicite peut suffire.
-- Une seule source communautaire permet seulement un **repère provisoire sur la carte**, avec la mention « indicatif » ou « à confirmer ».
-- Deux sites qui recopient la même information (ou la même carte de fréquence, ex. GTABase) ne sont pas deux sources indépendantes.
-- Aucune information incertaine n'est présentée comme confirmée : sur une fiche, nommer la source et marquer « indicatif » ou « à confirmer » tant que la règle n'est pas remplie. S'applique à toutes les catégories.
+## Fiabilité des informations (décision du propriétaire, 11/12/2026 — remplace les règles du 08/12 et du 10/12)
+- **Une seule source reconnue, sérieuse et fiable suffit** quand elle apporte une preuve claire et précise.
+- Validé : source officielle (Rockstar) ; source spécialisée reconnue et bien documentée (ex. GTA Wiki, GTABase quand la page contient des données du jeu : carte d'apparition, prix, valeur de revente) ; capture ou vidéo authentique du jeu qui démontre clairement l'information.
+- Plusieurs sources concordantes : confirmation renforcée, non obligatoire. Deux sites qui recopient la même donnée ne comptent que pour une.
+- « À confirmer » : source peu fiable, imprécise ou non documentée. Sources contradictoires : approfondir avant de valider. Fuite, rumeur ou spéculation : jamais confirmée automatiquement.
+- Glitchs et astuces : la source doit correspondre à la version actuelle du jeu.
+- Toutes les catégories : véhicules, emplacements, événements aléatoires, missions, collections, armes, garages et propriétés, secrets, activités, commerces, récompenses, prix, glitchs, carte.
+- Pages publiques : pas de liens vers les sources des informations ; la traçabilité (source, date, preuve) reste dans les données internes (`data/*.json`). Les crédits d'images restent affichés.
+- Revoir les informations non vérifiées uniquement faute d'une seconde source. Ne jamais présenter une information incertaine comme confirmée.
 
 ## Gel des modifications SEO en série (décision du 10/12/2026, au moins jusqu'au bilan du 24/12)
 - Suspendus : changements de titres et descriptions en série, modifications générales des modèles de fiches, ajouts automatiques de texte, création de pages en série, regroupements et suppressions non indispensables.
