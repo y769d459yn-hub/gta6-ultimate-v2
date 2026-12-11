@@ -11,11 +11,13 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - **Méthode** : la méthode fiable la moins coûteuse ; modèle moins coûteux pour les tâches simples quand c'est possible ; analyses approfondies réservées aux tâches complexes ou à risque ; pas d'agent supplémentaire sans nécessité réelle.
 - **Non négociable** : l'économie de tokens ne compromet jamais la qualité du site et des applications, la fiabilité des informations et des sources, la sécurité et les sauvegardes, le SEO, les tests indispensables (`npm test`, `app-bundle` + `app-verifier`), l'expérience utilisateur ni les règles de validation avant fusion et publication (rien n'est fusionné ni publié sans l'accord du propriétaire).
 
-## Fiabilité des informations (décision du propriétaire, 10/12/2026 — remplace la règle du 08/12)
-- Idéalement trois sources concordantes ; **deux sources indépendantes et fiables** pour confirmer une information sur une fiche ; une source officielle suffisamment explicite peut suffire.
-- Une seule source communautaire permet seulement un **repère provisoire sur la carte**, avec la mention « indicatif » ou « à confirmer ».
-- Deux sites qui recopient la même information (ou la même carte de fréquence, ex. GTABase) ne sont pas deux sources indépendantes.
-- Aucune information incertaine n'est présentée comme confirmée : sur une fiche, nommer la source et marquer « indicatif » ou « à confirmer » tant que la règle n'est pas remplie. S'applique à toutes les catégories.
+## Fiabilité des informations (décision du propriétaire, 11/12/2026 — remplace la règle du 10/12)
+- **Une source fiable et reconnue suffit** pour valider une information (GTABase, GTA Wiki, Game8, sites officiels Rockstar, médias reconnus…) ; deux sources indépendantes, c'est mieux mais pas obligatoire.
+- Ne pas laisser « à confirmer » une information uniquement faute de deuxième source. En cas de contradiction entre sources : approfondir, puis retenir la mieux étayée et signaler l'écart.
+- S'applique aux véhicules (emplacements, prix, caractéristiques, conditions d'obtention) et à toutes les catégories.
+- Une source isolée peu connue ou purement communautaire non vérifiable reste « indicatif ».
+- Deux sites qui recopient la même information ne sont pas deux sources indépendantes ; ne jamais inventer.
+- Images véhicules : 1) image authentique du modèle exact dans GTA 6 ; 2) capture ou rendu existant ; 3) variante visuellement très proche ; 4) même véhicule dans un ancien GTA si la ressemblance est très forte. Cas 3 et 4 : mention discrète « Visuel représentatif ». Jamais d'image IA.
 
 ## Gel des modifications SEO en série (décision du 10/12/2026, au moins jusqu'au bilan du 24/12)
 - Suspendus : changements de titres et descriptions en série, modifications générales des modèles de fiches, ajouts automatiques de texte, création de pages en série, regroupements et suppressions non indispensables.
