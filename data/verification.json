@@ -2705,6 +2705,149 @@
    ],
    "wiki": "Zorrusso",
    "note": null
+  },
+  "hauners-brigade": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Brigade",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "mtl-cr5013": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "CR5013",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "decker-crake": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Crake",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "mtl-dump": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Dump",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "lapwing-300-h": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Duster 300-H",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "stanley-furrow-tc-2350": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Furrow TC2350",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "vapid-guardian-tx2": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Guardian TX2",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "rugger-hemming": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Hemming",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "lure-predator-l20s": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "L20S",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "maibatsu-penumbra": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Penumbra",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "declasse-picador-72": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Picador",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "hulls-pontoon": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "Pontoon",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
+  },
+  "hvy-th42-telehandler": {
+   "statut": "confirme",
+   "preuves": [
+    "GTABase",
+    "GTA Wiki"
+   ],
+   "wiki": "TH42 Telehandler",
+   "note": null,
+   "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
+   "ancien_statut": "absent"
   }
  }
 }

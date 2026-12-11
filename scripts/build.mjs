@@ -2065,7 +2065,8 @@ const SEO_TEST_SET = new Set(SEO_TEST.test || []);
 function comparatifCatalogue(x, R, nbReperes) {
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
   const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
-  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe);
+  // fiches gelées (test SEO) : les modèles ajoutés après le début du test (ancien_statut « absent ») ne comptent pas
+  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && !(PAGE_GELEE && (VERIF[y.slug] || {}).ancien_statut === 'absent'));
   const lignes = [];
   const pk = kgNum(x.poids);
   const pesés = pairs.map((y) => [y, kgNum(y.poids)]).filter(([, n]) => n);

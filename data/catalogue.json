@@ -9360,6 +9360,469 @@
         832,
         468
       ]
+    },
+    {
+      "slug": "hauners-brigade",
+      "nom": "Hauners Brigade",
+      "fabricant": "Hauners",
+      "modele": "Brigade",
+      "groupe": "urgences",
+      "classe": "Police et urgences",
+      "type": "autres",
+      "inspiration": "BAE Systems Caiman",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hauners Brigade est un transport blindé utilisé par les forces de l’ordre de Leonida. Ce modèle de 2007 s’inspire du BAE Systems Caiman et accueille 4 personnes. Il ne peut pas être enregistré à votre nom et il est équipé d’un traceur militaire.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/brigade"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Brigade"
+        }
+      ],
+      "img": "hauners-brigade.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Brigade-GTAVI-FrontQuarter.jpg",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Brigade-GTAVI-FrontQuarter.jpg?50683",
+      "hd": "hauners-brigade.webp"
+    },
+    {
+      "slug": "mtl-cr5013",
+      "nom": "MTL CR5013",
+      "fabricant": "MTL",
+      "modele": "CR5013",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La MTL CR5013 est une grue sur chenilles de 1980, utilisée sur les chantiers pour soulever de lourdes charges grâce à son bras articulé. Une seule place, aucun traceur ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/cr5013"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/CR5013"
+        }
+      ],
+      "img": "mtl-cr5013.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:CR5013-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/CR5013-GTAVI-FrontQuarter.png?befbf",
+      "hd": "mtl-cr5013.webp"
+    },
+    {
+      "slug": "decker-crake",
+      "nom": "Decker Crake",
+      "fabricant": "Decker",
+      "modele": "Crake",
+      "groupe": "helicopteres",
+      "classe": "Hélicoptères",
+      "type": "avions",
+      "inspiration": "Airbus Helicopters H120",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Decker Crake est un hélicoptère léger de 1995 en service dans tout Leonida, pour des usages privés comme professionnels. Inspiré de l’Airbus Helicopters H120, il compte 4 places et n’a pas de traceur. Il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/crake"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Crake"
+        }
+      ],
+      "img": "decker-crake.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Crake-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Crake-GTAVI-FrontQuarter.png?062eb"
+    },
+    {
+      "slug": "mtl-dump",
+      "nom": "MTL Dump",
+      "fabricant": "MTL",
+      "modele": "Dump",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": "CAT 789C",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le MTL Dump est un tombereau géant de 2007, utilisé surtout dans les mines et le terrassement. Inspiré du CAT 789C, il n’a qu’une place et ne peut pas être enregistré à votre nom. Déjà présent dans GTA V.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/dump"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Dump"
+        }
+      ],
+      "img": "mtl-dump.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Dump-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Dump-GTAVI-FrontQuarter.png?73391",
+      "hd": "mtl-dump.webp"
+    },
+    {
+      "slug": "lapwing-300-h",
+      "nom": "Lapwing 300-H",
+      "fabricant": "Lapwing",
+      "modele": "300-H",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online (Duster 300-H)",
+      "obtenir": null,
+      "resume": "Le Lapwing 300-H est un petit avion monomoteur de 1996, conçu pour l’épandage agricole et à l’aise en voltige. Une place, aucun traceur ; il ne peut pas être enregistré à votre nom. À ne pas confondre avec le biplan Duster.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/duster-300-h"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Duster_300-H"
+        }
+      ],
+      "img": "lapwing-300-h.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/duster-300-h",
+      "taille": [
+        832,
+        468
+      ],
+      "source": "https://www.gtabase.com/images/gta-6/vehicles/planes/300-h.jpg"
+    },
+    {
+      "slug": "stanley-furrow-tc-2350",
+      "nom": "Stanley Furrow TC 2350",
+      "fabricant": "Stanley",
+      "modele": "Furrow TC 2350",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Stanley Furrow TC 2350 est un tracteur agricole robuste de 2011, souvent visible dans les champs de Leonida. Une place ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Furrow_TC2350"
+        }
+      ],
+      "img": "stanley-furrow-tc-2350.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350",
+      "taille": [
+        832,
+        468
+      ],
+      "source": "https://www.gtabase.com/images/gta-6/vehicles/industrial/furrow-tc-2350.jpg"
+    },
+    {
+      "slug": "vapid-guardian-tx2",
+      "nom": "Vapid Guardian TX2",
+      "fabricant": "Vapid",
+      "modele": "Guardian TX2",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": null,
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Vapid Guardian TX2 est un camion polyvalent de taille moyenne (2019), utilisé dans de nombreux secteurs professionnels. Il compte 4 places, s’ouvre avec une clé et possède un traceur standard ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/guardian"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Guardian_TX2"
+        }
+      ],
+      "img": "vapid-guardian-tx2.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:GuardianTX2-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/GuardianTX2-GTAVI-FrontQuarter.png?2d3cf",
+      "hd": "vapid-guardian-tx2.webp"
+    },
+    {
+      "slug": "rugger-hemming",
+      "nom": "Rugger Hemming",
+      "fabricant": "Rugger",
+      "modele": "Hemming",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Steiger Craft 31 Miami",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Rugger Hemming est un bateau à moteur de taille moyenne, conçu à l’origine pour la pêche au homard et présent dans les eaux de Leonida depuis les années 1980. Inspiré du Steiger Craft 31 Miami, il compte 2 places et n’a pas de traceur.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/hemming"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Hemming"
+        }
+      ],
+      "img": "rugger-hemming.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/hemming",
+      "taille": [
+        832,
+        468
+      ],
+      "source": "https://www.gtabase.com/images/gta-6/vehicles/boats/hemming.jpg"
+    },
+    {
+      "slug": "lure-predator-l20s",
+      "nom": "Lure Predator L20S",
+      "fabricant": "Lure Predator",
+      "modele": "L20S",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Lure Predator L20S est une petite barque à fond plat de 2017, faite pour les eaux peu profondes et les courtes sorties de pêche. Une place, aucun traceur.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/l20s"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/L20S"
+        }
+      ],
+      "img": "lure-predator-l20s.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:L20S-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/L20S-GTAVI-FrontQuarter.png?3e9c9",
+      "hd": "lure-predator-l20s.webp"
+    },
+    {
+      "slug": "maibatsu-penumbra",
+      "nom": "Maibatsu Penumbra",
+      "fabricant": "Maibatsu",
+      "modele": "Penumbra",
+      "groupe": "coupes",
+      "classe": "Coupés",
+      "type": "voitures",
+      "inspiration": "Mitsubishi Eclipse, Audi TT",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Maibatsu Penumbra est un coupé sportif moderne de 2008 aux lignes arrondies, agile dans les virages serrés. Inspiré des Mitsubishi Eclipse et Audi TT, il compte 2 places, s’ouvre avec une clé et n’a pas de traceur. Il peut être enregistré à votre nom et se personnalise chez l’atelier Tuner (Vice Auto Customs). À ne pas confondre avec le Penumbra FF '97.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/penumbra"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Penumbra"
+        }
+      ],
+      "img": "maibatsu-penumbra.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Penumbra-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Penumbra-GTAVI-FrontQuarter.png?df2d6",
+      "hd": "maibatsu-penumbra.webp"
+    },
+    {
+      "slug": "declasse-picador-72",
+      "nom": "Declasse Picador '72",
+      "fabricant": "Declasse",
+      "modele": "Picador '72",
+      "groupe": "muscle",
+      "classe": "Muscle cars",
+      "type": "voitures",
+      "inspiration": "Chevrolet El Camino",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Declasse Picador '72 est un pick-up « muscle » classique à longue benne, inspiré du Chevrolet El Camino. Il compte 2 places, s’ouvre avec une clé et n’a pas de traceur. Il peut être enregistré à votre nom et se personnalise chez l’atelier Muscle (Capri Classic).",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/picador"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Picador"
+        }
+      ],
+      "img": "declasse-picador-72.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Picador-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Picador-GTAVI-FrontQuarter.png?5fb17"
+    },
+    {
+      "slug": "hulls-pontoon",
+      "nom": "Hulls Pontoon",
+      "fabricant": "Hulls",
+      "modele": "Pontoon",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hulls Pontoon est une grande barge à fond plat de 2012, utilisée pour transporter de lourdes cargaisons. Il compte 2 places et n’a pas de traceur.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/pontoon"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Pontoon"
+        }
+      ],
+      "img": "hulls-pontoon.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Pontoon-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Pontoon-GTAVI-FrontQuarter.png?0b560",
+      "hd": "hulls-pontoon.webp"
+    },
+    {
+      "slug": "hvy-th42-telehandler",
+      "nom": "HVY TH42 Telehandler",
+      "fabricant": "HVY",
+      "modele": "TH42 Telehandler",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le HVY TH42 Telehandler est un chariot télescopique de 2016, utilisé dans le bâtiment, l’agriculture et l’industrie. Une place, aucun traceur ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/th42-telehandler"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/TH42_Telehandler"
+        }
+      ],
+      "img": "hvy-th42-telehandler.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TH42Telehandler-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/TH42Telehandler-GTAVI-FrontQuarter.png?f67a3",
+      "hd": "hvy-th42-telehandler.webp"
     }
   ],
   "fiches": {

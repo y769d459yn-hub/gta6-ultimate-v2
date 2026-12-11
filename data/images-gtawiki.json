@@ -127,6 +127,13 @@
    "hauteur": 720,
    "avant": 1170
   },
+  "decker-crake": {
+   "fichier": "Crake-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Crake-GTAVI-FrontQuarter.png?062eb",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": null
+  },
   "declasse-granger-police": {
    "fichier": "PoliceGranger-GTAVI-VDPD.png",
    "source": "https://gta.wiki/images/PoliceGranger-GTAVI-VDPD.png?1661c",
@@ -154,6 +161,13 @@
    "largeur": 1920,
    "hauteur": 1080,
    "avant": 1920
+  },
+  "declasse-picador-72": {
+   "fichier": "Picador-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Picador-GTAVI-FrontQuarter.png?5fb17",
+   "largeur": 1920,
+   "hauteur": 1080,
+   "avant": null
   },
   "declasse-tulip-m-100-78": {
    "fichier": "TulipM100-GTAVI-FrontQuarter.jpg",
@@ -239,6 +253,13 @@
    "hauteur": 1080,
    "avant": 832
   },
+  "hauners-brigade": {
+   "fichier": "Brigade-GTAVI-FrontQuarter.jpg",
+   "source": "https://gta.wiki/images/Brigade-GTAVI-FrontQuarter.jpg?50683",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
   "hauners-rhino-tank": {
    "fichier": "RhinoTank-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/RhinoTank-GTAVI-FrontQuarter.png?c01d4",
@@ -246,12 +267,26 @@
    "hauteur": 2160,
    "avant": 832
   },
+  "hulls-pontoon": {
+   "fichier": "Pontoon-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Pontoon-GTAVI-FrontQuarter.png?0b560",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
   "hvy-bulldozer": {
    "fichier": "Bulldozer-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/Bulldozer-GTAVI-FrontQuarter.png?405aa",
    "largeur": 2575,
    "hauteur": 1448,
    "avant": 832
+  },
+  "hvy-th42-telehandler": {
+   "fichier": "TH42Telehandler-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/TH42Telehandler-GTAVI-FrontQuarter.png?f67a3",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
   },
   "interstate-yankee-80": {
    "fichier": "Yankee1980-GTAVI-FrontQuarter.png",
@@ -316,12 +351,26 @@
    "hauteur": 1825,
    "avant": 832
   },
+  "lure-predator-l20s": {
+   "fichier": "L20S-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/L20S-GTAVI-FrontQuarter.png?3e9c9",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
   "lure-predator-l35p": {
    "fichier": "L35P-GTAVI-FrontQuarter.png",
    "source": "https://gta.wiki/images/L35P-GTAVI-FrontQuarter.png?9a451",
    "largeur": 3840,
    "hauteur": 2160,
    "avant": 1920
+  },
+  "maibatsu-penumbra": {
+   "fichier": "Penumbra-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Penumbra-GTAVI-FrontQuarter.png?df2d6",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
   },
   "maibatsu-penumbra-ff": {
    "fichier": "PenumbraFF-GTAVI-FrontQuarter.png",
@@ -350,6 +399,20 @@
    "largeur": 1920,
    "hauteur": 1080,
    "avant": 832
+  },
+  "mtl-cr5013": {
+   "fichier": "CR5013-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/CR5013-GTAVI-FrontQuarter.png?befbf",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
+  "mtl-dump": {
+   "fichier": "Dump-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Dump-GTAVI-FrontQuarter.png?73391",
+   "largeur": 2608,
+   "hauteur": 1467,
+   "avant": null
   },
   "nagasaki-nimbe": {
    "fichier": "Nimbe-GTAVI-FrontQuarter.png",
@@ -490,6 +553,13 @@
    "largeur": 1280,
    "hauteur": 720,
    "avant": 832
+  },
+  "vapid-guardian-tx2": {
+   "fichier": "GuardianTX2-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/GuardianTX2-GTAVI-FrontQuarter.png?2d3cf",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
   },
   "vapid-marshall": {
    "fichier": "Marshall-GTAVI-FrontQuarter.png",
