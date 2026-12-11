@@ -271,6 +271,9 @@ const CARTE = read('carte.json');
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
+// trophées liés à une mission (dossier Trophées), affichés sur la fiche de la mission
+const TROPH_MIS = {};
+for (const s of (DOSSIERS.find((d) => d.slug === 'trophees') || { sections: [] }).sections || []) for (const it of s.items || []) { const m = /^missions\/([^/]+)\/$/.exec(it.lien || ''); if (m) (TROPH_MIS[m[1]] = TROPH_MIS[m[1]] || []).push(it.t); }
 const CO = site.carteOptions;
 const SECRETS_D = {}; // repère -> sections du dossier « secrets » qui le citent
 for (const d of DOSSIERS.filter((x) => x.slug === 'secrets')) d.sections.forEach((s, i) => (s.items || []).forEach((it) => { if (it.carte) (SECRETS_D[it.carte] ||= []).push('secrets:' + i); }));
@@ -709,7 +712,7 @@ for (const D of DOSSIERS.filter((d) => d.slug === 'codes-coffres')) for (const s
   const f = it.carte && it.code && mapIndex[it.carte]; if (!f) continue;
   const pr = f.properties;
   if (!pr.url) pr.url = 'dossiers/codes-coffres/';
-  if (!(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `Code : ${it.code}, selon les guides (non vérifié en jeu).${pr.desc ? ' ' + pr.desc : ''}`;
+  if (it.code !== 'variable' && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `Code : ${it.code}, selon les guides (non vérifié en jeu).${pr.desc ? ' ' + pr.desc : ''}`;
 }
 const onMap = (id) => !!mapIndex[id];
 const vehOnMap = (slug) => !!mapIndex['v-' + slug];
@@ -2458,6 +2461,8 @@ const COLL = (() => {
     const facts = `<dl class="facts">
     <div><dt>${icon('user')}Tu joues</dt><dd>${m.perso.map((x) => PERS[x] || x).join(' et ')}</dd></div>
     ${m.donneur ? `<div><dt>${icon('phone')}Donnée par</dt><dd>${m.donneur.split(', ').map((n) => PERSO_ENC[n] ? `<a href="${R}encyclopedie/${PERSO_ENC[n]}/">${esc(n)}</a>` : esc(n)).join(', ')}</dd></div>` : ''}
+    ${G && (G.presents || []).length ? `<div><dt>${icon('user')}Personnages présents</dt><dd>${G.presents.map((n) => PERSO_ENC[n] ? `<a href="${R}encyclopedie/${PERSO_ENC[n]}/">${esc(n)}</a>` : esc(n)).join(', ')}</dd></div>` : ''}
+    ${TROPH_MIS[m.id] ? `<div><dt>${icon('trophy')}Trophée lié</dt><dd>${TROPH_MIS[m.id].map((x) => `<a href="${R}dossiers/trophees/">${esc(x)}</a>`).join(', ')}</dd></div>` : ''}
     ${G && G.avant ? `<div><dt>${icon('clock')}Débloquée</dt><dd>${G.apres && MIS[G.apres] ? `${esc(G.avant)} <a href="${R}missions/${G.apres}/">Voir « ${esc(MIS[G.apres].nom)} »</a>` : esc(G.avant)}</dd></div>` : ''}
     ${G && (G.manque || m.manquable) ? `<div><dt>${icon('alert')}Peut être manquée</dt><dd>${esc(G.manque || 'Oui, selon GTABase : fais-la dès qu\u2019elle est proposée.')}</dd></div>` : ''}
     ${G && G.cent ? `<div><dt>${icon('trophy')}Pour le 100 %</dt><dd>${esc(G.cent)}</dd></div>` : ''}
@@ -3343,6 +3348,7 @@ for (const e of ENC) {
   ${guides.length ? `<section class="related" id="guides"><h2 class="h3">${icon('bolt')}Guides liés</h2><div class="minis">${guides.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${fiches.length ? `<section class="related"><h2 class="h3">${icon('link')}Liens utiles</h2><div class="minis">${fiches.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   ${(() => { const ms = e.cat === 'personnages' ? MISSIONS.missions.filter((m) => (m.donneur || '').split(', ').includes(e.nom)) : []; return ms.length ? `<section class="related"><h2 class="h3">${icon('flag')}Missions données par ${esc(e.nom.split(' ')[0])} (${ms.length})</h2><div class="minis">${ms.map((m) => `<a class="mini" href="${R}missions/${m.id}/" style="--c:#ff3d6e"><span class="mini-ico">${icon('flag')}</span><span><small>${m.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${m.chapitre}`}</small><b>${esc(m.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : ''; })()}
+  ${(() => { const ms = e.cat === 'personnages' ? MISSIONS.missions.filter((m) => !(m.donneur || '').split(', ').includes(e.nom) && ((MGUIDE.missions[m.id] || {}).presents || []).includes(e.nom)) : []; return ms.length ? `<section class="related"><h2 class="h3">${icon('user')}Autres missions avec ${esc(e.nom.split(' ')[0])} (${ms.length})</h2><div class="minis">${ms.map((m) => `<a class="mini" href="${R}missions/${m.id}/" style="--c:#ff3d6e"><span class="mini-ico">${icon('flag')}</span><span><small>${m.chapitre === 'prologue' ? 'Prologue' : `Chapitre ${m.chapitre}`}</small><b>${esc(m.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p class="muted small">Présence relevée dans les fiches missions de GTABase.</p></section>` : ''; })()}
   ${refs.bloc}
 </article>`;
   emit(p, layout({ p, title: `${e.nom} dans GTA 6 : informations et guide`, desc: descSEO(`${e.nom} dans GTA 6 :`, e.bref, 'Ce qui est confirmé et ce qui reste incertain, avec les sources.'), body, cls: 'p-fiche', ogType: 'article', ...(e.slug === 'garages' && GARAGES ? { scripts: ['garages.js'], styles: ['garages.css'] } : {}), crumbs: [['Accueil', ''], ['Encyclopédie', 'encyclopedie/'], [c.nom, `encyclopedie/?cat=${e.cat}`], [e.nom, p]], schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `${e.nom} dans GTA 6`, description: e.bref, inLanguage: 'fr', dateModified: site.majLe, about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }] }));

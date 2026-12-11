@@ -2,7 +2,7 @@
  "info": "Retouches de la carte des joueurs (Open GTA 6 Map), appliquées à la construction : noms et descriptions corrigés ou traduits. Gardées à part pour survivre à une nouvelle importation (tools/opengta6map.py). Suivi des sources : tools/suivi/.",
  "retouches": {
   "fence-005": {
-   "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu"
+   "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu · Code de la porte du local : 7700."
   },
   "fence-006": {
    "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : chapitre 1 · Plus disponible à la fin du chapitre 1 · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
@@ -543,11 +543,11 @@
   },
   "safe-120": {
    "n": "Coffre-fort · Pawn City",
-   "d": "Des bijoux et environ 1 000 $. Code : 3562 (signalé par un joueur, non vérifié)."
+   "d": "Des bijoux et environ 1 000 $. Le code peut changer (3562 et 0566 signalés) : cherche la note sur place."
   },
   "safe-123": {
    "n": "Coffre-fort · Pawn & Gun (Port Gellhorn)",
-   "d": "Dans le coin, derrière le comptoir de gauche. Code : 8668 (signalé par un joueur, non vérifié)."
+   "d": "Dans le coin, derrière le comptoir de gauche. Le code est sur une note juste sous le comptoir et peut changer (8668 et 3110 signalés)."
   },
   "safe-124": {
    "n": "Coffre-fort",
@@ -974,7 +974,7 @@
    "d": "Code donné par plusieurs guides : 1819. Il est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance."
   },
   "safe-035": {
-   "d": "Code donné par plusieurs guides : 1886. Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt."
+   "d": "Code : 1886 ou 1887 selon les sources (à confirmer). Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt : vérifie-le sur place."
   },
   "safe-102": {
    "n": "Coffre-fort · Marbelle Hotel",
@@ -2320,6 +2320,87 @@
   },
   "vehicle-spawn-012": {
    "n": "Bombora S23 CCS (bateau)"
+  },
+  "safe-039": {
+   "n": "Coffre-fort (entrepôt du quai) · Sunrise RV Park",
+   "d": "Coffre de l'entrepôt du quai, au repaire des Kingfishers. Code : 6769."
+  },
+  "safe-036": {
+   "d": "Coffre du garage de la casse (M7). Le code est inscrit sur le mur d'une pièce latérale. Code : 7777."
+  },
+  "safe-009": {
+   "d": "Coffre de la chambre du lieutenant. Code : 6969 (aussi sur la carte murale à l'étage de Brooks Boatworks)."
+  },
+  "safe-006": {
+   "d": "Coffre du bureau. Code : 6823, sur la carte murale à l'étage du bâtiment gris."
+  },
+  "safe-004": {
+   "d": "Coffre de l'entrepôt. Code : 6823, sur la carte murale à l'étage du bâtiment gris."
+  },
+  "safe-015": {
+   "d": "Dans le petit bureau, au coin nord-est. Code : 0300 selon GTABase ; un autre guide donne 0330 (à confirmer)."
+  },
+  "safe-011": {
+   "d": "Coffre du repaire des bikers. Code : 1982."
+  },
+  "safe-012": {
+   "d": "Le code est entouré en rouge sur un bloc-notes dans le labo. Code : 2121."
+  },
+  "safe-018": {
+   "d": "Coffre du trafic de baskets. Code : 4124."
+  },
+  "safe-022": {
+   "d": "Le code est sur un post-it collé au frigo ; le coffre est dans la pièce d'à côté. Code : 4444."
+  },
+  "safe-056": {
+   "d": "Monte sur la maison abandonnée et passe par le trou du toit. Le code est affiché sur le toit des toilettes extérieures. Code : 23554."
+  },
+  "safe-087": {
+   "d": "Dans le bureau à l'étage de l'entrepôt. Code : 5721."
+  },
+  "safe-108": {
+   "n": "Coffre-fort · Avery Pawn",
+   "d": "Coffre de prêteur sur gages : le code est sur une note accrochée au mur et change d'une partie à l'autre (des joueurs ont eu 5107, 2276 ou 5120). Lis la note sur place."
+  },
+  "safe-106": {
+   "d": "Coffre de prêteur sur gages : le code peut changer (3476 selon GTABase, 4330 pour un joueur). Cherche la note sur place."
+  },
+  "safe-105": {
+   "d": "Dans le bureau du dernier étage. Le code est sur un post-it, sur le bureau de la pièce précédente, et semble changer (2217, 0202 et 2153 signalés)."
+  },
+  "safe-117": {
+   "d": "Le code varie selon les joueurs (1237, 1337, 1234 et d'autres signalés) : cherche la note sur place."
+  },
+  "safe-062": {
+   "d": "Dans la maison. Le code change : il est sur une note dans le coin bureau, à côté de l'ordinateur portable."
+  },
+  "safe-109": {
+   "d": "Déplace les palettes pour entrer dans le garage. Le coffre demande un code (02605 signalé par un joueur, non vérifié)."
+  },
+  "safe-069": {
+   "d": "À l'étage, dans le bureau de la maison gardée. Le code change à chaque partie : il est sur un post-it, sur un bureau du rez-de-chaussée près de l'entrée."
+  },
+  "safe-080": {
+   "d": "Dans la maison. Le code varie selon les joueurs (7448, 4138, 7832) : cherche la note verte sous l'horloge."
+  },
+  "safe-067": {
+   "d": "Dans l'appartement du premier étage. Le code est aléatoire : regarde le calendrier près de la télé."
+  },
+  "safe-068": {
+   "d": "Code : 3340 selon GTABase, mais d'autres joueurs ont eu 3398 ou 0026. Le code est sur un post-it vert, sur une table du garage, à gauche du rideau de fer."
+  },
+  "safe-058": {
+   "d": "Code : 9790. Un joueur a eu 6291 : le code est sur une note près de la porte de derrière et peut varier."
+  },
+  "safe-041": {
+   "d": "Code : 44017 (un joueur signale 44071, aussi écrit au mur de la caravane). De l'argent et une carte à collectionner."
+  },
+  "safe-001": {
+   "d": "Le code est sur un post-it, sur la deuxième table en entrant (des joueurs ont eu 0278 et 5594)."
+  },
+  "safe-305": {
+   "d": "Une porte à code précède le coffre. Porte : 789987 ; coffre : 031462."
   }
- }
+ },
+ "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887)."
 }

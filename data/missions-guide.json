@@ -24,7 +24,12 @@
         "Après avoir assommé la brute, ramasse le Zombix (objet de soin) et équipe une arme.",
         "Pour te poser, ralentis, amerris, puis avance sur l'eau jusqu'à la marina de Brian."
       ],
-      "recompense": "100 à 220 $ selon le déroulement, et 1 déblocage"
+      "recompense": "100 à 220 $ selon le déroulement, et 1 déblocage",
+      "presents": [
+        "Brian Heder",
+        "Cal Hampton",
+        "Donnie"
+      ]
     },
     "lab-fees": {
       "objectif": "Encaisser le loyer qu'une boutique de souvenirs doit à Brian, puis déposer dans le local de Brian l'acide reçu à la place.",
@@ -50,7 +55,10 @@
         "Le vendeur sort une batte : appuie sur Triangle (PS5) ou Y (Xbox) pour la lui prendre et le menacer.",
         "Tu peux vider la caisse avant de partir."
       ],
-      "recompense": "600 $, déposés plus tard dans la boîte aux lettres de Jason"
+      "recompense": "600 $, déposés plus tard dans la boîte aux lettres de Jason",
+      "presents": [
+        "Brian Heder"
+      ]
     },
     "steal-the-scooter": {
       "objectif": "Voler le scooter électrique de Peggy, la voisine de Shirley, et le rentrer chez Shirley.",
@@ -74,7 +82,10 @@
         "Peggy voit mal et ne reconnaît pas Jason : tu peux lui mentir ou partir sans répondre."
       ],
       "cent": "Non, selon le texte du guide GTABase sur les missions de Shirley (sa fiche indique pourtant l'inverse) : à vérifier.",
-      "manque": "Oui : les deux missions de Shirley ne se font qu'au chapitre 1 et disparaissent dès que tu commences « Piège à touristes »."
+      "manque": "Oui : les deux missions de Shirley ne se font qu'au chapitre 1 et disparaissent dès que tu commences « Piège à touristes ».",
+      "presents": [
+        "Shirley"
+      ]
     },
     "deposit-cash-into-buckme": {
       "objectif": "Déposer une partie de ton argent liquide sur ton compte BuckMe, à n'importe quel distributeur.",
@@ -115,7 +126,10 @@
         "Peu après, Moses t'offre le garage de Port Gellhorn et l'application Vice City Real Estate s'installe : elle permet d'acheter d'autres garages."
       ],
       "recompense": "1 250 $ + 500 $ de bonus si le véhicule est livré en bon état, selon PowerPyx (montant divergent chez GTABase) · 2 déblocages",
-      "recompenseNote": "PowerPyx annonce un maximum de 1 750 $. GTABase indiquait aussi 1 375 $ lors du relevé initial : montant exact à confirmer en jeu."
+      "recompenseNote": "PowerPyx annonce un maximum de 1 750 $. GTABase indiquait aussi 1 375 $ lors du relevé initial : montant exact à confirmer en jeu.",
+      "presents": [
+        "Moses"
+      ]
     },
     "prologue": {
       "objectif": "Lucia, en prison, revit en flash-back le braquage qui l'y a menée : suivre le gardien, braquer la boutique de prêts, fuir la police puis revenir au café.",
@@ -152,6 +166,9 @@
       ],
       "plus": [
         "Trois Kingfishers arrivent en camionnette dès que tu sors du magasin : prépare-toi avant de franchir la porte."
+      ],
+      "presents": [
+        "Andrew"
       ]
     },
     "unwanted-attention": {
@@ -180,7 +197,10 @@
         "Ramasse les 150 $ laissés par Brian dans l'arrière-salle du garage.",
         "Cal installe sur ton téléphone une appli qui capte la radio de la police."
       ],
-      "recompense": "150 $ à ramasser dans le garage de Brian"
+      "recompense": "150 $ à ramasser dans le garage de Brian",
+      "presents": [
+        "Cal Hampton"
+      ]
     },
     "pipework": {
       "objectif": "Encaisser le loyer de Mandy, une locataire de Brian, qui refuse de payer tant que son évier est bouché.",
@@ -197,6 +217,10 @@
       "plus": [
         "En sortant, ramasse la boîte de cigares jetée dans la rue : elle contient le cigare Macizo.",
         "Plus tard, en repassant devant chez Mandy, une petite scène avec sa voisine peut se déclencher (hors mission). Il n'y a pas de relation amoureuse possible avec Mandy."
+      ],
+      "presents": [
+        "Brian Heder",
+        "Mandy"
       ]
     },
     "just-a-scratch": {
@@ -214,6 +238,9 @@
       "plus": [
         "Édition Ultimate : dans Pro Builds > Full Kits, la « Retro Build – Ultimate Edition » est gratuite (facultatif).",
         "La Ganado sera remplacée plus tard dans l'histoire : les améliorations achetées seront perdues."
+      ],
+      "presents": [
+        "Joey"
       ]
     },
     "get-shirleys-rum": {
@@ -230,6 +257,9 @@
       ],
       "plus": [
         "Tu peux aussi l'interroger sur les bruits d'oiseaux à l'arrière : cela marque une opération illégale (trafic d'animaux) à visiter plus tard."
+      ],
+      "presents": [
+        "Shirley"
       ]
     },
     "hey-arnold": {
@@ -247,6 +277,13 @@
       "plus": [
         "À la fin, tu choisis le sort d'Arnold : le tuer ou le laisser partir à la nage. Le choix change ton profil criminel.",
         "Les sauts acrobatiques restent marqués sur la carte : filtre la carte sur l'icône Exploration (loupe) pour les voir."
+      ],
+      "presents": [
+        "Arnold",
+        "Brian Heder",
+        "Cal Hampton",
+        "Kenton Rees",
+        "Lori Heder"
       ]
     },
     "island-dreams": {
@@ -264,6 +301,11 @@
       "plus": [
         "Pour plonger, interagis avec l'équipement jaune à l'arrière du bateau. La barre verte en haut à gauche indique ton oxygène.",
         "En plongée, nager près des poissons suffit à les étudier. Ils comptent parmi les 100 animaux à étudier pour atteindre les 100 % de progression."
+      ],
+      "presents": [
+        "Cameron",
+        "Kenton Rees",
+        "Sir Todd Bancroft"
       ]
     },
     "feng-shui": {
@@ -279,6 +321,10 @@
           "p": "Tu ne sais pas quoi faire dans Tenebrae Lux.",
           "s": "Rien d'obligatoire : avance vers le phare, Jason quitte le jeu au bout d'un moment."
         }
+      ],
+      "presents": [
+        "Arnold",
+        "Cal Hampton"
       ]
     },
     "pick-up-groceries": {
@@ -339,6 +385,9 @@
       ],
       "plus": [
         "Garde le sac dans le coffre et emporte-le pour aller chercher Lucia à la prison (« Enfin libre »). Conduis prudemment pour ne pas le perdre."
+      ],
+      "presents": [
+        "Andy"
       ]
     },
     "catch-a-bigger-fish": {
@@ -358,6 +407,9 @@
       "plus": [
         "Le leurre de base (Small Saltwater Lure) suffit.",
         "Le défi reste disponible après le chapitre 1."
+      ],
+      "presents": [
+        "Cal Hampton"
       ]
     },
     "coming-home": {
@@ -378,6 +430,15 @@
         "Avant l'appel, fais les 5 missions facultatives (courses, fleurs, collier, coiffeur, vêtements de Lucia) : selon le guide, la relation démarre alors à 3 cœurs sur 4. Tu peux aussi réparer la maison (mur de la chambre, escalier, toit, rambarde du balcon) : Lucia le remarque.",
         "Au bar, commande deux bières Pindayho (6 $) et apporte-les à Lucia, derrière le bar.",
         "Laver les mains de Jason au lavabo du bar donne un bonus temporaire de Focus."
+      ],
+      "presents": [
+        "Andy",
+        "Cal Hampton",
+        "Dardan",
+        "Donnie",
+        "Katerina Rosselli",
+        "Lori Heder",
+        "Mattia Tauro"
       ]
     },
     "clean-up-after-donnie": {
@@ -401,7 +462,10 @@
       "plus": [
         "La caravane de Donnie est marquée par une icône de clôture verte à Key Lento : dépose le sac dans le conteneur."
       ],
-      "recompense": "600 $, dans la boîte aux lettres de Jason"
+      "recompense": "600 $, dans la boîte aux lettres de Jason",
+      "presents": [
+        "Donnie"
+      ]
     },
     "buck-me": {
       "objectif": "Ouvrir un compte bancaire pour Lucia : la banque refuse, et on vous propose l'appli BuckMe.",
@@ -443,6 +507,10 @@
       "plus": [
         "Viser les bras et les jambes des contrebandiers les laisse en vie (réputation « professionnelle ») ; les tuer donne une réputation plus violente. Les deux marchent.",
         "La mission débloque le premier des 18 lieux de méditation."
+      ],
+      "presents": [
+        "Brian Heder",
+        "Cal Hampton"
       ]
     },
     "meditate-with-lucia": {
@@ -481,7 +549,11 @@
         "Zone des maisons brûlées : un colis devant la 2e maison (en venant de l'est), un dans la maison isolée au nord, un dans la piscine bleue pour enfants au sud-ouest.",
         "Fais-la avant « Ciel dégagé » pour gagner le plus."
       ],
-      "recompense": "3 400 $ en vendant à Donnie, ou 2 720 $ à Brian, si tu la fais avant « Ciel dégagé »"
+      "recompense": "3 400 $ en vendant à Donnie, ou 2 720 $ à Brian, si tu la fais avant « Ciel dégagé »",
+      "presents": [
+        "Brian Heder",
+        "Donnie"
+      ]
     },
     "save-for-the-future": {
       "objectif": "Verser de l'argent sur l'épargne familiale BuckMe pour atteindre l'objectif suivant et débloquer de nouveaux avantages.",
@@ -518,6 +590,11 @@
         "Lunettes de soleil gratuites pour Lucia, à ne pas manquer : en cherchant Mattia, va au pont du milieu et parle au couple près de la rambarde, vers l'escalier qui descend. Impossible de les obtenir plus tard.",
         "Emmener Lucia sur le jet-ski et lui tenir la main pendant la soirée améliorent votre relation.",
         "La robe choisie est purement esthétique."
+      ],
+      "presents": [
+        "Burim",
+        "Katerina Rosselli",
+        "Mattia Tauro"
       ]
     },
     "clock-out": {
@@ -556,6 +633,11 @@
       "plus": [
         "Si tu n'as pas de fusil à pompe, fouille les corps après la fusillade : l'un d'eux porte un Shrewsbury Hobo.",
         "Bon endroit pour scanner plusieurs motos avec l'appli WAiNK."
+      ],
+      "presents": [
+        "Brian Heder",
+        "Donnie",
+        "Pilot Pete"
       ]
     },
     "building-a-life": {
@@ -586,6 +668,9 @@
       ],
       "plus": [
         "Plus tard, Cal te dit d'aller chercher son prix au Rusty Anchor : cela débloque le T-shirt blanc et la casquette du Rusty Anchor, impossibles à acheter si tu sautes cette mission."
+      ],
+      "presents": [
+        "Cal Hampton"
       ]
     },
     "swamped": {
@@ -604,6 +689,11 @@
       ],
       "plus": [
         "De retour chez toi, parler à Lucia de la retraite de Brian améliore votre relation."
+      ],
+      "presents": [
+        "Brian Heder",
+        "Donnie",
+        "Lori Heder"
       ]
     },
     "don-gone": {
@@ -621,6 +711,10 @@
       "plus": [
         "Avant de détruire la voiture, ouvre le coffre : le revolver unique H&L .38 de Donnie y est. Sinon, il est perdu.",
         "Pour détruire la voiture : verse le bidon d'essence du coffre et mets-y le feu, ou jette-la dans l'océan."
+      ],
+      "presents": [
+        "Donnie's H&L .38",
+        "Brian Heder"
       ]
     },
     "donnies-lost-drugs": {
@@ -638,7 +732,10 @@
       "plus": [
         "Revends le sac au local de Brian."
       ],
-      "recompense": "1 200 $ à la revente au local de Brian"
+      "recompense": "1 200 $ à la revente au local de Brian",
+      "presents": [
+        "Brian Heder"
+      ]
     },
     "recalibration": {
       "objectif": "Remonter le moral de Cal : lui apporter des bières, pêcher et griller du poisson avec lui.",
@@ -656,6 +753,9 @@
       ],
       "plus": [
         "Attention : la mission suivante, « Piège à touristes », est un point de non-retour. Tu ne joueras plus Jason avant longtemps, tu perds ton argent liquide et la maison de Key Lento disparaît. Avant, termine ce que tu veux faire avec Jason, mets au moins 5 000 $ sur l'épargne et fais une sauvegarde manuelle à part."
+      ],
+      "presents": [
+        "Cal Hampton"
       ]
     },
     "tourist-trap": {
@@ -674,6 +774,13 @@
       "plus": [
         "Tuer des policiers ici n'affecte pas ton profil criminel : cela fait partie de l'histoire.",
         "Tu perds tout l'argent liquide que tu portes en commençant cette mission (selon le guide)."
+      ],
+      "presents": [
+        "Cal Hampton",
+        "Katerina Rosselli",
+        "Mattia Tauro",
+        "Méndez",
+        "Pete Galeki"
       ]
     },
     "home-sweet-home": {
@@ -693,6 +800,10 @@
       "plus": [
         "Avant de partir, prends la photo de Tomás sur la petite étagère à gauche de la porte.",
         "Si tu appelles Andy et rejoins sa voiture sans être repéré, Lucia débloque la veste d'Andy (sinon elle est perdue)."
+      ],
+      "presents": [
+        "Andy",
+        "Mandy"
       ]
     },
     "discharge-time": {
@@ -727,6 +838,9 @@
       "plus": [
         "Retourne la statuette pour lire la note dessous.",
         "Le chapitre 2 se joue surtout avec Lucia, le temps que Jason se remette."
+      ],
+      "presents": [
+        "Linda"
       ]
     },
     "ambulance-chaser": {
@@ -782,6 +896,9 @@
         "Linda veut le loyer plus 10 %, soit 900 $. Tu récupères le collier en payant plus tard (« Retard de paiement »).",
         "Examine la carte au mur de la réception : toute la zone de Port Gellhorn apparaît sur ta carte.",
         "Regarde aussi le prospectus (mission facultative de la ferme McKittrick) et les avis de disparition au mur."
+      ],
+      "presents": [
+        "Linda"
       ]
     },
     "just-moved-in": {
@@ -825,7 +942,13 @@
       "plus": [
         "Après cette mission, le chapitre 2 s'ouvre : vole d'abord une voiture et apporte-la à Moses pour avoir ton propre véhicule."
       ],
-      "recompense": "Vicki rembourse les 50 $ avancés pour les cachets via BuckMe, selon PowerPyx et GTABase."
+      "recompense": "Vicki rembourse les 50 $ avancés pour les cachets via BuckMe, selon PowerPyx et GTABase.",
+      "presents": [
+        "Dunk",
+        "Frankie Delight",
+        "Vicki",
+        "Zach"
+      ]
     },
     "pick-up-a-gun": {
       "objectif": "Acheter une arme à l'Ammu-Nation de Port Gellhorn, ou reprendre gratuitement une des tiennes dans le casier vert.",
@@ -864,6 +987,9 @@
         "Repeins la voiture, puis choisis « Register » : elle devient le véhicule personnel de Lucia.",
         "Voitures bon marché : souvent sans traceur. Gamme moyenne : traceur standard. Supercars : traceur avancé (il faut l'outil du chapitre 3).",
         "Revendre à Moses des voitures sans traceur est le moyen le plus rapide de gagner de l'argent au chapitre 2. Prends des voitures garées seules, loin des routes passantes."
+      ],
+      "presents": [
+        "Moses"
       ]
     },
     "new-look": {
@@ -903,6 +1029,9 @@
       ],
       "plus": [
         "Trois chats vivent autour du Starlet Motel : caresse-les et nourris-les pour un bonus de Focus."
+      ],
+      "presents": [
+        "Dunk"
       ]
     },
     "behind-on-payments": {
@@ -918,6 +1047,9 @@
           "p": "Le loyer a augmenté.",
           "s": "Selon le guide : 900 $ si tu as parlé à Linda tout de suite, 1 080 $ si elle est venue à la chambre. Il peut encore augmenter si tu tardes trop."
         }
+      ],
+      "presents": [
+        "Linda"
       ]
     },
     "slam-dunk": {
@@ -937,6 +1069,10 @@
       "plus": [
         "Fouille le corps de Bill avant de partir : environ 1 000 $ de plus.",
         "Le lendemain, Dunk t'envoie 1 700 $ et marque deux braquages sur la carte."
+      ],
+      "presents": [
+        "Doctor Bill",
+        "Dunk"
       ]
     },
     "breakfast-run": {
@@ -955,6 +1091,10 @@
       ],
       "plus": [
         "Jason redevient jouable après cette mission."
+      ],
+      "presents": [
+        "Moses",
+        "Vicki"
       ]
     },
     "coffee-break": {
@@ -971,6 +1111,10 @@
         "Le plan choisi ne change rien : tous les travaux suivants apparaissent en même temps.",
         "Tu peux maintenant passer librement de Jason à Lucia (maintiens Droite sur la croix).",
         "Compte BuckMe Silver : 100 000 $ de plafond, trajets RydeMe 20 % moins chers, et 2 000 $ d'intérêts si tu avais épargné 5 000 $ au chapitre 1."
+      ],
+      "presents": [
+        "Vicki",
+        "Wyman"
       ]
     },
     "thrillbillies": {
@@ -990,7 +1134,11 @@
       "plus": [
         "Achète d'abord des vêtements pour Jason et Lucia à la boutique de souvenirs de l'entrée."
       ],
-      "recompense": "2 500 $ pour la 1re place, moins pour les suivantes (environ 625 $ pour la 3e)"
+      "recompense": "2 500 $ pour la 1re place, moins pour les suivantes (environ 625 $ pour la 3e)",
+      "presents": [
+        "Billy",
+        "Wyman"
+      ]
     },
     "twist-wrist-smash-grab": {
       "objectif": "Aider Billy et sa bande à braquer un fourgon blindé à moto.",
@@ -1008,6 +1156,10 @@
       ],
       "plus": [
         "La Highwayman Sanchez prêtée par Billy est excellente en tout-terrain : gare-la dans un garage puis fais-la immatriculer chez Moses pour la garder."
+      ],
+      "presents": [
+        "Highwayman Sanchez",
+        "Billy"
       ]
     },
     "hit-avery-pawn": {
@@ -1044,6 +1196,9 @@
       ],
       "plus": [
         "Trophée « Let's Go Bowling » : il faut prendre les trois objets de valeur principaux. Il ne peut pas être manqué : le bowling se remplit à nouveau quelques semaines plus tard (au chapitre 3)."
+      ],
+      "presents": [
+        "Gutterball Moreland 850"
       ]
     },
     "impounded-vehicle": {
@@ -1074,7 +1229,8 @@
       ],
       "plus": [
         "Dépose ton argent sur BuckMe au fur et à mesure pour ne pas le perdre si tu meurs."
-      ]
+      ],
+      "avant": "Après avoir gagné au moins 15 000 $ (à garder en sécurité sur BuckMe) et terminé les autres missions du chapitre 2 encore en attente. (selon GTABase)"
     },
     "afternoon-delight": {
       "objectif": "Braquer avec Vicki le coffre du club Delights de son patron, puis fuir les motards.",
@@ -1093,7 +1249,11 @@
       "plus": [
         "Faire danser Jason ou non ne change que le déroulement de la mission. S'il danse, il faudra lui racheter des vêtements avant de retrouver Vicki."
       ],
-      "recompense": "10 000 $ versés par Vicki sur BuckMe le lendemain. Du liquide supplémentaire peut être récupéré pendant la mission."
+      "recompense": "10 000 $ versés par Vicki sur BuckMe le lendemain. Du liquide supplémentaire peut être récupéré pendant la mission.",
+      "presents": [
+        "Frankie Delight",
+        "Vicki"
+      ]
     },
     "checking-out": {
       "objectif": "Quitter le motel sous l'attaque des policiers corrompus et rejoindre Vice City.",
@@ -1113,6 +1273,10 @@
         "Prends le fusil à pompe sur le lit au début.",
         "Vise les pneus des voitures qui vous poursuivent.",
         "Partir sans Lucia est possible mais abîme votre relation."
+      ],
+      "presents": [
+        "Dre'Quan Priest",
+        "Linda"
       ]
     },
     "welcome-to-vice-city": {
@@ -1132,6 +1296,10 @@
       "plus": [
         "La place couverte de l'appartement garde tes voitures pendant tout le chapitre.",
         "Après la mission, Moses t'écrit : les Pay 'n' Spray peuvent maintenant acheter et immatriculer les voitures à traceur standard."
+      ],
+      "presents": [
+        "Boobie Ike",
+        "Dre'Quan Priest"
       ]
     },
     "dealers-choice": {
@@ -1149,6 +1317,12 @@
       "plus": [
         "Produit coupé ou pur : le choix ne change que le déroulement de la mission.",
         "Une transaction sans violence donne un bonus de réputation « professionnelle »."
+      ],
+      "presents": [
+        "Boobie Ike",
+        "Cal Hampton",
+        "Dre'Quan Priest",
+        "Tyrone"
       ]
     },
     "meet-the-heders": {
@@ -1171,6 +1345,12 @@
         "Au restaurant, commande le Surf and Turf que demande Lucia : petit bonus de relation.",
         "Les autres conteneurs SCOOP s'ouvrent aussi ; le premier contient un cigare et 600 $.",
         "Jason et Lucia gardent ensuite la disqueuse. Le nitro s'active en maintenant le stick gauche (L3)."
+      ],
+      "avant": "Après « Came de choix », une fois que Cal a examiné le disque dur à l'appartement de Bayside. Brian te contacte un ou deux jours plus tard : lance la mission depuis le sac de vêtements dans la chambre. (selon GTABase)",
+      "apres": "dealers-choice",
+      "presents": [
+        "Brian Heder",
+        "Lori Heder"
       ]
     },
     "dubious-provenance": {
@@ -1193,6 +1373,10 @@
       "plus": [
         "En échange, Halifax te laisse sa montre Crowex Octane « Bobby Ambrose » (Accessoires > Montres, dans une garde-robe).",
         "Après la mission, environ 2 500 $ de bijoux et de liquide sont dans le conteneur, et la Hustler '32 garée là peut être gardée ou vendue."
+      ],
+      "presents": [
+        "Benedict Halifax",
+        "Evelyn Andrews"
       ]
     },
     "mami-knows-best": {
@@ -1206,6 +1390,10 @@
           "p": "Tu ne sais pas comment détruire la maison du gang.",
           "s": "Monte dans la pelleteuse de l'autre côté de la rue ; ferme la pince pour attraper les voitures."
         }
+      ],
+      "presents": [
+        "Mia Caminos",
+        "Viper"
       ]
     },
     "get-your-wheels": {
@@ -1232,7 +1420,15 @@
       "plus": [
         "Conduis prudemment pendant la visite des propriétés."
       ],
-      "recompense": "2 000 $ de commission de Mia, versés après de nombreux jours de jeu"
+      "recompense": "2 000 $ de commission de Mia, versés après de nombreux jours de jeu",
+      "avant": "Après « Mami a toujours raison », quand Mia recontacte Lucia (cela peut prendre plusieurs jours en jeu). Lance-la depuis le mot sur la porte de son bureau à Hamlet. (selon GTABase)",
+      "apres": "mami-knows-best",
+      "presents": [
+        "Bones",
+        "Mia Caminos",
+        "Terro",
+        "Viper"
+      ]
     },
     "here-kitty-kitty": {
       "objectif": "Retrouver pour Tyrone un homme nommé Charles.",
@@ -1249,6 +1445,11 @@
       "plus": [
         "En haut, Charles saute par-dessus le mur : redescends par l'escalier et fouille-le.",
         "Selon GTA Guide, la rencontre « Tyrone » précède cette mission ; la première partie d’« Origine douteuse » doit également être terminée."
+      ],
+      "avant": "Après la première partie d'« Origine douteuse » : retourne voir Tyrone avec Jason, à la résidence de La Perle. (selon GTABase)",
+      "apres": "dubious-provenance",
+      "presents": [
+        "Tyrone"
       ]
     },
     "send-money-to-lorena": {
@@ -1258,6 +1459,9 @@
           "p": "Tu cherches où aller.",
           "s": "Nulle part : ouvre le téléphone et envoie l'argent."
         }
+      ],
+      "presents": [
+        "Lorena Caminos"
       ]
     },
     "car-service": {
@@ -1276,6 +1480,12 @@
         "Le coffre d'une voiture près du départ contient des grenades aveuglantes et un pistolet Klose K17 silencieux.",
         "Ne tire pas sur le chien sauf s'il t'attaque : blesser un chien pèse beaucoup sur ton profil criminel.",
         "Randy devient ensuite un point de dépôt de véhicules."
+      ],
+      "avant": "Après « Rencontre avec les Heder », attends environ une journée un message de Raul depuis un numéro masqué. La mission démarre près du repère à Salton, au sud de Vice City. (selon GTABase)",
+      "apres": "meet-the-heders",
+      "presents": [
+        "Randy",
+        "Raul Bautista"
       ]
     },
     "send-more-money-to-lorena": {
@@ -1285,6 +1495,9 @@
           "p": "Tu cherches où aller.",
           "s": "Nulle part : même procédure que la première fois, depuis le téléphone."
         }
+      ],
+      "presents": [
+        "Lorena Caminos"
       ]
     },
     "top-billing": {
@@ -1298,6 +1511,14 @@
           "p": "Tu ne trouves pas comment couper le courant.",
           "s": "Avec Jason, ouvre le boîtier électrique vert au coin du trottoir et bascule l'interrupteur sur son côté gauche."
         }
+      ],
+      "avant": "Après « Service de voiture » : Dre'Quan t'invite au Jack of Hearts pour voir le concert des Real Dimez. (selon GTABase)",
+      "apres": "car-service",
+      "presents": [
+        "Bae-Luxe",
+        "Dre'Quan Priest",
+        "DWNPLY",
+        "Roxy"
       ]
     },
     "boobie-time": {
@@ -1311,6 +1532,15 @@
       "plus": [
         "Maintiens R3 (stick droit) pour observer ce qui se passe dans la voiture.",
         "Yasmani devient ensuite receleur : il paie mieux les bijoux et les billets marqués."
+      ],
+      "avant": "Après la première partie d'« Origine douteuse » : va au Jack of Hearts avec Jason pour rencontrer Boobie. (selon GTABase)",
+      "apres": "dubious-provenance",
+      "presents": [
+        "Big Mike",
+        "Boobie Ike",
+        "Dre'Quan Priest",
+        "Little Sam",
+        "Yasmani"
       ]
     },
     "yasmanis-jewelry-jobs": {
@@ -1328,6 +1558,11 @@
       "plus": [
         "Commence par Casa de Empeño (pas de porte arrière, petit magasin).",
         "Dans chaque magasin, efface les vidéos au boîtier de sécurité pour que la police n'ait pas ton signalement."
+      ],
+      "avant": "Après la mission « Boobie Time » du chapitre 3 : Yasmani te contacte pour ces braquages. (selon GTABase)",
+      "apres": "boobie-time",
+      "presents": [
+        "Yasmani"
       ]
     },
     "first-impressions": {
@@ -1344,6 +1579,11 @@
       ],
       "plus": [
         "Pour garder un profil « professionnel », vise les pneus et les moteurs des voitures de police, et les jambes des policiers."
+      ],
+      "avant": "Après « Service de voiture » : Raul te demande de récupérer une voiture et de le rejoindre. Va au garage de Waxman Island avec Jason et Lucia. (selon GTABase)",
+      "apres": "car-service",
+      "presents": [
+        "Raul Bautista"
       ]
     },
     "caught-slipping": {
@@ -1356,7 +1596,9 @@
       ],
       "plus": [
         "La mission se termine au garde-meuble Big House Storage acheté par Jason."
-      ]
+      ],
+      "avant": "Après « Boobie Time » et « Premières impressions ». Elle démarre automatiquement la prochaine fois que tu entres dans l'appartement de Bayside pendant le chapitre 3. (selon GTABase)",
+      "apres": "first-impressions"
     },
     "crosstown-traffic": {
       "objectif": "Lucia file un membre de gang dans le métro pendant que Jason détourne un bateau avec Karim.",
@@ -1377,6 +1619,12 @@
       "plus": [
         "Appuie sur le bouton d'arrêt d'urgence à l'arrière du train avant la station suivante.",
         "Dans le bateau, ouvre les sièges arrière : fusil d'assaut et gilet pare-balles, munitions illimitées."
+      ],
+      "avant": "Après « Service de voiture » et l'appel de Raul. Lance-la avec Lucia au Courtyard Bar de Stockyard ou avec Jason au chantier naval de La Perle : l'un ou l'autre la démarre pour les deux. (selon GTABase)",
+      "apres": "car-service",
+      "presents": [
+        "Karim",
+        "Raul Bautista"
       ]
     },
     "credit-check": {
@@ -1398,6 +1646,15 @@
       "plus": [
         "Le Dye Pack Jammer pris sur le bureau permet désormais de voler des billets marqués.",
         "Dernière banque : ne t'occupe pas du coffre, la police arrive déjà. Séparez-vous pour diviser la police."
+      ],
+      "avant": "Après « Crosstown Traffic » : Raul appelle pour présenter l'équipe. Va avec Jason et Lucia au repère près de l'atelier Vice Vinyl et utilise l'interphone. (selon GTABase)",
+      "apres": "crosstown-traffic",
+      "presents": [
+        "Andrea",
+        "Felipe",
+        "Karim",
+        "Raul Bautista",
+        "Valentina"
       ]
     },
     "steal-the-zorrusso-for-randy": {
@@ -1416,7 +1673,12 @@
         "La voiture est au rez-de-chaussée, côté est. Escalade le mur pour entrer.",
         "Randy présente ensuite sa liste de voitures rares (facultative, mais nécessaire pour un trophée)."
       ],
-      "recompense": "21 250 $ de base, plus 10 000 $ de bonus si le véhicule est livré en bon état, soit 31 250 $ au maximum. Déblocage du cloneur de clés, de la revente de véhicules clonés et de la liste de souhaits de Randy."
+      "recompense": "21 250 $ de base, plus 10 000 $ de bonus si le véhicule est livré en bon état, soit 31 250 $ au maximum. Déblocage du cloneur de clés, de la revente de véhicules clonés et de la liste de souhaits de Randy.",
+      "avant": "Après « Crosstown Traffic » : Randy te demande de voler une voiture garée aux Hathaway Apartments, à Ocean Beach. (selon GTABase)",
+      "apres": "crosstown-traffic",
+      "presents": [
+        "Randy"
+      ]
     },
     "race-against-yago": {
       "objectif": "Gagner la course « Freeway Run » contre Yago à Salton.",
@@ -1428,7 +1690,11 @@
           "s": "Parle à Santiago et choisis la deuxième, Freeway Run. Loue une voiture sur place."
         }
       ],
-      "recompense": "selon ta place, jusqu'à 3 800 $ pour la victoire"
+      "recompense": "selon ta place, jusqu'à 3 800 $ pour la victoire",
+      "avant": "Après « Bumper to Bumper », attends plusieurs jours en jeu le message de Yago à Jason. Elle est signalée à Vice City par un sablier (durée limitée) : fais-la dès qu'elle apparaît. (selon GTABase)",
+      "presents": [
+        "Yago"
+      ]
     },
     "sinfrontera-national-bank": {
       "objectif": "Repérer la sécurité de la banque Sinfrontera National Bank avec Lucia, en vue du braquage.",
@@ -1443,6 +1709,11 @@
           "p": "La mission ne se termine pas.",
           "s": "Quand tout est inspecté, Raul t'appelle à l'étage : rejoins-le avec Andrea et assieds-toi."
         }
+      ],
+      "presents": [
+        "Andrea",
+        "Karim",
+        "Raul Bautista"
       ]
     },
     "security-expert": {
@@ -1461,6 +1732,10 @@
       ],
       "plus": [
         "Mets Nicole dans le coffre de ta voiture et pars vite."
+      ],
+      "presents": [
+        "Nicole Park",
+        "Raul Bautista"
       ]
     },
     "heist-planning": {
@@ -1495,6 +1770,10 @@
           "p": "Un homme saute sur le capot.",
           "s": "Zigzague à gauche et à droite."
         }
+      ],
+      "presents": [
+        "Dre'Quan Priest",
+        "DWNPLY"
       ]
     },
     "company-property": {
@@ -1518,6 +1797,11 @@
       "plus": [
         "Les caisses sauvées décident du nombre d'explosifs dans « Explosifs cachés ». Toutes les garder donne aussi un bonus « professionnel ».",
         "Dans le hangar, en face de la porte : fusil d'assaut et soins."
+      ],
+      "presents": [
+        "Brian Heder",
+        "Felipe",
+        "Pilot Pete"
       ]
     },
     "the-missing-link": {
@@ -1537,6 +1821,13 @@
       "plus": [
         "Après le premier ennemi, retourne dans la salle des photos : le pistolet de Monty est par terre. Variante d'arme obtenable uniquement ici.",
         "Répondre à toutes les questions sans tuer Monty donne un bonus « professionnel »."
+      ],
+      "presents": [
+        "Monty's 1922",
+        "Andrea",
+        "Karim",
+        "Monterossa \"Monty\"",
+        "Raul Bautista"
       ]
     },
     "safe-word": {
@@ -1562,7 +1853,13 @@
         "Entraîne-toi autant que tu veux : c'est le même système que le braquage de fin de chapitre.",
         "La tâche « S'entraîner sur le coffre-fort » est associée à cette mission et se joue avec Lucia."
       ],
-      "recompense": "1 500 $ et le pistolet Kalinga .50 de Gil, dans le coffre d'entraînement"
+      "recompense": "1 500 $ et le pistolet Kalinga .50 de Gil, dans le coffre d'entraînement",
+      "presents": [
+        "Gil's Kalinga .50",
+        "Felipe",
+        "Gil Reynolds",
+        "Nicole Park"
+      ]
     },
     "cooties": {
       "objectif": "Avec Lucia, tourner le clip « Cooties » des Real Dimez avec la voiture volée de DWNPLY, puis la ramener au studio.",
@@ -1577,6 +1874,13 @@
           "p": "La bande de DWNPLY te poursuit.",
           "s": "Roule jusqu'à ce qu'aucune voiture ne te suive et que tu sois sorti de la zone rouge."
         }
+      ],
+      "presents": [
+        "Bae-Luxe's Bat",
+        "Bae-Luxe",
+        "Dre'Quan Priest",
+        "DWNPLY",
+        "Roxy"
       ]
     },
     "this-is-a-free-call-from": {
@@ -1590,7 +1894,10 @@
           "s": "Pendant la dispute, ramasse les objets de valeur (table de la cuisine, chambre de droite). Si tu élimines les membres du gang, Shayna te laisse la moitié de la drogue."
         }
       ],
-      "recompense": "environ 1 500 $ d'objets, plus de la drogue : environ 1 200 $ en laissant partir le gang, environ 5 000 $ en l'éliminant"
+      "recompense": "environ 1 500 $ d'objets, plus de la drogue : environ 1 200 $ en laissant partir le gang, environ 5 000 $ en l'éliminant",
+      "presents": [
+        "Shayna"
+      ]
     },
     "bricked-up": {
       "objectif": "Récupérer pour Boobie des briques de cocaïne aux Venture Apartments, puis s'échapper de la descente de police.",
@@ -1614,7 +1921,13 @@
         "Avant de quitter la première pièce, prends le sac rouge au bout de la table : ce sont les briques de Boobie.",
         "Un hélicoptère te suit dès le début : éloigne-toi le plus possible et évite les barrages."
       ],
-      "recompense": "3 500 $ de Boobie si tu prends le sac rouge"
+      "recompense": "3 500 $ de Boobie si tu prends le sac rouge",
+      "presents": [
+        "Boobie Ike",
+        "Ernesto",
+        "Méndez",
+        "Raymond"
+      ]
     },
     "hidden-charges": {
       "objectif": "Poser des explosifs sur les antennes-relais de Vice City pour couper les communications pendant le braquage.",
@@ -1637,6 +1950,10 @@
       "plus": [
         "Répartir le travail entre Jason et Lucia va plus vite et améliore leur relation.",
         "Chaque charge posée donne plus de temps pendant « Le coup du cartel »."
+      ],
+      "presents": [
+        "Karim",
+        "Raul Bautista"
       ]
     },
     "the-cartel-heist": {
@@ -1660,6 +1977,13 @@
       "plus": [
         "Dans le coffre, prends d'abord les grosses liasses : elles valent bien plus que les billets en vrac.",
         "Si un garde sort une arme, tire dans sa main plutôt que de le tuer pour garder un profil « professionnel »."
+      ],
+      "presents": [
+        "Andrea",
+        "Felipe",
+        "Karim",
+        "Nicole Park",
+        "Raul Bautista"
       ]
     },
     "ocean-beach": {
@@ -1679,6 +2003,10 @@
       "plus": [
         "Le voiturier prend ta voiture à l'entrée : entre simplement.",
         "La garde-robe de la chambre propose de nouvelles tenues à partir de ce chapitre."
+      ],
+      "presents": [
+        "Santino",
+        "Valentina"
       ]
     },
     "another-life": {
@@ -1690,6 +2018,9 @@
           "p": "Tu ne sais pas comment calmer Tomás.",
           "s": "Ramène-le au salon, interagis avec les objets, puis monte le son de la radio sur le comptoir quand c'est demandé."
         }
+      ],
+      "presents": [
+        "Tomas Caminos"
       ]
     },
     "pool-day": {
@@ -1708,6 +2039,9 @@
       ],
       "plus": [
         "Eddie Acosta t'invite à une fête : accepter ou non, la mission facultative apparaît quand même."
+      ],
+      "presents": [
+        "Eddie Acosta"
       ]
     },
     "attend-eddie-acostas-party": {
@@ -1726,6 +2060,10 @@
       ],
       "plus": [
         "Eddie n'a que cette mission ; elle ne compte pas parmi les rencontres « Strangers & Freaks »."
+      ],
+      "recompense": "Aucune (payer Eddie coûte 50 000 $)",
+      "presents": [
+        "Eddie Acosta"
       ]
     },
     "company-cars": {
@@ -1741,6 +2079,10 @@
       "plus": [
         "Les dégâts pendant la course n'ont pas d'importance.",
         "Le service voiturier de l'hôtel sert de taxi gratuit depuis l'entrée."
+      ],
+      "presents": [
+        "Dre'Quan Priest",
+        "Santino"
       ]
     },
     "lawyer-up": {
@@ -1752,6 +2094,10 @@
           "p": "Tu ne trouves pas Abe.",
           "s": "Parle à la réceptionniste, puis à Sandy au fond du bureau ; Abe est à l'étage."
         }
+      ],
+      "presents": [
+        "Abraham \"Abe\" Gonzalez",
+        "Valentina"
       ]
     },
     "party-hard": {
@@ -1774,6 +2120,14 @@
       ],
       "plus": [
         "Attention à ne pas toucher les otages en dessous."
+      ],
+      "presents": [
+        "Andrés de León",
+        "César Navarro",
+        "Elonzo",
+        "Gustavo Herrera",
+        "Petra Navarro",
+        "Valentina"
       ]
     },
     "heavy-lifting": {
@@ -1793,6 +2147,14 @@
       "plus": [
         "Le disque dur est dans le casier du garde-meuble : prends l'ascenseur.",
         "Sur le tapis de course, appuie régulièrement sur le bouton pour garder le rythme."
+      ],
+      "presents": [
+        "Francisco \"Cisco\" Delgado",
+        "Karim",
+        "Kordell Grant",
+        "Nate Bozer",
+        "Raina Koleva",
+        "Raul Bautista"
       ]
     },
     "its-a-date": {
@@ -1822,6 +2184,12 @@
           "p": "Des renforts arrivent sous l'autoroute.",
           "s": "Surveille les voitures à droite et les portes de garage à gauche."
         }
+      ],
+      "presents": [
+        "Bae-Luxe's W-10",
+        "Roxy's W-10",
+        "Bae-Luxe",
+        "Dre'Quan Priest"
       ]
     },
     "bad-driver": {
@@ -1837,6 +2205,10 @@
       ],
       "plus": [
         "À la fin, tu choisis de le tuer ou de le laisser partir."
+      ],
+      "presents": [
+        "Andrea",
+        "Felipe"
       ]
     },
     "making-gainz": {
@@ -1855,6 +2227,14 @@
       ],
       "plus": [
         "À partir de cette mission, Jason et Lucia ne peuvent plus être vus ensemble en public jusqu'à « Trafic aérien » : fais avant les activités de couple qui te tiennent à cœur."
+      ],
+      "presents": [
+        "Dre'Quan Priest",
+        "Francisco \"Cisco\" Delgado",
+        "Kordell Grant",
+        "Nate Bozer",
+        "Raina Koleva",
+        "Raul Bautista"
       ]
     },
     "too-much-baggage": {
@@ -1873,6 +2253,10 @@
       ],
       "plus": [
         "Pendant le trajet avec Omar, regarde chaque boîte blanche jusqu'à ce qu'elle devienne verte."
+      ],
+      "presents": [
+        "Andrea",
+        "Omar Dawoud"
       ]
     },
     "watch-it": {
@@ -1887,6 +2271,11 @@
       ],
       "plus": [
         "Chez Nola, choisis une des deux tenues : Dre'Quan paie et prend l'autre."
+      ],
+      "presents": [
+        "Briana",
+        "Dre'Quan Priest",
+        "Royce Jones"
       ]
     },
     "cash-injections": {
@@ -1902,6 +2291,9 @@
           "p": "Des tireurs au motel.",
           "s": "Surveille l'étage du motel et les portes latérales."
         }
+      ],
+      "presents": [
+        "Nate Bozer"
       ]
     },
     "amateur-hour": {
@@ -1913,6 +2305,11 @@
           "p": "Le camping-car ne s'arrête pas.",
           "s": "Vise les pneus : une fois crevés, il s'arrête presque tout de suite."
         }
+      ],
+      "presents": [
+        "Francisco \"Cisco\" Delgado",
+        "Judd Beaven",
+        "Raina Koleva"
       ]
     },
     "dirty-work": {
@@ -1928,6 +2325,14 @@
           "p": "Jason cède à Raina.",
           "s": "Appuie sur le bouton chaque fois qu'il apparaît."
         }
+      ],
+      "presents": [
+        "Andrea",
+        "Francisco \"Cisco\" Delgado",
+        "Karim",
+        "Kordell Grant",
+        "Nate Bozer",
+        "Raina Koleva"
       ]
     },
     "adventures-in-babysitting": {
@@ -1950,6 +2355,14 @@
       ],
       "plus": [
         "Attention aux civils qui fuient pendant la fusillade si tu veux garder un bon profil criminel."
+      ],
+      "presents": [
+        "Andrés de León",
+        "César Navarro",
+        "Emelda",
+        "Gustavo Herrera",
+        "Petra Navarro",
+        "Rafa"
       ]
     },
     "fresh-evidence": {
@@ -1973,6 +2386,11 @@
       "plus": [
         "La carte d'accès est sur la table de chevet à gauche du lit.",
         "Fuis avec le bateau de Dante et sème la police."
+      ],
+      "presents": [
+        "Briana",
+        "DJ Tip Dollaz",
+        "Dre'Quan Priest"
       ]
     },
     "power-play": {
@@ -1991,6 +2409,11 @@
       ],
       "plus": [
         "Pour entrer avec Jason : échelle à droite du bâtiment, traverse le toit, descends au niveau inférieur de l'autre côté, puis Snap Gun sur la porte de droite au rez-de-chaussée."
+      ],
+      "presents": [
+        "Francisco \"Cisco\" Delgado",
+        "Kordell Grant",
+        "Nate Bozer"
       ]
     },
     "childs-play": {
@@ -2010,6 +2433,13 @@
           "p": "Lucia vise mal.",
           "s": "Normal : elle porte Rafa. Couvre-le pendant qu'il descend l'échelle."
         }
+      ],
+      "presents": [
+        "Andrés de León",
+        "César Navarro",
+        "Gustavo Herrera",
+        "Petra Navarro",
+        "Rafa"
       ]
     },
     "headliners": {
@@ -2030,6 +2460,14 @@
       ],
       "plus": [
         "Jason gagne ses poings américains (Brass Knuckles) à la fin du combat."
+      ],
+      "presents": [
+        "DWNPLY's K17",
+        "Bae-Luxe",
+        "Dre'Quan Priest",
+        "DWNPLY",
+        "Jimmy De Santa",
+        "Sexyy Red"
       ]
     },
     "close-surveillance": {
@@ -2053,6 +2491,14 @@
       "plus": [
         "Le drone garde sa hauteur seul : les gâchettes servent à monter et descendre.",
         "Ramener le drone à la camionnette donne un bonus « professionnel »."
+      ],
+      "presents": [
+        "Camila Fuentes",
+        "Francisco \"Cisco\" Delgado",
+        "Karim",
+        "Nate Bozer",
+        "Omar Dawoud",
+        "Raul Bautista"
       ]
     },
     "delivery-method": {
@@ -2068,6 +2514,9 @@
           "p": "Tu te fais prendre.",
           "s": "Va vite : si tu traînes, quelqu'un revient et tu es signalé pour intrusion. L'ordinateur est dans le bureau au fond à gauche."
         }
+      ],
+      "presents": [
+        "Andrea"
       ]
     },
     "team-building": {
@@ -2079,6 +2528,11 @@
           "p": "Tu perds le combat en cage.",
           "s": "Pare et esquive avec le bouton affiché, puis contre-attaque : bien caler tes esquives facilite beaucoup ces combats."
         }
+      ],
+      "presents": [
+        "Arlo",
+        "Kordell Grant",
+        "Raul Bautista"
       ]
     },
     "fully-catered": {
@@ -2088,6 +2542,10 @@
           "p": "Les employés te signalent.",
           "s": "Contourne le bâtiment par la droite sans te faire voir, monte sur le toit, puis descends à gauche du camion du milieu. Le Slim Jim ouvre le camion rapidement."
         }
+      ],
+      "presents": [
+        "Karim",
+        "Raul Bautista"
       ]
     },
     "vcia-takedown": {
@@ -2110,6 +2568,17 @@
         "Raina tombe plus facilement que le costaud de « Têtes d'affiche ».",
         "Tirer dans la jambe d'Omar ou l'assommer plutôt que le tuer donne un bonus « professionnel ».",
         "Tu peux garder la mitrailleuse LMG-6 de Francisco ramassée à la fin."
+      ],
+      "presents": [
+        "Francisco's LMG 6",
+        "Andrea",
+        "Francisco \"Cisco\" Delgado",
+        "Karim",
+        "Kordell Grant",
+        "Nate Bozer",
+        "Omar Dawoud",
+        "Raina Koleva",
+        "Raul Bautista"
       ]
     },
     "tie-up-loose-ends": {
@@ -2125,6 +2594,10 @@
       "plus": [
         "Elle ne peut pas être manquée : elle se termine quand « La dernière chevauchée » commence.",
         "En attendant, la mission facultative de Yasmani « C'est là qu'est l'argent… » est disponible."
+      ],
+      "presents": [
+        "Raul Bautista",
+        "Valentina"
       ]
     },
     "thats-where-the-money-is": {
@@ -2148,7 +2621,10 @@
       "plus": [
         "Yasmani vend ensuite des tuyaux sur les fourgons pour recommencer."
       ],
-      "recompense": "environ 80 000 $ si tu prends tous les billets marqués"
+      "recompense": "environ 80 000 $ si tu prends tous les billets marqués",
+      "presents": [
+        "Yasmani"
+      ]
     },
     "sunset": {
       "objectif": "Retrouver Raul sur son bateau à la marina, puis échapper à la police avec Lucia.",
@@ -2165,6 +2641,12 @@
           "p": "Tu manques de munitions sur le bateau.",
           "s": "Prends des armes dans l'armoire du bateau."
         }
+      ],
+      "presents": [
+        "Abraham \"Abe\" Gonzalez",
+        "Raul Bautista",
+        "Santino",
+        "Valentina"
       ]
     },
     "starting-from-zero": {
@@ -2187,6 +2669,12 @@
       ],
       "plus": [
         "Laisse ta voiture au stade : prends celle garée devant le bâtiment des bateaux, au sud."
+      ],
+      "presents": [
+        "Andrea",
+        "Dardan",
+        "Giorgio Gallo",
+        "Mattia Tauro"
       ]
     },
     "bird-in-the-hand": {
@@ -2211,6 +2699,11 @@
         "Les lunettes de vision nocturne se mettent et s'enlèvent à volonté.",
         "Atteindre la trappe sans être repéré donne un bonus « professionnel ».",
         "Le penthouse de Giorgio est ta base jusqu'à la fin de l'histoire."
+      ],
+      "presents": [
+        "Giorgio Gallo",
+        "Liz",
+        "Vinny Capsik"
       ]
     },
     "taking-liberties": {
@@ -2225,6 +2718,9 @@
       ],
       "plus": [
         "Ensuite, deux missions se débloquent : « Flair marin » (Vinny) et « VC Baby » (Mattia)."
+      ],
+      "presents": [
+        "Giorgio Gallo"
       ]
     },
     "doggie-bag": {
@@ -2248,6 +2744,10 @@
       "plus": [
         "Laisse Rocco s'approcher, vise-le avec le Focus et donne-lui le biscuit drogué.",
         "Pour rejoindre l'hélicoptère, longe le bord du pont jusqu'à l'arrière."
+      ],
+      "presents": [
+        "Liz",
+        "Vinny Capsik"
       ]
     },
     "vc-baby": {
@@ -2267,6 +2767,12 @@
       "plus": [
         "Refuser d'aider termine la mission tout de suite : seule la scène finale change.",
         "Arriver à temps donne le meilleur bonus de la mission."
+      ],
+      "presents": [
+        "Dardan",
+        "Giorgio Gallo",
+        "Katerina Rosselli",
+        "Mattia Tauro"
       ]
     },
     "operation-savage-glory": {
@@ -2289,6 +2795,10 @@
         "Hélicoptère ennemi à gauche du cargo : abats-le dès qu'il apparaît.",
         "Au lance-grenades (munitions illimitées), les hélicoptères qui suivent restent assez stables : cibles faciles.",
         "À la fin, tu récupères tout ce que tu avais avant le chapitre 5."
+      ],
+      "presents": [
+        "Liz",
+        "Vinny Capsik"
       ]
     },
     "honest-abe": {
@@ -2300,6 +2810,9 @@
           "p": "Il ne se passe rien.",
           "s": "La mission est une seule cinématique : ensuite, le monde ouvert est de nouveau entièrement disponible."
         }
+      ],
+      "presents": [
+        "Abraham \"Abe\" Gonzalez"
       ]
     },
     "unfinished-business": {
@@ -2318,6 +2831,10 @@
       ],
       "plus": [
         "Point de non-retour : après la signature, l'histoire part vers le final. Termine ce qui t'intéresse et fais une sauvegarde manuelle à part avant."
+      ],
+      "presents": [
+        "Abraham \"Abe\" Gonzalez",
+        "Giorgio Gallo"
       ]
     },
     "protective-custody": {
@@ -2342,6 +2859,11 @@
         "Fais une sauvegarde manuelle à part avant le final : les missions ne se rejouent pas et la sauvegarde automatique est écrasée après chaque mission.",
         "Le choix final face à Méndez détermine une des fins. Attendre environ une minute fait apparaître une seconde option.",
         "Selon le guide, la meilleure fin demande une relation « Hot Together », 2 000 000 $ d'épargne familiale et des profils criminels « propres »."
+      ],
+      "presents": [
+        "Dardan",
+        "Giorgio Gallo",
+        "Méndez"
       ]
     },
     "the-end-of-the-road": {
@@ -2365,6 +2887,11 @@
       "plus": [
         "Au pont, la fin dépend surtout de ta sauvegarde (relation, épargne, profils criminels), pas seulement du bouton choisi.",
         "Après le générique, le jeu te ramène juste avant le final : tu peux le rejouer pour une autre fin."
+      ],
+      "presents": [
+        "Abraham \"Abe\" Gonzalez",
+        "Cal Hampton",
+        "Méndez"
       ]
     },
     "take-out-kitty-litter": {
@@ -2393,7 +2920,10 @@
       "plus": [
         "GTA Guide indique que cette rencontre précède Litière cachottière. Le classement exact dans le menu du jeu reste à vérifier."
       ],
-      "recompense": "Aucune somme annoncée par GTA Guide."
+      "recompense": "Aucune somme annoncée par GTA Guide.",
+      "presents": [
+        "Tyrone"
+      ]
     },
     "spin-on-this": {
       "objectif": "Terminer la série de Tyrone après les activités de laboratoire.",
@@ -2410,5 +2940,7 @@
       ],
       "recompense": "10 000 $ et un trophée selon PowerPyx, rapporté par GTA6 Life."
     }
-  }
+  },
+  "source_presents": "GTABase, fiches missions (champ Featuring), relevé du 11/12/2026",
+  "source_avant_11_12": "GTABase, champ How To Unlock, relevé du 11/12/2026 (14 missions complétées)"
 }

@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-11",
+ "source_principale": "GTABase, carte « Safe » (324 coffres, liste « Known fixed safe codes », fiches détaillées), relevé du 11/12/2026",
+ "publie": {
+  "carte": "29 repères de coffres corrigés ou complétés (o-safe-*, o-fence-005)",
+  "astuce": "astuces/codes-coffres/ : réponse et méthodes propres à GTA 6 (Focus, employé braqué, gardes de banque, bombe collante après « Credit Check », crochetage, Snap Gun, alarme, caméras, billets marqués, chambres fortes)"
+ },
+ "points_demandes": {
+  "kingfishers": "Sunrise RV Park, entrepôt du quai : 6769 (GTABase, liste des codes fixes). Repère o-safe-039 renommé : « Sunset RV Park » était une erreur.",
+  "chambre_du_lieutenant": "La Cascara Motel : 6969 (GTABase). Confirmé.",
+  "avery_pawn": "Pas de code fixe : prêteur sur gages, code sur une note au mur, variable (5107, 2276, 5120 signalés). Notre repère indiquait « Code : 5107 » comme fixe : corrigé."
+ },
+ "contradictions": {
+  "kingpin_bowling": "0300 (GTABase) / 0330 (autre guide) : à confirmer",
+  "palmer_fishing_warehouse": "1886 (nos guides) / 1887 (GTABase) : à confirmer",
+  "carter_mining_boathouse": "9842 (dossier admin) / 0278 ou 5594 signalés (GTABase, post-it sur place) : à confirmer"
+ },
+ "nouveaux_codes_gtabase": {
+  "Labo de méth de Farm Fix": "2121",
+  "Trafic de baskets": "4124",
+  "Entrepôt de Balsero (bureau)": "5721",
+  "Local de Brian (porte)": "7700",
+  "Garage de Red Apple Orchard": "360782"
+ },
+ "dossier_admin": "dossiers/codes-coffres est entièrement remplacé en ligne par la version admin du 28/11 (Supabase, 33 codes). La version du dépôt (40 codes, sections « contradictoires » et « code variable ») n'apparaît pas tant que la version admin existe. Décision du propriétaire nécessaire.",
+ "organisation_proposee": "Pas de fusion ni de redirection. astuces/codes-coffres = méthode (comment ouvrir un coffre dans GTA 6) ; dossiers/codes-coffres = liste des codes. Chaque page renvoie déjà vers l'autre. Titre de l'astuce « Comment ouvrir un coffre-fort ? » trop générique (requêtes hors GTA) : proposition « Comment ouvrir un coffre-fort dans GTA 6 ? », en attente d'accord (gel SEO)."
+}
