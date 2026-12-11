@@ -38,7 +38,7 @@ for slug, x in sel.items():
     hd = im.width > 2560
     if slug in parslug:
         f = slug + '.webp'
-        taille = webp(im, J('src/catalogue', f), 1920, 82)
+        taille = webp(im, J('src/catalogue', f), 1920, 78)
         webp(im, J('src/catalogue-mini', f), 960, 80)
         v = parslug[slug]
         for k in ('nettete',): v.pop(k, None)
@@ -50,7 +50,7 @@ for slug, x in sel.items():
         extra[slug] = {'credit': credit, 'creditUrl': page, 'taille': taille}
     else:
         f = slug + '.webp'
-        webp(im, J('src/photos', f), 1920, 82)
+        webp(im, J('src/photos', f), 1920, 78)
         p = {'fichier': f, 'note': '', 'credit': credit, 'url': page, 'source': x['source']}
         if hd: webp(im, J('src/photos-hd', f), 3840, 80); p['hd'] = f
         photos[slug] = p
