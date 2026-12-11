@@ -117,5 +117,39 @@
   "dossiers/codes-coffres",
   "glitchs/argent-infini-grange-rouge"
  ],
- "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)"
+ "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)",
+ "doublons_a_examiner": {
+  "info": "même marque et même inspiration réelle, hors variantes police/taxi évidentes (contrôle du 11/12) ; vérifier avec GTA Wiki/GTABase avant toute fusion",
+  "paires": [
+   [
+    "vapid-liberator",
+    "vapid-marshall",
+    "vapid-sandking-xt"
+   ],
+   [
+    "brute-camper",
+    "brute-rental-bus"
+   ],
+   [
+    "buckingham-luxor",
+    "buckingham-shamal"
+   ],
+   [
+    "jobuilt-phantom",
+    "jobuilt-rubble"
+   ],
+   [
+    "vapid-stanier-98",
+    "vapid-stanier-g2"
+   ],
+   [
+    "annis-elegy-90",
+    "annis-venturas-blvd-elegy-90"
+   ],
+   [
+    "albany-buccaneer-65",
+    "albany-buccaneer-custom"
+   ]
+  ]
+ }
 }
