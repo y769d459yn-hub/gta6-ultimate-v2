@@ -109,6 +109,17 @@ for (const a of lire('astuces.json')) {
   }
 }
 // codes contradictoires (coffres, triche) : jamais de conseil qui laisse croire qu'un des codes marche à coup sûr
+// codes contradictoires (coffres) : jamais un seul des deux codes sans l'autre à proximité, ni « mieux corroboré » (anciennes erreurs de l'admin du 28/11)
+for (const [p, html] of pages) {
+  const txt = html.replace(/<[^>]+>/g, ' ');
+  if (/mieux corrobor|est désormais le mieux/i.test(txt)) err(`${p} : code de coffre présenté comme le « mieux corroboré » alors que les sources se contredisent`);
+  for (const [x, y] of [['0300', '0330'], ['1886', '1887']]) for (const [c, autre] of [[x, y], [y, x]]) {
+    for (const m of txt.matchAll(new RegExp(`\\b${c}\\b`, 'g'))) {
+      const zone = txt.slice(Math.max(0, m.index - 300), m.index + 300);
+      if (/Kingpin|bowling|Palmer/i.test(zone) && !zone.includes(autre)) err(`${p} : code ${c} cité sans le code contradictoire ${autre}`);
+    }
+  }
+}
 for (const f of ['dossiers.json', 'codes.json', 'astuces.json']) if (/essaie les deux|essaie-le si|confirm[ée]s par plusieurs guides/i.test(JSON.stringify(lire(f)))) err(`${f} : code contradictoire présenté comme sûr (« essaie les deux » ou « confirmés par plusieurs guides »)`);
 // encyclopédie : chaque affirmation « Ce qu'on sait » a au moins une référence ; une citation pour chaque source relue
 for (const e of lire('encyclopedie.json')) {
