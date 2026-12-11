@@ -104,5 +104,18 @@
   "rattachements_carte_depuis_12bd80b": 265,
   "seo_gel_fiches": 25,
   "sauvegarde": "branche claude/sauvegarde-avant-224 + release brouillon « Sauvegarde complète du 2026-12-11-1438 »"
- }
+ },
+ "mises_en_ligne_11_12": [
+  "#224 (80833a7)",
+  "#217 (7bef335)",
+  "#225 Facebook (45362d7)"
+ ],
+ "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
+ "metadonnees_admin": [
+  "astuces/caches-argent",
+  "astuces/operations-gangs",
+  "dossiers/codes-coffres",
+  "glitchs/argent-infini-grange-rouge"
+ ],
+ "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)"
 }

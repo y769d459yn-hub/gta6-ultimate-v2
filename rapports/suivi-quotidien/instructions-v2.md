@@ -71,3 +71,10 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 9. N'invente rien ; ne touche ni aux informations personnelles, ni à l'administration, ni à Supabase ; ne fusionne rien, ne déploie rien, n'engage aucun coût.
 10. S'il y a des changements : npm test (0 erreur), commit (src/, data/ dont lastmod.json, scripts/, tools/, rapports/ dont etat.json ; jamais docs/), push sur claude/tender-newton-uo1pb8, PR brouillon « Vérification du JJ/MM : … » listant chaque changement et sa source, puis un résumé français court pour iPhone avec le lien (alertes SEO et stabilité en premier, faits puis hypothèses, puis écarts avec la veille). Sinon : mettre à jour etat.json et répondre en une ou deux lignes « Rien de nouveau aujourd'hui » avec les chiffres clés.
 ```
+
+
+## Ajouts du 11/12 (après #217 et #225)
+- Disponibilité et performances : relever chaque jour les erreurs 503 et 5xx et le temps de réponse (accueil, vehicules/, carte/ et un échantillon de fiches) ; signaler toute 503 répétée ou tout temps supérieur à 3 s.
+- Les 4 pages dont les métadonnées viennent de l'administration (etat.json → metadonnees_admin) : signaler un changement, ne jamais les modifier sans accord.
+- Consigner chaque mise en ligne dans rapports/seo-suivi/journal-modifications.md et lancer `python3 tools/seo_registre.py docs --enregistrer`.
+- Facebook : vérifier que le bouton d'en-tête et les encarts du pied de page pointent toujours vers https://www.facebook.com/61597327085122/.
