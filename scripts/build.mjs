@@ -712,7 +712,7 @@ for (const D of DOSSIERS.filter((d) => d.slug === 'codes-coffres')) for (const s
   const f = it.carte && it.code && mapIndex[it.carte]; if (!f) continue;
   const pr = f.properties;
   if (!pr.url) pr.url = 'dossiers/codes-coffres/';
-  if (!(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `Code : ${it.code}, selon les guides (non vérifié en jeu).${pr.desc ? ' ' + pr.desc : ''}`;
+  if (it.code !== 'variable' && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `Code : ${it.code}, selon les guides (non vérifié en jeu).${pr.desc ? ' ' + pr.desc : ''}`;
 }
 const onMap = (id) => !!mapIndex[id];
 const vehOnMap = (slug) => !!mapIndex['v-' + slug];
