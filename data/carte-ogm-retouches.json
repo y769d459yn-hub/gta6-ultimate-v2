@@ -647,7 +647,7 @@
   },
   "safe-150": {
    "n": "Coffre-fort · Peacock Bay",
-   "d": "Code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur un écran de la salle de sécurité (accès rapide par l'entrée latérale). Des joueurs ont eu 2155, 0541, 8794 ou 3652."
   },
   "safe-158": {
    "n": "Coffre-fort · Crosstown 3",
@@ -655,7 +655,7 @@
   },
   "safe-160": {
    "n": "Coffre-fort · Washington Beach",
-   "d": "Deux coffres ici, dans des pièces ou à des étages différents. L'un s'ouvre sans code ; pour l'autre, code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché dans la salle de sécurité ; pendant la mission Credit Check, c'est toujours 1641. Un second coffre, dans une autre pièce, s'ouvre sans code."
   },
   "safe-163": {
    "n": "Coffre-fort · Vice Beach 4",
@@ -2400,7 +2400,14 @@
   },
   "safe-305": {
    "d": "Une porte à code précède le coffre. Porte : 789987 ; coffre : 031462."
+  },
+  "safe-049": {
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur l'écran du bureau du directeur (salle la plus à droite, après les caisses). Des joueurs ont eu 1747."
+  },
+  "safe-047": {
+   "d": "Dans le bureau de l'atelier de peinture. Code variable : il est noté sur un post-it, près du coffre."
   }
  },
- "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887)."
+ "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
+ "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs)."
 }
