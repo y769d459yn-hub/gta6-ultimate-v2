@@ -2406,6 +2406,64 @@
   },
   "safe-047": {
    "d": "Dans le bureau de l'atelier de peinture. Code variable : il est noté sur un post-it, près du coffre."
+  },
+  "yellow-loot-box-907": {
+   "n": "Caisse jaune (à côté de deux chaises)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Chrissy DeAngelo.",
+   "en": 0
+  },
+  "hidden-package-388": {
+   "n": "Coffret (près du panier de basket)",
+   "d": "Petit coffret fermé. Contenu aléatoire : un joueur y a trouvé la carte Lupin Juarez.",
+   "en": 0
+  },
+  "hidden-package-389": {
+   "n": "Coffret (bureau)",
+   "d": "Coffret noir dans le bureau, dans la même pièce que la carte punaisée au mur. Contenu aléatoire : un joueur y a trouvé la carte J.D. Wild.",
+   "en": 0
+  },
+  "yellow-loot-box-908": {
+   "n": "Caisse jaune (cabine téléphonique)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Lionel Taber. Dans une cabine téléphonique.",
+   "en": 0
+  },
+  "yellow-loot-box-909": {
+   "n": "Caisse jaune (conteneur bleu)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Dans le conteneur bleu, à côté du magazine de tatouage. Peut contenir la carte Kalvyn.",
+   "en": 0
+  },
+  "yellow-loot-box-910": {
+   "n": "Caisse jaune (toit)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Au milieu du toit, près d'une bouche d'aération : plus simple en hélicoptère. Peut contenir la carte Armando Ibarra Jr.",
+   "en": 0
+  },
+  "yellow-loot-box-911": {
+   "n": "Caisse jaune",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Reggie Pierce.",
+   "en": 0
+  },
+  "hidden-package-390": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Bingo Johnson.",
+   "en": 0
+  },
+  "hidden-package-391": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Katie K.",
+   "en": 0
+  },
+  "hidden-package-392": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Devant la maison où se trouve la montre de luxe. Un joueur y a trouvé la carte Ricardo Zamudio.",
+   "en": 0
+  },
+  "scoop-container-379": {
+   "n": "Conteneur SCOOP (base militaire)",
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Gardé par des soldats : approche à pied discrètement ou pose-toi à côté en hélicoptère. Peut contenir une carte des Vice City Flamingos.",
+   "en": 0
+  },
+  "scoop-container-042": {
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Peut contenir une Monster Futo."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
