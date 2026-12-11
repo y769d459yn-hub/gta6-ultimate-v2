@@ -1622,6 +1622,44 @@
   ]
  },
  {
+  "slug": "vitello-cyberlines",
+  "cat": "vehicules",
+  "icon": "car",
+  "titre": "Comment avoir la Vitello lumineuse Cyberlines dans GTA 6 ?",
+  "court": "Vitello Cyberlines",
+  "reponse": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City : ses lignes s'illuminent la nuit. Deux emplacements fixes sont signalés : le nord du Gellhorn Raceway en journée, et la villa de Waning Sands de la liste de Randy.",
+  "etapes": [
+   "Va au nord du Gellhorn Raceway en journée : une Vitello y est signalée lors d'un rassemblement de voitures. Autre option : la grande villa de Waning Sands indiquée par Randy (liste de Randy).",
+   "Prends le cloneur de clés, donné par Randy au chapitre 3 : la Vitello est une voiture sans clé, et son traceur est avancé.",
+   "Sème la police si besoin, puis fais immatriculer la voiture (43 750 $ relevés) pour la garder et la modifier.",
+   "Conduis-la chez Euroform Automotive (Vice City), ouvre « Livrées personnalisables » et choisis « Cyberlines » (environ 2 600 $).",
+   "Admire-la de nuit : les lignes de la livrée s'illuminent dans l'obscurité."
+  ],
+  "asavoir": "Si tu prends la Vitello de la villa de Waning Sands pendant la demande de Randy, tu dois la lui livrer : pour la garder, privilégie celle du Gellhorn Raceway. Les variantes uniques (Dante's, Splattered, Lipgloss) ont leurs propres emplacements, visibles sur la fiche du véhicule. Les couleurs proposées pour la livrée ne sont pas encore documentées de façon fiable.",
+  "duree": 10,
+  "niveau": "intermediaire",
+  "statut": "a-verifier",
+  "sources": [],
+  "kw": [
+   "vitello",
+   "cyberlines",
+   "tron",
+   "pegassi",
+   "lumineuse",
+   "livrée",
+   "euroform",
+   "gellhorn",
+   "lamborghini"
+  ],
+  "voir": [
+   "pegassi-vitello",
+   "liste-randy",
+   "personnaliser-voiture",
+   "voler-voiture"
+  ],
+  "verif_11_12": "Gellhorn Raceway (nord, journée, rassemblement de voitures), Cyberlines ≈ 2 600 $ chez Euroform Automotive, lignes lumineuses la nuit : ComicBook.com et Sportskeeda (extraits de recherche du 11/12/2026 ; pages non lisibles depuis la session), vidéos YouTube du menu de la livrée, publication X GTA6NewsHub. Waning Sands, cloneur de clés, traceur avancé, 43 750 $ : déjà publiés sur la fiche (GTABase, VGC, PC Gamer, relevé joueur). Couleurs de la livrée : non documentées. Statut à vérifier tant qu'une page n'a pas été relue en entier."
+ },
+ {
   "slug": "braquer-magasin",
   "cat": "argent",
   "icon": "money",
