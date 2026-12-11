@@ -870,6 +870,36 @@
         "immatriculation_affichee": 10650
       },
       "portee": "Montant indicatif issu de compilations documentaires concordantes ; indépendance des sources et validation en jeu non établies. Peut varier selon l’exemplaire."
+    },
+    {
+      "slug": "progen-emerus-royal-ruby",
+      "observation_exemplaire": {
+        "immatriculation_affichee": 29900,
+        "traceur": "standard"
+      },
+      "portee": "Prix d'immatriculation et traceur relevés sur la fiche GTABase du véhicule (11/12/2026). Non vérifiés en jeu par GTA 6 Facile.",
+      "source": "GTABase",
+      "verifie": "2026-12-11"
+    },
+    {
+      "slug": "vapid-stanier-55",
+      "observation_exemplaire": {
+        "immatriculation_affichee": 14500,
+        "traceur": "aucun"
+      },
+      "portee": "Prix d'immatriculation et traceur relevés sur la fiche GTABase du véhicule (11/12/2026). Non vérifiés en jeu par GTA 6 Facile.",
+      "source": "GTABase",
+      "verifie": "2026-12-11"
+    },
+    {
+      "slug": "declasse-tulip-72",
+      "observation_exemplaire": {
+        "immatriculation_affichee": 9400,
+        "traceur": "aucun"
+      },
+      "portee": "Prix d'immatriculation et traceur relevés sur la fiche GTABase du véhicule (11/12/2026). Non vérifiés en jeu par GTA 6 Facile.",
+      "source": "GTABase",
+      "verifie": "2026-12-11"
     }
   ],
   "variantes_et_exemplaires": [
