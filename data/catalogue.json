@@ -9611,41 +9611,6 @@
       "hd": "vapid-guardian-tx2.webp"
     },
     {
-      "slug": "rugger-hemming",
-      "nom": "Rugger Hemming",
-      "fabricant": "Rugger",
-      "modele": "Hemming",
-      "groupe": "bateaux",
-      "classe": "Bateaux",
-      "type": "bateaux",
-      "inspiration": "Steiger Craft 31 Miami",
-      "places": "2",
-      "poids": null,
-      "transmission": null,
-      "rapports": null,
-      "aussi": null,
-      "obtenir": null,
-      "resume": "Le Rugger Hemming est un bateau à moteur de taille moyenne, conçu à l’origine pour la pêche au homard et présent dans les eaux de Leonida depuis les années 1980. Inspiré du Steiger Craft 31 Miami, il compte 2 places et n’a pas de traceur.",
-      "sources": [
-        {
-          "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/hemming"
-        },
-        {
-          "nom": "GTA Wiki",
-          "url": "https://gta.wiki/w/Hemming"
-        }
-      ],
-      "img": "rugger-hemming.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/hemming",
-      "taille": [
-        832,
-        468
-      ],
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/boats/hemming.jpg"
-    },
-    {
       "slug": "lure-predator-l20s",
       "nom": "Lure Predator L20S",
       "fabricant": "Lure Predator",
