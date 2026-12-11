@@ -214,6 +214,7 @@ const CODES = fs.existsSync(path.join(ROOT, 'data', 'codes.json')) ? read('codes
 // on n'affiche que les codes dont la combinaison est connue
 CODES.codes = CODES.codes.filter((c) => c.sequence.length);
 CODES.categories = CODES.categories.filter((k) => CODES.codes.some((c) => c.cat === k.id));
+const CARTE_A_CONFIRMER = fs.existsSync(path.join(ROOT, 'data', 'catalogue-carte-a-confirmer.json')) ? Object.fromEntries(Object.entries(read('catalogue-carte-a-confirmer.json')).filter(([k]) => !k.startsWith('_'))) : {};
 const CAT_CARTE = fs.existsSync(path.join(ROOT, 'data', 'catalogue-carte.json')) ? read('catalogue-carte.json') : {};
 const CATALOGUE = fs.existsSync(path.join(ROOT, 'data', 'catalogue.json')) ? read('catalogue.json') : { vehicules: [], fiches: {} };
 // V201.2 : images embarquées, extraites automatiquement pendant la compilation.
@@ -2192,6 +2193,7 @@ for (const x of CATALOGUE.vehicules) {
   <dl class="facts veh-tech-grid">
     ${faits.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${v}</dd></div>`).join('')}
   </dl></section>
+  ${CARTE_A_CONFIRMER[x.slug] ? `<p class="note-confirmer">${icon('alert')}<span><b>Rattachement à confirmer :</b> ${esc(CARTE_A_CONFIRMER[x.slug].noms)} sont ${esc(CARTE_A_CONFIRMER[x.slug].raison)}.</span></p>` : ''}
   ${comparatifCatalogue(x, R, lo.length)}
   ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
     return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
