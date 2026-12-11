@@ -733,13 +733,29 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 .so-empty-a { justify-content: center; margin: 4px 0 6px; }
 .code-var + .code-var { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
 
-/* Liens Instagram discrets, sans script externe. */
+/* Liens Instagram et Facebook, sans script externe. */
+.ibtn--facebook .ic { width: 21px; height: 21px; }
+.foot-social { grid-column: 1 / -1; display: grid; gap: 10px; }
+.social-card { display: flex; align-items: center; gap: 12px; min-height: 72px; padding: 12px 14px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); color: var(--tx); transition: transform .2s var(--ease), border-color .2s, background .2s; }
+.social-card:hover { transform: translateY(-2px); background: var(--card2); }
+.social-card--ig:hover, .social-card--ig:focus-visible { border-color: #e879b9; }
+.social-card--fb:hover, .social-card--fb:focus-visible { border-color: #1877f2; }
+.social-logo { width: 40px; height: 40px; flex: none; }
+.social-txt { min-width: 0; }
+.social-txt b { display: block; font-size: .95rem; }
+.social-txt span { display: block; margin-top: 2px; font-size: .8rem; line-height: 1.35; color: var(--tx2, var(--muted)); font-weight: 500; }
+.social-cta { margin-left: auto; flex: none; padding: 7px 12px; border-radius: 999px; font-size: .78rem; font-weight: 800; color: #fff; }
+.social-card--ig .social-cta { background: linear-gradient(45deg, #fa7e1e, #d62976 55%, #4f5bd5); }
+.social-card--fb .social-cta { background: #1877f2; }
+@media (min-width: 640px) { .foot-social { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 379px) { .social-cta { display: none; } }
 .ibtn--instagram { color: #e879b9; }
 .ibtn--instagram .ic { width: 19px; height: 19px; }
-.foot-instagram { display: inline-flex; align-items: center; gap: 5px; }
-.foot-instagram .ic { width: 16px; height: 16px; color: #e879b9; }
 @media (max-width: 559px) {
   .top-actions:has(.ibtn--instagram) { gap: 4px; }
+  .top-actions:has(.ibtn--facebook) { gap: 3px; }
+  .top-actions:has(.ibtn--facebook) .ibtn { width: 32px; }
+  .top:has(.ibtn--facebook) .brand-txt { font-size: .92em; }
   .top-actions:has(.ibtn--instagram) .ibtn { width: 34px; height: 38px; }
   .top:has(.ibtn--instagram) { gap: 6px; padding-inline: 10px; }
   .top:has(.ibtn--instagram) .search-trigger { padding-inline: 6px; }
