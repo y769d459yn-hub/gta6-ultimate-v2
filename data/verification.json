@@ -2837,6 +2837,174 @@
    "note": null,
    "controle_11_12": "nouveau modèle : fiche GTABase avec données relevées en jeu",
    "ancien_statut": "absent"
+  },
+  "progen-emerus": {
+   "statut": "confirme",
+   "preuves": [
+    "Rockstar Games (capture officielle)",
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Emerus",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "nagasaki-sfb-1000": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "SFB 1000",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "lapwing-mallard": {
+   "statut": "confirme",
+   "preuves": [
+    "Rockstar Games (capture officielle)",
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Mallard",
+   "note": "Constructeur à confirmer : Lapwing (GTABase, GTA6 Intel) ou Western Company (GTA Wiki).",
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "imponte-phoenix-77": {
+   "statut": "confirme",
+   "preuves": [
+    "Rockstar Games (capture officielle)",
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Phoenix",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "western-zombie-bobber": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Zombie Bobber",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "buckingham-volatus": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Volatus",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "vapid-stanier-g2": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Stanier G2",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "seashark-azure": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Azure",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "calder-dibnah": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Dibnah",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "calder-torlan": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Torlan",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "del-perro-erode": {
+   "statut": "confirme",
+   "preuves": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "wiki": "Erode",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent"
+  },
+  "speeder-700-gt": {
+   "statut": "a-confirmer",
+   "preuves": [
+    "GTA Wiki"
+   ],
+   "wiki": "700 GT",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent",
+   "texte": "À confirmer : relevé seulement par GTA Wiki (rendu GTA VI), pas encore recoupé par une seconde source indépendante."
+  },
+  "reynolds-kit-car": {
+   "statut": "a-confirmer",
+   "preuves": [
+    "GTA Wiki"
+   ],
+   "wiki": "Kit Car",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent",
+   "texte": "À confirmer : relevé seulement par GTA Wiki (rendu GTA VI), pas encore recoupé par une seconde source indépendante."
+  },
+  "shift-e-fan-e": {
+   "statut": "a-confirmer",
+   "preuves": [
+    "GTA Wiki"
+   ],
+   "wiki": "Fan-E",
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent",
+   "texte": "À confirmer : relevé par GTA Wiki, repris par GTA6 Intel ; pas encore de seconde source indépendante."
+  },
+  "pegassi-faggio": {
+   "statut": "a-confirmer",
+   "preuves": [
+    "GTA6 Intel"
+   ],
+   "wiki": null,
+   "note": null,
+   "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
+   "ancien_statut": "absent",
+   "texte": "À confirmer : identifié par GTA6 Intel sur une image de la vidéo officielle « Extended Look » ; nom pas encore recoupé par une seconde source indépendante."
   }
  }
 }

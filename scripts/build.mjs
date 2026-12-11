@@ -186,7 +186,7 @@ function complementVehicule(slug, partie) {
 // Catalogue complet (GTABase + gta6guide.fr, tools/catalogue.py) : véhicules sans fiche détaillée + infos des fiches
 // Vérification de présence dans GTA 6 (tools/verification.py : site officiel, GTA Wiki, GTABase, gta6guide.fr)
 const VERIF = fs.existsSync(path.join(ROOT, 'data', 'verification.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'verification.json'), 'utf8')).vehicules : {};
-const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'; };
+const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : (v.texte || 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'); };
 // pages pauvres exclues de l'index (noindex, follow) jusqu'à leur enrichissement : liste revue à la main, voir data/seo-exclusions.json
 const SEO_EXCL = fs.existsSync(path.join(ROOT, 'data', 'seo-exclusions.json')) ? read('seo-exclusions.json').pages : {};
 const MISSIONS = fs.existsSync(path.join(ROOT, 'data', 'missions.json')) ? read('missions.json') : { chapitres: [], missions: [] };
@@ -1314,6 +1314,7 @@ const presenceTxt = (slug, srcIds = []) => {
   if (v.statut === 'confirme' && joueurs.length >= 2) return `Recoupée par ${joueurs.join(' et ')} (bases de données de joueurs), pas par une annonce officielle de Rockstar.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'confirme') return `Signalée par ${joueurs.join(', ') || 'une base de joueurs'} seulement, pas encore recoupée.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'non-confirme') return `Non confirmée : depuis la sortie du jeu, ce véhicule ne figure plus dans les bases spécialisées (GTABase, GTA Wiki). Il peut s’agir d’un véhicule vu seulement dans des fuites ou dans un ancien jeu.${v.note ? ' ' + v.note : ''}`;
+  if (v.texte) return v.texte;
   if (v.controle_11_12) return `À confirmer : les bases spécialisées ne listent que le modèle de base ou une autre variante.${v.note ? ' ' + v.note : ''}`;
   return `À confirmer : vue seulement sur GTABase ou gta6guide.fr.${v.note ? ' ' + v.note : ''}`;
 };

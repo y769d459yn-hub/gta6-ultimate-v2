@@ -9788,6 +9788,525 @@
       ],
       "source": "https://gta.wiki/images/TH42Telehandler-GTAVI-FrontQuarter.png?f67a3",
       "hd": "hvy-th42-telehandler.webp"
+    },
+    {
+      "slug": "progen-emerus",
+      "nom": "Progen Emerus",
+      "fabricant": "Progen",
+      "modele": "Emerus",
+      "groupe": "supercars",
+      "classe": "Supercars",
+      "type": "voitures",
+      "inspiration": "McLaren Senna",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "La Progen Emerus est une supercar de 2019 à deux places, inspirée de la McLaren Senna. Elle apparaît dans la présentation officielle de GTA VI (séquence West Coast Customs). Une version unique, l’Emerus « Honeycomb », est recensée sur la carte ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Emerus"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/honeycomb-emerus"
+        }
+      ],
+      "img": "progen-emerus.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Marketing-GTAVI-WestCoastCustoms-Emerus-InGame-FrontQuarter.png",
+      "taille": [
+        1104,
+        621
+      ],
+      "source": "https://gta.wiki/images/Marketing-GTAVI-WestCoastCustoms-Emerus-InGame-FrontQuarter.png"
+    },
+    {
+      "slug": "nagasaki-sfb-1000",
+      "nom": "Nagasaki SFB 1000",
+      "fabricant": "Nagasaki",
+      "modele": "SFB 1000",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": "Suzuki GSX-R1000 (avant) et Ducati Panigale V2 (arrière)",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Nagasaki SFB 1000 est une moto sportive de 2020 à deux places. Une version unique, la SFB 1000 « KD’s », est recensée ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/SFB_1000"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/kds-sfb-1000"
+        }
+      ],
+      "img": "nagasaki-sfb-1000.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SFB1000-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SFB1000-GTAVI-FrontQuarter.png",
+      "hd": "nagasaki-sfb-1000.webp"
+    },
+    {
+      "slug": "lapwing-mallard",
+      "nom": "Lapwing Mallard",
+      "fabricant": "Lapwing",
+      "modele": "Mallard",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": "Extra EA-300",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V et GTA Online (Western Company Mallard)",
+      "obtenir": null,
+      "resume": "Le Lapwing Mallard est un avion de voltige monoplace de 1996, inspiré de l’Extra EA-300. Il apparaît sur une capture officielle de GTA VI. Deux versions uniques sont recensées (« Black Dragon » et « Silver Bullet ») ; elles ne peuvent pas être enregistrées à votre nom. Le constructeur est indiqué « Lapwing » par GTABase et GTA6 Intel, « Western Company » par GTA Wiki (nom repris de GTA V) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Mallard"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/black-dragon-mallard"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/lapwing-mallard"
+        }
+      ]
+    },
+    {
+      "slug": "imponte-phoenix-77",
+      "nom": "Imponte Phoenix '77",
+      "fabricant": "Imponte",
+      "modele": "Phoenix '77",
+      "groupe": "muscle",
+      "classe": "Muscle cars",
+      "type": "voitures",
+      "inspiration": "Chevrolet Camaro et Pontiac Firebird (2e génération)",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V et GTA Online (Phoenix)",
+      "obtenir": null,
+      "resume": "L’Imponte Phoenix '77 est une muscle car de 1977 à deux places, inspirée des Camaro et Firebird de deuxième génération. Elle apparaît sur une capture officielle de GTA VI à Port Gellhorn. Une version unique, la Phoenix « Blazin’ », est recensée ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Phoenix"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/blazin-phoenix"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/imponte-phoenix-77"
+        }
+      ],
+      "img": "imponte-phoenix-77.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Phoenix1977-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Phoenix1977-GTAVI-FrontQuarter.png"
+    },
+    {
+      "slug": "western-zombie-bobber",
+      "nom": "Western Zombie Bobber",
+      "fabricant": "Western",
+      "modele": "Zombie Bobber",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": "Harley-Davidson Fat Bob Custom et Iron 883 (version bobber)",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "La Western Zombie Bobber est une moto de type bobber de 2007, monoplace. Quatre versions uniques sont recensées ; elles peuvent être enregistrées à votre nom. À ne pas confondre avec la Zombie Chopper.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Zombie_Bobber"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/dirt-rocket-zombie-bobber"
+        }
+      ],
+      "img": "western-zombie-bobber.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:ZombieBobber-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/ZombieBobber-GTAVI-FrontQuarter.png",
+      "hd": "western-zombie-bobber.webp"
+    },
+    {
+      "slug": "buckingham-volatus",
+      "nom": "Buckingham Volatus",
+      "fabricant": "Buckingham",
+      "modele": "Volatus",
+      "groupe": "helicopteres",
+      "classe": "Hélicoptères",
+      "type": "avions",
+      "inspiration": "Airbus Helicopters H160",
+      "places": "6",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "Le Buckingham Volatus est un hélicoptère de luxe de 2015 à six places, inspiré de l’Airbus H160. Deux versions uniques sont recensées (« Atlantic » et « Dragonfly ») ; elles ne peuvent pas être enregistrées à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Volatus"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/atlantic-volatus"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/buckingham-volatus"
+        }
+      ],
+      "img": "buckingham-volatus.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Volatus-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Volatus-GTAVI-FrontQuarter.png"
+    },
+    {
+      "slug": "vapid-stanier-g2",
+      "nom": "Vapid Stanier G2",
+      "fabricant": "Vapid",
+      "modele": "Stanier G2",
+      "groupe": "berlines",
+      "classe": "Berlines",
+      "type": "voitures",
+      "inspiration": "Ford Crown Victoria",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Vapid Stanier G2 est une grande berline quatre portes des années 2000, inspirée de la Ford Crown Victoria. C’est un modèle distinct de la Stanier '98 et de la Stanier '55. Elle sert aussi de base à la voiture de police et à une version unique (« Peppermint »).",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Stanier_G2"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/peppermint-stanier"
+        }
+      ],
+      "img": "vapid-stanier-g2.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:StanierG2-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/StanierG2-GTAVI-FrontQuarter.png",
+      "hd": "vapid-stanier-g2.webp"
+    },
+    {
+      "slug": "seashark-azure",
+      "nom": "Seashark Azure",
+      "fabricant": "Seashark",
+      "modele": "Azure",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Sea-Doo Spark",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Seashark Azure est un scooter des mers de 2015 à deux places, inspiré du Sea-Doo Spark. Une version unique (« Revolutionary ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Azure"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/revolutionary-azure"
+        }
+      ],
+      "img": "seashark-azure.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Azure-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Azure-GTAVI-FrontQuarter.png",
+      "hd": "seashark-azure.webp"
+    },
+    {
+      "slug": "calder-dibnah",
+      "nom": "Calder Dibnah",
+      "fabricant": "Calder",
+      "modele": "Dibnah",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Azimut 85",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Calder Dibnah est un yacht à moteur de 2016, inspiré de l’Azimut 85. Deux versions uniques sont recensées (« Dot Matrix » et « Mosaic ») ; elles ne peuvent pas être enregistrées à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Dibnah"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/dot-matrix-dibnah"
+        }
+      ],
+      "img": "calder-dibnah.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Dibnah-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Dibnah-GTAVI-FrontQuarter.png",
+      "hd": "calder-dibnah.webp"
+    },
+    {
+      "slug": "calder-torlan",
+      "nom": "Calder Torlan",
+      "fabricant": "Calder",
+      "modele": "Torlan",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Azimut Atlantis 45",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Calder Torlan est un yacht à moteur de 2022, inspiré de l’Azimut Atlantis 45. Une version unique (« Ambergris ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Torlan"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/ambergris-torlan"
+        }
+      ],
+      "img": "calder-torlan.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Torlan-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Torlan-GTAVI-FrontQuarter.png",
+      "hd": "calder-torlan.webp"
+    },
+    {
+      "slug": "del-perro-erode",
+      "nom": "Del Perro Erode",
+      "fabricant": "Del Perro",
+      "modele": "Erode",
+      "groupe": "velos",
+      "classe": "Vélos",
+      "type": "motos",
+      "inspiration": "Crestline RS 75/50 EEB",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Del Perro Erode est un vélo électrique de 2018. Une version unique (« Glacier ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Erode"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/glacier-erode"
+        }
+      ],
+      "img": "del-perro-erode.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Erode-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Erode-GTAVI-FrontQuarter.png",
+      "hd": "del-perro-erode.webp"
+    },
+    {
+      "slug": "speeder-700-gt",
+      "nom": "Speeder 700 GT",
+      "fabricant": "Speeder",
+      "modele": "700 GT",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Speeder 700 GT est un bateau à moteur de type vedette rapide. Modèle relevé seulement par GTA Wiki (rendu GTA VI) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/700_GT"
+        }
+      ],
+      "img": "speeder-700-gt.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:700GT-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/700GT-GTAVI-FrontQuarter.png",
+      "hd": "speeder-700-gt.webp"
+    },
+    {
+      "slug": "reynolds-kit-car",
+      "nom": "Reynolds Kit Car",
+      "fabricant": "Reynolds",
+      "modele": "Kit Car",
+      "groupe": "sportives",
+      "classe": "Sportives",
+      "type": "voitures",
+      "inspiration": null,
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Reynolds Kit Car est un coupé sportif deux portes. Modèle relevé seulement par GTA Wiki (rendu GTA VI) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Kit_Car"
+        }
+      ],
+      "img": "reynolds-kit-car.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:KitCar-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/KitCar-GTAVI-FrontQuarter.png",
+      "hd": "reynolds-kit-car.webp"
+    },
+    {
+      "slug": "shift-e-fan-e",
+      "nom": "Shift-E Fan-E",
+      "fabricant": "Shift-E",
+      "modele": "Fan-E",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Shift-E Fan-E est un scooter électrique. Modèle relevé par GTA Wiki ; GTA6 Intel le reprend sans source indépendante : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Fan-E"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/shift-e-fan-e"
+        }
+      ],
+      "img": "shift-e-fan-e.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:FanE-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/FanE-GTAVI-FrontQuarter.png",
+      "hd": "shift-e-fan-e.webp"
+    },
+    {
+      "slug": "pegassi-faggio",
+      "nom": "Pegassi Faggio",
+      "fabricant": "Pegassi",
+      "modele": "Faggio",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA IV, GTA V et GTA Online",
+      "obtenir": null,
+      "resume": "Le Pegassi Faggio est un scooter. GTA6 Intel l’identifie sur une image de la vidéo officielle « Extended Look » de GTA VI ; aucune autre base indépendante ne le recense encore : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/pegassi-faggio"
+        }
+      ]
     }
   ],
   "fiches": {
