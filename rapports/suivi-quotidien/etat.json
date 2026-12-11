@@ -127,6 +127,11 @@
    "pr": 234,
    "objet": "poids/rapports de 7 véhicules (GTABase, données du jeu)",
    "fusion": "41d45c7"
+  },
+  {
+   "pr": 235,
+   "objet": "masquage poids/rapports non vérifiés (217 fiches)",
+   "fusion": "0c4398d"
   }
  ],
  "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
@@ -179,11 +184,23 @@
  "gtabase_403": "2026-12-11 : ne pas interroger en rafale",
  "registre_reference": "relevée le 11/12 nuit AVEC data-admin/contenu.json (les alertes antérieures sur les 4 pages admin étaient de fausses alertes)",
  "admin_priorite_depot": "data/admin-priorite-depot.json : dossiers/codes-coffres sections+faq ; vérifier au build l'absence d'avertissement « administration : … modifié depuis la sauvegarde »",
- "vehicules_poids_22_11": "Relevé GTABase du 22/11 = valeurs provisoires GTA V/Online pour au moins 7 modèles ; ~200 autres poids/rapports non revérifiés (GTABase 403). Décision du propriétaire attendue.",
+ "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
  "applis": {
   "branche": "claude/appli-images-1280",
-  "commit": "555b3be",
-  "taille_mo": 120.0,
+  "commit": "5b7bd20",
+  "taille_mo": 119.8,
   "erreurs": 0
- }
+ },
+ "mises_en_ligne_11_12_nuit": [],
+ "pr_a_valider": [
+  {
+   "pr": 236,
+   "objet": "astuce Vitello Cyberlines"
+  },
+  {
+   "pr": 237,
+   "objet": "cohérence codes coffres + garde-fou"
+  }
+ ],
+ "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy)."
 }
