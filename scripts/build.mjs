@@ -1837,6 +1837,13 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
   const grpDe = (v) => (CATALOGUE.fiches[v.slug] || {}).groupe || 'service';
   // Une carte = une photo, un nom, et un seul bouton « Où le trouver ? » qui ouvre la carte sur le repère vérifié.
   // Sans repère : le texte d'obtention s'il existe, sinon « Emplacement pas encore connu » (rien n'est inventé).
+  // familles de variantes (au moins 2 fiches du même modèle) : filtre « Avec variantes » et section « Toutes les variantes »
+  const FAMV = fs.existsSync(path.join(ROOT, 'data', 'familles-variantes.json')) ? read('familles-variantes.json').familles : [];
+  const famDe = Object.fromEntries(FAMV.flatMap((f) => f.fiches.map((s) => [s, f.id])));
+  // attributs de filtre (GTABase, carte, guide des uniques) : absent = non renseigné
+  const VATT = fs.existsSync(path.join(ROOT, 'data', 'vehicules-attributs.json')) ? read('vehicules-attributs.json').vehicules : {};
+  const attrs = (s) => { const a = VATT[s] || {}; return `${a.reg === 1 ? ' data-reg="1"' : ''}${a.trk === 'aucun' ? ' data-notrk="1"' : ''}${a.free ? ' data-free="1"' : ''}${a.uniq ? ' data-uniq="1"' : ''}${a.pol ? ' data-pol="1"' : ''}`; };
+  const attTxt = (s) => { const a = VATT[s] || {}; return [a.reg === 1 ? 'conservable' : a.reg === 0 ? 'non conservable' : '', a.trk ? (a.trk === 'aucun' ? 'sans traceur' : 'traceur ' + a.trk.toLowerCase()) : '', a.uniq ? `${a.uniq} version${a.uniq > 1 ? 's' : ''} unique${a.uniq > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '); };
   const vCard = ({ slug, nom, kicker, classe, type, groupe, visu, sur, focus, comment }) => {
     // marque déjà affichée au-dessus : pas de répétition dans le nom (« Pegassi » / « Infernus »)
     if (kicker && nom.toLowerCase().startsWith(kicker.toLowerCase() + ' ')) nom = nom.slice(kicker.length + 1);
@@ -1846,7 +1853,7 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
     const bouton = focus ? `<a class="vc-ou" href="${R}carte/?focus=${focus}">${icon('map')}Où le trouver ?</a>`
       : comment ? `<a class="vc-ou vc-ou--txt" href="${R}vehicules/${slug}/#ou">${icon('pin')}Où le trouver ?</a>`
       : `<span class="vc-ou vc-ou--off">${icon('question')}Emplacement à vérifier</span>`;
-    return `<article class="card card--veh card--v" style="--c:${c.color}" data-cat="${type}" data-grp="${groupe}" data-known="${known ? 1 : 0}" data-sur="${sur ? 1 : 0}" data-text="${esc(txt)}">
+    return `<article class="card card--veh card--v" style="--c:${c.color}" data-cat="${type}" data-grp="${groupe}" data-known="${known ? 1 : 0}" data-sur="${sur ? 1 : 0}" data-photo="${visu.includes('veh-photo') ? 1 : 0}"${famDe[slug] ? ` data-fam="${famDe[slug]}"` : ''}${attrs(slug)} data-text="${esc(txt)}">
   <a class="vc-link" href="${R}vehicules/${slug}/"><span class="veh-art">${visu}<span class="veh-type">${esc(UN[classe] || classe)}</span></span>
   <span class="card-body"><span class="card-kicker">${esc(kicker)}</span><b class="card-title">${esc(nom)}</b>${sur ? '' : `<span class="vc-warn">${icon('alert')}${(VERIF[slug] || {}).statut === 'non-confirme' ? 'Présence non confirmée' : 'Présence à confirmer'}</span>`}</span></a>
   ${bouton}
@@ -1884,6 +1891,14 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
   </div>
   <div class="filterbar">
     <button class="chip chip--toggle" type="button" data-vtoggle="known" aria-pressed="false">${icon('pin')}Emplacement connu</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="sur" aria-pressed="false">${icon('check')}Présence confirmée</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="photo" aria-pressed="false">${icon('eye')}Avec photo</button>
+    ${FAMV.length ? `<button class="chip chip--toggle" type="button" data-vtoggle="var" aria-pressed="false">${icon('layers')}Avec variantes</button>` : ''}
+    <button class="chip chip--toggle" type="button" data-vtoggle="uniq" aria-pressed="false">${icon('star')}Versions uniques</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="reg" aria-pressed="false">${icon('check')}Conservables</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="free" aria-pressed="false">${icon('map')}Gratuits sur la carte</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="pol" aria-pressed="false">${icon('siren')}Police et missions</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="notrk" aria-pressed="false">${icon('eye')}Sans traceur</button>
   </div>
   <nav class="vjump" aria-label="Aller à une catégorie">${groupes.map((g) => `<a href="#cat-${g.id}" data-jump="${g.id}">${esc(g.nom)}<small>${cartes[g.id].length}</small></a>`).join('')}</nav>
   <p class="count-line"><span data-vcount aria-live="polite"></span> <button class="lnk" type="button" data-vclear hidden>Effacer les filtres</button></p>
@@ -1892,6 +1907,12 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
     <div class="grid">${cartes[g.id].sort((a, b) => a.o - b.o || a.n.localeCompare(b.n, 'fr')).map((c) => c.html).join('')}</div>
     <button class="btn btn--ghost vgrp-more" type="button" data-vmore hidden>${icon('plus')}<span></span></button>
   </section>`).join('')}
+  ${FAMV.length ? `<section class="vgrp vvar" id="variantes" aria-labelledby="t-variantes">
+    <h2 class="vgrp-h" id="t-variantes">Toutes les variantes <small>${FAMV.length} modèles · ${FAMV.reduce((n, f) => n + f.fiches.length, 0)} fiches</small></h2>
+    <p class="vvar-lead">Un même modèle existe en plusieurs versions (génération, police, taxi, cabriolet…). Ouvre un modèle pour comparer ses versions.</p>
+    <div class="vvar-list">${FAMV.map((f) => { const xs = f.fiches.map((s) => { const x = CATALOGUE.vehicules.find((y) => y.slug === s) || VEHICULES.find((y) => y.slug === s) || { slug: s, nom: s }; const im = x.img && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', x.img)) ? `catalogue-mini/${x.img}` : x.img ? `catalogue/${x.img}` : ''; return { s, nom: x.nom || s, im }; });
+      return `<details class="vvar-f" data-fam="${f.id}"><summary><b>${esc(f.nom)}</b><small>${xs.length} versions</small></summary><ul>${xs.map((x) => `<li><a href="${R}vehicules/${x.s}/">${x.im ? `<img src="${R}${x.im}" alt="" loading="lazy" decoding="async" width="160" height="90">` : `<span class="vvar-nophoto">${icon('car')}</span>`}<span>${esc(x.nom)}${attTxt(x.s) ? `<small>${esc(attTxt(x.s))}</small>` : ''}</span></a></li>`).join('')}</ul></details>`; }).join('')}</div>
+  </section>` : ''}
   <p class="empty" data-vempty hidden>${icon('search')}Aucun véhicule ne correspond. <button class="lnk" type="button" data-vclear>Effacer les filtres</button></p>
   <p class="note veh-sources">${icon('info')}<span>Liste et caractéristiques : <a href="https://www.gtabase.com/fr/gta-6/vehicules/" target="_blank" rel="noopener">GTABase</a> et <a href="https://gta6guide.fr/gta-6/vehicules" target="_blank" rel="noopener">gta6guide.fr</a>, recoupées avec GTA Wiki. Emplacements : repères de la carte (Open GTA 6 Map et GTA Wiki, relevés par la communauté). Photos : Rockstar Games (via GTABase, GTA Wiki) et gta6guide.fr, choisies parmi les plus nettes.</span></p>
   <a class="btn btn--wide" href="${R}carte/?cat=vehicules">${icon('map')}Voir tous les véhicules sur la carte</a>
