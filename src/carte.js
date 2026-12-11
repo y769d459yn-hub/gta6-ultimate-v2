@@ -168,7 +168,7 @@
   const passe = (f) => !f.label && passeCat(f) && passeOpt(f) && lqOk(f);
   const resultats = () => { const L = atlas.feats().filter(passe); if (!state.zone) return L; const V = new Set(atlas.inView().map((f) => f.id)); return L.filter((f) => V.has(f.id)); };
   function applyFilter() {
-    lireFavs();
+    comptes();
     atlas.setBadge(state.glitch || opt.gl ? (f) => { const x = (f.gl || []).find((y) => !state.glitch || y.s === state.glitch); return x ? (x.n ? String(x.n) : '⚡') : ''; } : null);
     atlas.setFilter((f) => (state.solo ? f.id === state.solo : passe(f)));
     atlas.showCommu(state.commu && !state.solo); countView(); sync();
@@ -177,12 +177,14 @@
   const filtresActifs = () => !state.vide || nbOpts() > 0;
   // un raccourci peut afficher aussi les emplacements non vérifiés (signalés comme tels sur chaque fiche)
   const nPop = (p) => { const av = opt.nonconf; if (p.nonverif) opt.nonconf = true; try { return atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length; } finally { opt.nonconf = av; } };
-  // nombres affichés sur les boutons : repères de la catégorie (options comprises)
+  // nombres sur les boutons : « affichés / total » de la catégorie (options et sous-catégories comprises ; les doublons jamais affichés ne comptent pas)
   function comptes() {
     lireFavs();
-    const all = atlas.feats().filter((f) => !f.label && passeOpt(f));
-    $$('[data-n]').forEach((el) => { const k = el.dataset.n; if (cats[k]) el.textContent = all.filter((f) => dans(f, k)).length; });
-    const t = $('[data-n="tout"]'); if (t) t.textContent = all.length;
+    const base = atlas.feats().filter((f) => !f.label && !f.dbl), all = base.filter(passeOpt);
+    const sc = (f, k) => !(subs[k] && subs[k].size) || scDe(f, k).some((x) => subs[k].has(x));
+    const ecr = (el, a, n, nom) => { el.textContent = `${a}\u202f/\u202f${n}`; el.title = `${nom} : ${a} affiché${a > 1 ? 's' : ''} sur ${n}`; };
+    $$('[data-n]').forEach((el) => { const k = el.dataset.n; if (cats[k]) ecr(el, all.filter((f) => dans(f, k) && sc(f, k)).length, base.filter((f) => dans(f, k)).length, cats[k].nom || k); });
+    const t = $('[data-n="tout"]'); if (t) ecr(t, all.length, base.length, 'Tous les repères');
   }
   function sync() {
     const tt = !state.vide && sel.size === Object.keys(cats).length && !Object.values(subs).some((s) => s && s.size);
