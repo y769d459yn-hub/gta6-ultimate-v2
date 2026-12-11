@@ -163,12 +163,6 @@
        "code": "1886 / 1887",
        "d": "Les sources ne donnent pas le même chiffre final. Le code est affiché sur un écran d'ordinateur dans l'entrepôt : lis-le sur place.",
        "carte": "o-safe-035"
-      },
-      {
-       "t": "Carter Mining Boathouse (Bonanza)",
-       "code": "à confirmer",
-       "d": "Le code est sur un post-it, sur la deuxième table en entrant. Codes signalés : 0278 et 5594 (joueurs, via GTABase) ; 9842 donné par un autre guide. Lis le post-it sur place.",
-       "carte": "o-safe-001"
       }
      ]
     },
@@ -232,6 +226,12 @@
        "code": "variable",
        "d": "Le code est sur une note dans le coin bureau, à côté de l'ordinateur portable.",
        "carte": "o-safe-062"
+      },
+      {
+       "t": "Carter Mining Boathouse (Bonanza)",
+       "code": "variable",
+       "d": "Le code change d'une partie à l'autre : lis-le sur le post-it de la deuxième table en entrant. Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+       "carte": "o-safe-001"
       }
      ]
     },
