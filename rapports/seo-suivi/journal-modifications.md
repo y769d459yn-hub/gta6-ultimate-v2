@@ -33,3 +33,11 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - Registre : la référence `etat-pages.json` a été construite sans les données admin ; les alertes « non autorisé » sur astuces/caches-argent, astuces/operations-gangs, dossiers/codes-coffres (H1) et glitchs/argent-infini-grange-rouge correspondent aux valeurs admin en ligne depuis le 28/11 (fausses alertes, aucune modification). Relever la référence avec `data-admin/contenu.json`.
 - #235 (fusion 0c4398d, en ligne 11/12) : poids et rapports non vérifiés pour GTA 6 masqués sur 217 fiches (accord du propriétaire). Valeurs conservées (data/catalogue.json, rapports/vehicules-tech-masquees-11-12.json). Descriptions SEO figées : la meta garde l'ancien poids jusqu'au bilan du 24/12 (à décider). Furia : transmission corrigée. Contrôle en ligne : 756/756 pages OK ; registre : 0 changement SEO.
 - PR brouillons à valider : #236 (astuce Vitello Cyberlines, nouvelle page), #237 (cohérence des codes de coffres, Carter Mining variable, garde-fou du vérificateur).
+
+## 11/12/2026 soir — mises en ligne autonomes autorisées par le propriétaire
+- #236 (Vitello Cyberlines, page ajoutée astuces/vitello-cyberlines/) et #237 (cohérence des codes de coffres) : fusionnés après sauvegarde, CI verte, déploiement OK.
+- #238 : recoupement Game8 des codes de coffres (contenu seulement).
+- #239 : ligne « Fiche du jeu (sur 10) » sur 93 pages véhicule (98 entrées) — texte du corps uniquement ; 16 fiches du test SEO concernées (contenu autorisé, titre/description/H1/URL inchangés).
+- #240 : image officielle du Blade Powerboats 500 ; description figée (IMG_AJOUTEE_GEL).
+- Contrôle : 757/757 pages en ligne 200 ; registre : aucun changement de titre, description, H1, canonical, robots ; relevé enregistré.
+- Liste pour le bilan du 24/12 : rapports/seo-suivi/diagnostic-24-12/metadonnees-a-revoir.json (66 descriptions citant un poids masqué, 1 « FWD », 27 titres/descriptions annonçant une photo sur un visuel représentatif).

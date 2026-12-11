@@ -1,0 +1,415 @@
+{
+ "poids_masque_dans_description": [
+  {
+   "url": "vehicules/grotti-itali-gto/",
+   "description": "Grotti Itali GTO dans GTA 6 (Grotti) : sportives, inspiré de Ferrari 812 Superfast, 2 places, quatre roues motrices, 1 520 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/gallivanter-baller-ii/",
+   "description": "Gallivanter Baller II dans GTA 6 (Gallivanter) : suv, inspiré de Range Rover Evoque/Range Rover Sport, 4 places, quatre roues motrices, 2 200 kg. Repéré à…"
+  },
+  {
+   "url": "vehicules/declasse-impaler-sz-95/",
+   "description": "Declasse Impaler SZ '95 dans GTA 6 (Declasse) : muscle cars, inspiré de 1994-1996 Chevrolet Impala SS, 4 places, propulsion, 1 830 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/dinka-marquis/",
+   "description": "Dinka Marquis dans GTA 6 (Dinka) : bateaux, inspiré de Adjutor Yachts, 4 places, 12 200 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/dundreary-regina/",
+   "description": "Dundreary Regina dans GTA 6 (Dundreary) : berlines, inspiré de Chevy Caprice wagon, 4 places, propulsion, 1 900 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/bravado-rumpo-custom/",
+   "description": "Bravado Rumpo Custom dans GTA 6 (Bravado) : vans et fourgons, inspiré de GMC Vandura, 4 places, quatre roues motrices, 2 250 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/bravado-buffalo-07/",
+   "description": "Bravado Buffalo '07 dans GTA 6 (Bravado) : sportives, inspiré de Dodge Charger, 4 places, propulsion, 1 650 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/obey-tailgater/",
+   "description": "Obey Tailgater dans GTA 6 (Obey) : berlines, inspiré de Audi A6, 4 places, propulsion, 1 400 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/western-company-duster/",
+   "description": "Western Company Duster dans GTA 6 (Western Company) : avions, inspiré de Stearman Model 75, 2 places, propulsion, 2 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/buckingham-police-maverick/",
+   "description": "Buckingham Police Maverick dans GTA 6 (Buckingham) : police et urgences, inspiré de Eurocopter AS350B, 4 places, 6 500 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/vapid-tow-truck/",
+   "description": "Vapid Tow Truck dans GTA 6 (Vapid) : utilitaires, inspiré de International Harvester S-Series des années 1980, 2 places, propulsion, 5 000 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/pegassi-bati-801/",
+   "description": "Pegassi Bati 801 dans GTA 6 (Pegassi) : motos, inspiré de Ducati 848, 2 places, propulsion, 230 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/bravado-bison-1800/",
+   "description": "Bravado Bison 1800 dans GTA 6 (Bravado) : vans et fourgons, inspiré de Ram 1500 (DT), 6 places, quatre roues motrices, 2 100 kg. Repéré à 1 endroit sur la…"
+  },
+  {
+   "url": "vehicules/western-sovereign-107-police/",
+   "description": "Western Sovereign 107 Police dans GTA 6 (Western) : police et urgences, inspiré de Harley-Davidson Road King FLHP, 1 places, propulsion, 250 kg.…"
+  },
+  {
+   "url": "vehicules/brute-utility-truck/",
+   "description": "Brute Utility Truck dans GTA 6 (Brute) : utilitaires, inspiré de International série 4700, 2 places, propulsion, 6 500 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/jobuilt-flatbed/",
+   "description": "JoBuilt Flatbed dans GTA 6 (JoBuilt) : industriels, inspiré de 2004 Freightliner Century Class 112, 2 places, quatre roues motrices, 6 500 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/brute-camper/",
+   "description": "Brute Camper dans GTA 6 (Brute) : vans et fourgons, inspiré de 1996-2002 Chevrolet Express, 2 places, 4 000 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/obey-omnis-e-gt/",
+   "description": "Obey Omnis e-GT dans GTA 6 (Obey) : sportives, inspiré de Audi e-Tron GT, 4 places, quatre roues motrices, 2 350 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/zirconium-stratum/",
+   "description": "Zirconium Stratum dans GTA 6 (Zirconium) : berlines, inspiré de Honda Accord station wagon, 4 places, quatre roues motrices, 1 800 kg. Caractéristiques du…"
+  },
+  {
+   "url": "vehicules/hvy-mixer/",
+   "description": "HVY Mixer dans GTA 6 (HVY) : industriels, inspiré de Kenworth T800, 2 places, propulsion, 6 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/whiffler-airport-bus/",
+   "description": "Whiffler Airport Bus dans GTA 6 (Whiffler) : taxis, bus et service, 16 places, quatre roues motrices, 9 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/buckingham-valkyrie/",
+   "description": "Buckingham Valkyrie dans GTA 6 (Buckingham) : hélicoptères, inspiré de Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412, Fenestron, 4 places, 6 500 kg. Photo…"
+  },
+  {
+   "url": "vehicules/bravado-police-cruiser-buffalo/",
+   "description": "Bravado Police Cruiser (Buffalo) dans GTA 6 (Bravado) : police et urgences, inspiré de Dodge Charger, 4 places, propulsion, 1 650 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/vapid-sadler/",
+   "description": "Vapid Sadler dans GTA 6 (Vapid) : utilitaires, inspiré de Ford F250 Super Duty (1re génération), 4 places, quatre roues motrices, 2 100 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/mammoth-streamer216/",
+   "description": "Mammoth Streamer216 dans GTA 6 (Mammoth) : avions, inspiré de de Havilland Canada DHC-6 Twin Otter, 4 places, propulsion, 3 400 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/vysser-neo/",
+   "description": "Vysser Neo dans GTA 6 (Vysser) : sportives, inspiré de Spyker C8 Aileron, Maserati 3200 GT, 2 places, quatre roues motrices, 1 390 kg. Caractéristiques du…"
+  },
+  {
+   "url": "vehicules/western-zombie-chopper/",
+   "description": "Western Zombie Chopper dans GTA 6 (Western) : motos, inspiré de Harley Davidson Fat Bob Custom, Iron 883, 2 places, propulsion, 225 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/interstate-stockade-99/",
+   "description": "Interstate Stockade '99 dans GTA 6 (Interstate) : utilitaires, inspiré de International série 4700, 4 places, propulsion, 6 500 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/ped-scorcher/",
+   "description": "PED Scorcher dans GTA 6 (PED) : vélos, inspiré de Saracen Zen, Rockshox Domain 180mm, 1 places, propulsion, 115 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/albany-buccaneer-custom/",
+   "description": "Albany Buccaneer Custom dans GTA 6 (Albany) : muscle cars, inspiré de Ford Fairlane, Buick Riviera, 2 places, propulsion, 1 600 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/declasse-sabre-turbo/",
+   "description": "Declasse Sabre Turbo dans GTA 6 (Declasse) : muscle cars, inspiré de Chevrolet Chevelle, Oldsmobile Cutlass, 2 places, propulsion, 1 200 kg.…"
+  },
+  {
+   "url": "vehicules/bravado-bison-1800-police/",
+   "description": "Bravado Bison 1800 (Police) dans GTA 6 (Bravado) : police et urgences, inspiré de Ram 1500 (DT), 6 places, quatre roues motrices, 2 100 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/declasse-granger-police/",
+   "description": "Declasse Granger Police dans GTA 6 (Declasse) : police et urgences, inspiré de Chevrolet Suburban, 8 places, quatre roues motrices, 2 400 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/bravado-police-buffalo-stx-pursuit/",
+   "description": "Bravado Police Buffalo STX Pursuit dans GTA 6 (Bravado) : police et urgences, inspiré de 2015 Dodge Charger, 4 places, propulsion, 1 800 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/vapid-police-ghost-stanier-le/",
+   "description": "Vapid Police Ghost (Stanier LE) dans GTA 6 (Vapid) : police et urgences, inspiré de Ford Crown Victoria, 4 places, propulsion, 1 400 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/bottcher-buzzard-attack-chopper/",
+   "description": "Bottcher Buzzard Attack Chopper dans GTA 6 (Bottcher) : hélicoptères, inspiré de MD Helicopters AH-6 Little Bird, 4 places, 3 800 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/buckingham-windsor/",
+   "description": "Buckingham Windsor dans GTA 6 (Buckingham) : coupés, inspiré de Rolls Royce Wraith, 2 places, propulsion, 2 800 kg. Repéré à 3 endroits sur la carte.…"
+  },
+  {
+   "url": "vehicules/albany-primo/",
+   "description": "Albany Primo dans GTA 6 (Albany) : berlines, inspiré de Late 80's Pontiac Bonneville, 4 places, propulsion, 1 800 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/karin-vivanite/",
+   "description": "Karin Vivanite dans GTA 6 (Karin) : suv, inspiré de Toyota Sienna (XL40, 4e génération), 4 places, quatre roues motrices, 2 180 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/vapid-police-cruiser-stanier-le/",
+   "description": "Vapid Police Cruiser (Stanier LE) dans GTA 6 (Vapid) : police et urgences, inspiré de Ford Crown Victoria, 4 places, propulsion, 1 400 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/buckingham-jubilee/",
+   "description": "Buckingham Jubilee dans GTA 6 (Buckingham) : suv, inspiré de Rolls-Royce Cullinan, 4 places, quatre roues motrices, 2 660 kg. Repéré à 2 endroits sur la…"
+  },
+  {
+   "url": "vehicules/declasse-granger-taxi/",
+   "description": "Declasse Granger Taxi dans GTA 6 (Declasse) : taxis, bus et service, inspiré de Chevrolet Suburban, 8 places, quatre roues motrices, 2 400 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/grotti-bestia-gts/",
+   "description": "Grotti Bestia GTS dans GTA 6 (Grotti) : sportives, inspiré de Ferrari FF, GTC4Lusso, 2 places, quatre roues motrices, 1 800 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/albany-alpha/",
+   "description": "Albany Alpha dans GTA 6 (Albany) : sportives, inspiré de Cadillac Sixteen, 2013 Cadillac ATS, 2 places, propulsion, 1 800 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/pfister-comet-88/",
+   "description": "Pfister Comet '88 dans GTA 6 (Pfister) : sportives, inspiré de Rauh-Welt Porsche 911 930, 2 places, propulsion, 1 200 kg. Repéré à 3 endroits sur la…"
+  },
+  {
+   "url": "vehicules/bravado-police-gauntlet-interceptor/",
+   "description": "Bravado Police Gauntlet Interceptor dans GTA 6 (Bravado) : police et urgences, inspiré de 2018 Dodge Challenger SRT Demon, 2 places, propulsion, 2 150 kg.…"
+  },
+  {
+   "url": "vehicules/mtl-pumper/",
+   "description": "MTL Pumper dans GTA 6 (MTL) : police et urgences, inspiré de 2012 Pierce Arrow XT Rescue Pumper, 8 places, propulsion, 7 500 kg. Repéré à 2 endroits sur…"
+  },
+  {
+   "url": "vehicules/blimp/",
+   "description": "Blimp dans GTA 6 : avions, inspiré de Goodyear Aerospace GZ-20, 4 places, 12 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/shitzu-tropic/",
+   "description": "Shitzu Tropic dans GTA 6 (Shitzu) : bateaux, inspiré de Sea Ray 300 Sundancer, 4 places, 2 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/dingus-como/",
+   "description": "Dingus Como dans GTA 6 (Dingus) : bateaux, inspiré de Rigid-hulled inflatable boat, 2 places, 2 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/brute-tipper-6-wheels/",
+   "description": "Brute Tipper (6 wheels) dans GTA 6 (Brute) : industriels, inspiré de Chevy Kodiak/GMC TopKick, 2 places, propulsion, 5 500 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/nagasaki-nimbe/",
+   "description": "Nagasaki Nimbe dans GTA 6 (Nagasaki) : motos, inspiré de Yamaha BWs 125, 2 places, propulsion, 110 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/cartwright-biff/",
+   "description": "Cartwright Biff dans GTA 6 (Cartwright) : utilitaires, inspiré de Kenworth T800, 2 places, propulsion, 9 000 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/brute-rental-bus/",
+   "description": "Declasse Rental Bus dans GTA 6 (Declasse) : taxis, bus et service, inspiré de 1996-2002 Chevrolet Express, 10 places, propulsion, 5 500 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/jet/",
+   "description": "Jet dans GTA 6 : avions, inspiré de Boeing 747-400, 747-8I, 2 places, 38 000 kg. Comment l’obtenir. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/pegassi-speeder/",
+   "description": "Pegassi Speeder dans GTA 6 (Pegassi) : bateaux, inspiré de Coeur 290 Nighthawk, Cherubini Classic 20, 4 places, 2 400 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/ocelot-locust/",
+   "description": "Ocelot Locust dans GTA 6 (Ocelot) : sportives, inspiré de 2015 Lotus 3-Eleven, 2 places, 920 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/vapid-stanier-taxi/",
+   "description": "Vapid Stanier Taxi dans GTA 6 (Vapid) : taxis, bus et service, inspiré de Ford Crown Victoria, 4 places, propulsion, 1 400 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/whiffler-bus/",
+   "description": "Whiffler Bus dans GTA 6 (Whiffler) : taxis, bus et service, inspiré de New Flyer Xcelsior, 16 places, quatre roues motrices, 9 000 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/dinka-double-t/",
+   "description": "Dinka Double-T dans GTA 6 (Dinka) : motos, inspiré de Honda CBR, 2 places, propulsion, 200 kg. Repéré à 1 endroit sur la carte. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/canis-terminus/",
+   "description": "Canis Terminus dans GTA 6 (Canis) : tout-terrain, inspiré de Jeep Wrangler Rubicon (JL, 4e génération), 4 places, quatre roues motrices, 2 000 kg. Photo…"
+  },
+  {
+   "url": "vehicules/vulcar-ingot/",
+   "description": "Vulcar Ingot dans GTA 6 (Vulcar) : berlines, inspiré de VW Passat wagon, Nissan Stagea, 4 places, FWD, 1 400 kg. Caractéristiques du véhicule."
+  },
+  {
+   "url": "vehicules/brute-police-riot/",
+   "description": "Brute Police Riot dans GTA 6 (Brute) : police et urgences, inspiré de Lenco BEAR, 8 places, propulsion, 6 500 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/mtl-wastelander/",
+   "description": "MTL Wastelander dans GTA 6 (MTL) : taxis, bus et service, inspiré de Mongo (Fast & Furious), 6 places, quatre roues motrices, 7 000 kg. Photo et…"
+  },
+  {
+   "url": "vehicules/freight-train/",
+   "description": "Freight Train dans GTA 6 : taxis, bus et service, inspiré de Electro Motive Division, GE AC4400CW, propulsion, 25 084 kg. Photo et caractéristiques."
+  },
+  {
+   "url": "vehicules/lampadati-novak/",
+   "description": "Lampadati Novak dans GTA 6 (Lampadati) : suv, inspiré de Maserati Levante, Alfa Romeo Stelvio, 4 places, quatre roues motrices, 2 100 kg. Caractéristiques…"
+  }
+ ],
+ "termes_anglais": [
+  {
+   "url": "vehicules/vulcar-ingot/",
+   "titre": "Vulcar Ingot GTA 6 : fiche, photo et caractéristiques",
+   "description": "Vulcar Ingot dans GTA 6 (Vulcar) : berlines, inspiré de VW Passat wagon, Nissan Stagea, 4 places, FWD, 1 400 kg. Caractéristiques du véhicule."
+  }
+ ],
+ "autres": [],
+ "photo_annoncee_mais_visuel_representatif": [
+  {
+   "url": "vehicules/albany-alpha/",
+   "titre": "Albany Alpha GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/pegassi-bati-801/",
+   "titre": "Pegassi Bati 801 GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/grotti-bestia-gts/",
+   "titre": "Grotti Bestia GTS GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/brute-camper/",
+   "titre": "Brute Camper GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/imponte-df8-90/",
+   "titre": "Imponte DF8-90 GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA IV"
+  },
+  {
+   "url": "vehicules/vapid-dominator-gtx/",
+   "titre": "Vapid Dominator GTX GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/vulcar-ingot/",
+   "titre": "Vulcar Ingot GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/grotti-itali-gto/",
+   "titre": "Grotti Itali GTO GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/vapid-liberator/",
+   "titre": "Vapid Liberator GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/ocelot-locust/",
+   "titre": "Ocelot Locust GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/vapid-minivan/",
+   "titre": "Vapid Minivan GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/declasse-moonbeam/",
+   "titre": "Declasse Moonbeam GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/vysser-neo/",
+   "titre": "Vysser Neo GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/lampadati-novak/",
+   "titre": "Lampadati Novak GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/obey-omnis-e-gt/",
+   "titre": "Obey Omnis e-GT GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/dundreary-regina/",
+   "titre": "Dundreary Regina GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/bravado-rumpo-custom/",
+   "titre": "Bravado Rumpo Custom GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "Rumpo de série dans GTA 6"
+  },
+  {
+   "url": "vehicules/declasse-sabre-turbo/",
+   "titre": "Declasse Sabre Turbo GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/canis-seminole-frontier/",
+   "titre": "Canis Seminole Frontier GTA 6 : fiche et photo",
+   "visuel": "version de GTA Online"
+  },
+  {
+   "url": "vehicules/ubermacht-sentinel-xs/",
+   "titre": "Übermacht Sentinel XS GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/pegassi-speeder/",
+   "titre": "Pegassi Speeder GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/zirconium-stratum/",
+   "titre": "Zirconium Stratum GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/obey-tailgater/",
+   "titre": "Obey Tailgater GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "Tailgater S de GTA 6"
+  },
+  {
+   "url": "vehicules/brute-tipper-6-wheels/",
+   "titre": "Brute Tipper (6 wheels) GTA 6 : fiche et photo",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/declasse-tornado/",
+   "titre": "Declasse Tornado GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/pegassi-faggio/",
+   "titre": "Pegassi Faggio GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  },
+  {
+   "url": "vehicules/brute-taco-van/",
+   "titre": "Brute Taco Van GTA 6 : fiche, photo et caractéristiques",
+   "visuel": "version de GTA V"
+  }
+ ],
+ "_note": "Liste pour le bilan SEO du 24/12. Aucune modification appliquée (gel). poids_masque_dans_description : poids non vérifié pour GTA 6 masqué sur la page mais conservé dans la meta description (_poidsGelSEO). termes_anglais : abréviation non traduite. photo_annoncee… : le titre/description annonce une photo alors que l'image est un visuel représentatif.",
+ "_date": "2026-12-11"
+}

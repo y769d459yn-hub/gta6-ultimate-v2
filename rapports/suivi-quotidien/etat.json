@@ -187,20 +187,25 @@
  "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
  "applis": {
   "branche": "claude/appli-images-1280",
-  "commit": "5b7bd20",
-  "taille_mo": 119.8,
+  "commit": "b1a0390",
+  "poids_mo": 120.0,
   "erreurs": 0
  },
  "mises_en_ligne_11_12_nuit": [],
- "pr_a_valider": [
-  {
-   "pr": 236,
-   "objet": "astuce Vitello Cyberlines"
-  },
-  {
-   "pr": 237,
-   "objet": "cohérence codes coffres + garde-fou"
-  }
+ "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy).",
+ "mises_en_ligne_11_12_soir": {
+  "#236": "astuce Vitello Cyberlines",
+  "#237": "cohérence codes coffres + règle du vérificateur",
+  "#238": "recoupement Game8 (49 codes : 24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique)",
+  "#239": "barres de la fiche du jeu pour 98 véhicules",
+  "#240": "image officielle du Blade Powerboats 500",
+  "controle": "757/757 pages 200 ; réseaux OK ordinateur/iPhone/Android ; registre : 16 fiches test (texte seulement) + 1 page ajoutée, relevé enregistré"
+ },
+ "vehicules_sans_image": [
+  "fishing-boat",
+  "rugger-hemming",
+  "rugger-fortune",
+  "declasse-bobcat-500-55"
  ],
- "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy)."
+ "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord"
 }
