@@ -570,4 +570,8 @@ html.menu-open { overflow: hidden; }
 .hx-about-l b { color: var(--tx, #f5efff); }
 /* En-tête mobile avec Instagram et Facebook : six boutons sans débordement */
 @media (max-width: 559px) { .v2 .top-actions:has(.ibtn--facebook) { gap: 4px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 36px; height: 36px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn .ic { width: 17px; height: 17px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn--facebook .ic { width: 19px; height: 19px; } }
-@media (max-width: 400px) { .v2 .top-actions:has(.ibtn--facebook) { gap: 3px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 33px; height: 33px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .82rem; } }
+@media (max-width: 400px) { .v2 .top-actions:has(.ibtn--facebook) { gap: 2px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 36px; height: 36px; } .v2 .top:has(.ibtn--facebook) { gap: 4px; padding-inline: 8px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .76rem; } }
+@media (max-width: 374px) { .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 34px; height: 34px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .7rem; } }
+@media (max-width: 339px) { .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 31px; height: 31px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .62rem; } }
+/* zone tactile de 44 px de haut sur mobile, sans agrandir les boutons (il y a de la place au-dessus et au-dessous) */
+@media (max-width: 559px) { .v2 .top-actions:has(.ibtn--facebook) .ibtn::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); } }

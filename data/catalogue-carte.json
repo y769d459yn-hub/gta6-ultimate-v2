@@ -37,17 +37,6 @@
 "o-standout-vehicle-011",
 "o-vehicle-spawn-255"
 ],
-"bravado-youga": [
-"o-standout-vehicle-012",
-"o-standout-vehicle-013",
-"o-standout-vehicle-024",
-"o-standout-vehicle-047",
-"o-standout-vehicle-082",
-"o-standout-vehicle-160",
-"o-standout-vehicle-239",
-"o-standout-vehicle-258",
-"o-standout-vehicle-281"
-],
 "declasse-rancher-86": [
 "o-standout-vehicle-014",
 "o-standout-vehicle-018",
@@ -90,12 +79,6 @@
 "taci-ragno": [
 "o-standout-vehicle-023",
 "o-vehicle-spawn-290"
-],
-"vapid-caracara": [
-"o-standout-vehicle-025",
-"o-standout-vehicle-036",
-"o-standout-vehicle-186",
-"o-standout-vehicle-264"
 ],
 "classique-stallion-68": [
 "o-standout-vehicle-028",
@@ -161,11 +144,6 @@
 "vapid-golfer": [
 "o-standout-vehicle-039",
 "o-vehicle-spawn-043"
-],
-"buckingham-windsor": [
-"o-standout-vehicle-040",
-"o-standout-vehicle-289",
-"o-vehicle-spawn-109"
 ],
 "pegassi-toros": [
 "o-standout-vehicle-041",
@@ -734,7 +712,10 @@
 "o-vehicle-spawn-154"
 ],
 "buckingham-windsor-drop": [
-"o-vehicle-spawn-090"
+"o-vehicle-spawn-090",
+"o-standout-vehicle-040",
+"o-standout-vehicle-289",
+"o-vehicle-spawn-109"
 ],
 "gallivanter-baller-st-d": [
 "o-vehicle-spawn-091",
@@ -749,12 +730,20 @@
 "o-vehicle-spawn-333"
 ],
 "bravado-youga-74": [
-"o-vehicle-spawn-123"
+"o-vehicle-spawn-123",
+"o-standout-vehicle-012",
+"o-standout-vehicle-013",
+"o-standout-vehicle-258",
+"o-standout-vehicle-281"
 ],
 "vapid-caracara-4x4": [
 "o-vehicle-spawn-121",
 "o-vehicle-spawn-202",
-"o-vehicle-spawn-218"
+"o-vehicle-spawn-218",
+"o-standout-vehicle-025",
+"o-standout-vehicle-036",
+"o-standout-vehicle-186",
+"o-standout-vehicle-264"
 ],
 "obey-animus": [
 "o-vehicle-spawn-099"
@@ -810,7 +799,12 @@
 ],
 "bravado-youga-xl-79": [
 "o-vehicle-spawn-315",
-"o-vehicle-spawn-395"
+"o-vehicle-spawn-395",
+"o-standout-vehicle-024",
+"o-standout-vehicle-047",
+"o-standout-vehicle-082",
+"o-standout-vehicle-160",
+"o-standout-vehicle-239"
 ],
 "interstate-yankee-80": [
 "o-vehicle-spawn-324"

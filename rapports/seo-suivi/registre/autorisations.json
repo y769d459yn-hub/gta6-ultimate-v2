@@ -14,6 +14,30 @@
         "description",
         "h1"
       ]
+    },
+    {
+      "pr": 227,
+      "date_accord": "2026-12-11",
+      "note": "Correction d'erreur avérée autorisée par le propriétaire : Brute Rental Bus → Declasse Rental Bus (URL inchangée).",
+      "pages": [
+        "vehicules/brute-rental-bus/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    },
+    {
+      "pr": 228,
+      "date_accord": "2026-12-11",
+      "note": "Compteur des emplacements de la page Véhicules autorisé par le propriétaire.",
+      "pages": [
+        "vehicules/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }
