@@ -48,3 +48,8 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - #243 : note Montres de luxe.
 - Registre : 0 changement de titre, description, H1, canonical, robots ; relevé enregistré.
 - Pour le 24/12 : « Benefactor Schafter » s'appelle « Schafter S » selon GTA Wiki (titre/H1).
+
+## 12/12 (suite)
+- #244 billets marqués, #245 Mojito Akio, #246 7 images HD : sauvegarde, CI vert, déploiement OK, 757 pages en ligne OK, réseaux OK (iPhone/Android).
+- Registre : 4 fiches test (Mesa, Manchez, Comet '88, Rebla GTS) modifiées uniquement dans le texte (crédit image) ; titres, descriptions, H1, URL inchangés. Relevé enregistré.
+- Applis synchronisées (81a1dac, 121,4 Mo).
