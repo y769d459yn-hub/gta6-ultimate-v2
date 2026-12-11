@@ -1174,7 +1174,15 @@ function vehImagePath(v) {
     : f && fs.existsSync(path.join(ROOT, 'src', 'catalogue', f)) ? 'catalogue/' + f : '';
   return rel;
 }
+// test SEO (data/seo-test.json) : sur les 20 fiches gelées, les miniatures gardent leur balisage d'avant le 11/12 (data/miniatures-gel-seo.json)
+const MINI_GEL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'miniatures-gel-seo.json'), 'utf8')).miniatures; } catch (e) { return {}; } })();
+let PAGE_GELEE = false;
+// image ajoutée le 11/12 alors que la fiche n'en avait pas : description inchangée pendant le gel SEO (CLAUDE.md)
+const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police']);
 function vehRelatedThumb(v, R) {
+  const g = PAGE_GELEE && MINI_GEL[v.slug];
+  if (g) return g.icone ? `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`
+    : `<span class="veh-related-thumb"><img src="${R}${esc(g.rel)}" alt="" width="${g.w}" height="${g.h}" loading="lazy" decoding="async"></span>`;
   const rel = vehImagePath(v);
   return rel ? `<span class="veh-related-thumb"><img src="${R}${esc(rel)}" alt=""${wh(rel)} loading="lazy" decoding="async"></span>`
     : `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`;
@@ -1895,6 +1903,7 @@ const FI_TXT = { confirme: 'Confirmé', probable: 'Probable', approx: 'Approxima
 const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
 const repereSt = (f) => STATUTS_CARTE.find((x) => x.id === (FI_ST[f.properties.fi] || 'nonverif'));
 function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
+  PAGE_GELEE = GEL_SEO.has(p);
   const la = ['voitures', 'motos'].includes(v.type) ? 'la' : 'le';
   const elle = la === 'la' ? 'elle' : 'il';
   const sur = ['confirme', 'teste'].includes(v.dispo);
@@ -1983,6 +1992,7 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
 
 for (const v of VEHICULES) {
   const p = `vehicules/${v.slug}/`, R = R_(p);
+  PAGE_GELEE = GEL_SEO.has(p);
   const c = cat('vehicules', v.type);
   const l = v.lieu && L[v.lieu];
   const onM = vehOnMap(v.slug);
@@ -2095,6 +2105,7 @@ function comparatifCatalogue(x, R, nbReperes) {
 // ---------- FICHES DU CATALOGUE (une page indexable par véhicule ; fiabilité affichée séparément) ----------
 for (const x of CATALOGUE.vehicules) {
   const p = `vehicules/${x.slug}/`, R = R_(p);
+  PAGE_GELEE = GEL_SEO.has(p);
   const c = cat('vehicules', x.type);
   const vf = VERIF[x.slug] || {};
   const sur = vf.statut === 'confirme';
@@ -2152,7 +2163,7 @@ for (const x of CATALOGUE.vehicules) {
 </article>`;
   const argsC = {
     p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
-    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
+    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img && !IMG_AJOUTEE_GEL.has(x.slug) ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
     body, cls: 'p-fiche', ogType: 'article', noindex: false, image: x.img ? `catalogue/${x.img}` : '',
     // la page décrit un véhicule du jeu : WebPage + image principale avec son crédit (pas de « Product », ce n'est pas un objet à vendre)
     schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${x.nom} dans GTA 6`, url: `${site.url}/${p}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(x.img ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/catalogue/${x.img}`, ...(x.credit ? { creditText: x.credit } : {}) } } : {}) }],

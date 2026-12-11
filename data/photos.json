@@ -192,5 +192,20 @@
   "note": "Modèle 300-H (livrée standard)",
   "credit": "Rockstar Games, via GTABase",
   "url": "https://www.gtabase.com/fr/gta-6/vehicules/300-h"
+ },
+ "jets-militaires": {
+  "fichier": "jets-militaires.webp",
+  "note": "",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "url": "https://gta.wiki/w/File:P996LAZER-GTAVI-FrontQuarter.png",
+  "source": "https://gta.wiki/images/P996LAZER-GTAVI-FrontQuarter.png?fe904",
+  "hd": "jets-militaires.webp"
+ },
+ "maibatsu-penumbra-ff": {
+  "fichier": "maibatsu-penumbra-ff.webp",
+  "note": "",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "url": "https://gta.wiki/w/File:PenumbraFF-GTAVI-FrontQuarter.png",
+  "source": "https://gta.wiki/images/PenumbraFF-GTAVI-FrontQuarter.png?64728"
  }
 }
