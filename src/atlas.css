@@ -78,7 +78,7 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .atp-cats::-webkit-scrollbar { display: none; }
 .atp-chip, .hm-chip { --c: #ff2bd6; flex: none; display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 999px; background: rgba(9, 8, 15, .88); border: 1px solid var(--hair3, rgba(255, 255, 255, .24)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 600 .84rem/1 var(--fd, sans-serif); color: var(--tx, #fff); }
 .atp-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
-.atp-chip small { font: 500 .74rem/1 var(--fm, monospace); color: var(--tx2, #d3cdea); }
+.atp-chip small { font: 500 .74rem/1 var(--fm, monospace); color: var(--tx2, #d3cdea); white-space: nowrap; }
 .atp-chip[aria-pressed="true"] { border-color: color-mix(in srgb, var(--c) 70%, transparent); box-shadow: inset 0 0 12px -6px var(--c); }
 .atp-chip[aria-pressed="false"] { color: var(--tx2, #d3cdea); }
 .atp-chip[aria-pressed="false"] i { background: transparent; border: 1.5px solid var(--c); box-shadow: none; }
