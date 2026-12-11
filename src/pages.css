@@ -1042,3 +1042,4 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .v2 .vvar-f a { display: flex; flex-direction: column; gap: 4px; color: var(--tx); text-decoration: none; font-size: .82rem; line-height: 1.25; }
 .v2 .vvar-f img, .v2 .vvar-nophoto { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; background: rgba(255, 255, 255, .06); display: grid; place-items: center; }
 @media (min-width: 900px) { .v2 .vvar-f ul { grid-template-columns: repeat(3, 1fr); } }
+.v2 .vvar-f a small { display: block; color: var(--tx2); font-size: .72rem; margin-top: 2px; }
