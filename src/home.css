@@ -568,3 +568,6 @@ html.menu-open { overflow: hidden; }
 .hx-about-l li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; color: var(--tx2, #cfc6e6); }
 .hx-about-l .ic { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #2de2e6; }
 .hx-about-l b { color: var(--tx, #f5efff); }
+/* En-tête mobile avec Instagram et Facebook : six boutons sans débordement */
+@media (max-width: 559px) { .v2 .top-actions:has(.ibtn--facebook) { gap: 4px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 36px; height: 36px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn .ic { width: 17px; height: 17px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn--facebook .ic { width: 19px; height: 19px; } }
+@media (max-width: 400px) { .v2 .top-actions:has(.ibtn--facebook) { gap: 3px; } .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 33px; height: 33px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .82rem; } }
