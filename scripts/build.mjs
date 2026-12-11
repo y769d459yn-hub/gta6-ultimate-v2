@@ -233,6 +233,9 @@ if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (co
   for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) Object.assign(cible, champs);
 }
 // masquage (accord du 11/12) : poids et rapports du relevé du 22/11 (valeurs provisoires GTA V/Online) non affichés tant qu'ils ne sont pas vérifiés pour GTA 6
+// barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
+const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
+const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
   const ok = TECH_VERIF[slug] || {}, m = {};
@@ -403,6 +406,7 @@ function ref(slug) {
   if (slug.startsWith('lieu:') && L[slug.slice(5)]) { const l = L[slug.slice(5)], c = cat('lieux', l.type); return { t: l.nom, u: `lieux/${l.id}/`, i: l.icon, c: c.color, k: 'Lieu' }; }
   if (A[slug]) { const c = cat('astuces', A[slug].cat); return { t: A[slug].court, u: `astuces/${slug}/`, i: A[slug].icon, c: c.color, k: 'Astuce' }; }
   if (V[slug]) { const c = cat('vehicules', V[slug].type); return { t: V[slug].nom, u: `vehicules/${slug}/`, i: c.icon, c: c.color, k: 'Véhicule' }; }
+  const CV = CATALOGUE.vehicules.find((x) => x.slug === slug); if (CV) { const c = cat('vehicules', CV.type || 'voitures'); return { t: CV.nom, u: `vehicules/${slug}/`, i: c.icon, c: c.color, k: 'Véhicule' }; }
   if (E[slug]) { const c = cat('encyclopedie', E[slug].cat); return { t: E[slug].nom, u: `encyclopedie/${slug}/`, i: E[slug].icon, c: c.color, k: c.nom }; }
   if (N[slug]) return { t: N[slug].titre, u: `actualites/${slug}/`, i: 'news', c: '#19d3e3', k: 'Actu' };
   const Mi = slug.startsWith('mission:') && MIS[slug.slice(8)];
@@ -737,7 +741,8 @@ for (const D of DOSSIERS.filter((d) => d.slug === 'codes-coffres')) for (const s
   const f = it.carte && it.code && mapIndex[it.carte]; if (!f) continue;
   const pr = f.properties;
   if (!pr.url) pr.url = 'dossiers/codes-coffres/';
-  if (it.code !== 'variable' && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `Code : ${it.code}, selon les guides (non vérifié en jeu).${pr.desc ? ' ' + pr.desc : ''}`;
+  // seuls les codes chiffrés sont injectés (« variable », « à confirmer » : explication déjà dans le repère) ; source unique signalée comme telle
+  if (/^\d/.test(it.code) && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `${/une seule source/i.test(sec.titre || '') ? `Code signalé par une seule source : ${it.code} (à vérifier en jeu).` : `Code : ${it.code}, selon les guides (non vérifié en jeu).`}${pr.desc ? ' ' + pr.desc : ''}`;
 }
 const onMap = (id) => !!mapIndex[id];
 const vehOnMap = (slug) => !!mapIndex['v-' + slug];
@@ -770,7 +775,7 @@ function gCarte(g, R, grand = false) {
 // astuce → repères carte liés
 const astuceMap = {};
 for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= []).push(l.id);
-const ASTUCE_MAP_EXTRA = { 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
+const ASTUCE_MAP_EXTRA = { 'vitello-cyberlines': 'focus=o-landmark-004', 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
 const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
@@ -1218,7 +1223,7 @@ let PAGE_GELEE = false;
 const SEO_GEL_VEH = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json')) ? read('seo-gel-vehicules.json').fiches : {};
 // Page Facebook : URL canonique renvoyée par Facebook pour le lien de partage du propriétaire (11/12).
 const FACEBOOK = 'https://www.facebook.com/61597327085122/';
-const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police', 'rb-s-ii']); // images ajoutées pendant le gel SEO : description inchangée
+const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police', 'rb-s-ii', 'blade-500']); // images ajoutées pendant le gel SEO : description inchangée
 function vehRelatedThumb(v, R) {
   const g = PAGE_GELEE && MINI_GEL[v.slug];
   if (g) return g.icone ? `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`
@@ -2050,6 +2055,7 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
       ${fx.fabricant ? `<div><dt>${icon('badge')}Marque</dt><dd>${esc(fx.fabricant)}</dd></div>` : ''}
       ${fx.inspiration ? `<div><dt>${icon('layers')}Inspirée de</dt><dd>${esc(fx.inspiration)}</dd></div>` : ''}
       ${fx.transmission || fx.poids || fx.places ? `<div><dt>${icon('sliders')}Fiche technique</dt><dd>${[fx.places ? `${fx.places} places` : '', fx.transmission, fx.poids].filter(Boolean).map(esc).join(' · ')}</dd></div>` : ''}
+      ${statsJeu(v.slug) ? `<div><dt>${icon('bolt')}Fiche du jeu (sur 10)</dt><dd>${statsJeu(v.slug)}</dd></div>` : ''}
       ${fx.aussi ? `<div class="vf-infos-l"><dt>${icon('gamepad')}Ancien GTA</dt><dd>Déjà présente dans ${esc(fx.aussi)}</dd></div>` : ''}
     </dl>
   </section>
@@ -2193,6 +2199,7 @@ for (const x of CATALOGUE.vehicules) {
     x.places && ['user', 'Places', esc(x.places)],
     (x.transmission || x.rapports) && ['sliders', 'Transmission', [x.transmission, x.rapports ? `${x.rapports} rapports` : ''].filter(Boolean).map(esc).join(' · ')],
     x.poids && ['shield', 'Poids', esc(x.poids)],
+    statsJeu(x.slug) && ['bolt', 'Fiche du jeu (sur 10)', statsJeu(x.slug)],
     x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
   ].filter(Boolean);
   const body = `<article class="wrap fiche" style="--c:${c.color}">
@@ -2226,6 +2233,7 @@ for (const x of CATALOGUE.vehicules) {
   ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
     return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
+  ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes(x.slug)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Guides pour ce véhicule</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
   ${memeMarque.length ? `<section class="related"><h2 class="h3">${icon('badge')}Autres véhicules ${esc(x.fabricant)}</h2><div class="minis">${memeMarque.map(mini).join('')}</div></section>` : ''}
   ${x.sources && x.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.nom)}</a></li>`).join('')}</ul></details>` : ''}

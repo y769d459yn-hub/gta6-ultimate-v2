@@ -143,6 +143,18 @@
        "code": "955214",
        "d": "Coffre du bureau du rez-de-chaussée, avec la montre Crowex Ambassador « Breakfast ». Code donné par plusieurs guides.",
        "carte": "o-safe-102"
+      },
+      {
+       "t": "Saber Shipping Facility (coffre du bureau)",
+       "code": "8046",
+       "d": "Code relevé par un joueur et confirmé par Game8. Ne pas confondre avec l'autre coffre du site (1122).",
+       "carte": "o-safe-029"
+      },
+      {
+       "t": "Chatfield Storage & Logistics (bureau)",
+       "code": "5800",
+       "d": "Code relevé par un joueur et confirmé par Game8.",
+       "carte": "o-safe-028"
       }
      ],
      "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
@@ -163,12 +175,6 @@
        "code": "1886 / 1887",
        "d": "Les sources ne donnent pas le même chiffre final. Le code est affiché sur un écran d'ordinateur dans l'entrepôt : lis-le sur place.",
        "carte": "o-safe-035"
-      },
-      {
-       "t": "Carter Mining Boathouse (Bonanza)",
-       "code": "à confirmer",
-       "d": "Le code est sur un post-it, sur la deuxième table en entrant. Codes signalés : 0278 et 5594 (joueurs, via GTABase) ; 9842 donné par un autre guide. Lis le post-it sur place.",
-       "carte": "o-safe-001"
       }
      ]
     },
@@ -200,7 +206,7 @@
       {
        "t": "Avery Pawn (Port Gellhorn)",
        "code": "variable",
-       "d": "Le code est sur une note accrochée au mur. Des joueurs ont eu 5107, 2276 ou 5120.",
+       "d": "Le code est sur une note accrochée au mur. Des joueurs ont eu 5107, 2276 ou 5120. Game8 indique 9828 : lis la note sur place, le code peut être différent.",
        "carte": "o-safe-108"
       },
       {
@@ -232,6 +238,30 @@
        "code": "variable",
        "d": "Le code est sur une note dans le coin bureau, à côté de l'ordinateur portable.",
        "carte": "o-safe-062"
+      },
+      {
+       "t": "Carter Mining Boathouse (Bonanza)",
+       "code": "variable",
+       "d": "Le code change d'une partie à l'autre : lis-le sur le post-it de la deuxième table en entrant. Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+       "carte": "o-safe-001"
+      },
+      {
+       "t": "Fleeca Bank de Key Lento",
+       "code": "variable",
+       "d": "Code de banque : il change d'une partie à l'autre. Lis-le sur l'écran du bureau du directeur (salle la plus à droite, après les caisses). Des joueurs ont eu 1747.",
+       "carte": "o-safe-049"
+      },
+      {
+       "t": "Fleeca Washington Beach (Vice City)",
+       "code": "variable",
+       "d": "Code affiché dans la salle de sécurité. Pendant la mission Credit Check, c'est toujours 1641 (selon Game8).",
+       "carte": "o-safe-160"
+      },
+      {
+       "t": "Keyline Paint Shop (atelier de peinture)",
+       "code": "variable",
+       "d": "Le code est noté sur un post-it, près du coffre du bureau.",
+       "carte": "o-safe-047"
       }
      ]
     },
@@ -288,22 +318,15 @@
        "carte": "o-safe-307"
       },
       {
-       "t": "Fleeca Bank de Key Lento",
-       "code": "1747",
-       "d": "Code relevé par Open GTA 6 Map (carte de joueurs). Les guides indiquent aussi que les coffres de banque changent de code à chaque braquage : celui-ci peut donc ne pas marcher. Dans ce cas, cherche la note avec le mode Focus.",
-       "carte": "o-safe-049"
+       "t": "Quick Buck Loan (Hamlet, arrière-boutique)",
+       "code": "23554",
+       "d": "Donné par Game8. Non vérifié en jeu.",
+       "carte": "o-safe-139"
       },
       {
-       "t": "Saber Shipping Facility (coffre du bureau)",
-       "code": "8046",
-       "d": "Signalé par un joueur. Ne pas confondre avec l'autre coffre du site (1122).",
-       "carte": "o-safe-029"
-      },
-      {
-       "t": "Chatfield Storage & Logistics (bureau)",
-       "code": "5800",
-       "d": "Signalé par un joueur ; le code peut différer.",
-       "carte": "o-safe-028"
+       "t": "Belville Laundry",
+       "code": "62412",
+       "d": "Donné par Game8 (lieu d'exploration). Non vérifié en jeu."
       }
      ]
     },
@@ -880,7 +903,7 @@
       },
       {
        "t": "La Gutter Ball et le trophée du bowling",
-       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (indiqué sur une carte chez Brooks Boatworks, selon Dexerto). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre à confirmer : 0300 selon Dexerto et GTABase, 0330 selon GTA Wiki (il serait indiqué sur une carte chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
        "carte": "o-gang-operation-004"
       },
       {
