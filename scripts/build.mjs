@@ -23,6 +23,11 @@ const COLLECTIONS = {
 };
 const ADMIN_F = path.join(ROOT, 'data-admin', 'contenu.json');
 const ADMIN_ROWS = fs.existsSync(ADMIN_F) ? JSON.parse(fs.readFileSync(ADMIN_F, 'utf8')) : [];
+// champs dont la version du dépôt prime (accord du propriétaire) tant que l'administration ne les a pas modifiés depuis la sauvegarde
+const ADMIN_PRIO_F = path.join(ROOT, 'data', 'admin-priorite-depot.json');
+const ADMIN_PRIO = fs.existsSync(ADMIN_PRIO_F) ? JSON.parse(fs.readFileSync(ADMIN_PRIO_F, 'utf8')) : {};
+const PRIO_ACTIF = {};
+const empreinteAdmin = (v) => crypto.createHash('sha256').update(JSON.stringify(v)).digest('hex').slice(0, 16);
 const ORIGINAUX = {}; // données d'origine (avant l'administration) pour l'écran admin
 let ADMIN_APPLIQUES = 0;
 const vide = (v) => (Array.isArray(v) ? [] : typeof v === 'string' ? '' : typeof v === 'number' ? 0 : typeof v === 'boolean' ? false : v && typeof v === 'object' ? {} : v);
@@ -37,6 +42,12 @@ function appliquerAdmin(f, data) {
     const i = liste.findIndex((x) => String(x[cle]) === r.cle);
     if (r.supprime) { if (i >= 0) { liste.splice(i, 1); ADMIN_APPLIQUES++; } continue; }
     const n = { ...(i >= 0 ? liste[i] : Object.fromEntries(communs.map((k) => [k, vide(types[k])]))), ...(r.donnees || {}) };
+    const prio = ((ADMIN_PRIO[nom] || {})[r.cle] || {}).champs || {};
+    for (const [k, h] of Object.entries(prio)) {
+      if (i < 0 || !(k in (r.donnees || {}))) continue;
+      if (empreinteAdmin(r.donnees[k]) === h) { n[k] = liste[i][k]; ((PRIO_ACTIF[nom] ||= {})[r.cle] ||= []).push(k); }
+      else console.warn(`administration : « ${nom}/${r.cle} » champ ${k} modifié depuis la sauvegarde du ${ADMIN_PRIO[nom][r.cle].autorise} : la version admin s'applique`);
+    }
     n[cle] = typeof types[cle] === 'number' ? Number(r.cle) : r.cle;
     // chaque champ garde le type attendu par le site (texte, liste, nombre, oui/non)
     for (const [k, t] of Object.entries(types)) {
@@ -298,11 +309,11 @@ if (coffreGuide) {
   if (yasmani) yasmani.intro = 'Codes signalés pour les missions de Yasmani ; leur caractère fixe reste à vérifier en jeu.';
   const braquage = coffreGuide.sections?.find(s => s?.titre === 'Coffre de braquage : comment trouver le code');
   if (Array.isArray(braquage?.etapes) && braquage.etapes.length > 3) braquage.etapes[3] = 'Si le code indiqué ne fonctionne pas, vérifie les indices de ta partie : certains codes peuvent varier.';
-  if (Array.isArray(coffreGuide.faq?.[0])) coffreGuide.faq[0][1] = 'Un code peut varier ou être erroné. Vérifie les indices de ta partie et les éventuelles divergences signalées dans notre liste.';
+  if (Array.isArray(coffreGuide.faq?.[0]) && /^Pourquoi/.test(coffreGuide.faq[0][0])) coffreGuide.faq[0][1] = 'Un code peut varier ou être erroné. Vérifie les indices de ta partie et les éventuelles divergences signalées dans notre liste.';
   if (Array.isArray(coffreGuide.faq)) coffreGuide.faq.push(['Les codes de cette liste sont-ils vérifiés ?', 'Non, ils sont recensés dans des guides externes et restent à tester en jeu. Les divergences connues sont indiquées.']);
 }
 const coffreAstuce = ASTUCES.find(a => a.slug === 'codes-coffres');
-if (coffreAstuce) Object.assign(coffreAstuce, {reponse: 'Consulte notre liste de codes par lieu et les repères sur la carte. Pour les braquages, les guides signalent que certaines combinaisons peuvent varier : vérifie les indices dans ta partie.', asavoir: 'Les codes et méthodes recensés restent à vérifier en jeu.', statut: 'a-verifier'});
+if (coffreAstuce) Object.assign(coffreAstuce, {statut: 'a-verifier'}); // réponse et « à savoir » : data/astuces.json (méthodes GTA 6 recoupées le 11/12)
 const fourgonAstuce = ASTUCES.find(a => a.slug === 'fourgons-blindes');
 if (fourgonAstuce) Object.assign(fourgonAstuce, {reponse: 'Les guides signalent une activité de fourgons blindés liée à Yasmani après des missions Payday Loan. Le prix annoncé du renseignement (10 000 $), les conditions de déblocage et les gains restent à vérifier en jeu.', asavoir: 'Les étapes ci-dessous sont une méthode rapportée, non testée par notre équipe. Aucun gain garanti.', statut: 'a-verifier'});
 
@@ -4106,7 +4117,7 @@ write('llms.txt', `# ${M}
 - [Plan du site](${site.url}/sitemap.xml)
 `);
 // administration : contenu d'origine (avant modifications) et état de la dernière publication
-write('assets/admin-donnees.json', JSON.stringify(Object.fromEntries(Object.entries(COLLECTIONS).map(([, [nom, , cle, titre]]) => [nom, { cle, titre, items: ORIGINAUX[nom] || [] }]))));
+write('assets/admin-donnees.json', JSON.stringify(Object.fromEntries(Object.entries(COLLECTIONS).map(([, [nom, , cle, titre]]) => [nom, { cle, titre, items: ORIGINAUX[nom] || [], prio: PRIO_ACTIF[nom] || {} }]))));
 write('assets/publication.json', JSON.stringify({ sha: process.env.CONTENU_SHA || '', commit: process.env.GITHUB_SHA || '', date: new Date().toISOString(), modifications: ADMIN_APPLIQUES, erreur: process.env.CONTENU_ERREUR === '1' }));
 // adresse personnalisée (GitHub Pages)
 if (!site.url.includes('github.io')) write('CNAME', new URL(site.url).hostname + '\n');
