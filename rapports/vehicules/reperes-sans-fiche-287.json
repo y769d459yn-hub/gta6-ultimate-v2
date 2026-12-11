@@ -1,0 +1,4350 @@
+{
+ "date": "2026-12-11",
+ "total": 287,
+ "methode": "rapprochement par nom (constructeur retiré, années et parenthèses ignorées) avec les fiches, les familles, GTABase (modèle de base des exemplaires uniques), GTA6 Intel, GTA Wiki et la liste des absents ; un rattachement direct n'est proposé que si le nom du modèle est identique à une seule fiche. Rien n'est modifié sur la carte (gel jusqu'au 24/12, #214 en brouillon).",
+ "synthese": {
+  "modèle absent du site (cité par d’autres bases)": 33,
+  "fiche existante, nom proche (rattachement direct possible)": 88,
+  "exemplaire ou variante d’un modèle présent (variante à préciser)": 12,
+  "nom non retrouvé : vérification manuelle": 19,
+  "exemplaire ou variante d’un modèle présent": 52,
+  "exemplaire unique, modèle de base sans fiche": 25,
+  "générique ou décoratif (sans modèle nommé)": 23,
+  "exemplaire unique, modèle de base présent": 29,
+  "fiche existante, nom identique (non rattaché)": 1,
+  "lieu (concession), pas un véhicule": 5
+ },
+ "paires_coordonnees_identiques": [
+  {
+   "ids": [
+    "o-standout-vehicle-262",
+    "o-standout-vehicle-263"
+   ],
+   "noms": [
+    "Reynolds Revival Kit Car",
+    "Vapid Survivor Riata"
+   ],
+   "constat": "mêmes coordonnées (-6014,-196), source OGM sans capture. GTA Wiki rattache les deux véhicules à la collection de voitures de Wyman (Ultimate Edition, captures officielles) : un point commun est plausible.",
+   "verdict": "cohérent mais à confirmer ; ne rien supprimer"
+  },
+  {
+   "ids": [
+    "o-vehicle-spawn-222",
+    "o-car-dealership-002"
+   ],
+   "noms": [
+    "Übermacht '85 Sentinel",
+    "Übermacht Showroom"
+   ],
+   "constat": "mêmes coordonnées (-1626,-1880) ; les deux descriptions disent qu'une Sentinel de 1985 est exposée dans le showroom rond en verre.",
+   "verdict": "cohérent : véhicule exposé dans la concession, garder les deux repères"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "o-standout-vehicle-002",
+   "nom": "Del Perro Midsummer Erode",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4129,
+    8145
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Erode — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-005",
+   "nom": "Del Perro Scorcher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2036,
+    7611
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ped-scorcher",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-009",
+   "nom": "Buckingham Volatus",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1860,
+    7262
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Buckingham Volatus / Volatus — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-026",
+   "nom": "Bravado Copperheads Gauntlet",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2574,
+    4238
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "bravado-gauntlet-custom-69, bravado-gauntlet-hellfire, bravado-police-gauntlet-interceptor",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-027",
+   "nom": "Bravado Devil's Rope Gauntlet",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2772,
+    4078
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "bravado-gauntlet-custom-69, bravado-gauntlet-hellfire, bravado-police-gauntlet-interceptor",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-031",
+   "nom": "Nagasaki Hung Carbos RS",
+   "sel": "Nagasaki Carbon RS",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1860,
+    3790
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-033",
+   "nom": "Western Searing Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1175,
+    3742
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "western-zombie-chopper",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-050",
+   "nom": "Benefactor Nightlight Schafer",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1121,
+    417
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-051",
+   "nom": "Progen Purple Drank Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    101,
+    366
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-060",
+   "nom": "Vapid Cultivator Sandking",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5364,
+    -1141
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "vapid-sandking-xt, vapid-sandking-xl",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-065",
+   "nom": "Declasse Caliente Picador",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3937,
+    -2063
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Caliente Picador — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-077",
+   "nom": "BF Blood Moon Bandito",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3150,
+    -3516
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "bf-bandito-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-078",
+   "nom": "Seashark Westbound Azure",
+   "sel": "Seashark",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3959,
+    -3919
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Azure — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-081",
+   "nom": "Lure Predator Rainbow Ripple L20S",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3959,
+    -5452
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base L20S (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-003",
+   "nom": "Voiture de sport Pfister",
+   "sel": null,
+   "sous": "Véhicule qui apparaît ici",
+   "statut": "a-verifier",
+   "xy": [
+    -5028,
+    -3039
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-088",
+   "nom": "Twinstripe Vigero",
+   "sel": "Declasse Vigero ZX Convertible",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3230,
+    -6553
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-vigero-zx-convertible",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-005",
+   "nom": "Voiture de sport façon Skyline R33",
+   "sel": null,
+   "sous": "Véhicule qui apparaît ici",
+   "statut": "a-verifier",
+   "xy": [
+    -6484,
+    2881
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-006",
+   "nom": "Hélicoptère",
+   "sel": null,
+   "sous": "Véhicule qui apparaît ici",
+   "statut": "a-verifier",
+   "xy": [
+    -6254,
+    -6597
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-096",
+   "nom": "Bravado Revenant Gauntlet",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3783,
+    4263
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Gauntlet Custom '69 → fiche bravado-gauntlet-custom-69",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-099",
+   "nom": "Imponte Phoenix ('77)",
+   "sel": "Imponte Phoenix '77",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6919,
+    3812
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "imponte-phoenix-bloodbath",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-104",
+   "nom": "Partytime Caddy",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6559,
+    3601
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Caddy (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-107",
+   "nom": "Spiderweb Coquette",
+   "sel": "Invetero Coquette",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1870,
+    -5339
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "invetero-coquette, invetero-coquette-64",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-015",
+   "nom": "Buzzard (hélicoptère)",
+   "sel": "Buzzard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7322,
+    3222
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Buzzard / Nagasaki Buzzard — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-108",
+   "nom": "Gator Shack Bison",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5581,
+    -1417
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Bison 900 '95 → fiche bravado-bison-900-95",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-021",
+   "nom": "Bombora S23",
+   "sel": "Bombora S23",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2383,
+    -5519
+   ],
+   "url": null,
+   "classement": "fiche existante, nom identique (non rattaché)",
+   "detail": "bombora-s23",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-023",
+   "nom": "Martha's Declasse",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4011,
+    8296
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-126",
+   "nom": "BF '77 Bandito (drapeau américain)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7606,
+    3437
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bf-bandito-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-129",
+   "nom": "Gold Scarab Windsor",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    711,
+    3693
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Windsor Drop → fiche buckingham-windsor-drop",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-131",
+   "nom": "Pink Speedboat",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -799,
+    -2078
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-133",
+   "nom": "Citadine à décoration manga",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6539,
+    12
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-028",
+   "nom": "Voiture en kit (projet)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7430,
+    608
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-134",
+   "nom": "Seashark (Leonida Man)",
+   "sel": "Seashark",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3949,
+    -3923
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Seashark / Speedophile Seashark — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-130",
+   "nom": "Progen Seaspray Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7433,
+    604
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-139",
+   "nom": "Candyman Scorcher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6538,
+    3596
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Scorcher → fiche ped-scorcher",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-031",
+   "nom": "Hélicoptère militaire",
+   "sel": "Hélicoptère militaire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7317,
+    -7080
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-032",
+   "nom": "Vapid Guardian TX2 (Lowrider)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -246,
+    1942
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Guardian TX2 / Vapid Guardian TX2 — 5 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-033",
+   "nom": "Bombora S23 CCS",
+   "sel": "Bombora S23",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4973,
+    9162
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "bombora-s23",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-034",
+   "nom": "Bombora S23 CCS",
+   "sel": "Bombora S23",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4426,
+    9401
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "bombora-s23",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-143",
+   "nom": "Tormentor Street Blazer (quad)",
+   "sel": "Nagasaki Street Blazer",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3992,
+    8479
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "nagasaki-blazer",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-144",
+   "nom": "Vice Vinyl Coquette",
+   "sel": "Invetero Coquette",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    631,
+    1117
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "invetero-coquette, invetero-coquette-64",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-037",
+   "nom": "Hélicoptère des garde-côtes",
+   "sel": "Hélicoptère des garde-côtes",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1104,
+    -17
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-148",
+   "nom": "Kyle's Mallard",
+   "sel": "Mallard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4131,
+    4086
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Lapwing Mallard / Mallard — 4 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-149",
+   "nom": "Voiture de course Delaney",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5110,
+    479
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-042",
+   "nom": "Camion (garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6241,
+    3475
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-044",
+   "nom": "Chars d'assaut",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7338,
+    -6201
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-290",
+   "nom": "Grotti Status RSX",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5534,
+    2240
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Itali RSX → fiche grotti-itali-rsx",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-046",
+   "nom": "Mammoth Dodo (hydravion)",
+   "sel": "Mammoth Dodo",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6531,
+    -482
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "mammoth-dodo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-047",
+   "nom": "National Park Rangers Maverick",
+   "sel": "Buckingham Maverick",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2822,
+    7998
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "buckingham-maverick",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-155",
+   "nom": "Western Dirt Rocket Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3818,
+    7064
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Zombie Bobber (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-156",
+   "nom": "Bravado DriveShaft Gauntlet",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5387,
+    6978
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Gauntlet Custom '69 → fiche bravado-gauntlet-custom-69",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-157",
+   "nom": "Western Emerald Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5660,
+    6761
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Zombie Bobber (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-161",
+   "nom": "Declasse Broken Oak Bobcat",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1689,
+    5906
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Bobcat 500 '55 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-162",
+   "nom": "Bottcher Meteor Duster",
+   "sel": "Western Duster",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4412,
+    5611
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Duster — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-170",
+   "nom": "Declasse Battler Picador",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2874,
+    4829
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Picador '72 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-172",
+   "nom": "Maibatsu Blue Drake Penumbra",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3009,
+    4616
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "maibatsu-penumbra-ff",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-177",
+   "nom": "Lapwing Black Dragon Mallard",
+   "sel": "Mallard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -803,
+    4391
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Mallard (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-182",
+   "nom": "Declasse Trippin' Picador",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5159,
+    4095
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Picador '72 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-184",
+   "nom": "Lapwing Kyle's Mallard",
+   "sel": "Mallard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4039,
+    4065
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Lapwing Mallard / Mallard — 4 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-190",
+   "nom": "Del Perro Glacier Erode",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6384,
+    3888
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Erode (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-199",
+   "nom": "Lapwing Silver Bullet Mallard",
+   "sel": "Mallard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7212,
+    3482
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Mallard (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-207",
+   "nom": "Airgator Will O' The Wisp Airboat",
+   "sel": "Airgator Airboat 09",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3792,
+    1957
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Airboat 09 → fiche airgator-airboat-09",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-209",
+   "nom": "Western Oxygen Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1587,
+    1880
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Zombie Bobber (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-210",
+   "nom": "Benefactor DWNPLY's Schutzen",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -463,
+    1742
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Benefactor Schutzen / Schutzen — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-211",
+   "nom": "Western Blood Fever Sovereign",
+   "sel": "Western Sovereign",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -805,
+    1722
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Sovereign 107 → fiche western-sovereign-107",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-213",
+   "nom": "Airgator Kowaachobee Airboat",
+   "sel": "Airgator Airboat 09",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3815,
+    1646
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Airboat 09 → fiche airgator-airboat-09",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-217",
+   "nom": "Western Malibu Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1836,
+    1570
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Zombie Bobber (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-218",
+   "nom": "Airgator Big Game Airboat",
+   "sel": "Airgator Airboat 09",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3307,
+    1507
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Airboat 09 → fiche airgator-airboat-09",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-219",
+   "nom": "Calder Dot Matrix Dibnah",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    433,
+    1488
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Dibnah (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-221",
+   "nom": "Dinka DIY Chavos",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -829,
+    1460
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Chavos XS → fiche dinka-chavos-xs",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-224",
+   "nom": "Grotti Dolce Vita RSX",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    454,
+    1376
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Itali RSX → fiche grotti-itali-rsx",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-225",
+   "nom": "Vapid Peppermint Stanier",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1079,
+    1249
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Stanier G2 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-228",
+   "nom": "Declasse Seafoam Picador",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1785,
+    1224
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Picador '72 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-234",
+   "nom": "Nagasaki Bogskimmer Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4229,
+    936
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Sea Sparrow → fiche sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-235",
+   "nom": "Progen Honeycomb Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -796,
+    872
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Emerus (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-237",
+   "nom": "Western DriveShaft Sovereign",
+   "sel": "Western Sovereign",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6771,
+    842
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Sovereign 107 → fiche western-sovereign-107",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-242",
+   "nom": "Principe Burnished Alvino",
+   "sel": "Principe Alvino V1",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    840,
+    465
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "principe-alvino-v1",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-243",
+   "nom": "Albany Narcos Cavalcade",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -180,
+    462
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Cavalcade XL → fiche albany-cavalcade-xl",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-249",
+   "nom": "Pfister Buttermilk Comet Retro",
+   "sel": "Pfister Comet '88",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7438,
+    367
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Comet '88 → fiche pfister-comet-88",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-252",
+   "nom": "Maibatsu Party Girl Penumbra",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6638,
+    219
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Penumbra (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-262",
+   "nom": "Reynolds Revival Kit Car",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6014,
+    -196
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Kit Car / Reynolds Kit Car — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-263",
+   "nom": "Vapid Survivor Riata",
+   "sel": "Vapid Riata",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6014,
+    -196
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "vapid-riata-classic",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-265",
+   "nom": "Buckingham Dragonfly Volatus",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -471,
+    -238
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Volatus (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-266",
+   "nom": "Buckingham Atlantic Volatus",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1916,
+    -344
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Volatus (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-267",
+   "nom": "Declasse Flamingo Bobcat",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7945,
+    -553
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Bobcat XL '84 → fiche declasse-bobcat-xl-84",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-272",
+   "nom": "Pfister Gentrifier Comet",
+   "sel": "Pfister Comet '88",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1459,
+    -1294
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "pfister-comet-88",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-273",
+   "nom": "Calder Mosaic Dibnah",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1587,
+    -1667
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Dibnah (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-275",
+   "nom": "Albany Booty Bang Cavalcade",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1025,
+    -2678
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Cavalcade XL → fiche albany-cavalcade-xl",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-278",
+   "nom": "Imponte Soaring Phoenix",
+   "sel": "Imponte Phoenix '77",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5015,
+    -3067
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "imponte-phoenix-bloodbath",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-287",
+   "nom": "Imponte Blazin' Phoenix",
+   "sel": "Imponte Phoenix '77",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3081,
+    -6635
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Phoenix '77 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-048",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2009,
+    5344
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-051",
+   "nom": "Hélicoptère amphibie",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3733,
+    -4316
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-293",
+   "nom": "Western Obsidian Sovereign",
+   "sel": "Western Sovereign",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7312,
+    5186
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Sovereign 107 → fiche western-sovereign-107",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-056",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2689,
+    -4323
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-058",
+   "nom": "Hélicoptère militaire",
+   "sel": "Hélicoptère militaire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4512,
+    -6787
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-061",
+   "nom": "Lowrider (garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -960,
+    -2765
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-069",
+   "nom": "Del Perro Scorcher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2358,
+    -5526
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ped-scorcher",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-070",
+   "nom": "Crest Kayak",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2341,
+    -5514
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Kayak — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-request-018",
+   "nom": "Sirius '67 Transgressor (épave à scanner pour Wyman)",
+   "sel": "Sirius (Transgressor '67, Sungrazer '61)",
+   "sous": "Véhicule à commander",
+   "statut": "a-verifier",
+   "xy": [
+    -6429,
+    4358
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sirius-transgressor-67",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-077",
+   "nom": "Mammoth Dodo (hydravion)",
+   "sel": "Mammoth Dodo",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2760,
+    8179
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "mammoth-dodo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-079",
+   "nom": "Mammoth Dodo (hydravions)",
+   "sel": "Mammoth Dodo",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6349,
+    -6643
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "mammoth-dodo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-081",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3107,
+    -4559
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-080",
+   "nom": "Tags des plaques d'égout : voiture en récompense",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    818,
+    430
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-083",
+   "nom": "Les tigres du garage",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1478,
+    -2508
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-084",
+   "nom": "Benefactor Schutzen",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    484,
+    1308
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Benefactor Schutzen / Schutzen — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-085",
+   "nom": "Decker Crake (hélicoptère)",
+   "sel": "Decker Crake",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1622,
+    2516
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Crake / Decker Crake — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-088",
+   "nom": "Hélicoptère des garde-côtes",
+   "sel": "Hélicoptère des garde-côtes",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7634,
+    1930
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-087",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3459,
+    -3834
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-089",
+   "nom": "Sentinel '85 (personnalisée)",
+   "sel": "Übermacht Sentinel '85",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6752,
+    190
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ubermacht-sentinel-85",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-108",
+   "nom": "Hydravions et hélicoptères (île)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1137,
+    3208
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-113",
+   "nom": "Vapid Riata",
+   "sel": "Vapid Riata",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2243,
+    7526
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "vapid-riata-classic",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-request-019",
+   "nom": "Mamba GT Shell (demande de Wyman)",
+   "sel": "Declasse Mamba GT '64",
+   "sous": "Véhicule à commander",
+   "statut": "a-verifier",
+   "xy": [
+    -4981,
+    2395
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-mamba-gt",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-294",
+   "nom": "Declasse Applesauce Bobcat",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5884,
+    5239
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Bobcat 500 '55 (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-115",
+   "nom": "Cargo (pilotable)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1882,
+    733
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-117",
+   "nom": "Dodo Seaplane",
+   "sel": "Mammoth Dodo",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1523,
+    4522
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "mammoth-dodo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-097",
+   "nom": "Principe Alvino",
+   "sel": "Principe Alvino V1",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7318,
+    261
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "principe-alvino-v1",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-122",
+   "nom": "Jet-ski (caravane)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6347,
+    4698
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "jet-ski",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-124",
+   "nom": "Maibatsu Blue Drake Penumbra",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6655,
+    2670
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "maibatsu-penumbra-ff",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-119",
+   "nom": "Pfister Comet S2 (orange)",
+   "sel": "Pfister Comet S2",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    167,
+    2432
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pfister-comet-s2",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-126",
+   "nom": "Stallion (1968)",
+   "sel": "Classique Stallion '68",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6603,
+    -311
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "classique-stallion-68",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-098",
+   "nom": "Grotti Dolce Vita RSX",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1171,
+    -2500
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Itali RSX → fiche grotti-itali-rsx",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-129",
+   "nom": "Benefactor Schutzen",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    72,
+    1208
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Benefactor Schutzen / Schutzen — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-136",
+   "nom": "Rumpo (épave)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6571,
+    3930
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-rumpo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-134",
+   "nom": "Bus de location (église)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6318,
+    4082
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "whiffler-bus",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-296",
+   "nom": "Progen Black Widow Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1221,
+    -425
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-139",
+   "nom": "Vapid Hustler (1932)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    342,
+    1242
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-hustler-32",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-140",
+   "nom": "Bravado Gauntlet Hellfire (modifiée)",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6648,
+    2719
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-141",
+   "nom": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6184,
+    -633
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-bobcat-xl-84",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-142",
+   "nom": "Declasse Bobcat 500 (1955)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4169,
+    -2942
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-bobcat-xl-84",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-143",
+   "nom": "Benefactor Lagoon Schafter",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1538,
+    1075
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "benefactor-schafter",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-144",
+   "nom": "Maibatsu Penumbra (de Shirley)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2291,
+    -5528
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "maibatsu-penumbra-ff",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-146",
+   "nom": "Pfister Comet S2 (plaque « SO SALTY »)",
+   "sel": "Pfister Comet S2",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    146,
+    3559
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pfister-comet-s2",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-149",
+   "nom": "Progen Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -457,
+    1554
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-152",
+   "nom": "Sungrazer (garage derrière le bâtiment)",
+   "sel": "Sirius (Transgressor '67, Sungrazer '61)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2629,
+    4103
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sirius-sungrazer-61",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-153",
+   "nom": "Invetero Coquette Classic (de Raul)",
+   "sel": "Invetero Coquette",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -343,
+    1674
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "invetero-coquette, invetero-coquette-64",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-154",
+   "nom": "Canis Mesa",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2924,
+    -4979
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "canis-mesa",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-156",
+   "nom": "Bravado Aphid",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -855,
+    1466
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Aphid / Bravado Aphid — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-157",
+   "nom": "Devanity '59 (garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    19,
+    3664
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-devanity-59",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-158",
+   "nom": "Albany Manana",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    454,
+    1375
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-manana-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-161",
+   "nom": "Imponte '77 Phoenix",
+   "sel": "Imponte Phoenix '77",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1568,
+    2962
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "imponte-phoenix-bloodbath",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-162",
+   "nom": "Annis Elegy '90 (épave)",
+   "sel": "Annis Elegy '90",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -697,
+    1396
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "annis-elegy-90",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-163",
+   "nom": "S23 CCS (bateau fluvial)",
+   "sel": "Bombora S23",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6064,
+    -4889
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Bombora S23 CCS / S23 CCS — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-166",
+   "nom": "Bravado Swamp Blaster",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4073,
+    -2552
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "swamp-blaster",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-169",
+   "nom": "Bravado Gauntlet Hellfire (sous la maison)",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2233,
+    -5879
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-170",
+   "nom": "Chariot télescopique HVY TH42",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6606,
+    3023
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-172",
+   "nom": "Food truck de tacos Brute",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3061,
+    -6602
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-173",
+   "nom": "Declasse Akane (covering anime)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2645,
+    4357
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-akane",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-174",
+   "nom": "Hélicoptère : Buckingham Maverick",
+   "sel": "Buckingham Maverick",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2213,
+    -792
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "buckingham-maverick",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-176",
+   "nom": "Pfister Pink-Licorice-Astron",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -167,
+    3141
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Astron → fiche pfister-astron",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-177",
+   "nom": "Gagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2789,
+    8812
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-178",
+   "nom": "Infernus 1996",
+   "sel": "Pegassi Infernus ('96 selon gtaside)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -7435,
+    664
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pegassi-infernus",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-180",
+   "nom": "Vapid Hustler",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2913,
+    4215
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-hustler-32",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-182",
+   "nom": "Albany Primo (épave)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6369,
+    4517
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-primo",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-183",
+   "nom": "Semi-remorque",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2363,
+    -5815
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-184",
+   "nom": "Camion nacelle",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2334,
+    -5800
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-185",
+   "nom": "Bravado bison 900 (1995) (épave)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4690,
+    7197
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-bison-900-95",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-186",
+   "nom": "Pelleteuse HVY B3000",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6471,
+    3176
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "dinka-b3000-excavator",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-187",
+   "nom": "Camion toupie",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2806,
+    -6223
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-188",
+   "nom": "'65 Albany Buccaneer",
+   "sel": "Albany Buccaneer '65",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -259,
+    2082
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "albany-buccaneer-65",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-189",
+   "nom": "coquette 1964",
+   "sel": "Invetero Coquette",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6304,
+    227
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "invetero-coquette, invetero-coquette-64",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-190",
+   "nom": "Camion à grappin",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2770,
+    -4206
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-192",
+   "nom": "MTL Dumper",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5527,
+    3739
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-195",
+   "nom": "Bravado Gauntlet (à vendre)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5385,
+    6984
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "bravado-gauntlet-custom-69, bravado-gauntlet-hellfire, bravado-police-gauntlet-interceptor",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-197",
+   "nom": "Pegassi Infernus '96",
+   "sel": "Pegassi Infernus ('96 selon gtaside)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    446,
+    1408
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pegassi-infernus",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-199",
+   "nom": "Endurex Aerobike",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5378,
+    6986
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Endurex Aerobike — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-207",
+   "nom": "Vélo rare",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2225,
+    -5566
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-302",
+   "nom": "Maibatsu Independence Boomazoom",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2433,
+    4177
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Boomazoom → fiche maibatsu-boomazoom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-204",
+   "nom": "Piccia Furia",
+   "sel": "Furia (Piccia selon GTABase, Grotti dans ta liste)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1135,
+    -2538
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "piccia-furia",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-206",
+   "nom": "Pfister Comet '88 (violette, jantes personnalisées)",
+   "sel": "Pfister Comet '88",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    812,
+    1382
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pfister-comet-88",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-209",
+   "nom": "Albany Devanity '59 (lowrider)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    975,
+    1319
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-devanity-59",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-210",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4400,
+    -3694
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-303",
+   "nom": "Dinka Flipside Enduro",
+   "sel": "Dinka Enduro '72",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4577,
+    6859
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Enduro '72 → fiche dinka-enduro",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-211",
+   "nom": "Annis '90 Elegy",
+   "sel": "Annis Elegy '90",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -787,
+    1468
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "annis-elegy-90",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-212",
+   "nom": "Bravado Banshee",
+   "sel": "Bravado Banshee",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2782,
+    -3570
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-banshee",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-213",
+   "nom": "Vapid Shifter (fourgon Café Caballo)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1191,
+    286
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "shifter",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-214",
+   "nom": "Vapid Shifter (fourgon Uncle Jack's Liquor)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6345,
+    3452
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "shifter",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-216",
+   "nom": "Vapid Shifter (fourgon Uncle Jack's Liquor, garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6401,
+    3868
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "shifter",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-217",
+   "nom": "Buckingham Maverick (héliport)",
+   "sel": "Buckingham Maverick",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6256,
+    -6599
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "buckingham-maverick",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-219",
+   "nom": "Übermacht Apoc (maison de Mandy)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2218,
+    -5445
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ubermacht-apoc",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-220",
+   "nom": "Petit avion (hangar)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1101,
+    4001
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-221",
+   "nom": "Declasse '20 Impaler (rose)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -887,
+    1432
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "declasse-impaler-20, declasse-impaler-80",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-222",
+   "nom": "Übermacht '85 Sentinel",
+   "sel": "Übermacht Sentinel '85",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1626,
+    -1880
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ubermacht-sentinel-85",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-223",
+   "nom": "Dundreary '65 Chino (allée)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3563,
+    3979
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "dundreary-chino-65",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-224",
+   "nom": "Bottom Duster (biplan)",
+   "sel": "Western Duster",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2763,
+    -4266
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Duster — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-225",
+   "nom": "Willard Transient (voiture de gang préparée)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1337,
+    678
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "willard-transient",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-226",
+   "nom": "Ascot Paragon (garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    967,
+    540
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ascot-paragon",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-301",
+   "nom": "Declasse Akane (covering anime)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6640,
+    83
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-akane",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-227",
+   "nom": "Declasse '55 Bobcat 500",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5252,
+    7093
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-bobcat-xl-84",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-228",
+   "nom": "Maibatsu Manchez (trappe du toit)",
+   "sel": "Maibatsu Manchez",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1647,
+    -1649
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "maibatsu-manchez",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-229",
+   "nom": "BMX (sur la pelouse)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6517,
+    2907
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "tuff-bmx",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-230",
+   "nom": "Nagasaki Street Blazer (sous le pont)",
+   "sel": "Nagasaki Street Blazer",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2505,
+    5287
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "nagasaki-blazer",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-231",
+   "nom": "Albany Manana (voiture de Scarface)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    493,
+    166
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-manana-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-232",
+   "nom": "Vapid Garado '70",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -923,
+    846
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-233",
+   "nom": "Vapid Slamvan '56 (sur une remorque)",
+   "sel": "Vapid Slamvan",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -872,
+    923
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-slamvan-56",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-234",
+   "nom": "Pegassi Interceptor (événement de recrutement de la police)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1823,
+    1480
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-235",
+   "nom": "Jet-ski doré (garage)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    601,
+    462
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "jet-ski",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-236",
+   "nom": "Vapid Reclaimer '70 (à restaurer)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3342,
+    4454
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-reclaimer",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-237",
+   "nom": "Progen Emerus (parking)",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    684,
+    -1829
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-239",
+   "nom": "Nagasaki Sea Sparrow",
+   "sel": "Nagasaki Sea Sparrow",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4363,
+    -4275
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "sea-sparrow",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-240",
+   "nom": "Western Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2603,
+    -3847
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "western-zombie-chopper",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-241",
+   "nom": "Taxis (Stanier G2 et Karin Vivanite)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2386,
+    509
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-243",
+   "nom": "Declasse Tulip '72",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4961,
+    -343
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-tulip-72",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-244",
+   "nom": "'90 Willard Lasso",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1404,
+    -2319
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "willard-lasso-90",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-246",
+   "nom": "Declasse Tulip '72",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -383,
+    1917
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-tulip-72",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-256",
+   "nom": "Western Cliffhanger '72",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5447,
+    -7304
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "western-cliffhanger",
+   "a_controler": false
+  },
+  {
+   "id": "o-car-dealership-001",
+   "nom": "Status Auto Imports",
+   "sel": null,
+   "sous": "Concession automobile",
+   "statut": "a-verifier",
+   "xy": [
+    -551,
+    1453
+   ],
+   "url": null,
+   "classement": "lieu (concession), pas un véhicule",
+   "detail": "rattacher à la rubrique Concessions, pas à une fiche",
+   "a_controler": false
+  },
+  {
+   "id": "o-car-dealership-002",
+   "nom": "Übermacht Showroom",
+   "sel": null,
+   "sous": "Concession automobile",
+   "statut": "a-verifier",
+   "xy": [
+    -1626,
+    -1880
+   ],
+   "url": null,
+   "classement": "lieu (concession), pas un véhicule",
+   "detail": "rattacher à la rubrique Concessions, pas à une fiche",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-259",
+   "nom": "Annis Elegy",
+   "sel": "Annis Elegy '90",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1331,
+    -570
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "annis-elegy-90",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-260",
+   "nom": "Karin Feroci",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1349,
+    541
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "karin-feroci-98",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-261",
+   "nom": "Vapid Stainer G2 (taxi)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6267,
+    4470
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-request-022",
+   "nom": "Truffade Thrax (demande de Randy)",
+   "sel": null,
+   "sous": "Véhicule à commander",
+   "statut": "a-verifier",
+   "xy": [
+    1634,
+    -1501
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "truffade-thrax",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-264",
+   "nom": "Declasse Akane (covering Princess Robot Bubblegum)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2591,
+    4098
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-akane",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-265",
+   "nom": "Bravado Gauntlet Hellfire (banalisée)",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5103,
+    1497
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-268",
+   "nom": "Buckingham Maverick (Lacewing)",
+   "sel": "Buckingham Maverick",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -788,
+    763
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "buckingham-maverick",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-269",
+   "nom": "Nagasaki SFB1000",
+   "sel": "SFB 1000",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6643,
+    3022
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-270",
+   "nom": "Reynolds Kit Car",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    832,
+    1388
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Kit Car / Reynolds Kit Car — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-request-023",
+   "nom": "Declasse Mamba GT (demande de Randy)",
+   "sel": "Declasse Mamba GT '64",
+   "sous": "Véhicule à commander",
+   "statut": "a-verifier",
+   "xy": [
+    520,
+    2265
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-mamba-gt",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-275",
+   "nom": "Albany Manana '77",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -69,
+    3621
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-manana-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-277",
+   "nom": "Dundreary Landstalker XL (livrée casino)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -182,
+    3102
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "dundreary-landstalker-xl",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-279",
+   "nom": "V-STR (livrée de course)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6748,
+    2279
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-v-str",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-274",
+   "nom": "Maibatsu Penumbra",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1151,
+    751
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "maibatsu-penumbra-ff",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-278",
+   "nom": "Bravado Gauntlet Hellfire",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2859,
+    -6310
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-283",
+   "nom": "Bravado Banshee",
+   "sel": "Bravado Banshee",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6955,
+    597
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-banshee",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-286",
+   "nom": "Progen Emerus",
+   "sel": "Progen Emerus",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1762,
+    393
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "progen-emerus-royal-ruby",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-288",
+   "nom": "Vapid Riata",
+   "sel": "Vapid Riata",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6378,
+    4359
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "vapid-riata-classic",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-282",
+   "nom": "Declasse Picador '72",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2720,
+    4357
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "'72 Picador / Declasse Picador '72 — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-289",
+   "nom": "Karin Futo '85 (épave)",
+   "sel": "Karin Futo '85",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2381,
+    5671
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "karin-futo-85",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-293",
+   "nom": "Declasse Tulip M-100 '78 (plaques BUSSIN)",
+   "sel": "Declasse Tulip M-100 '78",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1020,
+    1490
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "declasse-tulip-m-100-78",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-304",
+   "nom": "Ambergris Torlan",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    370,
+    3149
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Torlan (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-295",
+   "nom": "Vapid Riata",
+   "sel": "Vapid Riata",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4396,
+    1194
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "vapid-riata-classic",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-300",
+   "nom": "Endurex Aerobike",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5692,
+    6741
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Endurex Aerobike — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-301",
+   "nom": "Nagasaki Street Blazer",
+   "sel": "Nagasaki Street Blazer",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3309,
+    8349
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "nagasaki-blazer",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-298",
+   "nom": "Stanley Furrow TC 2350",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5347,
+    6910
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Furrow TC 2350 / Stanley Furrow TC 2350 — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-302",
+   "nom": "Cavalcade XL",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1242,
+    2983
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "albany-cavalcade-xl",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-303",
+   "nom": "Bravado Gauntlet Hellfire",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -337,
+    1473
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-304",
+   "nom": "Walter Crusher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1706,
+    -1409
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-305",
+   "nom": "Endurex Aerobike",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1051,
+    -1823
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Endurex Aerobike — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-307",
+   "nom": "Bus d'aéroport Whiffler",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2035,
+    -549
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "whiffler-bus",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-308",
+   "nom": "Bravado Banshee",
+   "sel": "Bravado Banshee",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    257,
+    3905
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-banshee",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-309",
+   "nom": "Bulldozer HVY",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -766,
+    952
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "hvy-bulldozer",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-306",
+   "nom": "Beast Chino",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1891,
+    7013
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Chino '65 → fiche dundreary-chino-65",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-305",
+   "nom": "Monster Futo",
+   "sel": "Karin Futo '85",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6387,
+    3256
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Futo '85 → fiche karin-futo-85",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-312",
+   "nom": "Benefactor Spiritz",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -262,
+    -1946
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-317",
+   "nom": "Buckingham Volatus",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -488,
+    -853
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Buckingham Volatus / Volatus — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-322",
+   "nom": "Seashark Sedena",
+   "sel": "Seashark",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5766,
+    198
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-309",
+   "nom": "BF Muckspreader Bandito",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2930,
+    -3538
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Bandito '77 → fiche bf-bandito-77",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-313",
+   "nom": "Buckingham Volatus",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1359,
+    -2090
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Buckingham Volatus / Volatus — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-307",
+   "nom": "Dinka Ahol Blista",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1368,
+    -381
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Blista '85 → fiche dinka-blista-85",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-308",
+   "nom": "Bravado Bullion Gauntlet",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -842,
+    7117
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Gauntlet Custom '69 → fiche bravado-gauntlet-custom-69",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-323",
+   "nom": "Bravado Gauntlet Hellfire",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1847,
+    -2012
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-310",
+   "nom": "Interdimensional Youga",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4715,
+    5920
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base présent",
+   "detail": "base Youga '74 → fiche bravado-youga-74",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-325",
+   "nom": "Bravado Banshee",
+   "sel": "Bravado Banshee",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5227,
+    -3430
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-banshee",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-326",
+   "nom": "Bravado Bison 1800 de police",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5634,
+    -1308
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "bravado-bison-1800-police",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-328",
+   "nom": "Del Perro Scorcher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2186,
+    -5490
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ped-scorcher",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-334",
+   "nom": "Nagasaki SFB 1000",
+   "sel": "SFB 1000",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6873,
+    2213
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Nagasaki SFB 1000 / SFB 1000 — 4 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-335",
+   "nom": "Declasse Impaler '80 (Felipe's)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1357,
+    6532
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "declasse-impaler-20, declasse-impaler-80",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-339",
+   "nom": "Imponte Phoenix '77",
+   "sel": "Imponte Phoenix '77",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2541,
+    614
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "imponte-phoenix-bloodbath",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-312",
+   "nom": "Declasse Bugstars Burrito",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -214,
+    2163
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent",
+   "detail": "declasse-burrito-98",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-340",
+   "nom": "Vapid Stanier G2 (stripped)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4281,
+    1782
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "vapid-stanier-55, vapid-stanier-98",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-341",
+   "nom": "Del Perro Scorcher",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5040,
+    -1686
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "ped-scorcher",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-346",
+   "nom": "Vapid Reclaimer '70",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4000,
+    -3489
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "vapid-reclaimer",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-349",
+   "nom": "Pegassi Infernus '96",
+   "sel": "Pegassi Infernus ('96 selon gtaside)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6688,
+    -369
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "pegassi-infernus",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-351",
+   "nom": "Bravado Gauntlet Hellfire",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -315,
+    1823
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": false
+  },
+  {
+   "id": "o-car-dealership-003",
+   "nom": "Marlin Motors",
+   "sel": null,
+   "sous": "Concession automobile",
+   "statut": "a-verifier",
+   "xy": [
+    -1649,
+    -1732
+   ],
+   "url": null,
+   "classement": "lieu (concession), pas un véhicule",
+   "detail": "rattacher à la rubrique Concessions, pas à une fiche",
+   "a_controler": false
+  },
+  {
+   "id": "o-car-dealership-004",
+   "nom": "Sunrise Premium Autos",
+   "sel": null,
+   "sous": "Concession automobile",
+   "statut": "a-verifier",
+   "xy": [
+    -1641,
+    -1798
+   ],
+   "url": null,
+   "classement": "lieu (concession), pas un véhicule",
+   "detail": "rattacher à la rubrique Concessions, pas à une fiche",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-363",
+   "nom": "Bravado Gauntlet Hellfire (Police)",
+   "sel": "Bravado Gauntlet Hellfire",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1140,
+    2195
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-gauntlet-hellfire",
+   "a_controler": true
+  },
+  {
+   "id": "o-car-dealership-005",
+   "nom": "Vapid Dealership (Southside)",
+   "sel": null,
+   "sous": "Concession automobile",
+   "statut": "a-verifier",
+   "xy": [
+    -1974,
+    -2333
+   ],
+   "url": null,
+   "classement": "lieu (concession), pas un véhicule",
+   "detail": "rattacher à la rubrique Concessions, pas à une fiche",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-313",
+   "nom": "Western Malibu Zombie Bobber",
+   "sel": "Western Zombie Bobber",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1866,
+    -34
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Zombie Bobber (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-369",
+   "nom": "Imponte Ruiner '82 (Kolt & Associates)",
+   "sel": "Imponte Ruiner '82",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6405,
+    4270
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "imponte-ruiner",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-370",
+   "nom": "Crest Kayak",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3587,
+    1564
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Kayak — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-371",
+   "nom": "Western Cliffhanger '72",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -2397,
+    -3403
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "western-cliffhanger",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-373",
+   "nom": "Bravado Banshee",
+   "sel": "Bravado Banshee",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    307,
+    4668
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "bravado-banshee",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-377",
+   "nom": "Lapwing Millard",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1619,
+    3391
+   ],
+   "url": null,
+   "classement": "nom non retrouvé : vérification manuelle",
+   "detail": "aucune base accessible ne cite ce nom",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-378",
+   "nom": "Emperor Sultan (off-road)",
+   "sel": "Sultan (Emperor selon GTABase, Karin dans ta liste)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4236,
+    4726
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "emperor-sultan",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-379",
+   "nom": "Benefactor Dubsta",
+   "sel": "Benefactor Dubsta",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4964,
+    2418
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "benefactor-dubsta",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-382",
+   "nom": "Dundreary Chino '65 (Cuban flag)",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -114,
+    2216
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "dundreary-chino-65",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-387",
+   "nom": "Emperor Sultan (rally build)",
+   "sel": "Sultan (Emperor selon GTABase, Karin dans ta liste)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3134,
+    7012
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "emperor-sultan",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-388",
+   "nom": "Hauners Brigade",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5604,
+    6840
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Brigade / Hauners Brigade — 4 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-314",
+   "nom": "Invetero Coquette Classic (de Raul)",
+   "sel": "Invetero Coquette",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1459,
+    -122
+   ],
+   "url": null,
+   "classement": "exemplaire ou variante d’un modèle présent (variante à préciser)",
+   "detail": "invetero-coquette, invetero-coquette-64",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-399",
+   "nom": "Del Perro Erode",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -6636,
+    1722
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Erode — 1 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-standout-vehicle-315",
+   "nom": "Lapwing Black Dragon Mallard",
+   "sel": "Mallard",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5689,
+    -2657
+   ],
+   "url": null,
+   "classement": "exemplaire unique, modèle de base sans fiche",
+   "detail": "base Mallard (GTABase)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-406",
+   "nom": "Canis '82 Crawler",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3756,
+    -5168
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "canis-crawler-82",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-407",
+   "nom": "Decker Crake",
+   "sel": "Decker Crake",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -1187,
+    -1409
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "Crake / Decker Crake — 3 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-417",
+   "nom": "Camion-benne MTL",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5740,
+    -582
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-418",
+   "nom": "Emperor Sultan (tout-terrain)",
+   "sel": "Sultan (Emperor selon GTABase, Karin dans ta liste)",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -4599,
+    4449
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "emperor-sultan",
+   "a_controler": true
+  },
+  {
+   "id": "o-vehicle-spawn-419",
+   "nom": "Chariot télescopique HVY TH42",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -5263,
+    -854
+   ],
+   "url": null,
+   "classement": "générique ou décoratif (sans modèle nommé)",
+   "detail": "description sans nom de modèle",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-420",
+   "nom": "Blade 500",
+   "sel": null,
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    1398,
+    -148
+   ],
+   "url": null,
+   "classement": "modèle absent du site (cité par d’autres bases)",
+   "detail": "500 / Blade 500 — 2 source(s)",
+   "a_controler": false
+  },
+  {
+   "id": "o-vehicle-spawn-421",
+   "nom": "Imponte Ruiner '82",
+   "sel": "Imponte Ruiner '82",
+   "sous": "Véhicule remarquable",
+   "statut": "a-verifier",
+   "xy": [
+    -3027,
+    -6392
+   ],
+   "url": null,
+   "classement": "fiche existante, nom proche (rattachement direct possible)",
+   "detail": "imponte-ruiner",
+   "a_controler": false
+  }
+ ]
+}

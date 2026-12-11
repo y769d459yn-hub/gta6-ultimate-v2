@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-11",
+ "contradictions": [
+  {
+   "sujet": "Jubilee",
+   "verdict": "résolu : Buckingham",
+   "preuve": "GTABase (données relevées en jeu) et GTA6 Intel : Buckingham Jubilee ; GTABase liste aussi deux exemplaires uniques « Diamond » et « Princess » Jubilee avec base Buckingham. Seuls GTA Wiki et gta6cars (qui en dérive) écrivent Enus.",
+   "action": "aucune correction ; notre fiche est juste"
+  },
+  {
+   "sujet": "S23",
+   "verdict": "coquille confirmée : « S23 CCS »",
+   "preuve": "GTA Wiki, GTA6 Intel et les noms des repères de la carte écrivent « Bombora S23 CCS ». GTA6 Intel indique le constructeur Lure : à vérifier.",
+   "action": "correction factuelle proposée du nom affiché (titre de la fiche bombora-s23, hors test SEO) : à valider séparément ; URL inchangée"
+  },
+  {
+   "sujet": "Stanier G2",
+   "verdict": "partiellement résolu : deux modèles distincts probables",
+   "preuve": "GTABase a une fiche « Stanier '98 » et un exemplaire unique (Peppermint Stanier) dont le modèle de base est « Stanier G2 » ; GTA6 Intel et gta6cars listent séparément Stanier '98 et Stanier G2 (civile, taxi, police, donk).",
+   "action": "nos fiches Stanier '98, Stanier LE et Taxi restent ; « Stanier G2 » ajouté aux modèles absents (3 sources) ; le rattachement du taxi (G2 ou '98) reste à confirmer par capture"
+  },
+  {
+   "sujet": "Wastelander",
+   "verdict": "résolu : MTL",
+   "preuve": "GTA Wiki, GTA6 Intel et gta6cars : MTL Wastelander ; seul un relevé communautaire de la carte dit HVY.",
+   "action": "garder MTL ; nom du repère de carte à corriger après le gel"
+  },
+  {
+   "sujet": "Bison 1800 (image)",
+   "verdict": "résolu : livrée commerciale, pas un logo de comté",
+   "preuve": "agrandissement de la photo de la fiche : portière « OHM BOY Residential Electrician », badge « 1800 » sur l'aile ; aucune mention de comté ni de police.",
+   "action": "aucune correction ; photo conforme au modèle civil (livrée d'entreprise)"
+  }
+ ],
+ "places": {
+  "ecarts": [
+   {
+    "fiche": "bravado-bison",
+    "site": 6,
+    "gtabase": 4,
+    "gta_wiki": "6",
+    "gta6intel": "6"
+   },
+   {
+    "fiche": "nagasaki-blazer",
+    "site": 1,
+    "gtabase": 2,
+    "gta_wiki": null,
+    "gta6intel": "1"
+   },
+   {
+    "fiche": "declasse-burrito-98",
+    "site": 4,
+    "gtabase": 2,
+    "gta_wiki": "4",
+    "gta6intel": "4"
+   },
+   {
+    "fiche": "whiffler-dashound",
+    "site": 10,
+    "gtabase": 4,
+    "gta_wiki": "10",
+    "gta6intel": "10"
+   },
+   {
+    "fiche": "declasse-granger-3600lx",
+    "site": 8,
+    "gtabase": 4,
+    "gta_wiki": "4 ou 8 (passagers accrochés sur les côtés)",
+    "gta6intel": "8"
+   },
+   {
+    "fiche": "declasse-granger",
+    "site": 8,
+    "gtabase": 4,
+    "gta_wiki": "8",
+    "gta6intel": "8"
+   },
+   {
+    "fiche": "maibatsu-mule",
+    "site": 6,
+    "gtabase": 2,
+    "gta_wiki": "6",
+    "gta6intel": "6"
+   },
+   {
+    "fiche": "vapid-rumpo",
+    "site": 4,
+    "gtabase": 2,
+    "gta_wiki": "4",
+    "gta6intel": "4"
+   }
+  ],
+  "constat": "Dans les 8 cas, GTA6 Intel donne exactement la valeur de GTA Wiki (sources non indépendantes). GTA Wiki compte toutes les positions, y compris les passagers accrochés à l'extérieur (le wiki le précise pour le Granger 3600LX : « 4 ou 8 en comptant les passagers sur les côtés »), et ses fiches couvrent aussi GTA V/Online. GTABase dit relever ses données en jeu et donne des valeurs plus basses, qui correspondent vraisemblablement aux sièges intérieurs utilisables.",
+  "conclusion": "Les deux comptes ne mesurent pas la même chose : ce n'est pas une contradiction à trancher arbitrairement. Proposition après le gel : afficher « 4 sièges (GTABase, relevé en jeu) ; jusqu'à 8 positions selon GTA Wiki » avec la mention « à confirmer » tant qu'aucune capture ne montre le nombre de sièges. Blazer (quad) : 1 ou 2 non tranché.",
+  "action": "aucune modification pendant le gel ; vérification par capture dans la veille de 19 h 51"
+ }
+}
