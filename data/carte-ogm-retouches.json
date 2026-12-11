@@ -5,7 +5,7 @@
    "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu · Code de la porte du local : 7700."
   },
   "fence-006": {
-   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : chapitre 1 · Plus disponible à la fin du chapitre 1 · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
+   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : après Gone Fishing (chapitre 1) · Plus disponible après Swamped (chapitre 1) · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
   },
   "fence-008": {
    "d": "Dunk rachète, pour pas grand-chose, les objets volés déposés à sa caravane. · Débloqué : après Slam Dunk (chapitre 2) · Reste disponible ensuite · Drogue : peu · Bijoux : peu · Billets marqués : très peu"
@@ -2467,14 +2467,14 @@
   },
   "standout-vehicle-271": {
    "n": "Pegassi Mojito Tempesta",
-   "d": "Version personnalisée de la Pegassi Tempesta (véhicule remarquable « Street Racer »), garée devant un hôtel à Tequesta Retreat. Fiche du jeu (sur 10) : vitesse 8,2 · accélération 8,6 · maniabilité 7,3 · tout-terrain 3,8 · solidité 3,7. Prix d'immatriculation et valeur de revente : à confirmer (chiffres différents selon les guides)."
+   "d": "Version personnalisée de la Pegassi Tempesta (véhicule remarquable « Street Racer »), garée devant l'hôtel Akio, sur la rive sud-ouest de Tequesta Retreat. Fiche du jeu (sur 10) : vitesse 8,2 · accélération 8,6 · maniabilité 7,3 · tout-terrain 3,8 · solidité 3,7. Prix d'immatriculation, valeur de revente, traceur et besoin du cloneur de clés : à confirmer (aucune source fiable pour l'instant)."
   },
   "vehicle-spawn-143": {
    "n": "Benefactor Lagoon Schafter",
-   "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation et valeur de revente : à confirmer."
+   "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation, valeur de revente, traceur et nitro : à confirmer."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
  "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
- "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés."
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro."
 }

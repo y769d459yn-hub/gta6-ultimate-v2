@@ -1011,6 +1011,55 @@
    "largeur": 1920,
    "hauteur": 1080,
    "avant": null
+  },
+  "dinka-blista-85": {
+   "fichier": "Blista1985-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Blista1985-GTAVI-FrontQuarter.png?08230",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
+  "pfister-comet-88": {
+   "fichier": "88Comet-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/88Comet-GTAVI-FrontQuarter.png?06a5a",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": null
+  },
+  "maibatsu-manchez": {
+   "fichier": "Manchez-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Manchez-GTAVI-FrontQuarter.png?c6c7f",
+   "largeur": 3238,
+   "hauteur": 1821,
+   "avant": null
+  },
+  "canis-mesa": {
+   "fichier": "Mesa-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Mesa-GTAVI-FrontQuarter.png?81453",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
+  "lapwing-nimbus": {
+   "fichier": "Nimbus-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/Nimbus-GTAVI-FrontQuarter.png?42fe3",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
+  "ubermacht-rebla-gts": {
+   "fichier": "ReblaGTS-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/ReblaGTS-GTAVI-FrontQuarter.png?933ce",
+   "largeur": 3840,
+   "hauteur": 2160,
+   "avant": null
+  },
+  "declasse-vigero-zx-convertible": {
+   "fichier": "VigeroZXConvertible-GTAVI-FrontQuarter.png",
+   "source": "https://gta.wiki/images/VigeroZXConvertible-GTAVI-FrontQuarter.png?38b66",
+   "largeur": 1280,
+   "hauteur": 720,
+   "avant": null
   }
  }
 }

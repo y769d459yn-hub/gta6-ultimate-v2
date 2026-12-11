@@ -48,8 +48,9 @@
    "sources": [
     "meowdb-robberies"
    ],
-   "statut": "a-confirmer",
-   "note": "N'achète plus à partir du chapitre 2. Taux des bijoux et des billets : une seule source."
+   "statut": "confirme",
+   "note": "Disponible après « Partie de pêche » (Gone Fishing) ; n'achète plus après « Bourbier » (Swamped), au chapitre 1.",
+   "mission": "gone-fishing"
   },
   {
    "id": "dunk",
@@ -86,7 +87,7 @@
    "sources": [
     "meowdb-robberies"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
    "note": "Il peut récupérer le butin déposé dans ton garage, contre une commission supplémentaire."
   },
   {
@@ -105,7 +106,7 @@
    "sources": [
     "meowdb-robberies"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
    "note": "Le butin laissé dans ton coffre peut lui être vendu si tu es garé à proximité."
   }
  ],
@@ -145,5 +146,6 @@
    "t": "À partir du chapitre 3, il rachète les véhicules haut de gamme de sa liste. (selon NiaMeowDB)",
    "lien": "astuces/vendre-voitures-randy/"
   }
- ]
+ ],
+ "verif_12_12": "Disponibilités et tarifs relatifs des receleurs (Brian, Donnie, Dunk, Tyrone, Yasmani) identiques à GTA Wiki, page Fences (12/12/2026)."
 }
