@@ -1,10 +1,10 @@
 {
  "hauners-apc": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/apc",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:APC-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "hvy-airtug": {
@@ -16,11 +16,11 @@
   ]
  },
  "ubermacht-apoc": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/zion",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:APOC-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "karin-asterope-gz": {
@@ -40,11 +40,11 @@
   ]
  },
  "hvy-bulldozer": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/dozer",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Bulldozer-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "maibatsu-caddy-82": {
@@ -56,11 +56,11 @@
   ]
  },
  "bravado-dorado": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/dorado",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Dorado-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "jacksheepe-fieldmaster-99": {
@@ -120,11 +120,11 @@
   ]
  },
  "vapid-marshall": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/marshall",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Marshall-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "declasse-parkland-71": {
@@ -136,11 +136,11 @@
   ]
  },
  "hauners-rhino-tank": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/rhino-tank",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:RhinoTank-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "vapid-sandking-xl": {
@@ -152,11 +152,11 @@
   ]
  },
  "sea-sparrow": {
-  "credit": "Rockstar Games, via GTABase",
-  "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/sea-sparrow",
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SeaSparrow-GTAVI-FrontQuarter.png",
   "taille": [
-   832,
-   468
+   1920,
+   1080
   ]
  },
  "vapid-slamvan-56": {
@@ -209,10 +209,10 @@
  },
  "schyster-deviant-72": {
   "credit": "Rockstar Games, via GTA Wiki",
-  "creditUrl": "https://gta.wiki/w/File:Deviant-GTAVI-OfficialScreenshot-UltimateEdition-WymanCarCollection01.png",
+  "creditUrl": "https://gta.wiki/w/File:Deviant-GTAVI-FrontQuarter.png",
   "taille": [
-   993,
-   559
+   1920,
+   1080
   ]
  },
  "bravado-youga": {
@@ -621,6 +621,1126 @@
   "taille": [
    1600,
    900
+  ]
+ },
+ "amloco": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:AML205-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "annis-elegy-90": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Elegy1990-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ascot-paragon": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Paragon-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "benefactor-spritz": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Spritz-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "benefactor-xls": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:XLS-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "bf-greta": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Greta-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "bravado-youga-74": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:74Youga-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-jubilee": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Jubilee-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-police-maverick": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:PoliceMaverick-GTAVI-FrontQuarter-MCSO.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-swift": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Swift-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-valkyrie": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Valkyrie-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-windsor-drop": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:WindsorDrop-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "calder-yakuruna": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Yakuruna-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "clarion": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Clarion-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "coil-raiden": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Raiden-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "declasse-impaler-sz-95": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:ImpalerSZ1995-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "declasse-mamba-gt": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:MambaGT-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dingus-como": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Como-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dinka-marquis": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Marquis-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dinka-sugoi": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Sugoi-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "dundreary-landstalker-xl": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:LandstalkerXL-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "emperor-vectre": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Vectre-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "fathom-fr36": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:FR36-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "gallivanter-baller-st-d": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:BallerSTD-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "interstate-yankee-80": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Yankee1980-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "invetero-coquette-d10": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:CoquetteD10-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "karin-intruder": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Intruder-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "karin-vivanite": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Vivanite-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "kellison-j4": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:KitCar-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lcc-avarus": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Avarus-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lombike": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:LomBike-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lure-predator-l35p": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:L35P-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "maibatsu-sanchez": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Sanchez-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "mammoth-patriot-92": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Patriot1992-GTAVI-FrontQuarter-USArmy.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "nagasaki-nimbe": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Nimbe-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "nagasaki-tao": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Tao-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ocelot-jugular": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Jugular-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ped-scorcher": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Scorcher-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pegassi-toros": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Toros-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pfister-neon": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Neon-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "principe-alvino-v1": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:AlvinoV1-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "rugger-rhode-police": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:PoliceRhode-GTAVI-FrontQuarter-KLPD.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "seashark-hydroblast": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Hydroblast-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "shasa": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Shasa-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "swamp-blaster": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SwampBlaster-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "truffade-thrax": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Thrax-GTAVI-FrontQuarter.jpeg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ubermacht-fcr-1000": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:FCR1000-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-dominator-gt": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:DominatorGT-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "vapid-riata-classic": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:RiataClassic-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "walter-cruiser": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Cruiser-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "western-company-duster": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Duster-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "western-sovereign-107-police": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:PoliceSovereign107-GTAVI-FrontQuarter-VBPD.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "whiffler-airport-bus": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:AirportBus-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "willard-lasso-90": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Lasso90-GTAVI-FrontQuarter.webp",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "willard-transient": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Transient-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "benefactor-schafter": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SchafterS-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "brute-police-riot": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Riot-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "declasse-granger-taxi": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TaxiGranger-GTAVI-FrontQuarter-ParadiseTaxi.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "declasse-tulip-m-100-78": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TulipM100-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dundreary-arcturus-93": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Arcturus-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "dundreary-chino-65": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Chino-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "dundreary-police-landstalker-xl": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:PoliceLandstalker-GTAVI-FrontQuarter-BPD.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "karin-futo-85": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Futo-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "mammoth-streamer216": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Streamer216C-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "schyster-woodland-85": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Woodland-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "sirius-transgressor-67": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Transgressor-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ubermacht-sentinel-85": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SentinelClassic-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-stanier-taxi": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TaxiStanier-GTAVI-FrontQuarter-KaufmanCabs.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "declasse-granger-police": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:PoliceGranger-GTAVI-VDPD.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "decker-crake": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Crake-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "declasse-picador-72": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Picador-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hauners-brigade": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Brigade-GTAVI-FrontQuarter.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hulls-pontoon": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Pontoon-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hvy-th42-telehandler": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TH42Telehandler-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lure-predator-l20s": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:L20S-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "maibatsu-penumbra": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Penumbra-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "mtl-cr5013": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:CR5013-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "mtl-dump": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Dump-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-guardian-tx2": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:GuardianTX2-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "progen-emerus": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Marketing-GTAVI-WestCoastCustoms-Emerus-InGame-FrontQuarter.png",
+  "taille": [
+   1104,
+   621
+  ]
+ },
+ "nagasaki-sfb-1000": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SFB1000-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "imponte-phoenix-77": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Phoenix1977-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "western-zombie-bobber": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:ZombieBobber-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "buckingham-volatus": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Volatus-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-stanier-g2": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:StanierG2-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "seashark-azure": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Azure-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "calder-dibnah": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Dibnah-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "calder-torlan": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Torlan-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "del-perro-erode": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Erode-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "speeder-700-gt": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:700GT-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "reynolds-kit-car": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:KitCar-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "shift-e-fan-e": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:FanE-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "rb-s-ii": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Garda-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "imponte-df8-90": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:DF8-90-GTAIV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pegassi-faggio": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Faggio-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "bravado-rumpo-custom": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Rumpo-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-caracara": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Caracara4x4-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "obey-tailgater": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TailgaterS-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "buckingham-windsor": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:WindsorDrop-GTAVI-FrontQuarter.png",
+  "taille": [
+   1280,
+   720
+  ]
+ },
+ "albany-alpha": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Alpha-GTAVee-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "brute-camper": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Camper-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "brute-tipper-6-wheels": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Tipper-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "canis-seminole-frontier": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SeminoleFrontier-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "declasse-moonbeam": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Moonbeam-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "declasse-sabre-turbo": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SabreTurbo-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "declasse-tornado": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Tornado-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dundreary-regina": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Regina-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "grotti-bestia-gts": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:BestiaGTS-GTAOee-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "grotti-itali-gto": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:ItaliGTO-GTAOee-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lampadati-novak": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Novak-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lapwing-mallard": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Mallard-GTAVee-FrontView.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "obey-omnis-e-gt": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:OmnisEGT-GTAOe-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ocelot-locust": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Locust-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pegassi-bati-801": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Bati801-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pegassi-speeder": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Speeder-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "ubermacht-sentinel-xs": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SentinelXS-GTAVee-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-dominator-gtx": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:DominatorGTX-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-minivan": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Minivan-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vulcar-ingot": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Ingot-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vysser-neo": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Neo-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "western-cliffhanger": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Cliffhanger-GTAO-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "zirconium-stratum": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Stratum-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "bravado-aphid": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Aphid-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "benefactor-schutzen": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Schutzen-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "jobuilt-mb2-10": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:MB210-GTAVI-FrontQuarter-AWPTruck.jpg",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hvy-ripley": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Ripley-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "pegassi-valiant-tempesta": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:ValiantTempesta-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "bottcher-015a": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:015A-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "bottcher-020": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:020-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "dingus-nepa": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Nepa-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hulls-seacab": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Seacab-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hulls-sea-enchantress": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:SeaEnchantress-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "zirconium-journey-ii": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:JourneyII-GTAVI-FrontQuarter.png",
+  "taille": [
+   684,
+   517
+  ]
+ },
+ "brute-taco-van": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:TacoVan-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "vapid-liberator": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Liberator-GTAV-front.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "cargobob": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Cargobob-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hauners-p-996-lazer": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:P996LAZER-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "endurex-aerobike": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Aerobike-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "hulls-flatdeck": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Flatdeck-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
+  ]
+ },
+ "lapwing-streamer-216-c": {
+  "credit": "Rockstar Games, via GTA Wiki",
+  "creditUrl": "https://gta.wiki/w/File:Streamer216C-GTAVI-FrontQuarter.png",
+  "taille": [
+   1920,
+   1080
   ]
  }
 }

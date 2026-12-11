@@ -42,6 +42,8 @@
         if (st.t.photo && c.dataset.photo !== '1') return false;
         if (st.t.sur && c.dataset.sur !== '1') return false;
         if (st.t.map && c.dataset.map !== '1') return false;
+        if (st.t.var && !c.dataset.fam) return false;
+        for (const k of ['uniq', 'reg', 'free', 'pol', 'notrk']) if (st.t[k] && c.dataset[k] !== '1') return false;
         if (toks.length) { const t = c.dataset.text || ''; const w = t.split(' '); if (!toks.every((k) => t.includes(k) || (LG.tokMatch && LG.tokMatch(k, w) >= .5))) return false; }
         return true;
       });

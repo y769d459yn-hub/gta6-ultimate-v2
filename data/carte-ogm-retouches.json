@@ -2317,6 +2317,9 @@
   "random-event-028": {
    "n": "Vide-grenier (chapeau d’Arthur Morgan)",
    "d": "Un vide-grenier ici, avec un chapeau d'Arthur Morgan. (Nom anglais sur la carte des joueurs : Yard Sale (Arthur Morgan hat).)"
+  },
+  "vehicle-spawn-012": {
+   "n": "Bombora S23 CCS (bateau)"
   }
  }
 }

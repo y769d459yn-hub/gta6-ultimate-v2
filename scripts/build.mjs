@@ -186,7 +186,7 @@ function complementVehicule(slug, partie) {
 // Catalogue complet (GTABase + gta6guide.fr, tools/catalogue.py) : véhicules sans fiche détaillée + infos des fiches
 // Vérification de présence dans GTA 6 (tools/verification.py : site officiel, GTA Wiki, GTABase, gta6guide.fr)
 const VERIF = fs.existsSync(path.join(ROOT, 'data', 'verification.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'verification.json'), 'utf8')).vehicules : {};
-const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'; };
+const verifTexte = (s) => { const v = VERIF[s]; if (!v) return ''; return v.statut === 'confirme' ? (v.preuves.length ? `Confirmé par ${v.preuves.join(' et ')}` : 'Type de véhicule confirmé') : v.statut === 'non-confirme' ? 'Non confirmé' : (v.texte || 'À confirmer : vu seulement sur GTABase ou gta6guide.fr'); };
 // pages pauvres exclues de l'index (noindex, follow) jusqu'à leur enrichissement : liste revue à la main, voir data/seo-exclusions.json
 const SEO_EXCL = fs.existsSync(path.join(ROOT, 'data', 'seo-exclusions.json')) ? read('seo-exclusions.json').pages : {};
 const MISSIONS = fs.existsSync(path.join(ROOT, 'data', 'missions.json')) ? read('missions.json') : { chapitres: [], missions: [] };
@@ -1174,7 +1174,16 @@ function vehImagePath(v) {
     : f && fs.existsSync(path.join(ROOT, 'src', 'catalogue', f)) ? 'catalogue/' + f : '';
   return rel;
 }
+// test SEO (data/seo-test.json) : sur les 20 fiches gelées, les miniatures gardent leur balisage d'avant le 11/12 (data/miniatures-gel-seo.json)
+const MINI_GEL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'miniatures-gel-seo.json'), 'utf8')).miniatures; } catch (e) { return {}; } })();
+let PAGE_GELEE = false;
+// image ajoutée le 11/12 alors que la fiche n'en avait pas : description inchangée pendant le gel SEO (CLAUDE.md)
+const SEO_GEL_VEH = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json')) ? read('seo-gel-vehicules.json').fiches : {};
+const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police', 'rb-s-ii']); // images ajoutées pendant le gel SEO : description inchangée
 function vehRelatedThumb(v, R) {
+  const g = PAGE_GELEE && MINI_GEL[v.slug];
+  if (g) return g.icone ? `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`
+    : `<span class="veh-related-thumb"><img src="${R}${esc(g.rel)}" alt="" width="${g.w}" height="${g.h}" loading="lazy" decoding="async"></span>`;
   const rel = vehImagePath(v);
   return rel ? `<span class="veh-related-thumb"><img src="${R}${esc(rel)}" alt=""${wh(rel)} loading="lazy" decoding="async"></span>`
     : `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`;
@@ -1294,6 +1303,9 @@ function blocFiab({ presence, emplacement, obtention }) {
   </dl></details>`;
 }
 // présence : une page de wiki ou de base de données de joueurs n'est pas une confirmation officielle de Rockstar
+// fiabilité revue le 11/12 : les 20 fiches du test SEO gardent leurs voisins calculés avec l'ancien statut (data/verification.json : ancien_statut)
+const estConf = (slug, gel) => { const v = VERIF[slug] || {}; return (gel && v.ancien_statut ? v.ancien_statut : v.statut) === 'confirme'; };
+const alerteNC = (slug, p) => (VERIF[slug] || {}).statut === 'non-confirme' && !GEL_SEO.has(p) ? `\n    <p class="vf-alerte">${icon('alert')}Présence dans le jeu non confirmée</p><p class="vf-resume">${esc(presenceTxt(slug))}</p>` : '';
 const presenceTxt = (slug, srcIds = []) => {
   const v = VERIF[slug] || {};
   const preuves = (v.preuves || []), off = preuves.filter((x) => /rockstar/i.test(x));
@@ -1302,6 +1314,9 @@ const presenceTxt = (slug, srcIds = []) => {
   if (off.length || srcIds.some((id) => SRC[id] && SRC[id].official)) return `Confirmée par Rockstar Games (source officielle)${joueurs.length ? `, et relevée par ${joueurs.join(', ')}` : ''}.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'confirme' && joueurs.length >= 2) return `Recoupée par ${joueurs.join(' et ')} (bases de données de joueurs), pas par une annonce officielle de Rockstar.${v.note ? ' ' + v.note : ''}`;
   if (v.statut === 'confirme') return `Signalée par ${joueurs.join(', ') || 'une base de joueurs'} seulement, pas encore recoupée.${v.note ? ' ' + v.note : ''}`;
+  if (v.statut === 'non-confirme') return `Non confirmée : depuis la sortie du jeu, ce véhicule ne figure plus dans les bases spécialisées (GTABase, GTA Wiki). Il peut s’agir d’un véhicule vu seulement dans des fuites ou dans un ancien jeu.${v.note ? ' ' + v.note : ''}`;
+  if (v.texte) return v.texte;
+  if (v.controle_11_12) return `À confirmer : les bases spécialisées ne listent que le modèle de base ou une autre variante.${v.note ? ' ' + v.note : ''}`;
   return `À confirmer : vue seulement sur GTABase ou gta6guide.fr.${v.note ? ' ' + v.note : ''}`;
 };
 function favBtn(o) {
@@ -1823,6 +1838,13 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
   const grpDe = (v) => (CATALOGUE.fiches[v.slug] || {}).groupe || 'service';
   // Une carte = une photo, un nom, et un seul bouton « Où le trouver ? » qui ouvre la carte sur le repère vérifié.
   // Sans repère : le texte d'obtention s'il existe, sinon « Emplacement pas encore connu » (rien n'est inventé).
+  // familles de variantes (au moins 2 fiches du même modèle) : filtre « Avec variantes » et section « Toutes les variantes »
+  const FAMV = fs.existsSync(path.join(ROOT, 'data', 'familles-variantes.json')) ? read('familles-variantes.json').familles : [];
+  const famDe = Object.fromEntries(FAMV.flatMap((f) => f.fiches.map((s) => [s, f.id])));
+  // attributs de filtre (GTABase, carte, guide des uniques) : absent = non renseigné
+  const VATT = fs.existsSync(path.join(ROOT, 'data', 'vehicules-attributs.json')) ? read('vehicules-attributs.json').vehicules : {};
+  const attrs = (s) => { const a = VATT[s] || {}; return `${a.reg === 1 ? ' data-reg="1"' : ''}${a.trk === 'aucun' ? ' data-notrk="1"' : ''}${a.free ? ' data-free="1"' : ''}${a.uniq ? ' data-uniq="1"' : ''}${a.pol ? ' data-pol="1"' : ''}`; };
+  const attTxt = (s) => { const a = VATT[s] || {}; return [a.reg === 1 ? 'conservable' : a.reg === 0 ? 'non conservable' : '', a.trk ? (a.trk === 'aucun' ? 'sans traceur' : 'traceur ' + a.trk.toLowerCase()) : '', a.uniq ? `${a.uniq} version${a.uniq > 1 ? 's' : ''} unique${a.uniq > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '); };
   const vCard = ({ slug, nom, kicker, classe, type, groupe, visu, sur, focus, comment }) => {
     // marque déjà affichée au-dessus : pas de répétition dans le nom (« Pegassi » / « Infernus »)
     if (kicker && nom.toLowerCase().startsWith(kicker.toLowerCase() + ' ')) nom = nom.slice(kicker.length + 1);
@@ -1832,9 +1854,9 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
     const bouton = focus ? `<a class="vc-ou" href="${R}carte/?focus=${focus}">${icon('map')}Où le trouver ?</a>`
       : comment ? `<a class="vc-ou vc-ou--txt" href="${R}vehicules/${slug}/#ou">${icon('pin')}Où le trouver ?</a>`
       : `<span class="vc-ou vc-ou--off">${icon('question')}Emplacement à vérifier</span>`;
-    return `<article class="card card--veh card--v" style="--c:${c.color}" data-cat="${type}" data-grp="${groupe}" data-known="${known ? 1 : 0}" data-sur="${sur ? 1 : 0}" data-text="${esc(txt)}">
+    return `<article class="card card--veh card--v" style="--c:${c.color}" data-cat="${type}" data-grp="${groupe}" data-known="${known ? 1 : 0}" data-sur="${sur ? 1 : 0}" data-photo="${visu.includes('veh-photo') ? 1 : 0}"${famDe[slug] ? ` data-fam="${famDe[slug]}"` : ''}${attrs(slug)} data-text="${esc(txt)}">
   <a class="vc-link" href="${R}vehicules/${slug}/"><span class="veh-art">${visu}<span class="veh-type">${esc(UN[classe] || classe)}</span></span>
-  <span class="card-body"><span class="card-kicker">${esc(kicker)}</span><b class="card-title">${esc(nom)}</b>${sur ? '' : `<span class="vc-warn">${icon('alert')}Présence à confirmer</span>`}</span></a>
+  <span class="card-body"><span class="card-kicker">${esc(kicker)}</span><b class="card-title">${esc(nom)}</b>${sur ? '' : `<span class="vc-warn">${icon('alert')}${(VERIF[slug] || {}).statut === 'non-confirme' ? 'Présence non confirmée' : 'Présence à confirmer'}</span>`}</span></a>
   ${bouton}
 </article>`;
   };
@@ -1870,6 +1892,14 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
   </div>
   <div class="filterbar">
     <button class="chip chip--toggle" type="button" data-vtoggle="known" aria-pressed="false">${icon('pin')}Emplacement connu</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="sur" aria-pressed="false">${icon('check')}Présence confirmée</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="photo" aria-pressed="false">${icon('eye')}Avec photo</button>
+    ${FAMV.length ? `<button class="chip chip--toggle" type="button" data-vtoggle="var" aria-pressed="false">${icon('layers')}Avec variantes</button>` : ''}
+    <button class="chip chip--toggle" type="button" data-vtoggle="uniq" aria-pressed="false">${icon('star')}Versions uniques</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="reg" aria-pressed="false">${icon('check')}Conservables</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="free" aria-pressed="false">${icon('map')}Gratuits sur la carte</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="pol" aria-pressed="false">${icon('siren')}Police et missions</button>
+    <button class="chip chip--toggle" type="button" data-vtoggle="notrk" aria-pressed="false">${icon('eye')}Sans traceur</button>
   </div>
   <nav class="vjump" aria-label="Aller à une catégorie">${groupes.map((g) => `<a href="#cat-${g.id}" data-jump="${g.id}">${esc(g.nom)}<small>${cartes[g.id].length}</small></a>`).join('')}</nav>
   <p class="count-line"><span data-vcount aria-live="polite"></span> <button class="lnk" type="button" data-vclear hidden>Effacer les filtres</button></p>
@@ -1878,6 +1908,12 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
     <div class="grid">${cartes[g.id].sort((a, b) => a.o - b.o || a.n.localeCompare(b.n, 'fr')).map((c) => c.html).join('')}</div>
     <button class="btn btn--ghost vgrp-more" type="button" data-vmore hidden>${icon('plus')}<span></span></button>
   </section>`).join('')}
+  ${FAMV.length ? `<section class="vgrp vvar" id="variantes" aria-labelledby="t-variantes">
+    <h2 class="vgrp-h" id="t-variantes">Toutes les variantes <small>${FAMV.length} modèles · ${FAMV.reduce((n, f) => n + f.fiches.length, 0)} fiches</small></h2>
+    <p class="vvar-lead">Un même modèle existe en plusieurs versions (génération, police, taxi, cabriolet…). Ouvre un modèle pour comparer ses versions.</p>
+    <div class="vvar-list">${FAMV.map((f) => { const xs = f.fiches.map((s) => { const x = CATALOGUE.vehicules.find((y) => y.slug === s) || VEHICULES.find((y) => y.slug === s) || { slug: s, nom: s }; const im = x.img && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', x.img)) ? `catalogue-mini/${x.img}` : x.img ? `catalogue/${x.img}` : ''; return { s, nom: x.nom || s, im }; });
+      return `<details class="vvar-f" data-fam="${f.id}"><summary><b>${esc(f.nom)}</b><small>${xs.length} versions</small></summary><ul>${xs.map((x) => `<li><a href="${R}vehicules/${x.s}/">${x.im ? `<img src="${R}${x.im}" alt="" loading="lazy" decoding="async" width="160" height="90">` : `<span class="vvar-nophoto">${icon('car')}</span>`}<span>${esc(x.nom)}${attTxt(x.s) ? `<small>${esc(attTxt(x.s))}</small>` : ''}</span></a></li>`).join('')}</ul></details>`; }).join('')}</div>
+  </section>` : ''}
   <p class="empty" data-vempty hidden>${icon('search')}Aucun véhicule ne correspond. <button class="lnk" type="button" data-vclear>Effacer les filtres</button></p>
   <p class="note veh-sources">${icon('info')}<span>Liste et caractéristiques : <a href="https://www.gtabase.com/fr/gta-6/vehicules/" target="_blank" rel="noopener">GTABase</a> et <a href="https://gta6guide.fr/gta-6/vehicules" target="_blank" rel="noopener">gta6guide.fr</a>, recoupées avec GTA Wiki. Emplacements : repères de la carte (Open GTA 6 Map et GTA Wiki, relevés par la communauté). Photos : Rockstar Games (via GTABase, GTA Wiki) et gta6guide.fr, choisies parmi les plus nettes.</span></p>
   <a class="btn btn--wide" href="${R}carte/?cat=vehicules">${icon('map')}Voir tous les véhicules sur la carte</a>
@@ -1895,6 +1931,7 @@ const FI_TXT = { confirme: 'Confirmé', probable: 'Probable', approx: 'Approxima
 const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
 const repereSt = (f) => STATUTS_CARTE.find((x) => x.id === (FI_ST[f.properties.fi] || 'nonverif'));
 function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
+  PAGE_GELEE = GEL_SEO.has(p);
   const la = ['voitures', 'motos'].includes(v.type) ? 'la' : 'le';
   const elle = la === 'la' ? 'elle' : 'il';
   const sur = ['confirme', 'teste'].includes(v.dispo);
@@ -1932,7 +1969,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
     <div class="veh-hero vf-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${!PHOTOS[v.slug] && v.catImg ? `<img class="veh-photo" src="${R}catalogue/${v.catImg}" alt="${esc(v.nom)}"${wh('catalogue/' + v.catImg)} fetchpriority="high" decoding="async">` : vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${lieuT ? `<span class="veh-pin">${icon('pin')}${esc(lieuT)}</span>` : ''}</div>
     ${!PHOTOS[v.slug] && v.catImg ? (v.catCredit ? `<p class="veh-credit">Image : ${v.catCreditUrl ? `<a href="${esc(v.catCreditUrl)}" target="_blank" rel="noopener">${esc(v.catCredit)}</a>` : esc(v.catCredit)}</p>` : '') : vehCredit(v)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a></div>
-    <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>
+    <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>${alerteNC(v.slug, p)}
     <p class="vf-resume">${l || principal ? `Emplacement principal signalé à ${esc(reg || (l ? l.nom : ''))}${sur ? '.' : ', encore à vérifier.'}` : `Aucun emplacement fixe connu pour l'instant.`}</p>
   </header>
   <nav class="vf-bref" aria-label="En bref">
@@ -1983,6 +2020,7 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
 
 for (const v of VEHICULES) {
   const p = `vehicules/${v.slug}/`, R = R_(p);
+  PAGE_GELEE = GEL_SEO.has(p);
   const c = cat('vehicules', v.type);
   const l = v.lieu && L[v.lieu];
   const onM = vehOnMap(v.slug);
@@ -2050,7 +2088,8 @@ const SEO_TEST_SET = new Set(SEO_TEST.test || []);
 function comparatifCatalogue(x, R, nbReperes) {
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
   const nomGrp = (grp ? grp.nom : x.classe).split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
-  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe);
+  // fiches gelées (test SEO) : les modèles ajoutés après le début du test (ancien_statut « absent ») ne comptent pas
+  const pairs = CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && !(PAGE_GELEE && (VERIF[y.slug] || {}).ancien_statut === 'absent'));
   const lignes = [];
   const pk = kgNum(x.poids);
   const pesés = pairs.map((y) => [y, kgNum(y.poids)]).filter(([, n]) => n);
@@ -2095,16 +2134,17 @@ function comparatifCatalogue(x, R, nbReperes) {
 // ---------- FICHES DU CATALOGUE (une page indexable par véhicule ; fiabilité affichée séparément) ----------
 for (const x of CATALOGUE.vehicules) {
   const p = `vehicules/${x.slug}/`, R = R_(p);
+  PAGE_GELEE = GEL_SEO.has(p);
   const c = cat('vehicules', x.type);
   const vf = VERIF[x.slug] || {};
   const sur = vf.statut === 'confirme';
   const lo = (CAT_CARTE[x.slug] || []).map((id) => mapIndex[id]).filter(Boolean);
   const grp = (CATALOGUE.groupes || []).find((g) => g.id === x.groupe);
-  const voisins = (l) => l.filter((y) => y.slug !== x.slug && (VERIF[y.slug] || {}).statut === 'confirme');
+  const voisins = (l) => l.filter((y) => y.slug !== x.slug && estConf(y.slug, GEL_SEO.has(p)));
   const parNom = (l) => [...l].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
-  const grpListe = parNom(CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && (y === x || (VERIF[y.slug] || {}).statut === 'confirme')));
+  const grpListe = parNom(CATALOGUE.vehicules.filter((y) => y.groupe === x.groupe && (y === x || estConf(y.slug, GEL_SEO.has(p)))));
   const memeGroupe = voisinsDe(grpListe, x, 4);
-  const mqListe = x.fabricant ? parNom(CATALOGUE.vehicules.filter((y) => y.fabricant === x.fabricant && (y === x || (VERIF[y.slug] || {}).statut === 'confirme'))) : [];
+  const mqListe = x.fabricant ? parNom(CATALOGUE.vehicules.filter((y) => y.fabricant === x.fabricant && (y === x || estConf(y.slug, GEL_SEO.has(p))))) : [];
   const memeMarque = x.fabricant ? voisinsDe(mqListe, x, 6).filter((y) => !memeGroupe.includes(y)).slice(0, 4) : [];
   const mini = (y) => vehRelatedCard(y, R);
   const faits = [
@@ -2122,10 +2162,10 @@ for (const x of CATALOGUE.vehicules) {
       // vitrine : photo 16:9 en pleine largeur, ouverte en plein écran dans sa plus grande résolution (catalogue-hd)
       const L = (dimImg('catalogue/' + x.img) || [])[0], mini = fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', x.img)) && L > 960;
       const hd = x.hd && fs.existsSync(path.join(ROOT, 'src', 'catalogue-hd', x.hd)) ? `catalogue-hd/${x.hd}` : `catalogue/${x.img}`;
-      return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)} dans GTA 6"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}</figcaption>` : ''}</figure>`;
+      return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)}${x.visuel ? ' : visuel représentatif' : ' dans GTA 6'}"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}${x.visuel ? ` · <span class="veh-repr" title="Image d’un modèle très proche : ce n’est pas exactement ce véhicule">Visuel représentatif (${esc(x.visuel)})</span>` : ''}</figcaption>` : ''}</figure>`;
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
-    <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>
+    <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>${alerteNC(x.slug, p)}
     ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
   </header>
   ${(() => {
@@ -2152,12 +2192,13 @@ for (const x of CATALOGUE.vehicules) {
 </article>`;
   const argsC = {
     p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
-    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
+    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img && !x.visuel && !IMG_AJOUTEE_GEL.has(x.slug) ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
     body, cls: 'p-fiche', ogType: 'article', noindex: false, image: x.img ? `catalogue/${x.img}` : '',
     // la page décrit un véhicule du jeu : WebPage + image principale avec son crédit (pas de « Product », ce n'est pas un objet à vendre)
     schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${x.nom} dans GTA 6`, url: `${site.url}/${p}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(x.img ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/catalogue/${x.img}`, ...(x.credit ? { creditText: x.credit } : {}) } } : {}) }],
     crumbs: [['Accueil', ''], ['Véhicules', 'vehicules/'], [x.nom, p]]
   };
+  if (SEO_GEL_VEH[x.slug]) Object.assign(argsC, SEO_GEL_VEH[x.slug]); // gel SEO : titre et description figés jusqu'au bilan du 24/12
   const o2 = FICHES_V2_CAT[x.slug];
   if (o2) { const v2 = { slug: x.slug, nom: x.nom, type: x.type, sous: x.classe.replace(/s$/, ''), obtenir: o2.chercher, kw: [], ...o2, catImg: x.img, catCredit: x.credit, catCreditUrl: x.creditUrl };
     V2_A_FAIRE.push(() => emit(p, layout({ ...argsC, body: ficheV2(v2, { p, R, c, l: L[o2.lieu], onM: false, liens: [[`Véhicules similaires`, memeGroupe], [`Autres véhicules ${x.fabricant || ''}`.trim(), memeMarque]] }), cls: 'p-fiche p-vfiche' }))); }

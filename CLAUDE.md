@@ -11,21 +11,24 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - **Méthode** : la méthode fiable la moins coûteuse ; modèle moins coûteux pour les tâches simples quand c'est possible ; analyses approfondies réservées aux tâches complexes ou à risque ; pas d'agent supplémentaire sans nécessité réelle.
 - **Non négociable** : l'économie de tokens ne compromet jamais la qualité du site et des applications, la fiabilité des informations et des sources, la sécurité et les sauvegardes, le SEO, les tests indispensables (`npm test`, `app-bundle` + `app-verifier`), l'expérience utilisateur ni les règles de validation avant fusion et publication (rien n'est fusionné ni publié sans l'accord du propriétaire).
 
-## Fiabilité des informations (décision du propriétaire, 11/12/2026 — remplace la règle du 10/12)
-- **Une source fiable et reconnue suffit** pour valider une information (GTABase, GTA Wiki, Game8, sites officiels Rockstar, médias reconnus…) ; deux sources indépendantes, c'est mieux mais pas obligatoire.
-- Ne pas laisser « à confirmer » une information uniquement faute de deuxième source. En cas de contradiction entre sources : approfondir, puis retenir la mieux étayée et signaler l'écart.
-- S'applique aux véhicules (emplacements, prix, caractéristiques, conditions d'obtention) et à toutes les catégories.
-- Une source isolée peu connue ou purement communautaire non vérifiable reste « indicatif ».
-- Deux sites qui recopient la même information ne sont pas deux sources indépendantes ; ne jamais inventer.
-- Images véhicules : 1) image authentique du modèle exact dans GTA 6 ; 2) capture ou rendu existant ; 3) variante visuellement très proche ; 4) même véhicule dans un ancien GTA si la ressemblance est très forte. Cas 3 et 4 : mention discrète « Visuel représentatif ». Jamais d'image IA.
+## Fiabilité des informations (décision du propriétaire, 11/12/2026 — remplace les règles du 08/12 et du 10/12)
+- **Une seule source reconnue, sérieuse et fiable suffit** quand elle apporte une preuve claire et précise.
+- Validé : source officielle (Rockstar) ; source spécialisée reconnue et bien documentée (ex. GTA Wiki, GTABase quand la page contient des données du jeu : carte d'apparition, prix, valeur de revente) ; capture ou vidéo authentique du jeu qui démontre clairement l'information.
+- Plusieurs sources concordantes : confirmation renforcée, non obligatoire. Deux sites qui recopient la même donnée ne comptent que pour une.
+- « À confirmer » : source peu fiable, imprécise ou non documentée. Sources contradictoires : approfondir avant de valider. Fuite, rumeur ou spéculation : jamais confirmée automatiquement.
+- Glitchs et astuces : la source doit correspondre à la version actuelle du jeu.
+- Toutes les catégories : véhicules, emplacements, événements aléatoires, missions, collections, armes, garages et propriétés, secrets, activités, commerces, récompenses, prix, glitchs, carte.
+- Pages publiques : pas de liens vers les sources des informations ; la traçabilité (source, date, preuve) reste dans les données internes (`data/*.json`). Les crédits d'images restent affichés.
+- Revoir les informations non vérifiées uniquement faute d'une seconde source. Ne jamais présenter une information incertaine comme confirmée.
 
-## Gel des modifications SEO en série (décision du 10/12/2026, au moins jusqu'au bilan du 24/12)
-- Suspendus : changements de titres et descriptions en série, modifications générales des modèles de fiches, ajouts automatiques de texte, création de pages en série, regroupements et suppressions non indispensables.
-- Autorisés : corrections d'erreurs avérées, mises à jour indispensables liées au jeu (versions, statuts, données de carte), corrections techniques critiques.
-- Nouveaux repères de carte reportés au bilan du 24/12 (option C du 10/12) : aucun import publié ; vérification seulement dans `rapports/carte/report-24-12/` ; correction factuelle urgente possible après validation séparée.
+## Gel SEO (décision du 10/12/2026, assouplie par le propriétaire le 11/12 lors de la mise en ligne de #224)
+- Le gel porte principalement sur les **titres, descriptions, H1 et URL des pages existantes** : les préserver au maximum (figer via `data/seo-gel-vehicules.json` quand un changement de données les modifierait). Il ne bloque plus les améliorations utiles du contenu (nouvelles fiches, images, repères, données, textes du corps).
+- Toujours autorisés : corrections d'erreurs avérées, mises à jour liées au jeu, corrections techniques. Toujours suspendus : changements de titres/descriptions/H1 en série, changements d'URL, regroupements et suppressions non indispensables.
+- Images véhicules (priorité) : 1) image exacte GTA 6 ; 2) capture ou rendu existant ; 3) variante très proche ; 4) même véhicule d'un ancien GTA si très ressemblant ; cas 3-4 : mention « Visuel représentatif ». Jamais d'image IA.
+- Repères de carte : publication autorisée depuis la mise en ligne de #224 (11/12) ; `rapports/carte/report-24-12/` reste la liste de travail.
 - Aucune demande d'indexation automatisée en série ; aucune activation publicitaire sur le site.
 - Fiches à peu de liens internes (25) et aux contenus proches (24) : aucune modification pendant le gel ; diagnostic et propositions individualisées pour le bilan du 24/12 (`rapports/seo-suivi/diagnostic-24-12/fiches-a-etudier.json`). URL paramétrées de la carte (`carte/?focus=…`) : étude seulement, sans toucher à leur fonctionnement, leurs canonicals ni robots.txt ; les liens profonds vers les repères restent fonctionnels.
-- Test SEO en cours (data/seo-test.json) : ne jamais modifier les 10 fiches test ni les 10 fiches témoins pendant le test, sauf erreur avérée (à signaler).
+- Test SEO en cours (data/seo-test.json) : ne jamais modifier le titre, la description, le H1 ni l'URL des 10 fiches test et des 10 fiches témoins, sauf erreur avérée (à signaler) ; leur contenu peut évoluer (repères, images) depuis le 11/12.
 - Aucune modification SEO automatique, y compris en réponse à une fluctuation : proposer, puis attendre l'accord du propriétaire.
 - Registre : `python3 tools/seo_registre.py` après chaque build. Tout changement de titre, description, H1, canonical, robots, redirection ou page retirée absent de `rapports/seo-suivi/registre/autorisations.json` est signalé, même sur une seule page ; au-delà de 10, violation du gel. Les 20 fiches du test (data/seo-test.json) sont signalées au moindre changement.
 
