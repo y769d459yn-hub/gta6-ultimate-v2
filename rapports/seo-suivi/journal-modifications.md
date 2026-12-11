@@ -41,3 +41,10 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - #240 : image officielle du Blade Powerboats 500 ; description figée (IMG_AJOUTEE_GEL).
 - Contrôle : 757/757 pages en ligne 200 ; registre : aucun changement de titre, description, H1, canonical, robots ; relevé enregistré.
 - Liste pour le bilan du 24/12 : rapports/seo-suivi/diagnostic-24-12/metadonnees-a-revoir.json (66 descriptions citant un poids masqué, 1 « FWD », 27 titres/descriptions annonçant une photo sur un visuel représentatif).
+
+## 12/12/2026 — #241 à #243 (mise en ligne autonome)
+- #241 : 11 repères carte (Open GTA 6 Map 89fd9f2). Gel SEO : nombres d'emplacements figés dans titre/description de collection/, caisse-jaune, conteneur-scoop, paquet-cache (data/seo-gel-collections.json).
+- #242 : Mojito Tempesta, Lagoon Schafter, barres du jeu (107 véhicules). Gel : titre/description de vehicules/benefactor-schafter figés (seo-gel-vehicules.json), nombre « 203 ont un emplacement » figé sur vehicules/.
+- #243 : note Montres de luxe.
+- Registre : 0 changement de titre, description, H1, canonical, robots ; relevé enregistré.
+- Pour le 24/12 : « Benefactor Schafter » s'appelle « Schafter S » selon GTA Wiki (titre/H1).

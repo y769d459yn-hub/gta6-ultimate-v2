@@ -1,17 +1,160 @@
 {
  "_role": "Registre des recherches : ne pas refaire une recherche listée sans élément nouveau (nouvelle source, mise à jour du jeu, signalement).",
  "sources_acces": {
-  "accessibles": ["gta.wiki (api.php via curl ; urllib Python reçoit 403)", "gta.fandom.com", "game8.co", "rankedboost.com (robots autorise /gta/)", "timesaver.gg"],
-  "bloquees_proxy": ["dexerto", "gta6heists", "keengamer", "alcasthq", "comicbook", "sportskeeda", "instagram", "gamespot", "gamesradar"],
-  "refus_403_respecte": ["gtabase.com (ne pas contourner)", "meowdb"]
+  "accessibles": [
+   "gta.wiki (api.php via curl ; urllib Python reçoit 403)",
+   "gta.fandom.com",
+   "game8.co",
+   "rankedboost.com (robots autorise /gta/)",
+   "timesaver.gg",
+   "github.com/fbritoferreira/gta6 (git clone public)"
+  ],
+  "bloquees_proxy": [
+   "dexerto",
+   "gta6heists",
+   "keengamer",
+   "alcasthq",
+   "comicbook",
+   "sportskeeda",
+   "instagram",
+   "gamespot",
+   "gamesradar",
+   "metaforge.app",
+   "gtaboss.gg",
+   "gtaintel.com",
+   "thegameswiki.com",
+   "powerpyx.com",
+   "dexerto.com (aussi via agent web-fetch : DNS)"
+  ],
+  "refus_403_respecte": [
+   "gtabase.com (ne pas contourner)",
+   "meowdb"
+  ]
  },
  "recherches": [
-  {"date": "2026-12-11", "sujet": "Poids et rapports des véhicules", "sources": ["GTABase FR (valeurs GTA V/Online)", "GTA Wiki", "fandom"], "resultat": "7 véhicules vérifiés GTA 6 (data/catalogue-correctifs.json) ; 217 masqués (rapports/vehicules-tech-masquees-11-12.json)", "a_refaire_si": "nouvelle base de données GTA 6 avec poids réels"},
-  {"date": "2026-12-11", "sujet": "Barres de la fiche du jeu (vitesse, accélération, maniabilité, tout-terrain)", "sources": ["rankedboost.com/gta/vehicle/* (127 pages)"], "resultat": "98 véhicules (data/vehicules-stats-jeu.json, PR #239) ; non appariés : baller, blista-compact, buffalo ('07/'19 ambigu), gauntlet-classic-custom, hauler, paragon-r, schafter-s, sovereign, stanier (ambigu), vamos, vapid-caracara, youga-classic", "a_refaire_si": "nouvelles pages rankedboost ou autre source des barres"},
-  {"date": "2026-12-11", "sujet": "Images GTA VI des 5 fiches sans image et des 31 visuels représentatifs", "sources": ["gta.wiki allimages <Modele>-GTAVI-*", "gta.wiki Grand_Theft_Auto_VI/Screenshots"], "resultat": "Blade 500 : capture officielle 722 px ajoutée (PR #240). Trouvés mais trop petits ou inexploitables : Alpha, Dominator GTX, Itali GTO, Stratum, Tailgater, Faggio (bande-annonce 300-820 px), Mallard 340 px, Taco Van rendu 512 px, Windsor (marque, pas le modèle), DF8-90 (affiche dessinée), Cliffhanger (flou). Rien pour : fishing-boat, rugger-hemming, rugger-fortune, bobcat-500-55, bati-801, bestia-gts, camper, caracara, ingot, liberator, locust, minivan, moonbeam, neo, novak, omnis-e-gt, regina, rumpo-custom, sabre-turbo, seminole-frontier, sentinel-xs, speeder, tipper, tornado", "a_refaire_si": "nouveaux rendus « FrontQuarter » GTAVI sur GTA Wiki (vérifier chaque semaine)"},
-  {"date": "2026-12-11", "sujet": "Codes de coffres (49 codes)", "sources": ["Game8 (liste de 44 coffres)", "GTA Wiki", "Dexerto (extraits)"], "resultat": "24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique (PR #237/#238). Kingpin 0300 (Game8, Dexerto, GTABase) contre 0330 (GTA Wiki, page du 09/12) : contradictoire", "a_refaire_si": "nouvelle version de la page GTA Wiki Kingpin ou patch du jeu"},
-  {"date": "2026-12-11", "sujet": "Pegassi Vitello", "sources": ["GTA Wiki", "Game8", "extraits de recherche"], "resultat": "Gellhorn Raceway, Cyberlines ~2 600 $ chez Euroform (PR #236). Couleurs de livrée non trouvées", "a_refaire_si": "nouvelle source"},
-  {"date": "2026-12-11", "sujet": "Liens réseaux sociaux", "sources": ["test Playwright bureau, iPhone 15, Pixel 7"], "resultat": "6 liens visibles, événement reseau/* envoyé (consentement actif), 0 erreur JS ; Facebook 302 ; Instagram injoignable depuis la session (proxy)", "a_refaire_si": "changement d'en-tête/pied de page"}
+  {
+   "date": "2026-12-11",
+   "sujet": "Poids et rapports des véhicules",
+   "sources": [
+    "GTABase FR (valeurs GTA V/Online)",
+    "GTA Wiki",
+    "fandom"
+   ],
+   "resultat": "7 véhicules vérifiés GTA 6 (data/catalogue-correctifs.json) ; 217 masqués (rapports/vehicules-tech-masquees-11-12.json)",
+   "a_refaire_si": "nouvelle base de données GTA 6 avec poids réels"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Barres de la fiche du jeu (vitesse, accélération, maniabilité, tout-terrain)",
+   "sources": [
+    "rankedboost.com/gta/vehicle/* (127 pages)"
+   ],
+   "resultat": "98 véhicules (data/vehicules-stats-jeu.json, PR #239) ; non appariés : baller, blista-compact, buffalo ('07/'19 ambigu), gauntlet-classic-custom, hauler, paragon-r, schafter-s, sovereign, stanier (ambigu), vamos, vapid-caracara, youga-classic",
+   "a_refaire_si": "nouvelles pages rankedboost ou autre source des barres"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Images GTA VI des 5 fiches sans image et des 31 visuels représentatifs",
+   "sources": [
+    "gta.wiki allimages <Modele>-GTAVI-*",
+    "gta.wiki Grand_Theft_Auto_VI/Screenshots"
+   ],
+   "resultat": "Blade 500 : capture officielle 722 px ajoutée (PR #240). Trouvés mais trop petits ou inexploitables : Alpha, Dominator GTX, Itali GTO, Stratum, Tailgater, Faggio (bande-annonce 300-820 px), Mallard 340 px, Taco Van rendu 512 px, Windsor (marque, pas le modèle), DF8-90 (affiche dessinée), Cliffhanger (flou). Rien pour : fishing-boat, rugger-hemming, rugger-fortune, bobcat-500-55, bati-801, bestia-gts, camper, caracara, ingot, liberator, locust, minivan, moonbeam, neo, novak, omnis-e-gt, regina, rumpo-custom, sabre-turbo, seminole-frontier, sentinel-xs, speeder, tipper, tornado",
+   "a_refaire_si": "nouveaux rendus « FrontQuarter » GTAVI sur GTA Wiki (vérifier chaque semaine)"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Codes de coffres (49 codes)",
+   "sources": [
+    "Game8 (liste de 44 coffres)",
+    "GTA Wiki",
+    "Dexerto (extraits)"
+   ],
+   "resultat": "24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique (PR #237/#238). Kingpin 0300 (Game8, Dexerto, GTABase) contre 0330 (GTA Wiki, page du 09/12) : contradictoire",
+   "a_refaire_si": "nouvelle version de la page GTA Wiki Kingpin ou patch du jeu"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Pegassi Vitello",
+   "sources": [
+    "GTA Wiki",
+    "Game8",
+    "extraits de recherche"
+   ],
+   "resultat": "Gellhorn Raceway, Cyberlines ~2 600 $ chez Euroform (PR #236). Couleurs de livrée non trouvées",
+   "a_refaire_si": "nouvelle source"
+  },
+  {
+   "date": "2026-12-11",
+   "sujet": "Liens réseaux sociaux",
+   "sources": [
+    "test Playwright bureau, iPhone 15, Pixel 7"
+   ],
+   "resultat": "6 liens visibles, événement reseau/* envoyé (consentement actif), 0 erreur JS ; Facebook 302 ; Instagram injoignable depuis la session (proxy)",
+   "a_refaire_si": "changement d'en-tête/pied de page"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Fiabilité des barres RankedBoost",
+   "sources": [
+    "Dexerto wiki GTA 6 (extraits de recherche)",
+    "GTABoss (extrait)"
+   ],
+   "resultat": "Valeurs identiques : Vitello maniabilité 8,2 ; Alvino V1 7,9 ; Outlaw tout-terrain 8,4 (vitesse 3,3, accél. 5,8, maniabilité 3,2 aussi chez GTABoss) ; Cliffhanger tout-terrain 7,7 ; Schafter S vitesse 4,8. Axe tout-terrain absent de GTA V : données GTA 6. Le jeu a 5 barres (+ solidité), RankedBoost en donne 4.",
+   "a_refaire_si": "patch modifiant la conduite"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "12 véhicules non rattachés",
+   "sources": [
+    "titres des pages RankedBoost",
+    "GTA Wiki (Schafter S)"
+   ],
+   "resultat": "9 rattachés (Buffalo '07, Blista '85, Gauntlet Custom '69, Paragon, Schafter S=benefactor-schafter, Sovereign 107, Youga '74, Caracara 4x4, Baller II) → 107 véhicules (PR #242). Restent : Hauler (Cartright contre JoBuilt), Stanier (sans millésime), '74 Vamos (pas de fiche).",
+   "a_refaire_si": "fiche Vamos créée ou source sur le constructeur du Hauler"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Mojito Tempesta et Lagoon Schafter",
+   "sources": [
+    "Dexerto (extraits)",
+    "GTA Wiki SCOOP Containers",
+    "XboxPlay",
+    "meowdb (extrait)"
+   ],
+   "resultat": "Publié : base, emplacement, disqueuse, barres du jeu (PR #242). Non publié : prix (Mojito 38 750 $ immat. / 16 300 $ revente selon XboxPlay seul ; Tempesta 7 650 $ revente selon une autre base : contradictoire), traceur et verrouillage introuvables. Aucune page GTA Wiki pour ces deux véhicules.",
+   "a_refaire_si": "page GTA Wiki ou GTABase accessible"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Open GTA 6 Map révision 89fd9f2",
+   "sources": [
+    "git clone"
+   ],
+   "resultat": "11 repères ajoutés (PR #241) ; les 85 écartés le 10/12 restent écartés. Les pages GTA Wiki SCOOP Containers et Luxury Watches reprennent les mêmes données (mise à jour automatique) : pas une source indépendante.",
+   "a_refaire_si": "nouveau commit amont (git ls-remote)"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Rubriques GTA Wiki (SCOOP, montres, Payday Loans, Credit Check, Yasmani, maisons brûlées)",
+   "sources": [
+    "gta.wiki api"
+   ],
+   "resultat": "Déjà couvertes à l'identique, sauf : Monster Futo (SCOOP 042, PR #241), montres après Gone Fishing et différentes Jason/Lucia (PR #243), billets marqués : aucun receleur ne les rachète avant le brouilleur (page admin, proposition au propriétaire).",
+   "a_refaire_si": "modification des pages wiki"
+  },
+  {
+   "date": "2026-12-12",
+   "sujet": "Nouveaux rendus GTAVI FrontQuarter (10-12/12)",
+   "sources": [
+    "gta.wiki allimages par date"
+   ],
+   "resultat": "32 nouveaux fichiers, aucun pour les 4 fiches sans image ni les 31 visuels représentatifs. Possibles améliorations : dinka-blista-85 et lapwing-nimbus (image GTABase → rendu GTA Wiki).",
+   "a_refaire_si": "chaque jour : allimages aistart=date du dernier contrôle"
+  }
  ],
- "a_faire": ["Game8 objets à collectionner (cartes, livres, flamants, easter eggs) : comparer à nos données", "billets marqués, Scoop, maisons abandonnées, montres : recouper Game8/GTA Wiki"]
+ "a_faire": [
+  "Game8 objets à collectionner (cartes, livres, flamants, easter eggs) : comparer à nos données",
+  "billets marqués, Scoop, maisons abandonnées, montres : recouper Game8/GTA Wiki"
+ ]
 }

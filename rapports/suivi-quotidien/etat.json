@@ -187,7 +187,7 @@
  "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
  "applis": {
   "branche": "claude/appli-images-1280",
-  "commit": "b1a0390",
+  "commit": "34b51c8",
   "poids_mo": 120.0,
   "erreurs": 0
  },
@@ -207,5 +207,17 @@
   "rugger-fortune",
   "declasse-bobcat-500-55"
  ],
- "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord"
+ "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord",
+ "mises_en_ligne_12_12": {
+  "#241": "11 repères Open GTA 6 Map 89fd9f2 + Monster Futo (SCOOP 042) ; nombres figés dans 4 titres de collection",
+  "#242": "Mojito Tempesta / Lagoon Schafter ; barres du jeu 107 véhicules",
+  "#243": "montres : Gone Fishing, Jason/Lucia",
+  "controle": "757/757 pages 200, réseaux OK, registre relevé"
+ },
+ "ogm_revision": "89fd9f2",
+ "images_dernier_controle_gtawiki": "2026-12-12",
+ "a_valider_proprietaire": [
+  "billets-marques (page administrée) : GTA Wiki indique qu’aucun receleur ne rachète les billets marqués avant le brouilleur (Credit Check, ch. 3) ; la page dit « pas clairement établi »",
+  "Benefactor Schafter : nom officiel « Schafter S » (GTA Wiki) — changement de titre/H1 au bilan du 24/12"
+ ]
 }
