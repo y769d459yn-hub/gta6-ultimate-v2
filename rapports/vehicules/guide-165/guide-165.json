@@ -1,0 +1,4302 @@
+[
+ {
+  "nom": "Cheetah 1010",
+  "fabricant": "Grotti",
+  "modele_base": "Cheetah '95",
+  "classe": "supercar",
+  "serie": "Ultra-Luxe",
+  "emplacement": "In the garage where the car appears after all 5 murals are found.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/1010-cheetah.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "grotti-cheetah-95"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Phantom 1776",
+  "fabricant": "JoBuilt",
+  "modele_base": "Phantom Custom '81",
+  "classe": "utilitaire",
+  "serie": "Patriot",
+  "emplacement": "Iconic '81 JoBuilt Phantom Custom with a custom stars and stripes finish. Discovered at Allied Crystal in Ambrosia.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/1776-phantom.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "jobuilt-phantom-custom-81"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/1776-phantom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Ahol Blista",
+  "fabricant": "Dinka",
+  "modele_base": "Blista '85",
+  "classe": "coupé",
+  "serie": "Fine Art",
+  "emplacement": "Unlocked after finding all the Ahol street art.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ahol-blista.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-307"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dinka-blista-85"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/ahol-blista",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Allegiance Dorado",
+  "fabricant": "Bravado",
+  "modele_base": "Dorado",
+  "classe": "SUV",
+  "serie": "Patriot",
+  "emplacement": "Custom Bravado Dorado with a unique roof livery, discovered at a car wash in Ambrosia.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/allegiance-dorado.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-183"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-dorado"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/allegiance-dorado",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Ambergris Torlan",
+  "fabricant": "Calder",
+  "modele_base": "Torlan",
+  "classe": "bateau",
+  "serie": "Blinged Up",
+  "emplacement": "Walk through the door: the boat is in the middle of the room.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ambergris-torlan.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-304"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/ambergris-torlan",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Andrew Node's Thrax",
+  "fabricant": "Truffade",
+  "modele_base": "Thrax",
+  "classe": "supercar",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Andrew Node's Thrax isn't sold anywhere and doesn't spawn in traffic: it's the reward for the No Flusher conspiracy, a secret side quest in Vice Beach that takes around 20 minutes. Here's how to get it: Scan the No Flusher tags: find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app. After the first scan you get a text message: answer yes , or the quest may not move forward. Keep opening the messages as they come in. Find the hidden garage: once all 10 tags are scanned, the group chat works out a location, a locked garage just south of the last tag on Mariposa Avenue. Flip over the note next to the keypad to read the code (it doesn't stay on screen, so remember it) and go inside. Check the map on the wall: look around the garage and its computer. A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island. Take the car: hop the mansion's fence, knock out the security guards and head into the garage. The Thrax has no tracker, alarm or advanced security, so you don't need the Key Cloner: just get in and drive off. Keep it: registering it at a Pay 'n' Spray costs $70,000. If you can't afford it yet, leave it in your safehouse's own parking spot until you can. Tip: This Thrax comes with its engine and performance parts already fully upgraded. You can customize it further at Euroform Automotive.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": "23,375",
+  "traceur": "aucun",
+  "mission": null,
+  "deblocage": "Complete the No Flusher conspiracy side quest in Vice Beach, which leads you to Andrew Node's mansion on Starfish Island.",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-049"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "truffade-thrax"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Apocalypse Stallion",
+  "fabricant": "Classique",
+  "modele_base": "Stallion '68",
+  "classe": "muscle",
+  "serie": "Demolition Derby",
+  "emplacement": "'68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/apocalypse-stallion.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-152"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "classique-stallion-68"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/apocalypse-stallion",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Applesauce Bobcat",
+  "fabricant": "Declasse",
+  "modele_base": "Bobcat 500 '55",
+  "classe": "muscle",
+  "serie": "Retro",
+  "emplacement": "Unique Declasse Bobcat with a red and white finish. Found in a garage. The barn door code is 360782 (the date on the gay magazine on the second floor of the barn).; Door code: 360782.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Standard",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/applesauce-bobcat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-294"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Atlantic Volatus",
+  "fabricant": "Buckingham",
+  "modele_base": "Volatus",
+  "classe": "hélicoptère",
+  "serie": "Ultra-Luxe",
+  "emplacement": "One-of-a-kind Buckingham Volatus with a distinctive ocean camo finish, found in a VCIA hangar.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/atlantic-volatus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-266"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "AudaCity Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sanchez.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/audacity-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "AudaCity Sandking",
+  "fabricant": "Vapid",
+  "modele_base": "Sandking XL",
+  "classe": "pick-up",
+  "serie": "Leonida Man",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "aucun",
+  "mission": "Quit Your Job, Sell Your House (Chapter 3)",
+  "deblocage": "A reward from Papa Audacity: complete Quit Your Job, Sell Your House and the custom AudaCity Sandking is yours to keep or sell.",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sandking.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "vapid-sandking-xl"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/audacity-sandking",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Azalea Street Blazer",
+  "fabricant": "Nagasaki",
+  "modele_base": "Street Blazer",
+  "classe": "moto",
+  "serie": "Girlypop",
+  "emplacement": "Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/azalea-street-blazer.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-279"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/azalea-street-blazer",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Bareback Cypher",
+  "fabricant": "Übermacht",
+  "modele_base": "Cypher",
+  "classe": "coupé",
+  "serie": "Street Racer",
+  "emplacement": "Unique Übermacht Cypher modded for street racing with an exposed engine. Discovered in a garage in Crosstown.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bareback-cypher.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-232"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "ubermacht-cypher"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/bareback-cypher",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Battler Picador",
+  "fabricant": "Declasse",
+  "modele_base": "Picador '72",
+  "classe": "muscle",
+  "serie": "Stock Car",
+  "emplacement": "Reinforced '72 Declasse Picador adapted for racing. Discovered in a barn in South Kelly County. In the building with the green doors.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/battler-picador.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-170"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/battler-picador",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Beast Chino",
+  "fabricant": "Dundreary",
+  "modele_base": "Chino '65",
+  "classe": "muscle",
+  "serie": "Retro",
+  "emplacement": "In the driveway of Evergreen Cabin. You must first complete the puzzle (screenshot both emails). If the car is not there, go inside and loot, then come back out.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beast-chino.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-306"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dundreary-chino-65"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/beast-chino",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Beer Buggy Bandito",
+  "fabricant": "BF",
+  "modele_base": "Bandito '77",
+  "classe": "tout-terrain",
+  "serie": "Patriot",
+  "emplacement": "'77 BF Bandito sponsored by Patriot Beer. Found outside a home at Wild Hog Point. In the garage.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beer-buggy-bandito.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "bf-bandito-77"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/beer-buggy-bandito",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Beer Nuts Yosemite",
+  "fabricant": "Declasse",
+  "modele_base": "Yosemite 1500",
+  "classe": "pick-up",
+  "serie": "Leonida Man",
+  "emplacement": "Distinctive '67 Declasse Yosemite with swinging truck nuts. Parked outside a house in Port Gellhorn. Parked in the yard.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beer-nuts-yosemite.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-146"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "declasse-yosemite-1500"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/beer-nuts-yosemite",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Berserker Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": "Unique Maibatsu Sanchez, gifted by Berserker for completing stunt jumps and advertising their brand.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/berserker-sanchez.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-175"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Big Game Airboat",
+  "fabricant": "Airgator",
+  "modele_base": "Airboat 09",
+  "classe": "bateau",
+  "serie": "Swamp Style",
+  "emplacement": "Patriotic Airgator Airboat 09 loaded with alligator carcasses. Found in the waters outside Swampy Sal's.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/big-game-airboat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-218"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "airgator-airboat-09"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/big-game-airboat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Big Shot Baller-STD",
+  "fabricant": "Gallivanter",
+  "modele_base": "Baller ST-D",
+  "classe": "SUV",
+  "serie": "Blinged Up",
+  "emplacement": "Gallivanter Baller ST-D with XL gold wheels. Found by a luxury apartment building in Washington Beach.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/big-shot-baller-std.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "gallivanter-baller-st-d"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/big-shot-baller-std",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Black Dragon Mallard",
+  "fabricant": "Lapwing",
+  "modele_base": "Mallard",
+  "classe": "avion",
+  "serie": "Leonida Man",
+  "emplacement": "Lapwing Mallard with a unique livery. Awarded for completing knife flight stunts.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-dragon-mallard.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-177",
+   "o-standout-vehicle-315"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Black Dragon Maverick",
+  "fabricant": "Buckingham",
+  "modele_base": "Maverick",
+  "classe": "hélicoptère",
+  "serie": "Leonida Man",
+  "emplacement": "Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-dragon-maverick.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-176"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-maverick"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-maverick",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Blazin' Phoenix",
+  "fabricant": "Imponte",
+  "modele_base": "Phoenix '77",
+  "classe": "muscle",
+  "serie": "Ripped & Shredded",
+  "emplacement": "'77 Imponte Phoenix belonging to a weed dealer, stolen from a police impound by Jason and Cal in the Chapter 1 mission Unwanted Attention. Reward for Cal's fishing challenges: after the last one (a giant cobia off Ocean Beach), talk to Joey at Coastal Auto Care. The car is in the yard.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blazin-phoenix.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-287"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "imponte-phoenix-bloodbath"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Blood Fever Sovereign",
+  "fabricant": "Western",
+  "modele_base": "Sovereign 107",
+  "classe": "moto",
+  "serie": "Hot Rods",
+  "emplacement": "Western Sovereign 107 augmented with hot rod mods and a bespoke livery. Found in a garage in La Perle.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blood-fever-sovereign.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-211"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "western-sovereign-107"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/blood-fever-sovereign",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Blue Silk Walton",
+  "fabricant": "Declasse",
+  "modele_base": "Walton '81",
+  "classe": "pick-up",
+  "serie": "Donks",
+  "emplacement": "Donk made from an '81 Declasse Walton with a pearlescent finish and gold trim, discovered in a Rockridge parking lot.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blue-silk-walton.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-227"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "declasse-walton-81"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/blue-silk-walton",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Bogskimmer Sea Sparrow",
+  "fabricant": "Nagasaki",
+  "modele_base": "Sea Sparrow",
+  "classe": "hélicoptère",
+  "serie": "Swamp Style",
+  "emplacement": "Nagasaki Sea Sparrow helicopter with a unique swamp-themed color scheme. Found at a dock in Buckskin Swamp.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bogskimmer-sea-sparrow.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-234"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Booty Bang Cavalcade",
+  "fabricant": "Albany",
+  "modele_base": "Cavalcade XL",
+  "classe": "SUV",
+  "serie": "Clout Chaser",
+  "emplacement": "Albany Cavalcade XL advertising America's #1 porn site. Parked at the home of the company's founder in Peacock Estates.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-bang-cavalcade.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-275"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-cavalcade-xl"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/booty-bang-cavalcade",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Booty Bang Nimbus",
+  "fabricant": "Lapwing",
+  "modele_base": "Nimbus",
+  "classe": "avion",
+  "serie": "Clout Chaser",
+  "emplacement": "Lapwing Nimbus owned by adult entertainment company Booty Bang. Found in a hangar at VCIA.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-bang-nimbus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-255"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "lapwing-nimbus"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/booty-bang-nimbus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Booty FCR 1000",
+  "fabricant": "Übermacht",
+  "modele_base": "FCR 1000",
+  "classe": "moto",
+  "serie": "Blinged Up",
+  "emplacement": "Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-fcr-1000.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-269"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "ubermacht-fcr-1000"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Bret's Rebel",
+  "fabricant": "Karin",
+  "modele_base": "Rebel '84",
+  "classe": "pick-up",
+  "serie": "All-Terrain",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": "Bret's Hunting Decks (Chapter 2)",
+  "deblocage": "A gift from Bret for completing all 15 of his Target Decks in Bret's Hunting Decks .",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/brets-rebel.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "karin-rebel-84"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/brets-rebel",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Broken Oak Bobcat",
+  "fabricant": "Declasse",
+  "modele_base": "Bobcat 500 '55",
+  "classe": "muscle",
+  "serie": "Hot Rods",
+  "emplacement": "One-off '55 Declasse Bobcat 500 with hot rod mods and a unique livery, discovered outside a ranch in North Leonard County.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/broken-oak-bobcat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-161"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/broken-oak-bobcat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Bullion Gauntlet",
+  "fabricant": "Bravado",
+  "modele_base": "Gauntlet Custom '69",
+  "classe": "muscle",
+  "serie": "Ripped & Shredded",
+  "emplacement": "Open the SCOOP container to find it.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bullion-gauntlet.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-308"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-gauntlet-custom-69"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Burning Cypher",
+  "fabricant": "Übermacht",
+  "modele_base": "Cypher",
+  "classe": "coupé",
+  "serie": "Stock Car",
+  "emplacement": null,
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/burning-cypher.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "ubermacht-cypher"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/burning-cypher",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Buttermilk Comet Retro",
+  "fabricant": "Pfister",
+  "modele_base": "Comet '88",
+  "classe": "sportive",
+  "serie": "Blinged Up",
+  "emplacement": "'88 Pfister Comet, customized with a flamboyant gold and cream design. Found at a mansion on the Capri coast.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/buttermilk-comet-retro.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-249"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "pfister-comet-88"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/buttermilk-comet-retro",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Camo Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Swamp Style",
+  "emplacement": "Unique Maibatsu Caddy with a jungle camo finish, decorated with American flags. Found by a hut in Buckskin Swamp.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/camo-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-220"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/camo-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Candyman Scorcher",
+  "fabricant": "Del Perro",
+  "modele_base": "Scorcher",
+  "classe": "vélo",
+  "serie": "Pedal Power",
+  "emplacement": "Del Perro Scorcher with a striking purple finish, discovered outside a Port Gellhorn convenience store. Pink bike parked in front of Sarena's Bargain Store.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/candyman-scorcher.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-139"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/candyman-scorcher",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Celebration Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy '82",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": "Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/celebration-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-164"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/celebration-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cellerica Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cellerica-caddy.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cellerica Shamal",
+  "fabricant": "Buckingham",
+  "modele_base": "Shamal",
+  "classe": "avion",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cellerica-shamal.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-197"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-shamal"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cereza Manana",
+  "fabricant": "Albany",
+  "modele_base": "Manana '77",
+  "classe": "muscle",
+  "serie": "Lowriders",
+  "emplacement": "Classic lowrider found at a crime scene in Ocean Beach. Built out of a '77 Albany Manana.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cereza-manana.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-246"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-manana-77"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Chameleon Elegy",
+  "fabricant": "Annis",
+  "modele_base": "Elegy '90",
+  "classe": "coupé",
+  "serie": "Street Racer",
+  "emplacement": "Iridescent '90 Annis Elegy prepped for racing, found behind some condos in Ocean Beach. A member reports it only appears at night.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/chameleon-elegy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-231"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "annis-elegy-90"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/chameleon-elegy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cheshire Rebel",
+  "fabricant": "Karin",
+  "modele_base": "Rebel '84",
+  "classe": "pick-up",
+  "serie": "Demolition Derby",
+  "emplacement": "'84 Karin Rebel with a distinctive DIY paint job, found in a garage near Port Gellhorn. Customized specifically for demolition events.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cheshire-rebel.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "karin-rebel-84"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cheshire-rebel",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Chrome Street Blazer",
+  "fabricant": "Nagasaki",
+  "modele_base": "Street Blazer",
+  "classe": "moto",
+  "serie": "All-Terrain",
+  "emplacement": "Found inside the SCOOP Container at the construction site.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/chrome-street-blazer.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-297"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/chrome-street-blazer",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Citrus Ganado",
+  "fabricant": "Vapid",
+  "modele_base": "Ganado '70",
+  "classe": "muscle",
+  "serie": "Ripped & Shredded",
+  "emplacement": "Modded '70 Vapid Ganado with a distinctive livery and exposed air filters. Found at a residence near Capri.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/citrus-ganado.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-257"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-ganado"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/citrus-ganado",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cold Case L35P",
+  "fabricant": "Lure Predator",
+  "modele_base": "L35P",
+  "classe": "bateau",
+  "serie": "Law & Order",
+  "emplacement": "Police Lure Predator L35P, lost to the swamps of Watson Bay.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cold-case-l35p.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-285"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "lure-predator-l35p"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cotton Candy Devanity",
+  "fabricant": "Albany",
+  "modele_base": "DeVanity '59",
+  "classe": "muscle",
+  "serie": "Girlypop",
+  "emplacement": "'59 Albany Devanity with a stylish custom finish. Parked in a garage at a large property in Waning Sands.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cotton-candy-devanity.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-198"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-devanity-59"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Crushed Velvet Double-T",
+  "fabricant": "Dinka",
+  "modele_base": "Double-T",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "Track-ready Dinka Double-T with a unique design, parked near the Sound4Sound recording studio in Stockyard.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/crushed-velvet-double-t.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-208"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dinka-double-t"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cuban Hermes",
+  "fabricant": "Albany",
+  "modele_base": "Hermes '50",
+  "classe": "muscle",
+  "serie": "Throwback",
+  "emplacement": "Inside a yellow SCOOP Container, requires the cutter tool. Push the red container in front of it out of the way with a vehicle to get in.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Standard",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cuban-hermes.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-298"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-hermes-50"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Cultist Nightblade",
+  "fabricant": "Western",
+  "modele_base": "Nightblade",
+  "classe": "moto",
+  "serie": "Chopper",
+  "emplacement": "Custom Western Nightblade with a distinctive green finish, found in a Salton warehouse.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cultist-nightblade.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-251"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "western-nightblade"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/cultist-nightblade",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dante's Vitello",
+  "fabricant": "Pegassi",
+  "modele_base": "Vitello",
+  "classe": "supercar",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Unique Pegassi Vitello with a custom finish, discovered at Dante Fresh's mansion on Starfish Island.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dantes-vitello.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-248"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "pegassi-vitello"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Darkling Dominator",
+  "fabricant": "Vapid",
+  "modele_base": "Dominator ASP",
+  "classe": "muscle",
+  "serie": "Stock Car",
+  "emplacement": "Vapid Dominator found at Gellhorn International Raceway. Customized for track racing with an iridescent finish.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/darkling-dominator.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-204"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-dominator-asp"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/darkling-dominator",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Diamond Jubilee",
+  "fabricant": "Buckingham",
+  "modele_base": "Jubilee",
+  "classe": "SUV",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Luxuriously appointed Buckingham Jubilee, found by a megamansion in Leaf Links. To open the garage, ram away the musical equipment in front of it until the prompt appears.",
+  "acces": "sans clé (cloneur de clé)",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Advanced",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/diamond-jubilee.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-201",
+   "o-standout-vehicle-300"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-jubilee"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/diamond-jubilee",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dirt Rocket Zombie Bobber",
+  "fabricant": "Western",
+  "modele_base": "Zombie Bobber",
+  "classe": "moto",
+  "serie": "All-Terrain",
+  "emplacement": "One-of-a-kind Western Zombie Bobber found outside a cabin near Mount Kalaga. Customized with extra-thick tires for off-roading.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Advanced",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dirt-rocket-zombie-bobber.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-155"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DIY Chavos",
+  "fabricant": "Dinka",
+  "modele_base": "Chavos XS",
+  "classe": "berline",
+  "serie": "Leonida Man",
+  "emplacement": "One-off Dinka Chavos XS with a DIY paint job. Parked outside an apartment building in La Perle.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/diy-chavos.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-221"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dinka-chavos-xs"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/diy-chavos",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dogfight FCR",
+  "fabricant": "Übermacht",
+  "modele_base": "FCR 1000",
+  "classe": "moto",
+  "serie": "Retro",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dogfight-fcr.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "ubermacht-fcr-1000"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dogfight-fcr",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dolce Vita RSX",
+  "fabricant": "Grotti",
+  "modele_base": "Itali RSX",
+  "classe": "supercar",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Custom modded Grotti Itali RSX with a distinctly Italian design, found at a luxury villa on Rialto Islands. A member reports the car can respawn even if you already own it.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Standard",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dolce-vita-rsx.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-224"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "grotti-itali-rsx"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Donk Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": "One-of-a kind Maibatsu Boomazoom with a donk conversion. Discovered by the coast in Vice Beach.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-191"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/donk-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Donk Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": "Tricked-out Maibatsu Caddy with raised suspension and XL wheels. Found at Dwindle Wood Retirement Community.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-189"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/donk-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Donk Verus",
+  "fabricant": "Dinka",
+  "modele_base": "Verus",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": "Inside a SCOOP container next to the water.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-verus.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "dinka-verus"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/donk-verus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dot Matrix Dibnah",
+  "fabricant": "Calder",
+  "modele_base": "Dibnah",
+  "classe": "bateau",
+  "serie": "Fine Art",
+  "emplacement": "Unique Calder Dibnah, customized with a colorful pop art finish. Found docked at Rialto Islands.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dot-matrix-dibnah.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-219"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dot-matrix-dibnah",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Dragonfly Volatus",
+  "fabricant": "Buckingham",
+  "modele_base": "Volatus",
+  "classe": "hélicoptère",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Unique Buckingham Volatus with a pearlescent finish, found atop New Quay Plaza in Downtown.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dragonfly-volatus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-265"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DriveShaft Banshee",
+  "fabricant": "Bravado",
+  "modele_base": "Banshee",
+  "classe": "sportive",
+  "serie": "DriveShaft Famous",
+  "emplacement": "Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet. In the junkyard.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-banshee.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-103",
+   "o-standout-vehicle-284"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-banshee"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-banshee",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DriveShaft Gauntlet",
+  "fabricant": "Bravado",
+  "modele_base": "Gauntlet Custom '69",
+  "classe": "muscle",
+  "serie": "DriveShaft Famous",
+  "emplacement": "Severely rusted '69 Bravado Gauntlet Custom. A family heirloom discovered at the home of Sid Thompson in Grayson. Members report it only spawns after exploring the abandoned house (pet cemetery Easter egg).",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-gauntlet.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-156"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-gauntlet-custom-69"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DriveShaft Journey",
+  "fabricant": "Osprey",
+  "modele_base": "Journey '78",
+  "classe": "fourgon",
+  "serie": "DriveShaft Famous",
+  "emplacement": "Unique '78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-journey.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-280"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "osprey-journey-78"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-journey",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DriveShaft Sovereign",
+  "fabricant": "Western",
+  "modele_base": "Sovereign 107",
+  "classe": "moto",
+  "serie": "DriveShaft Famous",
+  "emplacement": "Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-sovereign.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-237"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "western-sovereign-107"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-sovereign",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "DriveShaft Youga",
+  "fabricant": "Bravado",
+  "modele_base": "Youga XL '79",
+  "classe": "fourgon",
+  "serie": "DriveShaft Famous",
+  "emplacement": "'79 Bravado Youga XL with a custom livery. Kept by Jillian Jones at her residence in Millport and has seen a lot of use.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-youga.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-160"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-youga-xl-79"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-youga",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Emerald Zombie Bobber",
+  "fabricant": "Western",
+  "modele_base": "Zombie Bobber",
+  "classe": "moto",
+  "serie": "Chopper",
+  "emplacement": "Western Zombie Bobber with a striking green finish. Found behind a residence in Grayson.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/emerald-zombie-bobber.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-157"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/emerald-zombie-bobber",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Emilio's Lectro",
+  "fabricant": "Principe",
+  "modele_base": "Lectro",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "Bespoke Principe Lectro with a custom livery and racing mods, discovered at Emilio's Auto Center in Rockridge.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/emilios-lectro.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-106"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "principe-lectro"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Erotic Journey",
+  "fabricant": "Osprey",
+  "modele_base": "Journey '78",
+  "classe": "fourgon",
+  "serie": "Leonida Man",
+  "emplacement": "Well-used '78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/erotic-journey.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-171",
+   "o-standout-vehicle-277"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "osprey-journey-78"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/erotic-journey",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Fatstaks Dubsta",
+  "fabricant": "Benefactor",
+  "modele_base": "Dubsta",
+  "classe": "SUV",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Imposing, high-end Benefactor Dubsta discovered at a luxury residence on Starfish Island.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/fatstaks-dubsta.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-250"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "benefactor-dubsta"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/fatstaks-dubsta",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Final Chapter Avarus",
+  "fabricant": "LCC",
+  "modele_base": "Avarus",
+  "classe": "moto",
+  "serie": "Chopper",
+  "emplacement": "LCC Avarus bearing the flag of the Final Chapter. Parked outside a suburban home in Ambrosia.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/final-chapter-avarus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-180"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "lcc-avarus"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/final-chapter-avarus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Flamingo Bobcat",
+  "fabricant": "Declasse",
+  "modele_base": "Bobcat XL '84",
+  "classe": "pick-up",
+  "serie": "Leonida Man",
+  "emplacement": "'84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flamingo-bobcat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-267"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "declasse-bobcat-xl-84"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Flipside Enduro",
+  "fabricant": "Dinka",
+  "modele_base": "Enduro '72",
+  "classe": "moto",
+  "serie": "All-Terrain",
+  "emplacement": "Found inside the SCOOP container.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flipside-enduro.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-303"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dinka-enduro"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/flipside-enduro",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Flower Child Woodland",
+  "fabricant": "Schyster",
+  "modele_base": "Woodland '85",
+  "classe": "berline",
+  "serie": "Fine Art",
+  "emplacement": "'85 Schyster Woodland covered in hippy designs and bumper stickers. Parked by a psychic's parlor in Key Lento.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flower-child-woodland.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-095"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "schyster-woodland-85"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/flower-child-woodland",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Gator Shack Bison",
+  "fabricant": "Bravado",
+  "modele_base": "Bison 900 '95",
+  "classe": "pick-up",
+  "serie": "Swamp Style",
+  "emplacement": "'95 Bravado Bison 900 used for deliveries and advertising by a gator meat restaurant in Big Pine. Parked at the Gator Shack.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gator-shack-bison.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-108"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-bison-900-95"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Getaway Grouse",
+  "fabricant": "Willard",
+  "modele_base": "Grouse '92",
+  "classe": "berline",
+  "serie": "Demolition Derby",
+  "emplacement": "'92 Willard Grouse converted for demolition races, found in a garage in Ambrosia.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/getaway-grouse.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-178"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "willard-grouse-92"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/getaway-grouse",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Gilded Dubsta",
+  "fabricant": "Benefactor",
+  "modele_base": "Dubsta",
+  "classe": "SUV",
+  "serie": "Blinged Up",
+  "emplacement": "Heavily customized Benefactor Dubsta with a rich gold finish. Found at a wealthy residence on Starfish Island. Solid gold, in the garage next to two gold jet skis. Needs the key cloner and has a standard tracker.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gilded-dubsta.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-128"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "benefactor-dubsta"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "GILF Windsor",
+  "fabricant": "Buckingham",
+  "modele_base": "Windsor Drop",
+  "classe": "coupé",
+  "serie": "Girlypop",
+  "emplacement": "Buckingham Windsor Drop with a custom paint job. Discovered outside a luxury residence in Capri. A pink Windsor with whitewall tyres, on the driveway.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gilf-windsor.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-289"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-windsor-drop"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/gilf-windsor",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Glacier Erode",
+  "fabricant": "Del Perro",
+  "modele_base": "Erode",
+  "classe": "vélo",
+  "serie": "Pedal Power",
+  "emplacement": "Custom Del Perro Erode with a sparkling blue paint job. Found in the back of a store in Port Gellhorn.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glacier-erode.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-190"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/glacier-erode",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Glamor Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Blinged Up",
+  "emplacement": "One-off Maibatsu Caddy with a flashy gold finish. Discovered at Mount Hailes Country Club.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glamor-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-169"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/glamor-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Glitterbomb APOC",
+  "fabricant": "Übermacht",
+  "modele_base": "Apoc",
+  "classe": "coupé",
+  "serie": "Girlypop",
+  "emplacement": "Unique Übermacht APOC with a sparkling custom finish, found at a suburban residence in Belville.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glitterbomb-apoc.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-202"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "ubermacht-apoc"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Gold Scarab Windsor",
+  "fabricant": "Buckingham",
+  "modele_base": "Windsor Drop",
+  "classe": "coupé",
+  "serie": "Blinged Up",
+  "emplacement": "Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gold-scarab-windsor.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-129"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-windsor-drop"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/gold-scarab-windsor",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Gravekeeper Walton",
+  "fabricant": "Declasse",
+  "modele_base": "Walton '81",
+  "classe": "pick-up",
+  "serie": "Demolition Derby",
+  "emplacement": "'81 Declasse Walton with a ghoulish appearance. Found behind a house in Grayson.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "aucun",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gravekeeper-walton.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-158"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "declasse-walton-81"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/gravekeeper-walton",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Hellraiser Avarus",
+  "fabricant": "LCC",
+  "modele_base": "Avarus",
+  "classe": "moto",
+  "serie": "Chopper",
+  "emplacement": "Striking, one-of-a-kind LCC Avarus with a custom finish. Discovered outside a bar in Millport. A member reports it does not spawn while the Final Chapter robbery is in progress.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hellraiser-avarus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-159"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "lcc-avarus"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/hellraiser-avarus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Henshaw Rhode",
+  "fabricant": "Rugger",
+  "modele_base": "Rhode",
+  "classe": "bateau",
+  "serie": "Patriot",
+  "emplacement": "One-off Rugger Rhode endorsing Erin Henshaw for mayor of Ambrosia. Found at Lake Leonida.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/henshaw-rhode.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-174"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "rugger-rhode"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/henshaw-rhode",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Honeycomb Emerus",
+  "fabricant": "Progen",
+  "modele_base": "Emerus",
+  "classe": "supercar",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Modified Progen Emerus with a honeycomb design, found at Dolos Exotic Car Rental.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/honeycomb-emerus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-235"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "progen-emerus-royal-ruby"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Hung Carbon RS",
+  "fabricant": "Nagasaki",
+  "modele_base": "Carbon RS",
+  "classe": "moto",
+  "serie": "Fine Art",
+  "emplacement": "Vandalized Nagasaki Carbon RS. Found hanging from a tree near a biker bar in Belville.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "aucun",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hung-carbon-rs.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "nagasaki-carbon-rs"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Independence Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Patriot",
+  "emplacement": "A mobility scooter with a patriotic livery, parked outside the building, in the corner of the carpark.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/independence-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-302"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/independence-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Interdimensional Youga",
+  "fabricant": "Bravado",
+  "modele_base": "Youga '74",
+  "classe": "fourgon",
+  "serie": "Fine Art",
+  "emplacement": "Standout vehicle spot.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/interdimensional-youga.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-310"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-youga-74"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/interdimensional-youga",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Jackals Caracara",
+  "fabricant": "Vapid",
+  "modele_base": "Caracara 4x4",
+  "classe": "pick-up",
+  "serie": "Clout Chaser",
+  "emplacement": "Vapid Caracara 4x4 with a unique livery advertising the Capri City Jackals. Found in their hometown stadium.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/jackals-caracara.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-264"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-caracara-4x4"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/jackals-caracara",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Jackals Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Clout Chaser",
+  "emplacement": "Maibatsu Sanchez with a Capri City Jackals livery. Discovered at a motocross track in Waning Sands.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/jackals-sanchez.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-168"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/jackals-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "KD's SFB 1000",
+  "fabricant": "Nagasaki",
+  "modele_base": "SFB 1000",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kds-sfb-1000.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/kds-sfb-1000",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Kinetic Dominator",
+  "fabricant": "Vapid",
+  "modele_base": "Dominator ASP",
+  "classe": "muscle",
+  "serie": "Street Racer",
+  "emplacement": "Vapid Dominator with a custom paint job, modded to racing specifications. Found in a parking garage in Rockridge.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kinetic-dominator.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-233"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-dominator-asp"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/kinetic-dominator",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "King of Swing Youga",
+  "fabricant": "Bravado",
+  "modele_base": "Youga '74",
+  "classe": "fourgon",
+  "serie": "Fine Art",
+  "emplacement": "'74 Bravado Youga sprayed in bright floral patterns. Found at an RV park in Watson Bay.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/king-of-swing-youga.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-281"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-youga-74"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/king-of-swing-youga",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Kowaachobee Airboat",
+  "fabricant": "Airgator",
+  "modele_base": "Airboat 09",
+  "classe": "bateau",
+  "serie": "Swamp Style",
+  "emplacement": "Airgator Airboat 09 advertising Kowaachobee Native American Village. Found at a viewing platform in Buckskin Swamp.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kowaachobee-airboat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-213"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "airgator-airboat-09"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/kowaachobee-airboat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Lacewing Maverick",
+  "fabricant": "Buckingham",
+  "modele_base": "Maverick",
+  "classe": "hélicoptère",
+  "serie": "Law & Order",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lacewing-maverick.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "buckingham-maverick"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/lacewing-maverick",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Lipgloss Vitello",
+  "fabricant": "Pegassi",
+  "modele_base": "Vitello",
+  "classe": "supercar",
+  "serie": "Girlypop",
+  "emplacement": "Pegassi Vitello with a flamboyant custom design. Discovered at Dolos Exotic Car Rental.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lipgloss-vitello.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-236"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "pegassi-vitello"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/lipgloss-vitello",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Love Buggy Outlaw",
+  "fabricant": "Mer-Can",
+  "modele_base": "Outlaw",
+  "classe": "tout-terrain",
+  "serie": "Mudder",
+  "emplacement": "Unique Mer-Can Outlaw found in a garage in Port Gellhorn. Comes with a custom livery. In the garage.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/love-buggy-outlaw.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "mer-can-outlaw"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/love-buggy-outlaw",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Love Fist Shamal",
+  "fabricant": "Buckingham",
+  "modele_base": "Shamal",
+  "classe": "avion",
+  "serie": "Throwback",
+  "emplacement": "Buckingham Shamal covered in branding for legendary rockers Love Fist. Discovered in a hangar at VCIA.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/love-fist-shamal.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-256"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-shamal"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/love-fist-shamal",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Lowrider Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": "Custom Maibatsu Boomazoom somewhat resembling a lowrider. Found parked at Dwindle Wood.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lowrider-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-187"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/lowrider-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Lowrider Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": "Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lowrider-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-192"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/lowrider-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Malibu Zombie Bobber",
+  "fabricant": "Western",
+  "modele_base": "Zombie Bobber",
+  "classe": "moto",
+  "serie": "Throwback",
+  "emplacement": "Western Zombie Bobber with a distinctly 1980s livery. Found after a strange experience at a power plant.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/malibu-zombie-bobber.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-217",
+   "o-standout-vehicle-313"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Memorial Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "Custom Maibatsu Sanchez modded for performance. Formerly belonged to a murder victim found in Waning Sands. A member reports it only spawned after the serial killer quest.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/memorial-sanchez.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-195"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/memorial-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Millionaire BMX",
+  "fabricant": "Tuff",
+  "modele_base": "BMX",
+  "classe": "vélo",
+  "serie": "Pedal Power",
+  "emplacement": "Tuff BMX with a unique gold paint job. Found behind a payday loans store in Little Cuba.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/millionaire-bmx.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-244"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "tuff-bmx"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/millionaire-bmx",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Mojito Tempesta",
+  "fabricant": "Pegassi",
+  "modele_base": "Tempesta",
+  "classe": "supercar",
+  "serie": "Street Racer",
+  "emplacement": "Pegassi Tempesta with a distinctive custom livery. Found outside a hotel in Tequesta Retreat.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/mojito-tempesta.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-271"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "pegassi-tempesta"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/mojito-tempesta",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Monster Futo",
+  "fabricant": "Karin",
+  "modele_base": "Futo '85",
+  "classe": "coupé",
+  "serie": "Leonida Man",
+  "emplacement": "Inside the SCOOP shipping container. Dark turquoise Futo with yellow and black stripes, lift kit and off-road tyres.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/monster-futo.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-305"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "karin-futo-85"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/monster-futo",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Mosaic Dibnah",
+  "fabricant": "Calder",
+  "modele_base": "Dibnah",
+  "classe": "bateau",
+  "serie": "Ultra-Luxe",
+  "emplacement": "Striking Calder Dibnah with a unique design, found at a dock on Dalton Island.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/mosaic-dibnah.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-273"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/mosaic-dibnah",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Muckspreader Bandito",
+  "fabricant": "BF",
+  "modele_base": "Bandito '77",
+  "classe": "tout-terrain",
+  "serie": "All-Terrain",
+  "emplacement": "Heavily customized all-terrain '77 BF Bandito with huge rear tyres and extra thrust, in a container in the Hamlet junkyard.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/muckspreader-bandito.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-309"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bf-bandito-77"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/muckspreader-bandito",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Murica Dominator",
+  "fabricant": "Vapid",
+  "modele_base": "Dominator ASP",
+  "classe": "muscle",
+  "serie": "Stock Car",
+  "emplacement": "Vapid Dominator ASP optimized for racing with a patriotic paint job. Discovered at Ambrosia Raceway Park.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/murica-dominator.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-173",
+   "o-standout-vehicle-295"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-dominator-asp"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/murica-dominator",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Narcos Cavalcade",
+  "fabricant": "Albany",
+  "modele_base": "Cavalcade XL",
+  "classe": "SUV",
+  "serie": "Clout Chaser",
+  "emplacement": "Albany Cavalcade XL used to promote the Vice City Narcos. Discovered in a parking garage in Downtown. It's in the garage: easier to enter from the south side.",
+  "acces": "sans clé (cloneur de clé)",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Standard",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/narcos-cavalcade.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-243"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-cavalcade-xl"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/narcos-cavalcade",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Nugget Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Blinged Up",
+  "emplacement": "Unusual golden Maibatsu Boomazoom, found outside a mansion on Rialto Islands.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/nugget-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-226"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/nugget-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Obsidian Sovereign",
+  "fabricant": "Western",
+  "modele_base": "Sovereign 107",
+  "classe": "moto",
+  "serie": "Retro",
+  "emplacement": "One-off Western Sovereign 107 discovered in a shipping container on Draper Island. Modded for a retro look with a custom finish. Inside the SCOOP container on top of the blue containers: climb up with a bigger truck.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/obsidian-sovereign.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-293"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "western-sovereign-107"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/obsidian-sovereign",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Ocean Pearl CB69",
+  "fabricant": "Calder",
+  "modele_base": "CB69",
+  "classe": "bateau",
+  "serie": "Girlypop",
+  "emplacement": "Elegant Calder CB69 with a bespoke finish. Found at a dock in Tequesta.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ocean-pearl-cb69.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-270"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "calder-cb69"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/ocean-pearl-cb69",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Old Glory Caracara",
+  "fabricant": "Vapid",
+  "modele_base": "Caracara 4x4",
+  "classe": "pick-up",
+  "serie": "Patriot",
+  "emplacement": "One-of-a-kind Vapid Caracara 4x4 with a vivid stars and stripes finish. Parked at Allied Crystal in Ambrosia.",
+  "acces": "sans clé (cloneur de clé)",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/old-glory-caracara.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-186"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-caracara-4x4"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/old-glory-caracara",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Oxygen Zombie Bobber",
+  "fabricant": "Western",
+  "modele_base": "Zombie Bobber",
+  "classe": "moto",
+  "serie": "Hot Rods",
+  "emplacement": "Retro-styled Western Zombie Bobber with twin exhausts, discovered in a parking lot in Washington Beach.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/oxygen-zombie-bobber.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-209"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/oxygen-zombie-bobber",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pacific Manchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Manchez",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "Race-ready Maibatsu Manchez with a distinctly Leonidan color scheme, found at a gas station in South Kelly County. At the back of the shop, with a unique pink and blue paint job: enter through the back, or through reception after threatening the clerk.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pacific-manchez.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "maibatsu-manchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pacific-manchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Party Girl Penumbra",
+  "fabricant": "Maibatsu",
+  "modele_base": "Penumbra",
+  "classe": "coupé",
+  "serie": "Girlypop",
+  "emplacement": "Maibatsu Penumbra with hot pink accents and underglow. Found in a hotel parking lot in Capri.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/party-girl-penumbra.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-252"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-penumbra-ff"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/party-girl-penumbra",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Partytime Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": "Custom Maibatsu Caddy towing colorful helium balloons, discovered outside a bargain store in Port Gellhorn. Parked out front of the milk bar.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/partytime-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-104"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/partytime-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Peacock Sovereign",
+  "fabricant": "Western",
+  "modele_base": "Sovereign 107",
+  "classe": "moto",
+  "serie": "Retro",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/peacock-sovereign.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "western-sovereign-107"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/peacock-sovereign",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Peppermint Stanier",
+  "fabricant": "Vapid",
+  "modele_base": "Stanier G2",
+  "classe": "berline",
+  "serie": "Donks",
+  "emplacement": "Donk built out of a '98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/peppermint-stanier.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-225"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/peppermint-stanier",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pharaoh Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "One-off Maibatsu Sanchez specially modded for racing. Found by a residence at Wild Hog Point.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pharaoh-sanchez.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-094"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pharaoh-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pink Licorice Astron",
+  "fabricant": "Pfister",
+  "modele_base": "Astron",
+  "classe": "SUV",
+  "serie": "Girlypop",
+  "emplacement": "Pfister Astron with hot pink accents. Discovered in a garage at a house in Belville.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pink-licorice-astron.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "pfister-astron"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pink-licorice-astron",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pink Sunset Baller",
+  "fabricant": "Gallivanter",
+  "modele_base": "Baller",
+  "classe": "SUV",
+  "serie": "Blinged Up",
+  "emplacement": "Gleaming Gallivanter Baller with a custom rose gold finish. Discovered in a suburban garage in Belville. In the garage.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pink-sunset-baller.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "gallivanter-baller-ii",
+   "gallivanter-baller-st-d"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pink-sunset-baller",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pixel Elegy",
+  "fabricant": "Annis",
+  "modele_base": "Elegy '90",
+  "classe": "coupé",
+  "serie": "Street Racer",
+  "emplacement": "Custom '90 Annis Elegy with a unique design, recovered from a shipping container in Capri. Inside a yellow container at the back of the construction site: move the portable toilet and the crate with a vehicle, then use the Cut-Off Tool.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pixel-elegy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-292"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "annis-elegy-90"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pixel-elegy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pop Art Cypher",
+  "fabricant": "Übermacht",
+  "modele_base": "Cypher",
+  "classe": "coupé",
+  "serie": "Fine Art",
+  "emplacement": "One-off Übermacht Cypher with a vibrant, pop art-inspired design. Found in a parking garage in Bayside.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pop-art-cypher.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-241"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "ubermacht-cypher"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pop-art-cypher",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Preacher's Moocher",
+  "fabricant": "Willard",
+  "modele_base": "Moocher '83",
+  "classe": "fourgon",
+  "serie": "Leonida Man",
+  "emplacement": "Well-travelled '83 Willard Moocher, painted with slogans in defiance of the apocalypse. Parked on a mountain road in Moreau.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/preachers-moocher.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-150"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "willard-moocher-83"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/preachers-moocher",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Princess Jubilee",
+  "fabricant": "Buckingham",
+  "modele_base": "Jubilee",
+  "classe": "SUV",
+  "serie": "Girlypop",
+  "emplacement": "Luxurious Buckingham Jubilee, lifted and modified with thicker tires. Found at a wealthy home in Rialto Islands. In the garage.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/princess-jubilee.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-145"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "buckingham-jubilee"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/princess-jubilee",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Punk Putter Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Leonida Man",
+  "emplacement": "Flashy Maibatsu Caddy with a unique finish and XL wheels. Found at Mount Hailes Country Club.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/punk-putter-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-166"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Pussycat Mammatus",
+  "fabricant": "Lapwing",
+  "modele_base": "Mammatus",
+  "classe": "avion",
+  "serie": "Girlypop",
+  "emplacement": "Head-turning Lapwing Mammatus with a custom design and plush interior. Found in a hangar in Grassrivers.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pussycat-mammatus.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-286"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "lapwing-mammatus"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/pussycat-mammatus",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Queen Bee Paragon",
+  "fabricant": "Ascot",
+  "modele_base": "Paragon",
+  "classe": "coupé",
+  "serie": "Blinged Up",
+  "emplacement": "Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": "Found parked outside a huge property in Waning Sands, Leonard County.",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/queen-bee-paragon.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-196"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "ascot-paragon"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Rainbow Ripple L20S",
+  "fabricant": "Lure Predator",
+  "modele_base": "L20S",
+  "classe": "bateau",
+  "serie": "Clout Chaser",
+  "emplacement": "Lure Predator L20S owned by livestreamer Merman Ray, discovered by a small island in Gambit Bay.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "aucun",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rainbow-ripple-l20s.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-081"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/rainbow-ripple-l20s",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Rampant Stallion",
+  "fabricant": "Classique",
+  "modele_base": "Stallion '68",
+  "classe": "muscle",
+  "serie": "Hot Rods",
+  "emplacement": "Converted '68 Classique Stallion, found in a garage in Waning Sands. Modified with an exposed engine and supercharger. The garage door is blocked by beer kegs: kick them out of the way and break in.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rampant-stallion.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-181"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "classique-stallion-68"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Raul's Coquette Classic",
+  "fabricant": "Invetero",
+  "modele_base": "Coquette '64",
+  "classe": "muscle",
+  "serie": "Retro",
+  "emplacement": "Parked in a space by the marina in Ocean Beach.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rauls-coquette-classic.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "invetero-coquette-64"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/rauls-coquette-classic",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Red Queen Dubsta",
+  "fabricant": "Benefactor",
+  "modele_base": "Dubsta",
+  "classe": "SUV",
+  "serie": "Blinged Up",
+  "emplacement": "Opulent Benefactor Dubsta with a head-turning red and gold design. Found in a garage at a large property in Leaf Links.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/red-queen-dubsta.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-205"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "benefactor-dubsta"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/red-queen-dubsta",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Revenant Gauntlet",
+  "fabricant": "Bravado",
+  "modele_base": "Gauntlet Custom '69",
+  "classe": "muscle",
+  "serie": "Ripped & Shredded",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/revenant-gauntlet.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-096"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "bravado-gauntlet-custom-69"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/revenant-gauntlet",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Revolutionary Azure",
+  "fabricant": "Seashark",
+  "modele_base": "Azure",
+  "classe": "bateau",
+  "serie": "Patriot",
+  "emplacement": "Unique Seashark Azure with a proudly American color scheme. Parked outside a house in Key Lento.",
+  "acces": null,
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/revolutionary-azure.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/revolutionary-azure",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Rocket Slamvan",
+  "fabricant": "Vapid",
+  "modele_base": "Slamvan '56",
+  "classe": "muscle",
+  "serie": "Hot Rods",
+  "emplacement": "'56 Vapid Slamvan with a prominent supercharger and unique finish, found at a marina in Watson Bay.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rocket-slamvan.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-282"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "vapid-slamvan-56"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/rocket-slamvan",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Royal Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": "In a yellow container by the broken house.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/royal-sanchez.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/royal-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Sal's Chino",
+  "fabricant": "Dundreary",
+  "modele_base": "Chino '65",
+  "classe": "muscle",
+  "serie": "Retro",
+  "emplacement": "Custom '65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sals-chino.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-203"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dundreary-chino-65"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Sandblasted Cliffhanger",
+  "fabricant": "Western",
+  "modele_base": "Cliffhanger '72",
+  "classe": "moto",
+  "serie": "All-Terrain",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sandblasted-cliffhanger.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "western-cliffhanger"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/sandblasted-cliffhanger",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Seafoam Picador",
+  "fabricant": "Declasse",
+  "modele_base": "Picador '72",
+  "classe": "muscle",
+  "serie": "Lowriders",
+  "emplacement": "Custom lowrider made from a '72 Declasse Picador, discovered in a parking garage in Ocean Beach, on level 4.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/seafoam-picador.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-228"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/seafoam-picador",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Seashell Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Girlypop",
+  "emplacement": "Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/seashell-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-247"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/seashell-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "She's All That Blista",
+  "fabricant": "Dinka",
+  "modele_base": "Blista '85",
+  "classe": "coupé",
+  "serie": "Girlypop",
+  "emplacement": "'85 Dinka Blista with a glamorous makeover. Found parked outside a beauty supply store in Port Gellhorn.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/shes-all-that-blista.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-132"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "dinka-blista-85"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/shes-all-that-blista",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Shining Sea Squalo",
+  "fabricant": "Shitzu",
+  "modele_base": "Squalo",
+  "classe": "bateau",
+  "serie": "Patriot",
+  "emplacement": "Uniquely patriotic Shitzu Squalo, kept at a dock in Port Gellhorn by Kolt & Associates.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/shining-sea-squalo.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-179"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "shitzu-squalo"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/shining-sea-squalo",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Silver Bullet Mallard",
+  "fabricant": "Lapwing",
+  "modele_base": "Mallard",
+  "classe": "avion",
+  "serie": "Retro",
+  "emplacement": "Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/silver-bullet-mallard.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-199"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/silver-bullet-mallard",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Smokescreen Carbon RS",
+  "fabricant": "Nagasaki",
+  "modele_base": "Carbon RS",
+  "classe": "moto",
+  "serie": "Race Bikes",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/smokescreen-carbon-rs.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "nagasaki-carbon-rs"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/smokescreen-carbon-rs",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Spec Ops Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Swamp Style",
+  "emplacement": "Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/spec-ops-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-163"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/spec-ops-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Splattered Vitello",
+  "fabricant": "Pegassi",
+  "modele_base": "Vitello",
+  "classe": "supercar",
+  "serie": "Fine Art",
+  "emplacement": "Paint-sprayed Pegassi Vitello discovered outside a similarly-decorated home in Capri. In front of the house covered in paint. Scanning it unlocks the splattered paint livery for cars. If it is missing, save the game here and reload.",
+  "acces": "sans clé (cloneur de clé)",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Advanced",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/splattered-vitello.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-115"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "pegassi-vitello"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/splattered-vitello",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Springtime Sungrazer",
+  "fabricant": "Sirius",
+  "modele_base": "Sungrazer '61",
+  "classe": "berline",
+  "serie": "Retro",
+  "emplacement": "Lovingly restored '61 Sirius Sungrazer with an elegant custom finish. Found outside an antique store in Capri.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/springtime-sungrazer.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-253"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "sirius-sungrazer-61"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/springtime-sungrazer",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Status RSX",
+  "fabricant": "Grotti",
+  "modele_base": "Itali RSX",
+  "classe": "supercar",
+  "serie": "Stock Car",
+  "emplacement": "Track-ready Grotti Itali RSX with a racing livery. Found at Gellhorn International Raceway. A member found it on the back of a recovery truck here. A member reports it has a tracker.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": "Advanced",
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/status-rsx.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-290"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "grotti-itali-rsx"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/status-rsx",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Sunrise Emperor",
+  "fabricant": "Albany",
+  "modele_base": "Emperor '85",
+  "classe": "berline",
+  "serie": "Lowriders",
+  "emplacement": "Unique lowrider built out of an '85 Albany Emperor, found down an alleyway in Stockyard. Parked in the alley with the murals.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sunrise-emperor.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-114",
+   "o-standout-vehicle-299"
+  ],
+  "statut_carte": [
+   "a-verifier",
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "albany-emperor-85"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/sunrise-emperor",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Sunset Sanchez",
+  "fabricant": "Maibatsu",
+  "modele_base": "Sanchez",
+  "classe": "moto",
+  "serie": "Mudder",
+  "emplacement": "Found near the staircase.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sunset-sanchez.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "maibatsu-sanchez"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/sunset-sanchez",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Swampy Sal's Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Swamp Style",
+  "emplacement": "Maibatsu Caddy used by staff at Swampy Sal's, customized for driving on rough terrain.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/swampy-sals-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-222"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/swampy-sals-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Sweet Land Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "Patriot",
+  "emplacement": "Unusual Maibatsu Caddy with a vivid, patriotic finish. Found parked by a flea market in Ambrosia.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sweet-land-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-193"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/sweet-land-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Tactical Caddy",
+  "fabricant": "Maibatsu",
+  "modele_base": "Caddy",
+  "classe": "utilitaire",
+  "serie": "All-Terrain",
+  "emplacement": "Maibatsu Caddy, uniquely modified to handle rough terrain with a custom finish. Discovered outside a motel in Moreau.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tactical-caddy.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-154"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-caddy-82"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/tactical-caddy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Tap-Tap Walton",
+  "fabricant": "Declasse",
+  "modele_base": "Walton '81",
+  "classe": "pick-up",
+  "serie": "Fine Art",
+  "emplacement": "Striking '81 Declasse Walton covered in Haitian folk art. Discovered at a gas station in La Perle.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tap-tap-walton.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-214"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "declasse-walton-81"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/tap-tap-walton",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Thicc Esskey",
+  "fabricant": "Principe",
+  "modele_base": "Esskey",
+  "classe": "moto",
+  "serie": "All-Terrain",
+  "emplacement": "Unusually rugged Principe Esskey, specially modded for off-roading with extra-thick tires. Found at a Southside convenience store: the bike is in the garage, open the door on the west side of the shop.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/thicc-esskey.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-274"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "principe-esskey"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Thirsty Grouse",
+  "fabricant": "Willard",
+  "modele_base": "Grouse '92",
+  "classe": "berline",
+  "serie": "Demolition Derby",
+  "emplacement": "'92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau. It spawns at the pumps and is not always there.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/thirsty-grouse.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-151"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "willard-grouse-92"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/thirsty-grouse",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Tormentor Street Blazer",
+  "fabricant": "Nagasaki",
+  "modele_base": "Street Blazer",
+  "classe": "moto",
+  "serie": "Mudder",
+  "emplacement": "Custom Nagasaki Street Blazer with a hellish livery, found in an old fishing shack in Bonanza. An ATV parked in the shed.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tormentor-street-blazer.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Trash Rebel",
+  "fabricant": "Karin",
+  "modele_base": "Rebel '84",
+  "classe": "pick-up",
+  "serie": "Demolition Derby",
+  "emplacement": "'84 Karin Rebel reinforced to withstand more punishment, discovered by a trailer in Ambrosia.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/trash-rebel.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-185"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "karin-rebel-84"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/trash-rebel",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Trippin' Picador",
+  "fabricant": "Declasse",
+  "modele_base": "Picador '72",
+  "classe": "muscle",
+  "serie": "Fine Art",
+  "emplacement": "'72 Declasse Picador painted with a psychedelic design, found at a farm in Frogswater.",
+  "acces": null,
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/trippin-picador.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-182"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/trippin-picador",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Will O' The Wisp Airboat",
+  "fabricant": "Airgator",
+  "modele_base": "Airboat 09",
+  "classe": "bateau",
+  "serie": "Swamp Style",
+  "emplacement": "Customized Airgator Airboat 09 with eye-catching flame decals. Found at a dock in Buckskin Swamp.",
+  "acces": "clé",
+  "conservable": "non",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/will-o-the-wisp-airboat.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-207"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "airgator-airboat-09"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/will-o-the-wisp-airboat",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Wyman's Dominator Buggy",
+  "fabricant": "Vapid",
+  "modele_base": "Dominator Buggy '67",
+  "classe": "tout-terrain",
+  "serie": "Mudder",
+  "emplacement": "Custom '67 Vapid Dominator Buggy, lifted and modded by Wyman for competition at the mud club. Ultimate Edition reward.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": "Ultimate Edition",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/wymans-dominator-buggy.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [],
+  "source": "https://www.gtabase.com/gta-6/vehicles/wymans-dominator-buggy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Yago's Elegy",
+  "fabricant": "Annis",
+  "modele_base": "Elegy '90",
+  "classe": "coupé",
+  "serie": "Street Racer",
+  "emplacement": null,
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": "Brother to Brother (Chapter 3)",
+  "deblocage": "Yago's own car, which you get to keep at the end of Brother to Brother .",
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/yagos-elegy.jpg",
+  "reperes_carte": [],
+  "statut_carte": [],
+  "fiche_modele_base": [
+   "annis-elegy-90"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/yagos-elegy",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ },
+ {
+  "nom": "Yesteryear Boomazoom",
+  "fabricant": "Maibatsu",
+  "modele_base": "Boomazoom",
+  "classe": "moto",
+  "serie": "Leonida Man",
+  "emplacement": "Retro Maibatsu Boomazoom, worn by heavy use. Discovered behind a thrift store in Port Gellhorn.",
+  "acces": "clé",
+  "conservable": "oui",
+  "frais_enregistrement": null,
+  "revente": null,
+  "traceur": null,
+  "mission": null,
+  "deblocage": null,
+  "image": "https://www.gtabase.com/images/gta-6/vehicles/standouts/yesteryear-boomazoom.jpg",
+  "reperes_carte": [
+   "o-standout-vehicle-122"
+  ],
+  "statut_carte": [
+   "a-verifier"
+  ],
+  "fiche_modele_base": [
+   "maibatsu-boomazoom"
+  ],
+  "source": "https://www.gtabase.com/gta-6/vehicles/yesteryear-boomazoom",
+  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+ }
+]

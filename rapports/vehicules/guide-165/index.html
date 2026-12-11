@@ -1,0 +1,1356 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Guide des véhicules uniques (prototype)</title>
+<style>
+:root{--bg:#fff;--fg:#14141a;--mut:#666;--line:#e4e4ea;--acc:#d6336c}
+@media (prefers-color-scheme:dark){:root{--bg:#111116;--fg:#eee;--mut:#999;--line:#2a2a33}}
+body{margin:0;font:15px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:1200px;margin:auto;padding:16px}
+h1{font-size:1.5rem;margin:.2em 0} .bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;position:sticky;top:0;background:var(--bg);padding:8px 0}
+input[type=search],select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+input[type=search]{flex:1 1 220px} .prog{font-weight:600}
+table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;color:var(--mut);text-transform:uppercase} small,.nd{color:var(--mut)} a{color:var(--acc)}
+.note{background:#fff4e5;color:#5c3b00;padding:10px;border-radius:8px}
+@media (max-width:760px){thead{display:none} tr{display:block;border-bottom:1px solid var(--line);padding:8px 0} td{display:block;border:0;padding:2px 0} td:first-child{float:right} td[data-l]::before{content:attr(data-l) ' : ';color:var(--mut);font-size:.85em} .bar select{flex:1 1 45%}}
+</style></head><body><main>
+<h1>Véhicules uniques : guide et progression</h1>
+<p class="note">Prototype interne, non publié (gel SEO jusqu'au 24/12). Données d'une seule source (GTABase) : tout est « indicatif » tant qu'une deuxième source ne confirme pas. Emplacements encore en anglais : traduction à relire avant publication. Les cases cochées utilisent la même liste que la carte et le garage virtuel (« lg:carte-trouves »), donc synchronisée avec le compte.</p>
+<div class="bar"><input type="search" id="q" placeholder="Rechercher un véhicule…">
+<select id="serie"><option value="">Toutes les séries</option><option>All-Terrain</option><option>Blinged Up</option><option>Chopper</option><option>Clout Chaser</option><option>Demolition Derby</option><option>Donks</option><option>DriveShaft Famous</option><option>Fine Art</option><option>Girlypop</option><option>Hot Rods</option><option>Law &amp; Order</option><option>Leonida Man</option><option>Lowriders</option><option>Mudder</option><option>Patriot</option><option>Pedal Power</option><option>Race Bikes</option><option>Retro</option><option>Ripped &amp; Shredded</option><option>Stock Car</option><option>Street Racer</option><option>Swamp Style</option><option>Throwback</option><option>Ultra-Luxe</option></select>
+<select id="garde"><option value="">Conservables et décoratifs</option><option value="oui">Conservables</option><option value="non">Décoratifs (non enregistrables)</option></select>
+<select id="vu"><option value="">Tous</option><option value="0">À trouver</option><option value="1">Trouvés</option></select>
+<span class="prog" id="prog"></span></div>
+<table><thead><tr><th></th><th>Véhicule</th><th>Série</th><th>Emplacement / déblocage</th><th>Conservable</th><th>Traceur</th><th>Fiches</th><th>Fiabilité</th></tr></thead>
+<tbody><tr data-serie="All-Terrain" data-garde="oui" data-carte="0" data-id="" data-q="bret&#x27;s rebel karin rebel &#x27;84">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Karin Bret&#x27;s Rebel</b><br><small>pick-up · base Rebel &#x27;84</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">non renseigné <small>· mission : Bret&#x27;s Hunting Decks (Chapter 2)</small></td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/karin-rebel-84/">karin-rebel-84</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-297" data-q="chrome street blazer nagasaki street blazer">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Nagasaki Chrome Street Blazer</b><br><small>moto · base Street Blazer</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">Found inside the SCOOP Container at the construction site.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-297">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-155" data-q="dirt rocket zombie bobber western zombie bobber">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Dirt Rocket Zombie Bobber</b><br><small>moto · base Zombie Bobber</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">One-of-a-kind Western Zombie Bobber found outside a cabin near Mount Kalaga. Customized with extra-thick tires for off-roading.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">Advanced</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-155">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-303" data-q="flipside enduro dinka enduro &#x27;72">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dinka Flipside Enduro</b><br><small>moto · base Enduro &#x27;72</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">Found inside the SCOOP container.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-enduro/">dinka-enduro</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-303">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-309" data-q="muckspreader bandito bf bandito &#x27;77">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>BF Muckspreader Bandito</b><br><small>tout-terrain · base Bandito &#x27;77</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">Heavily customized all-terrain &#x27;77 BF Bandito with huge rear tyres and extra thrust, in a container in the Hamlet junkyard.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bf-bandito-77/">bf-bandito-77</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-309">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="0" data-id="" data-q="sandblasted cliffhanger western cliffhanger &#x27;72">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Western Sandblasted Cliffhanger</b><br><small>moto · base Cliffhanger &#x27;72</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-cliffhanger/">western-cliffhanger</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="non" data-carte="1" data-id="o-standout-vehicle-154" data-q="tactical caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Tactical Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">Maibatsu Caddy, uniquely modified to handle rough terrain with a custom finish. Discovered outside a motel in Moreau.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-154">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="All-Terrain" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-274" data-q="thicc esskey principe esskey">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Principe Thicc Esskey</b><br><small>moto · base Esskey</small></td>
+<td data-l="Série">All-Terrain</td>
+<td data-l="Où">Unusually rugged Principe Esskey, specially modded for off-roading with extra-thick tires. Found at a Southside convenience store: the bike is in the garage, open the door on the west side of the shop.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/principe-esskey/">principe-esskey</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-274">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="non" data-carte="1" data-id="o-standout-vehicle-304" data-q="ambergris torlan calder torlan">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Calder Ambergris Torlan</b><br><small>bateau · base Torlan</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Walk through the door: the boat is in the middle of the room.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-304">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="0" data-id="" data-q="big shot baller-std gallivanter baller st-d">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Gallivanter Big Shot Baller-STD</b><br><small>SUV · base Baller ST-D</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Gallivanter Baller ST-D with XL gold wheels. Found by a luxury apartment building in Washington Beach.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/gallivanter-baller-st-d/">gallivanter-baller-st-d</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-269" data-q="booty fcr 1000 übermacht fcr 1000">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Übermacht Booty FCR 1000</b><br><small>moto · base FCR 1000</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-fcr-1000/">ubermacht-fcr-1000</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-269">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-249" data-q="buttermilk comet retro pfister comet &#x27;88">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Pfister Buttermilk Comet Retro</b><br><small>sportive · base Comet &#x27;88</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">&#x27;88 Pfister Comet, customized with a flamboyant gold and cream design. Found at a mansion on the Capri coast.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/pfister-comet-88/">pfister-comet-88</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-249">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-128" data-q="gilded dubsta benefactor dubsta">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Benefactor Gilded Dubsta</b><br><small>SUV · base Dubsta</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Heavily customized Benefactor Dubsta with a rich gold finish. Found at a wealthy residence on Starfish Island. Solid gold, in the garage next to two gold jet skis. Needs the key cloner and has a standard tracker.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/benefactor-dubsta/">benefactor-dubsta</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-128">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="non" data-carte="1" data-id="o-standout-vehicle-169" data-q="glamor caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Glamor Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">One-off Maibatsu Caddy with a flashy gold finish. Discovered at Mount Hailes Country Club.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-169">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-129" data-q="gold scarab windsor buckingham windsor drop">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Gold Scarab Windsor</b><br><small>coupé · base Windsor Drop</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-windsor-drop/">buckingham-windsor-drop</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-129">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-226" data-q="nugget boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Nugget Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Unusual golden Maibatsu Boomazoom, found outside a mansion on Rialto Islands.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-226">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="0" data-id="" data-q="pink sunset baller gallivanter baller">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Gallivanter Pink Sunset Baller</b><br><small>SUV · base Baller</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Gleaming Gallivanter Baller with a custom rose gold finish. Discovered in a suburban garage in Belville. In the garage.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/gallivanter-baller-ii/">gallivanter-baller-ii</a> <a href="https://gta6facile.fr/vehicules/gallivanter-baller-st-d/">gallivanter-baller-st-d</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-196" data-q="queen bee paragon ascot paragon">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Ascot Queen Bee Paragon</b><br><small>coupé · base Paragon</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ascot-paragon/">ascot-paragon</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-196">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Blinged Up" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-205" data-q="red queen dubsta benefactor dubsta">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Benefactor Red Queen Dubsta</b><br><small>SUV · base Dubsta</small></td>
+<td data-l="Série">Blinged Up</td>
+<td data-l="Où">Opulent Benefactor Dubsta with a head-turning red and gold design. Found in a garage at a large property in Leaf Links.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/benefactor-dubsta/">benefactor-dubsta</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-205">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Chopper" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-251" data-q="cultist nightblade western nightblade">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Cultist Nightblade</b><br><small>moto · base Nightblade</small></td>
+<td data-l="Série">Chopper</td>
+<td data-l="Où">Custom Western Nightblade with a distinctive green finish, found in a Salton warehouse.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-nightblade/">western-nightblade</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-251">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Chopper" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-157" data-q="emerald zombie bobber western zombie bobber">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Emerald Zombie Bobber</b><br><small>moto · base Zombie Bobber</small></td>
+<td data-l="Série">Chopper</td>
+<td data-l="Où">Western Zombie Bobber with a striking green finish. Found behind a residence in Grayson.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-157">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Chopper" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-180" data-q="final chapter avarus lcc avarus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>LCC Final Chapter Avarus</b><br><small>moto · base Avarus</small></td>
+<td data-l="Série">Chopper</td>
+<td data-l="Où">LCC Avarus bearing the flag of the Final Chapter. Parked outside a suburban home in Ambrosia.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/lcc-avarus/">lcc-avarus</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-180">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Chopper" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-159" data-q="hellraiser avarus lcc avarus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>LCC Hellraiser Avarus</b><br><small>moto · base Avarus</small></td>
+<td data-l="Série">Chopper</td>
+<td data-l="Où">Striking, one-of-a-kind LCC Avarus with a custom finish. Discovered outside a bar in Millport. A member reports it does not spawn while the Final Chapter robbery is in progress.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/lcc-avarus/">lcc-avarus</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-159">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-275" data-q="booty bang cavalcade albany cavalcade xl">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Booty Bang Cavalcade</b><br><small>SUV · base Cavalcade XL</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Albany Cavalcade XL advertising America&#x27;s #1 porn site. Parked at the home of the company&#x27;s founder in Peacock Estates.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-cavalcade-xl/">albany-cavalcade-xl</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-275">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="non" data-carte="1" data-id="o-standout-vehicle-255" data-q="booty bang nimbus lapwing nimbus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lapwing Booty Bang Nimbus</b><br><small>avion · base Nimbus</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Lapwing Nimbus owned by adult entertainment company Booty Bang. Found in a hangar at VCIA.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/lapwing-nimbus/">lapwing-nimbus</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-255">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-264" data-q="jackals caracara vapid caracara 4x4">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Jackals Caracara</b><br><small>pick-up · base Caracara 4x4</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Vapid Caracara 4x4 with a unique livery advertising the Capri City Jackals. Found in their hometown stadium.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-caracara-4x4/">vapid-caracara-4x4</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-264">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-168" data-q="jackals sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Jackals Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Maibatsu Sanchez with a Capri City Jackals livery. Discovered at a motocross track in Waning Sands.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-168">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-243" data-q="narcos cavalcade albany cavalcade xl">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Narcos Cavalcade</b><br><small>SUV · base Cavalcade XL</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Albany Cavalcade XL used to promote the Vice City Narcos. Discovered in a parking garage in Downtown. It&#x27;s in the garage: easier to enter from the south side.</td>
+<td data-l="Conservable">oui<br><small>sans clé (cloneur de clé)</small></td>
+<td data-l="Traceur">Standard</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-cavalcade-xl/">albany-cavalcade-xl</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-243">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Clout Chaser" data-garde="non" data-carte="1" data-id="o-standout-vehicle-081" data-q="rainbow ripple l20s lure predator l20s">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lure Predator Rainbow Ripple L20S</b><br><small>bateau · base L20S</small></td>
+<td data-l="Série">Clout Chaser</td>
+<td data-l="Où">Lure Predator L20S owned by livestreamer Merman Ray, discovered by a small island in Gambit Bay.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">aucun</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-081">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="non" data-carte="1" data-id="o-standout-vehicle-152" data-q="apocalypse stallion classique stallion &#x27;68">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Classique Apocalypse Stallion</b><br><small>muscle · base Stallion &#x27;68</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/classique-stallion-68/">classique-stallion-68</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-152">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="non" data-carte="0" data-id="" data-q="cheshire rebel karin rebel &#x27;84">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Karin Cheshire Rebel</b><br><small>pick-up · base Rebel &#x27;84</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;84 Karin Rebel with a distinctive DIY paint job, found in a garage near Port Gellhorn. Customized specifically for demolition events.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/karin-rebel-84/">karin-rebel-84</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-178" data-q="getaway grouse willard grouse &#x27;92">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Willard Getaway Grouse</b><br><small>berline · base Grouse &#x27;92</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;92 Willard Grouse converted for demolition races, found in a garage in Ambrosia.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/willard-grouse-92/">willard-grouse-92</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-178">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="non" data-carte="1" data-id="o-standout-vehicle-158" data-q="gravekeeper walton declasse walton &#x27;81">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Gravekeeper Walton</b><br><small>pick-up · base Walton &#x27;81</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;81 Declasse Walton with a ghoulish appearance. Found behind a house in Grayson.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">aucun</td>
+<td><a href="https://gta6facile.fr/vehicules/declasse-walton-81/">declasse-walton-81</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-158">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="non" data-carte="1" data-id="o-standout-vehicle-151" data-q="thirsty grouse willard grouse &#x27;92">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Willard Thirsty Grouse</b><br><small>berline · base Grouse &#x27;92</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau. It spawns at the pumps and is not always there.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/willard-grouse-92/">willard-grouse-92</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-151">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Demolition Derby" data-garde="non" data-carte="1" data-id="o-standout-vehicle-185" data-q="trash rebel karin rebel &#x27;84">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Karin Trash Rebel</b><br><small>pick-up · base Rebel &#x27;84</small></td>
+<td data-l="Série">Demolition Derby</td>
+<td data-l="Où">&#x27;84 Karin Rebel reinforced to withstand more punishment, discovered by a trailer in Ambrosia.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/karin-rebel-84/">karin-rebel-84</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-185">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Donks" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-227" data-q="blue silk walton declasse walton &#x27;81">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Blue Silk Walton</b><br><small>pick-up · base Walton &#x27;81</small></td>
+<td data-l="Série">Donks</td>
+<td data-l="Où">Donk made from an &#x27;81 Declasse Walton with a pearlescent finish and gold trim, discovered in a Rockridge parking lot.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/declasse-walton-81/">declasse-walton-81</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-227">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Donks" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-225" data-q="peppermint stanier vapid stanier g2">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Peppermint Stanier</b><br><small>berline · base Stanier G2</small></td>
+<td data-l="Série">Donks</td>
+<td data-l="Où">Donk built out of a &#x27;98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-225">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="DriveShaft Famous" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-103" data-q="driveshaft banshee bravado banshee">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado DriveShaft Banshee</b><br><small>sportive · base Banshee</small></td>
+<td data-l="Série">DriveShaft Famous</td>
+<td data-l="Où">Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet. In the junkyard.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-banshee/">bravado-banshee</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-103">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="DriveShaft Famous" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-156" data-q="driveshaft gauntlet bravado gauntlet custom &#x27;69">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado DriveShaft Gauntlet</b><br><small>muscle · base Gauntlet Custom &#x27;69</small></td>
+<td data-l="Série">DriveShaft Famous</td>
+<td data-l="Où">Severely rusted &#x27;69 Bravado Gauntlet Custom. A family heirloom discovered at the home of Sid Thompson in Grayson. Members report it only spawns after exploring the abandoned house (pet cemetery Easter egg).</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-gauntlet-custom-69/">bravado-gauntlet-custom-69</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-156">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="DriveShaft Famous" data-garde="non" data-carte="1" data-id="o-standout-vehicle-280" data-q="driveshaft journey osprey journey &#x27;78">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Osprey DriveShaft Journey</b><br><small>fourgon · base Journey &#x27;78</small></td>
+<td data-l="Série">DriveShaft Famous</td>
+<td data-l="Où">Unique &#x27;78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/osprey-journey-78/">osprey-journey-78</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-280">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="DriveShaft Famous" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-237" data-q="driveshaft sovereign western sovereign 107">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western DriveShaft Sovereign</b><br><small>moto · base Sovereign 107</small></td>
+<td data-l="Série">DriveShaft Famous</td>
+<td data-l="Où">Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-sovereign-107/">western-sovereign-107</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-237">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="DriveShaft Famous" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-160" data-q="driveshaft youga bravado youga xl &#x27;79">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado DriveShaft Youga</b><br><small>fourgon · base Youga XL &#x27;79</small></td>
+<td data-l="Série">DriveShaft Famous</td>
+<td data-l="Où">&#x27;79 Bravado Youga XL with a custom livery. Kept by Jillian Jones at her residence in Millport and has seen a lot of use.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-youga-xl-79/">bravado-youga-xl-79</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-160">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-307" data-q="ahol blista dinka blista &#x27;85">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dinka Ahol Blista</b><br><small>coupé · base Blista &#x27;85</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Unlocked after finding all the Ahol street art.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-blista-85/">dinka-blista-85</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-307">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="non" data-carte="1" data-id="o-standout-vehicle-219" data-q="dot matrix dibnah calder dibnah">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Calder Dot Matrix Dibnah</b><br><small>bateau · base Dibnah</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Unique Calder Dibnah, customized with a colorful pop art finish. Found docked at Rialto Islands.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-219">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-095" data-q="flower child woodland schyster woodland &#x27;85">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Schyster Flower Child Woodland</b><br><small>berline · base Woodland &#x27;85</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">&#x27;85 Schyster Woodland covered in hippy designs and bumper stickers. Parked by a psychic&#x27;s parlor in Key Lento.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/schyster-woodland-85/">schyster-woodland-85</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-095">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="0" data-id="" data-q="hung carbon rs nagasaki carbon rs">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Nagasaki Hung Carbon RS</b><br><small>moto · base Carbon RS</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Vandalized Nagasaki Carbon RS. Found hanging from a tree near a biker bar in Belville.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">aucun</td>
+<td><a href="https://gta6facile.fr/vehicules/nagasaki-carbon-rs/">nagasaki-carbon-rs</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-310" data-q="interdimensional youga bravado youga &#x27;74">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado Interdimensional Youga</b><br><small>fourgon · base Youga &#x27;74</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Standout vehicle spot.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-youga-74/">bravado-youga-74</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-310">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-281" data-q="king of swing youga bravado youga &#x27;74">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado King of Swing Youga</b><br><small>fourgon · base Youga &#x27;74</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">&#x27;74 Bravado Youga sprayed in bright floral patterns. Found at an RV park in Watson Bay.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-youga-74/">bravado-youga-74</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-281">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-241" data-q="pop art cypher übermacht cypher">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Übermacht Pop Art Cypher</b><br><small>coupé · base Cypher</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">One-off Übermacht Cypher with a vibrant, pop art-inspired design. Found in a parking garage in Bayside.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-cypher/">ubermacht-cypher</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-241">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-115" data-q="splattered vitello pegassi vitello">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Pegassi Splattered Vitello</b><br><small>supercar · base Vitello</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Paint-sprayed Pegassi Vitello discovered outside a similarly-decorated home in Capri. In front of the house covered in paint. Scanning it unlocks the splattered paint livery for cars. If it is missing, save the game here and reload.</td>
+<td data-l="Conservable">oui<br><small>sans clé (cloneur de clé)</small></td>
+<td data-l="Traceur">Advanced</td>
+<td><a href="https://gta6facile.fr/vehicules/pegassi-vitello/">pegassi-vitello</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-115">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-214" data-q="tap-tap walton declasse walton &#x27;81">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Tap-Tap Walton</b><br><small>pick-up · base Walton &#x27;81</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">Striking &#x27;81 Declasse Walton covered in Haitian folk art. Discovered at a gas station in La Perle.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/declasse-walton-81/">declasse-walton-81</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-214">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Fine Art" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-182" data-q="trippin&#x27; picador declasse picador &#x27;72">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Trippin&#x27; Picador</b><br><small>muscle · base Picador &#x27;72</small></td>
+<td data-l="Série">Fine Art</td>
+<td data-l="Où">&#x27;72 Declasse Picador painted with a psychedelic design, found at a farm in Frogswater.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-182">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-279" data-q="azalea street blazer nagasaki street blazer">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Nagasaki Azalea Street Blazer</b><br><small>moto · base Street Blazer</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-279">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-198" data-q="cotton candy devanity albany devanity &#x27;59">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Cotton Candy Devanity</b><br><small>muscle · base DeVanity &#x27;59</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">&#x27;59 Albany Devanity with a stylish custom finish. Parked in a garage at a large property in Waning Sands.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-devanity-59/">albany-devanity-59</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-198">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-289" data-q="gilf windsor buckingham windsor drop">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham GILF Windsor</b><br><small>coupé · base Windsor Drop</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Buckingham Windsor Drop with a custom paint job. Discovered outside a luxury residence in Capri. A pink Windsor with whitewall tyres, on the driveway.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-windsor-drop/">buckingham-windsor-drop</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-289">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-202" data-q="glitterbomb apoc übermacht apoc">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Übermacht Glitterbomb APOC</b><br><small>coupé · base Apoc</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Unique Übermacht APOC with a sparkling custom finish, found at a suburban residence in Belville.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-apoc/">ubermacht-apoc</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-202">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-236" data-q="lipgloss vitello pegassi vitello">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Pegassi Lipgloss Vitello</b><br><small>supercar · base Vitello</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Pegassi Vitello with a flamboyant custom design. Discovered at Dolos Exotic Car Rental.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/pegassi-vitello/">pegassi-vitello</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-236">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="non" data-carte="1" data-id="o-standout-vehicle-270" data-q="ocean pearl cb69 calder cb69">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Calder Ocean Pearl CB69</b><br><small>bateau · base CB69</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Elegant Calder CB69 with a bespoke finish. Found at a dock in Tequesta.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/calder-cb69/">calder-cb69</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-270">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-252" data-q="party girl penumbra maibatsu penumbra">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Party Girl Penumbra</b><br><small>coupé · base Penumbra</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Maibatsu Penumbra with hot pink accents and underglow. Found in a hotel parking lot in Capri.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-penumbra-ff/">maibatsu-penumbra-ff</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-252">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="0" data-id="" data-q="pink licorice astron pfister astron">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Pfister Pink Licorice Astron</b><br><small>SUV · base Astron</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Pfister Astron with hot pink accents. Discovered in a garage at a house in Belville.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/pfister-astron/">pfister-astron</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-145" data-q="princess jubilee buckingham jubilee">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Princess Jubilee</b><br><small>SUV · base Jubilee</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Luxurious Buckingham Jubilee, lifted and modified with thicker tires. Found at a wealthy home in Rialto Islands. In the garage.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-jubilee/">buckingham-jubilee</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-145">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="non" data-carte="1" data-id="o-standout-vehicle-286" data-q="pussycat mammatus lapwing mammatus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lapwing Pussycat Mammatus</b><br><small>avion · base Mammatus</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Head-turning Lapwing Mammatus with a custom design and plush interior. Found in a hangar in Grassrivers.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/lapwing-mammatus/">lapwing-mammatus</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-286">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-247" data-q="seashell boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Seashell Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-247">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Girlypop" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-132" data-q="she&#x27;s all that blista dinka blista &#x27;85">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dinka She&#x27;s All That Blista</b><br><small>coupé · base Blista &#x27;85</small></td>
+<td data-l="Série">Girlypop</td>
+<td data-l="Où">&#x27;85 Dinka Blista with a glamorous makeover. Found parked outside a beauty supply store in Port Gellhorn.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-blista-85/">dinka-blista-85</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-132">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Hot Rods" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-211" data-q="blood fever sovereign western sovereign 107">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Blood Fever Sovereign</b><br><small>moto · base Sovereign 107</small></td>
+<td data-l="Série">Hot Rods</td>
+<td data-l="Où">Western Sovereign 107 augmented with hot rod mods and a bespoke livery. Found in a garage in La Perle.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-sovereign-107/">western-sovereign-107</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-211">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Hot Rods" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-161" data-q="broken oak bobcat declasse bobcat 500 &#x27;55">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Broken Oak Bobcat</b><br><small>muscle · base Bobcat 500 &#x27;55</small></td>
+<td data-l="Série">Hot Rods</td>
+<td data-l="Où">One-off &#x27;55 Declasse Bobcat 500 with hot rod mods and a unique livery, discovered outside a ranch in North Leonard County.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-161">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Hot Rods" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-209" data-q="oxygen zombie bobber western zombie bobber">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Oxygen Zombie Bobber</b><br><small>moto · base Zombie Bobber</small></td>
+<td data-l="Série">Hot Rods</td>
+<td data-l="Où">Retro-styled Western Zombie Bobber with twin exhausts, discovered in a parking lot in Washington Beach.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-209">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Hot Rods" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-181" data-q="rampant stallion classique stallion &#x27;68">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Classique Rampant Stallion</b><br><small>muscle · base Stallion &#x27;68</small></td>
+<td data-l="Série">Hot Rods</td>
+<td data-l="Où">Converted &#x27;68 Classique Stallion, found in a garage in Waning Sands. Modified with an exposed engine and supercharger. The garage door is blocked by beer kegs: kick them out of the way and break in.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/classique-stallion-68/">classique-stallion-68</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-181">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Hot Rods" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-282" data-q="rocket slamvan vapid slamvan &#x27;56">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Rocket Slamvan</b><br><small>muscle · base Slamvan &#x27;56</small></td>
+<td data-l="Série">Hot Rods</td>
+<td data-l="Où">&#x27;56 Vapid Slamvan with a prominent supercharger and unique finish, found at a marina in Watson Bay.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-slamvan-56/">vapid-slamvan-56</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-282">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Law &amp; Order" data-garde="non" data-carte="1" data-id="o-standout-vehicle-285" data-q="cold case l35p lure predator l35p">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lure Predator Cold Case L35P</b><br><small>bateau · base L35P</small></td>
+<td data-l="Série">Law &amp; Order</td>
+<td data-l="Où">Police Lure Predator L35P, lost to the swamps of Watson Bay.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/lure-predator-l35p/">lure-predator-l35p</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-285">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Law &amp; Order" data-garde="non" data-carte="0" data-id="" data-q="lacewing maverick buckingham maverick">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Buckingham Lacewing Maverick</b><br><small>hélicoptère · base Maverick</small></td>
+<td data-l="Série">Law &amp; Order</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-maverick/">buckingham-maverick</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="0" data-id="" data-q="audacity sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Maibatsu AudaCity Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="0" data-id="" data-q="audacity sandking vapid sandking xl">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Vapid AudaCity Sandking</b><br><small>pick-up · base Sandking XL</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">non renseigné <small>· mission : Quit Your Job, Sell Your House (Chapter 3)</small></td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">aucun</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-sandking-xl/">vapid-sandking-xl</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-146" data-q="beer nuts yosemite declasse yosemite 1500">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Beer Nuts Yosemite</b><br><small>pick-up · base Yosemite 1500</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Distinctive &#x27;67 Declasse Yosemite with swinging truck nuts. Parked outside a house in Port Gellhorn. Parked in the yard.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/declasse-yosemite-1500/">declasse-yosemite-1500</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-146">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-175" data-q="berserker sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Berserker Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Unique Maibatsu Sanchez, gifted by Berserker for completing stunt jumps and advertising their brand.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-175">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-177" data-q="black dragon mallard lapwing mallard">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lapwing Black Dragon Mallard</b><br><small>avion · base Mallard</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Lapwing Mallard with a unique livery. Awarded for completing knife flight stunts.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-177">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-176" data-q="black dragon maverick buckingham maverick">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Black Dragon Maverick</b><br><small>hélicoptère · base Maverick</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-maverick/">buckingham-maverick</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-176">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-164" data-q="celebration caddy maibatsu caddy &#x27;82">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Celebration Caddy</b><br><small>utilitaire · base Caddy &#x27;82</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-164">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="0" data-id="" data-q="cellerica caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Maibatsu Cellerica Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-221" data-q="diy chavos dinka chavos xs">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dinka DIY Chavos</b><br><small>berline · base Chavos XS</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">One-off Dinka Chavos XS with a DIY paint job. Parked outside an apartment building in La Perle.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-chavos-xs/">dinka-chavos-xs</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-221">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-191" data-q="donk boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Donk Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">One-of-a kind Maibatsu Boomazoom with a donk conversion. Discovered by the coast in Vice Beach.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-191">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-189" data-q="donk caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Donk Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Tricked-out Maibatsu Caddy with raised suspension and XL wheels. Found at Dwindle Wood Retirement Community.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-189">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="0" data-id="" data-q="donk verus dinka verus">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Dinka Donk Verus</b><br><small>moto · base Verus</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Inside a SCOOP container next to the water.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-verus/">dinka-verus</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-171" data-q="erotic journey osprey journey &#x27;78">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Osprey Erotic Journey</b><br><small>fourgon · base Journey &#x27;78</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Well-used &#x27;78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/osprey-journey-78/">osprey-journey-78</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-171">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-267" data-q="flamingo bobcat declasse bobcat xl &#x27;84">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Flamingo Bobcat</b><br><small>pick-up · base Bobcat XL &#x27;84</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">&#x27;84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/declasse-bobcat-xl-84/">declasse-bobcat-xl-84</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-267">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-187" data-q="lowrider boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Lowrider Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Custom Maibatsu Boomazoom somewhat resembling a lowrider. Found parked at Dwindle Wood.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-187">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-192" data-q="lowrider caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Lowrider Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-192">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-305" data-q="monster futo karin futo &#x27;85">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Karin Monster Futo</b><br><small>coupé · base Futo &#x27;85</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Inside the SCOOP shipping container. Dark turquoise Futo with yellow and black stripes, lift kit and off-road tyres.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/karin-futo-85/">karin-futo-85</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-305">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-104" data-q="partytime caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Partytime Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Custom Maibatsu Caddy towing colorful helium balloons, discovered outside a bargain store in Port Gellhorn. Parked out front of the milk bar.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-104">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-150" data-q="preacher&#x27;s moocher willard moocher &#x27;83">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Willard Preacher&#x27;s Moocher</b><br><small>fourgon · base Moocher &#x27;83</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Well-travelled &#x27;83 Willard Moocher, painted with slogans in defiance of the apocalypse. Parked on a mountain road in Moreau.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/willard-moocher-83/">willard-moocher-83</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-150">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="non" data-carte="1" data-id="o-standout-vehicle-166" data-q="punk putter caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Punk Putter Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Flashy Maibatsu Caddy with a unique finish and XL wheels. Found at Mount Hailes Country Club.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-166">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Leonida Man" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-122" data-q="yesteryear boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Yesteryear Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Leonida Man</td>
+<td data-l="Où">Retro Maibatsu Boomazoom, worn by heavy use. Discovered behind a thrift store in Port Gellhorn.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-122">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Lowriders" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-246" data-q="cereza manana albany manana &#x27;77">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Cereza Manana</b><br><small>muscle · base Manana &#x27;77</small></td>
+<td data-l="Série">Lowriders</td>
+<td data-l="Où">Classic lowrider found at a crime scene in Ocean Beach. Built out of a &#x27;77 Albany Manana.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-manana-77/">albany-manana-77</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-246">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Lowriders" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-228" data-q="seafoam picador declasse picador &#x27;72">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Seafoam Picador</b><br><small>muscle · base Picador &#x27;72</small></td>
+<td data-l="Série">Lowriders</td>
+<td data-l="Où">Custom lowrider made from a &#x27;72 Declasse Picador, discovered in a parking garage in Ocean Beach, on level 4.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-228">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Lowriders" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-114" data-q="sunrise emperor albany emperor &#x27;85">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Sunrise Emperor</b><br><small>berline · base Emperor &#x27;85</small></td>
+<td data-l="Série">Lowriders</td>
+<td data-l="Où">Unique lowrider built out of an &#x27;85 Albany Emperor, found down an alleyway in Stockyard. Parked in the alley with the murals.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-emperor-85/">albany-emperor-85</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-114">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Mudder" data-garde="oui" data-carte="0" data-id="" data-q="love buggy outlaw mer-can outlaw">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Mer-Can Love Buggy Outlaw</b><br><small>tout-terrain · base Outlaw</small></td>
+<td data-l="Série">Mudder</td>
+<td data-l="Où">Unique Mer-Can Outlaw found in a garage in Port Gellhorn. Comes with a custom livery. In the garage.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/mer-can-outlaw/">mer-can-outlaw</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Mudder" data-garde="oui" data-carte="0" data-id="" data-q="sunset sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Maibatsu Sunset Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Mudder</td>
+<td data-l="Où">Found near the staircase.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Mudder" data-garde="oui" data-carte="0" data-id="" data-q="tormentor street blazer nagasaki street blazer">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Nagasaki Tormentor Street Blazer</b><br><small>moto · base Street Blazer</small></td>
+<td data-l="Série">Mudder</td>
+<td data-l="Où">Custom Nagasaki Street Blazer with a hellish livery, found in an old fishing shack in Bonanza. An ATV parked in the shed.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Mudder" data-garde="oui" data-carte="0" data-id="" data-q="wyman&#x27;s dominator buggy vapid dominator buggy &#x27;67">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Vapid Wyman&#x27;s Dominator Buggy</b><br><small>tout-terrain · base Dominator Buggy &#x27;67</small></td>
+<td data-l="Série">Mudder</td>
+<td data-l="Où">Custom &#x27;67 Vapid Dominator Buggy, lifted and modded by Wyman for competition at the mud club. Ultimate Edition reward.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-183" data-q="allegiance dorado bravado dorado">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado Allegiance Dorado</b><br><small>SUV · base Dorado</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">Custom Bravado Dorado with a unique roof livery, discovered at a car wash in Ambrosia.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-dorado/">bravado-dorado</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-183">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="oui" data-carte="0" data-id="" data-q="beer buggy bandito bf bandito &#x27;77">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>BF Beer Buggy Bandito</b><br><small>tout-terrain · base Bandito &#x27;77</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">&#x27;77 BF Bandito sponsored by Patriot Beer. Found outside a home at Wild Hog Point. In the garage.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bf-bandito-77/">bf-bandito-77</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="non" data-carte="1" data-id="o-standout-vehicle-174" data-q="henshaw rhode rugger rhode">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Rugger Henshaw Rhode</b><br><small>bateau · base Rhode</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">One-off Rugger Rhode endorsing Erin Henshaw for mayor of Ambrosia. Found at Lake Leonida.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/rugger-rhode/">rugger-rhode</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-174">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-302" data-q="independence boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Independence Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">A mobility scooter with a patriotic livery, parked outside the building, in the corner of the carpark.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-302">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-186" data-q="old glory caracara vapid caracara 4x4">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Old Glory Caracara</b><br><small>pick-up · base Caracara 4x4</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">One-of-a-kind Vapid Caracara 4x4 with a vivid stars and stripes finish. Parked at Allied Crystal in Ambrosia.</td>
+<td data-l="Conservable">oui<br><small>sans clé (cloneur de clé)</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-caracara-4x4/">vapid-caracara-4x4</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-186">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="non" data-carte="0" data-id="" data-q="phantom 1776 jobuilt phantom custom &#x27;81">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>JoBuilt Phantom 1776</b><br><small>utilitaire · base Phantom Custom &#x27;81</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">Iconic &#x27;81 JoBuilt Phantom Custom with a custom stars and stripes finish. Discovered at Allied Crystal in Ambrosia.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/jobuilt-phantom-custom-81/">jobuilt-phantom-custom-81</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="non" data-carte="0" data-id="" data-q="revolutionary azure seashark azure">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Seashark Revolutionary Azure</b><br><small>bateau · base Azure</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">Unique Seashark Azure with a proudly American color scheme. Parked outside a house in Key Lento.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="non" data-carte="1" data-id="o-standout-vehicle-179" data-q="shining sea squalo shitzu squalo">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Shitzu Shining Sea Squalo</b><br><small>bateau · base Squalo</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">Uniquely patriotic Shitzu Squalo, kept at a dock in Port Gellhorn by Kolt &amp; Associates.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/shitzu-squalo/">shitzu-squalo</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-179">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Patriot" data-garde="non" data-carte="1" data-id="o-standout-vehicle-193" data-q="sweet land caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Sweet Land Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Patriot</td>
+<td data-l="Où">Unusual Maibatsu Caddy with a vivid, patriotic finish. Found parked by a flea market in Ambrosia.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-193">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Pedal Power" data-garde="non" data-carte="1" data-id="o-standout-vehicle-139" data-q="candyman scorcher del perro scorcher">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Del Perro Candyman Scorcher</b><br><small>vélo · base Scorcher</small></td>
+<td data-l="Série">Pedal Power</td>
+<td data-l="Où">Del Perro Scorcher with a striking purple finish, discovered outside a Port Gellhorn convenience store. Pink bike parked in front of Sarena&#x27;s Bargain Store.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-139">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Pedal Power" data-garde="non" data-carte="1" data-id="o-standout-vehicle-190" data-q="glacier erode del perro erode">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Del Perro Glacier Erode</b><br><small>vélo · base Erode</small></td>
+<td data-l="Série">Pedal Power</td>
+<td data-l="Où">Custom Del Perro Erode with a sparkling blue paint job. Found in the back of a store in Port Gellhorn.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-190">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Pedal Power" data-garde="non" data-carte="1" data-id="o-standout-vehicle-244" data-q="millionaire bmx tuff bmx">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Tuff Millionaire BMX</b><br><small>vélo · base BMX</small></td>
+<td data-l="Série">Pedal Power</td>
+<td data-l="Où">Tuff BMX with a unique gold paint job. Found behind a payday loans store in Little Cuba.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/tuff-bmx/">tuff-bmx</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-244">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-208" data-q="crushed velvet double-t dinka double-t">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dinka Crushed Velvet Double-T</b><br><small>moto · base Double-T</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">Track-ready Dinka Double-T with a unique design, parked near the Sound4Sound recording studio in Stockyard.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dinka-double-t/">dinka-double-t</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-208">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-106" data-q="emilio&#x27;s lectro principe lectro">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Principe Emilio&#x27;s Lectro</b><br><small>moto · base Lectro</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">Bespoke Principe Lectro with a custom livery and racing mods, discovered at Emilio&#x27;s Auto Center in Rockridge.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/principe-lectro/">principe-lectro</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-106">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="0" data-id="" data-q="kd&#x27;s sfb 1000 nagasaki sfb 1000">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Nagasaki KD&#x27;s SFB 1000</b><br><small>moto · base SFB 1000</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-195" data-q="memorial sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Memorial Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">Custom Maibatsu Sanchez modded for performance. Formerly belonged to a murder victim found in Waning Sands. A member reports it only spawned after the serial killer quest.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-195">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="0" data-id="" data-q="pacific manchez maibatsu manchez">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Maibatsu Pacific Manchez</b><br><small>moto · base Manchez</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">Race-ready Maibatsu Manchez with a distinctly Leonidan color scheme, found at a gas station in South Kelly County. At the back of the shop, with a unique pink and blue paint job: enter through the back, or through reception after threatening the clerk.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-manchez/">maibatsu-manchez</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-094" data-q="pharaoh sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Pharaoh Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">One-off Maibatsu Sanchez specially modded for racing. Found by a residence at Wild Hog Point.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-094">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="0" data-id="" data-q="royal sanchez maibatsu sanchez">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Maibatsu Royal Sanchez</b><br><small>moto · base Sanchez</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">In a yellow container by the broken house.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-sanchez/">maibatsu-sanchez</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Race Bikes" data-garde="oui" data-carte="0" data-id="" data-q="smokescreen carbon rs nagasaki carbon rs">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Nagasaki Smokescreen Carbon RS</b><br><small>moto · base Carbon RS</small></td>
+<td data-l="Série">Race Bikes</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/nagasaki-carbon-rs/">nagasaki-carbon-rs</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-294" data-q="applesauce bobcat declasse bobcat 500 &#x27;55">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Applesauce Bobcat</b><br><small>muscle · base Bobcat 500 &#x27;55</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">Unique Declasse Bobcat with a red and white finish. Found in a garage. The barn door code is 360782 (the date on the gay magazine on the second floor of the barn).; Door code: 360782.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">Standard</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-294">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-306" data-q="beast chino dundreary chino &#x27;65">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dundreary Beast Chino</b><br><small>muscle · base Chino &#x27;65</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">In the driveway of Evergreen Cabin. You must first complete the puzzle (screenshot both emails). If the car is not there, go inside and loot, then come back out.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dundreary-chino-65/">dundreary-chino-65</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-306">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="0" data-id="" data-q="dogfight fcr übermacht fcr 1000">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Übermacht Dogfight FCR</b><br><small>moto · base FCR 1000</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-fcr-1000/">ubermacht-fcr-1000</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-293" data-q="obsidian sovereign western sovereign 107">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Obsidian Sovereign</b><br><small>moto · base Sovereign 107</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">One-off Western Sovereign 107 discovered in a shipping container on Draper Island. Modded for a retro look with a custom finish. Inside the SCOOP container on top of the blue containers: climb up with a bigger truck.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-sovereign-107/">western-sovereign-107</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-293">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="0" data-id="" data-q="peacock sovereign western sovereign 107">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Western Peacock Sovereign</b><br><small>moto · base Sovereign 107</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/western-sovereign-107/">western-sovereign-107</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="0" data-id="" data-q="raul&#x27;s coquette classic invetero coquette &#x27;64">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Invetero Raul&#x27;s Coquette Classic</b><br><small>muscle · base Coquette &#x27;64</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">Parked in a space by the marina in Ocean Beach.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/invetero-coquette-64/">invetero-coquette-64</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-203" data-q="sal&#x27;s chino dundreary chino &#x27;65">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Dundreary Sal&#x27;s Chino</b><br><small>muscle · base Chino &#x27;65</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">Custom &#x27;65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/dundreary-chino-65/">dundreary-chino-65</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-203">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="non" data-carte="1" data-id="o-standout-vehicle-199" data-q="silver bullet mallard lapwing mallard">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Lapwing Silver Bullet Mallard</b><br><small>avion · base Mallard</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-199">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Retro" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-253" data-q="springtime sungrazer sirius sungrazer &#x27;61">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Sirius Springtime Sungrazer</b><br><small>berline · base Sungrazer &#x27;61</small></td>
+<td data-l="Série">Retro</td>
+<td data-l="Où">Lovingly restored &#x27;61 Sirius Sungrazer with an elegant custom finish. Found outside an antique store in Capri.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/sirius-sungrazer-61/">sirius-sungrazer-61</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-253">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ripped &amp; Shredded" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-287" data-q="blazin&#x27; phoenix imponte phoenix &#x27;77">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Imponte Blazin&#x27; Phoenix</b><br><small>muscle · base Phoenix &#x27;77</small></td>
+<td data-l="Série">Ripped &amp; Shredded</td>
+<td data-l="Où">&#x27;77 Imponte Phoenix belonging to a weed dealer, stolen from a police impound by Jason and Cal in the Chapter 1 mission Unwanted Attention. Reward for Cal&#x27;s fishing challenges: after the last one (a giant cobia off Ocean Beach), talk to Joey at Coastal Auto Care. The car is in the yard.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/imponte-phoenix-bloodbath/">imponte-phoenix-bloodbath</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-287">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ripped &amp; Shredded" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-308" data-q="bullion gauntlet bravado gauntlet custom &#x27;69">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado Bullion Gauntlet</b><br><small>muscle · base Gauntlet Custom &#x27;69</small></td>
+<td data-l="Série">Ripped &amp; Shredded</td>
+<td data-l="Où">Open the SCOOP container to find it.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-gauntlet-custom-69/">bravado-gauntlet-custom-69</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-308">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ripped &amp; Shredded" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-257" data-q="citrus ganado vapid ganado &#x27;70">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Citrus Ganado</b><br><small>muscle · base Ganado &#x27;70</small></td>
+<td data-l="Série">Ripped &amp; Shredded</td>
+<td data-l="Où">Modded &#x27;70 Vapid Ganado with a distinctive livery and exposed air filters. Found at a residence near Capri.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-ganado/">vapid-ganado</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-257">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ripped &amp; Shredded" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-096" data-q="revenant gauntlet bravado gauntlet custom &#x27;69">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado Revenant Gauntlet</b><br><small>muscle · base Gauntlet Custom &#x27;69</small></td>
+<td data-l="Série">Ripped &amp; Shredded</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-gauntlet-custom-69/">bravado-gauntlet-custom-69</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-096">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Stock Car" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-170" data-q="battler picador declasse picador &#x27;72">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Declasse Battler Picador</b><br><small>muscle · base Picador &#x27;72</small></td>
+<td data-l="Série">Stock Car</td>
+<td data-l="Où">Reinforced &#x27;72 Declasse Picador adapted for racing. Discovered in a barn in South Kelly County. In the building with the green doors.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-170">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Stock Car" data-garde="oui" data-carte="0" data-id="" data-q="burning cypher übermacht cypher">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Übermacht Burning Cypher</b><br><small>coupé · base Cypher</small></td>
+<td data-l="Série">Stock Car</td>
+<td data-l="Où">non renseigné</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-cypher/">ubermacht-cypher</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Stock Car" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-204" data-q="darkling dominator vapid dominator asp">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Darkling Dominator</b><br><small>muscle · base Dominator ASP</small></td>
+<td data-l="Série">Stock Car</td>
+<td data-l="Où">Vapid Dominator found at Gellhorn International Raceway. Customized for track racing with an iridescent finish.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-dominator-asp/">vapid-dominator-asp</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-204">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Stock Car" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-173" data-q="murica dominator vapid dominator asp">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Murica Dominator</b><br><small>muscle · base Dominator ASP</small></td>
+<td data-l="Série">Stock Car</td>
+<td data-l="Où">Vapid Dominator ASP optimized for racing with a patriotic paint job. Discovered at Ambrosia Raceway Park.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-dominator-asp/">vapid-dominator-asp</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-173">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Stock Car" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-290" data-q="status rsx grotti itali rsx">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Grotti Status RSX</b><br><small>supercar · base Itali RSX</small></td>
+<td data-l="Série">Stock Car</td>
+<td data-l="Où">Track-ready Grotti Itali RSX with a racing livery. Found at Gellhorn International Raceway. A member found it on the back of a recovery truck here. A member reports it has a tracker.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">Advanced</td>
+<td><a href="https://gta6facile.fr/vehicules/grotti-itali-rsx/">grotti-itali-rsx</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-290">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-232" data-q="bareback cypher übermacht cypher">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Übermacht Bareback Cypher</b><br><small>coupé · base Cypher</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">Unique Übermacht Cypher modded for street racing with an exposed engine. Discovered in a garage in Crosstown.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/ubermacht-cypher/">ubermacht-cypher</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-232">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-231" data-q="chameleon elegy annis elegy &#x27;90">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Annis Chameleon Elegy</b><br><small>coupé · base Elegy &#x27;90</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">Iridescent &#x27;90 Annis Elegy prepped for racing, found behind some condos in Ocean Beach. A member reports it only appears at night.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/annis-elegy-90/">annis-elegy-90</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-231">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-233" data-q="kinetic dominator vapid dominator asp">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Vapid Kinetic Dominator</b><br><small>muscle · base Dominator ASP</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">Vapid Dominator with a custom paint job, modded to racing specifications. Found in a parking garage in Rockridge.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/vapid-dominator-asp/">vapid-dominator-asp</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-233">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-271" data-q="mojito tempesta pegassi tempesta">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Pegassi Mojito Tempesta</b><br><small>supercar · base Tempesta</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">Pegassi Tempesta with a distinctive custom livery. Found outside a hotel in Tequesta Retreat.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/pegassi-tempesta/">pegassi-tempesta</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-271">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-292" data-q="pixel elegy annis elegy &#x27;90">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Annis Pixel Elegy</b><br><small>coupé · base Elegy &#x27;90</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">Custom &#x27;90 Annis Elegy with a unique design, recovered from a shipping container in Capri. Inside a yellow container at the back of the construction site: move the portable toilet and the crate with a vehicle, then use the Cut-Off Tool.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/annis-elegy-90/">annis-elegy-90</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-292">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Street Racer" data-garde="oui" data-carte="0" data-id="" data-q="yago&#x27;s elegy annis elegy &#x27;90">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Annis Yago&#x27;s Elegy</b><br><small>coupé · base Elegy &#x27;90</small></td>
+<td data-l="Série">Street Racer</td>
+<td data-l="Où">non renseigné <small>· mission : Brother to Brother (Chapter 3)</small></td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/annis-elegy-90/">annis-elegy-90</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-218" data-q="big game airboat airgator airboat 09">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Airgator Big Game Airboat</b><br><small>bateau · base Airboat 09</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Patriotic Airgator Airboat 09 loaded with alligator carcasses. Found in the waters outside Swampy Sal&#x27;s.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/airgator-airboat-09/">airgator-airboat-09</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-218">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-234" data-q="bogskimmer sea sparrow nagasaki sea sparrow">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Nagasaki Bogskimmer Sea Sparrow</b><br><small>hélicoptère · base Sea Sparrow</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Nagasaki Sea Sparrow helicopter with a unique swamp-themed color scheme. Found at a dock in Buckskin Swamp.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-234">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-220" data-q="camo caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Camo Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Unique Maibatsu Caddy with a jungle camo finish, decorated with American flags. Found by a hut in Buckskin Swamp.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-220">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-108" data-q="gator shack bison bravado bison 900 &#x27;95">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Bravado Gator Shack Bison</b><br><small>pick-up · base Bison 900 &#x27;95</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">&#x27;95 Bravado Bison 900 used for deliveries and advertising by a gator meat restaurant in Big Pine. Parked at the Gator Shack.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/bravado-bison-900-95/">bravado-bison-900-95</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-108">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-213" data-q="kowaachobee airboat airgator airboat 09">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Airgator Kowaachobee Airboat</b><br><small>bateau · base Airboat 09</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Airgator Airboat 09 advertising Kowaachobee Native American Village. Found at a viewing platform in Buckskin Swamp.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/airgator-airboat-09/">airgator-airboat-09</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-213">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-163" data-q="spec ops boomazoom maibatsu boomazoom">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Spec Ops Boomazoom</b><br><small>moto · base Boomazoom</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-boomazoom/">maibatsu-boomazoom</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-163">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-222" data-q="swampy sal&#x27;s caddy maibatsu caddy">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Maibatsu Swampy Sal&#x27;s Caddy</b><br><small>utilitaire · base Caddy</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Maibatsu Caddy used by staff at Swampy Sal&#x27;s, customized for driving on rough terrain.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/maibatsu-caddy-82/">maibatsu-caddy-82</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-222">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Swamp Style" data-garde="non" data-carte="1" data-id="o-standout-vehicle-207" data-q="will o&#x27; the wisp airboat airgator airboat 09">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Airgator Will O&#x27; The Wisp Airboat</b><br><small>bateau · base Airboat 09</small></td>
+<td data-l="Série">Swamp Style</td>
+<td data-l="Où">Customized Airgator Airboat 09 with eye-catching flame decals. Found at a dock in Buckskin Swamp.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/airgator-airboat-09/">airgator-airboat-09</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-207">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Throwback" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-298" data-q="cuban hermes albany hermes &#x27;50">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Albany Cuban Hermes</b><br><small>muscle · base Hermes &#x27;50</small></td>
+<td data-l="Série">Throwback</td>
+<td data-l="Où">Inside a yellow SCOOP Container, requires the cutter tool. Push the red container in front of it out of the way with a vehicle to get in.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">Standard</td>
+<td><a href="https://gta6facile.fr/vehicules/albany-hermes-50/">albany-hermes-50</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-298">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Throwback" data-garde="non" data-carte="1" data-id="o-standout-vehicle-256" data-q="love fist shamal buckingham shamal">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Love Fist Shamal</b><br><small>avion · base Shamal</small></td>
+<td data-l="Série">Throwback</td>
+<td data-l="Où">Buckingham Shamal covered in branding for legendary rockers Love Fist. Discovered in a hangar at VCIA.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-shamal/">buckingham-shamal</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-256">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Throwback" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-217" data-q="malibu zombie bobber western zombie bobber">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Western Malibu Zombie Bobber</b><br><small>moto · base Zombie Bobber</small></td>
+<td data-l="Série">Throwback</td>
+<td data-l="Où">Western Zombie Bobber with a distinctly 1980s livery. Found after a strange experience at a power plant.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-217">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-049" data-q="andrew node&#x27;s thrax truffade thrax">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Truffade Andrew Node&#x27;s Thrax</b><br><small>supercar · base Thrax</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Andrew Node&#x27;s Thrax isn&#x27;t sold anywhere and doesn&#x27;t spawn in traffic: it&#x27;s the reward for the No Flusher conspiracy, a secret side quest in Vice Beach that takes around 20 minutes. Here&#x27;s how to get it: Scan the No Flusher tags: find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app. After the first scan you get a text message: answer yes , or the quest may not move forward. Keep opening the messages as they come in. Find the hidden garage: once all 10 tags are scanned, the group chat works out a location, a locked garage just south of the last tag on Mariposa Avenue. Flip over the note next to the keypad to read the code (it doesn&#x27;t stay on screen, so remember it) and go inside. Check the map on the wall: look around the garage and its computer. A map marks Andrew Node&#x27;s mansion on Savile Circle, on the south side of Starfish Island. Take the car: hop the mansion&#x27;s fence, knock out the security guards and head into the garage. The Thrax has no tracker, alarm or advanced security, so you don&#x27;t need the Key Cloner: just get in and drive off. Keep it: registering it at a Pay &#x27;n&#x27; Spray costs $70,000. If you can&#x27;t afford it yet, leave it in your safehouse&#x27;s own parking spot until you can. Tip: This Thrax comes with its engine and performance parts already fully upgraded. You can customize it further at Euroform Automotive.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">aucun</td>
+<td><a href="https://gta6facile.fr/vehicules/truffade-thrax/">truffade-thrax</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-049">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="non" data-carte="1" data-id="o-standout-vehicle-266" data-q="atlantic volatus buckingham volatus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Atlantic Volatus</b><br><small>hélicoptère · base Volatus</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">One-of-a-kind Buckingham Volatus with a distinctive ocean camo finish, found in a VCIA hangar.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-266">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="non" data-carte="1" data-id="o-standout-vehicle-197" data-q="cellerica shamal buckingham shamal">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Cellerica Shamal</b><br><small>avion · base Shamal</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-shamal/">buckingham-shamal</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-197">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="0" data-id="" data-q="cheetah 1010 grotti cheetah &#x27;95">
+<td><input type="checkbox" aria-label="Trouvé" disabled></td>
+<td><b>Grotti Cheetah 1010</b><br><small>supercar · base Cheetah &#x27;95</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">In the garage where the car appears after all 5 murals are found.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/grotti-cheetah-95/">grotti-cheetah-95</a><br><span class="nd">aucun repère</span></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-248" data-q="dante&#x27;s vitello pegassi vitello">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Pegassi Dante&#x27;s Vitello</b><br><small>supercar · base Vitello</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Unique Pegassi Vitello with a custom finish, discovered at Dante Fresh&#x27;s mansion on Starfish Island.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/pegassi-vitello/">pegassi-vitello</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-248">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-201" data-q="diamond jubilee buckingham jubilee">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Diamond Jubilee</b><br><small>SUV · base Jubilee</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Luxuriously appointed Buckingham Jubilee, found by a megamansion in Leaf Links. To open the garage, ram away the musical equipment in front of it until the prompt appears.</td>
+<td data-l="Conservable">oui<br><small>sans clé (cloneur de clé)</small></td>
+<td data-l="Traceur">Advanced</td>
+<td><a href="https://gta6facile.fr/vehicules/buckingham-jubilee/">buckingham-jubilee</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-201">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-224" data-q="dolce vita rsx grotti itali rsx">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Grotti Dolce Vita RSX</b><br><small>supercar · base Itali RSX</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Custom modded Grotti Itali RSX with a distinctly Italian design, found at a luxury villa on Rialto Islands. A member reports the car can respawn even if you already own it.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">Standard</td>
+<td><a href="https://gta6facile.fr/vehicules/grotti-itali-rsx/">grotti-itali-rsx</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-224">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="non" data-carte="1" data-id="o-standout-vehicle-265" data-q="dragonfly volatus buckingham volatus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Buckingham Dragonfly Volatus</b><br><small>hélicoptère · base Volatus</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Unique Buckingham Volatus with a pearlescent finish, found atop New Quay Plaza in Downtown.</td>
+<td data-l="Conservable">non (décoratif)<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-265">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-250" data-q="fatstaks dubsta benefactor dubsta">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Benefactor Fatstaks Dubsta</b><br><small>SUV · base Dubsta</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Imposing, high-end Benefactor Dubsta discovered at a luxury residence on Starfish Island.</td>
+<td data-l="Conservable">oui<br><small>clé</small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/benefactor-dubsta/">benefactor-dubsta</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-250">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="oui" data-carte="1" data-id="o-standout-vehicle-235" data-q="honeycomb emerus progen emerus">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Progen Honeycomb Emerus</b><br><small>supercar · base Emerus</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Modified Progen Emerus with a honeycomb design, found at Dolos Exotic Car Rental.</td>
+<td data-l="Conservable">oui<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><a href="https://gta6facile.fr/vehicules/progen-emerus-royal-ruby/">progen-emerus-royal-ruby</a><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-235">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr><tr data-serie="Ultra-Luxe" data-garde="non" data-carte="1" data-id="o-standout-vehicle-273" data-q="mosaic dibnah calder dibnah">
+<td><input type="checkbox" aria-label="Trouvé" ></td>
+<td><b>Calder Mosaic Dibnah</b><br><small>bateau · base Dibnah</small></td>
+<td data-l="Série">Ultra-Luxe</td>
+<td data-l="Où">Striking Calder Dibnah with a unique design, found at a dock on Dalton Island.</td>
+<td data-l="Conservable">non (décoratif)<br><small></small></td>
+<td data-l="Traceur">non renseigné</td>
+<td><span class="nd">pas de fiche</span><br><a href="https://gta6facile.fr/carte/?focus=o-standout-vehicle-273">carte</a></td>
+<td><small>GTABase (1 source) — indicatif</small></td></tr></tbody></table></main>
+<script>
+const K='lg:carte-trouves';let T=[];try{T=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}if(!Array.isArray(T))T=[];
+const R=[...document.querySelectorAll('tbody tr')];
+function save(){try{localStorage.setItem(K,JSON.stringify(T))}catch(e){}}
+R.forEach(r=>{const c=r.querySelector('input'),id=r.dataset.id;if(id&&T.includes(id))c.checked=true;
+c.addEventListener('change',()=>{T=T.filter(x=>x!==id);if(c.checked)T.push(id);save();f()})});
+function f(){const q=document.getElementById('q').value.toLowerCase(),s=serie.value,g=garde.value,v=vu.value;let n=0,t=0,ok=0;
+R.forEach(r=>{const done=r.querySelector('input').checked;const show=(!q||r.dataset.q.includes(q))&&(!s||r.dataset.serie===s)&&(!g||r.dataset.garde===g)&&(!v||(v==='1')===done);
+r.hidden=!show;if(show)n++;if(r.dataset.carte==='1'){t++;if(done)ok++}});
+prog.textContent=n+' affichés · '+ok+' / '+t+' trouvés'}
+['q','serie','garde','vu'].forEach(i=>document.getElementById(i).addEventListener('input',f));f();
+</script></body></html>
