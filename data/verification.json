@@ -1054,12 +1054,14 @@
    "note": null
   },
   "grotti-itali-gto": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Itali GTO",
-   "note": null
+   "note": "Seulement aperçue au loin dans la 1re bande-annonce (GTA Wiki) ; aucune fiche GTABase, aucune preuve dans le jeu final.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "grotti-itali-rsx": {
    "statut": "confirme",
@@ -1301,12 +1303,14 @@
    "note": null
   },
   "vapid-minivan": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Minivan",
-   "note": null
+   "note": "GTA Wiki : vue dans les fuites de 2022 et sur une affiche de vente aux enchères dans le jeu ; aucune preuve qu'il soit conduisible dans le jeu final.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "hvy-mixer": {
    "statut": "non-confirme",
@@ -1362,12 +1366,14 @@
    "note": null
   },
   "declasse-moonbeam": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Moonbeam",
-   "note": null
+   "note": "GTA Wiki : vu uniquement dans les fuites de septembre 2022 ; une fuite ne confirme rien.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "maibatsu-mule": {
    "statut": "confirme",
@@ -1421,12 +1427,14 @@
    "note": null
   },
   "lampadati-novak": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Novak",
-   "note": null
+   "note": "GTA Wiki ne décrit aucune apparition dans GTA VI ; aucune fiche GTABase.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "obey-omnis-e-gt": {
    "statut": "non-confirme",
@@ -1786,12 +1794,14 @@
    }
   },
   "vapid-sadler": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Sadler",
-   "note": null
+   "note": "GTA Wiki : vu uniquement dans les fuites de septembre 2022 ; une fuite ne confirme rien.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "maibatsu-sanchez": {
    "statut": "confirme",
@@ -2036,12 +2046,14 @@
    }
   },
   "zirconium-stratum": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
    "wiki": "Stratum",
-   "note": null
+   "note": "Seulement aperçu de dos, au loin, dans la 1re bande-annonce (GTA Wiki, modèle classé « bêta ») ; aucune fiche GTABase.",
+   "ancien_statut": "confirme",
+   "controle_11_12": "statut surévalué : la seule source citée ne prouve pas la présence dans le jeu final"
   },
   "mammoth-streamer216": {
    "statut": "confirme",
