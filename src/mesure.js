@@ -26,6 +26,8 @@
   };
   // événements anonymes (recherche sans résultat, code copié…) : un nom court, jamais de donnée liée au visiteur
   window.LG_EVT = (nom) => { if (actif()) envoyer({ p: String(nom).slice(0, 80), t: String(nom).slice(0, 80), e: 'true' }); };
+  // clics vers Instagram et Facebook (en-tête / pied de page) : seulement le nom du lien, sans identifiant
+  document.addEventListener('click', (e) => { const l = e.target.closest && e.target.closest('a[data-evt]'); if (l) window.LG_EVT(l.dataset.evt); }, true);
   if (!actif()) return;
   const ref = document.referrer && !document.referrer.startsWith(location.origin) ? document.referrer : '';
   envoyer({ p: location.pathname, r: ref, s: `${screen.width},${screen.height},${window.devicePixelRatio || 1}` });
