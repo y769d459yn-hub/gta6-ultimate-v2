@@ -1220,6 +1220,7 @@ function vehImagePath(v) {
 const MINI_GEL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'miniatures-gel-seo.json'), 'utf8')).miniatures; } catch (e) { return {}; } })();
 let PAGE_GELEE = false;
 // image ajoutée le 11/12 alors que la fiche n'en avait pas : description inchangée pendant le gel SEO (CLAUDE.md)
+const GEL_COLL = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-collections.json')) ? read('seo-gel-collections.json').nombres : {}; // gel SEO : nombres figés dans titre et description
 const SEO_GEL_VEH = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json')) ? read('seo-gel-vehicules.json').fiches : {};
 // Page Facebook : URL canonique renvoyée par Facebook pour le lien de partage du propriétaire (11/12).
 const FACEBOOK = 'https://www.facebook.com/61597327085122/';
@@ -1963,7 +1964,7 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
   <a class="btn btn--wide" href="${R}carte/?cat=vehicules">${icon('map')}Voir tous les véhicules sur la carte</a>
 </section>`;
   const aConfirmer = [...VEHICULES, ...CATALOGUE.vehicules].filter((y) => (VERIF[y.slug] || {}).statut !== 'confirme').length;
-  emit(p, layout({ p, title: 'Véhicules GTA 6 : liste, photos et emplacements', desc: `${total} véhicules de GTA 6 recensés (dont ${aConfirmer} encore à confirmer), avec photo quand elle existe. ${nbOu} ont un emplacement relevé par les joueurs, à ouvrir sur la carte.`, body, cls: 'p-list', scripts: ['catalogue.js'], crumbs: [['Accueil', ''], ['Véhicules', 'vehicules/']] }));
+  emit(p, layout({ p, title: 'Véhicules GTA 6 : liste, photos et emplacements', desc: `${total} véhicules de GTA 6 recensés (dont ${aConfirmer} encore à confirmer), avec photo quand elle existe. ${GEL_COLL._vehicules_ou ?? nbOu} ont un emplacement relevé par les joueurs, à ouvrir sur la carte.`, body, cls: 'p-list', scripts: ['catalogue.js'], crumbs: [['Accueil', ''], ['Véhicules', 'vehicules/']] }));
 }
 // ---------- FICHE VÉHICULE, NOUVELLE PRÉSENTATION (déploiement progressif : seulement les fiches listées) ----------
 // rendue après le calcul de fiabilité des repères (noterVehicules) ; mêmes titre, description, données structurées et liens que l'ancienne
@@ -2390,8 +2391,9 @@ const COLL = (() => {
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du ${FLAM.source.date}, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
   <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
+    const nG = GEL_COLL[T.slug] ?? T.items.length;
     emit(p, layout({
-      p, title: G ? titreSEO(G.seo, G.h1) : titreSEO(`${T.pluriel} GTA 6 : ${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} repéré${T.items.length > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: G ? descSEO(G.desc) : descSEO(`${T.items.length} emplacement${T.items.length > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${T.items.length > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${T.items.length > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
+      p, title: G ? titreSEO(G.seo, G.h1) : titreSEO(`${T.pluriel} GTA 6 : ${nG} emplacement${nG > 1 ? 's' : ''} repéré${nG > 1 ? 's' : ''}`, `${T.pluriel} GTA 6 : emplacements`), desc: G ? descSEO(G.desc) : descSEO(`${nG} emplacement${nG > 1 ? 's' : ''} de ${T.pluriel.toLowerCase()} repéré${nG > 1 ? 's' : ''} par les joueurs dans GTA 6, rangé${nG > 1 ? 's' : ''} par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que tu as trouvés.`),
       body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', 'collection/'], [G ? 'Flamants roses' : T.pluriel, p]],
       ...(G ? { schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: G.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) }] } : {})
     }));
@@ -2404,7 +2406,7 @@ const COLL = (() => {
   <a class="btn btn--wide" href="${R}carte/?cat=collection">${icon('map')}Voir tous les objets sur la carte</a>
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}. Ils ne sont pas encore tous vérifiés en jeu.</span></p>
 </section>`;
-  emit(p, layout({ p, title: `Objets à collectionner GTA 6 : ${total} emplacements repérés`, desc: descSEO(`${total} emplacements d'objets à collectionner de GTA 6 repérés par les joueurs, par type : cartes, scans WAiNK, caisses jaunes, paquets cachés, météorites et plus.`), body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', p]] }));
+  emit(p, layout({ p, title: `Objets à collectionner GTA 6 : ${GEL_COLL._total ?? total} emplacements repérés`, desc: descSEO(`${GEL_COLL._total ?? total} emplacements d'objets à collectionner de GTA 6 repérés par les joueurs, par type : cartes, scans WAiNK, caisses jaunes, paquets cachés, météorites et plus.`), body, cls: 'p-list', scripts: ['collection.js'], crumbs: [['Accueil', ''], ['Objets à collectionner', p]] }));
 }
 
 // ---------- MISSIONS ET SOLUTIONS ----------
