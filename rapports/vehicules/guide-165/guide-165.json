@@ -20,7 +20,13 @@
    "grotti-cheetah-95"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans le garage où la voiture apparaît une fois les 5 fresques murales trouvées.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Phantom 1776",
@@ -43,7 +49,13 @@
    "jobuilt-phantom-custom-81"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/1776-phantom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Phantom Custom '81 de JoBuilt, emblématique, avec une finition étoiles et rayures. Trouvé à Allied Crystal, à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Ahol Blista",
@@ -70,7 +82,13 @@
    "dinka-blista-85"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/ahol-blista",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Débloquée après avoir trouvé toutes les œuvres de street art Ahol.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Allegiance Dorado",
@@ -97,7 +115,13 @@
    "bravado-dorado"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/allegiance-dorado",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Bravado Dorado personnalisée avec une livrée de toit unique, trouvée dans une station de lavage à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Ambergris Torlan",
@@ -122,7 +146,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/ambergris-torlan",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Passez la porte : le bateau est au milieu de la pièce.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Andrew Node's Thrax",
@@ -133,7 +163,7 @@
   "emplacement": "Andrew Node's Thrax isn't sold anywhere and doesn't spawn in traffic: it's the reward for the No Flusher conspiracy, a secret side quest in Vice Beach that takes around 20 minutes. Here's how to get it: Scan the No Flusher tags: find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app. After the first scan you get a text message: answer yes , or the quest may not move forward. Keep opening the messages as they come in. Find the hidden garage: once all 10 tags are scanned, the group chat works out a location, a locked garage just south of the last tag on Mariposa Avenue. Flip over the note next to the keypad to read the code (it doesn't stay on screen, so remember it) and go inside. Check the map on the wall: look around the garage and its computer. A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island. Take the car: hop the mansion's fence, knock out the security guards and head into the garage. The Thrax has no tracker, alarm or advanced security, so you don't need the Key Cloner: just get in and drive off. Keep it: registering it at a Pay 'n' Spray costs $70,000. If you can't afford it yet, leave it in your safehouse's own parking spot until you can. Tip: This Thrax comes with its engine and performance parts already fully upgraded. You can customize it further at Euroform Automotive.",
   "acces": "clé",
   "conservable": "oui",
-  "frais_enregistrement": null,
+  "frais_enregistrement": "70 000 $ (Pay 'n' Spray, d'après GTABase)",
   "revente": "23,375",
   "traceur": "aucun",
   "mission": null,
@@ -149,7 +179,13 @@
    "truffade-thrax"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "La Thrax d'Andrew Node n'est vendue nulle part et n'apparaît pas dans la circulation : c'est la récompense de la conspiration « No Flusher », une quête secondaire secrète à Vice Beach (environ 20 minutes). Scannez avec l'application WAiNK les 10 petits tags bleus à symbole de toilettes sur les trottoirs et routes de Vice Beach ; après le premier scan, répondez « oui » au SMS reçu, sinon la quête peut se bloquer, puis ouvrez les messages au fur et à mesure. Une fois les 10 tags scannés, la discussion de groupe localise un garage verrouillé juste au sud du dernier tag, sur Mariposa Avenue : retournez la note à côté du clavier pour lire le code (il ne reste pas affiché, retenez-le) et entrez. Dans le garage, la carte murale et l'ordinateur indiquent le manoir d'Andrew Node sur Savile Circle, au sud de Starfish Island. Franchissez la clôture du manoir, neutralisez les gardes et entrez dans le garage : la Thrax n'a ni traceur, ni alarme, ni sécurité avancée, le cloneur de clé est inutile. Pour la garder, l'enregistrement dans un Pay 'n' Spray coûte 70 000 $ ; en attendant, laissez-la sur la place de parking de votre planque. Astuce : son moteur et ses pièces de performance sont déjà améliorés au maximum ; personnalisation possible chez Euroform Automotive.",
+  "deblocage_fr": "Terminer la quête secondaire « No Flusher » à Vice Beach, qui mène au manoir d'Andrew Node sur Starfish Island.",
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Apocalypse Stallion",
@@ -176,7 +212,13 @@
    "classique-stallion-68"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/apocalypse-stallion",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Classique Stallion '68 modifiée pour les courses de démolition les plus rudes. Trouvée dans un garage près de Mount Kalaga.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Applesauce Bobcat",
@@ -201,7 +243,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Bobcat unique à finition rouge et blanche, dans un garage. Code de la porte de la grange : 360782 (la date du magazine au premier étage de la grange).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Atlantic Volatus",
@@ -226,7 +274,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Volatus unique à camouflage océan, trouvé dans un hangar du VCIA.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "AudaCity Sanchez",
@@ -249,7 +303,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/audacity-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "AudaCity Sandking",
@@ -272,7 +332,15 @@
    "vapid-sandking-xl"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/audacity-sandking",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": "Récompense de Papa Audacity : terminez « Quit Your Job, Sell Your House » et le Sandking AudaCity personnalisé est à vous (à garder ou à vendre).",
+  "mission_fr": "Quit Your Job, Sell Your House (chapitre 3)",
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "récompense de mission"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Azalea Street Blazer",
@@ -297,7 +365,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/azalea-street-blazer",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Nagasaki Street Blazer unique, garé devant une maison à Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Bareback Cypher",
@@ -324,7 +398,13 @@
    "ubermacht-cypher"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/bareback-cypher",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Übermacht Cypher unique, modifiée pour les courses de rue, moteur apparent. Trouvée dans un garage à Crosstown.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Battler Picador",
@@ -349,7 +429,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/battler-picador",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Picador '72 renforcé pour la course. Trouvé dans une grange du South Kelly County, dans le bâtiment aux portes vertes.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Beast Chino",
@@ -376,7 +462,15 @@
    "dundreary-chino-65"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/beast-chino",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans l'allée de l'Evergreen Cabin. Il faut d'abord résoudre l'énigme (photographier les deux e-mails). Si la voiture n'y est pas, entrez fouiller puis ressortez.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "apparition variable"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Beer Buggy Bandito",
@@ -399,7 +493,13 @@
    "bf-bandito-77"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/beer-buggy-bandito",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "BF Bandito '77 sponsorisé par Patriot Beer, devant une maison à Wild Hog Point (dans le garage).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Beer Nuts Yosemite",
@@ -426,7 +526,13 @@
    "declasse-yosemite-1500"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/beer-nuts-yosemite",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Yosemite '67 reconnaissable à ses « truck nuts » pendants. Garé dans la cour d'une maison à Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Berserker Sanchez",
@@ -453,7 +559,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Sanchez unique, offerte par Berserker pour avoir réalisé des cascades à sauts et fait la promotion de la marque.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Big Game Airboat",
@@ -480,7 +592,13 @@
    "airgator-airboat-09"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/big-game-airboat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Airgator Airboat 09 patriotique chargé de carcasses d'alligators, dans les eaux devant Swampy Sal's.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Big Shot Baller-STD",
@@ -503,7 +621,13 @@
    "gallivanter-baller-st-d"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/big-shot-baller-std",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Gallivanter Baller ST-D à jantes dorées XL, près d'un immeuble de luxe à Washington Beach.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Black Dragon Mallard",
@@ -530,7 +654,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lapwing Mallard à livrée unique, offert pour les cascades aériennes « knife flight » (passage sur la tranche).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Black Dragon Maverick",
@@ -557,7 +687,13 @@
    "buckingham-maverick"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/black-dragon-maverick",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Maverick à livrée unique, offert pour les cascades de passage sous les ponts.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Blazin' Phoenix",
@@ -584,7 +720,13 @@
    "imponte-phoenix-bloodbath"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Imponte Phoenix '77 d'un dealer d'herbe, volée en fourrière par Jason et Cal dans la mission « Unwanted Attention » (chapitre 1). Récompense des défis de pêche de Cal : après le dernier (un cobia géant au large d'Ocean Beach), parlez à Joey chez Coastal Auto Care ; la voiture est dans la cour.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Blood Fever Sovereign",
@@ -611,7 +753,13 @@
    "western-sovereign-107"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/blood-fever-sovereign",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Sovereign 107 équipée de modifications hot rod et d'une livrée sur mesure, dans un garage à La Perle.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Blue Silk Walton",
@@ -638,7 +786,13 @@
    "declasse-walton-81"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/blue-silk-walton",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Donk construit sur une Declasse Walton '81, finition nacrée et finitions dorées, sur un parking de Rockridge.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Bogskimmer Sea Sparrow",
@@ -663,7 +817,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Hélicoptère Nagasaki Sea Sparrow aux couleurs du marais, sur un quai de Buckskin Swamp.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Booty Bang Cavalcade",
@@ -690,7 +850,13 @@
    "albany-cavalcade-xl"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/booty-bang-cavalcade",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Albany Cavalcade XL publicitaire du premier site pornographique américain, garé chez le fondateur de l'entreprise à Peacock Estates.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Booty Bang Nimbus",
@@ -717,7 +883,13 @@
    "lapwing-nimbus"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/booty-bang-nimbus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lapwing Nimbus de la société de divertissement pour adultes Booty Bang, dans un hangar du VCIA.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Booty FCR 1000",
@@ -744,7 +916,13 @@
    "ubermacht-fcr-1000"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Übermacht FCR 1000 à cadre doré et pneus extra-larges, dans un box du VCIA.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Bret's Rebel",
@@ -767,7 +945,15 @@
    "karin-rebel-84"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/brets-rebel",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": "Cadeau de Bret pour avoir réussi ses 15 parcours de tir (« Bret's Hunting Decks »).",
+  "mission_fr": "Bret's Hunting Decks (chapitre 2)",
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "récompense de mission"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Broken Oak Bobcat",
@@ -792,7 +978,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/broken-oak-bobcat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Bobcat 500 '55 unique, modifications hot rod et livrée unique, devant un ranch du North Leonard County.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Bullion Gauntlet",
@@ -819,7 +1011,13 @@
    "bravado-gauntlet-custom-69"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Ouvrez le conteneur SCOOP pour le trouver.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Burning Cypher",
@@ -842,7 +1040,13 @@
    "ubermacht-cypher"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/burning-cypher",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Buttermilk Comet Retro",
@@ -869,7 +1073,13 @@
    "pfister-comet-88"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/buttermilk-comet-retro",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pfister Comet '88 personnalisée avec un décor or et crème, dans une villa de la côte de Capri.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Camo Caddy",
@@ -896,7 +1106,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/camo-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy unique à camouflage jungle, décoré de drapeaux américains, près d'une cabane à Buckskin Swamp.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Candyman Scorcher",
@@ -921,7 +1137,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/candyman-scorcher",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Del Perro Scorcher à finition violette, devant une supérette de Port Gellhorn (vélo rose garé devant Sarena's Bargain Store).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Celebration Caddy",
@@ -948,7 +1170,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/celebration-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy couvert de grands ballons, dans un garage du Mount Hailes Country Club.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cellerica Caddy",
@@ -971,7 +1199,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cellerica Shamal",
@@ -998,7 +1232,13 @@
    "buckingham-shamal"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Shamal de Cecilia, cheffe de l'organisation Cellerica. Sobre et élégant.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cereza Manana",
@@ -1025,7 +1265,13 @@
    "albany-manana-77"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lowrider classique trouvé sur une scène de crime à Ocean Beach, construit sur une Albany Manana '77.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Chameleon Elegy",
@@ -1052,7 +1298,15 @@
    "annis-elegy-90"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/chameleon-elegy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "Annis Elegy '90 irisée préparée pour la course, derrière des immeubles d'Ocean Beach. Un membre signale qu'elle n'apparaît que la nuit.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "la nuit seulement (signalé par un membre)"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cheshire Rebel",
@@ -1075,7 +1329,13 @@
    "karin-rebel-84"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cheshire-rebel",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Karin Rebel '84 à peinture artisanale, dans un garage près de Port Gellhorn, préparée pour les courses de démolition.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Chrome Street Blazer",
@@ -1100,7 +1360,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/chrome-street-blazer",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans le conteneur SCOOP du chantier.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Citrus Ganado",
@@ -1127,7 +1393,13 @@
    "vapid-ganado"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/citrus-ganado",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Ganado '70 modifiée, livrée unique et filtres à air apparents, chez un particulier près de Capri.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cold Case L35P",
@@ -1154,7 +1426,13 @@
    "lure-predator-l35p"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lure Predator L35P de la police, abandonné dans les marais de Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cotton Candy Devanity",
@@ -1181,7 +1459,13 @@
    "albany-devanity-59"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Albany Devanity '59 à finition personnalisée, dans le garage d'une grande propriété à Waning Sands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Crushed Velvet Double-T",
@@ -1208,7 +1492,13 @@
    "dinka-double-t"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dinka Double-T prête pour la piste, design unique, près du studio d'enregistrement Sound4Sound à Stockyard.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cuban Hermes",
@@ -1235,7 +1525,13 @@
    "albany-hermes-50"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans un conteneur SCOOP jaune, outil de découpe nécessaire. Poussez le conteneur rouge placé devant avec un véhicule pour accéder.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Cultist Nightblade",
@@ -1262,7 +1558,13 @@
    "western-nightblade"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/cultist-nightblade",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Nightblade personnalisée à finition verte, dans un entrepôt de Salton.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dante's Vitello",
@@ -1289,7 +1591,13 @@
    "pegassi-vitello"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pegassi Vitello unique à finition personnalisée, dans la villa de Dante Fresh sur Starfish Island.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Darkling Dominator",
@@ -1316,7 +1624,13 @@
    "vapid-dominator-asp"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/darkling-dominator",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Dominator préparée pour la piste, finition irisée, au Gellhorn International Raceway.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Diamond Jubilee",
@@ -1345,7 +1659,13 @@
    "buckingham-jubilee"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/diamond-jubilee",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Jubilee luxueuse, près d'une méga-villa à Leaf Links. Pour ouvrir le garage, poussez le matériel de musique placé devant jusqu'à l'apparition de l'invite.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dirt Rocket Zombie Bobber",
@@ -1370,7 +1690,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Zombie Bobber unique à pneus extra-larges pour le tout-terrain, devant un chalet près de Mount Kalaga.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DIY Chavos",
@@ -1397,7 +1723,13 @@
    "dinka-chavos-xs"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/diy-chavos",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dinka Chavos XS unique à peinture artisanale, devant un immeuble de La Perle.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dogfight FCR",
@@ -1420,7 +1752,13 @@
    "ubermacht-fcr-1000"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/dogfight-fcr",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dolce Vita RSX",
@@ -1447,7 +1785,13 @@
    "grotti-itali-rsx"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "Grotti Itali RSX modifiée au design très italien, dans une villa de luxe des Rialto Islands. Un membre signale qu'elle peut réapparaître même si vous la possédez déjà.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Donk Boomazoom",
@@ -1474,7 +1818,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/donk-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom unique transformé en donk, sur la côte de Vice Beach.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Donk Caddy",
@@ -1501,7 +1851,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/donk-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy surélevé à grandes jantes, à la Dwindle Wood Retirement Community.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Donk Verus",
@@ -1524,7 +1880,13 @@
    "dinka-verus"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/donk-verus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans un conteneur SCOOP au bord de l'eau.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dot Matrix Dibnah",
@@ -1549,7 +1911,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/dot-matrix-dibnah",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Calder Dibnah unique à décor pop art coloré, à quai aux Rialto Islands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Dragonfly Volatus",
@@ -1574,7 +1942,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Volatus unique à finition nacrée, au sommet de la New Quay Plaza (Downtown).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DriveShaft Banshee",
@@ -1603,7 +1977,13 @@
    "bravado-banshee"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-banshee",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Bravado Banshee surélevée et renforcée pour la course sur terre par Emma Gary, dans la casse de Hamlet.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DriveShaft Gauntlet",
@@ -1630,7 +2010,15 @@
    "bravado-gauntlet-custom-69"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "Bravado Gauntlet Custom '69 très rouillée, héritage familial trouvé chez Sid Thompson à Grayson. Des membres signalent qu'elle n'apparaît qu'après avoir exploré la maison abandonnée (secret du cimetière pour animaux).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "après une quête (signalé par un membre)"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DriveShaft Journey",
@@ -1657,7 +2045,13 @@
    "osprey-journey-78"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-journey",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Osprey Journey '78 unique au compteur très chargé, chez Antigone Robertson à Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DriveShaft Sovereign",
@@ -1684,7 +2078,13 @@
    "western-sovereign-107"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-sovereign",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Sovereign 107 personnalisée avec soin par Hunter Bradley, habitant de Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "DriveShaft Youga",
@@ -1711,7 +2111,13 @@
    "bravado-youga-xl-79"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/driveshaft-youga",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Bravado Youga XL '79 à livrée personnalisée, très utilisé, chez Jillian Jones à Millport.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Emerald Zombie Bobber",
@@ -1736,7 +2142,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/emerald-zombie-bobber",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Zombie Bobber à finition verte, derrière une maison à Grayson.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Emilio's Lectro",
@@ -1763,7 +2175,13 @@
    "principe-lectro"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Principe Lectro sur mesure, livrée personnalisée et modifications course, chez Emilio's Auto Center à Rockridge.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Erotic Journey",
@@ -1792,7 +2210,13 @@
    "osprey-journey-78"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/erotic-journey",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Osprey Journey '78 très usé, aux traces d'aventures osées, dans un parc de camping-cars de Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Fatstaks Dubsta",
@@ -1819,7 +2243,13 @@
    "benefactor-dubsta"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/fatstaks-dubsta",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Benefactor Dubsta haut de gamme et imposant, dans une résidence de luxe sur Starfish Island.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Final Chapter Avarus",
@@ -1846,7 +2276,13 @@
    "lcc-avarus"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/final-chapter-avarus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "LCC Avarus au drapeau du Final Chapter, devant une maison de banlieue à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Flamingo Bobcat",
@@ -1873,7 +2309,13 @@
    "declasse-bobcat-xl-84"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Bobcat XL '84 chargé de flamants de jardin, garé à une station de rangers à Belpoint.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Flipside Enduro",
@@ -1900,7 +2342,13 @@
    "dinka-enduro"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/flipside-enduro",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans le conteneur SCOOP.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Flower Child Woodland",
@@ -1927,7 +2375,13 @@
    "schyster-woodland-85"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/flower-child-woodland",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Schyster Woodland '85 couvert de motifs hippies et d'autocollants, près du cabinet d'une voyante à Key Lento.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Gator Shack Bison",
@@ -1954,7 +2408,13 @@
    "bravado-bison-900-95"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Bravado Bison 900 '95 de livraison et de publicité d'un restaurant de viande d'alligator à Big Pine, garé au Gator Shack.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Getaway Grouse",
@@ -1981,7 +2441,13 @@
    "willard-grouse-92"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/getaway-grouse",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Willard Grouse '92 converti pour les courses de démolition, dans un garage à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Gilded Dubsta",
@@ -2008,7 +2474,13 @@
    "benefactor-dubsta"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Benefactor Dubsta très personnalisé, finition or massif, dans le garage d'une riche demeure de Starfish Island, à côté de deux jet-skis dorés. Cloneur de clé nécessaire, traceur standard.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "GILF Windsor",
@@ -2035,7 +2507,13 @@
    "buckingham-windsor-drop"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/gilf-windsor",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Windsor Drop à peinture personnalisée (rose, pneus à flancs blancs), dans l'allée d'une résidence de luxe à Capri.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Glacier Erode",
@@ -2060,7 +2538,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/glacier-erode",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Del Perro Erode personnalisé à peinture bleue pailletée, à l'arrière d'un magasin de Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Glamor Caddy",
@@ -2087,7 +2571,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/glamor-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy unique à finition dorée, au Mount Hailes Country Club.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Glitterbomb APOC",
@@ -2114,7 +2604,13 @@
    "ubermacht-apoc"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Übermacht APOC unique à finition pailletée, dans une maison de banlieue à Belville.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Gold Scarab Windsor",
@@ -2141,7 +2637,13 @@
    "buckingham-windsor-drop"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/gold-scarab-windsor",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Windsor Drop modifiée avec des touches dorées, dans une grande propriété de Waning Sands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Gravekeeper Walton",
@@ -2168,7 +2670,13 @@
    "declasse-walton-81"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/gravekeeper-walton",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Walton '81 à l'allure macabre, derrière une maison de Grayson.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Hellraiser Avarus",
@@ -2195,7 +2703,13 @@
    "lcc-avarus"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/hellraiser-avarus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "LCC Avarus unique à finition personnalisée, devant un bar de Millport. Un membre signale qu'il n'apparaît pas pendant le braquage Final Chapter.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Henshaw Rhode",
@@ -2222,7 +2736,13 @@
    "rugger-rhode"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/henshaw-rhode",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Rugger Rhode unique soutenant Erin Henshaw pour la mairie d'Ambrosia, au Lake Leonida.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Honeycomb Emerus",
@@ -2249,7 +2769,13 @@
    "progen-emerus-royal-ruby"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Progen Emerus modifiée à motif nid d'abeille, chez Dolos Exotic Car Rental.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Hung Carbon RS",
@@ -2272,7 +2798,13 @@
    "nagasaki-carbon-rs"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Nagasaki Carbon RS vandalisée, suspendue à un arbre près d'un bar de motards à Belville.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Independence Boomazoom",
@@ -2299,7 +2831,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/independence-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Scooter pour personne à mobilité réduite à livrée patriotique, garé devant le bâtiment, dans le coin du parking.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Interdimensional Youga",
@@ -2326,7 +2864,13 @@
    "bravado-youga-74"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/interdimensional-youga",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Emplacement de véhicule remarquable (sans précision).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Jackals Caracara",
@@ -2353,7 +2897,13 @@
    "vapid-caracara-4x4"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/jackals-caracara",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Caracara 4x4 à livrée unique des Capri City Jackals, dans leur stade.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Jackals Sanchez",
@@ -2380,7 +2930,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/jackals-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Sanchez à livrée Capri City Jackals, sur une piste de motocross de Waning Sands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "KD's SFB 1000",
@@ -2401,7 +2957,13 @@
   "statut_carte": [],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/kds-sfb-1000",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Kinetic Dominator",
@@ -2428,7 +2990,13 @@
    "vapid-dominator-asp"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/kinetic-dominator",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Dominator à peinture personnalisée, préparée pour la course, dans un parking couvert de Rockridge.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "King of Swing Youga",
@@ -2455,7 +3023,13 @@
    "bravado-youga-74"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/king-of-swing-youga",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Bravado Youga '74 peint de motifs floraux vifs, dans un parc de camping-cars de Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Kowaachobee Airboat",
@@ -2482,7 +3056,13 @@
    "airgator-airboat-09"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/kowaachobee-airboat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Airgator Airboat 09 publicitaire du Kowaachobee Native American Village, sur une plateforme d'observation de Buckskin Swamp.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Lacewing Maverick",
@@ -2505,7 +3085,13 @@
    "buckingham-maverick"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/lacewing-maverick",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Lipgloss Vitello",
@@ -2532,7 +3118,13 @@
    "pegassi-vitello"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/lipgloss-vitello",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pegassi Vitello au design flamboyant, chez Dolos Exotic Car Rental.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Love Buggy Outlaw",
@@ -2555,7 +3147,13 @@
    "mer-can-outlaw"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/love-buggy-outlaw",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Mer-Can Outlaw unique à livrée personnalisée, dans un garage de Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Love Fist Shamal",
@@ -2582,7 +3180,13 @@
    "buckingham-shamal"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/love-fist-shamal",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Shamal aux couleurs du groupe de rock légendaire Love Fist, dans un hangar du VCIA.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Lowrider Boomazoom",
@@ -2609,7 +3213,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/lowrider-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom personnalisé façon lowrider, garé à Dwindle Wood.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Lowrider Caddy",
@@ -2636,7 +3246,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/lowrider-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy façon lowrider, finition personnalisée et jantes « swangaz », devant une maison de Dwindle Wood.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Malibu Zombie Bobber",
@@ -2663,7 +3279,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Zombie Bobber à livrée années 80, trouvée après une expérience étrange dans une centrale électrique.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Memorial Sanchez",
@@ -2690,7 +3312,15 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/memorial-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "Maibatsu Sanchez modifiée pour la performance, ayant appartenu à une victime de meurtre retrouvée à Waning Sands. Un membre signale qu'elle n'apparaît qu'après la quête du tueur en série.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "après une quête (signalé par un membre)"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Millionaire BMX",
@@ -2717,7 +3347,13 @@
    "tuff-bmx"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/millionaire-bmx",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "BMX Tuff unique à peinture dorée, derrière une boutique de prêts sur salaire à Little Cuba.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Mojito Tempesta",
@@ -2744,7 +3380,13 @@
    "pegassi-tempesta"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/mojito-tempesta",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pegassi Tempesta à livrée personnalisée, devant un hôtel de Tequesta Retreat.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Monster Futo",
@@ -2771,7 +3413,13 @@
    "karin-futo-85"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/monster-futo",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans le conteneur SCOOP. Futo turquoise foncé à bandes jaunes et noires, kit de surélévation et pneus tout-terrain.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Mosaic Dibnah",
@@ -2796,7 +3444,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/mosaic-dibnah",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Calder Dibnah au design unique, à quai à Dalton Island.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Muckspreader Bandito",
@@ -2823,7 +3477,13 @@
    "bf-bandito-77"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/muckspreader-bandito",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "BF Bandito '77 tout-terrain très personnalisé, énormes pneus arrière et poussée supplémentaire, dans un conteneur de la casse de Hamlet.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Murica Dominator",
@@ -2852,7 +3512,13 @@
    "vapid-dominator-asp"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/murica-dominator",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Dominator ASP préparée pour la course, peinture patriotique, à l'Ambrosia Raceway Park.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Narcos Cavalcade",
@@ -2879,7 +3545,13 @@
    "albany-cavalcade-xl"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/narcos-cavalcade",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Albany Cavalcade XL promotionnel des Vice City Narcos, dans un parking couvert de Downtown (entrée plus facile par le côté sud).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Nugget Boomazoom",
@@ -2906,7 +3578,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/nugget-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom doré, devant une villa des Rialto Islands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Obsidian Sovereign",
@@ -2933,7 +3611,13 @@
    "western-sovereign-107"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/obsidian-sovereign",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Sovereign 107 unique au style rétro, dans un conteneur SCOOP posé sur les conteneurs bleus de Draper Island : montez-y avec un camion plus haut.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Ocean Pearl CB69",
@@ -2960,7 +3644,13 @@
    "calder-cb69"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/ocean-pearl-cb69",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Calder CB69 élégant à finition sur mesure, sur un quai de Tequesta.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Old Glory Caracara",
@@ -2987,7 +3677,13 @@
    "vapid-caracara-4x4"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/old-glory-caracara",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Caracara 4x4 unique à finition étoiles et rayures, garé à Allied Crystal, à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Oxygen Zombie Bobber",
@@ -3012,7 +3708,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/oxygen-zombie-bobber",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Western Zombie Bobber rétro à double échappement, sur un parking de Washington Beach.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pacific Manchez",
@@ -3035,7 +3737,13 @@
    "maibatsu-manchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pacific-manchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Manchez de course aux couleurs de la Leonida (rose et bleu), à l'arrière d'une station-service du South Kelly County : entrez par l'arrière, ou par l'accueil après avoir menacé l'employé.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Party Girl Penumbra",
@@ -3062,7 +3770,13 @@
    "maibatsu-penumbra-ff"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/party-girl-penumbra",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Penumbra à touches rose vif et éclairage sous caisse, sur le parking d'un hôtel de Capri.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Partytime Caddy",
@@ -3089,7 +3803,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/partytime-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy tirant des ballons d'hélium colorés, devant un magasin discount de Port Gellhorn (devant le milk bar).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Peacock Sovereign",
@@ -3112,7 +3832,13 @@
    "western-sovereign-107"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/peacock-sovereign",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Peppermint Stanier",
@@ -3137,7 +3863,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/peppermint-stanier",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Donk construit sur une Vapid Stanier '98, jantes XL et finition nacrée, devant un magasin de La Perle.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pharaoh Sanchez",
@@ -3164,7 +3896,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pharaoh-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Sanchez unique modifiée pour la course, près d'une maison à Wild Hog Point.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pink Licorice Astron",
@@ -3187,7 +3925,13 @@
    "pfister-astron"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pink-licorice-astron",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pfister Astron à touches rose vif, dans le garage d'une maison de Belville.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pink Sunset Baller",
@@ -3211,7 +3955,13 @@
    "gallivanter-baller-st-d"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pink-sunset-baller",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Gallivanter Baller brillant à finition or rose, dans un garage de banlieue à Belville.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pixel Elegy",
@@ -3238,7 +3988,13 @@
    "annis-elegy-90"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pixel-elegy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Annis Elegy '90 au design unique, dans un conteneur jaune au fond du chantier de Capri : déplacez les toilettes de chantier et la caisse avec un véhicule, puis utilisez l'outil de découpe.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pop Art Cypher",
@@ -3265,7 +4021,13 @@
    "ubermacht-cypher"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pop-art-cypher",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Übermacht Cypher unique au design inspiré du pop art, dans un parking couvert de Bayside.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Preacher's Moocher",
@@ -3292,7 +4054,13 @@
    "willard-moocher-83"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/preachers-moocher",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Willard Moocher '83 couvert de slogans défiant l'apocalypse, sur une route de montagne à Moreau.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Princess Jubilee",
@@ -3319,7 +4087,13 @@
    "buckingham-jubilee"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/princess-jubilee",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Buckingham Jubilee luxueuse, surélevée et à pneus élargis, dans le garage d'une riche demeure des Rialto Islands.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Punk Putter Caddy",
@@ -3346,7 +4120,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy tape-à-l'œil à finition unique et jantes XL, au Mount Hailes Country Club.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Pussycat Mammatus",
@@ -3373,7 +4153,13 @@
    "lapwing-mammatus"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/pussycat-mammatus",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lapwing Mammatus au design personnalisé et intérieur luxueux, dans un hangar de Grassrivers.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Queen Bee Paragon",
@@ -3400,7 +4186,13 @@
    "ascot-paragon"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Ascot Paragon à finition or rose, devant une immense propriété de Waning Sands.",
+  "deblocage_fr": "Garée devant une immense propriété de Waning Sands (Leonard County).",
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Rainbow Ripple L20S",
@@ -3425,7 +4217,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/rainbow-ripple-l20s",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lure Predator L20S du streamer Merman Ray, près d'un îlot de Gambit Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Rampant Stallion",
@@ -3452,7 +4250,13 @@
    "classique-stallion-68"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Classique Stallion '68 transformée, moteur apparent et compresseur, dans un garage de Waning Sands. Des fûts de bière bloquent la porte : écartez-les et entrez par effraction.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Raul's Coquette Classic",
@@ -3475,7 +4279,13 @@
    "invetero-coquette-64"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/rauls-coquette-classic",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Sur une place de la marina d'Ocean Beach.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Red Queen Dubsta",
@@ -3502,7 +4312,13 @@
    "benefactor-dubsta"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/red-queen-dubsta",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Benefactor Dubsta opulent, rouge et or, dans le garage d'une grande propriété de Leaf Links.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Revenant Gauntlet",
@@ -3529,7 +4345,13 @@
    "bravado-gauntlet-custom-69"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/revenant-gauntlet",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Revolutionary Azure",
@@ -3550,7 +4372,13 @@
   "statut_carte": [],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/revolutionary-azure",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Seashark Azure unique aux couleurs américaines, devant une maison de Key Lento.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "statut inconnu",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Rocket Slamvan",
@@ -3577,7 +4405,13 @@
    "vapid-slamvan-56"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/rocket-slamvan",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Slamvan '56 à compresseur proéminent et finition unique, dans une marina de Watson Bay.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Royal Sanchez",
@@ -3600,7 +4434,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/royal-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dans un conteneur jaune près de la maison en ruine.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Sal's Chino",
@@ -3627,7 +4467,13 @@
    "dundreary-chino-65"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/sals-chino",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dundreary Chino '65 personnalisée du vieux justicier Sal, offerte pour l'avoir aidé dans sa guerre contre les Kolt.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Sandblasted Cliffhanger",
@@ -3650,7 +4496,13 @@
    "western-cliffhanger"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/sandblasted-cliffhanger",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Seafoam Picador",
@@ -3675,7 +4527,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/seafoam-picador",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lowrider construit sur un Declasse Picador '72, au niveau 4 d'un parking couvert d'Ocean Beach.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Seashell Boomazoom",
@@ -3702,7 +4560,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/seashell-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom surélevé, grands pneus et peinture voyante.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "She's All That Blista",
@@ -3729,7 +4593,13 @@
    "dinka-blista-85"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/shes-all-that-blista",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Dinka Blista '85 relookée, devant un magasin de produits de beauté à Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Shining Sea Squalo",
@@ -3756,7 +4626,13 @@
    "shitzu-squalo"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/shining-sea-squalo",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Shitzu Squalo patriotique, amarré à un quai de Port Gellhorn par Kolt & Associates.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Silver Bullet Mallard",
@@ -3781,7 +4657,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/silver-bullet-mallard",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lapwing Mallard à finition argent brillant, dans un hangar de Wild Hog Point.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Smokescreen Carbon RS",
@@ -3804,7 +4686,13 @@
    "nagasaki-carbon-rs"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/smokescreen-carbon-rs",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Spec Ops Boomazoom",
@@ -3831,7 +4719,13 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/spec-ops-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom modifié pour la guérilla en jungle, près d'un sentier de randonnée de Manifest Canyon.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Splattered Vitello",
@@ -3858,7 +4752,15 @@
    "pegassi-vitello"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/splattered-vitello",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Pegassi Vitello éclaboussée de peinture, devant la maison décorée de la même façon à Capri. La scanner débloque la livrée « peinture éclaboussée » pour les voitures. Si elle est absente, sauvegardez sur place puis rechargez.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "apparition variable"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Springtime Sungrazer",
@@ -3885,7 +4787,13 @@
    "sirius-sungrazer-61"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/springtime-sungrazer",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Sirius Sungrazer '61 restaurée avec soin, finition élégante, devant un magasin d'antiquités de Capri.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Status RSX",
@@ -3912,7 +4820,13 @@
    "grotti-itali-rsx"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/status-rsx",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu) ; précisions de membres : indicatif",
+  "emplacement_fr": "Grotti Itali RSX prête pour la piste, livrée course, au Gellhorn International Raceway (un membre l'a trouvée sur une dépanneuse). Un membre signale qu'elle a un traceur.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Sunrise Emperor",
@@ -3941,7 +4855,13 @@
    "albany-emperor-85"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/sunrise-emperor",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Lowrider unique construit sur une Albany Emperor '85, dans l'allée aux fresques de Stockyard.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Sunset Sanchez",
@@ -3964,7 +4884,13 @@
    "maibatsu-sanchez"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/sunset-sanchez",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Près de l'escalier.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Swampy Sal's Caddy",
@@ -3991,7 +4917,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/swampy-sals-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy utilisé par le personnel de Swampy Sal's, adapté aux terrains difficiles.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Sweet Land Caddy",
@@ -4018,7 +4950,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/sweet-land-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy à finition patriotique, près d'un marché aux puces à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Tactical Caddy",
@@ -4045,7 +4983,13 @@
    "maibatsu-caddy-82"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/tactical-caddy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Caddy modifié pour les terrains difficiles, finition personnalisée, devant un motel de Moreau.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Tap-Tap Walton",
@@ -4072,7 +5016,13 @@
    "declasse-walton-81"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/tap-tap-walton",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Walton '81 couvert d'art populaire haïtien, à une station-service de La Perle.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Thicc Esskey",
@@ -4099,7 +5049,13 @@
    "principe-esskey"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Principe Esskey modifiée pour le tout-terrain, pneus extra-larges, dans le garage d'une supérette de Southside (porte côté ouest).",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Thirsty Grouse",
@@ -4126,7 +5082,15 @@
    "willard-grouse-92"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/thirsty-grouse",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Willard Grouse '92 reconverti en derby de démolition, renforcé, aux pompes d'une station-service de Moreau ; pas toujours présent.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [
+   "apparition variable"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Tormentor Street Blazer",
@@ -4147,7 +5111,13 @@
   "statut_carte": [],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Nagasaki Street Blazer (quad) à livrée infernale, dans une ancienne cabane de pêche de Bonanza.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Trash Rebel",
@@ -4174,7 +5144,13 @@
    "karin-rebel-84"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/trash-rebel",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Karin Rebel '84 renforcé, près d'une caravane à Ambrosia.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Trippin' Picador",
@@ -4199,7 +5175,13 @@
   ],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/trippin-picador",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Declasse Picador '72 peint d'un décor psychédélique, dans une ferme de Frogswater.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Will O' The Wisp Airboat",
@@ -4226,7 +5208,13 @@
    "airgator-airboat-09"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/will-o-the-wisp-airboat",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Airgator Airboat 09 personnalisé à décalcomanies de flammes, sur un quai de Buckskin Swamp.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible mais non conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Wyman's Dominator Buggy",
@@ -4247,7 +5235,13 @@
   "statut_carte": [],
   "fiche_modele_base": [],
   "source": "https://www.gtabase.com/gta-6/vehicles/wymans-dominator-buggy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Vapid Dominator Buggy '67 surélevé et modifié par Wyman pour le club de boue. Récompense de l'Ultimate Edition.",
+  "deblocage_fr": "Ultimate Edition",
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Yago's Elegy",
@@ -4270,7 +5264,15 @@
    "annis-elegy-90"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/yagos-elegy",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": null,
+  "deblocage_fr": "La voiture de Yago, à garder à la fin de « Brother to Brother ».",
+  "mission_fr": "Brother to Brother (chapitre 3)",
+  "statut": "conduisible et conservable",
+  "conditions": [
+   "récompense de mission"
+  ],
+  "manquable": "non renseigné"
  },
  {
   "nom": "Yesteryear Boomazoom",
@@ -4297,6 +5299,12 @@
    "maibatsu-boomazoom"
   ],
   "source": "https://www.gtabase.com/gta-6/vehicles/yesteryear-boomazoom",
-  "fiabilite": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  "fiabilite": "GTABase (source reconnue, données relevées en jeu)",
+  "emplacement_fr": "Maibatsu Boomazoom rétro, très usé, derrière une friperie de Port Gellhorn.",
+  "deblocage_fr": null,
+  "mission_fr": null,
+  "statut": "conduisible et conservable",
+  "conditions": [],
+  "manquable": "non renseigné"
  }
 ]
