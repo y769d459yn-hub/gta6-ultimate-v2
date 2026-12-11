@@ -1,0 +1,280 @@
+{
+ "_note": "Familles de variantes (au moins 2 fiches du même modèle), 11/12/2026. Aperçu non publié.",
+ "familles": [
+  {
+   "id": "albany-buccaneer",
+   "nom": "Albany Buccaneer",
+   "fiches": [
+    "albany-buccaneer-65",
+    "albany-buccaneer-custom"
+   ]
+  },
+  {
+   "id": "benefactor-schafter",
+   "nom": "Benefactor Schafter",
+   "fiches": [
+    "benefactor-schafter-v12",
+    "benefactor-schafter"
+   ]
+  },
+  {
+   "id": "bottcher-buzzard",
+   "nom": "Bottcher Buzzard",
+   "fiches": [
+    "bottcher-police-buzzard",
+    "bottcher-buzzard-attack-chopper"
+   ]
+  },
+  {
+   "id": "bravado-bison",
+   "nom": "Bravado Bison",
+   "fiches": [
+    "bravado-bison-1800",
+    "bravado-bison-900-95-lifted",
+    "bravado-bison",
+    "bravado-bison-3800",
+    "bravado-bison-1800-police",
+    "bravado-bison-900-95"
+   ]
+  },
+  {
+   "id": "bravado-buffalo",
+   "nom": "Bravado Buffalo",
+   "fiches": [
+    "bravado-buffalo-07",
+    "bravado-buffalo-19",
+    "bravado-police-buffalo-stx-pursuit"
+   ]
+  },
+  {
+   "id": "bravado-gauntlet",
+   "nom": "Bravado Gauntlet",
+   "fiches": [
+    "bravado-gauntlet-custom-69",
+    "bravado-gauntlet-hellfire",
+    "bravado-police-gauntlet-interceptor"
+   ]
+  },
+  {
+   "id": "bravado-sojourn",
+   "nom": "Bravado Sojourn",
+   "fiches": [
+    "bravado-sojourn",
+    "bravado-sojourn-taxi"
+   ]
+  },
+  {
+   "id": "bravado-youga",
+   "nom": "Bravado Youga",
+   "fiches": [
+    "bravado-youga",
+    "bravado-youga-xl-79",
+    "bravado-youga-74"
+   ]
+  },
+  {
+   "id": "buckingham-maverick",
+   "nom": "Buckingham Maverick",
+   "fiches": [
+    "buckingham-police-maverick",
+    "buckingham-maverick"
+   ]
+  },
+  {
+   "id": "buckingham-windsor",
+   "nom": "Buckingham Windsor",
+   "fiches": [
+    "buckingham-windsor-drop",
+    "buckingham-windsor"
+   ]
+  },
+  {
+   "id": "declasse-granger",
+   "nom": "Declasse Granger",
+   "fiches": [
+    "declasse-granger",
+    "declasse-granger-3600lx",
+    "declasse-granger-police",
+    "declasse-granger-taxi"
+   ]
+  },
+  {
+   "id": "declasse-impaler",
+   "nom": "Declasse Impaler",
+   "fiches": [
+    "declasse-impaler-sz-95",
+    "declasse-impaler-80",
+    "declasse-impaler-20"
+   ]
+  },
+  {
+   "id": "declasse-tulip",
+   "nom": "Declasse Tulip",
+   "fiches": [
+    "declasse-tulip-m-100-78",
+    "declasse-tulip-72"
+   ]
+  },
+  {
+   "id": "declasse-yosemite",
+   "nom": "Declasse Yosemite",
+   "fiches": [
+    "declasse-yosemite-1500",
+    "declasse-yosemite-67"
+   ]
+  },
+  {
+   "id": "dundreary-landstalker",
+   "nom": "Dundreary Landstalker",
+   "fiches": [
+    "dundreary-police-landstalker-xl",
+    "dundreary-landstalker-xl"
+   ]
+  },
+  {
+   "id": "gallivanter-baller",
+   "nom": "Gallivanter Baller",
+   "fiches": [
+    "gallivanter-baller-ii",
+    "gallivanter-baller-st-d"
+   ]
+  },
+  {
+   "id": "grotti-itali",
+   "nom": "Grotti Itali",
+   "fiches": [
+    "grotti-itali-gto",
+    "grotti-itali-rsx"
+   ]
+  },
+  {
+   "id": "invetero-coquette",
+   "nom": "Invetero Coquette",
+   "fiches": [
+    "invetero-coquette-d10",
+    "invetero-coquette-64",
+    "invetero-coquette"
+   ]
+  },
+  {
+   "id": "jobuilt-phantom",
+   "nom": "JoBuilt Phantom",
+   "fiches": [
+    "jobuilt-phantom",
+    "jobuilt-phantom-custom-81"
+   ]
+  },
+  {
+   "id": "lure-predator-l35p",
+   "nom": "Lure Predator L35P",
+   "fiches": [
+    "lure-predator-l35p-police-boat",
+    "lure-predator-l35p"
+   ]
+  },
+  {
+   "id": "obey-tailgater",
+   "nom": "Obey Tailgater",
+   "fiches": [
+    "obey-tailgater",
+    "obey-tailgater-s"
+   ]
+  },
+  {
+   "id": "pfister-comet",
+   "nom": "Pfister Comet",
+   "fiches": [
+    "pfister-comet-88",
+    "pfister-comet-s2"
+   ]
+  },
+  {
+   "id": "rugger-rhode",
+   "nom": "Rugger Rhode",
+   "fiches": [
+    "rugger-rhode-police",
+    "rugger-rhode"
+   ]
+  },
+  {
+   "id": "vapid-caracara",
+   "nom": "Vapid Caracara",
+   "fiches": [
+    "vapid-caracara",
+    "vapid-caracara-4x4"
+   ]
+  },
+  {
+   "id": "vapid-dominator",
+   "nom": "Vapid Dominator",
+   "fiches": [
+    "vapid-dominator-buggy",
+    "vapid-dominator-asp",
+    "vapid-dominator-gtx",
+    "vapid-dominator",
+    "vapid-dominator-65",
+    "vapid-dominator-gt"
+   ]
+  },
+  {
+   "id": "vapid-lowline",
+   "nom": "Vapid Lowline",
+   "fiches": [
+    "vapid-lowline",
+    "vapid-police-lowline-interceptor"
+   ]
+  },
+  {
+   "id": "vapid-montagne",
+   "nom": "Vapid Montagne",
+   "fiches": [
+    "vapid-montagne-pickup",
+    "vapid-montagne",
+    "vapid-montagne-pickup-lifeguard",
+    "vapid-police-montagne",
+    "vapid-montagne-xl"
+   ]
+  },
+  {
+   "id": "vapid-sandking",
+   "nom": "Vapid Sandking",
+   "fiches": [
+    "vapid-sandking-xt",
+    "vapid-sandking-xl"
+   ]
+  },
+  {
+   "id": "vapid-stanier",
+   "nom": "Vapid Stanier",
+   "fiches": [
+    "vapid-stanier-taxi",
+    "vapid-stanier-98",
+    "vapid-stanier-55"
+   ]
+  },
+  {
+   "id": "western-sovereign",
+   "nom": "Western Sovereign",
+   "fiches": [
+    "western-sovereign-107-police",
+    "western-sovereign-107"
+   ]
+  },
+  {
+   "id": "übermacht-apoc",
+   "nom": "Übermacht Apoc",
+   "fiches": [
+    "ubermacht-apoc",
+    "ubermacht-apoc-cabrio"
+   ]
+  },
+  {
+   "id": "übermacht-sentinel",
+   "nom": "Übermacht Sentinel",
+   "fiches": [
+    "ubermacht-sentinel-85",
+    "ubermacht-sentinel-xs"
+   ]
+  }
+ ]
+}

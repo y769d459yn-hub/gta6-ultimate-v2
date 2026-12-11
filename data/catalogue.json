@@ -391,7 +391,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/alpha"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "albany-alpha.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Alpha-GTAVee-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Alpha-GTAVee-FrontQuarter.png?47def"
     },
     {
       "slug": "principe-alvino-v1",
@@ -960,7 +969,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/bati-801"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "pegassi-bati-801.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Bati801-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Bati801-GTAV-front.png?b909f"
     },
     {
       "slug": "interstate-benson-97",
@@ -1019,7 +1037,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/bestia-gts"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "grotti-bestia-gts.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:BestiaGTS-GTAOee-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/BestiaGTS-GTAOee-FrontQuarter.png?e3965"
     },
     {
       "slug": "cartwright-biff",
@@ -1872,7 +1899,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/camper"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "brute-camper.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Camper-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Camper-GTAV-front.png?d5c88"
     },
     {
       "slug": "vapid-caracara",
@@ -1899,7 +1935,17 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/caracara"
         }
-      ]
+      ],
+      "visuel": "Caracara 4x4 de GTA 6",
+      "img": "vapid-caracara.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Caracara4x4-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Caracara4x4-GTAVI-FrontQuarter.png?a1f87",
+      "hd": "vapid-caracara.webp"
     },
     {
       "slug": "vapid-caracara-4x4",
@@ -2166,7 +2212,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/cliffhanger"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "western-cliffhanger.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Cliffhanger-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Cliffhanger-GTAO-front.png?97f33"
     },
     {
       "slug": "pfister-comet-88",
@@ -2562,7 +2617,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/df8-90"
         }
-      ]
+      ],
+      "visuel": "version de GTA IV",
+      "img": "imponte-df8-90.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:DF8-90-GTAIV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/DF8-90-GTAIV-front.png?6c026"
     },
     {
       "slug": "whiffler-dashound",
@@ -2825,7 +2889,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/dominator-gtx"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "vapid-dominator-gtx.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:DominatorGTX-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/DominatorGTX-GTAO-front.png?2540c"
     },
     {
       "slug": "bravado-dorado",
@@ -4050,7 +4123,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/ingot"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "vulcar-ingot.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Ingot-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Ingot-GTAV-front.png?55935"
     },
     {
       "slug": "bf-injection-73",
@@ -4175,7 +4257,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/itali-gto"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "grotti-itali-gto.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:ItaliGTO-GTAOee-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/ItaliGTO-GTAOee-FrontQuarter.png?ee989"
     },
     {
       "slug": "grotti-itali-rsx",
@@ -4622,7 +4713,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/liberator"
         }
-      ]
+      ],
+      "img": "vapid-liberator.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Liberator-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Liberator-GTAV-front.png?a8a78",
+      "visuel": "version de GTA V"
     },
     {
       "slug": "hvy-lifta",
@@ -4681,7 +4781,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/locust"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "ocelot-locust.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Locust-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Locust-GTAO-front.png?4ec13"
     },
     {
       "slug": "lombike",
@@ -5121,7 +5230,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/minivan"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "vapid-minivan.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Minivan-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Minivan-GTAV-front.png?cf77f"
     },
     {
       "slug": "hvy-mixer",
@@ -5345,7 +5463,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/moonbeam"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "declasse-moonbeam.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Moonbeam-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Moonbeam-GTAO-front.png?d67d3"
     },
     {
       "slug": "maibatsu-mule",
@@ -5408,7 +5535,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/neo"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "vysser-neo.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Neo-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Neo-GTAO-front.png?e1f15"
     },
     {
       "slug": "pfister-neon",
@@ -5573,7 +5709,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/novak"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "lampadati-novak.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Novak-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Novak-GTAO-front.png?5828e"
     },
     {
       "slug": "obey-omnis-e-gt",
@@ -5600,7 +5745,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/omnis-e-gt"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "obey-omnis-e-gt.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:OmnisEGT-GTAOe-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/OmnisEGT-GTAOe-front.png?5b5ef"
     },
     {
       "slug": "mer-can-outlaw",
@@ -6344,7 +6498,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/rb-s-ii"
         }
-      ]
+      ],
+      "img": "rb-s-ii.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Garda-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Garda-GTAVI-FrontQuarter.png?c6dd3",
+      "hd": "rb-s-ii.webp"
     },
     {
       "slug": "taci-ragno",
@@ -6573,7 +6736,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/regina"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "dundreary-regina.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Regina-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Regina-GTAV-front.png?0b6aa"
     },
     {
       "slug": "brute-rental-bus",
@@ -6838,7 +7010,17 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/rumpo-custom"
         }
-      ]
+      ],
+      "visuel": "Rumpo de série dans GTA 6",
+      "img": "bravado-rumpo-custom.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Rumpo-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Rumpo-GTAVI-FrontQuarter.png?c04d7",
+      "hd": "bravado-rumpo-custom.webp"
     },
     {
       "slug": "declasse-sabre-turbo",
@@ -6865,7 +7047,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/sabre-turbo"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "declasse-sabre-turbo.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SabreTurbo-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SabreTurbo-GTAV-front.png?d06bc"
     },
     {
       "slug": "vapid-sadler",
@@ -7205,7 +7396,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/seminole-frontier"
         }
-      ]
+      ],
+      "visuel": "version de GTA Online",
+      "img": "canis-seminole-frontier.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SeminoleFrontier-GTAO-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SeminoleFrontier-GTAO-front.png?dff61"
     },
     {
       "slug": "ubermacht-sentinel-85",
@@ -7263,7 +7463,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/sentinel-xs"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "ubermacht-sentinel-xs.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SentinelXS-GTAVee-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SentinelXS-GTAVee-FrontQuarter.png?ae6cb"
     },
     {
       "slug": "buckingham-shamal",
@@ -7587,7 +7796,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/speeder"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "pegassi-speeder.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Speeder-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Speeder-GTAV-front.png?e5324"
     },
     {
       "slug": "vapid-speedo",
@@ -7811,7 +8029,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/stratum"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "zirconium-stratum.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Stratum-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Stratum-GTAV-front.png?cd6a8"
     },
     {
       "slug": "mammoth-streamer216",
@@ -8114,7 +8341,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/tailgater"
         }
-      ]
+      ],
+      "visuel": "Tailgater S de GTA 6",
+      "img": "obey-tailgater.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TailgaterS-GTAVI-FrontQuarter.png",
+      "taille": [
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/TailgaterS-GTAVI-FrontQuarter.png?f4930"
     },
     {
       "slug": "nagasaki-tao",
@@ -8244,7 +8480,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/tipper-6-wheels"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "brute-tipper-6-wheels.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Tipper-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Tipper-GTAV-front.png?035df"
     },
     {
       "slug": "declasse-tornado",
@@ -8271,7 +8516,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/tornado"
         }
-      ]
+      ],
+      "visuel": "version de GTA V",
+      "img": "declasse-tornado.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Tornado-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Tornado-GTAV-front.png?1d8d6"
     },
     {
       "slug": "pegassi-toros",
@@ -8959,7 +9213,16 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/windsor"
         }
-      ]
+      ],
+      "visuel": "Windsor Drop de GTA 6",
+      "img": "buckingham-windsor.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:WindsorDrop-GTAVI-FrontQuarter.png",
+      "taille": [
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/WindsorDrop-GTAVI-FrontQuarter.png?cfcb4"
     },
     {
       "slug": "buckingham-windsor-drop",
@@ -9360,6 +9623,1633 @@
         832,
         468
       ]
+    },
+    {
+      "slug": "hauners-brigade",
+      "nom": "Hauners Brigade",
+      "fabricant": "Hauners",
+      "modele": "Brigade",
+      "groupe": "urgences",
+      "classe": "Police et urgences",
+      "type": "autres",
+      "inspiration": "BAE Systems Caiman",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hauners Brigade est un transport blindé utilisé par les forces de l’ordre de Leonida. Ce modèle de 2007 s’inspire du BAE Systems Caiman et accueille 4 personnes. Il ne peut pas être enregistré à votre nom et il est équipé d’un traceur militaire.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/brigade"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Brigade"
+        }
+      ],
+      "img": "hauners-brigade.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Brigade-GTAVI-FrontQuarter.jpg",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Brigade-GTAVI-FrontQuarter.jpg?50683",
+      "hd": "hauners-brigade.webp"
+    },
+    {
+      "slug": "mtl-cr5013",
+      "nom": "MTL CR5013",
+      "fabricant": "MTL",
+      "modele": "CR5013",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La MTL CR5013 est une grue sur chenilles de 1980, utilisée sur les chantiers pour soulever de lourdes charges grâce à son bras articulé. Une seule place, aucun traceur ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/cr5013"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/CR5013"
+        }
+      ],
+      "img": "mtl-cr5013.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:CR5013-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/CR5013-GTAVI-FrontQuarter.png?befbf",
+      "hd": "mtl-cr5013.webp"
+    },
+    {
+      "slug": "decker-crake",
+      "nom": "Decker Crake",
+      "fabricant": "Decker",
+      "modele": "Crake",
+      "groupe": "helicopteres",
+      "classe": "Hélicoptères",
+      "type": "avions",
+      "inspiration": "Airbus Helicopters H120",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Decker Crake est un hélicoptère léger de 1995 en service dans tout Leonida, pour des usages privés comme professionnels. Inspiré de l’Airbus Helicopters H120, il compte 4 places et n’a pas de traceur. Il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/crake"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Crake"
+        }
+      ],
+      "img": "decker-crake.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Crake-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Crake-GTAVI-FrontQuarter.png?062eb"
+    },
+    {
+      "slug": "mtl-dump",
+      "nom": "MTL Dump",
+      "fabricant": "MTL",
+      "modele": "Dump",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": "CAT 789C",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le MTL Dump est un tombereau géant de 2007, utilisé surtout dans les mines et le terrassement. Inspiré du CAT 789C, il n’a qu’une place et ne peut pas être enregistré à votre nom. Déjà présent dans GTA V.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/dump"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Dump"
+        }
+      ],
+      "img": "mtl-dump.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Dump-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Dump-GTAVI-FrontQuarter.png?73391",
+      "hd": "mtl-dump.webp"
+    },
+    {
+      "slug": "lapwing-300-h",
+      "nom": "Lapwing 300-H",
+      "fabricant": "Lapwing",
+      "modele": "300-H",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online (Duster 300-H)",
+      "obtenir": null,
+      "resume": "Le Lapwing 300-H est un petit avion monomoteur de 1996, conçu pour l’épandage agricole et à l’aise en voltige. Une place, aucun traceur ; il ne peut pas être enregistré à votre nom. À ne pas confondre avec le biplan Duster.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/duster-300-h"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Duster_300-H"
+        }
+      ],
+      "img": "lapwing-300-h.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/duster-300-h",
+      "taille": [
+        832,
+        468
+      ],
+      "source": "https://www.gtabase.com/images/gta-6/vehicles/planes/300-h.jpg"
+    },
+    {
+      "slug": "stanley-furrow-tc-2350",
+      "nom": "Stanley Furrow TC 2350",
+      "fabricant": "Stanley",
+      "modele": "Furrow TC 2350",
+      "groupe": "industriels",
+      "classe": "Industriels",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Stanley Furrow TC 2350 est un tracteur agricole robuste de 2011, souvent visible dans les champs de Leonida. Une place ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Furrow_TC2350"
+        }
+      ],
+      "img": "stanley-furrow-tc-2350.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350",
+      "taille": [
+        832,
+        468
+      ],
+      "source": "https://www.gtabase.com/images/gta-6/vehicles/industrial/furrow-tc-2350.jpg"
+    },
+    {
+      "slug": "vapid-guardian-tx2",
+      "nom": "Vapid Guardian TX2",
+      "fabricant": "Vapid",
+      "modele": "Guardian TX2",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": null,
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Vapid Guardian TX2 est un camion polyvalent de taille moyenne (2019), utilisé dans de nombreux secteurs professionnels. Il compte 4 places, s’ouvre avec une clé et possède un traceur standard ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/guardian"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Guardian_TX2"
+        }
+      ],
+      "img": "vapid-guardian-tx2.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:GuardianTX2-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/GuardianTX2-GTAVI-FrontQuarter.png?2d3cf",
+      "hd": "vapid-guardian-tx2.webp"
+    },
+    {
+      "slug": "lure-predator-l20s",
+      "nom": "Lure Predator L20S",
+      "fabricant": "Lure Predator",
+      "modele": "L20S",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Lure Predator L20S est une petite barque à fond plat de 2017, faite pour les eaux peu profondes et les courtes sorties de pêche. Une place, aucun traceur.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/l20s"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/L20S"
+        }
+      ],
+      "img": "lure-predator-l20s.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:L20S-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/L20S-GTAVI-FrontQuarter.png?3e9c9",
+      "hd": "lure-predator-l20s.webp"
+    },
+    {
+      "slug": "maibatsu-penumbra",
+      "nom": "Maibatsu Penumbra",
+      "fabricant": "Maibatsu",
+      "modele": "Penumbra",
+      "groupe": "coupes",
+      "classe": "Coupés",
+      "type": "voitures",
+      "inspiration": "Mitsubishi Eclipse, Audi TT",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Maibatsu Penumbra est un coupé sportif moderne de 2008 aux lignes arrondies, agile dans les virages serrés. Inspiré des Mitsubishi Eclipse et Audi TT, il compte 2 places, s’ouvre avec une clé et n’a pas de traceur. Il peut être enregistré à votre nom et se personnalise chez l’atelier Tuner (Vice Auto Customs). À ne pas confondre avec le Penumbra FF '97.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/penumbra"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Penumbra"
+        }
+      ],
+      "img": "maibatsu-penumbra.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Penumbra-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Penumbra-GTAVI-FrontQuarter.png?df2d6",
+      "hd": "maibatsu-penumbra.webp"
+    },
+    {
+      "slug": "declasse-picador-72",
+      "nom": "Declasse Picador '72",
+      "fabricant": "Declasse",
+      "modele": "Picador '72",
+      "groupe": "muscle",
+      "classe": "Muscle cars",
+      "type": "voitures",
+      "inspiration": "Chevrolet El Camino",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Declasse Picador '72 est un pick-up « muscle » classique à longue benne, inspiré du Chevrolet El Camino. Il compte 2 places, s’ouvre avec une clé et n’a pas de traceur. Il peut être enregistré à votre nom et se personnalise chez l’atelier Muscle (Capri Classic).",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/picador"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Picador"
+        }
+      ],
+      "img": "declasse-picador-72.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Picador-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Picador-GTAVI-FrontQuarter.png?5fb17"
+    },
+    {
+      "slug": "hulls-pontoon",
+      "nom": "Hulls Pontoon",
+      "fabricant": "Hulls",
+      "modele": "Pontoon",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hulls Pontoon est une grande barge à fond plat de 2012, utilisée pour transporter de lourdes cargaisons. Il compte 2 places et n’a pas de traceur.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/pontoon"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Pontoon"
+        }
+      ],
+      "img": "hulls-pontoon.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Pontoon-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Pontoon-GTAVI-FrontQuarter.png?0b560",
+      "hd": "hulls-pontoon.webp"
+    },
+    {
+      "slug": "hvy-th42-telehandler",
+      "nom": "HVY TH42 Telehandler",
+      "fabricant": "HVY",
+      "modele": "TH42 Telehandler",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le HVY TH42 Telehandler est un chariot télescopique de 2016, utilisé dans le bâtiment, l’agriculture et l’industrie. Une place, aucun traceur ; il ne peut pas être enregistré à votre nom.",
+      "sources": [
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/th42-telehandler"
+        },
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/TH42_Telehandler"
+        }
+      ],
+      "img": "hvy-th42-telehandler.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TH42Telehandler-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/TH42Telehandler-GTAVI-FrontQuarter.png?f67a3",
+      "hd": "hvy-th42-telehandler.webp"
+    },
+    {
+      "slug": "progen-emerus",
+      "nom": "Progen Emerus",
+      "fabricant": "Progen",
+      "modele": "Emerus",
+      "groupe": "supercars",
+      "classe": "Supercars",
+      "type": "voitures",
+      "inspiration": "McLaren Senna",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "La Progen Emerus est une supercar de 2019 à deux places, inspirée de la McLaren Senna. Elle apparaît dans la présentation officielle de GTA VI (séquence West Coast Customs). Une version unique, l’Emerus « Honeycomb », est recensée sur la carte ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Emerus"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/honeycomb-emerus"
+        }
+      ],
+      "img": "progen-emerus.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Marketing-GTAVI-WestCoastCustoms-Emerus-InGame-FrontQuarter.png",
+      "taille": [
+        1104,
+        621
+      ],
+      "source": "https://gta.wiki/images/Marketing-GTAVI-WestCoastCustoms-Emerus-InGame-FrontQuarter.png"
+    },
+    {
+      "slug": "nagasaki-sfb-1000",
+      "nom": "Nagasaki SFB 1000",
+      "fabricant": "Nagasaki",
+      "modele": "SFB 1000",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": "Suzuki GSX-R1000 (avant) et Ducati Panigale V2 (arrière)",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Nagasaki SFB 1000 est une moto sportive de 2020 à deux places. Une version unique, la SFB 1000 « KD’s », est recensée ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/SFB_1000"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/kds-sfb-1000"
+        }
+      ],
+      "img": "nagasaki-sfb-1000.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SFB1000-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SFB1000-GTAVI-FrontQuarter.png",
+      "hd": "nagasaki-sfb-1000.webp"
+    },
+    {
+      "slug": "lapwing-mallard",
+      "nom": "Lapwing Mallard",
+      "fabricant": "Lapwing",
+      "modele": "Mallard",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": "Extra EA-300",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V et GTA Online (Western Company Mallard)",
+      "obtenir": null,
+      "resume": "Le Lapwing Mallard est un avion de voltige monoplace de 1996, inspiré de l’Extra EA-300. Il apparaît sur une capture officielle de GTA VI. Deux versions uniques sont recensées (« Black Dragon » et « Silver Bullet ») ; elles ne peuvent pas être enregistrées à votre nom. Le constructeur est indiqué « Lapwing » par GTABase et GTA6 Intel, « Western Company » par GTA Wiki (nom repris de GTA V) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Mallard"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/black-dragon-mallard"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/lapwing-mallard"
+        }
+      ],
+      "visuel": "version de GTA V",
+      "img": "lapwing-mallard.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Mallard-GTAVee-FrontView.jpg",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Mallard-GTAVee-FrontView.jpg?793f3",
+      "hd": "lapwing-mallard.webp"
+    },
+    {
+      "slug": "imponte-phoenix-77",
+      "nom": "Imponte Phoenix '77",
+      "fabricant": "Imponte",
+      "modele": "Phoenix '77",
+      "groupe": "muscle",
+      "classe": "Muscle cars",
+      "type": "voitures",
+      "inspiration": "Chevrolet Camaro et Pontiac Firebird (2e génération)",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V et GTA Online (Phoenix)",
+      "obtenir": null,
+      "resume": "L’Imponte Phoenix '77 est une muscle car de 1977 à deux places, inspirée des Camaro et Firebird de deuxième génération. Elle apparaît sur une capture officielle de GTA VI à Port Gellhorn. Une version unique, la Phoenix « Blazin’ », est recensée ; elle peut être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Phoenix"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/blazin-phoenix"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/imponte-phoenix-77"
+        }
+      ],
+      "img": "imponte-phoenix-77.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Phoenix1977-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Phoenix1977-GTAVI-FrontQuarter.png"
+    },
+    {
+      "slug": "western-zombie-bobber",
+      "nom": "Western Zombie Bobber",
+      "fabricant": "Western",
+      "modele": "Zombie Bobber",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": "Harley-Davidson Fat Bob Custom et Iron 883 (version bobber)",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "La Western Zombie Bobber est une moto de type bobber de 2007, monoplace. Quatre versions uniques sont recensées ; elles peuvent être enregistrées à votre nom. À ne pas confondre avec la Zombie Chopper.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Zombie_Bobber"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/dirt-rocket-zombie-bobber"
+        }
+      ],
+      "img": "western-zombie-bobber.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:ZombieBobber-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/ZombieBobber-GTAVI-FrontQuarter.png",
+      "hd": "western-zombie-bobber.webp"
+    },
+    {
+      "slug": "buckingham-volatus",
+      "nom": "Buckingham Volatus",
+      "fabricant": "Buckingham",
+      "modele": "Volatus",
+      "groupe": "helicopteres",
+      "classe": "Hélicoptères",
+      "type": "avions",
+      "inspiration": "Airbus Helicopters H160",
+      "places": "6",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "Le Buckingham Volatus est un hélicoptère de luxe de 2015 à six places, inspiré de l’Airbus H160. Deux versions uniques sont recensées (« Atlantic » et « Dragonfly ») ; elles ne peuvent pas être enregistrées à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Volatus"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/atlantic-volatus"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/buckingham-volatus"
+        }
+      ],
+      "img": "buckingham-volatus.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Volatus-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Volatus-GTAVI-FrontQuarter.png"
+    },
+    {
+      "slug": "vapid-stanier-g2",
+      "nom": "Vapid Stanier G2",
+      "fabricant": "Vapid",
+      "modele": "Stanier G2",
+      "groupe": "berlines",
+      "classe": "Berlines",
+      "type": "voitures",
+      "inspiration": "Ford Crown Victoria",
+      "places": "4",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Vapid Stanier G2 est une grande berline quatre portes des années 2000, inspirée de la Ford Crown Victoria. C’est un modèle distinct de la Stanier '98 et de la Stanier '55. Elle sert aussi de base à la voiture de police et à une version unique (« Peppermint »).",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Stanier_G2"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/peppermint-stanier"
+        }
+      ],
+      "img": "vapid-stanier-g2.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:StanierG2-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/StanierG2-GTAVI-FrontQuarter.png",
+      "hd": "vapid-stanier-g2.webp"
+    },
+    {
+      "slug": "seashark-azure",
+      "nom": "Seashark Azure",
+      "fabricant": "Seashark",
+      "modele": "Azure",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Sea-Doo Spark",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Seashark Azure est un scooter des mers de 2015 à deux places, inspiré du Sea-Doo Spark. Une version unique (« Revolutionary ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Azure"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/revolutionary-azure"
+        }
+      ],
+      "img": "seashark-azure.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Azure-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Azure-GTAVI-FrontQuarter.png",
+      "hd": "seashark-azure.webp"
+    },
+    {
+      "slug": "calder-dibnah",
+      "nom": "Calder Dibnah",
+      "fabricant": "Calder",
+      "modele": "Dibnah",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Azimut 85",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Calder Dibnah est un yacht à moteur de 2016, inspiré de l’Azimut 85. Deux versions uniques sont recensées (« Dot Matrix » et « Mosaic ») ; elles ne peuvent pas être enregistrées à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Dibnah"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/dot-matrix-dibnah"
+        }
+      ],
+      "img": "calder-dibnah.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Dibnah-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Dibnah-GTAVI-FrontQuarter.png",
+      "hd": "calder-dibnah.webp"
+    },
+    {
+      "slug": "calder-torlan",
+      "nom": "Calder Torlan",
+      "fabricant": "Calder",
+      "modele": "Torlan",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Azimut Atlantis 45",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Calder Torlan est un yacht à moteur de 2022, inspiré de l’Azimut Atlantis 45. Une version unique (« Ambergris ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Torlan"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/ambergris-torlan"
+        }
+      ],
+      "img": "calder-torlan.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Torlan-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Torlan-GTAVI-FrontQuarter.png",
+      "hd": "calder-torlan.webp"
+    },
+    {
+      "slug": "del-perro-erode",
+      "nom": "Del Perro Erode",
+      "fabricant": "Del Perro",
+      "modele": "Erode",
+      "groupe": "velos",
+      "classe": "Vélos",
+      "type": "motos",
+      "inspiration": "Crestline RS 75/50 EEB",
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Del Perro Erode est un vélo électrique de 2018. Une version unique (« Glacier ») est recensée ; elle ne peut pas être enregistrée à votre nom.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Erode"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/glacier-erode"
+        }
+      ],
+      "img": "del-perro-erode.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Erode-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Erode-GTAVI-FrontQuarter.png",
+      "hd": "del-perro-erode.webp"
+    },
+    {
+      "slug": "speeder-700-gt",
+      "nom": "Speeder 700 GT",
+      "fabricant": "Speeder",
+      "modele": "700 GT",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Speeder 700 GT est un bateau à moteur de type vedette rapide. Modèle relevé seulement par GTA Wiki (rendu GTA VI) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/700_GT"
+        }
+      ],
+      "img": "speeder-700-gt.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:700GT-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/700GT-GTAVI-FrontQuarter.png",
+      "hd": "speeder-700-gt.webp"
+    },
+    {
+      "slug": "reynolds-kit-car",
+      "nom": "Reynolds Kit Car",
+      "fabricant": "Reynolds",
+      "modele": "Kit Car",
+      "groupe": "sportives",
+      "classe": "Sportives",
+      "type": "voitures",
+      "inspiration": null,
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Reynolds Kit Car est un coupé sportif deux portes. Modèle relevé seulement par GTA Wiki (rendu GTA VI) : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Kit_Car"
+        }
+      ],
+      "img": "reynolds-kit-car.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:KitCar-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/KitCar-GTAVI-FrontQuarter.png",
+      "hd": "reynolds-kit-car.webp"
+    },
+    {
+      "slug": "shift-e-fan-e",
+      "nom": "Shift-E Fan-E",
+      "fabricant": "Shift-E",
+      "modele": "Fan-E",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Shift-E Fan-E est un scooter électrique. Modèle relevé par GTA Wiki ; GTA6 Intel le reprend sans source indépendante : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Fan-E"
+        },
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/shift-e-fan-e"
+        }
+      ],
+      "img": "shift-e-fan-e.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:FanE-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/FanE-GTAVI-FrontQuarter.png",
+      "hd": "shift-e-fan-e.webp"
+    },
+    {
+      "slug": "pegassi-faggio",
+      "nom": "Pegassi Faggio",
+      "fabricant": "Pegassi",
+      "modele": "Faggio",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA IV, GTA V et GTA Online",
+      "obtenir": null,
+      "resume": "Le Pegassi Faggio est un scooter. GTA6 Intel l’identifie sur une image de la vidéo officielle « Extended Look » de GTA VI ; aucune autre base indépendante ne le recense encore : à confirmer.",
+      "sources": [
+        {
+          "nom": "GTA6 Intel",
+          "url": "https://gta6intel.com/vehicles/pegassi-faggio"
+        }
+      ],
+      "visuel": "version de GTA V",
+      "img": "pegassi-faggio.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Faggio-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Faggio-GTAV-front.png?b5620"
+    },
+    {
+      "slug": "bravado-aphid",
+      "nom": "Bravado Aphid",
+      "fabricant": "Bravado",
+      "modele": "Aphid",
+      "groupe": "motos",
+      "classe": "Motos",
+      "type": "motos",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Bravado Aphid est une petite moto tout-terrain à pédales (motocross moped), pour une seule personne. C’est un nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Aphid"
+        }
+      ],
+      "img": "bravado-aphid.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Aphid-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Aphid-GTAVI-FrontQuarter.png?2c674",
+      "hd": "bravado-aphid.webp"
+    },
+    {
+      "slug": "benefactor-schutzen",
+      "nom": "Benefactor Schutzen",
+      "fabricant": "Benefactor",
+      "modele": "Schutzen",
+      "groupe": "sportives",
+      "classe": "Sportives",
+      "type": "voitures",
+      "inspiration": "Vision Mercedes-Maybach 6 Cabriolet",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Benefactor Schutzen est un grand cabriolet de luxe à deux places, inspiré du concept Vision Mercedes-Maybach 6 Cabriolet. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Schutzen"
+        }
+      ],
+      "img": "benefactor-schutzen.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Schutzen-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Schutzen-GTAVI-FrontQuarter.png?36fe0"
+    },
+    {
+      "slug": "jobuilt-mb2-10",
+      "nom": "Jobuilt MB2-10",
+      "fabricant": "Jobuilt",
+      "modele": "MB2-10",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": "Freightliner Business Class M2",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Jobuilt MB2-10 est un camion porteur inspiré du Freightliner Business Class M2. Il existe en plusieurs carrosseries : nacelle élévatrice, plateau, benne à ordures ou dépanneuse. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/MB2-10"
+        }
+      ],
+      "img": "jobuilt-mb2-10.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:MB210-GTAVI-FrontQuarter-AWPTruck.jpg",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/MB210-GTAVI-FrontQuarter-AWPTruck.jpg?24406",
+      "hd": "jobuilt-mb2-10.webp"
+    },
+    {
+      "slug": "hvy-ripley",
+      "nom": "HVY Ripley",
+      "fabricant": "HVY",
+      "modele": "Ripley",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA IV, GTA V",
+      "obtenir": null,
+      "resume": "Le HVY Ripley est un tracteur de repoussage d’avions, visible sur les aéroports de Leonida. Déjà présent dans GTA IV et GTA V.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Ripley"
+        }
+      ],
+      "img": "hvy-ripley.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Ripley-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Ripley-GTAVI-FrontQuarter.png?04ea7"
+    },
+    {
+      "slug": "pegassi-valiant-tempesta",
+      "nom": "Pegassi Valiant Tempesta",
+      "fabricant": "Pegassi",
+      "modele": "Valiant Tempesta",
+      "groupe": "urgences",
+      "classe": "Police et urgences",
+      "type": "autres",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "La Pegassi Valiant Tempesta est la version police de la supercar Tempesta, avec une livrée inspirée de la police de Miami Beach. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Valiant_Tempesta"
+        }
+      ],
+      "img": "pegassi-valiant-tempesta.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:ValiantTempesta-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/ValiantTempesta-GTAVI-FrontQuarter.png?66af2",
+      "hd": "pegassi-valiant-tempesta.webp"
+    },
+    {
+      "slug": "bottcher-015a",
+      "nom": "Bottcher 015A",
+      "fabricant": "Bottcher",
+      "modele": "015A",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": "Boeing 767",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Bottcher 015A est un biréacteur long-courrier à fuselage large, inspiré du Boeing 767. Il est visible aux couleurs de plusieurs compagnies (FlyUS, Air Herler, Allied Air…) et en version cargo. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/015A"
+        }
+      ],
+      "img": "bottcher-015a.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:015A-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/015A-GTAVI-FrontQuarter.png?051d2",
+      "hd": "bottcher-015a.webp"
+    },
+    {
+      "slug": "bottcher-020",
+      "nom": "Bottcher 020",
+      "fabricant": "Bottcher",
+      "modele": "020",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": "Boeing 767-300ER",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA IV, GTA V (Jet)",
+      "obtenir": null,
+      "resume": "Le Bottcher 020 est un avion de ligne gros-porteur inspiré du Boeing 767-300ER. Il s’appelait simplement « Jet » dans les épisodes précédents.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/020"
+        }
+      ],
+      "img": "bottcher-020.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:020-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/020-GTAVI-FrontQuarter.png?c8f36",
+      "hd": "bottcher-020.webp"
+    },
+    {
+      "slug": "dingus-nepa",
+      "nom": "Dingus Nepa",
+      "fabricant": "Dingus",
+      "modele": "Nepa",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Dingus Nepa est un bateau pneumatique semi-rigide (semi-rigide à console). Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Nepa"
+        }
+      ],
+      "img": "dingus-nepa.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Nepa-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Nepa-GTAVI-FrontQuarter.png?3e9c9",
+      "hd": "dingus-nepa.webp"
+    },
+    {
+      "slug": "hulls-seacab",
+      "nom": "Hulls Seacab",
+      "fabricant": "Hulls",
+      "modele": "Seacab",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hulls Seacab est un bateau-taxi de baie, inspiré des navettes touristiques à arrêts multiples. Il existe aux couleurs de Candy Fish Cruises et de Swampy Sal’s. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Seacab"
+        }
+      ],
+      "img": "hulls-seacab.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Seacab-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Seacab-GTAVI-FrontQuarter.png?fd60c",
+      "hd": "hulls-seacab.webp"
+    },
+    {
+      "slug": "hulls-sea-enchantress",
+      "nom": "Hulls Sea Enchantress",
+      "fabricant": "Hulls",
+      "modele": "Sea Enchantress",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hulls Sea Enchantress est un bateau de plongée sous-marine. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Sea_Enchantress"
+        }
+      ],
+      "img": "hulls-sea-enchantress.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:SeaEnchantress-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/SeaEnchantress-GTAVI-FrontQuarter.png?fd60c",
+      "hd": "hulls-sea-enchantress.webp"
+    },
+    {
+      "slug": "rugger-hemming",
+      "nom": "Rugger Hemming",
+      "fabricant": "Rugger",
+      "modele": "Hemming",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": null,
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Rugger Hemming est un bateau de pêche visible sur une capture officielle des Grassrivers. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Hemming"
+        }
+      ]
+    },
+    {
+      "slug": "rugger-fortune",
+      "nom": "Rugger Fortune",
+      "fabricant": "Rugger",
+      "modele": "Fortune",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Shrimp 82 IQF",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Rugger Fortune est un chalutier (crevettier) aperçu dès la première bande-annonce. Nouveau modèle de GTA 6. GTABase le recense sous le nom de Rugger Cretacean.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Fortune_(boat)"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-boats/"
+        }
+      ]
+    },
+    {
+      "slug": "blade-500",
+      "nom": "Blade Powerboats 500",
+      "fabricant": "Blade Powerboats",
+      "modele": "500",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Skater 388",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Blade 500 est un catamaran de course (2016) visible sur plusieurs captures officielles et dans la première bande-annonce. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/500"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-boats/"
+        }
+      ]
+    },
+    {
+      "slug": "declasse-bobcat-500-55",
+      "nom": "Declasse Bobcat 500 '55",
+      "fabricant": "Declasse",
+      "modele": "Bobcat 500 '55",
+      "groupe": "utilitaires",
+      "classe": "Utilitaires",
+      "type": "autres",
+      "inspiration": "Chevrolet Task Force 3100",
+      "places": "2",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Declasse Bobcat 500 de 1955 est un pick-up classique inspiré du Chevrolet Task Force 3100. Il compte 2 places. Plusieurs versions uniques existent (Applesauce, Broken Oak).",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Bobcat_500"
+        }
+      ]
+    },
+    {
+      "slug": "zirconium-journey-ii",
+      "nom": "Zirconium Journey II",
+      "fabricant": "Zirconium",
+      "modele": "Journey II",
+      "groupe": "vans",
+      "classe": "Vans et fourgons",
+      "type": "autres",
+      "inspiration": "Fleetwood Bounder",
+      "places": "6",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA Online",
+      "obtenir": null,
+      "resume": "Le Zirconium Journey II est un grand camping-car (classe A) de 6 places, clin d’œil au Fleetwood Bounder de la série Breaking Bad. Déjà présent dans GTA Online.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Journey_II"
+        }
+      ],
+      "img": "zirconium-journey-ii.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:JourneyII-GTAVI-FrontQuarter.png",
+      "taille": [
+        684,
+        517
+      ],
+      "source": "https://gta.wiki/images/JourneyII-GTAVI-FrontQuarter.png?fe29c"
+    },
+    {
+      "slug": "brute-taco-van",
+      "nom": "Brute Taco Van",
+      "fabricant": "Brute",
+      "modele": "Taco Van",
+      "groupe": "vans",
+      "classe": "Vans et fourgons",
+      "type": "autres",
+      "inspiration": null,
+      "places": "1",
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Brute Taco Van est un camion-restaurant. Une place. Déjà présent dans GTA V et GTA Online.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Taco_Van"
+        }
+      ],
+      "visuel": "version de GTA V",
+      "img": "brute-taco-van.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:TacoVan-GTAV-front.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/TacoVan-GTAV-front.png?76ff7"
+    },
+    {
+      "slug": "cargobob",
+      "nom": "Hauners Cargobob",
+      "fabricant": "Hauners",
+      "modele": "Cargobob",
+      "groupe": "helicopteres",
+      "classe": "Hélicoptères",
+      "type": "avions",
+      "inspiration": "Sikorsky CH-53K King Stallion",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V, GTA Online",
+      "obtenir": null,
+      "resume": "Le Cargobob est un gros hélicoptère de transport à double rotor, inspiré du Sikorsky CH-53K King Stallion. GTA Wiki l’attribue à Hauners dans GTA 6, GTABase à Buckingham. Il s’appelait DH-7 Iron Mule dans GTA Online.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/DH-7_Iron_Mule"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-helicopters/"
+        }
+      ],
+      "img": "cargobob.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Cargobob-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Cargobob-GTAVI-FrontQuarter.png?fd60c",
+      "hd": "cargobob.webp"
+    },
+    {
+      "slug": "hauners-p-996-lazer",
+      "nom": "Hauners P-996 Lazer",
+      "fabricant": "Hauners",
+      "modele": "P-996 Lazer",
+      "groupe": "militaires",
+      "classe": "Militaires",
+      "type": "autres",
+      "inspiration": "F-16 Fighting Falcon",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": "GTA V",
+      "obtenir": null,
+      "resume": "Le Hauners P-996 Lazer est un avion de chasse militaire inspiré du F-16 Fighting Falcon. Il est recensé par GTABase parmi les véhicules militaires de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/P-996_LAZER"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-military-vehicles/"
+        }
+      ],
+      "img": "hauners-p-996-lazer.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:P996LAZER-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/P996LAZER-GTAVI-FrontQuarter.png?fe904",
+      "hd": "hauners-p-996-lazer.webp"
+    },
+    {
+      "slug": "endurex-aerobike",
+      "nom": "Endurex Aerobike",
+      "fabricant": "Endurex",
+      "modele": "Aerobike",
+      "groupe": "velos",
+      "classe": "Vélos",
+      "type": "motos",
+      "inspiration": "Pinarello Dogma",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "L’Endurex Aerobike est un vélo de course inspiré du Pinarello Dogma. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Aerobike"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-cycles/"
+        }
+      ],
+      "img": "endurex-aerobike.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Aerobike-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Aerobike-GTAVI-FrontQuarter.png?fe33c",
+      "hd": "endurex-aerobike.webp"
+    },
+    {
+      "slug": "hulls-flatdeck",
+      "nom": "Hulls Flatdeck",
+      "fabricant": "Hulls",
+      "modele": "Flatdeck",
+      "groupe": "bateaux",
+      "classe": "Bateaux",
+      "type": "bateaux",
+      "inspiration": "Shipyard De Hoop Brion",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Hulls Flatdeck est une barge de travail, inspirée des barges du chantier De Hoop. Nouveau modèle de GTA 6.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Flatdeck"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-boats/"
+        }
+      ],
+      "img": "hulls-flatdeck.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Flatdeck-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Flatdeck-GTAVI-FrontQuarter.png?861a7",
+      "hd": "hulls-flatdeck.webp"
+    },
+    {
+      "slug": "lapwing-streamer-216-c",
+      "nom": "Lapwing Streamer 216-C",
+      "fabricant": "Lapwing",
+      "modele": "Streamer 216-C",
+      "groupe": "avions",
+      "classe": "Avions",
+      "type": "avions",
+      "inspiration": "de Havilland Canada DHC-6 Twin Otter",
+      "places": null,
+      "poids": null,
+      "transmission": null,
+      "rapports": null,
+      "aussi": null,
+      "obtenir": null,
+      "resume": "Le Lapwing Streamer 216-C est une version du bimoteur Streamer216 inspirée du de Havilland Canada DHC-6 Twin Otter, recensée séparément par GTABase. Voir aussi la fiche du Streamer216.",
+      "sources": [
+        {
+          "nom": "GTA Wiki",
+          "url": "https://gta.wiki/w/Streamer216"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/best-planes/"
+        }
+      ],
+      "img": "lapwing-streamer-216-c.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Streamer216C-GTAVI-FrontQuarter.png",
+      "taille": [
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Streamer216C-GTAVI-FrontQuarter.png?f67a3",
+      "hd": "lapwing-streamer-216-c.webp"
     }
   ],
   "fiches": {

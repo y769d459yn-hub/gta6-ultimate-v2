@@ -1,0 +1,1162 @@
+{
+ "date": "2026-12-11",
+ "methode": "revue visuelle manuelle des planches (carrosserie, génération, feux, pare-chocs, calandre, jantes, livrée, équipements) ; aucune modification de fiche",
+ "familles": [
+  {
+   "famille": "albany buccaneer",
+   "fiches": [
+    {
+     "fiche": "albany-buccaneer-65",
+     "nom": "Albany Buccaneer '65",
+     "image": "https://gta6facile.fr/catalogue/albany-buccaneer-65.webp",
+     "dim": [
+      960,
+      540
+     ],
+     "verdict": "à vérifier",
+     "constat": "exemplaire très personnalisé (lowrider vert, calandre dorée) : représentatif du modèle de série ?",
+     "gel_seo": false
+    },
+    {
+     "fiche": "albany-buccaneer-custom",
+     "nom": "Albany Buccaneer Custom",
+     "image": "https://gta6facile.fr/catalogue/albany-buccaneer-custom.webp",
+     "dim": [
+      1280,
+      505
+     ],
+     "verdict": "recadrée",
+     "constat": "1280×505, véhicule coupé en haut",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "benefactor schafter",
+   "fiches": [
+    {
+     "fiche": "benefactor-schafter-v12",
+     "nom": "Benefactor Schafter V12",
+     "image": "https://gta6facile.fr/catalogue/benefactor-schafter-v12.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "benefactor-schafter",
+     "nom": "Benefactor Schafter",
+     "image": "https://gta6facile.fr/catalogue/benefactor-schafter.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bottcher buzzard",
+   "fiches": [
+    {
+     "fiche": "bottcher-police-buzzard",
+     "nom": "Bottcher Police Buzzard",
+     "image": "https://gta6facile.fr/catalogue/bottcher-police-buzzard.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bottcher-buzzard-attack-chopper",
+     "nom": "Bottcher Buzzard Attack Chopper",
+     "image": "https://gta6facile.fr/catalogue/bottcher-buzzard-attack-chopper.webp",
+     "dim": [
+      1200,
+      675
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bravado bison",
+   "fiches": [
+    {
+     "fiche": "bravado-bison-1800",
+     "nom": "Bravado Bison 1800",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison-1800.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-bison-900-95-lifted",
+     "nom": "Bravado Bison 900 '95 (Lifted)",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison-900-95-lifted.webp",
+     "dim": [
+      640,
+      360
+     ],
+     "verdict": "basse définition",
+     "constat": "640×360, scène sombre éclairée en vert",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-bison",
+     "nom": "Bravado Bison",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-bison-3800",
+     "nom": "Bravado Bison 3800",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison-3800.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-bison-1800-police",
+     "nom": "Bravado Bison 1800 (Police)",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison-1800-police.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-bison-900-95",
+     "nom": "Bravado Bison 900 '95",
+     "image": "https://gta6facile.fr/catalogue/bravado-bison-900-95.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bravado buffalo",
+   "fiches": [
+    {
+     "fiche": "bravado-buffalo-07",
+     "nom": "Bravado Buffalo '07",
+     "image": "https://gta6facile.fr/catalogue/bravado-buffalo-07.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-buffalo-19",
+     "nom": "Bravado Buffalo '19",
+     "image": "https://gta6facile.fr/catalogue/bravado-buffalo-19.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-police-buffalo-stx-pursuit",
+     "nom": "Bravado Police Buffalo STX Pursuit",
+     "image": "https://gta6facile.fr/catalogue/bravado-police-buffalo-stx-pursuit.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bravado gauntlet",
+   "fiches": [
+    {
+     "fiche": "bravado-gauntlet-custom-69",
+     "nom": "Bravado Gauntlet Custom '69",
+     "image": "https://gta6facile.fr/catalogue/bravado-gauntlet-custom-69.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "basse définition",
+     "constat": "832×468, rendu officiel (authentique)",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-gauntlet-hellfire",
+     "nom": "Bravado Gauntlet Hellfire",
+     "image": "https://gta6facile.fr/photos/bravado-gauntlet-hellfire.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "non représentative",
+     "constat": "une personne assise sur le capot masque la face avant",
+     "gel_seo": true
+    },
+    {
+     "fiche": "bravado-police-gauntlet-interceptor",
+     "nom": "Bravado Police Gauntlet Interceptor",
+     "image": "https://gta6facile.fr/catalogue/bravado-police-gauntlet-interceptor.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bravado sojourn",
+   "fiches": [
+    {
+     "fiche": "bravado-sojourn",
+     "nom": "Bravado Sojourn",
+     "image": "https://gta6facile.fr/catalogue/bravado-sojourn.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": true
+    },
+    {
+     "fiche": "bravado-sojourn-taxi",
+     "nom": "Bravado Sojourn Taxi",
+     "image": "https://gta6facile.fr/catalogue/bravado-sojourn-taxi.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "bravado youga",
+   "fiches": [
+    {
+     "fiche": "bravado-youga",
+     "nom": "Bravado Youga",
+     "image": "https://gta6facile.fr/catalogue/bravado-youga.webp",
+     "dim": [
+      1262,
+      710
+     ],
+     "verdict": "non représentative",
+     "constat": "image floue (bougé), véhicule à peine visible",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-youga-xl-79",
+     "nom": "Bravado Youga XL '79",
+     "image": "https://gta6facile.fr/catalogue/bravado-youga-xl-79.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "bravado-youga-74",
+     "nom": "Bravado Youga '74",
+     "image": "https://gta6facile.fr/catalogue/bravado-youga-74.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "buckingham maverick",
+   "fiches": [
+    {
+     "fiche": "buckingham-police-maverick",
+     "nom": "Buckingham Police Maverick",
+     "image": "https://gta6facile.fr/catalogue/buckingham-police-maverick.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "buckingham-maverick",
+     "nom": "Buckingham Maverick",
+     "image": "https://gta6facile.fr/catalogue/buckingham-maverick.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "buckingham windsor",
+   "fiches": [
+    {
+     "fiche": "buckingham-windsor-drop",
+     "nom": "Buckingham Windsor Drop",
+     "image": "https://gta6facile.fr/catalogue/buckingham-windsor-drop.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "buckingham-windsor",
+     "nom": "Buckingham Windsor",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "bannière du site à la place d'une photo du véhicule",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "declasse granger",
+   "fiches": [
+    {
+     "fiche": "declasse-granger",
+     "nom": "Declasse Granger",
+     "image": "https://gta6facile.fr/catalogue/declasse-granger.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-granger-3600lx",
+     "nom": "Declasse Granger 3600LX",
+     "image": "https://gta6facile.fr/catalogue/declasse-granger-3600lx.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-granger-police",
+     "nom": "Declasse Granger Police",
+     "image": "https://gta6facile.fr/catalogue/declasse-granger-police.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-granger-taxi",
+     "nom": "Declasse Granger Taxi",
+     "image": "https://gta6facile.fr/catalogue/declasse-granger-taxi.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "declasse impaler",
+   "fiches": [
+    {
+     "fiche": "declasse-impaler-sz-95",
+     "nom": "Declasse Impaler SZ '95",
+     "image": "https://gta6facile.fr/catalogue/declasse-impaler-sz-95.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-impaler-80",
+     "nom": "Declasse Impaler '80",
+     "image": "https://gta6facile.fr/catalogue/declasse-impaler-80.webp",
+     "dim": [
+      1280,
+      740
+     ],
+     "verdict": "variante douteuse",
+     "constat": "photo arrière d'un modèle surélevé à grandes jantes chromées : correspond plutôt à l'Impaler '80 Donk (variante listée par GTA6 Intel) qu'au modèle d'origine",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-impaler-20",
+     "nom": "Declasse Impaler '20",
+     "image": "https://gta6facile.fr/catalogue/declasse-impaler-20.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "declasse tulip",
+   "fiches": [
+    {
+     "fiche": "declasse-tulip-m-100-78",
+     "nom": "Declasse Tulip M-100 '78",
+     "image": "https://gta6facile.fr/catalogue/declasse-tulip-m-100-78.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-tulip-72",
+     "nom": "Declasse Tulip '72",
+     "image": "https://gta6facile.fr/catalogue/declasse-tulip-72.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": true
+    }
+   ]
+  },
+  {
+   "famille": "declasse yosemite",
+   "fiches": [
+    {
+     "fiche": "declasse-yosemite-1500",
+     "nom": "Declasse Yosemite 1500",
+     "image": "https://gta6facile.fr/catalogue/declasse-yosemite-1500.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "declasse-yosemite-67",
+     "nom": "Declasse Yosemite '67",
+     "image": "https://gta6facile.fr/catalogue/declasse-yosemite-67.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "basse définition",
+     "constat": "832×468, rendu officiel sur fond neutre (authentique)",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "dundreary landstalker",
+   "fiches": [
+    {
+     "fiche": "dundreary-police-landstalker-xl",
+     "nom": "Dundreary Police Landstalker XL",
+     "image": "https://gta6facile.fr/catalogue/dundreary-police-landstalker-xl.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "dundreary-landstalker-xl",
+     "nom": "Dundreary Landstalker XL",
+     "image": "https://gta6facile.fr/catalogue/dundreary-landstalker-xl.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "gallivanter baller",
+   "fiches": [
+    {
+     "fiche": "gallivanter-baller-ii",
+     "nom": "Gallivanter Baller II",
+     "image": "https://gta6facile.fr/catalogue/gallivanter-baller-ii.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "non représentative",
+     "constat": "832×468, vue arrière partielle",
+     "gel_seo": false
+    },
+    {
+     "fiche": "gallivanter-baller-st-d",
+     "nom": "Gallivanter Baller ST-D",
+     "image": "https://gta6facile.fr/catalogue/gallivanter-baller-st-d.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "grotti itali",
+   "fiches": [
+    {
+     "fiche": "grotti-itali-gto",
+     "nom": "Grotti Itali GTO",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "idem",
+     "gel_seo": false
+    },
+    {
+     "fiche": "grotti-itali-rsx",
+     "nom": "Grotti Itali RSX",
+     "image": "https://gta6facile.fr/catalogue/grotti-itali-rsx.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "invetero coquette",
+   "fiches": [
+    {
+     "fiche": "invetero-coquette-d10",
+     "nom": "Invetero Coquette D10",
+     "image": "https://gta6facile.fr/catalogue/invetero-coquette-d10.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "invetero-coquette-64",
+     "nom": "Invetero Coquette '64",
+     "image": "https://gta6facile.fr/catalogue/invetero-coquette-64.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "invetero-coquette",
+     "nom": "Invetero Coquette",
+     "image": "https://gta6facile.fr/catalogue/invetero-coquette.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "jobuilt phantom",
+   "fiches": [
+    {
+     "fiche": "jobuilt-phantom",
+     "nom": "JoBuilt Phantom",
+     "image": "https://gta6facile.fr/catalogue/jobuilt-phantom.webp",
+     "dim": [
+      739,
+      415
+     ],
+     "verdict": "basse définition",
+     "constat": "739×415, rendu officiel avec citerne",
+     "gel_seo": false
+    },
+    {
+     "fiche": "jobuilt-phantom-custom-81",
+     "nom": "JoBuilt Phantom Custom '81",
+     "image": "https://gta6facile.fr/catalogue/jobuilt-phantom-custom-81.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "lure predator l35p",
+   "fiches": [
+    {
+     "fiche": "lure-predator-l35p-police-boat",
+     "nom": "Lure Predator L35P Police Boat",
+     "image": "https://gta6facile.fr/catalogue/lure-predator-l35p-police-boat.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "lure-predator-l35p",
+     "nom": "Lure Predator L35P",
+     "image": "https://gta6facile.fr/catalogue/lure-predator-l35p.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "obey tailgater",
+   "fiches": [
+    {
+     "fiche": "obey-tailgater",
+     "nom": "Obey Tailgater",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "idem",
+     "gel_seo": false
+    },
+    {
+     "fiche": "obey-tailgater-s",
+     "nom": "Obey Tailgater S",
+     "image": "https://gta6facile.fr/photos/obey-tailgater-s.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "non représentative",
+     "constat": "832×468, vue arrière floue — fiche du test SEO : dossier seulement",
+     "gel_seo": true
+    }
+   ]
+  },
+  {
+   "famille": "pfister comet",
+   "fiches": [
+    {
+     "fiche": "pfister-comet-88",
+     "nom": "Pfister Comet '88",
+     "image": "https://gta6facile.fr/catalogue/pfister-comet-88.webp",
+     "dim": [
+      546,
+      320
+     ],
+     "verdict": "non représentative",
+     "constat": "546×320, vue aérienne floue — fiche du test SEO : dossier seulement",
+     "gel_seo": true
+    },
+    {
+     "fiche": "pfister-comet-s2",
+     "nom": "Pfister Comet S2 Cabrio",
+     "image": "https://gta6facile.fr/photos/pfister-comet-s2.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "rugger rhode",
+   "fiches": [
+    {
+     "fiche": "rugger-rhode-police",
+     "nom": "Rugger Rhode Police",
+     "image": "https://gta6facile.fr/catalogue/rugger-rhode-police.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "rugger-rhode",
+     "nom": "Rugger Rhode",
+     "image": "https://gta6facile.fr/catalogue/rugger-rhode.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "vapid caracara",
+   "fiches": [
+    {
+     "fiche": "vapid-caracara",
+     "nom": "Vapid Caracara",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "idem ; à vérifier : le wiki ne connaît que la Caracara 4x4, la fiche de base pourrait faire doublon",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-caracara-4x4",
+     "nom": "Vapid Caracara 4x4",
+     "image": "https://gta6facile.fr/catalogue/vapid-caracara-4x4.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "vapid dominator",
+   "fiches": [
+    {
+     "fiche": "vapid-dominator-buggy",
+     "nom": "Vapid Dominator Buggy '67",
+     "image": "https://gta6facile.fr/photos/vapid-dominator-buggy.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-dominator-asp",
+     "nom": "Vapid Dominator ASP",
+     "image": "https://gta6facile.fr/catalogue/vapid-dominator-asp.webp",
+     "dim": [
+      900,
+      506
+     ],
+     "verdict": "basse définition",
+     "constat": "900×506",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-dominator-gtx",
+     "nom": "Vapid Dominator GTX",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "idem",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-dominator",
+     "nom": "Vapid Dominator",
+     "image": "https://gta6facile.fr/catalogue/vapid-dominator.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-dominator-65",
+     "nom": "Vapid Dominator '65",
+     "image": "https://gta6facile.fr/catalogue/vapid-dominator-65.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "non représentative",
+     "constat": "832×468, flou de mouvement",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-dominator-gt",
+     "nom": "Vapid Dominator GT",
+     "image": "https://gta6facile.fr/catalogue/vapid-dominator-gt.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "vapid lowline",
+   "fiches": [
+    {
+     "fiche": "vapid-lowline",
+     "nom": "Vapid Lowline",
+     "image": "https://gta6facile.fr/catalogue/vapid-lowline.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-police-lowline-interceptor",
+     "nom": "Vapid Police Lowline (Interceptor)",
+     "image": "https://gta6facile.fr/catalogue/vapid-police-lowline-interceptor.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "vapid montagne",
+   "fiches": [
+    {
+     "fiche": "vapid-montagne-pickup",
+     "nom": "Vapid Montagne Pickup",
+     "image": "https://gta6facile.fr/catalogue/vapid-montagne-pickup.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-montagne",
+     "nom": "Vapid Montagne",
+     "image": "https://gta6facile.fr/catalogue/vapid-montagne.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-montagne-pickup-lifeguard",
+     "nom": "Vapid Montagne Pickup (Lifeguard)",
+     "image": "https://gta6facile.fr/catalogue/vapid-montagne-pickup-lifeguard.webp",
+     "dim": [
+      557,
+      270
+     ],
+     "verdict": "non représentative",
+     "constat": "557×270, véhicule caché par la foule",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-police-montagne",
+     "nom": "Vapid Police Montagne",
+     "image": "https://gta6facile.fr/catalogue/vapid-police-montagne.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-montagne-xl",
+     "nom": "Vapid Montagne XL",
+     "image": "https://gta6facile.fr/catalogue/vapid-montagne-xl.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": true
+    }
+   ]
+  },
+  {
+   "famille": "vapid sandking",
+   "fiches": [
+    {
+     "fiche": "vapid-sandking-xt",
+     "nom": "Vapid Sandking XT",
+     "image": "https://gta6facile.fr/catalogue/vapid-sandking-xt.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-sandking-xl",
+     "nom": "Vapid Sandking XL",
+     "image": "https://gta6facile.fr/catalogue/vapid-sandking-xl.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "vapid stanier",
+   "fiches": [
+    {
+     "fiche": "vapid-stanier-taxi",
+     "nom": "Vapid Stanier Taxi",
+     "image": "https://gta6facile.fr/catalogue/vapid-stanier-taxi.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-stanier-98",
+     "nom": "Vapid Stanier '98",
+     "image": "https://gta6facile.fr/catalogue/vapid-stanier-98.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "vapid-stanier-55",
+     "nom": "Vapid Stanier '55",
+     "image": "https://gta6facile.fr/photos/vapid-stanier-55.webp",
+     "dim": [
+      1280,
+      720
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": true
+    }
+   ]
+  },
+  {
+   "famille": "western sovereign",
+   "fiches": [
+    {
+     "fiche": "western-sovereign-107-police",
+     "nom": "Western Sovereign 107 Police",
+     "image": "https://gta6facile.fr/catalogue/western-sovereign-107-police.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    },
+    {
+     "fiche": "western-sovereign-107",
+     "nom": "Western Sovereign 107",
+     "image": "https://gta6facile.fr/catalogue/western-sovereign-107.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "conforme",
+     "constat": "photo nette, carrosserie cohérente avec le nom de la variante",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "übermacht apoc",
+   "fiches": [
+    {
+     "fiche": "ubermacht-apoc",
+     "nom": "Übermacht Apoc",
+     "image": "https://gta6facile.fr/catalogue/ubermacht-apoc.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "doublon possible",
+     "constat": "capote fermée ; la fiche Apoc (Cabrio) montre la même carrosserie capote ouverte. Le wiki décrit l'Apoc comme un cabriolet : les deux fiches sont peut-être un seul véhicule",
+     "gel_seo": false
+    },
+    {
+     "fiche": "ubermacht-apoc-cabrio",
+     "nom": "Übermacht Apoc (Cabrio)",
+     "image": "https://gta6facile.fr/catalogue/ubermacht-apoc-cabrio.webp",
+     "dim": [
+      832,
+      468
+     ],
+     "verdict": "non représentative",
+     "constat": "832×468, flou",
+     "gel_seo": false
+    }
+   ]
+  },
+  {
+   "famille": "übermacht sentinel",
+   "fiches": [
+    {
+     "fiche": "ubermacht-sentinel-85",
+     "nom": "Übermacht Sentinel '85",
+     "image": "https://gta6facile.fr/catalogue/ubermacht-sentinel-85.webp",
+     "dim": [
+      1920,
+      1080
+     ],
+     "verdict": "variante douteuse",
+     "constat": "la photo montre un cabriolet à capote : GTA6 Intel liste une « Sentinel Classic Cabrio » distincte",
+     "gel_seo": false
+    },
+    {
+     "fiche": "ubermacht-sentinel-xs",
+     "nom": "Übermacht Sentinel XS",
+     "image": "https://gta6facile.fr/assets/og.png",
+     "dim": [
+      1200,
+      630
+     ],
+     "verdict": "aucune photo",
+     "constat": "idem",
+     "gel_seo": false
+    }
+   ]
+  }
+ ]
+}

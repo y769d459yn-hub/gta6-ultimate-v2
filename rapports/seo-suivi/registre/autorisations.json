@@ -1,4 +1,19 @@
 {
   "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
-  "autorisations": []
+  "autorisations": [
+    {
+      "pr": 224,
+      "date_accord": "2026-12-11",
+      "note": "Mise en ligne autorisée par le propriétaire avant le 24/12. S23 CS → CCS (erreur avérée, #220) ; compteurs de la page Véhicules (314 → 362).",
+      "pages": [
+        "vehicules/bombora-s23/",
+        "vehicules/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    }
+  ]
 }
