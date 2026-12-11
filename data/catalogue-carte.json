@@ -9,19 +9,22 @@
 "o-standout-vehicle-003",
 "o-standout-vehicle-142",
 "o-standout-vehicle-282",
-"o-vehicle-spawn-053"
+"o-vehicle-spawn-053",
+"o-vehicle-spawn-233"
 ],
 "bravado-bison-1800": [
 "o-standout-vehicle-004"
 ],
 "canis-crawler-82": [
 "o-standout-vehicle-006",
-"o-vehicle-request-004"
+"o-vehicle-request-004",
+"o-vehicle-spawn-406"
 ],
 "maibatsu-manchez": [
 "o-standout-vehicle-007",
 "o-standout-vehicle-064",
-"o-standout-vehicle-136"
+"o-standout-vehicle-136",
+"o-vehicle-spawn-228"
 ],
 "annis-hellion-95": [
 "o-standout-vehicle-008",
@@ -62,7 +65,9 @@
 "o-standout-vehicle-017",
 "o-standout-vehicle-198",
 "o-vehicle-spawn-086",
-"o-vehicle-spawn-375"
+"o-vehicle-spawn-375",
+"o-vehicle-spawn-157",
+"o-vehicle-spawn-209"
 ],
 "bf-injection-73": [
 "o-standout-vehicle-019"
@@ -95,7 +100,8 @@
 "o-standout-vehicle-028",
 "o-standout-vehicle-152",
 "o-standout-vehicle-181",
-"o-vehicle-spawn-257"
+"o-vehicle-spawn-257",
+"o-vehicle-spawn-126"
 ],
 "vapid-dominator": [
 "o-standout-vehicle-029",
@@ -116,7 +122,8 @@
 "sirius-sungrazer-61": [
 "o-standout-vehicle-032",
 "o-standout-vehicle-072",
-"o-standout-vehicle-253"
+"o-standout-vehicle-253",
+"o-vehicle-spawn-152"
 ],
 "karin-rebel-84": [
 "o-standout-vehicle-034",
@@ -174,7 +181,9 @@
 "o-vehicle-spawn-412"
 ],
 "declasse-tulip-72": [
-"o-standout-vehicle-045"
+"o-standout-vehicle-045",
+"o-vehicle-spawn-243",
+"o-vehicle-spawn-246"
 ],
 "canis-kamacho": [
 "o-standout-vehicle-048",
@@ -185,7 +194,8 @@
 ],
 "truffade-thrax": [
 "o-standout-vehicle-049",
-"o-vehicle-spawn-060"
+"o-vehicle-spawn-060",
+"o-vehicle-request-022"
 ],
 "pfister-comet-88": [
 "o-standout-vehicle-052",
@@ -205,14 +215,18 @@
 "o-vehicle-spawn-196",
 "o-vehicle-spawn-253",
 "o-vehicle-spawn-276",
-"o-vehicle-spawn-284"
+"o-vehicle-spawn-284",
+"o-vehicle-spawn-223",
+"o-vehicle-spawn-382"
 ],
 "declasse-parkland-71": [
 "o-standout-vehicle-055"
 ],
 "vapid-hustler-32": [
 "o-standout-vehicle-056",
-"o-standout-vehicle-121"
+"o-standout-vehicle-121",
+"o-vehicle-spawn-139",
+"o-vehicle-spawn-180"
 ],
 "mer-can-blast": [
 "o-standout-vehicle-057"
@@ -229,10 +243,13 @@
 ],
 "vapid-rumpo": [
 "o-standout-vehicle-069",
-"o-vehicle-spawn-314"
+"o-vehicle-spawn-314",
+"o-vehicle-spawn-136"
 ],
 "western-cliffhanger": [
-"o-standout-vehicle-070"
+"o-standout-vehicle-070",
+"o-vehicle-spawn-256",
+"o-vehicle-spawn-371"
 ],
 "declasse-yosemite-67": [
 "o-standout-vehicle-073",
@@ -243,13 +260,17 @@
 "tuff-bmx": [
 "o-standout-vehicle-074",
 "o-standout-vehicle-244",
-"o-vehicle-spawn-273"
+"o-vehicle-spawn-273",
+"o-vehicle-spawn-229"
 ],
 "albany-manana-77": [
 "o-standout-vehicle-076",
 "o-standout-vehicle-246",
 "o-vehicle-spawn-075",
-"o-vehicle-spawn-135"
+"o-vehicle-spawn-135",
+"o-vehicle-spawn-158",
+"o-vehicle-spawn-231",
+"o-vehicle-spawn-275"
 ],
 "seashark-hydroblast": [
 "o-standout-vehicle-080",
@@ -269,11 +290,15 @@
 "o-standout-vehicle-091",
 "o-vehicle-spawn-019",
 "o-standout-vehicle-120",
-"o-vehicle-spawn-130"
+"o-vehicle-spawn-130",
+"o-vehicle-spawn-173",
+"o-standout-vehicle-301",
+"o-vehicle-spawn-264"
 ],
 "karin-futo-85": [
 "o-vehicle-request-003",
-"o-standout-vehicle-092"
+"o-standout-vehicle-092",
+"o-vehicle-spawn-289"
 ],
 "western-nightblade": [
 "o-vehicle-request-005",
@@ -304,7 +329,8 @@
 "o-vehicle-spawn-137",
 "o-vehicle-spawn-179",
 "o-vehicle-spawn-319",
-"o-vehicle-spawn-359"
+"o-vehicle-spawn-359",
+"o-vehicle-spawn-226"
 ],
 "invetero-coquette-d10": [
 "o-vehicle-request-012",
@@ -316,12 +342,18 @@
 "o-vehicle-spawn-017",
 "o-standout-vehicle-138",
 "o-standout-vehicle-284",
-"o-vehicle-spawn-076"
+"o-vehicle-spawn-076",
+"o-vehicle-spawn-212",
+"o-vehicle-spawn-283",
+"o-vehicle-spawn-308",
+"o-vehicle-spawn-325",
+"o-vehicle-spawn-373"
 ],
 "piccia-furia": [
 "o-vehicle-request-015",
 "o-standout-vehicle-215",
-"o-vehicle-spawn-092"
+"o-vehicle-spawn-092",
+"o-vehicle-spawn-204"
 ],
 "maibatsu-sanchez": [
 "o-standout-vehicle-094",
@@ -338,7 +370,8 @@
 "o-standout-vehicle-100"
 ],
 "swamp-blaster": [
-"o-standout-vehicle-097"
+"o-standout-vehicle-097",
+"o-vehicle-spawn-166"
 ],
 "pfister-neon": [
 "o-vehicle-spawn-010",
@@ -351,13 +384,21 @@
 "o-vehicle-spawn-014",
 "o-standout-vehicle-176",
 "o-vehicle-spawn-073",
-"o-vehicle-spawn-348"
+"o-vehicle-spawn-348",
+"o-vehicle-spawn-217",
+"o-vehicle-spawn-268"
 ],
 "sea-sparrow": [
 "o-vehicle-spawn-016",
 "o-vehicle-spawn-026",
 "o-vehicle-spawn-063",
-"o-vehicle-spawn-194"
+"o-vehicle-spawn-194",
+"o-vehicle-spawn-048",
+"o-vehicle-spawn-056",
+"o-vehicle-spawn-081",
+"o-vehicle-spawn-087",
+"o-vehicle-spawn-210",
+"o-vehicle-spawn-239"
 ],
 "seashark-sedna": [
 "o-standout-vehicle-109",
@@ -382,11 +423,14 @@
 "o-standout-vehicle-231",
 "o-standout-vehicle-292",
 "o-vehicle-spawn-057",
-"o-vehicle-spawn-159"
+"o-vehicle-spawn-159",
+"o-vehicle-spawn-162",
+"o-vehicle-spawn-211"
 ],
 "bravado-bison-900-95": [
 "o-standout-vehicle-118",
-"o-vehicle-spawn-254"
+"o-vehicle-spawn-254",
+"o-vehicle-spawn-185"
 ],
 "benefactor-dubsta": [
 "o-vehicle-request-017",
@@ -394,7 +438,8 @@
 "o-standout-vehicle-165",
 "o-standout-vehicle-205",
 "o-standout-vehicle-250",
-"o-vehicle-spawn-112"
+"o-vehicle-spawn-112",
+"o-vehicle-spawn-379"
 ],
 "benefactor-schafter-v12": [
 "o-standout-vehicle-124"
@@ -436,7 +481,9 @@
 "o-standout-vehicle-044"
 ],
 "imponte-ruiner": [
-"o-standout-vehicle-098"
+"o-standout-vehicle-098",
+"o-vehicle-spawn-369",
+"o-vehicle-spawn-421"
 ],
 "imponte-phoenix-bloodbath": [
 "o-standout-vehicle-062"
@@ -458,7 +505,10 @@
 "pegassi-infernus": [
 "o-standout-vehicle-102",
 "o-standout-vehicle-022",
-"o-vehicle-request-011"
+"o-vehicle-request-011",
+"o-vehicle-spawn-178",
+"o-vehicle-spawn-197",
+"o-vehicle-spawn-349"
 ],
 "granforma-zorrusso": [
 "o-vehicle-request-013",
@@ -470,7 +520,13 @@
 "bravado-gauntlet-hellfire": [
 "o-vehicle-request-016",
 "o-vehicle-spawn-118",
-"o-vehicle-spawn-102"
+"o-vehicle-spawn-102",
+"o-vehicle-spawn-140",
+"o-vehicle-spawn-169",
+"o-vehicle-spawn-278",
+"o-vehicle-spawn-303",
+"o-vehicle-spawn-323",
+"o-vehicle-spawn-351"
 ],
 "bravado-gauntlet-custom-69": [
 "o-standout-vehicle-127",
@@ -505,7 +561,8 @@
 "o-vehicle-spawn-331"
 ],
 "bombora-s23": [
-"o-vehicle-spawn-012"
+"o-vehicle-spawn-012",
+"o-vehicle-spawn-021"
 ],
 "grotti-cheetah-95": [
 "o-standout-vehicle-101",
@@ -599,7 +656,8 @@
 "o-vehicle-spawn-250"
 ],
 "ubermacht-apoc": [
-"o-standout-vehicle-202"
+"o-standout-vehicle-202",
+"o-vehicle-spawn-219"
 ],
 "dinka-double-t": [
 "o-standout-vehicle-208",
@@ -623,13 +681,15 @@
 "o-standout-vehicle-255"
 ],
 "sirius-transgressor-67": [
-"o-standout-vehicle-259"
+"o-standout-vehicle-259",
+"o-vehicle-request-018"
 ],
 "schyster-deviant-72": [
 "o-standout-vehicle-260"
 ],
 "declasse-mamba-gt": [
-"o-standout-vehicle-261"
+"o-standout-vehicle-261",
+"o-vehicle-request-023"
 ],
 "calder-cb69": [
 "o-standout-vehicle-270"
@@ -665,7 +725,8 @@
 ],
 "canis-mesa": [
 "o-vehicle-spawn-067",
-"o-vehicle-spawn-116"
+"o-vehicle-spawn-116",
+"o-vehicle-spawn-154"
 ],
 "buckingham-windsor-drop": [
 "o-vehicle-spawn-090"
@@ -722,17 +783,22 @@
 "o-vehicle-spawn-215"
 ],
 "mammoth-dodo": [
-"o-vehicle-spawn-242"
+"o-vehicle-spawn-242",
+"o-vehicle-spawn-046",
+"o-vehicle-spawn-077",
+"o-vehicle-spawn-079"
 ],
 "pfister-comet-s2": [
 "o-vehicle-spawn-248"
 ],
 "ubermacht-sentinel-85": [
 "o-vehicle-spawn-267",
-"o-vehicle-spawn-271"
+"o-vehicle-spawn-271",
+"o-vehicle-spawn-222"
 ],
 "albany-primo": [
-"o-vehicle-spawn-272"
+"o-vehicle-spawn-272",
+"o-vehicle-spawn-182"
 ],
 "declasse-impaler-80": [
 "o-vehicle-spawn-306"
@@ -764,5 +830,29 @@
 ],
 "buckingham-valkyrie": [
 "o-vehicle-spawn-389"
+],
+"ped-scorcher": [
+"o-standout-vehicle-005",
+"o-vehicle-spawn-069",
+"o-vehicle-spawn-328",
+"o-vehicle-spawn-341"
+],
+"willard-transient": [
+"o-vehicle-spawn-225"
+],
+"karin-feroci-98": [
+"o-vehicle-spawn-260"
+],
+"dundreary-landstalker-xl": [
+"o-vehicle-spawn-277"
+],
+"albany-v-str": [
+"o-vehicle-spawn-279"
+],
+"declasse-tulip-m-100-78": [
+"o-vehicle-spawn-293"
+],
+"albany-cavalcade-xl": [
+"o-vehicle-spawn-302"
 ]
 }
