@@ -78,3 +78,11 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Les 4 pages dont les métadonnées viennent de l'administration (etat.json → metadonnees_admin) : signaler un changement, ne jamais les modifier sans accord.
 - Consigner chaque mise en ligne dans rapports/seo-suivi/journal-modifications.md et lancer `python3 tools/seo_registre.py docs --enregistrer`.
 - Facebook : vérifier que le bouton d'en-tête et les encarts du pied de page pointent toujours vers https://www.facebook.com/61597327085122/.
+
+## Ajouts du 11/12 soir (demande du propriétaire)
+- Réseaux : chaque jour, vérifier que les 4 liens (Instagram et Facebook, en-tête et pied de page) répondent et pointent vers https://www.instagram.com/gta6facile/ et https://www.facebook.com/61597327085122/ ; si la PR #226 est en ligne, relever dans GoatCounter les événements reseau/instagram-entete, reseau/facebook-entete, reseau/instagram-pied et reseau/facebook-pied (comptes seulement, aucune donnée personnelle).
+- Fiabilité : doublons et contradictions sur les 362 fiches (même marque et même inspiration, fiche « non confirmé » avec des repères, version unique rattachée au mauvais modèle) ; jamais de fusion de véhicules sans preuve ; PR brouillon et accord du propriétaire.
+- Toutes les rubriques (pas seulement les véhicules) : informations manquantes ou « à vérifier » dans les astuces, missions, collections, armes, garages, événements, glitchs et secrets ; cohérence entre fiches, guides et carte (comptes, noms, emplacements).
+- SEO : performances, indexation (exports Search Console quand le propriétaire les envoie), erreurs 503/5xx/404 ; chaque mise en ligne est consignée dans rapports/seo-suivi/journal-modifications.md.
+- Applications : après chaque mise en ligne, mettre à jour la branche claude/appli-images-1280 (merge de main, app-bundle --images-1280, app-verifier) et relever le poids.
+- Avant toute fusion autorisée : sauvegarde complète (branche claude/sauvegarde-avant-<PR> + workflow « Sauvegarde complète »), puis contrôle des pages en ligne.

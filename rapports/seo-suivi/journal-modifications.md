@@ -9,3 +9,8 @@ Ce journal sert à mesurer l'effet des changements sur le référencement. Le d�
 | 11/12 | #225 | Bouton Facebook dans l'en-tête, encarts Instagram et Facebook dans le pied de page (toutes les pages, environ +2,3 Ko de HTML) | aucun |
 
 Pages dont les métadonnées viennent de l'administration (différentes du code, à ne pas modifier sans accord du propriétaire) : astuces/caches-argent, astuces/operations-gangs, dossiers/codes-coffres, glitchs/argent-infini-grange-rouge.
+
+## En attente de validation (PR brouillons du 11/12 soir)
+- #226 : suivi des clics Instagram/Facebook et boutons mobiles plus grands. Aucun changement SEO.
+- #227 : `vehicules/brute-rental-bus/` change de titre, de description et de H1 (« Declasse Rental Bus », correction d'erreur). URL inchangée.
+- #228 : description de `vehicules/` (« 206 » → « 203 ont un emplacement »). Les titres et descriptions des fiches Youga, Caracara et Windsor sont figés.
