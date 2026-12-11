@@ -2464,8 +2464,17 @@
   },
   "scoop-container-042": {
    "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Peut contenir une Monster Futo."
+  },
+  "standout-vehicle-271": {
+   "n": "Pegassi Mojito Tempesta",
+   "d": "Version personnalisée de la Pegassi Tempesta (véhicule remarquable « Street Racer »), garée devant un hôtel à Tequesta Retreat. Fiche du jeu (sur 10) : vitesse 8,2 · accélération 8,6 · maniabilité 7,3 · tout-terrain 3,8 · solidité 3,7. Prix d'immatriculation et valeur de revente : à confirmer (chiffres différents selon les guides)."
+  },
+  "vehicle-spawn-143": {
+   "n": "Benefactor Lagoon Schafter",
+   "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation et valeur de revente : à confirmer."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
- "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs)."
+ "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés."
 }
