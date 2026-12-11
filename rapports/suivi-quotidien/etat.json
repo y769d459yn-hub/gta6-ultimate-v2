@@ -1,223 +1,225 @@
 {
- "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-11",
- "open_gta6_map_revision": "e9103199",
- "carte_reperes": 8096,
- "flamants": {
-  "annonces": 125,
-  "reperes": 118,
-  "revision": "0ff21776"
- },
- "cartes_a_collectionner": {
-  "collections": 18,
-  "cartes": 480,
-  "a_rattacher": 2
- },
- "statuts": {
-  "glitchs_publies": {
-   "vert": 0,
-   "orange": 10,
-   "rouge": 0,
-   "faux": 0
+  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
+  "date": "2026-12-11",
+  "open_gta6_map_revision": "e9103199",
+  "carte_reperes": 8096,
+  "flamants": {
+    "annonces": 125,
+    "reperes": 118,
+    "revision": "0ff21776"
   },
-  "detail": {
-   "documente": 1,
-   "a-reverifier": 1,
-   "non-confirme": 8
+  "cartes_a_collectionner": {
+    "collections": 18,
+    "cartes": 480,
+    "a_rattacher": 2
   },
-  "derniere_version_jeu": "01.003.000"
- },
- "base_en_attente": 801,
- "pages_courtes": 113,
- "suivi_seo": {
-  "anomalies": 0,
-  "alertes": 0,
-  "plan_du_site": 736,
-  "references_gsc": {
-   "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
-   "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
-   "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
-   "derniere_exploration_inspection": {
-    "vehicules/benefactor-dubsta/": "2026-12-04",
-    "vehicules/maibatsu-manchez/": "2026-12-08",
-    "carte/": "2026-12-05"
-   },
-   "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
-   "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+  "statuts": {
+    "glitchs_publies": {
+      "vert": 0,
+      "orange": 10,
+      "rouge": 0,
+      "faux": 0
+    },
+    "detail": {
+      "documente": 1,
+      "a-reverifier": 1,
+      "non-confirme": 8
+    },
+    "derniere_version_jeu": "01.003.000"
   },
-  "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
-  "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
-  "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
- },
- "a_faire": [
-  "pages courtes (7c)",
-  "véhicules GTA Wiki (2)",
-  "astuces à vérifier (3)"
- ],
- "report_24_12": {
-  "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
-  "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
-  "revision_amont_en_attente": "4ac970d2"
- },
- "fusions_10_12": {
-  "prs": [
-   199,
-   200,
-   201,
-   202,
-   203,
-   204,
-   205,
-   207,
-   208,
-   209
+  "base_en_attente": 801,
+  "pages_courtes": 113,
+  "suivi_seo": {
+    "anomalies": 0,
+    "alertes": 0,
+    "plan_du_site": 736,
+    "references_gsc": {
+      "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
+      "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
+      "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
+      "derniere_exploration_inspection": {
+        "vehicules/benefactor-dubsta/": "2026-12-04",
+        "vehicules/maibatsu-manchez/": "2026-12-08",
+        "carte/": "2026-12-05"
+      },
+      "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
+      "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+    },
+    "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
+    "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
+    "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
+  },
+  "a_faire": [
+    "pages courtes (7c)",
+    "véhicules GTA Wiki (2)",
+    "astuces à vérifier (3)"
   ],
-  "sauvegardes": "production-avant-199 à -209 ; sauvegarde complète sauvegarde-2026-12-10-1813 (restauration testée)",
-  "plan_du_site": {
-   "depot": 688,
-   "en_ligne": 690,
-   "ecart": "2 dossiers issus du contenu de l'administration (caches-argent, operations-gangs)"
+  "report_24_12": {
+    "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
+    "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
+    "revision_amont_en_attente": "4ac970d2"
   },
-  "evenements": {
-   "emplacements": 868,
-   "noms": 680,
-   "avec_capture": 597,
-   "sans_capture": 271,
-   "confirmes": 0
+  "fusions_10_12": {
+    "prs": [
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      207,
+      208,
+      209
+    ],
+    "sauvegardes": "production-avant-199 à -209 ; sauvegarde complète sauvegarde-2026-12-10-1813 (restauration testée)",
+    "plan_du_site": {
+      "depot": 688,
+      "en_ligne": 690,
+      "ecart": "2 dossiers issus du contenu de l'administration (caches-argent, operations-gangs)"
+    },
+    "evenements": {
+      "emplacements": 868,
+      "noms": 680,
+      "avec_capture": 597,
+      "sans_capture": 271,
+      "confirmes": 0
+    },
+    "narcos_014": "emplacement douteux, retiré par OGM le 09/12, aucune seconde source",
+    "images_retirees": 5,
+    "appli_206": "non fusionnée : compilation iOS en attente (aucun exécuteur macOS disponible), Android OK"
   },
-  "narcos_014": "emplacement douteux, retiré par OGM le 09/12, aucune seconde source",
-  "images_retirees": 5,
-  "appli_206": "non fusionnée : compilation iOS en attente (aucun exécuteur macOS disponible), Android OK"
- },
- "vehicules": {
-  "mise_en_ligne": "#224 fusionnée le 11/12 (80833a7)",
-  "fiches": 362,
-  "image_exacte": 326,
-  "visuel_representatif": 31,
-  "sans_image": [
-   "blade-500",
-   "declasse-bobcat-500-55",
-   "fishing-boat",
-   "rugger-fortune",
-   "rugger-hemming"
+  "vehicules": {
+    "mise_en_ligne": "#224 fusionnée le 11/12 (80833a7)",
+    "fiches": 362,
+    "image_exacte": 326,
+    "visuel_representatif": 31,
+    "sans_image": [
+      "blade-500",
+      "declasse-bobcat-500-55",
+      "fishing-boat",
+      "rugger-fortune",
+      "rugger-hemming"
+    ],
+    "rattachements_carte_depuis_12bd80b": 265,
+    "seo_gel_fiches": 25,
+    "sauvegarde": "branche claude/sauvegarde-avant-224 + release brouillon « Sauvegarde complète du 2026-12-11-1438 »"
+  },
+  "mises_en_ligne_11_12": [
+    "#224 (80833a7)",
+    "#217 (7bef335)",
+    "#225 Facebook (45362d7)",
+    "#226 e0668ec",
+    "#227 a522b9d",
+    "#228 9987786",
+    "#229 930a715",
+    "#230 9c1e071",
+    "#231 0771ac4",
+    {
+      "pr": 232,
+      "objet": "dossier codes-coffres : sections/FAQ du dépôt (priorité par empreinte, admin sauvegardé)"
+    },
+    {
+      "pr": 233,
+      "objet": "H1 astuce codes-coffres « …dans GTA 6 ? » (exception autorisée)"
+    },
+    {
+      "pr": 234,
+      "objet": "poids/rapports de 7 véhicules (GTABase, données du jeu)",
+      "fusion": "41d45c7"
+    },
+    {
+      "pr": 235,
+      "objet": "masquage poids/rapports non vérifiés (217 fiches)",
+      "fusion": "0c4398d"
+    }
   ],
-  "rattachements_carte_depuis_12bd80b": 265,
-  "seo_gel_fiches": 25,
-  "sauvegarde": "branche claude/sauvegarde-avant-224 + release brouillon « Sauvegarde complète du 2026-12-11-1438 »"
- },
- "mises_en_ligne_11_12": [
-  "#224 (80833a7)",
-  "#217 (7bef335)",
-  "#225 Facebook (45362d7)",
-  "#226 e0668ec",
-  "#227 a522b9d",
-  "#228 9987786",
-  "#229 930a715",
-  "#230 9c1e071",
-  "#231 0771ac4",
-  {
-   "pr": 232,
-   "objet": "dossier codes-coffres : sections/FAQ du dépôt (priorité par empreinte, admin sauvegardé)"
+  "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
+  "metadonnees_admin": [
+    "astuces/caches-argent",
+    "astuces/operations-gangs",
+    "dossiers/codes-coffres",
+    "glitchs/argent-infini-grange-rouge"
+  ],
+  "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)",
+  "doublons_a_examiner": {
+    "info": "même marque et même inspiration réelle, hors variantes police/taxi évidentes (contrôle du 11/12) ; vérifier avec GTA Wiki/GTABase avant toute fusion",
+    "paires": [
+      [
+        "vapid-liberator",
+        "vapid-marshall",
+        "vapid-sandking-xt"
+      ],
+      [
+        "brute-camper",
+        "brute-rental-bus"
+      ],
+      [
+        "buckingham-luxor",
+        "buckingham-shamal"
+      ],
+      [
+        "jobuilt-phantom",
+        "jobuilt-rubble"
+      ],
+      [
+        "vapid-stanier-98",
+        "vapid-stanier-g2"
+      ],
+      [
+        "annis-elegy-90",
+        "annis-venturas-blvd-elegy-90"
+      ],
+      [
+        "albany-buccaneer-65",
+        "albany-buccaneer-custom"
+      ]
+    ]
   },
-  {
-   "pr": 233,
-   "objet": "H1 astuce codes-coffres « …dans GTA 6 ? » (exception autorisée)"
+  "prs_en_attente": [],
+  "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles",
+  "indexation_11_12": "rapports/seo-suivi/indexation-11-12.json",
+  "coffres_11_12": "rapports/coffres/coffres-11-12.json",
+  "vehicules_prioritaires_11_12": "rapports/vehicules-prioritaires-11-12.json",
+  "gtabase_403": "2026-12-11 : ne pas interroger en rafale",
+  "registre_reference": "relevée le 11/12 nuit AVEC data-admin/contenu.json (les alertes antérieures sur les 4 pages admin étaient de fausses alertes)",
+  "admin_priorite_depot": "data/admin-priorite-depot.json : dossiers/codes-coffres sections+faq ; vérifier au build l'absence d'avertissement « administration : … modifié depuis la sauvegarde »",
+  "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
+  "applis": "81a1dac (121.4 Mo, 0 erreur)",
+  "mises_en_ligne_11_12_nuit": [],
+  "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy).",
+  "mises_en_ligne_11_12_soir": {
+    "#236": "astuce Vitello Cyberlines",
+    "#237": "cohérence codes coffres + règle du vérificateur",
+    "#238": "recoupement Game8 (49 codes : 24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique)",
+    "#239": "barres de la fiche du jeu pour 98 véhicules",
+    "#240": "image officielle du Blade Powerboats 500",
+    "controle": "757/757 pages 200 ; réseaux OK ordinateur/iPhone/Android ; registre : 16 fiches test (texte seulement) + 1 page ajoutée, relevé enregistré"
   },
-  {
-   "pr": 234,
-   "objet": "poids/rapports de 7 véhicules (GTABase, données du jeu)",
-   "fusion": "41d45c7"
+  "vehicules_sans_image": [
+    "fishing-boat",
+    "rugger-hemming",
+    "rugger-fortune",
+    "declasse-bobcat-500-55"
+  ],
+  "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord",
+  "mises_en_ligne_12_12": {
+    "#241": "11 repères Open GTA 6 Map 89fd9f2 + Monster Futo (SCOOP 042) ; nombres figés dans 4 titres de collection",
+    "#242": "Mojito Tempesta / Lagoon Schafter ; barres du jeu 107 véhicules",
+    "#243": "montres : Gone Fishing, Jason/Lucia",
+    "controle": "757/757 pages 200, réseaux OK, registre relevé",
+    "#244": "billets marqués corrigés (brouilleur, Credit Check ch.3, Brian/Donnie)",
+    "#245": "Mojito Tempesta : hôtel Akio ; prix/traceur/cloneur à confirmer",
+    "#246": "7 images véhicules HD (rendus GTA VI, GTA Wiki)"
   },
-  {
-   "pr": 235,
-   "objet": "masquage poids/rapports non vérifiés (217 fiches)",
-   "fusion": "0c4398d"
-  }
- ],
- "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
- "metadonnees_admin": [
-  "astuces/caches-argent",
-  "astuces/operations-gangs",
-  "dossiers/codes-coffres",
-  "glitchs/argent-infini-grange-rouge"
- ],
- "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)",
- "doublons_a_examiner": {
-  "info": "même marque et même inspiration réelle, hors variantes police/taxi évidentes (contrôle du 11/12) ; vérifier avec GTA Wiki/GTABase avant toute fusion",
-  "paires": [
-   [
-    "vapid-liberator",
-    "vapid-marshall",
-    "vapid-sandking-xt"
-   ],
-   [
-    "brute-camper",
-    "brute-rental-bus"
-   ],
-   [
-    "buckingham-luxor",
-    "buckingham-shamal"
-   ],
-   [
-    "jobuilt-phantom",
-    "jobuilt-rubble"
-   ],
-   [
-    "vapid-stanier-98",
-    "vapid-stanier-g2"
-   ],
-   [
-    "annis-elegy-90",
-    "annis-venturas-blvd-elegy-90"
-   ],
-   [
-    "albany-buccaneer-65",
-    "albany-buccaneer-custom"
-   ]
+  "ogm_revision": "89fd9f2",
+  "images_dernier_controle_gtawiki": "2026-12-12",
+  "a_valider_proprietaire": [
+    "billets-marques (page administrée) : GTA Wiki indique qu’aucun receleur ne rachète les billets marqués avant le brouilleur (Credit Check, ch. 3) ; la page dit « pas clairement établi »",
+    "Benefactor Schafter : nom officiel « Schafter S » (GTA Wiki) — changement de titre/H1 au bilan du 24/12"
+  ],
+  "blocages_12_12": [
+    "5e barre « solidité » : aucune source accessible",
+    "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
   ]
- },
- "prs_en_attente": [],
- "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles",
- "indexation_11_12": "rapports/seo-suivi/indexation-11-12.json",
- "coffres_11_12": "rapports/coffres/coffres-11-12.json",
- "vehicules_prioritaires_11_12": "rapports/vehicules-prioritaires-11-12.json",
- "gtabase_403": "2026-12-11 : ne pas interroger en rafale",
- "registre_reference": "relevée le 11/12 nuit AVEC data-admin/contenu.json (les alertes antérieures sur les 4 pages admin étaient de fausses alertes)",
- "admin_priorite_depot": "data/admin-priorite-depot.json : dossiers/codes-coffres sections+faq ; vérifier au build l'absence d'avertissement « administration : … modifié depuis la sauvegarde »",
- "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
- "applis": {
-  "branche": "claude/appli-images-1280",
-  "commit": "34b51c8",
-  "poids_mo": 120.0,
-  "erreurs": 0
- },
- "mises_en_ligne_11_12_nuit": [],
- "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy).",
- "mises_en_ligne_11_12_soir": {
-  "#236": "astuce Vitello Cyberlines",
-  "#237": "cohérence codes coffres + règle du vérificateur",
-  "#238": "recoupement Game8 (49 codes : 24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique)",
-  "#239": "barres de la fiche du jeu pour 98 véhicules",
-  "#240": "image officielle du Blade Powerboats 500",
-  "controle": "757/757 pages 200 ; réseaux OK ordinateur/iPhone/Android ; registre : 16 fiches test (texte seulement) + 1 page ajoutée, relevé enregistré"
- },
- "vehicules_sans_image": [
-  "fishing-boat",
-  "rugger-hemming",
-  "rugger-fortune",
-  "declasse-bobcat-500-55"
- ],
- "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord",
- "mises_en_ligne_12_12": {
-  "#241": "11 repères Open GTA 6 Map 89fd9f2 + Monster Futo (SCOOP 042) ; nombres figés dans 4 titres de collection",
-  "#242": "Mojito Tempesta / Lagoon Schafter ; barres du jeu 107 véhicules",
-  "#243": "montres : Gone Fishing, Jason/Lucia",
-  "controle": "757/757 pages 200, réseaux OK, registre relevé"
- },
- "ogm_revision": "89fd9f2",
- "images_dernier_controle_gtawiki": "2026-12-12",
- "a_valider_proprietaire": [
-  "billets-marques (page administrée) : GTA Wiki indique qu’aucun receleur ne rachète les billets marqués avant le brouilleur (Credit Check, ch. 3) ; la page dit « pas clairement établi »",
-  "Benefactor Schafter : nom officiel « Schafter S » (GTA Wiki) — changement de titre/H1 au bilan du 24/12"
- ]
 }
