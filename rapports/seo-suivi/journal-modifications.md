@@ -25,3 +25,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - #230 (fusion 9c1e071) : coffres, 29 repères de carte alignés sur GTABase (Sunrise RV Park corrigé, prêteurs sur gages en code variable) ; astuce codes-coffres centrée sur GTA 6. Aucun changement SEO. Le dossier codes-coffres reste la version admin en ligne.
 - #231 (fusion 0771ac4) : prix d'immatriculation et traceur pour Emerus Royal Ruby, Stanier '55 et Tulip '72. Aucun changement SEO.
 - Contrôle en ligne : 750/754 pages identiques au build, les 4 écarts sont les pages admin connues.
+
+### Lots du 11/12 (nuit)
+- #232 (fusion du 11/12) : dossier codes-coffres, sections et FAQ du dépôt affichées (accord du propriétaire). Titre, description, H1 et URL de l'administration inchangés. Sauvegarde des 8 lignes admin : `rapports/admin-sauvegarde/contenu-admin-2026-12-11.json`. Priorité au dépôt par empreinte (`data/admin-priorite-depot.json`) : une modification future des sections ou de la FAQ depuis l'admin reprend la main ; le formulaire admin est pré-rempli avec la version en ligne.
+- #233 : **exception SEO validée par le propriétaire** : H1 de `astuces/codes-coffres/` « Comment ouvrir un coffre-fort ? » → « Comment ouvrir un coffre-fort dans GTA 6 ? ». URL, canonical et balise title inchangés (title déjà « …dans GTA 6 : solution pas à pas »). Autorisation inscrite au registre.
+- #234 : poids/rapports de 7 véhicules corrigés (données du jeu GTABase ; le relevé du 22/11 reprenait GTA V/Online). Aucun changement SEO.
+- Registre : la référence `etat-pages.json` a été construite sans les données admin ; les alertes « non autorisé » sur astuces/caches-argent, astuces/operations-gangs, dossiers/codes-coffres (H1) et glitchs/argent-infini-grange-rouge correspondent aux valeurs admin en ligne depuis le 28/11 (fausses alertes, aucune modification). Relever la référence avec `data-admin/contenu.json`.
