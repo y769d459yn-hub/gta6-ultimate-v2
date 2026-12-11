@@ -1,0 +1,86 @@
+{
+ "_note": "Gel SEO (10/12, bilan du 24/12) : titres et descriptions figés pour les fiches dont seul le nombre de repères ou l'ajout d'image changerait le texte. Retirer après accord du propriétaire.",
+ "fiches": {
+  "albany-cavalcade-xl": {
+   "title": "Albany Cavalcade XL GTA 6 : fiche, photo et caractéristiques"
+  },
+  "albany-primo": {
+   "title": "Albany Primo GTA 6 : fiche, photo et caractéristiques",
+   "desc": "Albany Primo dans GTA 6 (Albany) : berlines, inspiré de Late 80's Pontiac Bonneville, 4 places, propulsion, 1 800 kg. Photo et caractéristiques."
+  },
+  "albany-v-str": {
+   "title": "Albany V-STR GTA 6 : fiche, photo et caractéristiques"
+  },
+  "benefactor-spritz": {
+   "desc": "Benefactor Spritz dans GTA 6 (Benefactor) : vans et fourgons, inspiré de Mercedes-Benz Sprinter (2e génération), 10 places. Repéré à 1 endroit sur la…"
+  },
+  "bf-bandito-77": {
+   "desc": "BF ’77 Bandito dans GTA 6 (BF) : tout-terrain. Repéré à 1 endroit sur la carte. Photo et caractéristiques."
+  },
+  "bravado-bison-900-95-lifted": {
+   "title": "Bravado Bison 900 '95 (Lifted) GTA 6 : fiche et photo"
+  },
+  "buckingham-jubilee": {
+   "desc": "Buckingham Jubilee dans GTA 6 (Buckingham) : suv, inspiré de Rolls-Royce Cullinan, 4 places, quatre roues motrices, 2 660 kg. Repéré à 2 endroits sur la…"
+  },
+  "buckingham-valkyrie": {
+   "title": "Buckingham Valkyrie GTA 6 : fiche, photo et caractéristiques",
+   "desc": "Buckingham Valkyrie dans GTA 6 (Buckingham) : hélicoptères, inspiré de Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412, Fenestron, 4 places, 6 500 kg. Photo…"
+  },
+  "declasse-impaler-80": {
+   "title": "Declasse Impaler '80 GTA 6 : fiche, photo et caractéristiques"
+  },
+  "declasse-tulip-m-100-78": {
+   "title": "Declasse Tulip M-100 '78 GTA 6 : fiche et photo"
+  },
+  "declasse-vamos-74": {
+   "desc": "Declasse ’74 Vamos dans GTA 6 (Declasse) : muscle cars. Repéré à 1 endroit sur la carte. Photo et caractéristiques."
+  },
+  "dinka-double-t": {
+   "desc": "Dinka Double-T dans GTA 6 (Dinka) : motos, inspiré de Honda CBR, 2 places, propulsion, 200 kg. Repéré à 1 endroit sur la carte. Photo et caractéristiques."
+  },
+  "dundreary-landstalker-xl": {
+   "title": "Dundreary Landstalker XL GTA 6 : fiche et photo"
+  },
+  "interstate-yankee-80": {
+   "title": "Interstate Yankee '80 GTA 6 : fiche, photo et caractéristiques",
+   "desc": "Interstate Yankee '80 dans GTA 6 (Interstate) : utilitaires. Photo et caractéristiques."
+  },
+  "jobuilt-phantom-custom-81": {
+   "title": "JoBuilt Phantom Custom '81 GTA 6 : fiche et photo"
+  },
+  "maibatsu-iota": {
+   "title": "Maibatsu Iota GTA 6 : fiche, photo et caractéristiques"
+  },
+  "mtl-wastelander": {
+   "title": "MTL Wastelander GTA 6 : fiche, photo et caractéristiques",
+   "desc": "MTL Wastelander dans GTA 6 (MTL) : taxis, bus et service, inspiré de Mongo (Fast & Furious), 6 places, quatre roues motrices, 7 000 kg. Photo et…"
+  },
+  "nagasaki-carbon-rs": {
+   "title": "Nagasaki Carbon RS GTA 6 : fiche, photo et caractéristiques"
+  },
+  "ped-scorcher": {
+   "title": "PED Scorcher GTA 6 : fiche, photo et caractéristiques",
+   "desc": "PED Scorcher dans GTA 6 (PED) : vélos, inspiré de Saracen Zen, Rockshox Domain 180mm, 1 places, propulsion, 115 kg. Photo et caractéristiques."
+  },
+  "pfister-astron": {
+   "title": "Pfister Astron GTA 6 : fiche, photo et caractéristiques"
+  },
+  "schyster-pmp-700": {
+   "title": "Schyster PMP 700 GTA 6 : fiche, photo et caractéristiques"
+  },
+  "sirius-sungrazer-61": {
+   "desc": "Sirius Sungrazer '61 dans GTA 6 (Sirius) : coupés, inspiré de 1960-1961 Mercury Comet, 2 places. Repéré à 3 endroits sur la carte. Photo et caractéristiques."
+  },
+  "vapid-dominator-asp": {
+   "title": "Vapid Dominator ASP GTA 6 : fiche, photo et caractéristiques"
+  },
+  "vapid-riata-classic": {
+   "desc": "Vapid Riata Classic dans GTA 6 (Vapid) : suv, inspiré de Ford Bronco (1re génération), 2 places. Repéré à 1 endroit sur la carte. Photo et caractéristiques."
+  },
+  "willard-transient": {
+   "title": "Willard Transient GTA 6 : fiche, photo et caractéristiques",
+   "desc": "Willard Transient dans GTA 6 (Willard) : berlines, inspiré de Buick Regal (6e génération), 4 places. Photo et caractéristiques."
+  }
+ }
+}

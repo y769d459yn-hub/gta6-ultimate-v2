@@ -156,6 +156,7 @@
 .v2 .veh-credit { margin: 8px 0 12px; font: 500 .74rem/1.4 var(--fd); color: var(--tx2); }
 .v2 .veh-credit strong { color: #ffe07a; font-weight: 600; }
 .v2 .veh-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.v2 .veh-repr { color: #ffe07a; white-space: nowrap; }
 
 /* ---------- Véhicules en 3D ---------- */
 .v2 .veh-art:has(.veh-rendu) { background: radial-gradient(75% 70% at 50% 68%, color-mix(in srgb, var(--c) 24%, #0e0c1a), #07060c 78%); }
