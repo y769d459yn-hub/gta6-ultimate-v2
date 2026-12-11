@@ -1664,13 +1664,16 @@
   "icon": "chest",
   "titre": "Comment ouvrir un coffre-fort ?",
   "court": "Codes des coffres",
-  "reponse": "Ça dépend du coffre : ceux des braquages (magasins, banques, bijouteries) changent de code, cherche la note avec le mode Focus. Ceux des repaires de gangs et des lieux secrets ont un code fixe : ils sont dans notre dossier « Codes de coffres ».",
+  "reponse": "Dans GTA 6, tout dépend du coffre. Ceux des braquages (magasins, prêteurs sur gages, banques, bijouteries) changent de code à chaque partie : trouve-le sur place. Ceux des repaires de gangs, des planques et des lieux secrets gardent le même code : ils sont dans notre dossier « Codes de coffres ».",
   "etapes": [
-   "Active le mode Focus près du coffre.",
-   "Lis la note surlignée qui donne le code.",
-   "Petits coffres : crochète-les. Boîtes : force-les."
+   "Active le mode Focus (les deux sticks) près du coffre : les indices s'allument.",
+   "Lis le code sur la note, le tableau blanc, la carte murale ou l'écran d'ordinateur le plus proche.",
+   "Dans un magasin, braque un employé et demande-lui le code : au moins un employé le connaît.",
+   "Dans une banque, fouille les gardes neutralisés : l'un d'eux peut avoir le code.",
+   "Pas de code ? Pose une bombe collante sur le coffre (en vente chez Ammu-Nation après la mission « Credit Check »), recule et fais-la exploser.",
+   "Petits coffres : crochète-les. Boîtes à cadenas : ouvre-les avec le Snap Gun, obtenu dans l'histoire."
   ],
-  "asavoir": "Certains sites donnent des codes fixes pour les opérations de gangs : à vérifier en jeu.",
+  "asavoir": "Avant d'ouvrir un coffre de braquage, coupe l'alarme au boîtier mural blanc (souvent dans l'arrière-boutique) et détruis les images des caméras avant de partir. L'argent des banques et des prêteurs sur gages peut être en billets marqués. Les grandes chambres fortes des banques ne se crochètent pas et ne sautent pas : elles ne s'ouvrent qu'un instant, à l'arrivée d'un convoyeur de fonds.",
   "duree": 2,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -1691,7 +1694,8 @@
    "dossier:codes-coffres",
    "mode-focus",
    "braquer-magasin"
-  ]
+  ],
+  "verif_11_12": "Méthodes recoupées avec GTABase (carte « Safe » : Fixed codes and codes that change, How to find a code on the spot, No code? Other ways in), relevé du 11/12/2026."
  },
  {
   "slug": "operations-gangs",
