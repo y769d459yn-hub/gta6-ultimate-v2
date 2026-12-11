@@ -1,0 +1,9 @@
+{
+ "_note": "Rattachements de repères faits par déduction, sans source directe : affichés « à confirmer » sur la fiche. Retirer une entrée dès qu'une source reconnue confirme le modèle.",
+ "vapid-caracara-4x4": {
+  "ids": ["o-standout-vehicle-025", "o-standout-vehicle-036", "o-standout-vehicle-264"],
+  "noms": "Smuggler Caracara, Truth & Justice Caracara et Jackals Caracara",
+  "raison": "classés avec le Caracara 4x4 parce que c'est le seul Caracara du jeu final (GTA Wiki) ; aucune source ne précise encore leur modèle de base",
+  "verifie": "2026-12-11"
+ }
+}
