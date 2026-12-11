@@ -1220,7 +1220,7 @@ let PAGE_GELEE = false;
 const SEO_GEL_VEH = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json')) ? read('seo-gel-vehicules.json').fiches : {};
 // Page Facebook : URL canonique renvoyée par Facebook pour le lien de partage du propriétaire (11/12).
 const FACEBOOK = 'https://www.facebook.com/61597327085122/';
-const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police', 'rb-s-ii']); // images ajoutées pendant le gel SEO : description inchangée
+const IMG_AJOUTEE_GEL = new Set(['western-sovereign-107-police', 'rb-s-ii', 'blade-500']); // images ajoutées pendant le gel SEO : description inchangée
 function vehRelatedThumb(v, R) {
   const g = PAGE_GELEE && MINI_GEL[v.slug];
   if (g) return g.icone ? `<span class="mini-ico" aria-hidden="true">${icon(cat('vehicules', v.type).icon)}</span>`
