@@ -111,7 +111,10 @@
     "#225 Facebook (45362d7)",
     "#226 e0668ec",
     "#227 a522b9d",
-    "#228 9987786"
+    "#228 9987786",
+    "#229 930a715",
+    "#230 9c1e071",
+    "#231 0771ac4"
   ],
   "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
   "metadonnees_admin": [
@@ -156,5 +159,9 @@
     ]
   },
   "prs_en_attente": [],
-  "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles"
+  "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles",
+  "indexation_11_12": "rapports/seo-suivi/indexation-11-12.json",
+  "coffres_11_12": "rapports/coffres/coffres-11-12.json",
+  "vehicules_prioritaires_11_12": "rapports/vehicules-prioritaires-11-12.json",
+  "gtabase_403": "2026-12-11 : ne pas interroger en rafale"
 }

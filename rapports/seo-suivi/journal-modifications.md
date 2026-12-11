@@ -19,3 +19,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - 750/754 pages en ligne identiques au build ; 4 écarts = pages admin connues (non modifiées).
 - Registre : seuls changements = autorisés (#227, #228) ; les 20 fiches test changent uniquement de texte (liens réseaux du menu), titres/descriptions/H1/URL intacts.
 - Menu mobile : liens 57 px de haut, aucun débordement (320 à 1366 px), événements reseau/*-menu envoyés, 0 erreur JS.
+
+### Lots du 11/12 (soir)
+- #229 (fusion 930a715) : missions, personnages présents (110), 14 conditions de déblocage, trophée lié (7) ; fiches personnages « Autres missions avec … ». Aucun changement SEO.
+- #230 (fusion 9c1e071) : coffres, 29 repères de carte alignés sur GTABase (Sunrise RV Park corrigé, prêteurs sur gages en code variable) ; astuce codes-coffres centrée sur GTA 6. Aucun changement SEO. Le dossier codes-coffres reste la version admin en ligne.
+- #231 (fusion 0771ac4) : prix d'immatriculation et traceur pour Emerus Royal Ruby, Stanier '55 et Tulip '72. Aucun changement SEO.
+- Contrôle en ligne : 750/754 pages identiques au build, les 4 écarts sont les pages admin connues.
