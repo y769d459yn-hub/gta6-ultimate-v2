@@ -2475,6 +2475,311 @@
   },
   "vehicle-spawn-124": {
    "d": "Maibatsu Penumbra de course, livrée rose « Zenshin ». Dans le conteneur SCOOP du circuit Gellhorn International Raceway, près de la borne de recharge. Ouvre-le avec l'outil de découpe (chapitre 3), puis fais-la immatriculer au Pay ’n’ Spray pour la garder."
+  },
+  "unique-weapon-096": {
+   "d": "Pistolet unique, dans le coffre-fort volé dans le bureau de Gil pendant la mission principale Safe Word. Ouvre le coffre ici, dans le garage de Raul, à la fin de la mission pour le récupérer.",
+   "en": 0,
+   "n": "Kalinga .50 de Gil"
+  },
+  "random-event-882": {
+   "d": "Emmène le chasseur blessé à l'hôpital : son partenaire le tue dans ta voiture, puis te donne la Laird 350 du chasseur.",
+   "en": 0
+  },
+  "easter-egg-218": {
+   "d": "Lis d'abord le magazine dans la grange, puis va à la ferme : le fermier crie que sa ferme est une ferme hétérosexuelle et te demande si tu viens du Leonida Gay Guide.",
+   "en": 0,
+   "n": "Le fermier et le Leonida Gay Guide"
+  },
+  "weapon-spawn-250": {
+   "d": "Dans la baignoire de la maison du fou des armes. Impossible de l'attraper là où elle est : lance des bouteilles dessus pour la faire tomber d'abord.",
+   "en": 0
+  },
+  "vehicle-spawn-390": {
+   "d": "Une petite moto roadster dans l'allée.",
+   "en": 0
+  },
+  "random-event-850": {
+   "d": "Une femme promène son cochon en robe rose. Provoque-la et elle sort une arme.",
+   "en": 0
+  },
+  "easter-egg-219": {
+   "d": "Au 4e étage de la résidence, un appartement a une affiche « Glory Souls II », parodie de Dark Souls II.",
+   "en": 0,
+   "n": "Affiche Glory Souls II"
+  },
+  "weapon-spawn-244": {
+   "d": "Un ensemble complet de clubs de golf dans la chambre avec un crâne sur l'une des commodes, derrière la dernière porte à droite.",
+   "en": 0
+  },
+  "yellow-loot-box-874": {
+   "d": "Dans la mine à côté du train, sur l'étagère dans le coin.",
+   "en": 0,
+   "n": "Caisse jaune (mine d'or MacAlister)"
+  },
+  "safe-320": {
+   "d": "Caisse d'argent verrouillée, sans code. Dans le bureau, accessible depuis la ruelle arrière par une porte ouverte (ce n'est pas le coffre de la banque voisine).",
+   "en": 0,
+   "n": "Caisse d'argent (bureau de Bang For Your Buck)"
+  },
+  "vehicle-spawn-391": {
+   "d": "Violet foncé, sur le parking près du V-Rock Cafe, à Downtown.",
+   "en": 0
+  },
+  "yellow-loot-box-876": {
+   "d": "Au dernier étage du parking : grimpe à l'échelle du mur vert, près de l'antenne radio.",
+   "en": 0,
+   "n": "Caisse jaune (mur vert)"
+  },
+  "hidden-package-363": {
+   "d": "Dans une caisse en bois, dans une autre réserve que celle de la première caisse de pilules.",
+   "en": 0,
+   "n": "Pilules (deuxième caisse)"
+  },
+  "vehicle-spawn-394": {
+   "d": "Sur l'héliport des garde-côtes.",
+   "en": 0
+  },
+  "yellow-loot-box-877": {
+   "d": "En haut du mur, à côté de la cabine téléphonique du toit (une autre caisse).",
+   "en": 0,
+   "n": "Caisse jaune (en haut du mur)"
+  },
+  "yellow-loot-box-879": {
+   "d": "Côté sud-ouest, près du sommet, sous la caisse de parachute.",
+   "en": 0,
+   "n": "Caisse jaune (paroi du silo)"
+  },
+  "yellow-loot-box-881": {
+   "d": "Dans la maison : l'entrée est sur le côté.",
+   "en": 0,
+   "n": "Caisse jaune (maison, entrée latérale)"
+  },
+  "waink-curiosity-074": {
+   "d": "Sur le panneau d'affichage de l'église, à Gellhorn.",
+   "en": 0,
+   "n": "Prospectus #NoFlushers (panneau de l'église)"
+  },
+  "yellow-loot-box-882": {
+   "d": "Une caisse à ouvrir devant un garage rouge.",
+   "en": 0,
+   "n": "Caisse jaune (caisse devant le garage rouge)"
+  },
+  "standout-vehicle-316": {
+   "d": "Bleu, avec une livrée « Grady's Store » usée, dans le garage d'une maison de l'île.",
+   "en": 0,
+   "n": "Vapid Slamvan de Grady"
+  },
+  "vehicle-spawn-401": {
+   "d": "Sur ce parking, parmi les autres voitures garées.",
+   "en": 0
+  },
+  "safe-322": {
+   "d": "Dans le bureau, accessible par le garage où se trouve la moto (ce n'est pas le coffre de la boutique de prêts sur salaire).",
+   "en": 0,
+   "n": "Caisse d'argent (bureau derrière le garage à moto)"
+  },
+  "random-event-859": {
+   "d": "Il te demande des pilules, peu importe lesquelles.",
+   "en": 0
+  },
+  "vehicle-spawn-403": {
+   "d": "Sous le balcon de la maison, prête à être restaurée.",
+   "en": 0
+  },
+  "yellow-loot-box-883": {
+   "d": "Dans la maison au bord de l'eau de l'événement aléatoire Nude Party, dans le sud de Kelly County.",
+   "en": 0,
+   "n": "Caisse jaune (maison de la Nude Party)"
+  },
+  "random-event-860": {
+   "d": "Un homme te demande à manger et te récompense avec de la drogue.",
+   "en": 0
+  },
+  "random-event-862": {
+   "d": "Le corps de l'une des personnes disparues de l'affiche est sous le plancher de la caravane.",
+   "en": 0,
+   "n": "Personne disparue : la caravane"
+  },
+  "vehicle-spawn-408": {
+   "d": "Un pick-up Vapid Montagne rose, dans le garage.",
+   "en": 0
+  },
+  "vehicle-spawn-409": {
+   "d": "Cabriolet vert.",
+   "en": 0
+  },
+  "yellow-loot-box-884": {
+   "d": "Sur la table à ta droite, juste avant la rampe du dernier niveau du parking. Peut contenir une carte à collectionner.",
+   "en": 0,
+   "n": "Caisse jaune (en haut du parking)"
+  },
+  "yellow-loot-box-888": {
+   "d": "Au sol. Peut contenir la carte Judas Sterling (Backyard Wrestling).",
+   "en": 0,
+   "n": "Caisse jaune (au sol)"
+  },
+  "random-event-865": {
+   "d": "Une femme braque l'épicerie mais n'arrive pas à ouvrir la caisse enregistreuse.",
+   "en": 0,
+   "n": "Braquage de magasin (caisse bloquée)"
+  },
+  "hidden-package-373": {
+   "d": "Dans le même garage que le Purple Drank.",
+   "en": 0,
+   "n": "Pochette (garage)"
+  },
+  "magazine-161": {
+   "d": "Dans la supérette Ron Stop'N'Snack, à Little Cuba.",
+   "en": 0
+  },
+  "vehicle-spawn-413": {
+   "d": "Ocelot Jugular argent, sur un parking près du bar Fin & Farm, à Ocean Beach.",
+   "en": 0
+  },
+  "random-event-870": {
+   "d": "Deux alligators se battent : l'un mord l'autre, le soulève et le plaque au sol avant de s'enfuir.",
+   "en": 0,
+   "n": "Combat d'alligators"
+  },
+  "yellow-loot-box-893": {
+   "d": "La deuxième caisse jaune du toit du parking, dans l'angle nord-ouest.",
+   "en": 0,
+   "n": "Caisse jaune (toit du parking, angle nord-ouest)"
+  },
+  "hidden-package-378": {
+   "d": "Au sol, à côté de la carte à collectionner.",
+   "en": 0
+  },
+  "random-event-873": {
+   "d": "Dans la cafétéria du motel, Shaneese et Chester parlent d'un bunker et de quitter le motel.",
+   "en": 0,
+   "n": "Shaneese et Chester parlent d'un bunker"
+  },
+  "random-event-876": {
+   "d": "Un homme frappe un dépanneur pendant que sa voiture est soulevée. Bats-toi contre l'homme pour sauver le dépanneur.",
+   "en": 0,
+   "n": "Rage contre la dépanneuse"
+  },
+  "unique-weapon-098": {
+   "d": "Fusil unique de la mission principale Sunset (chapitre 4) : avant de fuir la péniche de Raul, Jason le prend dans l'armurerie de Raul, avec le Heist 556 de Raul.",
+   "en": 0,
+   "n": "CQB 556 de Raul"
+  },
+  "magazine-162": {
+   "d": "Dans la supérette Righto Cash & Carry, sur le présentoir à magazines à droite en entrant par la porte principale.",
+   "en": 0
+  },
+  "yellow-loot-box-896": {
+   "d": "Sur le toit du centre commercial, sur le pilier rond.",
+   "en": 0,
+   "n": "Caisse jaune (toit du centre commercial)"
+  },
+  "yellow-loot-box-899": {
+   "d": "Sur le toit du bâtiment. Contient de l'argent.",
+   "en": 0,
+   "n": "Caisse jaune (table sur le toit)"
+  },
+  "random-event-880": {
+   "d": "Un PNJ te demande une cigarette quand tu sors de la supérette. Donne-lui en une et il t'indique une planque du gang San4San que tu peux braquer.",
+   "en": 0
+  },
+  "hidden-package-379": {
+   "d": "Dans la chambre avec les chats, à la tête du lit.",
+   "en": 0,
+   "n": "Crystal meth (chambre aux chats)"
+  },
+  "random-event-881": {
+   "d": "Un homme renifle un bidon d'essence.",
+   "en": 0,
+   "n": "Le renifleur d'essence"
+  },
+  "random-event-885": {
+   "d": "Dans le magasin, un membre des Kolts peut te repérer et appeler son gang : des Kolts à moto ouvrent le feu quand tu sors.",
+   "en": 0,
+   "n": "Attaque des Kolts"
+  },
+  "hidden-package-384": {
+   "d": "Dans le coin cuisine du bureau.",
+   "en": 0,
+   "n": "Purple Drank (cuisine du bureau)"
+  },
+  "random-event-9001": {
+   "d": "Un couple te met au défi de sauter du pont. Si tu sautes, ils volent ta voiture et l'abandonnent à environ 1,5 km.",
+   "en": 0,
+   "n": "Saut du pont"
+  },
+  "clothing-pickups-041": {
+   "d": "Accrochée à un parasol devant Cone Castle.",
+   "en": 0,
+   "n": "Casquette Cone Castle"
+  },
+  "clothing-pickups-042": {
+   "d": "Sur une plateforme métallique à l'angle de la rampe de skate, reliée au toit de la maison.",
+   "en": 0,
+   "n": "Casquette de baseball Tuff"
+  },
+  "clothing-pickups-043": {
+   "d": "Sur une table dans la caravane du ring de catch du jardin. Frappe deux fois à la porte et bats d'abord le catcheur.",
+   "en": 0,
+   "n": "Masque de luchador"
+  },
+  "clothing-pickups-044": {
+   "d": "Sur une table du bar isolé qui flotte en mer.",
+   "en": 0,
+   "n": "Lunettes aviateur drapeau américain"
+  },
+  "clothing-pickups-045": {
+   "d": "Sur la poutre supérieure du pont, près des élastiques de saut au milieu. Monte par les échelles côté nord, au-delà du niveau du parachute.",
+   "en": 0,
+   "n": "Lunettes Verdant"
+  },
+  "clothing-pickups-046": {
+   "d": "Sur le frigo, dans la tour de guet anti-incendie.",
+   "en": 0,
+   "n": "Lunettes de sport enveloppantes"
+  },
+  "clothing-pickups-047": {
+   "d": "Dans le monde alternatif atteint à la dernière étape de l'easter egg de la sous-station.",
+   "en": 0,
+   "n": "Chemise hawaïenne"
+  },
+  "clothing-pickups-048": {
+   "d": "Récompense du défi de ce campement de montagne : mange quelque chose sur le trône en bois sculpté, puis survis. Le Hellspawn Comshot 12 est appuyé contre le trône.",
+   "en": 0,
+   "n": "T-shirt Circles of Hell"
+  },
+  "unique-weapon-099": {
+   "d": "Fusil unique de la mission principale Sunset (chapitre 4) : avant de fuir la péniche de Raul, Jason le prend dans l'armurerie de Raul, avec le CQB 556 de Raul.",
+   "en": 0,
+   "n": "Heist 556 de Raul"
+  },
+  "scoop-container-377": {
+   "d": "Une caisse en bois SCOOP au premier étage : casse-la pour l'ouvrir.",
+   "en": 0,
+   "n": "Caisse SCOOP (premier étage)"
+  },
+  "hidden-package-387": {
+   "d": "Sur l'étagère du fond du garage : la porte est sur le côté gauche de la maison.",
+   "en": 0,
+   "n": "Herbe et Purple Drank (garage)"
+  },
+  "yellow-loot-box-905": {
+   "d": "Peut contenir une carte Vice City Flamingos.",
+   "en": 0,
+   "n": "Caisse jaune (carte Vice City Flamingos)"
+  },
+  "easter-egg-234": {
+   "d": "Un tapis de course utilisable dans le garage. La porte du garage est ouverte et une porte intérieure mène au reste de la maison.",
+   "en": 0,
+   "n": "Tapis de course utilisable (garage)"
+  },
+  "vehicle-request-024": {
+   "d": "Chez Status Auto Imports, à Bayside, à l'ouest de Dynamix Fitness : dans l'angle nord-est du showroom (souvent en deux exemplaires). · Débloqué : chapitre 3 (Clonin' Keys Makin' Gs)",
+   "en": 0
+  },
+  "vehicle-request-026": {
+   "d": "Dans le showroom du milieu parmi les trois showrooms hexagonaux de Southside, dans son angle nord-est. · Débloqué : chapitre 3 (Clonin' Keys Makin' Gs)",
+   "en": 0
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
