@@ -134,11 +134,13 @@ Solutions :
 - **Sans monétisation** : statistiques d'ouverture GoatCounter anonymes, une fois par jour, sans identifiant. Compte facultatif (Supabase, données chiffrées en transit). Suppression dans l'appli, sur le site et par e-mail. Pas de bandeau requis.
 - **Avec AdMob** : formulaire UMP (TCF v2.2) avant toute requête, puis ATT sur iOS. Le code est prêt ([code]) mais **non testé sur appareil**. La politique de confidentialité du site devra citer AdMob comme destinataire : c'est une modification du site, à autoriser.
 
-## 7. Résultats CI du 12/12 (run 48969876178)
+## 7. Résultats CI du 12/12
 
-- Contenu de l'appli : ✅
-- Android (APK de test + émulateur) : ✅
-- « Le site n'est pas modifié » : ❌ → faux positif dû aux fichiers `rapports/appli/` hérités de la branche images. Corrigé (commit 2b2d825), à confirmer au prochain run.
-- iOS (compilation sans signature + simulateur) : compilation ✅ ; essai simulateur : voir le compte rendu.
+- Run 48969876178 (mode test), Android et iOS : ✅.
+- Run **48971309289**, version de vérification `commerce : off`, commit 9e9a7e9 : ✅ sur toute la ligne.
+  - Contenu : 758 pages, 121,5 Mo, 0 erreur, « monétisation retirée » confirmé dans le journal.
+  - Site intact.
+  - APK + émulateur Android.
+  - Compilation iOS (Xcode 26) + simulateur iPhone, avec un .zip Appetize disponible.
 
-Rappel : émulateur et simulateur ≠ appareil physique.
+Rappel : émulateur et simulateur ≠ appareil physique. Aucune fonction n'est validée sur appareil.
