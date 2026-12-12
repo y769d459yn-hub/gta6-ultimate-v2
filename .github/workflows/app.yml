@@ -19,7 +19,7 @@ on:
         description: "Publicités et Premium dans cette version (« off » pour l'envoi en vérification aux stores)"
         type: choice
         default: test
-        options: [test, off]
+        options: ["test", "off"]
 
 permissions:
   contents: read
