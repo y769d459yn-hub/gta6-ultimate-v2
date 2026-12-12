@@ -1412,14 +1412,14 @@
         }
       ],
       "img": "dinka-blista-85.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/blista-compact",
-      "nettete": 95,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Blista1985-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
+        1920,
+        1080
       ],
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/coupes/blista-85.jpg"
+      "source": "https://gta.wiki/images/Blista1985-GTAVI-FrontQuarter.png?08230",
+      "hd": "dinka-blista-85.webp"
     },
     {
       "slug": "declasse-bobcat-xl-84",
@@ -2246,13 +2246,13 @@
         }
       ],
       "img": "pfister-comet-88.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/vehicles/gta-6/comet-retro-custom",
-      "nettete": 100,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:88Comet-GTAVI-FrontQuarter.png",
       "taille": [
-        546,
-        320
-      ]
+        1280,
+        720
+      ],
+      "source": "https://gta.wiki/images/88Comet-GTAVI-FrontQuarter.png?06a5a"
     },
     {
       "slug": "dingus-como",
@@ -5029,13 +5029,14 @@
         }
       ],
       "img": "maibatsu-manchez.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/manchez",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Manchez-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
+        1920,
+        1080
       ],
-      "source": "https://www.gtabase.com/images/gta-6/vehicles/motorcycles/maibatsu-manchez.jpg"
+      "source": "https://gta.wiki/images/Manchez-GTAVI-FrontQuarter.png?c6c7f",
+      "hd": "maibatsu-manchez.webp"
     },
     {
       "slug": "dinka-marquis",
@@ -5168,13 +5169,14 @@
         }
       ],
       "img": "canis-mesa.webp",
-      "credit": "Rockstar Games, via Tracker.gg",
-      "creditUrl": "https://tracker.gg/gta6/vehicles/mesa",
-      "nettete": 1687,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Mesa-GTAVI-FrontQuarter.png",
       "taille": [
-        960,
-        540
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Mesa-GTAVI-FrontQuarter.png?81453",
+      "hd": "canis-mesa.webp"
     },
     {
       "slug": "metromule",
@@ -5676,13 +5678,14 @@
         }
       ],
       "img": "lapwing-nimbus.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/nimbus",
-      "nettete": 95,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:Nimbus-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        468
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/Nimbus-GTAVI-FrontQuarter.png?42fe3",
+      "hd": "lapwing-nimbus.webp"
     },
     {
       "slug": "lampadati-novak",
@@ -6667,13 +6670,14 @@
         }
       ],
       "img": "ubermacht-rebla-gts.webp",
-      "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/rebla-gts",
-      "nettete": 51,
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:ReblaGTS-GTAVI-FrontQuarter.png",
       "taille": [
-        832,
-        621
-      ]
+        1920,
+        1080
+      ],
+      "source": "https://gta.wiki/images/ReblaGTS-GTAVI-FrontQuarter.png?933ce",
+      "hd": "ubermacht-rebla-gts.webp"
     },
     {
       "slug": "vapid-reclaimer",
@@ -9018,10 +9022,10 @@
       "credit": "Rockstar Games, via GTA Wiki",
       "creditUrl": "https://gta.wiki/w/File:VigeroZXConvertible-GTAVI-FrontQuarter.png",
       "taille": [
-        850,
-        478
+        1280,
+        720
       ],
-      "source": "https://gta.wiki/images/VigeroZXConvertible-GTAVI-FrontQuarter.png"
+      "source": "https://gta.wiki/images/VigeroZXConvertible-GTAVI-FrontQuarter.png?38b66"
     },
     {
       "slug": "pegassi-vitello",
@@ -10983,7 +10987,15 @@
           "nom": "GTABase",
           "url": "https://www.gtabase.com/gta-6/vehicles/best-boats/"
         }
-      ]
+      ],
+      "img": "blade-500.webp",
+      "credit": "Rockstar Games, via GTA Wiki",
+      "creditUrl": "https://gta.wiki/w/File:500-GTAVI-OfficialScreenshot-LeonidaKeys05.png",
+      "taille": [
+        722,
+        407
+      ],
+      "source": "https://gta.wiki/images/500-GTAVI-OfficialScreenshot-LeonidaKeys05.png"
     },
     {
       "slug": "declasse-bobcat-500-55",

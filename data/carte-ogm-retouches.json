@@ -5,7 +5,7 @@
    "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu · Code de la porte du local : 7700."
   },
   "fence-006": {
-   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : chapitre 1 · Plus disponible à la fin du chapitre 1 · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
+   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : après Gone Fishing (chapitre 1) · Plus disponible après Swamped (chapitre 1) · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
   },
   "fence-008": {
    "d": "Dunk rachète, pour pas grand-chose, les objets volés déposés à sa caravane. · Débloqué : après Slam Dunk (chapitre 2) · Reste disponible ensuite · Drogue : peu · Bijoux : peu · Billets marqués : très peu"
@@ -68,7 +68,7 @@
    "en": 0
   },
   "standout-vehicle-172": {
-   "d": "Maibatsu Penumbra prête pour la piste, peinture personnalisée, à l'Ambrosia Raceway.",
+   "d": "Ici, c'est la description du jeu qui la situe (« découverte à l'Ambrosia Raceway »). Mais les joueurs la récupèrent à Port Gellhorn, dans le conteneur SCOOP du circuit Gellhorn International Raceway (repère « Maibatsu Blue Drake Penumbra » de Port Gellhorn).",
    "en": 0
   },
   "standout-vehicle-177": {
@@ -647,7 +647,7 @@
   },
   "safe-150": {
    "n": "Coffre-fort · Peacock Bay",
-   "d": "Code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur un écran de la salle de sécurité (accès rapide par l'entrée latérale). Des joueurs ont eu 2155, 0541, 8794 ou 3652."
   },
   "safe-158": {
    "n": "Coffre-fort · Crosstown 3",
@@ -655,7 +655,7 @@
   },
   "safe-160": {
    "n": "Coffre-fort · Washington Beach",
-   "d": "Deux coffres ici, dans des pièces ou à des étages différents. L'un s'ouvre sans code ; pour l'autre, code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché dans la salle de sécurité ; pendant la mission Credit Check, c'est toujours 1641. Un second coffre, dans une autre pièce, s'ouvre sans code."
   },
   "safe-163": {
    "n": "Coffre-fort · Vice Beach 4",
@@ -907,7 +907,7 @@
   },
   "luxury-watch-021": {
    "n": "Crowex Octane 'Elite'",
-   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre donné par plusieurs guides : 1886."
+   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre à confirmer : 1886 ou 1887 selon les sources."
   },
   "luxury-watch-023": {
    "n": "Montre de luxe · repaire de La Polilla Negra",
@@ -2338,7 +2338,7 @@
    "d": "Coffre de l'entrepôt. Code : 6823, sur la carte murale à l'étage du bâtiment gris."
   },
   "safe-015": {
-   "d": "Dans le petit bureau, au coin nord-est. Code : 0300 selon GTABase ; un autre guide donne 0330 (à confirmer)."
+   "d": "Dans le petit bureau, au coin nord-est. Code à confirmer : 0300 selon GTABase, 0330 selon GTA Wiki."
   },
   "safe-011": {
    "d": "Coffre du repaire des bikers. Code : 1982."
@@ -2396,11 +2396,88 @@
    "d": "Code : 44017 (un joueur signale 44071, aussi écrit au mur de la caravane). De l'argent et une carte à collectionner."
   },
   "safe-001": {
-   "d": "Le code est sur un post-it, sur la deuxième table en entrant (des joueurs ont eu 0278 et 5594)."
+   "d": "Code variable : il change d'une partie à l'autre. Lis-le sur le post-it, sur la deuxième table en entrant."
   },
   "safe-305": {
    "d": "Une porte à code précède le coffre. Porte : 789987 ; coffre : 031462."
+  },
+  "safe-049": {
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur l'écran du bureau du directeur (salle la plus à droite, après les caisses). Des joueurs ont eu 1747."
+  },
+  "safe-047": {
+   "d": "Dans le bureau de l'atelier de peinture. Code variable : il est noté sur un post-it, près du coffre."
+  },
+  "yellow-loot-box-907": {
+   "n": "Caisse jaune (à côté de deux chaises)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Chrissy DeAngelo.",
+   "en": 0
+  },
+  "hidden-package-388": {
+   "n": "Coffret (près du panier de basket)",
+   "d": "Petit coffret fermé. Contenu aléatoire : un joueur y a trouvé la carte Lupin Juarez.",
+   "en": 0
+  },
+  "hidden-package-389": {
+   "n": "Coffret (bureau)",
+   "d": "Coffret noir dans le bureau, dans la même pièce que la carte punaisée au mur. Contenu aléatoire : un joueur y a trouvé la carte J.D. Wild.",
+   "en": 0
+  },
+  "yellow-loot-box-908": {
+   "n": "Caisse jaune (cabine téléphonique)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Lionel Taber. Dans une cabine téléphonique.",
+   "en": 0
+  },
+  "yellow-loot-box-909": {
+   "n": "Caisse jaune (conteneur bleu)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Dans le conteneur bleu, à côté du magazine de tatouage. Peut contenir la carte Kalvyn.",
+   "en": 0
+  },
+  "yellow-loot-box-910": {
+   "n": "Caisse jaune (toit)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Au milieu du toit, près d'une bouche d'aération : plus simple en hélicoptère. Peut contenir la carte Armando Ibarra Jr.",
+   "en": 0
+  },
+  "yellow-loot-box-911": {
+   "n": "Caisse jaune",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Reggie Pierce.",
+   "en": 0
+  },
+  "hidden-package-390": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Bingo Johnson.",
+   "en": 0
+  },
+  "hidden-package-391": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Katie K.",
+   "en": 0
+  },
+  "hidden-package-392": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Devant la maison où se trouve la montre de luxe. Un joueur y a trouvé la carte Ricardo Zamudio.",
+   "en": 0
+  },
+  "scoop-container-379": {
+   "n": "Conteneur SCOOP (base militaire)",
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Gardé par des soldats : approche à pied discrètement ou pose-toi à côté en hélicoptère. Peut contenir une carte des Vice City Flamingos.",
+   "en": 0
+  },
+  "scoop-container-042": {
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Peut contenir une Monster Futo."
+  },
+  "standout-vehicle-271": {
+   "n": "Pegassi Mojito Tempesta",
+   "d": "Version personnalisée de la Pegassi Tempesta (véhicule remarquable « Street Racer »), garée devant l'hôtel Akio, sur la rive sud-ouest de Tequesta Retreat. Fiche du jeu (sur 10) : vitesse 8,2 · accélération 8,6 · maniabilité 7,3 · tout-terrain 3,8 · solidité 3,7. Prix d'immatriculation, valeur de revente, traceur et besoin du cloneur de clés : à confirmer (aucune source fiable pour l'instant)."
+  },
+  "vehicle-spawn-143": {
+   "n": "Benefactor Lagoon Schafter",
+   "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation, valeur de revente, traceur et nitro : à confirmer."
+  },
+  "vehicle-spawn-124": {
+   "d": "Maibatsu Penumbra de course, livrée rose « Zenshin ». Dans le conteneur SCOOP du circuit Gellhorn International Raceway, près de la borne de recharge. Ouvre-le avec l'outil de découpe (chapitre 3), puis fais-la immatriculer au Pay ’n’ Spray pour la garder."
   }
  },
- "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887)."
+ "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
+ "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression)."
 }
