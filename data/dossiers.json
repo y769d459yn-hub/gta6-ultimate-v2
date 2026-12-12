@@ -12,15 +12,9 @@
    "reponse": "Ça dépend du coffre. Les coffres des braquages (magasins, banques, bijouteries) changent de code à chaque partie et même à chaque braquage : cherche la note avec le mode Focus. Les coffres des repaires de gangs, des lieux secrets et de certaines missions ont un code fixe : ils sont listés ci-dessous.",
    "sections": [
     {
-     "titre": "Codes fixes donnés par plusieurs guides",
+     "titre": "Codes fixes connus",
      "icon": "check",
      "items": [
-      {
-       "t": "Kingpin Bowling (Port Gellhorn)",
-       "code": "0300 / 0330",
-       "d": "Coffre du petit bureau, au coin nord-est. Les guides ne donnent pas le même code (0300 ou 0330) ; aucun des deux n'a été vérifié en jeu.",
-       "carte": "o-safe-015"
-      },
       {
        "t": "La Cascara Motel (Port Gellhorn)",
        "code": "6969",
@@ -30,25 +24,19 @@
       {
        "t": "Brooks Boatworks (Port Gellhorn)",
        "code": "6823",
-       "d": "Le code est sur la carte murale, à l'étage du bâtiment gris.",
+       "d": "Coffres de l'entrepôt et du bureau. Le code est sur la carte murale, à l'étage du bâtiment gris.",
        "carte": "o-gang-operation-007"
       },
       {
        "t": "Sunrise RV Park (Kingfishers)",
        "code": "6769",
-       "d": "Coffre du bâtiment du quai.",
-       "carte": "o-gang-operation-002"
-      },
-      {
-       "t": "Caravane de Cottonmouth Lake",
-       "code": "44017",
-       "d": "Le code est caché près des cartes postales accrochées au mur. Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
-       "carte": "o-safe-041"
+       "d": "Coffre de l'entrepôt du quai, au repaire des Kingfishers (Shoeless Keys).",
+       "carte": "o-safe-039"
       },
       {
        "t": "Nova Auto Junkyard (Hamlet)",
        "code": "7777",
-       "d": "Coffre du garage, dans la casse tenue par M7.",
+       "d": "Coffre du garage, dans la casse tenue par M7. Le code est aussi inscrit sur le mur d'une pièce latérale.",
        "carte": "o-safe-036"
       },
       {
@@ -56,6 +44,87 @@
        "code": "4444",
        "d": "Le code est sur une note collée au frigo. Le coffre est dans la pièce d'à côté.",
        "carte": "o-safe-022"
+      },
+      {
+       "t": "Labo de méth de Farm Fix",
+       "code": "2121",
+       "d": "Le code est entouré en rouge sur un bloc-notes dans le labo.",
+       "carte": "o-safe-012"
+      },
+      {
+       "t": "Trafic de baskets (Vice City)",
+       "code": "4124",
+       "carte": "o-safe-018"
+      },
+      {
+       "t": "Repaire des bikers (Ambrosia)",
+       "code": "1982",
+       "carte": "o-safe-011"
+      },
+      {
+       "t": "Caravane de Cottonmouth Lake",
+       "code": "44017",
+       "d": "Le code est caché près des cartes postales accrochées au mur. Un joueur signale 44071 : si 44017 ne marche pas, relis le mur. Argent et carte à collectionner à l'intérieur.",
+       "carte": "o-safe-041"
+      },
+      {
+       "t": "Leonida Carrier Warehouse (Balsero)",
+       "code": "9256",
+       "d": "Entre par la trappe du toit. Le code est aussi affiché sur un ordinateur portable du bâtiment principal.",
+       "carte": "o-safe-023"
+      },
+      {
+       "t": "Casa Guardia (Vice City)",
+       "code": "1965",
+       "d": "Le code est affiché sur une carte murale à Saber Shipping Facility. Le coffre peut aussi s'ouvrir à l'explosif.",
+       "carte": "o-safe-027"
+      },
+      {
+       "t": "Saber Shipping Facility (Vice City)",
+       "code": "1122",
+       "d": "Coffre du bureau, à côté de la montre de luxe. Le code 1965 affiché sur une carte murale du bâtiment est celui de Casa Guardia.",
+       "carte": "o-safe-026"
+      },
+      {
+       "t": "Planque de Watson Bay (La Polilla Negra)",
+       "code": "1819",
+       "d": "Le code est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance.",
+       "carte": "o-safe-034"
+      },
+      {
+       "t": "Coffre de Stormy",
+       "code": "7869",
+       "carte": "o-safe-053",
+       "d": "Coffre du magasin d'alcool."
+      },
+      {
+       "t": "Chambre 115",
+       "code": "4242",
+       "d": "Le même code est donné par l'homme dans la salle de bain du motel (carte « Los Santos Panic »).",
+       "carte": "o-safe-055"
+      },
+      {
+       "t": "Taudis",
+       "code": "9790",
+       "carte": "o-safe-058",
+       "d": "Un joueur a eu 6291 : si 9790 ne marche pas, lis la note près de la porte de derrière."
+      },
+      {
+       "t": "Maison abandonnée (carte « Dunks Exclusive »)",
+       "code": "23554",
+       "d": "Entre par le toit. Le code est affiché sur le toit des toilettes extérieures ; la carte est dans le coffre.",
+       "carte": "o-collectible-card-113"
+      },
+      {
+       "t": "Kalinga .50 (Black Eagle Import)",
+       "code": "789987 puis 031462",
+       "d": "Le premier code ouvre la porte, le second le coffre où est l'arme.",
+       "carte": "o-weapon-spawn-050"
+      },
+      {
+       "t": "Entrepôt de Balsero (bureau à l'étage)",
+       "code": "5721",
+       "carte": "o-safe-087"
       },
       {
        "t": "Avant-poste de Pelican Valley",
@@ -76,37 +145,38 @@
        "carte": "o-safe-102"
       },
       {
-       "t": "Saber Shipping Facility (Vice City)",
-       "code": "1122",
-       "d": "Coffre du bureau, à côté de la montre de luxe. Le code 1965 affiché sur une carte murale du bâtiment est celui de Casa Guardia.",
-       "carte": "o-safe-026"
+       "t": "Saber Shipping Facility (coffre du bureau)",
+       "code": "8046",
+       "d": "Code relevé par un joueur et confirmé par Game8. Ne pas confondre avec l'autre coffre du site (1122).",
+       "carte": "o-safe-029"
       },
       {
-       "t": "Casa Guardia (Vice City)",
-       "code": "1965",
-       "d": "Le code est affiché sur une carte murale à Saber Shipping Facility. Le coffre peut aussi s'ouvrir à l'explosif.",
-       "carte": "o-safe-027"
-      },
+       "t": "Chatfield Storage & Logistics (bureau)",
+       "code": "5800",
+       "d": "Code relevé par un joueur et confirmé par Game8.",
+       "carte": "o-safe-028"
+      }
+     ],
+     "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
+    },
+    {
+     "titre": "Codes à confirmer (sources contradictoires)",
+     "icon": "alert",
+     "warn": true,
+     "items": [
       {
-       "t": "Leonida Carrier Warehouse (Balsero)",
-       "code": "9256",
-       "d": "Le code est aussi affiché sur un ordinateur portable du bâtiment principal.",
-       "carte": "o-safe-023"
-      },
-      {
-       "t": "Planque de Watson Bay (La Polilla Negra)",
-       "code": "1819",
-       "d": "Le code est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance.",
-       "carte": "o-safe-034"
+       "t": "Kingpin Bowling (Port Gellhorn)",
+       "code": "0300 / 0330",
+       "d": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates). GTABase donne 0300, GTA Wiki 0330 : aucun des deux n'a été vérifié en jeu.",
+       "carte": "o-safe-015"
       },
       {
        "t": "Palmer Fishing Warehouse (Bobcat Key)",
-       "code": "1886",
-       "d": "Le code est aussi affiché sur un écran d'ordinateur dans l'entrepôt.",
+       "code": "1886 / 1887",
+       "d": "Les sources ne donnent pas le même chiffre final. Le code est affiché sur un écran d'ordinateur dans l'entrepôt : lis-le sur place.",
        "carte": "o-safe-035"
       }
-     ],
-     "intro": "Ces codes sont donnés par plusieurs guides, qui se recopient peut-être : ce n'est pas une confirmation. Aucun n'a été vérifié en jeu par GTA 6 Facile."
+     ]
     },
     {
      "titre": "Coffres des bijouteries de Yasmani (missions)",
@@ -129,49 +199,90 @@
      ]
     },
     {
-     "titre": "Codes donnés par un seul guide (à vérifier)",
+     "titre": "Coffres à code variable",
      "icon": "alert",
-     "warn": true,
+     "intro": "Prêteurs sur gages, bijouteries et certaines maisons : le code change d'une partie à l'autre. Les codes ci-dessous ont été signalés par des joueurs ; s'ils ne marchent pas, cherche la note près du coffre.",
      "items": [
       {
-       "t": "Repaire des bikers (Ambrosia)",
-       "code": "1982",
-       "carte": "o-safe-011"
+       "t": "Avery Pawn (Port Gellhorn)",
+       "code": "variable",
+       "d": "Le code est sur une note accrochée au mur. Des joueurs ont eu 5107, 2276 ou 5120. Game8 indique 9828 : lis la note sur place, le code peut être différent.",
+       "carte": "o-safe-108"
       },
       {
-       "t": "Coffre de Stormy",
-       "code": "7869",
-       "carte": "o-safe-053",
-       "d": "Aussi indiqué sur Open GTA 6 Map (carte de joueurs)."
+       "t": "Fast Cash (prêteur sur gages)",
+       "code": "variable",
+       "d": "GTABase indique 3476, un joueur a eu 4330. Cherche la note sur place.",
+       "carte": "o-safe-106"
       },
       {
-       "t": "Chambre 115",
-       "code": "4242",
-       "d": "Le même code est donné par l'homme dans la salle de bain du motel (carte « Los Santos Panic »). Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
-       "carte": "o-safe-055"
+       "t": "Pawn City",
+       "code": "variable",
+       "d": "Bijoux et environ 1 000 $. Codes signalés : 3562, 0566.",
+       "carte": "o-safe-120"
       },
       {
-       "t": "Taudis",
-       "code": "9790",
-       "carte": "o-safe-058",
-       "d": "Aussi indiqué sur Open GTA 6 Map (carte de joueurs)."
+       "t": "Pawn & Gun (Port Gellhorn)",
+       "code": "variable",
+       "d": "Derrière le comptoir de gauche ; la note est juste sous le comptoir. Codes signalés : 8668, 3110.",
+       "carte": "o-safe-123"
       },
       {
-       "t": "Kalinga .50 (Black Eagle Import)",
-       "code": "789987 puis 031462",
-       "d": "Le premier code ouvre la porte, le second le coffre où est l'arme. Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
-       "carte": "o-weapon-spawn-050"
+       "t": "Maison gardée de Catalan Key",
+       "code": "variable",
+       "d": "Coffre à l'étage. Le code est sur un post-it, sur un bureau du rez-de-chaussée près de l'entrée.",
+       "carte": "o-safe-069"
       },
       {
-       "t": "Maison abandonnée (carte « Dunks Exclusive »)",
-       "code": "23554",
-       "d": "Entre par le toit : la carte est dans le coffre. Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
-       "carte": "o-collectible-card-113"
+       "t": "Maison de Prairie Court",
+       "code": "variable",
+       "d": "Le code est sur une note dans le coin bureau, à côté de l'ordinateur portable.",
+       "carte": "o-safe-062"
       },
       {
-       "t": "Maison avec le chien (carte « Liberty City Wrath »)",
-       "code": "6961",
-       "carte": "o-card-liberty-city-wrath-001"
+       "t": "Carter Mining Boathouse (Bonanza)",
+       "code": "variable",
+       "d": "Le code change d'une partie à l'autre : lis-le sur le post-it de la deuxième table en entrant. Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+       "carte": "o-safe-001"
+      },
+      {
+       "t": "Fleeca Bank de Key Lento",
+       "code": "variable",
+       "d": "Code de banque : il change d'une partie à l'autre. Lis-le sur l'écran du bureau du directeur (salle la plus à droite, après les caisses). Des joueurs ont eu 1747.",
+       "carte": "o-safe-049"
+      },
+      {
+       "t": "Fleeca Washington Beach (Vice City)",
+       "code": "variable",
+       "d": "Code affiché dans la salle de sécurité. Pendant la mission Credit Check, c'est toujours 1641 (selon Game8).",
+       "carte": "o-safe-160"
+      },
+      {
+       "t": "Keyline Paint Shop (atelier de peinture)",
+       "code": "variable",
+       "d": "Le code est noté sur un post-it, près du coffre du bureau.",
+       "carte": "o-safe-047"
+      }
+     ]
+    },
+    {
+     "titre": "Codes de portes et de garages",
+     "icon": "code",
+     "intro": "Ces codes n'ouvrent pas un coffre mais une porte ou un garage. Relevés par GTABase et Open GTA 6 Map ; non vérifiés en jeu par GTA 6 Facile.",
+     "items": [
+      {
+       "t": "Local de Brian (Brian's Lockup)",
+       "code": "7700",
+       "carte": "o-fence-005"
+      },
+      {
+       "t": "Garage de Red Apple Orchard",
+       "code": "360782"
+      },
+      {
+       "t": "Cabane de l'avant-poste de recherche (Crabshack)",
+       "code": "0212",
+       "d": "Porte près du ponton."
       },
       {
        "t": "Trappe de la tour (Hamlet)",
@@ -180,15 +291,42 @@
        "carte": "o-comics-002"
       },
       {
+       "t": "Arrière-boutique de Moonstone Boutique",
+       "code": "0420",
+       "d": "Code signalé par un guide, à vérifier."
+      },
+      {
+       "t": "Garage de Vanessa (La Perle)",
+       "code": "92665",
+       "d": "Garage du Growler rose de Vanessa. Code signalé par un guide, à vérifier."
+      }
+     ]
+    },
+    {
+     "titre": "Codes signalés par une seule source (à vérifier)",
+     "icon": "alert",
+     "warn": true,
+     "items": [
+      {
+       "t": "Maison avec le chien (carte « Liberty City Wrath »)",
+       "code": "6961",
+       "carte": "o-card-liberty-city-wrath-001"
+      },
+      {
        "t": "Hangar de Pilot Pete (aérodrome de Sundown)",
        "code": "3718",
        "carte": "o-safe-307"
       },
       {
-       "t": "Fleeca Bank de Key Lento",
-       "code": "1747",
-       "d": "Code relevé par Open GTA 6 Map (carte de joueurs). Les guides indiquent aussi que les coffres de banque changent de code à chaque braquage : celui-ci peut donc ne pas marcher. Dans ce cas, cherche la note avec le mode Focus.",
-       "carte": "o-safe-049"
+       "t": "Quick Buck Loan (Hamlet, arrière-boutique)",
+       "code": "23554",
+       "d": "Donné par Game8. Non vérifié en jeu.",
+       "carte": "o-safe-139"
+      },
+      {
+       "t": "Belville Laundry",
+       "code": "62412",
+       "d": "Donné par Game8 (lieu d'exploration). Non vérifié en jeu."
       }
      ]
     },
@@ -212,12 +350,28 @@
    ],
    "faq": [
     [
-     "Pourquoi le code trouvé sur Internet ne marche pas ?",
-     "Parce que les coffres de braquage (magasins, banques, bijouteries hors missions) changent de code à chaque partie. Seuls les coffres des repaires de gangs, des lieux secrets et des missions gardent le même code."
+     "Quel est le code du coffre du bowling (Kingpin Bowling) ?",
+     "Les sources ne concordent pas : GTABase donne 0300, GTA Wiki 0330. Aucun des deux n'a été vérifié en jeu : essaie-les sur place, ou cherche la note près du coffre."
+    ],
+    [
+     "Quel est le code du coffre des Kingfishers ?",
+     "6769 : c'est le coffre de l'entrepôt du quai, à Sunrise RV Park (Shoeless Keys)."
+    ],
+    [
+     "Quel est le code du coffre de La Cascara Motel ?",
+     "6969, pour le coffre de la chambre du lieutenant. Le code est aussi sur la carte murale à l'étage de Brooks Boatworks."
+    ],
+    [
+     "Quel est le code du coffre d'Avery Pawn ?",
+     "Il n'y a pas de code fixe : comme dans les autres prêteurs sur gages, il change d'une partie à l'autre. Il est écrit sur une note accrochée au mur, près du coffre."
+    ],
+    [
+     "Pourquoi un code trouvé sur Internet ne marche pas ?",
+     "Les coffres des magasins, prêteurs sur gages, banques et bijouteries changent de code à chaque partie. Seuls les coffres des repaires, planques et lieux secrets gardent le même code."
     ],
     [
      "Peut-on ouvrir un coffre sans le code ?",
-     "Les petits coffres se crochètent et les caisses se forcent. Les grands coffres demandent le code : cherche la note avec le mode Focus."
+     "Oui pour certains : les petits coffres se crochètent, les boîtes à cadenas s'ouvrent au Snap Gun, et une bombe collante fait sauter un coffre (bruyant : la police arrive)."
     ]
    ],
    "sources": [
@@ -249,7 +403,8 @@
      "Open GTA 6 Map",
      "https://github.com/fbritoferreira/gta6"
     ]
-   ]
+   ],
+   "verif_11_12": "Codes recoupés avec GTABase (carte « Safe », liste « Known fixed safe codes »), relevé du 11/12/2026."
   },
   {
    "slug": "argent-rapide",
@@ -748,7 +903,7 @@
       },
       {
        "t": "La Gutter Ball et le trophée du bowling",
-       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (indiqué sur une carte chez Brooks Boatworks, selon Dexerto). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre à confirmer : 0300 selon Dexerto et GTABase, 0330 selon GTA Wiki (il serait indiqué sur une carte chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
        "carte": "o-gang-operation-004"
       },
       {

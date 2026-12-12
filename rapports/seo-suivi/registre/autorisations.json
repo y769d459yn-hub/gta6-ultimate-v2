@@ -1,4 +1,55 @@
 {
   "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
-  "autorisations": []
+  "autorisations": [
+    {
+      "pr": 224,
+      "date_accord": "2026-12-11",
+      "note": "Mise en ligne autorisée par le propriétaire avant le 24/12. S23 CS → CCS (erreur avérée, #220) ; compteurs de la page Véhicules (314 → 362).",
+      "pages": [
+        "vehicules/bombora-s23/",
+        "vehicules/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    },
+    {
+      "pr": 227,
+      "date_accord": "2026-12-11",
+      "note": "Correction d'erreur avérée autorisée par le propriétaire : Brute Rental Bus → Declasse Rental Bus (URL inchangée).",
+      "pages": [
+        "vehicules/brute-rental-bus/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    },
+    {
+      "pr": 228,
+      "date_accord": "2026-12-11",
+      "note": "Compteur des emplacements de la page Véhicules autorisé par le propriétaire.",
+      "pages": [
+        "vehicules/"
+      ],
+      "champs": [
+        "description"
+      ]
+    },
+    {
+      "pr": 233,
+      "date_accord": "2026-12-11",
+      "note": "Exception validée par le propriétaire : H1 « Comment ouvrir un coffre-fort ? » → « Comment ouvrir un coffre-fort dans GTA 6 ? ». URL et canonical inchangés ; balise title déjà « …dans GTA 6 : solution pas à pas », inchangée.",
+      "pages": [
+        "astuces/codes-coffres/"
+      ],
+      "champs": [
+        "titre",
+        "h1"
+      ]
+    }
+  ]
 }

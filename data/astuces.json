@@ -1622,6 +1622,44 @@
   ]
  },
  {
+  "slug": "vitello-cyberlines",
+  "cat": "vehicules",
+  "icon": "car",
+  "titre": "Comment avoir la Vitello lumineuse Cyberlines dans GTA 6 ?",
+  "court": "Vitello Cyberlines",
+  "reponse": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City : ses lignes s'illuminent la nuit. Deux emplacements fixes sont signalés : le nord du Gellhorn Raceway en journée, et la villa de Waning Sands de la liste de Randy.",
+  "etapes": [
+   "Va au nord du Gellhorn Raceway en journée : une Vitello y est signalée lors d'un rassemblement de voitures. Autre option : la grande villa de Waning Sands indiquée par Randy (liste de Randy).",
+   "Prends le cloneur de clés, donné par Randy au chapitre 3 : la Vitello est une voiture sans clé, et son traceur est avancé.",
+   "Sème la police si besoin, puis fais immatriculer la voiture (43 750 $ relevés) pour la garder et la modifier.",
+   "Conduis-la chez Euroform Automotive (Vice City), ouvre « Livrées personnalisables » et choisis « Cyberlines » (environ 2 600 $).",
+   "Admire-la de nuit : les lignes de la livrée s'illuminent dans l'obscurité."
+  ],
+  "asavoir": "Si tu prends la Vitello de la villa de Waning Sands pendant la demande de Randy, tu dois la lui livrer : pour la garder, privilégie celle du Gellhorn Raceway. Les variantes uniques (Dante's, Splattered, Lipgloss) ont leurs propres emplacements, visibles sur la fiche du véhicule. Les couleurs proposées pour la livrée ne sont pas encore documentées de façon fiable.",
+  "duree": 10,
+  "niveau": "intermediaire",
+  "statut": "a-verifier",
+  "sources": [],
+  "kw": [
+   "vitello",
+   "cyberlines",
+   "tron",
+   "pegassi",
+   "lumineuse",
+   "livrée",
+   "euroform",
+   "gellhorn",
+   "lamborghini"
+  ],
+  "voir": [
+   "pegassi-vitello",
+   "liste-randy",
+   "personnaliser-voiture",
+   "voler-voiture"
+  ],
+  "verif_11_12": "Gellhorn Raceway (nord, journée, rassemblement de voitures), Cyberlines ≈ 2 600 $ chez Euroform Automotive, lignes lumineuses la nuit : ComicBook.com et Sportskeeda (extraits de recherche du 11/12/2026 ; pages non lisibles depuis la session), vidéos YouTube du menu de la livrée, publication X GTA6NewsHub. Waning Sands, cloneur de clés, traceur avancé, 43 750 $ : déjà publiés sur la fiche (GTABase, VGC, PC Gamer, relevé joueur). Couleurs de la livrée : non documentées. Statut à vérifier tant qu'une page n'a pas été relue en entier."
+ },
+ {
   "slug": "braquer-magasin",
   "cat": "argent",
   "icon": "money",
@@ -1662,15 +1700,18 @@
   "slug": "codes-coffres",
   "cat": "argent",
   "icon": "chest",
-  "titre": "Comment ouvrir un coffre-fort ?",
+  "titre": "Comment ouvrir un coffre-fort dans GTA 6 ?",
   "court": "Codes des coffres",
-  "reponse": "Ça dépend du coffre : ceux des braquages (magasins, banques, bijouteries) changent de code, cherche la note avec le mode Focus. Ceux des repaires de gangs et des lieux secrets ont un code fixe : ils sont dans notre dossier « Codes de coffres ».",
+  "reponse": "Dans GTA 6, tout dépend du coffre. Ceux des braquages (magasins, prêteurs sur gages, banques, bijouteries) changent de code à chaque partie : trouve-le sur place. Ceux des repaires de gangs, des planques et des lieux secrets gardent le même code : ils sont dans notre dossier « Codes de coffres ».",
   "etapes": [
-   "Active le mode Focus près du coffre.",
-   "Lis la note surlignée qui donne le code.",
-   "Petits coffres : crochète-les. Boîtes : force-les."
+   "Active le mode Focus (les deux sticks) près du coffre : les indices s'allument.",
+   "Lis le code sur la note, le tableau blanc, la carte murale ou l'écran d'ordinateur le plus proche.",
+   "Dans un magasin, braque un employé et demande-lui le code : au moins un employé le connaît.",
+   "Dans une banque, fouille les gardes neutralisés : l'un d'eux peut avoir le code.",
+   "Pas de code ? Pose une bombe collante sur le coffre (en vente chez Ammu-Nation après la mission « Credit Check »), recule et fais-la exploser.",
+   "Petits coffres : crochète-les. Boîtes à cadenas : ouvre-les avec le Snap Gun, obtenu dans l'histoire."
   ],
-  "asavoir": "Certains sites donnent des codes fixes pour les opérations de gangs : à vérifier en jeu.",
+  "asavoir": "Avant d'ouvrir un coffre de braquage, coupe l'alarme au boîtier mural blanc (souvent dans l'arrière-boutique) et détruis les images des caméras avant de partir. L'argent des banques et des prêteurs sur gages peut être en billets marqués. Les grandes chambres fortes des banques ne se crochètent pas et ne sautent pas : elles ne s'ouvrent qu'un instant, à l'arrivée d'un convoyeur de fonds.",
   "duree": 2,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -1691,7 +1732,8 @@
    "dossier:codes-coffres",
    "mode-focus",
    "braquer-magasin"
-  ]
+  ],
+  "verif_11_12": "Méthodes recoupées avec GTABase (carte « Safe » : Fixed codes and codes that change, How to find a code on the spot, No code? Other ways in), relevé du 11/12/2026."
  },
  {
   "slug": "operations-gangs",
