@@ -87,8 +87,9 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   const pub = [];
   try {
     const e0 = errs.length;
-    const absent = await page.evaluate(() => ({ admob: !!(window.Capacitor.Plugins.AdMob && window.Capacitor.Plugins.AdMob.initialize && window.Capacitor.isPluginAvailable('AdMob')), achats: window.Capacitor.isPluginAvailable('Achats') }));
-    await page.goto(base + 'compte/index.html'); await page.waitForTimeout(4000);
+    // page chargée et stable avant toute lecture (évite « Execution context was destroyed »)
+    await page.goto(base + 'compte/index.html'); await page.waitForLoadState('load'); await page.waitForTimeout(4000);
+    const absent = await page.evaluate(() => ({ admob: window.Capacitor.isPluginAvailable('AdMob'), achats: window.Capacitor.isPluginAvailable('Achats') }));
     const compte = await page.evaluate(() => ({ prem: !!document.querySelector('[data-prem-achat], [data-prem-rest], [data-pub-choix]'), ver: /Version \d/.test(document.body.innerText) }));
     fs.writeFileSync(`${OUT}/20-compte-version.png`, await dev.screenshot());
     const ok = !absent.admob && !absent.achats && !compte.prem && compte.ver && errs.length === e0;
