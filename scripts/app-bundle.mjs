@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { manifeste, versionMaintenant } from './app-contenu.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -120,9 +121,20 @@ for (const d of fs.readdirSync(path.join(OUT, 'collection'), { withFileTypes: tr
   COLLECTIONS[d.name] = h.replace(/\s*GTA 6.*$/, '').trim();
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.stringify(COLLECTIONS));
+// images embarquées réduites à 1280 px (option --images-1280) : la HD reste sur le site, docs/ n'est jamais modifié
+const REDUITES = {};
+if (process.argv.includes('--images-1280')) {
+  const avant = n.octets;
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6 }).toString()));
+  const gain = Object.keys(REDUITES).reduce((s, rel) => s + fs.statSync(path.join(SRC, rel)).size - REDUITES[rel].taille, 0);
+  n.octets = avant - gain;
+  console.log(`images réduites à 1280 px : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
+}
+fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
 {
-  const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant());
+  // empreintes des images = celles du site : la mise à jour différentielle ne retélécharge pas les images réduites
+  const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant(), SRC);
   for (const f of Object.values(m.fichiers)) delete f.src;
   // mode « originales » : les mises à jour à distance ne reprennent jamais ces images depuis le site
   m.images = IMAGES; if (IMAGES === 'originales') { m.exclus = ROCKSTAR.source; for (const rel of Object.keys(m.fichiers)) if (ROCKSTAR.test(rel)) delete m.fichiers[rel]; }

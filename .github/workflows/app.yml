@@ -57,8 +57,11 @@ jobs:
         run: |
           node scripts/contenu.mjs || echo "::warning::contenu de l'administration indisponible : appli construite sans lui"
           node scripts/build.mjs
-      - name: Fabriquer app/www depuis docs/
-        run: node scripts/app-bundle.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fabriquer app/www depuis docs/ (images embarquées réduites à 1280 px)
+        run: pip install --quiet pillow && node scripts/app-bundle.mjs --images-1280
       - name: Vérifier chaque lien et chaque fichier
         run: node scripts/app-verifier.mjs
       - uses: actions/upload-artifact@v4

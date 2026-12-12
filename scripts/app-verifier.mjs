@@ -40,7 +40,17 @@ try {
   const { formePaquet, sha256, EST_PAGE, EST_DONNEE, EST_IMAGE, FORMAT } = await import('./app-contenu.mjs');
   const man = JSON.parse(fs.readFileSync(path.join(WWW, 'assets', 'contenu-manifeste.json'), 'utf8'));
   if (man.format !== FORMAT || !Number.isInteger(man.version) || !man.code) err.push('contenu-manifeste.json : format, version ou code invalide');
+  // images réduites à 1280 px : le fichier embarqué suit images-reduites.json, l'empreinte du manifeste suit le site
+  const red = JSON.parse(fs.readFileSync(path.join(WWW, 'assets', 'images-reduites.json'), 'utf8'));
+  const DOCS = path.join(path.dirname(WWW), '..', 'docs');
+  for (const [rel, r] of Object.entries(red)) {
+    if (!EST_IMAGE.test(rel) || !man.fichiers[rel]) { err.push(`images-reduites.json : ${rel} hors manifeste`); continue; }
+    const b = fs.readFileSync(path.join(WWW, rel));
+    if (sha256(b) !== r.sha256 || b.length !== r.taille) err.push(`images-reduites.json : empreinte fausse ${rel}`);
+    if (fs.existsSync(path.join(DOCS, rel)) && sha256(fs.readFileSync(path.join(DOCS, rel))) !== man.fichiers[rel].sha256) err.push(`contenu-manifeste.json : ${rel} différente du site`);
+  }
   for (const [rel, f] of Object.entries(man.fichiers || {})) {
+    if (red[rel]) continue;
     if (!(EST_PAGE.test(rel) || EST_DONNEE.test(rel) || EST_IMAGE.test(rel))) { err.push(`contenu-manifeste.json : fichier non autorisé ${rel}`); continue; }
     const b = fs.readFileSync(path.join(WWW, rel));
     if (sha256(EST_PAGE.test(rel) ? Buffer.from(formePaquet(b.toString('utf8'), rel)) : b) !== f.sha256) err.push(`contenu-manifeste.json : empreinte fausse ${rel}`);
