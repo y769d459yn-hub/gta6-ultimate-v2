@@ -1,8 +1,8 @@
 {
   "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
-  "date": "2026-12-11",
-  "open_gta6_map_revision": "e9103199",
-  "carte_reperes": 8096,
+  "date": "2026-12-12",
+  "open_gta6_map_revision": "ba217ce3",
+  "carte_reperes": 8107,
   "flamants": {
     "annonces": 125,
     "reperes": 118,
@@ -32,7 +32,7 @@
   "suivi_seo": {
     "anomalies": 0,
     "alertes": 0,
-    "plan_du_site": 736,
+    "plan_du_site": 739,
     "references_gsc": {
       "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
       "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
@@ -221,5 +221,9 @@
   "blocages_12_12": [
     "5e barre « solidité » : aucune source accessible",
     "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
-  ]
+  ],
+  "en_attente_12_12": {
+    "pr_248": "68 repères Open GTA 6 Map ba217ce (8107 → 8175), brouillon, validation du propriétaire",
+    "registre_seo": "référence etat-pages.json en retard sur la production : 6 titres, 7 descriptions, 6 H1 déjà en ligne (caches-argent, operations-gangs, codes-coffres, grange-rouge, brute-rental-bus, collections) absents de autorisations.json"
+  }
 }
