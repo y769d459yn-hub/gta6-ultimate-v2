@@ -68,7 +68,7 @@
    "en": 0
   },
   "standout-vehicle-172": {
-   "d": "Maibatsu Penumbra prête pour la piste, peinture personnalisée, à l'Ambrosia Raceway.",
+   "d": "Ici, c'est la description du jeu qui la situe (« découverte à l'Ambrosia Raceway »). Mais les joueurs la récupèrent à Port Gellhorn, dans le conteneur SCOOP du circuit Gellhorn International Raceway (repère « Maibatsu Blue Drake Penumbra » de Port Gellhorn).",
    "en": 0
   },
   "standout-vehicle-177": {
@@ -2472,9 +2472,12 @@
   "vehicle-spawn-143": {
    "n": "Benefactor Lagoon Schafter",
    "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation, valeur de revente, traceur et nitro : à confirmer."
+  },
+  "vehicle-spawn-124": {
+   "d": "Maibatsu Penumbra de course, livrée rose « Zenshin ». Dans le conteneur SCOOP du circuit Gellhorn International Raceway, près de la borne de recharge. Ouvre-le avec l'outil de découpe (chapitre 3), puis fais-la immatriculer au Pay ’n’ Spray pour la garder."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
  "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
- "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro."
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression)."
 }
