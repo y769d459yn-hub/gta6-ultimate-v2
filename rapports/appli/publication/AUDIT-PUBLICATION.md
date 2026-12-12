@@ -21,7 +21,7 @@ Légende des preuves : **[CI-émulateur]** émulateur Android ou simulateur iOS 
 | Contenu à jour (Penumbra/Port Gellhorn, Enquête de solvabilité, « Fiche du jeu », coffre 907/hôtel Akio, crédits Rockstar via GTA Wiki, carte 8 107 repères) | ✅ | [code] recherche dans `app/www` ; [navigateur] |
 | 20 pages clés hors ligne (carte, véhicules, missions, astuces, codes, collection, encyclopédie, garages, favoris, compte, recherche, glitchs, lieux, mentions légales…) | ✅ en simulation | [navigateur] iPhone 15 + Pixel 7 : 200, bon H1, **0 erreur JS, 0 requête externe**, chargement ~1–1,3 s |
 | Compilation Android + essai émulateur (run 48969876178) | ✅ | [CI-émulateur] APK de test compilé, essai émulateur réussi |
-| Compilation iOS sans signature (Xcode 26) + simulateur | voir § 7 | [CI-émulateur] |
+| Compilation iOS sans signature (Xcode 26) + essai simulateur | ✅ | [CI-émulateur] runs 48969876178 et 48971309289 |
 | Exigences techniques 2026 : Android cible API 36, iOS SDK 26 / Xcode 26, `PrivacyInfo.xcprivacy`, `ITSAppUsesNonExemptEncryption=false`, `allowBackup=false` | ✅ | [code] |
 | Mises à jour à distance conformes (Apple 2.5.2 / Google « Device and Network Abuse ») : HTML, JSON et images uniquement, empreinte SHA-256, aucun script nouveau accepté | ✅ conception | [code] ContenuPlugin ; [CI-émulateur] chaîne testée le 03/12 |
 | Monétisation verrouillée : publicités et Premium en mode `test` ; le vérificateur interdit `prod` sans `MONETISATION_VALIDEE=oui`, et interdit les vrais identifiants AdMob en mode test | ✅ | [code] |
