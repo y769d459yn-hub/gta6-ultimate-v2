@@ -1,6 +1,6 @@
 {
   "name": "gta6facile-app",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Application mobile GTA6Facile (Capacitor) : contenu généré depuis le site (docs/), aucune source dupliquée.",
   "type": "module",
@@ -10,7 +10,6 @@
     "sync": "npm run bundle && npx cap sync"
   },
   "dependencies": {
-    "@capacitor-community/admob": "8.4.2",
     "@capacitor/android": "^8.0.0",
     "@capacitor/app": "^8.0.0",
     "@capacitor/browser": "^8.0.0",
@@ -26,8 +25,5 @@
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",
     "@capacitor/cli": "^8.0.0"
-  },
-  "overrides": {
-    "@webview-native-ui/engine": "1.0.11"
   }
 }

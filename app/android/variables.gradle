@@ -1,6 +1,4 @@
 ext {
-    // moteur des annonces natives AdMob : version figée (plus de deux semaines)
-    nativeUIEngineVersion = '1.0.11'
     minSdkVersion = 24
     compileSdkVersion = 36
     targetSdkVersion = 36

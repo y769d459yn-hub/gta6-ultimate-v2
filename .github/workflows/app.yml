@@ -14,12 +14,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, cle-android, play]
-      commerce:
-        description: "Publicités et Premium dans cette version (« off » pour l'envoi en vérification aux stores)"
-        type: choice
-        default: test
-        options: ["test", "off"]
+        options: [aucune, testflight, play]
 
 permissions:
   contents: read
@@ -47,6 +42,17 @@ jobs:
           hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|rapports/appli/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
           if [ -n "$hors" ]; then echo "::error::Fichiers du site modifiés par la branche de l'appli :"; echo "$hors"; exit 1; fi
           echo "OK : aucun fichier du site, des URL ni du déploiement n'est modifié."
+      - name: L'appli contient toutes les mises à jour du site (main)
+        # ajouté le 12/12/2026 : app-mobile avait pris 81 mises à jour de retard sans que rien ne le signale
+        env:
+          TACHE: ${{ inputs.tache }}
+        run: |
+          n=$(git rev-list --count HEAD..origin/main)
+          if [ "$n" -eq 0 ]; then echo "OK : l'appli contient toutes les mises à jour du site."; exit 0; fi
+          git log --oneline HEAD..origin/main | head -30
+          msg="L'appli a $n mise(s) à jour du site en retard : fusionner main dans cette branche avant de fabriquer un paquet pour les stores."
+          if [ "$TACHE" = testflight ] || [ "$TACHE" = play ]; then echo "::error::$msg"; exit 1; fi
+          echo "::warning::$msg"
       - name: Le site se construit et passe ses contrôles
         run: node scripts/build.mjs && node scripts/verifier.mjs
 
@@ -66,8 +72,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Fabriquer app/www depuis docs/ (images embarquées réduites à 1280 px)
-        env:
-          APP_COMMERCE: ${{ inputs.commerce == 'off' && 'off' || '' }}
         run: pip install --quiet pillow && node scripts/app-bundle.mjs --images-1280
       - name: Vérifier chaque lien et chaque fichier
         run: node scripts/app-verifier.mjs
@@ -196,7 +200,7 @@ jobs:
   # et que les secrets Apple existent (Settings → Secrets and variables → Actions). Ne publie rien sur l'App Store.
   testflight:
     name: TestFlight (sur demande)
-    needs: [contenu, ios]
+    needs: [site-intact, contenu, ios]
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
     runs-on: macos-15-intel
     timeout-minutes: 60
@@ -233,35 +237,14 @@ jobs:
         working-directory: app
         run: fastlane ios testflight_ci
 
-  # Clé d'envoi Google Play (une seule fois) : « Run workflow », tâche « cle-android », avec le secret ANDROID_KEYSTORE_PASSWORD créé.
-  # La clé est protégée par ce mot de passe ; le texte à copier dans le secret ANDROID_KEYSTORE_B64 est un artefact
-  # conservé 1 jour. Voir app/PUBLIER-DEPUIS-IPHONE.md.
-  cle-android:
-    name: Clé d'envoi Android (sur demande)
-    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'cle-android'
-    runs-on: ubuntu-latest
-    env:
-      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-    steps:
-      - name: Créer la clé
-        run: |
-          if [ ${#ANDROID_KEYSTORE_PASSWORD} -lt 16 ]; then echo "::error::Secret ANDROID_KEYSTORE_PASSWORD absent ou trop court (16 caractères minimum)"; exit 1; fi
-          mkdir cle && keytool -genkeypair -v -storetype PKCS12 -keystore cle/envoi.p12 -alias envoi -keyalg RSA -keysize 4096 -validity 10000 \
-            -storepass "$ANDROID_KEYSTORE_PASSWORD" -keypass "$ANDROID_KEYSTORE_PASSWORD" -dname "CN=GTA 6 Facile, O=GTA 6 Facile, C=FR"
-          base64 -w0 cle/envoi.p12 > cle/ANDROID_KEYSTORE_B64.txt
-          keytool -list -v -keystore cle/envoi.p12 -storepass "$ANDROID_KEYSTORE_PASSWORD" | grep -E "SHA1|SHA256" > cle/empreintes.txt
-          rm cle/envoi.p12
-      - uses: actions/upload-artifact@v4
-        with:
-          name: cle-android-a-copier
-          path: cle
-          retention-days: 1
+  # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
+  # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
 
   # Paquet Google Play (.aab signé) : « Run workflow », tâche « play ». Ne publie rien : le fichier est à déposer
   # dans la Play Console (test interne ou fermé). Voir app/PUBLIER-DEPUIS-IPHONE.md.
   play:
     name: Paquet Google Play (sur demande)
-    needs: contenu
+    needs: [site-intact, contenu]
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'play'
     runs-on: ubuntu-latest
     timeout-minutes: 45

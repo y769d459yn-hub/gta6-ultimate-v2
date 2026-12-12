@@ -108,14 +108,11 @@ const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
 { const g = path.join(OUT, 'assets', 'garage.js'); if (fs.existsSync(g)) { const t = fs.readFileSync(g, 'utf8'), v = "location.origin + location.pathname + '#v='";
   if (!t.includes(v)) { console.error('garage.js : lien de partage introuvable'); process.exit(1); }
   fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
-// APP_COMMERCE=off : version envoyée en vérification aux stores sans publicité ni achat (aucun mode testeur caché, règle Apple 2.3.1)
-const COMMERCE = process.env.APP_COMMERCE || 'source';
-if (!['source', 'off'].includes(COMMERCE)) throw new Error('APP_COMMERCE : « off » ou rien');
-const commerce = COMMERCE === 'off' ? lire('commerce.js').replace(/mode: '(test|prod)'/g, "mode: 'off'") : lire('commerce.js');
-if (COMMERCE === 'off') console.log('monétisation retirée de cette version (APP_COMMERCE=off) : publicités et Premium masqués');
-fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), commerce].join('\n'));
-// annonces natives : Capacitor + module AdMob (licence MIT, copiés dans app/vendor), chargés seulement par les pages de listes
-fs.writeFileSync(path.join(OUT, 'assets', 'natif-admob.js'), [lire('vendor', 'capacitor-core.js'), lire('vendor', 'admob.js'), ';window.natifAdMob=capacitorStripe;'].join('\n'));
+// version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
+// commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js')].join('\n'));
+// outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
+fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
 // collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page

@@ -83,41 +83,18 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     if (!bon) ko++;
     maj.push(`${bon ? '✓' : '✗'} page mise à jour affichée (${vu.marque}), code de l'appli actif (${vu.appli}), image téléchargée (${imgOk}), refus empreinte/chemin/code (${refus}), retour au contenu livré (${retour}) ; version préparée en ${copie} s, place utilisée : ${place == null ? '?' : Math.round(place / 1024) + ' Ko'}`);
   } catch (e) { ko++; maj.push('✗ mise à jour : ' + e.message); }
-  // publicités de démonstration (mode testeur) et Premium, sur le vrai téléphone virtuel
+  // version 1.0.0 des stores : aucun module de publicité ni d'achat, aucun mode testeur
   const pub = [];
   try {
-    const etat = () => page.evaluate(() => window.natifEssaiPub ? window.natifEssaiPub() : null);
-    await page.evaluate(() => { localStorage.setItem('natif.essai', '1'); localStorage.setItem('natif.testeur', '1'); localStorage.removeItem('natif.premium'); sessionStorage.clear(); });
     const e0 = errs.length;
-    await page.goto(base + 'missions/index.html'); await page.waitForTimeout(15000);
-    let s = await etat();
-    fs.writeFileSync(`${OUT}/20-pub-banniere.png`, await dev.screenshot());
-    const charge = s && s.evts.some((x) => x.startsWith('bannerAdLoaded'));
-    pub.push(`${charge ? '✓' : '⚠'} bannière de démonstration : consentement ${s && s.consent ? s.consent.status + ' / annonces ' + s.consent.canRequestAds : '?'}, hauteur réservée ${s && s.h}, événements ${JSON.stringify(s && s.evts)}`);
-    await page.goto(base + 'vehicules/index.html'); await page.waitForTimeout(3000);
-    await page.evaluate(() => { const x = document.querySelector('.natif-pub'); x && x.scrollIntoView({ block: 'center' }); }); await page.waitForTimeout(12000);
-    s = await etat();
-    fs.writeFileSync(`${OUT}/21-pub-liste.png`, await dev.screenshot());
-    const natifOk = s && s.evts.some((x) => x.startsWith('nativeAdLoaded'));
-    pub.push(`${natifOk ? '✓' : '⚠'} véhicules : ${s && s.slots} emplacements, ${s && s.feeds} liste d'annonces, bannière ${s && s.banniere}, événements ${JSON.stringify(s && s.evts)}`);
-    await page.goto(base + 'carte/index.html'); await page.waitForTimeout(5000);
-    s = await etat();
-    fs.writeFileSync(`${OUT}/22-pub-carte.png`, await dev.screenshot());
-    const carteOk = s && !s.banniere && !s.slots && /^0px$|^$/.test(String(s.h).trim());
-    if (!carteOk) ko++;
-    pub.push(`${carteOk ? '✓' : '✗'} carte : aucune publicité (${JSON.stringify(s && { b: s.banniere, slots: s.slots, h: s.h })})`);
-    const achats = await page.evaluate(() => window.Capacitor.Plugins.Achats.droits().then((r) => 'droits lus : ' + JSON.stringify(r), (e) => 'store indisponible (normal sans compte Google) : ' + (e.code || '') + ' ' + e.message));
-    pub.push(`✓ module Achats présent, ${achats}`);
-    await page.evaluate(() => window.natifEssaiPremium(true));
-    await page.goto(base + 'missions/index.html'); await page.waitForTimeout(6000);
-    s = await etat();
-    fs.writeFileSync(`${OUT}/23-premium-sans-pub.png`, await dev.screenshot());
-    const premOk = s && s.premium && !s.banniere && !s.slots;
-    if (!premOk) ko++;
-    pub.push(`${premOk ? '✓' : '✗'} Premium : aucune publicité (${JSON.stringify(s && { p: s.premium, b: s.banniere })})`);
-    if (errs.length > e0) { ko++; pub.push('✗ erreurs JavaScript pendant les publicités : ' + errs.slice(e0).join(' | ')); }
-  } catch (e) { ko++; pub.push('✗ publicités : ' + e.message); }
-  try { await page.evaluate(() => { localStorage.removeItem('natif.testeur'); localStorage.removeItem('natif.premium'); }); } catch (e) {}
+    const absent = await page.evaluate(() => ({ admob: !!(window.Capacitor.Plugins.AdMob && window.Capacitor.Plugins.AdMob.initialize && window.Capacitor.isPluginAvailable('AdMob')), achats: window.Capacitor.isPluginAvailable('Achats') }));
+    await page.goto(base + 'compte/index.html'); await page.waitForTimeout(4000);
+    const compte = await page.evaluate(() => ({ prem: !!document.querySelector('[data-prem-achat], [data-prem-rest], [data-pub-choix]'), ver: /Version \d/.test(document.body.innerText) }));
+    fs.writeFileSync(`${OUT}/20-compte-version.png`, await dev.screenshot());
+    const ok = !absent.admob && !absent.achats && !compte.prem && compte.ver && errs.length === e0;
+    if (!ok) ko++;
+    pub.push(`${ok ? '✓' : '✗'} sans publicité ni achat : module AdMob ${absent.admob ? 'PRÉSENT' : 'absent'}, module Achats ${absent.achats ? 'PRÉSENT' : 'absent'}, boutons Premium ${compte.prem ? 'PRÉSENTS' : 'absents'}, version affichée ${compte.ver}`);
+  } catch (e) { ko++; pub.push('✗ contrôle sans publicité : ' + e.message); }
   res.push(pub.join('\n'));
   try {
     await page.evaluate(async () => {

@@ -57,17 +57,27 @@ try {
   }
   if (Object.keys(man.fichiers || {}).some((r) => /\.(js|css|svg)$/.test(r))) err.push('contenu-manifeste.json : du code est suivi');
 } catch (e) { err.push('contenu-manifeste.json absent ou illisible : ' + e.message); }
-// monétisation : publicités et Premium restent en mode test tant que les droits commerciaux ne sont pas validés
+// version 1.0.0 des stores : SANS publicité NI achat intégré NI mode testeur caché (règles Apple 2.3.1, 5.1.2 ; Google Play Data safety)
+// Réintégration : app/MONETISATION.md § « Réintégrer la monétisation »
 {
-  const com = fs.readFileSync(path.join(ROOT, 'app', 'commerce.js'), 'utf8');
-  const modes = [...com.matchAll(/mode: '([a-z]+)'/g)].map((m) => m[1]);
-  if (modes.length !== 2 || modes.some((m) => !['off', 'test', 'prod'].includes(m))) err.push('commerce.js : modes de publicité et d\'achat illisibles');
-  if (modes.includes('prod') && process.env.MONETISATION_VALIDEE !== 'oui') err.push('commerce.js : mode « prod » interdit sans validation des droits (MONETISATION_VALIDEE=oui)');
-  const ids = [...com.matchAll(/ca-app-pub-\d+[~/]\d+/g)].map((m) => m[0]);
-  const natifs = ['android/app/src/main/res/values/strings.xml', 'ios/App/App/Info.plist'].map((f) => fs.readFileSync(path.join(ROOT, 'app', f), 'utf8'));
-  natifs.forEach((t) => ids.push(...[...t.matchAll(/ca-app-pub-\d+[~/]\d+/g)].map((m) => m[0])));
-  if (!modes.includes('prod') && ids.some((i) => !i.includes('3940256099942544'))) err.push('identifiant AdMob réel présent alors que la publicité est en mode test');
-  if (!fs.existsSync(path.join(WWW, 'assets', 'natif-admob.js'))) err.push('assets/natif-admob.js absent');
+  const lireA = (f) => { try { return fs.readFileSync(path.join(ROOT, 'app', f), 'utf8'); } catch (e) { return ''; } };
+  const natifJs = fs.readFileSync(path.join(WWW, 'assets', 'natif.js'), 'utf8');
+  if (fs.existsSync(path.join(WWW, 'assets', 'natif-admob.js'))) err.push('assets/natif-admob.js présent : la version des stores ne doit contenir aucune publicité');
+  if (/AdMob|natif\.testeur|Plugins\.Achats|ca-app-pub-/.test(natifJs)) err.push('assets/natif.js : code de publicité, d\'achat ou mode testeur présent');
+  const interdits = [
+    ['package.json', /@capacitor-community\/admob/], ['package-lock.json', /@capacitor-community\/admob|webview-native-ui/],
+    ['android/app/build.gradle', /billingclient/], ['android/app/capacitor.build.gradle', /admob/i], ['android/capacitor.settings.gradle', /admob/i],
+    ['android/app/src/main/AndroidManifest.xml', /gms\.ads|AD_ID|BILLING/], ['android/app/src/main/res/values/strings.xml', /ca-app-pub-/],
+    ['ios/App/App/Info.plist', /GADApplicationIdentifier|SKAdNetwork|NSUserTrackingUsageDescription/],
+    ['ios/App/CapApp-SPM/Package.swift', /Admob/i], ['ios/App/App.xcodeproj/project.pbxproj', /AchatsPlugin|StoreKit/],
+  ];
+  for (const [f, re] of interdits) if (re.test(lireA(f))) err.push(`app/${f} : module de publicité ou d'achat encore présent`);
+  if (/<true\/>/.test((lireA('ios/App/App/PrivacyInfo.xcprivacy').match(/<key>NSPrivacyTracking<\/key>\s*<[a-z]+\/>/) || [''])[0])) err.push('PrivacyInfo.xcprivacy : pistage déclaré');
+  // versions alignées
+  const v = JSON.parse(lireA('package.json')).version;
+  const vA = (lireA('android/app/build.gradle').match(/versionName "([^"]+)"/) || [])[1];
+  const vI = [...lireA('ios/App/App.xcodeproj/project.pbxproj').matchAll(/MARKETING_VERSION = ([^;]+);/g)].map((m) => m[1]);
+  if (vA !== v || !vI.length || vI.some((x) => x !== v)) err.push(`versions non alignées : package ${v}, Android ${vA}, iOS ${vI.join('/')}`);
 }
 // mode « illustrations originales » : aucune image d'origine Rockstar ne doit rester dans l'appli
 try {
