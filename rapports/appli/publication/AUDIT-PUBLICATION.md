@@ -161,4 +161,25 @@ Services en ligne :
 12. Plus tard, si tu le décides : réintégrer la monétisation (`app/MONETISATION.md` § 0). Cela demande une nouvelle version, de nouvelles déclarations et la mise à jour de la politique de confidentialité.
 
 ## 6. Résultats CI de la version 1.0.0 sans monétisation
-Voir le compte rendu de la conversation et le run indiqué ci-dessous (rempli à la fin des essais).
+| Run (commit) | Contenu | Site intact + retard sur le site | Android | iOS |
+|---|---|---|---|---|
+| 48996310626 (780975a) | ✅ 758 pages, 121 Mo, 0 erreur | ✅ 0 mise à jour en retard | ✅ (1er passage : 2 ✗ dus à mon script d'essai, corrigé ; 2e passage automatique ✅) | ✅ compilation Xcode 26 + lancement simulateur |
+| **48998441802 (9de5f8f, dernier)** | ✅ | ✅ | ✅ **dès le 1er passage** | annulé par GitHub (« job not acquired » : aucune machine macOS disponible). Le code iOS est identique au run précédent, réussi |
+
+Détail Android (dernier run, émulateur) :
+- 8 pages clés ✓ ; barre d'état dégagée ✓.
+- **Sans publicité ni achat** ✓ : module AdMob absent, module Achats absent, aucun bouton Premium, version affichée.
+- **Mise à jour à distance** ✓ :
+  - page mise à jour affichée, image téléchargée ;
+  - **refus d'une empreinte fausse, d'un chemin interdit et de code** ;
+  - retour au contenu livré ; 108 Ko utilisés.
+
+Tailles réelles :
+- **paquet Google Play (.aab, non signé) : 86,2 Mo** ;
+- APK de test : 89,4 Mo ;
+- appli iOS pour simulateur (zip) : 84,7 Mo ;
+- limites des stores : 200 Mo pour le module de base Google Play ; 200 Mo pour un téléchargement iPhone en données mobiles sans confirmation.
+
+Pages mémoire de 16 Ko : **conforme**. Le paquet ne contient aucune bibliothèque native (.so) depuis le retrait d'AdMob. Le contrôle est automatique à chaque exécution.
+
+Rappel : émulateur, simulateur et navigateur ≠ téléphone. Aucune fonction n'est déclarée validée sur appareil.
