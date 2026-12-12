@@ -53,3 +53,4 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - #244 billets marqués, #245 Mojito Akio, #246 7 images HD : sauvegarde, CI vert, déploiement OK, 757 pages en ligne OK, réseaux OK (iPhone/Android).
 - Registre : 4 fiches test (Mesa, Manchez, Comet '88, Rebla GTS) modifiées uniquement dans le texte (crédit image) ; titres, descriptions, H1, URL inchangés. Relevé enregistré.
 - Applis synchronisées (81a1dac, 121,4 Mo).
+- 12/12 : PR #247 Blue Drake Penumbra reliée à Port Gellhorn (o-vehicle-spawn-124) au lieu de l'Ambrosia Raceway (o-standout-vehicle-172 conservé, description expliquant l'écart). Accord du propriétaire. Sauvegarde, CI vert, déploiement OK, 757 pages OK, registre : 0 changement SEO. Applis synchronisées.
