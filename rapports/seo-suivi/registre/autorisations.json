@@ -50,6 +50,36 @@
         "titre",
         "h1"
       ]
+    },
+    {
+      "pr": 249,
+      "date_accord": "2026-12-13",
+      "note": "Politique glitchs du propriétaire (13/12) : exception au gel SEO pour les glitchs obsolètes uniquement. duplication-sacs-butin redirigée vers double-transfert-sac (méthode équivalente) ; glitchs non fonctionnels retirés (404, hors sitemap).",
+      "pages": [
+        "glitchs/duplication-sacs-butin/",
+        "glitchs/argent-infini-grange-rouge/",
+        "glitchs/focus-rapidement/",
+        "glitchs/police-bison/",
+        "glitchs/randy-sans-traceur/",
+        "glitchs/reset-commerces/",
+        "glitchs/reset-planques-gangs/",
+        "glitchs/sacs-capacite-illimitee/",
+        "glitchs/sacs-infinis-coffre/",
+        "glitchs/truffade-thrax-gratuite/",
+        "glitchs/vue-premiere-personne/",
+        "glitchs/armes-en-avance/",
+        "glitchs/fps-debloques-xbox/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1",
+        "canonical",
+        "robots",
+        "redirection",
+        "page retirée",
+        "plan"
+      ]
     }
   ]
 }
