@@ -1,0 +1,35 @@
+# Données internes : envoi manuel des fichiers du dépôt vers Supabase (tables interne_*, supabase/interne.sql).
+# Sert à la migration initiale, puis à envoyer un rapport ou le registre des glitchs modifiés hors de l'administration.
+# Lancé uniquement à la main (Actions → « Données internes : envoi » → Run workflow). Le jeton n'est jamais affiché.
+name: "Données internes : envoi"
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branche ou commit dont on envoie les fichiers"
+        default: main
+      chemins:
+        description: "Fichiers ou dossiers (séparés par des espaces)"
+        default: "data/glitchs.json data/sources.json rapports"
+
+permissions:
+  contents: read
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Envoyer puis vérifier la liste
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
+          CHEMINS: ${{ inputs.chemins }}
+        run: |
+          node scripts/interne.mjs envoyer $CHEMINS
+          node scripts/interne.mjs liste | tail -n 5

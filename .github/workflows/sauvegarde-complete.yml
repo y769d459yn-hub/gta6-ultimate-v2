@@ -32,16 +32,28 @@ jobs:
           node-version: 20
       - name: Toutes les branches et tous les tags
         run: git fetch --force --tags origin '+refs/heads/*:refs/remotes/origin/*'
+      # registre des glitchs, sources, rapports : hors du dépôt public après la migration (supabase/interne.sql)
+      - name: Données internes (Supabase, jeton dédié)
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
+          INTERNE_OBLIGATOIRE: ${{ vars.INTERNE_OBLIGATOIRE }}
+        run: node scripts/interne.mjs recevoir --si-absent
       - name: Construire le site et le vérifier
         run: node scripts/build.mjs && node scripts/verifier.mjs
       - name: Préparer les fichiers
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
         run: |
           jour=$(date -u +%Y-%m-%d-%H%M)
           echo "JOUR=$jour" >> "$GITHUB_ENV"
           git bundle create "depot-complet-$jour.bundle" --all
           git bundle verify "depot-complet-$jour.bundle"
           (cd docs && zip -qr "../site-construit-$jour.zip" .)
-          sha256sum depot-complet-*.bundle site-construit-*.zip > "empreintes-$jour.txt"
+          # copie des données internes (Supabase) : release en brouillon, visible des seuls administrateurs du dépôt
+          if [ -n "$INTERNE_JETON" ] && node scripts/interne.mjs recevoir --si-absent data/ rapports/ > /dev/null; then
+            zip -qr "donnees-internes-$jour.zip" data rapports
+          fi
+          sha256sum depot-complet-*.bundle site-construit-*.zip donnees-internes-*.zip 2>/dev/null > "empreintes-$jour.txt" || true
           ls -la depot-complet-*.bundle site-construit-*.zip
       - name: Créer la sauvegarde (release en brouillon)
         env:
@@ -51,7 +63,7 @@ jobs:
           gh release create "sauvegarde-$JOUR" --draft --target "$commit" \
             --title "Sauvegarde complète du $JOUR" \
             --notes "Version sauvegardée : ${{ inputs.ref || 'main' }} ($commit). Restauration du dépôt : git clone depot-complet-$JOUR.bundle. Site : contenu de site-construit-$JOUR.zip à remettre dans docs/." \
-            "depot-complet-$JOUR.bundle" "site-construit-$JOUR.zip" "empreintes-$JOUR.txt"
+            "depot-complet-$JOUR.bundle" "site-construit-$JOUR.zip" "empreintes-$JOUR.txt" $(ls donnees-internes-$JOUR.zip 2>/dev/null)
       # Conservation : les 12 sauvegardes les plus récentes (environ 3 mois au rythme hebdomadaire) ; les plus anciennes sont supprimées.
       # Les étiquettes production-avant-N (posées à chaque mise en production) ne sont jamais touchées.
       - name: Supprimer les sauvegardes au-delà des 12 plus récentes

@@ -34,8 +34,18 @@ jobs:
         with:
           node-version: 20
 
+      # registre des glitchs, sources, rapports : hors du dépôt public après la migration (supabase/interne.sql)
+      - name: Données internes (Supabase, jeton dédié)
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
+          INTERNE_OBLIGATOIRE: ${{ vars.INTERNE_OBLIGATOIRE }}
+        run: node scripts/interne.mjs recevoir --si-absent
+
       - name: Récupérer le contenu de l'administration
         id: contenu
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
+          INTERNE_OBLIGATOIRE: ${{ vars.INTERNE_OBLIGATOIRE }}
         run: node scripts/contenu.mjs
 
       - name: Contenu déjà en ligne ?

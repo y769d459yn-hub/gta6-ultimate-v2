@@ -4148,7 +4148,10 @@ write('llms.txt', `# ${M}
 - [Plan du site](${site.url}/sitemap.xml)
 `);
 // administration : contenu d'origine (avant modifications) et état de la dernière publication
-write('assets/admin-donnees.json', JSON.stringify(Object.fromEntries(Object.entries(COLLECTIONS).map(([, [nom, , cle, titre]]) => [nom, { cle, titre, items: ORIGINAUX[nom] || [], prio: PRIO_ACTIF[nom] || {} }]))));
+write('assets/admin-donnees.json', JSON.stringify(Object.fromEntries(Object.entries(COLLECTIONS).map(([, [nom, , cle, titre]]) => [nom, nom === 'glitchs'
+  // registre interne : ce fichier est public ; seuls les glitchs publiés y figurent, l'administrateur connecté charge le registre complet depuis Supabase (interne_lire)
+  ? { cle, titre, items: (ORIGINAUX[nom] || []).filter((g) => g.publie === true), prio: PRIO_ACTIF[nom] || {}, interne: 'data/glitchs.json' }
+  : { cle, titre, items: ORIGINAUX[nom] || [], prio: PRIO_ACTIF[nom] || {} }]))));
 write('assets/publication.json', JSON.stringify({ sha: process.env.CONTENU_SHA || '', commit: process.env.GITHUB_SHA || '', date: new Date().toISOString(), modifications: ADMIN_APPLIQUES, erreur: process.env.CONTENU_ERREUR === '1' }));
 // adresse personnalisée (GitHub Pages)
 if (!site.url.includes('github.io')) write('CNAME', new URL(site.url).hostname + '\n');
