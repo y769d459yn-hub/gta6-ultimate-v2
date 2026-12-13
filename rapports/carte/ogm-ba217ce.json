@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-12",
+ "revision_amont": "ba217ce300de9ca0a3ace98302c99bb547c91cea",
+ "revision_precedente": "8e1c0aa100bf561b251dac5cf36014690efb4c11",
+ "ajoutes": [
+  "unique-weapon-096",
+  "random-event-882",
+  "easter-egg-218",
+  "weapon-spawn-250",
+  "vehicle-spawn-390",
+  "random-event-850",
+  "easter-egg-219",
+  "weapon-spawn-244",
+  "yellow-loot-box-874",
+  "safe-320",
+  "vehicle-spawn-391",
+  "yellow-loot-box-876",
+  "hidden-package-363",
+  "vehicle-spawn-394",
+  "yellow-loot-box-877",
+  "yellow-loot-box-879",
+  "yellow-loot-box-880",
+  "yellow-loot-box-881",
+  "waink-curiosity-074",
+  "yellow-loot-box-882",
+  "standout-vehicle-316",
+  "vehicle-spawn-401",
+  "safe-322",
+  "random-event-859",
+  "vehicle-spawn-403",
+  "yellow-loot-box-883",
+  "random-event-860",
+  "random-event-862",
+  "vehicle-spawn-408",
+  "vehicle-spawn-409",
+  "yellow-loot-box-884",
+  "yellow-loot-box-888",
+  "random-event-865",
+  "hidden-package-373",
+  "magazine-161",
+  "vehicle-spawn-413",
+  "random-event-870",
+  "yellow-loot-box-893",
+  "hidden-package-378",
+  "random-event-873",
+  "random-event-876",
+  "unique-weapon-098",
+  "magazine-162",
+  "yellow-loot-box-896",
+  "yellow-loot-box-897",
+  "yellow-loot-box-899",
+  "random-event-880",
+  "hidden-package-379",
+  "vehicle-spawn-416",
+  "random-event-881",
+  "random-event-885",
+  "hidden-package-384",
+  "random-event-9001",
+  "clothing-pickups-041",
+  "clothing-pickups-042",
+  "clothing-pickups-043",
+  "clothing-pickups-044",
+  "clothing-pickups-045",
+  "clothing-pickups-046",
+  "clothing-pickups-047",
+  "clothing-pickups-048",
+  "unique-weapon-099",
+  "scoop-container-377",
+  "hidden-package-387",
+  "yellow-loot-box-905",
+  "easter-egg-234",
+  "vehicle-request-024",
+  "vehicle-request-026"
+ ],
+ "avec_capture": 55,
+ "sans_capture_indicatif": 13,
+ "renommages_ecartes": [
+  {
+   "id": "clothing-pickups-9071",
+   "remplace_en_amont": "clothing-071",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9072",
+   "remplace_en_amont": "clothing-072",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9073",
+   "remplace_en_amont": "clothing-073",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9074",
+   "remplace_en_amont": "clothing-074",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9075",
+   "remplace_en_amont": "clothing-075",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9076",
+   "remplace_en_amont": "clothing-076",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9077",
+   "remplace_en_amont": "clothing-077",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9079",
+   "remplace_en_amont": "clothing-079",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9080",
+   "remplace_en_amont": "clothing-080",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9078",
+   "remplace_en_amont": "clothing-078",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9081",
+   "remplace_en_amont": "clothing-081",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9082",
+   "remplace_en_amont": "clothing-082",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9083",
+   "remplace_en_amont": "clothing-083",
+   "distance": 0
+  },
+  {
+   "id": "clothing-pickups-9084",
+   "remplace_en_amont": "clothing-084",
+   "distance": 0
+  },
+  {
+   "id": "vehicle-request-025",
+   "remplace_en_amont": "vehicle-spawn-165",
+   "distance": 0
+  },
+  {
+   "id": "vehicle-request-027",
+   "remplace_en_amont": "vehicle-spawn-082",
+   "distance": 1
+  },
+  {
+   "id": "vehicle-request-028",
+   "remplace_en_amont": "vehicle-spawn-091",
+   "distance": 1
+  }
+ ],
+ "retires_amont_conserves_ici": "31 identifiants publiés retirés en amont : 18 renommages (conservés sous leur identifiant publié) et 13 doublons ou retraits ; conservés, un identifiant publié ne se supprime pas ; décision du propriétaire pour les 13"
+}
