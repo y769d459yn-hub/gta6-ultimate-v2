@@ -1005,6 +1005,11 @@
           "date": "2026-12-13",
           "statut": "non-confirme",
           "note": "Reclassé : utilise les ordres normaux au partenaire (attendre dans la voiture, suivre). L'effet annoncé (pas de traceur ni de police) n'est démontré par aucune source fiable ; une seule source (ViceVaulted). Non republié."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Réintégré dans l'astuce « Liste de Randy » (ordres normaux au partenaire), source GAMES.GG lue en entier (mise à jour 12/12), avec mention « peut être modifié par une mise à jour ». Reste non publié comme glitch."
         }
       ],
       "nature": "mecanique-normale-probable"
@@ -1105,6 +1110,11 @@
           "date": "2026-12-13",
           "statut": "non-confirme",
           "note": "Reclassé : mécanique normale probable (rejouer l'épreuve Market Range fait progresser le Focus comme toute épreuve de tir), pas un bug. Sources lues ou résumées : ViceVaulted ; guides secondaires (PowerPyx, XboxPlay, CriticalHits) en désaccord sur le gain (1 % ou 5 % par passage). Aucune source fiable lue en entier le 13/12 : non republié en astuce tant qu'une source reconnue ne le démontre pas."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Réintégré dans l'astuce « Comment augmenter ses statistiques ? » (mécanique normale), source GAMES.GG lue en entier (mise à jour 11/12). Reste non publié comme glitch."
         }
       ],
       "nature": "mecanique-normale-probable"
@@ -1201,6 +1211,11 @@
           "date": "2026-12-13",
           "statut": "non-confirme",
           "note": "Reclassé : mécanique normale probable (le Bison de police compte comme un pick-up de chantier, donc Pay n Spray l'enregistre ; les autres véhicules de police sont refusés), pas un bug. Guides concordants par extraits (ComicBook, AllThings.How, Altchar, AlcastHQ), aucun lisible en entier le 13/12 (accès refusé) et emplacement contradictoire : non republié en astuce tant qu'une source reconnue n'est pas lue."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "13/12 soir : toujours aucune source reconnue lisible (AlcastHQ, Grand Leonida, gta6info par extraits ; Grand Leonida le qualifie de bug probable). Non réintégré."
         }
       ],
       "nature": "mecanique-normale-probable"
