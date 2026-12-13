@@ -8,5 +8,14 @@
     "faq": "7144c603837c8f68"
    }
   }
+ },
+ "glitchs": {
+  "argent-infini-grange-rouge": {
+   "autorise": "2026-12-13 (à valider dans la PR)",
+   "champs": {
+    "historique": "139d86f153439997",
+    "verifieLe": "3499899299887758"
+   }
+  }
  }
 }

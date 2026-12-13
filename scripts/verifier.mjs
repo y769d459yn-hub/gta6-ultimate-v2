@@ -155,8 +155,9 @@ for (const x of lire('vehicules.json')) {
     const lus = (g.sources || []).filter((x) => x.lu);
     const pub = g.publie && lus.length;
     if (g.publie && !lus.length && pages.has(`glitchs/${g.slug}/`)) err(`glitch ${g.slug} : publié sans aucune source lue`);
-    if (!g.publie && pages.has(`glitchs/${g.slug}/`)) err(`glitch ${g.slug} : brouillon mis en ligne`);
-    if (pub && !pages.has(`glitchs/${g.slug}/`)) err(`glitch ${g.slug} : page absente`);
+    if (!g.publie && pages.has(`glitchs/${g.slug}/`) && !redirs.has(`glitchs/${g.slug}/`)) err(`glitch ${g.slug} : brouillon mis en ligne`);
+    if (pages.has(`glitchs/${g.slug}/`) && !redirs.has(`glitchs/${g.slug}/`) && g.statut !== 'fonctionnel') err(`glitch ${g.slug} : page publique alors que le statut n'est pas « fonctionnel » (politique du 13/12)`);
+    if (pub && g.statut === 'fonctionnel' && !pages.has(`glitchs/${g.slug}/`)) warn(`glitch ${g.slug} : fonctionnel mais non publié (version du jeu plus récente : à revérifier)`);
     if (g.statut === 'fonctionnel' && !(g.version && g.preuve)) err(`glitch ${g.slug} : « fonctionnel » sans version ni preuve`);
     if (g.statut === 'documente' && new Set(lus.map((x) => new URL(x.url).hostname.replace(/^www\./, ''))).size < 2) err(`glitch ${g.slug} : « bien documenté » sans deux sources lues indépendantes`);
     if (pub && !(g.etapes || []).length) err(`glitch ${g.slug} : publié sans tutoriel`);
