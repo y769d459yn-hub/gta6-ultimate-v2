@@ -711,5 +711,17 @@
  "meowdb-armes-uniques": {
   "n": "NiaMeowDB : armes uniques",
   "u": "https://meowdb.com/gta6/unique-weapons"
+ },
+ "gamesgg-atm": {
+  "n": "GAMES.GG",
+  "u": "https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-open-a-stolen-atm-and-rob-atms-with-a-winch/",
+  "lu": "2026-12-13",
+  "date": "2026-11-23 (mis à jour le 2026-12-09)",
+  "note": "Lu en entier : dépanneuse dans les Keys ou pick-up 4x4 avec treuil (Bodywork > Towing > Winch, payé via BuckMe), ATM Finder > Robberies, police alertée, bombe collante, billets marqués, Dye Pack Jammer (Credit Check, chapitre 3). Aucun prix ni gain chiffré."
+ },
+ "pcgamer-atm": {
+  "n": "PC Gamer",
+  "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+  "note": "Article existant (titre « How to steal an ATM and get a winched vehicle in GTA 6 »), corps non lisible le 13/12."
  }
 }

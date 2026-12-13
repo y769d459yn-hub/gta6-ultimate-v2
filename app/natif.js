@@ -23,6 +23,10 @@
   const logique = (p) => { const m = p.match(/\/contenu\/v\d+(\/.*)$/); const q = p.startsWith('/_capacitor_file_') && m ? m[1] : p; return q === '/' ? '/index.html' : q; };
   const CHEMIN = logique(location.pathname);
   const adresse = (chemin) => (TABLE.base && TABLE.f[chemin] ? `${TABLE.base}/v${TABLE.f[chemin]}${chemin}` : chemin);
+  // page retirée du site depuis la sortie de l'appli (ex. glitch corrigé) : on renvoie vers sa rubrique
+  const RETIREE = (c) => Array.isArray(TABLE.r) && TABLE.r.includes(c);
+  const rubrique = (c) => c.replace(/[^/]+\/index\.html$/, '') + 'index.html';
+  if (RETIREE(CHEMIN)) { const c = rubrique(CHEMIN); location.replace(adresse(c === CHEMIN ? '/index.html' : c)); return; }
   // page livrée avec l'appli alors qu'une version plus récente est téléchargée : on y va tout de suite
   if (!location.pathname.startsWith('/_capacitor_file_') && TABLE.base && TABLE.f[CHEMIN]) {
     location.replace(adresse(CHEMIN) + location.search + location.hash);
@@ -44,7 +48,8 @@
     if (!a || a.target === '_blank' || e.defaultPrevented) return;
     const u = new URL(a.href, location.href);
     if (u.origin !== location.origin) return;
-    const chemin = versPage(logique(u.pathname));
+    let chemin = versPage(logique(u.pathname));
+    if (RETIREE(chemin)) chemin = rubrique(chemin);
     const cible = adresse(chemin);
     if (cible + u.search !== u.pathname + u.search) { e.preventDefault(); location.href = cible + u.search + u.hash; }
   }, true);
@@ -112,7 +117,7 @@
   function publierTable() {
     const f = {};
     if (etat.actif && baseFichiers) for (const [rel, x] of Object.entries(etat.actif.fichiers)) if (!EST_DONNEE.test(rel)) f['/' + rel] = x.v;
-    TABLE = { base: baseFichiers, f };
+    TABLE = { base: baseFichiers, f, r: (etat.actif && etat.actif.retires) || [] };
     try { localStorage.setItem('natif.contenu', JSON.stringify(TABLE)); } catch (e) {}
   }
   // efface les dossiers de version qui ne servent plus ni à la version active ni à la précédente
@@ -221,7 +226,9 @@
       if (total > MAX_TOTAL) return;
       if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi') return; // grosse mise à jour : en Wi-Fi seulement
       etat.verif = Date.now(); await prefEcrire('contenu.etat', etat);
-      if (!aPrendre.length) return;
+      const dejaRetires = new Set(etat.actif && etat.actif.retires ? etat.actif.retires : []);
+      const aRetirer = Object.keys(Object.assign({}, embarque.fichiers, etat.actif ? etat.actif.fichiers : {})).some((rel) => EST_PAGE.test(rel) && !m.fichiers[rel] && !dejaRetires.has('/' + rel));
+      if (!aPrendre.length && !aRetirer) return;
       const regles = await (await fetchOrig(ROOT + 'assets/contenu-regles.json')).json();
       const nouveaux = {};
       const file = aPrendre.slice();
@@ -246,8 +253,11 @@
       // nouvelle table complète : fichiers déjà téléchargés + nouveaux ; ceux revenus à l'identique de l'appli sont retirés
       const fichiers = Object.assign({}, etat.actif ? etat.actif.fichiers : {}, nouveaux);
       for (const [rel, f] of Object.entries(m.fichiers)) if (fichiers[rel] && embarque.fichiers[rel] && embarque.fichiers[rel].sha256 === f.sha256) delete fichiers[rel];
+      // pages livrées avec l'appli ou téléchargées mais absentes du nouveau paquet : retirées du site (ex. glitch corrigé)
+      const retires = Object.keys(Object.assign({}, embarque.fichiers, fichiers)).filter((rel) => EST_PAGE.test(rel) && !m.fichiers[rel]);
+      for (const rel of retires) delete fichiers[rel];
       etat.precedent = etat.actif;
-      etat.actif = { format: FORMAT, version: m.version, fichiers };
+      etat.actif = { format: FORMAT, version: m.version, fichiers, retires: retires.map((rel) => '/' + rel) };
       etat.essai = { version: m.version, demarrages: 0 };
       await prefEcrire('contenu.etat', etat);
       publierTable(); // visible à partir de la page suivante
