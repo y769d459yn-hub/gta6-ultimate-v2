@@ -2,7 +2,7 @@
 "": {
 "canonical": "https://gta6facile.fr/",
 "description": "Trouvez vite une astuce GTA 6, un véhicule ou un lieu grâce à une recherche simple, des filtres utiles et une carte interactive.",
-"empreinte": "4f6fbe8e8b70",
+"empreinte": "fc9e525b85c3",
 "h1": "GTA 6 : guides, astuces, codes de triche et carte interactive",
 "mots": 568,
 "plan": true,
@@ -24,9 +24,9 @@
 "a-propos/": {
 "canonical": "https://gta6facile.fr/a-propos/",
 "description": "Découvrez comment les informations GTA 6 sont vérifiées et comment reconnaître les contenus confirmés.",
-"empreinte": "9d69f824fc5c",
+"empreinte": "1f41e43a87fe",
 "h1": "Comment fonctionne ce site ?",
-"mots": 2145,
+"mots": 2148,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -178,9 +178,9 @@
 "astuces/": {
 "canonical": "https://gta6facile.fr/astuces/",
 "description": "Trouvez un guide GTA 6 par mission, véhicule ou activité, avec des étapes courtes et des solutions directes.",
-"empreinte": "94d37d31902c",
+"empreinte": "19cf52288000",
 "h1": "Astuces GTA 6",
-"mots": 1051,
+"mots": 1048,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -222,9 +222,9 @@
 "astuces/armes-gratuites/": {
 "canonical": "https://gta6facile.fr/astuces/armes-gratuites/",
 "description": "Le SM-69 Cruel Huntsman et l'Akulus Swamp Bait sont signalés à Pelican Valley. Le pistolet silencieux Assassin Nipper .38 est signalé dans les Permit Keys.",
-"empreinte": "650c5e021421",
+"empreinte": "dbacd2f1023d",
 "h1": "Où trouver des armes uniques gratuites ?",
-"mots": 3017,
+"mots": 3127,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -453,9 +453,9 @@
 "astuces/distributeurs/": {
 "canonical": "https://gta6facile.fr/astuces/distributeurs/",
 "description": "Les distributeurs constituent une activité de gains variable. Distingue les activités ordinaires et les demandes de Yasmani.",
-"empreinte": "dc2635bc4d40",
+"empreinte": "186a540f1984",
 "h1": "Comment voler un distributeur de billets ?",
-"mots": 995,
+"mots": 1167,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -860,9 +860,9 @@
 "astuces/voiture-rare/": {
 "canonical": "https://gta6facile.fr/astuces/voiture-rare/",
 "description": "Les véhicules remarquables sont garés à des endroits fixes, comme des garages, des docks ou des aéroports. La liste des emplacements relevés par les…",
-"empreinte": "a3a3f36084e3",
+"empreinte": "543e8145e14f",
 "h1": "Comment trouver une voiture rare ?",
-"mots": 4831,
+"mots": 4883,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -915,7 +915,7 @@
 "carte/": {
 "canonical": "https://gta6facile.fr/carte/",
 "description": "Map GTA 6 en français : plus de 8 000 lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.",
-"empreinte": "95bddbb08a3b",
+"empreinte": "d900a0bdc2ec",
 "h1": "Carte interactive de GTA 6 en français : map de Leonida avec plus de 8 000 lieux",
 "mots": 1289,
 "plan": true,
@@ -937,7 +937,7 @@
 "collection/": {
 "canonical": "https://gta6facile.fr/collection/",
 "description": "3202 emplacements d'objets à collectionner de GTA 6 repérés par les joueurs, par type : cartes, scans WAiNK, caisses jaunes, paquets cachés, météorites et…",
-"empreinte": "d45660c03e23",
+"empreinte": "44550950ce49",
 "h1": "Objets à collectionner dans GTA 6",
 "mots": 361,
 "plan": true,
@@ -948,7 +948,7 @@
 "collection/boite-a-livres/": {
 "canonical": "https://gta6facile.fr/collection/boite-a-livres/",
 "description": "8 emplacements de boîtes à livres repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "22a1a7d3f2be",
+"empreinte": "d04aaf6f438d",
 "h1": "Boîtes à livres GTA 6 : les emplacements",
 "mots": 441,
 "plan": true,
@@ -959,9 +959,9 @@
 "collection/caisse-jaune/": {
 "canonical": "https://gta6facile.fr/collection/caisse-jaune/",
 "description": "881 emplacements de caisses jaunes repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "a536918ec021",
+"empreinte": "d2b4d3df97a5",
 "h1": "Caisses jaunes GTA 6 : les emplacements",
-"mots": 15471,
+"mots": 15729,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -970,7 +970,7 @@
 "collection/carte-a-collectionner/": {
 "canonical": "https://gta6facile.fr/collection/carte-a-collectionner/",
 "description": "Les 480 cartes à collectionner de GTA 6 en 18 collections : emplacement de chaque variante, photos des lieux, carte interactive et suivi de ta progression.",
-"empreinte": "0141cc5aec88",
+"empreinte": "d24b0fa8d62d",
 "h1": "Cartes à collectionner GTA 6 : les 480 cartes et leurs emplacements",
 "mots": 16284,
 "plan": true,
@@ -981,9 +981,9 @@
 "collection/conteneur-scoop/": {
 "canonical": "https://gta6facile.fr/collection/conteneur-scoop/",
 "description": "367 emplacements de conteneurs scoop repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour…",
-"empreinte": "3e46dfeafe1c",
+"empreinte": "18d9a35bbb3e",
 "h1": "Conteneurs SCOOP GTA 6 : les emplacements",
-"mots": 5343,
+"mots": 5360,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -992,7 +992,7 @@
 "collection/decouverte-sous-marine/": {
 "canonical": "https://gta6facile.fr/collection/decouverte-sous-marine/",
 "description": "25 emplacements de découvertes sous-marines repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case…",
-"empreinte": "6670e4cf93c6",
+"empreinte": "fa3251347c7e",
 "h1": "Découvertes sous-marines GTA 6 : les emplacements",
 "mots": 1161,
 "plan": true,
@@ -1003,7 +1003,7 @@
 "collection/doublon/": {
 "canonical": "https://gta6facile.fr/collection/doublon/",
 "description": "80 emplacements de doublons repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher ceux…",
-"empreinte": "154f6763e409",
+"empreinte": "c60961660cfb",
 "h1": "Doublons GTA 6 : les emplacements",
 "mots": 1920,
 "plan": true,
@@ -1014,7 +1014,7 @@
 "collection/flamants-roses/": {
 "canonical": "https://gta6facile.fr/collection/flamants-roses/",
 "description": "Les 125 flamants roses à cocaïne de GTA 6 : comment les reconnaître, les emplacements connus sur la carte, la récompense à 50 et l'objectif du 100 %.",
-"empreinte": "876f4f2cfa6b",
+"empreinte": "8c4ea131ff04",
 "h1": "Flamants roses GTA 6 : emplacements et récompenses",
 "mots": 3389,
 "plan": true,
@@ -1025,7 +1025,7 @@
 "collection/fresque-1010/": {
 "canonical": "https://gta6facile.fr/collection/fresque-1010/",
 "description": "5 emplacements de fresques 1010 repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "44804c6c23c2",
+"empreinte": "9bcc69a6dc8f",
 "h1": "Fresques 1010 GTA 6 : les emplacements",
 "mots": 368,
 "plan": true,
@@ -1036,7 +1036,7 @@
 "collection/magazine-de-style/": {
 "canonical": "https://gta6facile.fr/collection/magazine-de-style/",
 "description": "18 emplacements de magazines de style repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour…",
-"empreinte": "3f4ed056a3b1",
+"empreinte": "67b1b8fbcfef",
 "h1": "Magazines de style GTA 6 : les emplacements",
 "mots": 961,
 "plan": true,
@@ -1047,9 +1047,9 @@
 "collection/magazine-ou-bd/": {
 "canonical": "https://gta6facile.fr/collection/magazine-ou-bd/",
 "description": "160 emplacements de magazines et bd repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "97645e9e9ec1",
+"empreinte": "f08545f508a8",
 "h1": "Magazines et BD GTA 6 : les emplacements",
-"mots": 3033,
+"mots": 3065,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1058,7 +1058,7 @@
 "collection/meditation/": {
 "canonical": "https://gta6facile.fr/collection/meditation/",
 "description": "11 emplacements de points de méditation repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour…",
-"empreinte": "2ff39aba2dc1",
+"empreinte": "c50d6caa32f0",
 "h1": "Points de méditation GTA 6 : les emplacements",
 "mots": 919,
 "plan": true,
@@ -1069,7 +1069,7 @@
 "collection/message-dans-une-bouteille/": {
 "canonical": "https://gta6facile.fr/collection/message-dans-une-bouteille/",
 "description": "6 emplacements de messages dans une bouteille repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case…",
-"empreinte": "83e719ff7519",
+"empreinte": "40f1346b2e20",
 "h1": "Messages dans une bouteille GTA 6 : les emplacements",
 "mots": 373,
 "plan": true,
@@ -1080,7 +1080,7 @@
 "collection/meteorite/": {
 "canonical": "https://gta6facile.fr/collection/meteorite/",
 "description": "327 emplacements de météorites repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher ceux…",
-"empreinte": "d88188473abf",
+"empreinte": "a2d4bfaeddeb",
 "h1": "Météorites GTA 6 : les emplacements",
 "mots": 5589,
 "plan": true,
@@ -1091,7 +1091,7 @@
 "collection/montre-de-luxe/": {
 "canonical": "https://gta6facile.fr/collection/montre-de-luxe/",
 "description": "44 emplacements de montres de luxe repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "54f22c3b0008",
+"empreinte": "1a17d2d434f9",
 "h1": "Montres de luxe GTA 6 : les emplacements",
 "mots": 1806,
 "plan": true,
@@ -1102,9 +1102,9 @@
 "collection/paquet-cache/": {
 "canonical": "https://gta6facile.fr/collection/paquet-cache/",
 "description": "297 emplacements de paquets cachés repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "0d1656967844",
+"empreinte": "0d00d99b2846",
 "h1": "Paquets cachés GTA 6 : les emplacements",
-"mots": 6565,
+"mots": 6686,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1113,7 +1113,7 @@
 "collection/piece-de-voiture-wyman/": {
 "canonical": "https://gta6facile.fr/collection/piece-de-voiture-wyman/",
 "description": "15 emplacements de pièces de voitures (wyman) repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case…",
-"empreinte": "246442a4a72d",
+"empreinte": "9d4f588d4a8b",
 "h1": "Pièces de voitures (Wyman) GTA 6 : les emplacements",
 "mots": 939,
 "plan": true,
@@ -1124,7 +1124,7 @@
 "collection/playlist-unique/": {
 "canonical": "https://gta6facile.fr/collection/playlist-unique/",
 "description": "7 emplacements de playlists uniques repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "593a4e30a019",
+"empreinte": "ac84f0ed73e7",
 "h1": "Playlists uniques GTA 6 : les emplacements",
 "mots": 398,
 "plan": true,
@@ -1135,9 +1135,9 @@
 "collection/scan-waink/": {
 "canonical": "https://gta6facile.fr/collection/scan-waink/",
 "description": "131 emplacements de scans waink repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "85b95bd42ca8",
+"empreinte": "9901bf3336ff",
 "h1": "Scans WAiNK GTA 6 : les emplacements",
-"mots": 1914,
+"mots": 1928,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1146,7 +1146,7 @@
 "collection/street-art-ahol/": {
 "canonical": "https://gta6facile.fr/collection/street-art-ahol/",
 "description": "114 emplacements de street art ahol repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher…",
-"empreinte": "a0f5a00ef679",
+"empreinte": "0b19912e317f",
 "h1": "Street art Ahol GTA 6 : les emplacements",
 "mots": 2518,
 "plan": true,
@@ -1157,9 +1157,9 @@
 "collection/tenue-a-recuperer/": {
 "canonical": "https://gta6facile.fr/collection/tenue-a-recuperer/",
 "description": "41 emplacements de tenues à récupérer repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour…",
-"empreinte": "278cbe1d650c",
+"empreinte": "298e31452e95",
 "h1": "Tenues à récupérer GTA 6 : les emplacements",
-"mots": 1084,
+"mots": 1322,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1168,7 +1168,7 @@
 "collection/tresor/": {
 "canonical": "https://gta6facile.fr/collection/tresor/",
 "description": "67 emplacements de trésors repérés par les joueurs dans GTA 6, rangés par secteur, avec un lien vers la carte interactive et une case pour cocher ceux que…",
-"empreinte": "c0ca748a31e6",
+"empreinte": "bea94c632544",
 "h1": "Trésors GTA 6 : les emplacements",
 "mots": 2261,
 "plan": true,
@@ -1179,7 +1179,7 @@
 "compte/": {
 "canonical": "",
 "description": "Accédez à vos favoris et préférences.",
-"empreinte": "87931ee8a941",
+"empreinte": "7f0fa5654e9e",
 "h1": "Mon aventure GTA 6",
 "mots": 445,
 "plan": false,
@@ -1234,9 +1234,9 @@
 "dossiers/argent-et-proprietes/": {
 "canonical": "https://gta6facile.fr/dossiers/argent-et-proprietes/",
 "description": "Gérer son argent dans GTA 6 : plafond de liquide, compte BuckMe, épargne familiale et ses avantages, réparer la maison de Jason, planques, garages et…",
-"empreinte": "468bb2cde853",
+"empreinte": "5c3c0cf8df9b",
 "h1": "Argent, épargne et propriétés dans GTA 6 : BuckMe, garages et maison de Jason",
-"mots": 2408,
+"mots": 2428,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1256,9 +1256,9 @@
 "dossiers/caches-argent/": {
 "canonical": "https://gta6facile.fr/dossiers/caches-argent/",
 "description": "Découvre les caches d'argent de GTA 6, les trésors cachés, les coffres et les emplacements recensés sur la carte interactive de Leonida.",
-"empreinte": "50ad46990903",
+"empreinte": "c78b0fb545a4",
 "h1": "GTA 6 : les caches d'argent et leurs emplacements",
-"mots": 748,
+"mots": 724,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1267,9 +1267,9 @@
 "dossiers/cambriolages-et-police/": {
 "canonical": "https://gta6facile.fr/dossiers/cambriolages-et-police/",
 "description": "Cambrioler dans GTA 6 : Snap Gun, alarmes, receleurs, distributeurs, coffres et chambres fortes, puis le détail des 6 étoiles de recherche, ce qui les…",
-"empreinte": "beeedbe17322",
+"empreinte": "14daf71c6fb9",
 "h1": "Cambriolages et police dans GTA 6 : butin, coffres, étoiles et arrestation",
-"mots": 1996,
+"mots": 2001,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -1300,7 +1300,7 @@
 "dossiers/evenements-aleatoires/": {
 "canonical": "https://gta6facile.fr/dossiers/evenements-aleatoires/",
 "description": "Les événements aléatoires de GTA 6 qui comptent : tigre, ours polaire, homme brûlé, crash d'avion, chien en jet-ski… Les choix possibles, ce qu'ils…",
-"empreinte": "d81b5a0d371c",
+"empreinte": "50711f421424",
 "h1": "Événements aléatoires de GTA 6 : choix, récompenses et emplacements",
 "mots": 1825,
 "plan": true,
@@ -1652,7 +1652,7 @@
 "encyclopedie/methode-verification/": {
 "canonical": "https://gta6facile.fr/encyclopedie/methode-verification/",
 "description": "Comment nous vérifions chaque information sur GTA 6 : sources, statuts de fiabilité, recoupements, contrôles automatiques, corrections publiées. Chiffres…",
-"empreinte": "de45c9552de7",
+"empreinte": "1087b15d261b",
 "h1": "Comment GTA 6 Facile vérifie ses informations",
 "mots": 985,
 "plan": true,
@@ -1806,7 +1806,7 @@
 "encyclopedie/vehicules-rares/": {
 "canonical": "https://gta6facile.fr/encyclopedie/vehicules-rares/",
 "description": "Versions uniques garées sur la carte, véhicules offerts, avions et hélicoptères : comment trouver les véhicules rares de GTA 6, les voler et les garder.",
-"empreinte": "1c98d6d42a52",
+"empreinte": "c4c6064fd49e",
 "h1": "Les véhicules rares de GTA 6 : où les trouver et comment les garder",
 "mots": 1052,
 "plan": true,
@@ -1850,123 +1850,35 @@
 "glitchs/": {
 "canonical": "https://gta6facile.fr/glitchs/",
 "description": "Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.",
-"empreinte": "e94bcf21b515",
+"empreinte": "123d2caa2c0e",
 "h1": "Glitchs GTA 6",
-"mots": 1228,
+"mots": 838,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
 "titre": "Glitchs GTA 6 : argent infini, véhicules et tutoriels"
 },
-"glitchs/argent-infini-grange-rouge/": {
-"canonical": "https://gta6facile.fr/glitchs/argent-infini-grange-rouge/",
-"description": "Glitch GTA 6 : Glitch argent infini. À revérifier. Le glitch de la grange rouge près de Hamlet permet de récupérer plusieurs fois du butin grâce à une…",
-"empreinte": "968389dc007b",
-"h1": "GTA 6 : glitch argent infini de la grange rouge",
-"mots": 1131,
+"glitchs/double-transfert-sac/": {
+"canonical": "https://gta6facile.fr/glitchs/double-transfert-sac/",
+"description": "Glitch GTA 6 : Double transfert du sac (après patch). Fonctionnel. Depuis la mise à jour du 8 décembre, poser et ramasser un sac ne duplique plus rien.…",
+"empreinte": "0979d66f18b8",
+"h1": "Glitch argent GTA 6 après le patch : double transfert du sac de butin",
+"mots": 851,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
-"titre": "Glitch argent infini GTA 6 : grange rouge et emplacement"
+"titre": "Glitch GTA 6 : Double transfert du sac (après patch)"
 },
 "glitchs/duplication-sacs-butin/": {
-"canonical": "https://gta6facile.fr/glitchs/duplication-sacs-butin/",
-"description": "Glitch GTA 6 : Argent infini (sacs de butin). Bien documenté. Multiplie la valeur d’un sac de butin en le déposant puis en le ramassant sans déplacer ton…",
-"empreinte": "c9c8b52b4dd1",
-"h1": "Glitch argent infini GTA 6 : duplication du butin",
-"mots": 666,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Glitch argent infini GTA 6 : duplication du butin"
-},
-"glitchs/focus-rapidement/": {
-"canonical": "https://gta6facile.fr/glitchs/focus-rapidement/",
-"description": "Glitch GTA 6 : Augmenter rapidement son Focus. Non confirmé. Répéter une courte épreuve de tir.",
-"empreinte": "561f242b12ca",
-"h1": "Augmenter rapidement son Focus",
-"mots": 575,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Augmenter rapidement son Focus : glitch GTA 6"
-},
-"glitchs/police-bison/": {
-"canonical": "https://gta6facile.fr/glitchs/police-bison/",
-"description": "Glitch GTA 6 : Conserver le Police Bison. Non confirmé. Enregistrer le pick-up policier comme un véhicule civil.",
-"empreinte": "bdf6e75f7c3b",
-"h1": "Conserver le Police Bison",
-"mots": 577,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Conserver le Police Bison : glitch GTA 6"
-},
-"glitchs/randy-sans-traceur/": {
-"canonical": "https://gta6facile.fr/glitchs/randy-sans-traceur/",
-"description": "Glitch GTA 6 : Livrer les voitures de Randy sans police. Non confirmé. Confier la conduite au partenaire pour limiter les poursuites.",
-"empreinte": "d80cb941a594",
-"h1": "Livrer les voitures de Randy sans police",
-"mots": 585,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Livrer les voitures de Randy sans police : glitch GTA 6"
-},
-"glitchs/reset-commerces/": {
-"canonical": "https://gta6facile.fr/glitchs/reset-commerces/",
-"description": "Glitch GTA 6 : Réinitialiser les commerces braqués. Non confirmé. Réouvrir les commerces via une mission à cinématique.",
-"empreinte": "fce91f3e7f9b",
-"h1": "Réinitialiser les commerces braqués",
-"mots": 591,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Réinitialiser les commerces braqués : glitch GTA 6"
-},
-"glitchs/reset-planques-gangs/": {
-"canonical": "https://gta6facile.fr/glitchs/reset-planques-gangs/",
-"description": "Glitch GTA 6 : Réinitialiser les planques de gangs. Non confirmé. Renouveler le butin d’une opération illégale.",
-"empreinte": "c250e4554493",
-"h1": "Réinitialiser les planques de gangs",
-"mots": 590,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Réinitialiser les planques de gangs : glitch GTA 6"
-},
-"glitchs/sacs-capacite-illimitee/": {
-"canonical": "https://gta6facile.fr/glitchs/sacs-capacite-illimitee/",
-"description": "Glitch GTA 6 : Capacité illimitée des sacs. Non confirmé. Dépasser la limite de stockage d’un sac.",
-"empreinte": "394685af5c69",
-"h1": "Capacité illimitée des sacs",
-"mots": 597,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Capacité illimitée des sacs : glitch GTA 6"
-},
-"glitchs/sacs-infinis-coffre/": {
-"canonical": "https://gta6facile.fr/glitchs/sacs-infinis-coffre/",
-"description": "Glitch GTA 6 : Sacs supplémentaires depuis le coffre. Non confirmé. Exploiter un compteur de coffre bloqué.",
-"empreinte": "68947ac717a8",
-"h1": "Sacs supplémentaires depuis le coffre",
-"mots": 599,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Sacs supplémentaires depuis le coffre : glitch GTA 6"
-},
-"glitchs/truffade-thrax-gratuite/": {
-"canonical": "https://gta6facile.fr/glitchs/truffade-thrax-gratuite/",
-"description": "Glitch GTA 6 : Truffade Thrax gratuite. Non confirmé. Accéder au garage d’Andrew Node sans terminer sa quête.",
-"empreinte": "8f7e7259e11b",
-"h1": "Truffade Thrax gratuite",
-"mots": 587,
-"plan": true,
-"redirection": "",
-"robots": "max-image-preview:large",
-"titre": "Truffade Thrax gratuite : glitch GTA 6"
+"canonical": "https://gta6facile.fr/glitchs/double-transfert-sac/",
+"description": "",
+"empreinte": "4e8f8b5eae03",
+"h1": "",
+"mots": 24,
+"plan": false,
+"redirection": "0; url=../double-transfert-sac/",
+"robots": "",
+"titre": "Argent infini (sacs de butin) : méthode remplacée | GTA 6 Facile"
 },
 "hors-ligne.html": {
 "canonical": "",
@@ -2070,9 +1982,9 @@
 "lieux/adelphila-jewelry/": {
 "canonical": "https://gta6facile.fr/lieux/adelphila-jewelry/",
 "description": "Bijouterie d'Ocean Beach dans GTA 6 (Vice City) : Bijouterie d'Ocean Beach. Position sur la carte interactive.",
-"empreinte": "95fdef47b4fe",
+"empreinte": "5a957d213418",
 "h1": "Bijouterie d'Ocean Beach",
-"mots": 573,
+"mots": 577,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -2114,7 +2026,7 @@
 "lieux/ammu-phil/": {
 "canonical": "https://gta6facile.fr/lieux/ammu-phil/",
 "description": "Phil's Ammu-Nation dans GTA 6 : Armurerie : armes, munitions, silencieux, gilets. Position sur la carte interactive.",
-"empreinte": "4f829d30ae6c",
+"empreinte": "8c7eca172153",
 "h1": "Phil's Ammu-Nation",
 "mots": 535,
 "plan": true,
@@ -2125,7 +2037,7 @@
 "lieux/boone-speedway/": {
 "canonical": "https://gta6facile.fr/lieux/boone-speedway/",
 "description": "Boone Speedway dans GTA 6 : Circuit de Hamlet. Une Gauntlet Hellfire serait garée dans la casse voisine. Position sur la carte interactive.",
-"empreinte": "f7370fa221bb",
+"empreinte": "a6b87ac919bd",
 "h1": "Boone Speedway",
 "mots": 541,
 "plan": true,
@@ -2147,7 +2059,7 @@
 "lieux/cache-jason/": {
 "canonical": "https://gta6facile.fr/lieux/cache-jason/",
 "description": "Cachette sous le plancher dans GTA 6 (Leonida Keys) : Sous le plancher de la chambre de Jason : ton argent y est à l'abri. Position sur la carte interactive.",
-"empreinte": "9cb1bc9f475e",
+"empreinte": "d47d89f44d76",
 "h1": "Cachette sous le plancher",
 "mots": 618,
 "plan": true,
@@ -2158,7 +2070,7 @@
 "lieux/capri/": {
 "canonical": "https://gta6facile.fr/lieux/capri/",
 "description": "Capri dans GTA 6 : Petite ville côtière de l'ouest de l'État. Position sur la carte interactive. 1 mission ici.",
-"empreinte": "b20795497d9c",
+"empreinte": "57876198fac6",
 "h1": "Capri",
 "mots": 584,
 "plan": true,
@@ -2180,7 +2092,7 @@
 "lieux/commissariat-crosstown/": {
 "canonical": "https://gta6facile.fr/lieux/commissariat-crosstown/",
 "description": "Commissariat de Crosstown dans GTA 6 (Vice City) : Le commissariat sur NW 9th St, où une Pegassi Infernus serait garée en haut du parking. Position sur la…",
-"empreinte": "e00d766dd55c",
+"empreinte": "3c23eb973eec",
 "h1": "Commissariat de Crosstown",
 "mots": 607,
 "plan": true,
@@ -2202,9 +2114,9 @@
 "lieux/downtown/": {
 "canonical": "https://gta6facile.fr/lieux/downtown/",
 "description": "Downtown dans GTA 6 (Vice City) : Le centre d'affaires de Vice City, avec ses gratte-ciel. Position sur la carte interactive.",
-"empreinte": "c037b8b5c343",
+"empreinte": "2600d5b7b1f7",
 "h1": "Downtown",
-"mots": 601,
+"mots": 602,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -2213,7 +2125,7 @@
 "lieux/electric-fang/": {
 "canonical": "https://gta6facile.fr/lieux/electric-fang/",
 "description": "Electric Fang Tattoo dans GTA 6 (Vice City) : Salon de tatouage éphémère (édition Ultimate), plus de 50 motifs. Position sur la carte interactive.",
-"empreinte": "7a759c5c6b73",
+"empreinte": "029215889409",
 "h1": "Electric Fang Tattoo",
 "mots": 612,
 "plan": true,
@@ -2235,7 +2147,7 @@
 "lieux/euroform/": {
 "canonical": "https://gta6facile.fr/lieux/euroform/",
 "description": "Euroform Automotive dans GTA 6 (Vice City) : Atelier de personnalisation à Little Cuba. Position sur la carte interactive.",
-"empreinte": "ca37e373f27d",
+"empreinte": "a996329a0843",
 "h1": "Euroform Automotive",
 "mots": 594,
 "plan": true,
@@ -2246,9 +2158,9 @@
 "lieux/gellhorn-raceway/": {
 "canonical": "https://gta6facile.fr/lieux/gellhorn-raceway/",
 "description": "Circuit de Gellhorn dans GTA 6 (Port Gellhorn) : Grand circuit automobile de Port Gellhorn. Position sur la carte interactive.",
-"empreinte": "421abd359ce9",
+"empreinte": "ea048e0307d1",
 "h1": "Circuit de Gellhorn",
-"mots": 450,
+"mots": 452,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -2279,7 +2191,7 @@
 "lieux/hamlet/": {
 "canonical": "https://gta6facile.fr/lieux/hamlet/",
 "description": "Hamlet dans GTA 6 : Petite ville où se trouveraient le Boone Speedway et l'armurerie Big Shots. Position sur la carte interactive. 2 missions ici.",
-"empreinte": "9c5ca30d99f0",
+"empreinte": "144e4b127037",
 "h1": "Hamlet",
 "mots": 571,
 "plan": true,
@@ -2290,7 +2202,7 @@
 "lieux/hopital-vc/": {
 "canonical": "https://gta6facile.fr/lieux/hopital-vc/",
 "description": "Hôpital de Vice City dans GTA 6 (Vice City) : Hôpital de Rockridge. Position sur la carte interactive. 1 mission ici.",
-"empreinte": "a452abe40ec5",
+"empreinte": "0a3ac4954878",
 "h1": "Hôpital de Vice City",
 "mots": 640,
 "plan": true,
@@ -2323,7 +2235,7 @@
 "lieux/key-lento/": {
 "canonical": "https://gta6facile.fr/lieux/key-lento/",
 "description": "Key Lento dans GTA 6 (Leonida Keys) : Île de départ de l'histoire : maison de Jason, Kenton, Shirley, l'animalerie. Position sur la carte interactive.",
-"empreinte": "e4033adc05b1",
+"empreinte": "6a4bbb206458",
 "h1": "Key Lento",
 "mots": 652,
 "plan": true,
@@ -2334,7 +2246,7 @@
 "lieux/la-perle/": {
 "canonical": "https://gta6facile.fr/lieux/la-perle/",
 "description": "La Perle dans GTA 6 (Vice City) : Quartier culturel haïtien de Vice City. Position sur la carte interactive. 2 missions ici.",
-"empreinte": "a574d416ffa0",
+"empreinte": "7fe2cdff1ae4",
 "h1": "La Perle",
 "mots": 601,
 "plan": true,
@@ -2367,7 +2279,7 @@
 "lieux/little-cuba/": {
 "canonical": "https://gta6facile.fr/lieux/little-cuba/",
 "description": "Little Cuba dans GTA 6 (Vice City) : Quartier cubain de Vice City. Position sur la carte interactive.",
-"empreinte": "f86155afb74b",
+"empreinte": "e732d80e8e5c",
 "h1": "Little Cuba",
 "mots": 580,
 "plan": true,
@@ -2389,7 +2301,7 @@
 "lieux/lombank-ocean/": {
 "canonical": "https://gta6facile.fr/lieux/lombank-ocean/",
 "description": "Lombank (Ocean Beach) dans GTA 6 (Vice City) : Banque : gros coup plus tard dans l'histoire. Position sur la carte interactive.",
-"empreinte": "57d0fc8cec46",
+"empreinte": "8efeaf795e05",
 "h1": "Lombank (Ocean Beach)",
 "mots": 608,
 "plan": true,
@@ -2411,9 +2323,9 @@
 "lieux/manifest-canyon/": {
 "canonical": "https://gta6facile.fr/lieux/manifest-canyon/",
 "description": "Manifest Canyon dans GTA 6 : Canyon du nord-ouest. Des joueurs y signalent une statue qui bipe en morse, mystère non résolu. Position sur la carte…",
-"empreinte": "9dbaa9bed2f6",
+"empreinte": "8e19579d8381",
 "h1": "Manifest Canyon",
-"mots": 432,
+"mots": 437,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
@@ -2433,7 +2345,7 @@
 "lieux/moses-watkins/": {
 "canonical": "https://gta6facile.fr/lieux/moses-watkins/",
 "description": "Moses · Watkins Auto Parts dans GTA 6 (Port Gellhorn) : Moses rachète les voitures volées sans traceur. Position sur la carte interactive. 2 missions ici.",
-"empreinte": "4eec1320369e",
+"empreinte": "8e1ce3e50335",
 "h1": "Moses · Watkins Auto Parts",
 "mots": 621,
 "plan": true,
@@ -2455,7 +2367,7 @@
 "lieux/ocean-beach/": {
 "canonical": "https://gta6facile.fr/lieux/ocean-beach/",
 "description": "Ocean Beach / Vice Beach dans GTA 6 (Vice City) : Le front de mer festif de Vice City. Position sur la carte interactive.",
-"empreinte": "124bb4a768a2",
+"empreinte": "62a8566e4309",
 "h1": "Ocean Beach / Vice Beach",
 "mots": 609,
 "plan": true,
@@ -2477,7 +2389,7 @@
 "lieux/pawn-gun/": {
 "canonical": "https://gta6facile.fr/lieux/pawn-gun/",
 "description": "Pawn & Gun dans GTA 6 (Port Gellhorn) : Prêteur sur gages et armurerie de Port Gellhorn. Position sur la carte interactive.",
-"empreinte": "7abea2f4c109",
+"empreinte": "7dcd957e4077",
 "h1": "Pawn & Gun",
 "mots": 592,
 "plan": true,
@@ -2510,7 +2422,7 @@
 "lieux/permit-keys/": {
 "canonical": "https://gta6facile.fr/lieux/permit-keys/",
 "description": "Permit Keys dans GTA 6 : Zone où serait caché le pistolet silencieux Assassin Nipper .38. Position sur la carte interactive.",
-"empreinte": "0751c587c699",
+"empreinte": "65c5a8a1bcab",
 "h1": "Permit Keys",
 "mots": 382,
 "plan": true,
@@ -2521,7 +2433,7 @@
 "lieux/planque-jason/": {
 "canonical": "https://gta6facile.fr/lieux/planque-jason/",
 "description": "Maison de Jason dans GTA 6 (Leonida Keys) : Planque du chapitre 1, sur pilotis. Haltères sur la terrasse, ponton de pêche. Position sur la carte interactive.",
-"empreinte": "dd888abb4f37",
+"empreinte": "fcc15fd26c04",
 "h1": "Maison de Jason",
 "mots": 620,
 "plan": true,
@@ -2532,7 +2444,7 @@
 "lieux/planque-lucia/": {
 "canonical": "https://gta6facile.fr/lieux/planque-lucia/",
 "description": "Appartement de Boobie (Bayside) dans GTA 6 (Vice City) : Planque du chapitre 3 : l'appartement que Boobie prête à Jason et Lucia, à Bayside. Position sur…",
-"empreinte": "2b10b4d1801d",
+"empreinte": "a8ba7e9be604",
 "h1": "Appartement de Boobie (Bayside)",
 "mots": 631,
 "plan": true,
@@ -2543,7 +2455,7 @@
 "lieux/planque-starlet/": {
 "canonical": "https://gta6facile.fr/lieux/planque-starlet/",
 "description": "Starlet Motel dans GTA 6 (Port Gellhorn) : Planque de l'histoire, au bord de la Route 628. Position sur la carte interactive. 6 missions ici.",
-"empreinte": "30f5f72da0c0",
+"empreinte": "26a41ca97355",
 "h1": "Starlet Motel",
 "mots": 590,
 "plan": true,
@@ -2609,7 +2521,7 @@
 "lieux/rideout-customs/": {
 "canonical": "https://gta6facile.fr/lieux/rideout-customs/",
 "description": "Rideout Customs dans GTA 6 (Vice City) : Atelier de personnalisation : jantes, intérieurs, style « donk ». Position sur la carte interactive.",
-"empreinte": "d67d3d6c90ab",
+"empreinte": "34edfb5bc566",
 "h1": "Rideout Customs",
 "mots": 621,
 "plan": true,
@@ -2620,7 +2532,7 @@
 "lieux/salton/": {
 "canonical": "https://gta6facile.fr/lieux/salton/",
 "description": "Salton dans GTA 6 : Zone où se trouverait la dépanneuse Slator Towing. Position sur la carte interactive. 3 missions ici.",
-"empreinte": "b2c5a8ca742a",
+"empreinte": "d9c9ccabcd2b",
 "h1": "Salton",
 "mots": 595,
 "plan": true,
@@ -2631,7 +2543,7 @@
 "lieux/sara-salon/": {
 "canonical": "https://gta6facile.fr/lieux/sara-salon/",
 "description": "Sara's Unisex Salon dans GTA 6 : Salon de coiffure à Hamlet (coupes exclusives de l'édition Ultimate). Position sur la carte interactive.",
-"empreinte": "4e11cd75070c",
+"empreinte": "4e7182a00a64",
 "h1": "Sara's Unisex Salon",
 "mots": 565,
 "plan": true,
@@ -2653,7 +2565,7 @@
 "lieux/stock-305/": {
 "canonical": "https://gta6facile.fr/lieux/stock-305/",
 "description": "Stock 305 dans GTA 6 (Vice City) : Boutique de streetwear (édition Ultimate). Position sur la carte interactive.",
-"empreinte": "411c6810f36f",
+"empreinte": "fd8ea07cfe66",
 "h1": "Stock 305",
 "mots": 611,
 "plan": true,
@@ -2664,7 +2576,7 @@
 "lieux/stockyard/": {
 "canonical": "https://gta6facile.fr/lieux/stockyard/",
 "description": "Stockyard dans GTA 6 (Vice City) : Quartier de Vice City mentionné par plusieurs guides. Position sur la carte interactive. 2 missions ici.",
-"empreinte": "1aabd2895ea5",
+"empreinte": "d1e5a79cd3ab",
 "h1": "Stockyard",
 "mots": 608,
 "plan": true,
@@ -2697,7 +2609,7 @@
 "lieux/vice-beach-marina/": {
 "canonical": "https://gta6facile.fr/lieux/vice-beach-marina/",
 "description": "Marina de Vice Beach dans GTA 6 (Vice City) : Marina d'Ocean Beach : bateaux et jet-skis. Position sur la carte interactive.",
-"empreinte": "f92d7ccf95a6",
+"empreinte": "ca4c0ff4fa1f",
 "h1": "Marina de Vice Beach",
 "mots": 581,
 "plan": true,
@@ -2708,7 +2620,7 @@
 "lieux/vice-city-pawn/": {
 "canonical": "https://gta6facile.fr/lieux/vice-city-pawn/",
 "description": "Vice City Pawn dans GTA 6 (Vice City) : Prêteur sur gages et receleur : gros butin, mais billets marqués. Position sur la carte interactive.",
-"empreinte": "ed7c6b6b5cff",
+"empreinte": "016f3669a8fb",
 "h1": "Vice City Pawn",
 "mots": 612,
 "plan": true,
@@ -2752,7 +2664,7 @@
 "lieux/wasteland-offroad/": {
 "canonical": "https://gta6facile.fr/lieux/wasteland-offroad/",
 "description": "Wasteland Off-Road dans GTA 6 (Port Gellhorn) : Atelier tout-terrain : 4x4, suspensions, peintures à la main. Position sur la carte interactive.",
-"empreinte": "cef0a0b3d6be",
+"empreinte": "3222fe68cb6c",
 "h1": "Wasteland Off-Road",
 "mots": 601,
 "plan": true,
@@ -2763,7 +2675,7 @@
 "lieux/watson-bay/": {
 "canonical": "https://gta6facile.fr/lieux/watson-bay/",
 "description": "Watson Bay dans GTA 6 : Zone avec hangar, citée pour plusieurs véhicules remarquables. Position sur la carte interactive. 1 mission ici.",
-"empreinte": "2647a687eb25",
+"empreinte": "53e4970ba06b",
 "h1": "Watson Bay",
 "mots": 599,
 "plan": true,
@@ -6745,9 +6657,9 @@
 "vehicules/maibatsu-penumbra/": {
 "canonical": "https://gta6facile.fr/vehicules/maibatsu-penumbra/",
 "description": "Maibatsu Penumbra dans GTA 6 (Maibatsu) : coupés, inspiré de Mitsubishi Eclipse, Audi TT, 2 places. Repéré à 2 endroits sur la carte. Photo et…",
-"empreinte": "e2c78810d979",
+"empreinte": "853cbd9319a5",
 "h1": "Maibatsu Penumbra",
-"mots": 528,
+"mots": 535,
 "plan": true,
 "redirection": "",
 "robots": "max-image-preview:large",
