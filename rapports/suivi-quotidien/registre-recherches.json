@@ -228,6 +228,27 @@
       ],
       "resultat": "Aucune vidéo originale intégrable ni capture HD libre trouvée. Les signalements de correctif du 8/12 visent l'ancienne méthode (poser/ramasser), pas le double transfert.",
       "refaire_si": "chaque jour (6 bis b)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Prix du treuil par véhicule",
+      "sources": [
+        "NiaDB mod-shops (données du jeu, texte exact, maj 10/12)",
+        "GameSpot, AlcastHQ, Raiddex, Leonida Motor Club (extraits ; GameSpot et LMC bloqués)"
+      ],
+      "resultat": "Vérifié : 1 615 $ (barré 1 795 $), Canis '82 Crawler, One-Eyed Willie's — seule ligne de treuil. Autres montants (1 595, 1 795, 1 995, 1 600-2 000, 300-350 $) non vérifiés. Publié avec mention « peut différer selon véhicule et atelier » (#252).",
+      "refaire_si": "chaque jour : prix sur d'autres pick-up (Bison, Rancher...)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Mécaniques normales retirées (2e passe)",
+      "sources": [
+        "GAMES.GG Focus (lu, maj 11/12)",
+        "GAMES.GG traceurs avancés (lu, maj 12/12)",
+        "Police Bison : AlcastHQ, Grand Leonida, gta6info, GTA Playbook (extraits)"
+      ],
+      "resultat": "Focus Market Range et partenaire au volant pour Randy réintégrés en astuces (#252). Police Bison : non réintégré (aucune source reconnue lisible ; Grand Leonida parle de bug probable).",
+      "refaire_si": "source reconnue lisible pour le Police Bison"
     }
   ],
   "a_faire": [

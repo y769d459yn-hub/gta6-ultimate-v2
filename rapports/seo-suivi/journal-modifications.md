@@ -74,3 +74,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - astuces/distributeurs/ : corps corrigé (pick-up 4x4 à treuil ou dépanneuse ; source GAMES.GG du 9/12) ; meta description figée par `descGel` (gel SEO) — correction de la description proposée au propriétaire pour le 24/12.
 - Applis : pages retirées redirigées vers leur rubrique (natif.js), admin-donnees.json exclu ; favoris de glitchs retirés signalés.
 - Contrôles : npm test 745 pages 0 erreur ; registre sans changement non autorisé ; CI verte ; en ligne 200 et 0 erreur JS sur ordinateur, iPhone 15, Pixel 7 ; sitemap 730.
+
+## 13/12/2026 — #252 Astuces (fusion 3eb9c28, sauvegarde 2026-12-13-1637)
+- astuces/distributeurs/ : meta description corrigée (exception au gel validée par le propriétaire, autorisations.json) : « Découvre comment braquer les distributeurs dans GTA 6 avec un pick-up 4x4 équipé d’un treuil ou une dépanneuse, et récupérer ton butin. » (135 caractères). Prix du treuil vérifié (1 615 $, Canis '82 Crawler).
+- astuces/augmenter-stats/ : étape Focus via Market Range. astuces/liste-randy/ : partenaire au volant contre le traceur avancé. Titres, H1 et URL inchangés.
+- Contrôles : npm test 0 erreur ; registre 1 changement autorisé ; CI verte ; en ligne 200, 0 erreur JS (ordinateur, iPhone 15, Pixel 7) ; sitemap 730.
+- PR #251 (brouillon, applis) : app-mobile mise au niveau de la branche de publication, garde-fou images 1280 px, protocole de test sur appareils. En attente d'accord.
