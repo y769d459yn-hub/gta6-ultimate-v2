@@ -41,3 +41,7 @@
    - Police Bison (piste AlcastHQ non lue) ;
    - variante du glitch « à couvert » (Vice, non lue).
    - Sites illisibles ici : egamers.io, vice.com, comicbook.com, gamespot, altchar.
+
+## Contrôle de 19 h 51
+- Jusqu'au 16/12 : mode économie (surveillance légère, réponse « RAS » ou anomalies seulement).
+- Mercredi : remettre la consigne complète de la tâche planifiée (version du 13/12 17 h 12 : points 1 à 10, dont 9 a « synchronisation des branches » et 10 « sécurité #253 »), conservée dans la conversation de cette session.
