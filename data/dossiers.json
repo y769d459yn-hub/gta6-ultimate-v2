@@ -4612,7 +4612,7 @@
      "items": [
       {
        "t": "Arracher un distributeur",
-       "d": "Les distributeurs s'arrachent du mur avec un véhicule équipé d'un treuil (il faut aussi le brouilleur de packs d'encre) : marche arrière, accrocher le crochet, tirer à fond, puis secouer le distributeur pour faire tomber les caissettes. Yasmani donne 3 distributeurs bien remplis après ses 3 vols de bijoux, à frapper dans les 24 heures (environ 11 000 $ chacun pour PC Gamer). Les fourgons blindés se pillent en faisant sauter les portes arrière.",
+       "d": "Les distributeurs s'arrachent du mur avec un véhicule équipé d'un treuil (sans le brouilleur de packs d'encre, une partie des billets peut être détruite) : marche arrière, accrocher le crochet, tirer à fond, puis secouer le distributeur pour faire tomber les caissettes. Yasmani donne 3 distributeurs bien remplis après ses 3 vols de bijoux, à frapper dans les 24 heures (environ 11 000 $ chacun pour PC Gamer). Les fourgons blindés se pillent en faisant sauter les portes arrière.",
        "lien": "astuces/distributeurs/"
       },
       {
@@ -5017,7 +5017,7 @@
       },
       {
        "t": "Les camions à treuil",
-       "d": "Les camions à treuil (pour arracher les distributeurs) se volent ou s'ajoutent à n'importe quel pick-up dans un atelier de modification."
+       "d": "Les camions à treuil (pour arracher les distributeurs) se volent (une dépanneuse en a déjà un) ou s'installent sur un pick-up 4x4 dans un atelier de modification : Carrosserie, puis Remorquage, puis Treuil. Une voiture ordinaire ne peut pas en recevoir."
       },
       {
        "t": "Scooter Bros : se faire livrer sa voiture",
