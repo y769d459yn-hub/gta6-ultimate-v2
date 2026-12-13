@@ -723,5 +723,26 @@
   "n": "PC Gamer",
   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
   "note": "Article existant (titre « How to steal an ATM and get a winched vehicle in GTA 6 »), corps non lisible le 13/12."
+ },
+ "niadb-modshops": {
+  "n": "NiaDB (MeowDB)",
+  "u": "https://meowdb.com/gta6/mod-shops",
+  "lu": "2026-12-13",
+  "date": "mis à jour le 2026-12-10",
+  "note": "Données du jeu, texte exact : « Winch » $1,615, « Was $1,795 », One-Eyed Willie's · Canis '82 Crawler, Bodywork / Towing · 3 of 3. Seule ligne de treuil de la page."
+ },
+ "gamesgg-focus": {
+  "n": "GAMES.GG",
+  "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-increase-focus-and-focus-levels/",
+  "lu": "2026-12-13",
+  "date": "2026-11-21 (mis à jour le 2026-12-11)",
+  "note": "Lu en entier : rejouer Market Range Beginner à Rodgers Ranch, Focus monte à chaque passage quel que soit le score, sans limite quotidienne, permis 5 $, niveau 4 max. Gain par passage non chiffré."
+ },
+ "gamesgg-traceurs": {
+  "n": "GAMES.GG",
+  "u": "https://games.gg/grand-theft-auto-vi/guides/how-to-beat-advanced-trackers-in-gta-6/",
+  "lu": "2026-12-13",
+  "date": "2026-11-25 (mis à jour le 2026-12-12)",
+  "note": "Lu en entier : partenaire au volant (Wait In puis Follow Me), le traceur ne se déclenche pas ; méthode non expliquée par le jeu, pas de correctif dans les notes jusqu'au 8/12."
  }
 }
