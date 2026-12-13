@@ -495,13 +495,17 @@
     doors.forEach((b) => b.addEventListener('click', () => { type = type === b.dataset.value ? '' : b.dataset.value; doors.forEach((x) => x.setAttribute('aria-pressed', x.dataset.value === type)); render(); }));
     $('[data-fav-sort]', favRoot).addEventListener('change', (e) => { sort = e.target.value; render(); });
     const label = { astuce: 'Astuce', vehicule: 'Véhicule', lieu: 'Lieu', code: 'Code', glitch: 'Glitch' };
+    let glActifs = null; // adresses des glitchs encore publiés (index de recherche du site)
+    if (favs().some((x) => x.type === 'glitch')) fetch(ROOT + 'data/index.json').then((r) => r.json()).then((d) => { glActifs = new Set(Object.values(d).flat().filter((e) => e && typeof e.u === 'string' && /^glitchs\/[^/]+\/$/.test(e.u)).map((e) => e.u)); render(); }).catch(() => {});
     function render() {
       const all = favs();
       ['astuce', 'vehicule', 'lieu', 'code', 'glitch'].forEach((t) => { const c = $(`[data-fc="${t}"]`, favRoot); if (c) c.textContent = all.filter((x) => x.type === t).length; });
       let f = all.filter((x) => !type || x.type === type);
       f = sort === 'alpha' ? f.sort((a, b) => a.t.localeCompare(b.t, 'fr')) : f.sort((a, b) => b.ts - a.ts);
       empty.hidden = !!f.length;
-      list.innerHTML = f.map((x) => `<div class="card card--row" style="--c:${x.c}"><span class="card-ico">${ic(x.i) || ic('heart')}</span><span class="card-body"><span class="card-kicker">${label[x.type] || ''}</span><b class="card-title">${escH(x.t)}</b></span><a class="btn btn--primary" href="${ROOT}${x.u}">Ouvrir</a><button class="btn btn--ghost" type="button" data-rm="${x.type}:${x.id}" aria-label="Retirer ${escH(x.t)}">${ic('x')}<span class="sr-only">Retirer</span></button></div>`).join('');
+      // glitch retiré du site (corrigé par une mise à jour) : le favori reste, mais renvoie vers les glitchs actifs
+      const retire = (x) => x.type === 'glitch' && glActifs && !glActifs.has(x.u);
+      list.innerHTML = f.map((x) => `<div class="card card--row" style="--c:${x.c}"><span class="card-ico">${ic(x.i) || ic('heart')}</span><span class="card-body"><span class="card-kicker">${label[x.type] || ''}${retire(x) ? ' · retiré : plus fonctionnel sur la dernière version du jeu' : ''}</span><b class="card-title">${escH(x.t)}</b></span><a class="btn btn--primary" href="${ROOT}${retire(x) ? 'glitchs/' : x.u}">${retire(x) ? 'Glitchs actifs' : 'Ouvrir'}</a><button class="btn btn--ghost" type="button" data-rm="${x.type}:${x.id}" aria-label="Retirer ${escH(x.t)}">${ic('x')}<span class="sr-only">Retirer</span></button></div>`).join('');
       $$('[data-rm]', list).forEach((b) => b.addEventListener('click', () => { setFavs(favs().filter((x) => x.type + ':' + x.id !== b.dataset.rm)); toast('Retiré'); render(); }));
     }
     render();

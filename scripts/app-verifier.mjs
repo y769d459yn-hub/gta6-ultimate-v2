@@ -59,6 +59,7 @@ try {
 } catch (e) { err.push('contenu-manifeste.json absent ou illisible : ' + e.message); }
 const mo = fichiers.reduce((s, f) => s + fs.statSync(f).size, 0) / 1048576;
 const uniq = (a) => [...new Set(a)];
+if (fs.existsSync(path.join(WWW, 'assets', 'admin-donnees.json'))) err.push('assets/admin-donnees.json : registre interne embarqué');
 console.log(`${pages} pages, ${refs} références locales, ${mo.toFixed(1)} Mo`);
 uniq(warn).slice(0, 20).forEach((w) => console.log('⚠', w));
 uniq(err).slice(0, 40).forEach((e) => console.log('✗', e));
