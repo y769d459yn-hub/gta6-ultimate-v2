@@ -36,3 +36,10 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - Distinguer toujours les faits constatés (chiffres, dates, contrôles) des hypothèses ; ne jamais présenter une cause de baisse comme établie sans preuve suffisante (la réévaluation algorithmique du site reste une hypothèse).
 - Faits établis au 10/12 : aucune action manuelle, aucun problème de sécurité (Search Console) ; aucune cause technique trouvée par l'audit ; sitemap traité avec succès le 10/12. L'écart de 66 URL entre rapport du sitemap et rapport d'indexation n'est pas une erreur technique confirmée.
 - L'absence de mise à jour Google annoncée ne prouve pas l'absence de changement d'algorithme.
+
+## Glitchs (décision du propriétaire, 13/12/2026)
+- Public uniquement : glitchs « fonctionnel » vérifiés sur la dernière version du jeu (une seule source fiable reconnue suffit si elle démontre clairement le fonctionnement ; des articles qui recopient la même rumeur comptent pour une).
+- À vérifier, non confirmé, patché, faux : uniquement dans le registre interne `data/glitchs.json` (publie: false, historique conservé pour ne pas les réintégrer par erreur). Aucune rubrique publique des glitchs patchés ou faux.
+- Le build n'affiche que les glitchs fonctionnels ; à chaque nouvelle version dans `data/versions-jeu.json`, un glitch établi sur une version plus ancienne disparaît automatiquement jusqu'à sa revérification. Revérifier ces méthodes lors du contrôle de 19 h 51.
+- Ancienne URL : redirection (champ `redirige`) uniquement vers une méthode réellement équivalente, sinon page absente (404) et hors sitemap. Exception au gel SEO validée pour les glitchs obsolètes uniquement.
+- Fiche publiée : étapes précises, commandes PS5/Xbox vérifiées, prérequis, gains réalistes, emplacements exacts et liens carte si utile, images HD authentiques si disponibles, version du jeu, date de vérification ; sources dans le registre interne. Ne rien inventer.
