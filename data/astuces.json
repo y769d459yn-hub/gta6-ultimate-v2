@@ -982,9 +982,10 @@
    "Termine « Voler la Zorrusso pour Randy » au chapitre 3 : Randy te donne le cloneur de clés et sa liste.",
    "Va voir Randy après chaque livraison : pour 7 voitures, il donne un indice sans lequel elles ne sont pas disponibles.",
    "Cherche les 8 autres toi-même : concessions, villas et rassemblements de voitures.",
-   "Livre chaque voiture vite et sans dégâts : la plupart ont un traceur avancé, et les dégâts réduisent le paiement."
+   "Livre chaque voiture vite et sans dégâts : la plupart ont un traceur avancé, et les dégâts réduisent le paiement.",
+   "Pour éviter le traceur avancé : avec ton partenaire dans la voiture volée, maintiens la droite de la croix directionnelle et donne-lui l’ordre d’attendre dans la voiture (Wait In en version anglaise), monte dans ton propre véhicule puis donne-lui l’ordre de te suivre (Follow Me). Le partenaire conduit la voiture volée sans déclencher le traceur ; reprends le volant juste avant le garage de Randy."
   ],
-  "asavoir": "Les guides ne comptent pas tous les mêmes voitures : GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du jeu. Les montants payés diffèrent aussi selon les guides. Les lieux viennent de ces guides et n'ont pas été vérifiés en jeu par notre équipe.",
+  "asavoir": "Les guides ne comptent pas tous les mêmes voitures : GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du jeu. Les montants payés diffèrent aussi selon les guides. Les lieux viennent de ces guides et n'ont pas été vérifiés en jeu par notre équipe. La méthode du partenaire n’est pas expliquée par le jeu : elle fonctionnait au 12 décembre (version 01.003.001), mais une mise à jour peut la modifier. Elle n’enlève pas le traceur.",
   "duree": 5,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -993,7 +994,8 @@
    "vgc-randy",
    "gamesradar-randy",
    "pcgamer-paragon",
-   "pushsquare-randy"
+   "pushsquare-randy",
+   "gamesgg-traceurs"
   ],
   "kw": [
    "randy",
@@ -1484,6 +1486,7 @@
   "etapes": [
    "Force : fais des haltères sur la terrasse de Jason ou dans une salle de sport.",
    "Cardio : cours, nage, pédale ou rame régulièrement.",
+   "Focus : au stand de tir de Rodgers Ranch, au nord de Port Gellhorn, achète le permis à 5 $ puis rejoue l’épreuve Market Range en niveau Beginner. Chaque passage fait monter le Focus, quel que soit ton score, sans limite par jour, jusqu’au niveau 4.",
    "Respecte les créneaux de l'appli Fitness, sinon ta forme baisse."
   ],
   "asavoir": "Un abonnement en salle coûte quelques centaines de dollars, selon la salle. Dormir et les boissons protéinées aident à récupérer.",
@@ -1492,7 +1495,8 @@
   "statut": "a-verifier",
   "sources": [
    "gtabase-stats",
-   "game8-fitness"
+   "game8-fitness",
+   "gamesgg-focus"
   ],
   "kw": [
    "stats",
@@ -1505,7 +1509,10 @@
    "muscu",
    "endurance",
    "vie",
-   "fitness"
+   "fitness",
+   "market range",
+   "stand de tir",
+   "rodgers ranch"
   ],
   "voir": [
    "se-soigner",
@@ -2229,12 +2236,13 @@
    "Recule lentement jusqu’au distributeur, attends l’invite d’accrochage en bas à droite, puis avance : la police est alertée dès que le distributeur quitte le mur.",
    "Ouvre-le en le traînant jusqu’à ce que le boîtier cède, ou avec une bombe collante, puis tire sur les cassettes et ramasse les billets."
   ],
-  "asavoir": "Le butin est en billets marqués, à revendre chez un receleur. Tant que tu n’as pas le brouilleur de packs d’encre (mission Credit Check, chapitre 3), une partie des billets peut être détruite par un pack d’encre. Le prix du treuil et les gains varient selon les guides : ils ne sont pas encore confirmés.",
+  "asavoir": "Le butin est en billets marqués, à revendre chez un receleur. Tant que tu n’as pas le brouilleur de packs d’encre (mission Credit Check, chapitre 3), une partie des billets peut être détruite par un pack d’encre. Prix relevé pour le treuil : 1 615 $ (au lieu de 1 795 $, prix barré) sur le Canis '82 Crawler chez One-Eyed Willie's. Le prix peut différer selon le véhicule et l’atelier : les autres montants cités par les guides ne sont pas vérifiés, tout comme les gains.",
   "duree": 5,
   "niveau": "intermediaire",
   "statut": "confirme",
   "sources": [
    "gamesgg-atm",
+   "niadb-modshops",
    "pcgamer-atm",
    "pcgamer-money"
   ],
@@ -2258,7 +2266,7 @@
    "billets-marques",
    "fourgons-blindes"
   ],
-  "descGel": "Les distributeurs constituent une activité de gains variable. Distingue les activités ordinaires et les demandes de Yasmani.",
+  "descGel": "Découvre comment braquer les distributeurs dans GTA 6 avec un pick-up 4x4 équipé d’un treuil ou une dépanneuse, et récupérer ton butin.",
   "verifieLe": "2026-12-13"
  },
  {
