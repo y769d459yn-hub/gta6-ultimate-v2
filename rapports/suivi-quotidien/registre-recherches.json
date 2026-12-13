@@ -249,6 +249,37 @@
       ],
       "resultat": "Focus Market Range et partenaire au volant pour Randy réintégrés en astuces (#252). Police Bison : non réintégré (aucune source reconnue lisible ; Grand Leonida parle de bug probable).",
       "refaire_si": "source reconnue lisible pour le Police Bison"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Prix du treuil par véhicule (3e passe)",
+      "sources": [
+        "meowdb.com Vapid Montagne Pickup (lu : aucune option d'atelier affichée)",
+        "egamers.io, xboxplay.games, gamertweak (extraits ; egamers illisible ENOTFOUND)"
+      ],
+      "resultat": "Aucun nouveau prix vérifié. Extraits : fourchette 1 600-2 000 $ « variable selon l'atelier », Bison 3800 cité compatible. Seul 1 615 $ (Crawler '82, One-Eyed Willie's) reste publié.",
+      "refaire_si": "page lisible donnant le prix affiché en atelier pour un autre pick-up"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Police Bison (3e passe)",
+      "sources": [
+        "AlcastHQ gta-6-police-cars (extraits)",
+        "comicbook.com (illisible ENOTFOUND, cite Reddit)",
+        "altchar (illisible)"
+      ],
+      "resultat": "Piste : Bison de chantier en version shérif/banalisée, aire de chantier face à Richard Hunting Supplies (North Mariana County), à enregistrer au Pay 'n' Spray sans repeindre. Non intégré : aucune source lue.",
+      "refaire_si": "page AlcastHQ ou GTA Wiki lisible, ou vidéo authentique"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Glitchs après 01.003.001",
+      "sources": [
+        "Vice 09/12 (extraits ; illisible ENOTFOUND)",
+        "GameRant, Keengamer, ComicBook (extraits)"
+      ],
+      "resultat": "Variante du double transfert « à couvert » entre Jason et Lucia signalée par Vice, non lue : reste à vérifier, rien de publié.",
+      "refaire_si": "source lisible démontrant la méthode sur 01.003.001"
     }
   ],
   "a_faire": [
