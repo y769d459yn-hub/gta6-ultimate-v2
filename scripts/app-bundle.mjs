@@ -79,6 +79,7 @@ function copier(dir) {
   for (const e of fs.readdirSync(path.join(SRC, dir), { withFileTypes: true })) {
     const rel = dir ? `${dir}/${e.name}` : e.name;
     if (!dir && EXCLUS.has(e.name)) continue;
+    if (rel === 'assets/admin-donnees.json' || rel === 'assets/admin.js') continue; // outil d'administration : registre interne (glitchs retirés, brouillons), jamais dans l'appli
     const de = path.join(SRC, rel), vers = path.join(OUT, rel);
     if (e.isDirectory()) { fs.mkdirSync(vers, { recursive: true }); copier(rel); continue; }
     if (rel.endsWith('.html')) { fs.writeFileSync(vers, traiterHtml(fs.readFileSync(de, 'utf8'), rel)); n.html++; }

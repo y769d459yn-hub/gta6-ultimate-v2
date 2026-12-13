@@ -12,7 +12,7 @@
 
   // ---------- liste : recherche, catégories, « Fonctionnent encore » ----------
   const page = $('[data-gl]');
-  if (page) {
+  if (page && $('[data-gl-q]', page)) {
     const items = $$('[data-gl-item]', page), vide = $('[data-gl-vide]', page), q = $('[data-gl-q]', page), ok = $('[data-gl-ok]', page);
     let cat = '';
     const filtrer = () => {
@@ -21,7 +21,7 @@
       items.forEach((it) => { const v = (!cat || it.dataset.cat === cat) && (!seulOk || it.dataset.ok === '1') && t.every((w) => it.dataset.text.includes(w)); it.hidden = !v; if (v) n++; });
       $$('[data-gl-sec]', page).forEach((s) => { s.hidden = !$$('[data-gl-item]', s).some((x) => !x.hidden); });
       vide.hidden = !!n;
-      vide.textContent = seulOk ? 'Aucun glitch n’est encore établi comme fonctionnel sur la dernière version du jeu : notre équipe ne marque « Fonctionnel » qu’un glitch reproduit sur une version identifiée. Désactive ce filtre pour voir les glitchs bien documentés.' : 'Aucun glitch ne correspond à ta recherche.';
+      vide.textContent = seulOk ? 'Aucun glitch de cette sélection n’est vérifié comme fonctionnel sur la dernière version du jeu pour le moment.' : 'Aucun glitch ne correspond à ta recherche.';
     };
     q.addEventListener('input', filtrer);
     ok.addEventListener('click', () => { ok.setAttribute('aria-pressed', ok.getAttribute('aria-pressed') !== 'true'); filtrer(); });
