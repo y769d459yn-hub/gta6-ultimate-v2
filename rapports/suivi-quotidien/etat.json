@@ -225,12 +225,22 @@
   "glitchs": {
     "politique": "13/12 : public = fonctionnel sur la dernière version uniquement",
     "publics": [
-      "double-transfert-sac (01.003.001)"
+      "double-transfert-sac"
     ],
     "redirige": {
       "duplication-sacs-butin": "double-transfert-sac"
     },
     "registre_interne": 15,
-    "version_jeu": "01.003.001 (8/12)"
-  }
+    "version_jeu": "01.003.001 (8/12)",
+    "redirections": [
+      "duplication-sacs-butin"
+    ],
+    "etat_vide": "« Méthodes en cours de revérification » (#250)",
+    "mecanique_normale_probable": [
+      "focus-rapidement",
+      "police-bison",
+      "randy-sans-traceur"
+    ]
+  },
+  "derniere_pr": 250
 }

@@ -197,6 +197,37 @@
       ],
       "resultat": "Non publiées (consigne du propriétaire). Cottonmouth Lake, réapparition à 23 m, Kamucho 6 emplacements : aucune source indépendante.",
       "a_refaire_si": "preuve fiable sur la dernière version"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Distributeurs arrachés au treuil (pick-up)",
+      "sources": [
+        "GAMES.GG (lu en entier, publié le 23/11, mis à jour le 9/12)",
+        "PC Gamer gta-6-atm-winched-vehicle (existe, corps illisible)",
+        "Dexerto, Mobalytics, GTABoom, AlcastHQ (extraits)"
+      ],
+      "resultat": "Confirmé, mécanique normale (pas un glitch) : dépanneuse ou pick-up 4x4 + treuil (Carrosserie > Remorquage > Treuil), ATM Finder, police alertée, billets marqués. Prix du treuil contradictoire (300 / 1 700 / 1 795 $) : non publié. Astuce corrigée (#250), meta description figée.",
+      "refaire_si": "source fiable donnant prix du treuil ou gains"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Glitchs retirés : vrai bug ou mécanique normale",
+      "sources": [
+        "ViceVaulted",
+        "PowerPyx/XboxPlay/CriticalHits (extraits, Focus)",
+        "ComicBook/AllThings.How/Altchar (extraits, Police Bison ; accès refusé)"
+      ],
+      "resultat": "focus-rapidement, police-bison, randy-sans-traceur = mécanique normale probable ; non republiés faute de source fiable lue. Les 5 autres retirés sont de vrais bugs.",
+      "refaire_si": "source reconnue lisible (Focus Market Range, Police Bison)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Double transfert : vidéo intégrable / capture HD",
+      "sources": [
+        "WebSearch (Vice, GAMES.GG, GamesRadar, Power Up Gaming, Player.one, TheLoadout)"
+      ],
+      "resultat": "Aucune vidéo originale intégrable ni capture HD libre trouvée. Les signalements de correctif du 8/12 visent l'ancienne méthode (poser/ramasser), pas le double transfert.",
+      "refaire_si": "chaque jour (6 bis b)"
     }
   ],
   "a_faire": [

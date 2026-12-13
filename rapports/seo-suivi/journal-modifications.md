@@ -67,3 +67,10 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - Sauvegarde 2026-12-13-1447, CI vert, déploiement OK. En ligne : 745 pages, 730 dans le sitemap, 8 175 repères ; redirection et 404 vérifiés ; réseaux OK.
 - Registre : 20 changements, tous autorisés (autorisations.json, #249) ; titre, description et H1 de glitchs/ inchangés.
 - Applis synchronisées : claude/appli-images-1280 (b3fbd7c), claude/app-publication (0eb0637) ; 750 pages, 120,8 Mo, 0 erreur.
+
+## 13/12/2026 — #250 Glitchs : contrôles après #249 (fusion 28948e7, sauvegarde 2026-12-13-1619)
+- glitchs/ : état vide professionnel « Méthodes en cours de revérification » si aucun glitch fonctionnel (titre, description, H1 inchangés).
+- glitchs/duplication-sacs-butin/ : `noindex` retiré de la page de redirection (refresh 0 + canonical + JS), cohérent avec les redirections de l'encyclopédie (autorisation #249).
+- astuces/distributeurs/ : corps corrigé (pick-up 4x4 à treuil ou dépanneuse ; source GAMES.GG du 9/12) ; meta description figée par `descGel` (gel SEO) — correction de la description proposée au propriétaire pour le 24/12.
+- Applis : pages retirées redirigées vers leur rubrique (natif.js), admin-donnees.json exclu ; favoris de glitchs retirés signalés.
+- Contrôles : npm test 745 pages 0 erreur ; registre sans changement non autorisé ; CI verte ; en ligne 200 et 0 erreur JS sur ordinateur, iPhone 15, Pixel 7 ; sitemap 730.
