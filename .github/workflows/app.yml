@@ -228,6 +228,10 @@ jobs:
         with:
           name: www
           path: app/www
+      - name: Images embarquées réduites à 1280 px (obligatoire pour les stores)
+        run: |
+          test -s app/www/assets/images-reduites.json
+          node -e "const n=Object.keys(require('./app/www/assets/images-reduites.json')).length; if(!n){console.error('paquet construit sans --images-1280');process.exit(1)} console.log(n+' images reduites a 1280 px')"
       - name: Installer Capacitor et synchroniser
         working-directory: app
         run: npm ci && npx cap sync ios
@@ -274,6 +278,10 @@ jobs:
         with:
           name: www
           path: app/www
+      - name: Images embarquées réduites à 1280 px (obligatoire pour les stores)
+        run: |
+          test -s app/www/assets/images-reduites.json
+          node -e "const n=Object.keys(require('./app/www/assets/images-reduites.json')).length; if(!n){console.error('paquet construit sans --images-1280');process.exit(1)} console.log(n+' images reduites a 1280 px')"
       - name: Installer Capacitor et synchroniser
         working-directory: app
         run: npm ci && npx cap sync android
