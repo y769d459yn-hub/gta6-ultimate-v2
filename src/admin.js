@@ -44,6 +44,11 @@
     $('[data-adm-app]').hidden = false;
     $$('[data-adm-tab]').forEach((b) => b.addEventListener('click', () => onglet(b.dataset.admTab)));
     try { BASE = await (await fetch(ROOT + 'assets/admin-donnees.json', { cache: 'no-store' })).json(); } catch (e) { BASE = {}; }
+    // registre complet des glitchs (non publiés compris) : données internes, lisibles seulement par l'administrateur connecté
+    if (BASE.glitchs && BASE.glitchs.interne) {
+      const { data: f, error } = await sb.rpc('interne_lire', { chemins: [BASE.glitchs.interne], avec_contenu: true });
+      if (!error && f && f[0]) { try { BASE.glitchs.items = JSON.parse(f[0].contenu).glitchs || BASE.glitchs.items; } catch (e) { /* garde les glitchs publiés */ } }
+    }
     await rechargerLignes();
     stats(); contenu(); comptes(); glitchsAdmin();
   })();

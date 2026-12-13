@@ -33,6 +33,12 @@ jobs:
           hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
           if [ -n "$hors" ]; then echo "::error::Fichiers du site modifiés par la branche de l'appli :"; echo "$hors"; exit 1; fi
           echo "OK : aucun fichier du site, des URL ni du déploiement n'est modifié."
+      # registre des glitchs, sources, rapports : hors du dépôt public après la migration (supabase/interne.sql)
+      - name: Données internes (Supabase, jeton dédié)
+        env:
+          INTERNE_JETON: ${{ secrets.INTERNE_JETON }}
+          INTERNE_OBLIGATOIRE: ${{ vars.INTERNE_OBLIGATOIRE }}
+        run: node scripts/interne.mjs recevoir --si-absent
       - name: Le site se construit et passe ses contrôles
         run: node scripts/build.mjs && node scripts/verifier.mjs
 
