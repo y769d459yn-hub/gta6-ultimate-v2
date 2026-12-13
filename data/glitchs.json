@@ -7,7 +7,7 @@
       "slug": "duplication-sacs-butin",
       "titre": "Glitch argent infini GTA 6 : duplication du butin",
       "court": "Argent infini (sacs de butin)",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "corrige",
       "version": "01.003.001",
@@ -154,6 +154,11 @@
           "date": "2026-12-13",
           "statut": "corrige",
           "note": "Corrigé par la mise à jour du 8 décembre 2026 (01.003.001) : test GamesRadar+ sur PS5 et autres tests publiés concordants (Vice, Insider Gaming, lus par extraits). Fiche, URL et titre conservés ; lien vers la nouvelle méthode."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse redirigée vers glitchs/double-transfert-sac/ (méthode équivalente)."
         }
       ],
       "patch": {
@@ -169,14 +174,15 @@
           "lien": "glitchs/double-transfert-sac/",
           "texte": "Nouvelle méthode : double transfert du sac entre Jason et Lucia (après le patch du 8 décembre)"
         }
-      }
+      },
+      "redirige": "double-transfert-sac"
     },
     {
       "id": "g1",
       "slug": "argent-infini-grange-rouge",
       "titre": "Argent infini à la grange rouge",
       "court": "Argent infini (grange rouge)",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "a-reverifier",
       "version": "01.002.002",
@@ -422,6 +428,16 @@
           "date": "2026-12-13",
           "statut": "a-reverifier",
           "note": "Revérification : GTABoom (10/12, lu par extraits) dit que son nouvel essai ne fait plus réapparaître le butin d'Apollo Aggregates depuis la mise à jour du 30 novembre ; d'autres guides la disent encore fonctionnelle. Sources contradictoires, aucune lue en entier : statut maintenu « À revérifier »."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "a-reverifier",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "a-reverifier",
+          "note": "Recherche 13/12 sur les deux variantes : (1) sauvegarde puis rechargement : MeowDB (lu, maj 03/12) « fonctionne », dernier essai rapporté le 21/11, tous les témoignages antérieurs au 30/11 ; GTABoom (10/12, extraits) et eso-ui : arrêtée par 01.003.000 (30/11) ; GTA 6 Ledger : patchée en 01.003.000 (vérifié le 03/12) ; GTAPlaybook (selon le propriétaire) : fonctionnerait encore, page non lisible ici. (2) s'éloigner puis revenir (~800 m) : témoignage PC Gamer d'avant le 30/11, aucun test récent. Aucune variante prouvée sur 01.003.001 : retirée du public. Apollo Aggregates = même entrepôt (grange rouge, est de Hamlet)."
         }
       ]
     },
@@ -430,7 +446,7 @@
       "slug": "truffade-thrax-gratuite",
       "titre": "Truffade Thrax gratuite",
       "court": "Truffade Thrax gratuite",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -513,6 +529,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -521,7 +542,7 @@
       "slug": "reset-commerces",
       "titre": "Réinitialiser les commerces braqués",
       "court": "Réinitialiser les commerces braqués",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -601,6 +622,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -609,7 +635,7 @@
       "slug": "sacs-capacite-illimitee",
       "titre": "Capacité illimitée des sacs",
       "court": "Capacité illimitée des sacs",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -693,6 +719,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -701,7 +732,7 @@
       "slug": "reset-planques-gangs",
       "titre": "Réinitialiser les planques de gangs",
       "court": "Réinitialiser les planques de gangs",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -781,6 +812,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -789,7 +825,7 @@
       "slug": "sacs-infinis-coffre",
       "titre": "Sacs supplémentaires depuis le coffre",
       "court": "Sacs supplémentaires depuis le coffre",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -869,6 +905,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -877,7 +918,7 @@
       "slug": "randy-sans-traceur",
       "titre": "Livrer les voitures de Randy sans police",
       "court": "Livrer les voitures de Randy sans police",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -954,6 +995,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -962,7 +1008,7 @@
       "slug": "focus-rapidement",
       "titre": "Augmenter rapidement son Focus",
       "court": "Augmenter rapidement son Focus",
-      "publie": true,
+      "publie": false,
       "cat": "gameplay",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -1043,6 +1089,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -1051,7 +1102,7 @@
       "slug": "police-bison",
       "titre": "Conserver le Police Bison",
       "court": "Conserver le Police Bison",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -1128,6 +1179,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -1288,6 +1344,11 @@
           "date": "2026-11-26",
           "statut": "documente",
           "note": "Création. Deux sources indépendantes lues (GTABase, VGC), antérieures à la mise à jour 01.002.002 ; non reproduit par notre équipe."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
         }
       ]
     },
@@ -1318,6 +1379,11 @@
           "date": "2026-11-26",
           "statut": "non-confirme",
           "note": "Brouillon : source inaccessible."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
         }
       ]
     },
@@ -1340,6 +1406,11 @@
           "date": "2026-11-26",
           "statut": "non-confirme",
           "note": "Brouillon : aucune source."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
         }
       ]
     },
@@ -1492,6 +1563,16 @@
           "type": "article",
           "lu": false,
           "dit": "Lu par extraits : « Hand Over Bag » choisi deux fois en étant à couvert contre une voiture."
+        },
+        {
+          "id": "gta6walk",
+          "nom": "GTA6Walk",
+          "titre": "Glitch argent : exploits et patch",
+          "url": "https://www.gta6walk.com/fr/guides/glitch-argent-exploits-patch/",
+          "langue": "fr",
+          "type": "guide",
+          "lu": false,
+          "dit": "Source vérifiée par le propriétaire le 13/12 (page inaccessible depuis notre outil) : commandes concordantes (flèche droite puis Rond/B, couverture R1/RB, second transfert avant la fin de l'animation, changement de personnage)."
         }
       ],
       "videos": [],
@@ -1524,6 +1605,11 @@
           "date": "2026-12-13",
           "statut": "fonctionnel",
           "note": "Création. Fonctionnement sur 01.003.001 rapporté par un test de GamesRadar+ (lu par extraits) et décrit en détail par GAMES.GG (lu, 09/12). Non reproduit par notre équipe. Contradictions : GAMES.GG fait valider avec Rond/B, d'autres guides ne le précisent pas ; certains guides parlent d'un doublement dès le transfert, GamesRadar+ au changement de personnage. Variante « accroupi au lieu de couvert » (Reddit, 12/12) non vérifiée : non intégrée."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "fonctionnel",
+          "note": "Validé par le propriétaire (sources GamesRadar+ et GTA6Walk vérifiées). Aucune mise à jour du jeu après 01.003.001 (8 décembre) au 13/12 : statut maintenu."
         }
       ],
       "preuve": "Test publié par GamesRadar+ après la mise à jour du 8 décembre 2026 (01.003.001) : l'auteur a réussi la méthode (« I've tried it »), avec un timing plus difficile ; méthode détaillée par GAMES.GG, fonctionnelle au 9 décembre 2026."
@@ -1533,7 +1619,7 @@
       "slug": "mode-dieu-course-drones",
       "titre": "Glitch mode Dieu GTA 6 : course de drones Top Fun",
       "court": "Mode Dieu (course de drones)",
-      "publie": true,
+      "publie": false,
       "cat": "gameplay",
       "statut": "non-confirme",
       "version": "01.003.001",
@@ -1639,6 +1725,16 @@
           "date": "2026-12-13",
           "statut": "non-confirme",
           "note": "Création. Une source lue (Beebom, test de l'auteur, plateforme et version non précisées, date de mise à jour incohérente) ; Game Rant et la vidéo de Musty Sky non lues en entier. Emplacement contradictoire (Washington Beach / Balsero) : aucun repère ajouté sur la carte. Banques compatibles et gains non documentés."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Recherche 13/12 : GTAPlaybook (maj 11/12, cite Anubis_RD et Musty Sky) inaccessible depuis notre outil ; vidéos originales de Musty Sky (vers le 09/12) et d'Anubis_RD introuvables ou illisibles ; GTA6BUGS signale l'état dès le 04/12 ; un article dit que GTABase l'a testé sur la mise à jour du 8 décembre (non lu, accès GTABase restreint). Beebom (lu) : test de l'auteur, mais version citée incohérente (« 8 novembre »), plateforme non précisée, « n'importe quelle course » (conseille Vice Beach, Washington Beach, absente de notre carte), banques non précisées. Preuve insuffisante : registre interne."
         }
       ]
     },
@@ -1647,7 +1743,7 @@
       "slug": "duplication-vehicules-scooter-bros",
       "titre": "Glitch GTA 6 : dupliquer un véhicule avec Scooter Bros",
       "court": "Duplication de véhicules (Scooter Bros)",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.003.000",
@@ -1744,8 +1840,19 @@
           "date": "2026-12-13",
           "statut": "non-confirme",
           "note": "Création. Une source lue (GAMES.GG, 30/11, sans test déclaré). D'autres guides (lus par extraits) disent qu'elle fonctionne après 01.003.001, avec des étapes divergentes. À revérifier."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Non publiée (consigne du propriétaire) : recherche interne à poursuivre jusqu'à une preuve sur la dernière version."
         }
       ]
     }
-  ]
+  ],
+  "_politique": "Politique du propriétaire (13/12/2026) : seuls les glitchs « fonctionnel » (vérifiés sur la dernière version du jeu) sont publics. « À vérifier », « non confirmé », « patché » et « faux » restent uniquement dans ce registre interne, avec leur historique, pour éviter de les réintégrer par erreur. À chaque nouvelle version du jeu, un glitch fonctionnel établi sur une version plus ancienne est retiré automatiquement jusqu'à sa revérification. Ancienne adresse redirigée (champ « redirige ») seulement vers une méthode réellement équivalente ; sinon page absente (404) et hors plan du site."
 }
