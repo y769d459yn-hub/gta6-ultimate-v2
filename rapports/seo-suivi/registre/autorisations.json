@@ -80,6 +80,17 @@
         "page retirée",
         "plan"
       ]
+    },
+    {
+      "pr": "contenu-13-12-soir",
+      "date_accord": "2026-12-13",
+      "note": "Exception validée par le propriétaire le 13/12 : meta description de astuces/distributeurs corrigée pour correspondre à la fiche (pick-up 4x4 à treuil ou dépanneuse). Texte du propriétaire adapté au tutoiement du site. Le reste du gel SEO s'applique jusqu'au 24/12.",
+      "pages": [
+        "astuces/distributeurs/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }
