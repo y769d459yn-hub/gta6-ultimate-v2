@@ -60,3 +60,10 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - Sauvegarde 2026-12-13-1240, CI vert, déploiement OK, carte en ligne 8 175, titre figé vérifié, réseaux OK (iPhone/Android).
 - Registre : 1 changement (mots, collection/tenue-a-recuperer) ; 0 titre, description, H1. L'alerte du 12/12 venait de la référence périmée de main (relevé à jour sur la branche de suivi).
 - Applis synchronisées : claude/appli-images-1280 (4913b11), claude/app-publication (92a5d34) ; bundle 758 pages, 121,4 Mo, vérificateur 0 erreur.
+
+## 13/12/2026 — #249 glitchs (accord du propriétaire, exception au gel pour les glitchs obsolètes)
+- Politique : seuls les glitchs fonctionnels sur la dernière version (01.003.001) sont publics ; les autres restent dans data/glitchs.json (registre interne).
+- Public : glitchs/double-transfert-sac/. Redirection : glitchs/duplication-sacs-butin/ → double-transfert-sac (meta refresh 0, canonique, noindex). Retirés (404, hors sitemap) : 9 fiches (grange rouge, focus, Police Bison, Randy sans traceur, reset commerces, reset planques, sacs illimités, sacs du coffre, Truffade Thrax).
+- Sauvegarde 2026-12-13-1447, CI vert, déploiement OK. En ligne : 745 pages, 730 dans le sitemap, 8 175 repères ; redirection et 404 vérifiés ; réseaux OK.
+- Registre : 20 changements, tous autorisés (autorisations.json, #249) ; titre, description et H1 de glitchs/ inchangés.
+- Applis synchronisées : claude/appli-images-1280 (b3fbd7c), claude/app-publication (0eb0637) ; 750 pages, 120,8 Mo, 0 erreur.

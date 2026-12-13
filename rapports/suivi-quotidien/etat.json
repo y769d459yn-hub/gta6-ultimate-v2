@@ -25,7 +25,7 @@
       "a-reverifier": 1,
       "non-confirme": 8
     },
-    "derniere_version_jeu": "01.003.000"
+    "derniere_version_jeu": "01.003.001"
   },
   "base_en_attente": 801,
   "pages_courtes": 113,
@@ -221,5 +221,16 @@
   "blocages_12_12": [
     "5e barre « solidité » : aucune source accessible",
     "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
-  ]
+  ],
+  "glitchs": {
+    "politique": "13/12 : public = fonctionnel sur la dernière version uniquement",
+    "publics": [
+      "double-transfert-sac (01.003.001)"
+    ],
+    "redirige": {
+      "duplication-sacs-butin": "double-transfert-sac"
+    },
+    "registre_interne": 15,
+    "version_jeu": "01.003.001 (8/12)"
+  }
 }
