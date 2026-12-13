@@ -1,8 +1,8 @@
 {
   "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "open_gta6_map_revision": "ba217ce3",
-  "carte_reperes": 8107,
+  "carte_reperes": 8175,
   "flamants": {
     "annonces": 125,
     "reperes": 118,
@@ -221,9 +221,5 @@
   "blocages_12_12": [
     "5e barre « solidité » : aucune source accessible",
     "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
-  ],
-  "en_attente_12_12": {
-    "pr_248": "68 repères Open GTA 6 Map ba217ce (8107 → 8175), brouillon, validation du propriétaire",
-    "registre_seo": "référence etat-pages.json en retard sur la production : 6 titres, 7 descriptions, 6 H1 déjà en ligne (caches-argent, operations-gangs, codes-coffres, grange-rouge, brute-rental-bus, collections) absents de autorisations.json"
-  }
+  ]
 }

@@ -54,3 +54,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - Registre : 4 fiches test (Mesa, Manchez, Comet '88, Rebla GTS) modifiées uniquement dans le texte (crédit image) ; titres, descriptions, H1, URL inchangés. Relevé enregistré.
 - Applis synchronisées (81a1dac, 121,4 Mo).
 - 12/12 : PR #247 Blue Drake Penumbra reliée à Port Gellhorn (o-vehicle-spawn-124) au lieu de l'Ambrosia Raceway (o-standout-vehicle-172 conservé, description expliquant l'écart). Accord du propriétaire. Sauvegarde, CI vert, déploiement OK, 757 pages OK, registre : 0 changement SEO. Applis synchronisées.
+
+## 13/12/2026 — #248 (accord du propriétaire)
+- #248 : 68 repères Open GTA 6 Map ba217ce (8 107 → 8 175), 65 traductions, 17 renommages amont écartés, 13 retraits amont conservés. Gel : nombres figés pour magazine-ou-bd (160), scan-waink (131), tenue-a-recuperer (41).
+- Sauvegarde 2026-12-13-1240, CI vert, déploiement OK, carte en ligne 8 175, titre figé vérifié, réseaux OK (iPhone/Android).
+- Registre : 1 changement (mots, collection/tenue-a-recuperer) ; 0 titre, description, H1. L'alerte du 12/12 venait de la référence périmée de main (relevé à jour sur la branche de suivi).
+- Applis synchronisées : claude/appli-images-1280 (4913b11), claude/app-publication (92a5d34) ; bundle 758 pages, 121,4 Mo, vérificateur 0 erreur.
