@@ -93,3 +93,6 @@ Interdits maintenus : rien sur les stores, aucune dépense ni paiement, aucun se
 
 Bilan quotidien en français, court, pour iPhone : 1) alertes SEO et stabilité (faits puis hypothèses) ; 2) améliorations réellement en ligne (PR, contenu) ; 3) état de synchronisation des branches de l'appli (chiffres) ; 4) informations encore manquantes ; 5) blocages ; 6) décisions à valider (question seule en dernier paragraphe). S'il n'y a rien de nouveau : mettre à jour etat.json et répondre en une ou deux lignes avec les chiffres clés.
 ```
+
+## Bilan SEO (tâche planifiée trig_01FkpmQySP3SmCWih8q8CDQJ)
+- Suspendue le 15/12 (mode économie, accord du propriétaire) ; à réactiver (update_trigger enabled=true) uniquement après son accord. Historique et rapports conservés (rapports/seo-suivi/, dernier : bilan-2026-12-14.md).
