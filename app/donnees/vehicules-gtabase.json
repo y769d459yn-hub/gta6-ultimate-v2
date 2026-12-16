@@ -1,0 +1,381 @@
+{
+ "_note": "Statistiques du menu de personnalisation (vitesse, accélération, tenue sur asphalte, tout-terrain, sur 10) et prix « Story Mode Price », relevés le 16/12/2026 sur GTABase (pages véhicules GTA 6). Second repli : utilisés seulement quand ni nos données ni NiaDB n'ont la valeur. Correspondance vérifiée par le nom du véhicule ; pages au nom différent écartées. Contrôle : toutes les valeurs déjà connues concordent. Source gardée en interne (pas de lien public).",
+ "source": {
+  "nom": "GTABase",
+  "url": "https://www.gtabase.com/",
+  "date": "2026-12-16"
+ },
+ "ecartes": [
+  "hvy-ripley",
+  "kellison-j4",
+  "mtl-wastelander",
+  "nagasaki-blazer",
+  "pegassi-faggio",
+  "rb-s",
+  "rb-s-ii",
+  "vapid-riata-classic",
+  "water-taxi",
+  "western-zombie-chopper"
+ ],
+ "vehicules": {
+  "obey-8f-drafter": {
+   "st": [
+    5.3,
+    6.6,
+    5.0,
+    4.5
+   ],
+   "page": "vehicles/gta-6/8f-drafter",
+   "titre": "Obey 8F Drafter"
+  },
+  "hauners-apc": {
+   "st": [
+    1.6,
+    1.0,
+    2.1,
+    5.2
+   ],
+   "page": "gta-6/vehicles/apc",
+   "titre": "Hauners APC"
+  },
+  "whiffler-airport-bus": {
+   "st": [
+    2.1,
+    1.4,
+    2.1,
+    2.5
+   ],
+   "page": "vehicles/gta-6/airport-bus",
+   "titre": "Whiffler Airport Bus"
+  },
+  "hvy-airtug": {
+   "st": [
+    0.5,
+    0.1,
+    0.6,
+    1.8
+   ],
+   "page": "vehicles/gta-6/airtug",
+   "titre": "HVY Airtug"
+  },
+  "interstate-ambulance": {
+   "st": [
+    2.8,
+    2.3,
+    3.0,
+    2.8
+   ],
+   "page": "vehicles/gta-6/ambulance",
+   "titre": "Interstate Ambulance"
+  },
+  "declasse-ambulance-90s": {
+   "st": [
+    3.0,
+    2.6,
+    2.9,
+    2.9
+   ],
+   "page": "gta-6/vehicles/ambulance-90s",
+   "titre": "Declasse Ambulance '90s"
+  },
+  "lcc-avarus": {
+   "px": 7000,
+   "page": "vehicles/gta-6/avarus",
+   "titre": "LCC Avarus"
+  },
+  "cartwright-biff": {
+   "st": [
+    2.2,
+    1.7,
+    2.7,
+    2.7
+   ],
+   "page": "vehicles/gta-6/biff",
+   "titre": "Cartright Biff"
+  },
+  "bravado-bison-1800": {
+   "px": 8250,
+   "page": "vehicles/gta-6/bison-1800",
+   "titre": "Bison 1800"
+  },
+  "brute-boxville": {
+   "px": 7400,
+   "page": "gta-6/vehicles/boxville",
+   "titre": "Brute Boxville"
+  },
+  "whiffler-bus": {
+   "st": [
+    2.1,
+    1.4,
+    2.1,
+    2.4
+   ],
+   "page": "vehicles/gta-6/bus",
+   "titre": "Whiffler Bus"
+  },
+  "vapid-caracara-4x4": {
+   "px": 18500,
+   "page": "gta-6/vehicles/caracara-4x4",
+   "titre": "Vapid Caracara 4x4"
+  },
+  "nagasaki-carbon-rs": {
+   "px": 8750,
+   "page": "vehicles/gta-6/carbon-rs",
+   "titre": "Nagasaki Carbon RS"
+  },
+  "western-cliffhanger": {
+   "px": 9400,
+   "page": "vehicles/gta-6/cliffhanger",
+   "titre": "Western Cliffhanger '72"
+  },
+  "dinka-double-t": {
+   "px": 6250,
+   "page": "vehicles/gta-6/double-t",
+   "titre": "Dinka Double-T"
+  },
+  "principe-esskey": {
+   "st": [
+    5.7,
+    6.8,
+    6.5,
+    3.1
+   ],
+   "px": 4250,
+   "page": "gta-6/vehicles/esskey",
+   "titre": "Principe Esskey"
+  },
+  "ubermacht-fcr-1000": {
+   "st": [
+    5.9,
+    7.4,
+    6.4,
+    3.3
+   ],
+   "px": 4450,
+   "page": "vehicles/gta-6/fcr-1000",
+   "titre": "Übermacht FCR 1000"
+  },
+  "canis-kamacho": {
+   "px": 22250,
+   "page": "vehicles/gta-6/kamacho",
+   "titre": "Canis Kamacho"
+  },
+  "principe-lectro": {
+   "px": 5400,
+   "page": "vehicles/gta-6/lectro",
+   "titre": "Principe Lectro"
+  },
+  "declasse-mamba-gt": {
+   "px": 29500,
+   "page": "vehicles/gta-6/mamba-gt",
+   "titre": "Declasse Mamba GT '64"
+  },
+  "vapid-marshall": {
+   "px": 32150,
+   "page": "gta-6/vehicles/marshall",
+   "titre": "Vapid Marshall"
+  },
+  "canis-mesa": {
+   "px": 8000,
+   "page": "vehicles/gta-6/mesa",
+   "titre": "Canis Mesa"
+  },
+  "maibatsu-mule": {
+   "st": [
+    2.6,
+    1.9,
+    2.5,
+    2.8
+   ],
+   "page": "gta-6/vehicles/mule",
+   "titre": "Maibatsu Mule"
+  },
+  "western-nightblade": {
+   "px": 9250,
+   "page": "gta-6/vehicles/nightblade",
+   "titre": "Western Nightblade"
+  },
+  "declasse-parkland-71": {
+   "st": [
+    3.5,
+    3.3,
+    3.2,
+    3.1
+   ],
+   "page": "gta-6/vehicles/parkland-71",
+   "titre": "Declasse Parkland '71"
+  },
+  "albany-primo": {
+   "px": 2250,
+   "page": "gta-6/vehicles/primo",
+   "titre": "Albany Primo"
+  },
+  "hauners-rhino-tank": {
+   "st": [
+    0.8,
+    0.2,
+    1.0,
+    2.8
+   ],
+   "page": "vehicles/gta-6/rhino-tank",
+   "titre": "Hauners Rhino Tank"
+  },
+  "jobuilt-rubble": {
+   "st": [
+    2.4,
+    2.0,
+    2.9,
+    2.8
+   ],
+   "page": "vehicles/gta-6/rubble",
+   "titre": "JoBuilt Rubble"
+  },
+  "vapid-rumpo": {
+   "px": 2500,
+   "page": "gta-6/vehicles/rumpo",
+   "titre": "Vapid Rumpo"
+  },
+  "emperor-vectre": {
+   "st": [
+    5.6,
+    6.5,
+    5.1,
+    4.5
+   ],
+   "page": "vehicles/gta-6/vectre",
+   "titre": "Emperor Vectre"
+  },
+  "dinka-verus": {
+   "px": 3500,
+   "page": "gta-6/vehicles/verus",
+   "titre": "Dinka Verus"
+  },
+  "karin-vivanite": {
+   "px": 9900,
+   "page": "vehicles/gta-6/vivanite",
+   "titre": "Karin Vivanite"
+  },
+  "interstate-yankee-80": {
+   "st": [
+    2.6,
+    1.9,
+    3.1,
+    3.0
+   ],
+   "page": "gta-6/vehicles/yankee-80",
+   "titre": "Interstate Yankee '80"
+  },
+  "declasse-yosemite-67": {
+   "st": [
+    3.7,
+    3.5,
+    3.4,
+    4.2
+   ],
+   "page": "gta-6/vehicles/yosemite-67",
+   "titre": "Declasse Yosemite '67"
+  },
+  "bravado-youga-xl-79": {
+   "st": [
+    3.2,
+    3.1,
+    3.2,
+    3.3
+   ],
+   "page": "gta-6/vehicles/youga-xl-79",
+   "titre": "Bravado Youga XL '79"
+  },
+  "hauners-brigade": {
+   "st": [
+    1.6,
+    1.1,
+    1.9,
+    5.4
+   ],
+   "page": "gta-6/vehicles/brigade",
+   "titre": "Hauners Brigade"
+  },
+  "mtl-cr5013": {
+   "st": [
+    0.3,
+    0.1,
+    0.4,
+    0.9
+   ],
+   "page": "gta-6/vehicles/cr5013",
+   "titre": "MTL CR5013"
+  },
+  "stanley-furrow-tc-2350": {
+   "st": [
+    1.0,
+    0.3,
+    1.0,
+    3.0
+   ],
+   "page": "gta-6/vehicles/furrow-tc-2350",
+   "titre": "Stanley Furrow TC 2350"
+  },
+  "maibatsu-penumbra": {
+   "st": [
+    5.3,
+    5.7,
+    4.2,
+    4.3
+   ],
+   "px": 4250,
+   "page": "gta-6/vehicles/penumbra",
+   "titre": "Maibatsu Penumbra"
+  },
+  "hvy-th42-telehandler": {
+   "st": [
+    0.9,
+    0.2,
+    1.1,
+    2.2
+   ],
+   "page": "gta-6/vehicles/th42-telehandler",
+   "titre": "HVY TH42 Telehandler"
+  },
+  "progen-emerus": {
+   "px": 59900,
+   "page": "vehicles/gta-6/emerus",
+   "titre": "Progen Emerus"
+  },
+  "vapid-stanier-g2": {
+   "px": 3650,
+   "page": "gta-6/vehicles/stanier-g2",
+   "titre": "Vapid Stanier G2"
+  },
+  "bravado-aphid": {
+   "st": [
+    2.1,
+    3.6,
+    2.9,
+    6.8
+   ],
+   "px": 900,
+   "page": "gta-6/vehicles/aphid",
+   "titre": "Bravado Aphid"
+  },
+  "benefactor-schutzen": {
+   "px": 31750,
+   "page": "gta-6/vehicles/schutzen",
+   "titre": "Benefactor Schutzen"
+  },
+  "jobuilt-mb2-10": {
+   "st": [
+    1.8,
+    1.4,
+    2.2,
+    2.2
+   ],
+   "page": "gta-6/vehicles/mb2-10",
+   "titre": "JoBuilt MB2-10"
+  },
+  "declasse-bobcat-500-55": {
+   "px": 14750,
+   "page": "gta-6/vehicles/bobcat-500-55",
+   "titre": "Declasse Bobcat 500 '55"
+  }
+ }
+}

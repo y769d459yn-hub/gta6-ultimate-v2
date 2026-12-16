@@ -49,7 +49,7 @@
   const charger = () => D ? Promise.resolve(D) : fetch('assets/ui-donnees.json').then((r) => r.json()).then((d) => (D = d));
   const index = () => IDX ? Promise.resolve(IDX) : fetch('data/index.json').then((r) => r.json()).then((d) => (IDX = d.items || [])).catch(() => (IDX = []));
   const V = (s) => D.vehicules.find((v) => v.s === s);
-  const mini = (v) => v.ip || (v.im ? `catalogue-mini/${v.im}` : null);
+  const mini = (v) => (D.vg && (v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
   const grande = (v) => v.ip || (v.im ? `catalogue/${v.im}` : null);
   const page = (u) => { const [p, q = ''] = u.split(/(?=[?#])/); return (p.endsWith('/') ? p + 'index.html' : p) + q; };
 
@@ -263,7 +263,7 @@
       <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a></div></div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1></div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
-      ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
+      ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src && !w.sg ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
       <div class="acts"><button class="btn${aObt(w.id) ? ' p' : ''}" data-obt aria-pressed="${aObt(w.id)}">${ic('check')}<span>${aObt(w.id) ? 'Obtenue' : 'Je l’ai'}</span></button>${w.ach && w.ach[0].c ? `<a class="btn" href="${carteU(w.ach[0].c)}">${ic('pin')}Boutique la plus proche</a>` : ''}</div>
       ${w.ach ? `<div class="sec">Où l’acheter</div><div class="lst">${w.ach.map((x) => `<div class="card li"><span class="pi" style="--k:#ffb547">${ic('money')}</span><span><b>${esc(x.b)}</b>${Number.isFinite(x.p) ? `<small>${fr(x.p)} $</small>` : ''}</span>${lien(x)}</div>`).join('')}</div>` : ''}
       ${w.un ? `<div class="sec">Versions uniques · ${w.un.length}</div><div class="lst">${w.un.map((x) => `<div class="card li"><span class="pi" style="--k:${c}">${ic('star')}</span><span><b>${esc(x.n)}</b></span>${lien(x)}</div>`).join('')}</div>` : ''}
@@ -323,11 +323,13 @@
   const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
   const favBtn = (o) => `<button class="ib fv${estFavori(o.id, o.type) ? ' on' : ''}" data-fv='${esc(JSON.stringify(o))}' aria-pressed="${estFavori(o.id, o.type)}" aria-label="Favori">${ic('heart')}</button>`;
   const brancherFavs = (r) => $$('[data-fv]', r).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const o = JSON.parse(b.dataset.fv); const on = basculerFavori(o); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? 'Ajouté aux favoris' : 'Retiré des favoris'); }));
-  const basculerTrouve = (id) => { const t = trouves(); t.has(id) ? t.delete(id) : t.add(id); ecrire('carte-trouves', [...t]); return t.has(id); };
+  // emplacement groupé « id|alt » (même objet à plusieurs positions, comme sur le site) : trouvé si l'un d'eux l'est ; cocher ajoute l'identifiant principal, décocher les retire tous
+  const aT = (t, k) => k.split('|').some((x) => t.has(x));
+  const basculerTrouve = (k) => { const t = trouves(), L = k.split('|'); const on = !aT(t, k); if (on) t.add(L[0]); else L.forEach((x) => t.delete(x)); ecrire('carte-trouves', [...t]); return on; };
 
   // guides : toutes les rubriques en un écran
   function guidesHtml() {
-    const t = trouves(), T = D.totaux, f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
+    const t = trouves(), T = D.totaux, f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const R1 = [['car', 'Véhicules', `${D.vehicules.length} fiches`, '#ffb547', '#/vehicules'], ['gun', 'Armes', `${D.armes.length} modèles`, '#ff5a3c', '#/armes'],
       ['flag', 'Missions', `${f.size} / ${D.missions.length} faites`, '#ff2d87', '#/missions'], ['box', 'Collections', `${obj} / ${fr(nb)} trouvés`, '#9b5cff', '#/collections'],
       ['key', 'Codes de triche', `${D.codes.length} codes`, '#3ddc84', '#/codes'], ['bulb', 'Astuces', `${lire('done', []).length} / ${D.astuces.length} lues`, '#19e3e3', '#/astuces'],
@@ -341,29 +343,31 @@
 
   // collections : index et détail (secteurs lus dans la page du type embarquée, toujours identique au site)
   function collectionsHtml(courant) {
-    const t = trouves(), tot = D.collections.reduce((n, c) => n + c.ids.length, 0), ok = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0);
+    const t = trouves(), tot = D.collections.reduce((n, c) => n + c.ids.length, 0), ok = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
     return `${tete('Collections', `${D.collections.length} types · ${fr(tot)} emplacements`, '', `<a class="ib" href="carte/index.html?cat=collection" aria-label="Collections sur la carte">${ic('map')}</a>`)}
       <div class="card prog"><div><b>${fr(ok)}</b> / ${fr(tot)} objets trouvés · ${pct(ok, tot)} %</div>${barreP(ok, tot)}</div>
-      <div class="lst">${D.collections.map((c) => { const k = c.ids.filter((x) => t.has(x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi">${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+      <div class="lst">${D.collections.map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi">${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
   }
   const CG = { f: '' }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
   async function collectionDetail(c) {
     let Z = [];
     try {
       const h = await (await fetch(`collection/${c.s}/index.html`)).text(), doc = new DOMParser().parseFromString(h, 'text/html');
-      Z = [...doc.querySelectorAll('section.col-z')].map((z) => ({ n: ((z.querySelector('h2') || {}).firstChild || {}).textContent || 'Secteur', it: [...z.querySelectorAll('li.col-it')].map((li) => ({ id: li.dataset.id, n: (li.querySelector('.col-t b') || {}).textContent || '', d: (li.querySelector('.col-t small') || {}).textContent || '' })) }));
+      Z = [...doc.querySelectorAll('section.col-z, details.col-set[data-col-z]')].map((z) => ({ n: (z.querySelector('.col-set-t b') || {}).textContent || ((z.querySelector('h2') || {}).firstChild || {}).textContent || 'Secteur', it: [...z.querySelectorAll('li.col-it')].map((li) => ({ id: [li.dataset.id, ...(li.dataset.alt ? li.dataset.alt.split(' ') : [])].join('|'), n: (li.querySelector('.col-t b') || {}).textContent || '', d: (li.querySelector('.col-t small') || {}).textContent || '' })) }));
     } catch (e) { /* page absente : liste simple par identifiant */ }
-    if (!Z.length) Z = [{ n: 'Emplacements', it: c.ids.map((id) => ({ id, n: c.n, d: '' })) }];
+    // emplacements du compteur absents des secteurs lus : regroupés à part (le total reste celui du site)
+    const vus = new Set(Z.flatMap((z) => z.it.map((x) => x.id))), reste = c.ids.filter((id) => !vus.has(id));
+    if (reste.length) Z.push({ n: Z.length ? 'Autres emplacements' : 'Emplacements', it: reste.map((id) => ({ id, n: c.n, d: '' })) });
     return Z;
   }
   function collectionHtml(c, Z) {
-    const t = trouves(), k = c.ids.filter((x) => t.has(x)).length;
-    const vis = (it) => !CG.f || (CG.f === 't') === t.has(it.id);
-    return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
+    const t = trouves(), k = c.ids.filter((x) => aT(t, x)).length;
+    const vis = (it) => !CG.f || (CG.f === 't') === aT(t, it.id);
+    return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0].split('|')[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
       <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
       <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}</div>
-      <div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => t.has(x.id)).length; if (!L.length) return '';
-        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${t.has(x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${t.has(x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id)}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>
+      <div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
+        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>
       <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
   }
 
@@ -454,7 +458,7 @@
 
   // profil : progression, préférences, compte (connexion, synchronisation et suppression restent sur la page Compte)
   function profilHtml() {
-    const t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0);
+    const t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
     const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length, gar = [...t].filter((x) => x.startsWith('possede:veh:')).length, lu = D.astuces.filter((a) => lues().has(a.s)).length;
     let co = false; try { co = !!localStorage.getItem('lg:sb-uid'); } catch (e) { /* */ }
     const sp = sansSpoil(), favs = lire('favs', []).length;

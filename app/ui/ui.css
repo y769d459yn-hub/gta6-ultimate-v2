@@ -187,3 +187,7 @@ kbd{font:700 12px I,system-ui;padding:2px 7px;border-radius:6px;background:#ffff
 @media (prefers-reduced-motion:no-preference){.vc,.btn,.chip{transition:transform .15s}.vc:active,.btn:active,.chip:active{transform:scale(.97)}}
 .mr.ci2 .pinl{flex:none;width:40px;padding:0;justify-content:center}
 .ftA .ft{margin-top:4px}
+/* lot 4 : fluidité des longues listes (rendu différé des éléments hors écran) */
+.grid>.vc{content-visibility:auto;contain-intrinsic-size:auto 240px}
+.lst>.li,.lst>.code2{content-visibility:auto;contain-intrinsic-size:auto 64px}
+.ml>.mr{content-visibility:auto;contain-intrinsic-size:auto 52px}
