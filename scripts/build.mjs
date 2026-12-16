@@ -235,12 +235,16 @@ const CAT_CARTE = fs.existsSync(path.join(ROOT, 'data', 'catalogue-carte.json'))
 const CATALOGUE = fs.existsSync(path.join(ROOT, 'data', 'catalogue.json')) ? read('catalogue.json') : { vehicules: [], fiches: {} };
 // corrections sourcées des caractéristiques (data/catalogue-correctifs.json), prioritaires sur le relevé du 22/11
 if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (const [slug, champs] of Object.entries(read('catalogue-correctifs.json').vehicules || {})) {
-  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) Object.assign(cible, champs);
+  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) {
+    if (champs.transmission === null && cible.transmission && cible.resume) cible.resume = cible.resume.replace(`, ${cible.transmission}`, ''); // donnée douteuse masquée, retirée aussi du résumé
+    Object.assign(cible, champs);
+  }
 }
 // masquage (accord du 11/12) : poids et rapports du relevé du 22/11 (valeurs provisoires GTA V/Online) non affichés tant qu'ils ne sont pas vérifiés pour GTA 6
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
 const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
 const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
+const CARROSSERIES = fs.existsSync(path.join(ROOT, 'data', 'carrosseries.json')) ? read('carrosseries.json').vehicules || {} : {};
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
   const ok = TECH_VERIF[slug] || {}, m = {};
@@ -576,7 +580,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const vus = [];
   for (const o of OGM.lieux) {
     // un repère du guide au même endroit (même catégorie, ou même nom) : on garde le nôtre
-    if (features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
+    if (o.s !== 'Coffre-fort' && features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
     // doublon interne d'Open GTA 6 Map (même nom, même catégorie, au même endroit)
     if (vus.some((v) => v.c === o.c && v.s === o.s && norm(v.n) === norm(o.n) && Math.hypot(v.x - o.x, v.y - o.y) < 15)) continue;
     vus.push(o);
@@ -2238,6 +2242,7 @@ for (const x of CATALOGUE.vehicules) {
   ${comparatifCatalogue(x, R, lo.length)}
   ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
     return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
+  ${(() => { const k = CARROSSERIES[x.slug]; return k ? `<section class="veh-tech veh-carrosseries" aria-labelledby="veh-car-t"><h2 id="veh-car-t" class="h3">${icon('layers')}Autres carrosseries</h2><p>Le même modèle existe en plusieurs carrosseries dans GTA 6. La photo principale montre la version ${esc(k.principale)}.</p><ul>${k.liste.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></section>` : ''; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes(x.slug)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Guides pour ce véhicule</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
