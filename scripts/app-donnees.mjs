@@ -145,7 +145,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const PG = existe('app', 'donnees', 'photos-gtabase.json') ? lire('app', 'donnees', 'photos-gtabase.json') : null;
   const pgOk = (t, id) => PG && existe('app', 'photos-gtabase', t, id + '.webp');
   for (const v of vehicules) if (pgOk('v', v.s)) v.pg = 1;
-  for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id)) w.ph = 1; } // photo du site (partagée) en priorité
+  for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
   return {
     genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
