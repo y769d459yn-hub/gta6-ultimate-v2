@@ -86,14 +86,45 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     pe: (m.perso || []).join(','), dn: m.donneur, rc: m.recompense, rs: m.resume, et: m.etapes, bl: m.bloque,
   }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length))));
   const chapitres = M.chapitres.map((c) => ({ id: c.id, n: c.titre, r: c.resume }));
+  // collections : types et emplacements tels que publiés par la page Collections du site (même liste d'identifiants que la carte) ;
+  // le détail par secteur est lu dans la page du type embarquée
+  const colIdx = fs.readFileSync(path.join(docs, 'collection', 'index.html'), 'utf8');
+  const collections = [...colIdx.matchAll(/<a class="mini" href="\.\.\/collection\/([^/"]+)\/" style="--c:([^";]+)" data-col-type="([^"]*)">([\s\S]*?)<\/a>/g)].map(([, s, c, l, h]) => {
+    const t = brut(h), m = t.match(/^([\d\s ]+)emplacements?\s*(.+)$/);
+    return { s, c, n: m ? m[2] : t, ids: l.split(/\s+/).filter(Boolean) }; // liste exacte du site (même compteur que sa page Collections)
+  }).filter((x) => x.ids.length && fs.existsSync(path.join(docs, 'collection', x.s, 'index.html')));
+  // codes : data/codes.json ; fiabilité = libellé exact de la page Codes du site (même règle de recoupement)
+  const CO = existe('data', 'codes.json') ? lire('data', 'codes.json') : { categories: [], codes: [] };
+  const pCodes = fs.existsSync(path.join(docs, 'codes', 'index.html')) ? fs.readFileSync(path.join(docs, 'codes', 'index.html'), 'utf8') : '';
+  const fiab = (id) => { const i = pCodes.indexOf(`<article class="code" id="${id}"`); if (i < 0) return undefined; const m = pCodes.slice(i, i + 6000).match(/Fiabilité :<\/b>\s*([^<]+)</); return m ? m[1].trim() : undefined; };
+  const codes = CO.codes.filter((c) => pCodes.includes(`id="${c.id}"`)).map((c) => Object.fromEntries(Object.entries({
+    id: c.id, cat: c.cat, n: c.id === 'joueur-01' ? 'Code argent – 250 000 $' : c.nom, fn: c.id === 'joueur-01' ? c.nom : undefined, e: c.effet, d: c.deblocage, en: c.nomEn,
+    sq: c.sequence && c.sequence.length ? c.sequence : undefined, va: c.variantes ? c.variantes.map((v) => ({ sq: v.sequence, s: v.sources.join(' et ') })) : undefined, fi: fiab(c.id),
+  }).filter(([, x]) => x !== undefined && x !== null && x !== '')));
+  const codesCat = CO.categories.map((k) => ({ id: k.id, n: k.nom, i: k.icon, c: k.color }));
+  // astuces : data/astuces.json, seulement celles publiées ; « faite » = lg:done, comme sur le site
+  const AST = existe('data', 'astuces.json') ? lire('data', 'astuces.json') : [];
+  const favPage = (f) => { try { const m = fs.readFileSync(f, 'utf8').match(/data-fav='([^']+)'/); return m ? JSON.parse(m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&')) : {}; } catch (e) { return {}; } };
+  const astuces = AST.filter((a) => fs.existsSync(path.join(docs, 'astuces', a.slug, 'index.html'))).map((a) => Object.fromEntries(Object.entries({
+    s: a.slug, k: favPage(path.join(docs, 'astuces', a.slug, 'index.html')).c, cat: a.cat, t: a.titre, c: a.court, r: a.reponse, et: a.etapes, as: a.asavoir, du: a.duree, ni: a.niveau, st: a.statut,
+  }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length))));
+  // secrets : dossier « secrets » (data/dossiers.json), le même que la page du site ; liens carte validés
+  const DOS = existe('data', 'dossiers.json') ? lire('data', 'dossiers.json').dossiers || [] : [];
+  const sec = DOS.find((x) => x.slug === 'secrets');
+  const secrets = sec && fs.existsSync(path.join(docs, 'dossiers', 'secrets', 'index.html')) ? {
+    r: sec.reponse, faq: sec.faq || [],
+    sec: sec.sections.map((z) => Object.fromEntries(Object.entries({ t: z.titre, i: z.intro, w: z.warn ? z.texte : undefined,
+      it: (z.items || []).map((x) => Object.fromEntries(Object.entries({ t: x.t, d: x.d, c: lieu(x.carte) }).filter(([, y]) => y))) }).filter(([, y]) => y && !(Array.isArray(y) && !y.length)))),
+  } : null;
   // compteurs = ceux affichés par le site (page Mon espace), donc toujours cohérents avec lui
   const compte = fs.readFileSync(path.join(docs, 'compte', 'index.html'), 'utf8');
   const totaux = [...compte.matchAll(/\/\s*([\d\s ]+)</g)].map((m) => Number(m[1].replace(/\D/g, '')));
-  const astuces = Number((compte.match(/data-total="(\d+)"/) || [])[1]);
+  const nAstuces = Number((compte.match(/data-total="(\d+)"/) || [])[1]);
   return {
     genere: new Date().toISOString(),
-    totaux: { missions: totaux[0], objets: totaux[1], astuces, vehicules: vehicules.length, reperes: carte.features.length },
+    totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
+    collections, codes, codesCat, astuces, secrets,
   };
 }
 
@@ -102,5 +133,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const out = process.argv[2] || path.join(ROOT, 'app', 'www', 'assets', 'ui-donnees.json');
   fs.writeFileSync(out, JSON.stringify(d));
   const v = d.vehicules;
-  console.log(`ui-donnees : ${d.armes.length} armes (stats ${d.armes.filter((x) => x.st).length}), ${d.missions.length} missions, ${v.length} véhicules (photo ${v.filter((x) => x.im).length}, stats ${v.filter((x) => x.st).length}, prix ${v.filter((x) => x.px).length}, repères ${v.filter((x) => x.rep).length}) · totaux ${JSON.stringify(d.totaux)}`);
+  console.log(`ui-donnees : ${d.collections.length} collections (${d.collections.reduce((n, c) => n + c.ids.length, 0)} emplacements), ${d.codes.length} codes, ${d.astuces.length} astuces, secrets ${d.secrets ? d.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0}, ${d.armes.length} armes (stats ${d.armes.filter((x) => x.st).length}), ${d.missions.length} missions, ${v.length} véhicules (photo ${v.filter((x) => x.im).length}, stats ${v.filter((x) => x.st).length}, prix ${v.filter((x) => x.px).length}, repères ${v.filter((x) => x.rep).length}) · totaux ${JSON.stringify(d.totaux)}`);
 }

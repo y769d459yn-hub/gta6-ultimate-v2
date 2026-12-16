@@ -14,3 +14,20 @@ html[data-appli=carte] .atp-chip,html[data-appli=carte] .atp-fbtn{background:rgb
 html[data-appli=carte] .atp-vide{font-size:.78rem;padding:6px 10px;margin-right:56px;width:fit-content;max-width:100%}
 html[data-appli=carte] .hm-btn{width:44px;height:44px}
 }
+/* bouton Retour de l'en-tête (toutes tailles) */
+.appli-retour{display:grid;place-items:center;flex:none;width:40px;height:40px;margin-left:-4px;border-radius:13px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:inherit}
+.appli-retour .ic{width:20px;height:20px}
+@media (max-width:899px){.top .brand-txt{display:none}} /* place pour le bouton Retour sur téléphone */
+/* tablettes (iPad, ≥ 900 px) : navigation de l'appli en barre latérale, comme la nouvelle interface ;
+   l'en-tête du site garde la recherche, les favoris, les notifications et le menu, sans les liens du site ni les réseaux sociaux */
+@media (min-width:900px){
+.tabbar.tabbar--appli{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:14px;left:0;right:auto;top:0;bottom:0;width:88px;height:auto;padding-top:calc(env(safe-area-inset-top,0px) + 28px);border-radius:0;border-width:0 1px 0 0;box-shadow:none;background:rgba(22,18,42,.97)}
+.tabbar--appli .tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;min-width:56px;padding:6px 0}
+.tabbar--appli .tab--fab{margin:6px 0;width:56px;height:56px}
+body{padding-left:88px}
+.nav-desktop,.top-actions .ibtn--instagram,.top-actions .ibtn--facebook{display:none!important}
+.top .search-trigger{flex:1 1 auto;max-width:520px}
+.atp,.map-page{left:88px!important}
+}
+/* transitions animées entre pages du site : désactivées dans l'appli (l'interface ne les prend pas en charge ; évite une transition interrompue) */
+@view-transition{navigation:none}

@@ -53,8 +53,8 @@ const ONGLETS = [
   ['index.html#/', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html' || p === 'guide.html'],
   ['carte/', 'Carte', '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>', (p) => /^(carte|lieux)\//.test(p)],
   ['index.html#/recherche', 'Rechercher', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', () => false, 'tab--fab'],
-  ['astuces/', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|armes|encyclopedie|actualites)\//.test(p)],
-  ['compte/', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => /^(compte|favoris)\//.test(p)],
+  ['index.html#/guides', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|armes|encyclopedie|actualites)\//.test(p)],
+  ['index.html#/profil', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => /^(compte|favoris)\//.test(p)],
 ];
 const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif, cl]) =>
   `<a class="tab${cl ? ' ' + cl : ''}" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}${cl ? ` aria-label="${t}"` : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
@@ -74,7 +74,11 @@ function traiterHtml(t, rel) {
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
   t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
-  if (t.includes('tabbar--appli')) t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+  if (t.includes('tabbar--appli')) {
+    t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+    // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
+    t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
+  }
   if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"');
   return t;
 }
@@ -114,7 +118,7 @@ const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
   fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
 // version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
 // commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
-fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js')].join('\n'));
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js'), lire('ui', 'appli.js')].join('\n'));
 // nouvelle interface de l'appli (app/ui, refonte) : l'accueil du site devient guide.html (rien n'est perdu),
 // index.html devient l'interface de l'appli ; ses données viennent des mêmes sources que le site (scripts/app-donnees.mjs)
 {
