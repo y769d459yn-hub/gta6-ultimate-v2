@@ -4,7 +4,7 @@
   "nom": "NiaDB",
   "url": "https://meowdb.com/gta6/weapons",
   "date": "2026-12-16",
-  "credit": "Statistiques : NiaDB"
+  "credit": "Données : NiaDB"
  },
  "champs": [
   "degats",
@@ -527,5 +527,5 @@
    "note": "Statistiques du menu des armes (Damage, Accuracy, Handling, Range), fiches de base uniquement ; concordance vérifiée sur Akulus et DRX (identiques à NiaDB)."
   }
  },
- "_note_site": "Site : seules les statistiques relevées sur GTABase ou concordantes avec GTABase (« gtabase_concorde ») sont affichées, sans lien public. Les statistiques NiaDB seules exigent un lien vers NiaDB (condition de réutilisation) : non affichées sur le site sans accord du propriétaire. Écarts et doutes : non affichés."
+ "_note_site": "Site et appli : statistiques GTABase et NiaDB affichées (accord du propriétaire du 16/12) ; NiaDB créditée « Données : NiaDB » avec un lien discret vers sa page des armes (condition de réutilisation). Non affichés : relevés douteux (M306) et écarts entre sources (Laird 350)."
 }

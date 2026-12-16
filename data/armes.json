@@ -162,7 +162,13 @@
     "prix_releve": 300,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 300
+    }
+   ]
   },
   {
    "id": "edc-knife",
@@ -1039,7 +1045,32 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes",
+   "preuve": "GTA Wiki : description du site officiel de GTA VI, accessoires et prix relevés en jeu, deux variantes de l'Édition Ultimate.",
+   "fiche": {
+    "modifiable": "oui",
+    "source": "gtawiki-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "jason-morgan",
+     "nom": "Morgan de Jason",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate.",
+     "carte": [],
+     "source": "gtawiki-armes"
+    },
+    {
+     "id": "lucia-morgan",
+     "nom": "Morgan de Lucia",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate.",
+     "carte": [],
+     "source": "gtawiki-armes"
+    }
+   ]
   },
   {
    "id": "mustang-357",
@@ -3005,7 +3036,7 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
    "variantes": [
     {
      "id": "kingfishers-w-22",
@@ -3031,7 +3062,14 @@
     "o-weapon-spawn-154",
     "o-weapon-spawn-197",
     "o-weapon-spawn-232"
-   ]
+   ],
+   "confirme_par": "gtawiki-armes",
+   "preuve": "GTA Wiki (capture officielle, accessoires et prix relevés en jeu) et GTABase (variantes Kingfishers W-22 et Redneck W-22, modèle de base W-22).",
+   "fiche": {
+    "modifiable": "oui",
+    "source": "gtawiki-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "laird-350",
@@ -3596,7 +3634,8 @@
     "chargeur": 12,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se trouve dans les conteneurs SCOOP, ou est laissé par Jimmy le marin ivre, un événement aléatoire à Key Lento."
   },
   {
    "id": "flashbangs",
@@ -3642,6 +3681,12 @@
    "au_sol": [
     "o-weapon-spawn-041",
     "o-weapon-spawn-045"
+   ],
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 140
+    }
    ]
   },
   {
@@ -3778,7 +3823,8 @@
     "o-weapon-spawn-036",
     "o-weapon-spawn-121",
     "o-weapon-spawn-198"
-   ]
+   ],
+   "condition": "Non vendue en armurerie : à ramasser gratuitement. Emplacements : les bottes de foin à l'est de Port Gellhorn, une maison délabrée à côté du Manatee Motel au sud-ouest de Hamlet, un bateau échoué à l'est d'Emerald Springs."
   },
   {
    "id": "knife",
@@ -3910,7 +3956,8 @@
     "au_sol": true,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
   },
   {
    "id": "cleaver",
@@ -3950,7 +3997,8 @@
     "au_sol": true,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
   },
   {
    "id": "sledgehammer",
@@ -4082,7 +4130,8 @@
     "au_sol": true,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
   },
   {
    "id": "chefs-knife",
@@ -4218,7 +4267,8 @@
     "au_sol": true,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
   },
   {
    "id": "volleyball",
@@ -4234,7 +4284,8 @@
     "requise_100": false,
     "source": "gtabase-armes",
     "verifie": "2026-12-16"
-   }
+   },
+   "condition": "Se trouve sur la plage près du phare, à côté du filet de volley."
   },
   {
    "id": "wheee-disc",

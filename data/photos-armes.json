@@ -1,6 +1,6 @@
 {
  "_note": "Photos des armes (GTABase, reprises de GTA Life : img.gta6-life.com/wiki-photos/weapons/<fichier>.webp). Sélection vérifiée une à une le 16/12/2026. Les images ne sont pas versionnées (src/photos/armes/ est ignoré par git) tant que la copie de l'autorisation n'a pas été reçue et vérifiée (site, applications, diffusion des fichiers, captures promotionnelles). Sans fichier, le site garde le pictogramme.",
- "credit": "Photo : GTABase (via GTA Life)",
+ "credit": "Photo : GTABase",
  "armes": {
   "baseball-bat": "baseball-bat",
   "bushcraft-knife": "bushcraft-knife",
@@ -173,7 +173,43 @@
   "killtelligence-sm-69": "shrewsbury-killtelligence-sm-69",
   "franciscos-lmg-6": "goodwin-franciscos-lmg-6",
   "cursed-knife": "cursed-knife",
-  "tallaloko-knife": "tallaloko-knife"
+  "tallaloko-knife": "tallaloko-knife",
+  "shark-knife": "gb-shark-knife",
+  "soldiers-combat-knife": "gb-soldiers-combat-knife",
+  "cargo-h-l-38": "gb-cargo-h-l-38",
+  "lyles-h-l-38": "gb-lyles-h-l-38",
+  "marthas-1992": "gb-marthas-1992",
+  "rauls-1992": "gb-rauls-1992",
+  "swamp-bait-akulus": "gb-swamp-bait-akulus",
+  "the-patriarch-drx": "gb-the-patriarch-drx",
+  "caminos-signature-k17": "gb-caminos-signature-k17",
+  "san4san-k17": "gb-san4san-k17",
+  "stoner-k17-mcd": "gb-stoner-k17-mcd",
+  "couch-potato-mustang-357": "gb-couch-potato-mustang-357",
+  "assassin-nipper-38": "gb-assassin-nipper-38",
+  "low-point-nipper-38": "gb-low-point-nipper-38",
+  "turnt-nipper-38": "gb-turnt-nipper-38",
+  "smuggler-gorse-425": "gb-smuggler-gorse-425",
+  "dirty-drifter": "gb-dirty-drifter",
+  "unpacked-comshot-12": "gb-unpacked-comshot-12",
+  "conspiracist-type-9": "gb-conspiracist-type-9",
+  "crabshack-vf5": "gb-crabshack-vf5",
+  "little-friend-w-10": "gb-little-friend-w-10",
+  "furry-dw-9": "gb-furry-dw-9",
+  "double-cross-vatra": "gb-double-cross-vatra",
+  "cockroach-xtreme-556": "gb-cockroach-xtreme-556",
+  "drug-mule-kz-59": "gb-drug-mule-kz-59",
+  "black-eagle-import-m306-tmr": "gb-black-eagle-import-m306-tmr",
+  "redneck-w-22": "gb-redneck-w-22",
+  "hunters-laird-350": "gb-hunters-laird-350",
+  "twins-laird-350": "gb-twins-laird-350",
+  "cruel-huntsmans-sm-69": "gb-cruel-huntsmans-sm-69",
+  "gun-nut-sms-01": "gb-gun-nut-sms-01",
+  "iaa-sms-01": "gb-iaa-sms-01",
+  "internal-affairs-ff-sr": "gb-internal-affairs-ff-sr",
+  "island-poacher-ff-50": "gb-island-poacher-ff-50",
+  "mercenary-lmg-6": "gb-mercenary-lmg-6",
+  "donnies-knife": "gb-donnies-knife"
  },
  "ecartes": {
   "bullhead": "halos roses (artefacts) sur la photo source",
@@ -202,5 +238,6 @@
  },
  "sans_recadrage": [
   "knife"
- ]
+ ],
+ "_note_gb": "16/12 soir : 36 photos de variantes prises directement sur les fiches GTABase de chaque variante (image principale de la page), contrôlées une par une ; crédit ramené à « Photo : GTABase » (auteur des photos, GTA Life n'en étant que l'hébergeur)."
 }
