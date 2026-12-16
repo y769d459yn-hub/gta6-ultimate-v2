@@ -11,7 +11,7 @@ d = json.load(open(os.path.join(www, 'assets', 'ui-donnees.json'), encoding='utf
 dest = os.path.join(www, 'assets', 'vg'); os.makedirs(dest, exist_ok=True)
 n = octets = 0
 for v in d['vehicules']:
-    src = v.get('ip') or (('catalogue/' + v['im']) if v.get('im') else None)
+    src = ('assets/pg/v/' + v['s'] + '.webp') if v.get('pg') else v.get('ip') or (('catalogue/' + v['im']) if v.get('im') else None)
     if not src or not os.path.exists(os.path.join(www, src)):
         continue
     with Image.open(os.path.join(www, src)) as im:

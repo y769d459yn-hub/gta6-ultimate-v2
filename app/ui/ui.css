@@ -191,3 +191,10 @@ kbd{font:700 12px I,system-ui;padding:2px 7px;border-radius:6px;background:#ffff
 .grid>.vc{content-visibility:auto;contain-intrinsic-size:auto 240px}
 .lst>.li,.lst>.code2{content-visibility:auto;contain-intrinsic-size:auto 64px}
 .ml>.mr{content-visibility:auto;contain-intrinsic-size:auto 52px}
+/* lot 5 : photos GTABase (rendus studio 16:9 des véhicules, armes recadrées 2:1) : cadres aux proportions exactes, rien n'est coupé */
+.vc .ph{aspect-ratio:16/9}
+.fh.pg .ph,.md .fh.pg .ph{aspect-ratio:16/9}.fh.pg .ph{background:#d9d7e6}
+.vc .ph.ph-a{aspect-ratio:2/1;background:#0b0a12}.vc .ph.ph-a img{object-fit:cover}
+.fh.fa .ph.ph-a,.md .fh.fa .ph.ph-a{aspect-ratio:2/1;background:#0b0a12}.fh.fa .ph.ph-a img{width:100%;height:100%;object-fit:cover}
+.jeu{margin:12px var(--g) 0;padding:0;overflow:hidden}.jeu img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.jeu figcaption{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;font-size:12px}.jeu figcaption span{color:var(--mu);font-size:10px;text-align:right}

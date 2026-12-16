@@ -125,8 +125,14 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const compte = fs.readFileSync(path.join(docs, 'compte', 'index.html'), 'utf8');
   const totaux = [...compte.matchAll(/\/\s*([\d\s ]+)</g)].map((m) => Number(m[1].replace(/\D/g, '')));
   const nAstuces = Number((compte.match(/data-total="(\d+)"/) || [])[1]);
+  // photos GTABase (reprises de GTA Life, sélection vérifiée : app/donnees/photos-gtabase.json, fichiers app/photos-gtabase/) :
+  // photo principale de l'appli quand elle existe ; l'image du site reste affichée dans la fiche (« Dans le jeu »)
+  const PG = existe('app', 'donnees', 'photos-gtabase.json') ? lire('app', 'donnees', 'photos-gtabase.json') : null;
+  const pgOk = (t, id) => PG && existe('app', 'photos-gtabase', t, id + '.webp');
+  for (const v of vehicules) if (pgOk('v', v.s)) v.pg = 1;
+  for (const w of armes) if (pgOk('a', w.id)) w.ph = 1;
   return {
-    genere: new Date().toISOString(),
+    genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
     collections, codes, codesCat, astuces, secrets,
