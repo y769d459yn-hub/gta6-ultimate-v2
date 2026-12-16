@@ -42,9 +42,13 @@ Décision appliquée : nos photos restent provisoirement en photo principale, co
   - essai iPhone simulé : 0 erreur JS, aucune requête externe.
 
 ## CI iOS
-- Run du lot 5 : le job iOS a été annulé après 15 min sans obtenir de machine macOS (file d'attente GitHub), sans erreur du projet.
-- Le même job a réussi sur les lots 1 à 4.
-- La CI a été relancée sur #260 (`tache = aucune`).
+- Android : APK de test et essai sur émulateur réussis sur #260.
+- iOS : depuis 13 h, GitHub n'attribue plus de machine macOS. Annotation : « The job was not acquired by Runner of type hosted even after multiple attempts ».
+  - Constaté 2 fois sur `macos-15-intel` (lot 5 et #260), puis encore en attente sur `macos-15` (ARM).
+  - Il ne s'agit pas d'une erreur du projet : le même job a réussi sur les lots 1 à 4 aujourd'hui.
+- Ajout : option `mac` au lancement manuel (Intel par défaut, `macos-15` ou `macos-26` en secours). La valeur par défaut est inchangée.
+- À relancer plus tard avec `tache = aucune`.
+- Le contrôle « site non modifié » a détecté un ajout involontaire de `docs/` dans un commit intermédiaire. Il a été annulé par le commit suivant, et le contrôle repasse au vert.
 
 ## Préparation des stores
 Check-list `app/FINALISATION.md` : essais sur vrais appareils, connexion Apple, TestFlight, Google Play, autorisation des photos. Rien n'est lancé : ces étapes demandent des comptes payants et l'accord du propriétaire.
