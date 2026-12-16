@@ -1,0 +1,1123 @@
+{
+ "_note": "Statistiques du menu de personnalisation (vitesse, accélération, tenue sur asphalte, tout-terrain, sur 10) et prix d'immatriculation, relevés le 16/12/2026 sur NiaDB (page des véhicules, mise à jour du 04/12/2026). Lignes lues mot pour mot uniquement ; versions modifiées (« Modded ») et lignes « Reported » exclues des statistiques ; livrées et variantes non reprises. Utilisées seulement quand nos données n'ont pas la valeur (nos 100 statistiques existantes concordent, à 3 exceptions près signalées dans contradictions). Condition de NiaDB : crédit « Données : NiaDB » avec lien.",
+ "source": {
+  "nom": "NiaDB",
+  "url": "https://meowdb.com/gta6/vehicles",
+  "date": "2026-12-16",
+  "credit": "Statistiques : NiaDB"
+ },
+ "contradictions": [
+  {
+   "slug": "bravado-bison-900-95",
+   "nos_stats": [
+    4.1,
+    4.6,
+    2.8,
+    6.7
+   ],
+   "niadb": [
+    4.3,
+    4.8,
+    3.2,
+    4.4
+   ],
+   "decision": "on garde nos valeurs, à revérifier en jeu"
+  },
+  {
+   "slug": "bf-greta",
+   "ecart": "vitesse 4.3 contre 4.2"
+  },
+  {
+   "slug": "declasse-tulip-72",
+   "ecart": "vitesse 5.1/5.0, asphalte 3.4/3.3"
+  }
+ ],
+ "vehicules": {
+  "grotti-cheetah-95": {
+   "nom_source": "'95 Grotti Cheetah",
+   "st": [
+    6.6,
+    5.9,
+    6.5,
+    4.4
+   ]
+  },
+  "vapid-ganado": {
+   "nom_source": "Vapid Ganado",
+   "st": [
+    4.7,
+    5.3,
+    3.6,
+    4.5
+   ]
+  },
+  "dinka-enduro": {
+   "nom_source": "Dinka Enduro",
+   "st": [
+    3.9,
+    5.7,
+    5.2,
+    7.6
+   ]
+  },
+  "vapid-dominator-buggy": {
+   "nom_source": "'67 Vapid Dominator Buggy",
+   "st": [
+    5.0,
+    6.1,
+    3.5,
+    6.7
+   ]
+  },
+  "pegassi-vitello": {
+   "nom_source": "Pegassi Vitello",
+   "st": [
+    8.2,
+    8.4,
+    8.2,
+    3.8
+   ],
+   "px": 43750
+  },
+  "pegassi-toros": {
+   "nom_source": "Pegassi Toros",
+   "st": [
+    6.0,
+    7.0,
+    4.6,
+    5.1
+   ],
+   "px": 29900
+  },
+  "piccia-furia": {
+   "nom_source": "Piccia Furia",
+   "st": [
+    7.8,
+    8.2,
+    7.3,
+    3.6
+   ]
+  },
+  "dundreary-landstalker-xl": {
+   "nom_source": "Dundreary Landstalker XL",
+   "st": [
+    4.4,
+    5.2,
+    3.9,
+    5.0
+   ]
+  },
+  "dundreary-arcturus-93": {
+   "nom_source": "Dundreary '93 Arcturus",
+   "st": [
+    4.7,
+    5.0,
+    3.6,
+    4.4
+   ],
+   "px": 3250
+  },
+  "osprey-journey-78": {
+   "nom_source": "Osprey '78 Journey",
+   "st": [
+    2.4,
+    1.8,
+    2.5,
+    2.3
+   ]
+  },
+  "willard-moocher-83": {
+   "nom_source": "Willard '83 Moocher",
+   "st": [
+    2.5,
+    1.4,
+    2.8,
+    2.6
+   ]
+  },
+  "ubermacht-cypher": {
+   "nom_source": "Übermacht Cypher",
+   "st": [
+    6.5,
+    7.2,
+    4.9,
+    4.5
+   ]
+  },
+  "buckingham-windsor-drop": {
+   "nom_source": "Buckingham Windsor Drop",
+   "st": [
+    6.0,
+    6.9,
+    4.7,
+    4.3
+   ],
+   "px": 31650
+  },
+  "karin-asterope-gz": {
+   "nom_source": "Karin Asterope GZ",
+   "st": [
+    4.4,
+    4.5,
+    3.4,
+    4.2
+   ]
+  },
+  "karin-feroci-98": {
+   "nom_source": "Karin '98 Feroci",
+   "st": [
+    5.0,
+    5.4,
+    4.0,
+    4.5
+   ]
+  },
+  "gallivanter-baller-st-d": {
+   "nom_source": "Gallivanter Baller ST-D",
+   "st": [
+    5.3,
+    6.4,
+    4.2,
+    5.0
+   ],
+   "px": 27600
+  },
+  "mer-can-blast": {
+   "nom_source": "Mer-Can Blast",
+   "st": [
+    2.0,
+    3.4,
+    2.5,
+    6.5
+   ]
+  },
+  "mer-can-outlaw": {
+   "nom_source": "Mer-Can Outlaw",
+   "st": [
+    3.3,
+    5.8,
+    3.2,
+    8.4
+   ]
+  },
+  "taci-ragno": {
+   "nom_source": "Taci Ragno",
+   "st": [
+    2.6,
+    3.6,
+    3.6,
+    1.8
+   ]
+  },
+  "vapid-rumpo": {
+   "nom_source": "Vapid Rumpo",
+   "st": [
+    3.2,
+    3.7,
+    3.1,
+    3.3
+   ]
+  },
+  "vapid-sandking-xt": {
+   "nom_source": "Vapid Sandking XT",
+   "st": [
+    3.6,
+    4.3,
+    3.0,
+    4.6
+   ]
+  },
+  "bf-greta": {
+   "nom_source": "BF Greta",
+   "st": [
+    4.2,
+    4.7,
+    4.1,
+    4.3
+   ]
+  },
+  "albany-primo": {
+   "nom_source": "Albany Primo",
+   "st": [
+    4.0,
+    4.1,
+    3.0,
+    4.1
+   ]
+  },
+  "swamp-blaster": {
+   "nom_source": "Bravado Swamp Blaster",
+   "st": [
+    1.7,
+    2.9,
+    2.1,
+    5.9
+   ]
+  },
+  "declasse-impaler-sz-95": {
+   "nom_source": "'95 Impaler SZ",
+   "st": [
+    4.5,
+    4.8,
+    3.8,
+    4.2
+   ]
+  },
+  "fathom-fr36": {
+   "nom_source": "Fathom FR36",
+   "st": [
+    5.3,
+    5.8,
+    4.2,
+    4.5
+   ]
+  },
+  "bravado-buffalo-19": {
+   "nom_source": "Bravado '19 Buffalo",
+   "st": [
+    5.5,
+    6.4,
+    4.7,
+    4.4
+   ]
+  },
+  "vapid-dominator-gt": {
+   "nom_source": "Vapid Dominator GT",
+   "st": [
+    6.3,
+    6.8,
+    5.7,
+    3.9
+   ]
+  },
+  "vapid-montagne": {
+   "nom_source": "Vapid Montagne",
+   "st": [
+    4.0,
+    4.6,
+    4.0,
+    4.8
+   ]
+  },
+  "declasse-granger-3600lx": {
+   "nom_source": "Declasse Granger 3600LX",
+   "st": [
+    4.0,
+    4.5,
+    3.8,
+    4.4
+   ]
+  },
+  "bravado-bison": {
+   "nom_source": "Bravado Bison",
+   "st": [
+    4.2,
+    4.6,
+    3.8,
+    5.0
+   ]
+  },
+  "imponte-ruiner": {
+   "nom_source": "Imponte Ruiner",
+   "px": 6400
+  },
+  "declasse-picador-72": {
+   "nom_source": "Declasse '72 Picador",
+   "note": "modifie"
+  },
+  "declasse-yosemite-1500": {
+   "nom_source": "Declasse Yosemite 1500",
+   "note": "modifie",
+   "px": 5750
+  },
+  "progen-emerus": {
+   "nom_source": "Progen Emerus",
+   "st": [
+    8.3,
+    8.3,
+    8.4,
+    3.4
+   ]
+  },
+  "truffade-thrax": {
+   "nom_source": "Truffade Thrax",
+   "st": [
+    8.7,
+    8.6,
+    7.5,
+    3.8
+   ],
+   "px": 100000
+  },
+  "karin-contender": {
+   "nom_source": "Karin Contender",
+   "st": [
+    4.5,
+    5.5,
+    3.4,
+    6.7
+   ]
+  },
+  "pfister-astron": {
+   "nom_source": "Pfister Astron",
+   "st": [
+    5.3,
+    6.5,
+    5.1,
+    4.5
+   ]
+  },
+  "shift-e-fan-e": {
+   "nom_source": "Shift-E Fan-E",
+   "st": [
+    0.7,
+    0.2,
+    1.1,
+    1.3
+   ]
+  },
+  "karin-vivanite": {
+   "nom_source": "Karin Vivanite",
+   "st": [
+    4.5,
+    4.2,
+    4.0,
+    3.7
+   ]
+  },
+  "obey-tailgater-s": {
+   "nom_source": "Obey Tailgater S",
+   "st": [
+    4.8,
+    5.9,
+    4.4,
+    4.5
+   ]
+  },
+  "bravado-sojourn": {
+   "nom_source": "Bravado Sojourn",
+   "st": [
+    4.5,
+    4.8,
+    3.9,
+    4.1
+   ]
+  },
+  "declasse-vigero-zx-convertible": {
+   "nom_source": "Declasse Vigero ZX Convertible",
+   "st": [
+    6.6,
+    6.8,
+    5.4,
+    3.9
+   ]
+  },
+  "annis-hellion-95": {
+   "nom_source": "Annis '95 Hellion",
+   "st": [
+    3.1,
+    3.4,
+    3.0,
+    6.7
+   ]
+  },
+  "brute-boxville": {
+   "nom_source": "Brute Boxville",
+   "st": [
+    2.6,
+    2.7,
+    2.7,
+    3.4
+   ]
+  },
+  "maibatsu-manchez": {
+   "nom_source": "Maibatsu Manchez",
+   "st": [
+    3.9,
+    5.8,
+    5.2,
+    7.7
+   ]
+  },
+  "albany-v-str": {
+   "nom_source": "Albany V-STR",
+   "st": [
+    7.0,
+    7.2,
+    4.5,
+    4.5
+   ]
+  },
+  "vapid-shuttle": {
+   "nom_source": "Vapid Shuttle",
+   "st": [
+    2.9,
+    3.1,
+    3.6,
+    3.1
+   ]
+  },
+  "grotti-carbonizzare": {
+   "nom_source": "Grotti Carbonizzare",
+   "st": [
+    6.3,
+    7.1,
+    6.0,
+    3.6
+   ]
+  },
+  "declasse-impaler-20": {
+   "nom_source": "Declasse '20 Impaler",
+   "note": "modifie"
+  },
+  "karin-rebel-84": {
+   "nom_source": "Karin '84 Rebel",
+   "note": "modifie"
+  },
+  "annis-elegy-90": {
+   "nom_source": "Annis '90 Elegy",
+   "st": [
+    5.5,
+    6.4,
+    4.8,
+    3.9
+   ]
+  },
+  "imponte-phoenix-77": {
+   "nom_source": "Imponte '77 Phoenix",
+   "st": [
+    4.3,
+    4.7,
+    3.4,
+    4.3
+   ]
+  },
+  "bravado-bison-3800": {
+   "nom_source": "Bravado Bison 3800",
+   "st": [
+    3.5,
+    4.1,
+    3.3,
+    4.5
+   ]
+  },
+  "dinka-blista-85": {
+   "nom_source": "Dinka Blista",
+   "st": [
+    4.5,
+    4.7,
+    3.8,
+    4.2
+   ],
+   "px": 2750
+  },
+  "bravado-banshee": {
+   "nom_source": "Bravado Banshee",
+   "st": [
+    6.0,
+    6.3,
+    5.8,
+    3.8
+   ]
+  },
+  "declasse-tulip-72": {
+   "nom_source": "Declasse '72 Tulip",
+   "st": [
+    5.0,
+    4.8,
+    3.3,
+    3.9
+   ],
+   "px": 9400
+  },
+  "dinka-chavos-xs": {
+   "nom_source": "Dinka Chavos XS",
+   "st": [
+    5.2,
+    5.7,
+    3.9,
+    4.2
+   ],
+   "px": 4000
+  },
+  "pegassi-tempesta": {
+   "nom_source": "Pegassi Tempesta",
+   "st": [
+    7.6,
+    7.8,
+    6.9,
+    3.8
+   ]
+  },
+  "vapid-dominator": {
+   "nom_source": "Vapid Dominator",
+   "st": [
+    5.6,
+    6.0,
+    4.4,
+    3.9
+   ],
+   "px": 9900
+  },
+  "ocelot-jugular": {
+   "nom_source": "Ocelot Jugular",
+   "note": "modifie",
+   "px": 28550
+  },
+  "invetero-coquette": {
+   "nom_source": "Invetero Coquette",
+   "st": [
+    6.1,
+    6.8,
+    5.5,
+    3.9
+   ]
+  },
+  "pfister-growler": {
+   "nom_source": "Pfister Growler",
+   "note": "modifie"
+  },
+  "vapid-stanier-g2": {
+   "nom_source": "Vapid Stanier G2",
+   "st": [
+    4.5,
+    4.7,
+    4.2,
+    4.3
+   ]
+  },
+  "willard-grouse-92": {
+   "nom_source": "Willard '92 Grouse",
+   "st": [
+    4.1,
+    3.8,
+    3.1,
+    3.6
+   ],
+   "px": 1400
+  },
+  "vapid-stanier-98": {
+   "nom_source": "Vapid '98 Stanier",
+   "st": [
+    4.5,
+    4.6,
+    4.0,
+    4.2
+   ]
+  },
+  "albany-emperor-85": {
+   "nom_source": "Albany Emperor",
+   "st": [
+    3.3,
+    3.0,
+    2.7,
+    3.3
+   ]
+  },
+  "buckingham-jubilee": {
+   "nom_source": "Buckingham Jubilee",
+   "st": [
+    5.4,
+    6.1,
+    4.4,
+    5.1
+   ],
+   "px": 34900
+  },
+  "bravado-dorado": {
+   "nom_source": "Bravado Dorado",
+   "st": [
+    3.7,
+    3.6,
+    3.1,
+    6.7
+   ],
+   "px": 4000
+  },
+  "vapid-reclaimer": {
+   "nom_source": "Vapid Reclaimer",
+   "st": [
+    4.0,
+    5.3,
+    3.2,
+    6.7
+   ]
+  },
+  "bravado-bison-1800": {
+   "nom_source": "Bravado Bison 1800",
+   "st": [
+    4.0,
+    4.7,
+    3.2,
+    4.7
+   ]
+  },
+  "western-sovereign-107": {
+   "nom_source": "Western Sovereign 107",
+   "st": [
+    4.9,
+    5.8,
+    5.8,
+    3.1
+   ]
+  },
+  "nagasaki-sfb-1000": {
+   "nom_source": "Nagasaki SFB 1000",
+   "st": [
+    7.1,
+    8.1,
+    8.1,
+    2.3
+   ]
+  },
+  "benefactor-dubsta": {
+   "nom_source": "Benefactor Dubsta",
+   "st": [
+    4.7,
+    5.5,
+    3.9,
+    5.0
+   ],
+   "px": 20750
+  },
+  "benefactor-schafter-v12": {
+   "nom_source": "Benefactor Schafter V12",
+   "st": [
+    6.0,
+    6.6,
+    4.5,
+    4.5
+   ]
+  },
+  "declasse-bobcat-xl-84": {
+   "nom_source": "Declasse '84 Bobcat XL",
+   "st": [
+    4.2,
+    4.7,
+    3.2,
+    4.9
+   ],
+   "px": 7250
+  },
+  "willard-transient": {
+   "nom_source": "Willard Transient",
+   "st": [
+    4.8,
+    5.2,
+    3.9,
+    4.3
+   ]
+  },
+  "declasse-granger": {
+   "nom_source": "Declasse Granger",
+   "st": [
+    3.6,
+    4.0,
+    3.7,
+    4.2
+   ]
+  },
+  "canis-crawler-82": {
+   "nom_source": "Canis '82 Crawler",
+   "st": [
+    2.7,
+    3.0,
+    3.3,
+    6.6
+   ]
+  },
+  "vapid-montagne-pickup": {
+   "nom_source": "Vapid Montagne Pickup",
+   "st": [
+    3.5,
+    4.3,
+    3.8,
+    4.4
+   ],
+   "px": 5400
+  },
+  "albany-cavalcade-xl": {
+   "nom_source": "Albany Cavalcade XL",
+   "st": [
+    4.7,
+    5.8,
+    4.2,
+    5.0
+   ],
+   "px": 28250
+  },
+  "ubermacht-rebla-gts": {
+   "nom_source": "Übermacht Rebla GTS",
+   "st": [
+    4.7,
+    5.8,
+    4.5,
+    5.0
+   ],
+   "px": 19150
+  },
+  "granforma-zorrusso": {
+   "nom_source": "Granforma Zorrusso",
+   "st": [
+    7.5,
+    7.8,
+    7.1,
+    3.8
+   ],
+   "px": 87400
+  },
+  "vapid-montagne-xl": {
+   "nom_source": "Vapid Montagne XL",
+   "st": [
+    3.8,
+    3.7,
+    3.5,
+    4.2
+   ],
+   "px": 3400
+  },
+  "vapid-speedo": {
+   "nom_source": "Vapid Speedo",
+   "st": [
+    3.4,
+    3.6,
+    3.1,
+    3.6
+   ]
+  },
+  "karin-allander": {
+   "nom_source": "Karin Allander",
+   "st": [
+    3.6,
+    4.4,
+    3.9,
+    4.6
+   ],
+   "px": 2650
+  },
+  "vapid-aleutian": {
+   "nom_source": "Vapid Aleutian",
+   "st": [
+    4.3,
+    5.1,
+    4.3,
+    4.8
+   ]
+  },
+  "obey-animus": {
+   "nom_source": "Obey Animus",
+   "st": [
+    4.6,
+    5.6,
+    4.4,
+    4.4
+   ]
+  },
+  "vapid-lowline": {
+   "nom_source": "Vapid Lowline",
+   "st": [
+    4.8,
+    5.6,
+    4.5,
+    4.4
+   ],
+   "px": 4750
+  },
+  "bravado-bogan": {
+   "nom_source": "Bravado Bogan",
+   "st": [
+    4.2,
+    4.1,
+    3.3,
+    4.0
+   ]
+  },
+  "coil-raiden": {
+   "nom_source": "Coil Raiden",
+   "st": [
+    6.7,
+    7.7,
+    4.7,
+    4.5
+   ]
+  },
+  "declasse-rancher-86": {
+   "nom_source": "Declasse '86 Rancher",
+   "st": [
+    3.1,
+    3.1,
+    3.1,
+    6.6
+   ],
+   "px": 4750
+  },
+  "bravado-bison-900-95": {
+   "nom_source": "Bravado '95 Bison 900",
+   "st": [
+    4.3,
+    4.8,
+    3.2,
+    4.4
+   ],
+   "px": 7400
+  },
+  "vapid-sandking-xl": {
+   "nom_source": "Vapid Sandking XL",
+   "st": [
+    3.6,
+    4.3,
+    3.4,
+    4.6
+   ]
+  },
+  "dinka-verus": {
+   "nom_source": "Dinka Verus",
+   "st": [
+    2.8,
+    4.6,
+    3.3,
+    7.1
+   ]
+  },
+  "pfister-neon": {
+   "nom_source": "Pfister Neon",
+   "st": [
+    7.1,
+    7.4,
+    5.9,
+    3.9
+   ],
+   "px": 24250
+  },
+  "emperor-sultan": {
+   "nom_source": "Emperor Sultan",
+   "st": [
+    4.9,
+    6.1,
+    4.4,
+    4.5
+   ]
+  },
+  "invetero-coquette-d10": {
+   "nom_source": "Invetero Coquette D10",
+   "st": [
+    7.0,
+    7.5,
+    6.5,
+    3.6
+   ]
+  },
+  "dinka-sugoi": {
+   "nom_source": "Dinka Sugoi",
+   "st": [
+    5.0,
+    5.8,
+    4.3,
+    4.3
+   ],
+   "px": 11650
+  },
+  "bf-bandito-77": {
+   "nom_source": "BF '77 Bandito",
+   "note": "modifie"
+  },
+  "vapid-dominator-asp": {
+   "nom_source": "Vapid Dominator ASP",
+   "st": [
+    5.7,
+    6.2,
+    4.6,
+    4.4
+   ]
+  },
+  "vapid-dominator-65": {
+   "nom_source": "Vapid '65 Dominator",
+   "st": [
+    5.1,
+    5.6,
+    3.7,
+    4.5
+   ]
+  },
+  "karin-futo-85": {
+   "nom_source": "Karin '85 Futo",
+   "st": [
+    4.3,
+    4.5,
+    3.5,
+    4.2
+   ]
+  },
+  "maibatsu-penumbra-ff": {
+   "nom_source": "Maibatsu '97 Penumbra FF",
+   "st": [
+    5.1,
+    5.5,
+    4.4,
+    4.3
+   ],
+   "px": 6750
+  },
+  "declasse-akane": {
+   "nom_source": "Declasse Akane",
+   "st": [
+    4.3,
+    5.0,
+    3.5,
+    4.3
+   ]
+  },
+  "ubermacht-apoc": {
+   "nom_source": "Übermacht Apoc",
+   "st": [
+    4.8,
+    5.4,
+    4.3,
+    4.1
+   ]
+  },
+  "willard-lasso-90": {
+   "nom_source": "Willard '90 Lasso",
+   "st": [
+    4.7,
+    4.9,
+    3.7,
+    4.2
+   ],
+   "px": 13750
+  },
+  "declasse-parkland-71": {
+   "nom_source": "Declasse '71 Parkland",
+   "note": "modifie"
+  },
+  "canis-mesa": {
+   "nom_source": "Canis Mesa",
+   "st": [
+    4.4,
+    5.4,
+    3.2,
+    6.7
+   ]
+  },
+  "declasse-walton-81": {
+   "nom_source": "Declasse '81 Walton",
+   "st": [
+    3.8,
+    3.8,
+    3.6,
+    4.2
+   ]
+  },
+  "nagasaki-nimbe": {
+   "nom_source": "Nagasaki Nimbe",
+   "st": [
+    2.6,
+    3.5,
+    3.6,
+    1.7
+   ]
+  },
+  "bravado-gauntlet-hellfire": {
+   "nom_source": "Bravado Gauntlet Hellfire",
+   "st": [
+    7.8,
+    7.8,
+    5.7,
+    3.6
+   ],
+   "px": 28400
+  },
+  "schyster-pmp-700": {
+   "nom_source": "Schyster PMP 700",
+   "st": [
+    5.8,
+    6.4,
+    4.3,
+    4.5
+   ]
+  },
+  "maibatsu-sanchez": {
+   "nom_source": "Maibatsu Sanchez",
+   "st": [
+    3.9,
+    5.9,
+    5.2,
+    7.7
+   ]
+  },
+  "western-nightblade": {
+   "nom_source": "Western Nightblade",
+   "st": [
+    4.4,
+    5.9,
+    5.8,
+    3.0
+   ]
+  },
+  "principe-alvino-v1": {
+   "nom_source": "Principe Alvino V1",
+   "st": [
+    6.9,
+    7.9,
+    7.9,
+    2.3
+   ],
+   "px": 9150
+  },
+  "vapid-caracara-4x4": {
+   "nom_source": "Vapid Caracara 4X4",
+   "st": [
+    4.2,
+    5.1,
+    3.3,
+    6.7
+   ]
+  },
+  "declasse-burrito-98": {
+   "nom_source": "Declasse Burrito",
+   "st": [
+    3.4,
+    3.8,
+    3.4,
+    3.3
+   ]
+  },
+  "declasse-tulip-m-100-78": {
+   "nom_source": "Declasse Tulip M-100",
+   "st": [
+    3.7,
+    3.7,
+    3.2,
+    3.8
+   ]
+  },
+  "ascot-paragon": {
+   "nom_source": "Ascot Paragon",
+   "px": 31400
+  },
+  "vapid-hustler-32": {
+   "nom_source": "Vapid '32 Hustler",
+   "px": 21900
+  },
+  "emperor-vectre": {
+   "nom_source": "Emperor Vectre",
+   "px": 14750
+  },
+  "bravado-gresley-xt": {
+   "nom_source": "Bravado Gresley XT",
+   "px": 14500
+  },
+  "classique-stallion-68": {
+   "nom_source": "Classique '68 Stallion",
+   "px": 10650
+  },
+  "bravado-buffalo-07": {
+   "nom_source": "Bravado '07 Buffalo",
+   "px": 8000
+  },
+  "ubermacht-sentinel-85": {
+   "nom_source": "Übermacht '85 Sentinel",
+   "px": 6000
+  }
+ }
+}
