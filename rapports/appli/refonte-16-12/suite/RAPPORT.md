@@ -29,8 +29,8 @@ Rien n'est fusionné ni publié. Gel SEO maintenu. Supabase non modifié.
 ## Écarts relevés avec GTABase (`ecarts-vehicules-gtabase.json`)
 - 259 fiches comparées ; 53 pages n'ont pas pu être lues.
 - Poids : 127 écarts sur 149. Rapports : 66 écarts. Ces deux valeurs sont déjà masquées sur le site (accord du 11/12), donc sans effet public.
-- Transmission affichée : 14 écarts réels.
-  - 11 véhicules terrestres : bus d'aéroport, ambulance, Blazer, bulldozer, bus, Dashound, Vectre, Walton '81, Asterope GZ, Bobcat XL '84, Lifta, Packer, Primo.
+- Transmission affichée : 16 écarts réels.
+  - 13 véhicules terrestres : bus d'aéroport, ambulance, Blazer, bulldozer, bus, Dashound, Vectre, Walton '81, Asterope GZ, Bobcat XL '84, Lifta, Packer, Primo.
   - 3 avions (Nimbus, Shamal, Airtug), où la donnée GTABase « propulsion arrière » est peu crédible.
 - Aucune correction appliquée : à valider.
 
