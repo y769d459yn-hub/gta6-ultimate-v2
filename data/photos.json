@@ -1,211 +1,207 @@
 {
- "pegassi-infernus": {
-  "fichier": "pegassi-infernus.webp",
-  "note": "",
-  "credit": "Rockstar Games",
-  "url": ""
- },
- "bravado-gauntlet-hellfire": {
-  "fichier": "bravado-gauntlet-hellfire.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:GauntletHellfire-GTAVI-OfficialScreenshot-ViceCity24.png",
-  "hd": "bravado-gauntlet-hellfire.webp",
-  "source": "https://gta.wiki/images/GauntletHellfire-GTAVI-OfficialScreenshot-ViceCity24.png"
- },
- "progen-emerus-royal-ruby": {
-  "fichier": "progen-emerus-royal-ruby.webp",
-  "note": "Modèle standard montré (pas la version « Royal Ruby »)",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/vehicles/gta-6/emerus"
- },
- "imponte-phoenix-bloodbath": {
-  "fichier": "imponte-phoenix-bloodbath.webp",
-  "note": "Modèle standard montré (pas la version « Bloodbath »)",
-  "credit": "Rockstar Games, via Tracker.gg",
-  "url": "https://tracker.gg/gta6/vehicles/phoenix"
- },
- "mallard-flammes": {
-  "fichier": "mallard-flammes.webp",
-  "note": "Mallard standard montré (sans les flammes)",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/vehicles/gta-6/mallard"
- },
- "hydroglisseur": {
-  "fichier": "hydroglisseur.webp",
-  "note": "",
-  "credit": "Rockstar Games",
-  "url": "https://www.rockstargames.com/VI/media/screenshots"
- },
- "jet-ski": {
-  "fichier": "jet-ski.webp",
-  "note": "",
-  "credit": "Rockstar Games",
-  "url": "https://www.rockstargames.com/VI/media/videos"
- },
- "vedette": {
-  "fichier": "vedette.webp",
-  "note": "Exemple de hors-bord",
-  "credit": "Rockstar Games",
-  "url": "https://www.rockstargames.com/VI/media/screenshots"
- },
- "moto-sportive": {
-  "fichier": "moto-sportive.webp",
-  "note": "Exemple : Pegassi Bati 801",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/vehicles/gta-6/bati-801"
- },
- "dinka-enduro": {
-  "fichier": "dinka-enduro.webp",
-  "note": "",
-  "credit": "Rockstar Games (site officiel), via GTA Wiki",
-  "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles02.jpg",
-  "hd": "dinka-enduro.webp",
-  "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles02.jpg"
- },
- "kayak-crest": {
-  "fichier": "kayak-crest.webp",
-  "note": "",
-  "credit": "Rockstar Games (site officiel), via GTA Wiki",
-  "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles03.jpg",
-  "hd": "kayak-crest.webp",
-  "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles03.jpg"
- },
- "mammoth-dodo": {
-  "fichier": "mammoth-dodo.webp",
-  "note": "",
-  "credit": "Rockstar Games, via timesaver.gg",
-  "url": "https://timesaver.gg/tools/gta-6/cars",
-  "hd": "mammoth-dodo.webp",
-  "source": "https://timesaver.gg/cdn/tools/gta-6/cars/v1/mammoth-dodo/mammoth-dodo-a041b182b2-1920.webp"
- },
- "helicoptere-toits": {
-  "fichier": "helicoptere-toits.webp",
-  "note": "Exemple : Buckingham Maverick",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/gta-6/vehicles/maverick"
- },
- "shitzu-squalo": {
-  "fichier": "shitzu-squalo.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:Squalo-GTAVI-OfficialScreenshot-UltimateEdition-Squalo01.png",
-  "hd": "shitzu-squalo.webp",
-  "source": "https://gta.wiki/images/Squalo-GTAVI-OfficialScreenshot-UltimateEdition-Squalo01.png"
- },
- "bombora-s23": {
-  "fichier": "bombora-s23.webp",
-  "note": "",
-  "credit": "Rockstar Games, via Tracker.gg",
-  "url": "https://tracker.gg/gta6/vehicles/s23-ccs"
- },
- "vapid-stanier-55": {
-  "fichier": "vapid-stanier-55.webp",
-  "note": "",
-  "credit": "Rockstar Games, via timesaver.gg",
-  "url": "https://timesaver.gg/tools/gta-6/cars",
-  "hd": "vapid-stanier-55.webp",
-  "source": "https://timesaver.gg/cdn/tools/gta-6/cars/v1/55-vapid-stanier/vapid-stanier-55-885e0031d2-1920.webp"
- },
- "grotti-cheetah-95": {
-  "fichier": "grotti-cheetah-95.webp",
-  "note": "",
-  "credit": "Rockstar Games (site officiel), via GTA Wiki",
-  "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-GrottiCheetah01.jpg",
-  "hd": "grotti-cheetah-95.webp",
-  "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-GrottiCheetah01.jpg"
- },
- "vapid-dominator-buggy": {
-  "fichier": "vapid-dominator-buggy.webp",
-  "note": "",
-  "credit": "Rockstar Games (site officiel), via GTA Wiki",
-  "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidBuggy01.jpg",
-  "hd": "vapid-dominator-buggy.webp",
-  "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidBuggy01.jpg"
- },
- "vapid-ganado": {
-  "fichier": "vapid-ganado.webp",
-  "note": "",
-  "credit": "Rockstar Games (site officiel), via GTA Wiki",
-  "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidGanadoRetroBuild01.jpg",
-  "hd": "vapid-ganado.webp",
-  "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidGanadoRetroBuild01.jpg"
- },
- "pfister-comet-s2": {
-  "fichier": "pfister-comet-s2.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:CometS2-GTAVI-FrontQuarter.png",
-  "hd": "pfister-comet-s2.webp",
-  "source": "https://gta.wiki/images/CometS2-GTAVI-FrontQuarter.png"
- },
- "obey-tailgater-s": {
-  "fichier": "obey-tailgater-s.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s"
- },
- "imponte-ruiner": {
-  "fichier": "imponte-ruiner.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:Ruiner1982-GTAVI-FrontQuarter.png",
-  "hd": "imponte-ruiner.webp",
-  "source": "https://gta.wiki/images/Ruiner1982-GTAVI-FrontQuarter.png"
- },
- "maibatsu-penumbra-shirley": {
-  "fichier": "maibatsu-penumbra-shirley.webp",
-  "note": "",
-  "credit": "Rockstar Games, via Tracker.gg",
-  "url": "https://tracker.gg/gta6/vehicles/penumbra"
- },
- "pegassi-tempesta": {
-  "fichier": "pegassi-tempesta.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/vehicles/gta-6/tempesta"
- },
- "granforma-zorrusso": {
-  "fichier": "granforma-zorrusso.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:Zorrusso-GTAVI-FrontQuarter.png",
-  "hd": "granforma-zorrusso.webp",
-  "source": "https://gta.wiki/images/Zorrusso-GTAVI-FrontQuarter.png"
- },
- "jobuilt-hauler": {
-  "fichier": "jobuilt-hauler.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:Hauler-GTAVI-FrontQuarter.png",
-  "hd": "jobuilt-hauler.webp",
-  "source": "https://gta.wiki/images/Hauler-GTAVI-FrontQuarter.png"
- },
- "hauners-ridgway": {
-  "fichier": "hauners-ridgway.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/fr/gta-6/vehicules/ridgway"
- },
- "lapwing-stolen-valor": {
-  "fichier": "lapwing-stolen-valor.webp",
-  "note": "Modèle 300-H (livrée standard)",
-  "credit": "Rockstar Games, via GTABase",
-  "url": "https://www.gtabase.com/fr/gta-6/vehicules/300-h"
- },
- "jets-militaires": {
-  "fichier": "jets-militaires.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:P996LAZER-GTAVI-FrontQuarter.png",
-  "source": "https://gta.wiki/images/P996LAZER-GTAVI-FrontQuarter.png?fe904",
-  "hd": "jets-militaires.webp"
- },
- "maibatsu-penumbra-ff": {
-  "fichier": "maibatsu-penumbra-ff.webp",
-  "note": "",
-  "credit": "Rockstar Games, via GTA Wiki",
-  "url": "https://gta.wiki/w/File:PenumbraFF-GTAVI-FrontQuarter.png",
-  "source": "https://gta.wiki/images/PenumbraFF-GTAVI-FrontQuarter.png?64728"
- }
+  "pegassi-infernus": {
+    "fichier": "pegassi-infernus.webp",
+    "note": "",
+    "credit": "Rockstar Games",
+    "url": ""
+  },
+  "bravado-gauntlet-hellfire": {
+    "fichier": "bravado-gauntlet-hellfire.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTABase",
+    "url": ""
+  },
+  "progen-emerus-royal-ruby": {
+    "fichier": "progen-emerus-royal-ruby.webp",
+    "note": "Modèle standard montré (pas la version « Royal Ruby »)",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/emerus"
+  },
+  "imponte-phoenix-bloodbath": {
+    "fichier": "imponte-phoenix-bloodbath.webp",
+    "note": "Modèle standard montré (pas la version « Bloodbath »)",
+    "credit": "Rockstar Games, via Tracker.gg",
+    "url": "https://tracker.gg/gta6/vehicles/phoenix"
+  },
+  "mallard-flammes": {
+    "fichier": "mallard-flammes.webp",
+    "note": "Mallard standard montré (sans les flammes)",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/mallard"
+  },
+  "hydroglisseur": {
+    "fichier": "hydroglisseur.webp",
+    "note": "",
+    "credit": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/media/screenshots"
+  },
+  "jet-ski": {
+    "fichier": "jet-ski.webp",
+    "note": "",
+    "credit": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/media/videos"
+  },
+  "vedette": {
+    "fichier": "vedette.webp",
+    "note": "Exemple de hors-bord",
+    "credit": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/media/screenshots"
+  },
+  "moto-sportive": {
+    "fichier": "moto-sportive.webp",
+    "note": "Exemple : Pegassi Bati 801",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/bati-801"
+  },
+  "dinka-enduro": {
+    "fichier": "dinka-enduro.webp",
+    "note": "",
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles02.jpg",
+    "hd": "dinka-enduro.webp",
+    "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles02.jpg"
+  },
+  "kayak-crest": {
+    "fichier": "kayak-crest.webp",
+    "note": "",
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles03.jpg",
+    "hd": "kayak-crest.webp",
+    "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-SafehouseVehicles03.jpg"
+  },
+  "mammoth-dodo": {
+    "fichier": "mammoth-dodo.webp",
+    "note": "",
+    "credit": "Rockstar Games, via timesaver.gg",
+    "url": "https://timesaver.gg/tools/gta-6/cars",
+    "hd": "mammoth-dodo.webp",
+    "source": "https://timesaver.gg/cdn/tools/gta-6/cars/v1/mammoth-dodo/mammoth-dodo-a041b182b2-1920.webp"
+  },
+  "helicoptere-toits": {
+    "fichier": "helicoptere-toits.webp",
+    "note": "Exemple : Buckingham Maverick",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/gta-6/vehicles/maverick"
+  },
+  "shitzu-squalo": {
+    "fichier": "shitzu-squalo.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Squalo-GTAVI-OfficialScreenshot-UltimateEdition-Squalo01.png",
+    "hd": "shitzu-squalo.webp",
+    "source": "https://gta.wiki/images/Squalo-GTAVI-OfficialScreenshot-UltimateEdition-Squalo01.png"
+  },
+  "bombora-s23": {
+    "fichier": "bombora-s23.webp",
+    "note": "",
+    "credit": "Rockstar Games, via Tracker.gg",
+    "url": "https://tracker.gg/gta6/vehicles/s23-ccs"
+  },
+  "vapid-stanier-55": {
+    "fichier": "vapid-stanier-55.webp",
+    "note": "",
+    "credit": "Rockstar Games, via timesaver.gg",
+    "url": "https://timesaver.gg/tools/gta-6/cars",
+    "hd": "vapid-stanier-55.webp",
+    "source": "https://timesaver.gg/cdn/tools/gta-6/cars/v1/55-vapid-stanier/vapid-stanier-55-885e0031d2-1920.webp"
+  },
+  "grotti-cheetah-95": {
+    "fichier": "grotti-cheetah-95.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTABase",
+    "url": ""
+  },
+  "vapid-dominator-buggy": {
+    "fichier": "vapid-dominator-buggy.webp",
+    "note": "",
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidBuggy01.jpg",
+    "hd": "vapid-dominator-buggy.webp",
+    "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidBuggy01.jpg"
+  },
+  "vapid-ganado": {
+    "fichier": "vapid-ganado.webp",
+    "note": "",
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidGanadoRetroBuild01.jpg",
+    "hd": "vapid-ganado.webp",
+    "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidGanadoRetroBuild01.jpg"
+  },
+  "pfister-comet-s2": {
+    "fichier": "pfister-comet-s2.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:CometS2-GTAVI-FrontQuarter.png",
+    "hd": "pfister-comet-s2.webp",
+    "source": "https://gta.wiki/images/CometS2-GTAVI-FrontQuarter.png"
+  },
+  "obey-tailgater-s": {
+    "fichier": "obey-tailgater-s.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTABase",
+    "url": ""
+  },
+  "imponte-ruiner": {
+    "fichier": "imponte-ruiner.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Ruiner1982-GTAVI-FrontQuarter.png",
+    "hd": "imponte-ruiner.webp",
+    "source": "https://gta.wiki/images/Ruiner1982-GTAVI-FrontQuarter.png"
+  },
+  "maibatsu-penumbra-shirley": {
+    "fichier": "maibatsu-penumbra-shirley.webp",
+    "note": "",
+    "credit": "Rockstar Games, via Tracker.gg",
+    "url": "https://tracker.gg/gta6/vehicles/penumbra"
+  },
+  "pegassi-tempesta": {
+    "fichier": "pegassi-tempesta.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/tempesta"
+  },
+  "granforma-zorrusso": {
+    "fichier": "granforma-zorrusso.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Zorrusso-GTAVI-FrontQuarter.png",
+    "hd": "granforma-zorrusso.webp",
+    "source": "https://gta.wiki/images/Zorrusso-GTAVI-FrontQuarter.png"
+  },
+  "jobuilt-hauler": {
+    "fichier": "jobuilt-hauler.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Hauler-GTAVI-FrontQuarter.png",
+    "hd": "jobuilt-hauler.webp",
+    "source": "https://gta.wiki/images/Hauler-GTAVI-FrontQuarter.png"
+  },
+  "hauners-ridgway": {
+    "fichier": "hauners-ridgway.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/ridgway"
+  },
+  "lapwing-stolen-valor": {
+    "fichier": "lapwing-stolen-valor.webp",
+    "note": "Modèle 300-H (livrée standard)",
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/300-h"
+  },
+  "jets-militaires": {
+    "fichier": "jets-militaires.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:P996LAZER-GTAVI-FrontQuarter.png",
+    "source": "https://gta.wiki/images/P996LAZER-GTAVI-FrontQuarter.png?fe904",
+    "hd": "jets-militaires.webp"
+  },
+  "maibatsu-penumbra-ff": {
+    "fichier": "maibatsu-penumbra-ff.webp",
+    "note": "",
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:PenumbraFF-GTAVI-FrontQuarter.png",
+    "source": "https://gta.wiki/images/PenumbraFF-GTAVI-FrontQuarter.png?64728"
+  }
 }
