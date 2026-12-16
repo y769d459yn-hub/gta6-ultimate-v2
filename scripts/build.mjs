@@ -2911,8 +2911,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
 </section>`;
   if (GEL.apres_gel) { // contrôle : la description préparée pour l'après-gel doit annoncer les vrais nombres
     const nV = D.armes.reduce((n, a) => n + (a.variantes || []).length, 0), txt = GEL.apres_gel.appliquer ? GEL.apres_gel.description_proposee : GEL.apres_gel.description_proposee || '';
-    const m = txt.match(/(\d+) armes.*?(\d+) variantes/);
-    if (m && (+m[1] !== D.armes.length || +m[2] !== nV)) console.warn(`⚠ armes/ : la description préparée annonce ${m[1]} armes et ${m[2]} variantes, les données en comptent ${D.armes.length} et ${nV}`);
+    const m = txt.match(/(\d+) armes( confirmées)?.*?(\d+) variantes/), nA = m && m[2] ? D.armes.filter((a) => a.statut === 'confirme').length : D.armes.length;
+    if (m && (+m[1] !== nA || +m[3] !== nV)) console.warn(`⚠ armes/ : la description préparée annonce ${m[1]} armes${m[2] || ''} et ${m[3]} variantes, les données en comptent ${nA} et ${nV}`);
   }
   const descArmes = (GEL.apres_gel && GEL.apres_gel.appliquer && GEL.apres_gel.description_proposee) || GEL.description || descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`);
   emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],

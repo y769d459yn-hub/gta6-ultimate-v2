@@ -40,7 +40,10 @@
      "nom": "Buntosaurus Bat",
      "type": "monde",
      "obtention": "Dans l'une des cages de frappe, sur la droite, au Dino Golf, près de la SR-32 à Frogswater.",
-     "description_en": "Dinosaur-themed baseball bat, discovered in the batting cages of a derelict mini golf course."
+     "description_en": "Dinosaur-themed baseball bat, discovered in the batting cages of a derelict mini golf course.",
+     "carte": [
+      "o-weapon-spawn-033"
+     ]
     },
     {
      "id": "candy-suxxx-bat",
@@ -1163,7 +1166,10 @@
      "nom": "Assassin Nipper .38",
      "type": "monde",
      "obtention": "Dans une petite trappe au plancher d'un bateau naufragé, au bord sud-est des Permit Keys, à l'est de la base aérienne de Mile Zero. Il fait partie de l'énigme du bateau espion.",
-     "description_en": "Suppressed pistol found in a wrecked boat in Permit Keys. Connected to a political assassination."
+     "description_en": "Suppressed pistol found in a wrecked boat in Permit Keys. Connected to a political assassination.",
+     "carte": [
+      "o-weapon-spawn-002"
+     ]
     },
     {
      "id": "low-point-nipper-38",
@@ -1412,7 +1418,10 @@
      "nom": "Smuggler Gorse 425",
      "type": "monde",
      "obtention": "Dans un bateau de contrebandiers abandonné, échoué sur un îlot à l'est de la base aérienne de Mile Zero, dans les Permit Keys.",
-     "description_en": "Unique shotgun discovered by a wrecked smuggler boat in Permit Keys. Decorated with a La Polilla Negra livery."
+     "description_en": "Unique shotgun discovered by a wrecked smuggler boat in Permit Keys. Decorated with a La Polilla Negra livery.",
+     "carte": [
+      "o-weapon-spawn-003"
+     ]
     }
    ],
    "au_sol": [
@@ -1621,7 +1630,10 @@
      "nom": "Marabunta Grande Hobo",
      "type": "evenement",
      "obtention": "Dans l'entrepôt derrière le prêteur sur gages de Hamlet. Il semble n'apparaître que pendant l'événement aléatoire de prise d'otage du magasin, quand des membres du gang M7 torturent le gérant.",
-     "description_en": "Delicately engraved sawed-off shotgun, taken from a couple of M7 guys in a warehouse in Hamlet."
+     "description_en": "Delicately engraved sawed-off shotgun, taken from a couple of M7 guys in a warehouse in Hamlet.",
+     "carte": [
+      "o-weapon-spawn-006"
+     ]
     }
    ],
    "au_sol": [
@@ -1951,7 +1963,10 @@
      "nom": "Conspiracist Type 9",
      "type": "monde",
      "obtention": "Sur la table d'une armurerie souterraine, sous une trappe dans un mobil-home de Balsero, au sud-ouest du stand de tir Griffin.",
-     "description_en": "One-of-a-kind machine pistol with a cartoonish design. Found in a secret bunker under a scrapyard in Balsero."
+     "description_en": "One-of-a-kind machine pistol with a cartoonish design. Found in a secret bunker under a scrapyard in Balsero.",
+     "carte": [
+      "o-weapon-spawn-028"
+     ]
     },
     {
      "id": "marabunta-grande-type-9",
@@ -2009,7 +2024,10 @@
      "nom": "Crabshack VF5",
      "type": "monde",
      "obtention": "Dans une cabane à bateaux d'un poste de recherche abandonné à Pelican Valley : ouvre la porte depuis la passerelle avec le code 0212.",
-     "description_en": "One-off SMG discovered near a mutilated corpse at a research outpost deep in Pelican Valley. Covered in bloodstains."
+     "description_en": "One-off SMG discovered near a mutilated corpse at a research outpost deep in Pelican Valley. Covered in bloodstains.",
+     "carte": [
+      "o-weapon-spawn-024"
+     ]
     },
     {
      "id": "guardia-brothers-vf5",
@@ -2068,7 +2086,10 @@
      "nom": "Scrapper VF5C",
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « La Cascara Motel » à Port Gellhorn, au bord de Draper Bay, au sud-ouest de Gellhorn Outfitters.",
-     "description_en": "Heavily-worn suppressed SMG covered in crude graffiti. Stolen from Kolt & Associates at a derelict hotel in Port Gellhorn."
+     "description_en": "Heavily-worn suppressed SMG covered in crude graffiti. Stolen from Kolt & Associates at a derelict hotel in Port Gellhorn.",
+     "carte": [
+      "o-gang-operation-006"
+     ]
     }
    ]
   },
@@ -2453,7 +2474,10 @@
      "nom": "Cockroach Xtreme 556",
      "type": "monde",
      "obtention": "Derrière une pile de papier toilette, dans un garage individuel de la cour du Sunrise Motel, à Tequesta (comté de Vice-Dale).",
-     "description_en": "Suppressed assault rifle with an urban camo wrap. Put aside in a Tequesta storage unit by a doomsday prepper."
+     "description_en": "Suppressed assault rifle with an urban camo wrap. Put aside in a Tequesta storage unit by a doomsday prepper.",
+     "carte": [
+      "o-weapon-spawn-037"
+     ]
     },
     {
      "id": "cold-war-556",
@@ -3022,7 +3046,10 @@
      "nom": "Black Eagle Import M306 TMR",
      "type": "monde",
      "obtention": "Dans l'entrepôt Black Eagle, à côté de l'Ammu-Nation Black Eagle à Balsero. Seule Lucia peut l'atteindre : entre par l'ouverture du garage, passe la porte à barreaux derrière le camion, tourne à gauche et faufile-toi entre les caisses.",
-     "description_en": "Customized tactical rifle with a one-off design, recently shipped to a Black Eagle warehouse in Balsero."
+     "description_en": "Customized tactical rifle with a one-off design, recently shipped to a Black Eagle warehouse in Balsero.",
+     "carte": [
+      "o-weapon-spawn-020"
+     ]
     }
    ],
    "au_sol": [
@@ -3043,7 +3070,10 @@
      "nom": "Kingfishers W-22",
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « Fishing Shacks » à Wetman Bay, le marais au sud-ouest de Hamlet.",
-     "description_en": "Modified tactical rifle with an uncommon swamp camo design. Stolen from the Kingfishers on a remote island in Wetman Bay."
+     "description_en": "Modified tactical rifle with an uncommon swamp camo design. Stolen from the Kingfishers on a remote island in Wetman Bay.",
+     "carte": [
+      "o-gang-operation-001"
+     ]
     },
     {
      "id": "redneck-w-22",
@@ -3147,7 +3177,10 @@
      "nom": "Kingfishers Laird 350",
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « Manatee Motel » à Gullet Marsh, au sud-ouest de Hamlet.",
-     "description_en": "Unique sniper rifle with a distinctive wrap, taken from some Kingfishers at an abandoned motel in Pelican Valley."
+     "description_en": "Unique sniper rifle with a distinctive wrap, taken from some Kingfishers at an abandoned motel in Pelican Valley.",
+     "carte": [
+      "o-weapon-spawn-013"
+     ]
     },
     {
      "id": "mister-mangrove-laird-350",
