@@ -1,0 +1,11 @@
+{
+ "_note": "Autres carrosseries (accord du 16/12) : liste GTA Wiki des carrosseries GTA VI ; la photo principale reste la nôtre. Photos des autres carrosseries (GTABase) à ajouter dans « photos » uniquement après vérification de l'autorisation ; l'affichage des photos sera ajouté au build à ce moment-là ; d'ici là seule la liste est affichée.",
+ "source": "GTA Wiki (pages GTA VI des véhicules), vérifié le 16/12/2026",
+ "vehicules": {
+  "interstate-benson-97": {"principale": "plateau dépanneuse", "liste": ["fourgon", "plateau", "ridelles", "benne", "nacelle"], "photos": []},
+  "cartwright-biff": {"principale": "benne Cutlass Construction", "liste": ["benne (dont Cutlass Construction)", "plateau", "fourgon", "toupie à béton", "citerne", "tracteur"], "photos": []},
+  "maibatsu-mule": {"principale": "fourgon", "liste": ["fourgon", "plateau", "ridelles", "frigorifique", "panneau publicitaire", "paysagiste"], "photos": []},
+  "jobuilt-rubble": {"principale": "plateau avec grue", "liste": ["benne", "nacelle", "fourgon", "plateau", "plateau à grue", "toupie à béton", "citerne"], "photos": []},
+  "jobuilt-mb2-10": {"principale": "nacelle élévatrice", "liste": ["nacelle élévatrice", "fourgon", "plateau", "benne à ordures", "toupie à béton", "citerne"], "photos": []}
+ }
+}

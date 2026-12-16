@@ -1,10 +1,11 @@
 {
  "_note": "Catalogue des armes. Liste des modèles : GTA Wiki (Weapons in GTA VI/table, révision du 09/12/2026 ; la liste du wiki mêle jeu et anciennes fuites) recoupée avec NiaMeowDB (page des armes, 29/11). Un modèle est « confirmé » s'il apparaît chez NiaMeowDB ou dans une arme unique de notre carte. Prix et boutiques : NiaMeowDB seulement, à confirmer. Variantes uniques : repères de notre carte.",
- "verifie": "2026-12-10",
+ "verifie": "2026-12-16",
  "sources": [
   "gtawiki-armes",
   "meowdb-armes",
-  "meowdb-armes-uniques"
+  "meowdb-armes-uniques",
+  "gtabase-armes"
  ],
  "armes": [
   {
@@ -12,9 +13,62 @@
    "nom": "Batte de baseball",
    "famille": "Corps à corps",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Solide, fiable et facile à manier.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "bae-luxes-bat",
+     "nom": "Bae-Luxe's Bat",
+     "type": "histoire",
+     "obtention": "Récompense de la mission principale « Cooties » (chapitre 3).",
+     "description_en": "Unique zebra-print baseball bat, used by Bae-Luxe to trash DWNPLY's ride."
+    },
+    {
+     "id": "brontasaurus-bat",
+     "nom": "Buntosaurus Bat",
+     "type": "monde",
+     "obtention": "Dans l'une des cages de frappe, sur la droite, au Dino Golf, près de la SR-32 à Frogswater.",
+     "description_en": "Dinosaur-themed baseball bat, discovered in the batting cages of a derelict mini golf course.",
+     "carte": [
+      "o-weapon-spawn-033"
+     ]
+    },
+    {
+     "id": "candy-suxxx-bat",
+     "nom": "Candy Suxxx Bat",
+     "type": "monde",
+     "obtention": "Dans la villa du magnat du porno Gil Reynolds, à Peacock Estates.",
+     "carte": [
+      "o-unique-weapon-082"
+     ],
+     "description_en": "Signed baseball bat used by adult star Candy Suxxx. Found at the home of porn mogul Gil Reynolds in Peacock Estates."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-019",
+    "o-weapon-spawn-027",
+    "o-weapon-spawn-086",
+    "o-weapon-spawn-164",
+    "o-weapon-spawn-165",
+    "o-weapon-spawn-194",
+    "o-weapon-spawn-203",
+    "o-weapon-spawn-209",
+    "o-weapon-spawn-212",
+    "o-weapon-spawn-219",
+    "o-weapon-spawn-240"
+   ]
   },
   {
    "id": "bushcraft-knife",
@@ -22,7 +76,8 @@
    "famille": "Corps à corps",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -31,7 +86,13 @@
      "carte": "o-ammu-nation-006"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 230,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "combat-knife",
@@ -39,7 +100,8 @@
    "famille": "Corps à corps",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -48,16 +110,68 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 285,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "explorers-knife",
+     "nom": "Explorer's Knife",
+     "type": "monde",
+     "obtention": "Dans la partie souterraine d'Emerald River : passe par Selkie Hole, prends l'équipement de plongée et la lampe torche, puis plonge et suis la corde de guidage jaune vers le nord, au-delà du panneau d'avertissement.",
+     "carte": [
+      "o-weapon-spawn-077"
+     ],
+     "description_en": "Unique knife designed for use underwater, discovered in a subterranean cavern beneath Emerald Springs."
+    },
+    {
+     "id": "shark-knife",
+     "nom": "Shark Knife",
+     "type": "monde",
+     "obtention": "Au fond de la mer au nord des Saint Attaway Islands, planté dans le sol d'un ravin sous-marin, à côté d'une cage à requins.",
+     "carte": [
+      "o-unique-weapon-019"
+     ],
+     "description_en": "Diving knife used in an underwater struggle between man and shark. Recovered off the coast of Hyde Island."
+    },
+    {
+     "id": "soldiers-combat-knife",
+     "nom": "Soldier's Combat Knife",
+     "type": "monde",
+     "obtention": "Dans un char à moitié immergé sur la rive ouest, entre Bobcat Bight et Bobcat Key : ouvre la trappe supérieure du char.",
+     "carte": [
+      "o-unique-weapon-021"
+     ],
+     "description_en": "Antique military knife, discovered in the rusted hulk of an old tank on a beach in Bobcat Key."
+    }
+   ]
   },
   {
    "id": "diving-knife",
    "nom": "Couteau de plongée",
    "famille": "Corps à corps",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 300,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 300
+    }
+   ]
   },
   {
    "id": "edc-knife",
@@ -65,7 +179,8 @@
    "famille": "Corps à corps",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -74,7 +189,13 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 275,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "knuckle-dusters",
@@ -91,16 +212,25 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "au_sol": [
+    "o-weapon-spawn-229"
+   ]
   },
   {
    "id": "pipe-wrench",
-   "nom": "Clé à molette",
+   "nom": "Clé à tube",
    "famille": "Corps à corps",
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "a-confirmer",
+   "au_sol": [
+    "o-weapon-spawn-187",
+    "o-weapon-spawn-199",
+    "o-weapon-spawn-207",
+    "o-weapon-spawn-245"
+   ]
   },
   {
    "id": "hammer",
@@ -109,7 +239,18 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "a-confirmer",
+   "au_sol": [
+    "o-weapon-spawn-080",
+    "o-weapon-spawn-088",
+    "o-weapon-spawn-141",
+    "o-weapon-spawn-161",
+    "o-weapon-spawn-185",
+    "o-weapon-spawn-201",
+    "o-weapon-spawn-210",
+    "o-weapon-spawn-234",
+    "o-weapon-spawn-247"
+   ]
   },
   {
    "id": "hunting-knife",
@@ -125,9 +266,24 @@
    "nom": "Queue de billard",
    "famille": "Corps à corps",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Longue queue, bonne allonge.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-136",
+    "o-weapon-spawn-192"
+   ]
   },
   {
    "id": "switchblade",
@@ -153,7 +309,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -184,7 +341,75 @@
      "carte": "o-unique-weapon-045"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Hawk & Little",
+    "modele_reel": "Smith & Wesson Model 10",
+    "chargeur": 6,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Le revolver classique de Hawk & Little. Une tradition américaine.",
+    "prix_releve": 1075,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "cargo-h-l-38",
+     "nom": "Cargo H&L .38",
+     "type": "monde",
+     "obtention": "Dans un conteneur Scoop jaune de la zone de fret de Port Vice City. Monte sur le conteneur bas de la pile située derrière, saute sur le conteneur couleur rouille, passe par-dessus le conteneur noir pour atteindre le jaune, puis force-le.",
+     "carte": [
+      "o-weapon-spawn-071"
+     ],
+     "description_en": "Case-hardened heritage revolver, discovered in a shipping container in Port Vice City."
+    },
+    {
+     "id": "donnies-h-l-38",
+     "nom": "Donnie's H&L .38",
+     "type": "histoire",
+     "obtention": "Dans le coffre de la voiture de Donnie à Key Lento, pendant la mission « Don Gone ». Ratable : tu ne peux le prendre que pendant le trajet vers la caravane de Donnie.",
+     "carte": [
+      "o-unique-weapon-039"
+     ]
+    },
+    {
+     "id": "jack-sheepe-h-l-38",
+     "nom": "Jack Sheepe H&L .38",
+     "type": "edition",
+     "obtention": "Vendu uniquement chez Biff’s Gun Supply (Édition Ultimate seulement).",
+     "boutique": "Biff’s Gun Supply",
+     "carte": [
+      "o-ammu-nation-024",
+      "o-unique-weapon-045"
+     ],
+     "description_en": "Revolver purchased at Biff's Gun Supply in Ambrosia, with a unique design promoting agricultural giant Jack Sheepe."
+    },
+    {
+     "id": "lyles-h-l-38",
+     "nom": "Lyle's H&L .38",
+     "type": "monde",
+     "obtention": "Dans le coffre d'une voiture, à l'intérieur d'une vieille grange au bout d'une route en cul-de-sac à Bonanza. Entre par la porte latérale.",
+     "carte": [
+      "o-unique-weapon-009"
+     ],
+     "description_en": "Antique revolver, formerly belonging to an infamous Leonida outlaw. Found in an abandoned shed in Bonanza."
+    },
+    {
+     "id": "ride-free-h-l-38",
+     "nom": "Ride Free H&L .38",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Biker Hideout » dans le comté de Leonard : un petit bâtiment sur la rive sud du lac Leonida, à l'ouest d'Ambrosia.",
+     "carte": [
+      "o-unique-weapon-022"
+     ],
+     "description_en": "Modified revolver with a textured finish, taken from the Final Chapter in a biker bar near Ambrosia."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-097"
+   ]
   },
   {
    "id": "1922",
@@ -239,7 +464,99 @@
      "carte": "o-unique-weapon-040"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "brainwasher-1992",
+     "nom": "Brainwasher 1922",
+     "type": "annexe",
+     "obtention": "Récompense de la mission secrète « Project Rumba » (lavage de cerveau) dans le bunker de Big Pine : après avoir tué le président Russo et quitté le programme, il se trouve à côté de la télévision de la salle de lavage de cerveau.",
+     "carte": [
+      "o-unique-weapon-071"
+     ]
+    },
+    {
+     "id": "brians-1992",
+     "nom": "Brian's 1922",
+     "type": "histoire",
+     "obtention": "Dans un garage de Hamlet, à côté de la voiture d'origine de Jason. Le garage ne s'ouvre qu'après la fin de l'histoire principale.",
+     "carte": [
+      "o-unique-weapon-087"
+     ],
+     "description_en": "Well-used custom pistol belonging to Brian. Found in the back of a ventilation business in Hamlet."
+    },
+    {
+     "id": "deadringer-1992",
+     "nom": "Deadringer 1922",
+     "type": "monde",
+     "obtention": "Par terre dans un mobil-home sur la rive sud de la rivière Moreau, dans l'est du comté de Lummox.",
+     "carte": [
+      "o-weapon-spawn-066",
+      "o-unique-weapon-077"
+     ],
+     "description_en": "Engraved silver pistol, found at the site of an ill-fated drug deal in a trailer in Lummox County."
+    },
+    {
+     "id": "marthas-1992",
+     "nom": "Martha's 1922",
+     "type": "monde",
+     "obtention": "Dans la cheminée de la cabane abandonnée de l'Outlaw à Moreau : entre par la cave côté sud-est et monte l'escalier jusqu'à la pièce principale.",
+     "carte": [
+      "o-weapon-spawn-067"
+     ],
+     "description_en": "Antique pistol that once belonged to a notorious Leonida outlaw. Found in a decaying cabin in Moreau."
+    },
+    {
+     "id": "money-bag-1992",
+     "nom": "Money Bag 1922",
+     "type": "monde",
+     "obtention": "Sur le canapé d'un mobil-home sur la rive sud de la rivière Moreau, dans l'est du comté de Lummox.",
+     "carte": [
+      "o-weapon-spawn-066"
+     ],
+     "description_en": "Engraved pistol, taken from a drug deal gone bad in a remote Lummox County trailer."
+    },
+    {
+     "id": "montys-1992",
+     "nom": "Monty's 1922",
+     "type": "histoire",
+     "obtention": "À ramasser par terre dans la salle photo pendant la mission principale « The Missing Link ». Si tu le rates, reviens plus tard : il est dans le jardin, près des marches de la piscine.",
+     "carte": [
+      "o-unique-weapon-091"
+     ]
+    },
+    {
+     "id": "rauls-1992",
+     "nom": "Raul's 1922",
+     "type": "histoire",
+     "obtention": "Sur la table du bureau de Raul, à l'étage de son garage de préparation des braquages à Stockyard. Il y apparaît au chapitre 5 et y reste après l'histoire principale.",
+     "carte": [
+      "o-unique-weapon-086"
+     ],
+     "description_en": "High-end custom sidearm owned by Raul. Recovered from his planning room in Stockyard."
+    },
+    {
+     "id": "russos-1992",
+     "nom": "Russo's 1922",
+     "type": "annexe",
+     "obtention": "Dans le coffre-fort du bunker de Sharktooth Island, pendant la série de quêtes secrète des bunkers du président Russo : c'est le pistolet personnel du président Russo.",
+     "carte": [
+      "o-unique-weapon-040"
+     ]
+    },
+    {
+     "id": "the-silver-1922",
+     "nom": "The Silver 1922",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Big Shots.",
+     "boutique": "Big Shots",
+     "carte": [
+      "o-ammu-nation-010",
+      "o-unique-weapon-067"
+     ],
+     "description_en": "Silver pistol with a unique grip. Purchased at Big Shots in Hamlet."
+    }
+   ]
   },
   {
    "id": "akulus",
@@ -247,7 +564,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -266,7 +584,41 @@
      "carte": "o-weapon-spawn-073"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Scorpio",
+    "modele_reel": "Taurus Raging Hunter",
+    "chargeur": 6,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Revolver lourd au pouvoir d'arrêt plus que suffisant. Fabriqué par Scorpio.",
+    "prix_releve": 3000,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "kingfishers-akulus",
+     "nom": "Kingfishers Akulus",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Sunrise RV Park », au nord du lac Cottonmouth et au nord-ouest de Key Lento et de Gambit Bay.",
+     "carte": [
+      "o-weapon-spawn-073"
+     ],
+     "description_en": "Scoped revolver stolen from the Kingfishers at a camp in Pelican Valley. Comes with a unique swamp camo finish."
+    },
+    {
+     "id": "swamp-bait-akulus",
+     "nom": "Swamp Bait Akulus",
+     "type": "monde",
+     "obtention": "Par terre dans le plus grand bâtiment au bord de l'eau, dans le marais au sud-ouest de Hamlet.",
+     "carte": [
+      "o-weapon-spawn-055"
+     ],
+     "description_en": "Heavy revolver with a customized grip, discovered at the scene of an ill-fated hunting trip in Pelican Valley."
+    }
+   ]
   },
   {
    "id": "drx",
@@ -274,7 +626,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -293,7 +646,43 @@
      "carte": "o-unique-weapon-064"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Schlamm",
+    "modele_reel": "Smith & Wesson M&P 2.0",
+    "chargeur": 17,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet moderne et voyant fabriqué par Schlamm. Prêt à tout.",
+    "prix_releve": 2100,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "rogue-alpha-drx",
+     "nom": "Rogue Alpha DRX",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Quickscope.",
+     "boutique": "Quickscope",
+     "carte": [
+      "o-ammu-nation-017",
+      "o-unique-weapon-064"
+     ],
+     "description_en": "Custom pistol with optics, purchased at Quickscope in Downtown."
+    },
+    {
+     "id": "the-patriarch-drx",
+     "nom": "The Patriarch DRX",
+     "type": "monde",
+     "obtention": "Sous l'eau, à côté d'une voiture engloutie dans le sud-ouest du réservoir de Kalaga : repère les bagages éparpillés sur la rive, puis plonge au-delà des algues.",
+     "carte": [
+      "o-unique-weapon-008"
+     ],
+     "description_en": "Heavily modified custom pistol. Discovered at a car wreck at Kalaga Reservoir."
+    }
+   ]
   },
   {
    "id": "es9",
@@ -320,7 +709,42 @@
      "carte": "o-unique-weapon-066"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "duval-signature-es9",
+     "nom": "Duval Signature ES9",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate de GTA 6.",
+     "description_en": "Availability unconfirmed. Classic pistol with a custom grip and Jason's name engraved. Ultimate Edition reward."
+    },
+    {
+     "id": "quarter-mile-es9",
+     "nom": "Quarter Mile ES9",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Chatfield Storage & Logistics » sur Waxman Island, à l'est du centre-ville de Vice City.",
+     "carte": [
+      "o-unique-weapon-003"
+     ],
+     "description_en": "One-off suppressed pistol. Stolen from a group of car thieves operating out of Waxman Island."
+    },
+    {
+     "id": "sand-storm-es9",
+     "nom": "Sand Storm ES9",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Big Shots.",
+     "boutique": "Big Shots",
+     "carte": [
+      "o-ammu-nation-010",
+      "o-unique-weapon-066"
+     ],
+     "description_en": "Custom tactical pistol with a subtle American flag design. Purchased at Big Shots in Hamlet."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-142",
+    "o-weapon-spawn-205"
+   ]
   },
   {
    "id": "es18",
@@ -328,7 +752,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -343,16 +768,54 @@
      "carte": "o-unique-weapon-044"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Girardi",
+    "modele_reel": "Beretta 92FS (modifié en Beretta 93R)",
+    "chargeur": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet-mitrailleur à rafales, peu courant, fabriqué par Girardi. La vitesse, avec le contrôle.",
+    "prix_releve": 1550,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "the-guardian-es18",
+     "nom": "The Guardian ES18",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Saber Shipping Yard » à Little Cuba, Vice City.",
+     "carte": [
+      "o-unique-weapon-044"
+     ],
+     "description_en": "Flashy burst fire pistol with an engraved gold and silver design. Taken from the Guardia Brothers at a boatyard in Little Cuba."
+    }
+   ]
   },
   {
    "id": "flasher",
    "nom": "Flasher",
    "famille": "Pistolets et revolvers",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Arras",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-068",
+    "o-weapon-spawn-082"
+   ]
   },
   {
    "id": "k17",
@@ -391,7 +854,67 @@
      "carte": "o-unique-weapon-092"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "caminos-signature-k17",
+     "nom": "Caminos Signature K17",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate de GTA 6.",
+     "description_en": "Availability unconfirmed. Custom pistol with a unique grip featuring Lucia's name. Ultimate Edition reward."
+    },
+    {
+     "id": "dwnplys-k17",
+     "nom": "DWNPLY's K17",
+     "type": "histoire",
+     "obtention": "À prendre pendant la mission principale « Headliners » (chapitre 4) : après le combat contre DWNPLY, réponds oui quand Dre'Quan te propose de rester, puis passe derrière la cabine du DJ jusqu'à la réserve à gauche de l'escalier.",
+     "carte": [
+      "o-unique-weapon-092"
+     ]
+    },
+    {
+     "id": "ejs-k17",
+     "nom": "EJ's K17",
+     "type": "annexe",
+     "obtention": "À côté du corps du pilote de terre EJ, près de la voie ferrée de Manifest Canyon, après la mission de Billy « Twist Wrist, Smash, Grab ».",
+     "carte": [
+      "o-unique-weapon-084"
+     ],
+     "description_en": "Personalized pistol belonging to dirt racer EJ. Found by his body near some railroad tracks in Manifest Canyon."
+    },
+    {
+     "id": "nite-raptor-k17",
+     "nom": "Nite Raptor K17",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Black Eagle.",
+     "boutique": "Black Eagle",
+     "carte": [
+      "o-ammu-nation-018",
+      "o-unique-weapon-065"
+     ],
+     "description_en": "Versatile pistol purchased at Black Eagle in Balsero, with a custom wrap displaying their own branding."
+    },
+    {
+     "id": "ptt-youngin-k17",
+     "nom": "PTT Youngin$ K17",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Kamar Devon Community Center » à Southside, juste au nord du sud du comté de Vice-Dale.",
+     "carte": [
+      "o-unique-weapon-004"
+     ],
+     "description_en": "Pistol with a unique, graffiti-inspired design. Taken from PTT Youngin$ at a community center in Southside."
+    },
+    {
+     "id": "san4san-k17",
+     "nom": "San4San K17",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Sound4Sound Studio » à Stockyard, à l'extrémité nord de Vice City.",
+     "carte": [
+      "o-unique-weapon-005"
+     ],
+     "description_en": "Custom pistol with an urban camo design, found at the Sound4Sound recording studio in Stockyard."
+    }
+   ]
   },
   {
    "id": "k17-mcd",
@@ -399,7 +922,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -418,7 +942,41 @@
      "carte": "o-unique-weapon-089"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Klose",
+    "modele_reel": "Glock 17 (conversion tir automatique)",
+    "chargeur": 24,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet Klose modifié pour le tir automatique. Idéal pour le tir de suppression.",
+    "prix_releve": 1700,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "dumpster-k17-mcd",
+     "nom": "Dumpster K17 MCD",
+     "type": "evenement",
+     "obtention": "Cadeau de l'avocat qui vit dans une benne à ordures : à votre troisième rencontre, donne-lui de la drogue et il te donne cette arme.",
+     "carte": [
+      "o-unique-weapon-089"
+     ],
+     "description_en": "Full-auto pistol covered in conspiracy theories. A gift from a man living in a dumpster."
+    },
+    {
+     "id": "stoner-k17-mcd",
+     "nom": "Stoner K17 MCD",
+     "type": "monde",
+     "obtention": "Sur la table de nuit, à droite du lit, dans la chambre 115 du Big Day Motel, près de l'US-35 juste au nord d'Ambrosia.",
+     "carte": [
+      "o-unique-weapon-007"
+     ],
+     "description_en": "Unique full-auto pistol taken from some confused junkies in an Ambrosia motel room."
+    }
+   ]
   },
   {
    "id": "kalinga-50",
@@ -426,7 +984,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -435,7 +994,52 @@
      "carte": "o-ammu-nation-021"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Fairview",
+    "modele_reel": "hybride FK BRNO et Desert Eagle",
+    "chargeur": 7,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet lourd fabriqué par Fairview. Bien plus puissant que son gabarit ne le laisse croire.",
+    "prix_releve": 3100,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "black-eagle-import-kalinga",
+     "nom": "Black Eagle Import Kalinga .50",
+     "type": "monde",
+     "obtention": "Dans le coffre-fort du bureau situé à l'angle avant de l'entrepôt Black Eagle, à côté de la boutique Black Eagle à Balsero. Le bureau est fermé par un digicode ; le code du coffre s'affiche sur l'écran de connexion de l'ordinateur du bureau.",
+     "carte": [
+      "o-weapon-spawn-050"
+     ]
+    },
+    {
+     "id": "convict-kalinga-50",
+     "nom": "Convict Kalinga .50",
+     "type": "monde",
+     "obtention": "Sous terre, à la grange des prisonniers évadés, au bout du tunnel effondré, à côté d'un prisonnier mort.",
+     "carte": [
+      "o-weapon-spawn-051"
+     ],
+     "description_en": "Modified heavy pistol used in a failed jailbreak. Discovered in a collapsed tunnel near Leonida State Prison."
+    },
+    {
+     "id": "gils-kalinga-50",
+     "nom": "Gil's Kalinga .50",
+     "type": "histoire",
+     "obtention": "Récompense pour l'ouverture du coffre d'entraînement à la fin de la mission principale « Safe Word ».",
+     "carte": [
+      "o-unique-weapon-096"
+     ]
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-213"
+   ]
   },
   {
    "id": "morgan",
@@ -444,7 +1048,32 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes",
+   "preuve": "GTA Wiki : description du site officiel de GTA VI, accessoires et prix relevés en jeu, deux variantes de l'Édition Ultimate.",
+   "fiche": {
+    "modifiable": "oui",
+    "source": "gtawiki-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "jason-morgan",
+     "nom": "Morgan de Jason",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate.",
+     "carte": [],
+     "source": "gtawiki-armes"
+    },
+    {
+     "id": "lucia-morgan",
+     "nom": "Morgan de Lucia",
+     "type": "edition",
+     "obtention": "Exclusif à l'Édition Ultimate.",
+     "carte": [],
+     "source": "gtawiki-armes"
+    }
+   ]
   },
   {
    "id": "mustang-357",
@@ -467,7 +1096,35 @@
      "carte": "o-weapon-spawn-078"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "couch-potato-mustang-357",
+     "nom": "Couch Potato Mustang .357",
+     "type": "monde",
+     "obtention": "Caché dans un canapé suspendu à un arbre devant un mobil-home de Tanglewood Ln., à Port Gellhorn : tire sur les cordes pour le faire tomber, puis assieds-toi sur le canapé pour trouver le revolver.",
+     "carte": [
+      "o-weapon-spawn-078"
+     ],
+     "description_en": "Well-worn revolver, repaired with tape by a previous owner. Discovered in an old couch in Port Gellhorn."
+    },
+    {
+     "id": "honky-tonk-mustang-357",
+     "nom": "Honky Tonk Mustang .357",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Phil’s Ammu-Nation.",
+     "boutique": "Phil's Ammu-Nation",
+     "carte": [
+      "ammu-phil"
+     ],
+     "description_en": "Powerful revolver with a subtle patriotic design, purchased at Phil's Ammu-Nation in Southside."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-087",
+    "o-weapon-spawn-140",
+    "o-weapon-spawn-214"
+   ]
   },
   {
    "id": "nipper-38",
@@ -502,7 +1159,68 @@
      "carte": "o-unique-weapon-083"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "assassin-nipper-38",
+     "nom": "Assassin Nipper .38",
+     "type": "monde",
+     "obtention": "Dans une petite trappe au plancher d'un bateau naufragé, au bord sud-est des Permit Keys, à l'est de la base aérienne de Mile Zero. Il fait partie de l'énigme du bateau espion.",
+     "description_en": "Suppressed pistol found in a wrecked boat in Permit Keys. Connected to a political assassination.",
+     "carte": [
+      "o-weapon-spawn-002"
+     ]
+    },
+    {
+     "id": "low-point-nipper-38",
+     "nom": "Low Point Nipper .38",
+     "type": "monde",
+     "obtention": "Dans un conduit de ventilation sur le toit en face de la boutique Payday Loans, à Little Cuba. Seule Lucia peut le ramasser.",
+     "carte": [
+      "o-unique-weapon-083"
+     ],
+     "description_en": "Beat-up pistol used by Lucia to rob a payday loans store in Little Cuba. Recovered from a rooftop vent."
+    },
+    {
+     "id": "mahi-nipper-38",
+     "nom": "Mahi Nipper .38",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Chuck’s Tackle & Shot.",
+     "boutique": "Chuck’s Tackle & Shot",
+     "carte": [
+      "o-ammu-nation-006",
+      "o-unique-weapon-047"
+     ],
+     "description_en": "Pistol with a distinctive fish-themed wrap. Purchased at Chuck's Tackle & Shot in Key Lento."
+    },
+    {
+     "id": "turnt-nipper-38",
+     "nom": "Turnt Nipper .38",
+     "type": "monde",
+     "obtention": "Sur le siège d'un paratrike accidenté, coincé dans un arbre à Bobcat Bight, à la pointe nord de Bobcat Bay, à l'ouest du comté de North Mariana.",
+     "carte": [
+      "o-weapon-spawn-076"
+     ],
+     "description_en": "Unique compact pistol with energy drink branding, found at the site of a paraglider crash in Bobcat Bight."
+    },
+    {
+     "id": "zodiac-nipper-38",
+     "nom": "Zodiac Nipper .38",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Ocean Beach Lab » à Ocean City.",
+     "carte": [
+      "o-weapon-spawn-064"
+     ],
+     "description_en": "Custom pistol with a stellar-themed design. Found in a hidden ecstasy lab in Ocean Beach."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-031",
+    "o-weapon-spawn-119",
+    "o-weapon-spawn-134",
+    "o-weapon-spawn-206",
+    "o-weapon-spawn-220"
+   ]
   },
   {
    "id": "shocker",
@@ -519,7 +1237,8 @@
    "famille": "Pistolets et revolvers",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -534,6 +1253,38 @@
      "nom": "Iron & Oak WCR-1",
      "carte": "o-unique-weapon-063"
     }
+   ],
+   "fiche": {
+    "classe": "Arme de poing",
+    "fabricant": "Wortham",
+    "modele_reel": "Smith & Wesson Model 642",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Petit revolver à canon court fabriqué par Wortham. Facile à dissimuler.",
+    "prix_releve": 600,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "iron-oak-wcr-1",
+     "nom": "Iron & Oak WCR1",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Iron & Oak.",
+     "boutique": "Iron & Oak",
+     "carte": [
+      "o-ammu-nation-004",
+      "o-unique-weapon-063"
+     ],
+     "description_en": "Custom revolver with a striking paint job and a unique grip, purchased at Iron & Oak in Stockyard."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-079",
+    "o-weapon-spawn-156",
+    "o-weapon-spawn-160",
+    "o-weapon-spawn-242"
    ]
   },
   {
@@ -565,7 +1316,45 @@
      "carte": "o-unique-weapon-078"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "cpd-moreland-850",
+     "nom": "CPD Moreland 850",
+     "type": "annexe",
+     "obtention": "Dans le coffre d'une voiture de police pendant la mission secrète « By Invitation Only » à Capri : obtiens 1 ou 2 étoiles de recherche auprès de la police de Capri, rends-toi, puis évade-toi des cellules et prends-le en fuyant.",
+     "carte": [
+      "o-unique-weapon-078",
+      "o-unique-weapon-097"
+     ],
+     "description_en": "High-end custom shotgun belonging to the Capri police department, taken from a group of crooked cops at a large residence."
+    },
+    {
+     "id": "gutterball-moreland-850",
+     "nom": "Gutterball Moreland 850",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Kingpin Bowling », dans le bowling abandonné du sud de Port Gellhorn.",
+     "carte": [
+      "o-unique-weapon-002"
+     ],
+     "description_en": "Unique pump-action shotgun with a custom design, stolen from Kolt & Associates at a bowling alley in Port Gellhorn."
+    },
+    {
+     "id": "watcher-pro-moreland-850",
+     "nom": "Watcher Pro Moreland 850",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Tactical Outlet Guns.",
+     "boutique": "Tactical Outlet Guns",
+     "carte": [
+      "o-ammu-nation-022",
+      "o-unique-weapon-059"
+     ],
+     "description_en": "Heavily modded pump-action shotgun, purchased at Tactical Outlet Guns in Belville."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-182"
+   ]
   },
   {
    "id": "gorse-425",
@@ -573,7 +1362,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -588,7 +1378,57 @@
      "carte": "o-unique-weapon-026"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Fortune & Son",
+    "modele_reel": "Remington 870 (canon court)",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe court de Fortune & Son. Idéal pour l'autodéfense.",
+    "prix_releve": 850,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "basher-gorse-425",
+     "nom": "Basher Gorse 425",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Pawn & Gun, à Port Gellhorn.",
+     "boutique": "Pawn & Gun",
+     "carte": [
+      "pawn-gun"
+     ],
+     "description_en": "Worn shotgun showing signs of heavy use. Purchased at Pawn & Gun in Port Gellhorn."
+    },
+    {
+     "id": "san4san-gorse-425",
+     "nom": "San4San Gorse 425",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Parlor Apartments » à Rockridge, en face du Rockridge Blood Center.",
+     "carte": [
+      "o-unique-weapon-026"
+     ],
+     "description_en": "Custom shotgun with a rose gold design, taken from San4San at an apartment building in Rockridge."
+    },
+    {
+     "id": "smuggler-gorse-425",
+     "nom": "Smuggler Gorse 425",
+     "type": "monde",
+     "obtention": "Dans un bateau de contrebandiers abandonné, échoué sur un îlot à l'est de la base aérienne de Mile Zero, dans les Permit Keys.",
+     "description_en": "Unique shotgun discovered by a wrecked smuggler boat in Permit Keys. Decorated with a La Polilla Negra livery.",
+     "carte": [
+      "o-weapon-spawn-003"
+     ]
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-145",
+    "o-weapon-spawn-188",
+    "o-weapon-spawn-231"
+   ]
   },
   {
    "id": "longshot",
@@ -596,7 +1436,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -611,7 +1452,36 @@
      "carte": "o-unique-weapon-046"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Mason & Keen",
+    "modele_reel": "Beretta DT11",
+    "chargeur": 2,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de chasse britannique de Mason & Keen. Élégant et raffiné.",
+    "prix_releve": 1425,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "woodhatch-longshot",
+     "nom": "Woodhatch Longshot",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Woodhatch.",
+     "boutique": "Woodhatch",
+     "carte": [
+      "o-ammu-nation-009",
+      "o-unique-weapon-046"
+     ],
+     "description_en": "Custom double-barrelled shotgun with blue highlights, purchased from Woodhatch in Capri."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-237"
+   ]
   },
   {
    "id": "shortstraw",
@@ -619,7 +1489,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -634,7 +1505,31 @@
      "carte": "o-unique-weapon-027"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Mason & Keen",
+    "modele_reel": "Beretta DT11 (scié)",
+    "chargeur": 2,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de chasse Mason & Keen scié, modifié pour le combat rapproché.",
+    "prix_releve": 1625,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "final-chapter-shortstraw",
+     "nom": "Final Chapter Shortstraw",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Hog Stars Garage » à Ambrosia, près du Pay 'N' Spray.",
+     "carte": [
+      "o-unique-weapon-027"
+     ],
+     "description_en": "Beautifully engraved sawed-off shotgun, taken from the Final Chapter in a garage in Ambrosia."
+    }
+   ]
   },
   {
    "id": "drifter",
@@ -657,7 +1552,30 @@
      "carte": "o-unique-weapon-010"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "darknite-drifter",
+     "nom": "Darknite Drifter",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Gellhorn Outfitters.",
+     "boutique": "Gellhorn Outfitters",
+     "carte": [
+      "o-ammu-nation-023"
+     ],
+     "description_en": "Side-by-side shotgun with promotional John Samuels liquor branding. Purchased at Gellhorn Outfitters."
+    },
+    {
+     "id": "dirty-drifter",
+     "nom": "Dirty Drifter",
+     "type": "monde",
+     "obtention": "Dans le coffre d'une voiture bleue prise dans une coulée de boue, juste à côté de la route côtière à Bonanza.",
+     "carte": [
+      "o-unique-weapon-010"
+     ],
+     "description_en": "One-off hunting shotgun with a bespoke design, discovered in a car buried by a mudslide in Bonanza."
+    }
+   ]
   },
   {
    "id": "hobo",
@@ -665,7 +1583,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -680,7 +1599,46 @@
      "carte": "o-unique-weapon-058"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Shrewsbury",
+    "modele_reel": "fusil juxtaposé à deux canons (scié)",
+    "chargeur": 2,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de chasse Shrewsbury modifié. Scié, assez court pour viser dans les espaces étroits.",
+    "prix_releve": 1325,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "backdoor-hobo",
+     "nom": "Backdoor Hobo",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Zenon’s Pawn Shop.",
+     "boutique": "Prêteur sur gages Zenon’s",
+     "carte": [
+      "o-ammu-nation-019",
+      "o-unique-weapon-058"
+     ],
+     "description_en": "Sawed-off shotgun haphazardly repaired with electrical tape. Purchased at Zenon's Pawn Shop in La Perle."
+    },
+    {
+     "id": "marabunta-grande-hobo",
+     "nom": "Marabunta Grande Hobo",
+     "type": "evenement",
+     "obtention": "Dans l'entrepôt derrière le prêteur sur gages de Hamlet. Il semble n'apparaître que pendant l'événement aléatoire de prise d'otage du magasin, quand des membres du gang M7 torturent le gérant.",
+     "description_en": "Delicately engraved sawed-off shotgun, taken from a couple of M7 guys in a warehouse in Hamlet.",
+     "carte": [
+      "o-weapon-spawn-006"
+     ]
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-204"
+   ]
   },
   {
    "id": "az1200",
@@ -688,7 +1646,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -703,7 +1662,33 @@
      "carte": "o-unique-weapon-057"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Girardi",
+    "modele_reel": "Beretta A391 Xtrema 2",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe semi-automatique produit par Girardi. Excelle dans la puissance soutenue.",
+    "prix_releve": 2300,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "nitepower-az1200",
+     "nom": "Nitepower AZ1200",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Black Eagle.",
+     "boutique": "Black Eagle",
+     "carte": [
+      "o-ammu-nation-018",
+      "o-unique-weapon-057"
+     ],
+     "description_en": "Powerful custom shortgun covered in Black Eagle branding, purchased from their store in Balsero."
+    }
+   ]
   },
   {
    "id": "verro",
@@ -711,7 +1696,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -726,7 +1712,31 @@
      "carte": "o-unique-weapon-028"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Girardi",
+    "modele_reel": "Beretta A391 (canon court, sans crosse)",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe semi-automatique court. Compact, léger et dévastateur.",
+    "prix_releve": 2700,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "throttler-verro",
+     "nom": "Throttler Verro",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Farm Fix Meth Lab » au nord de Belville, au sud du lac Leonida.",
+     "carte": [
+      "o-unique-weapon-028"
+     ],
+     "description_en": "Eye-catching custom shotgun with a unique livery, stolen from a Final Chapter meth operation near Bellville."
+    }
+   ]
   },
   {
    "id": "super400",
@@ -734,7 +1744,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -753,7 +1764,46 @@
      "carte": "o-unique-weapon-056"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Girardi",
+    "modele_reel": "Benelli M4 Super 90",
+    "chargeur": 7,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe tactique semi-automatique de Girardi. Apprécié des militaires.",
+    "prix_releve": 2825,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "bruiser-super400",
+     "nom": "Bruiser Super400",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Vice City Gun & Pawn.",
+     "boutique": "Vice City Gun & Pawn",
+     "carte": [
+      "o-ammu-nation-003",
+      "o-unique-weapon-056"
+     ],
+     "description_en": "Tactical shotgun with a wooden furniture, used but in great condition. Purchased at Vice City Gun & Pawn in Rockridge."
+    },
+    {
+     "id": "hostile-super400",
+     "nom": "Hostile Super400",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Mill Station Radar Base » à Grassrivers, au nord de Watson Bay.",
+     "carte": [
+      "o-unique-weapon-029"
+     ],
+     "description_en": "Custom semi-automatic shotgun with a unique graffiti-inspired wrap. Taken from a drug lab hidden in a derelict building in Grassrivers."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-022"
+   ]
   },
   {
    "id": "kvga-12",
@@ -761,7 +1811,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -776,7 +1827,31 @@
      "carte": "o-unique-weapon-030"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Kozlov",
+    "modele_reel": "Saiga 12K",
+    "chargeur": 8,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe entièrement automatique de Kozlov. Tire presque aussi vite qu'un fusil d'assaut.",
+    "prix_releve": 3650,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "final-chapter-kvga-12",
+     "nom": "Final Chapter KVGA-12",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Irons Building Supply » à Ambrosia, au sud-ouest du lac Leonida.",
+     "carte": [
+      "o-unique-weapon-030"
+     ],
+     "description_en": "Fully-automatic shotgun customized with a Final Chapter livery. Taken from a warehouse in Ambrosia."
+    }
+   ]
   },
   {
    "id": "comshot-12",
@@ -784,7 +1859,8 @@
    "famille": "Fusils à pompe",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -803,7 +1879,44 @@
      "carte": "o-unique-weapon-070"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil à pompe",
+    "fabricant": "Goodwin",
+    "modele_reel": "Franchi SPAS-12",
+    "chargeur": 7,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil à pompe semi-automatique robuste fabriqué par Goodwin. Parfait pour nettoyer un bâtiment.",
+    "prix_releve": 3825,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "hellspawn-comshot-12",
+     "nom": "Hellspawn Comshot 12",
+     "type": "annexe",
+     "obtention": "Récompense de la mission secrète « Defeat Satan » : bats Satan en enfer, puis ramasse-le à côté du trône, au camping du nord du comté de Kelly.",
+     "carte": [
+      "o-unique-weapon-006"
+     ],
+     "description_en": "Grotesque combat shotgun with a flesh-themed design. A souvenir from a strange experience with some Satanists."
+    },
+    {
+     "id": "unpacked-comshot-12",
+     "nom": "Unpacked Comshot 12",
+     "type": "monde",
+     "obtention": "Dans une maison de la côte nord-ouest de Key Lento : monte l'escalier extérieur, entre de force au premier étage et va dans la chambre du fond. Le fusil est appuyé contre le mur derrière la porte de la salle de bain attenante.",
+     "carte": [
+      "o-unique-weapon-070"
+     ],
+     "description_en": "Heavily modified assault shotgun, mislaid by its owner in a suburban residence in Key Lento."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-012"
+   ]
   },
   {
    "id": "type-9",
@@ -811,7 +1924,8 @@
    "famille": "Mitraillettes",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -830,7 +1944,53 @@
      "carte": "o-unique-weapon-060"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Mitraillette",
+    "fabricant": "Zhang Wu",
+    "modele_reel": "Intratec TEC-DC9",
+    "chargeur": 10,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet-mitrailleur produit en série par Zhang Wu. Petit mais mortel, surtout à courte portée.",
+    "prix_releve": 1100,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "conspiracist-type-9",
+     "nom": "Conspiracist Type 9",
+     "type": "monde",
+     "obtention": "Sur la table d'une armurerie souterraine, sous une trappe dans un mobil-home de Balsero, au sud-ouest du stand de tir Griffin.",
+     "description_en": "One-of-a-kind machine pistol with a cartoonish design. Found in a secret bunker under a scrapyard in Balsero.",
+     "carte": [
+      "o-weapon-spawn-028"
+     ]
+    },
+    {
+     "id": "marabunta-grande-type-9",
+     "nom": "Marabunta Grande Type 9",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Weed Grow » dans l'est du comté de Lummox, sur la rive nord-est du lac Tallaloko.",
+     "carte": [
+      "o-unique-weapon-023"
+     ],
+     "description_en": "Unique, gold-plated machine pistol. Stolen from M7 at a large weed farm near Lake Tallaloko."
+    },
+    {
+     "id": "neon-sunset-type-9",
+     "nom": "Neon Sunset Type 9",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Vice City Firearms.",
+     "boutique": "Vice City Firearms",
+     "carte": [
+      "o-ammu-nation-013",
+      "o-unique-weapon-060"
+     ],
+     "description_en": "One-off machine pistol with Leonida pride to spare. Purchased from Vice City Firearms in Salton."
+    }
+   ]
   },
   {
    "id": "vf5",
@@ -857,7 +2017,39 @@
      "carte": "o-unique-weapon-080"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "crabshack-vf5",
+     "nom": "Crabshack VF5",
+     "type": "monde",
+     "obtention": "Dans une cabane à bateaux d'un poste de recherche abandonné à Pelican Valley : ouvre la porte depuis la passerelle avec le code 0212.",
+     "description_en": "One-off SMG discovered near a mutilated corpse at a research outpost deep in Pelican Valley. Covered in bloodstains.",
+     "carte": [
+      "o-weapon-spawn-024"
+     ]
+    },
+    {
+     "id": "guardia-brothers-vf5",
+     "nom": "Guardia Brothers VF5",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Saber Shipping Facility » à Balsero, à l'est du quartier, au bord de la rivière face à Rockridge.",
+     "carte": [
+      "o-weapon-spawn-060"
+     ],
+     "description_en": "One-of-a-kind SMG with a pink camo wrap. Stolen from a Guardia Brothers operation at a shipping facility in Balsero."
+    },
+    {
+     "id": "midlife-crisis-vf5",
+     "nom": "Midlife Crisis VF5",
+     "type": "evenement",
+     "obtention": "Dans une mallette à l'arrière d'une camionnette qui n'apparaît que lors de l'événement nocturne de l'avion de drogue, quand un avion atterrit sur cette piste du comté de Kelly pour commercer avec les bikers Final Chapter : viens de nuit.",
+     "carte": [
+      "o-unique-weapon-080"
+     ],
+     "description_en": "Custom SMG with a unique design. Taken from a smuggling operation at an airstrip in Kelly County."
+    }
+   ]
   },
   {
    "id": "vf5c",
@@ -865,7 +2057,8 @@
    "famille": "Mitraillettes",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -874,7 +2067,31 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Mitraillette",
+    "fabricant": "Vom Feuer",
+    "modele_reel": "Century Arms AP5-M",
+    "chargeur": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Version compacte du Vom Feuer VF5. Plus courte, mais tout aussi emblématique.",
+    "prix_releve": 2600,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "scrapper-vf5c",
+     "nom": "Scrapper VF5C",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « La Cascara Motel » à Port Gellhorn, au bord de Draper Bay, au sud-ouest de Gellhorn Outfitters.",
+     "description_en": "Heavily-worn suppressed SMG covered in crude graffiti. Stolen from Kolt & Associates at a derelict hotel in Port Gellhorn.",
+     "carte": [
+      "o-gang-operation-006"
+     ]
+    }
+   ]
   },
   {
    "id": "w-10",
@@ -909,7 +2126,68 @@
      "carte": "o-unique-weapon-094"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "bae-luxs-w-10",
+     "nom": "Bae-Luxe's W-10",
+     "type": "histoire",
+     "obtention": "Récompense de la mission principale « Photo/Shoot » (chapitre 4).",
+     "description_en": "One-off SMG with a pink zebra print design. Used by Bae-Luxe in the Real Dimez' music video at a Tequesta high-rise."
+    },
+    {
+     "id": "chromium-w-10",
+     "nom": "Chromium W-10",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « La Perle Trap House » à La Perle, au nord de Vice City.",
+     "carte": [
+      "o-weapon-spawn-057"
+     ],
+     "description_en": "Chrome-plated, suppressed SMG taken from San4San at a suburban home in La Perle."
+    },
+    {
+     "id": "little-friend-w-10",
+     "nom": "Little Friend W-10",
+     "type": "monde",
+     "obtention": "Dans une chambre du premier étage du Sunlite Motel, près de Shore Drive à Ocean Beach (escalier sous l'auvent rouge). La porte ne s'ouvre qu'après une courte scène : interagis avec elle entre midi et 13 h environ.",
+     "carte": [
+      "o-unique-weapon-011"
+     ],
+     "description_en": "Classic suppressed SMG, discovered at a gruesome crime scene at a motel in Ocean Beach."
+    },
+    {
+     "id": "moneymaker-w-10",
+     "nom": "Moneymaker W-10",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Tequesta Guns & Ammo.",
+     "boutique": "Tequesta Guns & Ammo",
+     "carte": [
+      "o-ammu-nation-012",
+      "o-unique-weapon-061"
+     ],
+     "description_en": "Unique SMG with a pinstripe design and a golden barrel, purchased at Tequesta Guns & Ammo."
+    },
+    {
+     "id": "roxys-w-10",
+     "nom": "Roxy's W-10",
+     "type": "histoire",
+     "obtention": "Récompense de la mission principale « Photo/Shoot » (chapitre 4).",
+     "description_en": "Custom SMG in glittering pink leopard print, used by Roxy for the Real Dimez' video shoot in Tequesta."
+    },
+    {
+     "id": "tyrones-w-10",
+     "nom": "Tyrone's W-10",
+     "type": "annexe",
+     "obtention": "Cadeau de Tyrone pour avoir démantelé l'opération Kitty Litter : après « Spin On This », Jason peut le récupérer chez Tyrone dans « Collect Tyrone's Gift ».",
+     "carte": [
+      "o-unique-weapon-094"
+     ],
+     "description_en": "Tyrone's modified, gold-plated SMG. Gifted in return for helping take out a rival operation."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-215"
+   ]
   },
   {
    "id": "dsg",
@@ -936,7 +2214,34 @@
      "carte": "o-unique-weapon-049"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "eris-fresh-dsg",
+     "nom": "Eris Fresh DSG",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Illegal Goods Store », à l'extrémité nord de Southside, à Vice City.",
+     "carte": [
+      "o-unique-weapon-024"
+     ],
+     "description_en": "Availability unconfirmed. Burst fire SMG with a custom Eris wrap, taken from PTT Youngin$ at a Southside warehouse. Ultimate Edition reward."
+    },
+    {
+     "id": "pocketblast-dsg",
+     "nom": "Pocketblast DSG",
+     "type": "defi",
+     "obtention": "Vendu uniquement au stand de tir Griffin, une fois l'or obtenu à tous les défis du Griffin Range.",
+     "boutique": "Griffin Shooting Range",
+     "carte": [
+      "o-shooting-range-014",
+      "o-unique-weapon-049"
+     ],
+     "description_en": "Suppressed burst fire SMG with a one-off design, purchased at Griffin Shooting Range."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-022"
+   ]
   },
   {
    "id": "dw9",
@@ -963,6 +2268,33 @@
      "nom": "Furry DW-9",
      "carte": "o-unique-weapon-088"
     }
+   ],
+   "variantes": [
+    {
+     "id": "dazzler-dw-9",
+     "nom": "Dazzler DW-9",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Iron & Oak.",
+     "boutique": "Iron & Oak",
+     "carte": [
+      "o-ammu-nation-004",
+      "o-unique-weapon-068"
+     ],
+     "description_en": "One-off tactical SMG with a unique camo finish, purchased from Iron & Oak in Stockyard."
+    },
+    {
+     "id": "furry-dw-9",
+     "nom": "Furry DW-9",
+     "type": "annexe",
+     "obtention": "Récompense de la mission secrète « No Paws Clause » : sauve Chase le renard de la police, puis choisis l'arme plutôt que l'argent dans la planque des furries. Si tu prends les 12 500 $, tu ne pourras plus obtenir l'arme dans cette sauvegarde.",
+     "carte": [
+      "o-unique-weapon-088"
+     ],
+     "description_en": "Unique SMG gifted by some furries in return for helping them evade the authorities. Decorated with custom furry artwork."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-186"
    ]
   },
   {
@@ -971,7 +2303,8 @@
    "famille": "Mitraillettes",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -998,7 +2331,68 @@
      "carte": "o-unique-weapon-025"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Mitraillette",
+    "fabricant": "BZI",
+    "modele_reel": "IMI Uzi",
+    "chargeur": 20,
+    "chargeur_etendu": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet-mitrailleur entièrement automatique réputé, produit par BZI.",
+    "prix_releve": 1200,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "chronic-vatra",
+     "nom": "Chronic Vatra",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Industrial Weed Grow » dans le comté de North Mariana, au nord de Tola Bay et de Big Pine.",
+     "carte": [
+      "o-unique-weapon-025"
+     ],
+     "description_en": "Heavily customized SMG with a unique design. Found at a massive weed operation in North Mariana County."
+    },
+    {
+     "id": "double-cross-vatra",
+     "nom": "Double Cross Vatra",
+     "type": "monde",
+     "obtention": "Au fond du golfe de Leonida, à l'ouest de Bobcat Key (comté de Mariana). Trois corps flottant près de la surface signalent l'endroit.",
+     "carte": [
+      "o-weapon-spawn-069"
+     ],
+     "description_en": "Severely rusted SMG. Found on the ocean floor, beneath a yacht drifting off the coast of Bobcat Key."
+    },
+    {
+     "id": "kolt-associates-vatra",
+     "nom": "Kolt & Associates Vatra",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « June Warehouse » à Port Gellhorn, en face de Sarena's Bargain Store.",
+     "carte": [
+      "o-weapon-spawn-062"
+     ],
+     "description_en": "Battered SMG, decorated with stickers and graffiti. Taken from the Kolts at a garage in Port Gellhorn."
+    },
+    {
+     "id": "spangled-vatra",
+     "nom": "Spangled Vatra",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Jackson Firearms.",
+     "boutique": "Jackson Firearms",
+     "carte": [
+      "o-ammu-nation-015",
+      "o-weapon-spawn-059"
+     ],
+     "description_en": "Classic SMG, emblazoned with the stars and stripes. Purchased at Jackson Firearms in Balsero."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-146",
+    "o-weapon-spawn-183"
+   ]
   },
   {
    "id": "pd-90",
@@ -1006,7 +2400,8 @@
    "famille": "Mitraillettes",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1015,7 +2410,19 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Mitraillette",
+    "fabricant": "ADB",
+    "modele_reel": "FN P90 TR",
+    "chargeur": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Pistolet-mitrailleur compact et robuste fabriqué par AdB. Idéal pour la défense personnelle.",
+    "prix_releve": 3350,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "556",
@@ -1050,7 +2457,94 @@
      "carte": "o-unique-weapon-032"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "clunker-556",
+     "nom": "Clunker 556",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Brooks Boatworks » au nord de Port Gellhorn : dans une mallette, au bureau du premier étage du petit bâtiment à deux niveaux.",
+     "carte": [
+      "o-unique-weapon-031"
+     ],
+     "description_en": "Assault rifle stolen from Kolt & Associates at some docks in Port Gellhorn. Shortened for use in close-quarters combat."
+    },
+    {
+     "id": "cockroach-xtreme-556",
+     "nom": "Cockroach Xtreme 556",
+     "type": "monde",
+     "obtention": "Derrière une pile de papier toilette, dans un garage individuel de la cour du Sunrise Motel, à Tequesta (comté de Vice-Dale).",
+     "description_en": "Suppressed assault rifle with an urban camo wrap. Put aside in a Tequesta storage unit by a doomsday prepper.",
+     "carte": [
+      "o-weapon-spawn-037"
+     ]
+    },
+    {
+     "id": "cold-war-556",
+     "nom": "Cold War 556",
+     "type": "annexe",
+     "obtention": "Appuyé contre une caisse en bois dans la baie des véhicules du bunker de l'IAA à Big Pine (comté de North Mariana), à la fin de la série de quêtes secrète des bunkers du président Russo.",
+     "carte": [
+      "o-unique-weapon-012"
+     ],
+     "description_en": "Patched up, military-issue assault rifle discovered in a forgotten government bunker in Big Pine."
+    },
+    {
+     "id": "grx-556",
+     "nom": "GRX 556",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Leonida Carrier Warehouse », au centre de Balsero.",
+     "carte": [
+      "o-unique-weapon-032"
+     ],
+     "description_en": "Expertly-modified assault rifle with a camo wrap. Taken from a group of gunrunners operating out of a Balsero warehouse."
+    },
+    {
+     "id": "kolt-associates-556",
+     "nom": "Kolt & Associates 556",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Stash House » au nord de Port Gellhorn, un peu à l'est de Brooks Boatworks.",
+     "carte": [
+      "o-weapon-spawn-070"
+     ],
+     "description_en": "Battered custom assault rifle, stolen from a home in Port Gellhorn, formerly occupied by Kolt & Associates."
+    },
+    {
+     "id": "rauls-cqb-556",
+     "nom": "Raul's CQB 556",
+     "type": "histoire",
+     "obtention": "Remis pendant la mission principale « Sunset » (chapitre 4) : avant la fuite de la péniche de Raul, Jason ouvre son armoire à armes et le prend.",
+     "carte": [
+      "o-unique-weapon-098"
+     ],
+     "description_en": "Custom assault rifle belonging to Raul, kept aboard his yacht in case of emergencies."
+    },
+    {
+     "id": "rauls-heist-556",
+     "nom": "Raul's Heist 556",
+     "type": "histoire",
+     "obtention": "Remis pendant la mission principale « Sunset » (chapitre 4) : avant la fuite de la péniche de Raul, Jason ouvre son armoire à armes et le prend, avec le CQB 556 de Raul.",
+     "carte": [
+      "o-unique-weapon-099"
+     ],
+     "description_en": "Modified assault rifle taken from Raul's personal armory aboard his yacht, La Mano De La Suerte."
+    },
+    {
+     "id": "star-spangled-556",
+     "nom": "Star Spangled 556",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Phil’s Ammu-Nation.",
+     "boutique": "Phil's Ammu-Nation",
+     "carte": [
+      "ammu-phil"
+     ],
+     "description_en": "Assault rifle with a custom American flag wrap, purchased at Phil's Ammu-Nation in Southside."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-032",
+    "o-weapon-spawn-169"
+   ]
   },
   {
    "id": "heathen",
@@ -1058,7 +2552,8 @@
    "famille": "Fusils d'assaut",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1077,7 +2572,43 @@
      "carte": "o-unique-weapon-037"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil d'assaut",
+    "fabricant": "Hillinger",
+    "modele_reel": "Springfield Armory Hellion",
+    "chargeur": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil d'assaut polyvalent produit par Hillinger. Parfait pour les frappes de précision.",
+    "prix_releve": 2450,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "kingpin-heathen",
+     "nom": "Kingpin Heathen",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Vespucci Mansion » sur Vespucci Island, l'île centrale des Rialto Islands.",
+     "carte": [
+      "o-weapon-spawn-075"
+     ],
+     "description_en": "High-end custom assault rifle belonging to a drug lord. Stolen from his luxury residence in Rialto Islands."
+    },
+    {
+     "id": "vice-city-heathen",
+     "nom": "Vice City Heathen",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Prestige Firearms.",
+     "boutique": "Prestige Firearms",
+     "carte": [
+      "o-ammu-nation-021",
+      "o-unique-weapon-037"
+     ],
+     "description_en": "Burst fire assault rifle with a custom Vice City wrap. Bought at Prestige Firearms in Vice Beach."
+    }
+   ]
   },
   {
    "id": "vf-g1",
@@ -1085,7 +2616,8 @@
    "famille": "Fusils d'assaut",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1100,7 +2632,31 @@
      "carte": "o-unique-weapon-043"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil d'assaut",
+    "fabricant": "Vom Feuer",
+    "modele_reel": "Heckler & Koch HK433",
+    "chargeur": 30,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil d'assaut moderne et modulaire produit par Vom Feuer. Professionnel et efficace.",
+    "prix_releve": 3700,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "la-polilla-negra-vf-g1",
+     "nom": "La Polilla Negra VF-G1",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Watson Bay Safehouse », juste à l'extérieur de Watson Bay, côté est.",
+     "carte": [
+      "o-unique-weapon-043"
+     ],
+     "description_en": "Gold-plated assault rifle bearing the insignia of La Polilla Negra. Stolen from an isolated residence in Watson Bay."
+    }
+   ]
   },
   {
    "id": "kz-59",
@@ -1108,7 +2664,8 @@
    "famille": "Fusils d'assaut",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1143,7 +2700,91 @@
      "carte": "o-unique-weapon-081"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil d'assaut",
+    "fabricant": "Kozlov",
+    "modele_reel": "AKM",
+    "chargeur": 30,
+    "chargeur_etendu": 100,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil d'assaut puissant et fiable fabriqué par Kozlov. Utilisé par les armées et les milices du monde entier.",
+    "prix_releve": 1250,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "drug-mule-kz-59",
+     "nom": "Drug Mule KZ-59",
+     "type": "monde",
+     "obtention": "Sous l'eau, sous un hors-bord coulé au large de la côte nord des Riquezas Keys, au nord-ouest de la base aérienne de Mile Zero. Des paquets flottants signalent l'endroit.",
+     "carte": [
+      "o-weapon-spawn-039"
+     ],
+     "description_en": "Rusted custom assault rifle, discovered by a wrecked smuggler boat on the ocean floor in Riquezas Keys."
+    },
+    {
+     "id": "la-polilla-negra-kz-59",
+     "nom": "La Polilla Negra KZ-59",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Palmer Fishing Warehouse », à la pointe sud-est du banc de sable des Bobcat Keys, près de Watson Bay.",
+     "carte": [
+      "o-weapon-spawn-063"
+     ],
+     "description_en": "Finely engraved golden assault rifle, taken from La Polilla Negra at a fish warehouse in Bobcat Key."
+    },
+    {
+     "id": "marabunta-grande-kz-59",
+     "nom": "Marabunta Grande KZ-59",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Nova Auto Junkyard » au centre de Hamlet, derrière Sara's Unisex Salon et Maximo Grill.",
+     "carte": [
+      "o-unique-weapon-033"
+     ],
+     "description_en": "Custom golden assault rifle, engraved with M7 designs. Taken from a junkyard in Hamlet."
+    },
+    {
+     "id": "nightmare-kz-59",
+     "nom": "Nightmare KZ-59",
+     "type": "defi",
+     "obtention": "Vendu uniquement au Rodgers Ranch, une fois l'or obtenu à tous ses défis de tir.",
+     "boutique": "Rodgers Ranch",
+     "carte": [
+      "o-shooting-range-004",
+      "o-unique-weapon-050"
+     ],
+     "description_en": "Heavily modded assault rifle with a unique, zombie-themed design. Purchased at Rodgers Ranch near Port Gellhorn."
+    },
+    {
+     "id": "petes-kz-59",
+     "nom": "Pete's KZ-59",
+     "type": "annexe",
+     "obtention": "Sur la table près du coffre-fort du hangar de Pete, à l'aérodrome privé de Sundown (Waning Sands), pendant la mission de Pilot Pete « The Last Mile: Passing the Torch ».",
+     "carte": [
+      "o-unique-weapon-074",
+      "o-unique-weapon-081"
+     ],
+     "description_en": "Battle-tested KZ-59 variant with multiple unique parts. Found in Pete's hangar in Waning Sands."
+    },
+    {
+     "id": "san4san-kz-59",
+     "nom": "San4San KZ-59",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Janjak's Garage », au sud de La Perle, Vice City.",
+     "carte": [
+      "o-unique-weapon-034"
+     ],
+     "description_en": "Unique assault rifle stolen from San4San at a garage in La Perle. Decorated with a striking custom wrap."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-017",
+    "o-weapon-spawn-184",
+    "o-weapon-spawn-227",
+    "o-weapon-spawn-233"
+   ]
   },
   {
    "id": "hind",
@@ -1166,7 +2807,21 @@
      "carte": "o-unique-weapon-048"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "little-cuba-hind",
+     "nom": "Little Cuba Hind",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Martez Empeños.",
+     "boutique": "Martez Empenos",
+     "carte": [
+      "o-ammu-nation-014",
+      "o-unique-weapon-048"
+     ],
+     "description_en": "Short assault rifle with a bright color scheme. Purchased from Martez Empeños in Little Cuba."
+    }
+   ]
   },
   {
    "id": "fra",
@@ -1174,7 +2829,8 @@
    "famille": "Fusils d'assaut",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1190,7 +2846,31 @@
      "carte": "o-unique-weapon-035"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil d'assaut",
+    "fabricant": "ADB",
+    "modele_reel": "FN FAL",
+    "chargeur": 20,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de combat emblématique fabriqué par AdB. Grande puissance, fort recul.",
+    "prix_releve": 2900,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "guardia-brothers-fra",
+     "nom": "Guardia Brothers FRA",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Casa Guardia », dans l'angle nord-est de Little Cuba.",
+     "carte": [
+      "o-unique-weapon-035"
+     ],
+     "description_en": "Customized assault rifle decorated with a Guardia Brothers livery, taken from an old building in Little Cuba."
+    }
+   ]
   },
   {
    "id": "mediator",
@@ -1198,7 +2878,8 @@
    "famille": "Fusils tactiques",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1213,7 +2894,36 @@
      "carte": "o-unique-weapon-054"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil tactique",
+    "fabricant": "Hawk & Little",
+    "modele_reel": "Ruger PC Carbine",
+    "chargeur": 17,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Carabine 9 mm moderne de Hawk & Little. Excelle dans plusieurs rôles.",
+    "prix_releve": 900,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "mossy-mediator",
+     "nom": "Mossy Mediator",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Barrage Gun Supply.",
+     "boutique": "Barrage Gun Supply",
+     "carte": [
+      "o-ammu-nation-005",
+      "o-unique-weapon-054"
+     ],
+     "description_en": "One-off tactical rifle with a modern forest camo design, purchased from Barrage Gun Supply in Southwind."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-131"
+   ]
   },
   {
    "id": "w-14",
@@ -1221,7 +2931,8 @@
    "famille": "Fusils tactiques",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1240,7 +2951,46 @@
      "carte": "o-weapon-spawn-105"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil tactique",
+    "fabricant": "Wortham",
+    "modele_reel": "Ruger Mini-14 GB-F",
+    "chargeur": 20,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil tactique miniature produit par Wortham. Précis et extrêmement robuste.",
+    "prix_releve": 1400,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "copperheads-w-14",
+     "nom": "Copperheads W-14",
+     "type": "monde",
+     "obtention": "Dans un conteneur jaune rempli d'articles de sport au port de Millport, au nord-est de Millport. Il faut l'outil pour ouvrir les conteneurs, obtenu au chapitre 3 de l'histoire principale.",
+     "carte": [
+      "o-weapon-spawn-105"
+     ],
+     "description_en": "Suppressed tactical rifle with an Ambrosia Copperheads wrap. Found in a shipping container full of sporting goods in Millport."
+    },
+    {
+     "id": "shack-attack-w-14",
+     "nom": "Shack Attack W-14",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Richardson Hunting Supplies.",
+     "boutique": "Richardson Hunting Supplies",
+     "carte": [
+      "o-ammu-nation-008",
+      "o-unique-weapon-051"
+     ],
+     "description_en": "Modified tactical rifle with a tropical Leonidan color scheme. Purchased at Richardson Hunting Supplies in Big Pine."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-230"
+   ]
   },
   {
    "id": "m306",
@@ -1266,7 +3016,8 @@
    "famille": "Fusils tactiques",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1276,7 +3027,34 @@
     }
    ],
    "condition": "Débloqué avec l'or dans tous les stands de tir (selon NiaMeowDB).",
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil tactique",
+    "fabricant": "Hillinger",
+    "modele_reel": "M14 sur châssis Sage EBR",
+    "chargeur": 20,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Version modernisée du fusil M306, produite par Hillinger pour les ORCA de la Navy.",
+    "prix_releve": 2550,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "black-eagle-import-m306-tmr",
+     "nom": "Black Eagle Import M306 TMR",
+     "type": "monde",
+     "obtention": "Dans l'entrepôt Black Eagle, à côté de l'Ammu-Nation Black Eagle à Balsero. Seule Lucia peut l'atteindre : entre par l'ouverture du garage, passe la porte à barreaux derrière le camion, tourne à gauche et faufile-toi entre les caisses.",
+     "description_en": "Customized tactical rifle with a one-off design, recently shipped to a Black Eagle warehouse in Balsero.",
+     "carte": [
+      "o-weapon-spawn-020"
+     ]
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-108"
+   ]
   },
   {
    "id": "w-22",
@@ -1285,7 +3063,43 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "variantes": [
+    {
+     "id": "kingfishers-w-22",
+     "nom": "Kingfishers W-22",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Fishing Shacks » à Wetman Bay, le marais au sud-ouest de Hamlet.",
+     "description_en": "Modified tactical rifle with an uncommon swamp camo design. Stolen from the Kingfishers on a remote island in Wetman Bay.",
+     "carte": [
+      "o-gang-operation-001"
+     ]
+    },
+    {
+     "id": "redneck-w-22",
+     "nom": "Redneck W-22",
+     "type": "monde",
+     "obtention": "Au fond d'un wagon jaune abandonné sur la rive nord d'une rivière, à Moreau (entre par le côté sud).",
+     "carte": [
+      "o-weapon-spawn-035"
+     ],
+     "description_en": "Unique tactical rifle with a tire tread design. Discovered in a makeshift dwelling in some wrecked rail carriages in Moreau."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-100",
+    "o-weapon-spawn-115",
+    "o-weapon-spawn-154",
+    "o-weapon-spawn-197",
+    "o-weapon-spawn-232"
+   ],
+   "confirme_par": "gtawiki-armes",
+   "preuve": "GTA Wiki (capture officielle, accessoires et prix relevés en jeu) et GTABase (variantes Kingfishers W-22 et Redneck W-22, modèle de base W-22).",
+   "fiche": {
+    "modifiable": "oui",
+    "source": "gtawiki-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "laird-350",
@@ -1293,7 +3107,8 @@
    "famille": "Fusils de précision",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1320,7 +3135,86 @@
      "carte": "o-unique-weapon-073"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil de précision",
+    "fabricant": "Fortune & Son",
+    "modele_reel": "Remington 700 BDL",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de précision apprécié des chasseurs du monde entier, produit par Fortune & Son.",
+    "prix_releve": 950,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "fincredible-laird-350",
+     "nom": "Fincredible Laird 350",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Guns Aplenty!.",
+     "boutique": "Guns Aplenty!",
+     "carte": [
+      "o-ammu-nation-007",
+      "o-unique-weapon-053"
+     ],
+     "description_en": "Sniper rifle with a quirky fish scale wrap. Purchased at Guns Aplenty! in Watson Bay."
+    },
+    {
+     "id": "hunters-laird-350",
+     "nom": "Hunter's Laird 350",
+     "type": "evenement",
+     "obtention": "Récompense d'un événement aléatoire dans le marais de Grassrivers, au sud-ouest de Hamlet : aide les deux chasseurs ; une fois le chasseur blessé déposé à l'hôpital, le fusil est à toi.",
+     "carte": [
+      "o-unique-weapon-041",
+      "o-unique-weapon-079"
+     ],
+     "description_en": "Sniper rifle with a unique design, acquired from some hunters following an unfortunate accident."
+    },
+    {
+     "id": "kingfishers-laird-350",
+     "nom": "Kingfishers Laird 350",
+     "type": "operation",
+     "obtention": "Butin de l'Opération illégale « Manatee Motel » à Gullet Marsh, au sud-ouest de Hamlet.",
+     "description_en": "Unique sniper rifle with a distinctive wrap, taken from some Kingfishers at an abandoned motel in Pelican Valley.",
+     "carte": [
+      "o-weapon-spawn-013"
+     ]
+    },
+    {
+     "id": "mister-mangrove-laird-350",
+     "nom": "Mister Mangrove Laird 350",
+     "type": "annexe",
+     "obtention": "Récompense de « Help Kirk Find Mr. Mangrove », troisième mission Inconnus et détraqués de Kirk : il te confie le fusil pour la chasse de nuit près du lac Cottonmouth, et tu le gardes ensuite.",
+     "carte": [
+      "o-unique-weapon-073"
+     ],
+     "description_en": "Unique sniper rifle with a swamp camo design. Acquired while hunting down a strange creature."
+    },
+    {
+     "id": "twins-laird-350",
+     "nom": "Twin's Laird 350",
+     "type": "monde",
+     "obtention": "Par terre près d'une petite plateforme de chasse, dans les bois à l'est du réservoir de Kalaga, comté de Lummox.",
+     "carte": [
+      "o-unique-weapon-013"
+     ],
+     "description_en": "Custom sniper rifle, formerly owned by one of two ill-fated brothers. Found at their hunting shelter near Kalaga Reservoir."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-011",
+    "o-weapon-spawn-022",
+    "o-weapon-spawn-061",
+    "o-weapon-spawn-083",
+    "o-weapon-spawn-101",
+    "o-weapon-spawn-118",
+    "o-weapon-spawn-170",
+    "o-weapon-spawn-176",
+    "o-weapon-spawn-181",
+    "o-weapon-spawn-226"
+   ]
   },
   {
    "id": "sm-69",
@@ -1328,7 +3222,8 @@
    "famille": "Fusils de précision",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1355,7 +3250,71 @@
      "carte": "o-unique-weapon-085"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil de précision",
+    "fabricant": "Shrewsbury",
+    "modele_reel": "Remington 700PSS",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de précision Shrewsbury fiable. Utilisé aussi bien par les chasseurs que par les forces de l'ordre.",
+    "prix_releve": 1850,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "cruel-huntsmans-sm-69",
+     "nom": "Cruel Huntsman's SM-69",
+     "type": "monde",
+     "obtention": "Sur la passerelle entre les deux bâtiments d'une cabane de chasseur dans le marais de Pelican Valley (comté de Marion), à côté de carcasses d'alligators.",
+     "carte": [
+      "o-unique-weapon-036"
+     ],
+     "description_en": "Customized sniper rifle with a wood-effect wrap, found in the camp of a hunting expedition that met a grisly fate in Pelican Valley."
+    },
+    {
+     "id": "fib-sm-69",
+     "nom": "FIB SM-69",
+     "type": "annexe",
+     "obtention": "Au sommet d'un gratte-ciel de Vice Beach, entre deux hôpitaux. Une mission liée doit être terminée pour qu'il apparaisse à cet endroit.",
+     "carte": [
+      "o-unique-weapon-016"
+     ],
+     "description_en": "Sniper rifle used for assassinations by the FIB. Discovered on the roof of a luxury hotel in Washington Beach."
+    },
+    {
+     "id": "firebreak-sm-69",
+     "nom": "Firebreak SM-69",
+     "type": "boutique",
+     "obtention": "Vendu uniquement chez Rusty Willis Jr. Hunting Supplies.",
+     "boutique": "Rusty Willis Jr. Hunting Supplies",
+     "carte": [
+      "o-ammu-nation-025",
+      "o-unique-weapon-052"
+     ],
+     "description_en": "Custom sniper rifle with a burnt orange camo design. Purchased at Rusty Willis Jr. Hunting Supplies near Kalaga Reservoir."
+    },
+    {
+     "id": "killtelligence-sm-69",
+     "nom": "Killtelligence SM-69",
+     "type": "annexe",
+     "obtention": "Remis par Bret Vogel au début des missions secondaires de chasse.",
+     "carte": [
+      "o-unique-weapon-085"
+     ],
+     "description_en": "Sniper rifle optimized for hunting game, provided by Bret Vogel of Killtelligence Provisions."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-005",
+    "o-weapon-spawn-030",
+    "o-weapon-spawn-106",
+    "o-weapon-spawn-127",
+    "o-weapon-spawn-239",
+    "o-weapon-spawn-243"
+   ]
   },
   {
    "id": "sms-01",
@@ -1363,7 +3322,8 @@
    "famille": "Fusils de précision",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1390,7 +3350,44 @@
      "carte": "o-unique-weapon-090"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil de précision",
+    "fabricant": "Shrewsbury",
+    "modele_reel": "Remington 700 AICS",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Version modernisée du fusil de précision Shrewsbury SM-69. Un favori des forces spéciales.",
+    "prix_releve": 2150,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "gun-nut-sms-01",
+     "nom": "Gun Nut SMS-01",
+     "type": "monde",
+     "obtention": "Dans un étui sur le plan de travail de la cuisine d'une maison de fana d'armes : deux dans les Leonida Keys (monte l'escalier extérieur et enfonce la porte) et une à Ambrosia. Le fusil n'y est que lorsque le propriétaire est chez lui.",
+     "carte": [
+      "o-unique-weapon-038",
+      "o-unique-weapon-069",
+      "o-unique-weapon-090",
+      "o-unique-weapon-095"
+     ],
+     "description_en": "One-off sniper rifle with a patriotic custom wrap. Taken from the home of a firearms enthusiast."
+    },
+    {
+     "id": "iaa-sms-01",
+     "nom": "IAA SMS-01",
+     "type": "annexe",
+     "obtention": "Tout en haut du toit des Aichi Condominiums, sur Northside Ave à Washington Beach. Une mission liée doit être terminée pour qu'il apparaisse à cet endroit.",
+     "carte": [
+      "o-unique-weapon-014"
+     ],
+     "description_en": "Sniper rifle used for assassinations by the IAA. Found on the roof of a high-rise condo building in Washington Beach."
+    }
+   ]
   },
   {
    "id": "ff-sr",
@@ -1398,7 +3395,8 @@
    "famille": "Fusils de précision",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1413,7 +3411,35 @@
      "carte": "o-unique-weapon-015"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil de précision",
+    "fabricant": "Fairview",
+    "modele_reel": "Remington MSR",
+    "chargeur": 10,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil de précision militaire fabriqué par Fairview. Élimine facilement les combattants ennemis.",
+    "prix_releve": 2950,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "internal-affairs-ff-sr",
+     "nom": "Internal Affairs FF-SR",
+     "type": "annexe",
+     "obtention": "Au bord nord-ouest du toit de l'immeuble le plus haut de Northside Ave, à Washington Beach (celui avec l'héliport). Une mission liée doit être terminée pour qu'il apparaisse à cet endroit.",
+     "carte": [
+      "o-unique-weapon-015"
+     ],
+     "description_en": "Sniper rifle used for assassinations by Internal Affairs. Found on the roof of some high-rise condos in Washington Beach."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-124",
+    "o-weapon-spawn-166"
+   ]
   },
   {
    "id": "ff-50",
@@ -1421,7 +3447,8 @@
    "famille": "Fusils de précision",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1440,7 +3467,31 @@
      "carte": "o-unique-weapon-041"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Fusil de précision",
+    "fabricant": "Fairview",
+    "modele_reel": "Gepard GM6 Lynx",
+    "chargeur": 5,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Fusil antimatériel fabriqué par Fairview. Dévastateur à distance.",
+    "prix_releve": 3975,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "island-poacher-ff-50",
+     "nom": "Island Poacher FF-50",
+     "type": "annexe",
+     "obtention": "Obtenu dans la mission secrète « Manhunt » (Hyde Island) : fais-toi endormir par une fléchette tranquillisante sur l'île, puis tue le chasseur et prends le fusil sur son corps.",
+     "carte": [
+      "o-unique-weapon-072"
+     ],
+     "description_en": "High-power sniper rifle capable of taking down virtually anything. Taken from a crazed hunter on Hyde Island."
+    }
+   ]
   },
   {
    "id": "m350",
@@ -1457,14 +3508,19 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "au_sol": [
+    "o-weapon-spawn-072",
+    "o-weapon-spawn-128"
+   ]
   },
   {
    "id": "lmg-6",
    "nom": "LMG 6",
    "famille": "Mitrailleuses légères",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
    "uniques_carte": [
     {
@@ -1476,7 +3532,42 @@
      "carte": "o-unique-weapon-093"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Mitrailleuse légère",
+    "fabricant": "Goodwin",
+    "chargeur": 100,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Mitrailleuse légère puissante produite par Goodwin. Capable d'une destruction soutenue.",
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "franciscos-lmg-6",
+     "nom": "Francisco's LMG 6",
+     "type": "histoire",
+     "obtention": "À ramasser par terre à côté du camion accidenté pendant la mission principale « VCIA Takedown » (chapitre 4), une fois le camion accidenté et Francisco neutralisé. Ratable : prends-la avant de terminer la partie de Jason.",
+     "carte": [
+      "o-unique-weapon-093"
+     ],
+     "description_en": "Custom light machine gun fitted with optics. Used by Francisco during the VCIA heist."
+    },
+    {
+     "id": "mercenary-lmg-6",
+     "nom": "Mercenary LMG 6",
+     "type": "monde",
+     "obtention": "Dans un conteneur Scoop jaune au nord de la zone de fret de Port Vice City. Pour éviter les gardes, arrive par l'eau, monte l'échelle, saute du conteneur bleu au beige, puis force le jaune.",
+     "carte": [
+      "o-unique-weapon-020"
+     ],
+     "description_en": "Modified light machine gun found in a shipping container in Port Vice City."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-085"
+   ]
   },
   {
    "id": "glr40",
@@ -1499,7 +3590,8 @@
    "famille": "Lance-projectiles",
    "sources_existence": [
     "gtawiki-armes",
-    "meowdb-armes"
+    "meowdb-armes",
+    "gtabase-armes"
    ],
    "achat": [
     {
@@ -1508,43 +3600,127 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Lance-projectiles",
+    "fabricant": "Hillinger",
+    "modele_reel": "lance-grenades M79",
+    "chargeur": 1,
+    "modifiable": "oui",
+    "requise_100": true,
+    "description": "Lance-grenades militaire fabriqué par Hillinger. Tire des grenades de 40 mm une par une.",
+    "prix_releve": 12000,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-053"
+   ]
   },
   {
    "id": "h-at",
    "nom": "H-AT",
    "famille": "Lance-projectiles",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Lance-projectiles",
+    "fabricant": "Hauners",
+    "chargeur": 1,
+    "modifiable": "peinture",
+    "requise_100": true,
+    "description": "Lance-roquettes d'épaule fabriqué par Hauners. Redoutable contre les véhicules.",
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-040",
+    "o-weapon-spawn-056",
+    "o-weapon-spawn-065",
+    "o-weapon-spawn-095",
+    "o-weapon-spawn-111",
+    "o-weapon-spawn-114",
+    "o-weapon-spawn-129",
+    "o-weapon-spawn-177",
+    "o-weapon-spawn-180",
+    "o-weapon-spawn-228",
+    "o-weapon-spawn-250"
+   ]
   },
   {
    "id": "bullhead",
    "nom": "Bullhead",
    "famille": "Lance-projectiles",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Arme de jet",
+    "fabricant": "Arras",
+    "chargeur": 12,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se trouve dans les conteneurs SCOOP, ou est laissé par Jimmy le marin ivre, un événement aléatoire à Key Lento."
   },
   {
    "id": "flashbangs",
    "nom": "Grenades aveuglantes",
    "famille": "Armes de jet",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Explosif non létal qui aveugle brièvement les ennemis.",
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
   },
   {
    "id": "frag-grenade",
    "nom": "Grenade à fragmentation",
    "famille": "Armes de jet",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modele_reel": "grenade M61",
+    "chargeur": 25,
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Explose peu après avoir été lancée.",
+    "prix_releve": 140,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-041",
+    "o-weapon-spawn-045"
+   ],
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 140
+    }
+   ]
   },
   {
    "id": "sticky-bombs",
@@ -1561,16 +3737,59 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "statut": "confirme"
+   "statut": "confirme",
+   "au_sol": [
+    "o-weapon-spawn-010",
+    "o-weapon-spawn-042",
+    "o-weapon-spawn-043",
+    "o-weapon-spawn-046",
+    "o-weapon-spawn-058",
+    "o-weapon-spawn-084",
+    "o-weapon-spawn-104",
+    "o-weapon-spawn-117",
+    "o-weapon-spawn-122",
+    "o-weapon-spawn-171",
+    "o-weapon-spawn-191",
+    "o-weapon-spawn-236"
+   ]
   },
   {
    "id": "molotovs",
    "nom": "Cocktails Molotov",
    "famille": "Armes de jet",
    "sources_existence": [
-    "gtawiki-armes"
+    "gtawiki-armes",
+    "gtabase-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtabase-armes",
+   "fiche": {
+    "classe": "Arme de jet",
+    "chargeur": 25,
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "S'enflamme à l'impact. Idéal pour semer le chaos.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-008",
+    "o-weapon-spawn-023",
+    "o-weapon-spawn-049",
+    "o-weapon-spawn-052",
+    "o-weapon-spawn-080",
+    "o-weapon-spawn-091",
+    "o-weapon-spawn-092",
+    "o-weapon-spawn-103",
+    "o-weapon-spawn-150",
+    "o-weapon-spawn-151",
+    "o-weapon-spawn-179",
+    "o-weapon-spawn-189",
+    "o-weapon-spawn-216",
+    "o-weapon-spawn-235",
+    "o-weapon-spawn-248"
+   ]
   },
   {
    "id": "jerry-can",
@@ -1579,7 +3798,563 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "a-confirmer",
+   "au_sol": [
+    "o-weapon-spawn-149",
+    "o-weapon-spawn-158",
+    "o-weapon-spawn-162",
+    "o-weapon-spawn-190",
+    "o-weapon-spawn-196",
+    "o-weapon-spawn-200",
+    "o-weapon-spawn-238"
+   ]
+  },
+  {
+   "id": "golf-club",
+   "nom": "Club de golf",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Construction solide. Dangereux entre de bonnes mains.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-018",
+    "o-weapon-spawn-113",
+    "o-weapon-spawn-139",
+    "o-weapon-spawn-143",
+    "o-weapon-spawn-208",
+    "o-weapon-spawn-244"
+   ]
+  },
+  {
+   "id": "heavy-duty-blade",
+   "nom": "Machette (lame robuste)",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Longue lame au tranchant affûté, avec du poids.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-036",
+    "o-weapon-spawn-121",
+    "o-weapon-spawn-198"
+   ],
+   "condition": "Non vendue en armurerie : à ramasser gratuitement. Emplacements : les bottes de foin à l'est de Port Gellhorn, une maison délabrée à côté du Manatee Motel au sud-ouest de Hamlet, un bateau échoué à l'est d'Emerald Springs."
+  },
+  {
+   "id": "knife",
+   "nom": "Couteau Hawk & Little",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "fabricant": "Hawk & Little",
+    "modifiable": "non",
+    "requise_100": true,
+    "description": "Lame simple. Petite et tranchante.",
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "variantes": [
+    {
+     "id": "cursed-knife",
+     "nom": "Cursed Knife",
+     "type": "annexe",
+     "obtention": "Récompense du secret du bateau fantôme : caché dans une petite embarcation coulée au fond de la mer, au large de la pointe est de Little Hardin Island.",
+     "carte": [
+      "o-unique-weapon-076"
+     ],
+     "description_en": "Odd knife discovered on the ocean floor near Little Hardin Island. Connected to a local tragedy, and covered in strange symbols."
+    },
+    {
+     "id": "donnies-knife",
+     "nom": "Donnie's Knife",
+     "type": "monde",
+     "obtention": "Dans une ferme de Big Pine, comté de North Mariana.",
+     "carte": [
+      "o-unique-weapon-042"
+     ],
+     "description_en": "Sharp multipurpose knife that once belonged to Donnie. Recovered from the Big Pine farm where he met his end."
+    },
+    {
+     "id": "tallaloko-knife",
+     "nom": "Tallaloko Knife",
+     "type": "monde",
+     "obtention": "Derrière la porte à digicode (code 7304) au premier étage de la cabane Evergreen, sur la rive ouest du lac Tallaloko. Disponible dès le chapitre 3, mais la cabane ne s'ouvre qu'après avoir photographié deux e-mails.",
+     "carte": [
+      "o-unique-weapon-018"
+     ],
+     "description_en": "Unique blade with an ornate handle and occult engravings. Discovered in a locked room at Tallaloko Lakeside Resort."
+    }
+   ],
+   "au_sol": [
+    "o-weapon-spawn-241"
+   ]
+  },
+  {
+   "id": "baton",
+   "nom": "Matraque",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 160,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 160
+    }
+   ]
+  },
+  {
+   "id": "survival-knife",
+   "nom": "Couteau de survie",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "prix_releve": 315,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "achat": [
+    {
+     "boutique": null,
+     "prix": 315
+    }
+   ]
+  },
+  {
+   "id": "crowbar",
+   "nom": "Pied-de-biche",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "description": "Pied-de-biche robuste en acier trempé de qualité, pour le levier dont tu as besoin.",
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-193"
+   ]
+  },
+  {
+   "id": "aluminum-bat",
+   "nom": "Batte en aluminium",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
+  },
+  {
+   "id": "cleaver",
+   "nom": "Couperet",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-093",
+    "o-weapon-spawn-172",
+    "o-weapon-spawn-224",
+    "o-weapon-spawn-225"
+   ]
+  },
+  {
+   "id": "club-hammer",
+   "nom": "Massette",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
+  },
+  {
+   "id": "sledgehammer",
+   "nom": "Masse",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-174",
+    "o-weapon-spawn-247"
+   ]
+  },
+  {
+   "id": "shovel",
+   "nom": "Pelle",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-139",
+    "o-weapon-spawn-155",
+    "o-weapon-spawn-163",
+    "o-weapon-spawn-202"
+   ]
+  },
+  {
+   "id": "spade",
+   "nom": "Bêche",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-148",
+    "o-weapon-spawn-152",
+    "o-weapon-spawn-153",
+    "o-weapon-spawn-155",
+    "o-weapon-spawn-211"
+   ]
+  },
+  {
+   "id": "pipe",
+   "nom": "Tuyau",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-222"
+   ]
+  },
+  {
+   "id": "wrench",
+   "nom": "Clé à molette",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-090",
+    "o-weapon-spawn-107",
+    "o-weapon-spawn-112",
+    "o-weapon-spawn-138",
+    "o-weapon-spawn-144",
+    "o-weapon-spawn-147",
+    "o-weapon-spawn-159",
+    "o-weapon-spawn-249"
+   ]
+  },
+  {
+   "id": "torque-wrench",
+   "nom": "Clé dynamométrique",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
+  },
+  {
+   "id": "chefs-knife",
+   "nom": "Couteau de chef",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
+  },
+  {
+   "id": "fillet-knife",
+   "nom": "Couteau à filet",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
+  },
+  {
+   "id": "vegetable-knife",
+   "nom": "Couteau à légumes",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-221"
+   ]
+  },
+  {
+   "id": "mallet",
+   "nom": "Maillet",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
+  },
+  {
+   "id": "tennis-racket",
+   "nom": "Raquette de tennis",
+   "famille": "Corps à corps",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Corps à corps",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-251"
+   ]
+  },
+  {
+   "id": "basketball",
+   "nom": "Ballon de basket",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
+  },
+  {
+   "id": "football",
+   "nom": "Ballon de football américain",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
+  },
+  {
+   "id": "mini-football",
+   "nom": "Mini ballon de football américain",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se ramasse au sol à plusieurs endroits de la carte (emplacements précis non encore relevés)."
+  },
+  {
+   "id": "volleyball",
+   "nom": "Ballon de volley",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "condition": "Se trouve sur la plage près du phare, à côté du filet de volley."
+  },
+  {
+   "id": "wheee-disc",
+   "nom": "Disque Wheee",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "au_sol": true,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   },
+   "au_sol": [
+    "o-weapon-spawn-223"
+   ]
+  },
+  {
+   "id": "easter-egg",
+   "nom": "Œuf de Pâques",
+   "famille": "Objets à lancer",
+   "sources_existence": [
+    "gtabase-armes"
+   ],
+   "statut": "confirme",
+   "fiche": {
+    "classe": "Arme de jet",
+    "modifiable": "non",
+    "requise_100": false,
+    "source": "gtabase-armes",
+    "verifie": "2026-12-16"
+   }
   }
  ],
  "autres_uniques": [
@@ -1616,5 +4391,6 @@
   "Tu peux porter deux armes de poing cachées et deux armes longues, dont une dans le dos ; les autres restent dans le coffre du véhicule (NiaMeowDB, à confirmer).",
   "La plupart des armes et variantes vendues en boutique ne se modifient pas (NiaMeowDB, à confirmer).",
   "Une arme perdue peut se récupérer au casier d'armes d'un garage qui en possède un (NiaMeowDB, à confirmer)."
- ]
+ ],
+ "_note_fiches": "Champs « fiche » et « variantes » : relevés le 16/12/2026 sur les pages armes de GTABase (données du jeu : catégorie, fabricant, chargeur, prix en boutique, conditions d'obtention). Textes traduits en français sans ajout. « description_en » : texte original du menu de l'arme, gardé pour contrôle. « au_sol » : repères « Arme au sol » de la carte reliés par leur nom. « prix_ecart » : prix GTABase différent du prix NiaMeowDB, à vérifier."
 }
