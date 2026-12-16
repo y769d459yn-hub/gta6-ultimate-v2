@@ -235,7 +235,10 @@ const CAT_CARTE = fs.existsSync(path.join(ROOT, 'data', 'catalogue-carte.json'))
 const CATALOGUE = fs.existsSync(path.join(ROOT, 'data', 'catalogue.json')) ? read('catalogue.json') : { vehicules: [], fiches: {} };
 // corrections sourcées des caractéristiques (data/catalogue-correctifs.json), prioritaires sur le relevé du 22/11
 if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (const [slug, champs] of Object.entries(read('catalogue-correctifs.json').vehicules || {})) {
-  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) Object.assign(cible, champs);
+  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) {
+    if (champs.transmission === null && cible.transmission && cible.resume) cible.resume = cible.resume.replace(`, ${cible.transmission}`, ''); // donnée douteuse masquée, retirée aussi du résumé
+    Object.assign(cible, champs);
+  }
 }
 // masquage (accord du 11/12) : poids et rapports du relevé du 22/11 (valeurs provisoires GTA V/Online) non affichés tant qu'ils ne sont pas vérifiés pour GTA 6
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
