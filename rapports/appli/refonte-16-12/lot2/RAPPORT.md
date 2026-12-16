@@ -39,6 +39,7 @@ PR brouillon #255 (base : lot 1 #254), branche `claude/app-refonte-lot2`. Site, 
 ## Contrôles GitHub
 - **Cause du non-lancement sur #254** : le contrôle de l'appli ne se lance que sur `app-mobile` ou à la main, et celui du site seulement pour les PR vers `main`. Je l'ai lancé à la main, sans fusion.
 - **iOS** : échec réseau (téléchargement de la bibliothèque d'images sharp), sans lien avec le code.
+- **Résultat final** : tout vert sur les deux branches après relance de l'iOS (contenu, site intact, Android émulateur, iOS simulateur).
 - **Android** : vrai échec. L'essai sur émulateur cherchait l'en-tête de l'ancienne accueil ; il est adapté.
 - **Corrigé au passage** : un conflit de classe `.top` avec `natif.js` (règle appliquée seulement sur téléphone réel).
 
