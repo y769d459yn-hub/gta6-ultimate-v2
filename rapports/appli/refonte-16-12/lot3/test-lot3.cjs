@@ -1,0 +1,34 @@
+const { chromium } = require('playwright'); const http=require('http'),fs=require('fs'),path=require('path');
+const S='/tmp/claude-0/-home-user-gta6-ultimate-v2/bf3bf64c-96c9-50d3-a6df-9398252e8f80/scratchpad',W=S+'/wt-ui/app/www';
+const T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',webp:'image/webp',png:'image/png',svg:'image/svg+xml',woff2:'font/woff2',jpg:'image/jpeg'};
+const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';fs.readFile(path.join(W,p),(e,d)=>{if(e){r.writeHead(404);r.end();return;}r.writeHead(200,{'Content-Type':T[p.split('.').pop()]||'application/octet-stream'});r.end(d);});}).listen(8795);
+const L='http://localhost:8795/';
+(async()=>{const b=await chromium.launch();const R={};
+for(const [dev,w,h] of [['iphone',440,956],['ipad',1032,1376]]){
+const c=await b.newContext({viewport:{width:w,height:h},isMobile:dev==='iphone',hasTouch:true});const errs=[],ext=new Set();
+await c.route(u=>!u.href.startsWith(L),r=>{ext.add(new URL(r.request().url()).host);r.abort();});
+const p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('response',r=>{if(r.url().startsWith(L)&&r.status()>=400)errs.push(r.status()+' '+r.url())});
+const r={};const ls=(k)=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)||'null'),k);
+await p.goto(L+'index.html#/guides');await p.waitForSelector('.gt');r.tuiles=await p.$$eval('.gt',x=>x.length);
+r.ongletActif=await p.$eval('.tab [aria-current]',x=>x.textContent.trim());
+await p.goto(L+'index.html#/collections');await p.waitForSelector('.li.col');r.types=await p.$$eval('.li.col',x=>x.length);
+await p.goto(L+'index.html#/c/meteorite');await p.waitForSelector('[data-tr]');r.items=await p.$$eval('[data-tr]',x=>x.length);
+const id=await p.$eval('[data-tr]',x=>x.dataset.tr);await p.click('[data-tr]');await p.waitForTimeout(200);r.trouveStocke=(await ls('lg:carte-trouves')||[]).includes(id);
+await p.click('[data-cf=t]');r.filtreTrouves=await p.$$eval('[data-tr]',x=>x.length);
+await p.goto(L+'collection/meteorite/index.html');await p.waitForTimeout(800);r.siteVoitTrouve=await p.$eval(`[data-trouve="${id}"]`,x=>x.getAttribute('aria-pressed'));
+await p.click('[data-retour]');await p.waitForTimeout(800);r.retour=p.url().replace(L,'');
+await p.goto(L+'index.html#/codes');await p.waitForSelector('.code2');r.codes=await p.$$eval('.code2',x=>x.length);
+await p.fill('[data-kq]','tank');await p.waitForTimeout(400);r.rechercheTank=await p.$$eval('.code2',x=>x.length);
+await p.click('.code2 [data-fv]');r.favCode=((await ls('lg:favs'))||[]).some(f=>f.type==='code');
+await p.goto(L+'codes/index.html');await p.waitForTimeout(800);r.siteFavCode=await p.$$eval('[data-fav][aria-pressed=true]',x=>x.length);
+await p.goto(L+'index.html#/astuces');await p.waitForSelector('[data-tl]');r.astuces=await p.$$eval('.li.ast',x=>x.length);
+await p.goto(L+'index.html#/t/argent-debut');await p.waitForSelector('[data-tlu]');await p.click('[data-tlu]');await p.waitForTimeout(200);r.lue=((await ls('lg:done'))||[]).includes('argent-debut');
+await p.goto(L+'astuces/argent-debut/index.html');await p.waitForTimeout(800);r.siteLue=await p.$eval('[data-done]',x=>x.getAttribute('aria-pressed')||x.className);
+await p.goto(L+'index.html#/secrets');await p.waitForSelector('details.chap');r.secrets=await p.$$eval('details.sx',x=>x.length);
+await p.fill('[data-sq]','ovni');await p.waitForTimeout(500);r.rechercheOvni=await p.$$eval('details.sx',x=>x.length);
+await p.goto(L+'index.html#/profil');await p.waitForSelector('[data-pspoil]');await p.click('[data-pspoil]');await p.waitForTimeout(300);r.spoil=(await ls('lg:prefs')||{}).spoil;
+r.liensProfil=await p.$$eval('a.li',x=>x.map(a=>a.getAttribute('href')).join(' '));
+await p.goto(L+'astuces/index.html');await p.waitForTimeout(600);r.barreSite=await p.$$eval('.tabbar--appli a',x=>x.map(a=>a.getAttribute('href')).join(' '));
+r.navDesktopVisible=await p.$eval('.nav-desktop',x=>getComputedStyle(x).display).catch(()=>'absent');r.tabbarSite=await p.$eval('.tabbar--appli',x=>getComputedStyle(x).display+' '+x.getBoundingClientRect().width);
+R[dev]={...r,errs:errs.slice(0,6),ext:[...ext]};await c.close();}
+console.log(JSON.stringify(R,null,1));await b.close();srv.close();})();
