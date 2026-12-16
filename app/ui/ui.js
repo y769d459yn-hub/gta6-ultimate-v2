@@ -109,11 +109,11 @@
     async accueil() {
       const T = D.totaux, mis = lire('missions', []).length, t = [...trouves()], obj = t.filter((x) => !x.startsWith('possede:')).length;
       const gar = t.filter((x) => x.startsWith('possede:veh:')).length, ast = lire('done', []).length, favs = lire('favs', []);
-      const p = T.missions ? Math.round(mis / T.missions * 100) : 0;
+      const H = histoire(), f = faites(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0; // même calcul que l'écran Missions
       const rapides = D.vehicules.filter((v) => v.im && v.st && v.st[0] != null).sort((a, b) => b.st[0] - a.st[0]).slice(0, 8);
       const garage = D.vehicules.filter((v) => t.includes('possede:veh:' + v.s)).slice(0, 10);
       return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
-      <a class="card hero" href="#/missions"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${mis} mission${mis > 1 ? 's' : ''} terminée${mis > 1 ? 's' : ''} sur ${T.missions}</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
+      <a class="card hero" href="#/missions"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${fH} / ${H.length} étapes de l’histoire</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
       <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', '#/missions'], ['box', obj, '/' + fr(T.objets), '#9b5cff', 'collection/index.html'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + T.astuces, '#19e3e3', 'astuces/index.html']]
         .map(([n, a, b, c, u]) => `<a class="card tile" href="${u}" style="color:${c}">${ic(n)}<b style="color:var(--tx)">${fr(a)}</b><small>${b}</small></a>`).join('')}</div>
       <div class="sec">Raccourcis</div>
