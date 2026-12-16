@@ -27,15 +27,20 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const num = (v) => (Number.isFinite(v) ? v : undefined);
   // compléments relevés sur une base reconnue (app/donnees/vehicules-niadb.json) : seulement quand nos données n'ont pas la valeur
   const NI = existe('app', 'donnees', 'vehicules-niadb.json') ? lire('app', 'donnees', 'vehicules-niadb.json') : { vehicules: {} };
+  // second repli : relevés GTABase (app/donnees/vehicules-gtabase.json), seulement si ni nos données ni NiaDB n'ont la valeur ; source gardée en interne
+  const GB = existe('app', 'donnees', 'vehicules-gtabase.json') ? lire('app', 'donnees', 'vehicules-gtabase.json') : { vehicules: {} };
   const vehicules = cat.vehicules.filter((v) => fs.existsSync(path.join(docs, 'vehicules', v.slug, 'index.html'))).map((v) => {
-    const st = stats[v.slug], o = obs.get(v.slug) || {}, r = rep.get(v.slug), ni = NI.vehicules[v.slug] || {};
-    const im = v.img && fs.existsSync(path.join(docs, 'catalogue-mini', v.img)) ? v.img : null;
+    const st = stats[v.slug], o = obs.get(v.slug) || {}, r = rep.get(v.slug), ni = NI.vehicules[v.slug] || {}, gb = GB.vehicules[v.slug] || {};
+    // photo du catalogue (même image et même crédit que la fiche du site) ; vignette si elle existe, sinon l'image du catalogue
+    const im = v.img && fs.existsSync(path.join(docs, 'catalogue', v.img)) ? v.img : null;
+    const nm = im && !fs.existsSync(path.join(docs, 'catalogue-mini', v.img)) ? 1 : undefined;
     return Object.fromEntries(Object.entries({
       s: v.slug, n: v.nom, f: v.fabricant, m: v.modele, c: v.classe, g: v.groupe, t: v.type,
-      im, cr: im ? v.credit : undefined,
-      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain].map((x) => num(x) ?? null) : ni.st,
+      im, nm, cr: im ? v.credit : undefined,
+      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain].map((x) => num(x) ?? null) : ni.st || gb.st,
       sts: !st && ni.st ? 1 : undefined,
-      px: num(o.immatriculation_affichee) ?? ni.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
+      px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
+      sg: (!st && !ni.st && gb.st) || (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
       va: variantes.get(v.slug), pl: v.places, po: v.poids, tr: v.transmission, ra: v.rapports, ins: v.inspiration,
     }).filter(([, x]) => x !== undefined && x !== null && x !== ''));
@@ -71,7 +76,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const lieu = (c) => (c && ids.has(c) ? c : undefined);
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
     id: w.id, n: w.nom, fam: w.famille, ok: w.statut === 'confirme' ? 1 : undefined, cond: w.condition,
-    st: AS.armes[w.id] ? AS.armes[w.id].st : undefined,
+    st: AS.armes[w.id] ? AS.armes[w.id].st : undefined, sg: AS.armes[w.id] && AS.armes[w.id].src === 'gtabase' ? 1 : undefined, // sg : relevé GTABase (source gardée en interne, sans lien public)
     px: (w.achat || []).length ? Math.min(...w.achat.map((x) => x.prix).filter(Number.isFinite)) : undefined,
     ach: (w.achat || []).map((x) => ({ b: x.boutique, p: x.prix, c: lieu(x.carte) })),
     un: (w.uniques_carte || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })),

@@ -150,6 +150,12 @@ if (process.argv.includes('--images-1280')) {
   console.log(`images réduites à 1280 px : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
+// vignettes légères des galeries (mémoire et fluidité) : générées après la réduction, à partir des mêmes images
+{
+  const r = JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'vignettes-ui.py'), OUT]).toString());
+  const f = path.join(OUT, 'assets', 'ui-donnees.json'), d = JSON.parse(fs.readFileSync(f, 'utf8')); d.vg = 1; fs.writeFileSync(f, JSON.stringify(d));
+  n.octets += r.octets; console.log(`vignettes des galeries : ${r.vignettes}, ${(r.octets / 1048576).toFixed(1)} Mo`);
+}
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
 {
   // empreintes des images = celles du site : la mise à jour différentielle ne retélécharge pas les images réduites
