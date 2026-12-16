@@ -128,7 +128,7 @@
         .map(([n, l, c, u]) => `<a href="${u}" style="--k:${c}"><span>${ic(n)}</span>${l}</a>`).join('')}</div>
       ${garage.length ? `<div class="sec">Mon garage · ${gar}<a href="#/garage">Tout voir</a></div><div class="strip">${garage.map((v) => carteVeh(v)).join('')}</div>` : ''}
       <div class="sec">Les plus rapides<a href="#/vehicules" data-tri-vitesse>Tout voir</a></div><div class="strip">${rapides.map((v) => carteVeh(v)).join('')}</div>
-      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
+      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : f.type === 'arme' && A(f.id) ? '#/a/' + esc(f.id) : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : f.type === 'arme' ? fam((A(f.id) || {}).fam)[0] : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
       <div class="sec">Tout le guide</div><a class="card res" style="margin:0 var(--g)" href="guide.html"><span class="pi" style="--k:#9b5cff">${ic('news')}</span><span><b>Actualités, dossiers et guides</b><small>L'ensemble des rubriques du guide</small></span>${ic('chev')}</a>`;
     },
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
@@ -265,7 +265,7 @@
     const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length]].filter(Boolean);
     const lien = (x) => x.c ? `<a class="pinl" href="${carteU(x.c)}" aria-label="Voir sur la carte">${ic('pin')}</a>` : '';
     return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
-      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a></div></div>
+      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a>${favBtn({ id: w.id, type: 'arme', t: w.n, u: 'armes/', i: n, c })}</div></div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && D.creditPG ? `<div class="veh-credit">${esc(D.creditPG)}</div>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src && !w.sg ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
@@ -523,6 +523,7 @@
     if (ecran === 'armes' || (ecran === 'a' && large())) brancherArmes(ecran === 'a' ? $('.md') : $('[data-arm]'), arg);
     if (ecran === 'a' && A(arg)) {
       const w = A(arg); document.title = w.n + ' · GTA 6 Facile';
+      brancherFavs(app);
       $('[data-obt]', app).addEventListener('click', (e) => { const on = basculerArme(w.id); const b = e.currentTarget; b.setAttribute('aria-pressed', on); b.classList.toggle('p', on); $('span', b).textContent = on ? 'Obtenue' : 'Je l’ai'; toast(on ? 'Arme obtenue' : 'Arme retirée'); });
     }
     if (ecran === 'missions' || (ecran === 'm' && large())) brancherMissions(ecran === 'm' ? $('.md') : $('[data-mis]'), arg);

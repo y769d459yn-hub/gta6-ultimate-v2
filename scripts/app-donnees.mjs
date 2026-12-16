@@ -71,12 +71,13 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // armes : data/armes.json (liste, boutiques, prix, versions uniques) + statistiques du menu des armes
   // (app/donnees/armes-stats.json, source citée dans le fichier ; affichées avec leur crédit)
   const A = existe('data', 'armes.json') ? lire('data', 'armes.json') : { armes: [] };
-  const AS = existe('app', 'donnees', 'armes-stats.json') ? lire('app', 'donnees', 'armes-stats.json') : { armes: {} };
+  // source unique : data/armes-stats.json (partagé avec la rubrique Armes du site) dès qu'il existe, sinon l'ancienne copie de l'appli
+  const AS = existe('data', 'armes-stats.json') ? lire('data', 'armes-stats.json') : existe('app', 'donnees', 'armes-stats.json') ? lire('app', 'donnees', 'armes-stats.json') : { armes: {} };
   const ids = new Set(carte.features.map((f) => f.properties.id));
   const lieu = (c) => (c && ids.has(c) ? c : undefined);
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
     id: w.id, n: w.nom, fam: w.famille, ok: w.statut === 'confirme' ? 1 : undefined, cond: w.condition,
-    st: AS.armes[w.id] ? AS.armes[w.id].st : undefined, sg: AS.armes[w.id] && AS.armes[w.id].src === 'gtabase' ? 1 : undefined, // sg : relevé GTABase (source gardée en interne, sans lien public)
+    st: AS.armes[w.id] && !AS.armes[w.id].douteux ? AS.armes[w.id].st : undefined, // douteux : relevé incohérent (ex. M306), non affiché sg: AS.armes[w.id] && AS.armes[w.id].src === 'gtabase' ? 1 : undefined, // sg : relevé GTABase (source gardée en interne, sans lien public)
     px: (w.achat || []).length ? Math.min(...w.achat.map((x) => x.prix).filter(Number.isFinite)) : undefined,
     ach: (w.achat || []).map((x) => ({ b: x.boutique, p: x.prix, c: lieu(x.carte) })),
     un: (w.uniques_carte || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })),
