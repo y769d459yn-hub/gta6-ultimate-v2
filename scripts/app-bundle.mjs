@@ -155,7 +155,8 @@ fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringif
   const src = path.join(ROOT, 'app', 'photos-gtabase');
   if (fs.existsSync(src)) {
     // armes : quand la rubrique Armes du site fournit ses photos (data/photos-armes.json, photos/armes/ déjà embarqué), pas de copie en double
-    const types = fs.existsSync(path.join(ROOT, 'data', 'photos-armes.json')) ? ['v'] : ['v', 'a'];
+    // véhicules : idem quand le site a retenu les meilleures photos GTABase (data/photos-gtabase-vehicules.json)
+    const types = [['v', 'photos-gtabase-vehicules.json'], ['a', 'photos-armes.json']].filter(([, f]) => !fs.existsSync(path.join(ROOT, 'data', f))).map(([t]) => t);
     let o = 0, k = 0; for (const t of types) { fs.cpSync(path.join(src, t), path.join(OUT, 'assets', 'pg', t), { recursive: true }); for (const x of fs.readdirSync(path.join(src, t))) { o += fs.statSync(path.join(src, t, x)).size; k++; } }
     n.octets += o; console.log(`photos GTABase : ${k}, ${(o / 1048576).toFixed(1)} Mo`);
   }

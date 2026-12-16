@@ -144,7 +144,9 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // photo principale de l'appli quand elle existe ; l'image du site reste affichée dans la fiche (« Dans le jeu »)
   const PG = existe('app', 'donnees', 'photos-gtabase.json') ? lire('app', 'donnees', 'photos-gtabase.json') : null;
   const pgOk = (t, id) => PG && existe('app', 'photos-gtabase', t, id + '.webp');
-  for (const v of vehicules) if (pgOk('v', v.s)) v.pg = 1;
+  // véhicules : quand le site a fait le choix photo par photo (data/photos-gtabase-vehicules.json), l'appli reprend la photo du site (pas de doublon)
+  const PGV = existe('data', 'photos-gtabase-vehicules.json');
+  for (const v of vehicules) if (!PGV && pgOk('v', v.s)) v.pg = 1;
   for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
   return {
     genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
