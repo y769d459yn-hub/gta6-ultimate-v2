@@ -98,3 +98,8 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - 334 repères de véhicules (bon modèle et bonne version seulement) ; armes et véhicules passent à des miniatures 192 x 108 (src/carte-mini, 302 fichiers, 807 Ko, tirées des photos existantes).
 - Aucun changement SEO ni sitemap. Sauvegarde complète 19:21 UTC ; fusion 1e25e72 ; 302 miniatures en 200 ; contrôlé en ligne (ordinateur, iPhone). #260 synchronisée (136,8 Mo, app-verifier 0 erreur).
 - Perf avant/après (armes + véhicules, CPU x4 mobiles) : premier affichage et images/s identiques ; données -45 % ; mémoire images décodées /2 à /4,5.
+
+## 16/12/2026 — #265 photos véhicules GTABase (fusion 9e05226)
+- 22 photos remplacées après comparaison individuelle des 241 (dont Lapwing Mallard, Brute Taco Van : fin du visuel représentatif GTA V ; photo ajoutée : Rugger Hemming, Rugger Fortune, Declasse Bobcat 500 '55). 219 conservées.
+- Gel : titres, descriptions, H1, URL, canonical identiques (826 pages) ; 5 descriptions figées dans seo-gel-vehicules.json. Sitemap 811 inchangé.
+- Droits : accord déclaré par le propriétaire, justificatif à archiver ; 27 photos à confirmer auprès de GTABase (data/photos-gtabase-vehicules.json).
