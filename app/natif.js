@@ -506,7 +506,7 @@
     P.App && P.App.addListener('backButton', ({ canGoBack }) => {
       const ouvert = document.querySelector('[data-install-ios]:not([hidden]), #menu:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
       if (ouvert) { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); return; }
-      const accueil = CHEMIN === '/index.html';
+      const accueil = CHEMIN === '/index.html' && (!location.hash || location.hash === '#/'); // nouvelle interface : les écrans internes (#/…) reviennent en arrière
       if (canGoBack && !accueil) history.back();
       else P.App.exitApp();
     });

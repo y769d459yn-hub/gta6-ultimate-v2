@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { manifeste, versionMaintenant } from './app-contenu.mjs';
+import { donneesAppli } from './app-donnees.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'docs');
@@ -112,6 +113,15 @@ const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
 // version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
 // commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
 fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js')].join('\n'));
+// nouvelle interface de l'appli (app/ui, refonte) : l'accueil du site devient guide.html (rien n'est perdu),
+// index.html devient l'interface de l'appli ; ses données viennent des mêmes sources que le site (scripts/app-donnees.mjs)
+{
+  fs.renameSync(path.join(OUT, 'index.html'), path.join(OUT, 'guide.html'));
+  fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
+  for (const f of ['ui.css', 'ui.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
+  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.im).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length})`);
+}
 // outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
 fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
