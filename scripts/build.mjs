@@ -2841,7 +2841,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     return l;
   };
   const barres = (s) => `<div class="ar-st">${LIB_ST.map((l, i) => `<div><span>${l}</span><b style="--v:${s[i] * 10}%"><i></i></b><em>${s[i]}</em></div>`).join('')}</div>`;
-  const visuel = (a, R, cls = '') => { const ph = photo(a.id); return ph ? `<img class="ar-ph${cls}" src="${R}${ph}" alt="${esc(a.nom)} dans GTA 6" width="900" height="450" loading="lazy" decoding="async">` : `<span class="ar-pic${cls}" aria-hidden="true">${icon(famIc(a.famille))}</span>`; };
+  const visuel = (a, R, cls = '') => { const ph = photo(a.id); return ph ? `<img class="ar-ph${cls}" src="${R}${ph}" alt="${esc(a.nom)} (${esc(a.famille.toLowerCase())}) dans GTA 6" width="900" height="450" loading="lazy" decoding="async">` : `<span class="ar-pic${cls}" aria-hidden="true">${icon(famIc(a.famille))}</span>`; };
 
   // ---------- page catalogue ----------
   const carte = (a) => {
@@ -2857,6 +2857,12 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     <div class="ar-acts"><button type="button" class="btn btn--ghost ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>${s || (a.fiche && a.fiche.chargeur) ? `<label class="ar-cmp"><input type="checkbox" data-ar-cmp value="${esc(a.id)}"> Comparer</label>` : ''}</div>
   </li>`;
   };
+  // carte : les fenêtres des repères d'armes reprennent la photo exacte de la variante, ou celle de l'arme standard pour une arme au sol (jamais pour une autre version unique)
+  for (const a of D.armes) {
+    const pose = (id, img, note) => { const f = mapIndex[id]; if (f && img && !f.properties.img && ['Arme au sol', 'Arme unique'].includes(f.properties.sous)) Object.assign(f.properties, { img, imgCredit: PHA.credit.replace(/^Photos?\s*:\s*/, ''), ...(note ? { imgNote: note } : {}) }); };
+    for (const v of a.variantes || []) for (const id of v.carte || []) pose(id, photoV(v.id));
+    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle standard');
+  }
   const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
   const parType = Object.keys(TYPES_V).map((t) => [t, VAR.filter((v) => v.type === t)]).filter(([, l]) => l.length);
   const ligneV = (v, R) => `<li data-ar-item data-id="${esc(v.id)}" data-v="1"><a href="${R}${url(v.arme)}#v-${esc(v.id)}">${photoV(v.id) ? `<img src="${R}${photoV(v.id)}" alt="" width="120" height="60" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(v.arme.famille))}</span>`}<span><b>${esc(v.nom)}</b><small>${esc(v.arme.nom)}${v.boutique ? ' · ' + esc(v.boutique) : ''}</small></span></a>${(v.carte || []).length ? `<a class="ar-map" href="${R}carte/?focus=${v.carte[0]}" aria-label="${esc(v.nom)} sur la carte">${icon('map')}</a>` : ''}<button type="button" class="ar-own ar-own--mini" data-ar-own aria-pressed="false" aria-label="J’ai ${esc(v.nom)}">${icon('check')}</button></li>`;
@@ -2907,7 +2913,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   <section class="ar-sec"><h2 class="h3">${icon('info')}À savoir</h2><ul>${D.regles.map((r) => `<li>${esc(r.replace(/ \(NiaMeowDB, à confirmer\)/, ' (à confirmer)'))}</li>`).join('')}</ul></section>
   <section class="ar-sec"><h2 class="h3">${icon('book')}Guides liés</h2><div class="minis">${[['astuces/armes-gratuites/', 'Armes gratuites', 'Astuce'], ['astuces/meilleures-armes-debut/', 'Meilleures armes en début de partie', 'Astuce'], ['astuces/armes-perdues/', 'Récupérer une arme perdue', 'Astuce'], ['carte/?cat=armes', 'Armureries et armes sur la carte', 'Carte']].filter(([u]) => u.startsWith('carte') || pages.some((x) => x.p === u) || ASTUCES.some((a) => `astuces/${a.slug}/` === u)).map(([u, t, k]) => `<a class="mini" href="${R}${u}" style="--c:#ff6b3d"><span class="mini-ico">${icon(u.startsWith('carte') ? 'map' : 'bolt')}</span><span><small>${k}</small><b>${t}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
   <section class="gl-guide"><h2 class="h3">${icon('question')}Questions fréquentes</h2><div class="gl-faq">${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div></section>
-  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Données relevées dans le jeu par des bases spécialisées (catégories, prix, chargeurs, emplacements) ; une arme « à confirmer » n’a pas encore été relevée dans le jeu sorti.${Object.keys(PHA.armes).some(photo) ? ` ${esc(PHA.credit)}.` : ''}</p>
+  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Données relevées dans le jeu par des bases spécialisées (catégories, prix, chargeurs, emplacements) ; une arme « à confirmer » n’a pas encore été relevée dans le jeu sorti.${Object.keys(PHA.armes).some(photo) ? ` ${esc(PHA.credit)}.` : ''}${D.armes.some((a) => photo(a.id)) ? ` ${esc(PHA.credit.replace(/^Photo :/, 'Photos :'))}.` : ''}</p>
 </section>`;
   if (GEL.apres_gel) { // contrôle : la description préparée pour l'après-gel doit annoncer les vrais nombres
     const nV = D.armes.reduce((n, a) => n + (a.variantes || []).length, 0), txt = GEL.apres_gel.appliquer ? GEL.apres_gel.description_proposee : GEL.apres_gel.description_proposee || '';
@@ -2932,7 +2938,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     const nomV = (v) => v.nom;
     const bodyF = `<article class="wrap fiche ar-fiche" data-ar data-arme="${esc(a.id)}" style="--c:#ff6b3d">
   <header class="ar-fh">
-    <div class="ar-fh-vis${ph ? ' has-ph' : ''}">${ph ? `<img src="${Ra}${ph}" alt="${esc(a.nom)} dans GTA 6" width="900" height="450" fetchpriority="high" decoding="async">` : `<span class="ar-pic ar-pic--xl" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
+    <div class="ar-fh-vis${ph ? ' has-ph' : ''}">${ph ? `<img src="${Ra}${ph}" alt="${esc(a.nom)} (${esc(a.famille.toLowerCase())}) dans GTA 6" width="900" height="450" fetchpriority="high" decoding="async">` : `<span class="ar-pic ar-pic--xl" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
     ${ph ? `<p class="ar-cr">${esc(PHA.credit)}</p>` : ''}
     <div class="fiche-tags"><a class="pill pill--cat" href="${Ra}armes/#liste">${icon(famIc(a.famille))}${esc(a.famille)}</a>${f.requise_100 ? '<span class="pill">Requise pour le 100 %</span>' : ''}${a.statut === 'confirme' ? '' : '<span class="pill pill--warn">Présence à confirmer</span>'}</div>
     <h1 class="h1 h1--fiche">${esc(a.nom)}</h1>
@@ -2959,7 +2965,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   </section>
   ${vs.length || uniqHors.length ? `<section class="vf-bloc" id="uniques" aria-labelledby="vu-t"><h2 class="h3" id="vu-t">${icon('star')}Variantes uniques (${vs.length + uniqHors.length})</h2>
     <ul class="ar-var">${vs.map((v) => `<li class="ar-vc" id="v-${esc(v.id)}" data-ar-item data-id="${esc(v.id)}" data-v="1">
-      <div class="ar-vc-vis">${photoV(v.id) ? `<img src="${Ra}${photoV(v.id)}" alt="${esc(v.nom)} dans GTA 6" width="600" height="300" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
+      <div class="ar-vc-vis">${photoV(v.id) ? `<img src="${Ra}${photoV(v.id)}" alt="${esc(v.nom)}, variante unique de l’arme ${esc(a.nom)} dans GTA 6" width="600" height="300" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
       <div class="ar-vc-txt"><p class="ar-vt-b">${icon(TYPES_V[v.type][1])}${TYPES_V[v.type][0]}</p><h3 class="h4">${esc(nomV(v))}</h3>
       ${SPOIL.has(v.type) ? `<details class="ar-spoil"><summary>Voir comment l’obtenir (révèle un élément de l’histoire)</summary><p>${lienMission(v.obtention, Ra)}</p></details>` : `<p>${lienMission(v.obtention, Ra)}</p>`}
       <div class="ar-acts">${(v.carte || []).filter((c) => mapIndex[c]).map((c, i) => `<a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${c}">${icon('map')}${i ? `Autre emplacement ${i + 1}` : 'Trouver sur la carte'}</a>`).join('')}<button type="button" class="btn btn--ghost btn--sm ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button></div></div></li>`).join('')}
@@ -2974,7 +2980,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     const title = titreSEO(`${a.nom} GTA 6 : ${sujet}`, `${a.nom} GTA 6 : ${bt.length ? 'prix et emplacements' : 'emplacements'}`, `${a.nom} dans GTA 6`);
     const desc = descSEO(`${a.nom} dans GTA 6 :`, [f.classe && f.classe.toLowerCase(), prixTxt && `prix ${prixTxt}`, s && 'statistiques', sol.length && `${sol.length} emplacement${sol.length > 1 ? 's' : ''} gratuit${sol.length > 1 ? 's' : ''}`, vs.length && `${vs.length} variante${vs.length > 1 ? 's' : ''} unique${vs.length > 1 ? 's' : ''}`].filter(Boolean).join(', ') + '.', 'Carte et conditions d’obtention.');
     emit(pa, layout({ p: pa, title, desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
-      schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${a.nom} dans GTA 6`, url: `${site.url}/${pa}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(ph ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/${ph}`, creditText: PHA.credit } } : {}) }] }));
+      schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${a.nom} dans GTA 6`, url: `${site.url}/${pa}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(ph ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/${ph}`, creditText: PHA.credit.replace(/^Photos?\s*:\s*/, '') } } : {}) }] }));
   }
 }
 
