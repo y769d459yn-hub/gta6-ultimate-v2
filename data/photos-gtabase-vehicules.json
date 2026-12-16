@@ -1,0 +1,412 @@
+{
+ "_note": "Photos GTABase des véhicules (rendus studio repris par GTA Life, 832×468). Comparaison individuelle du 16/12/2026 avec les photos du site : remplacées si meilleures, sinon conservées. Crédit affiché : Rockstar Games, via GTABase.",
+ "droits": {
+  "statut": "accord déclaré par le propriétaire (véhicules et armes), justificatif complet non disponible : copie à archiver",
+  "date": "2026-12-16"
+ },
+ "credit": "Rockstar Games, via GTABase",
+ "origine_fichiers": "img.gta6-life.com (reprise des rendus GTABase)",
+ "remplacees": {
+  "lapwing-mallard": {
+   "raison": "remplace un visuel représentatif (GTA V) par le modèle GTA 6 exact",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Mallard-GTAVee-FrontView.jpg"
+   }
+  },
+  "brute-taco-van": {
+   "raison": "remplace un visuel représentatif (GTA V) par le modèle GTA 6 exact",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:TacoVan-GTAV-front.png"
+   }
+  },
+  "rugger-hemming": {
+   "raison": "fiche sans photo",
+   "ancienne": null
+  },
+  "rugger-fortune": {
+   "raison": "fiche sans photo",
+   "ancienne": null
+  },
+  "declasse-bobcat-500-55": {
+   "raison": "fiche sans photo",
+   "ancienne": null
+  },
+  "albany-buccaneer-65": {
+   "raison": "ancienne photo : version personnalisée, 960 px",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/gta-6/vehicles/buccaneer"
+   }
+  },
+  "albany-devanity-59": {
+   "raison": "ancienne photo : épave, 640 px",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/cadillac-eldorado-1959"
+   }
+  },
+  "albany-manana-77": {
+   "raison": "ancienne photo : recadrage artistique",
+   "ancienne": {
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-RideoutCustoms01.jpg"
+   }
+  },
+  "blade-500": {
+   "raison": "ancienne photo floue, 722 px",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:500-GTAVI-OfficialScreenshot-LeonidaKeys05.png"
+   }
+  },
+  "bravado-gauntlet-hellfire": {
+   "raison": "ancienne photo : personnages devant le véhicule",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:GauntletHellfire-GTAVI-OfficialScreenshot-ViceCity24.png"
+   }
+  },
+  "canis-kamacho": {
+   "raison": "ancienne photo : éclairage néon artistique",
+   "ancienne": {
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-OneEyedWillie01.jpg"
+   }
+  },
+  "clarion": {
+   "raison": "ancienne photo sombre",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Clarion-GTAVI-FrontQuarter.png"
+   }
+  },
+  "classique-stallion-68": {
+   "raison": "ancienne photo : personnages devant le véhicule",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/vehicules/gta-6/stallion"
+   }
+  },
+  "declasse-impaler-80": {
+   "raison": "ancienne photo : vue arrière avec personnage",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/vehicules/gta-6/impaler-lx"
+   }
+  },
+  "dinka-verus": {
+   "raison": "ancienne photo : personnage et drapeau devant le véhicule",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:Verus-GTAVI-PhilJrsVerus.png"
+   }
+  },
+  "grotti-cheetah-95": {
+   "raison": "ancienne photo : véhicule petit dans une image artistique",
+   "ancienne": {
+    "credit": "Rockstar Games (site officiel), via GTA Wiki",
+    "url": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-GrottiCheetah01.jpg"
+   }
+  },
+  "mer-can-outlaw": {
+   "raison": "ancienne photo : scène d'action, personnages",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/outlaw"
+   }
+  },
+  "nagasaki-carbon-rs": {
+   "raison": "ancienne photo : personnages sur le véhicule",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTA Wiki",
+    "url": "https://gta.wiki/w/File:UnnamedCarbonRSStockMotorcycle-GTAVI-AnExtendedLook.png"
+   }
+  },
+  "obey-tailgater-s": {
+   "raison": "ancienne photo : arrière flou",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s"
+   }
+  },
+  "seashark-sedna": {
+   "raison": "ancienne photo : 271 px",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/vehicules/gta-6/sea-doo-rxt-x-300"
+   }
+  },
+  "western-nightblade": {
+   "raison": "ancienne photo sombre et coupée",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/gta-6/vehicles/nightblade"
+   }
+  },
+  "vapid-dominator-65": {
+   "raison": "ancienne photo : flou de mouvement",
+   "ancienne": {
+    "credit": "Rockstar Games, via GTABase",
+    "url": "https://www.gtabase.com/fr/vehicules/gta-6/dominator-67"
+   }
+  }
+ },
+ "conservees": {
+  "obey-8f-drafter": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hauners-apc": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "airgator-airboat-09": "identique ou quasi identique à la photo du site",
+  "whiffler-airport-bus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hvy-airtug": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-akane": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-aleutian": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "karin-allander": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "principe-alvino-v1": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "interstate-ambulance": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-ambulance-90s": "identique ou quasi identique à la photo du site",
+  "obey-animus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ubermacht-apoc": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dundreary-arcturus-93": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "karin-asterope-gz": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pfister-astron": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lcc-avarus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-b3000-excavator": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "tuff-bmx": "identique ou quasi identique à la photo du site",
+  "gallivanter-baller-st-d": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-banshee": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-bison": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-bison-1800": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-bison-3800": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-bison-900-95": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "mer-can-blast": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-blista-85": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-bobcat-xl-84": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-bogan": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "maibatsu-boomazoom": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "brute-boxville": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-buffalo-07": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-buffalo-19": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hvy-bulldozer": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-burrito-98": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "whiffler-bus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "calder-cb69": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "maibatsu-caddy-82": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-caracara-4x4": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "grotti-carbonizzare": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "albany-cavalcade-xl": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-chavos-xs": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dundreary-chino-65": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pfister-comet-88": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dingus-como": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "karin-contender": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "invetero-coquette": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "invetero-coquette-64": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "invetero-coquette-d10": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "canis-crawler-82": "identique ou quasi identique à la photo du site",
+  "walter-cruiser": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ubermacht-cypher": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-d7700": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "whiffler-dashound": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-dominator": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-dominator-asp": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-dominator-gt": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-dorado": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-double-t": "identique ou quasi identique à la photo du site",
+  "benefactor-dubsta": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "annis-elegy-90": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "albany-emperor-85": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "principe-esskey": "identique ou quasi identique à la photo du site",
+  "ubermacht-fcr-1000": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "fathom-fr36": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "karin-feroci-98": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "jacksheepe-fieldmaster-99": "identique ou quasi identique à la photo du site",
+  "piccia-furia": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-gauntlet-custom-69": "identique ou quasi identique à la photo du site",
+  "declasse-granger": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-granger-3600lx": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-gresley-xt": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bf-greta": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "willard-grouse-92": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pfister-growler": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "annis-hellion-95": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "albany-hermes-50": "identique ou quasi identique à la photo du site",
+  "vapid-hustler-32": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "seashark-hydroblast": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-impaler-20": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-impaler-sz-95": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bf-injection-73": "identique ou quasi identique à la photo du site",
+  "karin-intruder": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "maibatsu-iota": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "grotti-itali-rsx": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "osprey-journey-78": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-jubilee": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ocelot-jugular": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lure-predator-l35p": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dundreary-landstalker-xl": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "willard-lasso-90": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "principe-lectro": "identique ou quasi identique à la photo du site",
+  "hvy-lifta": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lombike": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-lowline": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lapwing-mammatus": "identique ou quasi identique à la photo du site",
+  "maibatsu-manchez": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-marquis": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-marshall": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-maverick": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "canis-mesa": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-montagne": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-montagne-pickup": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-montagne-xl": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "willard-moocher-83": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pfister-neon": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "nagasaki-nimbe": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lapwing-nimbus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "schyster-pmp-700": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "mtl-packer": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ascot-paragon": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-parkland-71": "identique ou quasi identique à la photo du site",
+  "mammoth-patriot-92": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "jobuilt-phantom-custom-81": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "brute-police-riot": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "albany-primo": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "mtl-pumper": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "taci-ragno": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "coil-raiden": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-rancher-86": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "karin-rebel-84": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ubermacht-rebla-gts": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-reclaimer": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hauners-rhino-tank": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "rugger-rhode": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-rumpo": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "maibatsu-sanchez": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-sandking-xl": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-sandking-xt": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "benefactor-schafter-v12": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "sea-sparrow": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "ubermacht-sentinel-85": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-shamal": "identique ou quasi identique à la photo du site",
+  "shasa": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "shifter": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-shuttle": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-slamvan-56": "identique ou quasi identique à la photo du site",
+  "bravado-sojourn": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "western-sovereign-107": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-speedo": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "benefactor-spritz": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-stanier-98": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "interstate-stockade-99": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dinka-sugoi": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "emperor-sultan": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "sirius-sungrazer-61": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-supervolito": "identique ou quasi identique à la photo du site",
+  "swamp-blaster": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-swift": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "nagasaki-tao": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "truffade-thrax": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pegassi-toros": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "willard-transient": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "willard-trotter-95": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-tulip-72": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-tulip-m-100-78": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "albany-v-str": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-valkyrie": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "emperor-vectre": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-vigero-zx-convertible": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pegassi-vitello": "identique ou quasi identique à la photo du site",
+  "karin-vivanite": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-walton-81": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-windsor-drop": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "schyster-woodland-85": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "benefactor-xls": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "calder-yakuruna": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "interstate-yankee-80": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-yosemite-67": "identique ou quasi identique à la photo du site",
+  "declasse-yosemite-1500": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-youga-74": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-youga-xl-79": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hauners-brigade": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "mtl-cr5013": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "decker-crake": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "mtl-dump": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lapwing-300-h": "identique ou quasi identique à la photo du site",
+  "stanley-furrow-tc-2350": "identique ou quasi identique à la photo du site",
+  "vapid-guardian-tx2": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lure-predator-l20s": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "maibatsu-penumbra": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-picador-72": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hulls-pontoon": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hvy-th42-telehandler": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "progen-emerus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "nagasaki-sfb-1000": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "imponte-phoenix-77": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "western-zombie-bobber": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "buckingham-volatus": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-stanier-g2": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "seashark-azure": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "calder-dibnah": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "calder-torlan": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "del-perro-erode": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "speeder-700-gt": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "shift-e-fan-e": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bravado-aphid": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "benefactor-schutzen": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bottcher-015a": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bottcher-020": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "dingus-nepa": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hulls-seacab": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hulls-sea-enchantress": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "cargobob": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hauners-p-996-lazer": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "endurex-aerobike": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hulls-flatdeck": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "lapwing-streamer-216-c": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bf-bandito-77": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "bombora-s23": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "declasse-vamos-74": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "granforma-zorrusso": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "hauners-ridgway": "identique ou quasi identique à la photo du site",
+  "lapwing-stolen-valor": "identique ou quasi identique à la photo du site",
+  "mammoth-dodo": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "pegassi-tempesta": "identique ou quasi identique à la photo du site",
+  "pfister-comet-s2": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "shitzu-squalo": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact",
+  "vapid-dominator-buggy": "photo du site conservée : capture GTA 6 plus nette ou plus grande, modèle exact"
+ },
+ "a_confirmer_gtabase": {
+  "_note": "Non publiées : confirmation supplémentaire nécessaire auprès de GTABase (image non studio ou modèle incertain).",
+  "non_studio": [
+   "amloco",
+   "bravado-bison-1800-police",
+   "blimp",
+   "schyster-deviant-72",
+   "fishing-boat",
+   "freight-train",
+   "karin-futo-85",
+   "declasse-granger-police",
+   "declasse-granger-taxi",
+   "metromule",
+   "vapid-montagne-pickup-lifeguard",
+   "bottcher-police-buzzard",
+   "vapid-police-ghost-stanier-le",
+   "dundreary-police-landstalker-xl",
+   "buckingham-police-maverick",
+   "vapid-police-montagne",
+   "bravado-sojourn-taxi",
+   "sirius-transgressor-67",
+   "annis-venturas-blvd-elegy-90",
+   "reynolds-kit-car",
+   "pegassi-valiant-tempesta",
+   "vapid-stanier-55"
+  ],
+  "conflits_modele": [
+   "interstate-benson-97",
+   "cartwright-biff",
+   "maibatsu-mule",
+   "jobuilt-rubble",
+   "jobuilt-mb2-10"
+  ],
+  "publiees_sans_justificatif_ecrit": "les 22 photos remplacées : confirmation écrite à archiver"
+ }
+}
