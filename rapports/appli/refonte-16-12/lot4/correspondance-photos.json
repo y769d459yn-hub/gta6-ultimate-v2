@@ -1,0 +1,945 @@
+{
+ "_note": "Correspondance interne (non publiée) entre nos identifiants et les pages GTA Life / GTABase, relevée le 16/12/2026. Sert à la demande d'autorisation ; aucune image de ces sites n'est intégrée.",
+ "gta_life": {
+  "armes": {
+   "baseball-bat": {
+    "n": "Batte de baseball",
+    "gl": [
+     "baseball-bat"
+    ]
+   },
+   "bushcraft-knife": {
+    "n": "Couteau de bushcraft",
+    "gl": [
+     "bushcraft-knife"
+    ]
+   },
+   "combat-knife": {
+    "n": "Couteau de combat",
+    "gl": [
+     "combat-knife"
+    ]
+   },
+   "diving-knife": {
+    "n": "Couteau de plongée",
+    "gl": [
+     "diving-knife"
+    ]
+   },
+   "edc-knife": {
+    "n": "Couteau EDC",
+    "gl": [
+     "edc-knife"
+    ]
+   },
+   "knuckle-dusters": {
+    "n": "Poing américain",
+    "gl": []
+   },
+   "pipe-wrench": {
+    "n": "Clé à molette",
+    "gl": [
+     "pipe-wrench"
+    ]
+   },
+   "hammer": {
+    "n": "Marteau",
+    "gl": [
+     "hammer",
+     "club-hammer"
+    ]
+   },
+   "hunting-knife": {
+    "n": "Couteau de chasse",
+    "gl": [
+     "hunting-knife"
+    ]
+   },
+   "pool-cue": {
+    "n": "Queue de billard",
+    "gl": [
+     "pool-cue"
+    ]
+   },
+   "switchblade": {
+    "n": "Cran d'arrêt",
+    "gl": [
+     "switchblade"
+    ]
+   },
+   "mini-golf-club": {
+    "n": "Club de mini-golf",
+    "gl": [
+     "golf-club"
+    ]
+   },
+   "38": {
+    "n": ".38",
+    "gl": [
+     "hawk-little-38",
+     "scorpio-nipper-38"
+    ]
+   },
+   "1922": {
+    "n": "1922",
+    "gl": [
+     "duke-arms-1922",
+     "duke-arms-rauls-1922"
+    ]
+   },
+   "akulus": {
+    "n": "Akulus",
+    "gl": [
+     "scorpio-akulus",
+     "scorpio-swamp-bait-akulus"
+    ]
+   },
+   "drx": {
+    "n": "DRX",
+    "gl": [
+     "schlamm-drx",
+     "schlamm-rogue-alpha-drx"
+    ]
+   },
+   "es9": {
+    "n": "ES9",
+    "gl": [
+     "girardi-es9",
+     "girardi-sand-storm-es9"
+    ]
+   },
+   "es18": {
+    "n": "ES18",
+    "gl": [
+     "girardi-es18",
+     "girardi-the-guardian-es18"
+    ]
+   },
+   "flasher": {
+    "n": "Flasher",
+    "gl": [
+     "arras-flasher"
+    ]
+   },
+   "k17": {
+    "n": "K17",
+    "gl": [
+     "klose-k17",
+     "klose-ejs-k17"
+    ]
+   },
+   "k17-mcd": {
+    "n": "K17 MCD",
+    "gl": [
+     "klose-k17-mcd",
+     "klose-stoner-k17-mcd"
+    ]
+   },
+   "kalinga-50": {
+    "n": "Kalinga .50",
+    "gl": [
+     "fairview-kalinga-50",
+     "fairview-gils-kalinga-50"
+    ]
+   },
+   "morgan": {
+    "n": "Morgan",
+    "gl": [
+     "hawk-little-morgan-revolver"
+    ]
+   },
+   "mustang-357": {
+    "n": "Mustang .357",
+    "gl": [
+     "duke-arms-mustang-357",
+     "duke-arms-honky-tonk-mustang-357"
+    ]
+   },
+   "nipper-38": {
+    "n": "Nipper .38",
+    "gl": [
+     "scorpio-nipper-38",
+     "scorpio-mahi-nipper-38"
+    ]
+   },
+   "shocker": {
+    "n": "Shocker",
+    "gl": [
+     "coil-shocker"
+    ]
+   },
+   "wcr1": {
+    "n": "WCR1",
+    "gl": [
+     "wortham-wcr1"
+    ]
+   },
+   "moreland-850": {
+    "n": "Moreland 850",
+    "gl": [
+     "fortune-son-moreland-850",
+     "fortune-son-cpd-moreland-850"
+    ]
+   },
+   "gorse-425": {
+    "n": "Gorse 425",
+    "gl": [
+     "fortune-son-gorse-425",
+     "fortune-son-basher-gorse-425"
+    ]
+   },
+   "longshot": {
+    "n": "Longshot",
+    "gl": [
+     "mason-keen-longshot",
+     "mason-keen-woodhatch-longshot"
+    ]
+   },
+   "shortstraw": {
+    "n": "Shortstraw",
+    "gl": [
+     "mason-keen-shortstraw",
+     "mason-keen-final-chapter-shortstraw"
+    ]
+   },
+   "drifter": {
+    "n": "Drifter",
+    "gl": [
+     "shrewsbury-drifter",
+     "shrewsbury-dirty-drifter"
+    ]
+   },
+   "hobo": {
+    "n": "Hobo",
+    "gl": [
+     "shrewsbury-hobo",
+     "shrewsbury-backdoor-hobo"
+    ]
+   },
+   "az1200": {
+    "n": "AZ1200",
+    "gl": [
+     "girardi-az1200",
+     "girardi-nitepower-az1200"
+    ]
+   },
+   "verro": {
+    "n": "Verro",
+    "gl": [
+     "girardi-verro",
+     "girardi-throttler-verro"
+    ]
+   },
+   "super400": {
+    "n": "Super400",
+    "gl": [
+     "girardi-super400",
+     "girardi-hostile-super400"
+    ]
+   },
+   "kvga-12": {
+    "n": "KVGA-12",
+    "gl": [
+     "kozlov-kvga-12",
+     "kozlov-final-chapter-kvga-12"
+    ]
+   },
+   "comshot-12": {
+    "n": "Comshot 12",
+    "gl": [
+     "goodwin-comshot-12",
+     "goodwin-unpacked-comshot-12"
+    ]
+   },
+   "type-9": {
+    "n": "Type 9",
+    "gl": [
+     "zhang-wu-type-9",
+     "zhang-wu-neon-sunset-type-9"
+    ]
+   },
+   "vf5": {
+    "n": "VF5",
+    "gl": [
+     "vom-feuer-vf5",
+     "vom-feuer-crabshack-vf5"
+    ]
+   },
+   "vf5c": {
+    "n": "VF5C",
+    "gl": [
+     "vom-feuer-vf5c",
+     "vom-feuer-scrapper-vf5c"
+    ]
+   },
+   "w-10": {
+    "n": "W-10",
+    "gl": [
+     "wortham-w-10",
+     "wortham-roxys-w-10"
+    ]
+   },
+   "dsg": {
+    "n": "DSG",
+    "gl": [
+     "deever-tech-dsg",
+     "deever-tech-eris-fresh-dsg"
+    ]
+   },
+   "dw9": {
+    "n": "DW9",
+    "gl": []
+   },
+   "vatra": {
+    "n": "Vatra",
+    "gl": [
+     "bzi-vatra",
+     "bzi-chronic-vatra"
+    ]
+   },
+   "pd-90": {
+    "n": "PD-90",
+    "gl": [
+     "adb-pd-90"
+    ]
+   },
+   "556": {
+    "n": "556",
+    "gl": [
+     "duke-arms-grx-556",
+     "duke-arms-clunker-556"
+    ]
+   },
+   "heathen": {
+    "n": "Heathen",
+    "gl": [
+     "hillinger-heathen",
+     "hillinger-kingpin-heathen"
+    ]
+   },
+   "vf-g1": {
+    "n": "VF-G1",
+    "gl": [
+     "vom-feuer-vf-g1",
+     "vom-feuer-la-polilla-negra-vf-g1"
+    ]
+   },
+   "kz-59": {
+    "n": "KZ-59",
+    "gl": [
+     "kozlov-kz-59",
+     "kozlov-petes-kz-59"
+    ]
+   },
+   "hind": {
+    "n": "Hind",
+    "gl": [
+     "kozlov-hind",
+     "kozlov-little-cuba-hind"
+    ]
+   },
+   "fra": {
+    "n": "FRA",
+    "gl": [
+     "adb-fra",
+     "adb-guardia-brothers-fra"
+    ]
+   },
+   "mediator": {
+    "n": "Mediator",
+    "gl": [
+     "hawk-little-mediator",
+     "wortham-mossy-mediator"
+    ]
+   },
+   "w-14": {
+    "n": "W-14",
+    "gl": [
+     "wortham-w-14",
+     "wortham-copperheads-w-14"
+    ]
+   },
+   "m306": {
+    "n": "M306",
+    "gl": [
+     "hillinger-m306"
+    ]
+   },
+   "m306-tmr": {
+    "n": "M306 TMR",
+    "gl": [
+     "hillinger-m306-tmr",
+     "hillinger-black-eagle-import-m306-tmr"
+    ]
+   },
+   "w-22": {
+    "n": "W-22",
+    "gl": [
+     "wortham-w-22",
+     "wortham-redneck-w-22"
+    ]
+   },
+   "laird-350": {
+    "n": "Laird 350",
+    "gl": [
+     "fortune-son-laird-350",
+     "fortune-son-twins-laird-350"
+    ]
+   },
+   "sm-69": {
+    "n": "SM-69",
+    "gl": [
+     "shrewsbury-sm-69",
+     "shrewsbury-fib-sm-69"
+    ]
+   },
+   "sms-01": {
+    "n": "SMS-01",
+    "gl": [
+     "shrewsbury-sms-01",
+     "shrewsbury-iaa-sms-01"
+    ]
+   },
+   "ff-sr": {
+    "n": "FF-SR",
+    "gl": [
+     "fairview-ff-sr",
+     "fairview-internal-affairs-ff-sr"
+    ]
+   },
+   "ff-50": {
+    "n": "FF-50",
+    "gl": [
+     "fairview-ff-50",
+     "fairview-island-poacher-ff-50"
+    ]
+   },
+   "m350": {
+    "n": "M350",
+    "gl": [
+     "adb-m350"
+    ]
+   },
+   "lmg-6": {
+    "n": "LMG 6",
+    "gl": [
+     "goodwin-lmg-6",
+     "goodwin-mercenary-lmg-6"
+    ]
+   },
+   "glr40": {
+    "n": "GLR40",
+    "gl": [
+     "deever-tech-glr40"
+    ]
+   },
+   "boomer": {
+    "n": "Boomer",
+    "gl": [
+     "hillinger-boomer"
+    ]
+   },
+   "h-at": {
+    "n": "H-AT",
+    "gl": [
+     "hauners-h-at"
+    ]
+   },
+   "bullhead": {
+    "n": "Bullhead",
+    "gl": [
+     "arras-bullhead-speargun"
+    ]
+   },
+   "flashbangs": {
+    "n": "Grenades aveuglantes",
+    "gl": [
+     "flash-grenade"
+    ]
+   },
+   "frag-grenade": {
+    "n": "Grenade à fragmentation",
+    "gl": [
+     "frag-grenade",
+     "flash-grenade"
+    ]
+   },
+   "sticky-bombs": {
+    "n": "Bombes collantes",
+    "gl": [
+     "sticky-bomb"
+    ]
+   },
+   "molotovs": {
+    "n": "Cocktails Molotov",
+    "gl": [
+     "molotov"
+    ]
+   },
+   "jerry-can": {
+    "n": "Bidon d'essence",
+    "gl": [
+     "jerry-can"
+    ]
+   }
+  },
+  "vehicules": {
+   "airgator-airboat-09": {
+    "n": "Airgator Airboat 09",
+    "gl": [
+     "airgator-airboat-09"
+    ],
+    "gb": []
+   },
+   "declasse-ambulance-90s": {
+    "n": "Declasse Ambulance '90s",
+    "gl": [
+     "declasse-ambulance-90s"
+    ],
+    "gb": []
+   },
+   "ubermacht-apoc-cabrio": {
+    "n": "Übermacht Apoc (Cabrio)",
+    "gl": [],
+    "gb": []
+   },
+   "tuff-bmx": {
+    "n": "Tuff BMX",
+    "gl": [
+     "tuff-bmx"
+    ],
+    "gb": []
+   },
+   "gallivanter-baller-ii": {
+    "n": "Gallivanter Baller II",
+    "gl": [],
+    "gb": []
+   },
+   "bravado-bison-900-95-lifted": {
+    "n": "Bravado Bison 900 '95 (Lifted)",
+    "gl": [],
+    "gb": []
+   },
+   "blimp": {
+    "n": "Blimp",
+    "gl": [
+     "blimp"
+    ],
+    "gb": []
+   },
+   "albany-buccaneer-65": {
+    "n": "Albany Buccaneer '65",
+    "gl": [
+     "albany-buccaneer-65"
+    ],
+    "gb": []
+   },
+   "calder-cb69": {
+    "n": "Calder CB69",
+    "gl": [
+     "calder-cb69"
+    ],
+    "gb": []
+   },
+   "nagasaki-carbon-rs": {
+    "n": "Nagasaki Carbon RS",
+    "gl": [
+     "nagasaki-carbon-rs"
+    ],
+    "gb": []
+   },
+   "canis-crawler-82": {
+    "n": "Canis Crawler '82",
+    "gl": [
+     "canis-crawler-82"
+    ],
+    "gb": []
+   },
+   "cruise-ship": {
+    "n": "Cruise Ship",
+    "gl": [],
+    "gb": []
+   },
+   "albany-devanity-59": {
+    "n": "Albany DeVanity '59",
+    "gl": [
+     "albany-devanity-59"
+    ],
+    "gb": []
+   },
+   "vapid-dominator-65": {
+    "n": "Vapid Dominator '65",
+    "gl": [
+     "vapid-dominator-65"
+    ],
+    "gb": []
+   },
+   "vapid-dominator-asp": {
+    "n": "Vapid Dominator ASP",
+    "gl": [
+     "vapid-dominator-asp"
+    ],
+    "gb": []
+   },
+   "dinka-double-t": {
+    "n": "Dinka Double-T",
+    "gl": [
+     "dinka-double-t"
+    ],
+    "gb": []
+   },
+   "principe-esskey": {
+    "n": "Principe Esskey",
+    "gl": [
+     "principe-esskey"
+    ],
+    "gb": []
+   },
+   "willard-faction-custom-donk": {
+    "n": "Willard Faction Custom Donk",
+    "gl": [],
+    "gb": []
+   },
+   "ferry": {
+    "n": "Ferry",
+    "gl": [],
+    "gb": []
+   },
+   "jacksheepe-fieldmaster-99": {
+    "n": "Jacksheepe Fieldmaster '99",
+    "gl": [
+     "jacksheepe-fieldmaster-99"
+    ],
+    "gb": []
+   },
+   "fishing-boat": {
+    "n": "Fishing Boat",
+    "gl": [
+     "fishing-boat"
+    ],
+    "gb": [
+     "will-o-the-wisp-airboat"
+    ]
+   },
+   "jobuilt-flatbed": {
+    "n": "JoBuilt Flatbed",
+    "gl": [],
+    "gb": []
+   },
+   "freight-train": {
+    "n": "Freight Train",
+    "gl": [
+     "freight-train"
+    ],
+    "gb": []
+   },
+   "bravado-gauntlet-custom-69": {
+    "n": "Bravado Gauntlet Custom '69",
+    "gl": [
+     "bravado-gauntlet-custom-69"
+    ],
+    "gb": []
+   },
+   "vapid-golfer": {
+    "n": "Vapid Golfer",
+    "gl": [
+     "vapid-brimstone-golfer"
+    ],
+    "gb": []
+   },
+   "albany-hermes-50": {
+    "n": "Albany Hermes '50",
+    "gl": [
+     "albany-hermes-50"
+    ],
+    "gb": []
+   },
+   "bf-injection-73": {
+    "n": "BF Injection '73",
+    "gl": [
+     "bf-injection-73"
+    ],
+    "gb": []
+   },
+   "jet": {
+    "n": "Jet",
+    "gl": [],
+    "gb": []
+   },
+   "principe-lectro": {
+    "n": "Principe Lectro",
+    "gl": [
+     "principe-lectro"
+    ],
+    "gb": []
+   },
+   "buckingham-luxor": {
+    "n": "Buckingham Luxor",
+    "gl": [],
+    "gb": []
+   },
+   "lapwing-mammatus": {
+    "n": "Lapwing Mammatus",
+    "gl": [
+     "lapwing-mammatus"
+    ],
+    "gb": []
+   },
+   "hvy-mixer": {
+    "n": "HVY Mixer",
+    "gl": [],
+    "gb": []
+   },
+   "vapid-montagne-pickup-lifeguard": {
+    "n": "Vapid Montagne Pickup (Lifeguard)",
+    "gl": [
+     "vapid-montagne-pickup-lifeguard"
+    ],
+    "gb": []
+   },
+   "western-nightblade": {
+    "n": "Western Nightblade",
+    "gl": [
+     "western-nightblade"
+    ],
+    "gb": []
+   },
+   "mer-can-outlaw": {
+    "n": "Mer-Can Outlaw",
+    "gl": [
+     "mer-can-outlaw"
+    ],
+    "gb": []
+   },
+   "declasse-parkland-71": {
+    "n": "Declasse Parkland '71",
+    "gl": [
+     "declasse-parkland-71"
+    ],
+    "gb": []
+   },
+   "jobuilt-phantom": {
+    "n": "JoBuilt Phantom",
+    "gl": [],
+    "gb": []
+   },
+   "vapid-police-cruiser-stanier-le": {
+    "n": "Vapid Police Cruiser (Stanier LE)",
+    "gl": [],
+    "gb": []
+   },
+   "vapid-police-ghost-stanier-le": {
+    "n": "Vapid Police Ghost (Stanier LE)",
+    "gl": [
+     "vapid-police-ghost-stanier-le"
+    ],
+    "gb": []
+   },
+   "rb-s": {
+    "n": "RB-S",
+    "gl": [],
+    "gb": []
+   },
+   "vapid-sadler": {
+    "n": "Vapid Sadler",
+    "gl": [],
+    "gb": []
+   },
+   "seashark-sedna": {
+    "n": "Seashark Sedna",
+    "gl": [
+     "seashark-sedna"
+    ],
+    "gb": []
+   },
+   "buckingham-shamal": {
+    "n": "Buckingham Shamal",
+    "gl": [
+     "buckingham-shamal"
+    ],
+    "gb": []
+   },
+   "vapid-slamvan-56": {
+    "n": "Vapid Slamvan '56",
+    "gl": [
+     "vapid-slamvan-56"
+    ],
+    "gb": []
+   },
+   "classique-stallion-68": {
+    "n": "Classique Stallion '68",
+    "gl": [
+     "classique-stallion-68"
+    ],
+    "gb": []
+   },
+   "buckingham-supervolito": {
+    "n": "Buckingham SuperVolito",
+    "gl": [
+     "buckingham-supervolito"
+    ],
+    "gb": []
+   },
+   "bf-surfer": {
+    "n": "BF Surfer",
+    "gl": [],
+    "gb": []
+   },
+   "canis-terminus": {
+    "n": "Canis Terminus",
+    "gl": [],
+    "gb": []
+   },
+   "vapid-tow-truck": {
+    "n": "Vapid Tow Truck",
+    "gl": [],
+    "gb": []
+   },
+   "brute-utility-truck": {
+    "n": "Brute Utility Truck",
+    "gl": [],
+    "gb": []
+   },
+   "pegassi-vitello": {
+    "n": "Pegassi Vitello",
+    "gl": [
+     "pegassi-vitello"
+    ],
+    "gb": []
+   },
+   "water-taxi": {
+    "n": "Water Taxi",
+    "gl": [],
+    "gb": []
+   },
+   "declasse-yosemite-67": {
+    "n": "Declasse Yosemite '67",
+    "gl": [
+     "declasse-yosemite-67"
+    ],
+    "gb": []
+   },
+   "zoot": {
+    "n": "Zoot",
+    "gl": [],
+    "gb": []
+   },
+   "lapwing-300-h": {
+    "n": "Lapwing 300-H",
+    "gl": [
+     "lapwing-300-h"
+    ],
+    "gb": []
+   },
+   "stanley-furrow-tc-2350": {
+    "n": "Stanley Furrow TC 2350",
+    "gl": [
+     "stanley-furrow-tc-2350"
+    ],
+    "gb": []
+   },
+   "rugger-hemming": {
+    "n": "Rugger Hemming",
+    "gl": [
+     "rugger-hemming"
+    ],
+    "gb": []
+   },
+   "rugger-fortune": {
+    "n": "Rugger Fortune",
+    "gl": [
+     "rugger-fortune"
+    ],
+    "gb": []
+   },
+   "declasse-bobcat-500-55": {
+    "n": "Declasse Bobcat 500 '55",
+    "gl": [
+     "declasse-bobcat-500-55"
+    ],
+    "gb": []
+   }
+  }
+ },
+ "gtabase_armes": {
+  "baseball-bat": "baseball-bat",
+  "bushcraft-knife": "bushcraft-knife",
+  "combat-knife": "combat-knife",
+  "diving-knife": "diving-knife",
+  "edc-knife": "edc-knife",
+  "knuckle-dusters": "knuckle-dusters",
+  "pipe-wrench": "pipe-wrench",
+  "hammer": "hammer",
+  "hunting-knife": "hunting-knife",
+  "pool-cue": "pool-cue",
+  "switchblade": "switchblade",
+  "mini-golf-club": null,
+  "38": "38",
+  "1922": null,
+  "akulus": "akulus",
+  "drx": "drx",
+  "es9": "girardi-es9",
+  "es18": "es18",
+  "flasher": "arras-flasher",
+  "k17": null,
+  "k17-mcd": "k17-mcd",
+  "kalinga-50": "kalinga-50",
+  "morgan": "morgan-revolver",
+  "mustang-357": null,
+  "nipper-38": "nipper-38",
+  "shocker": "shocker",
+  "wcr1": "wcr1",
+  "moreland-850": "moreland-850",
+  "gorse-425": "gorse-425",
+  "longshot": "longshot",
+  "shortstraw": "shortstraw",
+  "drifter": null,
+  "hobo": "hobo",
+  "az1200": "az1200",
+  "verro": "verro",
+  "super400": "super400",
+  "kvga-12": "kvga-12",
+  "comshot-12": "comshot-12",
+  "type-9": "type-9",
+  "vf5": null,
+  "vf5c": "vf5c",
+  "w-10": null,
+  "dsg": null,
+  "dw9": "dw9",
+  "vatra": null,
+  "pd-90": "pd-90",
+  "556": null,
+  "heathen": "heathen",
+  "vf-g1": "vf-g1",
+  "kz-59": null,
+  "hind": null,
+  "fra": "fra",
+  "mediator": "mediator",
+  "w-14": "w-14",
+  "m306": "m306-tmr",
+  "m306-tmr": "m306-tmr",
+  "w-22": null,
+  "laird-350": null,
+  "sm-69": "sm-69",
+  "sms-01": "sms-01",
+  "ff-sr": "ff-sr",
+  "ff-50": "ff-50",
+  "m350": null,
+  "lmg-6": "lmg-6",
+  "glr40": null,
+  "boomer": "boomer",
+  "h-at": null,
+  "bullhead": null,
+  "flashbangs": "flashbang",
+  "frag-grenade": "grenade",
+  "sticky-bombs": "sticky-bomb",
+  "molotovs": "molotov",
+  "jerry-can": "jerry-can"
+ },
+ "vehicules_sans_photo": [
+  "fishing-boat",
+  "rugger-hemming",
+  "rugger-fortune",
+  "declasse-bobcat-500-55"
+ ]
+}
