@@ -430,6 +430,10 @@ const TUILES = read('tuiles.json');
 const VIGN = new Set(fs.existsSync(path.join(ROOT, 'data', 'vignettes.json')) ? read('vignettes.json').ids : []);
 // url() dans une variable CSS est résolue par rapport à la feuille de style (assets/) : chemin relatif à assets/
 // Photos des véhicules : src/photos/<slug>.webp, origine et note dans data/photos.json (préparées par tools/photos.py)
+// Photos propres aux variantes (repères de la carte) : data/photos-variantes.json, fichiers src/variantes/
+const PV = fs.existsSync(path.join(ROOT, 'data', 'photos-variantes.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos-variantes.json'), 'utf8')) : { reperes: {}, modele_identique: [], sans_photo_exacte: {} };
+const PV_IDENT = new Set(PV.modele_identique || []);
+const pvImg = (id) => { const x = PV.reperes[id]; if (!x) return null; const f = x.includes('/') ? x : `variantes/${x}.webp`; return fs.existsSync(path.join(ROOT, 'src', f)) ? f : null; };
 const PHOTOS = fs.existsSync(path.join(ROOT, 'data', 'photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos.json'), 'utf8')) : {};
 for (const f of fs.existsSync(path.join(ROOT, 'src', 'photos')) ? fs.readdirSync(path.join(ROOT, 'src', 'photos')) : []) {
   const k = f.replace(/\.(webp|jpe?g|png)$/i, '');
@@ -2043,7 +2047,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   </section>
   ${autres.length ? `<details class="vf-autres" id="autres" open><summary>${icon('layers')}<span>Autres signalements (${autres.length})</span>${icon('chevron')}</summary>
     <ul>${autres.map((f, i) => { const [g, gt] = genre(f); const d = f.properties.desc && f.properties.desc !== v.emplacement ? traduit(f.properties.desc) : ''; return `<li class="vf-sig" id="sig-${esc(f.properties.id)}">
-      <p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
+      ${pvImg(f.properties.id) && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', pvImg(f.properties.id))) ? `<img class="vf-sig-ph" src="${R}carte-mini/${pvImg(f.properties.id)}" alt="${esc(f.properties.nom)}" width="192" height="108" loading="lazy" decoding="async">` : ''}<p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
       <p class="vf-sig-m">${f.properties.zone ? `${icon('pin')}${esc(f.properties.zone)} · ` : ''}${esc(statutF(f))}</p>
       <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(d)}` : ''}</p>
       <p class="vf-sig-s"><a class="btn veh-location-map" href="${R}carte/?focus=${f.properties.id}">${icon('map')}Voir sur la carte</a></p>
@@ -4109,12 +4113,17 @@ function noterVehicules(lie) {
     // photo : celle de la fiche du modèle pour un point d'apparition ou une demande (même modèle) ;
     // une version unique (livrée spéciale) n'en reçoit une que si la photo montre cette version
     const MEME_VERSION = { 'o-standout-vehicle-086': 'maibatsu-penumbra-ff' };
+    // photo exacte de la variante (rendu GTABase vérifié) : prioritaire ; une variante visuellement différente sans photo exacte n'affiche pas celle du modèle standard
+    const pvf = kind !== 'guide' && pvImg(id);
+    if (pvf) { p.img = pvf; p.imgT = 'exacte'; p.imgCredit = PV.credit; delete p.imgNote; }
+    else if (kind !== 'guide' && !p.img && PV.sans_photo_exacte[id]) { delete p.img; delete p.imgCredit; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
     const ph = MEME_VERSION[id] || (['spawn', 'demande', 'location', 'unique'].includes(kind) && slug);
-    if (!p.img && ph) {
+    if (!p.img && ph && p.imgT !== 'aucune') {
       const x = CATALOGUE.vehicules.find((y) => y.slug === ph);
       if (PHOTOS[ph]) { p.img = `photos/${PHOTOS[ph].fichier}`; if (PHOTOS[ph].credit) p.imgCredit = PHOTOS[ph].credit; }
       else if (x && x.img) { p.img = `catalogue/${x.img}`; if (x.credit) p.imgCredit = x.credit; }
-      if (p.img) { p.imgT = MEME_VERSION[id] ? 'exacte' : 'modele'; if (!MEME_VERSION[id]) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
+      // modele_identique : version unique dont le nom est celui du modèle standard (même apparence)
+      if (p.img) { const exacte = MEME_VERSION[id] || PV_IDENT.has(id); p.imgT = exacte ? 'exacte' : 'modele'; if (!exacte) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
     }
     if (kind !== 'guide') p.precision = 'exacte'; // repère posé au point précis par la source (pas une zone)
     p.nt = note; p.ntc = classe; if (fi) p.fi = fi; p.dv = VERIF_DATE;
@@ -4181,7 +4190,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   if (!fs.statSync(full).isFile()) continue;
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
-  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
+  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
