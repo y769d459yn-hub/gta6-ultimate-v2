@@ -54,12 +54,14 @@
   const page = (u) => { const [p, q = ''] = u.split(/(?=[?#])/); return (p.endsWith('/') ? p + 'index.html' : p) + q; };
 
   // ---------- barre de navigation ----------
-  const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', '', 'search'], ['astuces/index.html', 'Guides', 'book'], ['compte/index.html', 'Profil', 'user']];
+  const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', '', 'search'], ['#/guides', 'Guides', 'book'], ['#/profil', 'Profil', 'user']];
+  const ACTIF = { accueil: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil' };
+  const actifDe = (e) => ACTIF[e] || (e === 'recherche' ? '' : '#/guides');
   function barre(actif) {
     let t = $('.tab'); if (!t) { t = document.createElement('nav'); t.className = 'tab'; t.setAttribute('aria-label', 'Navigation principale'); document.body.append(t); }
     t.innerHTML = ONG.map(([u, l, n]) => n === 'search'
       ? `<a class="fab" href="${u}" aria-label="Rechercher"${actif === 'recherche' ? ' aria-current="page"' : ''}>${ic(n)}</a>`
-      : `<a href="${u}"${(actif === 'accueil' && u === '#/') ? ' aria-current="page"' : ''}>${ic(n)}${l}</a>`).join('');
+      : `<a href="${u}"${actifDe(actif) === u ? ' aria-current="page"' : ''}>${ic(n)}${l}</a>`).join('');
   }
 
   // ---------- cartes véhicule ----------
@@ -108,21 +110,21 @@
   const R = {
     async accueil() {
       const T = D.totaux, mis = lire('missions', []).length, t = [...trouves()], obj = t.filter((x) => !x.startsWith('possede:')).length;
-      const gar = t.filter((x) => x.startsWith('possede:veh:')).length, ast = lire('done', []).length, favs = lire('favs', []);
+      const gar = t.filter((x) => x.startsWith('possede:veh:')).length, ast = D.astuces.filter((a) => lire('done', []).includes(a.s)).length, favs = lire('favs', []);
       const H = histoire(), f = faites(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0; // même calcul que l'écran Missions
       const rapides = D.vehicules.filter((v) => v.im && v.st && v.st[0] != null).sort((a, b) => b.st[0] - a.st[0]).slice(0, 8);
       const garage = D.vehicules.filter((v) => t.includes('possede:veh:' + v.s)).slice(0, 10);
-      return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
+      return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="#/profil" aria-label="Profil">${ic('user')}</a></div></div>
       <a class="card hero" href="#/missions"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${fH} / ${H.length} étapes de l’histoire</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
-      <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', '#/missions'], ['box', obj, '/' + fr(T.objets), '#9b5cff', 'collection/index.html'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + T.astuces, '#19e3e3', 'astuces/index.html']]
+      <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', '#/missions'], ['box', obj, '/' + fr(T.objets), '#9b5cff', '#/collections'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + D.astuces.length, '#19e3e3', '#/astuces']]
         .map(([n, a, b, c, u]) => `<a class="card tile" href="${u}" style="color:${c}">${ic(n)}<b style="color:var(--tx)">${fr(a)}</b><small>${b}</small></a>`).join('')}</div>
       <div class="sec">Raccourcis</div>
       <div class="short">${[['map', 'Carte', '#19e3e3', 'carte/index.html'], ['car', 'Véhicules', '#ffb547', '#/vehicules'], ['gun', 'Armes', '#ff5a3c', '#/armes'], ['flag', 'Missions', '#ff2d87', '#/missions'],
-        ['box', 'Collections', '#9b5cff', 'collection/index.html'], ['key', 'Codes', '#3ddc84', 'codes/index.html'], ['star', 'Astuces', '#ff2d87', 'astuces/index.html'], ['gar', 'Garage', '#ffb547', '#/garage']]
+        ['box', 'Collections', '#9b5cff', '#/collections'], ['key', 'Codes', '#3ddc84', '#/codes'], ['bulb', 'Astuces', '#19e3e3', '#/astuces'], ['eye', 'Secrets', '#9d7bff', '#/secrets']]
         .map(([n, l, c, u]) => `<a href="${u}" style="--k:${c}"><span>${ic(n)}</span>${l}</a>`).join('')}</div>
       ${garage.length ? `<div class="sec">Mon garage · ${gar}<a href="#/garage">Tout voir</a></div><div class="strip">${garage.map((v) => carteVeh(v)).join('')}</div>` : ''}
       <div class="sec">Les plus rapides<a href="#/vehicules" data-tri-vitesse>Tout voir</a></div><div class="strip">${rapides.map((v) => carteVeh(v)).join('')}</div>
-      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
+      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
       <div class="sec">Tout le guide</div><a class="card res" style="margin:0 var(--g)" href="guide.html"><span class="pi" style="--k:#9b5cff">${ic('news')}</span><span><b>Actualités, dossiers et guides</b><small>L'ensemble des rubriques du guide</small></span>${ic('chev')}</a>`;
     },
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
@@ -146,6 +148,21 @@
       const m = D.missions.find((x) => x.id === id); if (!m) return `<div class="vide-msg">Mission introuvable.</div>`;
       return large() ? `<div class="md"><div class="liste" data-mis>${missionsHtml(id)}</div><div class="fiche fm">${ficheMission(m)}</div></div>` : `<div class="fiche fm">${ficheMission(m)}</div>`;
     },
+    async guides() { return guidesHtml(); },
+    async collections() { return `<div data-col>${collectionsHtml()}</div>`; },
+    async c(slug) {
+      const c = D.collections.find((x) => x.s === slug); if (!c) return `<div class="vide-msg">Collection introuvable.</div>`;
+      ZC = { s: slug, Z: await collectionDetail(c) };
+      return large() ? `<div class="md"><div class="liste" data-col>${collectionsHtml(slug)}</div><div class="fiche fc">${collectionHtml(c, ZC.Z)}</div></div>` : `<div class="fiche fc">${collectionHtml(c, ZC.Z)}</div>`;
+    },
+    async codes() { return `<div data-cod>${codesHtml()}</div>`; },
+    async astuces() { return `<div data-ast>${astucesHtml()}</div>`; },
+    async t(slug) {
+      const a = D.astuces.find((x) => x.s === slug); if (!a) return `<div class="vide-msg">Astuce introuvable.</div>`;
+      return large() ? `<div class="md"><div class="liste" data-ast>${astucesHtml(slug)}</div><div class="fiche ftA">${ficheAstuce(a)}</div></div>` : `<div class="fiche ftA">${ficheAstuce(a)}</div>`;
+    },
+    async secrets() { return `<div data-sec>${secretsHtml()}</div>`; },
+    async profil() { return `<div data-prof>${profilHtml()}</div>`; },
     async recherche() {
       return `<div class="ut"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
     },
@@ -299,6 +316,164 @@
       <a class="lien-fiche" href="missions/${m.id}/index.html">Ouvrir la fiche complète ›</a>`;
   }
 
+  // ---------- lot 3 : guides, collections, codes, astuces, secrets, profil ----------
+  // Mêmes données et même rangement que le site : objets trouvés = lg:carte-trouves, astuces faites = lg:done, favoris = lg:favs.
+  const tete = (titre, sous, retour, droite = '') => `<div class="ut">${retour ? `<a class="ib" href="${retour}" aria-label="Retour">${ic('back')}</a>` : ''}<div style="flex:1;min-width:0"><h1 class="h1">${titre}</h1>${sous ? `<div class="sub">${sous}</div>` : ''}</div>${droite}</div>`;
+  const barreP = (a, b, k) => `<div class="bar"${k ? ` style="--k:${k}"` : ''}><i style="width:${b ? Math.min(100, a / b * 100) : 0}%"></i></div>`;
+  const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
+  const favBtn = (o) => `<button class="ib fv${estFavori(o.id, o.type) ? ' on' : ''}" data-fv='${esc(JSON.stringify(o))}' aria-pressed="${estFavori(o.id, o.type)}" aria-label="Favori">${ic('heart')}</button>`;
+  const brancherFavs = (r) => $$('[data-fv]', r).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const o = JSON.parse(b.dataset.fv); const on = basculerFavori(o); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? 'Ajouté aux favoris' : 'Retiré des favoris'); }));
+  const basculerTrouve = (id) => { const t = trouves(); t.has(id) ? t.delete(id) : t.add(id); ecrire('carte-trouves', [...t]); return t.has(id); };
+
+  // guides : toutes les rubriques en un écran
+  function guidesHtml() {
+    const t = trouves(), T = D.totaux, f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
+    const R1 = [['car', 'Véhicules', `${D.vehicules.length} fiches`, '#ffb547', '#/vehicules'], ['gun', 'Armes', `${D.armes.length} modèles`, '#ff5a3c', '#/armes'],
+      ['flag', 'Missions', `${f.size} / ${D.missions.length} faites`, '#ff2d87', '#/missions'], ['box', 'Collections', `${obj} / ${fr(nb)} trouvés`, '#9b5cff', '#/collections'],
+      ['key', 'Codes de triche', `${D.codes.length} codes`, '#3ddc84', '#/codes'], ['bulb', 'Astuces', `${lire('done', []).length} / ${D.astuces.length} lues`, '#19e3e3', '#/astuces'],
+      ['eye', 'Secrets', `${D.secrets ? D.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0} secrets`, '#9d7bff', '#/secrets'], ['gar', 'Mon garage', `${[...t].filter((x) => x.startsWith('possede:veh:')).length} véhicules`, '#ffb547', '#/garage']];
+    const R2 = [['map', 'Carte interactive', `${fr(T.reperes)} repères`, '#19e3e3', 'carte/index.html'], ['city', 'Lieux', 'Quartiers et adresses', '#ff2d87', 'lieux/index.html'],
+      ['book', 'Encyclopédie', 'Personnages, marques, garages', '#9b5cff', 'encyclopedie/index.html'], ['bolt', 'Glitchs', 'Méthodes vérifiées', '#ffb547', 'glitchs/index.html'],
+      ['news', 'Actualités', 'Mises à jour du jeu', '#ff5a3c', 'actualites/index.html'], ['star', 'Tout le guide', 'Dossiers et pages du site', '#3ddc84', 'guide.html']];
+    const tuile = ([n, l, s, c, u]) => `<a class="card gt" href="${u}" style="--k:${c}"><span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`;
+    return `${tete('Guides', 'Toutes les rubriques, hors ligne')}<div class="gtg">${R1.map(tuile).join('')}</div><div class="sec">Plus de guides</div><div class="gtg">${R2.map(tuile).join('')}</div>`;
+  }
+
+  // collections : index et détail (secteurs lus dans la page du type embarquée, toujours identique au site)
+  function collectionsHtml(courant) {
+    const t = trouves(), tot = D.collections.reduce((n, c) => n + c.ids.length, 0), ok = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0);
+    return `${tete('Collections', `${D.collections.length} types · ${fr(tot)} emplacements`, '', `<a class="ib" href="carte/index.html?cat=collection" aria-label="Collections sur la carte">${ic('map')}</a>`)}
+      <div class="card prog"><div><b>${fr(ok)}</b> / ${fr(tot)} objets trouvés · ${pct(ok, tot)} %</div>${barreP(ok, tot)}</div>
+      <div class="lst">${D.collections.map((c) => { const k = c.ids.filter((x) => t.has(x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi">${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+  }
+  const CG = { f: '' }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
+  async function collectionDetail(c) {
+    let Z = [];
+    try {
+      const h = await (await fetch(`collection/${c.s}/index.html`)).text(), doc = new DOMParser().parseFromString(h, 'text/html');
+      Z = [...doc.querySelectorAll('section.col-z')].map((z) => ({ n: ((z.querySelector('h2') || {}).firstChild || {}).textContent || 'Secteur', it: [...z.querySelectorAll('li.col-it')].map((li) => ({ id: li.dataset.id, n: (li.querySelector('.col-t b') || {}).textContent || '', d: (li.querySelector('.col-t small') || {}).textContent || '' })) }));
+    } catch (e) { /* page absente : liste simple par identifiant */ }
+    if (!Z.length) Z = [{ n: 'Emplacements', it: c.ids.map((id) => ({ id, n: c.n, d: '' })) }];
+    return Z;
+  }
+  function collectionHtml(c, Z) {
+    const t = trouves(), k = c.ids.filter((x) => t.has(x)).length;
+    const vis = (it) => !CG.f || (CG.f === 't') === t.has(it.id);
+    return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
+      <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
+      <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}</div>
+      <div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => t.has(x.id)).length; if (!L.length) return '';
+        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${t.has(x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${t.has(x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id)}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>
+      <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
+  }
+
+  // codes de triche : même procédure et mêmes mentions de fiabilité que la page Codes du site
+  const DIR = { haut: -90, droite: 0, bas: 90, gauche: 180 }, DIRT = { haut: 'Haut', bas: 'Bas', gauche: 'Gauche', droite: 'Droite' };
+  const seqHtml = (sq) => `<div class="dpad" role="img" aria-label="${sq.map((d) => DIRT[d]).join(', ')}">${sq.map((d) => `<span style="--r:${DIR[d]}deg">${ic('next')}</span>`).join('')}</div>`;
+  const KG = { q: '', cat: '' }; try { Object.assign(KG, JSON.parse(sessionStorage.getItem('ui:codes') || '{}')); } catch (e) { /* */ }
+  function codesHtml() {
+    const q = norm(KG.q).split(' ').filter(Boolean), C = D.codes.filter((c) => (!KG.cat || c.cat === KG.cat) && (!q.length || q.every((w) => norm([c.n, c.en, c.e, c.d].join(' ')).includes(w))));
+    const K = (id) => D.codesCat.find((k) => k.id === id) || { i: 'key', c: '#3ddc84', n: '' };
+    return `${tete('Codes de triche', `${D.codes.length} codes · PS5 et Xbox`)}
+      <details class="card acc act"><summary>${ic('bulb')}Comment activer un code</summary><div class="acc-c"><ol class="steps">${['Termine l’histoire principale.', 'Remplis les conditions du code.', 'Sors ton téléphone en jeu avec ↑.', 'Saisis le code avec la croix directionnelle.'].map((x) => `<li>${x}</li>`).join('')}</ol>
+        <div class="pads"><div><b>PS5</b><span><kbd>L1</kbd> + <kbd>R1</kbd></span></div><div><b>Xbox</b><span><kbd>LB</kbd> + <kbd>RB</kbd></span></div></div><p class="sub" style="margin-top:8px">Maintiens la première touche et appuie sur la seconde.</p>
+        <p class="warnl">${ic('warn')}<span>Sauvegarde avant de tricher : sauvegardes et trophées pourraient être bloqués pendant la session. Quitte le jeu et recharge ta sauvegarde pour revenir à la normale. Procédure rapportée, non testée en jeu.</span></p></div></details>
+      <label class="srch">${ic('search')}<input type="search" data-kq placeholder="Argent, munitions, tank…" value="${esc(KG.q)}" enterkeyhint="search" autocomplete="off"></label>
+      <div class="chips"><button class="chip" data-kc="" aria-pressed="${!KG.cat}">Tous</button>${D.codesCat.map((k) => `<button class="chip" data-kc="${k.id}" aria-pressed="${KG.cat === k.id}">${esc(k.n)}</button>`).join('')}</div>
+      <div class="sec">${C.length} code${C.length > 1 ? 's' : ''}</div>
+      <div class="lst">${C.map((c) => { const k = K(c.cat); return `<article class="card code2" id="${c.id}" style="--k:${k.c}"><div class="cth"><span class="pi">${ic(k.i === 'gun' ? 'gun' : k.i === 'car' ? 'car' : k.i === 'sun' ? 'bulb' : k.i === 'eye' ? 'eye' : 'user')}</span><span style="flex:1;min-width:0"><b>${esc(c.n)}</b><small>${esc(c.e)}</small></span>${favBtn({ id: c.id, type: 'code', t: c.fn || c.n, u: `codes/#${c.id}`, i: k.i, c: k.c })}</div>
+        ${c.va ? c.va.map((v, i) => `<div class="sub" style="margin:8px 0 4px">Version ${'AB'[i]}, selon ${esc(v.s)} (non vérifiée)</div>${seqHtml(v.sq)}`).join('') : c.sq ? seqHtml(c.sq) : '<p class="sub" style="margin-top:8px">Combinaison pas encore découverte</p>'}
+        <div class="cond">${ic('lock')}<span><b>Avant de saisir ce code :</b> ${esc(c.d)} <i>Condition rapportée, non vérifiée en jeu.</i></span></div>
+        <div class="bdgs" style="margin-top:8px"><span class="bdg ${c.fi === 'Sources contradictoires' ? 'av' : 'tqb'}">${esc(c.fi || 'Code à vérifier')}</span></div></article>`; }).join('') || '<p class="vide-msg">Aucun code ne correspond.</p>'}</div>
+      <p class="sub" style="padding:12px var(--g)">Les codes signalés ne constituent pas une garantie de fonctionnement.</p>`;
+  }
+  function brancherCodes(r) {
+    const maj = (fq) => { r.innerHTML = codesHtml(); brancherCodes(r); if (fq) { const i = $('[data-kq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } };
+    const g = () => { try { sessionStorage.setItem('ui:codes', JSON.stringify(KG)); } catch (e) { /* */ } };
+    let t; $('[data-kq]', r).addEventListener('input', (e) => { KG.q = e.target.value; g(); clearTimeout(t); t = setTimeout(() => maj(true), 180); });
+    $$('[data-kc]', r).forEach((b) => b.addEventListener('click', () => { KG.cat = b.dataset.kc; g(); maj(); }));
+    brancherFavs(r);
+  }
+
+  // astuces : liste par catégorie, « lue » = lg:done (même clé que le bouton de la page du site)
+  const ACAT = [['', 'Toutes'], ['argent', 'Argent', 'money'], ['vehicules', 'Véhicules', 'car'], ['gameplay', 'Gameplay', 'bolt'], ['missions', 'Missions', 'flag'], ['debuter', 'Débutants', 'star'], ['exploration', 'Exploration', 'map']];
+  const aIc = (cat) => (ACAT.find((x) => x[0] === cat) || [])[2] || 'bulb';
+  const ST = { confirme: ['ok', '✓ Confirmé'], 'a-verifier': ['av', '● À vérifier'], provisoire: ['tqb', 'Provisoire'] };
+  const lues = () => new Set(lire('done', []));
+  const TG = { q: '', cat: '' }; try { Object.assign(TG, JSON.parse(sessionStorage.getItem('ui:astuces') || '{}')); } catch (e) { /* */ }
+  function astucesHtml(courant) {
+    const L0 = lues(), q = norm(TG.q).split(' ').filter(Boolean), n = D.astuces.filter((a) => L0.has(a.s)).length;
+    const L = D.astuces.filter((a) => (!TG.cat || a.cat === TG.cat) && (!q.length || q.every((w) => norm([a.t, a.c, a.r].join(' ')).includes(w))));
+    return `${tete('Astuces', `${D.astuces.length} astuces · réponse en 1 minute`)}
+      <div class="card prog"><div><b>${n}</b> / ${D.astuces.length} astuces lues</div>${barreP(n, D.astuces.length)}</div>
+      <label class="srch">${ic('search')}<input type="search" data-tq placeholder="Argent, voiture, débuter…" value="${esc(TG.q)}" enterkeyhint="search" autocomplete="off"></label>
+      <div class="chips">${ACAT.map(([v, l, i]) => `<button class="chip" data-tc="${v}" aria-pressed="${TG.cat === v}">${i ? ic(i) : ''}${l}</button>`).join('')}</div>
+      <div class="sec">${L.length} astuce${L.length > 1 ? 's' : ''}</div>
+      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi">${ic(aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
+  }
+  function brancherAstuces(racine, courant) {
+    const r = racine.querySelector('.liste') || racine;
+    const maj = (fq) => { const pos = r === racine ? null : r.scrollTop; r.innerHTML = astucesHtml(courant); brancherAstuces(racine, courant); if (pos != null) r.scrollTop = pos; if (fq) { const i = $('[data-tq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } };
+    const g = () => { try { sessionStorage.setItem('ui:astuces', JSON.stringify(TG)); } catch (e) { /* */ } };
+    let t; $('[data-tq]', r).addEventListener('input', (e) => { TG.q = e.target.value; g(); clearTimeout(t); t = setTimeout(() => maj(true), 180); });
+    $$('[data-tc]', r).forEach((b) => b.addEventListener('click', () => { TG.cat = b.dataset.tc; g(); maj(); }));
+    $$('[data-tl]', r).forEach((b) => b.addEventListener('click', () => { const on = basculerLue(b.dataset.tl); toast(on ? 'Astuce marquée comme lue' : 'Astuce marquée à lire'); maj(); if (courant === b.dataset.tl) majFicheAstuce(); }));
+  }
+  const basculerLue = (s) => { const L = lire('done', []), i = L.indexOf(s); if (i >= 0) L.splice(i, 1); else L.push(s); ecrire('done', L); return i < 0; };
+  let majFicheAstuce = () => {};
+  function ficheAstuce(a) {
+    const lu = lues().has(a.s), [sc, sl] = ST[a.st] || ['tqb', 'À vérifier'], cat = ACAT.find((x) => x[0] === a.cat);
+    return `<div class="ut"><a class="ib" href="#/astuces" aria-label="Retour">${ic('back')}</a><div style="flex:1;min-width:0"><div class="sub">${esc(cat ? cat[1] : '')}</div><h1 class="h1 h1m">${esc(a.c)}</h1></div>${favBtn({ id: a.s, type: 'astuce', t: a.c, u: `astuces/${a.s}/`, i: aIc(a.cat) === 'money' ? 'money' : 'bulb', c: a.k || '#19e3e3' })}</div>
+      <div class="ft" style="padding-top:0"><div class="bdgs"><span class="bdg ${sc}">${sl}</span>${a.du ? `<span class="bdg tqb">${a.du} min</span>` : ''}${a.ni ? `<span class="bdg vio">${esc(a.ni)}</span>` : ''}${lu ? '<span class="bdg ok">✓ Lue</span>' : ''}</div></div>
+      <div class="card resume" style="--k:${esc(a.k || '#19e3e3')}"><div class="sub" style="margin-bottom:4px">${esc(a.t)}</div>${esc(a.r)}</div>
+      ${a.et ? `<div class="sec">Étapes · ${a.et.length}</div><ol class="steps">${a.et.map((e) => `<li>${esc(e)}</li>`).join('')}</ol>` : ''}
+      ${a.as ? `<p class="warnl" style="margin:12px var(--g)">${ic('bulb')}<span><b>À savoir :</b> ${esc(a.as)}</span></p>` : ''}
+      <div class="acts"><button class="btn${lu ? ' p' : ''}" data-tlu aria-pressed="${lu}">${ic('check')}<span>${lu ? 'Astuce lue' : 'Marquer comme lue'}</span></button><a class="btn" href="astuces/${a.s}/index.html">${ic('book')}Fiche complète</a></div>`;
+  }
+
+  // secrets : le dossier du site, en volets ; chaque secret s'ouvre et mène à la carte quand l'emplacement est connu
+  const SG = { q: '' };
+  const decoupe = (d) => { // « Où : … Avant : … 1) … 2) … » → paragraphe + étapes numérotées
+    const p = String(d).split(/\s(?=\d{1,2}\)\s)/), tete2 = p.shift();
+    return `<p>${esc(tete2).replace(/(Où|Avant|Récompense|Quand|Astuce) :/g, '<b>$1 :</b>')}</p>${p.length ? `<ol class="steps">${p.map((x) => `<li>${esc(x.replace(/^\d{1,2}\)\s/, ''))}</li>`).join('')}</ol>` : ''}`;
+  };
+  function secretsHtml() {
+    const S = D.secrets; if (!S) return `${tete('Secrets', '', '#/guides')}<p class="vide-msg">Rubrique indisponible.</p>`;
+    const q = norm(SG.q).split(' ').filter(Boolean), ok = (x) => !q.length || q.every((w) => norm(x.t + ' ' + x.d).includes(w));
+    const n = S.sec.reduce((k, z) => k + (z.it || []).length, 0);
+    return `${tete('Secrets', `${n} secrets et Easter eggs`, '', `<a class="ib" href="dossiers/secrets/index.html" aria-label="Page complète">${ic('book')}</a>`)}
+      <div class="card resume">${esc(S.r)}</div>
+      <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
+      <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; const L = (z.it || []).filter(ok); if (!L.length) return '';
+        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci">${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx"><summary><span>${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc">${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
+      ${!q.length && S.faq.length ? `<div class="sec">Questions fréquentes</div><div class="chaps">${S.faq.map(([qq, r]) => `<details class="card acc"><summary>${esc(qq)}</summary><div class="acc-c">${esc(r)}</div></details>`).join('')}</div>` : ''}`;
+  }
+  function brancherSecrets(r) {
+    let t; $('[data-sq]', r).addEventListener('input', (e) => { SG.q = e.target.value; clearTimeout(t); t = setTimeout(() => { r.innerHTML = secretsHtml(); brancherSecrets(r); const i = $('[data-sq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
+  }
+
+  // profil : progression, préférences, compte (connexion, synchronisation et suppression restent sur la page Compte)
+  function profilHtml() {
+    const t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => t.has(x)).length, 0);
+    const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length, gar = [...t].filter((x) => x.startsWith('possede:veh:')).length, lu = D.astuces.filter((a) => lues().has(a.s)).length;
+    let co = false; try { co = !!localStorage.getItem('lg:sb-uid'); } catch (e) { /* */ }
+    const sp = sansSpoil(), favs = lire('favs', []).length;
+    const P = [['flag', 'Histoire', fH, H.length, '#ff2d87', '#/missions'], ['box', 'Collections', obj, tot, '#9b5cff', '#/collections'], ['gun', 'Armes', arm, conf.length, '#ff5a3c', '#/armes'], ['bulb', 'Astuces', lu, D.astuces.length, '#19e3e3', '#/astuces']];
+    const lien = (n, l, s, u, k = '#9b5cff', ext) => `<a class="card li" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ''} style="--k:${k}"><span class="pi">${ic(n)}</span><span><b>${l}</b>${s ? `<small class="mu">${s}</small>` : ''}</span>${ic('chev')}</a>`;
+    return `${tete('Profil', 'Ta progression, sur tous tes appareils')}
+      <a class="card hero acct" href="compte/index.html"><span class="pi" style="--k:${co ? '#3ddc84' : '#ff2d87'}">${ic('user')}</span><div style="flex:1;min-width:0"><b>${co ? 'Compte connecté' : 'Sauvegarde ta progression'}</b><div class="sub" style="margin-top:2px">${co ? 'Synchronisation active sur cet appareil' : 'Connecte-toi pour la retrouver partout'}</div></div>${ic('chev')}</a>
+      <div class="sec">Progression</div>
+      <div class="pgrid">${P.map(([n, l, a, b, k, u]) => `<a class="card pg" href="${u}" style="--k:${k}"><span class="pi">${ic(n)}</span><b>${pct(a, b)} %</b><small>${l} · ${fr(a)}/${fr(b)}</small>${barreP(a, b, k)}</a>`).join('')}</div>
+      <div class="lst" style="margin-top:8px">${lien('gar', 'Mon garage', `${gar} véhicule${gar > 1 ? 's' : ''}`, '#/garage', '#ffb547')}${lien('heart', 'Mes favoris', `${favs} favori${favs > 1 ? 's' : ''}`, 'favoris/index.html', '#ff2d87')}</div>
+      <div class="sec">Préférences</div>
+      <div class="lst"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button></div>
+      <div class="sec">Compte et informations</div>
+      <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
+        ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}
+        ${lien('star', 'Instagram', '@gta6facile', 'https://www.instagram.com/gta6facile/', '#ff2d87', 1)}</div>
+      <p class="sub" style="padding:16px var(--g);text-align:center">Application indépendante, non affiliée à Rockstar Games ni Take-Two.</p>`;
+  }
+
   // ---------- recherche ----------
   const G2I = { vehicule: 'car', astuce: 'bulb', lieu: 'city', page: 'book', ency: 'book', actu: 'news', activite: 'star', personnage: 'user' };
   async function brancherRecherche(racine) {
@@ -318,14 +493,15 @@
   }
 
   // ---------- routeur ----------
-  let dernier = '', dernierE = ''; const POS = {}, FICHE = { vehicules: 'v', armes: 'a', missions: 'm' };
+  let ZC = null; // secteurs de la collection affichée
+  let dernier = '', dernierE = ''; const POS = {}, FICHE = { vehicules: 'v', armes: 'a', missions: 'm', collections: 'c', astuces: 't' };
   async function aller() {
     await charger();
     if (dernierE) POS[dernierE] = window.scrollY;
     const h = location.hash.replace(/^#\/?/, ''); const [nom, arg] = h.split('/');
     const ecran = R[nom || 'accueil'] ? (nom || 'accueil') : 'accueil';
     const html = await R[ecran](arg ? decodeURIComponent(arg) : undefined);
-    const garderListe = ['v', 'a', 'm'].includes(ecran) && large() && dernierE === ecran && $('.md .liste');
+    const garderListe = ['v', 'a', 'm', 'c', 't'].includes(ecran) && large() && dernierE === ecran && $('.md .liste');
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
     app.innerHTML = html; barre(ecran);
     if (garderListe) $('.md .liste').scrollTop = pos; else window.scrollTo(0, FICHE[ecran] && dernierE === FICHE[ecran] ? POS[ecran] || 0 : 0);
@@ -356,6 +532,31 @@
     }
     if (ecran === 'missions' || ecran === 'm') $$('.mn.flou, .ct .flou').forEach((e) => e.addEventListener('click', (ev) => { if (e.classList.contains('flou')) { ev.preventDefault(); ev.stopPropagation(); e.classList.remove('flou'); } }, true));
     if (ecran === 'recherche') brancherRecherche(app);
+    if (ecran === 'c' && ZC) {
+      const c = D.collections.find((x) => x.s === arg); document.title = c.n + ' · GTA 6 Facile';
+      const z = $('.fc'), brancherC = () => {
+        const maj = () => { const ouv = $$('details.chap', z).map((d) => d.open), pos = window.scrollY; z.innerHTML = collectionHtml(c, ZC.Z); $$('details.chap', z).forEach((d, i) => { if (ouv[i] != null && !CG.f) d.open = ouv[i]; }); brancherC(); window.scrollTo(0, pos);
+          const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = collectionsHtml(c.s); l.scrollTop = p; } };
+        $$('[data-tr]', z).forEach((b) => b.addEventListener('click', () => { const on = basculerTrouve(b.dataset.tr); toast(on ? 'Objet trouvé' : 'Objet à trouver'); maj(); }));
+        $$('[data-cf]', z).forEach((b) => b.addEventListener('click', () => { CG.f = b.dataset.cf; maj(); }));
+      };
+      brancherC();
+    }
+    if (ecran === 'codes') brancherCodes($('[data-cod]'));
+    if (ecran === 'astuces' || (ecran === 't' && large())) brancherAstuces(ecran === 't' ? $('.md') : $('[data-ast]'), arg);
+    if (ecran === 't') {
+      const a = D.astuces.find((x) => x.s === arg);
+      if (a) {
+        document.title = a.c + ' · GTA 6 Facile';
+        majFicheAstuce = () => { const z = $('.ftA'); if (!z) return; z.innerHTML = ficheAstuce(a); brancherFA(); };
+        const brancherFA = () => { brancherFavs($('.ftA')); const b = $('.ftA [data-tlu]'); b && b.addEventListener('click', () => { const on = basculerLue(a.s); toast(on ? 'Astuce marquée comme lue' : 'Astuce marquée à lire'); majFicheAstuce(); const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = astucesHtml(a.s); brancherAstuces($('.md'), a.s); l.scrollTop = p; } }); };
+        brancherFA();
+      }
+    }
+    if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
+    if (ecran === 'profil') {
+      const b = $('[data-pspoil]'); b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Mode sans spoiler activé' : 'Mode sans spoiler désactivé'); aller(); });
+    }
     if (ecran === 'accueil') { const a = $('[data-tri-vitesse]', app); a && a.addEventListener('click', () => { G.tri = 'vitesse'; G.g = ''; garderG(); }); }
     dernier = ecran + (arg || ''); dernierE = ecran;
   }
