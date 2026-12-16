@@ -8,7 +8,7 @@
 html[data-appli=carte]{--top-h:0px!important}
 html[data-appli=carte] body>.top{display:none}
 html[data-appli=carte] .atp{inset:0 0 0 0}
-html[data-appli=carte] .atp .atp-top{top:calc(8px + env(safe-area-inset-top))}
+html[data-appli=carte] .atp .atp-top{top:8px} /* la carte est déjà décalée sous la barre d'état par natif.js */
 html[data-appli=carte] .atp-search{box-shadow:0 6px 20px #0008}
 html[data-appli=carte] .atp-chip,html[data-appli=carte] .atp-fbtn{background:rgba(12,10,22,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 html[data-appli=carte] .atp-vide{font-size:.78rem;padding:6px 10px;margin-right:56px;width:fit-content;max-width:100%}

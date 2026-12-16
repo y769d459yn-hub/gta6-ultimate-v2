@@ -87,7 +87,7 @@
   const FILTRES = [['rep', 'pin', 'Emplacement connu'], ['px', 'money', 'Prix connu'], ['st', 'bolt', 'Statistiques'], ['own', 'gar', 'Mon garage']];
   function galerieHtml(courant) {
     const L = filtrer();
-    return `<div class="top"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} fiches · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div>
+    return `<div class="ut"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} fiches · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div>
     <label class="srch">${ic('search')}<input type="search" data-q placeholder="Nom, marque, vraie voiture…" value="${esc(G.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips" data-groupes><button class="chip" data-g="" aria-pressed="${!G.g}">Tous</button>${D.groupes.map((g) => `<button class="chip" data-g="${g.id}" aria-pressed="${G.g === g.id}">${esc(g.n)}</button>`).join('')}</div>
     <div class="chips"><button class="chip" data-tri aria-label="Trier">${ic('sort')}${TRIS.find((t) => t[0] === G.tri)[1]}</button>${FILTRES.map(([k, n, l]) => `<button class="chip" data-f="${k}" aria-pressed="${G.f.has(k)}">${ic(n)}${l}</button>`).join('')}</div>
@@ -112,7 +112,7 @@
       const p = T.missions ? Math.round(mis / T.missions * 100) : 0;
       const rapides = D.vehicules.filter((v) => v.im && v.st && v.st[0] != null).sort((a, b) => b.st[0] - a.st[0]).slice(0, 8);
       const garage = D.vehicules.filter((v) => t.includes('possede:veh:' + v.s)).slice(0, 10);
-      return `<div class="top"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
+      return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
       <a class="card hero" href="#/missions"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${mis} mission${mis > 1 ? 's' : ''} terminée${mis > 1 ? 's' : ''} sur ${T.missions}</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
       <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', '#/missions'], ['box', obj, '/' + fr(T.objets), '#9b5cff', 'collection/index.html'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + T.astuces, '#19e3e3', 'astuces/index.html']]
         .map(([n, a, b, c, u]) => `<a class="card tile" href="${u}" style="color:${c}">${ic(n)}<b style="color:var(--tx)">${fr(a)}</b><small>${b}</small></a>`).join('')}</div>
@@ -128,7 +128,7 @@
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
     async garage() {
       const L = D.vehicules.filter((v) => possede(v.s));
-      return `<div class="top"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
+      return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
       ${L.length ? `<div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
     },
     async v(s) {
@@ -147,7 +147,7 @@
       return large() ? `<div class="md"><div class="liste" data-mis>${missionsHtml(id)}</div><div class="fiche fm">${ficheMission(m)}</div></div>` : `<div class="fiche fm">${ficheMission(m)}</div>`;
     },
     async recherche() {
-      return `<div class="top"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
+      return `<div class="ut"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
     },
   };
   const statut = (v) => v.ok ? '<span class="bdg ok">✓ Repère confirmé</span>' : v.rep ? '<span class="bdg av">● Repère à vérifier</span>' : '';
@@ -222,7 +222,7 @@
   }
   function armesHtml(courant) {
     const L = armesFiltrees(), conf = D.armes.filter((w) => w.ok), obt = conf.filter((w) => aObt(w.id)).length;
-    return `<div class="top"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques</div></div><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div>
+    return `<div class="ut"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques</div></div><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div>
     <div class="card prog"><div><b>${obt}</b> / ${conf.length} armes confirmées obtenues</div><div class="bar"><i style="width:${conf.length ? obt / conf.length * 100 : 0}%"></i></div></div>
     <label class="srch">${ic('search')}<input type="search" data-aq placeholder="Arme, boutique, version unique…" value="${esc(AG.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips"><button class="chip" data-af="" aria-pressed="${!AG.fam}">Toutes</button>${D.armesInfo.familles.map((f) => `<button class="chip" data-af="${esc(f)}" aria-pressed="${AG.fam === f}">${ic(fam(f)[0])}${esc(f)}</button>`).join('')}</div>
@@ -271,7 +271,7 @@
       <a href="#/m/${m.id}"><span class="num">${m.tache ? 'T' : m.k}</span><span class="mn${cacher(m) ? ' flou' : ''}">${esc(m.n)}</span>${m.man ? `<span class="tg w" title="Manquable">${ic('warn')}</span>` : ''}${m.fac ? '<span class="tg">F</span>' : ''}</a></div>`;
     const ch = D.chapitres.map((c) => { const M = L.filter((m) => m.ch === c.id); if (!M.length) return ''; const d = M.filter((m) => f.has(m.id)).length; const futur = sp && M.every(cacher);
       return `<details class="card chap"${(nx && nx.ch === c.id) || courant && M.some((m) => m.id === courant) ? ' open' : ''}><summary><span class="ci">${c.id === 'prologue' ? 'P' : c.id}</span><span class="ct"><b class="${futur ? 'flou' : ''}">${esc(c.n)}</b><span class="bar"><i style="width:${d / M.length * 100}%"></i></span></span><small>${d}/${M.length}</small></summary><div class="ml">${M.map(ligne).join('')}</div></details>`; }).join('');
-    return `<div class="top"><div><h1 class="h1">Missions</h1><div class="sub">${H.length} étapes de l’histoire · ${D.missions.length - H.length} facultatives</div></div><button class="ib" data-spoil aria-pressed="${sp}" aria-label="${sp ? 'Afficher les spoilers' : 'Masquer les spoilers'}">${ic(sp ? 'lock' : 'eye')}</button></div>
+    return `<div class="ut"><div><h1 class="h1">Missions</h1><div class="sub">${H.length} étapes de l’histoire · ${D.missions.length - H.length} facultatives</div></div><button class="ib" data-spoil aria-pressed="${sp}" aria-label="${sp ? 'Afficher les spoilers' : 'Masquer les spoilers'}">${ic(sp ? 'lock' : 'eye')}</button></div>
       <div class="card hero mh"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div style="min-width:0"><div class="sub">${fH} / ${H.length} étapes de l’histoire</div>${nx ? `<div class="sub" style="margin-top:6px">Prochaine</div><a href="#/m/${nx.id}" class="nx"><b>${nx.k}. ${esc(nx.n)}</b>${ic('next')}</a>` : '<b>Histoire terminée</b>'}</div></div>
       <div class="chips">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}<button class="chip" data-spoil aria-pressed="${sp}">${ic(sp ? 'lock' : 'eye')}${sp ? 'Sans spoiler' : 'Spoilers visibles'}</button></div>
       <div class="chaps">${ch}</div>`;
@@ -288,7 +288,7 @@
     const f = faites(), i = D.missions.indexOf(m), av = D.missions[i - 1], ap = D.missions[i + 1], c = D.chapitres.find((x) => x.id === m.ch);
     const sp = sansSpoil() && !f.has(m.id), nx = prochaine(), apres = sp && nx && i > D.missions.indexOf(nx);
     const F = [m.dn && ['Donneur', m.dn], m.rc && ['Récompense', m.rc], m.pe && ['Personnage', m.pe.split(',').map((x) => x[0].toUpperCase() + x.slice(1)).join(' et ')]].filter(Boolean);
-    return `<div class="top"><a class="ib" href="#/missions" aria-label="Retour">${ic('back')}</a><div style="flex:1;min-width:0"><div class="sub">${c ? esc(c.id === 'prologue' ? c.n : 'Chapitre ' + c.id + ' · ' + c.n) : ''}</div><h1 class="h1 h1m"><span class="${apres ? 'flou' : ''}">${m.tache ? '' : m.k + '. '}${esc(m.n)}</span></h1>${m.en ? `<div class="sub">${esc(m.en)}</div>` : ''}</div></div>
+    return `<div class="ut"><a class="ib" href="#/missions" aria-label="Retour">${ic('back')}</a><div style="flex:1;min-width:0"><div class="sub">${c ? esc(c.id === 'prologue' ? c.n : 'Chapitre ' + c.id + ' · ' + c.n) : ''}</div><h1 class="h1 h1m"><span class="${apres ? 'flou' : ''}">${m.tache ? '' : m.k + '. '}${esc(m.n)}</span></h1>${m.en ? `<div class="sub">${esc(m.en)}</div>` : ''}</div></div>
       <div class="ft" style="padding-top:0"><div class="bdgs">${m.fac ? '<span class="bdg vio">Facultative</span>' : '<span class="bdg vio">Histoire</span>'}${m.tache ? '<span class="bdg tqb">Tâche</span>' : ''}${m.man ? `<span class="bdg av">${ic('warn')} Manquable</span>` : ''}${f.has(m.id) ? '<span class="bdg ok">✓ Faite</span>' : ''}</div></div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${m.rs ? `<div class="card resume${sp ? ' flou' : ''}" data-rev>${esc(m.rs)}</div>` : ''}
