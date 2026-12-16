@@ -244,6 +244,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (co
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
 const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
 const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
+const CARROSSERIES = fs.existsSync(path.join(ROOT, 'data', 'carrosseries.json')) ? read('carrosseries.json').vehicules || {} : {};
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
   const ok = TECH_VERIF[slug] || {}, m = {};
@@ -2241,6 +2242,7 @@ for (const x of CATALOGUE.vehicules) {
   ${comparatifCatalogue(x, R, lo.length)}
   ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
     return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
+  ${(() => { const k = CARROSSERIES[x.slug]; return k ? `<section class="veh-tech veh-carrosseries" aria-labelledby="veh-car-t"><h2 id="veh-car-t" class="h3">${icon('layers')}Autres carrosseries</h2><p>Le même modèle existe en plusieurs carrosseries dans GTA 6. La photo principale montre la version ${esc(k.principale)}.</p><ul>${k.liste.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></section>` : ''; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes(x.slug)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Guides pour ce véhicule</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
