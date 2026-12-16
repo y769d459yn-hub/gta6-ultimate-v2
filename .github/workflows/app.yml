@@ -15,6 +15,11 @@ on:
         type: choice
         default: aucune
         options: [aucune, testflight, play]
+      mac:
+        description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
+        type: choice
+        default: macos-15-intel
+        options: [macos-15-intel, macos-15, macos-26]
 
 permissions:
   contents: read
@@ -158,7 +163,7 @@ jobs:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
     # macOS 15 Intel (image macos-15-intel : Xcode 16.x et 26.x installés ; macos-15 arm64 non attribué 3 fois le 10/12) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
-    runs-on: macos-15-intel
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 60
     steps:
       - name: Choisir le Xcode le plus récent (26 exigé par Apple pour TestFlight et l'App Store)
@@ -207,7 +212,7 @@ jobs:
     name: TestFlight (sur demande)
     needs: [site-intact, contenu, ios]
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
-    runs-on: macos-15-intel
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
