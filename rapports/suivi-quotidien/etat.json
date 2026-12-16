@@ -253,7 +253,25 @@
     "noindex": [
       "glr40",
       "wheee-disc"
-    ]
+    ],
+    "liste_items": 231,
+    "comparateur": "ok 16/12"
   },
-  "carte_reperes_16_12": 8178
+  "carte_reperes_16_12": 8178,
+  "carte_miniatures": {
+    "date": "2026-12-16",
+    "total": 598,
+    "armes": 264,
+    "vehicules": 334,
+    "fichiers_carte_mini": 302,
+    "poids_ko": 807,
+    "reperes": 8178,
+    "note": "champ th de data/carte.json ; fichiers src/carte-mini/ (tools/carte_mini.py)"
+  },
+  "appli_260": {
+    "date": "2026-12-16",
+    "poids_mo": 136.8,
+    "plafond_mo": 140,
+    "seuls_ajouts_hors_site": "241 photos GTABase de véhicules (app/photos-gtabase, droits à confirmer pour le site)"
+  }
 }
