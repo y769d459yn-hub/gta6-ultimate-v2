@@ -36,3 +36,19 @@ Rien n'est fusionné ni publié. Gel SEO maintenu. Supabase non modifié.
 
 ## Autres carrosseries (5 véhicules)
 Section prête à être ajoutée dès que la copie de l'autorisation est vérifiée. Les images restent hors du dépôt public.
+
+## Suite du 16/12 (soir)
+- **Emplacements** : 11 des 18 variantes sans repère ont été reliées à un repère OGM déjà sur la carte (Brontasaurus, Assassin Nipper, Smuggler Gorse, Conspiracist, Crabshack, Cockroach, Black Eagle M306, Marabunta Hobo, Scrapper VF5C, Kingfishers Laird et W-22). Résultat : 125/132 localisées.
+  - Les 7 restantes n'ont pas de lieu par nature : 3 récompenses de mission, 4 exclusivités de l'Édition Ultimate.
+- **Description après le gel** : « Découvrez les 92 armes confirmées de GTA 6 : prix, statistiques, boutiques, 132 variantes uniques et où les obtenir, carte interactive et comparateur. » (150 caractères).
+  - Les 132 variantes appartiennent toutes à des armes confirmées. Le build signale tout écart de chiffres.
+- **7 armes à confirmer** : rien de nouveau de fiable.
+  - Les listes trouvées sont des agrégateurs, souvent d'avant la sortie. Fextralife n'est pas joignable depuis le réseau de la session ; l'accès n'a pas été élargi.
+- **Photos** : aucune photo GTABase des deux Morgan exclusives (seul le Morgan standard existe). Rien de nouveau pour les 23 armes.
+- **Transmissions des 13 véhicules** : GTA Wiki ne donne pas de transmission GTA VI exploitable (fiches techniques limitées à IV et V).
+  - Sur 3 cas, la description du wiki contredit GTABase et va dans le sens de nos valeurs actuelles : Vectre 4 roues motrices, Bobcat XL et Primo propulsion.
+  - La valeur « propulsion arrière » attribuée par GTABase à des avions laisse penser à une valeur par défaut. **Aucune correction préparée.**
+- **3 avions** : transmission masquée, y compris dans le résumé (#261).
+- **Autres carrosseries** : section ajoutée aux 5 fiches, sans photo (#261). L'appli la reprend automatiquement, car elle affiche les sections des fiches du site.
+- **Anomalie corrigée dans l'appli (#260)** : les poids et rapports non vérifiés, masqués sur le site depuis le 11/12, s'affichaient encore dans l'appli. Ils suivent maintenant `catalogue-correctifs.json`.
+- **CI iOS** : nouvel échec, aucun Mac attribué en 15 min (capacité GitHub). Android OK.
