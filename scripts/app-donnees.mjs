@@ -75,14 +75,25 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const AS = existe('data', 'armes-stats.json') ? lire('data', 'armes-stats.json') : existe('app', 'donnees', 'armes-stats.json') ? lire('app', 'donnees', 'armes-stats.json') : { armes: {} };
   const ids = new Set(carte.features.map((f) => f.properties.id));
   const lieu = (c) => (c && ids.has(c) ? c : undefined);
+  // variantes uniques (format de la rubrique Armes du site, data/armes.json « variantes ») ; l'ancien format « uniques_carte »
+  // reste lu, sans doublon (même règle que le site : un repère déjà couvert par une variante n'est pas répété)
+  const PA = existe('data', 'photos-armes.json') ? lire('data', 'photos-armes.json') : null; // photos partagées avec le site
+  const phSite = (t, id) => PA && fs.existsSync(path.join(docs, 'photos', 'armes', ...(t === 'v' ? ['v'] : []), id + '.webp')) ? `photos/armes/${t === 'v' ? 'v/' : ''}${id}.webp` : undefined;
+  const varCarte = new Set(A.armes.flatMap((w) => (w.variantes || []).flatMap((v) => v.carte || [])));
+  const statOk = (id) => AS.armes[id] && !AS.armes[id].douteux && !AS.armes[id].ecart_gtabase; // douteux / écart entre sources : non affiché
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
     id: w.id, n: w.nom, fam: w.famille, ok: w.statut === 'confirme' ? 1 : undefined, cond: w.condition,
-    st: AS.armes[w.id] && !AS.armes[w.id].douteux ? AS.armes[w.id].st : undefined, // douteux : relevé incohérent (ex. M306), non affiché sg: AS.armes[w.id] && AS.armes[w.id].src === 'gtabase' ? 1 : undefined, // sg : relevé GTABase (source gardée en interne, sans lien public)
+    st: statOk(w.id) ? AS.armes[w.id].st : undefined,
+    sg: statOk(w.id) && (AS.armes[w.id].src === 'gtabase' || AS.armes[w.id].gtabase_concorde) ? 1 : undefined, // sg : relevé GTABase (sinon crédit NiaDB avec lien)
     px: (w.achat || []).length ? Math.min(...w.achat.map((x) => x.prix).filter(Number.isFinite)) : undefined,
     ach: (w.achat || []).map((x) => ({ b: x.boutique, p: x.prix, c: lieu(x.carte) })),
-    un: (w.uniques_carte || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })),
+    un: [...(w.variantes || []).map((v) => Object.fromEntries(Object.entries({ id: v.id, n: v.nom, c: lieu((v.carte || [])[0]), t: v.type, o: v.obtention, b: v.boutique, ph: phSite('v', v.id) }).filter(([, x]) => x))),
+      ...(w.uniques_carte || []).filter((x) => !varCarte.has(x.carte)).map((x) => ({ n: x.nom, c: lieu(x.carte) }))],
+    cl: w.fiche && w.fiche.classe, fb: w.fiche && w.fiche.fabricant, ch: w.fiche && w.fiche.chargeur, d: w.fiche && w.fiche.description,
+    fi: fs.existsSync(path.join(docs, 'armes', w.id, 'index.html')) ? 1 : undefined, // fiche complète du site embarquée
+    phs: phSite('a', w.id),
   }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length) && !(typeof x === 'number' && !Number.isFinite(x)))));
-  const armesInfo = { familles: [...new Set(armes.map((w) => w.fam))], regles: A.regles || [], uniques: (A.autres_uniques || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })), stats: AS.source || null };
+  const armesInfo = { familles: [...new Set(armes.map((w) => w.fam))], regles: A.regles || [], uniques: (A.autres_uniques || []).filter((x) => !varCarte.has(x.carte)).map((x) => ({ n: x.nom, c: lieu(x.carte) })), stats: AS.source || null, creditPhotos: PA ? PA.credit : undefined };
 
   // missions : data/missions.json (ordre, chapitres, étapes) ; la fiche complète reste la page du site
   const M = existe('data', 'missions.json') ? lire('data', 'missions.json') : { chapitres: [], missions: [] };
@@ -131,7 +142,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const PG = existe('app', 'donnees', 'photos-gtabase.json') ? lire('app', 'donnees', 'photos-gtabase.json') : null;
   const pgOk = (t, id) => PG && existe('app', 'photos-gtabase', t, id + '.webp');
   for (const v of vehicules) if (pgOk('v', v.s)) v.pg = 1;
-  for (const w of armes) if (pgOk('a', w.id)) w.ph = 1;
+  for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id)) w.ph = 1; } // photo du site (partagée) en priorité
   return {
     genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },

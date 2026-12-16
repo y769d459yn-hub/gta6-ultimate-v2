@@ -224,9 +224,13 @@
   const aObt = (id) => trouves().has('possede:arme:' + id);
   const basculerArme = (id) => { const t = trouves(), k = 'possede:arme:' + id; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); return t.has(k); };
   const A = (id) => D.armes.find((w) => w.id === id);
+  // photo : 1 = ancienne photo de l'appli (assets/pg/a), sinon chemin de la photo partagée avec le site (photos/armes/…)
+  const imgA = (w) => (w.ph === 1 ? `assets/pg/a/${encodeURIComponent(w.id)}.webp` : esc(w.ph));
+  const creditA = (w) => (w.ph === 1 ? D.creditPG : D.armesInfo.creditPhotos || D.creditPG);
+  const TV = { boutique: 'Boutique', monde: 'Dans le monde', operation: 'Opération', histoire: 'Histoire', annexe: 'Mission annexe', evenement: 'Événement', edition: 'Édition Ultimate', defi: 'Défi' };
   const carteU = (c) => `carte/index.html?focus=${encodeURIComponent(c)}`;
   const carteArme = (w, courant) => { const [n, c] = fam(w.fam); return `<a class="card vc ac" href="#/a/${encodeURIComponent(w.id)}"${courant ? ' aria-current="true"' : ''} style="--k:${c}">
-    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
+    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
     <div class="bd"><div class="nm">${esc(w.n)}</div><div class="mt">${w.st ? `${ic('bolt')}<div class="bar"><i style="width:${w.st[0] * 10}%"></i></div>${w.st[0].toFixed(1)}` : w.un ? `${ic('star')}${w.un.length} unique${w.un.length > 1 ? 's' : ''}` : ''}${w.px ? `<span class="px">${fr(w.px)} $</span>` : ''}</div></div></a>`; };
   const AG = { q: '', fam: '', tri: 'defaut', f: new Set() };
   try { const x = JSON.parse(sessionStorage.getItem('ui:armes') || '{}'); Object.assign(AG, x); AG.f = new Set(x.f || []); } catch (e) { /* */ }
@@ -262,19 +266,19 @@
   }
   function ficheArme(w) {
     const [n, c] = fam(w.fam), src = D.armesInfo.stats;
-    const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length]].filter(Boolean);
+    const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length], w.ch && ['Chargeur', w.ch + ' coups'], w.fb && ['Fabricant', w.fb]].filter(Boolean);
     const lien = (x) => x.c ? `<a class="pinl" href="${carteU(x.c)}" aria-label="Voir sur la carte">${ic('pin')}</a>` : '';
-    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
-      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a>${favBtn({ id: w.id, type: 'arme', t: w.n, u: 'armes/', i: n, c })}</div></div>
-      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && D.creditPG ? `<div class="veh-credit">${esc(D.creditPG)}</div>` : ''}</div>
+    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
+      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a>${favBtn({ id: w.id, type: 'arme', t: w.n, u: w.fi ? `armes/${w.id}/` : 'armes/', i: n, c })}</div></div>
+      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && creditA(w) ? `<div class="veh-credit">${esc(creditA(w))}</div>` : ''}${w.d ? `<p class="sub" style="margin-top:6px">${esc(w.d)}</p>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src && !w.sg ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
       <div class="acts"><button class="btn${aObt(w.id) ? ' p' : ''}" data-obt aria-pressed="${aObt(w.id)}">${ic('check')}<span>${aObt(w.id) ? 'Obtenue' : 'Je l’ai'}</span></button>${w.ach && w.ach[0].c ? `<a class="btn" href="${carteU(w.ach[0].c)}">${ic('pin')}Boutique la plus proche</a>` : ''}</div>
       ${w.ach ? `<div class="sec">Où l’acheter</div><div class="lst">${w.ach.map((x) => `<div class="card li"><span class="pi" style="--k:#ffb547">${ic('money')}</span><span><b>${esc(x.b)}</b>${Number.isFinite(x.p) ? `<small>${fr(x.p)} $</small>` : ''}</span>${lien(x)}</div>`).join('')}</div>` : ''}
-      ${w.un ? `<div class="sec">Versions uniques · ${w.un.length}</div><div class="lst">${w.un.map((x) => `<div class="card li"><span class="pi" style="--k:${c}">${ic('star')}</span><span><b>${esc(x.n)}</b></span>${lien(x)}</div>`).join('')}</div>` : ''}
+      ${w.un ? `<div class="sec">Versions uniques · ${w.un.length}</div><div class="lst">${w.un.map((x) => `<div class="card li">${x.ph ? `<img class="pi" src="${esc(x.ph)}" alt="" loading="lazy" decoding="async" style="object-fit:contain;background:#1b1530">` : `<span class="pi" style="--k:${c}">${ic('star')}</span>`}<span><b>${esc(x.n)}</b>${x.t || x.b ? `<small>${esc([TV[x.t], x.b].filter(Boolean).join(' · '))}</small>` : ''}${x.o ? (['histoire', 'annexe'].includes(x.t) ? `<details><summary><small>Comment l’obtenir (spoiler)</small></summary><small>${esc(x.o)}</small></details>` : `<small>${esc(x.o)}</small>`) : ''}</span>${lien(x)}</div>`).join('')}</div>` : ''}
       ${w.cond ? `<details class="card acc" open><summary>Condition</summary><div class="acc-c">${esc(w.cond)}</div></details>` : ''}
       ${!w.ach && !w.un ? '<p class="vide-msg" style="padding:16px var(--g)">Emplacement et prix pas encore relevés.</p>' : ''}
-      <a class="lien-fiche" href="armes/index.html">Guide complet des armes ›</a>`;
+      <a class="lien-fiche" href="${w.fi ? `armes/${encodeURIComponent(w.id)}/index.html` : 'armes/index.html'}">${w.fi ? 'Ouvrir la fiche complète' : 'Guide complet des armes'} ›</a>`;
   }
 
   // ---------- missions : liste compacte par chapitre, progression, mode sans spoiler (préférence du site : lg:prefs.spoil) ----------
