@@ -87,10 +87,11 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 - **Usage** → aucune donnée liée : l'ouverture de l'appli est comptée sans identifiant (GoatCounter, au plus une fois par jour, système et version seulement). Elle n'est donc pas « collectée » au sens d'Apple. Si tu préfères être très prudent : Données d'utilisation → Interaction avec le produit, **non liée**, Analytique.
 - Le fichier `PrivacyInfo.xcprivacy` de l'appli déclare la même chose.
 - Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
+- **Mise à jour du 12/12 (audit de publication)** : ces réponses ne valent que pour une version construite avec `APP_COMMERCE=off` (aucun appel publicitaire). Le SDK Google Mobile Ads reste toutefois inclus dans le binaire : avant l'envoi, soit le retirer de la version de vérification, soit déclarer dès maintenant les données AdMob (identifiant de l'appareil, données d'utilisation, diagnostics ; Pistage : Oui si l'ATT est demandé). Décision du propriétaire, voir `rapports/appli/publication/AUDIT-PUBLICATION.md`.
 
 **Google Play, « Sécurité des données »** :
 - Données collectées : **Informations personnelles** (adresse e-mail, nom, identifiants utilisateur) et **Activité dans l'appli** (autre contenu généré par l'utilisateur : favoris, progression).
-- Partagées avec des tiers : **Non**.
+- Partagées avec des tiers : **Non** (version sans publicité ; avec AdMob : identifiant publicitaire, activité et diagnostics partagés avec Google pour la publicité et l'analyse).
 - Facultatives : **Oui** (le compte est facultatif).
 - Finalité : **Fonctionnalités de l'appli** et **Gestion du compte**.
 - Statistiques d'ouverture : anonymes, sans identifiant ni donnée personnelle (pas à déclarer comme donnée collectée).
@@ -123,8 +124,9 @@ progression avec le site gta6facile.fr. Suppression du compte : Profil > Mon esp
 Mises à jour du contenu : l'appli télécharge depuis gta6facile.fr uniquement des pages HTML, des données
 JSON et des images, contrôlées (empreinte SHA-256, aucun script nouveau accepté). Aucun code exécutable
 n'est téléchargé : toute évolution du code passe par une nouvelle version soumise à l'App Store.
-Publicités et Premium : en mode test dans cette version (annonces de démonstration de Google et
-achats du bac à sable, visibles seulement en mode testeur : Profil > toucher 5 fois « Version »).
+Cette version ne contient ni publicité ni achat intégré.
 Compte de démonstration : [à créer avant l'envoi : adresse et mot de passe]
 ```
+Note du 12/12 : la version envoyée en vérification doit être construite avec `APP_COMMERCE=off` (workflow « Application mobile », choix « commerce : off »). Ne jamais mentionner ni laisser de mode testeur caché dans une version vérifiée (règle Apple 2.3.1).
+
 Crée le compte de démonstration sur le site avec une adresse dédiée, puis indique-le ici. Il n'est pas obligatoire, puisque tout marche sans compte, mais il évite un aller-retour avec Apple.

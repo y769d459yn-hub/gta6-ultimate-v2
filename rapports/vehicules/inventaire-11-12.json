@@ -1,0 +1,6041 @@
+{
+ "date": "2026-12-11",
+ "methode": "Comparaison de nos 314 fiches avec la catégorie « Vehicles in GTA VI » de GTA Wiki (354 pages) et les 268 fiches véhicules de GTABase. Une source fiable et documentée suffit pour confirmer la présence (règle du 11/12) ; une image d’un autre GTA ne prouve rien.",
+ "resume": {
+  "fiches_actuelles": 314,
+  "nouveaux_modeles_gtabase": 13,
+  "variantes_officielles_gtabase": 12,
+  "versions_uniques_gtabase": 165,
+  "a_verifier": 2,
+  "gta_wiki_seul_conduisibles": 31,
+  "decoratifs_ou_non_conduisibles": 28,
+  "deja_presents_sous_un_autre_nom": 16
+ },
+ "nouveaux_modeles": [
+  {
+   "nom": "Hauners Brigade",
+   "classe": "secours / police",
+   "fabricant": "Hauners",
+   "annee": "2007",
+   "inspiration": "BAE Systems Caiman",
+   "places": "4",
+   "traceur": "Military",
+   "enregistrable": "non",
+   "atelier": "None",
+   "stats_gtabase": {
+    "Speed": 1.6,
+    "Acceleration": 1.1,
+    "Asphalt Handling": 1.9,
+    "Off-Road Handling": 5.4,
+    "Strength": 3.4
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/brigade",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/emergency/brigade.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "MTL CR5013",
+   "classe": "industriel",
+   "fabricant": "MTL",
+   "annee": "1980",
+   "places": "1",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.4,
+    "Off-Road Handling": 0.9,
+    "Strength": 7.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cr5013",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/industrial/cr5013.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Decker Crake",
+   "classe": "avion",
+   "fabricant": "Decker",
+   "annee": "1995",
+   "inspiration": "Airbus Helicopters H120",
+   "places": "4",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/crake",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/planes/crake.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "MTL Dump",
+   "classe": "industriel",
+   "fabricant": "MTL",
+   "annee": "2007",
+   "inspiration": "CAT 789C",
+   "places": "1",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dump",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/industrial/dump.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lapwing 300-H",
+   "classe": "avion",
+   "fabricant": "Lapwing",
+   "annee": "1996",
+   "places": "1",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/duster-300-h",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/planes/300-h.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Stanley Furrow TC 2350",
+   "classe": "industriel",
+   "fabricant": "Stanley",
+   "annee": "2011",
+   "places": "1",
+   "enregistrable": "non",
+   "atelier": "None",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.3,
+    "Asphalt Handling": 1.0,
+    "Off-Road Handling": 3.0,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/industrial/furrow-tc-2350.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Vapid Guardian TX2",
+   "classe": "utilitaire",
+   "fabricant": "Vapid",
+   "annee": "2019",
+   "places": "4",
+   "acces": "clé",
+   "traceur": "Standard",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/guardian",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/commercial/guardian-tx2.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Rugger Hemming",
+   "classe": "bateau",
+   "fabricant": "Rugger",
+   "annee": "1985",
+   "inspiration": "Steiger Craft 31 Miami",
+   "places": "2",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/hemming",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/boats/hemming.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lure Predator L20S",
+   "classe": "bateau",
+   "fabricant": "Lure Predator",
+   "annee": "2017",
+   "places": "1",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/l20s",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/boats/l20s.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Maibatsu Penumbra",
+   "classe": "coupé",
+   "fabricant": "Maibatsu",
+   "annee": "2008",
+   "inspiration": "Mitsubishi Eclipse, Audi TT",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "stats_gtabase": {
+    "Speed": 5.3,
+    "Acceleration": 5.7,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/coupes/maibatsu-penumbra.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Declasse Picador '72",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "annee": "1972",
+   "inspiration": "Chevrolet El Camino",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "stats_gtabase": {
+    "Speed": 5.1,
+    "Acceleration": 4.8,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/picador",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/muscle/picador-72.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Hulls Pontoon",
+   "classe": "bateau",
+   "fabricant": "Hulls",
+   "annee": "2012",
+   "places": "2",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pontoon",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/boats/pontoon.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "HVY TH42 Telehandler",
+   "classe": "utilitaire",
+   "fabricant": "HVY",
+   "annee": "2016",
+   "places": "1",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "stats_gtabase": {
+    "Speed": 0.9,
+    "Acceleration": 0.2,
+    "Asphalt Handling": 1.1,
+    "Off-Road Handling": 2.2,
+    "Strength": 7.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/th42-telehandler",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/utility/th42-telehandler.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  }
+ ],
+ "variantes_officielles": [
+  {
+   "nom": "Buckingham Air Ambulance Maverick",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Maverick",
+   "inspiration": "Eurocopter AS350B",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/air-ambulance-maverick",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Airgator Police Airboat 09",
+   "classe": "bateau",
+   "fabricant": "Airgator",
+   "modele_base": "Airboat 09",
+   "places": "3",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/airboat-police",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/temp/airboat-police.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Karin Allander Taxi",
+   "classe": "service",
+   "fabricant": "Karin",
+   "modele_base": "Allander",
+   "inspiration": "Toyota RAV4 (5th Gen)",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/allander-taxi",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Bravado Police Bison 900 '95",
+   "classe": "secours / police",
+   "fabricant": "Bravado",
+   "modele_base": "Bison 900 '95",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/bison-900-95-police",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Invetero Coquette D10 Pursuit",
+   "classe": "secours / police",
+   "fabricant": "Invetero",
+   "modele_base": "Coquette D10",
+   "inspiration": "Chevrolet Corvette C8",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/coquette-d10-pursuit",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/temp/coquette-d10-pursuit.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Decker Police Crake",
+   "classe": "hélicoptère",
+   "fabricant": "Decker",
+   "modele_base": "Crake",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/crake-police",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Buckingham News Maverick",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Maverick",
+   "inspiration": "Eurocopter AS350B",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/news-maverick",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Penumbra (hommage à Paul Walker)",
+   "classe": "coupé",
+   "fabricant": "Maibatsu",
+   "modele_base": "Penumbra FF '97",
+   "inspiration": "Mitsubishi Eclipse (The Fast and the Furious)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "deblocage_en": "Found inside the garage of a house on Vespucci Island, in the Rialto Islands off Vice City.",
+   "stats_gtabase": {
+    "Speed": 7.2,
+    "Acceleration": 7.6,
+    "Asphalt Handling": 5.8,
+    "Off-Road Handling": 1.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/penumbra-paul-walker-tribute.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Interstate Police Stockade '99",
+   "classe": "secours / police",
+   "fabricant": "Interstate",
+   "modele_base": "Stockade '99",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/stockade-99-police",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "VCIA Metromule",
+   "classe": "service",
+   "modele_base": "Metromule",
+   "annee": "1900",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vcia-metromule",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dinka Lifeguard Verus",
+   "classe": "secours / police",
+   "fabricant": "Dinka",
+   "modele_base": "Verus",
+   "inspiration": "Polaris Sportsman MV850 and 570",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/verus-lifeguard",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/temp/verus-lifeguard.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Karin Vivanite Taxi",
+   "classe": "service",
+   "fabricant": "Karin",
+   "modele_base": "Vivanite",
+   "annee": "1900",
+   "inspiration": "Fourth generation Toyota Sienna (XL40)",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vivanite-taxi",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/animals/tba.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  }
+ ],
+ "versions_uniques": [
+  {
+   "nom": "Cheetah 1010",
+   "classe": "supercar",
+   "fabricant": "Grotti",
+   "modele_base": "Cheetah '95",
+   "annee": "1995",
+   "inspiration": "Ferrari Testarossa, 512 BB",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 7.7,
+    "Acceleration": 7.1,
+    "Asphalt Handling": 6.6,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/1010-cheetah.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Phantom 1776",
+   "classe": "utilitaire",
+   "fabricant": "JoBuilt",
+   "modele_base": "Phantom Custom '81",
+   "annee": "1981",
+   "inspiration": "1984 GMC General with an Aerodynamic Sleeper Cab",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 2.0,
+    "Acceleration": 1.5,
+    "Asphalt Handling": 2.2,
+    "Off-Road Handling": 2.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/1776-phantom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/1776-phantom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Ahol Blista",
+   "classe": "coupé",
+   "fabricant": "Dinka",
+   "modele_base": "Blista '85",
+   "annee": "1985",
+   "inspiration": "Honda CRX 1st Gen",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 5.6,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 3.9,
+    "Off-Road Handling": 4.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/ahol-blista",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ahol-blista.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Allegiance Dorado",
+   "classe": "SUV",
+   "fabricant": "Bravado",
+   "modele_base": "Dorado",
+   "annee": "2000",
+   "inspiration": "1st generation Dodge Durango",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 4.0,
+    "Acceleration": 3.8,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 4.7,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/allegiance-dorado",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/allegiance-dorado.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Ambergris Torlan",
+   "classe": "bateau",
+   "fabricant": "Calder",
+   "modele_base": "Torlan",
+   "annee": "2022",
+   "inspiration": "Azimut Atlantis 45",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Blinged Up",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/ambergris-torlan",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ambergris-torlan.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Andrew Node's Thrax",
+   "classe": "supercar",
+   "fabricant": "Truffade",
+   "modele_base": "Thrax",
+   "annee": "2019",
+   "inspiration": "Bugatti Divo, Italdesign Zerouno",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "deblocage_en": "Complete the No Flusher conspiracy side quest in Vice Beach, which leads you to Andrew Node's mansion on Starfish Island.",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 9.2,
+    "Acceleration": 8.9,
+    "Asphalt Handling": 7.5,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Apocalypse Stallion",
+   "classe": "muscle",
+   "fabricant": "Classique",
+   "modele_base": "Stallion '68",
+   "annee": "1968",
+   "inspiration": "68 - '69 & '70 - '71 Oldsmobile Cutlass, '70 Plymouth Hemi Barracuda",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 6.0,
+    "Acceleration": 6.4,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 6.9,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/apocalypse-stallion",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/apocalypse-stallion.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Applesauce Bobcat",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "modele_base": "Bobcat 500 '55",
+   "annee": "1955",
+   "places": "2",
+   "traceur": "Standard",
+   "enregistrable": "oui",
+   "atelier": "Hot Rods (Stockyard Speedshop)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 3.9,
+    "Acceleration": 5.1,
+    "Asphalt Handling": 3.1,
+    "Off-Road Handling": 4.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/applesauce-bobcat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Atlantic Volatus",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Volatus",
+   "annee": "2015",
+   "inspiration": "Airbus Helicopters H160",
+   "places": "6",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Ultra-Luxe",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/atlantic-volatus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "AudaCity Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 6.9,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 7.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/audacity-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "AudaCity Sandking",
+   "classe": "pick-up",
+   "fabricant": "Vapid",
+   "modele_base": "Sandking XL",
+   "annee": "2011",
+   "inspiration": "Ford Super Duty (3rd Gen)",
+   "places": "4",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "mission": "Quit Your Job, Sell Your House (Chapter 3)",
+   "deblocage_en": "A reward from Papa Audacity: complete Quit Your Job, Sell Your House and the custom AudaCity Sandking is yours to keep or sell.",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 3.3,
+    "Acceleration": 4.1,
+    "Asphalt Handling": 3.0,
+    "Off-Road Handling": 6.7,
+    "Strength": 3.2
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/audacity-sandking",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sandking.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Azalea Street Blazer",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "Street Blazer",
+   "annee": "2017",
+   "inspiration": "Yamaha YFZ450",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 2.8,
+    "Acceleration": 5.4,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 7.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/azalea-street-blazer",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/azalea-street-blazer.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Bareback Cypher",
+   "classe": "coupé",
+   "fabricant": "Übermacht",
+   "modele_base": "Cypher",
+   "annee": "2020",
+   "inspiration": "BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 7.2,
+    "Acceleration": 7.8,
+    "Asphalt Handling": 4.9,
+    "Off-Road Handling": 5.7,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/bareback-cypher",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bareback-cypher.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Battler Picador",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "modele_base": "Picador '72",
+   "annee": "1972",
+   "inspiration": "Chevrolet El Camino",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Stock Car",
+   "stats_gtabase": {
+    "Speed": 5.8,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 4.0,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/battler-picador",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/battler-picador.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Beast Chino",
+   "classe": "muscle",
+   "fabricant": "Dundreary",
+   "modele_base": "Chino '65",
+   "annee": "1965",
+   "inspiration": "1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 4.8,
+    "Acceleration": 5.3,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 4.5,
+    "Strength": 4.9
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/beast-chino",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beast-chino.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Beer Buggy Bandito",
+   "classe": "tout-terrain",
+   "fabricant": "BF",
+   "modele_base": "Bandito '77",
+   "annee": "1977",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 3.6,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 3.5,
+    "Off-Road Handling": 7.6,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/beer-buggy-bandito",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beer-buggy-bandito.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Beer Nuts Yosemite",
+   "classe": "pick-up",
+   "fabricant": "Declasse",
+   "modele_base": "Yosemite 1500",
+   "annee": "2001",
+   "inspiration": "Chevrolet Silverado (1st Gen)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 3.8,
+    "Acceleration": 4.3,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 7.3,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/beer-nuts-yosemite",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beer-nuts-yosemite.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Berserker Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 3.9,
+    "Acceleration": 5.9,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 7.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/berserker-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Big Game Airboat",
+   "classe": "bateau",
+   "fabricant": "Airgator",
+   "modele_base": "Airboat 09",
+   "annee": "2016",
+   "inspiration": "Diamondback Hunting & Fishing Airboat",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/big-game-airboat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/big-game-airboat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Big Shot Baller-STD",
+   "classe": "SUV",
+   "fabricant": "Gallivanter",
+   "modele_base": "Baller ST-D",
+   "annee": "2022",
+   "inspiration": "Fifth-generation Range Rover (L460)",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 5.3,
+    "Acceleration": 6.4,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 5.0,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/big-shot-baller-std",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/big-shot-baller-std.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Black Dragon Mallard",
+   "classe": "avion",
+   "fabricant": "Lapwing",
+   "modele_base": "Mallard",
+   "annee": "1996",
+   "inspiration": "Extra EA-300",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-dragon-mallard.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Black Dragon Maverick",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Maverick",
+   "annee": "2017",
+   "inspiration": "Bell 206L Longranger",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/black-dragon-maverick",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/black-dragon-maverick.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Blazin' Phoenix",
+   "classe": "muscle",
+   "fabricant": "Imponte",
+   "modele_base": "Phoenix '77",
+   "annee": "1977",
+   "inspiration": "Chevy Camaro, Pontiac Firebird (2nd generation)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Ripped & Shredded",
+   "stats_gtabase": {
+    "Speed": 5.0,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blazin-phoenix.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Blood Fever Sovereign",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Sovereign 107",
+   "annee": "2010",
+   "inspiration": "Harley Davidson Road King",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Hot Rods",
+   "stats_gtabase": {
+    "Speed": 5.9,
+    "Acceleration": 6.3,
+    "Asphalt Handling": 5.8,
+    "Off-Road Handling": 3.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/blood-fever-sovereign",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blood-fever-sovereign.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Blue Silk Walton",
+   "classe": "pick-up",
+   "fabricant": "Declasse",
+   "modele_base": "Walton '81",
+   "annee": "1981",
+   "inspiration": "1991-1993 Chevrolet S-10",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Donks",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.2,
+    "Asphalt Handling": 3.6,
+    "Off-Road Handling": 5.1,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/blue-silk-walton",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blue-silk-walton.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Bogskimmer Sea Sparrow",
+   "classe": "hélicoptère",
+   "fabricant": "Nagasaki",
+   "modele_base": "Sea Sparrow",
+   "annee": "1995",
+   "inspiration": "Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bogskimmer-sea-sparrow.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Booty Bang Cavalcade",
+   "classe": "SUV",
+   "fabricant": "Albany",
+   "modele_base": "Cavalcade XL",
+   "annee": "2024",
+   "inspiration": "2023 Cadillac Escalade-V",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Clout Chaser",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/booty-bang-cavalcade",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-bang-cavalcade.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Booty Bang Nimbus",
+   "classe": "avion",
+   "fabricant": "Lapwing",
+   "modele_base": "Nimbus",
+   "annee": "2005",
+   "inspiration": "Cessna Citation X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Clout Chaser",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/booty-bang-nimbus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-bang-nimbus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Booty FCR 1000",
+   "classe": "moto",
+   "fabricant": "Übermacht",
+   "modele_base": "FCR 1000",
+   "annee": "2014",
+   "inspiration": "BMW R100",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 5.9,
+    "Acceleration": 7.4,
+    "Asphalt Handling": 6.5,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/booty-fcr-1000.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Bret's Rebel",
+   "classe": "pick-up",
+   "fabricant": "Karin",
+   "modele_base": "Rebel '84",
+   "annee": "1984",
+   "inspiration": "Toyota Hilux",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "mission": "Bret's Hunting Decks (Chapter 2)",
+   "deblocage_en": "A gift from Bret for completing all 15 of his Target Decks in Bret's Hunting Decks .",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 4.6,
+    "Acceleration": 5.7,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 7.3,
+    "Strength": 4.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/brets-rebel",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/brets-rebel.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Broken Oak Bobcat",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "modele_base": "Bobcat 500 '55",
+   "annee": "1955",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Hot Rods (Stockyard Speedshop)",
+   "serie_remarquable": "Hot Rods",
+   "stats_gtabase": {
+    "Speed": 3.7,
+    "Acceleration": 4.7,
+    "Asphalt Handling": 3.1,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/broken-oak-bobcat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/broken-oak-bobcat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Bullion Gauntlet",
+   "classe": "muscle",
+   "fabricant": "Bravado",
+   "modele_base": "Gauntlet Custom '69",
+   "annee": "1969",
+   "inspiration": "First generation Dodge Challenger",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Ripped & Shredded",
+   "stats_gtabase": {
+    "Speed": 5.5,
+    "Acceleration": 5.3,
+    "Asphalt Handling": 3.6,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bullion-gauntlet.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Burning Cypher",
+   "classe": "coupé",
+   "fabricant": "Übermacht",
+   "modele_base": "Cypher",
+   "annee": "2020",
+   "inspiration": "BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Stock Car",
+   "stats_gtabase": {
+    "Speed": 8.0,
+    "Acceleration": 8.3,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 2.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/burning-cypher",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/burning-cypher.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Buttermilk Comet Retro",
+   "classe": "sportive",
+   "fabricant": "Pfister",
+   "modele_base": "Comet '88",
+   "annee": "1988",
+   "inspiration": "Porsche 911 Turbo (930)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 6.2,
+    "Acceleration": 6.4,
+    "Asphalt Handling": 6.1,
+    "Off-Road Handling": 4.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/buttermilk-comet-retro",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/buttermilk-comet-retro.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Camo Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.8,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/camo-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/camo-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Candyman Scorcher",
+   "classe": "vélo",
+   "fabricant": "Del Perro",
+   "modele_base": "Scorcher",
+   "annee": "2011",
+   "inspiration": "Saracen Zen, Rockshox Domain 180mm",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Pedal Power",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/candyman-scorcher",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/candyman-scorcher.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Celebration Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy '82",
+   "annee": "1982",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 2.6,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/celebration-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/celebration-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cellerica Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cellerica-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cellerica-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cellerica Shamal",
+   "classe": "avion",
+   "fabricant": "Buckingham",
+   "modele_base": "Shamal",
+   "annee": "1981",
+   "inspiration": "Learjet 45",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Ultra-Luxe",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cellerica-shamal.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cereza Manana",
+   "classe": "muscle",
+   "fabricant": "Albany",
+   "modele_base": "Manana '77",
+   "annee": "1977",
+   "inspiration": "Buick LeSabre, Cadillac Eldorado",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Lowriders",
+   "stats_gtabase": {
+    "Speed": 3.7,
+    "Acceleration": 3.6,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 3.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cereza-manana.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Chameleon Elegy",
+   "classe": "coupé",
+   "fabricant": "Annis",
+   "modele_base": "Elegy '90",
+   "annee": "1990",
+   "inspiration": "Nissan Skyline GT-R",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 6.9,
+    "Acceleration": 7.8,
+    "Asphalt Handling": 4.8,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/chameleon-elegy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/chameleon-elegy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cheshire Rebel",
+   "classe": "pick-up",
+   "fabricant": "Karin",
+   "modele_base": "Rebel '84",
+   "annee": "1984",
+   "inspiration": "Toyota Hilux",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 5.4,
+    "Acceleration": 5.9,
+    "Asphalt Handling": 4.3,
+    "Off-Road Handling": 5.4,
+    "Strength": 5.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cheshire-rebel",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cheshire-rebel.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Chrome Street Blazer",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "Street Blazer",
+   "annee": "2017",
+   "inspiration": "Yamaha YFZ450",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 2.8,
+    "Acceleration": 5.4,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 7.5,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/chrome-street-blazer",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/chrome-street-blazer.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Citrus Ganado",
+   "classe": "muscle",
+   "fabricant": "Vapid",
+   "modele_base": "Ganado '70",
+   "annee": "1970",
+   "inspiration": "1970 Ford Ranchero and 1969–1970 Mercury Cougar",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Ripped & Shredded",
+   "stats_gtabase": {
+    "Speed": 5.0,
+    "Acceleration": 5.7,
+    "Asphalt Handling": 3.6,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/citrus-ganado",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/citrus-ganado.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cold Case L35P",
+   "classe": "bateau",
+   "fabricant": "Lure Predator",
+   "modele_base": "L35P",
+   "annee": "2009",
+   "inspiration": "Contender 25T and Contender 24S boat",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Law & Order",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cold-case-l35p.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cotton Candy Devanity",
+   "classe": "muscle",
+   "fabricant": "Albany",
+   "modele_base": "DeVanity '59",
+   "annee": "1959",
+   "inspiration": "1959 Cadillac Coupe de Ville",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 4.5,
+    "Acceleration": 4.6,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 4.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cotton-candy-devanity.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Crushed Velvet Double-T",
+   "classe": "moto",
+   "fabricant": "Dinka",
+   "modele_base": "Double-T",
+   "annee": "2003",
+   "inspiration": "Honda CBR",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 6.3,
+    "Acceleration": 7.9,
+    "Asphalt Handling": 7.4,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/crushed-velvet-double-t.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cuban Hermes",
+   "classe": "muscle",
+   "fabricant": "Albany",
+   "modele_base": "Hermes '50",
+   "annee": "1950",
+   "inspiration": "Mercury Eight (1949)",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "Standard",
+   "enregistrable": "oui",
+   "atelier": "Hot Rods (Stockyard Speedshop)",
+   "serie_remarquable": "Throwback",
+   "stats_gtabase": {
+    "Speed": 5.5,
+    "Acceleration": 6.1,
+    "Asphalt Handling": 3.8,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cuban-hermes.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Cultist Nightblade",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Nightblade",
+   "annee": "2012",
+   "inspiration": "Harley Davidson Night Rod Special / Harley Davidson Dyna Street Bob",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Chopper",
+   "stats_gtabase": {
+    "Speed": 4.5,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 6.1,
+    "Off-Road Handling": 2.2,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cultist-nightblade",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cultist-nightblade.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dante's Vitello",
+   "classe": "supercar",
+   "fabricant": "Pegassi",
+   "modele_base": "Vitello",
+   "annee": "2017",
+   "inspiration": "Lamborghini Aventador",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 8.6,
+    "Acceleration": 8.9,
+    "Asphalt Handling": 8.6,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dantes-vitello.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Darkling Dominator",
+   "classe": "muscle",
+   "fabricant": "Vapid",
+   "modele_base": "Dominator ASP",
+   "annee": "2000",
+   "inspiration": "Ford Mustang SVT Cobra R (New Edge)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Stock Car",
+   "stats_gtabase": {
+    "Speed": 6.7,
+    "Acceleration": 7.3,
+    "Asphalt Handling": 4.9,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/darkling-dominator",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/darkling-dominator.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Diamond Jubilee",
+   "classe": "SUV",
+   "fabricant": "Buckingham",
+   "modele_base": "Jubilee",
+   "annee": "2020",
+   "inspiration": "Rolls-Royce Cullinan",
+   "places": "4",
+   "acces": "sans clé (cloneur de clé)",
+   "traceur": "Advanced",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 5.9,
+    "Acceleration": 6.8,
+    "Asphalt Handling": 4.5,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/diamond-jubilee",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/diamond-jubilee.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dirt Rocket Zombie Bobber",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Zombie Bobber",
+   "annee": "2007",
+   "inspiration": "Bobber variant of Harley Davidson Fat Bob Custom, Iron 883",
+   "places": "1",
+   "acces": "clé",
+   "traceur": "Advanced",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 4.8,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 4.8,
+    "Off-Road Handling": 7.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dirt-rocket-zombie-bobber.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DIY Chavos",
+   "classe": "berline",
+   "fabricant": "Dinka",
+   "modele_base": "Chavos XS",
+   "annee": "2018",
+   "inspiration": "Honda Accord (10th Gen)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Donks (Rideout Customs)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 5.4,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 3.9,
+    "Off-Road Handling": 4.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/diy-chavos",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/diy-chavos.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dogfight FCR",
+   "classe": "moto",
+   "fabricant": "Übermacht",
+   "modele_base": "FCR 1000",
+   "annee": "2014",
+   "inspiration": "BMW R100",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 6.3,
+    "Acceleration": 7.7,
+    "Asphalt Handling": 6.5,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dogfight-fcr",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dogfight-fcr.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dolce Vita RSX",
+   "classe": "supercar",
+   "fabricant": "Grotti",
+   "modele_base": "Itali RSX",
+   "annee": "2020",
+   "inspiration": "Ferrari SF90 Stradale",
+   "places": "2",
+   "traceur": "Standard",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 8.6,
+    "Acceleration": 8.7,
+    "Asphalt Handling": 7.0,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dolce-vita-rsx.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Donk Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.3,
+    "Off-Road Handling": 0.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/donk-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Donk Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/donk-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Donk Verus",
+   "classe": "moto",
+   "fabricant": "Dinka",
+   "modele_base": "Verus",
+   "annee": "2019",
+   "inspiration": "Polaris Sportsman MV850 and 570",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 3.1,
+    "Acceleration": 5.6,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 4.2,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/donk-verus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-verus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dot Matrix Dibnah",
+   "classe": "bateau",
+   "fabricant": "Calder",
+   "modele_base": "Dibnah",
+   "annee": "2016",
+   "inspiration": "Azimut 85",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Fine Art",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dot-matrix-dibnah",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dot-matrix-dibnah.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Dragonfly Volatus",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Volatus",
+   "annee": "2015",
+   "inspiration": "Airbus Helicopters H160",
+   "places": "6",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Ultra-Luxe",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dragonfly-volatus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DriveShaft Banshee",
+   "classe": "sportive",
+   "fabricant": "Bravado",
+   "modele_base": "Banshee",
+   "annee": "2002",
+   "inspiration": "Dodge Viper",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "DriveShaft Famous",
+   "stats_gtabase": {
+    "Speed": 7.3,
+    "Acceleration": 7.4,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 6.9,
+    "Strength": 3.4
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-banshee",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-banshee.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DriveShaft Gauntlet",
+   "classe": "muscle",
+   "fabricant": "Bravado",
+   "modele_base": "Gauntlet Custom '69",
+   "annee": "1969",
+   "inspiration": "First generation Dodge Challenger",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "DriveShaft Famous",
+   "stats_gtabase": {
+    "Speed": 6.3,
+    "Acceleration": 6.3,
+    "Asphalt Handling": 3.7,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-gauntlet.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DriveShaft Journey",
+   "classe": "fourgon",
+   "fabricant": "Osprey",
+   "modele_base": "Journey '78",
+   "annee": "1978",
+   "inspiration": "1979–1981 Fleetwood Pace Arrow",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "DriveShaft Famous",
+   "stats_gtabase": {
+    "Speed": 2.4,
+    "Acceleration": 1.8,
+    "Asphalt Handling": 2.5,
+    "Off-Road Handling": 2.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-journey",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-journey.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DriveShaft Sovereign",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Sovereign 107",
+   "annee": "2010",
+   "inspiration": "Harley Davidson Road King",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "DriveShaft Famous",
+   "stats_gtabase": {
+    "Speed": 6.1,
+    "Acceleration": 6.4,
+    "Asphalt Handling": 5.8,
+    "Off-Road Handling": 3.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-sovereign",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-sovereign.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "DriveShaft Youga",
+   "classe": "fourgon",
+   "fabricant": "Bravado",
+   "modele_base": "Youga XL '79",
+   "annee": "1979",
+   "inspiration": "Dodge Ram Van (2nd Gen)",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "DriveShaft Famous",
+   "stats_gtabase": {
+    "Speed": 4.1,
+    "Acceleration": 4.2,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 3.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-youga",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-youga.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Emerald Zombie Bobber",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Zombie Bobber",
+   "annee": "2007",
+   "inspiration": "Bobber variant of Harley Davidson Fat Bob Custom, Iron 883",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Chopper",
+   "stats_gtabase": {
+    "Speed": 5.5,
+    "Acceleration": 6.6,
+    "Asphalt Handling": 5.5,
+    "Off-Road Handling": 3.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/emerald-zombie-bobber",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/emerald-zombie-bobber.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Emilio's Lectro",
+   "classe": "moto",
+   "fabricant": "Principe",
+   "modele_base": "Lectro",
+   "annee": "2012",
+   "inspiration": "Ducati Streetfighter S, MV Agusta Brutale S",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 7.4,
+    "Acceleration": 8.1,
+    "Asphalt Handling": 7.5,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/emilios-lectro.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Erotic Journey",
+   "classe": "fourgon",
+   "fabricant": "Osprey",
+   "modele_base": "Journey '78",
+   "annee": "1978",
+   "inspiration": "1979–1981 Fleetwood Pace Arrow",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 2.4,
+    "Acceleration": 1.8,
+    "Asphalt Handling": 2.5,
+    "Off-Road Handling": 2.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/erotic-journey",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/erotic-journey.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Fatstaks Dubsta",
+   "classe": "SUV",
+   "fabricant": "Benefactor",
+   "modele_base": "Dubsta",
+   "annee": "2007",
+   "inspiration": "Mercedes-Benz G-Class",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 6.2,
+    "Acceleration": 7.2,
+    "Asphalt Handling": 4.0,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/fatstaks-dubsta",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/fatstaks-dubsta.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Final Chapter Avarus",
+   "classe": "moto",
+   "fabricant": "LCC",
+   "modele_base": "Avarus",
+   "annee": "2007",
+   "inspiration": "Generica mostly-naked chopper",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Chopper",
+   "stats_gtabase": {
+    "Speed": 3.6,
+    "Acceleration": 4.7,
+    "Asphalt Handling": 4.8,
+    "Off-Road Handling": 2.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/final-chapter-avarus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/final-chapter-avarus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Flamingo Bobcat",
+   "classe": "pick-up",
+   "fabricant": "Declasse",
+   "modele_base": "Bobcat XL '84",
+   "annee": "1984",
+   "inspiration": "Third generation Chevrolet C/K",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 4.2,
+    "Acceleration": 4.7,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 4.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flamingo-bobcat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Flipside Enduro",
+   "classe": "moto",
+   "fabricant": "Dinka",
+   "modele_base": "Enduro '72",
+   "annee": "1972",
+   "inspiration": "Honda XL350, XR500 & CB Series",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 3.9,
+    "Acceleration": 5.7,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 7.6,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/flipside-enduro",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flipside-enduro.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Flower Child Woodland",
+   "classe": "berline",
+   "fabricant": "Schyster",
+   "modele_base": "Woodland '85",
+   "annee": "1985",
+   "inspiration": "Chrysler LeBaron Town & Country station wagon (1986-1988)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Donks (Rideout Customs)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 3.8,
+    "Acceleration": 3.4,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 3.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/flower-child-woodland",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flower-child-woodland.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Gator Shack Bison",
+   "classe": "pick-up",
+   "fabricant": "Bravado",
+   "modele_base": "Bison 900 '95",
+   "annee": "1995",
+   "inspiration": "Dodge Ram (2nd Gen)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Swamp Style",
+   "stats_gtabase": {
+    "Speed": 4.1,
+    "Acceleration": 4.6,
+    "Asphalt Handling": 2.8,
+    "Off-Road Handling": 6.7,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gator-shack-bison.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Getaway Grouse",
+   "classe": "berline",
+   "fabricant": "Willard",
+   "modele_base": "Grouse '92",
+   "annee": "1992",
+   "inspiration": "Buick Skylark (6th Gen)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Donks (Rideout Customs)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.3,
+    "Asphalt Handling": 3.7,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.8
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/getaway-grouse",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/getaway-grouse.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Gilded Dubsta",
+   "classe": "SUV",
+   "fabricant": "Benefactor",
+   "modele_base": "Dubsta",
+   "annee": "2007",
+   "inspiration": "Mercedes-Benz G-Class",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 3.9,
+    "Off-Road Handling": 5.0,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gilded-dubsta.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "GILF Windsor",
+   "classe": "coupé",
+   "fabricant": "Buckingham",
+   "modele_base": "Windsor Drop",
+   "annee": "2014",
+   "inspiration": "Rolls-Royce Ghost & Rolls-Royce Dawn",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 6.0,
+    "Acceleration": 6.9,
+    "Asphalt Handling": 4.6,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gilf-windsor",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gilf-windsor.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Glacier Erode",
+   "classe": "vélo",
+   "fabricant": "Del Perro",
+   "modele_base": "Erode",
+   "annee": "2018",
+   "inspiration": "Crestline RS 75/50 EEB",
+   "places": "1",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Pedal Power",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/glacier-erode",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glacier-erode.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Glamor Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/glamor-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glamor-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Glitterbomb APOC",
+   "classe": "coupé",
+   "fabricant": "Übermacht",
+   "modele_base": "Apoc",
+   "annee": "2003",
+   "inspiration": "BMW M6 E63",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 4.8,
+    "Acceleration": 5.4,
+    "Asphalt Handling": 4.3,
+    "Off-Road Handling": 4.1,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/glitterbomb-apoc.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Gold Scarab Windsor",
+   "classe": "coupé",
+   "fabricant": "Buckingham",
+   "modele_base": "Windsor Drop",
+   "annee": "2014",
+   "inspiration": "Rolls-Royce Ghost & Rolls-Royce Dawn",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 6.0,
+    "Acceleration": 6.9,
+    "Asphalt Handling": 4.6,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gold-scarab-windsor",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gold-scarab-windsor.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Gravekeeper Walton",
+   "classe": "pick-up",
+   "fabricant": "Declasse",
+   "modele_base": "Walton '81",
+   "annee": "1981",
+   "inspiration": "1991-1993 Chevrolet S-10",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 4.6,
+    "Acceleration": 4.4,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 5.0,
+    "Strength": 5.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gravekeeper-walton",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gravekeeper-walton.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Hellraiser Avarus",
+   "classe": "moto",
+   "fabricant": "LCC",
+   "modele_base": "Avarus",
+   "annee": "2007",
+   "inspiration": "Generica mostly-naked chopper",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Chopper",
+   "stats_gtabase": {
+    "Speed": 4.6,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 4.8,
+    "Off-Road Handling": 3.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/hellraiser-avarus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hellraiser-avarus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Henshaw Rhode",
+   "classe": "bateau",
+   "fabricant": "Rugger",
+   "modele_base": "Rhode",
+   "annee": "2018",
+   "inspiration": "Contender 39ST",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/henshaw-rhode",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/henshaw-rhode.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Honeycomb Emerus",
+   "classe": "supercar",
+   "fabricant": "Progen",
+   "modele_base": "Emerus",
+   "annee": "2019",
+   "inspiration": "McLaren Senna",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Ultra-Luxe",
+   "stats_gtabase": {
+    "Speed": 8.9,
+    "Acceleration": 8.6,
+    "Asphalt Handling": 8.4,
+    "Off-Road Handling": 3.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/honeycomb-emerus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Hung Carbon RS",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "Carbon RS",
+   "annee": "2012",
+   "inspiration": "Ducati 1199, EBR 1190RS",
+   "places": "2",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 6.7,
+    "Acceleration": 7.7,
+    "Asphalt Handling": 7.6,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hung-carbon-rs.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Independence Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.3,
+    "Off-Road Handling": 0.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/independence-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/independence-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Interdimensional Youga",
+   "classe": "fourgon",
+   "fabricant": "Bravado",
+   "modele_base": "Youga '74",
+   "annee": "1974",
+   "inspiration": "Ford Ecoline (2nd gen)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 3.0,
+    "Acceleration": 2.6,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 3.1,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/interdimensional-youga",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/interdimensional-youga.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Jackals Caracara",
+   "classe": "pick-up",
+   "fabricant": "Vapid",
+   "modele_base": "Caracara 4x4",
+   "annee": "2017",
+   "inspiration": "2nd gen Ford F-150 Raptor (P552)",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Clout Chaser",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.9,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 6.7,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/jackals-caracara",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/jackals-caracara.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Jackals Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Clout Chaser",
+   "stats_gtabase": {
+    "Speed": 4.2,
+    "Acceleration": 6.5,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 7.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/jackals-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/jackals-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "KD's SFB 1000",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "SFB 1000",
+   "annee": "2020",
+   "inspiration": "Suzuki GSX-R1000 (front) and Ducati Panigale V2 (rear)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 7.1,
+    "Acceleration": 8.1,
+    "Asphalt Handling": 8.1,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/kds-sfb-1000",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kds-sfb-1000.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Kinetic Dominator",
+   "classe": "muscle",
+   "fabricant": "Vapid",
+   "modele_base": "Dominator ASP",
+   "annee": "2000",
+   "inspiration": "Ford Mustang SVT Cobra R (New Edge)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 6.4,
+    "Acceleration": 7.0,
+    "Asphalt Handling": 4.9,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/kinetic-dominator",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kinetic-dominator.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "King of Swing Youga",
+   "classe": "fourgon",
+   "fabricant": "Bravado",
+   "modele_base": "Youga '74",
+   "annee": "1974",
+   "inspiration": "Ford Ecoline (2nd gen)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 3.0,
+    "Acceleration": 2.6,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 3.1,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/king-of-swing-youga",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/king-of-swing-youga.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Kowaachobee Airboat",
+   "classe": "bateau",
+   "fabricant": "Airgator",
+   "modele_base": "Airboat 09",
+   "annee": "2016",
+   "inspiration": "Diamondback Hunting & Fishing Airboat",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/kowaachobee-airboat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/kowaachobee-airboat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lacewing Maverick",
+   "classe": "hélicoptère",
+   "fabricant": "Buckingham",
+   "modele_base": "Maverick",
+   "annee": "2017",
+   "inspiration": "Bell 206L Longranger",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Law & Order",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/lacewing-maverick",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lacewing-maverick.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lipgloss Vitello",
+   "classe": "supercar",
+   "fabricant": "Pegassi",
+   "modele_base": "Vitello",
+   "annee": "2017",
+   "inspiration": "Lamborghini Aventador",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 8.2,
+    "Acceleration": 8.4,
+    "Asphalt Handling": 8.2,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/lipgloss-vitello",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lipgloss-vitello.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Love Buggy Outlaw",
+   "classe": "tout-terrain",
+   "fabricant": "Mer-Can",
+   "modele_base": "Outlaw",
+   "annee": "2018",
+   "inspiration": "Can-Am Maverick X3 Turbo",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Mudder",
+   "stats_gtabase": {
+    "Speed": 3.4,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 8.2,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/love-buggy-outlaw",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/love-buggy-outlaw.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Love Fist Shamal",
+   "classe": "avion",
+   "fabricant": "Buckingham",
+   "modele_base": "Shamal",
+   "annee": "1981",
+   "inspiration": "Learjet 45",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Throwback",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/love-fist-shamal",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/love-fist-shamal.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lowrider Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 0.2,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.2,
+    "Off-Road Handling": 0.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/lowrider-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lowrider-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Lowrider Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 2.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/lowrider-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lowrider-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Malibu Zombie Bobber",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Zombie Bobber",
+   "annee": "2007",
+   "inspiration": "Bobber variant of Harley Davidson Fat Bob Custom, Iron 883",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Throwback",
+   "stats_gtabase": {
+    "Speed": 5.7,
+    "Acceleration": 6.4,
+    "Asphalt Handling": 5.5,
+    "Off-Road Handling": 3.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/malibu-zombie-bobber.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Memorial Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 4.2,
+    "Acceleration": 6.3,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 7.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/memorial-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/memorial-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Millionaire BMX",
+   "classe": "vélo",
+   "fabricant": "Tuff",
+   "modele_base": "BMX",
+   "annee": "2013",
+   "inspiration": "BMX bike",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Pedal Power",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/millionaire-bmx",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/millionaire-bmx.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Mojito Tempesta",
+   "classe": "supercar",
+   "fabricant": "Pegassi",
+   "modele_base": "Tempesta",
+   "annee": "2018",
+   "inspiration": "Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 8.2,
+    "Acceleration": 8.6,
+    "Asphalt Handling": 7.3,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/mojito-tempesta",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/mojito-tempesta.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Monster Futo",
+   "classe": "coupé",
+   "fabricant": "Karin",
+   "modele_base": "Futo '85",
+   "annee": "1985",
+   "inspiration": "Toyota AE86 Levin",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 4.0,
+    "Acceleration": 4.6,
+    "Asphalt Handling": 3.0,
+    "Off-Road Handling": 6.9,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/monster-futo",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/monster-futo.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Mosaic Dibnah",
+   "classe": "bateau",
+   "fabricant": "Calder",
+   "modele_base": "Dibnah",
+   "annee": "2016",
+   "inspiration": "Azimut 85",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Ultra-Luxe",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/mosaic-dibnah",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/mosaic-dibnah.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Muckspreader Bandito",
+   "classe": "tout-terrain",
+   "fabricant": "BF",
+   "modele_base": "Bandito '77",
+   "annee": "1977",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 3.6,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 3.5,
+    "Off-Road Handling": 7.5,
+    "Strength": 3.5
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/muckspreader-bandito",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/muckspreader-bandito.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Murica Dominator",
+   "classe": "muscle",
+   "fabricant": "Vapid",
+   "modele_base": "Dominator ASP",
+   "annee": "2000",
+   "inspiration": "Ford Mustang SVT Cobra R (New Edge)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Stock Car",
+   "stats_gtabase": {
+    "Speed": 6.5,
+    "Acceleration": 7.0,
+    "Asphalt Handling": 5.5,
+    "Off-Road Handling": 2.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/murica-dominator",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/murica-dominator.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Narcos Cavalcade",
+   "classe": "SUV",
+   "fabricant": "Albany",
+   "modele_base": "Cavalcade XL",
+   "annee": "2024",
+   "inspiration": "2023 Cadillac Escalade-V",
+   "places": "4",
+   "acces": "sans clé (cloneur de clé)",
+   "traceur": "Standard",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Clout Chaser",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/narcos-cavalcade",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/narcos-cavalcade.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Nugget Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.3,
+    "Off-Road Handling": 0.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/nugget-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/nugget-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Obsidian Sovereign",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Sovereign 107",
+   "annee": "2010",
+   "inspiration": "Harley Davidson Road King",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 5.8,
+    "Off-Road Handling": 3.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/obsidian-sovereign",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/obsidian-sovereign.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Ocean Pearl CB69",
+   "classe": "bateau",
+   "fabricant": "Calder",
+   "modele_base": "CB69",
+   "annee": "2014",
+   "inspiration": "Horizon Power Catamarans PC60",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Girlypop",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/ocean-pearl-cb69",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ocean-pearl-cb69.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Old Glory Caracara",
+   "classe": "pick-up",
+   "fabricant": "Vapid",
+   "modele_base": "Caracara 4x4",
+   "annee": "2017",
+   "inspiration": "2nd gen Ford F-150 Raptor (P552)",
+   "places": "4",
+   "acces": "sans clé (cloneur de clé)",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 4.3,
+    "Acceleration": 5.3,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 6.7,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/old-glory-caracara",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/old-glory-caracara.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Oxygen Zombie Bobber",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Zombie Bobber",
+   "annee": "2007",
+   "inspiration": "Bobber variant of Harley Davidson Fat Bob Custom, Iron 883",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Hot Rods",
+   "stats_gtabase": {
+    "Speed": 5.4,
+    "Acceleration": 6.3,
+    "Asphalt Handling": 5.5,
+    "Off-Road Handling": 3.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/oxygen-zombie-bobber",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/oxygen-zombie-bobber.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pacific Manchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Manchez",
+   "annee": "2017",
+   "inspiration": "500cc KTM",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 5.2,
+    "Acceleration": 7.5,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 2.5,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pacific-manchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pacific-manchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Party Girl Penumbra",
+   "classe": "coupé",
+   "fabricant": "Maibatsu",
+   "modele_base": "Penumbra",
+   "annee": "2008",
+   "inspiration": "Mitsubishi Eclipse, Audi TT",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 5.3,
+    "Acceleration": 5.7,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/party-girl-penumbra",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/party-girl-penumbra.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Partytime Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 2.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/partytime-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/partytime-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Peacock Sovereign",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Sovereign 107",
+   "annee": "2010",
+   "inspiration": "Harley Davidson Road King",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Chopper (Ledford Motorcycle)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.9,
+    "Asphalt Handling": 5.8,
+    "Off-Road Handling": 3.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/peacock-sovereign",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/peacock-sovereign.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Peppermint Stanier",
+   "classe": "berline",
+   "fabricant": "Vapid",
+   "modele_base": "Stanier G2",
+   "annee": "2008",
+   "inspiration": "Ford Crown Victoria",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Donks",
+   "stats_gtabase": {
+    "Speed": 4.5,
+    "Acceleration": 4.7,
+    "Asphalt Handling": 4.2,
+    "Off-Road Handling": 4.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/peppermint-stanier",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/peppermint-stanier.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pharaoh Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 5.0,
+    "Acceleration": 7.3,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 2.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pharaoh-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pharaoh-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pink Licorice Astron",
+   "classe": "SUV",
+   "fabricant": "Pfister",
+   "modele_base": "Astron",
+   "annee": "2020",
+   "inspiration": "Porsche Macan",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 5.3,
+    "Acceleration": 6.5,
+    "Asphalt Handling": 5.1,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pink-licorice-astron",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pink-licorice-astron.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pink Sunset Baller",
+   "classe": "SUV",
+   "fabricant": "Gallivanter",
+   "modele_base": "Baller",
+   "annee": "2011",
+   "inspiration": "Range Rover (L405)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 5.1,
+    "Acceleration": 6.2,
+    "Asphalt Handling": 4.6,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pink-sunset-baller",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pink-sunset-baller.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pixel Elegy",
+   "classe": "coupé",
+   "fabricant": "Annis",
+   "modele_base": "Elegy '90",
+   "annee": "1990",
+   "inspiration": "Nissan Skyline GT-R",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 7.3,
+    "Acceleration": 8.5,
+    "Asphalt Handling": 7.2,
+    "Off-Road Handling": 2.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pixel-elegy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pixel-elegy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pop Art Cypher",
+   "classe": "coupé",
+   "fabricant": "Übermacht",
+   "modele_base": "Cypher",
+   "annee": "2020",
+   "inspiration": "BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 7.1,
+    "Acceleration": 7.8,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pop-art-cypher",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pop-art-cypher.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Preacher's Moocher",
+   "classe": "fourgon",
+   "fabricant": "Willard",
+   "modele_base": "Moocher '83",
+   "annee": "1983",
+   "inspiration": "1985 Fleetwood Southwind",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 2.5,
+    "Acceleration": 1.4,
+    "Asphalt Handling": 2.8,
+    "Off-Road Handling": 2.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/preachers-moocher",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/preachers-moocher.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Princess Jubilee",
+   "classe": "SUV",
+   "fabricant": "Buckingham",
+   "modele_base": "Jubilee",
+   "annee": "2020",
+   "inspiration": "Rolls-Royce Cullinan",
+   "places": "4",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 5.1,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 4.1,
+    "Off-Road Handling": 6.7,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/princess-jubilee",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/princess-jubilee.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Punk Putter Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 1.1,
+    "Acceleration": 1.3,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/punk-putter-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Pussycat Mammatus",
+   "classe": "avion",
+   "fabricant": "Lapwing",
+   "modele_base": "Mammatus",
+   "annee": "1960",
+   "inspiration": "Cessna 172 Skyhawk",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Girlypop",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pussycat-mammatus",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pussycat-mammatus.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Queen Bee Paragon",
+   "classe": "coupé",
+   "fabricant": "Ascot",
+   "modele_base": "Paragon",
+   "annee": "2018",
+   "inspiration": "2018 Bentley Continental GT",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "deblocage_en": "Found parked outside a huge property in Waning Sands, Leonard County.",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 6.2,
+    "Acceleration": 7.2,
+    "Asphalt Handling": 5.9,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/queen-bee-paragon.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Rainbow Ripple L20S",
+   "classe": "bateau",
+   "fabricant": "Lure Predator",
+   "modele_base": "L20S",
+   "annee": "2017",
+   "places": "1",
+   "acces": "clé",
+   "traceur": "aucun",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Clout Chaser",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rainbow-ripple-l20s",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rainbow-ripple-l20s.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Rampant Stallion",
+   "classe": "muscle",
+   "fabricant": "Classique",
+   "modele_base": "Stallion '68",
+   "annee": "1968",
+   "inspiration": "68 - '69 & '70 - '71 Oldsmobile Cutlass, '70 Plymouth Hemi Barracuda",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Hot Rods",
+   "stats_gtabase": {
+    "Speed": 6.8,
+    "Acceleration": 7.2,
+    "Asphalt Handling": 3.9,
+    "Off-Road Handling": 3.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rampant-stallion.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Raul's Coquette Classic",
+   "classe": "muscle",
+   "fabricant": "Invetero",
+   "modele_base": "Coquette '64",
+   "annee": "1964",
+   "inspiration": "Chevrolet Corvette C2",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 5.9,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rauls-coquette-classic",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rauls-coquette-classic.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Red Queen Dubsta",
+   "classe": "SUV",
+   "fabricant": "Benefactor",
+   "modele_base": "Dubsta",
+   "annee": "2007",
+   "inspiration": "Mercedes-Benz G-Class",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Blinged Up",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 3.9,
+    "Off-Road Handling": 5.0,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/red-queen-dubsta",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/red-queen-dubsta.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Revenant Gauntlet",
+   "classe": "muscle",
+   "fabricant": "Bravado",
+   "modele_base": "Gauntlet Custom '69",
+   "annee": "1969",
+   "inspiration": "First generation Dodge Challenger",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Ripped & Shredded",
+   "stats_gtabase": {
+    "Speed": 6.3,
+    "Acceleration": 6.2,
+    "Asphalt Handling": 3.7,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/revenant-gauntlet",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/revenant-gauntlet.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Revolutionary Azure",
+   "classe": "bateau",
+   "fabricant": "Seashark",
+   "modele_base": "Azure",
+   "annee": "2015",
+   "inspiration": "Sea-Doo Spark",
+   "places": "2",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/revolutionary-azure",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/revolutionary-azure.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Rocket Slamvan",
+   "classe": "muscle",
+   "fabricant": "Vapid",
+   "modele_base": "Slamvan '56",
+   "annee": "1956",
+   "inspiration": "Rat Rodded 1953–1956 Ford F-Series (pickup form), 1950s Ford F-Series",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Hot Rods (Stockyard Speedshop)",
+   "serie_remarquable": "Hot Rods",
+   "stats_gtabase": {
+    "Speed": 4.0,
+    "Acceleration": 5.5,
+    "Asphalt Handling": 3.2,
+    "Off-Road Handling": 3.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rocket-slamvan",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rocket-slamvan.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Royal Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 5.0,
+    "Acceleration": 7.3,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 2.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/royal-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/royal-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Sal's Chino",
+   "classe": "muscle",
+   "fabricant": "Dundreary",
+   "modele_base": "Chino '65",
+   "annee": "1965",
+   "inspiration": "1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s)",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 6.0,
+    "Acceleration": 6.6,
+    "Asphalt Handling": 3.8,
+    "Off-Road Handling": 2.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sals-chino.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Sandblasted Cliffhanger",
+   "classe": "moto",
+   "fabricant": "Western",
+   "modele_base": "Cliffhanger '72",
+   "annee": "1972",
+   "inspiration": "Harley Davidson XR-750",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 5.3,
+    "Acceleration": 6.2,
+    "Asphalt Handling": 5.4,
+    "Off-Road Handling": 7.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sandblasted-cliffhanger",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sandblasted-cliffhanger.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Seafoam Picador",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "modele_base": "Picador '72",
+   "annee": "1972",
+   "inspiration": "Chevrolet El Camino",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Lowriders",
+   "stats_gtabase": {
+    "Speed": 6.0,
+    "Acceleration": 5.8,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/seafoam-picador",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/seafoam-picador.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Seashell Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.3,
+    "Off-Road Handling": 0.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/seashell-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/seashell-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "She's All That Blista",
+   "classe": "coupé",
+   "fabricant": "Dinka",
+   "modele_base": "Blista '85",
+   "annee": "1985",
+   "inspiration": "Honda CRX 1st Gen",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "serie_remarquable": "Girlypop",
+   "stats_gtabase": {
+    "Speed": 4.5,
+    "Acceleration": 4.7,
+    "Asphalt Handling": 3.8,
+    "Off-Road Handling": 4.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/shes-all-that-blista",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/shes-all-that-blista.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Shining Sea Squalo",
+   "classe": "bateau",
+   "fabricant": "Shitzu",
+   "modele_base": "Squalo",
+   "annee": "2003",
+   "inspiration": "Riviera M290 Sports Cruiser",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/shining-sea-squalo",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/shining-sea-squalo.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Silver Bullet Mallard",
+   "classe": "avion",
+   "fabricant": "Lapwing",
+   "modele_base": "Mallard",
+   "annee": "1996",
+   "inspiration": "Extra EA-300",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Retro",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/silver-bullet-mallard",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/silver-bullet-mallard.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Smokescreen Carbon RS",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "Carbon RS",
+   "annee": "2012",
+   "inspiration": "Ducati 1199, EBR 1190RS",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Sports Bike (Two Wheel Fury)",
+   "serie_remarquable": "Race Bikes",
+   "stats_gtabase": {
+    "Speed": 7.0,
+    "Acceleration": 8.0,
+    "Asphalt Handling": 7.6,
+    "Off-Road Handling": 2.3,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/smokescreen-carbon-rs",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/smokescreen-carbon-rs.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Spec Ops Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "stats_gtabase": {
+    "Speed": 0.2,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.2,
+    "Off-Road Handling": 0.7,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/spec-ops-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/spec-ops-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Splattered Vitello",
+   "classe": "supercar",
+   "fabricant": "Pegassi",
+   "modele_base": "Vitello",
+   "annee": "2017",
+   "inspiration": "Lamborghini Aventador",
+   "places": "2",
+   "acces": "sans clé (cloneur de clé)",
+   "traceur": "Advanced",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 8.4,
+    "Acceleration": 8.6,
+    "Asphalt Handling": 8.2,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/splattered-vitello",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/splattered-vitello.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Springtime Sungrazer",
+   "classe": "berline",
+   "fabricant": "Sirius",
+   "modele_base": "Sungrazer '61",
+   "annee": "1961",
+   "inspiration": "1960-1961 Mercury Comet",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Retro",
+   "stats_gtabase": {
+    "Speed": 4.7,
+    "Acceleration": 5.2,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 4.5,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/springtime-sungrazer",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/springtime-sungrazer.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Status RSX",
+   "classe": "supercar",
+   "fabricant": "Grotti",
+   "modele_base": "Itali RSX",
+   "annee": "2020",
+   "inspiration": "Ferrari SF90 Stradale",
+   "places": "2",
+   "traceur": "Advanced",
+   "enregistrable": "oui",
+   "atelier": "Luxury (Euroform Automotive)",
+   "serie_remarquable": "Stock Car",
+   "stats_gtabase": {
+    "Speed": 8.7,
+    "Acceleration": 8.7,
+    "Asphalt Handling": 7.0,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/status-rsx",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/status-rsx.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Sunrise Emperor",
+   "classe": "berline",
+   "fabricant": "Albany",
+   "modele_base": "Emperor '85",
+   "annee": "1985",
+   "inspiration": "1977-1980 Cadillac Sedan de Ville (5th Gen) and 1986–1990 Cadillac Brougham",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Lowriders (Lowballers Customs)",
+   "serie_remarquable": "Lowriders",
+   "stats_gtabase": {
+    "Speed": 4.0,
+    "Acceleration": 4.1,
+    "Asphalt Handling": 2.7,
+    "Off-Road Handling": 3.8,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sunrise-emperor",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sunrise-emperor.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Sunset Sanchez",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Sanchez",
+   "annee": "2007",
+   "inspiration": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Mudder",
+   "stats_gtabase": {
+    "Speed": 3.9,
+    "Acceleration": 5.9,
+    "Asphalt Handling": 5.2,
+    "Off-Road Handling": 8.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sunset-sanchez",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sunset-sanchez.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Swampy Sal's Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.2,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/swampy-sals-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/swampy-sals-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Sweet Land Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Patriot",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sweet-land-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sweet-land-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Tactical Caddy",
+   "classe": "utilitaire",
+   "fabricant": "Maibatsu",
+   "modele_base": "Caddy",
+   "annee": "2004",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 1.0,
+    "Acceleration": 0.9,
+    "Asphalt Handling": 1.2,
+    "Off-Road Handling": 3.6,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/tactical-caddy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tactical-caddy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Tap-Tap Walton",
+   "classe": "pick-up",
+   "fabricant": "Declasse",
+   "modele_base": "Walton '81",
+   "annee": "1981",
+   "inspiration": "1991-1993 Chevrolet S-10",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 3.8,
+    "Acceleration": 3.8,
+    "Asphalt Handling": 3.6,
+    "Off-Road Handling": 4.2,
+    "Strength": 4.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/tap-tap-walton",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tap-tap-walton.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Thicc Esskey",
+   "classe": "moto",
+   "fabricant": "Principe",
+   "modele_base": "Esskey",
+   "annee": "2019",
+   "inspiration": "Ducati Scrambler",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "All-Terrain",
+   "stats_gtabase": {
+    "Speed": 5.6,
+    "Acceleration": 6.8,
+    "Asphalt Handling": 5.7,
+    "Off-Road Handling": 7.1,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/thicc-esskey.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Thirsty Grouse",
+   "classe": "berline",
+   "fabricant": "Willard",
+   "modele_base": "Grouse '92",
+   "annee": "1992",
+   "inspiration": "Buick Skylark (6th Gen)",
+   "places": "4",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "Donks (Rideout Customs)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 4.6,
+    "Acceleration": 4.6,
+    "Asphalt Handling": 3.7,
+    "Off-Road Handling": 3.9,
+    "Strength": 3.8
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/thirsty-grouse",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/thirsty-grouse.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Tormentor Street Blazer",
+   "classe": "moto",
+   "fabricant": "Nagasaki",
+   "modele_base": "Street Blazer",
+   "annee": "2017",
+   "inspiration": "Yamaha YFZ450",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Dirt Bike (Dirt Merchants)",
+   "serie_remarquable": "Mudder",
+   "stats_gtabase": {
+    "Speed": 2.8,
+    "Acceleration": 5.4,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 7.5,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tormentor-street-blazer.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Trash Rebel",
+   "classe": "pick-up",
+   "fabricant": "Karin",
+   "modele_base": "Rebel '84",
+   "annee": "1984",
+   "inspiration": "Toyota Hilux",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "serie_remarquable": "Demolition Derby",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 5.3,
+    "Asphalt Handling": 4.3,
+    "Off-Road Handling": 5.3,
+    "Strength": 4.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/trash-rebel",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/trash-rebel.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Trippin' Picador",
+   "classe": "muscle",
+   "fabricant": "Declasse",
+   "modele_base": "Picador '72",
+   "annee": "1972",
+   "inspiration": "Chevrolet El Camino",
+   "places": "2",
+   "enregistrable": "oui",
+   "atelier": "Muscle (Capri Classic)",
+   "serie_remarquable": "Fine Art",
+   "stats_gtabase": {
+    "Speed": 5.1,
+    "Acceleration": 4.8,
+    "Asphalt Handling": 3.4,
+    "Off-Road Handling": 4.4,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/trippin-picador",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/trippin-picador.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Will O' The Wisp Airboat",
+   "classe": "bateau",
+   "fabricant": "Airgator",
+   "modele_base": "Airboat 09",
+   "annee": "2016",
+   "inspiration": "Diamondback Hunting & Fishing Airboat",
+   "places": "3",
+   "acces": "clé",
+   "enregistrable": "non",
+   "atelier": "None",
+   "serie_remarquable": "Swamp Style",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/will-o-the-wisp-airboat",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/will-o-the-wisp-airboat.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Wyman's Dominator Buggy",
+   "classe": "tout-terrain",
+   "fabricant": "Vapid",
+   "modele_base": "Dominator Buggy '67",
+   "annee": "1967",
+   "inspiration": "Ford Mustang (1st Gen), with lifted suspension",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Off-Road (Wasteland / One-Eyed Willie's)",
+   "deblocage_en": "Ultimate Edition",
+   "serie_remarquable": "Mudder",
+   "stats_gtabase": {
+    "Speed": 4.9,
+    "Acceleration": 6.0,
+    "Asphalt Handling": 3.3,
+    "Off-Road Handling": 7.3,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/wymans-dominator-buggy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/wymans-dominator-buggy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Yago's Elegy",
+   "classe": "coupé",
+   "fabricant": "Annis",
+   "modele_base": "Elegy '90",
+   "annee": "1990",
+   "inspiration": "Nissan Skyline GT-R",
+   "places": "2",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "mission": "Brother to Brother (Chapter 3)",
+   "deblocage_en": "Yago's own car, which you get to keep at the end of Brother to Brother .",
+   "serie_remarquable": "Street Racer",
+   "stats_gtabase": {
+    "Speed": 7.4,
+    "Acceleration": 8.4,
+    "Asphalt Handling": 6.7,
+    "Off-Road Handling": 2.9,
+    "Strength": 3.7
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/yagos-elegy",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/yagos-elegy.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  },
+  {
+   "nom": "Yesteryear Boomazoom",
+   "classe": "moto",
+   "fabricant": "Maibatsu",
+   "modele_base": "Boomazoom",
+   "annee": "2009",
+   "inspiration": "Pride Maxima 3 Mobility Scooter",
+   "places": "1",
+   "acces": "clé",
+   "enregistrable": "oui",
+   "atelier": "None",
+   "serie_remarquable": "Leonida Man",
+   "stats_gtabase": {
+    "Speed": 0.3,
+    "Acceleration": 0.1,
+    "Asphalt Handling": 0.3,
+    "Off-Road Handling": 0.4,
+    "Strength": 4.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/yesteryear-boomazoom",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/standouts/yesteryear-boomazoom.jpg",
+   "statut": "confirmé (une source fiable : GTABase, données relevées en jeu)"
+  }
+ ],
+ "a_verifier": [
+  {
+   "nom": "Gallivanter Baller",
+   "classe": "SUV",
+   "fabricant": "Gallivanter",
+   "annee": "2011",
+   "inspiration": "Range Rover (L405)",
+   "places": "4",
+   "acces": "sans clé (cloneur de clé)",
+   "traceur": "Standard",
+   "enregistrable": "oui",
+   "atelier": "Tuner (Vice Auto Customs)",
+   "stats_gtabase": {
+    "Speed": 5.1,
+    "Acceleration": 6.2,
+    "Asphalt Handling": 4.4,
+    "Off-Road Handling": 5.0,
+    "Strength": 3.0
+   },
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/baller",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/suvs/baller.jpg",
+   "a_verifier": "Gallivanter Baller (2011) : peut-être notre fiche « Baller II » (gallivanter-baller-ii)"
+  },
+  {
+   "nom": "Vapid Police Stanier G2",
+   "classe": "secours / police",
+   "fabricant": "Vapid",
+   "modele_base": "Stanier G2",
+   "inspiration": "Ford Crown Victoria",
+   "places": "4",
+   "enregistrable": "non",
+   "atelier": "None",
+   "sources": [
+    {
+     "nom": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/police-cruiser",
+     "preuve": "fiche avec données relevées en jeu"
+    }
+   ],
+   "image_source": "https://www.gtabase.com/images/gta-6/vehicles/temp/police-cruiser.jpg",
+   "a_verifier": "Vapid Police Stanier G2 : peut-être notre « Police Cruiser (Stanier LE) » (ancien nom des fuites)"
+  }
+ ],
+ "gta_wiki_seul": [
+  {
+   "nom": "Bottcher 015A",
+   "type_wiki": "monoplane",
+   "annee": "2010s",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/015A"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:015A-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Brute 5804CP",
+   "type_wiki": "heavytruck",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/5804CP"
+    }
+   ]
+  },
+  {
+   "nom": "Speeder 700 GT",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/700_GT"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:700GT-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Bravado Aphid",
+   "type_wiki": "dirtbike",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Aphid"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Aphid-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Declasse Bobcat 500",
+   "type_wiki": "lighttruck",
+   "annee": "1955",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Bobcat_500"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedFordFSeriesPickupTruck-GTAVI-OfficialScreenshot-Grassrivers02.png"
+  },
+  {
+   "nom": "Buckingham DH-7 Iron Mule",
+   "type_wiki": "singleheli",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/DH-7_Iron_Mule"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Cargobob-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Shift-E Fan-E",
+   "type_wiki": "streetbike",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Fan-E"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:FanE-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Hulls Flatdeck",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Flatdeck"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Flatdeck-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Rugger Fortune (boat)",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Fortune_(boat)"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedShrimpBoat-GTAVI-Trailer1.png"
+  },
+  {
+   "nom": "Benefactor Freddie's Dubsta",
+   "type_wiki": "lighttruck",
+   "annee": "2007",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Freddie's_Dubsta"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Freddy'sDubsta-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Dingus Garda",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Garda"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Garda-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Bravado Gauntlet Classic Custom",
+   "type_wiki": "muscle",
+   "annee": "1969",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Gauntlet_Classic_Custom"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:GauntletClassicCustom-GTAO-front.png"
+  },
+  {
+   "nom": "Declasse Ghosts Exposed Parkland",
+   "annee": "1971",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Ghosts_Exposed_Parkland"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:File:GhostsExposedParkland-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Rugger Henshaw Rhode",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Henshaw_Rhode"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:HenshawRhode-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Zirconium Journey II",
+   "type_wiki": "mediumtruck",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Journey_II"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:JourneyII-GTAOe-front.png"
+  },
+  {
+   "nom": "Jobuilt MB2-10",
+   "type_wiki": "heavytruck",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/MB2-10"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:MB210-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Narcosub",
+   "type_wiki": "Semi-submersible vessel",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Narcosub"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Narcosub-GTAOe-Wreck-front.png"
+  },
+  {
+   "nom": "Dingus Nepa",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Nepa"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Nepa-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "HVY Ripley",
+   "type_wiki": "heavytruck",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Ripley"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Ripley-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "School Bus",
+   "type_wiki": "schoolbus",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/School_Bus"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:SchoolBus-Prop-GTAVe-front.png"
+  },
+  {
+   "nom": "Benefactor Schutzen",
+   "type_wiki": "sports",
+   "annee": "2010s",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Schutzen"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Schutzen-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Hulls Sea Enchantress",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Sea_Enchantress"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:SeaEnchantress-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Hulls Seacab",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Seacab"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Seacab-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Vapid Stanier G2",
+   "type_wiki": "fullsize",
+   "annee": "2000s",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Stanier_G2"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:StanierG2-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Vapid Stanier G2 (police)",
+   "type_wiki": "fullsize",
+   "annee": "2000s",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Stanier_G2_(police)"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:PoliceStanierG2-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Vapid Stanier G2 (taxi)",
+   "type_wiki": "fullsize",
+   "annee": "2000s",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Stanier_G2_(taxi)"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:TaxiStanierG2-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Brute Taco Van",
+   "type_wiki": "mediumtruck",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Taco_Van"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:TacoVan-GTAV-front.png"
+  },
+  {
+   "nom": "The Bouncer",
+   "type_wiki": "muscle",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/The_Bouncer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Macca&Friends-TheBouncer-GTAVI-CE-Artwork.png"
+  },
+  {
+   "nom": "Pick-up sans nom (inspiré du Dodge Dakota)",
+   "type_wiki": "lighttruck",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_Dodge_Dakota-inspired_pickup_truck"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedDodgeDakotaPickupTruck-GTAVI-Trailer1.png"
+  },
+  {
+   "nom": "Pegassi Valiant Tempesta",
+   "type_wiki": "supercar",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Valiant_Tempesta"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:ValiantTempesta-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Dundreary Virgo Classic",
+   "type_wiki": "personal",
+   "annee": "1970s",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Virgo_Classic"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:VirgoClassic-GTAO-front.png"
+  }
+ ],
+ "decoratifs": [
+  {
+   "nom": "AML C2",
+   "type_wiki": "passengerrail",
+   "annee": "2013",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/AML_C2"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:AMLC2-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Bagga",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Bagga"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedBaggageTrailer-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "Boat Trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Boat_Trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedNagasakiBoat-GTAVI-Trailer1.png"
+  },
+  {
+   "nom": "Boat Trailer (3-axle)",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Boat_Trailer_(3-axle)"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:File:BoatTrailer3Axle-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Box Trailer",
+   "type_wiki": "tractortrailer",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Box_Trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:BoxTrailer-GTAVI-AnExtendedLook-MIO.png"
+  },
+  {
+   "nom": "Dalton Island Ferry",
+   "type_wiki": "motorboat",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Dalton_Island_Ferry"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedFerry-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "Delmar",
+   "type_wiki": "ship",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Delmar"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Delmar-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "Dock Trailer",
+   "type_wiki": "tractortrailer",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Dock_Trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:DockTrailer-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "Flatbed Trailer",
+   "type_wiki": "tractortrailer",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Flatbed_Trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:TRFlat-GTAVee-FrontQuarter.png"
+  },
+  {
+   "nom": "Freight Trailer",
+   "type_wiki": "tractortrailer",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Freight_Trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedKenworthT800Truck-GTAVI-OfficialScreenshot-MountKalagaNationalPark04.png"
+  },
+  {
+   "nom": "Ilayda",
+   "type_wiki": "ship",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Ilayda"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Ilayda-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "La Mano de la Suerte",
+   "type_wiki": "yacht",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/La_Mano_de_la_Suerte"
+    }
+   ]
+  },
+  {
+   "nom": "Reef Clipper II",
+   "type_wiki": "ship",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Reef_Clipper_II"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedCruiseShip-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "Static Planes",
+   "type_wiki": "monoplane",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Static_Planes"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:CaipiraAirways-GTAV-plane.jpg"
+  },
+  {
+   "nom": "TR5000",
+   "type_wiki": "railroad",
+   "annee": "2010s",
+   "statut": "à confirmer (seule image publiée : autre GTA)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/TR5000"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:TankerCar-GTAVee-FrontQuarter.png"
+  },
+  {
+   "nom": "Tanker",
+   "type_wiki": "tractortrailer",
+   "statut": "à confirmer (GTA Wiki sans mention de présence dans GTA VI)",
+   "origine": "déjà dans un GTA précédent",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Tanker"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Tanker-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "Thicc Herbie",
+   "type_wiki": "airship",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Thicc_Herbie"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:LeonidaAerostat-GTAVI-FrontQuarter.png"
+  },
+  {
+   "nom": "(sans nom) Lürssen 73m Coral Ocean-inspired yacht",
+   "type_wiki": "yacht",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_Lürssen_73m_Coral_Ocean-inspired_yacht"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedLurssen73mCoralOceanYacht-GTAVI-Video-ViceCityPostcard.png"
+  },
+  {
+   "nom": "(sans nom) bike trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_bike_trailer"
+    }
+   ]
+  },
+  {
+   "nom": "(sans nom) boat trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_boat_trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedBoatTrailer-GTAVI-Trailer1.png"
+  },
+  {
+   "nom": "(sans nom) car trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_car_trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedCarTrailer-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "(sans nom) jet ski trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_jet_ski_trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedJetSkiTrailer-GTAVI-LaunchTrailer.png"
+  },
+  {
+   "nom": "(sans nom) passenger stair trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_passenger_stair_trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedPassengerStairTrailer-GTAVI-AnExtendedLook.png"
+  },
+  {
+   "nom": "(sans nom) rally trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_rally_trailer"
+    }
+   ]
+  },
+  {
+   "nom": "(sans nom) sailing yacht",
+   "type_wiki": "yacht",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_sailing_yacht"
+    }
+   ]
+  },
+  {
+   "nom": "(sans nom) utility trailer",
+   "type_wiki": "lighttrailer",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Unnamed_GTA_VI_utility_trailer"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedUtilityTrailer-GTAVI-OfficialScreenshot-Grassrivers04.png"
+  },
+  {
+   "nom": "Vice City Metrotrain",
+   "type_wiki": "railroad",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Vice_City_Metrotrain"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:UnnamedHitachiRailTrain-GTAVI-Trailer2.png"
+  },
+  {
+   "nom": "Wheelchair",
+   "type_wiki": "mobility",
+   "statut": "confirmé (GTA Wiki : présent dans GTA VI)",
+   "origine": "nouveau dans GTA VI",
+   "sources": [
+    {
+     "nom": "GTA Wiki",
+     "url": "https://gta.wiki/w/Wheelchair"
+    }
+   ],
+   "image_source": "https://gta.wiki/w/File:Wheelchair-GTAVI-FrontQuarter.png"
+  }
+ ],
+ "deja_presents": [
+  {
+   "gtabase": "blista-compact",
+   "fiche": "dinka-blista-85"
+  },
+  {
+   "gtabase": "buffalo-stx",
+   "fiche": "bravado-buffalo-19"
+  },
+  {
+   "gtabase": "cheetah-classic",
+   "fiche": "grotti-cheetah-95"
+  },
+  {
+   "gtabase": "comet-retro-custom",
+   "fiche": "pfister-comet-88"
+  },
+  {
+   "gtabase": "comet-s2-cabrio",
+   "fiche": "pfister-comet-s2"
+  },
+  {
+   "gtabase": "elegy-retro-custom",
+   "fiche": "annis-elegy-90"
+  },
+  {
+   "gtabase": "gauntlet-classic",
+   "fiche": "bravado-gauntlet-custom-69"
+  },
+  {
+   "gtabase": "outlaw",
+   "fiche": "mer-can-outlaw"
+  },
+  {
+   "gtabase": "police-cruiser-buffalo-stx",
+   "fiche": "bravado-police-buffalo-stx-pursuit"
+  },
+  {
+   "gtabase": "police-cruiser-gauntlet-hellfire",
+   "fiche": "bravado-police-gauntlet-interceptor"
+  },
+  {
+   "gtabase": "police-cruiser-interceptor",
+   "fiche": "vapid-police-lowline-interceptor"
+  },
+  {
+   "gtabase": "seashark",
+   "fiche": "seashark-hydroblast"
+  },
+  {
+   "gta_wiki": "Jet",
+   "fiche": "jet (Bottcher 020, ancien nom « Jet »)"
+  },
+  {
+   "gta_wiki": "S23 CCS",
+   "fiche": "bombora-s23 (notre fiche écrit « S23 CS »)"
+  },
+  {
+   "gta_wiki": "Duster 300-H",
+   "doublon_de": "liste GTABase de cet inventaire"
+  },
+  {
+   "gta_wiki": "Monster Futo",
+   "doublon_de": "liste GTABase de cet inventaire"
+  }
+ ],
+ "contradictions": [
+  {
+   "sujet": "Jubilee",
+   "constat": "GTA Wiki : Enus Jubilee (2020) ; notre fiche : Buckingham Jubilee",
+   "action": "vérifier le constructeur, corriger la fiche si confirmé (correction factuelle)"
+  },
+  {
+   "sujet": "S23",
+   "constat": "GTA Wiki : Bombora S23 CCS ; notre fiche : « Bombora S23 CS »",
+   "action": "corriger la coquille si confirmé"
+  },
+  {
+   "sujet": "Stanier G2",
+   "constat": "GTA Wiki et GTABase : Stanier G2 (civile, police, taxi) ; nos fiches : Stanier '98, Police Cruiser (Stanier LE), Stanier Taxi",
+   "action": "vérifier si nos fiches correspondent au Stanier G2 (noms issus des fuites ?)"
+  },
+  {
+   "sujet": "Wastelander",
+   "constat": "GTA Wiki : MTL ; relevé communautaire de la carte : HVY",
+   "action": "garder MTL (source fiable)"
+  },
+  {
+   "sujet": "Bison 1800 (image)",
+   "constat": "la photo de la fiche civile montre un logo de comté sur la portière",
+   "action": "vérifier la livrée"
+  }
+ ]
+}

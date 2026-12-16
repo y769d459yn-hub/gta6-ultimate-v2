@@ -1,0 +1,231 @@
+{
+ "note": "À appliquer après la fusion de #216 : repères de modèles absents qui deviennent rattachables aux nouvelles fiches.",
+ "rattachements": [
+  {
+   "id": "o-standout-vehicle-002",
+   "nom": "Del Perro Midsummer Erode",
+   "fiche_216": "del-perro-erode"
+  },
+  {
+   "id": "o-standout-vehicle-009",
+   "nom": "Buckingham Volatus",
+   "fiche_216": "buckingham-volatus"
+  },
+  {
+   "id": "o-standout-vehicle-078",
+   "nom": "Seashark Westbound Azure",
+   "fiche_216": "seashark-azure"
+  },
+  {
+   "id": "o-standout-vehicle-081",
+   "nom": "Lure Predator Rainbow Ripple L20S",
+   "fiche_216": "lure-predator-l20s"
+  },
+  {
+   "id": "o-vehicle-spawn-032",
+   "nom": "Vapid Guardian TX2 (Lowrider)",
+   "fiche_216": "vapid-guardian-tx2"
+  },
+  {
+   "id": "o-standout-vehicle-148",
+   "nom": "Kyle's Mallard",
+   "fiche_216": "lapwing-mallard"
+  },
+  {
+   "id": "o-standout-vehicle-155",
+   "nom": "Western Dirt Rocket Zombie Bobber",
+   "fiche_216": "western-zombie-bobber"
+  },
+  {
+   "id": "o-standout-vehicle-157",
+   "nom": "Western Emerald Zombie Bobber",
+   "fiche_216": "western-zombie-bobber"
+  },
+  {
+   "id": "o-standout-vehicle-177",
+   "nom": "Lapwing Black Dragon Mallard",
+   "fiche_216": "lapwing-mallard"
+  },
+  {
+   "id": "o-standout-vehicle-184",
+   "nom": "Lapwing Kyle's Mallard",
+   "fiche_216": "lapwing-mallard"
+  },
+  {
+   "id": "o-standout-vehicle-190",
+   "nom": "Del Perro Glacier Erode",
+   "fiche_216": "del-perro-erode"
+  },
+  {
+   "id": "o-standout-vehicle-199",
+   "nom": "Lapwing Silver Bullet Mallard",
+   "fiche_216": "lapwing-mallard"
+  },
+  {
+   "id": "o-standout-vehicle-209",
+   "nom": "Western Oxygen Zombie Bobber",
+   "fiche_216": "western-zombie-bobber"
+  },
+  {
+   "id": "o-standout-vehicle-217",
+   "nom": "Western Malibu Zombie Bobber",
+   "fiche_216": "western-zombie-bobber"
+  },
+  {
+   "id": "o-standout-vehicle-219",
+   "nom": "Calder Dot Matrix Dibnah",
+   "fiche_216": "calder-dibnah"
+  },
+  {
+   "id": "o-standout-vehicle-235",
+   "nom": "Progen Honeycomb Emerus",
+   "fiche_216": "progen-emerus"
+  },
+  {
+   "id": "o-standout-vehicle-252",
+   "nom": "Maibatsu Party Girl Penumbra",
+   "fiche_216": "maibatsu-penumbra"
+  },
+  {
+   "id": "o-standout-vehicle-262",
+   "nom": "Reynolds Revival Kit Car",
+   "fiche_216": "reynolds-kit-car"
+  },
+  {
+   "id": "o-standout-vehicle-265",
+   "nom": "Buckingham Dragonfly Volatus",
+   "fiche_216": "buckingham-volatus"
+  },
+  {
+   "id": "o-standout-vehicle-266",
+   "nom": "Buckingham Atlantic Volatus",
+   "fiche_216": "buckingham-volatus"
+  },
+  {
+   "id": "o-standout-vehicle-273",
+   "nom": "Calder Mosaic Dibnah",
+   "fiche_216": "calder-dibnah"
+  },
+  {
+   "id": "o-vehicle-spawn-085",
+   "nom": "Decker Crake (hélicoptère)",
+   "fiche_216": "decker-crake"
+  },
+  {
+   "id": "o-vehicle-spawn-270",
+   "nom": "Reynolds Kit Car",
+   "fiche_216": "reynolds-kit-car"
+  },
+  {
+   "id": "o-vehicle-spawn-282",
+   "nom": "Declasse Picador '72",
+   "fiche_216": "declasse-picador-72"
+  },
+  {
+   "id": "o-standout-vehicle-304",
+   "nom": "Ambergris Torlan",
+   "fiche_216": "calder-torlan"
+  },
+  {
+   "id": "o-vehicle-spawn-298",
+   "nom": "Stanley Furrow TC 2350",
+   "fiche_216": "stanley-furrow-tc-2350"
+  },
+  {
+   "id": "o-vehicle-spawn-317",
+   "nom": "Buckingham Volatus",
+   "fiche_216": "buckingham-volatus"
+  },
+  {
+   "id": "o-vehicle-spawn-313",
+   "nom": "Buckingham Volatus",
+   "fiche_216": "buckingham-volatus"
+  },
+  {
+   "id": "o-vehicle-spawn-334",
+   "nom": "Nagasaki SFB 1000",
+   "fiche_216": "nagasaki-sfb-1000"
+  },
+  {
+   "id": "o-standout-vehicle-313",
+   "nom": "Western Malibu Zombie Bobber",
+   "fiche_216": "western-zombie-bobber"
+  },
+  {
+   "id": "o-vehicle-spawn-388",
+   "nom": "Hauners Brigade",
+   "fiche_216": "hauners-brigade"
+  },
+  {
+   "id": "o-vehicle-spawn-399",
+   "nom": "Del Perro Erode",
+   "fiche_216": "del-perro-erode"
+  },
+  {
+   "id": "o-standout-vehicle-315",
+   "nom": "Lapwing Black Dragon Mallard",
+   "fiche_216": "lapwing-mallard"
+  },
+  {
+   "id": "o-vehicle-spawn-407",
+   "nom": "Decker Crake",
+   "fiche_216": "decker-crake"
+  },
+  {
+   "id": "o-standout-vehicle-065",
+   "nom": "Declasse Caliente Picador",
+   "fiche_216": "declasse-picador-72"
+  },
+  {
+   "id": "o-standout-vehicle-170",
+   "nom": "Declasse Battler Picador",
+   "fiche_216": "declasse-picador-72"
+  },
+  {
+   "id": "o-standout-vehicle-182",
+   "nom": "Declasse Trippin' Picador",
+   "fiche_216": "declasse-picador-72"
+  },
+  {
+   "id": "o-standout-vehicle-225",
+   "nom": "Vapid Peppermint Stanier",
+   "fiche_216": "vapid-stanier-g2"
+  },
+  {
+   "id": "o-standout-vehicle-228",
+   "nom": "Declasse Seafoam Picador",
+   "fiche_216": "declasse-picador-72"
+  },
+  {
+   "id": "o-standout-vehicle-287",
+   "nom": "Imponte Blazin' Phoenix",
+   "fiche_216": "imponte-phoenix-77"
+  }
+ ],
+ "restants": {
+  "base caddy (gtabase)": 1,
+  "buzzard / nagasaki buzzard": 1,
+  "seashark / speedophile seashark": 1,
+  "base bobcat 500 '55 (gtabase)": 2,
+  "duster": 2,
+  "benefactor schutzen / schutzen": 3,
+  "kayak": 2,
+  "aphid / bravado aphid": 1,
+  "bombora s23 ccs / s23 ccs": 1,
+  "endurex aerobike": 3,
+  "500 / blade 500": 1
+ },
+ "restants_explication": {
+  "benefactor schutzen / schutzen": "modèle sans fiche, non confirmé par deux sources",
+  "endurex aerobike": "idem",
+  "base bobcat 500 '55 (gtabase)": "modèle de base sans fiche (GTABase seul)",
+  "duster": "biplan Duster ≠ Lapwing 300-H : à vérifier",
+  "kayak": "GTA Wiki seul",
+  "base caddy (gtabase)": "variante du Caddy : à vérifier avec la fiche maibatsu-caddy-82",
+  "buzzard / nagasaki buzzard": "Buzzard civil : une seule source (GTA Wiki)",
+  "seashark / speedophile seashark": "Seashark 2e génération : à vérifier",
+  "aphid / bravado aphid": "une seule source",
+  "bombora s23 ccs / s23 ccs": "= fiche bombora-s23 (correction de nom #220)",
+  "500 / blade 500": "une seule source dérivée"
+ }
+}

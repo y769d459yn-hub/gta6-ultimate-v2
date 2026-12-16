@@ -1,4 +1,96 @@
 {
   "info": "Changements SEO approuvés par le propriétaire. Une entrée par accord : PR, date de l'accord, pages et champs concernés (titre, description, h1, canonical, robots, redirection, page retirée). Tout autre changement est signalé « non autorisé » par tools/seo_registre.py.",
-  "autorisations": []
+  "autorisations": [
+    {
+      "pr": 224,
+      "date_accord": "2026-12-11",
+      "note": "Mise en ligne autorisée par le propriétaire avant le 24/12. S23 CS → CCS (erreur avérée, #220) ; compteurs de la page Véhicules (314 → 362).",
+      "pages": [
+        "vehicules/bombora-s23/",
+        "vehicules/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    },
+    {
+      "pr": 227,
+      "date_accord": "2026-12-11",
+      "note": "Correction d'erreur avérée autorisée par le propriétaire : Brute Rental Bus → Declasse Rental Bus (URL inchangée).",
+      "pages": [
+        "vehicules/brute-rental-bus/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1"
+      ]
+    },
+    {
+      "pr": 228,
+      "date_accord": "2026-12-11",
+      "note": "Compteur des emplacements de la page Véhicules autorisé par le propriétaire.",
+      "pages": [
+        "vehicules/"
+      ],
+      "champs": [
+        "description"
+      ]
+    },
+    {
+      "pr": 233,
+      "date_accord": "2026-12-11",
+      "note": "Exception validée par le propriétaire : H1 « Comment ouvrir un coffre-fort ? » → « Comment ouvrir un coffre-fort dans GTA 6 ? ». URL et canonical inchangés ; balise title déjà « …dans GTA 6 : solution pas à pas », inchangée.",
+      "pages": [
+        "astuces/codes-coffres/"
+      ],
+      "champs": [
+        "titre",
+        "h1"
+      ]
+    },
+    {
+      "pr": 249,
+      "date_accord": "2026-12-13",
+      "note": "Politique glitchs du propriétaire (13/12) : exception au gel SEO pour les glitchs obsolètes uniquement. duplication-sacs-butin redirigée vers double-transfert-sac (méthode équivalente) ; glitchs non fonctionnels retirés (404, hors sitemap).",
+      "pages": [
+        "glitchs/duplication-sacs-butin/",
+        "glitchs/argent-infini-grange-rouge/",
+        "glitchs/focus-rapidement/",
+        "glitchs/police-bison/",
+        "glitchs/randy-sans-traceur/",
+        "glitchs/reset-commerces/",
+        "glitchs/reset-planques-gangs/",
+        "glitchs/sacs-capacite-illimitee/",
+        "glitchs/sacs-infinis-coffre/",
+        "glitchs/truffade-thrax-gratuite/",
+        "glitchs/vue-premiere-personne/",
+        "glitchs/armes-en-avance/",
+        "glitchs/fps-debloques-xbox/"
+      ],
+      "champs": [
+        "titre",
+        "description",
+        "h1",
+        "canonical",
+        "robots",
+        "redirection",
+        "page retirée",
+        "plan"
+      ]
+    },
+    {
+      "pr": 252,
+      "date_accord": "2026-12-13",
+      "note": "Exception validée par le propriétaire le 13/12 : meta description de astuces/distributeurs corrigée pour correspondre à la fiche (pick-up 4x4 à treuil ou dépanneuse). Texte du propriétaire adapté au tutoiement du site. Le reste du gel SEO s'applique jusqu'au 24/12.",
+      "pages": [
+        "astuces/distributeurs/"
+      ],
+      "champs": [
+        "description"
+      ]
+    }
+  ]
 }

@@ -54,16 +54,16 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 4. Crée l'appli : **Créer une application**.
    - Nom **`Guide Facile : Carte & Astuces`** ; langue Français ; type **Application** ; **Gratuite**.
 
-## Étape 6 : clé d'envoi Android (une fois, 5 minutes)
-1. Invente un mot de passe d'au moins 16 caractères. Garde-le dans le trousseau de l'iPhone (Réglages → Mots de passe).
-2. GitHub (Safari) → dépôt → Settings → Secrets and variables → Actions → **New repository secret** :
-   - nom `ANDROID_KEYSTORE_PASSWORD` ;
-   - valeur : ce mot de passe.
-3. Lance la tâche : GitHub (Safari, site pour ordinateur) → onglet **Actions** → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **cle-android** → Run workflow. Tu peux aussi me dire « **crée la clé Android** » : je la lance pour toi.
-4. GitHub → Actions → cette exécution → artefact **cle-android-a-copier**. Il est conservé 1 jour.
-5. Ouvre le zip dans Fichiers → ouvre `ANDROID_KEYSTORE_B64.txt` → tout sélectionner → Copier.
-6. Nouveau secret GitHub : nom `ANDROID_KEYSTORE_B64`, valeur : le texte copié.
-7. Supprime le zip et le fichier de l'iPhone. Sans le mot de passe, la clé est inutilisable.
+## Étape 6 : clé d'envoi Android (une fois, 10 minutes, **sur un ordinateur**)
+Changement du 12/12/2026 : la tâche « cle-android » est supprimée. Le dépôt est public : la clé ne doit jamais passer par un artefact GitHub.
+1. Sur un ordinateur (Mac, PC ou Linux) avec Java installé, ouvre un terminal et tape :
+   `keytool -genkeypair -v -storetype PKCS12 -keystore envoi.p12 -alias envoi -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=GTA 6 Facile, C=FR"`
+   Choisis un mot de passe d'au moins 16 caractères et garde-le dans ton gestionnaire de mots de passe.
+2. Convertis la clé en texte : `base64 -i envoi.p12 -o envoi.txt` (Mac) ou `base64 -w0 envoi.p12 > envoi.txt` (Linux).
+3. GitHub → dépôt → Settings → Secrets and variables → Actions → **New repository secret** :
+   - `ANDROID_KEYSTORE_PASSWORD` = le mot de passe ;
+   - `ANDROID_KEYSTORE_B64` = le contenu de `envoi.txt`.
+4. Range `envoi.p12` dans un endroit sûr hors du dépôt (coffre de mots de passe ou clé USB), puis supprime `envoi.txt`. Ne la colle jamais dans une conversation.
 
 Google Play garde ensuite sa propre clé de signature (« signature par Google Play », activée par défaut). Si la clé d'envoi est perdue, elle se remplace dans la Play Console.
 

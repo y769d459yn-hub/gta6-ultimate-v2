@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-11",
+ "note": "Aucune image générée. Une image IA n'est jamais une preuve. Fiches du test SEO : dossier seulement, aucune modification avant la fin du test.",
+ "vehicules": [
+  {
+   "fiche": "albany-alpha",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "albany-alpha",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "bravado-rumpo-custom",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "bravado-rumpo-custom",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "brute-camper",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "brute-camper",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "brute-tipper-6-wheels",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "brute-tipper-6-wheels",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "buckingham-windsor",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "GTA Wiki : WindsorDrop-GTAVI-FrontQuarter.png (Windsor Drop seulement, pas le coupé)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "Buckingham Windsor",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (GTA Wiki : WindsorDrop-GTAVI-FrontQuarter.png (Windsor Drop seulement, pas le coupé)). Véhicule : Buckingham Windsor. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "canis-seminole-frontier",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "canis-seminole-frontier",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "declasse-moonbeam",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "image wiki = GTA Online, inutilisable"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "declasse-moonbeam",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "declasse-sabre-turbo",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "declasse-sabre-turbo",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "declasse-tornado",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "declasse-tornado",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "dundreary-regina",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "dundreary-regina",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "fishing-boat",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "fishing-boat",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "grotti-bestia-gts",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "grotti-bestia-gts",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "grotti-itali-gto",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "gta6cars : vu dans la bande-annonce 1 (Trailer 1) ; image wiki = GTA Online, inutilisable"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "Grotti Itali GTO",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (gta6cars : vu dans la bande-annonce 1 (Trailer 1) ; image wiki = GTA Online, inutilisable). Véhicule : Grotti Itali GTO. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "imponte-df8-90",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "imponte-df8-90",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "lampadati-novak",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "image wiki = GTA Online, inutilisable"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "lampadati-novak",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "obey-omnis-e-gt",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "obey-omnis-e-gt",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "obey-tailgater",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "gta6cars : vu dans la bande-annonce 1 (Trailer 1)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "Obey Tailgater",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (gta6cars : vu dans la bande-annonce 1 (Trailer 1)). Véhicule : Obey Tailgater. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "ocelot-locust",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "ocelot-locust",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "pegassi-bati-801",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "pegassi-bati-801",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "pegassi-speeder",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune ; gta6cars rattache ce nom à « 700 GT » (captures, artwork) : à vérifier"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "pegassi-speeder",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "rb-s-ii",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune source externe trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "rb-s-ii",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "ubermacht-sentinel-xs",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "Übermacht Sentinel XS",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "vapid-caracara",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "GTA Wiki : Caracara4x4-GTAVI-FrontQuarter.png (4x4 seulement)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "Vapid Caracara",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (GTA Wiki : Caracara4x4-GTAVI-FrontQuarter.png (4x4 seulement)). Véhicule : Vapid Caracara. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "vapid-dominator-gtx",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "gta6cars : vu dans la bande-annonce 1 (Trailer 1)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "Vapid Dominator GTX",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (gta6cars : vu dans la bande-annonce 1 (Trailer 1)). Véhicule : Vapid Dominator GTX. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "vapid-liberator",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune ; GTA6 Intel rattache ce nom au Sandking monster 2e génération : à vérifier"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "vapid-liberator",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "vapid-minivan",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "image wiki = GTA V, inutilisable"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "vapid-minivan",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "vulcar-ingot",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune référence authentique GTA VI trouvée"
+   ],
+   "action": "ne pas générer : aucune référence authentique, l'apparence serait inventée",
+   "gel_seo": false,
+   "nom": "vulcar-ingot",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "vysser-neo",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "aucune ; ne pas confondre avec la Pfister Neon (GTA Wiki : Neon-GTAVI-FrontQuarter.png)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "vysser-neo",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (aucune ; ne pas confondre avec la Pfister Neon (GTA Wiki : Neon-GTAVI-FrontQuarter.png)). Véhicule : vysser-neo. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "western-cliffhanger",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "GTA Wiki : Cliffhanger-GTAVI-OfficialScreenshot-EdgeMagazine08.png (capture officielle)",
+    "GTA6 Intel : western-cliffhanger-motorcycle-gta-6.webp",
+    "GTABase : exemplaire unique « Sandblasted Cliffhanger » (livrée différente)"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "western-cliffhanger",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (GTA Wiki : Cliffhanger-GTAVI-OfficialScreenshot-EdgeMagazine08.png (capture officielle); GTA6 Intel : western-cliffhanger-motorcycle-gta-6.webp; GTABase : exemplaire unique « Sandblasted Cliffhanger » (livrée différente)). Véhicule : western-cliffhanger. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "zirconium-stratum",
+   "raison": "aucune photo du véhicule sur la fiche (image de partage générique)",
+   "references": [
+    "gta6cars : vu dans la bande-annonce 1 (Trailer 1) ; image wiki = GTA V, inutilisable"
+   ],
+   "action": "illustration possible à partir des références jointes",
+   "gel_seo": false,
+   "nom": "zirconium-stratum",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (gta6cars : vu dans la bande-annonce 1 (Trailer 1) ; image wiki = GTA V, inutilisable). Véhicule : zirconium-stratum. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "albany-buccaneer-custom",
+   "raison": "1280×505, véhicule coupé en haut",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/albany-buccaneer-custom.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Albany Buccaneer Custom",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/albany-buccaneer-custom.webp). Véhicule : Albany Buccaneer Custom. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "bravado-bison-900-95-lifted",
+   "raison": "640×360, scène sombre éclairée en vert",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/bravado-bison-900-95-lifted.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Bravado Bison 900 '95 (Lifted)",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/bravado-bison-900-95-lifted.webp). Véhicule : Bravado Bison 900 '95 (Lifted). N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "bravado-gauntlet-custom-69",
+   "raison": "832×468, rendu officiel (authentique)",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/bravado-gauntlet-custom-69.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Bravado Gauntlet Custom '69",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/bravado-gauntlet-custom-69.webp). Véhicule : Bravado Gauntlet Custom '69. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "bravado-gauntlet-hellfire",
+   "raison": "une personne assise sur le capot masque la face avant",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/photos/bravado-gauntlet-hellfire.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": true,
+   "nom": "Bravado Gauntlet Hellfire",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/photos/bravado-gauntlet-hellfire.webp). Véhicule : Bravado Gauntlet Hellfire. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "bravado-youga",
+   "raison": "image floue (bougé), véhicule à peine visible",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/bravado-youga.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Bravado Youga",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/bravado-youga.webp). Véhicule : Bravado Youga. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "declasse-impaler-80",
+   "raison": "photo arrière d'un modèle surélevé à grandes jantes chromées : correspond plutôt à l'Impaler '80 Donk (variante listée par GTA6 Intel) qu'au modèle d'origine",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/declasse-impaler-80.webp"
+   ],
+   "action": "vérifier d'abord la variante (aucune image avant décision)",
+   "gel_seo": false,
+   "nom": "Declasse Impaler '80",
+   "consigne_chatgpt": null
+  },
+  {
+   "fiche": "declasse-yosemite-67",
+   "raison": "832×468, rendu officiel sur fond neutre (authentique)",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/declasse-yosemite-67.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Declasse Yosemite '67",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/declasse-yosemite-67.webp). Véhicule : Declasse Yosemite '67. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "gallivanter-baller-ii",
+   "raison": "832×468, vue arrière partielle",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/gallivanter-baller-ii.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Gallivanter Baller II",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/gallivanter-baller-ii.webp). Véhicule : Gallivanter Baller II. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "jobuilt-phantom",
+   "raison": "739×415, rendu officiel avec citerne",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/jobuilt-phantom.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "JoBuilt Phantom",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/jobuilt-phantom.webp). Véhicule : JoBuilt Phantom. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "obey-tailgater-s",
+   "raison": "832×468, vue arrière floue — fiche du test SEO : dossier seulement",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/photos/obey-tailgater-s.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": true,
+   "nom": "Obey Tailgater S",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/photos/obey-tailgater-s.webp). Véhicule : Obey Tailgater S. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "pfister-comet-88",
+   "raison": "546×320, vue aérienne floue — fiche du test SEO : dossier seulement",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/pfister-comet-88.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": true,
+   "nom": "Pfister Comet '88",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/pfister-comet-88.webp). Véhicule : Pfister Comet '88. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "vapid-dominator-asp",
+   "raison": "900×506",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/vapid-dominator-asp.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Vapid Dominator ASP",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/vapid-dominator-asp.webp). Véhicule : Vapid Dominator ASP. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "vapid-dominator-65",
+   "raison": "832×468, flou de mouvement",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/vapid-dominator-65.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Vapid Dominator '65",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/vapid-dominator-65.webp). Véhicule : Vapid Dominator '65. N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "vapid-montagne-pickup-lifeguard",
+   "raison": "557×270, véhicule caché par la foule",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/vapid-montagne-pickup-lifeguard.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Vapid Montagne Pickup (Lifeguard)",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/vapid-montagne-pickup-lifeguard.webp). Véhicule : Vapid Montagne Pickup (Lifeguard). N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "ubermacht-apoc-cabrio",
+   "raison": "832×468, flou",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/ubermacht-apoc-cabrio.webp"
+   ],
+   "action": "amélioration (agrandissement fidèle) ou nouvelle capture authentique",
+   "gel_seo": false,
+   "nom": "Übermacht Apoc (Cabrio)",
+   "consigne_chatgpt": "Rendu trois-quarts avant, 16:9, 1920×1080, fond neutre uni, éclairage studio doux. Reproduire exactement la carrosserie, les proportions, la génération, les feux, les pare-chocs, la calandre, les jantes, les équipements et la livrée visibles sur les images de référence jointes (image actuelle du site : https://gta6facile.fr/catalogue/ubermacht-apoc-cabrio.webp). Véhicule : Übermacht Apoc (Cabrio). N'ajouter aucun logo réel ni détail absent des références ; ne rien inventer. Image marquée « illustration » sur le site."
+  },
+  {
+   "fiche": "ubermacht-sentinel-85",
+   "raison": "la photo montre un cabriolet à capote : GTA6 Intel liste une « Sentinel Classic Cabrio » distincte",
+   "references": [
+    "image actuelle du site : https://gta6facile.fr/catalogue/ubermacht-sentinel-85.webp"
+   ],
+   "action": "vérifier d'abord la variante (aucune image avant décision)",
+   "gel_seo": false,
+   "nom": "Übermacht Sentinel '85",
+   "consigne_chatgpt": null
+  }
+ ]
+}

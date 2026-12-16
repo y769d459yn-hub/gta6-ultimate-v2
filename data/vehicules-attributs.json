@@ -1,0 +1,736 @@
+{
+ "info": "Attributs de filtre de la page Véhicules (aperçu). reg/trk : GTABase (fiche du modèle de série, données relevées en jeu) ; free : repère d'apparition sur la carte ; uniq : nombre de versions uniques (guide GTABase) ; pol : police, militaire ou mission. Absent = non renseigné, jamais deviné.",
+ "vehicules": {
+  "hauners-apc": {
+   "pol": 1
+  },
+  "airgator-airboat-09": {
+   "free": 1,
+   "uniq": 3
+  },
+  "hvy-airtug": {
+   "free": 1
+  },
+  "declasse-akane": {
+   "free": 1
+  },
+  "interstate-ambulance": {
+   "pol": 1
+  },
+  "declasse-ambulance-90s": {
+   "pol": 1
+  },
+  "obey-animus": {
+   "free": 1
+  },
+  "ubermacht-apoc": {
+   "free": 1,
+   "uniq": 1
+  },
+  "pfister-astron": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 1
+  },
+  "lcc-avarus": {
+   "free": 1,
+   "uniq": 2
+  },
+  "tuff-bmx": {
+   "free": 1,
+   "uniq": 1
+  },
+  "gallivanter-baller-ii": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 1
+  },
+  "gallivanter-baller-st-d": {
+   "free": 1,
+   "uniq": 2
+  },
+  "bravado-banshee": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 1
+  },
+  "interstate-benson-97": {
+   "reg": 0,
+   "trk": "aucun"
+  },
+  "bravado-bison": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "bravado-bison-1800": {
+   "free": 1
+  },
+  "bravado-bison-1800-police": {
+   "pol": 1
+  },
+  "bravado-bison-900-95": {
+   "free": 1,
+   "uniq": 1
+  },
+  "mer-can-blast": {
+   "free": 1
+  },
+  "nagasaki-blazer": {
+   "reg": 1,
+   "free": 1
+  },
+  "blimp": {
+   "reg": 0
+  },
+  "dinka-blista-85": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 2
+  },
+  "declasse-bobcat-xl-84": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "maibatsu-boomazoom": {
+   "free": 1,
+   "uniq": 7
+  },
+  "brute-boxville": {
+   "reg": 0,
+   "trk": "aucun",
+   "free": 1
+  },
+  "albany-buccaneer-65": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "bravado-buffalo-07": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "bravado-buffalo-19": {
+   "reg": 1,
+   "trk": "Standard"
+  },
+  "declasse-burrito-98": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "calder-cb69": {
+   "free": 1,
+   "uniq": 1
+  },
+  "maibatsu-caddy-82": {
+   "free": 1,
+   "uniq": 11
+  },
+  "vapid-caracara": {
+   "free": 1
+  },
+  "vapid-caracara-4x4": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 2
+  },
+  "nagasaki-carbon-rs": {
+   "uniq": 2
+  },
+  "grotti-carbonizzare": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1
+  },
+  "albany-cavalcade-xl": {
+   "uniq": 2
+  },
+  "dinka-chavos-xs": {
+   "uniq": 1
+  },
+  "dundreary-chino-65": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 2
+  },
+  "western-cliffhanger": {
+   "free": 1,
+   "uniq": 1
+  },
+  "pfister-comet-88": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1,
+   "uniq": 1
+  },
+  "karin-contender": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1
+  },
+  "invetero-coquette": {
+   "free": 1
+  },
+  "invetero-coquette-64": {
+   "free": 1,
+   "uniq": 1
+  },
+  "invetero-coquette-d10": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1
+  },
+  "canis-crawler-82": {
+   "free": 1
+  },
+  "walter-cruiser": {
+   "free": 1
+  },
+  "ubermacht-cypher": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 3
+  },
+  "whiffler-dashound": {
+   "reg": 0,
+   "trk": "aucun"
+  },
+  "albany-devanity-59": {
+   "free": 1,
+   "uniq": 1
+  },
+  "schyster-deviant-72": {
+   "free": 1
+  },
+  "vapid-dominator": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "vapid-dominator-65": {
+   "free": 1
+  },
+  "vapid-dominator-asp": {
+   "reg": 1,
+   "trk": "Standard",
+   "uniq": 3
+  },
+  "vapid-dominator-gt": {
+   "free": 1
+  },
+  "bravado-dorado": {
+   "free": 1,
+   "uniq": 1
+  },
+  "dinka-double-t": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "benefactor-dubsta": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 3
+  },
+  "annis-elegy-90": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 3
+  },
+  "albany-emperor-85": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "principe-esskey": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "ubermacht-fcr-1000": {
+   "free": 1,
+   "uniq": 2
+  },
+  "karin-feroci-98": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "piccia-furia": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1
+  },
+  "karin-futo-85": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "bravado-gauntlet-custom-69": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 3
+  },
+  "vapid-golfer": {
+   "free": 1
+  },
+  "declasse-granger": {
+   "reg": 1,
+   "trk": "Advanced"
+  },
+  "declasse-granger-3600lx": {
+   "reg": 1,
+   "trk": "Standard"
+  },
+  "declasse-granger-police": {
+   "pol": 1
+  },
+  "willard-grouse-92": {
+   "free": 1,
+   "uniq": 2
+  },
+  "pfister-growler": {
+   "free": 1
+  },
+  "annis-hellion-95": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "albany-hermes-50": {
+   "free": 1,
+   "uniq": 1
+  },
+  "vapid-hustler-32": {
+   "free": 1
+  },
+  "seashark-hydroblast": {
+   "reg": 0,
+   "trk": "aucun",
+   "free": 1
+  },
+  "bf-injection-73": {
+   "free": 1
+  },
+  "karin-intruder": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "grotti-itali-rsx": {
+   "free": 1,
+   "uniq": 2
+  },
+  "osprey-journey-78": {
+   "free": 1,
+   "uniq": 2
+  },
+  "buckingham-jubilee": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1,
+   "uniq": 2
+  },
+  "ocelot-jugular": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1
+  },
+  "canis-kamacho": {
+   "free": 1
+  },
+  "lure-predator-l35p": {
+   "free": 1,
+   "uniq": 1
+  },
+  "lure-predator-l35p-police-boat": {
+   "pol": 1
+  },
+  "dundreary-landstalker-xl": {
+   "reg": 1,
+   "trk": "Standard"
+  },
+  "principe-lectro": {
+   "free": 1,
+   "uniq": 1
+  },
+  "declasse-mamba-gt": {
+   "free": 1
+  },
+  "lapwing-mammatus": {
+   "free": 1,
+   "uniq": 1
+  },
+  "albany-manana-77": {
+   "free": 1,
+   "uniq": 1
+  },
+  "maibatsu-manchez": {
+   "free": 1,
+   "uniq": 1
+  },
+  "vapid-marshall": {
+   "free": 1
+  },
+  "buckingham-maverick": {
+   "reg": 0,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 2
+  },
+  "canis-mesa": {
+   "free": 1
+  },
+  "vapid-montagne-pickup-lifeguard": {
+   "pol": 1
+  },
+  "willard-moocher-83": {
+   "free": 1,
+   "uniq": 1
+  },
+  "maibatsu-mule": {
+   "reg": 0,
+   "trk": "aucun"
+  },
+  "pfister-neon": {
+   "free": 1
+  },
+  "western-nightblade": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "lapwing-nimbus": {
+   "free": 1,
+   "uniq": 1
+  },
+  "mer-can-outlaw": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "schyster-pmp-700": {
+   "reg": 1,
+   "trk": "Standard"
+  },
+  "ascot-paragon": {
+   "free": 1,
+   "uniq": 1
+  },
+  "declasse-parkland-71": {
+   "free": 1
+  },
+  "mammoth-patriot-92": {
+   "free": 1
+  },
+  "jobuilt-phantom": {
+   "free": 1
+  },
+  "jobuilt-phantom-custom-81": {
+   "uniq": 1
+  },
+  "bravado-police-buffalo-stx-pursuit": {
+   "reg": 0,
+   "pol": 1
+  },
+  "bottcher-police-buzzard": {
+   "pol": 1
+  },
+  "bravado-police-cruiser-buffalo": {
+   "reg": 0,
+   "pol": 1
+  },
+  "vapid-police-cruiser-stanier-le": {
+   "reg": 0,
+   "pol": 1
+  },
+  "bravado-police-gauntlet-interceptor": {
+   "reg": 0,
+   "pol": 1
+  },
+  "vapid-police-ghost-stanier-le": {
+   "pol": 1
+  },
+  "dundreary-police-landstalker-xl": {
+   "pol": 1
+  },
+  "vapid-police-lowline-interceptor": {
+   "reg": 0,
+   "trk": "Standard",
+   "pol": 1
+  },
+  "buckingham-police-maverick": {
+   "reg": 0,
+   "pol": 1
+  },
+  "vapid-police-montagne": {
+   "pol": 1
+  },
+  "brute-police-riot": {
+   "pol": 1
+  },
+  "albany-primo": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "mtl-pumper": {
+   "pol": 1
+  },
+  "taci-ragno": {
+   "free": 1
+  },
+  "declasse-rancher-86": {
+   "free": 1
+  },
+  "karin-rebel-84": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 3
+  },
+  "vapid-reclaimer": {
+   "free": 1
+  },
+  "hauners-rhino-tank": {
+   "pol": 1
+  },
+  "rugger-rhode": {
+   "free": 1,
+   "uniq": 1
+  },
+  "vapid-riata-classic": {
+   "free": 1
+  },
+  "vapid-rumpo": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "maibatsu-sanchez": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 7
+  },
+  "vapid-sandking-xl": {
+   "reg": 1,
+   "trk": "Standard",
+   "uniq": 1
+  },
+  "vapid-sandking-xt": {
+   "free": 1
+  },
+  "benefactor-schafter-v12": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1
+  },
+  "sea-sparrow": {
+   "reg": 0,
+   "trk": "aucun",
+   "free": 1
+  },
+  "seashark-sedna": {
+   "free": 1
+  },
+  "buckingham-shamal": {
+   "free": 1,
+   "uniq": 2
+  },
+  "shifter": {
+   "free": 1
+  },
+  "vapid-slamvan-56": {
+   "reg": 1,
+   "trk": "Standard",
+   "free": 1,
+   "uniq": 1
+  },
+  "western-sovereign-107": {
+   "free": 1,
+   "uniq": 4
+  },
+  "western-sovereign-107-police": {
+   "pol": 1
+  },
+  "benefactor-spritz": {
+   "free": 1
+  },
+  "classique-stallion-68": {
+   "free": 1,
+   "uniq": 2
+  },
+  "vapid-stanier-98": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "emperor-sultan": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "sirius-sungrazer-61": {
+   "free": 1,
+   "uniq": 1
+  },
+  "buckingham-supervolito": {
+   "reg": 0,
+   "free": 1
+  },
+  "swamp-blaster": {
+   "free": 1
+  },
+  "buckingham-swift": {
+   "free": 1
+  },
+  "nagasaki-tao": {
+   "free": 1
+  },
+  "truffade-thrax": {
+   "free": 1,
+   "uniq": 1
+  },
+  "pegassi-toros": {
+   "reg": 1,
+   "trk": "Advanced",
+   "free": 1
+  },
+  "sirius-transgressor-67": {
+   "free": 1
+  },
+  "declasse-tulip-72": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1
+  },
+  "declasse-tulip-m-100-78": {
+   "reg": 1,
+   "trk": "aucun"
+  },
+  "emperor-vectre": {
+   "free": 1
+  },
+  "annis-venturas-blvd-elegy-90": {
+   "free": 1
+  },
+  "dinka-verus": {
+   "reg": 1,
+   "trk": "aucun",
+   "free": 1,
+   "uniq": 1
+  },
+  "pegassi-vitello": {
+   "free": 1,
+   "uniq": 3
+  },
+  "declasse-walton-81": {
+   "free": 1,
+   "uniq": 3
+  },
+  "buckingham-windsor": {
+   "free": 1
+  },
+  "buckingham-windsor-drop": {
+   "free": 1,
+   "uniq": 2
+  },
+  "schyster-woodland-85": {
+   "free": 1,
+   "uniq": 1
+  },
+  "declasse-yosemite-67": {
+   "free": 1
+  },
+  "declasse-yosemite-1500": {
+   "uniq": 1
+  },
+  "bravado-youga": {
+   "free": 1
+  },
+  "bravado-youga-74": {
+   "free": 1,
+   "uniq": 2
+  },
+  "bravado-youga-xl-79": {
+   "uniq": 1
+  },
+  "pegassi-infernus": {
+   "free": 1
+  },
+  "bravado-gauntlet-hellfire": {
+   "free": 1
+  },
+  "maibatsu-penumbra-ff": {
+   "free": 1,
+   "uniq": 1
+  },
+  "progen-emerus-royal-ruby": {
+   "free": 1,
+   "uniq": 1
+  },
+  "imponte-phoenix-bloodbath": {
+   "free": 1,
+   "uniq": 1
+  },
+  "mallard-flammes": {
+   "free": 1
+  },
+  "lapwing-stolen-valor": {
+   "free": 1
+  },
+  "hauners-ridgway": {
+   "free": 1
+  },
+  "dinka-enduro": {
+   "free": 1,
+   "uniq": 1
+  },
+  "jets-militaires": {
+   "free": 1
+  },
+  "shitzu-squalo": {
+   "free": 1,
+   "uniq": 1
+  },
+  "bombora-s23": {
+   "free": 1
+  },
+  "grotti-cheetah-95": {
+   "free": 1,
+   "uniq": 1
+  },
+  "vapid-dominator-buggy": {
+   "free": 1
+  },
+  "vapid-ganado": {
+   "free": 1,
+   "uniq": 1
+  },
+  "imponte-ruiner": {
+   "free": 1
+  },
+  "pegassi-tempesta": {
+   "free": 1,
+   "uniq": 1
+  },
+  "granforma-zorrusso": {
+   "free": 1
+  }
+ }
+}

@@ -154,7 +154,7 @@
     const out = b.items.map((x) => ({ cle: String(x[b.cle]), item: x, orig: x }));
     LIGNES.filter((l) => l.collection === col).forEach((l) => {
       const e = out.find((o) => o.cle === l.cle);
-      if (e) { e.item = { ...e.orig, ...l.donnees }; e.ligne = l; } else out.push({ cle: l.cle, item: l.donnees, ligne: l, nouveau: true });
+      if (e) { e.item = { ...e.orig, ...l.donnees }; (b.prio && b.prio[l.cle] || []).forEach((k) => { e.item[k] = e.orig[k]; }); e.ligne = l; } else out.push({ cle: l.cle, item: l.donnees, ligne: l, nouveau: true });
     });
     if (col === 'actualites') out.sort((a, c) => String(c.item.date || '').localeCompare(String(a.item.date || '')));
     if (col === 'missions') out.sort((a, c) => (a.item.num || 0) - (c.item.num || 0));

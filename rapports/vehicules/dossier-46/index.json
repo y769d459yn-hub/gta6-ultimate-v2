@@ -1,0 +1,370 @@
+[
+ {
+  "priorite": "P1",
+  "fiche": "imponte-df8-90",
+  "nom": "Imponte DF8-90",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P1",
+  "fiche": "obey-tailgater",
+  "nom": "Obey Tailgater",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P1",
+  "fiche": "vapid-dominator-gtx",
+  "nom": "Vapid Dominator GTX",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P1",
+  "fiche": "western-cliffhanger",
+  "nom": "Western Cliffhanger",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P2",
+  "fiche": "declasse-impaler-80",
+  "nom": "Declasse Impaler '80",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "photo arrière d'un modèle surélevé à grandes jantes chromées : correspond plutôt à l'Impaler '80 Donk (variante listée par GTA6 Intel) qu'au modèle d'origine"
+ },
+ {
+  "priorite": "P2",
+  "fiche": "ubermacht-sentinel-85",
+  "nom": "Übermacht Sentinel '85",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "la photo montre un cabriolet à capote : GTA6 Intel liste une « Sentinel Classic Cabrio » distincte"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "albany-buccaneer-custom",
+  "nom": "Albany Buccaneer Custom",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "1280×505, véhicule coupé en haut"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "bravado-bison-900-95-lifted",
+  "nom": "Bravado Bison 900 '95 (Lifted)",
+  "references": 4,
+  "test_seo": false,
+  "probleme": "640×360, scène sombre éclairée en vert"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "bravado-gauntlet-hellfire",
+  "nom": "Bravado Gauntlet Hellfire",
+  "references": 5,
+  "test_seo": true,
+  "probleme": "une personne assise sur le capot masque la face avant"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "bravado-youga",
+  "nom": "Bravado Youga",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "image floue (bougé), véhicule à peine visible"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "gallivanter-baller-ii",
+  "nom": "Gallivanter Baller II",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "832×468, vue arrière partielle"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "obey-tailgater-s",
+  "nom": "Obey Tailgater S",
+  "references": 2,
+  "test_seo": true,
+  "probleme": "832×468, vue arrière floue — fiche du test SEO : dossier seulement"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "pfister-comet-88",
+  "nom": "Pfister Comet '88",
+  "references": 1,
+  "test_seo": true,
+  "probleme": "546×320, vue aérienne floue — fiche du test SEO : dossier seulement"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "ubermacht-apoc-cabrio",
+  "nom": "Übermacht Apoc (Cabrio)",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "832×468, flou"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "vapid-dominator-65",
+  "nom": "Vapid Dominator '65",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "832×468, flou de mouvement"
+ },
+ {
+  "priorite": "P3",
+  "fiche": "vapid-montagne-pickup-lifeguard",
+  "nom": "Vapid Montagne Pickup (Lifeguard)",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "557×270, véhicule caché par la foule"
+ },
+ {
+  "priorite": "P4",
+  "fiche": "bravado-gauntlet-custom-69",
+  "nom": "Bravado Gauntlet Custom '69",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "832×468, rendu officiel (authentique)"
+ },
+ {
+  "priorite": "P4",
+  "fiche": "declasse-yosemite-67",
+  "nom": "Declasse Yosemite '67",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "832×468, rendu officiel sur fond neutre (authentique)"
+ },
+ {
+  "priorite": "P4",
+  "fiche": "jobuilt-phantom",
+  "nom": "JoBuilt Phantom",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "739×415, rendu officiel avec citerne"
+ },
+ {
+  "priorite": "P4",
+  "fiche": "vapid-dominator-asp",
+  "nom": "Vapid Dominator ASP",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "900×506"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "albany-alpha",
+  "nom": "Albany Alpha",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "bravado-rumpo-custom",
+  "nom": "Bravado Rumpo Custom",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "brute-camper",
+  "nom": "Brute Camper",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "brute-tipper-6-wheels",
+  "nom": "Brute Tipper (6 wheels)",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "buckingham-windsor",
+  "nom": "Buckingham Windsor",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "canis-seminole-frontier",
+  "nom": "Canis Seminole Frontier",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "declasse-moonbeam",
+  "nom": "Declasse Moonbeam",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "declasse-sabre-turbo",
+  "nom": "Declasse Sabre Turbo",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "declasse-tornado",
+  "nom": "Declasse Tornado",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "dundreary-regina",
+  "nom": "Dundreary Regina",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "fishing-boat",
+  "nom": "Fishing Boat",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "grotti-bestia-gts",
+  "nom": "Grotti Bestia GTS",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "grotti-itali-gto",
+  "nom": "Grotti Itali GTO",
+  "references": 3,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "lampadati-novak",
+  "nom": "Lampadati Novak",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "obey-omnis-e-gt",
+  "nom": "Obey Omnis e-GT",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "ocelot-locust",
+  "nom": "Ocelot Locust",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "pegassi-bati-801",
+  "nom": "Pegassi Bati 801",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "pegassi-speeder",
+  "nom": "Pegassi Speeder",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "rb-s-ii",
+  "nom": "RB-S II",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "ubermacht-sentinel-xs",
+  "nom": "Übermacht Sentinel XS",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "vapid-caracara",
+  "nom": "Vapid Caracara",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "vapid-liberator",
+  "nom": "Vapid Liberator",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "vapid-minivan",
+  "nom": "Vapid Minivan",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "vulcar-ingot",
+  "nom": "Vulcar Ingot",
+  "references": 0,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "vysser-neo",
+  "nom": "Vysser Neo",
+  "references": 1,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ },
+ {
+  "priorite": "P5",
+  "fiche": "zirconium-stratum",
+  "nom": "Zirconium Stratum",
+  "references": 2,
+  "test_seo": false,
+  "probleme": "aucune photo du véhicule sur la fiche (image de partage générique)"
+ }
+]

@@ -1,0 +1,4052 @@
+{
+ "date": "2026-12-11",
+ "methode": "Chaque entrée absente des 6 bases est classée automatiquement (tools : ecarts.py, rapprochement par nom normalisé, correspondance GTA Wiki, versions uniques GTABase et carte), puis les candidats restants sont vérifiés un à un. gta6allcars dérive de GTA Wiki et GTA6 Intel en reprend souvent les données : ils ne comptent pas comme sources indépendantes.",
+ "total": {
+  "version unique d'un modèle présent": 136,
+  "déjà inventorié le 11/12 (variantes_officielles)": 15,
+  "version unique d'un modèle absent": 30,
+  "déjà inventorié le 11/12 (a_verifier)": 2,
+  "déjà inventorié le 11/12 (nouveaux_modeles)": 38,
+  "bruit d'analyse (pas un véhicule)": 48,
+  "variante d'un modèle présent": 6,
+  "déjà inventorié le 11/12 (gta_wiki_seul)": 55,
+  "nomenclature différente (correspondance GTA Wiki → fiche)": 89,
+  "modèle candidat à vérifier": 172,
+  "déjà inventorié le 11/12 (decoratifs)": 29,
+  "variante de service d'un modèle présent": 9,
+  "synonyme (renommé Como dans GTA VI)": 2,
+  "déjà présent (rapprochement manqué : même nom)": 24,
+  "décor, remorque ou véhicule non nommé": 59,
+  "version unique (exemplaire nommé)": 42,
+  "variante d'un modèle absent": 9,
+  "synonyme ou nomenclature différente": 3,
+  "non vu dans GTA VI (liste dérivée, retour supposé)": 11,
+  "variante de service, modèle absent": 9
+ },
+ "decisions": {
+  "confirmés, fiche ajoutée (2 sources indépendantes ou capture officielle)": [
+   "Progen Emerus",
+   "Nagasaki SFB 1000",
+   "Lapwing Mallard (constructeur à confirmer : Lapwing / Western Company)",
+   "Imponte Phoenix '77",
+   "Western Zombie Bobber",
+   "Buckingham Volatus",
+   "Vapid Stanier G2 (distinct de la Stanier '98 et '55)",
+   "Seashark Azure",
+   "Calder Dibnah",
+   "Calder Torlan",
+   "Del Perro Erode"
+  ],
+  "fiche ajoutée « à confirmer » (une seule source)": [
+   "Speeder 700 GT (GTA Wiki)",
+   "Reynolds Kit Car (GTA Wiki)",
+   "Shift-E Fan-E (GTA Wiki, repris par Intel)",
+   "Pegassi Faggio (GTA6 Intel, capture de la vidéo officielle Extended Look)"
+  ],
+  "déjà dans #216 (12 modèles du 11/12)": [
+   "Hauners Brigade",
+   "MTL CR5013",
+   "Decker Crake",
+   "MTL Dump",
+   "Lapwing 300-H (= Duster 300-H)",
+   "Stanley Furrow TC 2350",
+   "Vapid Guardian TX2 (= Vapid Guardian chez Intel)",
+   "Lure Predator L20S",
+   "Maibatsu Penumbra",
+   "Declasse Picador '72",
+   "Hulls Pontoon",
+   "HVY TH42 Telehandler"
+  ],
+  "synonymes / nomenclature (pas de nouvelle fiche)": [
+   "Dinghy = Como (renommé dans GTA VI, fiche dingus-como)",
+   "AML 205 = fiche « Amloco »",
+   "Zion Cabrio = APOC (GTA Wiki)",
+   "Comet Retro Custom = Comet '88",
+   "Cheetah Classic = Cheetah '95",
+   "Infernus Classic = Infernus",
+   "Sentinel Classic = Sentinel '85",
+   "Impaler LX = Impaler '80",
+   "Elegy Retro Custom = Elegy '90",
+   "Youga Classic = Youga",
+   "S23 CCS = Bombora S23 (correction #220)",
+   "Walton L35 = Walton '81",
+   "Buffalo STX = Buffalo '19",
+   "Bison 900 (monster) = Bison 900 '95",
+   "Sandking XT (monster) = Sandking XT",
+   "Mammoth Patriot = Patriot '92",
+   "Buzzard « Nagasaki » (Intel, GTASide) = nom de GTA V ; GTA VI : Buzzard / Bottcher"
+  ],
+  "variantes à étudier (une source, pas de fiche)": [
+   "Declasse Tulip M-100 Donk (Intel)",
+   "Declasse Impaler '80 Donk (Intel)",
+   "Vapid Stanier G2 donk (Intel)",
+   "Übermacht Zion (Intel ; GTA Wiki ne liste que l’APOC)",
+   "Cutter Predator (GTA Wiki, bateau de police L35P)"
+  ],
+  "décor ou non conduisible (pas de fiche)": [
+   "BTN Delmar (porte-conteneurs, accessoire statique selon GTA Wiki)",
+   "Leonida Aerostat",
+   "Bouée Tow Ring, flamant gonflable",
+   "remorques et véhicules non nommés (Intel 48, Wiki 10)"
+  ],
+  "non retenus (source dérivée ou éditoriale seule)": [
+   "Buster (Intel seul)",
+   "Vapid Creado, XTRX TR5000, AmLoco AML C2, Blade 500 (gta6allcars seul, dérivé)",
+   "Pubsta, Principe Alvino, Sirius (GTASide/Game8, texte éditorial)"
+  ]
+ },
+ "par_source": {
+  "GTABase": [
+   {
+    "nom": "Cheetah 1010: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "grotti-cheetah-95"
+   },
+   {
+    "nom": "Phantom 1776: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "jobuilt-phantom-custom-81"
+   },
+   {
+    "nom": "Ahol Blista: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-blista-85"
+   },
+   {
+    "nom": "Buckingham Air Ambulance Maverick",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Karin Allander Taxi",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Allegiance Dorado: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-dorado"
+   },
+   {
+    "nom": "Ambergris Torlan: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Torlan"
+   },
+   {
+    "nom": "Andrew Node's Thrax: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "truffade-thrax"
+   },
+   {
+    "nom": "Apocalypse Stallion: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "classique-stallion-68"
+   },
+   {
+    "nom": "Applesauce Bobcat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Bobcat 500 '55"
+   },
+   {
+    "nom": "Atlantic Volatus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Volatus"
+   },
+   {
+    "nom": "AudaCity Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "AudaCity Sandking: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-sandking-xl"
+   },
+   {
+    "nom": "Azalea Street Blazer: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Street Blazer"
+   },
+   {
+    "nom": "Gallivanter Baller",
+    "classement": "déjà inventorié le 11/12 (a_verifier)",
+    "detail": null
+   },
+   {
+    "nom": "Bareback Cypher: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-cypher"
+   },
+   {
+    "nom": "Battler Picador: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Picador '72"
+   },
+   {
+    "nom": "Beast Chino: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dundreary-chino-65"
+   },
+   {
+    "nom": "Beer Buggy Bandito: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Bandito '77"
+   },
+   {
+    "nom": "Beer Nuts Yosemite: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "declasse-yosemite-1500"
+   },
+   {
+    "nom": "Berserker Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Big Game Airboat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "airgator-airboat-09"
+   },
+   {
+    "nom": "Big Shot Baller-STD: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "gallivanter-baller-st-d"
+   },
+   {
+    "nom": "Black Dragon Mallard: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Mallard"
+   },
+   {
+    "nom": "Black Dragon Maverick: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-maverick"
+   },
+   {
+    "nom": "Blazin' Phoenix: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Phoenix '77"
+   },
+   {
+    "nom": "Blood Fever Sovereign: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Blue Silk Walton: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "declasse-walton-81"
+   },
+   {
+    "nom": "Bogskimmer Sea Sparrow: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "sea-sparrow"
+   },
+   {
+    "nom": "Booty Bang Cavalcade: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-cavalcade-xl"
+   },
+   {
+    "nom": "Booty Bang Nimbus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "lapwing-nimbus"
+   },
+   {
+    "nom": "Booty FCR 1000: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-fcr-1000"
+   },
+   {
+    "nom": "Bret's Rebel: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "karin-rebel-84"
+   },
+   {
+    "nom": "Hauners Brigade",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Broken Oak Bobcat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Bobcat 500 '55"
+   },
+   {
+    "nom": "Bullion Gauntlet: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-gauntlet-custom-69"
+   },
+   {
+    "nom": "Burning Cypher: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-cypher"
+   },
+   {
+    "nom": "Buttermilk Comet Retro: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pfister-comet-88"
+   },
+   {
+    "nom": "Camo Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Candyman Scorcher: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ped-scorcher"
+   },
+   {
+    "nom": "Celebration Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Cellerica Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Cellerica Shamal: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-shamal"
+   },
+   {
+    "nom": "Cereza Manana: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-manana-77"
+   },
+   {
+    "nom": "Chameleon Elegy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "Cheshire Rebel: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "karin-rebel-84"
+   },
+   {
+    "nom": "Chrome Street Blazer: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Street Blazer"
+   },
+   {
+    "nom": "Citrus Ganado: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-ganado"
+   },
+   {
+    "nom": "Cold Case L35P: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "lure-predator-l35p"
+   },
+   {
+    "nom": "Invetero Coquette D10 Pursuit",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Cotton Candy Devanity: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-devanity-59"
+   },
+   {
+    "nom": "MTL CR5013",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Decker Police Crake",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Decker Crake",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Crushed Velvet Double-T: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-double-t"
+   },
+   {
+    "nom": "Cuban Hermes: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-hermes-50"
+   },
+   {
+    "nom": "Cultist Nightblade: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-nightblade"
+   },
+   {
+    "nom": "Dante's Vitello: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pegassi-vitello"
+   },
+   {
+    "nom": "Darkling Dominator: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-dominator-asp"
+   },
+   {
+    "nom": "Diamond Jubilee: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-jubilee"
+   },
+   {
+    "nom": "Dirt Rocket Zombie Bobber: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Zombie Bobber"
+   },
+   {
+    "nom": "DIY Chavos: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-chavos-xs"
+   },
+   {
+    "nom": "Dogfight FCR: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-fcr-1000"
+   },
+   {
+    "nom": "Dolce Vita RSX: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "grotti-itali-rsx"
+   },
+   {
+    "nom": "Donk Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Donk Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Donk Verus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-verus"
+   },
+   {
+    "nom": "Dot Matrix Dibnah: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Dibnah"
+   },
+   {
+    "nom": "Dragonfly Volatus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Volatus"
+   },
+   {
+    "nom": "DriveShaft Banshee: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-banshee"
+   },
+   {
+    "nom": "DriveShaft Gauntlet: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-gauntlet-custom-69"
+   },
+   {
+    "nom": "DriveShaft Journey: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "osprey-journey-78"
+   },
+   {
+    "nom": "DriveShaft Sovereign: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "DriveShaft Youga: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-youga-xl-79"
+   },
+   {
+    "nom": "MTL Dump",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Lapwing 300-H",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Emerald Zombie Bobber: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Zombie Bobber"
+   },
+   {
+    "nom": "Emilio's Lectro: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "principe-lectro"
+   },
+   {
+    "nom": "Erotic Journey: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "osprey-journey-78"
+   },
+   {
+    "nom": "Fatstaks Dubsta: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "benefactor-dubsta"
+   },
+   {
+    "nom": "Final Chapter Avarus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "lcc-avarus"
+   },
+   {
+    "nom": "Flamingo Bobcat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "declasse-bobcat-xl-84"
+   },
+   {
+    "nom": "Flipside Enduro: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-enduro"
+   },
+   {
+    "nom": "Flower Child Woodland: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "schyster-woodland-85"
+   },
+   {
+    "nom": "Stanley Furrow TC 2350",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Gator Shack Bison: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-bison-900-95"
+   },
+   {
+    "nom": "Getaway Grouse: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "willard-grouse-92"
+   },
+   {
+    "nom": "Gilded Dubsta: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "benefactor-dubsta"
+   },
+   {
+    "nom": "GILF Windsor: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-windsor-drop"
+   },
+   {
+    "nom": "Glacier Erode: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Erode"
+   },
+   {
+    "nom": "Glamor Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Glitterbomb APOC: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-apoc"
+   },
+   {
+    "nom": "Gold Scarab Windsor: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-windsor-drop"
+   },
+   {
+    "nom": "Gravekeeper Walton: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "declasse-walton-81"
+   },
+   {
+    "nom": "Vapid Guardian TX2",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Hellraiser Avarus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "lcc-avarus"
+   },
+   {
+    "nom": "Rugger Hemming",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Henshaw Rhode: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "rugger-rhode"
+   },
+   {
+    "nom": "Honeycomb Emerus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Emerus"
+   },
+   {
+    "nom": "Hung Carbon RS: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "nagasaki-carbon-rs"
+   },
+   {
+    "nom": "Independence Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Interdimensional Youga: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-youga-74"
+   },
+   {
+    "nom": "Jackals Caracara: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-caracara-4x4"
+   },
+   {
+    "nom": "Jackals Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "KD's SFB 1000: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "SFB 1000"
+   },
+   {
+    "nom": "Kinetic Dominator: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-dominator-asp"
+   },
+   {
+    "nom": "King of Swing Youga: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-youga-74"
+   },
+   {
+    "nom": "Kowaachobee Airboat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "airgator-airboat-09"
+   },
+   {
+    "nom": "Lure Predator L20S",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Lacewing Maverick: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-maverick"
+   },
+   {
+    "nom": "Lipgloss Vitello: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pegassi-vitello"
+   },
+   {
+    "nom": "Love Buggy Outlaw: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "mer-can-outlaw"
+   },
+   {
+    "nom": "Love Fist Shamal: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-shamal"
+   },
+   {
+    "nom": "Lowrider Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Lowrider Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Malibu Zombie Bobber: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Zombie Bobber"
+   },
+   {
+    "nom": "Memorial Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Millionaire BMX: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "tuff-bmx"
+   },
+   {
+    "nom": "Mojito Tempesta: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pegassi-tempesta"
+   },
+   {
+    "nom": "Monster Futo: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "karin-futo-85"
+   },
+   {
+    "nom": "Mosaic Dibnah: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Dibnah"
+   },
+   {
+    "nom": "Muckspreader Bandito: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Bandito '77"
+   },
+   {
+    "nom": "Murica Dominator: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-dominator-asp"
+   },
+   {
+    "nom": "Narcos Cavalcade: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-cavalcade-xl"
+   },
+   {
+    "nom": "Nugget Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Obsidian Sovereign: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Ocean Pearl CB69: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "calder-cb69"
+   },
+   {
+    "nom": "Old Glory Caracara: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-caracara-4x4"
+   },
+   {
+    "nom": "Oxygen Zombie Bobber: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Zombie Bobber"
+   },
+   {
+    "nom": "Pacific Manchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-manchez"
+   },
+   {
+    "nom": "Party Girl Penumbra: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Penumbra"
+   },
+   {
+    "nom": "Partytime Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Peacock Sovereign: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Paul Walker's Penumbra: GTA 6 Car Location & How To Get",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Maibatsu Penumbra",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Peppermint Stanier: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Stanier G2"
+   },
+   {
+    "nom": "Pharaoh Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Declasse Picador '72",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Pink Licorice Astron: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pfister-astron"
+   },
+   {
+    "nom": "Pink Sunset Baller: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Baller"
+   },
+   {
+    "nom": "Pixel Elegy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "Bravado Buffalo Pursuit '19",
+    "classement": "variante d'un modèle présent",
+    "detail": "bravado-buffalo-19"
+   },
+   {
+    "nom": "Bravado Police Buffalo",
+    "classement": "variante d'un modèle présent",
+    "detail": "bravado-buffalo-07"
+   },
+   {
+    "nom": "Bravado Gauntlet Interceptor",
+    "classement": "variante d'un modèle présent",
+    "detail": "bravado-gauntlet-hellfire"
+   },
+   {
+    "nom": "Vapid Police Stanier G2",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Hulls Pontoon",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Pop Art Cypher: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ubermacht-cypher"
+   },
+   {
+    "nom": "Preacher's Moocher: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "willard-moocher-83"
+   },
+   {
+    "nom": "Princess Jubilee: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "buckingham-jubilee"
+   },
+   {
+    "nom": "Punk Putter Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Pussycat Mammatus: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "lapwing-mammatus"
+   },
+   {
+    "nom": "Queen Bee Paragon: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "ascot-paragon"
+   },
+   {
+    "nom": "Rainbow Ripple L20S: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "L20S"
+   },
+   {
+    "nom": "Rampant Stallion: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "classique-stallion-68"
+   },
+   {
+    "nom": "Raul's Coquette Classic: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "invetero-coquette-64"
+   },
+   {
+    "nom": "Red Queen Dubsta: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "benefactor-dubsta"
+   },
+   {
+    "nom": "Revenant Gauntlet: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "bravado-gauntlet-custom-69"
+   },
+   {
+    "nom": "Revolutionary Azure: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Azure"
+   },
+   {
+    "nom": "Rocket Slamvan: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-slamvan-56"
+   },
+   {
+    "nom": "Royal Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Sal's Chino: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dundreary-chino-65"
+   },
+   {
+    "nom": "Sandblasted Cliffhanger: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "western-cliffhanger"
+   },
+   {
+    "nom": "Seafoam Picador: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Picador '72"
+   },
+   {
+    "nom": "Seashell Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "She's All That Blista: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "dinka-blista-85"
+   },
+   {
+    "nom": "Shining Sea Squalo: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "shitzu-squalo"
+   },
+   {
+    "nom": "Silver Bullet Mallard: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Mallard"
+   },
+   {
+    "nom": "Smokescreen Carbon RS: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "nagasaki-carbon-rs"
+   },
+   {
+    "nom": "Spec Ops Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Splattered Vitello: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "pegassi-vitello"
+   },
+   {
+    "nom": "Springtime Sungrazer: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "sirius-sungrazer-61"
+   },
+   {
+    "nom": "Status RSX: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "grotti-itali-rsx"
+   },
+   {
+    "nom": "Sunrise Emperor: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "albany-emperor-85"
+   },
+   {
+    "nom": "Sunset Sanchez: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Swampy Sal's Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Sweet Land Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Tactical Caddy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Tap-Tap Walton: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "declasse-walton-81"
+   },
+   {
+    "nom": "HVY TH42 Telehandler",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Thicc Esskey: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "principe-esskey"
+   },
+   {
+    "nom": "Thirsty Grouse: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "willard-grouse-92"
+   },
+   {
+    "nom": "Tormentor Street Blazer: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Street Blazer"
+   },
+   {
+    "nom": "Trash Rebel: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "karin-rebel-84"
+   },
+   {
+    "nom": "Trippin' Picador: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle absent",
+    "detail": "Picador '72"
+   },
+   {
+    "nom": "Venturas BLVD Elegy '90: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "Karin Vivanite Taxi",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Will O' The Wisp Airboat: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "airgator-airboat-09"
+   },
+   {
+    "nom": "Wyman's Dominator Buggy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "vapid-dominator-buggy"
+   },
+   {
+    "nom": "Yago's Elegy: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "Yesteryear Boomazoom: GTA 6 Standout Location & How To Get",
+    "classement": "version unique d'un modèle présent",
+    "detail": "maibatsu-boomazoom"
+   }
+  ],
+  "GTA Wiki": [
+   {
+    "nom": "015A",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "500",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "declasse-yosemite-1500"
+   },
+   {
+    "nom": "5804CP",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "700 GT",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "AML 205",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "AML C2",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Airboat 09 (police)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "airgator-airboat-09"
+   },
+   {
+    "nom": "Allander (taxi)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "karin-allander"
+   },
+   {
+    "nom": "Ambulance (truck)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "interstate-ambulance"
+   },
+   {
+    "nom": "Aphid",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Azure",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Bagga",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Baller",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "gallivanter-baller-ii"
+   },
+   {
+    "nom": "Bison 900 (monster truck)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-bison-900-95-lifted"
+   },
+   {
+    "nom": "Bison 900 (police)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-bison-900-95-lifted"
+   },
+   {
+    "nom": "Blast",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "swamp-blaster"
+   },
+   {
+    "nom": "Blast (police)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "swamp-blaster"
+   },
+   {
+    "nom": "Blista Compact",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Boat Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Boat Trailer (3-axle)",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Bobcat 500",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Box Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Brigade",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Buffalo",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-buffalo-07"
+   },
+   {
+    "nom": "Buffalo STX",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-buffalo-19"
+   },
+   {
+    "nom": "Buffalo STX Pursuit",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-buffalo-07"
+   },
+   {
+    "nom": "Caddy (K102)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-caddy-82"
+   },
+   {
+    "nom": "Cheetah Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "grotti-cheetah-95"
+   },
+   {
+    "nom": "Comet Retro Custom",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "pfister-comet-88"
+   },
+   {
+    "nom": "Como (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "dingus-como"
+   },
+   {
+    "nom": "Coquette Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "invetero-coquette-64"
+   },
+   {
+    "nom": "Coquette D10 Pursuit",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "CR5013",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Crake",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Crake (police)",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Cruiser (bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Cutter Predator",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "DH-7 Iron Mule",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Delmar",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Dibnah",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Dinghy",
+    "classement": "synonyme (renommé Como dans GTA VI)",
+    "detail": "dingus-como"
+   },
+   {
+    "nom": "Dock Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Dozer",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "hvy-bulldozer"
+   },
+   {
+    "nom": "Dump",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Duster",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-company-duster"
+   },
+   {
+    "nom": "Duster 300-H",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Elegy Retro Custom",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "Emerus",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "progen-emerus-royal-ruby"
+   },
+   {
+    "nom": "Erode",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Faction",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "willard-faction-custom-donk"
+   },
+   {
+    "nom": "Fan-E",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Flatbed Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Flatdeck",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Forklift",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "hvy-lifta"
+   },
+   {
+    "nom": "Fortune (boat)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Freight Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Freight Train (boxcar)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "freight-train"
+   },
+   {
+    "nom": "Furrow TC2350",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Garda",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Gauntlet Classic Custom",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Gauntlet Interceptor",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-gauntlet-hellfire"
+   },
+   {
+    "nom": "Guardian TX2",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Hemming",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Ilayda",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Impaler",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "declasse-impaler-20"
+   },
+   {
+    "nom": "Impaler LX",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "declasse-impaler-80"
+   },
+   {
+    "nom": "Infernus Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "pegassi-infernus"
+   },
+   {
+    "nom": "Journey II",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Kayak",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "kayak-crest"
+   },
+   {
+    "nom": "Kit Car",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "L20S",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "L35P",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "lure-predator-l35p"
+   },
+   {
+    "nom": "La Mano de la Suerte",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "MB2-10",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Mallard",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mallard-flammes"
+   },
+   {
+    "nom": "Narcosub",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Nepa",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Outlaw",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mer-can-outlaw"
+   },
+   {
+    "nom": "Patriot Mil-Spec",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mammoth-patriot-92"
+   },
+   {
+    "nom": "Penumbra",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-penumbra-shirley"
+   },
+   {
+    "nom": "Phoenix",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "imponte-phoenix-bloodbath"
+   },
+   {
+    "nom": "Police Bike",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Police Maverick (civilian)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "buckingham-police-maverick"
+   },
+   {
+    "nom": "Pontoon",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Reef Clipper II",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Rhino",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "hauners-rhino-tank"
+   },
+   {
+    "nom": "Riata",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-riata-classic"
+   },
+   {
+    "nom": "Riata (1970)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-riata-classic"
+   },
+   {
+    "nom": "Ripley",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "S23 CCS",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "SFB 1000",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Sandking XT (monster truck)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-sandking-xt"
+   },
+   {
+    "nom": "Schutzen",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Sea Enchantress",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Seacab",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Seashark",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "seashark-hydroblast"
+   },
+   {
+    "nom": "Securicar",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "interstate-stockade-99"
+   },
+   {
+    "nom": "Sentinel Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "ubermacht-sentinel-85"
+   },
+   {
+    "nom": "Sovereign",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Stanier",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-stanier-98"
+   },
+   {
+    "nom": "Stanier (1955)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-stanier-98"
+   },
+   {
+    "nom": "Stanier G2",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Stanier G2 (police)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Stanier G2 (taxi)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Static Planes",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Stockade (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "interstate-stockade-99"
+   },
+   {
+    "nom": "TH42 Telehandler",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "TR5000",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Taco Van",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Tanker",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Tao (boat)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "nagasaki-tao"
+   },
+   {
+    "nom": "The Bouncer",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Thicc Herbie",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Torlan",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI Dodge Dakota-inspired pickup truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI Lürssen 73m Coral Ocean-inspired yacht",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI bike trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI boat trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI car trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI jet ski trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI passenger stair trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI rally trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI sailing yacht",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed GTA VI utility trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Valkyrie (police)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "buckingham-valkyrie"
+   },
+   {
+    "nom": "Verus (lifeguard)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "dinka-verus"
+   },
+   {
+    "nom": "Vice City Air Mule Train",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "freight-train"
+   },
+   {
+    "nom": "Vice City Metro Mule Train",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "freight-train"
+   },
+   {
+    "nom": "Vice City Metrotrain",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Virgo Classic",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vivanite (taxi)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "karin-vivanite"
+   },
+   {
+    "nom": "Volatus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-009"
+   },
+   {
+    "nom": "Walton L35",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "declasse-walton-81"
+   },
+   {
+    "nom": "Wheelchair",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Youga Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-youga"
+   },
+   {
+    "nom": "Zion Cabrio",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "ubermacht-apoc"
+   },
+   {
+    "nom": "Zombie Bobber",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Zorrusso",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "granforma-zorrusso"
+   }
+  ],
+  "GTA6 Intel": [
+   {
+    "nom": "MTL Dump",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Brute Rental Shuttle Bus",
+    "classement": "variante d'un modèle présent",
+    "detail": "declasse-burrito-98"
+   },
+   {
+    "nom": "Unnamed Bavaria SR33-style boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Frauscher 1017 GT-style boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed International 4700-style truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Vapid cargo van (E-Series style)",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed jet ski trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Boat Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "HVY Ripley",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Lure Predator L20S",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Karin Allander Taxi",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Tulip M-100 Donk",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Metrorail train",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Buffalo '19 Pursuit",
+    "classement": "variante d'un modèle absent",
+    "detail": "Bravado Buffalo STX"
+   },
+   {
+    "nom": "Lapwing Duster 300-H",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vice City Metro Mule",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Unnamed Nagasaki Carbon RS stock motorcycle",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed car trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Lürssen Coral Ocean-style superyacht",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed dive boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Brute Tanker trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Impaler '80 Donk",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Dodge Dakota-style convertible pickup",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Ford F-Series-style pickup",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Bombora S23 CCS",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Unnamed VCIA airport train",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Buckingham civilian helicopter",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed De Hoop Brion-style barge",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Progen Emerus",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Azimut 85-style yacht",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Audi Q7-style SUV",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Freight Train (tanker car)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "freight-train"
+   },
+   {
+    "nom": "Unnamed baggage trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Flatbed Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed International S-1700-style truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Mercedes-Benz CLE-style convertible",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Suzuki GSX-R1000-style sports bike",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Del Perro electric bike",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed self-propelled barge",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Dinka Verus Lifeguard",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed RB-S II-style coast guard boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Kellison J4-style sports car",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Eurocopter EC135-style police helicopter",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Buster",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Imponte Phoenix '77",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Maibatsu excavator",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Volatus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-009"
+   },
+   {
+    "nom": "Unnamed Freightliner M2-style truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Bobcat 500 '55",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Amloco (GE Genesis)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "amloco"
+   },
+   {
+    "nom": "Brute Tipper",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "brute-tipper-6-wheels"
+   },
+   {
+    "nom": "Unnamed RB-S-style patrol boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier G2 (donk)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Picador '72",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "BTN Delmar",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Maibatsu Penumbra",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Reclaimer '70s",
+    "classement": "variante d'un modèle présent",
+    "detail": "vapid-reclaimer"
+   },
+   {
+    "nom": "Unnamed twinjet",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Dock Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Ubermacht Sentinel Classic Cabrio",
+    "classement": "variante d'un modèle absent",
+    "detail": "Übermacht Sentinel Classic"
+   },
+   {
+    "nom": "Unnamed International S-Series-style semi truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Speedophile Seashark (2nd generation)",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Unnamed passenger stair trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Airgator fanboat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Airgator Airboat Police",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "airgator-airboat-09"
+   },
+   {
+    "nom": "Unnamed Ford F-Series-style flatbed truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed twin-axle boat trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Viewliner-style railroad car",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed utility trailer",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Box Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Pegassi Faggio",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed classic car",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed telehandler",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Azimut Atlantis 45-style yacht",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Ford F-Series-style medium-duty truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Boomazoom (Mobility Scooter)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-boomazoom"
+   },
+   {
+    "nom": "Übermacht Zion",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Ford F-Series-style tow truck",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed shrimp boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Brute excavator",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham DH-7 Iron Mule",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Skater 388-style powerboat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Lapwing Mallard",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Guardian",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Nagasaki Buzzard",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Dingus",
+    "classement": "variante d'un modèle absent",
+    "detail": "Know any of these? Suggest an edit Specs Seats"
+   },
+   {
+    "nom": "Shift-E Fan-E",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier G2",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Nagasaki boat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Montagne Police Unmarked",
+    "classement": "variante d'un modèle présent",
+    "detail": "vapid-police-montagne"
+   },
+   {
+    "nom": "Freight Trailer",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Unnamed Tethered Aerostat Radar System-style aerostat",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   }
+  ],
+  "gta6cars (gta6allcars)": [
+   {
+    "nom": "Declasse Impaler",
+    "classement": "synonyme ou nomenclature différente",
+    "detail": "declasse-impaler-80"
+   },
+   {
+    "nom": "Speeder 700 GT",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Guardian TX2",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Walton L35 Stock",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Bison 900 (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "bravado-bison-900-95"
+   },
+   {
+    "nom": "Speedophile Seashark (second generation)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Pegassi Faggio",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Rugger Hemming",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Shift-E Fan-E",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Lure Predator L20S",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Valkyrie (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "buckingham-valkyrie"
+   },
+   {
+    "nom": "Bravado Buffalo STX",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Reynolds Kit Car",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Benefactor Schutzen",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Nagasaki Outlaw",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "mer-can-outlaw"
+   },
+   {
+    "nom": "La Mano de la Suerte",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Impaler LX",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "HVY - GTA IV & GTA V Biff",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Endurex Aerobike",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Inflatable Flamingo",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Narcosub",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Creado",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Western Company Mallard",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Liberty City Cycles Avarus",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Chino Custom",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Decker Crake (police)",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Jobuilt,Hauners P-996 LAZER",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Blade 500",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier",
+    "classement": "synonyme ou nomenclature différente",
+    "detail": "vapid-stanier-55"
+   },
+   {
+    "nom": "Ilayda",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Grotti Cheetah Classic",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Karin Allander (taxi)",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Gauntlet Interceptor",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Sirius",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Western Motorcycle Company Police Bike",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Bottcher 015A",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Cargobob",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Buffalo (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "bravado-buffalo-19"
+   },
+   {
+    "nom": "Nagasaki Dinghy",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "dingus-como"
+   },
+   {
+    "nom": "Dingus Nepa",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Dinka Verus (lifeguard)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "dinka-verus"
+   },
+   {
+    "nom": "Western Sovereign",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier G2",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Leonida Aerostat",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Pegassi Infernus Classic",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Lure Predator S23",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Decker Crake",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Police Maverick (civilian)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "buckingham-police-maverick"
+   },
+   {
+    "nom": "Bombora",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Ubermacht Zion",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Speedophile Seashark",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-134"
+   },
+   {
+    "nom": "Metrotrain",
+    "classement": "décor, remorque ou véhicule non nommé",
+    "detail": null
+   },
+   {
+    "nom": "Airgator Airboats Airboat 09 (police)",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Pfister Comet Retro Custom",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Maverick (air ambulance)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "buckingham-maverick"
+   },
+   {
+    "nom": "Bravado Youga Classic",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Dingus Como (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "dingus-como"
+   },
+   {
+    "nom": "Zirconium Journey II",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Riata",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Obey Wheelchair",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Police Cruiser (interceptor)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "bravado-police-cruiser-buffalo"
+   },
+   {
+    "nom": "Brute Taco Van",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "AmLoco AML C2",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Calder Dibnah",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "MTL CR5013",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Western Motorcycle Company Nightblade",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "western-nightblade"
+   },
+   {
+    "nom": "Delmar",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Progen Emerus",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Lure Predator Cutter Predator",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Dingus Garda",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Stanley Furrow TC2350",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Bison (second generation)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Annis Elegy Retro Custom",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Taxi",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Interstate Ambulance (truck)",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Maibatsu Penumbra",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Willard Faction",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Rugger Fortune",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Mammoth Patriot Mil-Spec",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Nagasaki Buzzard",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "BTN Delmar",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Imponte Phoenix",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-099"
+   },
+   {
+    "nom": "The Bouncer",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Gauntlet Classic Custom",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Sandking XT (monster truck)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Impaler SZ Cruiser",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Hulls Sea Enchantress",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Mammoth Streamer 216-C",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Hulls Seacab",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Maibatsu Sanchez (livery)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Bravado Buffalo",
+    "classement": "synonyme ou nomenclature différente",
+    "detail": "bravado-buffalo-19"
+   },
+   {
+    "nom": "Jobuilt MB2-10",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "HVY Ripley",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Race Bike",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "endurex-race-bike"
+   },
+   {
+    "nom": "Benefactor Schafter LWB",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Albany Primo Custom",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Brute 5804CP",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Western Motorcycle Company Cliffhanger",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "western-cliffhanger"
+   },
+   {
+    "nom": "Declasse Sheriff SUV",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "HVY TH42 Telehandler",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "XTRX TR5000",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Western Company Duster 300-H",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier G2 (taxi)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "HVY Dump",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Karin Vivanite (taxi)",
+    "classement": "déjà inventorié le 11/12 (variantes_officielles)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Buffalo STX Pursuit",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Dundreary Virgo Classic",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Gallivanter Baller",
+    "classement": "déjà inventorié le 11/12 (a_verifier)",
+    "detail": null
+   },
+   {
+    "nom": "Vapid Stanier G2 (police)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Brute Rental Shuttle Bus",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Calder Torlan",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Nagasaki SFB 1000",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Nagasaki Caddy (K102)",
+    "classement": "non vu dans GTA VI (liste dérivée, retour supposé)",
+    "detail": null
+   },
+   {
+    "nom": "Ubermacht Zion Cabrio",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Hulls Flatdeck",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Reef Clipper II",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Dinka Blista Compact",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Del Perro Erode",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Western Motorcycle Company Zombie Bobber",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Hauners Brigade",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Bison 900 (monster truck)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Buckingham Volatus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-009"
+   },
+   {
+    "nom": "AmLoco AML 205",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Interstate Stockade (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "interstate-stockade-99"
+   },
+   {
+    "nom": "Bagga",
+    "classement": "déjà inventorié le 11/12 (decoratifs)",
+    "detail": null
+   },
+   {
+    "nom": "Hulls Pontoon",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Declasse Bobcat 500",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Bravado Aphid",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Mer-Can Blast (police)",
+    "classement": "variante de service d'un modèle présent",
+    "detail": "mer-can-blast"
+   },
+   {
+    "nom": "Inflatable Tow Ring",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Invetero Coquette Classic",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   }
+  ],
+  "GTASide": [
+   {
+    "nom": "Blista Compact",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Penumbra",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-penumbra-shirley"
+   },
+   {
+    "nom": "'77 Phoenix",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "'72 Picador",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Comet S2",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "pfister-comet-s2"
+   },
+   {
+    "nom": "Emerus",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "progen-emerus-royal-ruby"
+   },
+   {
+    "nom": "Zorrusso",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "granforma-zorrusso"
+   },
+   {
+    "nom": "Chavos",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Impaler",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "declasse-impaler-20"
+   },
+   {
+    "nom": "Stanier",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-stanier-98"
+   },
+   {
+    "nom": "Baller",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "gallivanter-baller-ii"
+   },
+   {
+    "nom": "Riata",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-riata-classic"
+   },
+   {
+    "nom": "Blast",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "swamp-blaster"
+   },
+   {
+    "nom": "Outlaw",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mer-can-outlaw"
+   },
+   {
+    "nom": "Youga Classic",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "bravado-youga"
+   },
+   {
+    "nom": "Aphid",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Fan-E",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "SFB 1000",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Sovereign",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Zombie Bobber",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Dinghy",
+    "classement": "synonyme (renommé Como dans GTA VI)",
+    "detail": "dingus-como"
+   },
+   {
+    "nom": "Kayak",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "kayak-crest"
+   },
+   {
+    "nom": "S23 CCS",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Seashark",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "seashark-hydroblast"
+   },
+   {
+    "nom": "Buzzard",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Duster",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-company-duster"
+   },
+   {
+    "nom": "Mallard",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mallard-flammes"
+   },
+   {
+    "nom": "Brigade",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Furrow TC 2350",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Guardian TX2",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "MB2-10",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Taxi",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Grotti's mid-nineties sports car",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "in white with a red stripe; its shape recalls the Ferrari Testarossa",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "a match Rockstar has not confirmed",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "unlocked for the later part of the story",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Vintage Vice City Pack",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "pre-order bonus",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "with a garage by Ocean Beach",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "A '67 muscle car lifted on mud tyres with roof lights; its body recalls a first-generation Ford Mustang",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "a match Rockstar has not confirmed",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "stored at the Paradise Garage in Watson Bay",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Jason's low-riding pickup",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "yellow with a red racing stripe and a 434ci hood scoop",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Jason's safehouse vehicle",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "A single orange sit-in kayak",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Crest being a new in-game brand",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Jason's safehouse vehicle",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "A cabin cruiser in a pink and blue gradient",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "bigger than GTA V's Squalo speedboat",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "docked at Washington Beach with a weapons crate on board",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "One-Eyed Willie's Mod Shop",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Lake Leonida",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Rideout Customs",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "A turquoise Sirius coupe",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a beige Riata off-roader",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a red '36' sports racer",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a green classic and a stars-and-stripes Deviant",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Wyman's car collection commission",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Ultimate Edition",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "The Grassrivers' vehicle",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "seen in two official screenshots with hunters and alligators",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Named in the game's own cheat menu",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "since launch",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "The 21 vehicles listed above",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "from the Maibatsu Boomazoom to the Western Zombie Bobber",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Principe Alvino",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Canis off-roader",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Albany hi-riser",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Sirius",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Riata",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-riata-classic"
+   },
+   {
+    "nom": "Police cruisers and SUVs",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "a news helicopter",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a seaplane",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "jet skis",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "party boats",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a yacht",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "dirt bikes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "ATVs",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "lifted trucks",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "a mobility scooter",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "lowriders",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Scans a car: locked or not",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "alarm",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "tracker",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "resale value at a Pay 'n' Spray or a specialty fence",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "cost to register it",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Register it and store it in a garage with limited space",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "or it disappears",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   }
+  ],
+  "Game8 (listes partielles)": [
+   {
+    "nom": "'72 Cliffhanger (Dirt Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "'72 Enduro (Dirt Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "'74 Vamos (Muscle Car)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "'78 Tulip M-100 (Muscle Car)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "declasse-tulip-m-100-78"
+   },
+   {
+    "nom": "'85 Sentinel (Sports Car)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "ubermacht-sentinel-85"
+   },
+   {
+    "nom": "'90 Elegy (Coupe)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "annis-elegy-90"
+   },
+   {
+    "nom": "'93 Arcturus (Coupe)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "dundreary-arcturus-93"
+   },
+   {
+    "nom": "'97 Penumbra FF (Coupe)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "maibatsu-penumbra-ff"
+   },
+   {
+    "nom": "'98 Feroci (Sedan)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "karin-feroci-98"
+   },
+   {
+    "nom": "100% Completion Guide",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "1010 Mural Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "All Cocaine Flamingos Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "All Radio Songs",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Alvino V1 (Superbike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "principe-alvino-v1"
+   },
+   {
+    "nom": "Animals",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Are There Difficulty Settings?",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Avarus (Chopper)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "lcc-avarus"
+   },
+   {
+    "nom": "Banks",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Battler Picador (Muscle)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-170"
+   },
+   {
+    "nom": "Beach Candy Bobcat",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-061"
+   },
+   {
+    "nom": "Bikes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Black Moth Kamacho (SUV)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Black Widow Emerus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-296"
+   },
+   {
+    "nom": "Blast",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "swamp-blaster"
+   },
+   {
+    "nom": "Blinged Up",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Blood Fever Sovereign",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-211"
+   },
+   {
+    "nom": "Blood Fever Sovereign (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-211"
+   },
+   {
+    "nom": "Booty FCR 1000 (Sport Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Bourbon Windsor (Coupe)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-040"
+   },
+   {
+    "nom": "Burnished Alvino",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-242"
+   },
+   {
+    "nom": "Burnished Alvino (Superbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Caliente Picador",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-065"
+   },
+   {
+    "nom": "Car Wash Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Carbon RS (Superbike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "nagasaki-carbon-rs"
+   },
+   {
+    "nom": "Characters",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Charred Toros (SUV)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-041"
+   },
+   {
+    "nom": "Cheats",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Clothes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Cold Case L35P",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-285"
+   },
+   {
+    "nom": "Comet S2",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "pfister-comet-s2"
+   },
+   {
+    "nom": "Copperheads Gauntlet",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-026"
+   },
+   {
+    "nom": "Coupes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Cultivator Sandking",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-060"
+   },
+   {
+    "nom": "Cultivator Sandking (Pickup)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-060"
+   },
+   {
+    "nom": "D7700 Guardian TX2 Rubble",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Devil's Rope Gauntlet",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-027"
+   },
+   {
+    "nom": "Dolce Vita RSX",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-224"
+   },
+   {
+    "nom": "Donks",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Double-T (Superbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "DriveShaft Famous",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Driveshaft Gauntlet (Muscle)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-156"
+   },
+   {
+    "nom": "Driveshaft Sovereign",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-237"
+   },
+   {
+    "nom": "Driveshaft Sovereign (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-237"
+   },
+   {
+    "nom": "Emerus",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "progen-emerus-royal-ruby"
+   },
+   {
+    "nom": "Emilio's Lectro (Sportsbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Endings",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Esskey (Sports Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "FCR 1000 (Sports Bike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "ubermacht-fcr-1000"
+   },
+   {
+    "nom": "FR36 (Coupe)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "fathom-fr36"
+   },
+   {
+    "nom": "Garage Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Gas Station Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Gator Shack Bison (Pickup)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-108"
+   },
+   {
+    "nom": "Guardian TX2",
+    "classement": "déjà inventorié le 11/12 (nouveaux_modeles)",
+    "detail": null
+   },
+   {
+    "nom": "Hair Salons",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Helicopter Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Highwayman Sanchez (Dirt Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Honeycomb Emerus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-235"
+   },
+   {
+    "nom": "Hung Carbon RS (Superbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Illegal Operations",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Interactive Map",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Is There New Game Plus?",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Jet Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "KD's SFB 1000",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": null
+   },
+   {
+    "nom": "KD's SFB 1000 (Sportsbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Law and Order",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Lectro (Sports Bike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "principe-lectro"
+   },
+   {
+    "nom": "Magma Cliffhanger (Dirtbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Makeup",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Manchez (Dirt Bike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-manchez"
+   },
+   {
+    "nom": "Meditation Spots",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Midnight Sun Avarus (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-075"
+   },
+   {
+    "nom": "Military",
+    "classement": "variante de service, modèle absent",
+    "detail": null
+   },
+   {
+    "nom": "Mod Shop Specialists",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Monarch Avarus (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-030"
+   },
+   {
+    "nom": "Monster Futo (Coupe)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-305"
+   },
+   {
+    "nom": "Moses' Sultan (Sport)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-200"
+   },
+   {
+    "nom": "Nightblade (Chopper)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "western-nightblade"
+   },
+   {
+    "nom": "Nightlight Schafter (Sedan)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Outlaw",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "mer-can-outlaw"
+   },
+   {
+    "nom": "PMP 700 (Sedan)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "schyster-pmp-700"
+   },
+   {
+    "nom": "Pacific Manchez (Dirtbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Peacock Sovereign (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-100"
+   },
+   {
+    "nom": "Pharaoh Sanchez (Dirtbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Pickups",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Pubsta",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Purple Drank Emerus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-051"
+   },
+   {
+    "nom": "Purple Drank Emerus (Super)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-051"
+   },
+   {
+    "nom": "Race Bikes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Randy’s Wishlist",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Rare Cars Without Trackers",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Red Hot Hustler (Coupe)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-056"
+   },
+   {
+    "nom": "Review",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Riata",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "vapid-riata-classic"
+   },
+   {
+    "nom": "Ripped and Shredded",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Royal Ruby Emerus",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "progen-emerus-royal-ruby"
+   },
+   {
+    "nom": "Royal Ruby Emerus (Super)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "progen-emerus-royal-ruby"
+   },
+   {
+    "nom": "Royal Sanchez (Dirtbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "SFB 1000",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "SFB 1000 (Sports Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Safe Codes",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Sal's Chino (Muscle)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-203"
+   },
+   {
+    "nom": "Sanchez (Dirt Bike)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "maibatsu-sanchez"
+   },
+   {
+    "nom": "Search",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Searing Zombie Bobber",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-033"
+   },
+   {
+    "nom": "Searing Zombie Bobber (Chopper)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-033"
+   },
+   {
+    "nom": "Seaspray Emerus",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-130"
+   },
+   {
+    "nom": "Shooting Range Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Sovereign 107 (Chopper)",
+    "classement": "déjà présent (rapprochement manqué : même nom)",
+    "detail": "western-sovereign-107"
+   },
+   {
+    "nom": "Standout Vehicles",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Standouts",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Stanier G2 (Sedan)",
+    "classement": "déjà inventorié le 11/12 (gta_wiki_seul)",
+    "detail": null
+   },
+   {
+    "nom": "Strip Club Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Sunset Sanchez (Dirt Bike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Supercars",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Swamp Style",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Tattoo Parlors",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Tattoo Shops",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Throwback",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Tow Truck Locations",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Tropical Manchez (Dirtbike)",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Trucks",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Tsunami Zorrusso",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-068"
+   },
+   {
+    "nom": "Turbo Ruiner (Muscle)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-098"
+   },
+   {
+    "nom": "Twinstripe Vigero",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-088"
+   },
+   {
+    "nom": "Ultra-Luxe",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Underwater Discoveries",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Vivanite (Van)",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "karin-vivanite"
+   },
+   {
+    "nom": "Weapons and Guns",
+    "classement": "modèle candidat à vérifier",
+    "detail": null
+   },
+   {
+    "nom": "Yesteryear Boomazoom (Scooter)",
+    "classement": "version unique (exemplaire nommé)",
+    "detail": "o-standout-vehicle-122"
+   },
+   {
+    "nom": "Zoo Location",
+    "classement": "bruit d'analyse (pas un véhicule)",
+    "detail": null
+   },
+   {
+    "nom": "Zorrusso",
+    "classement": "nomenclature différente (correspondance GTA Wiki → fiche)",
+    "detail": "granforma-zorrusso"
+   }
+  ]
+ }
+}

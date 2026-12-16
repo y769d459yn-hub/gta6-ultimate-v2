@@ -1,0 +1,21 @@
+{
+ "_note": "Champs de contenu admin remplacés par la version du dépôt (accord du propriétaire du 11/12/2026). La version admin reste prioritaire dès que le champ est modifié depuis l’administration (empreinte différente de celle enregistrée ici). Titre, description, H1 et URL restent ceux de l’administration. Sauvegarde : rapports/admin-sauvegarde/contenu-admin-2026-12-11.json.",
+ "dossiers": {
+  "codes-coffres": {
+   "autorise": "2026-12-11",
+   "champs": {
+    "sections": "d01ea61b467c5fba",
+    "faq": "7144c603837c8f68"
+   }
+  }
+ },
+ "glitchs": {
+  "argent-infini-grange-rouge": {
+   "autorise": "2026-12-13 (à valider dans la PR)",
+   "champs": {
+    "historique": "139d86f153439997",
+    "verifieLe": "3499899299887758"
+   }
+  }
+ }
+}

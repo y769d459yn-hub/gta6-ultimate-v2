@@ -1,0 +1,953 @@
+{
+ "date": "2026-12-11",
+ "source": "GTABase (une source reconnue, règle du 11/12)",
+ "note": "données préparées, non publiées (gel SEO : ajout de texte en série suspendu jusqu au 24/12)",
+ "fiches": {
+  "pfister-astron": {
+   "gtabase": "astron",
+   "nom_gtabase": "Pfister Astron",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2020",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Porsche Macan",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "bravado-banshee": {
+   "gtabase": "banshee",
+   "nom_gtabase": "Bravado Banshee",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2002",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Dodge Viper",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "interstate-benson-97": {
+   "gtabase": "benson",
+   "nom_gtabase": "Interstate Benson '97",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1997",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "International 4700 Delivery Truck Chassis",
+    "Vehicle Class": "Commercial"
+   }
+  },
+  "bravado-bison": {
+   "gtabase": "bison",
+   "nom_gtabase": "Bravado Bison",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2004",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Dodge Ram Quad Cab (4th Gen)",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "nagasaki-blazer": {
+   "gtabase": "blazer",
+   "nom_gtabase": "Nagasaki Street Blazer",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2017",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Dirt Bike (Dirt Merchants)",
+    "Based on (Real Life)": "Yamaha YFZ450",
+    "Vehicle Class": "Motorcycles"
+   }
+  },
+  "blimp": {
+   "gtabase": "blimp",
+   "nom_gtabase": "Blimp",
+   "champs": {
+    "Seats": "4",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Goodyear Aerospace GZ-20",
+    "Vehicle Class": "Planes"
+   }
+  },
+  "dinka-blista-85": {
+   "gtabase": "blista-compact",
+   "nom_gtabase": "Dinka Blista '85",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1985",
+    "Drive Train": "FWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Honda CRX 1st Gen",
+    "Vehicle Class": "Coupes"
+   }
+  },
+  "declasse-bobcat-xl-84": {
+   "gtabase": "bobcat-xl",
+   "nom_gtabase": "Declasse Bobcat XL '84",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1984",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Sell Value": "$900 – $5,100",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Third generation Chevrolet C/K",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "brute-boxville": {
+   "gtabase": "boxville",
+   "nom_gtabase": "Brute Boxville",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2004",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Sell Value": "$950 – $5,200",
+    "Based on (Real Life)": "GMC Step Van",
+    "Vehicle Class": "Vans"
+   }
+  },
+  "albany-buccaneer-65": {
+   "gtabase": "buccaneer",
+   "nom_gtabase": "Albany Buccaneer '65",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1965",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "Ford Fairlane, Buick Riviera",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "bravado-buffalo-19": {
+   "gtabase": "buffalo-stx",
+   "nom_gtabase": "Bravado Buffalo '19",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2019",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "2015 Dodge Charger",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "bravado-buffalo-07": {
+   "gtabase": "buffalo",
+   "nom_gtabase": "Bravado Buffalo '07",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2007",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Dodge Charger",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "declasse-burrito-98": {
+   "gtabase": "burrito",
+   "nom_gtabase": "Declasse Burrito '98",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1998",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Based on (Real Life)": "1996-2002 Chevrolet Express",
+    "Vehicle Class": "Vans"
+   }
+  },
+  "vapid-caracara-4x4": {
+   "gtabase": "caracara-4x4",
+   "nom_gtabase": "Vapid Caracara 4x4",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2017",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "2nd gen Ford F-150 Raptor (P552)",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "grotti-carbonizzare": {
+   "gtabase": "carbonizzare",
+   "nom_gtabase": "Grotti Carbonizzare",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2010",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "V12 Zagato rear, Nissan GT-R, Ferrari 458 Italia, Ferrari 612 Scagliëtti",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "dundreary-chino-65": {
+   "gtabase": "chino",
+   "nom_gtabase": "Dundreary Chino '65",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1965",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Lowriders (Lowballers Customs)",
+    "Based on (Real Life)": "1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s)",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "pfister-comet-88": {
+   "gtabase": "comet-retro-custom",
+   "nom_gtabase": "Pfister Comet '88",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1988",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Sell Value": "$7,300 – $24,000",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Porsche 911 Turbo (930)",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "karin-contender": {
+   "gtabase": "contender",
+   "nom_gtabase": "Karin Contender",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2014",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Toyota Tunder Devolro Diablo, Ford Raptor, Ford F-150",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "invetero-coquette-d10": {
+   "gtabase": "coquette-d10",
+   "nom_gtabase": "Invetero Coquette D10",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2020",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Chevrolet Corvette C8",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "ubermacht-cypher": {
+   "gtabase": "cypher",
+   "nom_gtabase": "Übermacht Cypher",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2020",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+    "Vehicle Class": "Coupes"
+   }
+  },
+  "whiffler-dashound": {
+   "gtabase": "dashound",
+   "nom_gtabase": "Whiffler Dashound",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2001",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "MCI Renaissance E series bus, Greyhound Lines",
+    "Vehicle Class": "Service"
+   }
+  },
+  "vapid-dominator-asp": {
+   "gtabase": "dominator-asp",
+   "nom_gtabase": "Vapid Dominator ASP",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2000",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "Ford Mustang SVT Cobra R (New Edge)",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "vapid-dominator": {
+   "gtabase": "dominator",
+   "nom_gtabase": "Vapid Dominator",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2005",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "Ford Mustang",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "dinka-double-t": {
+   "gtabase": "double-t",
+   "nom_gtabase": "Dinka Double-T",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2003",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Sports Bike (Two Wheel Fury)",
+    "Based on (Real Life)": "Honda CBR",
+    "Vehicle Class": "Motorcycles"
+   }
+  },
+  "benefactor-dubsta": {
+   "gtabase": "dubsta",
+   "nom_gtabase": "Benefactor Dubsta",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2007",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Mercedes-Benz G-Class",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "annis-elegy-90": {
+   "gtabase": "elegy-retro-custom",
+   "nom_gtabase": "Annis Elegy '90",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1990",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Nissan Skyline GT-R",
+    "Vehicle Class": "Coupes"
+   }
+  },
+  "albany-emperor-85": {
+   "gtabase": "emperor",
+   "nom_gtabase": "Albany Emperor '85",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "1985",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Lowriders (Lowballers Customs)",
+    "Based on (Real Life)": "1977-1980 Cadillac Sedan de Ville (5th Gen) and 1986–1990 Cadillac Brougham",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "principe-esskey": {
+   "gtabase": "esskey",
+   "nom_gtabase": "Principe Esskey",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2019",
+    "Drive Train": "RWD",
+    "Can Be Registered": "Yes",
+    "Based on (Real Life)": "Ducati Scrambler",
+    "Vehicle Class": "Motorcycles"
+   }
+  },
+  "karin-feroci-98": {
+   "gtabase": "feroci",
+   "nom_gtabase": "Karin Feroci '98",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "1998",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Lexus GS 300 (First-generation)",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "piccia-furia": {
+   "gtabase": "furia",
+   "nom_gtabase": "Piccia Furia",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2022",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Pininfarina Battista",
+    "Vehicle Class": "Super"
+   }
+  },
+  "karin-futo-85": {
+   "gtabase": "futo",
+   "nom_gtabase": "Karin Futo '85",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1985",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Toyota AE86 Levin",
+    "Vehicle Class": "Coupes"
+   }
+  },
+  "bravado-gauntlet-custom-69": {
+   "gtabase": "gauntlet-classic",
+   "nom_gtabase": "Bravado Gauntlet Custom '69",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1969",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "First generation Dodge Challenger",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "declasse-granger-3600lx": {
+   "gtabase": "granger-3600lx",
+   "nom_gtabase": "Declasse Granger 3600LX",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2019",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "2015 - 2020 Chevrolet Suburban",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "declasse-granger": {
+   "gtabase": "granger",
+   "nom_gtabase": "Declasse Granger",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2007",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Chevrolet Suburban",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "annis-hellion-95": {
+   "gtabase": "hellion",
+   "nom_gtabase": "Annis Hellion '95",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1995",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Nissan Patrol Safari Y6,  Jeep Cherokee (XJ)",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "karin-intruder": {
+   "gtabase": "intruder",
+   "nom_gtabase": "Karin Intruder",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2006",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Sell Value": "$350 – $1,900",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Infiniti Q45 (2005–2006)",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "buckingham-jubilee": {
+   "gtabase": "jubilee",
+   "nom_gtabase": "Buckingham Jubilee",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2020",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Rolls-Royce Cullinan",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "ocelot-jugular": {
+   "gtabase": "jugular",
+   "nom_gtabase": "Ocelot Jugular",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2019",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Jaguar XE SV Project 8",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "dundreary-landstalker-xl": {
+   "gtabase": "landstalker-xl",
+   "nom_gtabase": "Dundreary Landstalker XL",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2020",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Fourth generation Lincoln Navigator",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "buckingham-maverick": {
+   "gtabase": "maverick",
+   "nom_gtabase": "Buckingham Maverick",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2017",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Bell 206L Longranger",
+    "Vehicle Class": "Helicopters"
+   }
+  },
+  "maibatsu-mule": {
+   "gtabase": "mule",
+   "nom_gtabase": "Maibatsu Mule",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2003",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Mitsubishi Fuso Canter (7th gen)",
+    "Vehicle Class": "Commercial"
+   }
+  },
+  "western-nightblade": {
+   "gtabase": "nightblade",
+   "nom_gtabase": "Western Nightblade",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2012",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Chopper (Ledford Motorcycle)",
+    "Based on (Real Life)": "Harley Davidson Night Rod Special / Harley Davidson Dyna Street Bob",
+    "Vehicle Class": "Motorcycles"
+   }
+  },
+  "mer-can-outlaw": {
+   "gtabase": "outlaw",
+   "nom_gtabase": "Mer-Can Outlaw",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2018",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Can-Am Maverick X3 Turbo",
+    "Vehicle Class": "Off-Road"
+   }
+  },
+  "schyster-pmp-700": {
+   "gtabase": "pmp-700",
+   "nom_gtabase": "Schyster PMP 700",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2019",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Donks (Rideout Customs)",
+    "Based on (Real Life)": "Second-generation Chrysler 300 (LD)",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "bravado-police-cruiser-buffalo": {
+   "gtabase": "police-cruiser-buffalo",
+   "nom_gtabase": "Bravado Police Buffalo",
+   "champs": {
+    "Seats": "4",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Dodge Charger",
+    "Vehicle Class": "Emergency",
+    "Base Model": "Buffalo '07"
+   }
+  },
+  "buckingham-police-maverick": {
+   "gtabase": "police-maverick",
+   "nom_gtabase": "Buckingham Police Maverick",
+   "champs": {
+    "Seats": "4",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Eurocopter AS350B",
+    "Vehicle Class": "Helicopters",
+    "Base Model": "Maverick"
+   }
+  },
+  "albany-primo": {
+   "gtabase": "primo",
+   "nom_gtabase": "Albany Primo",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2002",
+    "Drive Train": "FWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Based on (Real Life)": "Late 80's Pontiac Bonneville",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "karin-rebel-84": {
+   "gtabase": "rebel",
+   "nom_gtabase": "Karin Rebel '84",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1984",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Toyota Hilux",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "rugger-rhode-police": {
+   "gtabase": "rhode-police",
+   "nom_gtabase": "Rugger Police Rhode",
+   "champs": {
+    "Seats": "2",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Contender 39ST",
+    "Vehicle Class": "Boats",
+    "Base Model": "Rhode"
+   }
+  },
+  "vapid-rumpo": {
+   "gtabase": "rumpo",
+   "nom_gtabase": "Vapid Rumpo",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2003",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Sell Value": "$300 – $1,750",
+    "Based on (Real Life)": "Chevrolet Express / GMC Savana (2003 facelift)",
+    "Vehicle Class": "Vans"
+   }
+  },
+  "maibatsu-sanchez": {
+   "gtabase": "sanchez",
+   "nom_gtabase": "Maibatsu Sanchez",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2007",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Dirt Bike (Dirt Merchants)",
+    "Based on (Real Life)": "2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+    "Vehicle Class": "Motorcycles"
+   }
+  },
+  "vapid-sandking-xl": {
+   "gtabase": "sandking-xl",
+   "nom_gtabase": "Vapid Sandking XL",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2011",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Off-Road (Wasteland / One-Eyed Willie's)",
+    "Based on (Real Life)": "Ford Super Duty (3rd Gen)",
+    "Vehicle Class": "Pickups"
+   }
+  },
+  "benefactor-schafter-v12": {
+   "gtabase": "schafter-v12",
+   "nom_gtabase": "Benefactor Schafter V12",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2008",
+    "Drive Train": "RWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Brabus E V12",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "sea-sparrow": {
+   "gtabase": "sea-sparrow",
+   "nom_gtabase": "Nagasaki Sea Sparrow",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1995",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",
+    "Vehicle Class": "Helicopters"
+   }
+  },
+  "seashark-hydroblast": {
+   "gtabase": "seashark",
+   "nom_gtabase": "Seashark Hydroblast",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2010",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Sea Doo RXT",
+    "Vehicle Class": "Boats"
+   }
+  },
+  "vapid-slamvan-56": {
+   "gtabase": "slamvan",
+   "nom_gtabase": "Vapid Slamvan '56",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1956",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Tracker": "Standard",
+    "Sell Value": "$2,250 – $12,250",
+    "Specialist (Mod Shop)": "Hot Rods (Stockyard Speedshop)",
+    "Based on (Real Life)": "Rat Rodded 1953–1956 Ford F-Series (pickup form), 1950s Ford F-Series",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "vapid-stanier-98": {
+   "gtabase": "stanier",
+   "nom_gtabase": "Vapid Stanier '98",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "1998",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Based on (Real Life)": "Ford Crown Victoria",
+    "Vehicle Class": "Sedans"
+   }
+  },
+  "emperor-sultan": {
+   "gtabase": "sultan",
+   "nom_gtabase": "Emperor Sultan",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2004",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+    "Based on (Real Life)": "Lexus IS, Mitsubishi Lancer Evo VI, Subaru Impreza",
+    "Vehicle Class": "Sports"
+   }
+  },
+  "buckingham-supervolito": {
+   "gtabase": "supervolito",
+   "nom_gtabase": "Buckingham SuperVolito",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2006",
+    "Access": "Key",
+    "Can Be Registered": "No",
+    "Based on (Real Life)": "Eurocopter EC145",
+    "Vehicle Class": "Helicopters"
+   }
+  },
+  "pegassi-toros": {
+   "gtabase": "toros",
+   "nom_gtabase": "Pegassi Toros",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "2013",
+    "Drive Train": "AWD",
+    "Access": "Keyless (Key Cloner)",
+    "Can Be Registered": "Yes",
+    "Tracker": "Advanced",
+    "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+    "Based on (Real Life)": "Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+    "Vehicle Class": "SUVs"
+   }
+  },
+  "declasse-tulip-m-100-78": {
+   "gtabase": "tulip-m-100",
+   "nom_gtabase": "Declasse Tulip M-100 '78",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "1978",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "Fourth generation Chevrolet Malibu",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "declasse-tulip-72": {
+   "gtabase": "tulip",
+   "nom_gtabase": "Declasse Tulip '72",
+   "champs": {
+    "Seats": "4",
+    "Model Year": "1972",
+    "Drive Train": "RWD",
+    "Access": "Key",
+    "Available After Mission (Story Mode)": "Breakfast Run (Chapter 2)",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+    "Based on (Real Life)": "1972 Chevelle Malibu, 1972 Oldsmobile Cutlass Supreme",
+    "Vehicle Class": "Muscle"
+   }
+  },
+  "metromule": {
+   "gtabase": "vcia-metromule",
+   "nom_gtabase": "VCIA Metromule",
+   "champs": {
+    "Model Year": "1900",
+    "Can Be Registered": "No",
+    "Vehicle Class": "Service",
+    "Base Model": "Metromule"
+   }
+  },
+  "dinka-verus": {
+   "gtabase": "verus",
+   "nom_gtabase": "Dinka Verus",
+   "champs": {
+    "Seats": "2",
+    "Model Year": "2019",
+    "Drive Train": "AWD",
+    "Access": "Key",
+    "Can Be Registered": "Yes",
+    "Specialist (Mod Shop)": "Dirt Bike (Dirt Merchants)",
+    "Based on (Real Life)": "Polaris Sportsman MV850 and 570",
+    "Vehicle Class": "Motorcycles"
+   }
+  }
+ },
+ "contradictions": [
+  [
+   "bravado-bison",
+   "places",
+   "6",
+   "4"
+  ],
+  [
+   "nagasaki-blazer",
+   "places",
+   "1",
+   "2"
+  ],
+  [
+   "declasse-burrito-98",
+   "places",
+   "4",
+   "2"
+  ],
+  [
+   "whiffler-dashound",
+   "places",
+   "10",
+   "4"
+  ],
+  [
+   "declasse-granger-3600lx",
+   "places",
+   "8",
+   "4"
+  ],
+  [
+   "declasse-granger",
+   "places",
+   "8",
+   "4"
+  ],
+  [
+   "maibatsu-mule",
+   "places",
+   "6",
+   "2"
+  ],
+  [
+   "vapid-rumpo",
+   "places",
+   "4",
+   "2"
+  ]
+ ]
+}

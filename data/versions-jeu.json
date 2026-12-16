@@ -12,5 +12,12 @@
   "notes": "Mise à jour 930.087.001 : une centaine de correctifs. Elle débloque de nombreuses missions qui ne se lançaient pas, rétablit le changement de personnage après « Missing Tourists » (chapitre 3), corrige la météo bloquée ou trop changeante, des plantages et écrans noirs, le faux message d'échec de la sauvegarde automatique, la fréquence d'images Xbox après une reprise rapide, les intérêts BuckMe et certains prix en magasin, et rend les routes moins floues. La duplication de la valeur du butin n'est pas corrigée.",
   "source": "Forbes, d’après les notes de Rockstar ; Numerama",
   "url": "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/"
+ },
+ {
+  "id": "01.003.001",
+  "date": "2026-12-08",
+  "notes": "Mise à jour du 8 décembre : correctifs de progression de missions et « Fixed a known money glitch » dans les notes de Rockstar. La duplication du sac de butin (poser puis ramasser) ne fonctionne plus. Numéro interne non établi : certains sites citent 930.087.001, déjà attribué à la mise à jour du 30 novembre.",
+  "source": "GamesRadar+, d'après les notes de Rockstar",
+  "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
  }
 ]

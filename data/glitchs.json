@@ -1,18 +1,18 @@
 {
   "_note": "Rubrique Glitchs. Un glitch n'est publié que si au moins une source a été réellement lue (« lu »: true). Le statut est éditorial : les votes des joueurs ne le changent jamais automatiquement. Statuts : fonctionnel, documente, a-reverifier, non-confirme, corrige, faux. Quand une nouvelle version du jeu est ajoutée dans versions-jeu.json, tout glitch « fonctionnel » ou « documente » établi sur une version plus ancienne s'affiche « À revérifier » (avec son dernier statut connu) jusqu'à un nouveau contrôle.",
-  "verifieLe": "2026-12-01",
+  "verifieLe": "2026-12-13",
   "glitchs": [
     {
       "id": "g7",
       "slug": "duplication-sacs-butin",
       "titre": "Glitch argent infini GTA 6 : duplication du butin",
       "court": "Argent infini (sacs de butin)",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
-      "statut": "documente",
-      "version": "01.003.000",
+      "statut": "corrige",
+      "version": "01.003.001",
       "etabliLe": "2026-11-30",
-      "verifieLe": "2026-12-01",
+      "verifieLe": "2026-12-13",
       "publieLe": "2026-12-01",
       "utilite": 3,
       "resume": "Multiplie la valeur d’un sac de butin en le déposant puis en le ramassant sans déplacer ton personnage. Des journalistes ont reproduit cette méthode après la mise à jour du 30 novembre.",
@@ -76,8 +76,8 @@
         ]
       ],
       "risques": [
-        "La valeur du butin peut retomber à zéro.",
-        "Une future mise à jour peut supprimer le glitch."
+        "Méthode corrigée par la mise à jour du 8 décembre 2026 (01.003.001) : elle ne fonctionne plus.",
+        "La valeur du butin peut retomber à zéro."
       ],
       "emplacements": [],
       "sources": [
@@ -102,6 +102,17 @@
           "type": "article",
           "lu": true,
           "dit": "Test réussi après installation du patch du 30 novembre."
+        },
+        {
+          "id": "gamesradar-patch",
+          "nom": "GamesRadar+",
+          "titre": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+          "date": "2026-12-08",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Lu par extraits (page inaccessible depuis notre outil). Test sur PS5 : la méthode ne fonctionne plus ; les notes de version indiquent seulement « Fixed a known money glitch »."
         }
       ],
       "videos": [],
@@ -117,6 +128,10 @@
           ]
         ],
         "problemes": [
+          [
+            "Ne fonctionne plus depuis la mise à jour du 8 décembre 2026.",
+            "gamesradar-patch"
+          ],
           [
             "Le montant peut revenir à zéro.",
             "numerama"
@@ -134,20 +149,45 @@
           "date": "2026-12-01",
           "statut": "documente",
           "note": "Deux tests journalistiques concordants ; non testé par notre équipe."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Corrigé par la mise à jour du 8 décembre 2026 (01.003.001) : test GamesRadar+ sur PS5 et autres tests publiés concordants (Vice, Insider Gaming, lus par extraits). Fiche, URL et titre conservés ; lien vers la nouvelle méthode."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse redirigée vers glitchs/double-transfert-sac/ (méthode équivalente)."
         }
-      ]
+      ],
+      "patch": {
+        "date": "2026-12-08",
+        "version": "01.003.001",
+        "plateformes": [
+          "PS5",
+          "Xbox Series X|S"
+        ],
+        "quoi": "Poser le sac de butin au sol puis le ramasser ne multiplie plus sa valeur : l'argent, la drogue et les bijoux restent au même montant.",
+        "pourquoi": "Mise à jour du 8 décembre 2026. Les notes de version indiquent seulement « Fixed a known money glitch » ; les tests publiés après la mise à jour confirment que la duplication ne fonctionne plus.",
+        "alternative": {
+          "lien": "glitchs/double-transfert-sac/",
+          "texte": "Nouvelle méthode : double transfert du sac entre Jason et Lucia (après le patch du 8 décembre)"
+        }
+      },
+      "redirige": "double-transfert-sac"
     },
     {
       "id": "g1",
       "slug": "argent-infini-grange-rouge",
       "titre": "Argent infini à la grange rouge",
       "court": "Argent infini (grange rouge)",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "a-reverifier",
       "version": "01.002.002",
       "etabliLe": "2026-11-23",
-      "verifieLe": "2026-11-26",
+      "verifieLe": "2026-12-13",
       "publieLe": "2026-11-26",
       "utilite": 3,
       "resume": "La drogue et le sac d'argent d'un entrepôt abandonné, au nord-est de Hamlet, réapparaissent après une sauvegarde rechargée. On peut donc remplir le coffre de son véhicule plusieurs fois, puis tout revendre à un receleur.",
@@ -383,6 +423,21 @@
           "date": "2026-11-26",
           "statut": "documente",
           "note": "Création. Trois sources indépendantes lues (Beebom, Notebookcheck, PC Gamer) ; non reproduit par notre équipe."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "a-reverifier",
+          "note": "Revérification : GTABoom (10/12, lu par extraits) dit que son nouvel essai ne fait plus réapparaître le butin d'Apollo Aggregates depuis la mise à jour du 30 novembre ; d'autres guides la disent encore fonctionnelle. Sources contradictoires, aucune lue en entier : statut maintenu « À revérifier »."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "a-reverifier",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "a-reverifier",
+          "note": "Recherche 13/12 sur les deux variantes : (1) sauvegarde puis rechargement : MeowDB (lu, maj 03/12) « fonctionne », dernier essai rapporté le 21/11, tous les témoignages antérieurs au 30/11 ; GTABoom (10/12, extraits) et eso-ui : arrêtée par 01.003.000 (30/11) ; GTA 6 Ledger : patchée en 01.003.000 (vérifié le 03/12) ; GTAPlaybook (selon le propriétaire) : fonctionnerait encore, page non lisible ici. (2) s'éloigner puis revenir (~800 m) : témoignage PC Gamer d'avant le 30/11, aucun test récent. Aucune variante prouvée sur 01.003.001 : retirée du public. Apollo Aggregates = même entrepôt (grange rouge, est de Hamlet)."
         }
       ]
     },
@@ -391,7 +446,7 @@
       "slug": "truffade-thrax-gratuite",
       "titre": "Truffade Thrax gratuite",
       "court": "Truffade Thrax gratuite",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -474,6 +529,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -482,7 +542,7 @@
       "slug": "reset-commerces",
       "titre": "Réinitialiser les commerces braqués",
       "court": "Réinitialiser les commerces braqués",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -562,6 +622,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -570,7 +635,7 @@
       "slug": "sacs-capacite-illimitee",
       "titre": "Capacité illimitée des sacs",
       "court": "Capacité illimitée des sacs",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -654,6 +719,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -662,7 +732,7 @@
       "slug": "reset-planques-gangs",
       "titre": "Réinitialiser les planques de gangs",
       "court": "Réinitialiser les planques de gangs",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -742,6 +812,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -750,7 +825,7 @@
       "slug": "sacs-infinis-coffre",
       "titre": "Sacs supplémentaires depuis le coffre",
       "court": "Sacs supplémentaires depuis le coffre",
-      "publie": true,
+      "publie": false,
       "cat": "argent",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -830,6 +905,11 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
         }
       ]
     },
@@ -838,7 +918,7 @@
       "slug": "randy-sans-traceur",
       "titre": "Livrer les voitures de Randy sans police",
       "court": "Livrer les voitures de Randy sans police",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -915,15 +995,31 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Reclassé : utilise les ordres normaux au partenaire (attendre dans la voiture, suivre). L'effet annoncé (pas de traceur ni de police) n'est démontré par aucune source fiable ; une seule source (ViceVaulted). Non republié."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Réintégré dans l'astuce « Liste de Randy » (ordres normaux au partenaire), source GAMES.GG lue en entier (mise à jour 12/12), avec mention « peut être modifié par une mise à jour ». Reste non publié comme glitch."
         }
-      ]
+      ],
+      "nature": "mecanique-normale-probable"
     },
     {
       "id": "g13",
       "slug": "focus-rapidement",
       "titre": "Augmenter rapidement son Focus",
       "court": "Augmenter rapidement son Focus",
-      "publie": true,
+      "publie": false,
       "cat": "gameplay",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -1004,15 +1100,31 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Reclassé : mécanique normale probable (rejouer l'épreuve Market Range fait progresser le Focus comme toute épreuve de tir), pas un bug. Sources lues ou résumées : ViceVaulted ; guides secondaires (PowerPyx, XboxPlay, CriticalHits) en désaccord sur le gain (1 % ou 5 % par passage). Aucune source fiable lue en entier le 13/12 : non republié en astuce tant qu'une source reconnue ne le démontre pas."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Réintégré dans l'astuce « Comment augmenter ses statistiques ? » (mécanique normale), source GAMES.GG lue en entier (mise à jour 11/12). Reste non publié comme glitch."
         }
-      ]
+      ],
+      "nature": "mecanique-normale-probable"
     },
     {
       "id": "g14",
       "slug": "police-bison",
       "titre": "Conserver le Police Bison",
       "court": "Conserver le Police Bison",
-      "publie": true,
+      "publie": false,
       "cat": "vehicules",
       "statut": "non-confirme",
       "version": "01.002.002",
@@ -1089,8 +1201,24 @@
           "date": "2026-12-02",
           "statut": "non-confirme",
           "note": "Une seule source lue (ViceVaulted) : passé de « Bien documenté » à « Non confirmé » en attendant une deuxième source indépendante."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Reclassé : mécanique normale probable (le Bison de police compte comme un pick-up de chantier, donc Pay n Spray l'enregistre ; les autres véhicules de police sont refusés), pas un bug. Guides concordants par extraits (ComicBook, AllThings.How, Altchar, AlcastHQ), aucun lisible en entier le 13/12 (accès refusé) et emplacement contradictoire : non republié en astuce tant qu'une source reconnue n'est pas lue."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "13/12 soir : toujours aucune source reconnue lisible (AlcastHQ, Grand Leonida, gta6info par extraits ; Grand Leonida le qualifie de bug probable). Non réintégré."
         }
-      ]
+      ],
+      "nature": "mecanique-normale-probable"
     },
     {
       "id": "g2",
@@ -1249,6 +1377,11 @@
           "date": "2026-11-26",
           "statut": "documente",
           "note": "Création. Deux sources indépendantes lues (GTABase, VGC), antérieures à la mise à jour 01.002.002 ; non reproduit par notre équipe."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
         }
       ]
     },
@@ -1279,6 +1412,11 @@
           "date": "2026-11-26",
           "statut": "non-confirme",
           "note": "Brouillon : source inaccessible."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
         }
       ]
     },
@@ -1301,8 +1439,453 @@
           "date": "2026-11-26",
           "statut": "non-confirme",
           "note": "Brouillon : aucune source."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "corrige",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés)."
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "slug": "double-transfert-sac",
+      "titre": "Glitch argent GTA 6 après le patch : double transfert du sac de butin",
+      "court": "Double transfert du sac (après patch)",
+      "publie": true,
+      "cat": "argent",
+      "statut": "fonctionnel",
+      "version": "01.003.001",
+      "etabliLe": "2026-12-09",
+      "verifieLe": "2026-12-13",
+      "publieLe": "2026-12-13",
+      "utilite": 3,
+      "resume": "Depuis la mise à jour du 8 décembre, poser et ramasser un sac ne duplique plus rien. Cette nouvelle méthode double la valeur d'un sac de butin en interrompant l'animation « Hand Over Bag » entre Jason et Lucia par une mise à couvert, puis en relançant le transfert.",
+      "gain": "La valeur du sac double à chaque réussite : 19 380 $ → 38 760 $ en un seul transfert selon GAMES.GG. Aucun plafond n'est confirmé ; un sac plus rempli gagne plus à chaque réussite.",
+      "gainCourt": "Valeur du sac doublée par réussite",
+      "difficulte": "moyenne",
+      "difficulteNote": "Timing serré : quelques secondes, plusieurs essais souvent nécessaires (GamesRadar+, GAMES.GG)",
+      "duree": "Quelques secondes par essai",
+      "plateformes": [
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "mode": "Histoire",
+      "afficherPrerequis": true,
+      "prerequis": [
+        [
+          "Sac de butin",
+          "Un sac contenant déjà du butin : billets marqués, drogue ou bijoux."
+        ],
+        [
+          "Jason et Lucia ensemble",
+          "L'option « Hand Over Bag » n'apparaît que si ton partenaire est juste à côté de toi."
+        ],
+        [
+          "Couverture",
+          "Un mur bas ou une voiture contre lequel se mettre à couvert."
+        ],
+        [
+          "Sauvegarde",
+          "Fais une sauvegarde manuelle séparée avant d'essayer."
+        ],
+        [
+          "Revente",
+          "Un receleur qui accepte le contenu du sac (voir les receleurs ci-dessous)."
+        ]
+      ],
+      "etapes": [
+        {
+          "t": "Avec le personnage qui porte le sac, place-toi contre un mur bas ou une voiture, ton partenaire à portée de main."
+        },
+        {
+          "t": "Maintiens la flèche droite pour ouvrir le menu du partenaire (Split Up, You Drive, Hand Over Bag)."
+        },
+        {
+          "t": "Choisis « Hand Over Bag » avec Rond (PS5) ou B (Xbox)."
+        },
+        {
+          "t": "Mets-toi immédiatement à couvert avec R1 (PS5) ou RB (Xbox), face au mur ou à la voiture."
+        },
+        {
+          "t": "Rouvre le menu du partenaire et choisis de nouveau « Hand Over Bag » au moment où le sac commence à quitter l'épaule de ton personnage, avant la fin de l'animation."
+        },
+        {
+          "t": "Change de personnage et vérifie la valeur du sac : elle doit avoir doublé."
+        },
+        {
+          "t": "Répète tant que la valeur augmente, puis revends le butin chez un receleur adapté.",
+          "lieu": 1
+        }
+      ],
+      "variantes": [],
+      "problemes": [
+        [
+          "L'option « Hand Over Bag » a disparu au deuxième essai",
+          "Tu es trop lent : relance le second transfert un peu plus tôt."
+        ],
+        [
+          "Le sac passe normalement sans doubler",
+          "Le second transfert est parti trop tôt ou trop tard : rien n'est perdu, recommence."
+        ],
+        [
+          "Rien ne se déclenche",
+          "Certains joueurs n'y arrivent pas du tout (GAMES.GG) ; vérifie que le partenaire est collé à toi et que tu es bien à couvert."
+        ]
+      ],
+      "risques": [
+        "Une prochaine mise à jour peut corriger la méthode, comme celle du 8 décembre pour l'ancien glitch.",
+        "Aucun gain illimité n'est prouvé : arrête et revends quand la valeur ne monte plus.",
+        "Sauvegarde manuelle conseillée avant tout essai."
+      ],
+      "emplacements": [
+        {
+          "n": 1,
+          "carte": "o-fence-013",
+          "nom": "Yasmani (Little Cuba) : meilleur prix pour les bijoux et les billets marqués, chapitre 3"
+        },
+        {
+          "n": 0,
+          "carte": "o-fence-012",
+          "nom": "Tyrone (La Perle) : meilleur prix pour la drogue, chapitre 3"
+        },
+        {
+          "n": 0,
+          "carte": "o-fence-005",
+          "nom": "Brian's Lockup (Key Lento), chapitre 1"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gamesgg",
+          "nom": "GAMES.GG",
+          "titre": "Grand Theft Auto 6 Guide: New Money Glitch After Patch 1.003.001",
+          "date": "2026-12-09",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
+          "langue": "en",
+          "type": "guide",
+          "lu": true,
+          "dit": "Étapes et commandes détaillées ; « fonctionne au 9 décembre 2026 » ; exemple 19 380 $ → 38 760 $ ; certains joueurs n'arrivent pas à la déclencher. Pas de test personnel déclaré."
+        },
+        {
+          "id": "gamesradar-nouveau",
+          "nom": "GamesRadar+",
+          "titre": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one – I've tried it, but it's harder to pull off",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Lu par extraits (page inaccessible depuis notre outil). L'auteur a essayé la méthode après le patch : elle fonctionne, le timing est délicat ; la valeur double au changement de personnage."
+        },
+        {
+          "id": "dualshockers",
+          "nom": "DualShockers",
+          "titre": "New GTA 6 Money Glitch Found After Recent Patch",
+          "url": "https://www.dualshockers.com/new-gta-6-money-glitch-found-after-recent-patch/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Lu par extraits : décrit l'interruption de l'animation de transfert par une mise à couvert."
+        },
+        {
+          "id": "vice",
+          "nom": "Vice",
+          "titre": "GTA 6 Money Glitch After Patch - How to Duplicate Money",
+          "url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Lu par extraits : « Hand Over Bag » choisi deux fois en étant à couvert contre une voiture."
+        },
+        {
+          "id": "gta6walk",
+          "nom": "GTA6Walk",
+          "titre": "Glitch argent : exploits et patch",
+          "url": "https://www.gta6walk.com/fr/guides/glitch-argent-exploits-patch/",
+          "langue": "fr",
+          "type": "guide",
+          "lu": false,
+          "dit": "Source vérifiée par le propriétaire le 13/12 (page inaccessible depuis notre outil) : commandes concordantes (flèche droite puis Rond/B, couverture R1/RB, second transfert avant la fin de l'animation, changement de personnage)."
+        }
+      ],
+      "videos": [],
+      "retours": {
+        "confirmations": [
+          [
+            "Méthode essayée après le patch : elle fonctionne, mais le timing est plus difficile.",
+            "gamesradar-nouveau"
+          ],
+          [
+            "Fonctionne au 9 décembre 2026.",
+            "gamesgg"
+          ]
+        ],
+        "problemes": [
+          [
+            "Certains joueurs n'arrivent pas à la déclencher.",
+            "gamesgg"
+          ]
+        ],
+        "solutions": [
+          [
+            "Lancer le second transfert dès que le sac quitte l'épaule.",
+            "gamesgg"
+          ]
+        ]
+      },
+      "historique": [
+        {
+          "date": "2026-12-13",
+          "statut": "fonctionnel",
+          "note": "Création. Fonctionnement sur 01.003.001 rapporté par un test de GamesRadar+ (lu par extraits) et décrit en détail par GAMES.GG (lu, 09/12). Non reproduit par notre équipe. Contradictions : GAMES.GG fait valider avec Rond/B, d'autres guides ne le précisent pas ; certains guides parlent d'un doublement dès le transfert, GamesRadar+ au changement de personnage. Variante « accroupi au lieu de couvert » (Reddit, 12/12) non vérifiée : non intégrée."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "fonctionnel",
+          "note": "Validé par le propriétaire (sources GamesRadar+ et GTA6Walk vérifiées). Aucune mise à jour du jeu après 01.003.001 (8 décembre) au 13/12 : statut maintenu."
+        }
+      ],
+      "preuve": "Test publié par GamesRadar+ après la mise à jour du 8 décembre 2026 (01.003.001) : l'auteur a réussi la méthode (« I've tried it »), avec un timing plus difficile ; méthode détaillée par GAMES.GG, fonctionnelle au 9 décembre 2026."
+    },
+    {
+      "id": "g16",
+      "slug": "mode-dieu-course-drones",
+      "titre": "Glitch mode Dieu GTA 6 : course de drones Top Fun",
+      "court": "Mode Dieu (course de drones)",
+      "publie": false,
+      "cat": "gameplay",
+      "statut": "non-confirme",
+      "version": "01.003.001",
+      "etabliLe": "2026-12-09",
+      "verifieLe": "2026-12-13",
+      "publieLe": "2026-12-13",
+      "utilite": 2,
+      "resume": "Provoquer un passant près d'une course de drones Top Fun puis lancer la course au moment où il attaque mettrait ton personnage dans un état invincible, sans niveau de recherche : la police n'interviendrait plus pendant les braquages. Preuves encore insuffisantes.",
+      "gain": "Aucun montant chiffré par les sources. Le butin ne peut pas être revendu tant que le glitch est actif.",
+      "gainCourt": "Gains non chiffrés",
+      "difficulte": "moyenne",
+      "difficulteNote": "Timing précis au lancement de la course",
+      "duree": "Non précisée",
+      "plateformes": [
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "mode": "Histoire",
+      "afficherPrerequis": true,
+      "prerequis": [
+        [
+          "Course de drones",
+          "Une course Top Fun Drones avec sa camionnette. Beebom conseille « Top Fun Drones – Vice Beach » à Washington Beach ; d'autres sources parlent de Balsero : emplacement exact non vérifié."
+        ],
+        [
+          "Frais d'inscription",
+          "Paie l'inscription près de la camionnette pour la débloquer."
+        ],
+        [
+          "Sauvegarde",
+          "Sauvegarde manuelle conseillée avant tout essai."
+        ]
+      ],
+      "etapes": [
+        {
+          "t": "Paie l'inscription à la course de drones, près de la camionnette."
+        },
+        {
+          "t": "Trouve le personnage à la tablette et provoque-le une fois avec Carré (PS5) ou X (Xbox) pour le mettre en colère."
+        },
+        {
+          "t": "Retourne aussitôt à la camionnette et interagis avec elle."
+        },
+        {
+          "t": "Lance la course avec Croix (PS5) ou A (Xbox) au moment où le personnage arrive sur toi : s'il te bouscule à cet instant, le glitch se déclenche."
+        },
+        {
+          "t": "Pour en sortir : va dans une station-service, choisis « Repair » (tu reviens à la course), puis maintiens Rond (PS5) ou B (Xbox) pour quitter la course."
+        },
+        {
+          "t": "Revends ensuite le butin chez un receleur : c'est impossible tant que le glitch est actif."
+        }
+      ],
+      "variantes": [],
+      "problemes": [
+        [
+          "Rien ne se passe",
+          "Le timing est mauvais : la course doit démarrer juste avant que le personnage t'attaque."
+        ]
+      ],
+      "risques": [
+        "Pas de roue des armes (hors arme en main), pas de téléphone, pas de marqueurs de mission sur la carte pendant le glitch.",
+        "Selon certaines sources, tes crimes sont signalés dès la sortie du glitch : sors loin de la dernière banque braquée.",
+        "Sources contradictoires sur la version et l'emplacement ; une mise à jour peut le corriger."
+      ],
+      "emplacements": [],
+      "sources": [
+        {
+          "id": "beebom",
+          "nom": "Beebom",
+          "titre": "How to Unlock God Mode in GTA 6 Without Cheats",
+          "date": "2026-12-09",
+          "url": "https://beebom.com/gta-6-god-mode-invincibility/",
+          "langue": "en",
+          "type": "guide",
+          "lu": true,
+          "dit": "Testé par l'auteur (plateforme non précisée) ; étapes et commandes ; sortie par la réparation en station-service ; revente impossible pendant le glitch. Date de mise à jour citée : « 8 novembre » (probable erreur pour le 8 décembre)."
+        },
+        {
+          "id": "gamerant",
+          "nom": "Game Rant",
+          "titre": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
+          "url": "https://gamerant.com/gta-6-money-glitch-god-mode/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Lu par extraits : découvert après le patch du 8 décembre, publié sur YouTube par Musty Sky ; pas de téléphone ni de marqueurs de mission."
+        }
+      ],
+      "videos": [],
+      "retours": {
+        "confirmations": [
+          [
+            "Testé par l'auteur après la dernière mise à jour.",
+            "beebom"
+          ]
+        ],
+        "problemes": [],
+        "solutions": []
+      },
+      "historique": [
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Création. Une source lue (Beebom, test de l'auteur, plateforme et version non précisées, date de mise à jour incohérente) ; Game Rant et la vidéo de Musty Sky non lues en entier. Emplacement contradictoire (Washington Beach / Balsero) : aucun repère ajouté sur la carte. Banques compatibles et gains non documentés."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Recherche 13/12 : GTAPlaybook (maj 11/12, cite Anubis_RD et Musty Sky) inaccessible depuis notre outil ; vidéos originales de Musty Sky (vers le 09/12) et d'Anubis_RD introuvables ou illisibles ; GTA6BUGS signale l'état dès le 04/12 ; un article dit que GTABase l'a testé sur la mise à jour du 8 décembre (non lu, accès GTABase restreint). Beebom (lu) : test de l'auteur, mais version citée incohérente (« 8 novembre »), plateforme non précisée, « n'importe quelle course » (conseille Vice Beach, Washington Beach, absente de notre carte), banques non précisées. Preuve insuffisante : registre interne."
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "slug": "duplication-vehicules-scooter-bros",
+      "titre": "Glitch GTA 6 : dupliquer un véhicule avec Scooter Bros",
+      "court": "Duplication de véhicules (Scooter Bros)",
+      "publie": false,
+      "cat": "vehicules",
+      "statut": "non-confirme",
+      "version": "01.003.000",
+      "etabliLe": "2026-11-30",
+      "verifieLe": "2026-12-13",
+      "publieLe": "2026-12-13",
+      "utilite": 2,
+      "resume": "Demander un autre véhicule à Scooter Bros juste après avoir sorti une voiture de son garage ferait apparaître une copie de cette voiture dans le garage. Méthode décrite avant le patch du 8 décembre ; son fonctionnement actuel n'est pas établi.",
+      "gain": "Une copie du véhicule par demande Scooter Bros (peinture et livrée conservées selon GAMES.GG). Valeur de revente non documentée.",
+      "gainCourt": "Une copie par demande",
+      "difficulte": "facile",
+      "duree": "Quelques minutes",
+      "plateformes": [
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "mode": "Histoire",
+      "afficherPrerequis": true,
+      "prerequis": [
+        [
+          "Scooter Bros",
+          "L'appli s'ouvre avec la mission « Moses » (chapitre 2)."
+        ],
+        [
+          "Deux véhicules au garage",
+          "Le véhicule à copier et un second véhicule rangé dans un garage visible dans l'appli."
+        ],
+        [
+          "Jason et Lucia ensemble",
+          "Selon GAMES.GG, les deux personnages doivent rester ensemble."
+        ],
+        [
+          "Demandes",
+          "3 demandes gratuites par jour avec Scooter Bros Premium ; sinon chaque demande est payante."
+        ],
+        [
+          "Sauvegarde",
+          "Sauvegarde manuelle conseillée : des joueurs signalent des véhicules modifiés perdus."
+        ]
+      ],
+      "etapes": [
+        {
+          "t": "Va au garage où est rangé le véhicule à copier."
+        },
+        {
+          "t": "Sors-le et arrête-toi juste devant, sans quitter le siège conducteur."
+        },
+        {
+          "t": "Attends que la porte du garage soit complètement fermée."
+        },
+        {
+          "t": "Ouvre le téléphone, lance Scooter Bros et, dans Garage, choisis un autre véhicule que celui où tu es assis, puis « Request »."
+        },
+        {
+          "t": "Laisse passer la courte cinématique."
+        },
+        {
+          "t": "Retourne au même garage : une copie de ton véhicule s'y trouve."
+        }
+      ],
+      "variantes": [],
+      "problemes": [
+        [
+          "La copie a perdu ses améliorations",
+          "Certaines copies reviennent d'origine selon d'autres guides."
+        ]
+      ],
+      "risques": [
+        "Méthode publiée le 30 novembre, avant la mise à jour du 8 décembre : fonctionnement actuel non établi.",
+        "Ne fais pas l'essai avec ton véhicule le plus précieux sans sauvegarde."
+      ],
+      "emplacements": [],
+      "sources": [
+        {
+          "id": "gamesgg-dup",
+          "nom": "GAMES.GG",
+          "titre": "GTA 6 car duplication glitch",
+          "date": "2026-11-30",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-car-duplication-glitch/",
+          "langue": "en",
+          "type": "guide",
+          "lu": true,
+          "dit": "Étapes détaillées, Premium 3 demandes par jour ; pas de test personnel déclaré ; antérieur au patch du 8 décembre."
+        }
+      ],
+      "videos": [],
+      "retours": {
+        "confirmations": [],
+        "problemes": [],
+        "solutions": []
+      },
+      "historique": [
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Création. Une source lue (GAMES.GG, 30/11, sans test déclaré). D'autres guides (lus par extraits) disent qu'elle fonctionne après 01.003.001, avec des étapes divergentes. À revérifier."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse : page absente (404), retirée du plan du site."
+        },
+        {
+          "date": "2026-12-13",
+          "statut": "non-confirme",
+          "note": "Non publiée (consigne du propriétaire) : recherche interne à poursuivre jusqu'à une preuve sur la dernière version."
         }
       ]
     }
-  ]
+  ],
+  "_politique": "Politique du propriétaire (13/12/2026) : seuls les glitchs « fonctionnel » (vérifiés sur la dernière version du jeu) sont publics. « À vérifier », « non confirmé », « patché » et « faux » restent uniquement dans ce registre interne, avec leur historique, pour éviter de les réintégrer par erreur. À chaque nouvelle version du jeu, un glitch fonctionnel établi sur une version plus ancienne est retiré automatiquement jusqu'à sa revérification. Ancienne adresse redirigée (champ « redirige ») seulement vers une méthode réellement équivalente ; sinon page absente (404) et hors plan du site."
 }

@@ -1,0 +1,1263 @@
+{
+ "date": "2026-12-11",
+ "note": "Poids et rapports masqués sur le site (accord du propriétaire du 11/12). Valeurs conservées ici et dans data/catalogue.json. Réaffichage : ajouter le véhicule dans data/catalogue-correctifs.json avec une source GTA 6.",
+ "verifies": [
+  "benefactor-dubsta",
+  "bravado-banshee",
+  "declasse-tulip-72",
+  "ocelot-jugular",
+  "piccia-furia",
+  "progen-emerus-royal-ruby",
+  "vapid-stanier-55"
+ ],
+ "masques": {
+  "obey-8f-drafter": {
+   "poids": "1 650 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "whiffler-airport-bus": {
+   "poids": "9 000 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "hvy-airtug": {
+   "poids": "1 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-aleutian": {
+   "poids": "2 550 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-alpha": {
+   "poids": "1 800 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "interstate-ambulance": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-apoc": {
+   "poids": "1 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-apoc-cabrio": {
+   "poids": "1 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-asterope-gz": {
+   "poids": "1 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pfister-astron": {
+   "poids": "1 970 kg",
+   "rapports": "7",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "lcc-avarus": {
+   "poids": "230 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "tuff-bmx": {
+   "poids": "105 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "gallivanter-baller-ii": {
+   "poids": "2 200 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "gallivanter-baller-st-d": {
+   "poids": "2 600 kg",
+   "rapports": "7",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pegassi-bati-801": {
+   "poids": "230 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "interstate-benson-97": {
+   "poids": "7 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "grotti-bestia-gts": {
+   "poids": "1 800 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "cartwright-biff": {
+   "poids": "9 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-bison": {
+   "poids": "2 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-bison-1800": {
+   "poids": "2 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-bison-1800-police": {
+   "poids": "2 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-bison-900-95": {
+   "poids": "2 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "nagasaki-blazer": {
+   "poids": "600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "blimp": {
+   "poids": "12 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-blista-85": {
+   "poids": "1 050 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-bobcat-xl-84": {
+   "poids": "2 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-boxville": {
+   "poids": "5 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-buccaneer-65": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-buccaneer-custom": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-buffalo-07": {
+   "poids": "1 650 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-buffalo-19": {
+   "poids": "1 800 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "hvy-bulldozer": {
+   "poids": "20 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-burrito-98": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "whiffler-bus": {
+   "poids": "9 000 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bottcher-buzzard-attack-chopper": {
+   "poids": "3 800 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-caddy-82": {
+   "poids": "600 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-camper": {
+   "poids": "4 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-caracara": {
+   "poids": "3 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-caracara-4x4": {
+   "poids": "2 480 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "nagasaki-carbon-rs": {
+   "poids": "250 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "grotti-carbonizzare": {
+   "poids": "1 600 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-cavalcade-xl": {
+   "poids": "3 170 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dundreary-chino-65": {
+   "poids": "2 300 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-cliffhanger": {
+   "poids": "140 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pfister-comet-88": {
+   "poids": "1 200 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dingus-como": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-contender": {
+   "poids": "2 750 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "invetero-coquette": {
+   "poids": "1 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "invetero-coquette-64": {
+   "poids": "1 400 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "invetero-coquette-d10": {
+   "poids": "1 600 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "walter-cruiser": {
+   "poids": "120 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-cypher": {
+   "poids": "1 625 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "imponte-df8-90": {
+   "poids": "1 700 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "whiffler-dashound": {
+   "poids": "8 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "schyster-deviant-72": {
+   "poids": "1 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-dominator": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-dominator-asp": {
+   "poids": "1 665 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-dominator-gt": {
+   "poids": "1 820 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-dominator-gtx": {
+   "poids": "1 670 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-dorado": {
+   "poids": "2 150 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-double-t": {
+   "poids": "200 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-company-duster": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "annis-elegy-90": {
+   "poids": "1 450 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-emperor-85": {
+   "poids": "1 900 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "endurex-race-bike": {
+   "poids": "110 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-fcr-1000": {
+   "poids": "210 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "fathom-fr36": {
+   "poids": "1 515 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "willard-faction-custom-donk": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-feroci-98": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jacksheepe-fieldmaster-99": {
+   "poids": "6 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jobuilt-flatbed": {
+   "poids": "6 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "freight-train": {
+   "poids": "25 084 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-futo-85": {
+   "poids": "900 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-gauntlet-custom-69": {
+   "poids": "1 350 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-granger": {
+   "poids": "2 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-granger-3600lx": {
+   "poids": "2 100 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-granger-police": {
+   "poids": "2 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-granger-taxi": {
+   "poids": "2 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pfister-growler": {
+   "poids": "1 420 kg",
+   "rapports": "7",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "annis-hellion-95": {
+   "poids": "1 900 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-hustler-32": {
+   "poids": "1 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "seashark-hydroblast": {
+   "poids": "400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-impaler-80": {
+   "poids": "1 630 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-impaler-sz-95": {
+   "poids": "1 830 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vulcar-ingot": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bf-injection-73": {
+   "poids": "1 800 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-intruder": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "grotti-itali-gto": {
+   "poids": "1 520 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "grotti-itali-rsx": {
+   "poids": "1 600 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jet": {
+   "poids": "38 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "osprey-journey-78": {
+   "poids": "4 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-jubilee": {
+   "poids": "2 660 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "canis-kamacho": {
+   "poids": "2 350 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dundreary-landstalker-xl": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "principe-lectro": {
+   "poids": "250 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-liberator": {
+   "poids": "4 000 kg",
+   "rapports": "3",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "hvy-lifta": {
+   "poids": "6 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ocelot-locust": {
+   "poids": "920 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-luxor": {
+   "poids": "6 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-mamba-gt": {
+   "poids": "1 160 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "lapwing-mammatus": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-manana-77": {
+   "poids": "2 100 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-manchez": {
+   "poids": "190 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-marquis": {
+   "poids": "12 200 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-maverick": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "canis-mesa": {
+   "poids": "2 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-minivan": {
+   "poids": "2 000 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "hvy-mixer": {
+   "poids": "6 000 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-moonbeam": {
+   "poids": "2 400 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-mule": {
+   "poids": "5 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vysser-neo": {
+   "poids": "1 390 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pfister-neon": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-nightblade": {
+   "poids": "205 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "nagasaki-nimbe": {
+   "poids": "110 kg",
+   "rapports": "3",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "lapwing-nimbus": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "lampadati-novak": {
+   "poids": "2 100 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "obey-omnis-e-gt": {
+   "poids": "2 350 kg",
+   "rapports": "2",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mer-can-outlaw": {
+   "poids": "850 kg",
+   "rapports": "3",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "schyster-pmp-700": {
+   "poids": "1 700 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mtl-packer": {
+   "poids": "12 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ascot-paragon": {
+   "poids": "2 415 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mammoth-patriot-92": {
+   "poids": "3 430 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jobuilt-phantom": {
+   "poids": "12 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jobuilt-phantom-custom-81": {
+   "poids": "12 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-police-buffalo-stx-pursuit": {
+   "poids": "1 800 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bottcher-police-buzzard": {
+   "poids": "3 800 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-police-cruiser-buffalo": {
+   "poids": "1 650 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-police-cruiser-stanier-le": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-police-gauntlet-interceptor": {
+   "poids": "2 150 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-police-ghost-stanier-le": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dundreary-police-landstalker-xl": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-police-lowline-interceptor": {
+   "poids": "1 450 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-police-maverick": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-police-riot": {
+   "poids": "6 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-primo": {
+   "poids": "1 800 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mtl-pumper": {
+   "poids": "7 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "taci-ragno": {
+   "poids": "100 kg",
+   "rapports": "3",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "coil-raiden": {
+   "poids": "2 100 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-rancher-86": {
+   "poids": "2 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-rebel-84": {
+   "poids": "2 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-rebla-gts": {
+   "poids": "2 185 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dundreary-regina": {
+   "poids": "1 900 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-rental-bus": {
+   "poids": "5 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "hauners-rhino-tank": {
+   "poids": "60 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jobuilt-rubble": {
+   "poids": "6 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-rumpo": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-rumpo-custom": {
+   "poids": "2 250 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-sabre-turbo": {
+   "poids": "1 200 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-sadler": {
+   "poids": "2 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-sanchez": {
+   "poids": "220 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-sandking-xl": {
+   "poids": "2 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-sandking-xt": {
+   "poids": "2 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "benefactor-schafter-v12": {
+   "poids": "1 500 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ped-scorcher": {
+   "poids": "115 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "sea-sparrow": {
+   "poids": "3 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "canis-seminole-frontier": {
+   "poids": "2 200 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-sentinel-85": {
+   "poids": "1 100 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "ubermacht-sentinel-xs": {
+   "poids": "1 400 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-shamal": {
+   "poids": "6 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-slamvan-56": {
+   "poids": "1 200 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-sovereign-107": {
+   "poids": "250 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-sovereign-107-police": {
+   "poids": "250 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pegassi-speeder": {
+   "poids": "2 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-speedo": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "classique-stallion-68": {
+   "poids": "1 650 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-stanier-98": {
+   "poids": "1 800 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-stanier-taxi": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "interstate-stockade-99": {
+   "poids": "6 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "zirconium-stratum": {
+   "poids": "1 800 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mammoth-streamer216": {
+   "poids": "3 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-sugoi": {
+   "poids": "1 380 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "emperor-sultan": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-supervolito": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bf-surfer": {
+   "poids": "2 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-swift": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "obey-tailgater": {
+   "poids": "1 400 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "canis-terminus": {
+   "poids": "2 000 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "truffade-thrax": {
+   "poids": "1 960 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-tipper-6-wheels": {
+   "poids": "5 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-tornado": {
+   "poids": "2 100 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pegassi-toros": {
+   "poids": "2 200 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "vapid-tow-truck": {
+   "poids": "5 000 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "shitzu-tropic": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-tulip-m-100-78": {
+   "poids": "1 400 kg",
+   "rapports": "3",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "brute-utility-truck": {
+   "poids": "6 500 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "albany-v-str": {
+   "poids": "1 878 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-valkyrie": {
+   "poids": "6 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "emperor-vectre": {
+   "poids": "1 765 kg",
+   "rapports": "8",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "annis-venturas-blvd-elegy-90": {
+   "poids": "1 450 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-verus": {
+   "poids": "750 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-vigero-zx-convertible": {
+   "poids": "1 890 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "karin-vivanite": {
+   "poids": "2 180 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-walton-81": {
+   "poids": "1 600 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mtl-wastelander": {
+   "poids": "7 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-windsor": {
+   "poids": "2 800 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "buckingham-windsor-drop": {
+   "poids": "3 000 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "benefactor-xls": {
+   "poids": "2 600 kg",
+   "rapports": "6",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "declasse-yosemite-1500": {
+   "poids": "1 830 kg",
+   "rapports": "4",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-youga": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-youga-74": {
+   "poids": "2 500 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "western-zombie-chopper": {
+   "poids": "225 kg",
+   "rapports": "5",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pegassi-infernus": {
+   "poids": "1 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "bravado-gauntlet-hellfire": {
+   "poids": "1 940 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-penumbra-ff": {
+   "poids": "1 300 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "imponte-phoenix-bloodbath": {
+   "poids": "1 700 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mallard-flammes": {
+   "poids": "1 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "dinka-enduro": {
+   "poids": "220 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "mammoth-dodo": {
+   "poids": "2 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "shitzu-squalo": {
+   "poids": "3 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "grotti-cheetah-95": {
+   "poids": "1 500 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pfister-comet-s2": {
+   "poids": "1 650 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "jobuilt-hauler": {
+   "poids": "9 000 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "obey-tailgater-s": {
+   "poids": "1 340 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "imponte-ruiner": {
+   "poids": "1 300 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "maibatsu-penumbra-shirley": {
+   "poids": "1 400 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "pegassi-tempesta": {
+   "poids": "1 422 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  },
+  "granforma-zorrusso": {
+   "poids": "1 300 kg",
+   "source": "relevé GTABase du 22/11/2026 (vendor/catalogue/gtabase-fiches.json)",
+   "statut": "masqué : non vérifié pour GTA 6"
+  }
+ }
+}

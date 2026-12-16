@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-12",
+ "regle": "une source fiable suffit (CLAUDE.md, 11/12) ; repères OGM déjà publiés sur la carte, rattachés à la fiche du modèle de base",
+ "rattaches": [
+  [
+   "o-standout-vehicle-002",
+   "del-perro-erode",
+   "Del Perro Midsummer Erode"
+  ],
+  [
+   "o-standout-vehicle-009",
+   "buckingham-volatus",
+   "Buckingham Volatus"
+  ],
+  [
+   "o-standout-vehicle-078",
+   "seashark-azure",
+   "Seashark Westbound Azure"
+  ],
+  [
+   "o-standout-vehicle-081",
+   "lure-predator-l20s",
+   "Lure Predator Rainbow Ripple L20S"
+  ],
+  [
+   "o-vehicle-spawn-032",
+   "vapid-guardian-tx2",
+   "Vapid Guardian TX2 (Lowrider)"
+  ],
+  [
+   "o-standout-vehicle-148",
+   "lapwing-mallard",
+   "Kyle's Mallard"
+  ],
+  [
+   "o-standout-vehicle-155",
+   "western-zombie-bobber",
+   "Western Dirt Rocket Zombie Bobber"
+  ],
+  [
+   "o-standout-vehicle-157",
+   "western-zombie-bobber",
+   "Western Emerald Zombie Bobber"
+  ],
+  [
+   "o-standout-vehicle-177",
+   "lapwing-mallard",
+   "Lapwing Black Dragon Mallard"
+  ],
+  [
+   "o-standout-vehicle-184",
+   "lapwing-mallard",
+   "Lapwing Kyle's Mallard"
+  ],
+  [
+   "o-standout-vehicle-190",
+   "del-perro-erode",
+   "Del Perro Glacier Erode"
+  ],
+  [
+   "o-standout-vehicle-199",
+   "lapwing-mallard",
+   "Lapwing Silver Bullet Mallard"
+  ],
+  [
+   "o-standout-vehicle-209",
+   "western-zombie-bobber",
+   "Western Oxygen Zombie Bobber"
+  ],
+  [
+   "o-standout-vehicle-217",
+   "western-zombie-bobber",
+   "Western Malibu Zombie Bobber"
+  ],
+  [
+   "o-standout-vehicle-219",
+   "calder-dibnah",
+   "Calder Dot Matrix Dibnah"
+  ],
+  [
+   "o-standout-vehicle-235",
+   "progen-emerus",
+   "Progen Honeycomb Emerus"
+  ],
+  [
+   "o-standout-vehicle-252",
+   "maibatsu-penumbra",
+   "Maibatsu Party Girl Penumbra"
+  ],
+  [
+   "o-standout-vehicle-262",
+   "reynolds-kit-car",
+   "Reynolds Revival Kit Car"
+  ],
+  [
+   "o-standout-vehicle-265",
+   "buckingham-volatus",
+   "Buckingham Dragonfly Volatus"
+  ],
+  [
+   "o-standout-vehicle-266",
+   "buckingham-volatus",
+   "Buckingham Atlantic Volatus"
+  ],
+  [
+   "o-standout-vehicle-273",
+   "calder-dibnah",
+   "Calder Mosaic Dibnah"
+  ],
+  [
+   "o-vehicle-spawn-085",
+   "decker-crake",
+   "Decker Crake (hélicoptère)"
+  ],
+  [
+   "o-vehicle-spawn-270",
+   "reynolds-kit-car",
+   "Reynolds Kit Car"
+  ],
+  [
+   "o-vehicle-spawn-282",
+   "declasse-picador-72",
+   "Declasse Picador '72"
+  ],
+  [
+   "o-standout-vehicle-304",
+   "calder-torlan",
+   "Ambergris Torlan"
+  ],
+  [
+   "o-vehicle-spawn-298",
+   "stanley-furrow-tc-2350",
+   "Stanley Furrow TC 2350"
+  ],
+  [
+   "o-vehicle-spawn-317",
+   "buckingham-volatus",
+   "Buckingham Volatus"
+  ],
+  [
+   "o-vehicle-spawn-313",
+   "buckingham-volatus",
+   "Buckingham Volatus"
+  ],
+  [
+   "o-vehicle-spawn-334",
+   "nagasaki-sfb-1000",
+   "Nagasaki SFB 1000"
+  ],
+  [
+   "o-standout-vehicle-313",
+   "western-zombie-bobber",
+   "Western Malibu Zombie Bobber"
+  ],
+  [
+   "o-vehicle-spawn-388",
+   "hauners-brigade",
+   "Hauners Brigade"
+  ],
+  [
+   "o-vehicle-spawn-399",
+   "del-perro-erode",
+   "Del Perro Erode"
+  ],
+  [
+   "o-standout-vehicle-315",
+   "lapwing-mallard",
+   "Lapwing Black Dragon Mallard"
+  ],
+  [
+   "o-vehicle-spawn-407",
+   "decker-crake",
+   "Decker Crake"
+  ],
+  [
+   "o-standout-vehicle-065",
+   "declasse-picador-72",
+   "Declasse Caliente Picador"
+  ],
+  [
+   "o-standout-vehicle-170",
+   "declasse-picador-72",
+   "Declasse Battler Picador"
+  ],
+  [
+   "o-standout-vehicle-182",
+   "declasse-picador-72",
+   "Declasse Trippin' Picador"
+  ],
+  [
+   "o-standout-vehicle-225",
+   "vapid-stanier-g2",
+   "Vapid Peppermint Stanier"
+  ],
+  [
+   "o-standout-vehicle-228",
+   "declasse-picador-72",
+   "Declasse Seafoam Picador"
+  ],
+  [
+   "o-standout-vehicle-287",
+   "imponte-phoenix-77",
+   "Imponte Blazin' Phoenix"
+  ],
+  [
+   "o-standout-vehicle-051",
+   "progen-emerus",
+   "Progen Purple Drank Emerus"
+  ],
+  [
+   "o-standout-vehicle-126",
+   "bf-bandito-77",
+   "BF '77 Bandito (drapeau américain)"
+  ],
+  [
+   "o-standout-vehicle-130",
+   "progen-emerus",
+   "Progen Seaspray Emerus"
+  ],
+  [
+   "o-standout-vehicle-172",
+   "maibatsu-penumbra",
+   "Maibatsu Blue Drake Penumbra"
+  ],
+  [
+   "o-standout-vehicle-210",
+   "benefactor-schutzen",
+   "Benefactor DWNPLY's Schutzen"
+  ],
+  [
+   "o-standout-vehicle-278",
+   "imponte-phoenix-77",
+   "Imponte Soaring Phoenix"
+  ],
+  [
+   "o-standout-vehicle-296",
+   "progen-emerus",
+   "Progen Black Widow Emerus"
+  ],
+  [
+   "o-standout-vehicle-312",
+   "declasse-burrito-98",
+   "Declasse Bugstars Burrito"
+  ],
+  [
+   "o-standout-vehicle-099",
+   "imponte-phoenix-77",
+   "Imponte Phoenix ('77)"
+  ],
+  [
+   "o-standout-vehicle-314",
+   "invetero-coquette-64",
+   "Invetero Coquette Classic (de Raul)"
+  ],
+  [
+   "o-standout-vehicle-033",
+   "western-zombie-bobber",
+   "Western Searing Zombie Bobber"
+  ],
+  [
+   "o-standout-vehicle-077",
+   "bf-bandito-77",
+   "BF Blood Moon Bandito"
+  ],
+  [
+   "o-standout-vehicle-031",
+   "nagasaki-carbon-rs",
+   "Nagasaki Hung Carbon RS"
+  ],
+  [
+   "o-standout-vehicle-263",
+   "vapid-riata-classic",
+   "Vapid Survivor Riata"
+  ],
+  [
+   "o-standout-vehicle-107",
+   "invetero-coquette",
+   "Spiderweb Coquette"
+  ],
+  [
+   "o-standout-vehicle-144",
+   "invetero-coquette",
+   "Vice Vinyl Coquette"
+  ]
+ ],
+ "proteges_test_seo": [
+  [
+   "o-standout-vehicle-272",
+   "pfister-comet-88"
+  ]
+ ],
+ "non_resolus": [
+  [
+   "o-standout-vehicle-050",
+   "Benefactor Nightlight Schafer",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-131",
+   "Pink Speedboat",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-133",
+   "Citadine à décoration manga",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-134",
+   "Seashark (Leonida Man)",
+   "Seashark",
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-149",
+   "Voiture de course Delaney",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-162",
+   "Bottcher Meteor Duster",
+   "Western Duster",
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-143",
+   "Tormentor Street Blazer (quad)",
+   "Tormentor Street Blazer",
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-026",
+   "Bravado Copperheads Gauntlet",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-027",
+   "Bravado Devil's Rope Gauntlet",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-060",
+   "Vapid Cultivator Sandking",
+   null,
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-088",
+   "Twinstripe Vigero",
+   "Declasse Vigero ZX Convertible",
+   "aucun"
+  ],
+  [
+   "o-standout-vehicle-242",
+   "Principe Burnished Alvino",
+   "Principe Alvino V1",
+   "aucun"
+  ]
+ ]
+}

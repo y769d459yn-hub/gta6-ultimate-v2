@@ -69,13 +69,15 @@ export function regles(www) {
 }
 
 // manifeste : empreinte et taille de chaque fichier de contenu ; src = adresse sur le site (relative à la racine)
-export function manifeste(www, version) {
+// origine (facultatif) : dossier du site ; l'empreinte d'une image est alors celle du fichier publié sur le site,
+// même si l'appli en embarque une version réduite : une image inchangée n'est jamais retéléchargée
+export function manifeste(www, version, origine) {
   const reg = regles(www), fichiers = {};
   for (const rel of lister(www)) {
     let b, src = rel;
     if (EST_PAGE.test(rel)) { b = Buffer.from(formePaquet(fs.readFileSync(path.join(www, rel), 'utf8'), rel)); src = 'appli/contenu/pages/' + rel; }
     else if (EST_DONNEE.test(rel)) { b = fs.readFileSync(path.join(www, rel)); JSON.parse(b.toString('utf8')); }
-    else if (EST_IMAGE.test(rel)) b = fs.readFileSync(path.join(www, rel));
+    else if (EST_IMAGE.test(rel)) b = fs.readFileSync(origine && fs.existsSync(path.join(origine, rel)) ? path.join(origine, rel) : path.join(www, rel));
     else continue;
     fichiers[rel] = src === rel ? { sha256: sha256(b), taille: b.length } : { sha256: sha256(b), taille: b.length, src };
   }
@@ -86,7 +88,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const WWW = path.join(ROOT, 'app', 'www'), DOCS = path.join(ROOT, 'docs');
   const FINAL = path.join(DOCS, 'appli', 'contenu'), TMP = path.join(ROOT, 'app', 'contenu-distant');
   if (!fs.existsSync(path.join(WWW, 'index.html'))) { console.error('app/www absent : lance d\'abord node scripts/app-bundle.mjs'); process.exit(1); }
-  const { manifeste: m, regles: reg } = manifeste(WWW, versionMaintenant());
+  const { manifeste: m, regles: reg } = manifeste(WWW, versionMaintenant(), DOCS);
   fs.rmSync(TMP, { recursive: true, force: true });
   let n = 0, taille = 0;
   const sha = async (t) => sha256(Buffer.from(t));

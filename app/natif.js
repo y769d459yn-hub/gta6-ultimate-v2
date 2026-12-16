@@ -17,6 +17,10 @@
 
   // chemin de la page (une version téléchargée est servie à la même adresse que le contenu livré)
   const CHEMIN = location.pathname === '/' ? '/index.html' : location.pathname;
+  // pages retirées du site depuis la sortie de l'appli (ex. glitch corrigé), relevées à la dernière mise à jour : renvoi vers la rubrique
+  const RETIREES = (() => { try { return new Set(JSON.parse(localStorage.getItem('natif.retires') || '[]')); } catch (e) { return new Set(); } })();
+  const rubrique = (c) => c.replace(/[^/]+\/index\.html$/, '') + 'index.html';
+  if (RETIREES.has(CHEMIN)) { const c = rubrique(CHEMIN); location.replace(c === CHEMIN ? '/index.html' : c); return; }
 
   // ---------- styles propres à l'appli ----------
   const st = document.createElement('style');
@@ -72,7 +76,8 @@
     if (!a || a.target === '_blank' || e.defaultPrevented) return;
     const u = new URL(a.href, location.href);
     if (u.origin !== location.origin) return;
-    const cible = versPage(u.pathname);
+    let cible = versPage(u.pathname);
+    if (RETIREES.has(cible)) cible = rubrique(cible);
     if (cible !== u.pathname) { e.preventDefault(); location.href = cible + u.search + u.hash; }
   }, true);
 
@@ -162,7 +167,7 @@
     }
     etat = Object.assign(etat, await prefLire('contenu.etat'));
     await lireNatif();
-    const vide = () => { etat.actif = null; etat.precedent = null; etat.essai = null; };
+    const vide = () => { etat.actif = null; etat.precedent = null; etat.essai = null; try { localStorage.removeItem('natif.retires'); } catch (e) {} };
     if (etat.actif && (etat.actif.mode !== 'dossier' || etat.actif.format !== FORMAT || etat.actif.version <= embarque.version)) {
       // nouvelle version de l'appli (store) au contenu plus récent, ou ancien format : on repart du contenu livré
       vide(); await CT.activer({ version: 'paquet' }).catch(() => {}); await prefEcrire('contenu.etat', etat); nettoyer();
@@ -236,6 +241,8 @@
       if (total > MAX_TOTAL) return;
       if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour : en Wi-Fi seulement
       etat.verif = Date.now(); await prefEcrire('contenu.etat', etat);
+      // pages livrées avec l'appli mais absentes du nouveau paquet : retirées du site (ex. glitch corrigé)
+      try { localStorage.setItem('natif.retires', JSON.stringify(Object.keys(embarque.fichiers || {}).filter((rel) => EST_PAGE.test(rel) && !m.fichiers[rel]).map((rel) => '/' + rel))); } catch (e) {}
       if (!aPrendre.length) return;
       const regles = await (await fetch(ROOT + 'assets/contenu-regles.json')).json();
       await lireNatif();

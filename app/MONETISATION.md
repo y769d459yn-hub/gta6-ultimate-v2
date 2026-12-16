@@ -7,6 +7,20 @@ Code : `app/commerce.js`, chargé uniquement dans l'appli, jamais sur le site. M
 - `android/…/AchatsPlugin.java` (Google Play Billing 8) ;
 - module AdMob `@capacitor-community/admob` 8.4.2.
 
+## 0. État au 12/12/2026 : version 1.0.0 des stores SANS monétisation
+Décision du propriétaire (12/12/2026) : la première version envoyée aux stores ne contient **ni publicité, ni achat, ni mode testeur**.
+- Retirés : module AdMob (`@capacitor-community/admob`, identifiants, SKAdNetwork, ATT), Google Play Billing, StoreKit (`AchatsPlugin`), `commerce.js` du paquet, `assets/natif-admob.js`.
+- Livré à la place : `app/sans-commerce.js` (version affichée dans le profil + statistiques anonymes).
+- Contrôle automatique : `scripts/app-verifier.mjs` refuse toute trace de publicité ou d'achat.
+
+### Réintégrer la monétisation (plus tard, avec ton accord)
+1. Sauvegardes : branche `claude/sauvegarde-monetisation-12-12` et release `sauvegarde-2026-12-12-1550` (état complet avec AdMob et Premium en mode test).
+2. Sur une nouvelle branche, restaurer les fichiers natifs depuis la sauvegarde :
+   `git checkout claude/sauvegarde-monetisation-12-12 -- app/package.json app/package-lock.json app/android/app/build.gradle app/android/app/capacitor.build.gradle app/android/capacitor.settings.gradle app/android/variables.gradle app/android/app/src/main/AndroidManifest.xml app/android/app/src/main/res/values/strings.xml app/android/app/src/main/java/fr/gta6facile/app/MainActivity.java app/android/app/src/main/java/fr/gta6facile/app/AchatsPlugin.java app/ios/App/App/Info.plist app/ios/App/App/AchatsPlugin.swift app/ios/App/App/ContenuPlugin.swift app/ios/App/App.xcodeproj/project.pbxproj app/ios/App/CapApp-SPM/Package.swift app/scripts-ci/essai-android.cjs`
+   puis remettre la version 1.0.x dans `package.json`, `build.gradle` et `project.pbxproj`, livrer `commerce.js` et `assets/natif-admob.js` dans `scripts/app-bundle.mjs`, et rétablir le bloc « monétisation » de `scripts/app-verifier.mjs` (même sauvegarde).
+3. Relancer les essais, puis mettre à jour les étiquettes de confidentialité (§ 6) et la fiche des stores.
+4. Ne jamais livrer en vérification une version avec un mode testeur caché (règle Apple 2.3.1).
+
 ## 1. Principes
 - **Tout le guide reste gratuit** : carte, missions, astuces, codes, collections, favoris, compte, hors connexion. Premium retire **seulement** les publicités.
 - **Pas de publicité** sur :

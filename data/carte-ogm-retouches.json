@@ -2,10 +2,10 @@
  "info": "Retouches de la carte des joueurs (Open GTA 6 Map), appliquées à la construction : noms et descriptions corrigés ou traduits. Gardées à part pour survivre à une nouvelle importation (tools/opengta6map.py). Suivi des sources : tools/suivi/.",
  "retouches": {
   "fence-005": {
-   "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu"
+   "d": "Brian rachète la drogue, les bijoux et les billets marqués déposés dans son local. · Débloqué : après Lab Fees (chapitre 1) · Plus disponible après le chapitre 1 · Drogue : très peu · Bijoux : très peu · Billets marqués : très peu · Code de la porte du local : 7700."
   },
   "fence-006": {
-   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : chapitre 1 · Plus disponible à la fin du chapitre 1 · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
+   "d": "Donnie rachète les objets volés déposés à sa caravane, au nord de Key Lento. · Débloqué : après Gone Fishing (chapitre 1) · Plus disponible après Swamped (chapitre 1) · Drogue : peu · Bijoux : très peu · Billets marqués : très peu"
   },
   "fence-008": {
    "d": "Dunk rachète, pour pas grand-chose, les objets volés déposés à sa caravane. · Débloqué : après Slam Dunk (chapitre 2) · Reste disponible ensuite · Drogue : peu · Bijoux : peu · Billets marqués : très peu"
@@ -68,7 +68,7 @@
    "en": 0
   },
   "standout-vehicle-172": {
-   "d": "Maibatsu Penumbra prête pour la piste, peinture personnalisée, à l'Ambrosia Raceway.",
+   "d": "Ici, c'est la description du jeu qui la situe (« découverte à l'Ambrosia Raceway »). Mais les joueurs la récupèrent à Port Gellhorn, dans le conteneur SCOOP du circuit Gellhorn International Raceway (repère « Maibatsu Blue Drake Penumbra » de Port Gellhorn).",
    "en": 0
   },
   "standout-vehicle-177": {
@@ -543,11 +543,11 @@
   },
   "safe-120": {
    "n": "Coffre-fort · Pawn City",
-   "d": "Des bijoux et environ 1 000 $. Code : 3562 (signalé par un joueur, non vérifié)."
+   "d": "Des bijoux et environ 1 000 $. Le code peut changer (3562 et 0566 signalés) : cherche la note sur place."
   },
   "safe-123": {
    "n": "Coffre-fort · Pawn & Gun (Port Gellhorn)",
-   "d": "Dans le coin, derrière le comptoir de gauche. Code : 8668 (signalé par un joueur, non vérifié)."
+   "d": "Dans le coin, derrière le comptoir de gauche. Le code est sur une note juste sous le comptoir et peut changer (8668 et 3110 signalés)."
   },
   "safe-124": {
    "n": "Coffre-fort",
@@ -647,7 +647,7 @@
   },
   "safe-150": {
    "n": "Coffre-fort · Peacock Bay",
-   "d": "Code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur un écran de la salle de sécurité (accès rapide par l'entrée latérale). Des joueurs ont eu 2155, 0541, 8794 ou 3652."
   },
   "safe-158": {
    "n": "Coffre-fort · Crosstown 3",
@@ -655,7 +655,7 @@
   },
   "safe-160": {
    "n": "Coffre-fort · Washington Beach",
-   "d": "Deux coffres ici, dans des pièces ou à des étages différents. L'un s'ouvre sans code ; pour l'autre, code possible (signalé par un joueur, non vérifié) : 2155, 0541, 8794, 1641 ou 3652."
+   "d": "Coffre de la banque Fleeca : code variable, affiché dans la salle de sécurité ; pendant la mission Credit Check, c'est toujours 1641. Un second coffre, dans une autre pièce, s'ouvre sans code."
   },
   "safe-163": {
    "n": "Coffre-fort · Vice Beach 4",
@@ -907,7 +907,7 @@
   },
   "luxury-watch-021": {
    "n": "Crowex Octane 'Elite'",
-   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre donné par plusieurs guides : 1886."
+   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre à confirmer : 1886 ou 1887 selon les sources."
   },
   "luxury-watch-023": {
    "n": "Montre de luxe · repaire de La Polilla Negra",
@@ -974,7 +974,7 @@
    "d": "Code donné par plusieurs guides : 1819. Il est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance."
   },
   "safe-035": {
-   "d": "Code donné par plusieurs guides : 1886. Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt."
+   "d": "Code : 1886 ou 1887 selon les sources (à confirmer). Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt : vérifie-le sur place."
   },
   "safe-102": {
    "n": "Coffre-fort · Marbelle Hotel",
@@ -2317,6 +2317,472 @@
   "random-event-028": {
    "n": "Vide-grenier (chapeau d’Arthur Morgan)",
    "d": "Un vide-grenier ici, avec un chapeau d'Arthur Morgan. (Nom anglais sur la carte des joueurs : Yard Sale (Arthur Morgan hat).)"
+  },
+  "vehicle-spawn-012": {
+   "n": "Bombora S23 CCS (bateau)"
+  },
+  "safe-039": {
+   "n": "Coffre-fort (entrepôt du quai) · Sunrise RV Park",
+   "d": "Coffre de l'entrepôt du quai, au repaire des Kingfishers. Code : 6769."
+  },
+  "safe-036": {
+   "d": "Coffre du garage de la casse (M7). Le code est inscrit sur le mur d'une pièce latérale. Code : 7777."
+  },
+  "safe-009": {
+   "d": "Coffre de la chambre du lieutenant. Code : 6969 (aussi sur la carte murale à l'étage de Brooks Boatworks)."
+  },
+  "safe-006": {
+   "d": "Coffre du bureau. Code : 6823, sur la carte murale à l'étage du bâtiment gris."
+  },
+  "safe-004": {
+   "d": "Coffre de l'entrepôt. Code : 6823, sur la carte murale à l'étage du bâtiment gris."
+  },
+  "safe-015": {
+   "d": "Dans le petit bureau, au coin nord-est. Code à confirmer : 0300 selon GTABase, 0330 selon GTA Wiki."
+  },
+  "safe-011": {
+   "d": "Coffre du repaire des bikers. Code : 1982."
+  },
+  "safe-012": {
+   "d": "Le code est entouré en rouge sur un bloc-notes dans le labo. Code : 2121."
+  },
+  "safe-018": {
+   "d": "Coffre du trafic de baskets. Code : 4124."
+  },
+  "safe-022": {
+   "d": "Le code est sur un post-it collé au frigo ; le coffre est dans la pièce d'à côté. Code : 4444."
+  },
+  "safe-056": {
+   "d": "Monte sur la maison abandonnée et passe par le trou du toit. Le code est affiché sur le toit des toilettes extérieures. Code : 23554."
+  },
+  "safe-087": {
+   "d": "Dans le bureau à l'étage de l'entrepôt. Code : 5721."
+  },
+  "safe-108": {
+   "n": "Coffre-fort · Avery Pawn",
+   "d": "Coffre de prêteur sur gages : le code est sur une note accrochée au mur et change d'une partie à l'autre (des joueurs ont eu 5107, 2276 ou 5120). Lis la note sur place."
+  },
+  "safe-106": {
+   "d": "Coffre de prêteur sur gages : le code peut changer (3476 selon GTABase, 4330 pour un joueur). Cherche la note sur place."
+  },
+  "safe-105": {
+   "d": "Dans le bureau du dernier étage. Le code est sur un post-it, sur le bureau de la pièce précédente, et semble changer (2217, 0202 et 2153 signalés)."
+  },
+  "safe-117": {
+   "d": "Le code varie selon les joueurs (1237, 1337, 1234 et d'autres signalés) : cherche la note sur place."
+  },
+  "safe-062": {
+   "d": "Dans la maison. Le code change : il est sur une note dans le coin bureau, à côté de l'ordinateur portable."
+  },
+  "safe-109": {
+   "d": "Déplace les palettes pour entrer dans le garage. Le coffre demande un code (02605 signalé par un joueur, non vérifié)."
+  },
+  "safe-069": {
+   "d": "À l'étage, dans le bureau de la maison gardée. Le code change à chaque partie : il est sur un post-it, sur un bureau du rez-de-chaussée près de l'entrée."
+  },
+  "safe-080": {
+   "d": "Dans la maison. Le code varie selon les joueurs (7448, 4138, 7832) : cherche la note verte sous l'horloge."
+  },
+  "safe-067": {
+   "d": "Dans l'appartement du premier étage. Le code est aléatoire : regarde le calendrier près de la télé."
+  },
+  "safe-068": {
+   "d": "Code : 3340 selon GTABase, mais d'autres joueurs ont eu 3398 ou 0026. Le code est sur un post-it vert, sur une table du garage, à gauche du rideau de fer."
+  },
+  "safe-058": {
+   "d": "Code : 9790. Un joueur a eu 6291 : le code est sur une note près de la porte de derrière et peut varier."
+  },
+  "safe-041": {
+   "d": "Code : 44017 (un joueur signale 44071, aussi écrit au mur de la caravane). De l'argent et une carte à collectionner."
+  },
+  "safe-001": {
+   "d": "Code variable : il change d'une partie à l'autre. Lis-le sur le post-it, sur la deuxième table en entrant."
+  },
+  "safe-305": {
+   "d": "Une porte à code précède le coffre. Porte : 789987 ; coffre : 031462."
+  },
+  "safe-049": {
+   "d": "Coffre de la banque Fleeca : code variable, affiché sur l'écran du bureau du directeur (salle la plus à droite, après les caisses). Des joueurs ont eu 1747."
+  },
+  "safe-047": {
+   "d": "Dans le bureau de l'atelier de peinture. Code variable : il est noté sur un post-it, près du coffre."
+  },
+  "yellow-loot-box-907": {
+   "n": "Caisse jaune (à côté de deux chaises)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Chrissy DeAngelo.",
+   "en": 0
+  },
+  "hidden-package-388": {
+   "n": "Coffret (près du panier de basket)",
+   "d": "Petit coffret fermé. Contenu aléatoire : un joueur y a trouvé la carte Lupin Juarez.",
+   "en": 0
+  },
+  "hidden-package-389": {
+   "n": "Coffret (bureau)",
+   "d": "Coffret noir dans le bureau, dans la même pièce que la carte punaisée au mur. Contenu aléatoire : un joueur y a trouvé la carte J.D. Wild.",
+   "en": 0
+  },
+  "yellow-loot-box-908": {
+   "n": "Caisse jaune (cabine téléphonique)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Lionel Taber. Dans une cabine téléphonique.",
+   "en": 0
+  },
+  "yellow-loot-box-909": {
+   "n": "Caisse jaune (conteneur bleu)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Dans le conteneur bleu, à côté du magazine de tatouage. Peut contenir la carte Kalvyn.",
+   "en": 0
+  },
+  "yellow-loot-box-910": {
+   "n": "Caisse jaune (toit)",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Au milieu du toit, près d'une bouche d'aération : plus simple en hélicoptère. Peut contenir la carte Armando Ibarra Jr.",
+   "en": 0
+  },
+  "yellow-loot-box-911": {
+   "n": "Caisse jaune",
+   "d": "Contenu aléatoire (carte, argent, bijoux…). Peut contenir la carte Reggie Pierce.",
+   "en": 0
+  },
+  "hidden-package-390": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Bingo Johnson.",
+   "en": 0
+  },
+  "hidden-package-391": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Un joueur y a trouvé la carte Katie K.",
+   "en": 0
+  },
+  "hidden-package-392": {
+   "n": "Boîte aux lettres",
+   "d": "À ouvrir d'un coup de pied ou en tirant. Contenu aléatoire : carte, argent ou rien. Utilise la vision (focus) pour repérer les boîtes aux lettres qui contiennent quelque chose. Devant la maison où se trouve la montre de luxe. Un joueur y a trouvé la carte Ricardo Zamudio.",
+   "en": 0
+  },
+  "scoop-container-379": {
+   "n": "Conteneur SCOOP (base militaire)",
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Gardé par des soldats : approche à pied discrètement ou pose-toi à côté en hélicoptère. Peut contenir une carte des Vice City Flamingos.",
+   "en": 0
+  },
+  "scoop-container-042": {
+   "d": "Ouvre-le avec la disqueuse (mission Meet the Heders). Peut contenir une Monster Futo."
+  },
+  "standout-vehicle-271": {
+   "n": "Pegassi Mojito Tempesta",
+   "d": "Version personnalisée de la Pegassi Tempesta (véhicule remarquable « Street Racer »), garée devant l'hôtel Akio, sur la rive sud-ouest de Tequesta Retreat. Fiche du jeu (sur 10) : vitesse 8,2 · accélération 8,6 · maniabilité 7,3 · tout-terrain 3,8 · solidité 3,7. Prix d'immatriculation, valeur de revente, traceur et besoin du cloneur de clés : à confirmer (aucune source fiable pour l'instant)."
+  },
+  "vehicle-spawn-143": {
+   "n": "Benefactor Lagoon Schafter",
+   "d": "Version personnalisée de la Benefactor Schafter S (véhicule remarquable « Street Racer »). Dans un conteneur SCOOP à côté du terrain de baseball, à Ocean Beach : il s'ouvre avec la disqueuse, obtenue pendant la mission Meet the Heders. Fiche du jeu (sur 10) : vitesse 7,6 · accélération 7,5 · maniabilité 4,5 · tout-terrain 3,9 · solidité 3. Prix d'immatriculation, valeur de revente, traceur et nitro : à confirmer."
+  },
+  "vehicle-spawn-124": {
+   "d": "Maibatsu Penumbra de course, livrée rose « Zenshin ». Dans le conteneur SCOOP du circuit Gellhorn International Raceway, près de la borne de recharge. Ouvre-le avec l'outil de découpe (chapitre 3), puis fais-la immatriculer au Pay ’n’ Spray pour la garder."
+  },
+  "unique-weapon-096": {
+   "d": "Pistolet unique, dans le coffre-fort volé dans le bureau de Gil pendant la mission principale Safe Word. Ouvre le coffre ici, dans le garage de Raul, à la fin de la mission pour le récupérer.",
+   "en": 0,
+   "n": "Kalinga .50 de Gil"
+  },
+  "random-event-882": {
+   "d": "Emmène le chasseur blessé à l'hôpital : son partenaire le tue dans ta voiture, puis te donne la Laird 350 du chasseur.",
+   "en": 0
+  },
+  "easter-egg-218": {
+   "d": "Lis d'abord le magazine dans la grange, puis va à la ferme : le fermier crie que sa ferme est une ferme hétérosexuelle et te demande si tu viens du Leonida Gay Guide.",
+   "en": 0,
+   "n": "Le fermier et le Leonida Gay Guide"
+  },
+  "weapon-spawn-250": {
+   "d": "Dans la baignoire de la maison du fou des armes. Impossible de l'attraper là où elle est : lance des bouteilles dessus pour la faire tomber d'abord.",
+   "en": 0
+  },
+  "vehicle-spawn-390": {
+   "d": "Une petite moto roadster dans l'allée.",
+   "en": 0
+  },
+  "random-event-850": {
+   "d": "Une femme promène son cochon en robe rose. Provoque-la et elle sort une arme.",
+   "en": 0
+  },
+  "easter-egg-219": {
+   "d": "Au 4e étage de la résidence, un appartement a une affiche « Glory Souls II », parodie de Dark Souls II.",
+   "en": 0,
+   "n": "Affiche Glory Souls II"
+  },
+  "weapon-spawn-244": {
+   "d": "Un ensemble complet de clubs de golf dans la chambre avec un crâne sur l'une des commodes, derrière la dernière porte à droite.",
+   "en": 0
+  },
+  "yellow-loot-box-874": {
+   "d": "Dans la mine à côté du train, sur l'étagère dans le coin.",
+   "en": 0,
+   "n": "Caisse jaune (mine d'or MacAlister)"
+  },
+  "safe-320": {
+   "d": "Caisse d'argent verrouillée, sans code. Dans le bureau, accessible depuis la ruelle arrière par une porte ouverte (ce n'est pas le coffre de la banque voisine).",
+   "en": 0,
+   "n": "Caisse d'argent (bureau de Bang For Your Buck)"
+  },
+  "vehicle-spawn-391": {
+   "d": "Violet foncé, sur le parking près du V-Rock Cafe, à Downtown.",
+   "en": 0
+  },
+  "yellow-loot-box-876": {
+   "d": "Au dernier étage du parking : grimpe à l'échelle du mur vert, près de l'antenne radio.",
+   "en": 0,
+   "n": "Caisse jaune (mur vert)"
+  },
+  "hidden-package-363": {
+   "d": "Dans une caisse en bois, dans une autre réserve que celle de la première caisse de pilules.",
+   "en": 0,
+   "n": "Pilules (deuxième caisse)"
+  },
+  "vehicle-spawn-394": {
+   "d": "Sur l'héliport des garde-côtes.",
+   "en": 0
+  },
+  "yellow-loot-box-877": {
+   "d": "En haut du mur, à côté de la cabine téléphonique du toit (une autre caisse).",
+   "en": 0,
+   "n": "Caisse jaune (en haut du mur)"
+  },
+  "yellow-loot-box-879": {
+   "d": "Côté sud-ouest, près du sommet, sous la caisse de parachute.",
+   "en": 0,
+   "n": "Caisse jaune (paroi du silo)"
+  },
+  "yellow-loot-box-881": {
+   "d": "Dans la maison : l'entrée est sur le côté.",
+   "en": 0,
+   "n": "Caisse jaune (maison, entrée latérale)"
+  },
+  "waink-curiosity-074": {
+   "d": "Sur le panneau d'affichage de l'église, à Gellhorn.",
+   "en": 0,
+   "n": "Prospectus #NoFlushers (panneau de l'église)"
+  },
+  "yellow-loot-box-882": {
+   "d": "Une caisse à ouvrir devant un garage rouge.",
+   "en": 0,
+   "n": "Caisse jaune (caisse devant le garage rouge)"
+  },
+  "standout-vehicle-316": {
+   "d": "Bleu, avec une livrée « Grady's Store » usée, dans le garage d'une maison de l'île.",
+   "en": 0,
+   "n": "Vapid Slamvan de Grady"
+  },
+  "vehicle-spawn-401": {
+   "d": "Sur ce parking, parmi les autres voitures garées.",
+   "en": 0
+  },
+  "safe-322": {
+   "d": "Dans le bureau, accessible par le garage où se trouve la moto (ce n'est pas le coffre de la boutique de prêts sur salaire).",
+   "en": 0,
+   "n": "Caisse d'argent (bureau derrière le garage à moto)"
+  },
+  "random-event-859": {
+   "d": "Il te demande des pilules, peu importe lesquelles.",
+   "en": 0
+  },
+  "vehicle-spawn-403": {
+   "d": "Sous le balcon de la maison, prête à être restaurée.",
+   "en": 0
+  },
+  "yellow-loot-box-883": {
+   "d": "Dans la maison au bord de l'eau de l'événement aléatoire Nude Party, dans le sud de Kelly County.",
+   "en": 0,
+   "n": "Caisse jaune (maison de la Nude Party)"
+  },
+  "random-event-860": {
+   "d": "Un homme te demande à manger et te récompense avec de la drogue.",
+   "en": 0
+  },
+  "random-event-862": {
+   "d": "Le corps de l'une des personnes disparues de l'affiche est sous le plancher de la caravane.",
+   "en": 0,
+   "n": "Personne disparue : la caravane"
+  },
+  "vehicle-spawn-408": {
+   "d": "Un pick-up Vapid Montagne rose, dans le garage.",
+   "en": 0
+  },
+  "vehicle-spawn-409": {
+   "d": "Cabriolet vert.",
+   "en": 0
+  },
+  "yellow-loot-box-884": {
+   "d": "Sur la table à ta droite, juste avant la rampe du dernier niveau du parking. Peut contenir une carte à collectionner.",
+   "en": 0,
+   "n": "Caisse jaune (en haut du parking)"
+  },
+  "yellow-loot-box-888": {
+   "d": "Au sol. Peut contenir la carte Judas Sterling (Backyard Wrestling).",
+   "en": 0,
+   "n": "Caisse jaune (au sol)"
+  },
+  "random-event-865": {
+   "d": "Une femme braque l'épicerie mais n'arrive pas à ouvrir la caisse enregistreuse.",
+   "en": 0,
+   "n": "Braquage de magasin (caisse bloquée)"
+  },
+  "hidden-package-373": {
+   "d": "Dans le même garage que le Purple Drank.",
+   "en": 0,
+   "n": "Pochette (garage)"
+  },
+  "magazine-161": {
+   "d": "Dans la supérette Ron Stop'N'Snack, à Little Cuba.",
+   "en": 0
+  },
+  "vehicle-spawn-413": {
+   "d": "Ocelot Jugular argent, sur un parking près du bar Fin & Farm, à Ocean Beach.",
+   "en": 0
+  },
+  "random-event-870": {
+   "d": "Deux alligators se battent : l'un mord l'autre, le soulève et le plaque au sol avant de s'enfuir.",
+   "en": 0,
+   "n": "Combat d'alligators"
+  },
+  "yellow-loot-box-893": {
+   "d": "La deuxième caisse jaune du toit du parking, dans l'angle nord-ouest.",
+   "en": 0,
+   "n": "Caisse jaune (toit du parking, angle nord-ouest)"
+  },
+  "hidden-package-378": {
+   "d": "Au sol, à côté de la carte à collectionner.",
+   "en": 0
+  },
+  "random-event-873": {
+   "d": "Dans la cafétéria du motel, Shaneese et Chester parlent d'un bunker et de quitter le motel.",
+   "en": 0,
+   "n": "Shaneese et Chester parlent d'un bunker"
+  },
+  "random-event-876": {
+   "d": "Un homme frappe un dépanneur pendant que sa voiture est soulevée. Bats-toi contre l'homme pour sauver le dépanneur.",
+   "en": 0,
+   "n": "Rage contre la dépanneuse"
+  },
+  "unique-weapon-098": {
+   "d": "Fusil unique de la mission principale Sunset (chapitre 4) : avant de fuir la péniche de Raul, Jason le prend dans l'armurerie de Raul, avec le Heist 556 de Raul.",
+   "en": 0,
+   "n": "CQB 556 de Raul"
+  },
+  "magazine-162": {
+   "d": "Dans la supérette Righto Cash & Carry, sur le présentoir à magazines à droite en entrant par la porte principale.",
+   "en": 0
+  },
+  "yellow-loot-box-896": {
+   "d": "Sur le toit du centre commercial, sur le pilier rond.",
+   "en": 0,
+   "n": "Caisse jaune (toit du centre commercial)"
+  },
+  "yellow-loot-box-899": {
+   "d": "Sur le toit du bâtiment. Contient de l'argent.",
+   "en": 0,
+   "n": "Caisse jaune (table sur le toit)"
+  },
+  "random-event-880": {
+   "d": "Un PNJ te demande une cigarette quand tu sors de la supérette. Donne-lui en une et il t'indique une planque du gang San4San que tu peux braquer.",
+   "en": 0
+  },
+  "hidden-package-379": {
+   "d": "Dans la chambre avec les chats, à la tête du lit.",
+   "en": 0,
+   "n": "Crystal meth (chambre aux chats)"
+  },
+  "random-event-881": {
+   "d": "Un homme renifle un bidon d'essence.",
+   "en": 0,
+   "n": "Le renifleur d'essence"
+  },
+  "random-event-885": {
+   "d": "Dans le magasin, un membre des Kolts peut te repérer et appeler son gang : des Kolts à moto ouvrent le feu quand tu sors.",
+   "en": 0,
+   "n": "Attaque des Kolts"
+  },
+  "hidden-package-384": {
+   "d": "Dans le coin cuisine du bureau.",
+   "en": 0,
+   "n": "Purple Drank (cuisine du bureau)"
+  },
+  "random-event-9001": {
+   "d": "Un couple te met au défi de sauter du pont. Si tu sautes, ils volent ta voiture et l'abandonnent à environ 1,5 km.",
+   "en": 0,
+   "n": "Saut du pont"
+  },
+  "clothing-pickups-041": {
+   "d": "Accrochée à un parasol devant Cone Castle.",
+   "en": 0,
+   "n": "Casquette Cone Castle"
+  },
+  "clothing-pickups-042": {
+   "d": "Sur une plateforme métallique à l'angle de la rampe de skate, reliée au toit de la maison.",
+   "en": 0,
+   "n": "Casquette de baseball Tuff"
+  },
+  "clothing-pickups-043": {
+   "d": "Sur une table dans la caravane du ring de catch du jardin. Frappe deux fois à la porte et bats d'abord le catcheur.",
+   "en": 0,
+   "n": "Masque de luchador"
+  },
+  "clothing-pickups-044": {
+   "d": "Sur une table du bar isolé qui flotte en mer.",
+   "en": 0,
+   "n": "Lunettes aviateur drapeau américain"
+  },
+  "clothing-pickups-045": {
+   "d": "Sur la poutre supérieure du pont, près des élastiques de saut au milieu. Monte par les échelles côté nord, au-delà du niveau du parachute.",
+   "en": 0,
+   "n": "Lunettes Verdant"
+  },
+  "clothing-pickups-046": {
+   "d": "Sur le frigo, dans la tour de guet anti-incendie.",
+   "en": 0,
+   "n": "Lunettes de sport enveloppantes"
+  },
+  "clothing-pickups-047": {
+   "d": "Dans le monde alternatif atteint à la dernière étape de l'easter egg de la sous-station.",
+   "en": 0,
+   "n": "Chemise hawaïenne"
+  },
+  "clothing-pickups-048": {
+   "d": "Récompense du défi de ce campement de montagne : mange quelque chose sur le trône en bois sculpté, puis survis. Le Hellspawn Comshot 12 est appuyé contre le trône.",
+   "en": 0,
+   "n": "T-shirt Circles of Hell"
+  },
+  "unique-weapon-099": {
+   "d": "Fusil unique de la mission principale Sunset (chapitre 4) : avant de fuir la péniche de Raul, Jason le prend dans l'armurerie de Raul, avec le CQB 556 de Raul.",
+   "en": 0,
+   "n": "Heist 556 de Raul"
+  },
+  "scoop-container-377": {
+   "d": "Une caisse en bois SCOOP au premier étage : casse-la pour l'ouvrir.",
+   "en": 0,
+   "n": "Caisse SCOOP (premier étage)"
+  },
+  "hidden-package-387": {
+   "d": "Sur l'étagère du fond du garage : la porte est sur le côté gauche de la maison.",
+   "en": 0,
+   "n": "Herbe et Purple Drank (garage)"
+  },
+  "yellow-loot-box-905": {
+   "d": "Peut contenir une carte Vice City Flamingos.",
+   "en": 0,
+   "n": "Caisse jaune (carte Vice City Flamingos)"
+  },
+  "easter-egg-234": {
+   "d": "Un tapis de course utilisable dans le garage. La porte du garage est ouverte et une porte intérieure mène au reste de la maison.",
+   "en": 0,
+   "n": "Tapis de course utilisable (garage)"
+  },
+  "vehicle-request-024": {
+   "d": "Chez Status Auto Imports, à Bayside, à l'ouest de Dynamix Fitness : dans l'angle nord-est du showroom (souvent en deux exemplaires). · Débloqué : chapitre 3 (Clonin' Keys Makin' Gs)",
+   "en": 0
+  },
+  "vehicle-request-026": {
+   "d": "Dans le showroom du milieu parmi les trois showrooms hexagonaux de Southside, dans son angle nord-est. · Débloqué : chapitre 3 (Clonin' Keys Makin' Gs)",
+   "en": 0
   }
- }
+ },
+ "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
+ "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression)."
 }

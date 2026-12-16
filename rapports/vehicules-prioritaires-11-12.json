@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-11",
+ "note": "Écarts entre data/catalogue.json (relevé du 22/11) et la fiche GTABase actuelle (11/12). Valeur [catalogue, GTABase]. Non corrigés en série : à revérifier (sources contradictoires).",
+ "ecarts": {
+  "bravado-banshee": {
+   "poids": [
+    "1 200 kg",
+    "1565 kg"
+   ],
+   "rapports": [
+    "5",
+    "6"
+   ]
+  },
+  "benefactor-dubsta": {
+   "poids": [
+    "2 400 kg",
+    "2600 kg"
+   ],
+   "rapports": [
+    "5",
+    "6"
+   ]
+  },
+  "ocelot-jugular": {
+   "rapports": [
+    "8",
+    "7"
+   ]
+  },
+  "vapid-stanier-55": {
+   "poids": [
+    "1 900 kg",
+    "1530 kg"
+   ]
+  },
+  "piccia-furia": {
+   "poids": [
+    "1 898 kg",
+    "1465 kg"
+   ]
+  },
+  "declasse-tulip-72": {
+   "poids": [
+    "1 545 kg",
+    "1700 kg"
+   ],
+   "rapports": [
+    "4",
+    "3"
+   ]
+  },
+  "progen-emerus-royal-ruby": {
+   "poids": [
+    "1 198 kg",
+    "1374 kg"
+   ]
+  }
+ },
+ "gtabase": {
+  "bravado-banshee": {
+   "nom": "Bravado Banshee",
+   "Vehicle Class": "Sports",
+   "Era": "2000s Modern",
+   "Seats": "2",
+   "Storage": "2",
+   "Required for 100%": "Yes",
+   "Model Year": "2002",
+   "Mass / Weight": "1,565 KG",
+   "Drive Train": "RWD",
+   "Gears": "6",
+   "Sell Value Range (Stolen)": "$3,150 – $17,150",
+   "Access": "Keyless (Key Cloner)",
+   "Tracker": "Standard",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$24,500",
+   "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+   "Variant / Conversion": "DriveShaft Banshee",
+   "spawn": "This heatmap shows where the Bravado Banshee spawns in GTA 6: the brighter the colour, the more likely you are to find one there. The best spot is Gellhorn International Raceway, followed by Peacock Bay and Lummox County."
+  },
+  "benefactor-dubsta": {
+   "nom": "Benefactor Dubsta",
+   "Vehicle Class": "SUVs",
+   "Era": "2000s Modern",
+   "Seats": "4",
+   "Storage": "6",
+   "Required for 100%": "Yes",
+   "Model Year": "2007",
+   "Mass / Weight": "2,600 KG",
+   "Drive Train": "AWD",
+   "Gears": "6",
+   "Access": "Key",
+   "Tracker": "Standard",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$20,750",
+   "Specialist (Mod Shop)": "Tuner (Vice Auto Customs)",
+   "Variant / Conversion": "Fatstaks Dubsta",
+   "spawn": "This heatmap shows where the Benefactor Dubsta spawns in GTA 6: the brighter the colour, the more likely you are to find one there. The best spot is Crosstown, followed by Vice City."
+  },
+  "ocelot-jugular": {
+   "nom": "Ocelot Jugular",
+   "Vehicle Class": "Sedans",
+   "Era": "2010s Modern",
+   "Seats": "4",
+   "Storage": "4",
+   "Required for 100%": "Yes",
+   "Model Year": "2019",
+   "Mass / Weight": "1,745 KG",
+   "Drive Train": "AWD",
+   "Gears": "7",
+   "Sell Value Range (Stolen)": "$4,550 – $20,000",
+   "Access": "Keyless (Key Cloner)",
+   "Tracker": "Standard",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$28,550",
+   "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+   "Variant / Conversion": "Bloodless Jugular",
+   "spawn": "This heatmap shows where the Ocelot Jugular spawns in GTA 6: the brighter the colour, the more likely you are to find one there. The best spot is Little Cuba, followed by Belville and Gloriana Key."
+  },
+  "vapid-stanier-55": {
+   "nom": "Vapid Stanier '55",
+   "Vehicle Class": "Muscle",
+   "Era": "1950s Antique",
+   "Seats": "2",
+   "Required for 100%": "Yes",
+   "Model Year": "1955",
+   "Mass / Weight": "1,530 KG",
+   "Drive Train": "RWD",
+   "Gears": "3",
+   "Sell Value Range (Stolen)": "$1,850 – $10,150",
+   "Access": "Key",
+   "Tracker": "None",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$14,500",
+   "Specialist (Mod Shop)": "Lowriders (Lowballers Customs)",
+   "spawn": ""
+  },
+  "piccia-furia": {
+   "nom": "Piccia Furia",
+   "Vehicle Class": "Super",
+   "Era": "2020s Current",
+   "Seats": "2",
+   "Storage": "2",
+   "Required for 100%": "Yes",
+   "Model Year": "2022",
+   "Mass / Weight": "1,465 KG",
+   "Drive Train": "RWD",
+   "Gears": "6",
+   "Sell Value Range (Stolen)": "$9,850 – $33,150",
+   "Access": "Keyless (Key Cloner)",
+   "Tracker": "Advanced",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$66,250",
+   "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+   "Variant / Conversion": "Big Cat Furia",
+   "spawn": "This heatmap shows where the Piccia Furia spawns in GTA 6: the brighter the colour, the more likely you are to find one there. The best spot is Gellhorn International Raceway, followed by Downtown and Gloriana Key."
+  },
+  "declasse-tulip-72": {
+   "nom": "Declasse Tulip '72",
+   "Vehicle Class": "Muscle",
+   "Era": "1970s Antique",
+   "Seats": "4",
+   "Required for 100%": "Yes",
+   "Model Year": "1972",
+   "Mass / Weight": "1,700 KG",
+   "Drive Train": "RWD",
+   "Gears": "3",
+   "Access": "Key",
+   "Tracker": "None",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$9,400",
+   "Specialist (Mod Shop)": "Muscle (Capri Classic)",
+   "spawn": "This heatmap shows where the Declasse '72 Tulip spawns in GTA 6: the brighter the colour, the more likely you are to find one there. The best spot is Hamlet."
+  },
+  "progen-emerus-royal-ruby": {
+   "nom": "Royal Ruby Emerus",
+   "Vehicle Class": "Super",
+   "Era": "2010s Current",
+   "Seats": "2",
+   "Storage": "0",
+   "Model Year": "2019",
+   "Mass / Weight": "1,374 KG",
+   "Drive Train": "RWD",
+   "Gears": "7",
+   "Tracker": "Standard",
+   "Can Be Registered": "Yes",
+   "Story Mode Price": "$29,900",
+   "Specialist (Mod Shop)": "Luxury (Euroform Automotive)",
+   "spawn": ""
+  }
+ }
+}

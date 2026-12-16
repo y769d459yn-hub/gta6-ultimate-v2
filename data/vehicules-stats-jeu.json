@@ -1,0 +1,756 @@
+{
+ "_source": "RankedBoost (pages véhicule GTA 6) : barres de la fiche du véhicule dans le jeu, notées sur 10. Source unique spécialisée, données relevées le 2026-12-11. Correspondance par nom de modèle et constructeur ; homonymes ambigus exclus (Buffalo, Stanier).",
+ "date": "2026-12-11",
+ "vehicules": {
+  "albany-emperor-85": {
+   "vitesse": 3.3,
+   "acceleration": 3.0,
+   "maniabilite": 2.7,
+   "tout_terrain": 3.3,
+   "rb": "https://rankedboost.com/gta/vehicle/emperor/"
+  },
+  "albany-hermes-50": {
+   "vitesse": 5.5,
+   "acceleration": 6.1,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/hermes/"
+  },
+  "albany-manana-77": {
+   "vitesse": 3.7,
+   "acceleration": 3.6,
+   "maniabilite": 3.4,
+   "tout_terrain": 3.2,
+   "rb": "https://rankedboost.com/gta/vehicle/manana/"
+  },
+  "albany-primo": {
+   "vitesse": 4.0,
+   "acceleration": 4.1,
+   "maniabilite": 3.0,
+   "tout_terrain": 4.1,
+   "rb": "https://rankedboost.com/gta/vehicle/primo/"
+  },
+  "albany-v-str": {
+   "vitesse": 7.0,
+   "acceleration": 7.2,
+   "maniabilite": 4.5,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/v-str/"
+  },
+  "annis-hellion-95": {
+   "vitesse": 3.1,
+   "acceleration": 3.4,
+   "maniabilite": 3.0,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/hellion/"
+  },
+  "ascot-paragon": {
+   "vitesse": 6.2,
+   "acceleration": 7.2,
+   "maniabilite": 5.8,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/paragon-r/"
+  },
+  "benefactor-dubsta": {
+   "vitesse": 4.7,
+   "acceleration": 5.5,
+   "maniabilite": 3.9,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/dubsta/"
+  },
+  "benefactor-schafter": {
+   "vitesse": 4.8,
+   "acceleration": 5.7,
+   "maniabilite": 4.4,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/schafter-s/"
+  },
+  "benefactor-schafter-v12": {
+   "vitesse": 6.0,
+   "acceleration": 6.6,
+   "maniabilite": 4.5,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/schafter-v12/"
+  },
+  "benefactor-schutzen": {
+   "vitesse": 6.7,
+   "acceleration": 7.1,
+   "maniabilite": 5.9,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/schutzen/"
+  },
+  "benefactor-xls": {
+   "vitesse": 4.4,
+   "acceleration": 5.3,
+   "maniabilite": 4.2,
+   "tout_terrain": 4.8,
+   "rb": "https://rankedboost.com/gta/vehicle/xls/"
+  },
+  "bf-greta": {
+   "vitesse": 4.3,
+   "acceleration": 4.7,
+   "maniabilite": 4.1,
+   "tout_terrain": 4.3,
+   "rb": "https://rankedboost.com/gta/vehicle/greta/"
+  },
+  "bravado-banshee": {
+   "vitesse": 6.0,
+   "acceleration": 6.3,
+   "maniabilite": 5.8,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/banshee/"
+  },
+  "bravado-bison": {
+   "vitesse": 4.2,
+   "acceleration": 4.6,
+   "maniabilite": 3.8,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/bison/"
+  },
+  "bravado-bison-1800": {
+   "vitesse": 4.0,
+   "acceleration": 4.7,
+   "maniabilite": 3.2,
+   "tout_terrain": 4.7,
+   "rb": "https://rankedboost.com/gta/vehicle/bison-1800/"
+  },
+  "bravado-bison-900-95": {
+   "vitesse": 4.1,
+   "acceleration": 4.6,
+   "maniabilite": 2.8,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/bison-900/"
+  },
+  "bravado-buffalo-07": {
+   "vitesse": 5.2,
+   "acceleration": 5.4,
+   "maniabilite": 4.3,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/buffalo/"
+  },
+  "bravado-gauntlet-custom-69": {
+   "vitesse": 5.4,
+   "acceleration": 5.0,
+   "maniabilite": 3.6,
+   "tout_terrain": 3.4,
+   "rb": "https://rankedboost.com/gta/vehicle/gauntlet-classic-custom/"
+  },
+  "bravado-gauntlet-hellfire": {
+   "vitesse": 7.8,
+   "acceleration": 7.8,
+   "maniabilite": 5.7,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/gauntlet-hellfire/"
+  },
+  "bravado-youga-74": {
+   "vitesse": 3.0,
+   "acceleration": 2.6,
+   "maniabilite": 3.2,
+   "tout_terrain": 3.1,
+   "rb": "https://rankedboost.com/gta/vehicle/youga-classic/"
+  },
+  "brute-boxville": {
+   "vitesse": 2.6,
+   "acceleration": 2.7,
+   "maniabilite": 2.7,
+   "tout_terrain": 3.4,
+   "rb": "https://rankedboost.com/gta/vehicle/boxville/"
+  },
+  "brute-police-riot": {
+   "vitesse": 2.4,
+   "acceleration": 2.0,
+   "maniabilite": 2.8,
+   "tout_terrain": 2.6,
+   "rb": "https://rankedboost.com/gta/vehicle/police-riot/"
+  },
+  "buckingham-jubilee": {
+   "vitesse": 5.4,
+   "acceleration": 6.1,
+   "maniabilite": 4.4,
+   "tout_terrain": 5.1,
+   "rb": "https://rankedboost.com/gta/vehicle/jubilee/"
+  },
+  "buckingham-windsor-drop": {
+   "vitesse": 6.0,
+   "acceleration": 6.9,
+   "maniabilite": 4.7,
+   "tout_terrain": 4.3,
+   "rb": "https://rankedboost.com/gta/vehicle/windsor-drop/"
+  },
+  "canis-kamacho": {
+   "vitesse": 3.7,
+   "acceleration": 4.7,
+   "maniabilite": 3.4,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/kamacho/"
+  },
+  "canis-mesa": {
+   "vitesse": 4.4,
+   "acceleration": 5.4,
+   "maniabilite": 3.2,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/mesa/"
+  },
+  "declasse-bobcat-500-55": {
+   "vitesse": 3.0,
+   "acceleration": 2.6,
+   "maniabilite": 3.1,
+   "tout_terrain": 2.8,
+   "rb": "https://rankedboost.com/gta/vehicle/bobcat-500/"
+  },
+  "declasse-bobcat-xl-84": {
+   "vitesse": 4.2,
+   "acceleration": 4.7,
+   "maniabilite": 3.2,
+   "tout_terrain": 4.9,
+   "rb": "https://rankedboost.com/gta/vehicle/bobcat-xl/"
+  },
+  "declasse-burrito-98": {
+   "vitesse": 3.4,
+   "acceleration": 3.8,
+   "maniabilite": 3.4,
+   "tout_terrain": 3.3,
+   "rb": "https://rankedboost.com/gta/vehicle/burrito/"
+  },
+  "declasse-granger-3600lx": {
+   "vitesse": 4.0,
+   "acceleration": 4.5,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.4,
+   "rb": "https://rankedboost.com/gta/vehicle/granger-3600lx/"
+  },
+  "declasse-impaler-sz-95": {
+   "vitesse": 4.5,
+   "acceleration": 4.8,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.2,
+   "rb": "https://rankedboost.com/gta/vehicle/impaler-sz/"
+  },
+  "declasse-mamba-gt": {
+   "vitesse": 6.9,
+   "acceleration": 7.2,
+   "maniabilite": 6.3,
+   "tout_terrain": 3.2,
+   "rb": "https://rankedboost.com/gta/vehicle/mamba-gt/"
+  },
+  "declasse-picador-72": {
+   "vitesse": 5.1,
+   "acceleration": 4.8,
+   "maniabilite": 3.4,
+   "tout_terrain": 4.4,
+   "rb": "https://rankedboost.com/gta/vehicle/picador/"
+  },
+  "declasse-rancher-86": {
+   "vitesse": 3.1,
+   "acceleration": 3.1,
+   "maniabilite": 3.1,
+   "tout_terrain": 6.6,
+   "rb": "https://rankedboost.com/gta/vehicle/rancher/"
+  },
+  "declasse-tulip-72": {
+   "vitesse": 5.1,
+   "acceleration": 4.8,
+   "maniabilite": 3.4,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/tulip/"
+  },
+  "declasse-tulip-m-100-78": {
+   "vitesse": 3.7,
+   "acceleration": 3.7,
+   "maniabilite": 3.2,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/tulip-m-100/"
+  },
+  "declasse-yosemite-1500": {
+   "vitesse": 4.3,
+   "acceleration": 4.5,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.7,
+   "rb": "https://rankedboost.com/gta/vehicle/yosemite-1500/"
+  },
+  "dinka-blista-85": {
+   "vitesse": 4.5,
+   "acceleration": 4.7,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.2,
+   "rb": "https://rankedboost.com/gta/vehicle/blista-compact/"
+  },
+  "dinka-double-t": {
+   "vitesse": 6.3,
+   "acceleration": 7.9,
+   "maniabilite": 7.4,
+   "tout_terrain": 2.3,
+   "rb": "https://rankedboost.com/gta/vehicle/double-t/"
+  },
+  "dinka-enduro": {
+   "vitesse": 3.9,
+   "acceleration": 5.7,
+   "maniabilite": 5.2,
+   "tout_terrain": 7.6,
+   "rb": "https://rankedboost.com/gta/vehicle/enduro/"
+  },
+  "dinka-sugoi": {
+   "vitesse": 5.0,
+   "acceleration": 5.8,
+   "maniabilite": 4.3,
+   "tout_terrain": 4.3,
+   "rb": "https://rankedboost.com/gta/vehicle/sugoi/"
+  },
+  "dinka-verus": {
+   "vitesse": 2.8,
+   "acceleration": 4.6,
+   "maniabilite": 3.3,
+   "tout_terrain": 7.1,
+   "rb": "https://rankedboost.com/gta/vehicle/verus/"
+  },
+  "dundreary-chino-65": {
+   "vitesse": 3.9,
+   "acceleration": 4.2,
+   "maniabilite": 3.3,
+   "tout_terrain": 4.0,
+   "rb": "https://rankedboost.com/gta/vehicle/chino/"
+  },
+  "dundreary-landstalker-xl": {
+   "vitesse": 4.4,
+   "acceleration": 5.2,
+   "maniabilite": 3.9,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/landstalker-xl/"
+  },
+  "emperor-sultan": {
+   "vitesse": 4.9,
+   "acceleration": 6.1,
+   "maniabilite": 4.4,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/sultan/"
+  },
+  "fathom-fr36": {
+   "vitesse": 5.3,
+   "acceleration": 5.8,
+   "maniabilite": 4.2,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/fr36/"
+  },
+  "gallivanter-baller-ii": {
+   "vitesse": 5.1,
+   "acceleration": 6.2,
+   "maniabilite": 4.4,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/baller/"
+  },
+  "gallivanter-baller-st-d": {
+   "vitesse": 5.3,
+   "acceleration": 6.4,
+   "maniabilite": 4.2,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/baller-st-d/"
+  },
+  "grotti-carbonizzare": {
+   "vitesse": 6.3,
+   "acceleration": 7.1,
+   "maniabilite": 6.0,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/carbonizzare/"
+  },
+  "grotti-itali-rsx": {
+   "vitesse": 7.5,
+   "acceleration": 8.1,
+   "maniabilite": 7.0,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/itali-rsx/"
+  },
+  "imponte-phoenix-77": {
+   "vitesse": 4.3,
+   "acceleration": 4.7,
+   "maniabilite": 3.4,
+   "tout_terrain": 4.3,
+   "rb": "https://rankedboost.com/gta/vehicle/phoenix/"
+  },
+  "imponte-ruiner": {
+   "vitesse": 4.5,
+   "acceleration": 4.6,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.1,
+   "rb": "https://rankedboost.com/gta/vehicle/ruiner/"
+  },
+  "invetero-coquette-64": {
+   "vitesse": 5.9,
+   "acceleration": 5.7,
+   "maniabilite": 3.3,
+   "tout_terrain": 4.4,
+   "rb": "https://rankedboost.com/gta/vehicle/coquette-1964/"
+  },
+  "invetero-coquette-d10": {
+   "vitesse": 7.0,
+   "acceleration": 7.5,
+   "maniabilite": 6.5,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/coquette-d10/"
+  },
+  "karin-asterope-gz": {
+   "vitesse": 4.4,
+   "acceleration": 4.5,
+   "maniabilite": 3.4,
+   "tout_terrain": 4.2,
+   "rb": "https://rankedboost.com/gta/vehicle/asterope-gz/"
+  },
+  "karin-contender": {
+   "vitesse": 4.5,
+   "acceleration": 5.5,
+   "maniabilite": 3.4,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/contender/"
+  },
+  "karin-feroci-98": {
+   "vitesse": 5.0,
+   "acceleration": 5.4,
+   "maniabilite": 4.0,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/feroci/"
+  },
+  "karin-intruder": {
+   "vitesse": 5.5,
+   "acceleration": 5.8,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/intruder/"
+  },
+  "lcc-avarus": {
+   "vitesse": 3.6,
+   "acceleration": 4.7,
+   "maniabilite": 4.8,
+   "tout_terrain": 2.7,
+   "rb": "https://rankedboost.com/gta/vehicle/avarus/"
+  },
+  "maibatsu-manchez": {
+   "vitesse": 3.9,
+   "acceleration": 5.8,
+   "maniabilite": 5.2,
+   "tout_terrain": 7.7,
+   "rb": "https://rankedboost.com/gta/vehicle/manchez/"
+  },
+  "maibatsu-sanchez": {
+   "vitesse": 3.9,
+   "acceleration": 5.9,
+   "maniabilite": 5.2,
+   "tout_terrain": 7.7,
+   "rb": "https://rankedboost.com/gta/vehicle/sanchez/"
+  },
+  "mer-can-outlaw": {
+   "vitesse": 3.3,
+   "acceleration": 5.8,
+   "maniabilite": 3.2,
+   "tout_terrain": 8.4,
+   "rb": "https://rankedboost.com/gta/vehicle/outlaw/"
+  },
+  "mtl-packer": {
+   "vitesse": 2.6,
+   "acceleration": 1.7,
+   "maniabilite": 2.2,
+   "tout_terrain": 2.5,
+   "rb": "https://rankedboost.com/gta/vehicle/packer/"
+  },
+  "nagasaki-carbon-rs": {
+   "vitesse": 6.7,
+   "acceleration": 7.7,
+   "maniabilite": 7.6,
+   "tout_terrain": 2.3,
+   "rb": "https://rankedboost.com/gta/vehicle/carbon-rs/"
+  },
+  "obey-animus": {
+   "vitesse": 4.6,
+   "acceleration": 5.6,
+   "maniabilite": 4.4,
+   "tout_terrain": 4.4,
+   "rb": "https://rankedboost.com/gta/vehicle/animus/"
+  },
+  "obey-tailgater-s": {
+   "vitesse": 4.8,
+   "acceleration": 5.9,
+   "maniabilite": 4.4,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/tailgater-s/"
+  },
+  "ocelot-jugular": {
+   "vitesse": 6.5,
+   "acceleration": 7.3,
+   "maniabilite": 5.8,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/jugular/"
+  },
+  "pegassi-tempesta": {
+   "vitesse": 7.6,
+   "acceleration": 7.8,
+   "maniabilite": 6.9,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/tempesta/"
+  },
+  "pegassi-toros": {
+   "vitesse": 6.0,
+   "acceleration": 7.0,
+   "maniabilite": 4.6,
+   "tout_terrain": 5.1,
+   "rb": "https://rankedboost.com/gta/vehicle/toros/"
+  },
+  "pegassi-vitello": {
+   "vitesse": 8.2,
+   "acceleration": 8.4,
+   "maniabilite": 8.2,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/vitello/"
+  },
+  "pfister-astron": {
+   "vitesse": 5.3,
+   "acceleration": 6.5,
+   "maniabilite": 5.1,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/astron/"
+  },
+  "pfister-growler": {
+   "vitesse": 5.5,
+   "acceleration": 6.3,
+   "maniabilite": 6.8,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/growler/"
+  },
+  "pfister-neon": {
+   "vitesse": 7.1,
+   "acceleration": 7.4,
+   "maniabilite": 5.9,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/neon/"
+  },
+  "piccia-furia": {
+   "vitesse": 7.8,
+   "acceleration": 8.2,
+   "maniabilite": 7.3,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/furia/"
+  },
+  "principe-alvino-v1": {
+   "vitesse": 6.9,
+   "acceleration": 7.9,
+   "maniabilite": 7.9,
+   "tout_terrain": 2.3,
+   "rb": "https://rankedboost.com/gta/vehicle/alvino-v1/"
+  },
+  "principe-lectro": {
+   "vitesse": 6.4,
+   "acceleration": 7.4,
+   "maniabilite": 7.5,
+   "tout_terrain": 2.3,
+   "rb": "https://rankedboost.com/gta/vehicle/lectro/"
+  },
+  "progen-emerus": {
+   "vitesse": 8.3,
+   "acceleration": 8.3,
+   "maniabilite": 8.4,
+   "tout_terrain": 3.4,
+   "rb": "https://rankedboost.com/gta/vehicle/emerus/"
+  },
+  "schyster-deviant-72": {
+   "vitesse": 5.1,
+   "acceleration": 5.2,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/deviant/"
+  },
+  "schyster-pmp-700": {
+   "vitesse": 5.8,
+   "acceleration": 6.4,
+   "maniabilite": 4.3,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/pmp-700/"
+  },
+  "shifter": {
+   "vitesse": 3.6,
+   "acceleration": 4.2,
+   "maniabilite": 3.6,
+   "tout_terrain": 3.3,
+   "rb": "https://rankedboost.com/gta/vehicle/shifter/"
+  },
+  "swamp-blaster": {
+   "vitesse": 1.7,
+   "acceleration": 2.9,
+   "maniabilite": 2.1,
+   "tout_terrain": 5.9,
+   "rb": "https://rankedboost.com/gta/vehicle/swamp-blaster/"
+  },
+  "taci-ragno": {
+   "vitesse": 2.6,
+   "acceleration": 3.6,
+   "maniabilite": 3.6,
+   "tout_terrain": 1.8,
+   "rb": "https://rankedboost.com/gta/vehicle/ragno/"
+  },
+  "truffade-thrax": {
+   "vitesse": 8.7,
+   "acceleration": 8.6,
+   "maniabilite": 7.5,
+   "tout_terrain": 3.8,
+   "rb": "https://rankedboost.com/gta/vehicle/thrax/"
+  },
+  "ubermacht-cypher": {
+   "vitesse": 6.5,
+   "acceleration": 7.2,
+   "maniabilite": 4.9,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/cypher/"
+  },
+  "ubermacht-rebla-gts": {
+   "vitesse": 4.7,
+   "acceleration": 5.8,
+   "maniabilite": 4.5,
+   "tout_terrain": 5.0,
+   "rb": "https://rankedboost.com/gta/vehicle/rebla-gts/"
+  },
+  "vapid-aleutian": {
+   "vitesse": 4.3,
+   "acceleration": 5.1,
+   "maniabilite": 4.3,
+   "tout_terrain": 4.8,
+   "rb": "https://rankedboost.com/gta/vehicle/aleutian/"
+  },
+  "vapid-caracara-4x4": {
+   "vitesse": 4.2,
+   "acceleration": 5.1,
+   "maniabilite": 3.3,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/vapid-caracara/"
+  },
+  "vapid-dominator": {
+   "vitesse": 5.6,
+   "acceleration": 6.0,
+   "maniabilite": 4.4,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/dominator/"
+  },
+  "vapid-dominator-buggy": {
+   "vitesse": 5.0,
+   "acceleration": 6.1,
+   "maniabilite": 3.5,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/dominator-buggy/"
+  },
+  "vapid-dominator-gt": {
+   "vitesse": 6.3,
+   "acceleration": 6.8,
+   "maniabilite": 5.7,
+   "tout_terrain": 3.9,
+   "rb": "https://rankedboost.com/gta/vehicle/dominator-gt/"
+  },
+  "vapid-ganado": {
+   "vitesse": 4.7,
+   "acceleration": 5.3,
+   "maniabilite": 3.6,
+   "tout_terrain": 4.5,
+   "rb": "https://rankedboost.com/gta/vehicle/ganado/"
+  },
+  "vapid-hustler-32": {
+   "vitesse": 3.2,
+   "acceleration": 2.7,
+   "maniabilite": 3.3,
+   "tout_terrain": 3.0,
+   "rb": "https://rankedboost.com/gta/vehicle/hustler/"
+  },
+  "vapid-marshall": {
+   "vitesse": 3.3,
+   "acceleration": 4.1,
+   "maniabilite": 2.7,
+   "tout_terrain": 7.1,
+   "rb": "https://rankedboost.com/gta/vehicle/marshall/"
+  },
+  "vapid-montagne": {
+   "vitesse": 4.0,
+   "acceleration": 4.6,
+   "maniabilite": 4.0,
+   "tout_terrain": 4.8,
+   "rb": "https://rankedboost.com/gta/vehicle/montagne/"
+  },
+  "vapid-montagne-pickup": {
+   "vitesse": 3.5,
+   "acceleration": 4.3,
+   "maniabilite": 3.8,
+   "tout_terrain": 4.4,
+   "rb": "https://rankedboost.com/gta/vehicle/montagne-pickup/"
+  },
+  "vapid-reclaimer": {
+   "vitesse": 4.0,
+   "acceleration": 5.3,
+   "maniabilite": 3.2,
+   "tout_terrain": 6.7,
+   "rb": "https://rankedboost.com/gta/vehicle/reclaimer/"
+  },
+  "vapid-rumpo": {
+   "vitesse": 3.2,
+   "acceleration": 3.7,
+   "maniabilite": 3.1,
+   "tout_terrain": 3.3,
+   "rb": "https://rankedboost.com/gta/vehicle/rumpo/"
+  },
+  "vapid-sandking-xl": {
+   "vitesse": 3.6,
+   "acceleration": 4.3,
+   "maniabilite": 3.4,
+   "tout_terrain": 4.6,
+   "rb": "https://rankedboost.com/gta/vehicle/sandking-xl/"
+  },
+  "vapid-slamvan-56": {
+   "vitesse": 3.2,
+   "acceleration": 3.1,
+   "maniabilite": 3.2,
+   "tout_terrain": 3.4,
+   "rb": "https://rankedboost.com/gta/vehicle/slamvan/"
+  },
+  "vapid-speedo": {
+   "vitesse": 3.4,
+   "acceleration": 3.6,
+   "maniabilite": 3.1,
+   "tout_terrain": 3.6,
+   "rb": "https://rankedboost.com/gta/vehicle/speedo/"
+  },
+  "western-cliffhanger": {
+   "vitesse": 4.9,
+   "acceleration": 5.8,
+   "maniabilite": 5.4,
+   "tout_terrain": 7.7,
+   "rb": "https://rankedboost.com/gta/vehicle/cliffhanger/"
+  },
+  "western-nightblade": {
+   "vitesse": 4.4,
+   "acceleration": 5.9,
+   "maniabilite": 5.8,
+   "tout_terrain": 3.0,
+   "rb": "https://rankedboost.com/gta/vehicle/nightblade/"
+  },
+  "western-sovereign-107": {
+   "vitesse": 4.9,
+   "acceleration": 5.8,
+   "maniabilite": 5.8,
+   "tout_terrain": 3.1,
+   "rb": "https://rankedboost.com/gta/vehicle/sovereign/"
+  },
+  "western-zombie-bobber": {
+   "vitesse": 4.4,
+   "acceleration": 5.3,
+   "maniabilite": 5.5,
+   "tout_terrain": 2.9,
+   "rb": "https://rankedboost.com/gta/vehicle/zombie-bobber/"
+  },
+  "whiffler-dashound": {
+   "vitesse": 2.0,
+   "acceleration": 1.3,
+   "maniabilite": 2.1,
+   "tout_terrain": 2.5,
+   "rb": "https://rankedboost.com/gta/vehicle/dashound/"
+  },
+  "willard-trotter-95": {
+   "vitesse": 2.4,
+   "acceleration": 1.6,
+   "maniabilite": 2.8,
+   "tout_terrain": 2.6,
+   "rb": "https://rankedboost.com/gta/vehicle/trotter/"
+  }
+ },
+ "_rattachement_12_12": "9 véhicules rattachés le 12/12 par le titre exact de la page (millésime ou nom complet) ou l'image GTA Wiki identique (Schafter S). Non rattachés : Hauler (constructeur Cartright contre JoBuilt), Stanier (sans millésime, 4 fiches possibles), '74 Vamos (pas de fiche). Fiabilité : barres identiques à celles du wiki GTA 6 de Dexerto (Vitello, Alvino V1, Outlaw, Cliffhanger, Schafter S) et de GTABoss (Outlaw) ; l'axe tout-terrain n'existe pas dans GTA V."
+}

@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-11",
+ "motif": "fiches « non confirmé » (modèles absents du jeu final) portant des repères de versions uniques",
+ "deplacements": [
+  {"vers": "bravado-youga-74", "reperes": ["o-standout-vehicle-012", "o-standout-vehicle-013", "o-standout-vehicle-258", "o-standout-vehicle-281"], "noms": "Third Eye (x2), Love Fist, King of Swing Youga", "source": "GTABase, listes GTA 6 (inspiration Ford Ecoline 2e génération, comme la Youga '74)"},
+  {"vers": "bravado-youga-xl-79", "reperes": ["o-standout-vehicle-024", "o-standout-vehicle-047", "o-standout-vehicle-082", "o-standout-vehicle-160", "o-standout-vehicle-239"], "noms": "Circles of Hell, Elven Queen, Tropic Dawn, DriveShaft, Acid Youga", "source": "GTABase, listes GTA 6 (inspiration Dodge Ram Van 2e génération, comme la Youga XL '79)"},
+  {"vers": "vapid-caracara-4x4", "reperes": ["o-standout-vehicle-186"], "noms": "Old Glory Caracara", "source": "GTA Wiki, page Caracara 4x4 (variantes)"},
+  {"vers": "vapid-caracara-4x4", "reperes": ["o-standout-vehicle-025", "o-standout-vehicle-036", "o-standout-vehicle-264"], "noms": "Smuggler, Truth & Justice, Jackals Caracara", "source": "aucune source directe : déduction (seul Caracara du jeu final), affiché « à confirmer »"},
+  {"vers": "buckingham-windsor-drop", "reperes": ["o-standout-vehicle-040", "o-standout-vehicle-289", "o-vehicle-spawn-109"], "noms": "Bourbon Windsor, GILF Windsor, Windsor Cabrio", "source": "GTABase, listes GTA 6 (même inspiration Rolls-Royce Ghost et Dawn que la Windsor Drop)"}
+ ]
+}

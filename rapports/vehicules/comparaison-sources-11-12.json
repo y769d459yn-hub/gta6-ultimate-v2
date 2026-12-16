@@ -1,0 +1,6862 @@
+{
+ "date": "2026-12-11",
+ "methode": "rapprochement automatique (clés normalisées, constructeur retiré, repli sans année) puis revue manuelle des candidats cités par au moins 2 sources ; gta6cars non comptée comme indépendante (dérivée du wiki)",
+ "resume": {
+  "GTABase": [
+   267,
+   77,
+   190,
+   75
+  ],
+  "GTA Wiki": [
+   354,
+   216,
+   138,
+   204
+  ],
+  "GTA6 Intel": [
+   381,
+   289,
+   92,
+   286
+  ],
+  "gta6cars (gta6allcars)": [
+   389,
+   258,
+   131,
+   237
+  ],
+  "GTASide": [
+   266,
+   170,
+   96,
+   162
+  ],
+  "Game8 (listes partielles)": [
+   222,
+   81,
+   141,
+   56
+  ]
+ },
+ "limites": {
+  "bloques_par_le_reseau_de_session": [
+   "gta6.house",
+   "space4games",
+   "gamesradar",
+   "reddit",
+   "gtaforums",
+   "mapgenie",
+   "ign",
+   "gta6-map.com"
+  ],
+  "refus_du_site_403": [
+   "meowdb.com (NiaMeowDB)",
+   "games.gg",
+   "gta.fandom.com",
+   "gta6bible.com"
+  ],
+  "limite_429": [
+   "wikigtavi.com"
+  ],
+  "partiel": [
+   "game8.co : listes chargées en JavaScript, lecture partielle",
+   "youtube.com : titres seulement",
+   "gta6list.org : liste d'avant sortie, ~7 véhicules nommés"
+  ],
+  "note": "demande d'ouverture réseau pour ces hôtes rejetée par le service d'environnement (rien modifié)"
+ },
+ "candidats_revus": [
+  {
+   "nom": "Progen Emerus (modèle de base)",
+   "verdict": "modèle absent",
+   "fiche_proche": "progen-emerus-royal-ruby = exemplaire unique, pas le modèle",
+   "sources": "Wiki, Intel, GTASide, Game8",
+   "detail": "Super, 2 places (Intel)"
+  },
+  {
+   "nom": "Nagasaki SFB 1000",
+   "verdict": "modèle absent",
+   "fiche_proche": "—",
+   "sources": "Wiki, GTASide, Game8",
+   "detail": "moto"
+  },
+  {
+   "nom": "Lapwing / Western Company Mallard (base)",
+   "verdict": "modèle absent",
+   "fiche_proche": "mallard-flammes = exemplaire unique",
+   "sources": "Wiki, Intel, GTASide",
+   "detail": "avion, 1 place (Intel) ; constructeur à confirmer"
+  },
+  {
+   "nom": "Imponte Phoenix '77 (base)",
+   "verdict": "modèle absent",
+   "fiche_proche": "imponte-phoenix-bloodbath = exemplaire unique",
+   "sources": "Wiki, Intel, GTASide",
+   "detail": "Muscle, 2 places, revente 3 575 $ (Intel)"
+  },
+  {
+   "nom": "Western Zombie Bobber",
+   "verdict": "modèle absent",
+   "fiche_proche": "western-zombie-chopper = autre modèle",
+   "sources": "Wiki, GTASide",
+   "detail": "moto"
+  },
+  {
+   "nom": "Nagasaki Dinghy",
+   "verdict": "modèle absent",
+   "fiche_proche": "—",
+   "sources": "Wiki, GTASide",
+   "detail": "bateau"
+  },
+  {
+   "nom": "Buckingham Volatus",
+   "verdict": "modèle absent",
+   "fiche_proche": "—",
+   "sources": "Wiki, Intel (+ exemplaires GTABase)",
+   "detail": "hélicoptère, 4 places (Intel)"
+  },
+  {
+   "nom": "Pegassi Faggio",
+   "verdict": "modèle absent",
+   "fiche_proche": "—",
+   "sources": "Intel ; site officiel à revérifier",
+   "detail": "scooter, revente 500 $ (Intel)"
+  },
+  {
+   "nom": "Übermacht Zion",
+   "verdict": "source unique",
+   "fiche_proche": "—",
+   "sources": "Intel",
+   "detail": "coupé, revente 1 760 $ — à confirmer"
+  },
+  {
+   "nom": "Brute Rental Shuttle Bus",
+   "verdict": "source unique",
+   "fiche_proche": "—",
+   "sources": "Intel",
+   "detail": "service, 10 places — à confirmer"
+  },
+  {
+   "nom": "Whiffler Buster",
+   "verdict": "source unique",
+   "fiche_proche": "—",
+   "sources": "Intel",
+   "detail": "bus, 16 places — à confirmer"
+  },
+  {
+   "nom": "Brute Tipper",
+   "verdict": "source unique",
+   "fiche_proche": "—",
+   "sources": "Intel",
+   "detail": "industriel — à confirmer"
+  },
+  {
+   "nom": "Vapid Guardian (base)",
+   "verdict": "source unique",
+   "fiche_proche": "Guardian TX2 déjà à l'inventaire 11/12",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  },
+  {
+   "nom": "Buzzard civil",
+   "verdict": "constructeur en doute",
+   "fiche_proche": "bottcher-buzzard-attack-chopper / bottcher-police-buzzard",
+   "sources": "Intel, GTASide",
+   "detail": "Nagasaki chez Intel et GTASide, Bottcher sur le site : à trancher"
+  },
+  {
+   "nom": "Bravado Youga Classic",
+   "verdict": "doublon probable",
+   "fiche_proche": "bravado-youga-74 ?",
+   "sources": "Wiki, GTASide",
+   "detail": "vérifier Youga Classic = Youga '74"
+  },
+  {
+   "nom": "Western Sovereign",
+   "verdict": "doublon probable",
+   "fiche_proche": "western-sovereign-107 ?",
+   "sources": "Wiki, GTASide",
+   "detail": "vérifier s'il existe un Sovereign distinct"
+  },
+  {
+   "nom": "Vapid Riata (1970)",
+   "verdict": "variante probable",
+   "fiche_proche": "vapid-riata-classic",
+   "sources": "Wiki, GTASide, Game8",
+   "detail": "même véhicule ou deux générations ?"
+  },
+  {
+   "nom": "Vapid Reclaimer '70s",
+   "verdict": "variante probable",
+   "fiche_proche": "vapid-reclaimer",
+   "sources": "Intel, GTASide, Game8",
+   "detail": "Intel : variante de Reclaimer, revente 2 255 $"
+  },
+  {
+   "nom": "Bravado Gauntlet Interceptor",
+   "verdict": "déjà présent (autre nom)",
+   "fiche_proche": "bravado-police-gauntlet-interceptor",
+   "sources": "Wiki, GTABase",
+   "detail": "pas de nouvelle fiche"
+  },
+  {
+   "nom": "Bravado Buffalo '19 Pursuit",
+   "verdict": "déjà présent probable",
+   "fiche_proche": "bravado-police-buffalo-stx-pursuit",
+   "sources": "Intel, GTABase",
+   "detail": "Intel : variante de Buffalo STX, 4 places"
+  },
+  {
+   "nom": "Übermacht Sentinel Classic Cabrio",
+   "verdict": "variante, source unique",
+   "fiche_proche": "ubermacht-sentinel-85",
+   "sources": "Intel",
+   "detail": "à confirmer par capture"
+  },
+  {
+   "nom": "Vapid Montagne Police Unmarked",
+   "verdict": "variante, source unique",
+   "fiche_proche": "vapid-police-montagne",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  },
+  {
+   "nom": "Declasse Tulip M-100 Donk",
+   "verdict": "variante, source unique",
+   "fiche_proche": "declasse-tulip-m-100-78",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  },
+  {
+   "nom": "Declasse Impaler '80 Donk",
+   "verdict": "variante, source unique",
+   "fiche_proche": "declasse-impaler-80",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  },
+  {
+   "nom": "Vapid Stanier G2 (donk)",
+   "verdict": "variante, source unique",
+   "fiche_proche": "—",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  },
+  {
+   "nom": "Speedophile Seashark 2e génération",
+   "verdict": "variante, source unique",
+   "fiche_proche": "seashark-hydroblast / seashark-sedna",
+   "sources": "Intel",
+   "detail": "à confirmer"
+  }
+ ],
+ "tous_les_absents": [
+  {
+   "cle": "emerus",
+   "noms": [
+    "Emerus",
+    "Progen Emerus"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTASide",
+    "Game8 (listes partielles)",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 5,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Super",
+    "places": "2"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "guardian tx2",
+   "noms": [
+    "Guardian TX2",
+    "Vapid Guardian TX2"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "GTASide",
+    "Game8 (listes partielles)",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 5,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "penumbra",
+   "noms": [
+    "Maibatsu Penumbra",
+    "Penumbra"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTABase",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 5,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "1000 sfb",
+   "noms": [
+    "Nagasaki SFB 1000",
+    "SFB 1000"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "Game8 (listes partielles)",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "baller",
+   "noms": [
+    "Baller",
+    "Gallivanter Baller"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "brigade",
+   "noms": [
+    "Brigade",
+    "Hauners Brigade"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "dump",
+   "noms": [
+    "Dump",
+    "HVY Dump",
+    "MTL Dump"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "fan",
+   "noms": [
+    "Fan-E",
+    "Shift-E Fan-E"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "mallard",
+   "noms": [
+    "Lapwing Mallard",
+    "Mallard",
+    "Western Company Mallard"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Plane",
+    "places": "1"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "outlaw",
+   "noms": [
+    "Nagasaki Outlaw",
+    "Outlaw"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "Game8 (listes partielles)",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "phoenix",
+   "noms": [
+    "'77 Phoenix",
+    "Imponte Phoenix",
+    "Imponte Phoenix '77",
+    "Phoenix"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Muscle",
+    "revente": "$3,575",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain RWD RWD FWD AWD Gauges show the range each stat can take. Solid = confirmed or tested; striped = not confirmed yet. In-game stats Speed 43 Acceleration 47 Asphalt handling 34 Off-road handling 43 Strength 30 The game’s own bars, out of 100. Rating – / 10 On-road rating – / 10 Off-road rating Sign in to keep a private note on this page. Your private note on this page Specs Overview Questions 3 Discussion 0 Overview Registering one in your name costs",
+    "places": "2"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1, Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "allander taxi",
+   "noms": [
+    "Allander (taxi)",
+    "Karin Allander (taxi)",
+    "Karin Allander Taxi"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "riata",
+   "noms": [
+    "Riata",
+    "Riata (1970)",
+    "Vapid Riata"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "Game8 (listes partielles)",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 4,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots, Artwork"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "300 duster h",
+   "noms": [
+    "Duster 300-H",
+    "Lapwing Duster 300-H",
+    "Western Company Duster 300-H"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "500 bobcat",
+   "noms": [
+    "Bobcat 500",
+    "Declasse Bobcat 500",
+    "Declasse Bobcat 500 '55"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "aphid",
+   "noms": [
+    "Aphid",
+    "Bravado Aphid"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "blast",
+   "noms": [
+    "Blast"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "Game8 (listes partielles)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà sur le site (mer-can-blast)"
+  },
+  {
+   "cle": "blista compact",
+   "noms": [
+    "Blista Compact",
+    "Dinka Blista Compact"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "bobber zombie",
+   "noms": [
+    "Western Motorcycle Company Zombie Bobber",
+    "Zombie Bobber"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "buzzard",
+   "noms": [
+    "Buzzard",
+    "Nagasaki Buzzard"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Helicopter",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "ccs s23",
+   "noms": [
+    "Bombora S23 CCS",
+    "S23 CCS"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "GTASide"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "classic youga",
+   "noms": [
+    "Bravado Youga Classic",
+    "Youga Classic"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cr5013",
+   "noms": [
+    "CR5013",
+    "MTL CR5013"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "crake",
+   "noms": [
+    "Crake",
+    "Decker Crake"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "delmar",
+   "noms": [
+    "BTN Delmar",
+    "Delmar"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "dinghy",
+   "noms": [
+    "Dinghy",
+    "Nagasaki Dinghy"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1, Trailer 2"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "g2 stanier",
+   "noms": [
+    "Stanier G2",
+    "Vapid Stanier G2"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "hemming",
+   "noms": [
+    "Hemming",
+    "Rugger Hemming"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "impaler",
+   "noms": [
+    "Declasse Impaler",
+    "Impaler"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà sur le site (declasse-impaler-20)"
+  },
+  {
+   "cle": "l20s predator",
+   "noms": [
+    "Lure Predator L20S"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "mb2",
+   "noms": [
+    "Jobuilt MB2-10",
+    "MB2-10"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "picador",
+   "noms": [
+    "'72 Picador",
+    "Declasse Picador '72"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "GTABase",
+    "GTASide"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "ripley",
+   "noms": [
+    "HVY Ripley",
+    "Ripley"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "seashark",
+   "noms": [
+    "Seashark",
+    "Speedophile Seashark"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "sovereign",
+   "noms": [
+    "Sovereign",
+    "Western Sovereign"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "telehandler th42",
+   "noms": [
+    "HVY TH42 Telehandler",
+    "TH42 Telehandler"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "volatus",
+   "noms": [
+    "Buckingham Volatus",
+    "Volatus"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Helicopter",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 4 Drivetrain",
+    "places": "4"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Artwork"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "zorrusso",
+   "noms": [
+    "Zorrusso"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "Game8 (listes partielles)"
+   ],
+   "n": 3,
+   "classe": "modèle",
+   "etat": "déjà sur le site (granforma-zorrusso)"
+  },
+  {
+   "cle": "airboat police",
+   "noms": [
+    "Airboat 09 (police)",
+    "Airgator Airboat Police",
+    "Airgator Airboats Airboat 09 (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "crake police",
+   "noms": [
+    "Crake (police)",
+    "Decker Crake (police)",
+    "Decker Police Crake"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "g2 police stanier",
+   "noms": [
+    "Stanier G2 (police)",
+    "Vapid Police Stanier G2",
+    "Vapid Stanier G2 (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "gauntlet interceptor",
+   "noms": [
+    "Bravado Gauntlet Interceptor",
+    "Gauntlet Interceptor"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "lifeguard verus",
+   "noms": [
+    "Dinka Verus (lifeguard)",
+    "Dinka Verus Lifeguard",
+    "Verus (lifeguard)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "stanier",
+   "noms": [
+    "Stanier",
+    "Stanier (1955)",
+    "Vapid Stanier"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà sur le site (vapid-stanier-55)"
+  },
+  {
+   "cle": "taxi vivanite",
+   "noms": [
+    "Karin Vivanite (taxi)",
+    "Karin Vivanite Taxi",
+    "Vivanite (taxi)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 3,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "015a",
+   "noms": [
+    "015A",
+    "Bottcher 015A"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "205 aml",
+   "noms": [
+    "AML 205",
+    "AmLoco AML 205"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "2350 furrow tc",
+   "noms": [
+    "Furrow TC 2350",
+    "Stanley Furrow TC 2350"
+   ],
+   "sources": [
+    "GTABase",
+    "GTASide"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "500",
+   "noms": [
+    "500",
+    "Blade 500"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "5804cp",
+   "noms": [
+    "5804CP",
+    "Brute 5804CP"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "7 dh iron mule",
+   "noms": [
+    "Buckingham DH-7 Iron Mule",
+    "DH-7 Iron Mule"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "aml c2",
+   "noms": [
+    "AML C2",
+    "AmLoco AML C2"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "bagga",
+   "noms": [
+    "Bagga"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "bouncer the",
+   "noms": [
+    "The Bouncer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "buffalo",
+   "noms": [
+    "Bravado Buffalo",
+    "Buffalo"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà sur le site (bravado-buffalo-19)"
+  },
+  {
+   "cle": "buffalo stx",
+   "noms": [
+    "Bravado Buffalo STX",
+    "Buffalo STX"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "bus rental shuttle",
+   "noms": [
+    "Brute Rental Shuttle Bus"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "variante_de": "Declasse Burrito",
+    "places": "10"
+   },
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cabrio zion",
+   "noms": [
+    "Ubermacht Zion Cabrio",
+    "Zion Cabrio"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car kit",
+   "noms": [
+    "Kit Car",
+    "Reynolds Kit Car"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots, Edition bonus"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cheetah classic",
+   "noms": [
+    "Cheetah Classic",
+    "Grotti Cheetah Classic"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "classic coquette",
+   "noms": [
+    "Coquette Classic",
+    "Invetero Coquette Classic"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "classic infernus",
+   "noms": [
+    "Infernus Classic",
+    "Pegassi Infernus Classic"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1, Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "classic virgo",
+   "noms": [
+    "Dundreary Virgo Classic",
+    "Virgo Classic"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "clipper ii reef",
+   "noms": [
+    "Reef Clipper II"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "comet s2",
+   "noms": [
+    "Comet S2"
+   ],
+   "sources": [
+    "GTASide",
+    "Game8 (listes partielles)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà sur le site (pfister-comet-s2)"
+  },
+  {
+   "cle": "de la la mano suerte",
+   "noms": [
+    "La Mano de la Suerte"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "dibnah",
+   "noms": [
+    "Calder Dibnah",
+    "Dibnah"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "duster",
+   "noms": [
+    "Duster"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà sur le site (western-company-duster)"
+  },
+  {
+   "cle": "faction",
+   "noms": [
+    "Faction",
+    "Willard Faction"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots, Artwork, Edition bonus"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "faggio",
+   "noms": [
+    "Pegassi Faggio"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Motorcycle",
+    "revente": "$500",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain RWD RWD FWD AWD Gauges show the range each stat can take. Solid = confirmed or tested; striped = not confirmed yet. In-game stats Speed Acceleration Asphalt handling Off-road handling Strength 7.4 On-road rating 5.1 Off-road rating Coming soon The game’s own stats (speed, acceleration, asphalt handling, off-road handling, strength and more) go in once players have tested it. Sign in to keep a private note on this page. Your private note on this page Specs Overview Questions 3 Discussion 0 Overview A stolen one fetches about",
+    "places": "2"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Official site, Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "furrow tc2350",
+   "noms": [
+    "Furrow TC2350",
+    "Stanley Furrow TC2350"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Artwork"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "garda",
+   "noms": [
+    "Dingus Garda",
+    "Garda"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "hulls pontoon",
+   "noms": [
+    "Hulls Pontoon"
+   ],
+   "sources": [
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "ii journey",
+   "noms": [
+    "Journey II",
+    "Zirconium Journey II"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "ilayda",
+   "noms": [
+    "Ilayda"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "impaler lx",
+   "noms": [
+    "Declasse Impaler LX",
+    "Impaler LX"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "kayak",
+   "noms": [
+    "Kayak"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTASide"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà sur le site (kayak-crest)"
+  },
+  {
+   "cle": "mil patriot spec",
+   "noms": [
+    "Mammoth Patriot Mil-Spec",
+    "Patriot Mil-Spec"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "narcosub",
+   "noms": [
+    "Narcosub"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "nepa",
+   "noms": [
+    "Dingus Nepa",
+    "Nepa"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "schutzen",
+   "noms": [
+    "Benefactor Schutzen",
+    "Schutzen"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "taco van",
+   "noms": [
+    "Brute Taco Van",
+    "Taco Van"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "torlan",
+   "noms": [
+    "Calder Torlan",
+    "Torlan"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "wheelchair",
+   "noms": [
+    "Obey Wheelchair",
+    "Wheelchair"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "zion",
+   "noms": [
+    "Ubermacht Zion",
+    "Übermacht Zion"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Coupe",
+    "revente": "$1,760",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain RWD RWD FWD AWD Gauges show the range each stat can take. Solid = confirmed or tested; striped = not confirmed yet. In-game stats Speed 48 Acceleration 54 Asphalt handling 43 Off-road handling 41 Strength 30 The game’s own bars, out of 100. Rating – / 10 On-road rating – / 10 Off-road rating Sign in to keep a private note on this page. Your private note on this page Specs Overview Vehicles 1 Questions 3 Discussion 0 Overview Putting one in your name costs",
+    "places": "2"
+   },
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Artwork, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat trailer",
+   "noms": [
+    "Boat Trailer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "box trailer",
+   "noms": [
+    "Box Trailer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "dock trailer",
+   "noms": [
+    "Dock Trailer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "flatbed trailer",
+   "noms": [
+    "Flatbed Trailer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "freight trailer",
+   "noms": [
+    "Freight Trailer"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTA6 Intel"
+   ],
+   "n": 2,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "900 bison monster truck",
+   "noms": [
+    "Bison 900 (monster truck)",
+    "Bravado Bison 900 (monster truck)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "900 bison police",
+   "noms": [
+    "Bison 900 (police)",
+    "Bravado Bison 900 (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "air ambulance maverick",
+   "noms": [
+    "Buckingham Air Ambulance Maverick",
+    "Buckingham Maverick (air ambulance)"
+   ],
+   "sources": [
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "bike police",
+   "noms": [
+    "Police Bike",
+    "Western Motorcycle Company Police Bike"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "blast police",
+   "noms": [
+    "Blast (police)",
+    "Mer-Can Blast (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "buffalo police",
+   "noms": [
+    "Bravado Buffalo (police)",
+    "Bravado Police Buffalo"
+   ],
+   "sources": [
+    "GTABase",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "buffalo pursuit",
+   "noms": [
+    "Bravado Buffalo '19 Pursuit",
+    "Bravado Buffalo Pursuit '19"
+   ],
+   "sources": [
+    "GTA6 Intel",
+    "GTABase"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {
+    "classe": "Emergency",
+    "variante_de": "Bravado Buffalo STX",
+    "places": "4"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "buffalo pursuit stx",
+   "noms": [
+    "Bravado Buffalo STX Pursuit",
+    "Buffalo STX Pursuit"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "caddy k102",
+   "noms": [
+    "Caddy (K102)",
+    "Nagasaki Caddy (K102)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "civilian maverick police",
+   "noms": [
+    "Buckingham Police Maverick (civilian)",
+    "Police Maverick (civilian)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "classic custom gauntlet",
+   "noms": [
+    "Bravado Gauntlet Classic Custom",
+    "Gauntlet Classic Custom"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "comet custom retro",
+   "noms": [
+    "Comet Retro Custom",
+    "Pfister Comet Retro Custom"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "como police",
+   "noms": [
+    "Como (police)",
+    "Dingus Como (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coquette d10 pursuit",
+   "noms": [
+    "Coquette D10 Pursuit",
+    "Invetero Coquette D10 Pursuit"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "GTABase"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "custom elegy retro",
+   "noms": [
+    "Annis Elegy Retro Custom",
+    "Elegy Retro Custom"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "g2 stanier taxi",
+   "noms": [
+    "Stanier G2 (taxi)",
+    "Vapid Stanier G2 (taxi)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "metrotrain",
+   "noms": [
+    "Metrotrain",
+    "Vice City Metrotrain"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "monster sandking truck xt",
+   "noms": [
+    "Sandking XT (monster truck)",
+    "Vapid Sandking XT (monster truck)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Screenshots, Artwork"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "police valkyrie",
+   "noms": [
+    "Buckingham Valkyrie (police)",
+    "Valkyrie (police)"
+   ],
+   "sources": [
+    "GTA Wiki",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "taxi",
+   "noms": [
+    "Taxi",
+    "Vapid Taxi"
+   ],
+   "sources": [
+    "GTASide",
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 2,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "100 completion guide",
+   "noms": [
+    "100% Completion Guide"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1000 kds sfb",
+   "noms": [
+    "KD's SFB 1000"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1010 locations mural",
+   "noms": [
+    "1010 Mural Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "216 c streamer",
+   "noms": [
+    "Mammoth Streamer 216-C"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "300 h",
+   "noms": [
+    "Lapwing 300-H"
+   ],
+   "sources": [
+    "GTABase"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "434ci a a and hood racing red scoop stripe with yellow",
+   "noms": [
+    "yellow with a red racing stripe and a 434ci hood scoop"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "700 gt",
+   "noms": [
+    "700 GT"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "700 gt speeder",
+   "noms": [
+    "Speeder 700 GT"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "70s reclaimer",
+   "noms": [
+    "Vapid Reclaimer '70s"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Off-road",
+    "nouveau": true,
+    "revente": "$2,255",
+    "variante_de": "Vapid Reclaimer"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "996 lazer p",
+   "noms": [
+    "Jobuilt,Hauners P-996 LAZER"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a a and and classic deviant green stars stripes",
+   "noms": [
+    "a green classic and a stars-and-stripes Deviant"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a a and blue cabin cruiser gradient in pink",
+   "noms": [
+    "A cabin cruiser in a pink and blue gradient"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a a at fence n or pay resale specialty spray value",
+   "noms": [
+    "resale value at a Pay 'n' Spray or a specialty fence"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a and garage in it it limited register space store with",
+   "noms": [
+    "Register it and store it in a garage with limited space"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a at beach board crate docked on washington weapons with",
+   "noms": [
+    "docked at Washington Beach with a weapons crate on board"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a beach by garage ocean with",
+   "noms": [
+    "with a garage by Ocean Beach"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a beige off riata roader",
+   "noms": [
+    "a beige Riata off-roader"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a being brand game in new",
+   "noms": [
+    "Crest being a new in-game brand"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a car locked not or scans",
+   "noms": [
+    "Scans a car: locked or not"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a confirmed has match not rockstar",
+   "noms": [
+    "a match Rockstar has not confirmed"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a coupe turquoise",
+   "noms": [
+    "A turquoise Sirius coupe"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a ferrari in its recalls red shape stripe testarossa the white with",
+   "noms": [
+    "in white with a red stripe; its shape recalls the Ferrari Testarossa"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a in kayak orange single sit",
+   "noms": [
+    "A single orange sit-in kayak"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a mobility scooter",
+   "noms": [
+    "a mobility scooter"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a racer red sports",
+   "noms": [
+    "a red '36' sports racer"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a seaplane",
+   "noms": [
+    "a seaplane"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a yacht",
+   "noms": [
+    "a yacht"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "above listed the vehicles",
+   "noms": [
+    "The 21 vehicles listed above"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "aerobike",
+   "noms": [
+    "Endurex Aerobike"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "aerostat leonida",
+   "noms": [
+    "Leonida Aerostat"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "air mule train",
+   "noms": [
+    "Vice City Air Mule Train"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alarm",
+   "noms": [
+    "alarm"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "all cocaine flamingos locations",
+   "noms": [
+    "All Cocaine Flamingos Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "all radio songs",
+   "noms": [
+    "All Radio Songs"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alligators and hunters in official screenshots seen two with",
+   "noms": [
+    "seen in two official screenshots with hunters and alligators"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alvino",
+   "noms": [
+    "Principe Alvino"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alvino burnished",
+   "noms": [
+    "Burnished Alvino"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "and guns weapons",
+   "noms": [
+    "Weapons and Guns"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "and law order",
+   "noms": [
+    "Law and Order"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "and ripped shredded",
+   "noms": [
+    "Ripped and Shredded"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "animals",
+   "noms": [
+    "Animals"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "are difficulty settings there",
+   "noms": [
+    "Are There Difficulty Settings?"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "at bay garage in paradise stored the watson",
+   "noms": [
+    "stored at the Paradise Garage in Watson Bay"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "atvs",
+   "noms": [
+    "ATVs"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "avarus",
+   "noms": [
+    "Liberty City Cycles Avarus"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà sur le site (lcc-avarus)"
+  },
+  {
+   "cle": "azure",
+   "noms": [
+    "Azure"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "banks",
+   "noms": [
+    "Banks"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "beach bobcat candy",
+   "noms": [
+    "Beach Candy Bobcat"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "biff gta gta iv v",
+   "noms": [
+    "HVY - GTA IV & GTA V Biff"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Extended Look"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bigger gta speedboat squalo than vs",
+   "noms": [
+    "bigger than GTA V's Squalo speedboat"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike race",
+   "noms": [
+    "Race Bike"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà sur le site (endurex-race-bike)"
+  },
+  {
+   "cle": "bikes",
+   "noms": [
+    "Bikes"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bikes dirt",
+   "noms": [
+    "dirt bikes"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bikes race",
+   "noms": [
+    "Race Bikes"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "black emerus widow",
+   "noms": [
+    "Black Widow Emerus"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "blinged up",
+   "noms": [
+    "Blinged Up"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "blood fever sovereign",
+   "noms": [
+    "Blood Fever Sovereign"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boats party",
+   "noms": [
+    "party boats"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bobber boomazoom from the the to zombie",
+   "noms": [
+    "from the Maibatsu Boomazoom to the Western Zombie Bobber"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bobber searing zombie",
+   "noms": [
+    "Searing Zombie Bobber"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bonus order pre",
+   "noms": [
+    "pre-order bonus"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "buster",
+   "noms": [
+    "Buster"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "places": "16"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cabrio classic sentinel",
+   "noms": [
+    "Ubermacht Sentinel Classic Cabrio"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Coupe",
+    "nouveau": true,
+    "variante_de": "Übermacht Sentinel Classic"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "caliente picador",
+   "noms": [
+    "Caliente Picador"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car collection commission wymans",
+   "noms": [
+    "Wyman's car collection commission"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car grottis mid nineties sports",
+   "noms": [
+    "Grotti's mid-nineties sports car"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car locations wash",
+   "noms": [
+    "Car Wash Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cargobob",
+   "noms": [
+    "Buckingham Cargobob"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cars rare trackers without",
+   "noms": [
+    "Rare Cars Without Trackers"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "case cold l35p",
+   "noms": [
+    "Cold Case L35P"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "characters",
+   "noms": [
+    "Characters"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chavos",
+   "noms": [
+    "Chavos"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cheat games in menu named own the",
+   "noms": [
+    "Named in the game's own cheat menu"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cheats",
+   "noms": [
+    "Cheats"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "classic sentinel",
+   "noms": [
+    "Sentinel Classic"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cliffhanger",
+   "noms": [
+    "Western Motorcycle Company Cliffhanger"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà sur le site (western-cliffhanger)"
+  },
+  {
+   "cle": "clothes",
+   "noms": [
+    "Clothes"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "club locations strip",
+   "noms": [
+    "Strip Club Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "codes safe",
+   "noms": [
+    "Safe Codes"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "copperheads gauntlet",
+   "noms": [
+    "Copperheads Gauntlet"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cost it register to",
+   "noms": [
+    "cost to register it"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupes",
+   "noms": [
+    "Coupes"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "creado",
+   "noms": [
+    "Vapid Creado"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Trailer 2, Artwork, Official site"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cruiser impaler sz",
+   "noms": [
+    "Declasse Impaler SZ Cruiser"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cultivator sandking",
+   "noms": [
+    "Cultivator Sandking"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cutter predator",
+   "noms": [
+    "Cutter Predator"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cutter predator predator",
+   "noms": [
+    "Lure Predator Cutter Predator"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots, Edition bonus"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "d7700 guardian rubble tx2",
+   "noms": [
+    "D7700 Guardian TX2 Rubble"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "del erode perro",
+   "noms": [
+    "Del Perro Erode"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "devils gauntlet rope",
+   "noms": [
+    "Devil's Rope Gauntlet"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "disappears it or",
+   "noms": [
+    "or it disappears"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "discoveries underwater",
+   "noms": [
+    "Underwater Discoveries"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dolce rsx vita",
+   "noms": [
+    "Dolce Vita RSX"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dozer",
+   "noms": [
+    "Dozer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "drank emerus purple",
+   "noms": [
+    "Purple Drank Emerus"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "driveshaft famous",
+   "noms": [
+    "DriveShaft Famous"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "driveshaft sovereign",
+   "noms": [
+    "Driveshaft Sovereign"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "edition ultimate",
+   "noms": [
+    "Ultimate Edition"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "emerus honeycomb",
+   "noms": [
+    "Honeycomb Emerus"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "emerus royal ruby",
+   "noms": [
+    "Royal Ruby Emerus"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà sur le site (progen-emerus-royal-ruby)"
+  },
+  {
+   "cle": "emerus seaspray",
+   "noms": [
+    "Seaspray Emerus"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "enchantress",
+   "noms": [
+    "Sea Enchantress"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "enchantress hulls",
+   "noms": [
+    "Hulls Sea Enchantress"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "endings",
+   "noms": [
+    "Endings"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "erode",
+   "noms": [
+    "Erode"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "eyed mod one shop willies",
+   "noms": [
+    "One-Eyed Willie's Mod Shop"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "flamingo inflatable",
+   "noms": [
+    "Inflatable Flamingo"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "flatdeck",
+   "noms": [
+    "Flatdeck"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "flatdeck hulls",
+   "noms": [
+    "Hulls Flatdeck"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "for later of part story the the unlocked",
+   "noms": [
+    "unlocked for the later part of the story"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "forklift",
+   "noms": [
+    "Forklift"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "fortune",
+   "noms": [
+    "Rugger Fortune"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 1, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "game is new plus there",
+   "noms": [
+    "Is There New Game Plus?"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "garage locations",
+   "noms": [
+    "Garage Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gas locations station",
+   "noms": [
+    "Gas Station Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "grassrivers the vehicle",
+   "noms": [
+    "The Grassrivers' vehicle"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "guardian",
+   "noms": [
+    "Vapid Guardian"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Industrial",
+    "variante_de": "New or returning Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "hair salons",
+   "noms": [
+    "Hair Salons"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "helicopter locations",
+   "noms": [
+    "Helicopter Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "herbie thicc",
+   "noms": [
+    "Thicc Herbie"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "hi riser",
+   "noms": [
+    "Albany hi-riser"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "hulls seacab",
+   "noms": [
+    "Hulls Seacab"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "illegal operations",
+   "noms": [
+    "Illegal Operations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "inflatable ring tow",
+   "noms": [
+    "Inflatable Tow Ring"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "interactive map",
+   "noms": [
+    "Interactive Map"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "jasons low pickup riding",
+   "noms": [
+    "Jason's low-riding pickup"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "jasons safehouse vehicle",
+   "noms": [
+    "Jason's safehouse vehicle"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "jet locations",
+   "noms": [
+    "Jet Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "jet skis",
+   "noms": [
+    "jet skis"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "l20s",
+   "noms": [
+    "L20S"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "l35 walton",
+   "noms": [
+    "Walton L35"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "l35p",
+   "noms": [
+    "L35P"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "lake leonida",
+   "noms": [
+    "Lake Leonida"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "launch since",
+   "noms": [
+    "since launch"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "location zoo",
+   "noms": [
+    "Zoo Location"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "locations range shooting",
+   "noms": [
+    "Shooting Range Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "locations tow truck",
+   "noms": [
+    "Tow Truck Locations"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "lowriders",
+   "noms": [
+    "lowriders"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "luxe ultra",
+   "noms": [
+    "Ultra-Luxe"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "lwb schafter",
+   "noms": [
+    "Benefactor Schafter LWB"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "makeup",
+   "noms": [
+    "Makeup"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "meditation spots",
+   "noms": [
+    "Meditation Spots"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "military",
+   "noms": [
+    "Military"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "mod shop specialists",
+   "noms": [
+    "Mod Shop Specialists"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "nightblade",
+   "noms": [
+    "Western Motorcycle Company Nightblade"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà sur le site (western-nightblade)"
+  },
+  {
+   "cle": "off roader",
+   "noms": [
+    "Canis off-roader"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "pack vintage",
+   "noms": [
+    "Vintage Vice City Pack"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "parlors tattoo",
+   "noms": [
+    "Tattoo Parlors"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "paul penumbra walkers",
+   "noms": [
+    "Paul Walker's Penumbra: GTA 6 Car Location & How To Get"
+   ],
+   "sources": [
+    "GTABase"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "pickups",
+   "noms": [
+    "Pickups"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "planes static",
+   "noms": [
+    "Static Planes"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "pontoon",
+   "noms": [
+    "Pontoon"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "predator s23",
+   "noms": [
+    "Lure Predator S23"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Screenshots, Trailer 2"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "pubsta",
+   "noms": [
+    "Pubsta"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "randys wishlist",
+   "noms": [
+    "Randy’s Wishlist"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "review",
+   "noms": [
+    "Review"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "rhino",
+   "noms": [
+    "Rhino"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "seacab",
+   "noms": [
+    "Seacab"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "search",
+   "noms": [
+    "Search"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "securicar",
+   "noms": [
+    "Securicar"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "sheriff suv",
+   "noms": [
+    "Declasse Sheriff SUV"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "shops tattoo",
+   "noms": [
+    "Tattoo Shops"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "standout vehicles",
+   "noms": [
+    "Standout Vehicles"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "standouts",
+   "noms": [
+    "Standouts"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "style swamp",
+   "noms": [
+    "Swamp Style"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "supercars",
+   "noms": [
+    "Supercars"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tanker",
+   "noms": [
+    "Tanker"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "throwback",
+   "noms": [
+    "Throwback"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tipper",
+   "noms": [
+    "Brute Tipper"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {
+    "classe": "Industrial",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tr5000",
+   "noms": [
+    "TR5000"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "tr5000 xtrx",
+   "noms": [
+    "XTRX TR5000"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tracker",
+   "noms": [
+    "tracker"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "trucks",
+   "noms": [
+    "Trucks"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tsunami zorrusso",
+   "noms": [
+    "Tsunami Zorrusso"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "twinstripe vigero",
+   "noms": [
+    "Twinstripe Vigero"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "modèle",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1017 boat frauscher gt style unnamed",
+   "noms": [
+    "Unnamed Frauscher 1017 GT-style boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1700 international style truck unnamed",
+   "noms": [
+    "Unnamed International S-1700-style truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Commercial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "388 powerboat skater style unnamed",
+   "noms": [
+    "Unnamed Skater 388-style powerboat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "4700 international style truck unnamed",
+   "noms": [
+    "Unnamed International 4700-style truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Commercial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "73m coral gta inspired lurssen ocean unnamed vi yacht",
+   "noms": [
+    "Unnamed GTA VI Lürssen 73m Coral Ocean-inspired yacht"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "aerostat aerostat radar style system tethered unnamed",
+   "noms": [
+    "Unnamed Tethered Aerostat Radar System-style aerostat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Plane",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "airport train unnamed vcia",
+   "noms": [
+    "Unnamed VCIA airport train"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "atlantis azimut style unnamed yacht",
+   "noms": [
+    "Unnamed Azimut Atlantis 45-style yacht"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "audi q7 style suv unnamed",
+   "noms": [
+    "Unnamed Audi Q7-style SUV"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "SUV",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 4 Drivetrain",
+    "places": "4"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "axle boat trailer twin unnamed",
+   "noms": [
+    "Unnamed twin-axle boat trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "azimut style unnamed yacht",
+   "noms": [
+    "Unnamed Azimut 85-style yacht"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "baggage trailer unnamed",
+   "noms": [
+    "Unnamed baggage trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "barge brion de hoop style unnamed",
+   "noms": [
+    "Unnamed De Hoop Brion-style barge"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "barge propelled self unnamed",
+   "noms": [
+    "Unnamed self-propelled barge"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bavaria boat sr33 style unnamed",
+   "noms": [
+    "Unnamed Bavaria SR33-style boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "benz cle convertible mercedes style unnamed",
+   "noms": [
+    "Unnamed Mercedes-Benz CLE-style convertible"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Coupe",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike del electric perro unnamed",
+   "noms": [
+    "Unnamed Del Perro electric bike"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Cycle",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike gsx r1000 sports style suzuki unnamed",
+   "noms": [
+    "Unnamed Suzuki GSX-R1000-style sports bike"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Motorcycle",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike gta trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI bike trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat coast guard ii rb style unnamed",
+   "noms": [
+    "Unnamed RB-S II-style coast guard boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat dive unnamed",
+   "noms": [
+    "Unnamed dive boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat gta trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI boat trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat patrol rb style unnamed",
+   "noms": [
+    "Unnamed RB-S-style patrol boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat shrimp unnamed",
+   "noms": [
+    "Unnamed shrimp boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat unnamed",
+   "noms": [
+    "Unnamed Nagasaki boat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car classic unnamed",
+   "noms": [
+    "Unnamed classic car"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Manufacturer Price Real-life inspiration Sells for Where to buy Variant of Know any of these? Suggest an edit Specs Seats Not known yet Drivetrain Not known yet RWD FWD AWD Gauges show the range each stat can take. Solid = confirmed or tested; striped = not confirmed yet. In-game stats Speed Acceleration Asphalt handling Off-road handling Strength 7.4 On-road rating 5.1 Off-road rating Coming soon The game’s own stats (speed, acceleration, asphalt handling, off-road handling, strength and more) go in once players have tested it. Sign in to keep a private note on this page. Your private note on this page Spawn points Coming soon Where Unnamed classic car turns up in the game. We’re mapping its spawn points as players find them. Discussion 0 Reactions sync with the GTA6Intel Discord Add to the discussion Free, no password. Takes 30 seconds. Sign in Post Give Respect or 5 Stars to a comment that helped: its writer earns Rep. Loading… Your notes Only you can see this Sign in to keep a private note here: where you found it, what you paid, what’s left to do. A private notepad for this entry, just for you: where you found it, what you paid, what’s left to do. All your notes Your notes Save note More Vehicles See all →",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car gta trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI car trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car j4 kellison sports style unnamed",
+   "noms": [
+    "Unnamed Kellison J4-style sports car"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Sports classic",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car railroad style unnamed viewliner",
+   "noms": [
+    "Unnamed Viewliner-style railroad car"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car trailer unnamed",
+   "noms": [
+    "Unnamed car trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "carbon rs stock unnamed",
+   "noms": [
+    "Unnamed Nagasaki Carbon RS stock motorcycle"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Motorcycle",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cargo series style unnamed van",
+   "noms": [
+    "Unnamed Vapid cargo van (E-Series style)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Van",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 10 Drivetrain",
+    "places": "10"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "civilian helicopter unnamed",
+   "noms": [
+    "Unnamed Buckingham civilian helicopter"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Helicopter",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "convertible dakota dodge pickup style unnamed",
+   "noms": [
+    "Unnamed Dodge Dakota-style convertible pickup"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Pickup",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coral lurssen ocean style superyacht unnamed",
+   "noms": [
+    "Unnamed Lürssen Coral Ocean-style superyacht"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dakota dodge gta inspired pickup truck unnamed vi",
+   "noms": [
+    "Unnamed GTA VI Dodge Dakota-inspired pickup truck"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "duty f ford medium series style truck unnamed",
+   "noms": [
+    "Unnamed Ford F-Series-style medium-duty truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Commercial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "ec135 eurocopter helicopter police style unnamed",
+   "noms": [
+    "Unnamed Eurocopter EC135-style police helicopter"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Helicopter",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "excavator unnamed",
+   "noms": [
+    "Unnamed Brute excavator",
+    "Unnamed Maibatsu excavator"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Industrial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "f flatbed ford series style truck unnamed",
+   "noms": [
+    "Unnamed Ford F-Series-style flatbed truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Pickup",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "f ford pickup series style unnamed",
+   "noms": [
+    "Unnamed Ford F-Series-style pickup"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Pickup",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "f ford series style tow truck unnamed",
+   "noms": [
+    "Unnamed Ford F-Series-style tow truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Unnamed Ford F-Series-style flatbed truck",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "fanboat unnamed",
+   "noms": [
+    "Unnamed Airgator fanboat"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "freightliner m2 style truck unnamed",
+   "noms": [
+    "Unnamed Freightliner M2-style truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Commercial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gta jet ski trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI jet ski trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gta passenger stair trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI passenger stair trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gta rally trailer unnamed vi",
+   "noms": [
+    "Unnamed GTA VI rally trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gta sailing unnamed vi yacht",
+   "noms": [
+    "Unnamed GTA VI sailing yacht"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "gta trailer unnamed utility vi",
+   "noms": [
+    "Unnamed GTA VI utility trailer"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "international semi series style truck unnamed",
+   "noms": [
+    "Unnamed International S-Series-style semi truck"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 2 Drivetrain",
+    "places": "2"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "jet ski trailer unnamed",
+   "noms": [
+    "Unnamed jet ski trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "metrorail train unnamed",
+   "noms": [
+    "Unnamed Metrorail train"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "passenger stair trailer unnamed",
+   "noms": [
+    "Unnamed passenger stair trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "telehandler unnamed",
+   "noms": [
+    "Unnamed telehandler"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Industrial",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "trailer unnamed utility",
+   "noms": [
+    "Unnamed utility trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Utility",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "twinjet unnamed",
+   "noms": [
+    "Unnamed twinjet"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "non nommé (décor/arrière-plan)",
+   "intel": {
+    "classe": "Plane",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "3 axle boat trailer",
+   "noms": [
+    "Boat Trailer (3-axle)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "remorque / wagon",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "boxcar freight train",
+   "noms": [
+    "Freight Train (boxcar)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "remorque / wagon",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car freight tanker train",
+   "noms": [
+    "Freight Train (tanker car)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "remorque / wagon",
+   "intel": {
+    "classe": "Service",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "tanker trailer",
+   "noms": [
+    "Brute Tanker trailer"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "remorque / wagon",
+   "intel": {
+    "classe": "Utility",
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "100 car m muscle tulip",
+   "noms": [
+    "'78 Tulip M-100 (Muscle Car)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "100 donk m tulip",
+   "noms": [
+    "Declasse Tulip M-100 Donk"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Coupe",
+    "variante_de": "Declasse Tulip M-100 Real-life inspiration Fourth-generation Chevrolet Malibu, raised on oversized wheels"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1000 bike booty fcr sport",
+   "noms": [
+    "Booty FCR 1000 (Sport Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1000 bike fcr sports",
+   "noms": [
+    "FCR 1000 (Sports Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1000 bike sfb sports",
+   "noms": [
+    "SFB 1000 (Sports Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "1000 kds sfb sportsbike",
+   "noms": [
+    "KD's SFB 1000 (Sportsbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "107 chopper sovereign",
+   "noms": [
+    "Sovereign 107 (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "2nd generation seashark",
+   "noms": [
+    "Speedophile Seashark (2nd generation)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Boat",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "700 pmp sedan",
+   "noms": [
+    "PMP 700 (Sedan)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a a body car first ford generation its lifted lights mud muscle mustang on recalls roof tyres with",
+   "noms": [
+    "A '67 muscle car lifted on mud tyres with roof lights; its body recalls a first-generation Ford Mustang"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "a helicopter news",
+   "noms": [
+    "a news helicopter"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alvino burnished superbike",
+   "noms": [
+    "Burnished Alvino (Superbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "alvino superbike v1",
+   "noms": [
+    "Alvino V1 (Superbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "ambulance interstate truck",
+   "noms": [
+    "Interstate Ambulance (truck)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "ambulance truck",
+   "noms": [
+    "Ambulance (truck)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "and cruisers police suvs",
+   "noms": [
+    "Police cruisers and SUVs"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "arcturus coupe",
+   "noms": [
+    "'93 Arcturus (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "avarus chopper",
+   "noms": [
+    "Avarus (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "avarus chopper midnight sun",
+   "noms": [
+    "Midnight Sun Avarus (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "avarus chopper monarch",
+   "noms": [
+    "Monarch Avarus (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "battler muscle picador",
+   "noms": [
+    "Battler Picador (Muscle)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike cliffhanger dirt",
+   "noms": [
+    "'72 Cliffhanger (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike cruiser",
+   "noms": [
+    "Cruiser (bike)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike dirt enduro",
+   "noms": [
+    "'72 Enduro (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike dirt highwayman sanchez",
+   "noms": [
+    "Highwayman Sanchez (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike dirt manchez",
+   "noms": [
+    "Manchez (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike dirt sanchez",
+   "noms": [
+    "Sanchez (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike dirt sanchez sunset",
+   "noms": [
+    "Sunset Sanchez (Dirt Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike esskey sports",
+   "noms": [
+    "Esskey (Sports Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bike lectro sports",
+   "noms": [
+    "Lectro (Sports Bike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bison gator pickup shack",
+   "noms": [
+    "Gator Shack Bison (Pickup)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bison generation second",
+   "noms": [
+    "Bravado Bison (second generation)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "black kamacho moth suv",
+   "noms": [
+    "Black Moth Kamacho (SUV)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "blood chopper fever sovereign",
+   "noms": [
+    "Blood Fever Sovereign (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boat fortune",
+   "noms": [
+    "Fortune (boat)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "boat tao",
+   "noms": [
+    "Tao (boat)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bobber chopper searing zombie",
+   "noms": [
+    "Searing Zombie Bobber (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boomazoom mobility scooter",
+   "noms": [
+    "Boomazoom (Mobility Scooter)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Motorcycle",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats 1 Drivetrain",
+    "places": "1"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "boomazoom scooter yesteryear",
+   "noms": [
+    "Yesteryear Boomazoom (Scooter)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "bourbon coupe windsor",
+   "noms": [
+    "Bourbon Windsor (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car muscle vamos",
+   "noms": [
+    "'74 Vamos (Muscle Car)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "car sentinel sports",
+   "noms": [
+    "'85 Sentinel (Sports Car)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "carbon hung rs superbike",
+   "noms": [
+    "Hung Carbon RS (Superbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "carbon rs superbike",
+   "noms": [
+    "Carbon RS (Superbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "charred suv toros",
+   "noms": [
+    "Charred Toros (SUV)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chino custom",
+   "noms": [
+    "Vapid Chino Custom"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chino muscle sals",
+   "noms": [
+    "Sal's Chino (Muscle)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chopper driveshaft sovereign",
+   "noms": [
+    "Driveshaft Sovereign (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chopper nightblade",
+   "noms": [
+    "Nightblade (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "chopper peacock sovereign",
+   "noms": [
+    "Peacock Sovereign (Chopper)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cliffhanger dirtbike magma",
+   "noms": [
+    "Magma Cliffhanger (Dirtbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupe elegy",
+   "noms": [
+    "'90 Elegy (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupe ff penumbra",
+   "noms": [
+    "'97 Penumbra FF (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupe fr36",
+   "noms": [
+    "FR36 (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupe futo monster",
+   "noms": [
+    "Monster Futo (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "coupe hot hustler red",
+   "noms": [
+    "Red Hot Hustler (Coupe)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "cruiser interceptor police",
+   "noms": [
+    "Vapid Police Cruiser (interceptor)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "cultivator pickup sandking",
+   "noms": [
+    "Cultivator Sandking (Pickup)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "custom primo",
+   "noms": [
+    "Albany Primo Custom"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Trailer 1"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "customs rideout",
+   "noms": [
+    "Rideout Customs"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dirtbike manchez pacific",
+   "noms": [
+    "Pacific Manchez (Dirtbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dirtbike manchez tropical",
+   "noms": [
+    "Tropical Manchez (Dirtbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dirtbike pharaoh sanchez",
+   "noms": [
+    "Pharaoh Sanchez (Dirtbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "dirtbike royal sanchez",
+   "noms": [
+    "Royal Sanchez (Dirtbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "donk g2 stanier",
+   "noms": [
+    "Vapid Stanier G2 (donk)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Sedan",
+    "variante_de": "Vapid Stanier G2 Real-life inspiration Second-generation Ford Crown Victoria, raised on oversized wheels"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "donk impaler",
+   "noms": [
+    "Declasse Impaler '80 Donk"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Sedan",
+    "variante_de": "Declasse Impaler '80 Real-life inspiration 1980–1985 Chevrolet Impala, raised on oversized wheels"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "donks",
+   "noms": [
+    "Donks"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "double superbike t",
+   "noms": [
+    "Double-T (Superbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "drank emerus purple super",
+   "noms": [
+    "Purple Drank Emerus (Super)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "driveshaft gauntlet muscle",
+   "noms": [
+    "Driveshaft Gauntlet (Muscle)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "emerus royal ruby super",
+   "noms": [
+    "Royal Ruby Emerus (Super)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "emilios lectro sportsbike",
+   "noms": [
+    "Emilio's Lectro (Sportsbike)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "feroci sedan",
+   "noms": [
+    "'98 Feroci (Sedan)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "g2 sedan stanier",
+   "noms": [
+    "Stanier G2 (Sedan)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "ge genesis",
+   "noms": [
+    "Amloco (GE Genesis)"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Service",
+    "nouveau": true,
+    "variante_de": "Know any of these? Suggest an edit Specs Seats"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "generation seashark second",
+   "noms": [
+    "Speedophile Seashark (second generation)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "New in GTA VI",
+    "vu": "Trailer 2, Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "interstate police stockade",
+   "noms": [
+    "Interstate Stockade (police)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "etat": "déjà dans l’inventaire 11/12"
+  },
+  {
+   "cle": "l35 stock walton",
+   "noms": [
+    "Declasse Walton L35 Stock"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model",
+    "vu": "Screenshots"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "lifted trucks",
+   "noms": [
+    "lifted trucks"
+   ],
+   "sources": [
+    "GTASide"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "livery sanchez",
+   "noms": [
+    "Maibatsu Sanchez (livery)"
+   ],
+   "sources": [
+    "gta6cars (gta6allcars)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {
+    "statut": "Returning model"
+   },
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "montagne police unmarked",
+   "noms": [
+    "Vapid Montagne Police Unmarked"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {
+    "classe": "Emergency",
+    "variante_de": "Vapid Police Montagne"
+   },
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "moses sport sultan",
+   "noms": [
+    "Moses' Sultan (Sport)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "mule",
+   "noms": [
+    "Vice City Metro Mule"
+   ],
+   "sources": [
+    "GTA6 Intel"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "etat": "déjà sur le site (maibatsu-mule)"
+  },
+  {
+   "cle": "mule train",
+   "noms": [
+    "Vice City Metro Mule Train"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "muscle ruiner turbo",
+   "noms": [
+    "Turbo Ruiner (Muscle)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "nightlight schafter sedan",
+   "noms": [
+    "Nightlight Schafter (Sedan)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "police stockade",
+   "noms": [
+    "Stockade (police)"
+   ],
+   "sources": [
+    "GTA Wiki"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  },
+  {
+   "cle": "van vivanite",
+   "noms": [
+    "Vivanite (Van)"
+   ],
+   "sources": [
+    "Game8 (listes partielles)"
+   ],
+   "n": 1,
+   "classe": "variante",
+   "intel": {},
+   "gta6cars": {},
+   "etat": "nouveau candidat"
+  }
+ ]
+}

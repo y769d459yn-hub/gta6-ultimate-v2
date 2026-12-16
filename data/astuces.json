@@ -982,9 +982,10 @@
    "Termine « Voler la Zorrusso pour Randy » au chapitre 3 : Randy te donne le cloneur de clés et sa liste.",
    "Va voir Randy après chaque livraison : pour 7 voitures, il donne un indice sans lequel elles ne sont pas disponibles.",
    "Cherche les 8 autres toi-même : concessions, villas et rassemblements de voitures.",
-   "Livre chaque voiture vite et sans dégâts : la plupart ont un traceur avancé, et les dégâts réduisent le paiement."
+   "Livre chaque voiture vite et sans dégâts : la plupart ont un traceur avancé, et les dégâts réduisent le paiement.",
+   "Pour éviter le traceur avancé : avec ton partenaire dans la voiture volée, maintiens la droite de la croix directionnelle et donne-lui l’ordre d’attendre dans la voiture (Wait In en version anglaise), monte dans ton propre véhicule puis donne-lui l’ordre de te suivre (Follow Me). Le partenaire conduit la voiture volée sans déclencher le traceur ; reprends le volant juste avant le garage de Randy."
   ],
-  "asavoir": "Les guides ne comptent pas tous les mêmes voitures : GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du jeu. Les montants payés diffèrent aussi selon les guides. Les lieux viennent de ces guides et n'ont pas été vérifiés en jeu par notre équipe.",
+  "asavoir": "Les guides ne comptent pas tous les mêmes voitures : GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du jeu. Les montants payés diffèrent aussi selon les guides. Les lieux viennent de ces guides et n'ont pas été vérifiés en jeu par notre équipe. La méthode du partenaire n’est pas expliquée par le jeu : elle fonctionnait au 12 décembre (version 01.003.001), mais une mise à jour peut la modifier. Elle n’enlève pas le traceur.",
   "duree": 5,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -993,7 +994,8 @@
    "vgc-randy",
    "gamesradar-randy",
    "pcgamer-paragon",
-   "pushsquare-randy"
+   "pushsquare-randy",
+   "gamesgg-traceurs"
   ],
   "kw": [
    "randy",
@@ -1484,6 +1486,7 @@
   "etapes": [
    "Force : fais des haltères sur la terrasse de Jason ou dans une salle de sport.",
    "Cardio : cours, nage, pédale ou rame régulièrement.",
+   "Focus : au stand de tir de Rodgers Ranch, au nord de Port Gellhorn, achète le permis à 5 $ puis rejoue l’épreuve Market Range en niveau Beginner. Chaque passage fait monter le Focus, quel que soit ton score, sans limite par jour, jusqu’au niveau 4.",
    "Respecte les créneaux de l'appli Fitness, sinon ta forme baisse."
   ],
   "asavoir": "Un abonnement en salle coûte quelques centaines de dollars, selon la salle. Dormir et les boissons protéinées aident à récupérer.",
@@ -1492,7 +1495,8 @@
   "statut": "a-verifier",
   "sources": [
    "gtabase-stats",
-   "game8-fitness"
+   "game8-fitness",
+   "gamesgg-focus"
   ],
   "kw": [
    "stats",
@@ -1505,7 +1509,10 @@
    "muscu",
    "endurance",
    "vie",
-   "fitness"
+   "fitness",
+   "market range",
+   "stand de tir",
+   "rodgers ranch"
   ],
   "voir": [
    "se-soigner",
@@ -1622,6 +1629,44 @@
   ]
  },
  {
+  "slug": "vitello-cyberlines",
+  "cat": "vehicules",
+  "icon": "car",
+  "titre": "Comment avoir la Vitello lumineuse Cyberlines dans GTA 6 ?",
+  "court": "Vitello Cyberlines",
+  "reponse": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City : ses lignes s'illuminent la nuit. Deux emplacements fixes sont signalés : le nord du Gellhorn Raceway en journée, et la villa de Waning Sands de la liste de Randy.",
+  "etapes": [
+   "Va au nord du Gellhorn Raceway en journée : une Vitello y est signalée lors d'un rassemblement de voitures. Autre option : la grande villa de Waning Sands indiquée par Randy (liste de Randy).",
+   "Prends le cloneur de clés, donné par Randy au chapitre 3 : la Vitello est une voiture sans clé, et son traceur est avancé.",
+   "Sème la police si besoin, puis fais immatriculer la voiture (43 750 $ relevés) pour la garder et la modifier.",
+   "Conduis-la chez Euroform Automotive (Vice City), ouvre « Livrées personnalisables » et choisis « Cyberlines » (environ 2 600 $).",
+   "Admire-la de nuit : les lignes de la livrée s'illuminent dans l'obscurité."
+  ],
+  "asavoir": "Si tu prends la Vitello de la villa de Waning Sands pendant la demande de Randy, tu dois la lui livrer : pour la garder, privilégie celle du Gellhorn Raceway. Les variantes uniques (Dante's, Splattered, Lipgloss) ont leurs propres emplacements, visibles sur la fiche du véhicule. Les couleurs proposées pour la livrée ne sont pas encore documentées de façon fiable.",
+  "duree": 10,
+  "niveau": "intermediaire",
+  "statut": "a-verifier",
+  "sources": [],
+  "kw": [
+   "vitello",
+   "cyberlines",
+   "tron",
+   "pegassi",
+   "lumineuse",
+   "livrée",
+   "euroform",
+   "gellhorn",
+   "lamborghini"
+  ],
+  "voir": [
+   "pegassi-vitello",
+   "liste-randy",
+   "personnaliser-voiture",
+   "voler-voiture"
+  ],
+  "verif_11_12": "Gellhorn Raceway (nord, journée, rassemblement de voitures), Cyberlines ≈ 2 600 $ chez Euroform Automotive, lignes lumineuses la nuit : ComicBook.com et Sportskeeda (extraits de recherche du 11/12/2026 ; pages non lisibles depuis la session), vidéos YouTube du menu de la livrée, publication X GTA6NewsHub. Waning Sands, cloneur de clés, traceur avancé, 43 750 $ : déjà publiés sur la fiche (GTABase, VGC, PC Gamer, relevé joueur). Couleurs de la livrée : non documentées. Statut à vérifier tant qu'une page n'a pas été relue en entier."
+ },
+ {
   "slug": "braquer-magasin",
   "cat": "argent",
   "icon": "money",
@@ -1662,15 +1707,18 @@
   "slug": "codes-coffres",
   "cat": "argent",
   "icon": "chest",
-  "titre": "Comment ouvrir un coffre-fort ?",
+  "titre": "Comment ouvrir un coffre-fort dans GTA 6 ?",
   "court": "Codes des coffres",
-  "reponse": "Ça dépend du coffre : ceux des braquages (magasins, banques, bijouteries) changent de code, cherche la note avec le mode Focus. Ceux des repaires de gangs et des lieux secrets ont un code fixe : ils sont dans notre dossier « Codes de coffres ».",
+  "reponse": "Dans GTA 6, tout dépend du coffre. Ceux des braquages (magasins, prêteurs sur gages, banques, bijouteries) changent de code à chaque partie : trouve-le sur place. Ceux des repaires de gangs, des planques et des lieux secrets gardent le même code : ils sont dans notre dossier « Codes de coffres ».",
   "etapes": [
-   "Active le mode Focus près du coffre.",
-   "Lis la note surlignée qui donne le code.",
-   "Petits coffres : crochète-les. Boîtes : force-les."
+   "Active le mode Focus (les deux sticks) près du coffre : les indices s'allument.",
+   "Lis le code sur la note, le tableau blanc, la carte murale ou l'écran d'ordinateur le plus proche.",
+   "Dans un magasin, braque un employé et demande-lui le code : au moins un employé le connaît.",
+   "Dans une banque, fouille les gardes neutralisés : l'un d'eux peut avoir le code.",
+   "Pas de code ? Pose une bombe collante sur le coffre (en vente chez Ammu-Nation après la mission « Credit Check »), recule et fais-la exploser.",
+   "Petits coffres : crochète-les. Boîtes à cadenas : ouvre-les avec le Snap Gun, obtenu dans l'histoire."
   ],
-  "asavoir": "Certains sites donnent des codes fixes pour les opérations de gangs : à vérifier en jeu.",
+  "asavoir": "Avant d'ouvrir un coffre de braquage, coupe l'alarme au boîtier mural blanc (souvent dans l'arrière-boutique) et détruis les images des caméras avant de partir. L'argent des banques et des prêteurs sur gages peut être en billets marqués. Les grandes chambres fortes des banques ne se crochètent pas et ne sautent pas : elles ne s'ouvrent qu'un instant, à l'arrivée d'un convoyeur de fonds.",
   "duree": 2,
   "niveau": "intermediaire",
   "statut": "a-verifier",
@@ -1691,7 +1739,8 @@
    "dossier:codes-coffres",
    "mode-focus",
    "braquer-magasin"
-  ]
+  ],
+  "verif_11_12": "Méthodes recoupées avec GTABase (carte « Safe » : Fixed codes and codes that change, How to find a code on the spot, No code? Other ways in), relevé du 11/12/2026."
  },
  {
   "slug": "operations-gangs",
@@ -2180,19 +2229,22 @@
   "icon": "truck",
   "titre": "Comment voler un distributeur de billets ?",
   "court": "Voler un distributeur",
-  "reponse": "Installe un treuil sur une dépanneuse (environ 300 $), accroche le distributeur et emporte-le. Environ un distributeur sur trois peut être arraché.",
+  "reponse": "Équipe un pick-up 4x4 d’un treuil dans un atelier de modification, ou prends une dépanneuse : recule jusqu’à un distributeur extérieur, accroche-le, arrache-le du mur puis ouvre-le pour récupérer les billets.",
   "etapes": [
-   "Dans un atelier : Carrosserie, puis Remorquage, puis Treuil.",
-   "Accroche un distributeur avec le treuil et démarre.",
-   "Mets-le à l'abri et ouvre-le."
+   "Procure-toi un véhicule à treuil : une dépanneuse (il y en a une près de Nifty Threads Island Wear, dans les Keys) ou ton propre pick-up 4x4 équipé d’un treuil dans un atelier de modification (Carrosserie, puis Remorquage, puis Treuil, payé avec BuckMe). Une voiture ordinaire ne convient pas.",
+   "Dans l’appli BuckMe, ouvre la recherche de distributeurs (ATM Finder) : les distributeurs arrachables apparaissent dans la partie Robberies. Ceux en intérieur ne s’arrachent jamais, et tous ceux d’extérieur ne le peuvent pas.",
+   "Recule lentement jusqu’au distributeur, attends l’invite d’accrochage en bas à droite, puis avance : la police est alertée dès que le distributeur quitte le mur.",
+   "Ouvre-le en le traînant jusqu’à ce que le boîtier cède, ou avec une bombe collante, puis tire sur les cassettes et ramasse les billets."
   ],
-  "asavoir": "Ça attire la police. Le butin peut être en billets marqués ou taché par un pack d'encre. Gains très variables selon les guides.",
+  "asavoir": "Le butin est en billets marqués, à revendre chez un receleur. Tant que tu n’as pas le brouilleur de packs d’encre (mission Credit Check, chapitre 3), une partie des billets peut être détruite par un pack d’encre. Prix relevé pour le treuil : 1 615 $ (au lieu de 1 795 $, prix barré) sur le Canis '82 Crawler chez One-Eyed Willie's. Le prix peut différer selon le véhicule et l’atelier : les autres montants cités par les guides ne sont pas vérifiés, tout comme les gains.",
   "duree": 5,
   "niveau": "intermediaire",
-  "statut": "provisoire",
+  "statut": "confirme",
   "sources": [
-   "pcgamer-money",
-   "sportskeeda-atm"
+   "gamesgg-atm",
+   "niadb-modshops",
+   "pcgamer-atm",
+   "pcgamer-money"
   ],
   "kw": [
    "distributeur",
@@ -2201,12 +2253,21 @@
    "depanneuse",
    "billets",
    "voler",
-   "argent"
+   "argent",
+   "pick-up",
+   "pickup",
+   "4x4",
+   "dépanneuse",
+   "braquer",
+   "braquage",
+   "atm finder"
   ],
   "voir": [
    "billets-marques",
    "fourgons-blindes"
-  ]
+  ],
+  "descGel": "Découvre comment braquer les distributeurs dans GTA 6 avec un pick-up 4x4 équipé d’un treuil ou une dépanneuse, et récupérer ton butin.",
+  "verifieLe": "2026-12-13"
  },
  {
   "slug": "fourgons-blindes",
