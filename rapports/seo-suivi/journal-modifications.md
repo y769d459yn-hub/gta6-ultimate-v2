@@ -90,3 +90,6 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 ## 16/12/2026 — #262 : méta-description de armes/
 - Exception au gel accordée par le propriétaire : nouvelle description (92 armes confirmées, 132 variantes). Seul changement sur les 826 pages (comparaison complète du build). Titre, H1, canonical inchangés.
 - Sauvegarde complète avant fusion (18:03 UTC, succès) ; tag production-avant-262 → 9709411 ; fusion 787cf37 ; en ligne vérifiée (sitemap 811 URL dont 82 armes).
+
+## 16/12/2026 — #263 : miniatures photo sur les repères d'armes (carte)
+- Aucun changement SEO (titres, descriptions, H1, canonical, robots identiques sur les 826 pages). Sauvegarde complète 18:51 UTC ; fusion 908dae5 ; contrôlé en ligne (ordinateur, iPhone). #260 synchronisée (bundle 135,9 Mo, app-verifier 0 erreur).
