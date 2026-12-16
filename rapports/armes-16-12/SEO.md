@@ -38,3 +38,16 @@ gtabase.com/fr, gameblog.fr, gamingdeputy.com/france (une page par arme), dexert
 - J+7 : couverture des 81 fiches (indexées, explorées non indexées).
 - J+14 et J+28 : requêtes contenant « arme », position et CTR de `armes/` comparés à la référence du 11/12 ; détection de cannibalisation entre `armes/` et les fiches.
 - Si une fiche reste « explorée non indexée » à J+28 : diagnostic individuel, sans modification automatique.
+
+## Mise en ligne du 16/12 (#259, exception au gel accordée par le propriétaire)
+- Sauvegarde complète faite avant la fusion. Tag `production-avant-259` → da0efe3. Fusion 9709411.
+- Production :
+  - 99 armes (92 confirmées, 7 à confirmer), 132 variantes ;
+  - 83 fiches, dont 81 dans le sitemap ; glr40 et wheee-disc restent en noindex ;
+  - 202 photos (72 armes, 130 variantes), toutes en 200 ; 264 repères de carte avec photo.
+- Gel SEO : titre, H1 et description de `armes/` inchangés (description figée : « 73 armes… 108 armes uniques… »). 8 pages témoins identiques.
+- Search Console (suivi proposé, sans demande d'indexation en série) :
+  - J+3 : sitemap relu, nombre de pages `armes/` découvertes ;
+  - J+7 et J+14 : couverture des 81 fiches (indexées, explorées non indexées), requêtes « arme(s) gta 6 » et noms d'armes, CTR de `armes/` ;
+  - Google Images : impressions sur `photos/armes/`.
+  - Après le 24/12 : appliquer la description validée (`apres_gel.appliquer`) sur accord.
