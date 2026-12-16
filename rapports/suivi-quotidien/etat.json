@@ -289,5 +289,21 @@
    "fishing-boat"
   ],
   "date": "2026-12-16"
+ },
+ "photos_vehicules_17_12": {
+  "pr": 266,
+  "reperes": 772,
+  "reperes_photo_exacte": 354,
+  "reperes_modele_standard_meme_vehicule": 270,
+  "reperes_statut_recherche": 76,
+  "reperes_sans_image": 48,
+  "uniques": 312,
+  "uniques_exactes": 287,
+  "fiches_exactes": 326,
+  "fiches_representatives": 33,
+  "fiches_sans_photo": 3,
+  "miniatures_vehicules": 645,
+  "fichiers_variantes": 284,
+  "appli_mo": 138.5
  }
 }

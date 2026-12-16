@@ -106,3 +106,9 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Site et appli doivent montrer la même photo : sur #260, « photos GTABase : 0 » dans la sortie d'app-bundle (choix du site repris, aucune copie en double) ; signaler toute réapparition de v.pg.
 - data/photos-gtabase-vehicules.json : 22 remplacées, 219 conservées, 27 à confirmer (22 non studio + 5 modèles incertains) jamais publiées sans accord écrit de GTABase. Signaler tout changement de ces listes.
 - Pas de nouveau contrôle visuel des photos si data/catalogue.json, data/photos.json et src/catalogue/ n'ont pas changé.
+
+## Ajouts du 17/12 — photos des variantes (#266)
+- Référence (data/carte.json, véhicules) : 772 repères = 354 photo exacte, 270 photo du modèle standard (même véhicule), 76 statut « Photo exacte de cette version : recherche en cours », 48 sans image ; versions uniques 287/312 exactes ; 645 miniatures véhicules ; fiches 326 exactes / 33 représentatives / 3 sans photo.
+- Règle : aucune version visuellement différente ne doit afficher la photo du modèle standard (imgNote « pas cette livrée spéciale » = 0). Signaler toute réapparition et tout fichier src/variantes en erreur.
+- Appli #260 sous 140 Mo (138,5 Mo au 17/12) : signaler si l'écart se réduit à moins de 1 Mo.
+- Recherche continue des photos manquantes : rapports/photos-vehicules-17-12/RAPPORT.md (rechercher seulement les nouveautés GTABase/GTA Life, pas de nouvel audit complet).

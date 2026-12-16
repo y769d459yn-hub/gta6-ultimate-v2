@@ -103,3 +103,6 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - 22 photos remplacées après comparaison individuelle des 241 (dont Lapwing Mallard, Brute Taco Van : fin du visuel représentatif GTA V ; photo ajoutée : Rugger Hemming, Rugger Fortune, Declasse Bobcat 500 '55). 219 conservées.
 - Gel : titres, descriptions, H1, URL, canonical identiques (826 pages) ; 5 descriptions figées dans seo-gel-vehicules.json. Sitemap 811 inchangé.
 - Droits : accord déclaré par le propriétaire, justificatif à archiver ; 27 photos à confirmer auprès de GTABase (data/photos-gtabase-vehicules.json).
+
+## 17/12/2026 — #266 photos exactes des variantes (fusion 0ae3226)
+- Contenu uniquement : photos des repères et vignettes dans les fiches. Titres, descriptions, H1, URL identiques (826 pages) ; description de kellison-j4 figée (photo erronée retirée).
