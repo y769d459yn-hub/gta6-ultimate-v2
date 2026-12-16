@@ -52,7 +52,7 @@ Tous les tests sont sur navigateur. **Aucun test sur appareil réel** : les éta
 | `npm test` | 0 erreur ; alerte de données existante `o-safe-120` dans `data/dossiers.json`, hors lot |
 | Cohérence des données | 0 anomalie |
 | Tests des lots 2, 3 et 4 | 0 erreur, 0 requête externe |
-| CI #257 | lancée |
+| CI #257 (run 49791282065) | succès : contenu, site intact, Android, iOS ; Play et TestFlight non lancés |
 
 Captures dans `captures/` : iPhone, Android, iPad portrait et paysage.
 
