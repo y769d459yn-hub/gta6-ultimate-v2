@@ -239,5 +239,12 @@
  "sans_recadrage": [
   "knife"
  ],
- "_note_gb": "16/12 soir : 36 photos de variantes prises directement sur les fiches GTABase de chaque variante (image principale de la page), contrôlées une par une ; crédit ramené à « Photo : GTABase » (auteur des photos, GTA Life n'en étant que l'hébergeur)."
+ "_note_gb": "16/12 soir : 36 photos de variantes prises directement sur les fiches GTABase de chaque variante (image principale de la page), contrôlées une par une ; crédit ramené à « Photo : GTABase » (auteur des photos, GTA Life n'en étant que l'hébergeur).",
+ "fichiers": {
+  "38": "38-revolver",
+  "1922": "1922-pistolet",
+  "556": "556-fusil-d-assaut"
+ },
+ "_note_fichiers": "Noms publics des fichiers dont l'identifiant est uniquement numérique (référencement Google Images). Lu par le site (scripts/build.mjs) et par l'appli (scripts/app-donnees.mjs) : mêmes fichiers, aucun doublon.",
+ "droits": "Diffusion sur le site et dans les applis : accord obtenu par le propriétaire auprès de la source (déclaré le 16/12/2026 ; justificatif écrit non conservé). Crédit « Photo : GTABase » affiché. À retirer sur simple demande de l'ayant droit."
 }

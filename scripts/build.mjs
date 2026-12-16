@@ -2809,7 +2809,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   const niaSeule = (id) => !!(stats(id) && ST[id].src !== 'gtabase' && !ST[id].gtabase_concorde);
   const creditNia = NIA ? `<a href="${NIA.url}" rel="noopener nofollow" target="_blank">NiaDB</a>` : 'NiaDB';
   const LIB_ST = ['Dégâts', 'Précision', 'Maniabilité', 'Portée'];
-  const photo = (id) => (PHA.armes[id] && fs.existsSync(path.join(ROOT, 'src', 'photos', 'armes', id + '.webp')) ? `photos/armes/${id}.webp` : null);
+  const fichierPh = (id) => (PHA.fichiers || {})[id] || id; // noms publics (Google Images) pour les identifiants numériques
+  const photo = (id) => (PHA.armes[id] && fs.existsSync(path.join(ROOT, 'src', 'photos', 'armes', fichierPh(id) + '.webp')) ? `photos/armes/${fichierPh(id)}.webp` : null);
   const photoV = (id) => (PHA.variantes[id] && fs.existsSync(path.join(ROOT, 'src', 'photos', 'armes', 'v', id + '.webp')) ? `photos/armes/v/${id}.webp` : null);
   const FAM_IC = { 'Corps à corps': 'wrench', 'Objets à lancer': 'ball', 'Armes de jet': 'flame', Bidon: 'flame', 'Lance-projectiles': 'target' };
   const famIc = (f) => FAM_IC[f] || 'gun';

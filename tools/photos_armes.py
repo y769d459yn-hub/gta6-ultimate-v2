@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prépare les photos des armes du site (src/photos/armes/, ignoré par git) à partir de la sélection data/photos-armes.json.
+"""Prépare les photos des armes du site (src/photos/armes/, versionné depuis la publication du 16/12) à partir de la sélection data/photos-armes.json.
 Recadrage identique à l'appli (app/photos-gtabase.py) : arme détourée du fond, marge homogène, format 2:1, WebP qualité 88.
 Usage : python3 -I tools/photos_armes.py <dossier des images téléchargées (fichiers <slug GTA Life>.webp)>"""
 import json, os, sys
@@ -43,6 +43,6 @@ for cle, sous, larg in (('armes', '', 900), ('variantes', 'v', 600)):
         with Image.open(f) as im:
             r = im.convert('RGB') if wid in sel.get('sans_recadrage', []) else recadre(im)
             if r.width > larg: r = r.resize((larg, larg // 2), Image.LANCZOS)
-            r.save(os.path.join(out, sous, wid + '.webp'), 'WEBP', quality=88, method=6)
+            r.save(os.path.join(out, sous, (sel.get('fichiers', {}).get(wid, wid) if cle == 'armes' else wid) + '.webp'), 'WEBP', quality=88, method=6)
 octets = sum(os.path.getsize(os.path.join(dp, x)) for dp, _, fs in os.walk(out) for x in fs)
 print(json.dumps({'armes': len([x for x in os.listdir(out) if x.endswith('.webp')]), 'variantes': len(os.listdir(os.path.join(out, 'v'))), 'manquants': manque, 'octets': octets}))
