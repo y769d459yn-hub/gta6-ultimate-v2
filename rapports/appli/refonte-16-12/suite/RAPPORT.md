@@ -52,3 +52,16 @@ Section prête à être ajoutée dès que la copie de l'autorisation est vérifi
 - **Autres carrosseries** : section ajoutée aux 5 fiches, sans photo (#261). L'appli la reprend automatiquement, car elle affiche les sections des fiches du site.
 - **Anomalie corrigée dans l'appli (#260)** : les poids et rapports non vérifiés, masqués sur le site depuis le 11/12, s'affichaient encore dans l'appli. Ils suivent maintenant `catalogue-correctifs.json`.
 - **CI iOS** : nouvel échec, aucun Mac attribué en 15 min (capacité GitHub). Android OK.
+
+## Mise en production de #261 (16/12)
+- **Avant la fusion** :
+  - sauvegarde complète « 2026-12-16-1619 » (dépôt 359 Mo, site construit 197 Mo, release brouillon) ;
+  - tag `production-avant-261` → 3eb9c28, posé automatiquement par le workflow « Sauvegarde avant mise en ligne » ;
+  - gel SEO : registre identique à main.
+- **Fusion** : da0efe3. Publication du site : succès.
+- **Contrôles en ligne** :
+  - carte : 8 175 → 8 178 repères (+ o-safe-120, o-safe-122, o-safe-164), aucun repère retiré ; `?focus=o-safe-120` affiche « Pawn City » sans erreur JS (`carte-o-safe-120.png`) ;
+  - titres, descriptions et canonicals de 8 pages témoins identiques à avant ;
+  - Benson '97 : 6 250 kg, propulsion, section « Autres carrosseries » ; MB2-10 : toupie présente ; Nimbus : transmission masquée ;
+  - sitemap, robots, dossier des coffres, Biff, Mule, Rubble, glitchs, missions et armes répondent 200.
+- **#223** : fermée, sa branche est conservée (24d857e déjà inclus dans #260).
