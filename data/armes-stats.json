@@ -1,0 +1,531 @@
+{
+ "_note": "Statistiques du menu des armes du jeu (Dégâts, Précision, Maniabilité, Portée, sur 10), version de base sans modification. Relevées le 16/12/2026 sur NiaDB (page des armes, mise à jour du 29/11/2026), qui les présente comme celles du menu des armes. Seules les lignes lues mot pour mot sont reprises ; les versions modifiées et les lignes résumées sont exclues. Condition de réutilisation de NiaDB : créditer « Données : NiaDB » avec un lien vers la page source.",
+ "source": {
+  "nom": "NiaDB",
+  "url": "https://meowdb.com/gta6/weapons",
+  "date": "2026-12-16",
+  "credit": "Statistiques : NiaDB"
+ },
+ "champs": [
+  "degats",
+  "precision",
+  "maniabilite",
+  "portee"
+ ],
+ "armes": {
+  "es9": {
+   "nom_source": "Girardi ES9",
+   "st": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ]
+  },
+  "k17": {
+   "nom_source": "Klose K17",
+   "st": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ]
+  },
+  "morgan": {
+   "nom_source": "Hawk & Little Morgan Revolvers",
+   "st": [
+    5.7,
+    5.4,
+    7.8,
+    6.0
+   ]
+  },
+  "mustang-357": {
+   "nom_source": "Duke Mustang .357",
+   "st": [
+    5.7,
+    4.5,
+    8.0,
+    5.5
+   ]
+  },
+  "moreland-850": {
+   "nom_source": "Moreland 850 Shotgun",
+   "st": [
+    7.5,
+    4.2,
+    5.6,
+    2.5
+   ]
+  },
+  "vf5": {
+   "nom_source": "VF5 SMG",
+   "st": [
+    4.2,
+    5.0,
+    6.7,
+    4.5
+   ]
+  },
+  "boomer": {
+   "nom_source": "Hillinger Boomer",
+   "st": [
+    9.2,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "gtabase_concorde": true
+  },
+  "verro": {
+   "nom_source": "Girardi Verro",
+   "st": [
+    7.4,
+    3.9,
+    6.5,
+    2.0
+   ],
+   "gtabase_concorde": true
+  },
+  "akulus": {
+   "nom_source": "Scorpio Akulus",
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    6.0
+   ],
+   "gtabase_concorde": true
+  },
+  "m350": {
+   "nom_source": "ADB M350",
+   "st": [
+    6.5,
+    3.0,
+    3.2,
+    6.2
+   ]
+  },
+  "1922": {
+   "nom_source": "Duke 1922 Pistol",
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ]
+  },
+  "hind": {
+   "nom_source": "Kozlov Hind",
+   "st": [
+    5.4,
+    3.5,
+    7.1,
+    4.5
+   ]
+  },
+  "mediator": {
+   "nom_source": "Hawk & Little Mediator",
+   "st": [
+    4.8,
+    7.8,
+    5.6,
+    7.0
+   ],
+   "gtabase_concorde": true
+  },
+  "w-10": {
+   "nom_source": "Wortham W-10",
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ]
+  },
+  "drx": {
+   "nom_source": "Schlamm DRX",
+   "st": [
+    4.0,
+    4.2,
+    8.2,
+    4.2
+   ],
+   "gtabase_concorde": true
+  },
+  "wcr1": {
+   "nom_source": "Wortham WCR1",
+   "st": [
+    2.2,
+    3.8,
+    9.0,
+    4.5
+   ],
+   "gtabase_concorde": true
+  },
+  "w-14": {
+   "nom_source": "W-14 Rifle",
+   "st": [
+    5.8,
+    7.5,
+    5.2,
+    7.2
+   ],
+   "gtabase_concorde": true
+  },
+  "gorse-425": {
+   "nom_source": "Gorse 425 Shotgun",
+   "st": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ],
+   "gtabase_concorde": true
+  },
+  "nipper-38": {
+   "nom_source": "Nipper .38 Pistol",
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ]
+  },
+  "556": {
+   "nom_source": "Duke 556 Assault Rifle",
+   "st": [
+    5.0,
+    6.0,
+    5.8,
+    6.2
+   ]
+  },
+  "drifter": {
+   "nom_source": "Shrewsbury Drifter",
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ]
+  },
+  "hobo": {
+   "nom_source": "Shrewsbury Hobo",
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "gtabase_concorde": true
+  },
+  "laird-350": {
+   "nom_source": "Fortune & Son Laird 350",
+   "st": [
+    6.5,
+    8.8,
+    3.6,
+    8.4
+   ],
+   "ecart_gtabase": [
+    6.5,
+    8.0,
+    4.5,
+    7.5
+   ]
+  },
+  "w-22": {
+   "nom_source": "Wortham W-22",
+   "st": [
+    1.5,
+    8.0,
+    5.8,
+    7.0
+   ]
+  },
+  "kz-59": {
+   "nom_source": "Kozlov KZ-59",
+   "st": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ],
+   "gtabase_concorde": true
+  },
+  "vatra": {
+   "nom_source": "BZI Vatra",
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    4.0
+   ],
+   "gtabase_concorde": true
+  },
+  "38": {
+   "st": [
+    2.5,
+    5.0,
+    8.6,
+    4.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/38",
+   "titre": "Hawk & Little .38"
+  },
+  "es18": {
+   "st": [
+    4.2,
+    4.4,
+    8.2,
+    4.8
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/es18",
+   "titre": "Girardi ES18"
+  },
+  "k17-mcd": {
+   "st": [
+    4.0,
+    3.2,
+    8.0,
+    4.2
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/k17-mcd",
+   "titre": "Klose K17 MCD"
+  },
+  "kalinga-50": {
+   "st": [
+    7.0,
+    4.0,
+    7.8,
+    5.0
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/kalinga-50",
+   "titre": "Fairview Kalinga .50"
+  },
+  "longshot": {
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/longshot",
+   "titre": "Mason & Keen Longshot"
+  },
+  "shortstraw": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/shortstraw",
+   "titre": "Mason & Keen Shortstraw"
+  },
+  "az1200": {
+   "st": [
+    7.4,
+    4.5,
+    5.8,
+    2.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/az1200",
+   "titre": "Girardi AZ1200"
+  },
+  "super400": {
+   "st": [
+    7.4,
+    4.2,
+    5.3,
+    2.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/super400",
+   "titre": "Girardi Super400"
+  },
+  "kvga-12": {
+   "st": [
+    7.2,
+    4.5,
+    5.1,
+    2.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/kvga-12",
+   "titre": "Kozlov KVGA-12"
+  },
+  "comshot-12": {
+   "st": [
+    7.7,
+    4.2,
+    4.0,
+    2.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/comshot-12",
+   "titre": "Goodwin Comshot 12"
+  },
+  "type-9": {
+   "st": [
+    4.2,
+    3.8,
+    7.8,
+    3.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/type-9",
+   "titre": "Zhang Wu Type 9"
+  },
+  "vf5c": {
+   "st": [
+    4.2,
+    5.0,
+    6.9,
+    4.0
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/vf5c",
+   "titre": "Vom Feuer VF5C"
+  },
+  "pd-90": {
+   "st": [
+    4.2,
+    4.8,
+    6.6,
+    4.2
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/pd-90",
+   "titre": "ADB PD-90"
+  },
+  "heathen": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.2
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/heathen",
+   "titre": "Hillinger Heathen"
+  },
+  "vf-g1": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/vf-g1",
+   "titre": "Vom Feuer VF-G1"
+  },
+  "fra": {
+   "st": [
+    5.8,
+    5.0,
+    5.3,
+    6.9
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/fra",
+   "titre": "ADB FRA"
+  },
+  "m306": {
+   "st": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/m306-tmr",
+   "titre": "Hillinger M306 TMR",
+   "douteux": "La page GTABase du M306 reprend les données du M306 TMR (prix, texte, statistiques) : à revérifier."
+  },
+  "m306-tmr": {
+   "st": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/m306-tmr",
+   "titre": "Hillinger M306 TMR"
+  },
+  "sm-69": {
+   "st": [
+    6.8,
+    7.6,
+    4.0,
+    7.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/sm-69",
+   "titre": "Shrewsbury SM-69"
+  },
+  "sms-01": {
+   "st": [
+    6.8,
+    8.6,
+    3.3,
+    8.4
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/sms-01",
+   "titre": "Shrewsbury SMS-01"
+  },
+  "ff-sr": {
+   "st": [
+    8.0,
+    7.5,
+    3.8,
+    7.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/ff-sr",
+   "titre": "Fairview FF-SR"
+  },
+  "ff-50": {
+   "st": [
+    8.5,
+    7.0,
+    3.5,
+    7.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/ff-50",
+   "titre": "Fairview FF-50"
+  },
+  "lmg-6": {
+   "st": [
+    6.8,
+    2.8,
+    2.8,
+    6.5
+   ],
+   "src": "gtabase",
+   "page": "https://www.gtabase.com/gta-6/weapons/lmg-6",
+   "titre": "Goodwin LMG 6"
+  }
+ },
+ "sources": {
+  "gtabase": {
+   "nom": "GTABase",
+   "url": "https://www.gtabase.com/gta-6/weapons/",
+   "date": "2026-12-16",
+   "note": "Statistiques du menu des armes (Damage, Accuracy, Handling, Range), fiches de base uniquement ; concordance vérifiée sur Akulus et DRX (identiques à NiaDB)."
+  }
+ },
+ "_note_site": "Site : seules les statistiques relevées sur GTABase ou concordantes avec GTABase (« gtabase_concorde ») sont affichées, sans lien public. Les statistiques NiaDB seules exigent un lien vers NiaDB (condition de réutilisation) : non affichées sur le site sans accord du propriétaire. Écarts et doutes : non affichés."
+}
