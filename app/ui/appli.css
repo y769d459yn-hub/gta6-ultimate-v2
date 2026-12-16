@@ -1,0 +1,16 @@
+/* GTA 6 Facile — ajustements des pages du guide dans l'appli uniquement (jamais sur le site).
+   Barre du bas identique à la nouvelle interface ; carte en plein écran, plus lisible sur téléphone. */
+.tabbar--appli .tab--fab{display:grid;place-items:center;justify-self:center;width:56px;height:56px;margin-top:-26px;border-radius:20px;background:linear-gradient(135deg,#ff2d87,#9b5cff);color:#fff;box-shadow:0 8px 24px #ff2d8766}
+.tabbar--appli .tab--fab .ic{width:26px;height:26px}.tabbar--appli .tab--fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* carte : l'en-tête du site disparaît (la barre du bas mène partout), la carte prend tout l'écran
+   (téléphone seulement : sur tablette, l'en-tête du site porte la navigation) */
+@media (max-width:899px){
+html[data-appli=carte]{--top-h:0px!important}
+html[data-appli=carte] body>.top{display:none}
+html[data-appli=carte] .atp{inset:0 0 0 0}
+html[data-appli=carte] .atp .atp-top{top:8px} /* la carte est déjà décalée sous la barre d'état par natif.js */
+html[data-appli=carte] .atp-search{box-shadow:0 6px 20px #0008}
+html[data-appli=carte] .atp-chip,html[data-appli=carte] .atp-fbtn{background:rgba(12,10,22,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html[data-appli=carte] .atp-vide{font-size:.78rem;padding:6px 10px;margin-right:56px;width:fit-content;max-width:100%}
+html[data-appli=carte] .hm-btn{width:44px;height:44px}
+}

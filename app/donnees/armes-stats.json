@@ -1,0 +1,251 @@
+{
+ "_note": "Statistiques du menu des armes du jeu (Dégâts, Précision, Maniabilité, Portée, sur 10), version de base sans modification. Relevées le 16/12/2026 sur NiaDB (page des armes, mise à jour du 29/11/2026), qui les présente comme celles du menu des armes. Seules les lignes lues mot pour mot sont reprises ; les versions modifiées et les lignes résumées sont exclues. Condition de réutilisation de NiaDB : créditer « Données : NiaDB » avec un lien vers la page source.",
+ "source": {
+  "nom": "NiaDB",
+  "url": "https://meowdb.com/gta6/weapons",
+  "date": "2026-12-16",
+  "credit": "Statistiques : NiaDB"
+ },
+ "champs": [
+  "degats",
+  "precision",
+  "maniabilite",
+  "portee"
+ ],
+ "armes": {
+  "es9": {
+   "nom_source": "Girardi ES9",
+   "st": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ]
+  },
+  "k17": {
+   "nom_source": "Klose K17",
+   "st": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ]
+  },
+  "morgan": {
+   "nom_source": "Hawk & Little Morgan Revolvers",
+   "st": [
+    5.7,
+    5.4,
+    7.8,
+    6.0
+   ]
+  },
+  "mustang-357": {
+   "nom_source": "Duke Mustang .357",
+   "st": [
+    5.7,
+    4.5,
+    8.0,
+    5.5
+   ]
+  },
+  "moreland-850": {
+   "nom_source": "Moreland 850 Shotgun",
+   "st": [
+    7.5,
+    4.2,
+    5.6,
+    2.5
+   ]
+  },
+  "vf5": {
+   "nom_source": "VF5 SMG",
+   "st": [
+    4.2,
+    5.0,
+    6.7,
+    4.5
+   ]
+  },
+  "boomer": {
+   "nom_source": "Hillinger Boomer",
+   "st": [
+    9.2,
+    5.0,
+    6.0,
+    4.0
+   ]
+  },
+  "verro": {
+   "nom_source": "Girardi Verro",
+   "st": [
+    7.4,
+    3.9,
+    6.5,
+    2.0
+   ]
+  },
+  "akulus": {
+   "nom_source": "Scorpio Akulus",
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    6.0
+   ]
+  },
+  "m350": {
+   "nom_source": "ADB M350",
+   "st": [
+    6.5,
+    3.0,
+    3.2,
+    6.2
+   ]
+  },
+  "1922": {
+   "nom_source": "Duke 1922 Pistol",
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ]
+  },
+  "hind": {
+   "nom_source": "Kozlov Hind",
+   "st": [
+    5.4,
+    3.5,
+    7.1,
+    4.5
+   ]
+  },
+  "mediator": {
+   "nom_source": "Hawk & Little Mediator",
+   "st": [
+    4.8,
+    7.8,
+    5.6,
+    7.0
+   ]
+  },
+  "w-10": {
+   "nom_source": "Wortham W-10",
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ]
+  },
+  "drx": {
+   "nom_source": "Schlamm DRX",
+   "st": [
+    4.0,
+    4.2,
+    8.2,
+    4.2
+   ]
+  },
+  "wcr1": {
+   "nom_source": "Wortham WCR1",
+   "st": [
+    2.2,
+    3.8,
+    9.0,
+    4.5
+   ]
+  },
+  "w-14": {
+   "nom_source": "W-14 Rifle",
+   "st": [
+    5.8,
+    7.5,
+    5.2,
+    7.2
+   ]
+  },
+  "gorse-425": {
+   "nom_source": "Gorse 425 Shotgun",
+   "st": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ]
+  },
+  "nipper-38": {
+   "nom_source": "Nipper .38 Pistol",
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ]
+  },
+  "556": {
+   "nom_source": "Duke 556 Assault Rifle",
+   "st": [
+    5.0,
+    6.0,
+    5.8,
+    6.2
+   ]
+  },
+  "drifter": {
+   "nom_source": "Shrewsbury Drifter",
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ]
+  },
+  "hobo": {
+   "nom_source": "Shrewsbury Hobo",
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ]
+  },
+  "laird-350": {
+   "nom_source": "Fortune & Son Laird 350",
+   "st": [
+    6.5,
+    8.8,
+    3.6,
+    8.4
+   ]
+  },
+  "w-22": {
+   "nom_source": "Wortham W-22",
+   "st": [
+    1.5,
+    8.0,
+    5.8,
+    7.0
+   ]
+  },
+  "kz-59": {
+   "nom_source": "Kozlov KZ-59",
+   "st": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ]
+  },
+  "vatra": {
+   "nom_source": "BZI Vatra",
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    4.0
+   ]
+  }
+ }
+}

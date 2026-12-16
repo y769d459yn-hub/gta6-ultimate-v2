@@ -47,17 +47,17 @@ const versIndex = (v) => {
 // bloc ajouté dans l'accueil : si une navigation faite par un script tombe sur un dossier, on rejoint sa page
 const FILET = `<script>(function(){var p=location.pathname;if(p!=='/'&&p!=='/index.html'&&!/\\.html$/.test(p))location.replace(p.replace(/\\/?$/,'/index.html')+location.search+location.hash)})()</script>`;
 
-// barre du bas de l'appli : Accueil, Carte, Guides, Favoris, Profil (la recherche reste dans l'en-tête)
+// barre du bas de l'appli, identique à la nouvelle interface : Accueil, Carte, Recherche (bouton central), Guides, Profil
 const SVG = (d) => `<svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const ONGLETS = [
-  ['', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html'],
+  ['index.html#/', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html' || p === 'guide.html'],
   ['carte/', 'Carte', '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>', (p) => /^(carte|lieux)\//.test(p)],
-  ['astuces/', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|encyclopedie|actualites)\//.test(p)],
-  ['favoris/', 'Favoris', '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>', (p) => p.startsWith('favoris/')],
-  ['compte/', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => p.startsWith('compte/')],
+  ['index.html#/recherche', 'Rechercher', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', () => false, 'tab--fab'],
+  ['astuces/', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|armes|encyclopedie|actualites)\//.test(p)],
+  ['compte/', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => /^(compte|favoris)\//.test(p)],
 ];
-const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif]) =>
-  `<a class="tab" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
+const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif, cl]) =>
+  `<a class="tab${cl ? ' ' + cl : ''}" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}${cl ? ` aria-label="${t}"` : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
 
 let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
 function traiterHtml(t, rel) {
@@ -74,6 +74,8 @@ function traiterHtml(t, rel) {
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
   t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
+  if (t.includes('tabbar--appli')) t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"');
   return t;
 }
 function copier(dir) {
@@ -118,9 +120,9 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
 {
   fs.renameSync(path.join(OUT, 'index.html'), path.join(OUT, 'guide.html'));
   fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
-  for (const f of ['ui.css', 'ui.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  for (const f of ['ui.css', 'ui.js', 'appli.css']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
   const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
-  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.im).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length})`);
+  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.im || v.ip).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
 }
 // outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
 fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
