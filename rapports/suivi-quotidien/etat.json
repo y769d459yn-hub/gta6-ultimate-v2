@@ -280,6 +280,14 @@
   "remplacees": 22,
   "conservees": 219,
   "a_confirmer_gtabase": 27,
-  "appli": "photos identiques au site, copie GTABase véhicules retirée (#260 : 134,3 Mo)"
+  "appli": "photos identiques au site, copie GTABase véhicules retirée (#260 : 134,3 Mo)",
+  "vehicules": 362,
+  "photo_gta6_exacte": 325,
+  "visuel_representatif": 36,
+  "sans_photo": 1,
+  "sans_photo_liste": [
+   "fishing-boat"
+  ],
+  "date": "2026-12-16"
  }
 }

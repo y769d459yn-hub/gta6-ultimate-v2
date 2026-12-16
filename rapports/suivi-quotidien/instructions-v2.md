@@ -100,3 +100,9 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Search Console / Google Images : relevés à J+3 (19/12), J+7 (23/12) et J+14 (30/12) (rapports/armes-16-12/SEO.md).
 - Chiffres de référence (16/12 soir) : 598 repères avec miniature (264 armes + 334 véhicules, champ « th » de data/carte.json), 302 fichiers src/carte-mini en 200, 8 178 repères ; armes/ = 231 éléments de liste, 202 photos, 82 URL armes dans le sitemap ; comparateur (?comparer=) et fiches armes fonctionnels. Signaler tout écart.
 - Écart site / appli (#260) : seul contenu propre à l'appli = 241 photos GTABase de véhicules (app/photos-gtabase) ; ne pas les publier sur le site sans accord écrit du propriétaire sur les droits (voir rapports/optimisations/PLAN-16-12.md).
+
+## Ajouts du 16/12 (soir) — photos véhicules (#265)
+- Référence : 362 véhicules = 325 avec véritable photo GTA 6 du modèle exact, 36 visuels représentatifs (25 d'anciens GTA, 11 variante ou modèle GTA 6 proche), 1 sans photo (fishing-boat). Calcul : app/www/assets/ui-donnees.json (im/ip) croisé avec data/catalogue.json « visuel » et data/photos.json « note ». Signaler tout écart.
+- Site et appli doivent montrer la même photo : sur #260, « photos GTABase : 0 » dans la sortie d'app-bundle (choix du site repris, aucune copie en double) ; signaler toute réapparition de v.pg.
+- data/photos-gtabase-vehicules.json : 22 remplacées, 219 conservées, 27 à confirmer (22 non studio + 5 modèles incertains) jamais publiées sans accord écrit de GTABase. Signaler tout changement de ces listes.
+- Pas de nouveau contrôle visuel des photos si data/catalogue.json, data/photos.json et src/catalogue/ n'ont pas changé.
