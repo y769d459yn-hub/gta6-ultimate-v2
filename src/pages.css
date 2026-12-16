@@ -1047,3 +1047,5 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 
 .note-confirmer { display: flex; gap: 8px; align-items: flex-start; margin: 14px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255, 181, 71, .45); background: rgba(255, 181, 71, .08); font-size: .9rem; }
 .note-confirmer .ic { width: 18px; height: 18px; flex: none; color: #ffb547; margin-top: 2px; }
+/* fiche véhicule : photo propre à la variante signalée */
+.vf-sig-ph { display: block; width: 100%; max-width: 240px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; margin-bottom: 8px; background: #0d0b16; }

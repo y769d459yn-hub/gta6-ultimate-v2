@@ -868,3 +868,6 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .at-dot-i--ph img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
 .at-dot--ph:hover .at-dot-i--ph, .at-dot--ph.is-on .at-dot-i--ph { background: #0d0b16; }
 .at-dot--ph .at-dot-ok { right: -2px; top: -2px; }
+/* repère sans photo exacte : statut du visuel affiché sous le pictogramme */
+.atp-panel .pn-hero--vide { gap: 4px; align-content: center; }
+.atp-panel .pn-hero-st { font-size: .72rem; line-height: 1.25; color: rgba(255, 255, 255, .72); text-align: center; padding: 0 12px; }
