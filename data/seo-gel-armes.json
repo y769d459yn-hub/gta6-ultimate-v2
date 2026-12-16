@@ -7,6 +7,7 @@
   "description_validee_16_12": "Découvrez les 99 armes de GTA 6 : prix, statistiques, boutiques, emplacements des 130 variantes uniques, carte interactive et comparateur.",
   "description_proposee": "Découvrez les 92 armes confirmées de GTA 6 : prix, statistiques, boutiques, 132 variantes uniques et où les obtenir, carte interactive et comparateur.",
   "ecart": "Validée le 16/12 sous réserve des chiffres définitifs : 99 armes recensées dont 92 confirmées et 7 à confirmer ; les 132 variantes appartiennent toutes à des armes confirmées (125 ont un repère sur la carte, 7 n'en ont pas : 3 récompenses de mission, 4 exclusives à l'Édition Ultimate). Le build vérifie ces nombres avant application.",
-  "appliquer": false
+  "appliquer": true,
+  "applique_le": "2026-12-16 (exception au gel accordée par le propriétaire)"
  }
 }
