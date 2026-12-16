@@ -14,6 +14,9 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const cat = lire('data', 'catalogue.json');
   const stats = existe('data', 'vehicules-stats-jeu.json') ? lire('data', 'vehicules-stats-jeu.json').vehicules || {} : {};
   const comp = existe('data', 'vehicules-complements.json') ? lire('data', 'vehicules-complements.json') : {};
+  // mêmes règles que le site : poids et rapports affichés seulement s'ils sont vérifiés (data/catalogue-correctifs.json, accord du 11/12), transmission corrigée ou masquée (null)
+  const corr = existe('data', 'catalogue-correctifs.json') ? lire('data', 'catalogue-correctifs.json').vehicules || {} : {};
+  const tech = (v, k) => { const c = corr[v.slug] || {}; return k in c ? c[k] ?? undefined : k === 'transmission' ? v[k] : undefined; };
   const obs = new Map((comp.correctifs || []).map((x) => [x.slug, x.observation_exemplaire || {}]));
   const variantes = new Map(); for (const v of comp.variantes_et_exemplaires || []) variantes.set(v.slug_parent, (variantes.get(v.slug_parent) || 0) + 1);
   // repères de la carte publiée (même fichier que la carte de l'appli)
@@ -42,7 +45,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
       px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
       sg: (!st && !ni.st && gb.st) || (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
-      va: variantes.get(v.slug), pl: v.places, po: v.poids, tr: v.transmission, ra: v.rapports, ins: v.inspiration,
+      va: variantes.get(v.slug), pl: v.places, po: tech(v, 'poids'), tr: tech(v, 'transmission'), ra: tech(v, 'rapports'), ins: v.inspiration,
     }).filter(([, x]) => x !== undefined && x !== null && x !== ''));
   });
   // fiches du site hors catalogue (véhicules uniques et repères du guide : data/vehicules.json, fiches spéciales) :
