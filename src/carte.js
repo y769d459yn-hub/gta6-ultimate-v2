@@ -77,7 +77,7 @@
     lireURL();
     atlas = window.Atlas(stage, {
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
-      vignette: (f) => f.cat === 'armes' && /^photos\/armes\//.test(f.img), // photo de la variante exacte, sinon de l'arme standard (sinon pictogramme)
+      vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
       obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .tabbar')],
       onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
