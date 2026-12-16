@@ -126,7 +126,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
   for (const f of ['ui.css', 'ui.js', 'appli.css']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
   const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
-  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.im || v.ip).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
+  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.pg || v.im || v.ip).length} dont GTABase ${d.vehicules.filter((v) => v.pg).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (photo ${d.armes.filter((w) => w.ph).length}, statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
 }
 // outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
 fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
@@ -150,6 +150,15 @@ if (process.argv.includes('--images-1280')) {
   console.log(`images réduites à 1280 px : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
+// photos GTABase de l'appli (app/photos-gtabase : véhicules v/, armes a/) : embarquées, disponibles hors connexion
+{
+  const src = path.join(ROOT, 'app', 'photos-gtabase');
+  if (fs.existsSync(src)) {
+    fs.cpSync(src, path.join(OUT, 'assets', 'pg'), { recursive: true });
+    let o = 0, k = 0; for (const t of ['v', 'a']) for (const x of fs.readdirSync(path.join(src, t))) { o += fs.statSync(path.join(src, t, x)).size; k++; }
+    n.octets += o; console.log(`photos GTABase : ${k}, ${(o / 1048576).toFixed(1)} Mo`);
+  }
+}
 // vignettes légères des galeries (mémoire et fluidité) : générées après la réduction, à partir des mêmes images
 {
   const r = JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'vignettes-ui.py'), OUT]).toString());

@@ -49,8 +49,12 @@
   const charger = () => D ? Promise.resolve(D) : fetch('assets/ui-donnees.json').then((r) => r.json()).then((d) => (D = d));
   const index = () => IDX ? Promise.resolve(IDX) : fetch('data/index.json').then((r) => r.json()).then((d) => (IDX = d.items || [])).catch(() => (IDX = []));
   const V = (s) => D.vehicules.find((v) => v.s === s);
-  const mini = (v) => (D.vg && (v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
-  const grande = (v) => v.ip || (v.im ? `catalogue/${v.im}` : null);
+  const mini = (v) => (D.vg && (v.pg || v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
+  const enJeu = (v) => v.ip || (v.im ? `catalogue/${v.im}` : null); // image du site (même crédit que la fiche du site)
+  const grande = (v) => (v.pg ? `assets/pg/v/${v.s}.webp` : enJeu(v)); // photo GTABase (studio, modèle exact) en priorité
+  const creditV = (v) => (v.pg ? D.creditPG : v.cr);
+  // image du site gardée dans la fiche quand elle diffère de la photo GTABase (pas de doublon quand elle venait déjà de GTABase)
+  const photoJeu = (v) => (v.pg && enJeu(v) && !/GTABase/i.test(v.cr || '') ? enJeu(v) : null);
   const page = (u) => { const [p, q = ''] = u.split(/(?=[?#])/); return (p.endsWith('/') ? p + 'index.html' : p) + q; };
 
   // ---------- barre de navigation ----------
@@ -173,14 +177,15 @@
     const carteU = v.focus ? `carte/index.html?focus=${encodeURIComponent(v.focus)}` : null;
     const sv = D.sourceVeh, credit = (v.sts || v.pxs) && sv ? `<div class="src">${v.sts ? esc(sv.credit) : 'Prix : NiaDB'} · <a href="${esc(sv.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : '';
     const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Maniabilité', 'Tout-terrain'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
-    return `<div class="fh"><div class="ph">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async">` : ''}</div>
+    return `<div class="fh${v.pg ? ' pg' : ''}"><div class="ph">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async">` : ''}</div>
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(v.c)}</span>${statut(v)}${v.rep ? `<span class="bdg tqb">${v.rep} repère${v.rep > 1 ? 's' : ''}</span>` : ''}${v.va ? `<span class="bdg tqb">${v.va} variante${v.va > 1 ? 's' : ''}</span>` : ''}</div>
-      <div class="mk">${esc(v.f || '')}</div><h1 class="h1">${esc(v.m || v.n)}</h1>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && v.cr ? `<div class="veh-credit">Image : ${esc(v.cr)}</div>` : ''}</div>
+      <div class="mk">${esc(v.f || '')}</div><h1 class="h1">${esc(v.m || v.n)}</h1>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && creditV(v) ? `<div class="veh-credit">${v.pg ? '' : 'Image : '}${esc(creditV(v))}</div>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       <div class="duo">${stats}</div>
       <div class="acts">${carteU ? `<a class="btn p" href="${carteU}">${ic('pin')}Voir sur la carte</a>` : `<a class="btn p" href="vehicules/${v.s}/index.html">${ic('book')}Fiche complète</a>`}<button class="btn" data-garage aria-pressed="${possede(v.s)}">${ic('gar')}<span>${possede(v.s) ? 'Dans mon garage' : 'Mon garage'}</span></button></div>
+      ${photoJeu(v) ? `<figure class="card jeu"><img src="${photoJeu(v)}" alt="${esc(v.n)} dans le jeu" loading="lazy" decoding="async"><figcaption><b>Dans le jeu</b><span>Image : ${esc(v.cr || '')}</span></figcaption></figure>` : ''}
       <div data-sections><p class="lien-fiche">Chargement des détails…</p></div>
       <a class="lien-fiche" href="vehicules/${v.s}/index.html">Ouvrir la fiche complète ›</a>`;
   }
@@ -221,7 +226,7 @@
   const A = (id) => D.armes.find((w) => w.id === id);
   const carteU = (c) => `carte/index.html?focus=${encodeURIComponent(c)}`;
   const carteArme = (w, courant) => { const [n, c] = fam(w.fam); return `<a class="card vc ac" href="#/a/${encodeURIComponent(w.id)}"${courant ? ' aria-current="true"' : ''} style="--k:${c}">
-    <div class="ph pa">${ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
+    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
     <div class="bd"><div class="nm">${esc(w.n)}</div><div class="mt">${w.st ? `${ic('bolt')}<div class="bar"><i style="width:${w.st[0] * 10}%"></i></div>${w.st[0].toFixed(1)}` : w.un ? `${ic('star')}${w.un.length} unique${w.un.length > 1 ? 's' : ''}` : ''}${w.px ? `<span class="px">${fr(w.px)} $</span>` : ''}</div></div></a>`; };
   const AG = { q: '', fam: '', tri: 'defaut', f: new Set() };
   try { const x = JSON.parse(sessionStorage.getItem('ui:armes') || '{}'); Object.assign(AG, x); AG.f = new Set(x.f || []); } catch (e) { /* */ }
@@ -259,9 +264,9 @@
     const [n, c] = fam(w.fam), src = D.armesInfo.stats;
     const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length]].filter(Boolean);
     const lien = (x) => x.c ? `<a class="pinl" href="${carteU(x.c)}" aria-label="Voir sur la carte">${ic('pin')}</a>` : '';
-    return `<div class="fh fa" style="--k:${c}"><div class="ph pa">${ic(n)}</div>
+    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
       <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a></div></div>
-      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1></div>
+      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && D.creditPG ? `<div class="veh-credit">${esc(D.creditPG)}</div>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src && !w.sg ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
       <div class="acts"><button class="btn${aObt(w.id) ? ' p' : ''}" data-obt aria-pressed="${aObt(w.id)}">${ic('check')}<span>${aObt(w.id) ? 'Obtenue' : 'Je l’ai'}</span></button>${w.ach && w.ach[0].c ? `<a class="btn" href="${carteU(w.ach[0].c)}">${ic('pin')}Boutique la plus proche</a>` : ''}</div>
