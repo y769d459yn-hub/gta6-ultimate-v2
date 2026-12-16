@@ -93,6 +93,7 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Images : 202 photos (72 armes + 130 variantes, src/photos/armes/) en 200 ; crédit « Photo : GTABase » affiché ; les 4 photos écartées (flasher, shocker, flashbangs, jerry-can) restent en pictogramme.
 - Sitemap : 81 fiches armes + armes/ présentes ; méta-description de armes/ = « 92 armes confirmées… 132 variantes » (seule exception au gel, #262). Titres, H1 et URL des autres pages : gel jusqu'au 24/12.
 - Carte : 264 repères d'armes avec photo (sous-types « Arme au sol » / « Arme unique » seulement).
+- Carte : 334 repères de véhicules avec miniature (#264) ; miniatures src/carte-mini (302 fichiers) en 200 ; à regénérer avec tools/carte_mini.py quand une photo de véhicule ou d'arme change.
 - Fonctions : recherche, filtres par famille, tri, « Je l'ai » (clé possede:arme:<id>).
 - Performances : poids de armes/ et temps de chargement comparés au relevé précédent ; signaler toute hausse nette.
 - Applis : la branche de l'appli est désormais claude/app-finalisation (#260, brouillon) ; après chaque changement de data/armes.json ou data/photos-armes.json, fusionner main dans #260, lancer app-bundle --images-1280 et app-verifier (plafond 140 Mo), puis vérifier que les noms de fichiers (champ « fichiers ») correspondent.

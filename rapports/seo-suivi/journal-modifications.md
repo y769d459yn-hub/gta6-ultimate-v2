@@ -93,3 +93,8 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 
 ## 16/12/2026 — #263 : miniatures photo sur les repères d'armes (carte)
 - Aucun changement SEO (titres, descriptions, H1, canonical, robots identiques sur les 826 pages). Sauvegarde complète 18:51 UTC ; fusion 908dae5 ; contrôlé en ligne (ordinateur, iPhone). #260 synchronisée (bundle 135,9 Mo, app-verifier 0 erreur).
+
+## 16/12/2026 — #264 : miniatures photo sur les repères de véhicules
+- 334 repères de véhicules (bon modèle et bonne version seulement) ; armes et véhicules passent à des miniatures 192 x 108 (src/carte-mini, 302 fichiers, 807 Ko, tirées des photos existantes).
+- Aucun changement SEO ni sitemap. Sauvegarde complète 19:21 UTC ; fusion 1e25e72 ; 302 miniatures en 200 ; contrôlé en ligne (ordinateur, iPhone). #260 synchronisée (136,8 Mo, app-verifier 0 erreur).
+- Perf avant/après (armes + véhicules, CPU x4 mobiles) : premier affichage et images/s identiques ; données -45 % ; mémoire images décodées /2 à /4,5.
