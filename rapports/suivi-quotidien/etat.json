@@ -242,5 +242,18 @@
       "randy-sans-traceur"
     ]
   },
-  "derniere_pr": 250
+  "derniere_pr": 250,
+  "armes": {
+    "date": "2026-12-16",
+    "armes": 99,
+    "variantes": 132,
+    "photos": 202,
+    "fiches_sitemap": 81,
+    "reperes_photo": 264,
+    "noindex": [
+      "glr40",
+      "wheee-disc"
+    ]
+  },
+  "carte_reperes_16_12": 8178
 }

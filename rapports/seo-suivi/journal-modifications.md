@@ -86,3 +86,7 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - Fusion c4cbf9e. app-mobile = claude/app-publication, 0 commit de retard sur main.
 - CI « Application mobile » sur app-mobile (run 49736633920) : contenu, site intact, iOS simulateur, APK Android verts ; émulateur Android bloqué au démarrage (2 fois, incident de la machine GitHub), relancé une fois → vert.
 - Site non modifié (fusion hors main) : pages et paquet distant de l'appli en 200. Aucune publication sur les stores, aucune dépense. #253 en brouillon.
+
+## 16/12/2026 — #262 : méta-description de armes/
+- Exception au gel accordée par le propriétaire : nouvelle description (92 armes confirmées, 132 variantes). Seul changement sur les 826 pages (comparaison complète du build). Titre, H1, canonical inchangés.
+- Sauvegarde complète avant fusion (18:03 UTC, succès) ; tag production-avant-262 → 9709411 ; fusion 787cf37 ; en ligne vérifiée (sitemap 811 URL dont 82 armes).

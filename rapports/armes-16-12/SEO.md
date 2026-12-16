@@ -51,3 +51,7 @@ gtabase.com/fr, gameblog.fr, gamingdeputy.com/france (une page par arme), dexert
   - J+7 et J+14 : couverture des 81 fiches (indexées, explorées non indexées), requêtes « arme(s) gta 6 » et noms d'armes, CTR de `armes/` ;
   - Google Images : impressions sur `photos/armes/`.
   - Après le 24/12 : appliquer la description validée (`apres_gel.appliquer`) sur accord.
+
+## 16/12/2026 — #262 : méta-description de armes/
+- Exception au gel accordée par le propriétaire : nouvelle description (92 armes confirmées, 132 variantes). Seul changement sur les 826 pages (comparaison complète du build). Titre, H1, canonical inchangés.
+- Sauvegarde complète avant fusion (18:03 UTC, succès) ; tag production-avant-262 → 9709411 ; fusion 787cf37 ; en ligne vérifiée (sitemap 811 URL dont 82 armes).
