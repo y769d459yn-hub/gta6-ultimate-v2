@@ -80,3 +80,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 - astuces/augmenter-stats/ : étape Focus via Market Range. astuces/liste-randy/ : partenaire au volant contre le traceur avancé. Titres, H1 et URL inchangés.
 - Contrôles : npm test 0 erreur ; registre 1 changement autorisé ; CI verte ; en ligne 200, 0 erreur JS (ordinateur, iPhone 15, Pixel 7) ; sitemap 730.
 - PR #251 (brouillon, applis) : app-mobile mise au niveau de la branche de publication, garde-fou images 1280 px, protocole de test sur appareils. En attente d'accord.
+
+## 16/12/2026 — Fusion #251 (claude/app-publication → app-mobile)
+- Accord du propriétaire (16/12). Sauvegarde complète sauvegarde-2026-12-16-0637 avant fusion ; tests de #251 verts sur le même commit (ae58e37).
+- Fusion c4cbf9e. app-mobile = claude/app-publication, 0 commit de retard sur main.
+- CI « Application mobile » sur app-mobile (run 49736633920) : contenu, site intact, iOS simulateur, APK Android verts ; émulateur Android bloqué au démarrage (2 fois, incident de la machine GitHub), relancé une fois → vert.
+- Site non modifié (fusion hors main) : pages et paquet distant de l'appli en 200. Aucune publication sur les stores, aucune dépense. #253 en brouillon.
