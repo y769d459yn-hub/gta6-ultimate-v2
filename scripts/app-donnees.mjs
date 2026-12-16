@@ -81,7 +81,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // variantes uniques (format de la rubrique Armes du site, data/armes.json « variantes ») ; l'ancien format « uniques_carte »
   // reste lu, sans doublon (même règle que le site : un repère déjà couvert par une variante n'est pas répété)
   const PA = existe('data', 'photos-armes.json') ? lire('data', 'photos-armes.json') : null; // photos partagées avec le site
-  const phSite = (t, id) => PA && fs.existsSync(path.join(docs, 'photos', 'armes', ...(t === 'v' ? ['v'] : []), id + '.webp')) ? `photos/armes/${t === 'v' ? 'v/' : ''}${id}.webp` : undefined;
+  const phSite = (t, id) => { if (!PA) return undefined; const f = t === 'v' ? id : (PA.fichiers || {})[id] || id; return fs.existsSync(path.join(docs, 'photos', 'armes', ...(t === 'v' ? ['v'] : []), f + '.webp')) ? `photos/armes/${t === 'v' ? 'v/' : ''}${f}.webp` : undefined; }; // mêmes noms publics que le site (data/photos-armes.json → fichiers)
   const varCarte = new Set(A.armes.flatMap((w) => (w.variantes || []).flatMap((v) => v.carte || [])));
   const statOk = (id) => AS.armes[id] && !AS.armes[id].douteux && !AS.armes[id].ecart_gtabase; // douteux / écart entre sources : non affiché
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
