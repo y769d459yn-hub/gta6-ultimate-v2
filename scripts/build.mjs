@@ -576,7 +576,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const vus = [];
   for (const o of OGM.lieux) {
     // un repère du guide au même endroit (même catégorie, ou même nom) : on garde le nôtre
-    if (features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
+    if (o.s !== 'Coffre-fort' && features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
     // doublon interne d'Open GTA 6 Map (même nom, même catégorie, au même endroit)
     if (vus.some((v) => v.c === o.c && v.s === o.s && norm(v.n) === norm(o.n) && Math.hypot(v.x - o.x, v.y - o.y) < 15)) continue;
     vus.push(o);
