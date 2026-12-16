@@ -17,7 +17,7 @@ def eligible(p):
     if p.get('cat') == 'armes':
         return img.startswith('photos/armes/')
     if p.get('cat') == 'vehicules':
-        if not img or p.get('img3d') or not (img.startswith('catalogue/') or img.startswith('photos/')): return False
+        if not img or p.get('img3d') or not (img.startswith('catalogue/') or img.startswith('photos/') or img.startswith('variantes/')): return False
         return p.get('imgT') == 'exacte' or p.get('imgNote') == 'Photo du modèle standard' or not p.get('imgNote')
     return False
 
