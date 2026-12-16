@@ -81,7 +81,7 @@
   const FILTRES = [['rep', 'pin', 'Emplacement connu'], ['px', 'money', 'Prix connu'], ['st', 'bolt', 'Statistiques'], ['own', 'gar', 'Mon garage']];
   function galerieHtml(courant) {
     const L = filtrer();
-    return `<div class="top"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} modèles · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div>
+    return `<div class="ut"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} modèles · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div>
     <label class="srch">${ic('search')}<input type="search" data-q placeholder="Nom, marque, vraie voiture…" value="${esc(G.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips" data-groupes><button class="chip" data-g="" aria-pressed="${!G.g}">Tous</button>${D.groupes.map((g) => `<button class="chip" data-g="${g.id}" aria-pressed="${G.g === g.id}">${esc(g.n)}</button>`).join('')}</div>
     <div class="chips"><button class="chip" data-tri aria-label="Trier">${ic('sort')}${TRIS.find((t) => t[0] === G.tri)[1]}</button>${FILTRES.map(([k, n, l]) => `<button class="chip" data-f="${k}" aria-pressed="${G.f.has(k)}">${ic(n)}${l}</button>`).join('')}</div>
@@ -106,7 +106,7 @@
       const p = T.missions ? Math.round(mis / T.missions * 100) : 0;
       const rapides = D.vehicules.filter((v) => v.im && v.st && v.st[0] != null).sort((a, b) => b.st[0] - a.st[0]).slice(0, 8);
       const garage = D.vehicules.filter((v) => t.includes('possede:veh:' + v.s)).slice(0, 10);
-      return `<div class="top"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
+      return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="compte/index.html" aria-label="Profil">${ic('user')}</a></div></div>
       <a class="card hero" href="missions/index.html"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${mis} mission${mis > 1 ? 's' : ''} terminée${mis > 1 ? 's' : ''} sur ${T.missions}</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
       <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', 'missions/index.html'], ['box', obj, '/' + fr(T.objets), '#9b5cff', 'collection/index.html'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + T.astuces, '#19e3e3', 'astuces/index.html']]
         .map(([n, a, b, c, u]) => `<a class="card tile" href="${u}" style="color:${c}">${ic(n)}<b style="color:var(--tx)">${fr(a)}</b><small>${b}</small></a>`).join('')}</div>
@@ -122,7 +122,7 @@
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
     async garage() {
       const L = D.vehicules.filter((v) => possede(v.s));
-      return `<div class="top"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
+      return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
       ${L.length ? `<div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
     },
     async v(s) {
@@ -131,7 +131,7 @@
       return large() ? `<div class="md"><div class="liste" data-gal>${galerieHtml(s)}</div><div class="fiche">${fiche}</div></div>` : `<div class="fiche">${fiche}</div>`;
     },
     async recherche() {
-      return `<div class="top"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
+      return `<div class="ut"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
     },
   };
   const statut = (v) => v.ok ? '<span class="bdg ok">✓ Repère confirmé</span>' : v.rep ? '<span class="bdg av">● Repère à vérifier</span>' : '';

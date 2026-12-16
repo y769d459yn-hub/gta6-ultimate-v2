@@ -22,7 +22,8 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   // Android 15+ (affichage bord à bord) : l'en-tête ne doit pas passer sous la barre d'état, ni la barre du bas sous les boutons système
   await page.goto(base + 'index.html'); await page.waitForTimeout(1500);
   const bords = await page.evaluate(() => {
-    const h = document.querySelector('header.top'); const b = document.querySelector('nav.tabbar');
+    // accueil = nouvelle interface (#app, barre .tab) ; pages du guide = en-tête du site (header.top, barre nav.tabbar)
+    const h = document.querySelector('header.top') || document.getElementById('app'); const b = document.querySelector('nav.tabbar') || document.querySelector('nav.tab');
     const sat = parseFloat(getComputedStyle(h).paddingTop) || 0;
     // la vue occupe-t-elle tout l'écran (bord à bord) ou Capacitor l'a-t-il décalée sous la barre d'état ?
     const decale = Math.round(screen.height - innerHeight);
