@@ -95,5 +95,19 @@
     "delai": "24 h"
   },
   "contact_ayant_droit": "copyright@take2games.com (adresse indiquée par la politique Rockstar sur les contenus protégés)",
-  "demandes_de_retrait": []
+  "demandes_de_retrait": [],
+  "demande_autorisation_take_two": {
+    "envoyee_le": "2026-12-17",
+    "destinataire": "copyright@take2games.com",
+    "envoyee_par": "propriétaire",
+    "statut": "En attente de réponse",
+    "perimetre": [
+      "images du site et des applications",
+      "utilisation descriptive du nom GTA 6 dans les titres",
+      "supports promotionnels",
+      "éventuelle monétisation future"
+    ],
+    "relance_prevue": "2027-01-04 si aucune réponse",
+    "restrictions_maintenues": "aucune publicité, aucun Premium, aucune nouvelle photo aux droits incertains, retrait sous 24 h"
+  }
 }
