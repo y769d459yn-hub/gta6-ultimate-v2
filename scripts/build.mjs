@@ -4115,7 +4115,7 @@ function noterVehicules(lie) {
     const MEME_VERSION = { 'o-standout-vehicle-086': 'maibatsu-penumbra-ff' };
     // photo exacte de la variante (rendu GTABase vérifié) : prioritaire ; une variante visuellement différente sans photo exacte n'affiche pas celle du modèle standard
     const pvf = kind !== 'guide' && pvImg(id);
-    if (pvf) { p.img = pvf; p.imgT = 'exacte'; p.imgCredit = PV.credit; delete p.imgNote; }
+    if (pvf) { p.img = pvf; p.imgT = 'exacte'; p.imgCredit = (PV.credits || {})[PV.reperes[id]] || PV.credit; delete p.imgNote; }
     else if (kind !== 'guide' && !p.img && PV.sans_photo_exacte[id]) { delete p.img; delete p.imgCredit; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
     const ph = MEME_VERSION[id] || (['spawn', 'demande', 'location', 'unique'].includes(kind) && slug);
     if (!p.img && ph && p.imgT !== 'aucune') {
