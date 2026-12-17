@@ -106,3 +106,7 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 
 ## 17/12/2026 — #266 photos exactes des variantes (fusion 0ae3226)
 - Contenu uniquement : photos des repères et vignettes dans les fiches. Titres, descriptions, H1, URL identiques (826 pages) ; description de kellison-j4 figée (photo erronée retirée).
+
+## 17/12/2026 — #280 carte Performances des armes (fusion e173fdc)
+- Contenu uniquement : carte Performances (chargeur, 4 barres, note globale) sur 51 fiches armes et dans les variantes ; données data/armes-perf.json (148/231 avec barres).
+- Gel : titres, descriptions, H1, URL identiques (826 pages) ; titre et description de armes/hind figés (seo-gel-armes.json) après masquage de ses barres contradictoires. Registre 158, inchangé. Sitemap 811, tout en 200.
