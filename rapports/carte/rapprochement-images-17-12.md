@@ -33,3 +33,12 @@ Périmètre : les 263 repères de `images-manquantes-17-12.json`, comparés à t
 - Problème technique : aucun ; la cause des 27 rattachements était un lien de données manquant (`armes.json` : `carte` / `au_sol` ; `catalogue-carte.json` ; `photos-variantes.json` : `reperes`).
 
 Le détail par repère (cause) est dans `images-manquantes-17-12.json`.
+
+## Lot 2 (dernière recherche, 17/12)
+
+Méthode : comparaison de chaque repère restant avec les repères voisins (moins de 150 m) qui ont déjà une photo publiée, avec un nom commun, et avec la table des doublons déclarés.
+- Akane (o-vehicle-spawn-019) : doublon déclaré de la Declasse Akane à décoration anime (26 m) → même photo exacte.
+- « Martha's Declasse » (o-vehicle-spawn-023, dans la grange) : à 5 m de la Declasse Martha's Vamos, même propriétaire et même marque → même photo exacte.
+- Écartés : Gauntlet à vendre / DriveShaft Gauntlet (identité non prouvée), Interceptor / Valiant Tempesta, Seashark Leonida Man / Westbound Azure, Elegy épave / Venturas BLVD, 556 Shortcut / Clunker 556, armureries et stands de tir / armes voisines.
+
+Bilan : 263 → 236 (#271) → **234**. Les 234 repères correspondent à **195 images réellement nécessaires** (sans doublon) : 89 versions exactes de véhicules, 33 véhicules, 33 lieux, 12 armes standard, 1 arme unique, 27 éléments à identifier. Le détail est dans `images_necessaires` de `images-manquantes-17-12.json`.

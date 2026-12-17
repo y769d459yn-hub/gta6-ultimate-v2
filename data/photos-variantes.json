@@ -347,7 +347,9 @@
   "o-vehicle-spawn-011": "hvy-wastelander",
   "o-vehicle-spawn-144": "photos/maibatsu-penumbra-shirley.webp",
   "o-standout-vehicle-089": "pegassi-gold-rush-tempesta",
-  "o-vehicle-spawn-384": "catalogue/bravado-bison-900-95-lifted.webp"
+  "o-vehicle-spawn-384": "catalogue/bravado-bison-900-95-lifted.webp",
+  "o-vehicle-spawn-019": "wiki-akane-anime",
+  "o-vehicle-spawn-023": "declasse-marthas-vamos"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -391,7 +393,6 @@
   "o-standout-vehicle-137": "Pegassi Vitello (Orange)",
   "o-standout-vehicle-149": "Voiture de course Delaney",
   "o-vehicle-spawn-018": "Pegassi Tempesta (kit tout-terrain)",
-  "o-vehicle-spawn-019": "Akane (peinture personnalisée)",
   "o-vehicle-spawn-032": "Vapid Guardian TX2 (Lowrider)",
   "o-vehicle-spawn-040": "Mer-Can Outlaw UTV (violette)",
   "o-vehicle-spawn-049": "Karin Contender (blacked out)",
