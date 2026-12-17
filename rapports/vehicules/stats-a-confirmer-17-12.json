@@ -1,0 +1,899 @@
+{
+ "date": "2026-12-17",
+ "regle": "Publication seulement avec deux sources concordantes, ou une source dont le jeu de données est validé ; jamais de reprise du modèle de base vers une variante.",
+ "gl_seul_a_confirmer": {
+  "albany-buccaneer-65": {
+   "nom": "Albany Buccaneer '65",
+   "gl": "https://gta6-life.com/en/database/vehicles/albany-buccaneer-65/",
+   "valeurs_gl": {
+    "vitesse": 4.2,
+    "acceleration": 4.1,
+    "maniabilite": 3.2,
+    "tout_terrain": 3.9,
+    "solidite": 3.0
+   }
+  },
+  "albany-devanity-59": {
+   "nom": "Albany DeVanity '59",
+   "gl": "https://gta6-life.com/en/database/vehicles/albany-devanity-59/",
+   "valeurs_gl": {
+    "vitesse": 4.4,
+    "acceleration": 4.5,
+    "maniabilite": 3.2,
+    "tout_terrain": 4.2,
+    "solidite": 3.0
+   }
+  },
+  "annis-venturas-blvd-elegy-90": {
+   "nom": "Annis Venturas BLVD Elegy '90",
+   "gl": "https://gta6-life.com/en/database/vehicles/annis-venturas-blvd-elegy-90/",
+   "valeurs_gl": {
+    "vitesse": 7.6,
+    "acceleration": 8.6,
+    "maniabilite": 6.8,
+    "tout_terrain": 4.0,
+    "solidite": 3.8
+   }
+  },
+  "bf-bandito-77": {
+   "nom": "BF ’77 Bandito",
+   "gl": "https://gta6-life.com/en/database/vehicles/bf-bandito-77/",
+   "valeurs_gl": {
+    "vitesse": 3.6,
+    "acceleration": 6.0,
+    "maniabilite": 3.5,
+    "tout_terrain": 7.6,
+    "solidite": 3.5
+   }
+  },
+  "bf-injection-73": {
+   "nom": "BF Injection '73",
+   "gl": "https://gta6-life.com/en/database/vehicles/bf-injection-73/",
+   "valeurs_gl": {
+    "vitesse": 5.0,
+    "acceleration": 6.0,
+    "maniabilite": 3.9,
+    "tout_terrain": 7.3,
+    "solidite": 3.0
+   }
+  },
+  "bravado-aphid": {
+   "nom": "Bravado Aphid",
+   "gl": "https://gta6-life.com/en/database/vehicles/bravado-aphid/",
+   "valeurs_gl": {
+    "vitesse": 2.1,
+    "acceleration": 3.6,
+    "maniabilite": 2.9,
+    "tout_terrain": 6.8,
+    "solidite": 4.0
+   }
+  },
+  "brute-taco-van": {
+   "nom": "Brute Taco Van",
+   "gl": "https://gta6-life.com/en/database/vehicles/brute-taco-van/",
+   "valeurs_gl": {
+    "vitesse": 2.8,
+    "acceleration": 2.4,
+    "maniabilite": 2.7,
+    "tout_terrain": 3.1,
+    "solidite": 3.0
+   }
+  },
+  "classique-stallion-68": {
+   "nom": "Classique Stallion '68",
+   "gl": "https://gta6-life.com/en/database/vehicles/classique-stallion-68/",
+   "valeurs_gl": {
+    "vitesse": 5.5,
+    "acceleration": 5.7,
+    "maniabilite": 3.7,
+    "tout_terrain": 4.5,
+    "solidite": 3.0
+   }
+  },
+  "declasse-ambulance-90s": {
+   "nom": "Declasse Ambulance '90s",
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-ambulance-90s/",
+   "valeurs_gl": {
+    "vitesse": 3.0,
+    "acceleration": 2.6,
+    "maniabilite": 2.9,
+    "tout_terrain": 2.9,
+    "solidite": 3.0
+   }
+  },
+  "declasse-impaler-20": {
+   "nom": "Declasse Impaler '20",
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-impaler-20/",
+   "valeurs_gl": {
+    "vitesse": 4.6,
+    "acceleration": 5.3,
+    "maniabilite": 3.9,
+    "tout_terrain": 4.3,
+    "solidite": 3.0
+   }
+  },
+  "declasse-impaler-80": {
+   "nom": "Declasse Impaler '80",
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-impaler-80/",
+   "valeurs_gl": {
+    "vitesse": 4.1,
+    "acceleration": 4.0,
+    "maniabilite": 3.4,
+    "tout_terrain": 3.6,
+    "solidite": 3.0
+   }
+  },
+  "declasse-parkland-71": {
+   "nom": "Declasse Parkland '71",
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-parkland-71/",
+   "valeurs_gl": {
+    "vitesse": 3.5,
+    "acceleration": 3.3,
+    "maniabilite": 3.2,
+    "tout_terrain": 3.1,
+    "solidite": 3.0
+   }
+  },
+  "dinka-b3000-excavator": {
+   "nom": "Dinka B3000 Excavator",
+   "gl": "https://gta6-life.com/en/database/vehicles/brute-b3000-excavator/",
+   "valeurs_gl": {
+    "vitesse": 0.3,
+    "acceleration": 0.1,
+    "maniabilite": 0.4,
+    "tout_terrain": 1.0,
+    "solidite": 7.5
+   }
+  },
+  "hauners-apc": {
+   "nom": "Hauners APC",
+   "gl": "https://gta6-life.com/en/database/vehicles/hauners-apc/",
+   "valeurs_gl": {
+    "vitesse": 1.6,
+    "acceleration": 1.0,
+    "maniabilite": 2.1,
+    "tout_terrain": 5.2,
+    "solidite": 7.5
+   }
+  },
+  "hauners-rhino-tank": {
+   "nom": "Hauners Rhino Tank",
+   "gl": "https://gta6-life.com/en/database/vehicles/hauners-rhino-tank/",
+   "valeurs_gl": {
+    "vitesse": 0.8,
+    "acceleration": 0.2,
+    "maniabilite": 1.0,
+    "tout_terrain": 2.8,
+    "solidite": 8.0
+   }
+  },
+  "hauners-ridgway": {
+   "nom": "Hauners Ridgway",
+   "gl": "https://gta6-life.com/en/database/vehicles/hauners-ridgway/",
+   "valeurs_gl": {
+    "vitesse": 1.1,
+    "acceleration": 0.3,
+    "maniabilite": 1.4,
+    "tout_terrain": 3.5,
+    "solidite": 3.5
+   }
+  },
+  "hvy-airtug": {
+   "nom": "HVY Airtug",
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-airtug/",
+   "valeurs_gl": {
+    "vitesse": 0.5,
+    "acceleration": 0.1,
+    "maniabilite": 0.6,
+    "tout_terrain": 1.8,
+    "solidite": 7.5
+   }
+  },
+  "hvy-bulldozer": {
+   "nom": "HVY Bulldozer",
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-bulldozer/",
+   "valeurs_gl": {
+    "vitesse": 0.4,
+    "acceleration": 0.1,
+    "maniabilite": 0.5,
+    "tout_terrain": 1.3,
+    "solidite": 7.5
+   }
+  },
+  "hvy-lifta": {
+   "nom": "HVY Lifta",
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-lifta/",
+   "valeurs_gl": {
+    "vitesse": 0.3,
+    "acceleration": 0.1,
+    "maniabilite": 0.3,
+    "tout_terrain": 0.9,
+    "solidite": 8.0
+   }
+  },
+  "hvy-th42-telehandler": {
+   "nom": "HVY TH42 Telehandler",
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-th42-telehandler/",
+   "valeurs_gl": {
+    "vitesse": 0.9,
+    "acceleration": 0.2,
+    "maniabilite": 1.1,
+    "tout_terrain": 2.2,
+    "solidite": 7.5
+   }
+  },
+  "imponte-phoenix-bloodbath": {
+   "nom": "Imponte Phoenix « Bloodbath »",
+   "gl": "https://gta6-life.com/en/database/vehicles/imponte-bloodbath-phoenix/",
+   "valeurs_gl": {
+    "vitesse": 6.2,
+    "acceleration": 6.7,
+    "maniabilite": 3.9,
+    "tout_terrain": 4.8,
+    "solidite": 3.0
+   }
+  },
+  "interstate-ambulance": {
+   "nom": "Interstate Ambulance",
+   "gl": "https://gta6-life.com/en/database/vehicles/interstate-ambulance/",
+   "valeurs_gl": {
+    "vitesse": 2.8,
+    "acceleration": 2.3,
+    "maniabilite": 3.0,
+    "tout_terrain": 2.8,
+    "solidite": 3.0
+   }
+  },
+  "interstate-stockade-99": {
+   "nom": "Interstate Stockade '99",
+   "gl": "https://gta6-life.com/en/database/vehicles/interstate-stockade-99/",
+   "valeurs_gl": {
+    "vitesse": 2.4,
+    "acceleration": 1.4,
+    "maniabilite": 2.9,
+    "tout_terrain": 2.4,
+    "solidite": 4.3
+   }
+  },
+  "interstate-yankee-80": {
+   "nom": "Interstate Yankee '80",
+   "gl": "https://gta6-life.com/en/database/vehicles/interstate-yankee-80/",
+   "valeurs_gl": {
+    "vitesse": 2.6,
+    "acceleration": 1.9,
+    "maniabilite": 3.1,
+    "tout_terrain": 3.0,
+    "solidite": 3.0
+   }
+  },
+  "jacksheepe-fieldmaster-99": {
+   "nom": "Jacksheepe Fieldmaster '99",
+   "gl": "https://gta6-life.com/en/database/vehicles/jacksheepe-fieldmaster-99/",
+   "valeurs_gl": {
+    "vitesse": 0.9,
+    "acceleration": 0.3,
+    "maniabilite": 0.9,
+    "tout_terrain": 2.7,
+    "solidite": 3.0
+   }
+  },
+  "maibatsu-caddy-82": {
+   "nom": "Maibatsu Caddy '82",
+   "gl": "https://gta6-life.com/en/database/vehicles/maibatsu-caddy-82/",
+   "valeurs_gl": {
+    "vitesse": 1.0,
+    "acceleration": 0.9,
+    "maniabilite": 1.2,
+    "tout_terrain": 2.6,
+    "solidite": 3.5
+   }
+  },
+  "maibatsu-penumbra-ff": {
+   "nom": "Maibatsu '97 Penumbra FF",
+   "gl": "https://gta6-life.com/en/database/vehicles/maibatsu-penumbra-ff-97/",
+   "valeurs_gl": {
+    "vitesse": 5.1,
+    "acceleration": 5.5,
+    "maniabilite": 4.4,
+    "tout_terrain": 4.3,
+    "solidite": 3.0
+   }
+  },
+  "mammoth-patriot-92": {
+   "nom": "Mammoth Patriot '92",
+   "gl": "https://gta6-life.com/en/database/vehicles/mammoth-patriot-92/",
+   "valeurs_gl": {
+    "vitesse": 2.5,
+    "acceleration": 1.8,
+    "maniabilite": 2.7,
+    "tout_terrain": 6.7,
+    "solidite": 3.0
+   }
+  },
+  "mtl-cr5013": {
+   "nom": "MTL CR5013",
+   "gl": "https://gta6-life.com/en/database/vehicles/mtl-cr5013/",
+   "valeurs_gl": {
+    "vitesse": 0.3,
+    "acceleration": 0.1,
+    "maniabilite": 0.4,
+    "tout_terrain": 0.9,
+    "solidite": 7.5
+   }
+  },
+  "nagasaki-sfb-1000": {
+   "nom": "Nagasaki SFB 1000",
+   "gl": "https://gta6-life.com/en/database/vehicles/nagasaki-sfb-1000/",
+   "valeurs_gl": {
+    "vitesse": 7.1,
+    "acceleration": 8.1,
+    "maniabilite": 8.1,
+    "tout_terrain": 2.3,
+    "solidite": 4.0
+   }
+  },
+  "progen-emerus-royal-ruby": {
+   "nom": "Progen Emerus « Royal Ruby »",
+   "gl": "https://gta6-life.com/en/database/vehicles/progen-royal-ruby-emerus/",
+   "valeurs_gl": {
+    "vitesse": 8.6,
+    "acceleration": 8.4,
+    "maniabilite": 8.4,
+    "tout_terrain": 3.4,
+    "solidite": 3.6
+   }
+  },
+  "reynolds-kit-car": {
+   "nom": "Reynolds Kit Car",
+   "gl": "https://gta6-life.com/en/database/vehicles/reynolds-kit-car/",
+   "valeurs_gl": {
+    "vitesse": 6.0,
+    "acceleration": 6.5,
+    "maniabilite": 5.5,
+    "tout_terrain": 3.8,
+    "solidite": 3.0
+   }
+  },
+  "schyster-woodland-85": {
+   "nom": "Schyster Woodland '85",
+   "gl": "https://gta6-life.com/en/database/vehicles/schyster-woodland-85/",
+   "valeurs_gl": {
+    "vitesse": 3.8,
+    "acceleration": 3.4,
+    "maniabilite": 3.3,
+    "tout_terrain": 3.4,
+    "solidite": 3.0
+   }
+  },
+  "sirius-sungrazer-61": {
+   "nom": "Sirius Sungrazer '61",
+   "gl": "https://gta6-life.com/en/database/vehicles/sirius-sungrazer-61/",
+   "valeurs_gl": {
+    "vitesse": 3.6,
+    "acceleration": 3.6,
+    "maniabilite": 3.3,
+    "tout_terrain": 3.4,
+    "solidite": 3.0
+   }
+  },
+  "sirius-transgressor-67": {
+   "nom": "Sirius Transgressor '67",
+   "gl": "https://gta6-life.com/en/database/vehicles/sirius-transgressor-67/",
+   "valeurs_gl": {
+    "vitesse": 4.5,
+    "acceleration": 5.1,
+    "maniabilite": 3.3,
+    "tout_terrain": 4.3,
+    "solidite": 3.0
+   }
+  },
+  "stanley-furrow-tc-2350": {
+   "nom": "Stanley Furrow TC 2350",
+   "gl": "https://gta6-life.com/en/database/vehicles/stanley-furrow-tc-2350/",
+   "valeurs_gl": {
+    "vitesse": 1.0,
+    "acceleration": 0.3,
+    "maniabilite": 1.0,
+    "tout_terrain": 3.0,
+    "solidite": 3.5
+   }
+  },
+  "ubermacht-fcr-1000": {
+   "nom": "Übermacht FCR 1000",
+   "gl": "https://gta6-life.com/en/database/vehicles/ubermacht-fcr-1000/",
+   "valeurs_gl": {
+    "vitesse": 5.9,
+    "acceleration": 7.4,
+    "maniabilite": 6.5,
+    "tout_terrain": 2.3,
+    "solidite": 4.0
+   }
+  },
+  "ubermacht-sentinel-85": {
+   "nom": "Übermacht Sentinel '85",
+   "gl": "https://gta6-life.com/en/database/vehicles/ubermacht-sentinel-85/",
+   "valeurs_gl": {
+    "vitesse": 4.7,
+    "acceleration": 4.9,
+    "maniabilite": 4.2,
+    "tout_terrain": 3.7,
+    "solidite": 3.0
+   }
+  },
+  "vapid-stanier-55": {
+   "nom": "Vapid Stanier '55",
+   "gl": "https://gta6-life.com/en/database/vehicles/vapid-stanier-55/",
+   "valeurs_gl": {
+    "vitesse": 3.9,
+    "acceleration": 3.7,
+    "maniabilite": 3.2,
+    "tout_terrain": 3.7,
+    "solidite": 3.0
+   }
+  },
+  "whiffler-airport-bus": {
+   "nom": "Whiffler Airport Bus",
+   "gl": "https://gta6-life.com/en/database/vehicles/whiffler-airport-bus/",
+   "valeurs_gl": {
+    "vitesse": 2.1,
+    "acceleration": 1.4,
+    "maniabilite": 2.1,
+    "tout_terrain": 2.5,
+    "solidite": 3.0
+   }
+  }
+ },
+ "contradictions": {
+  "bravado-bison-900-95": {
+   "nous": [
+    4.1,
+    4.6,
+    2.8,
+    6.7
+   ],
+   "gl": [
+    4.3,
+    4.8,
+    3.2,
+    4.4
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "bravado-gauntlet-custom-69": {
+   "nous": [
+    5.4,
+    5.0,
+    3.6,
+    3.4
+   ],
+   "gl": [
+    5.3,
+    5.0,
+    3.5,
+    4.5
+   ],
+   "sources_nous": [
+    "rb"
+   ]
+  },
+  "declasse-tulip-72": {
+   "nous": [
+    5.1,
+    4.8,
+    3.4,
+    3.9
+   ],
+   "gl": [
+    5.0,
+    4.8,
+    3.3,
+    3.9
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "imponte-phoenix-77": {
+   "nous": [
+    4.3,
+    4.7,
+    3.4,
+    4.3
+   ],
+   "gl": [
+    4.3,
+    4.7,
+    3.3,
+    4.3
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "lcc-avarus": {
+   "nous": [
+    3.6,
+    4.7,
+    4.8,
+    2.7
+   ],
+   "gl": [
+    3.6,
+    4.6,
+    4.8,
+    2.7
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "ocelot-jugular": {
+   "nous": [
+    6.5,
+    7.3,
+    5.8,
+    4.5
+   ],
+   "gl": [
+    6.6,
+    7.3,
+    5.8,
+    3.9
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "pegassi-toros": {
+   "nous": [
+    6.0,
+    7.0,
+    4.6,
+    5.1
+   ],
+   "gl": [
+    6.0,
+    7.0,
+    4.7,
+    4.5
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "pfister-growler": {
+   "nous": [
+    5.5,
+    6.3,
+    6.8,
+    3.9
+   ],
+   "gl": [
+    5.4,
+    6.1,
+    6.5,
+    3.8
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "vapid-caracara-4x4": {
+   "nous": [
+    4.2,
+    5.1,
+    3.3,
+    6.7
+   ],
+   "gl": [
+    4.2,
+    5.1,
+    3.3,
+    6.3
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "vapid-dominator": {
+   "nous": [
+    5.6,
+    6.0,
+    4.4,
+    3.9
+   ],
+   "gl": [
+    5.6,
+    6.0,
+    4.4,
+    4.4
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "vapid-reclaimer": {
+   "nous": [
+    4.0,
+    5.3,
+    3.2,
+    6.7
+   ],
+   "gl": [
+    4.3,
+    5.5,
+    3.5,
+    5.0
+   ],
+   "sources_nous": [
+    "rb",
+    "dx"
+   ]
+  },
+  "maibatsu-boomazoom": {
+   "nous": [
+    0.2,
+    0.1,
+    0.2,
+    0.7
+   ],
+   "gl": [
+    0.3,
+    0.1,
+    0.3,
+    0.7
+   ],
+   "sources_nous": [
+    "dx"
+   ]
+  },
+  "albany-cavalcade-xl": {
+   "nous": [
+    4.7,
+    5.8,
+    4.2,
+    5.0
+   ],
+   "gl": [
+    4.7,
+    5.8,
+    4.2,
+    4.3
+   ],
+   "sources_nous": [
+    "dx"
+   ]
+  },
+  "pfister-comet-88": {
+   "nous": [
+    6.1,
+    6.4,
+    6.5,
+    4.0
+   ],
+   "gl": [
+    6.2,
+    6.4,
+    6.2,
+    4.0
+   ],
+   "sources_nous": [
+    "dx"
+   ]
+  },
+  "annis-elegy-90": {
+   "nous": [
+    5.5,
+    6.4,
+    4.9,
+    3.9
+   ],
+   "gl": [
+    5.5,
+    6.4,
+    4.8,
+    3.9
+   ],
+   "sources_nous": [
+    "dx"
+   ]
+  },
+  "emperor-vectre": {
+   "nous": [
+    5.6,
+    6.5,
+    5.1,
+    4.5
+   ],
+   "gl": [
+    5.7,
+    6.5,
+    5.0,
+    4.5
+   ],
+   "sources_nous": [
+    "dx"
+   ]
+  },
+  "pfister-comet-s2": {
+   "nom": "Pfister Comet S2 Cabrio",
+   "gl": [
+    7.8,
+    8.0,
+    7.2,
+    3.6
+   ],
+   "dexerto": [
+    7.7,
+    8.0,
+    7.6,
+    3.6
+   ],
+   "remarque": "fiche Cabrio, page GTA 6 Life du modèle standard : non rattaché"
+  }
+ },
+ "sans_source": [
+  "airgator-airboat-09",
+  "albany-alpha",
+  "albany-buccaneer-custom",
+  "amloco",
+  "bf-surfer",
+  "blade-500",
+  "blimp",
+  "bombora-s23",
+  "bottcher-015a",
+  "bottcher-020",
+  "bottcher-buzzard-attack-chopper",
+  "bottcher-police-buzzard",
+  "bravado-bison-1800-police",
+  "bravado-bison-900-95-lifted",
+  "bravado-police-buffalo-stx-pursuit",
+  "bravado-police-cruiser-buffalo",
+  "bravado-police-gauntlet-interceptor",
+  "bravado-rumpo-custom",
+  "bravado-sojourn-taxi",
+  "bravado-youga",
+  "brute-camper",
+  "brute-rental-bus",
+  "brute-tipper-6-wheels",
+  "brute-utility-truck",
+  "buckingham-luxor",
+  "buckingham-maverick",
+  "buckingham-police-maverick",
+  "buckingham-shamal",
+  "buckingham-supervolito",
+  "buckingham-swift",
+  "buckingham-valkyrie",
+  "buckingham-volatus",
+  "buckingham-windsor",
+  "calder-cb69",
+  "calder-dibnah",
+  "calder-torlan",
+  "calder-yakuruna",
+  "canis-seminole-frontier",
+  "canis-terminus",
+  "cargobob",
+  "clarion",
+  "cruise-ship",
+  "decker-crake",
+  "declasse-granger-police",
+  "declasse-granger-taxi",
+  "declasse-moonbeam",
+  "declasse-sabre-turbo",
+  "declasse-tornado",
+  "del-perro-erode",
+  "dingus-como",
+  "dingus-nepa",
+  "dinka-marquis",
+  "dundreary-police-landstalker-xl",
+  "dundreary-regina",
+  "endurex-aerobike",
+  "endurex-race-bike",
+  "ferry",
+  "fishing-boat",
+  "freight-train",
+  "grotti-bestia-gts",
+  "grotti-itali-gto",
+  "hauners-p-996-lazer",
+  "helicoptere-toits",
+  "hulls-flatdeck",
+  "hulls-pontoon",
+  "hulls-sea-enchantress",
+  "hulls-seacab",
+  "hvy-mixer",
+  "hvy-ripley",
+  "hydroglisseur",
+  "imponte-df8-90",
+  "jet",
+  "jet-ski",
+  "jets-militaires",
+  "jobuilt-flatbed",
+  "jobuilt-hauler",
+  "jobuilt-phantom",
+  "kayak-crest",
+  "kellison-j4",
+  "lampadati-novak",
+  "lapwing-300-h",
+  "lapwing-mallard",
+  "lapwing-mammatus",
+  "lapwing-nimbus",
+  "lapwing-stolen-valor",
+  "lapwing-streamer-216-c",
+  "lombike",
+  "lure-predator-l20s",
+  "lure-predator-l35p",
+  "lure-predator-l35p-police-boat",
+  "maibatsu-penumbra-shirley",
+  "mallard-flammes",
+  "mammoth-dodo",
+  "mammoth-streamer216",
+  "metromule",
+  "moto-sportive",
+  "mtl-dump",
+  "mtl-wastelander",
+  "nagasaki-blazer",
+  "nagasaki-tao",
+  "obey-omnis-e-gt",
+  "obey-tailgater",
+  "ocelot-locust",
+  "ped-scorcher",
+  "pegassi-bati-801",
+  "pegassi-faggio",
+  "pegassi-infernus",
+  "pegassi-speeder",
+  "rb-s",
+  "rb-s-ii",
+  "rugger-fortune",
+  "rugger-hemming",
+  "rugger-rhode",
+  "rugger-rhode-police",
+  "sea-sparrow",
+  "seashark-azure",
+  "seashark-hydroblast",
+  "seashark-sedna",
+  "shasa",
+  "shitzu-squalo",
+  "shitzu-tropic",
+  "speeder-700-gt",
+  "tuff-bmx",
+  "ubermacht-apoc-cabrio",
+  "ubermacht-sentinel-xs",
+  "vapid-caracara",
+  "vapid-dominator-gtx",
+  "vapid-golfer",
+  "vapid-liberator",
+  "vapid-minivan",
+  "vapid-montagne-pickup-lifeguard",
+  "vapid-police-cruiser-stanier-le",
+  "vapid-police-ghost-stanier-le",
+  "vapid-police-lowline-interceptor",
+  "vapid-police-montagne",
+  "vapid-riata-classic",
+  "vapid-sadler",
+  "vapid-stanier-taxi",
+  "vapid-tow-truck",
+  "vedette",
+  "vulcar-ingot",
+  "vysser-neo",
+  "walter-cruiser",
+  "water-taxi",
+  "western-company-duster",
+  "western-sovereign-107-police",
+  "western-zombie-chopper",
+  "willard-faction-custom-donk",
+  "zirconium-journey-ii",
+  "zirconium-stratum",
+  "zoot"
+ ]
+}
