@@ -15,6 +15,8 @@ Ces éléments restent : la carte (licence libre CC BY), les icônes et tous les
 
 Essai fait le 03/12/2026 : 553 images remplacées, 0 image d'origine restante, 0 erreur. Sans les images HD, l'appli passe de 93 Mo à 53 Mo.
 
+Mise à jour du 17/12/2026 : le mode couvre désormais aussi les photos de variantes (`variantes/`), les miniatures de la carte (`carte-mini/`), les vignettes des galeries (`assets/vg/`) et l'image d'actualité (`assets/actu-…`). Essai : 2 229 images remplacées, 0 image d'origine restante, 0 erreur, appli de 89,7 Mo. Essais émulés (iPhone 15, Pixel 7) : 0 image cassée, 0 erreur JavaScript.
+
 ## L'activer
 Ajoute un fichier `app/illustrations/MODE` contenant le mot `originales`, puis pousse sur `app-mobile`. La CI fabrique l'appli dans ce mode. Pour revenir aux images du site, supprime ce fichier, ou écris `site` dedans.
 

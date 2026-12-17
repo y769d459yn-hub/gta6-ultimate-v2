@@ -26,7 +26,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 const IMAGES = (process.env.APP_IMAGES || (() => { try { return fs.readFileSync(path.join(ROOT, 'app', 'illustrations', 'MODE'), 'utf8').trim(); } catch { return 'site'; } })());
 if (!['site', 'originales'].includes(IMAGES)) { console.error(`APP_IMAGES inconnu : ${IMAGES} (site ou originales)`); process.exit(1); }
 // images d'origine Rockstar (crédits des données : « Rockstar Games, via … ») ; la carte (licence libre) et les icônes restent
-const ROCKSTAR = /^(?:catalogue|catalogue-mini|photos|photos-lieux|vignettes)\/.+\.(?:webp|jpe?g|png|avif)$|^assets\/(?:glitch-|hx-|m-(?!carte)|og\.)[^/]*\.(?:webp|jpe?g|png|avif)$/;
+const ROCKSTAR = /^(?:catalogue|catalogue-mini|photos|photos-lieux|vignettes|variantes|carte-mini|assets\/vg)\/.+\.(?:webp|jpe?g|png|avif)$|^assets\/(?:glitch-|hx-|actu-|m-(?!carte)|og\.)[^/]*\.(?:webp|jpe?g|png|avif)$/;
 const distants = new RegExp(`(?:\\.\\.?/)*(${[...DISTANTS, 'admin'].join('|')})/`, 'g');
 // HD : sur le site (chargées à la demande) ; en mode « originales », la version locale remplacée (rien chez Rockstar)
 const versDistant = (m, d) => (IMAGES === 'originales' && d !== 'admin' ? m.replace(`${d}/`, `${d.replace(/-hd$/, '')}/`) : `${SITE}${d}/`);
@@ -152,6 +152,8 @@ if (process.argv.includes('--images-1280')) {
   n.octets = avant - gain;
   console.log(`images réduites (1280 px, miniatures 720 px) : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
 }
+// mode « originales » : les illustrations remplaçantes ne figurent pas au manifeste (jamais téléchargées), pas de suivi de réduction
+if (IMAGES === 'originales') for (const k of Object.keys(REDUITES)) if (ROCKSTAR.test(k)) delete REDUITES[k];
 fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
 // photos GTABase de l'appli (app/photos-gtabase : véhicules v/, armes a/) : embarquées, disponibles hors connexion
 {
