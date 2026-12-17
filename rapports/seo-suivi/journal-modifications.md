@@ -110,3 +110,9 @@ Pages dont les métadonnées viennent de l'administration (différentes du code,
 ## 17/12/2026 — #280 carte Performances des armes (fusion e173fdc)
 - Contenu uniquement : carte Performances (chargeur, 4 barres, note globale) sur 51 fiches armes et dans les variantes ; données data/armes-perf.json (148/231 avec barres).
 - Gel : titres, descriptions, H1, URL identiques (826 pages) ; titre et description de armes/hind figés (seo-gel-armes.json) après masquage de ses barres contradictoires. Registre 158, inchangé. Sitemap 811, tout en 200.
+
+## 17/12/2026 (nuit) — #281, #282, #283 performances lot 2
+- #281 (b0c2313) : armes 166/231 avec barres, chargeurs 166 ; 8 armes masquées (contradictions) ; métadonnées de 11 fiches armes figées (seo-gel-armes.json).
+- #282 (2f0392e) : 3 véhicules ajoutés (deux sources concordantes).
+- #283 (47a4afe) : sous-titre de la carte sans barres.
+- Gel : titres, descriptions, H1, URL identiques (826 pages) ; registre 159 (+1 « mots », corps de page).
