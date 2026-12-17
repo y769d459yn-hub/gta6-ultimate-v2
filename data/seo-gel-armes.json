@@ -27,6 +27,11 @@
   "kalinga-50": {
    "title": "Kalinga .50 GTA 6 : prix, stats et emplacements",
    "desc": "Kalinga .50 dans GTA 6 : arme de poing, prix 3 100 $, statistiques, 1 emplacement gratuit, 3 variantes uniques. Carte et conditions d’obtention."
+  },
+  "hind": {
+   "title": "Hind GTA 6 : prix, stats et emplacements",
+   "desc": "Hind dans GTA 6 : prix 1 700 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 : barres de la Hind masquées (sources contradictoires, data/armes-perf.json) ; titre et description figés pendant le gel SEO."
   }
  }
 }

@@ -1067,3 +1067,20 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 .perf-b i:nth-child(1)::after{background-position:0 0}.perf-b i:nth-child(2)::after{background-position:11% 0}.perf-b i:nth-child(3)::after{background-position:22% 0}.perf-b i:nth-child(4)::after{background-position:33% 0}.perf-b i:nth-child(5)::after{background-position:44% 0}.perf-b i:nth-child(6)::after{background-position:55% 0}.perf-b i:nth-child(7)::after{background-position:66% 0}.perf-b i:nth-child(8)::after{background-position:77% 0}.perf-b i:nth-child(9)::after{background-position:88% 0}.perf-b i:nth-child(10)::after{background-position:100% 0}
 @media (min-width: 720px) { .perf { padding: 20px 24px 22px; } .perf-l { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px 28px; } .perf-b i { height: 12px; } .perf-r:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (prefers-reduced-motion: no-preference) { .perf-b i::after { transition: transform .5s ease; } }
+/* Performances des armes : capacité du chargeur (valeur seule), note globale mise en avant, version compacte dans les variantes */
+.perf-cap { display: flex; align-items: center; gap: 7px; margin: 0 0 14px; padding: 9px 12px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); font-weight: 700; font-size: .92rem; color: rgba(244,236,255,.88); }
+.perf-cap svg { width: 15px; height: 15px; flex: none; color: var(--pf1); }
+.perf-cap b { margin-left: auto; font-size: 1.32rem; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; }
+.perf-r--g { padding-top: 12px; border-top: 1px solid rgba(255,255,255,.1); }
+.perf-r--g .perf-k { color: #fff; }
+.perf-r--g .perf-k svg { color: var(--pf3); }
+.perf-r--g .perf-n { font-size: 1.6rem; background: linear-gradient(90deg, var(--pf1), var(--pf3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.perf-r--g .perf-n small { -webkit-text-fill-color: rgba(244,236,255,.55); }
+.perf--mini { margin: 10px 0 8px; padding: 12px 14px 14px; border-radius: 14px; }
+.perf--mini .perf-h { font-size: .86rem; margin-bottom: 10px; }
+.perf--mini .perf-l { gap: 10px; }
+.perf--mini .perf-n { font-size: 1.1rem; }
+.perf--mini .perf-r--g .perf-n { font-size: 1.3rem; }
+.perf--mini .perf-cap { margin-bottom: 10px; padding: 7px 10px; }
+.perf--mini .perf-cap b { font-size: 1.1rem; }
+.perf-src { margin: -8px 0 16px; }
