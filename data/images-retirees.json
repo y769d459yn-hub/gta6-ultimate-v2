@@ -1,0 +1,4 @@
+{
+  "info": "Procédure de retrait rapide (rapports/images/procedure-retrait.md). Chaque chemin est relatif à src/ (ex. catalogue/x.webp). Au build, le fichier et ses dérivés (-hd, -mini, carte-mini) sont remplacés par src/img/image-retiree.webp à la même adresse et retirés du sitemap ; le fichier source reste dans le dépôt. Les applications suivent automatiquement (elles sont construites à partir du site).",
+  "images": []
+}

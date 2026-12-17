@@ -98,6 +98,12 @@ const GLX = read('glitchs.json');
 // Droits d'image (audit du 06/12/2026) : images d'origine non vérifiable ou ne venant pas de GTA 6
 // (dont une illustration de GTA V) retirées ; la fiche affiche alors la carte du lieu ou l'icône.
 // Les captures officielles de GTA 6 restent, avec leur crédit.
+// Retrait rapide à la demande d'un ayant droit (data/images-retirees.json) : même adresse, image neutre, hors sitemap
+const cleImg = (p) => p.replace(/\\/g, '/').replace(/^carte-mini\//, '').replace(/^(catalogue|photos)-(?:hd|mini)\//, '$1/').replace(/\.[a-z0-9]+$/i, '');
+const IMG_RETRAIT = fs.existsSync(path.join(ROOT, 'data', 'images-retirees.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'images-retirees.json'), 'utf8')).images : [];
+for (const r of IMG_RETRAIT) if (!r.chemin || !fs.existsSync(path.join(ROOT, 'src', r.chemin))) throw new Error(`images-retirees.json : ${r.chemin} introuvable dans src/`);
+const IMG_RETIREES = new Set(IMG_RETRAIT.map((r) => cleImg(r.chemin)));
+const IMG_NEUTRE = path.join(ROOT, 'src', 'img', 'image-retiree.webp');
 const GL_IMG_RETIREES = ['assets/glitch-g7.webp', 'assets/glitch-g3.webp', 'assets/glitch-g12.webp', 'assets/glitch-g13.webp', 'assets/glitch-g14.webp', 'assets/glitch-grange-rouge-v25.webp'];
 const GL_IMG_ROCKSTAR = ['assets/glitch-g5.webp', 'assets/glitch-g9.webp', 'assets/glitch-g10.webp', 'assets/glitch-g11.webp'];
 for (const g of GLX.glitchs) if (GL_IMG_RETIREES.includes(g.image)) g.image = '';
@@ -4189,6 +4195,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   const full = path.join(ROOT, 'src', f);
   if (!fs.statSync(full).isFile()) continue;
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
+  if (IMG_RETIREES.size && /\.(?:webp|jpe?g|png|avif)$/i.test(f) && IMG_RETIREES.has(cleImg(f))) { const d = path.join(OUT, f); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(IMG_NEUTRE, d); continue; }
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
   write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
@@ -4286,7 +4293,7 @@ for (const { p, html } of indexable) {
   LM2[p] = { h, d: old && old.h === h ? old.d : old ? (process.env.CI ? site.majLe : today) : (actu || verifie || site.majLe) };
 }
 if (!process.env.CI) fs.writeFileSync(LM_F, JSON.stringify(LM2, null, 0).replace(/},"/g, '},\n"') + '\n');
-const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
+const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f && !IMG_RETIREES.has(cleImg(f)) ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map(({ p }) => `<url><loc>${site.url}/${p}</loc><lastmod>${LM2[p].d}</lastmod>${imgDe(p)}</url>`).join('\n')}\n</urlset>\n`);
 write('.nojekyll', '');
 write('llms.txt', `# ${M}
