@@ -7,14 +7,16 @@
    "acceleration": 3.0,
    "maniabilite": 2.7,
    "tout_terrain": 3.3,
-   "rb": "https://rankedboost.com/gta/vehicle/emperor/"
+   "rb": "https://rankedboost.com/gta/vehicle/emperor/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/85-albany-emperor/"
   },
   "albany-hermes-50": {
    "vitesse": 5.5,
    "acceleration": 6.1,
    "maniabilite": 3.8,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/hermes/"
+   "rb": "https://rankedboost.com/gta/vehicle/hermes/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/50-albany-hermes/"
   },
   "albany-manana-77": {
    "vitesse": 3.7,
@@ -28,21 +30,24 @@
    "acceleration": 4.1,
    "maniabilite": 3.0,
    "tout_terrain": 4.1,
-   "rb": "https://rankedboost.com/gta/vehicle/primo/"
+   "rb": "https://rankedboost.com/gta/vehicle/primo/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/albany-primo/"
   },
   "albany-v-str": {
    "vitesse": 7.0,
    "acceleration": 7.2,
    "maniabilite": 4.5,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/v-str/"
+   "rb": "https://rankedboost.com/gta/vehicle/v-str/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/albany-v-str/"
   },
   "annis-hellion-95": {
    "vitesse": 3.1,
    "acceleration": 3.4,
    "maniabilite": 3.0,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/hellion/"
+   "rb": "https://rankedboost.com/gta/vehicle/hellion/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/95-annis-hellion/"
   },
   "ascot-paragon": {
    "vitesse": 6.2,
@@ -56,7 +61,8 @@
    "acceleration": 5.5,
    "maniabilite": 3.9,
    "tout_terrain": 5.0,
-   "rb": "https://rankedboost.com/gta/vehicle/dubsta/"
+   "rb": "https://rankedboost.com/gta/vehicle/dubsta/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/benefactor-dubsta/"
   },
   "benefactor-schafter": {
    "vitesse": 4.8,
@@ -70,7 +76,8 @@
    "acceleration": 6.6,
    "maniabilite": 4.5,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/schafter-v12/"
+   "rb": "https://rankedboost.com/gta/vehicle/schafter-v12/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/benefactor-schafter-v12/"
   },
   "benefactor-schutzen": {
    "vitesse": 6.7,
@@ -84,42 +91,48 @@
    "acceleration": 5.3,
    "maniabilite": 4.2,
    "tout_terrain": 4.8,
-   "rb": "https://rankedboost.com/gta/vehicle/xls/"
+   "rb": "https://rankedboost.com/gta/vehicle/xls/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/benefactor-xls/"
   },
   "bf-greta": {
    "vitesse": 4.3,
    "acceleration": 4.7,
    "maniabilite": 4.1,
    "tout_terrain": 4.3,
-   "rb": "https://rankedboost.com/gta/vehicle/greta/"
+   "rb": "https://rankedboost.com/gta/vehicle/greta/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/bf-greta/"
   },
   "bravado-banshee": {
    "vitesse": 6.0,
    "acceleration": 6.3,
    "maniabilite": 5.8,
    "tout_terrain": 3.8,
-   "rb": "https://rankedboost.com/gta/vehicle/banshee/"
+   "rb": "https://rankedboost.com/gta/vehicle/banshee/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/bravado-banshee/"
   },
   "bravado-bison": {
    "vitesse": 4.2,
    "acceleration": 4.6,
    "maniabilite": 3.8,
    "tout_terrain": 5.0,
-   "rb": "https://rankedboost.com/gta/vehicle/bison/"
+   "rb": "https://rankedboost.com/gta/vehicle/bison/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison/"
   },
   "bravado-bison-1800": {
    "vitesse": 4.0,
    "acceleration": 4.7,
    "maniabilite": 3.2,
    "tout_terrain": 4.7,
-   "rb": "https://rankedboost.com/gta/vehicle/bison-1800/"
+   "rb": "https://rankedboost.com/gta/vehicle/bison-1800/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison-1800/"
   },
   "bravado-bison-900-95": {
    "vitesse": 4.1,
    "acceleration": 4.6,
    "maniabilite": 2.8,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/bison-900/"
+   "rb": "https://rankedboost.com/gta/vehicle/bison-900/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/95-bravado-bison-900/"
   },
   "bravado-buffalo-07": {
    "vitesse": 5.2,
@@ -154,77 +167,88 @@
    "acceleration": 2.7,
    "maniabilite": 2.7,
    "tout_terrain": 3.4,
-   "rb": "https://rankedboost.com/gta/vehicle/boxville/"
+   "rb": "https://rankedboost.com/gta/vehicle/boxville/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/brute-boxville/"
   },
   "brute-police-riot": {
    "vitesse": 2.4,
    "acceleration": 2.0,
    "maniabilite": 2.8,
    "tout_terrain": 2.6,
-   "rb": "https://rankedboost.com/gta/vehicle/police-riot/"
+   "rb": "https://rankedboost.com/gta/vehicle/police-riot/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/brute-police-riot/"
   },
   "buckingham-jubilee": {
    "vitesse": 5.4,
    "acceleration": 6.1,
    "maniabilite": 4.4,
    "tout_terrain": 5.1,
-   "rb": "https://rankedboost.com/gta/vehicle/jubilee/"
+   "rb": "https://rankedboost.com/gta/vehicle/jubilee/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/buckingham-jubilee/"
   },
   "buckingham-windsor-drop": {
    "vitesse": 6.0,
    "acceleration": 6.9,
    "maniabilite": 4.7,
    "tout_terrain": 4.3,
-   "rb": "https://rankedboost.com/gta/vehicle/windsor-drop/"
+   "rb": "https://rankedboost.com/gta/vehicle/windsor-drop/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/buckingham-windsor-drop/"
   },
   "canis-kamacho": {
    "vitesse": 3.7,
    "acceleration": 4.7,
    "maniabilite": 3.4,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/kamacho/"
+   "rb": "https://rankedboost.com/gta/vehicle/kamacho/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/canis-kamacho/"
   },
   "canis-mesa": {
    "vitesse": 4.4,
    "acceleration": 5.4,
    "maniabilite": 3.2,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/mesa/"
+   "rb": "https://rankedboost.com/gta/vehicle/mesa/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/canis-mesa/"
   },
   "declasse-bobcat-500-55": {
    "vitesse": 3.0,
    "acceleration": 2.6,
    "maniabilite": 3.1,
    "tout_terrain": 2.8,
-   "rb": "https://rankedboost.com/gta/vehicle/bobcat-500/"
+   "rb": "https://rankedboost.com/gta/vehicle/bobcat-500/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/55-declasse-bobcat-500/"
   },
   "declasse-bobcat-xl-84": {
    "vitesse": 4.2,
    "acceleration": 4.7,
    "maniabilite": 3.2,
    "tout_terrain": 4.9,
-   "rb": "https://rankedboost.com/gta/vehicle/bobcat-xl/"
+   "rb": "https://rankedboost.com/gta/vehicle/bobcat-xl/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/84-declasse-bobcat-xl/"
   },
   "declasse-burrito-98": {
    "vitesse": 3.4,
    "acceleration": 3.8,
    "maniabilite": 3.4,
    "tout_terrain": 3.3,
-   "rb": "https://rankedboost.com/gta/vehicle/burrito/"
+   "rb": "https://rankedboost.com/gta/vehicle/burrito/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/98-declasse-burrito/"
   },
   "declasse-granger-3600lx": {
    "vitesse": 4.0,
    "acceleration": 4.5,
    "maniabilite": 3.8,
    "tout_terrain": 4.4,
-   "rb": "https://rankedboost.com/gta/vehicle/granger-3600lx/"
+   "rb": "https://rankedboost.com/gta/vehicle/granger-3600lx/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/declasse-granger-3600lx/"
   },
   "declasse-impaler-sz-95": {
    "vitesse": 4.5,
    "acceleration": 4.8,
    "maniabilite": 3.8,
    "tout_terrain": 4.2,
-   "rb": "https://rankedboost.com/gta/vehicle/impaler-sz/"
+   "rb": "https://rankedboost.com/gta/vehicle/impaler-sz/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/95-declasse-impaler-sz/"
   },
   "declasse-mamba-gt": {
    "vitesse": 6.9,
@@ -238,42 +262,48 @@
    "acceleration": 4.8,
    "maniabilite": 3.4,
    "tout_terrain": 4.4,
-   "rb": "https://rankedboost.com/gta/vehicle/picador/"
+   "rb": "https://rankedboost.com/gta/vehicle/picador/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/72-declasse-picador/"
   },
   "declasse-rancher-86": {
    "vitesse": 3.1,
    "acceleration": 3.1,
    "maniabilite": 3.1,
    "tout_terrain": 6.6,
-   "rb": "https://rankedboost.com/gta/vehicle/rancher/"
+   "rb": "https://rankedboost.com/gta/vehicle/rancher/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/86-declasse-rancher/"
   },
   "declasse-tulip-72": {
    "vitesse": 5.1,
    "acceleration": 4.8,
    "maniabilite": 3.4,
    "tout_terrain": 3.9,
-   "rb": "https://rankedboost.com/gta/vehicle/tulip/"
+   "rb": "https://rankedboost.com/gta/vehicle/tulip/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/72-declasse-tulip/"
   },
   "declasse-tulip-m-100-78": {
    "vitesse": 3.7,
    "acceleration": 3.7,
    "maniabilite": 3.2,
    "tout_terrain": 3.8,
-   "rb": "https://rankedboost.com/gta/vehicle/tulip-m-100/"
+   "rb": "https://rankedboost.com/gta/vehicle/tulip-m-100/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/78-declasse-tulip-m-100/"
   },
   "declasse-yosemite-1500": {
    "vitesse": 4.3,
    "acceleration": 4.5,
    "maniabilite": 3.7,
    "tout_terrain": 4.7,
-   "rb": "https://rankedboost.com/gta/vehicle/yosemite-1500/"
+   "rb": "https://rankedboost.com/gta/vehicle/yosemite-1500/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/declasse-yosemite-1500/"
   },
   "dinka-blista-85": {
    "vitesse": 4.5,
    "acceleration": 4.7,
    "maniabilite": 3.8,
    "tout_terrain": 4.2,
-   "rb": "https://rankedboost.com/gta/vehicle/blista-compact/"
+   "rb": "https://rankedboost.com/gta/vehicle/blista-compact/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-dinka-blista/"
   },
   "dinka-double-t": {
    "vitesse": 6.3,
@@ -294,14 +324,16 @@
    "acceleration": 5.8,
    "maniabilite": 4.3,
    "tout_terrain": 4.3,
-   "rb": "https://rankedboost.com/gta/vehicle/sugoi/"
+   "rb": "https://rankedboost.com/gta/vehicle/sugoi/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/dinka-sugoi/"
   },
   "dinka-verus": {
    "vitesse": 2.8,
    "acceleration": 4.6,
    "maniabilite": 3.3,
    "tout_terrain": 7.1,
-   "rb": "https://rankedboost.com/gta/vehicle/verus/"
+   "rb": "https://rankedboost.com/gta/vehicle/verus/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-verus/"
   },
   "dundreary-chino-65": {
    "vitesse": 3.9,
@@ -315,21 +347,24 @@
    "acceleration": 5.2,
    "maniabilite": 3.9,
    "tout_terrain": 5.0,
-   "rb": "https://rankedboost.com/gta/vehicle/landstalker-xl/"
+   "rb": "https://rankedboost.com/gta/vehicle/landstalker-xl/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/dundreary-landstalker-xl/"
   },
   "emperor-sultan": {
    "vitesse": 4.9,
    "acceleration": 6.1,
    "maniabilite": 4.4,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/sultan/"
+   "rb": "https://rankedboost.com/gta/vehicle/sultan/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/emperor-sultan/"
   },
   "fathom-fr36": {
    "vitesse": 5.3,
    "acceleration": 5.8,
    "maniabilite": 4.2,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/fr36/"
+   "rb": "https://rankedboost.com/gta/vehicle/fr36/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/fathom-fr36/"
   },
   "gallivanter-baller-ii": {
    "vitesse": 5.1,
@@ -343,28 +378,32 @@
    "acceleration": 6.4,
    "maniabilite": 4.2,
    "tout_terrain": 5.0,
-   "rb": "https://rankedboost.com/gta/vehicle/baller-st-d/"
+   "rb": "https://rankedboost.com/gta/vehicle/baller-st-d/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/gallivanter-baller-st-d/"
   },
   "grotti-carbonizzare": {
    "vitesse": 6.3,
    "acceleration": 7.1,
    "maniabilite": 6.0,
    "tout_terrain": 3.6,
-   "rb": "https://rankedboost.com/gta/vehicle/carbonizzare/"
+   "rb": "https://rankedboost.com/gta/vehicle/carbonizzare/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/grotti-carbonizzare/"
   },
   "grotti-itali-rsx": {
    "vitesse": 7.5,
    "acceleration": 8.1,
    "maniabilite": 7.0,
    "tout_terrain": 3.8,
-   "rb": "https://rankedboost.com/gta/vehicle/itali-rsx/"
+   "rb": "https://rankedboost.com/gta/vehicle/itali-rsx/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/grotti-itali-rsx/"
   },
   "imponte-phoenix-77": {
    "vitesse": 4.3,
    "acceleration": 4.7,
    "maniabilite": 3.4,
    "tout_terrain": 4.3,
-   "rb": "https://rankedboost.com/gta/vehicle/phoenix/"
+   "rb": "https://rankedboost.com/gta/vehicle/phoenix/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/77-imponte-phoenix/"
   },
   "imponte-ruiner": {
    "vitesse": 4.5,
@@ -378,91 +417,104 @@
    "acceleration": 5.7,
    "maniabilite": 3.3,
    "tout_terrain": 4.4,
-   "rb": "https://rankedboost.com/gta/vehicle/coquette-1964/"
+   "rb": "https://rankedboost.com/gta/vehicle/coquette-1964/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/64-invetero-coquette/"
   },
   "invetero-coquette-d10": {
    "vitesse": 7.0,
    "acceleration": 7.5,
    "maniabilite": 6.5,
    "tout_terrain": 3.6,
-   "rb": "https://rankedboost.com/gta/vehicle/coquette-d10/"
+   "rb": "https://rankedboost.com/gta/vehicle/coquette-d10/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/invetero-coquette-d10/"
   },
   "karin-asterope-gz": {
    "vitesse": 4.4,
    "acceleration": 4.5,
    "maniabilite": 3.4,
    "tout_terrain": 4.2,
-   "rb": "https://rankedboost.com/gta/vehicle/asterope-gz/"
+   "rb": "https://rankedboost.com/gta/vehicle/asterope-gz/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/karin-asterope-gz/"
   },
   "karin-contender": {
    "vitesse": 4.5,
    "acceleration": 5.5,
    "maniabilite": 3.4,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/contender/"
+   "rb": "https://rankedboost.com/gta/vehicle/contender/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/karin-contender/"
   },
   "karin-feroci-98": {
    "vitesse": 5.0,
    "acceleration": 5.4,
    "maniabilite": 4.0,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/feroci/"
+   "rb": "https://rankedboost.com/gta/vehicle/feroci/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/98-karin-feroci/"
   },
   "karin-intruder": {
    "vitesse": 5.5,
    "acceleration": 5.8,
    "maniabilite": 3.8,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/intruder/"
+   "rb": "https://rankedboost.com/gta/vehicle/intruder/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/karin-intruder/"
   },
   "lcc-avarus": {
    "vitesse": 3.6,
    "acceleration": 4.7,
    "maniabilite": 4.8,
    "tout_terrain": 2.7,
-   "rb": "https://rankedboost.com/gta/vehicle/avarus/"
+   "rb": "https://rankedboost.com/gta/vehicle/avarus/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/lcc-avarus/"
   },
   "maibatsu-manchez": {
    "vitesse": 3.9,
    "acceleration": 5.8,
    "maniabilite": 5.2,
    "tout_terrain": 7.7,
-   "rb": "https://rankedboost.com/gta/vehicle/manchez/"
+   "rb": "https://rankedboost.com/gta/vehicle/manchez/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-manchez/"
   },
   "maibatsu-sanchez": {
    "vitesse": 3.9,
    "acceleration": 5.9,
    "maniabilite": 5.2,
    "tout_terrain": 7.7,
-   "rb": "https://rankedboost.com/gta/vehicle/sanchez/"
+   "rb": "https://rankedboost.com/gta/vehicle/sanchez/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-sanchez/"
   },
   "mer-can-outlaw": {
    "vitesse": 3.3,
    "acceleration": 5.8,
    "maniabilite": 3.2,
    "tout_terrain": 8.4,
-   "rb": "https://rankedboost.com/gta/vehicle/outlaw/"
+   "rb": "https://rankedboost.com/gta/vehicle/outlaw/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/mer-can-outlaw/"
   },
   "mtl-packer": {
    "vitesse": 2.6,
    "acceleration": 1.7,
    "maniabilite": 2.2,
    "tout_terrain": 2.5,
-   "rb": "https://rankedboost.com/gta/vehicle/packer/"
+   "rb": "https://rankedboost.com/gta/vehicle/packer/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/mtl-packer/"
   },
   "nagasaki-carbon-rs": {
    "vitesse": 6.7,
    "acceleration": 7.7,
    "maniabilite": 7.6,
    "tout_terrain": 2.3,
-   "rb": "https://rankedboost.com/gta/vehicle/carbon-rs/"
+   "rb": "https://rankedboost.com/gta/vehicle/carbon-rs/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/nagasaki-carbon-rs/"
   },
   "obey-animus": {
    "vitesse": 4.6,
    "acceleration": 5.6,
    "maniabilite": 4.4,
    "tout_terrain": 4.4,
-   "rb": "https://rankedboost.com/gta/vehicle/animus/"
+   "rb": "https://rankedboost.com/gta/vehicle/animus/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/obey-animus/"
   },
   "obey-tailgater-s": {
    "vitesse": 4.8,
@@ -476,7 +528,8 @@
    "acceleration": 7.3,
    "maniabilite": 5.8,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/jugular/"
+   "rb": "https://rankedboost.com/gta/vehicle/jugular/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/ocelot-jugular/"
   },
   "pegassi-tempesta": {
    "vitesse": 7.6,
@@ -490,49 +543,56 @@
    "acceleration": 7.0,
    "maniabilite": 4.6,
    "tout_terrain": 5.1,
-   "rb": "https://rankedboost.com/gta/vehicle/toros/"
+   "rb": "https://rankedboost.com/gta/vehicle/toros/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/pegassi-toros/"
   },
   "pegassi-vitello": {
    "vitesse": 8.2,
    "acceleration": 8.4,
    "maniabilite": 8.2,
    "tout_terrain": 3.8,
-   "rb": "https://rankedboost.com/gta/vehicle/vitello/"
+   "rb": "https://rankedboost.com/gta/vehicle/vitello/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/pegassi-vitello/"
   },
   "pfister-astron": {
    "vitesse": 5.3,
    "acceleration": 6.5,
    "maniabilite": 5.1,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/astron/"
+   "rb": "https://rankedboost.com/gta/vehicle/astron/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/pfister-astron/"
   },
   "pfister-growler": {
    "vitesse": 5.5,
    "acceleration": 6.3,
    "maniabilite": 6.8,
    "tout_terrain": 3.9,
-   "rb": "https://rankedboost.com/gta/vehicle/growler/"
+   "rb": "https://rankedboost.com/gta/vehicle/growler/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-growler/"
   },
   "pfister-neon": {
    "vitesse": 7.1,
    "acceleration": 7.4,
    "maniabilite": 5.9,
    "tout_terrain": 3.9,
-   "rb": "https://rankedboost.com/gta/vehicle/neon/"
+   "rb": "https://rankedboost.com/gta/vehicle/neon/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-neon/"
   },
   "piccia-furia": {
    "vitesse": 7.8,
    "acceleration": 8.2,
    "maniabilite": 7.3,
    "tout_terrain": 3.6,
-   "rb": "https://rankedboost.com/gta/vehicle/furia/"
+   "rb": "https://rankedboost.com/gta/vehicle/furia/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/piccia-furia/"
   },
   "principe-alvino-v1": {
    "vitesse": 6.9,
    "acceleration": 7.9,
    "maniabilite": 7.9,
    "tout_terrain": 2.3,
-   "rb": "https://rankedboost.com/gta/vehicle/alvino-v1/"
+   "rb": "https://rankedboost.com/gta/vehicle/alvino-v1/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/principe-alvino-v1/"
   },
   "principe-lectro": {
    "vitesse": 6.4,
@@ -546,7 +606,8 @@
    "acceleration": 8.3,
    "maniabilite": 8.4,
    "tout_terrain": 3.4,
-   "rb": "https://rankedboost.com/gta/vehicle/emerus/"
+   "rb": "https://rankedboost.com/gta/vehicle/emerus/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/progen-emerus/"
   },
   "schyster-deviant-72": {
    "vitesse": 5.1,
@@ -560,7 +621,8 @@
    "acceleration": 6.4,
    "maniabilite": 4.3,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/pmp-700/"
+   "rb": "https://rankedboost.com/gta/vehicle/pmp-700/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/schyster-pmp-700/"
   },
   "shifter": {
    "vitesse": 3.6,
@@ -581,7 +643,8 @@
    "acceleration": 3.6,
    "maniabilite": 3.6,
    "tout_terrain": 1.8,
-   "rb": "https://rankedboost.com/gta/vehicle/ragno/"
+   "rb": "https://rankedboost.com/gta/vehicle/ragno/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/taci-ragno/"
   },
   "truffade-thrax": {
    "vitesse": 8.7,
@@ -595,35 +658,40 @@
    "acceleration": 7.2,
    "maniabilite": 4.9,
    "tout_terrain": 4.5,
-   "rb": "https://rankedboost.com/gta/vehicle/cypher/"
+   "rb": "https://rankedboost.com/gta/vehicle/cypher/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/ubermacht-cypher/"
   },
   "ubermacht-rebla-gts": {
    "vitesse": 4.7,
    "acceleration": 5.8,
    "maniabilite": 4.5,
    "tout_terrain": 5.0,
-   "rb": "https://rankedboost.com/gta/vehicle/rebla-gts/"
+   "rb": "https://rankedboost.com/gta/vehicle/rebla-gts/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/ubermacht-rebla-gts/"
   },
   "vapid-aleutian": {
    "vitesse": 4.3,
    "acceleration": 5.1,
    "maniabilite": 4.3,
    "tout_terrain": 4.8,
-   "rb": "https://rankedboost.com/gta/vehicle/aleutian/"
+   "rb": "https://rankedboost.com/gta/vehicle/aleutian/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-aleutian/"
   },
   "vapid-caracara-4x4": {
    "vitesse": 4.2,
    "acceleration": 5.1,
    "maniabilite": 3.3,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/vapid-caracara/"
+   "rb": "https://rankedboost.com/gta/vehicle/vapid-caracara/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-caracara-4x4/"
   },
   "vapid-dominator": {
    "vitesse": 5.6,
    "acceleration": 6.0,
    "maniabilite": 4.4,
    "tout_terrain": 3.9,
-   "rb": "https://rankedboost.com/gta/vehicle/dominator/"
+   "rb": "https://rankedboost.com/gta/vehicle/dominator/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator/"
   },
   "vapid-dominator-buggy": {
    "vitesse": 5.0,
@@ -637,7 +705,8 @@
    "acceleration": 6.8,
    "maniabilite": 5.7,
    "tout_terrain": 3.9,
-   "rb": "https://rankedboost.com/gta/vehicle/dominator-gt/"
+   "rb": "https://rankedboost.com/gta/vehicle/dominator-gt/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator-gt/"
   },
   "vapid-ganado": {
    "vitesse": 4.7,
@@ -651,7 +720,8 @@
    "acceleration": 2.7,
    "maniabilite": 3.3,
    "tout_terrain": 3.0,
-   "rb": "https://rankedboost.com/gta/vehicle/hustler/"
+   "rb": "https://rankedboost.com/gta/vehicle/hustler/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/32-vapid-hustler/"
   },
   "vapid-marshall": {
    "vitesse": 3.3,
@@ -665,35 +735,40 @@
    "acceleration": 4.6,
    "maniabilite": 4.0,
    "tout_terrain": 4.8,
-   "rb": "https://rankedboost.com/gta/vehicle/montagne/"
+   "rb": "https://rankedboost.com/gta/vehicle/montagne/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-montagne/"
   },
   "vapid-montagne-pickup": {
    "vitesse": 3.5,
    "acceleration": 4.3,
    "maniabilite": 3.8,
    "tout_terrain": 4.4,
-   "rb": "https://rankedboost.com/gta/vehicle/montagne-pickup/"
+   "rb": "https://rankedboost.com/gta/vehicle/montagne-pickup/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-montagne-pickup/"
   },
   "vapid-reclaimer": {
    "vitesse": 4.0,
    "acceleration": 5.3,
    "maniabilite": 3.2,
    "tout_terrain": 6.7,
-   "rb": "https://rankedboost.com/gta/vehicle/reclaimer/"
+   "rb": "https://rankedboost.com/gta/vehicle/reclaimer/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-reclaimer/"
   },
   "vapid-rumpo": {
    "vitesse": 3.2,
    "acceleration": 3.7,
    "maniabilite": 3.1,
    "tout_terrain": 3.3,
-   "rb": "https://rankedboost.com/gta/vehicle/rumpo/"
+   "rb": "https://rankedboost.com/gta/vehicle/rumpo/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-rumpo/"
   },
   "vapid-sandking-xl": {
    "vitesse": 3.6,
    "acceleration": 4.3,
    "maniabilite": 3.4,
    "tout_terrain": 4.6,
-   "rb": "https://rankedboost.com/gta/vehicle/sandking-xl/"
+   "rb": "https://rankedboost.com/gta/vehicle/sandking-xl/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-sandking-xl/"
   },
   "vapid-slamvan-56": {
    "vitesse": 3.2,
@@ -707,7 +782,8 @@
    "acceleration": 3.6,
    "maniabilite": 3.1,
    "tout_terrain": 3.6,
-   "rb": "https://rankedboost.com/gta/vehicle/speedo/"
+   "rb": "https://rankedboost.com/gta/vehicle/speedo/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-speedo/"
   },
   "western-cliffhanger": {
    "vitesse": 4.9,
@@ -721,36 +797,455 @@
    "acceleration": 5.9,
    "maniabilite": 5.8,
    "tout_terrain": 3.0,
-   "rb": "https://rankedboost.com/gta/vehicle/nightblade/"
+   "rb": "https://rankedboost.com/gta/vehicle/nightblade/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-nightblade/"
   },
   "western-sovereign-107": {
    "vitesse": 4.9,
    "acceleration": 5.8,
    "maniabilite": 5.8,
    "tout_terrain": 3.1,
-   "rb": "https://rankedboost.com/gta/vehicle/sovereign/"
+   "rb": "https://rankedboost.com/gta/vehicle/sovereign/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-sovereign-107/"
   },
   "western-zombie-bobber": {
    "vitesse": 4.4,
    "acceleration": 5.3,
    "maniabilite": 5.5,
    "tout_terrain": 2.9,
-   "rb": "https://rankedboost.com/gta/vehicle/zombie-bobber/"
+   "rb": "https://rankedboost.com/gta/vehicle/zombie-bobber/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-zombie-bobber/"
   },
   "whiffler-dashound": {
    "vitesse": 2.0,
    "acceleration": 1.3,
    "maniabilite": 2.1,
    "tout_terrain": 2.5,
-   "rb": "https://rankedboost.com/gta/vehicle/dashound/"
+   "rb": "https://rankedboost.com/gta/vehicle/dashound/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/transport-vehicles/whiffler-dashound/"
   },
   "willard-trotter-95": {
    "vitesse": 2.4,
    "acceleration": 1.6,
    "maniabilite": 2.8,
    "tout_terrain": 2.6,
-   "rb": "https://rankedboost.com/gta/vehicle/trotter/"
+   "rb": "https://rankedboost.com/gta/vehicle/trotter/",
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/95-willard-trotter/"
+  },
+  "obey-8f-drafter": {
+   "vitesse": 5.3,
+   "acceleration": 6.6,
+   "maniabilite": 5.0,
+   "tout_terrain": 4.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/obey-8f-drafter/"
+  },
+  "declasse-akane": {
+   "vitesse": 4.3,
+   "acceleration": 5.0,
+   "maniabilite": 3.5,
+   "tout_terrain": 4.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/declasse-akane/"
+  },
+  "karin-allander": {
+   "vitesse": 3.6,
+   "acceleration": 4.4,
+   "maniabilite": 3.9,
+   "tout_terrain": 4.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/karin-allander/"
+  },
+  "ubermacht-apoc": {
+   "vitesse": 4.8,
+   "acceleration": 5.4,
+   "maniabilite": 4.3,
+   "tout_terrain": 4.1,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/ubermacht-apoc/"
+  },
+  "dundreary-arcturus-93": {
+   "vitesse": 4.7,
+   "acceleration": 5.0,
+   "maniabilite": 3.6,
+   "tout_terrain": 4.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/93-dundreary-arcturus/"
+  },
+  "interstate-benson-97": {
+   "vitesse": 2.4,
+   "acceleration": 1.7,
+   "maniabilite": 2.6,
+   "tout_terrain": 2.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/97-interstate-benson/"
+  },
+  "bravado-bison-3800": {
+   "vitesse": 3.5,
+   "acceleration": 4.1,
+   "maniabilite": 3.3,
+   "tout_terrain": 4.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison-3800/"
+  },
+  "mer-can-blast": {
+   "vitesse": 2.0,
+   "acceleration": 3.4,
+   "maniabilite": 2.5,
+   "tout_terrain": 6.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/mer-can-blast/"
+  },
+  "bravado-bogan": {
+   "vitesse": 4.2,
+   "acceleration": 4.1,
+   "maniabilite": 3.3,
+   "tout_terrain": 4.0,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/bravado-bogan/"
+  },
+  "maibatsu-boomazoom": {
+   "vitesse": 0.2,
+   "acceleration": 0.1,
+   "maniabilite": 0.2,
+   "tout_terrain": 0.7,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-boomazoom/"
+  },
+  "bravado-buffalo-19": {
+   "vitesse": 5.5,
+   "acceleration": 6.4,
+   "maniabilite": 4.7,
+   "tout_terrain": 4.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/19-bravado-buffalo/"
+  },
+  "whiffler-bus": {
+   "vitesse": 2.1,
+   "acceleration": 1.4,
+   "maniabilite": 2.1,
+   "tout_terrain": 2.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/transport-vehicles/whiffler-bus/"
+  },
+  "albany-cavalcade-xl": {
+   "vitesse": 4.7,
+   "acceleration": 5.8,
+   "maniabilite": 4.2,
+   "tout_terrain": 5.0,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/albany-cavalcade-xl/"
+  },
+  "dinka-chavos-xs": {
+   "vitesse": 5.2,
+   "acceleration": 5.7,
+   "maniabilite": 3.9,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/dinka-chavos-xs/"
+  },
+  "pfister-comet-88": {
+   "vitesse": 6.1,
+   "acceleration": 6.4,
+   "maniabilite": 6.5,
+   "tout_terrain": 4.0,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/88-pfister-comet/"
+  },
+  "invetero-coquette": {
+   "vitesse": 6.1,
+   "acceleration": 6.8,
+   "maniabilite": 5.5,
+   "tout_terrain": 3.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/invetero-coquette/"
+  },
+  "canis-crawler-82": {
+   "vitesse": 2.7,
+   "acceleration": 3.0,
+   "maniabilite": 3.3,
+   "tout_terrain": 6.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/82-canis-crawler/"
+  },
+  "declasse-d7700": {
+   "vitesse": 2.9,
+   "acceleration": 2.6,
+   "maniabilite": 2.7,
+   "tout_terrain": 2.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/declasse-d7700/"
+  },
+  "vapid-dominator-65": {
+   "vitesse": 5.1,
+   "acceleration": 5.6,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/65-vapid-dominator/"
+  },
+  "vapid-dominator-asp": {
+   "vitesse": 5.7,
+   "acceleration": 6.2,
+   "maniabilite": 4.6,
+   "tout_terrain": 4.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator-asp/"
+  },
+  "bravado-dorado": {
+   "vitesse": 3.7,
+   "acceleration": 3.6,
+   "maniabilite": 3.1,
+   "tout_terrain": 6.7,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/bravado-dorado/"
+  },
+  "annis-elegy-90": {
+   "vitesse": 5.5,
+   "acceleration": 6.4,
+   "maniabilite": 4.9,
+   "tout_terrain": 3.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/90-annis-elegy/"
+  },
+  "principe-esskey": {
+   "vitesse": 5.7,
+   "acceleration": 6.8,
+   "maniabilite": 6.5,
+   "tout_terrain": 3.1,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/principe-esskey/"
+  },
+  "karin-futo-85": {
+   "vitesse": 4.3,
+   "acceleration": 4.5,
+   "maniabilite": 3.5,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/"
+  },
+  "declasse-granger": {
+   "vitesse": 3.6,
+   "acceleration": 4.0,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/declasse-granger/"
+  },
+  "bravado-gresley-xt": {
+   "vitesse": 4.3,
+   "acceleration": 5.6,
+   "maniabilite": 4.0,
+   "tout_terrain": 4.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/bravado-gresley-xt/"
+  },
+  "willard-grouse-92": {
+   "vitesse": 4.1,
+   "acceleration": 3.8,
+   "maniabilite": 3.1,
+   "tout_terrain": 3.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/92-willard-grouse/"
+  },
+  "maibatsu-iota": {
+   "vitesse": 2.6,
+   "acceleration": 2.2,
+   "maniabilite": 2.6,
+   "tout_terrain": 3.0,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/maibatsu-iota/"
+  },
+  "osprey-journey-78": {
+   "vitesse": 2.4,
+   "acceleration": 1.8,
+   "maniabilite": 2.5,
+   "tout_terrain": 2.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/78-osprey-journey/"
+  },
+  "willard-lasso-90": {
+   "vitesse": 4.7,
+   "acceleration": 4.9,
+   "maniabilite": 3.7,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/90-willard-lasso/"
+  },
+  "vapid-lowline": {
+   "vitesse": 4.8,
+   "acceleration": 5.6,
+   "maniabilite": 4.5,
+   "tout_terrain": 4.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/vapid-lowline/"
+  },
+  "vapid-montagne-xl": {
+   "vitesse": 3.8,
+   "acceleration": 3.7,
+   "maniabilite": 3.5,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-montagne-xl/"
+  },
+  "willard-moocher-83": {
+   "vitesse": 2.5,
+   "acceleration": 1.4,
+   "maniabilite": 2.8,
+   "tout_terrain": 2.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/83-willard-moocher/"
+  },
+  "maibatsu-mule": {
+   "vitesse": 2.6,
+   "acceleration": 1.9,
+   "maniabilite": 2.5,
+   "tout_terrain": 2.8,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/maibatsu-mule/"
+  },
+  "nagasaki-nimbe": {
+   "vitesse": 2.6,
+   "acceleration": 3.5,
+   "maniabilite": 3.6,
+   "tout_terrain": 1.7,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/nagasaki-nimbe/"
+  },
+  "jobuilt-phantom-custom-81": {
+   "vitesse": 2.0,
+   "acceleration": 1.5,
+   "maniabilite": 2.2,
+   "tout_terrain": 2.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/81-jobuilt-phantom-custom/"
+  },
+  "mtl-pumper": {
+   "vitesse": 2.5,
+   "acceleration": 1.8,
+   "maniabilite": 2.1,
+   "tout_terrain": 2.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/mtl-pumper/"
+  },
+  "coil-raiden": {
+   "vitesse": 6.7,
+   "acceleration": 7.7,
+   "maniabilite": 4.7,
+   "tout_terrain": 4.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/coil-raiden/"
+  },
+  "karin-rebel-84": {
+   "vitesse": 3.8,
+   "acceleration": 4.4,
+   "maniabilite": 3.4,
+   "tout_terrain": 6.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/84-karin-rebel/"
+  },
+  "jobuilt-rubble": {
+   "vitesse": 2.4,
+   "acceleration": 2.0,
+   "maniabilite": 2.9,
+   "tout_terrain": 2.8,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/jobuilt-rubble/"
+  },
+  "vapid-sandking-xt": {
+   "vitesse": 3.6,
+   "acceleration": 4.3,
+   "maniabilite": 3.0,
+   "tout_terrain": 4.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-sandking-xt/"
+  },
+  "vapid-shuttle": {
+   "vitesse": 2.9,
+   "acceleration": 3.1,
+   "maniabilite": 3.6,
+   "tout_terrain": 3.1,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-shuttle/"
+  },
+  "bravado-sojourn": {
+   "vitesse": 4.5,
+   "acceleration": 4.8,
+   "maniabilite": 3.9,
+   "tout_terrain": 4.1,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/bravado-sojourn/"
+  },
+  "benefactor-spritz": {
+   "vitesse": 2.3,
+   "acceleration": 2.2,
+   "maniabilite": 2.8,
+   "tout_terrain": 2.7,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/benefactor-spritz/"
+  },
+  "vapid-stanier-98": {
+   "vitesse": 4.5,
+   "acceleration": 4.6,
+   "maniabilite": 4.0,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/98-vapid-stanier/"
+  },
+  "willard-transient": {
+   "vitesse": 4.8,
+   "acceleration": 5.2,
+   "maniabilite": 3.9,
+   "tout_terrain": 4.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/willard-transient/"
+  },
+  "emperor-vectre": {
+   "vitesse": 5.6,
+   "acceleration": 6.5,
+   "maniabilite": 5.1,
+   "tout_terrain": 4.5,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/emperor-vectre/"
+  },
+  "declasse-vigero-zx-convertible": {
+   "vitesse": 6.6,
+   "acceleration": 6.8,
+   "maniabilite": 5.4,
+   "tout_terrain": 3.9,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/declasse-vigero-zx-convertible/"
+  },
+  "karin-vivanite": {
+   "vitesse": 4.5,
+   "acceleration": 4.2,
+   "maniabilite": 4.0,
+   "tout_terrain": 3.7,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/karin-vivanite/"
+  },
+  "declasse-walton-81": {
+   "vitesse": 3.8,
+   "acceleration": 3.8,
+   "maniabilite": 3.6,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/81-declasse-walton/"
+  },
+  "declasse-yosemite-67": {
+   "vitesse": 3.7,
+   "acceleration": 3.5,
+   "maniabilite": 3.4,
+   "tout_terrain": 4.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/67-declasse-yosemite/"
+  },
+  "bravado-youga-xl-79": {
+   "vitesse": 3.2,
+   "acceleration": 3.1,
+   "maniabilite": 3.2,
+   "tout_terrain": 3.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/79-bravado-youga-xl/"
+  },
+  "hauners-brigade": {
+   "vitesse": 1.6,
+   "acceleration": 1.1,
+   "maniabilite": 1.9,
+   "tout_terrain": 5.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/hauners-brigade/"
+  },
+  "vapid-guardian-tx2": {
+   "vitesse": 2.6,
+   "acceleration": 2.1,
+   "maniabilite": 2.6,
+   "tout_terrain": 3.4,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/vapid-guardian-tx2/"
+  },
+  "maibatsu-penumbra": {
+   "vitesse": 5.3,
+   "acceleration": 5.7,
+   "maniabilite": 4.2,
+   "tout_terrain": 4.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/maibatsu-penumbra/"
+  },
+  "vapid-stanier-g2": {
+   "vitesse": 4.5,
+   "acceleration": 4.7,
+   "maniabilite": 4.2,
+   "tout_terrain": 4.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/vapid-stanier-g2/"
+  },
+  "shift-e-fan-e": {
+   "vitesse": 0.7,
+   "acceleration": 0.2,
+   "maniabilite": 1.1,
+   "tout_terrain": 1.3,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/shift-e-fan-e/"
+  },
+  "jobuilt-mb2-10": {
+   "vitesse": 1.8,
+   "acceleration": 1.4,
+   "maniabilite": 2.2,
+   "tout_terrain": 2.2,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/jobuilt-mb2-10/"
+  },
+  "pegassi-valiant-tempesta": {
+   "vitesse": 7.6,
+   "acceleration": 7.8,
+   "maniabilite": 6.9,
+   "tout_terrain": 3.8,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/law-order/valiant-tempesta/"
   }
  },
- "_rattachement_12_12": "9 véhicules rattachés le 12/12 par le titre exact de la page (millésime ou nom complet) ou l'image GTA Wiki identique (Schafter S). Non rattachés : Hauler (constructeur Cartright contre JoBuilt), Stanier (sans millésime, 4 fiches possibles), '74 Vamos (pas de fiche). Fiabilité : barres identiques à celles du wiki GTA 6 de Dexerto (Vitello, Alvino V1, Outlaw, Cliffhanger, Schafter S) et de GTABoss (Outlaw) ; l'axe tout-terrain n'existe pas dans GTA V."
+ "_rattachement_12_12": "9 véhicules rattachés le 12/12 par le titre exact de la page (millésime ou nom complet) ou l'image GTA Wiki identique (Schafter S). Non rattachés : Hauler (constructeur Cartright contre JoBuilt), Stanier (sans millésime, 4 fiches possibles), '74 Vamos (pas de fiche). Fiabilité : barres identiques à celles du wiki GTA 6 de Dexerto (Vitello, Alvino V1, Outlaw, Cliffhanger, Schafter S) et de GTABoss (Outlaw) ; l'axe tout-terrain n'existe pas dans GTA V.",
+ "_ajout_17_12": "59 véhicules ajoutés le 17/12 depuis le wiki GTA 6 de Dexerto (champs Speed, Acceleration, Asphalt Handling, Off-Road Handling), rattachés uniquement par nom identique (constructeur + modèle, millésime compris) ; aucune valeur reprise d'un modèle de base vers une variante. Concordance avec RankedBoost sur 81 véhicules communs : 0 écart. La solidité n'est publiée ni par le jeu ni par ces sources."
 }
