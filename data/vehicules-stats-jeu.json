@@ -1560,9 +1560,136 @@
    "solidite": 3.0,
    "gl": "https://gta6-life.com/en/database/vehicles/grotti-cheetah-95/",
    "rb": "https://rankedboost.com/gta/vehicle/cheetah-classic/"
+  },
+  "bravado-aphid": {
+   "vitesse": 2.1,
+   "acceleration": 3.6,
+   "maniabilite": 2.9,
+   "tout_terrain": 6.8,
+   "solidite": 4.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/bravado-aphid/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/aphid"
+  },
+  "declasse-ambulance-90s": {
+   "vitesse": 3.0,
+   "acceleration": 2.6,
+   "maniabilite": 2.9,
+   "tout_terrain": 2.9,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-ambulance-90s/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/ambulance-90s"
+  },
+  "declasse-parkland-71": {
+   "vitesse": 3.5,
+   "acceleration": 3.3,
+   "maniabilite": 3.2,
+   "tout_terrain": 3.1,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/declasse-parkland-71/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/parkland-71"
+  },
+  "hauners-apc": {
+   "vitesse": 1.6,
+   "acceleration": 1.0,
+   "maniabilite": 2.1,
+   "tout_terrain": 5.2,
+   "solidite": 7.5,
+   "gl": "https://gta6-life.com/en/database/vehicles/hauners-apc/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/apc"
+  },
+  "hauners-rhino-tank": {
+   "vitesse": 0.8,
+   "acceleration": 0.2,
+   "maniabilite": 1.0,
+   "tout_terrain": 2.8,
+   "solidite": 8.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/hauners-rhino-tank/",
+   "gb": "https://www.gtabase.com/vehicles/gta-6/rhino-tank"
+  },
+  "hvy-airtug": {
+   "vitesse": 0.5,
+   "acceleration": 0.1,
+   "maniabilite": 0.6,
+   "tout_terrain": 1.8,
+   "solidite": 7.5,
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-airtug/",
+   "gb": "https://www.gtabase.com/vehicles/gta-6/airtug"
+  },
+  "hvy-th42-telehandler": {
+   "vitesse": 0.9,
+   "acceleration": 0.2,
+   "maniabilite": 1.1,
+   "tout_terrain": 2.2,
+   "solidite": 7.5,
+   "gl": "https://gta6-life.com/en/database/vehicles/hvy-th42-telehandler/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/th42-telehandler"
+  },
+  "interstate-ambulance": {
+   "vitesse": 2.8,
+   "acceleration": 2.3,
+   "maniabilite": 3.0,
+   "tout_terrain": 2.8,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/interstate-ambulance/",
+   "gb": "https://www.gtabase.com/vehicles/gta-6/ambulance"
+  },
+  "interstate-yankee-80": {
+   "vitesse": 2.6,
+   "acceleration": 1.9,
+   "maniabilite": 3.1,
+   "tout_terrain": 3.0,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/interstate-yankee-80/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/yankee-80"
+  },
+  "mtl-cr5013": {
+   "vitesse": 0.3,
+   "acceleration": 0.1,
+   "maniabilite": 0.4,
+   "tout_terrain": 0.9,
+   "solidite": 7.5,
+   "gl": "https://gta6-life.com/en/database/vehicles/mtl-cr5013/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/cr5013"
+  },
+  "stanley-furrow-tc-2350": {
+   "vitesse": 1.0,
+   "acceleration": 0.3,
+   "maniabilite": 1.0,
+   "tout_terrain": 3.0,
+   "solidite": 3.5,
+   "gl": "https://gta6-life.com/en/database/vehicles/stanley-furrow-tc-2350/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/furrow-tc-2350"
+  },
+  "whiffler-airport-bus": {
+   "vitesse": 2.1,
+   "acceleration": 1.4,
+   "maniabilite": 2.1,
+   "tout_terrain": 2.5,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/whiffler-airport-bus/",
+   "gb": "https://www.gtabase.com/vehicles/gta-6/airport-bus"
+  },
+  "maibatsu-penumbra-ff": {
+   "vitesse": 5.1,
+   "acceleration": 5.5,
+   "maniabilite": 4.4,
+   "tout_terrain": 4.3,
+   "solidite": 3.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/maibatsu-penumbra-ff-97/",
+   "ni": "https://meowdb.com/gta6/vehicles"
+  },
+  "nagasaki-sfb-1000": {
+   "vitesse": 7.1,
+   "acceleration": 8.1,
+   "maniabilite": 8.1,
+   "tout_terrain": 2.3,
+   "solidite": 4.0,
+   "gl": "https://gta6-life.com/en/database/vehicles/nagasaki-sfb-1000/",
+   "ni": "https://meowdb.com/gta6/vehicles"
   }
  },
  "_rattachement_12_12": "9 véhicules rattachés le 12/12 par le titre exact de la page (millésime ou nom complet) ou l'image GTA Wiki identique (Schafter S). Non rattachés : Hauler (constructeur Cartright contre JoBuilt), Stanier (sans millésime, 4 fiches possibles), '74 Vamos (pas de fiche). Fiabilité : barres identiques à celles du wiki GTA 6 de Dexerto (Vitello, Alvino V1, Outlaw, Cliffhanger, Schafter S) et de GTABoss (Outlaw) ; l'axe tout-terrain n'existe pas dans GTA V.",
  "_ajout_17_12": "59 véhicules ajoutés le 17/12 depuis le wiki GTA 6 de Dexerto (champs Speed, Acceleration, Asphalt Handling, Off-Road Handling), rattachés uniquement par nom identique (constructeur + modèle, millésime compris) ; aucune valeur reprise d'un modèle de base vers une variante. Concordance avec RankedBoost sur 81 véhicules communs : 0 écart.",
- "_solidite_17_12": "Solidité (Strength) : 5e barre du journal des véhicules du jeu (Dexerto, page « Best vehicles » : 5 barres sur 10). Valeurs relevées le 17/12 sur GTA 6 Life (base véhicules, 428 fiches avec barres). Publiée seulement quand les 4 autres barres de GTA 6 Life sont identiques à nos valeurs déjà sourcées (même jeu de données) ; contrôle indépendant : solidité déduite des totaux Dexerto (total − 4 barres) identique sur 11/11 véhicules. Non publiée pour les 16 véhicules où GTA 6 Life diffère de RankedBoost/Dexerto (nos valeurs conservées). 4 véhicules ajoutés le 17/12 avec deux sources concordantes (GTA 6 Life + Dexerto ou RankedBoost). 40 véhicules renseignés par GTA 6 Life seul restent à confirmer (rapports/vehicules/stats-a-confirmer-17-12.json)."
+ "_solidite_17_12": "Solidité (Strength) : 5e barre du journal des véhicules du jeu (Dexerto, page « Best vehicles » : 5 barres sur 10). Valeurs relevées le 17/12 sur GTA 6 Life (base véhicules, 428 fiches avec barres). Publiée seulement quand les 4 autres barres de GTA 6 Life sont identiques à nos valeurs déjà sourcées (même jeu de données) ; contrôle indépendant : solidité déduite des totaux Dexerto (total − 4 barres) identique sur 11/11 véhicules. Non publiée pour les 16 véhicules où GTA 6 Life diffère de RankedBoost/Dexerto (nos valeurs conservées). 4 véhicules ajoutés le 17/12 avec deux sources concordantes (GTA 6 Life + Dexerto ou RankedBoost). 40 véhicules renseignés par GTA 6 Life seul restent à confirmer (rapports/vehicules/stats-a-confirmer-17-12.json).",
+ "_ajout_17_12_soir": "14 véhicules ajoutés le 17/12 (soir) : 4 barres identiques sur GTA 6 Life et sur GTABase (12) ou NiaDB (2), relevés du 16/12 ; solidité de GTA 6 Life. NiaDB est indépendante de GTA 6 Life (elle concorde tantôt avec elle, tantôt avec RankedBoost/Dexerto) ; GTABase concorde 12/12 avec nos données. Übermacht FCR 1000 non publié (GTABase 6.4/3.3 contre GTA 6 Life 6.5/2.3)."
 }
