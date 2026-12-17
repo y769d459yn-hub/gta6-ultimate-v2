@@ -63,4 +63,10 @@ Reste, dans l'ordre, chaque étape sur accord du propriétaire :
 
 ## 8. Performances des armes (17/12)
 - Carte « Performances » (chargeur, Dégâts, Précision, Maniabilité, Portée, note globale) sur les fiches armes et chaque variante, même source que le site : `data/armes-perf.json`.
-- 148 armes et variantes sur 231 avec barres (64,1 %), 133 avec chargeur ; valeurs contradictoires masquées (conservées en interne).
+- Lot 2 (17/12 nuit) : 166 armes et variantes sur 231 avec barres (71,9 %), 166 avec chargeur, note globale sur les 166 ; 8 contradictions GTABase/Dexerto masquées (conservées en interne). Véhicules : 187 fiches avec performances. Site = appli : 0 écart (231 armes, 187 véhicules).
+
+## 9. Candidate RC2 (17/12 nuit)
+- Branche `claude/app-candidate-1.0.0-rc2` = état d'app-finalisation après synchronisation avec main (#280 à #283) et CI verte. Remplace la RC1 (86255e9) pour les essais.
+- Contenu ajouté depuis la RC1 : cartes Performances des véhicules (187, dont solidité) et des armes (166 avec barres, 166 chargeurs), design identique au site ; paquet 127,7 Mo (--images-1280).
+- Aucun envoi TestFlight ni Google Play : compilation de test seulement (app.yml, tache=aucune). Publicités et Premium désactivés.
+- Essais sur appareils physiques : même protocole que la RC1 (rapports/appli/candidate-rc1-essais-appareils.md) ; points à regarder en plus : cartes Performances (fiche arme, variantes, fiche véhicule) sur iPhone, Android et iPad.
