@@ -144,10 +144,13 @@ fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.string
 const REDUITES = {};
 if (process.argv.includes('--images-1280')) {
   const avant = n.octets;
-  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6 }).toString()));
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
+  // miniatures des listes (catalogue-mini, 960 px sur le site) : 720 px suffisent aux cartes de l'appli (2 colonnes sur téléphone,
+  // 3 sur iPad) ; la photo plein écran de la fiche reste en 1280 px
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '720', 'catalogue-mini'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
   const gain = Object.keys(REDUITES).reduce((s, rel) => s + fs.statSync(path.join(SRC, rel)).size - REDUITES[rel].taille, 0);
   n.octets = avant - gain;
-  console.log(`images réduites à 1280 px : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
+  console.log(`images réduites (1280 px, miniatures 720 px) : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
 // photos GTABase de l'appli (app/photos-gtabase : véhicules v/, armes a/) : embarquées, disponibles hors connexion
