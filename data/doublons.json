@@ -44,6 +44,26 @@
   "o-vehicle-spawn-050": {
    "garde": "o-vehicle-spawn-052",
    "raison": "Même Declasse Vamos '74 à Corsair signalée deux fois, à 310 m (le repère gardé est le mieux décrit)."
+  },
+  "o-weapon-spawn-009": {
+   "garde": "o-unique-weapon-069",
+   "raison": "Même SMS-01 du fana d'armes signalé deux fois, à 2 m (le repère gardé porte le nom exact de l'arme). (17/12/2026)"
+  },
+  "o-weapon-spawn-047": {
+   "garde": "o-unique-weapon-090",
+   "raison": "Même SMS-01 du fana d'armes (« SM-01 » dans la source), sur le plan de travail de la même cuisine, à 47 m. (17/12/2026)"
+  },
+  "o-weapon-spawn-074": {
+   "garde": "o-unique-weapon-058",
+   "raison": "Même Backdoor Hobo, vendu uniquement chez Zenon's Pawn Shop, signalé deux fois à 24 m. (17/12/2026)"
+  },
+  "o-weapon-spawn-096": {
+   "garde": "o-unique-weapon-013",
+   "raison": "Même Twin's Laird 350 sous le petit mirador, signalé deux fois à 7 m. (17/12/2026)"
+  },
+  "o-weapon-spawn-130": {
+   "garde": "o-unique-weapon-034",
+   "raison": "Même San4San KZ-59 de l'opération illégale du Janjak's Garage, signalé deux fois à 24 m. (17/12/2026)"
   }
  },
  "noms": {
