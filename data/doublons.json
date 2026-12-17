@@ -84,6 +84,14 @@
   "o-weapon-spawn-132": {
    "garde": "o-weapon-spawn-033",
    "raison": "Même batte du Dino Golf (Buntosaurus Bat), dans les cages de frappe (17 m) : GamingDeputy, GTABoss. (17/12/2026)"
+  },
+  "o-vehicle-spawn-234": {
+   "garde": "o-standout-vehicle-042",
+   "raison": "Même Pegassi Valiant Tempesta, exposée lors de l'opération de recrutement de la police (VCPD) à Vice Beach, à 10 m : Dexerto (fiche et repère de carte). (17/12/2026)"
+  },
+  "o-weapon-spawn-125": {
+   "garde": "o-unique-weapon-003",
+   "raison": "Quarter Mile ES9 unique, butin de l'opération Chatfield Storage & Logistics (Waxman Island) : PowerPyx, GameTrek, KeenGamer ; ce repère, à 1,2 km, est mal placé. (17/12/2026)"
   }
  },
  "noms": {

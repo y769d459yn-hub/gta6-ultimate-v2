@@ -141,12 +141,6 @@
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
   },
   {
-   "id": "o-standout-vehicle-149",
-   "nom": "Voiture de course Delaney",
-   "motif": "Voiture de course Delaney",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
-  },
-  {
    "id": "o-vehicle-spawn-040",
    "nom": "Mer-Can Outlaw UTV (violette)",
    "motif": "Mer-Can Outlaw UTV (violette)",
@@ -577,7 +571,7 @@
    "nom": "Voiture en kit (projet)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Reynolds Kit Car possible, mais modèle lui-même « à confirmer » au catalogue"
+   "identification": "À 5 m de la Seaspray Emerus (garage) ; « voiture en kit » non décrite par Dexerto : aucune association."
   },
   {
    "id": "o-vehicle-spawn-031",
@@ -717,7 +711,7 @@
    "nom": "Bravado Gauntlet (à vendre)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Gauntlet non précisée (identité avec la DriveShaft voisine non prouvée)"
+   "identification": "À 6 m de la DriveShaft Gauntlet (Sid Thompson, Grayson, Dexerto) ; prix de 3 300 $ non confirmé : aucune association."
   },
   {
    "id": "o-vehicle-spawn-207",
@@ -734,18 +728,11 @@
    "identification": "petit avion non précisé"
   },
   {
-   "id": "o-vehicle-spawn-234",
-   "nom": "Pegassi Interceptor (événement de recrutement de la police)",
-   "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Pegassi Interceptor absente du catalogue"
-  },
-  {
    "id": "o-vehicle-spawn-235",
    "nom": "Jet-ski doré (garage)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "jet-ski doré absent des photos publiées"
+   "identification": "Existence confirmée (garage du Gilded Dubsta, Starfish Island, deux jet-skis dorés) ; modèle exact et photo introuvables (Dexerto 17/12)."
   },
   {
    "id": "o-vehicle-spawn-241",
@@ -1154,12 +1141,6 @@
    "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
   },
   {
-   "id": "o-weapon-spawn-125",
-   "nom": "ES9 (Quarter Mile)",
-   "motif": "",
-   "cause": "rejeté au contrôle visuel : Quarter Mile ES9 publiée à un autre endroit (1,2 km), arme du repère non confirmée"
-  },
-  {
    "id": "o-weapon-spawn-133",
    "nom": "Batte en aluminium (motel, 1er étage)",
    "motif": "",
@@ -1398,7 +1379,7 @@
   "avant_rapprochement": 263,
   "apres_271": 236,
   "apres_lot_2": 234,
-  "images_necessaires": 188,
+  "images_necessaires": 185,
   "par_type": {
    "version exacte": 89,
    "véhicule": 30,
@@ -1408,7 +1389,9 @@
    "arme unique": 1
   },
   "apres_lot_3": 231,
-  "apres_lot_4": 226
+  "apres_lot_4": 226,
+  "apres_lot_5": 223,
+  "sms01": "4 repères SMS-01 du fana d'armes : 2 maisons dans les Keys (038, 069), 1 à Ambrosia (090) ; 095 (Watson Bay) n'apparaîtrait que si l'arme des Keys a été manquée — non confirmé par une source, conservé avec sa mention conditionnelle."
  },
  "images_necessaires": [
   {
@@ -1585,14 +1568,6 @@
    "type": "version exacte",
    "reperes": [
     "o-vehicle-spawn-032"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Véhicule : Voiture de course Delaney",
-   "type": "version exacte",
-   "reperes": [
-    "o-standout-vehicle-149"
    ],
    "nb": 1
   },
@@ -2327,14 +2302,6 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Pegassi Interceptor (événement de recrutement de la police)",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-234"
-   ],
-   "nb": 1
-  },
-  {
    "image": "Véhicule : Jet-ski doré (garage)",
    "type": "véhicule",
    "reperes": [
@@ -2771,14 +2738,6 @@
    "type": "à identifier",
    "reperes": [
     "o-weapon-spawn-126"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Arme à identifier : ES9 (Quarter Mile)",
-   "type": "à identifier",
-   "reperes": [
-    "o-weapon-spawn-125"
    ],
    "nb": 1
   },
