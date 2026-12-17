@@ -112,3 +112,9 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Règle : aucune version visuellement différente ne doit afficher la photo du modèle standard (imgNote « pas cette livrée spéciale » = 0). Signaler toute réapparition et tout fichier src/variantes en erreur.
 - Appli #260 sous 140 Mo (138,5 Mo au 17/12) : signaler si l'écart se réduit à moins de 1 Mo.
 - Recherche continue des photos manquantes : rapports/photos-vehicules-17-12/RAPPORT.md (rechercher seulement les nouveautés GTABase/GTA Life, pas de nouvel audit complet).
+
+## Ajouts du 17/12 (matin, #267)
+- Repères véhicules (772) : 367 photos exactes · 269 photo du modèle standard (même véhicule) · 64 « recherche en cours » · 48 sans image · 24 photos guide. Uniques : 292/312 exacts.
+- Fiches (362) : 326 exactes · 33 visuel représentatif · 3 sans photo.
+- Contrôle permanent : `npm test` échoue si une photo n'a pas d'empreinte à jour (`python3 tools/controle_photos.py`), si deux véhicules différents partagent une photo hors `data/photos-partages-valides.json`, si une photo de variante manque ou si un unique est illustré par la photo standard. Signaler toute baisse des chiffres ci-dessus.
+- Appli (#260) : 127,2 Mo (seuil d'alerte 130 Mo).

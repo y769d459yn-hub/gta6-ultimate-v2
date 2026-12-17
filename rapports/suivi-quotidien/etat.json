@@ -305,5 +305,23 @@
   "miniatures_vehicules": 645,
   "fichiers_variantes": 284,
   "appli_mo": 138.5
+ },
+ "photos_vehicules_17_12_v3": {
+  "pr": 267,
+  "merge": "cdf6c6d",
+  "reperes": 772,
+  "exactes": 367,
+  "modele_standard": 269,
+  "recherche_en_cours": 64,
+  "sans_image": 48,
+  "guide": 24,
+  "uniques_exacts": "292/312",
+  "fiches": {
+   "exactes": 326,
+   "representatives": 33,
+   "sans_photo": 3
+  },
+  "appli_mo": 127.2,
+  "controle": "tools/controle_photos.py + verifier.mjs (0 doublon non autorisé)"
  }
 }
