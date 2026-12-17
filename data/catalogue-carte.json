@@ -367,7 +367,8 @@
 "o-vehicle-spawn-073",
 "o-vehicle-spawn-348",
 "o-vehicle-spawn-217",
-"o-vehicle-spawn-268"
+"o-vehicle-spawn-268",
+"o-vehicle-spawn-174"
 ],
 "sea-sparrow": [
 "o-vehicle-spawn-016",
@@ -379,7 +380,8 @@
 "o-vehicle-spawn-081",
 "o-vehicle-spawn-087",
 "o-vehicle-spawn-210",
-"o-vehicle-spawn-239"
+"o-vehicle-spawn-239",
+"o-vehicle-spawn-177"
 ],
 "seashark-sedna": [
 "o-standout-vehicle-109",
@@ -454,7 +456,8 @@
 "o-vehicle-spawn-138",
 "o-vehicle-spawn-356",
 "o-vehicle-spawn-357",
-"o-standout-vehicle-314"
+"o-standout-vehicle-314",
+"o-vehicle-spawn-189"
 ],
 "maibatsu-penumbra-ff": [
 "o-standout-vehicle-086"
@@ -928,7 +931,8 @@
 "o-vehicle-spawn-298"
 ],
 "nagasaki-sfb-1000": [
-"o-vehicle-spawn-334"
+"o-vehicle-spawn-334",
+"o-vehicle-spawn-269"
 ],
 "hauners-brigade": [
 "o-vehicle-spawn-388"
@@ -949,5 +953,14 @@
 ],
 "benefactor-schafter": [
 "o-vehicle-spawn-143"
+],
+"hvy-th42-telehandler": [
+"o-vehicle-spawn-419"
+],
+"hauners-rhino-tank": [
+"o-vehicle-spawn-044"
+],
+"hvy-mixer": [
+"o-vehicle-spawn-187"
 ]
 }

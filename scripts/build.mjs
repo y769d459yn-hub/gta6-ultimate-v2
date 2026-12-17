@@ -2995,7 +2995,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     const sujet = bt.length && s ? 'prix, stats et emplacements' : bt.length ? 'prix et emplacements' : s ? 'stats et emplacements' : 'emplacements et obtention';
     const title = titreSEO(`${a.nom} GTA 6 : ${sujet}`, `${a.nom} GTA 6 : ${bt.length ? 'prix et emplacements' : 'emplacements'}`, `${a.nom} dans GTA 6`);
     const desc = descSEO(`${a.nom} dans GTA 6 :`, [f.classe && f.classe.toLowerCase(), prixTxt && `prix ${prixTxt}`, s && 'statistiques', sol.length && `${sol.length} emplacement${sol.length > 1 ? 's' : ''} gratuit${sol.length > 1 ? 's' : ''}`, vs.length && `${vs.length} variante${vs.length > 1 ? 's' : ''} unique${vs.length > 1 ? 's' : ''}`].filter(Boolean).join(', ') + '.', 'Carte et conditions d’obtention.');
-    emit(pa, layout({ p: pa, title, desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
+    const gfA = (GEL.fiches || {})[a.id] || {}; // gel SEO : titre et description figés quand seul le nombre d'emplacements change
+    emit(pa, layout({ p: pa, title: gfA.title || title, desc: gfA.desc || desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
       schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${a.nom} dans GTA 6`, url: `${site.url}/${pa}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(ph ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/${ph}`, creditText: PHA.credit.replace(/^Photos?\s*:\s*/, '') } } : {}) }] }));
   }
 }
