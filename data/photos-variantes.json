@@ -344,7 +344,10 @@
   "o-vehicle-request-018": "wiki-transgressor-epave-wyman",
   "o-vehicle-spawn-012": "bombora-s23-ccs",
   "o-standout-vehicle-066": "photos/lapwing-stolen-valor.webp",
-  "o-vehicle-spawn-011": "hvy-wastelander"
+  "o-vehicle-spawn-011": "hvy-wastelander",
+  "o-vehicle-spawn-144": "photos/maibatsu-penumbra-shirley.webp",
+  "o-standout-vehicle-089": "pegassi-gold-rush-tempesta",
+  "o-vehicle-spawn-384": "catalogue/bravado-bison-900-95-lifted.webp"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -368,7 +371,6 @@
   "o-standout-vehicle-223"
  ],
  "sans_photo_exacte": {
-  "o-standout-vehicle-089": "Pegassi Tempesta (or)",
   "o-standout-vehicle-092": "Karin Futo '85 (état collection)",
   "o-standout-vehicle-099": "Imponte Phoenix ('77)",
   "o-standout-vehicle-101": "Cheetah (POUNCE plate)",
@@ -401,7 +403,6 @@
   "o-vehicle-spawn-119": "Pfister Comet S2 (orange)",
   "o-vehicle-spawn-140": "Bravado Gauntlet Hellfire (modifiée)",
   "o-vehicle-spawn-141": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
-  "o-vehicle-spawn-144": "Maibatsu Penumbra (de Shirley)",
   "o-vehicle-spawn-146": "Pfister Comet S2 (plaque « SO SALTY »)",
   "o-vehicle-spawn-162": "Annis Elegy '90 (épave)",
   "o-vehicle-spawn-182": "Albany Primo (épave)",
@@ -427,7 +428,6 @@
   "o-vehicle-spawn-369": "Imponte Ruiner '82 (Kolt & Associates)",
   "o-vehicle-spawn-378": "Emperor Sultan (off-road)",
   "o-vehicle-spawn-382": "Dundreary Chino '65 (Cuban flag)",
-  "o-vehicle-spawn-384": "Bravado Bison 900 '95 (lifted)",
   "o-vehicle-spawn-385": "EJ's Sanchez",
   "o-vehicle-spawn-387": "Emperor Sultan (rally build)",
   "o-vehicle-spawn-418": "Emperor Sultan (tout-terrain)",
