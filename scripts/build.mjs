@@ -250,6 +250,15 @@ if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (co
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
 const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
 const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
+// carte « Performances » sous la photo : notes du jeu sur 10, barre de 10 segments remplie au dixième près (aucune valeur estimée)
+const perfCard = (slug) => {
+  const z = STATS_JEU[slug]; if (!z) return '';
+  const L = [['Vitesse', z.vitesse, 'bolt'], ['Accélération', z.acceleration, 'replay'], ['Tenue de route', z.maniabilite, 'sliders'], ['Tout-terrain', z.tout_terrain, 'pin']].filter(([, v]) => typeof v === 'number');
+  if (!L.length) return '';
+  const f = (n) => n.toFixed(1).replace('.', ',');
+  const seg = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
+  return `<section class="perf" aria-labelledby="perf-t"><h2 id="perf-t" class="perf-h">${icon('bolt')}Performances <small>fiche du jeu, sur 10</small></h2><ul class="perf-l">${L.map(([k, v, ic]) => `<li class="perf-r"><span class="perf-k">${icon(ic)}${k}</span><b class="perf-n">${f(v)}<small>/10</small></b><span class="perf-b" role="img" aria-label="${k} : ${f(v)} sur 10">${seg(v)}</span></li>`).join('')}</ul></section>`;
+};
 const CARROSSERIES = fs.existsSync(path.join(ROOT, 'data', 'carrosseries.json')) ? read('carrosseries.json').vehicules || {} : {};
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
@@ -2032,6 +2041,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   <header class="fiche-head fiche-head--veh" data-reveal-group>
     <div class="veh-hero vf-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${!PHOTOS[v.slug] && v.catImg ? `<img class="veh-photo" src="${R}catalogue/${v.catImg}" alt="${esc(v.nom)}"${wh('catalogue/' + v.catImg)} fetchpriority="high" decoding="async">` : vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${lieuT ? `<span class="veh-pin">${icon('pin')}${esc(lieuT)}</span>` : ''}</div>
     ${!PHOTOS[v.slug] && v.catImg ? (v.catCredit ? `<p class="veh-credit">Image : ${v.catCreditUrl ? `<a href="${esc(v.catCreditUrl)}" target="_blank" rel="noopener">${esc(v.catCredit)}</a>` : esc(v.catCredit)}</p>` : '') : vehCredit(v)}
+    ${perfCard(v.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a></div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>${alerteNC(v.slug, p)}
     <p class="vf-resume">${l || principal ? `Emplacement principal signalé à ${esc(reg || (l ? l.nom : ''))}${sur ? '.' : ', encore à vérifier.'}` : `Aucun emplacement fixe connu pour l'instant.`}</p>
@@ -2075,7 +2085,6 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
       ${fx.fabricant ? `<div><dt>${icon('badge')}Marque</dt><dd>${esc(fx.fabricant)}</dd></div>` : ''}
       ${fx.inspiration ? `<div><dt>${icon('layers')}Inspirée de</dt><dd>${esc(fx.inspiration)}</dd></div>` : ''}
       ${fx.transmission || fx.poids || fx.places ? `<div><dt>${icon('sliders')}Fiche technique</dt><dd>${[fx.places ? `${fx.places} places` : '', fx.transmission, fx.poids].filter(Boolean).map(esc).join(' · ')}</dd></div>` : ''}
-      ${statsJeu(v.slug) ? `<div><dt>${icon('bolt')}Fiche du jeu (sur 10)</dt><dd>${statsJeu(v.slug)}</dd></div>` : ''}
       ${fx.aussi ? `<div class="vf-infos-l"><dt>${icon('gamepad')}Ancien GTA</dt><dd>Déjà présente dans ${esc(fx.aussi)}</dd></div>` : ''}
     </dl>
   </section>
@@ -2219,8 +2228,7 @@ for (const x of CATALOGUE.vehicules) {
     x.places && ['user', 'Places', esc(x.places)],
     (x.transmission || x.rapports) && ['sliders', 'Transmission', [x.transmission, x.rapports ? `${x.rapports} rapports` : ''].filter(Boolean).map(esc).join(' · ')],
     x.poids && ['shield', 'Poids', esc(x.poids)],
-    statsJeu(x.slug) && ['bolt', 'Fiche du jeu (sur 10)', statsJeu(x.slug)],
-    x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
+        x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
   ].filter(Boolean);
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head fiche-head--veh" data-reveal-group>
@@ -2230,6 +2238,7 @@ for (const x of CATALOGUE.vehicules) {
       const hd = x.hd && fs.existsSync(path.join(ROOT, 'src', 'catalogue-hd', x.hd)) ? `catalogue-hd/${x.hd}` : `catalogue/${x.img}`;
       return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)}${x.visuel ? ' : visuel représentatif' : ' dans GTA 6'}"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}${x.visuel ? ` · <span class="veh-repr" title="Image d’un modèle très proche : ce n’est pas exactement ce véhicule">Visuel représentatif (${esc(x.visuel)})</span>` : ''}</figcaption>` : ''}</figure>`;
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
+    ${perfCard(x.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>${alerteNC(x.slug, p)}
     ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}

@@ -6,543 +6,632 @@
    "id": "v-maibatsu-penumbra-ff",
    "nom": "Maibatsu '97 Penumbra FF",
    "motif": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-086",
    "nom": "Maibatsu Penumbra FF (hommage à Paul Walker)",
    "motif": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-092",
    "nom": "Karin Futo '85 (état collection)",
    "motif": "Karin Futo '85 (état collection)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-099",
    "nom": "Imponte Phoenix ('77)",
    "motif": "Imponte Phoenix ('77)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Photo imponte-phoenix-77 bleu clair, ne correspond pas (noire, oiseau doré) : pictogramme."
+   "identification": "Photo imponte-phoenix-77 bleu clair, ne correspond pas (noire, oiseau doré) : pictogramme.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-010",
    "nom": "Pfister Neon",
    "motif": "Pfister Neon orange (photo : bleue)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-101",
    "nom": "Cheetah (POUNCE plate)",
    "motif": "Cheetah (POUNCE plate)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Probablement la Piccia Big Cat Furia (Dexerto, 2 m, imprimé léopard) mais notre source dit « Cheetah » : non résolu."
+   "identification": "Probablement la Piccia Big Cat Furia (Dexerto, 2 m, imprimé léopard) mais notre source dit « Cheetah » : non résolu.",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-standout-vehicle-102",
    "nom": "Pegassi Infernus (violette)",
    "motif": "Pegassi Infernus (violette)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-105",
    "nom": "Karin Cheshire Rebel (Barn Find)",
    "motif": "Karin Cheshire Rebel (Barn Find)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-109",
    "nom": "Seashark Sedna (Graffiti)",
    "motif": "Seashark Sedna (Graffiti)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Repère Dexerto le plus proche (8 m) : Seashark Revolutionary Azure (drapeau), incompatible avec « graffiti » : non résolu."
+   "identification": "Repère Dexerto le plus proche (8 m) : Seashark Revolutionary Azure (drapeau), incompatible avec « graffiti » : non résolu.",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-018",
    "nom": "Pegassi Tempesta (kit tout-terrain)",
    "motif": "Pegassi Tempesta (kit tout-terrain)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-116",
    "nom": "Annis Elegy (Drift)",
    "motif": "Annis Elegy (Drift)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-117",
    "nom": "Declasse '86 Rancher (drapeau américain)",
    "motif": "Declasse '86 Rancher (drapeau américain)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Identifié : Declasse Mud Crasher Rancher (Dexerto, repère à 3 m) ; aucune photo exacte."
+   "identification": "Identifié : Declasse Mud Crasher Rancher (Dexerto, repère à 3 m) ; aucune photo exacte.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-120",
    "nom": "Declasse Akane (Stripped)",
    "motif": "Declasse Akane (Stripped)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-118",
    "nom": "'95 Bison 900",
    "motif": "'95 Bison 900",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-119",
    "nom": "Pink Gallivanter Baller II",
    "motif": "Pink Gallivanter Baller II",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Identifié : Gallivanter Pink Sunset Baller (Dexerto, 4 m) ; aucune photo exacte."
+   "identification": "Identifié : Gallivanter Pink Sunset Baller (Dexerto, 4 m) ; aucune photo exacte.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-125",
    "nom": "Invetero Coquette D10 (Graffiti)",
    "motif": "Invetero Coquette D10 (Graffiti)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-126",
    "nom": "BF '77 Bandito (drapeau américain)",
    "motif": "BF '77 Bandito (drapeau américain)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Identifié : BF Beer Buggy Bandito (Dexerto, 3 m) ; aucune photo exacte."
+   "identification": "Identifié : BF Beer Buggy Bandito (Dexerto, 3 m) ; aucune photo exacte.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-127",
    "nom": "Bravado '69 Gauntlet (HWL YEAH)",
    "motif": "Bravado '69 Gauntlet (HWL YEAH)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-131",
    "nom": "Pink Speedboat",
    "motif": "Pink Speedboat",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-134",
    "nom": "Seashark (Leonida Man)",
    "motif": "Seashark (Leonida Man)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-136",
    "nom": "Maibatsu Manchez (rose et bleu)",
    "motif": "Maibatsu Manchez (rose et bleu)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Identifié : Maibatsu Pacific Manchez (Dexerto, 2 m) ; aucune photo exacte."
+   "identification": "Identifié : Maibatsu Pacific Manchez (Dexerto, 2 m) ; aucune photo exacte.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-standout-vehicle-137",
    "nom": "Pegassi Vitello (Orange)",
    "motif": "Pegassi Vitello (Orange)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-032",
    "nom": "Vapid Guardian TX2 (Lowrider)",
    "motif": "Vapid Guardian TX2 (Lowrider)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-040",
    "nom": "Mer-Can Outlaw UTV (violette)",
    "motif": "Mer-Can Outlaw UTV (violette)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-043",
    "nom": "Vapid Golfer Infernale",
    "motif": "Vapid Golfer « Infernale » (livrée non identifiée)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-049",
    "nom": "Karin Contender (blacked out)",
    "motif": "Karin Contender (blacked out)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-089",
    "nom": "Sentinel '85 (personnalisée)",
    "motif": "Sentinel '85 (personnalisée)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-116",
    "nom": "Canis Mesa (skull)",
    "motif": "Canis Mesa (skull)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-096",
    "nom": "Dundreary Chino (1965, Puerto Rican flag)",
    "motif": "Dundreary Chino (1965, Puerto Rican flag)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-119",
    "nom": "Pfister Comet S2 (orange)",
    "motif": "Pfister Comet S2 (orange)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-099",
    "nom": "Obey Animus",
    "motif": "Obey Animus à mandala tie-dye (photo : unie)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-100",
    "nom": "Übermacht Cypher (track livery)",
    "motif": "Übermacht Cypher (track livery)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-132",
    "nom": "Declasse Yosemite ('67, dairy farm)",
    "motif": "Declasse Yosemite '67 aux couleurs d'une laiterie (photo : unie)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-103",
    "nom": "Grotti Itali RSX (black & white)",
    "motif": "Grotti Itali RSX (black & white)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-140",
    "nom": "Bravado Gauntlet Hellfire (modifiée)",
    "motif": "Bravado Gauntlet Hellfire (modifiée)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-141",
    "nom": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
    "motif": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-146",
    "nom": "Pfister Comet S2 (plaque « SO SALTY »)",
    "motif": "Pfister Comet S2 (plaque « SO SALTY »)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-162",
    "nom": "Annis Elegy '90 (épave)",
    "motif": "Annis Elegy '90 (épave)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-182",
    "nom": "Albany Primo (épave)",
    "motif": "Albany Primo (épave)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-185",
    "nom": "Bravado bison 900 (1995) (épave)",
    "motif": "Bravado bison 900 (1995) (épave)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-196",
    "nom": "Dundreary Chino '65",
    "motif": "Dundreary Chino noire et beige cabossée (photo : verte)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-202",
    "nom": "Vapid Caracara 4x4 (sans portières)",
    "motif": "Vapid Caracara 4x4 (sans portières)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-205",
    "nom": "Nagasaki Tao (peinture Kraken)",
    "motif": "Nagasaki Tao (peinture Kraken)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-206",
    "nom": "Pfister Comet '88 (violette, jantes personnalisées)",
    "motif": "Pfister Comet '88 (violette, jantes personnalisées)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-209",
    "nom": "Albany Devanity '59 (lowrider)",
    "motif": "Albany Devanity '59 (lowrider)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-213",
    "nom": "Vapid Shifter (fourgon Café Caballo)",
    "motif": "Vapid Shifter (fourgon Café Caballo)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-221",
    "nom": "Declasse '20 Impaler (rose)",
    "motif": "Declasse '20 Impaler (rose)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-225",
    "nom": "Willard Transient (voiture de gang préparée)",
    "motif": "Willard Transient (voiture de gang préparée)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-227",
    "nom": "Declasse '55 Bobcat 500",
    "motif": "Declasse Bobcat 500 '55 bordeaux (photo : blanche)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-228",
    "nom": "Maibatsu Manchez (trappe du toit)",
    "motif": "Maibatsu Manchez (trappe du toit)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-231",
    "nom": "Albany Manana (voiture de Scarface)",
    "motif": "Albany Manana (voiture de Scarface)",
    "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
-   "identification": "Easter egg « Tony Montana's car & shirt » confirmé par Dexerto (11 m) ; livrée exacte inconnue : pictogramme."
+   "identification": "Easter egg « Tony Montana's car & shirt » confirmé par Dexerto (11 m) ; livrée exacte inconnue : pictogramme.",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-236",
    "nom": "Vapid Reclaimer '70 (à restaurer)",
    "motif": "Vapid Reclaimer '70 (à restaurer)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-253",
    "nom": "Dundreary Chino '65",
    "motif": "Dundreary Chino lowrider noir et or (photo : verte)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-264",
    "nom": "Declasse Akane (covering Princess Robot Bubblegum)",
    "motif": "Declasse Akane (covering Princess Robot Bubblegum)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-265",
    "nom": "Bravado Gauntlet Hellfire (banalisée)",
    "motif": "Bravado Gauntlet Hellfire (banalisée)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-277",
    "nom": "Dundreary Landstalker XL (livrée casino)",
    "motif": "Dundreary Landstalker XL (livrée casino)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-279",
    "nom": "V-STR (livrée de course)",
    "motif": "V-STR (livrée de course)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-289",
    "nom": "Karin Futo '85 (épave)",
    "motif": "Karin Futo '85 (épave)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-294",
    "nom": "Karin Contender",
    "motif": "Karin Contender à livrée unique (photo : unie)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-293",
    "nom": "Declasse Tulip M-100 '78 (plaques BUSSIN)",
    "motif": "Declasse Tulip M-100 '78 (plaques BUSSIN)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-297",
    "nom": "Pegassi Toros",
    "motif": "Pegassi Toros rouge (photo : verte)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-299",
    "nom": "Pegassi Toros",
    "motif": "Pegassi Toros orange (photo : verte)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-303",
    "nom": "Bravado Gauntlet Hellfire",
    "motif": "Gauntlet Hellfire marron clair (photo : grise)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-314",
    "nom": "Vapid Rumpo",
    "motif": "Vapid Rumpo à livrée drapeau américain (photo : unie)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-318",
    "nom": "Albany Emperor '85",
    "motif": "Albany Emperor '85 en épave (photo : en bon état)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-323",
    "nom": "Bravado Gauntlet Hellfire",
    "motif": "Gauntlet Hellfire rouge (photo : grise)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-335",
    "nom": "Declasse Impaler '80 (Felipe's)",
    "motif": "Declasse Impaler '80 (Felipe's)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-340",
    "nom": "Vapid Stanier G2 (stripped)",
    "motif": "Vapid Stanier G2 (stripped)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-351",
    "nom": "Bravado Gauntlet Hellfire",
    "motif": "Gauntlet Hellfire blanche à doubles bandes (photo : grise)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-369",
    "nom": "Imponte Ruiner '82 (Kolt & Associates)",
    "motif": "Imponte Ruiner '82 (Kolt & Associates)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-370",
    "nom": "Crest Kayak",
    "motif": "Kayaks rouge et bleu (photo : violet)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-378",
    "nom": "Emperor Sultan (off-road)",
    "motif": "Emperor Sultan (off-road)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-382",
    "nom": "Dundreary Chino '65 (Cuban flag)",
    "motif": "Dundreary Chino '65 (Cuban flag)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-385",
    "nom": "EJ's Sanchez",
    "motif": "EJ's Sanchez",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-387",
    "nom": "Emperor Sultan (rally build)",
    "motif": "Emperor Sultan (rally build)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-395",
    "nom": "Bravado Youga XL '79",
    "motif": "Bravado Youga XL '79 vert et jaune (photo : bleu)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-397",
    "nom": "Ocelot Jugular",
    "motif": "Ocelot Jugular verte (photo : argent)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-402",
    "nom": "Ocelot Jugular",
    "motif": "Ocelot Jugular bleue (photo : argent)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-404",
    "nom": "Ocelot Jugular",
    "motif": "Ocelot Jugular noire (photo : argent)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-405",
    "nom": "Bravado Gauntlet Custom '69",
    "motif": "Bravado Gauntlet Custom '69 noire (photo : bleu-violet)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-406",
    "nom": "Canis '82 Crawler",
    "motif": "Canis Crawler '82 rouge et jaune (photo : bleue)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-411",
    "nom": "Declasse Bobcat XL '84",
    "motif": "Declasse Bobcat XL '84 à livrée spéciale (photo : unie)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-412",
    "nom": "Pegassi Toros",
    "motif": "Pegassi Toros grise (photo : verte)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-418",
    "nom": "Emperor Sultan (tout-terrain)",
    "motif": "Emperor Sultan (tout-terrain)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-391",
    "nom": "Ocelot Jugular",
    "motif": "Ocelot Jugular violet foncé (photo : anthracite)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-408",
    "nom": "Vapid Montagne",
    "motif": "Vapid Montagne pick-up rose (photo : SUV gris-violet)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-409",
    "nom": "Pfister Comet S2",
    "motif": "Pfister Comet S2 cabriolet vert (photo : coupé blanc)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-413",
    "nom": "Ocelot Jugular",
    "motif": "Ocelot Jugular argent (photo : anthracite)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "w-bravado-bison-900-95-1",
    "nom": "Bison 900 noir (baignoire et autocollants MyWays)",
    "motif": "Bison 900 noir (baignoire et autocollants MyWays)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "classement": "modele_identifie_sans_photo_exacte"
   }
  ],
  "vehicules_sans_image": [
@@ -551,233 +640,267 @@
    "nom": "Voiture de sport Pfister",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Pfister non précisé (Astron, Comet, Growler, Neon… au catalogue)"
+   "identification": "Pfister non précisé (Astron, Comet, Growler, Neon… au catalogue)",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-006",
    "nom": "Hélicoptère",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "hélicoptère non précisé"
+   "identification": "hélicoptère non précisé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-015",
    "nom": "Buzzard (hélicoptère)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "deux Buzzard au catalogue (attaque, police) : version non précisée"
+   "identification": "deux Buzzard au catalogue (attaque, police) : version non précisée",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-028",
    "nom": "Voiture en kit (projet)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "À 5 m de la Seaspray Emerus (garage) ; « voiture en kit » non décrite par Dexerto : aucune association."
+   "identification": "À 5 m de la Seaspray Emerus (garage) ; « voiture en kit » non décrite par Dexerto : aucune association.",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-031",
    "nom": "Hélicoptère militaire",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "hélicoptère militaire absent du catalogue"
+   "identification": "hélicoptère militaire absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-037",
    "nom": "Hélicoptère des garde-côtes",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "hélicoptère des garde-côtes absent du catalogue"
+   "identification": "hélicoptère des garde-côtes absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-042",
    "nom": "Camion (garage)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "camion non précisé"
+   "identification": "camion non précisé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-047",
    "nom": "National Park Rangers Maverick",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Maverick à livrée des gardes forestiers : livrée absente des photos publiées"
+   "identification": "Maverick à livrée des gardes forestiers : livrée absente des photos publiées",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-051",
    "nom": "Hélicoptère amphibie",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Sea Sparrow possible (flotteurs) mais non confirmé"
+   "identification": "Sea Sparrow possible (flotteurs) mais non confirmé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-058",
    "nom": "Hélicoptère militaire",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "hélicoptère militaire absent du catalogue"
+   "identification": "hélicoptère militaire absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-061",
    "nom": "Lowrider (garage)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "lowrider non précisé"
+   "identification": "lowrider non précisé",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-080",
    "nom": "Tags des plaques d'égout : voiture en récompense",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "À 16 m de la Thrax d'Andrew Node (Dexerto) ; lien avec les tags d'égout non prouvé : non résolu."
+   "identification": "À 16 m de la Thrax d'Andrew Node (Dexerto) ; lien avec les tags d'égout non prouvé : non résolu.",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-083",
    "nom": "Les tigres du garage",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "quatre voitures de sport non précisées"
+   "identification": "quatre voitures de sport non précisées",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-088",
    "nom": "Hélicoptère des garde-côtes",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "hélicoptère des garde-côtes absent du catalogue"
+   "identification": "hélicoptère des garde-côtes absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-108",
    "nom": "Hydravions et hélicoptères (île)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "plusieurs hydravions et hélicoptères"
+   "identification": "plusieurs hydravions et hélicoptères",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-request-019",
    "nom": "Mamba GT Shell (demande de Wyman)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "« Mamba GT shell » : carrosserie à restaurer, distincte de la photo de la Mamba GT"
+   "identification": "« Mamba GT shell » : carrosserie à restaurer, distincte de la photo de la Mamba GT",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-115",
    "nom": "Cargo (pilotable)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "cargo absent du catalogue"
+   "identification": "cargo absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-122",
    "nom": "Jet-ski (caravane)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Seashark non précisé"
+   "identification": "Seashark non précisé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-134",
    "nom": "Bus de location (église)",
    "motif": "",
    "cause": "rejeté au contrôle visuel : photo publiée : livrée Key Lento Community Transportation, livrée du repère inconnue",
-   "identification": "Rental Bus : livrée du repère inconnue (photo Key Lento)"
+   "identification": "Rental Bus : livrée du repère inconnue (photo Key Lento)",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-183",
    "nom": "Semi-remorque",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "semi-remorque non précisé"
+   "identification": "semi-remorque non précisé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-184",
    "nom": "Camion nacelle",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "nacelle : Jobuilt MB2-10 ou Brute Utility Truck, non tranché"
+   "identification": "nacelle : Jobuilt MB2-10 ou Brute Utility Truck, non tranché",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-186",
    "nom": "Pelleteuse HVY B3000",
    "motif": "",
    "cause": "rejeté au contrôle visuel : marque différente (repère HVY, photo Dinka B3000)",
-   "identification": "marque différente (HVY / Dinka B3000)"
+   "identification": "marque différente (HVY / Dinka B3000)",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-vehicle-spawn-190",
    "nom": "Camion à grappin",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "camion à grappin absent du catalogue"
+   "identification": "camion à grappin absent du catalogue",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-195",
    "nom": "Bravado Gauntlet (à vendre)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "À 6 m de la DriveShaft Gauntlet (Sid Thompson, Grayson, Dexerto) ; prix de 3 300 $ non confirmé : aucune association."
+   "identification": "À 6 m de la DriveShaft Gauntlet (Sid Thompson, Grayson, Dexerto) ; prix de 3 300 $ non confirmé : aucune association.",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-207",
    "nom": "Vélo rare",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "vélo non précisé"
+   "identification": "vélo non précisé",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-220",
    "nom": "Petit avion (hangar)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "petit avion non précisé"
+   "identification": "petit avion non précisé",
+   "classement": "repere_generique"
   },
   {
    "id": "o-vehicle-spawn-235",
    "nom": "Jet-ski doré (garage)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Existence confirmée (garage du Gilded Dubsta, Starfish Island, deux jet-skis dorés) ; modèle exact et photo introuvables (Dexerto 17/12)."
+   "identification": "Existence confirmée (garage du Gilded Dubsta, Starfish Island, deux jet-skis dorés) ; modèle exact et photo introuvables (Dexerto 17/12).",
+   "classement": "modele_inconnu"
   },
   {
    "id": "o-vehicle-spawn-241",
    "nom": "Taxis (Stanier G2 et Karin Vivanite)",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "deux taxis (Stanier G2, Vivanite)"
+   "identification": "deux taxis (Stanier G2, Vivanite)",
+   "classement": "repere_generique"
   },
   {
    "id": "o-car-dealership-001",
    "nom": "Status Auto Imports",
    "motif": "",
-   "cause": "lieu (concession) : aucune photo publiée"
+   "cause": "lieu (concession) : aucune photo publiée",
+   "classement": "concession"
   },
   {
    "id": "o-car-dealership-002",
    "nom": "Übermacht Showroom",
    "motif": "",
-   "cause": "lieu (concession) : aucune photo publiée"
+   "cause": "lieu (concession) : aucune photo publiée",
+   "classement": "concession"
   },
   {
    "id": "o-vehicle-spawn-326",
    "nom": "Bravado Bison 1800 de police",
    "motif": "",
    "cause": "rejeté au contrôle visuel : photo publiée : livrée Kelly County, repère : shérif du comté de Mariana",
-   "identification": "livrée Mariana County absente (photo publiée : Kelly County)"
+   "identification": "livrée Mariana County absente (photo publiée : Kelly County)",
+   "classement": "modele_identifie_sans_photo_exacte"
   },
   {
    "id": "o-car-dealership-003",
    "nom": "Marlin Motors",
    "motif": "",
-   "cause": "lieu (concession) : aucune photo publiée"
+   "cause": "lieu (concession) : aucune photo publiée",
+   "classement": "concession"
   },
   {
    "id": "o-car-dealership-004",
    "nom": "Sunrise Premium Autos",
    "motif": "",
-   "cause": "lieu (concession) : aucune photo publiée"
+   "cause": "lieu (concession) : aucune photo publiée",
+   "classement": "concession"
   },
   {
    "id": "o-car-dealership-005",
    "nom": "Vapid Dealership (Southside)",
    "motif": "",
-   "cause": "lieu (concession) : aucune photo publiée"
+   "cause": "lieu (concession) : aucune photo publiée",
+   "classement": "concession"
   }
  ],
  "armes_sans_image": [
@@ -785,595 +908,694 @@
    "id": "ammu-phil",
    "nom": "Phil's Ammu-Nation",
    "motif": "",
-   "cause": "lieu ou service (service) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (service) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "pawn-gun",
    "nom": "Pawn & Gun",
    "motif": "",
-   "cause": "lieu ou service (service) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (service) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-003",
    "nom": "Vice City Gun & Pawn",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-004",
    "nom": "Iron & Oak",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-005",
    "nom": "Barrage Gun Supply",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-006",
    "nom": "Chuck’s Tackle & Shot",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-007",
    "nom": "Guns Aplenty!",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-008",
    "nom": "Richardson Hunting Supplies",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-009",
    "nom": "Woodhatch",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-010",
    "nom": "Big Shots",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-011",
    "nom": "Hamlet Traders",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-012",
    "nom": "Tequesta Guns & Ammo",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-013",
    "nom": "Vice City Firearms",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-014",
    "nom": "Martez Empenos",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-015",
    "nom": "Jackson Firearms",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-016",
    "nom": "Pawn & Gun · Crosstown",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-017",
    "nom": "Quickscope",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-018",
    "nom": "Black Eagle",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-019",
    "nom": "Prêteur sur gages Zenon’s",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-021",
    "nom": "Prestige Firearms",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-022",
    "nom": "Tactical Outlet Guns",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-023",
    "nom": "Gellhorn Outfitters",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-024",
    "nom": "Biff’s Gun Supply",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-ammu-nation-025",
    "nom": "Rusty Willis Jr. Hunting Supplies",
    "motif": "",
-   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Armurerie) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-weapon-spawn-001",
    "nom": "Fusil de précision",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-shooting-range-001",
    "nom": "Stand de tir : Rodgers Ranch Alien",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-002",
    "nom": "Stand de tir : Rodgers Ranch Market",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-003",
    "nom": "Stand de tir : Rodgers Ranch Cops & Robbers",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-004",
    "nom": "Stand de tir : Rodgers Ranch & Shooting",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-005",
    "nom": "Stand de tir : Rodgers Ranch Zombie",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-006",
    "nom": "Stand de tir : Rodgers Ranch Hunting",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-007",
    "nom": "Stand de tir : Rodgers Ranch Saloon",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-008",
    "nom": "Stand de tir : Griffin Villa",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-009",
    "nom": "Stand de tir : Griffin Compound",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-010",
    "nom": "Stand de tir : Griffin Maze",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-011",
    "nom": "Stand de tir : Griffin Loop",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-012",
    "nom": "Stand de tir : Griffin Hook",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-013",
    "nom": "Stand de tir : Griffin 3-Point",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-014",
    "nom": "Stand de tir : Griffin Shooting",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-shooting-range-015",
    "nom": "Stand de tir : Griffin Free Fire",
    "motif": "",
-   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Stand de tir) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-weapon-spawn-015",
    "nom": "Fusil à pompe",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-029",
    "nom": "Lance-grenades",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-034",
    "nom": "556 Shortcut",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-044",
    "nom": "AT-T",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-068",
    "nom": "Pistolet lance-fusées",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour flasher"
+   "cause": "absence réelle : aucune photo publiée pour flasher",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-082",
    "nom": "Pistolet lance-fusées",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour flasher"
+   "cause": "absence réelle : aucune photo publiée pour flasher",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-unique-weapon-017",
    "nom": "Deever Tech GLR40",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée de cette version unique (glr40)"
+   "cause": "absence réelle : aucune photo publiée de cette version unique (glr40)",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-089",
    "nom": "Armes dans deux voitures garées",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-090",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-093",
    "nom": "Fusil de précision et couperet (atelier du boucher)",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour cleaver"
+   "cause": "absence réelle : aucune photo publiée pour cleaver",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-094",
    "nom": "Lance-grenades et gilet pare-balles",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-098",
    "nom": "Planque d'armes",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-099",
    "nom": "Pelles (mur du hangar)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-102",
    "nom": "Sniper Rifle (hunter stand)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-107",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-109",
    "nom": "Golf Clubs (mini golf)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-110",
    "nom": "Clé à cliquet",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-112",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-123",
    "nom": "2 caisses (Focus)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-126",
    "nom": "Small Hunting Rifle (toit)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-133",
    "nom": "Batte en aluminium (motel, 1er étage)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-135",
    "nom": "Batte de baseball Smasher",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-138",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-144",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-147",
    "nom": "Clé à molette (boîte à outils de la caravane)",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-148",
    "nom": "Bêche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour spade"
+   "cause": "absence réelle : aucune photo publiée pour spade",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-149",
    "nom": "Carburant",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-152",
    "nom": "Bêche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour spade"
+   "cause": "absence réelle : aucune photo publiée pour spade",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-153",
    "nom": "Bêche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour spade"
+   "cause": "absence réelle : aucune photo publiée pour spade",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-155",
    "nom": "Pelle et bêche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour spade"
+   "cause": "absence réelle : aucune photo publiée pour spade",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-157",
    "nom": "Pelle coupée",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-158",
    "nom": "Bidon d'essence",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-159",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-162",
    "nom": "Bidon d'essence",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-163",
    "nom": "Pelle",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour shovel"
+   "cause": "absence réelle : aucune photo publiée pour shovel",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-172",
    "nom": "Couperet",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour cleaver"
+   "cause": "absence réelle : aucune photo publiée pour cleaver",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-173",
    "nom": "Batte en aluminium Smasher",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-174",
    "nom": "Masse",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour sledgehammer"
+   "cause": "absence réelle : aucune photo publiée pour sledgehammer",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-175",
    "nom": "Clé, pelle et essence (grange)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-178",
    "nom": "Revolver Scorpio (panneau publicitaire)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-armor-spawn-001",
    "nom": "Gilet pare-balles",
    "motif": "",
-   "cause": "lieu ou service (Gilet pare-balles) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Gilet pare-balles) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-weapon-spawn-190",
    "nom": "Jerrican",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-193",
    "nom": "Pied-de-biche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour crowbar"
+   "cause": "absence réelle : aucune photo publiée pour crowbar",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-196",
    "nom": "Jerrican",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-armor-spawn-002",
    "nom": "Gilet pare-balles (lit de Dexter)",
    "motif": "",
-   "cause": "lieu ou service (Gilet pare-balles) : aucune photo de lieu publiée"
+   "cause": "lieu ou service (Gilet pare-balles) : aucune photo de lieu publiée",
+   "classement": "lieu_ou_service"
   },
   {
    "id": "o-weapon-spawn-200",
    "nom": "Jerrican",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-202",
    "nom": "Pelle",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour shovel"
+   "cause": "absence réelle : aucune photo publiée pour shovel",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-211",
    "nom": "Bêche",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour spade"
+   "cause": "absence réelle : aucune photo publiée pour spade",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-218",
    "nom": "Fusil à pompe et fusil de précision (Mer-Can Blast)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-221",
    "nom": "Couteau à légumes",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour vegetable-knife"
+   "cause": "absence réelle : aucune photo publiée pour vegetable-knife",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-222",
    "nom": "Tuyau",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour pipe"
+   "cause": "absence réelle : aucune photo publiée pour pipe",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-223",
    "nom": "Whee Disc",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wheee-disc"
+   "cause": "absence réelle : aucune photo publiée pour wheee-disc",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-224",
    "nom": "Couperet",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour cleaver"
+   "cause": "absence réelle : aucune photo publiée pour cleaver",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-225",
    "nom": "Couperet",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour cleaver"
+   "cause": "absence réelle : aucune photo publiée pour cleaver",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-238",
    "nom": "Jerrican",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour jerry-can"
+   "cause": "absence réelle : aucune photo publiée pour jerry-can",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-246",
    "nom": "Cache d'armes (armurerie)",
    "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
+   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)",
+   "classement": "arme_non_identifiee"
   },
   {
    "id": "o-weapon-spawn-249",
    "nom": "Clé à molette",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour wrench"
+   "cause": "absence réelle : aucune photo publiée pour wrench",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-251",
    "nom": "Raquette de tennis",
    "motif": "",
-   "cause": "absence réelle : aucune photo publiée pour tennis-racket"
+   "cause": "absence réelle : aucune photo publiée pour tennis-racket",
+   "classement": "arme_generique_sans_photo"
   },
   {
    "id": "o-weapon-spawn-004",
    "nom": "La maison du fou d'armes",
    "motif": "",
-   "cause": "lieu sans arme nommée : la photo du SMS-01 ne correspond pas à un repère de maison (association retirée le 17/12)"
+   "cause": "lieu sans arme nommée : la photo du SMS-01 ne correspond pas à un repère de maison (association retirée le 17/12)",
+   "classement": "lieu_ou_service"
   }
  ],
  "bilan": {
@@ -1393,7 +1615,23 @@
   "apres_lot_4": 226,
   "apres_lot_5": 223,
   "sms01": "4 repères SMS-01 du fana d'armes : 2 maisons dans les Keys (038, 069), 1 à Ambrosia (090) ; 095 (Watson Bay) n'apparaîtrait que si l'arme des Keys a été manquée — non confirmé par une source, conservé avec sa mention conditionnelle. GameTrek (17/12) ne décrit qu'une maison (sud de Key Lento) ; LibertyCity et GTABoss reprennent les données Open GTA 6 Map (non indépendants) : 095 non résolu.",
-  "apres_lot_6": 222
+  "apres_lot_6": 222,
+  "cloture_17_12": {
+   "statut": "chantier d’identification clos temporairement le 17/12/2026",
+   "vehicules": {
+    "modele_identifie_sans_photo_exacte": 92,
+    "modele_inconnu": 10,
+    "repere_generique": 16,
+    "concession": 5
+   },
+   "armes": {
+    "lieu_ou_service": 42,
+    "arme_non_identifiee": 22,
+    "arme_generique_sans_photo": 35
+   },
+   "total": 222,
+   "note": "Les 4 véhicules identifiés au lot 6 (117, 119, 126, 136) sont comptés dans « modèle identifié sans photo exacte » et gardent leur pictogramme. Voir rapports/carte/cloture-identification-17-12.md."
+  }
  },
  "images_necessaires": [
   {
