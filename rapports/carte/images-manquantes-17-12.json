@@ -1,0 +1,1331 @@
+{
+ "date": "2026-12-17",
+ "base": "production d36a9b9 (#270)",
+ "regle": "À traiter uniquement après réponse de Take-Two ; aucune nouvelle capture avant autorisation ; jamais d'image trompeuse (icône sinon).",
+ "vehicules_recherche_en_cours": [
+  {
+   "id": "v-maibatsu-penumbra-ff",
+   "nom": "Maibatsu '97 Penumbra FF",
+   "motif": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)"
+  },
+  {
+   "id": "o-standout-vehicle-086",
+   "nom": "Maibatsu Penumbra FF (hommage à Paul Walker)",
+   "motif": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)"
+  },
+  {
+   "id": "o-standout-vehicle-089",
+   "nom": "Pegassi Tempesta (or)",
+   "motif": "Pegassi Tempesta (or)"
+  },
+  {
+   "id": "o-standout-vehicle-092",
+   "nom": "Karin Futo '85 (état collection)",
+   "motif": "Karin Futo '85 (état collection)"
+  },
+  {
+   "id": "o-standout-vehicle-099",
+   "nom": "Imponte Phoenix ('77)",
+   "motif": "Imponte Phoenix ('77)"
+  },
+  {
+   "id": "o-vehicle-spawn-010",
+   "nom": "Pfister Neon",
+   "motif": "Pfister Neon orange (photo : bleue)"
+  },
+  {
+   "id": "o-standout-vehicle-101",
+   "nom": "Cheetah (POUNCE plate)",
+   "motif": "Cheetah (POUNCE plate)"
+  },
+  {
+   "id": "o-standout-vehicle-102",
+   "nom": "Pegassi Infernus (violette)",
+   "motif": "Pegassi Infernus (violette)"
+  },
+  {
+   "id": "o-standout-vehicle-105",
+   "nom": "Karin Cheshire Rebel (Barn Find)",
+   "motif": "Karin Cheshire Rebel (Barn Find)"
+  },
+  {
+   "id": "o-standout-vehicle-109",
+   "nom": "Seashark Sedna (Graffiti)",
+   "motif": "Seashark Sedna (Graffiti)"
+  },
+  {
+   "id": "o-vehicle-spawn-018",
+   "nom": "Pegassi Tempesta (kit tout-terrain)",
+   "motif": "Pegassi Tempesta (kit tout-terrain)"
+  },
+  {
+   "id": "o-vehicle-spawn-019",
+   "nom": "Akane (peinture personnalisée)",
+   "motif": "Akane (peinture personnalisée)"
+  },
+  {
+   "id": "o-standout-vehicle-116",
+   "nom": "Annis Elegy (Drift)",
+   "motif": "Annis Elegy (Drift)"
+  },
+  {
+   "id": "o-standout-vehicle-117",
+   "nom": "Declasse '86 Rancher (drapeau américain)",
+   "motif": "Declasse '86 Rancher (drapeau américain)"
+  },
+  {
+   "id": "o-standout-vehicle-120",
+   "nom": "Declasse Akane (Stripped)",
+   "motif": "Declasse Akane (Stripped)"
+  },
+  {
+   "id": "o-standout-vehicle-118",
+   "nom": "'95 Bison 900",
+   "motif": "'95 Bison 900"
+  },
+  {
+   "id": "o-standout-vehicle-119",
+   "nom": "Pink Gallivanter Baller II",
+   "motif": "Pink Gallivanter Baller II"
+  },
+  {
+   "id": "o-standout-vehicle-125",
+   "nom": "Invetero Coquette D10 (Graffiti)",
+   "motif": "Invetero Coquette D10 (Graffiti)"
+  },
+  {
+   "id": "o-standout-vehicle-126",
+   "nom": "BF '77 Bandito (drapeau américain)",
+   "motif": "BF '77 Bandito (drapeau américain)"
+  },
+  {
+   "id": "o-standout-vehicle-127",
+   "nom": "Bravado '69 Gauntlet (HWL YEAH)",
+   "motif": "Bravado '69 Gauntlet (HWL YEAH)"
+  },
+  {
+   "id": "o-standout-vehicle-131",
+   "nom": "Pink Speedboat",
+   "motif": "Pink Speedboat"
+  },
+  {
+   "id": "o-standout-vehicle-134",
+   "nom": "Seashark (Leonida Man)",
+   "motif": "Seashark (Leonida Man)"
+  },
+  {
+   "id": "o-standout-vehicle-136",
+   "nom": "Maibatsu Manchez (rose et bleu)",
+   "motif": "Maibatsu Manchez (rose et bleu)"
+  },
+  {
+   "id": "o-standout-vehicle-137",
+   "nom": "Pegassi Vitello (Orange)",
+   "motif": "Pegassi Vitello (Orange)"
+  },
+  {
+   "id": "o-vehicle-spawn-032",
+   "nom": "Vapid Guardian TX2 (Lowrider)",
+   "motif": "Vapid Guardian TX2 (Lowrider)"
+  },
+  {
+   "id": "o-standout-vehicle-149",
+   "nom": "Voiture de course Delaney",
+   "motif": "Voiture de course Delaney"
+  },
+  {
+   "id": "o-vehicle-spawn-040",
+   "nom": "Mer-Can Outlaw UTV (violette)",
+   "motif": "Mer-Can Outlaw UTV (violette)"
+  },
+  {
+   "id": "o-vehicle-spawn-043",
+   "nom": "Vapid Golfer Infernale",
+   "motif": "Vapid Golfer « Infernale » (livrée non identifiée)"
+  },
+  {
+   "id": "o-vehicle-spawn-049",
+   "nom": "Karin Contender (blacked out)",
+   "motif": "Karin Contender (blacked out)"
+  },
+  {
+   "id": "o-vehicle-spawn-089",
+   "nom": "Sentinel '85 (personnalisée)",
+   "motif": "Sentinel '85 (personnalisée)"
+  },
+  {
+   "id": "o-vehicle-spawn-116",
+   "nom": "Canis Mesa (skull)",
+   "motif": "Canis Mesa (skull)"
+  },
+  {
+   "id": "o-vehicle-spawn-096",
+   "nom": "Dundreary Chino (1965, Puerto Rican flag)",
+   "motif": "Dundreary Chino (1965, Puerto Rican flag)"
+  },
+  {
+   "id": "o-vehicle-spawn-119",
+   "nom": "Pfister Comet S2 (orange)",
+   "motif": "Pfister Comet S2 (orange)"
+  },
+  {
+   "id": "o-vehicle-spawn-099",
+   "nom": "Obey Animus",
+   "motif": "Obey Animus à mandala tie-dye (photo : unie)"
+  },
+  {
+   "id": "o-vehicle-spawn-100",
+   "nom": "Übermacht Cypher (track livery)",
+   "motif": "Übermacht Cypher (track livery)"
+  },
+  {
+   "id": "o-vehicle-spawn-132",
+   "nom": "Declasse Yosemite ('67, dairy farm)",
+   "motif": "Declasse Yosemite '67 aux couleurs d'une laiterie (photo : unie)"
+  },
+  {
+   "id": "o-vehicle-spawn-103",
+   "nom": "Grotti Itali RSX (black & white)",
+   "motif": "Grotti Itali RSX (black & white)"
+  },
+  {
+   "id": "o-vehicle-spawn-140",
+   "nom": "Bravado Gauntlet Hellfire (modifiée)",
+   "motif": "Bravado Gauntlet Hellfire (modifiée)"
+  },
+  {
+   "id": "o-vehicle-spawn-141",
+   "nom": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
+   "motif": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)"
+  },
+  {
+   "id": "o-vehicle-spawn-144",
+   "nom": "Maibatsu Penumbra (de Shirley)",
+   "motif": "Maibatsu Penumbra (de Shirley)"
+  },
+  {
+   "id": "o-vehicle-spawn-146",
+   "nom": "Pfister Comet S2 (plaque « SO SALTY »)",
+   "motif": "Pfister Comet S2 (plaque « SO SALTY »)"
+  },
+  {
+   "id": "o-vehicle-spawn-162",
+   "nom": "Annis Elegy '90 (épave)",
+   "motif": "Annis Elegy '90 (épave)"
+  },
+  {
+   "id": "o-vehicle-spawn-182",
+   "nom": "Albany Primo (épave)",
+   "motif": "Albany Primo (épave)"
+  },
+  {
+   "id": "o-vehicle-spawn-185",
+   "nom": "Bravado bison 900 (1995) (épave)",
+   "motif": "Bravado bison 900 (1995) (épave)"
+  },
+  {
+   "id": "o-vehicle-spawn-196",
+   "nom": "Dundreary Chino '65",
+   "motif": "Dundreary Chino noire et beige cabossée (photo : verte)"
+  },
+  {
+   "id": "o-vehicle-spawn-202",
+   "nom": "Vapid Caracara 4x4 (sans portières)",
+   "motif": "Vapid Caracara 4x4 (sans portières)"
+  },
+  {
+   "id": "o-vehicle-spawn-205",
+   "nom": "Nagasaki Tao (peinture Kraken)",
+   "motif": "Nagasaki Tao (peinture Kraken)"
+  },
+  {
+   "id": "o-vehicle-spawn-206",
+   "nom": "Pfister Comet '88 (violette, jantes personnalisées)",
+   "motif": "Pfister Comet '88 (violette, jantes personnalisées)"
+  },
+  {
+   "id": "o-vehicle-spawn-209",
+   "nom": "Albany Devanity '59 (lowrider)",
+   "motif": "Albany Devanity '59 (lowrider)"
+  },
+  {
+   "id": "o-vehicle-spawn-213",
+   "nom": "Vapid Shifter (fourgon Café Caballo)",
+   "motif": "Vapid Shifter (fourgon Café Caballo)"
+  },
+  {
+   "id": "o-vehicle-spawn-221",
+   "nom": "Declasse '20 Impaler (rose)",
+   "motif": "Declasse '20 Impaler (rose)"
+  },
+  {
+   "id": "o-vehicle-spawn-225",
+   "nom": "Willard Transient (voiture de gang préparée)",
+   "motif": "Willard Transient (voiture de gang préparée)"
+  },
+  {
+   "id": "o-vehicle-spawn-227",
+   "nom": "Declasse '55 Bobcat 500",
+   "motif": "Declasse Bobcat 500 '55 bordeaux (photo : blanche)"
+  },
+  {
+   "id": "o-vehicle-spawn-228",
+   "nom": "Maibatsu Manchez (trappe du toit)",
+   "motif": "Maibatsu Manchez (trappe du toit)"
+  },
+  {
+   "id": "o-vehicle-spawn-231",
+   "nom": "Albany Manana (voiture de Scarface)",
+   "motif": "Albany Manana (voiture de Scarface)"
+  },
+  {
+   "id": "o-vehicle-spawn-236",
+   "nom": "Vapid Reclaimer '70 (à restaurer)",
+   "motif": "Vapid Reclaimer '70 (à restaurer)"
+  },
+  {
+   "id": "o-vehicle-spawn-253",
+   "nom": "Dundreary Chino '65",
+   "motif": "Dundreary Chino lowrider noir et or (photo : verte)"
+  },
+  {
+   "id": "o-vehicle-spawn-264",
+   "nom": "Declasse Akane (covering Princess Robot Bubblegum)",
+   "motif": "Declasse Akane (covering Princess Robot Bubblegum)"
+  },
+  {
+   "id": "o-vehicle-spawn-265",
+   "nom": "Bravado Gauntlet Hellfire (banalisée)",
+   "motif": "Bravado Gauntlet Hellfire (banalisée)"
+  },
+  {
+   "id": "o-vehicle-spawn-277",
+   "nom": "Dundreary Landstalker XL (livrée casino)",
+   "motif": "Dundreary Landstalker XL (livrée casino)"
+  },
+  {
+   "id": "o-vehicle-spawn-279",
+   "nom": "V-STR (livrée de course)",
+   "motif": "V-STR (livrée de course)"
+  },
+  {
+   "id": "o-vehicle-spawn-289",
+   "nom": "Karin Futo '85 (épave)",
+   "motif": "Karin Futo '85 (épave)"
+  },
+  {
+   "id": "o-vehicle-spawn-294",
+   "nom": "Karin Contender",
+   "motif": "Karin Contender à livrée unique (photo : unie)"
+  },
+  {
+   "id": "o-vehicle-spawn-293",
+   "nom": "Declasse Tulip M-100 '78 (plaques BUSSIN)",
+   "motif": "Declasse Tulip M-100 '78 (plaques BUSSIN)"
+  },
+  {
+   "id": "o-vehicle-spawn-297",
+   "nom": "Pegassi Toros",
+   "motif": "Pegassi Toros rouge (photo : verte)"
+  },
+  {
+   "id": "o-vehicle-spawn-299",
+   "nom": "Pegassi Toros",
+   "motif": "Pegassi Toros orange (photo : verte)"
+  },
+  {
+   "id": "o-vehicle-spawn-303",
+   "nom": "Bravado Gauntlet Hellfire",
+   "motif": "Gauntlet Hellfire marron clair (photo : grise)"
+  },
+  {
+   "id": "o-vehicle-spawn-314",
+   "nom": "Vapid Rumpo",
+   "motif": "Vapid Rumpo à livrée drapeau américain (photo : unie)"
+  },
+  {
+   "id": "o-vehicle-spawn-318",
+   "nom": "Albany Emperor '85",
+   "motif": "Albany Emperor '85 en épave (photo : en bon état)"
+  },
+  {
+   "id": "o-vehicle-spawn-323",
+   "nom": "Bravado Gauntlet Hellfire",
+   "motif": "Gauntlet Hellfire rouge (photo : grise)"
+  },
+  {
+   "id": "o-vehicle-spawn-335",
+   "nom": "Declasse Impaler '80 (Felipe's)",
+   "motif": "Declasse Impaler '80 (Felipe's)"
+  },
+  {
+   "id": "o-vehicle-spawn-340",
+   "nom": "Vapid Stanier G2 (stripped)",
+   "motif": "Vapid Stanier G2 (stripped)"
+  },
+  {
+   "id": "o-vehicle-spawn-351",
+   "nom": "Bravado Gauntlet Hellfire",
+   "motif": "Gauntlet Hellfire blanche à doubles bandes (photo : grise)"
+  },
+  {
+   "id": "o-vehicle-spawn-369",
+   "nom": "Imponte Ruiner '82 (Kolt & Associates)",
+   "motif": "Imponte Ruiner '82 (Kolt & Associates)"
+  },
+  {
+   "id": "o-vehicle-spawn-370",
+   "nom": "Crest Kayak",
+   "motif": "Kayaks rouge et bleu (photo : violet)"
+  },
+  {
+   "id": "o-vehicle-spawn-378",
+   "nom": "Emperor Sultan (off-road)",
+   "motif": "Emperor Sultan (off-road)"
+  },
+  {
+   "id": "o-vehicle-spawn-382",
+   "nom": "Dundreary Chino '65 (Cuban flag)",
+   "motif": "Dundreary Chino '65 (Cuban flag)"
+  },
+  {
+   "id": "o-vehicle-spawn-384",
+   "nom": "Bravado Bison 900 '95 (lifted)",
+   "motif": "Bravado Bison 900 '95 (lifted)"
+  },
+  {
+   "id": "o-vehicle-spawn-385",
+   "nom": "EJ's Sanchez",
+   "motif": "EJ's Sanchez"
+  },
+  {
+   "id": "o-vehicle-spawn-387",
+   "nom": "Emperor Sultan (rally build)",
+   "motif": "Emperor Sultan (rally build)"
+  },
+  {
+   "id": "o-vehicle-spawn-395",
+   "nom": "Bravado Youga XL '79",
+   "motif": "Bravado Youga XL '79 vert et jaune (photo : bleu)"
+  },
+  {
+   "id": "o-vehicle-spawn-397",
+   "nom": "Ocelot Jugular",
+   "motif": "Ocelot Jugular verte (photo : argent)"
+  },
+  {
+   "id": "o-vehicle-spawn-402",
+   "nom": "Ocelot Jugular",
+   "motif": "Ocelot Jugular bleue (photo : argent)"
+  },
+  {
+   "id": "o-vehicle-spawn-404",
+   "nom": "Ocelot Jugular",
+   "motif": "Ocelot Jugular noire (photo : argent)"
+  },
+  {
+   "id": "o-vehicle-spawn-405",
+   "nom": "Bravado Gauntlet Custom '69",
+   "motif": "Bravado Gauntlet Custom '69 noire (photo : bleu-violet)"
+  },
+  {
+   "id": "o-vehicle-spawn-406",
+   "nom": "Canis '82 Crawler",
+   "motif": "Canis Crawler '82 rouge et jaune (photo : bleue)"
+  },
+  {
+   "id": "o-vehicle-spawn-411",
+   "nom": "Declasse Bobcat XL '84",
+   "motif": "Declasse Bobcat XL '84 à livrée spéciale (photo : unie)"
+  },
+  {
+   "id": "o-vehicle-spawn-412",
+   "nom": "Pegassi Toros",
+   "motif": "Pegassi Toros grise (photo : verte)"
+  },
+  {
+   "id": "o-vehicle-spawn-418",
+   "nom": "Emperor Sultan (tout-terrain)",
+   "motif": "Emperor Sultan (tout-terrain)"
+  },
+  {
+   "id": "o-vehicle-spawn-391",
+   "nom": "Ocelot Jugular",
+   "motif": "Ocelot Jugular violet foncé (photo : anthracite)"
+  },
+  {
+   "id": "o-vehicle-spawn-408",
+   "nom": "Vapid Montagne",
+   "motif": "Vapid Montagne pick-up rose (photo : SUV gris-violet)"
+  },
+  {
+   "id": "o-vehicle-spawn-409",
+   "nom": "Pfister Comet S2",
+   "motif": "Pfister Comet S2 cabriolet vert (photo : coupé blanc)"
+  },
+  {
+   "id": "o-vehicle-spawn-413",
+   "nom": "Ocelot Jugular",
+   "motif": "Ocelot Jugular argent (photo : anthracite)"
+  },
+  {
+   "id": "w-bravado-bison-900-95-1",
+   "nom": "Bison 900 noir (baignoire et autocollants MyWays)",
+   "motif": "Bison 900 noir (baignoire et autocollants MyWays)"
+  }
+ ],
+ "vehicules_sans_image": [
+  {
+   "id": "o-vehicle-spawn-003",
+   "nom": "Voiture de sport Pfister",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-005",
+   "nom": "Voiture de sport façon Skyline R33",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-006",
+   "nom": "Hélicoptère",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-015",
+   "nom": "Buzzard (hélicoptère)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-023",
+   "nom": "Martha's Declasse",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-028",
+   "nom": "Voiture en kit (projet)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-031",
+   "nom": "Hélicoptère militaire",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-037",
+   "nom": "Hélicoptère des garde-côtes",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-042",
+   "nom": "Camion (garage)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-044",
+   "nom": "Chars d'assaut",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-047",
+   "nom": "National Park Rangers Maverick",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-051",
+   "nom": "Hélicoptère amphibie",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-058",
+   "nom": "Hélicoptère militaire",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-061",
+   "nom": "Lowrider (garage)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-080",
+   "nom": "Tags des plaques d'égout : voiture en récompense",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-083",
+   "nom": "Les tigres du garage",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-088",
+   "nom": "Hélicoptère des garde-côtes",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-108",
+   "nom": "Hydravions et hélicoptères (île)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-request-019",
+   "nom": "Mamba GT Shell (demande de Wyman)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-115",
+   "nom": "Cargo (pilotable)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-097",
+   "nom": "Principe Alvino",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-122",
+   "nom": "Jet-ski (caravane)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-134",
+   "nom": "Bus de location (église)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-174",
+   "nom": "Hélicoptère : Buckingham Maverick",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-177",
+   "nom": "Gagasaki Sea Sparrow",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-183",
+   "nom": "Semi-remorque",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-184",
+   "nom": "Camion nacelle",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-186",
+   "nom": "Pelleteuse HVY B3000",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-187",
+   "nom": "Camion toupie",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-189",
+   "nom": "coquette 1964",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-190",
+   "nom": "Camion à grappin",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-192",
+   "nom": "MTL Dumper",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-195",
+   "nom": "Bravado Gauntlet (à vendre)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-207",
+   "nom": "Vélo rare",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-220",
+   "nom": "Petit avion (hangar)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-234",
+   "nom": "Pegassi Interceptor (événement de recrutement de la police)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-235",
+   "nom": "Jet-ski doré (garage)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-241",
+   "nom": "Taxis (Stanier G2 et Karin Vivanite)",
+   "motif": ""
+  },
+  {
+   "id": "o-car-dealership-001",
+   "nom": "Status Auto Imports",
+   "motif": ""
+  },
+  {
+   "id": "o-car-dealership-002",
+   "nom": "Übermacht Showroom",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-269",
+   "nom": "Nagasaki SFB1000",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-326",
+   "nom": "Bravado Bison 1800 de police",
+   "motif": ""
+  },
+  {
+   "id": "o-car-dealership-003",
+   "nom": "Marlin Motors",
+   "motif": ""
+  },
+  {
+   "id": "o-car-dealership-004",
+   "nom": "Sunrise Premium Autos",
+   "motif": ""
+  },
+  {
+   "id": "o-car-dealership-005",
+   "nom": "Vapid Dealership (Southside)",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-377",
+   "nom": "Lapwing Millard",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-417",
+   "nom": "Camion-benne MTL",
+   "motif": ""
+  },
+  {
+   "id": "o-vehicle-spawn-419",
+   "nom": "Chariot télescopique HVY TH42",
+   "motif": ""
+  }
+ ],
+ "armes_sans_image": [
+  {
+   "id": "ammu-phil",
+   "nom": "Phil's Ammu-Nation",
+   "motif": ""
+  },
+  {
+   "id": "pawn-gun",
+   "nom": "Pawn & Gun",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-003",
+   "nom": "Vice City Gun & Pawn",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-004",
+   "nom": "Iron & Oak",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-005",
+   "nom": "Barrage Gun Supply",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-006",
+   "nom": "Chuck’s Tackle & Shot",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-007",
+   "nom": "Guns Aplenty!",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-008",
+   "nom": "Richardson Hunting Supplies",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-009",
+   "nom": "Woodhatch",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-010",
+   "nom": "Big Shots",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-011",
+   "nom": "Hamlet Traders",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-012",
+   "nom": "Tequesta Guns & Ammo",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-013",
+   "nom": "Vice City Firearms",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-014",
+   "nom": "Martez Empenos",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-015",
+   "nom": "Jackson Firearms",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-016",
+   "nom": "Pawn & Gun · Crosstown",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-017",
+   "nom": "Quickscope",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-018",
+   "nom": "Black Eagle",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-019",
+   "nom": "Prêteur sur gages Zenon’s",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-021",
+   "nom": "Prestige Firearms",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-022",
+   "nom": "Tactical Outlet Guns",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-023",
+   "nom": "Gellhorn Outfitters",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-024",
+   "nom": "Biff’s Gun Supply",
+   "motif": ""
+  },
+  {
+   "id": "o-ammu-nation-025",
+   "nom": "Rusty Willis Jr. Hunting Supplies",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-001",
+   "nom": "Fusil de précision",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-004",
+   "nom": "La maison du fou d'armes",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-001",
+   "nom": "Stand de tir : Rodgers Ranch Alien",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-002",
+   "nom": "Stand de tir : Rodgers Ranch Market",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-003",
+   "nom": "Stand de tir : Rodgers Ranch Cops & Robbers",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-004",
+   "nom": "Stand de tir : Rodgers Ranch & Shooting",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-005",
+   "nom": "Stand de tir : Rodgers Ranch Zombie",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-006",
+   "nom": "Stand de tir : Rodgers Ranch Hunting",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-007",
+   "nom": "Stand de tir : Rodgers Ranch Saloon",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-008",
+   "nom": "Stand de tir : Griffin Villa",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-009",
+   "nom": "Stand de tir : Griffin Compound",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-010",
+   "nom": "Stand de tir : Griffin Maze",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-011",
+   "nom": "Stand de tir : Griffin Loop",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-012",
+   "nom": "Stand de tir : Griffin Hook",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-013",
+   "nom": "Stand de tir : Griffin 3-Point",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-014",
+   "nom": "Stand de tir : Griffin Shooting",
+   "motif": ""
+  },
+  {
+   "id": "o-shooting-range-015",
+   "nom": "Stand de tir : Griffin Free Fire",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-007",
+   "nom": "Fusil à pompe du clochard",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-009",
+   "nom": "La maison du fou d'armes : SMS-01",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-014",
+   "nom": "Kingfishers W-22 (légendaire)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-015",
+   "nom": "Fusil à pompe",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-016",
+   "nom": "Fusil long Laird 350 (récompense de l'événement des chasseurs)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-021",
+   "nom": "Darknite Drifter (légendaire)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-025",
+   "nom": "Revolver en or",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-026",
+   "nom": "Fusil de précision",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-029",
+   "nom": "Lance-grenades",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-034",
+   "nom": "556 Shortcut",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-038",
+   "nom": "Pistolet .50",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-044",
+   "nom": "AT-T",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-047",
+   "nom": "La maison du fou d'armes : SM-01",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-048",
+   "nom": "Scraper VF5C",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-068",
+   "nom": "Pistolet lance-fusées",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-074",
+   "nom": "Fusil à pompe du clochard (en vente)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-081",
+   "nom": "Fusil à pompe (Kingpin Bowling)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-082",
+   "nom": "Pistolet lance-fusées",
+   "motif": ""
+  },
+  {
+   "id": "o-unique-weapon-017",
+   "nom": "Deever Tech GLR40",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-089",
+   "nom": "Armes dans deux voitures garées",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-090",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-093",
+   "nom": "Fusil de précision et couperet (atelier du boucher)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-094",
+   "nom": "Lance-grenades et gilet pare-balles",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-096",
+   "nom": "Twin Laird 350 Sniper Rifle",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-098",
+   "nom": "Planque d'armes",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-099",
+   "nom": "Pelles (mur du hangar)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-102",
+   "nom": "Sniper Rifle (hunter stand)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-107",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-109",
+   "nom": "Golf Clubs (mini golf)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-110",
+   "nom": "Clé à cliquet",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-112",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-116",
+   "nom": "Batte de baseball (caravane)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-120",
+   "nom": "W-10 SMG (roadhouse)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-123",
+   "nom": "2 caisses (Focus)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-126",
+   "nom": "Small Hunting Rifle (toit)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-130",
+   "nom": "Fusil d'assaut KZ-59 des San4San",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-125",
+   "nom": "ES9 (Quarter Mile)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-132",
+   "nom": "Batte de baseball (souvenir)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-133",
+   "nom": "Batte en aluminium (motel, 1er étage)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-135",
+   "nom": "Batte de baseball Smasher",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-137",
+   "nom": "Batte de baseball (près d'un conteneur)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-138",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-144",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-147",
+   "nom": "Clé à molette (boîte à outils de la caravane)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-148",
+   "nom": "Bêche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-149",
+   "nom": "Carburant",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-152",
+   "nom": "Bêche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-153",
+   "nom": "Bêche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-155",
+   "nom": "Pelle et bêche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-157",
+   "nom": "Pelle coupée",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-158",
+   "nom": "Bidon d'essence",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-159",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-162",
+   "nom": "Bidon d'essence",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-163",
+   "nom": "Pelle",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-167",
+   "nom": "Batte de baseball (appartement 1)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-168",
+   "nom": "Batte de baseball (marches de la caravane)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-172",
+   "nom": "Couperet",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-173",
+   "nom": "Batte en aluminium Smasher",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-174",
+   "nom": "Masse",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-175",
+   "nom": "Clé, pelle et essence (grange)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-178",
+   "nom": "Revolver Scorpio (panneau publicitaire)",
+   "motif": ""
+  },
+  {
+   "id": "o-armor-spawn-001",
+   "nom": "Gilet pare-balles",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-190",
+   "nom": "Jerrican",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-193",
+   "nom": "Pied-de-biche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-196",
+   "nom": "Jerrican",
+   "motif": ""
+  },
+  {
+   "id": "o-armor-spawn-002",
+   "nom": "Gilet pare-balles (lit de Dexter)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-200",
+   "nom": "Jerrican",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-202",
+   "nom": "Pelle",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-211",
+   "nom": "Bêche",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-217",
+   "nom": "Fusil à pompe du clochard",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-218",
+   "nom": "Fusil à pompe et fusil de précision (Mer-Can Blast)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-221",
+   "nom": "Couteau à légumes",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-222",
+   "nom": "Tuyau",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-223",
+   "nom": "Whee Disc",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-224",
+   "nom": "Couperet",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-225",
+   "nom": "Couperet",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-238",
+   "nom": "Jerrican",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-246",
+   "nom": "Cache d'armes (armurerie)",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-249",
+   "nom": "Clé à molette",
+   "motif": ""
+  },
+  {
+   "id": "o-weapon-spawn-251",
+   "nom": "Raquette de tennis",
+   "motif": ""
+  }
+ ],
+ "totaux": {
+  "vehicules_recherche_en_cours": 94,
+  "vehicules_sans_image": 48,
+  "armes_sans_image": 121
+ }
+}
