@@ -1686,10 +1686,38 @@
    "solidite": 4.0,
    "gl": "https://gta6-life.com/en/database/vehicles/nagasaki-sfb-1000/",
    "ni": "https://meowdb.com/gta6/vehicles"
+  },
+  "annis-venturas-blvd-elegy-90": {
+   "vitesse": 7.6,
+   "acceleration": 8.6,
+   "maniabilite": 6.8,
+   "tout_terrain": 4.0,
+   "solidite": 3.8,
+   "gl": "https://gta6-life.com/en/database/vehicles/annis-venturas-blvd-elegy-90/",
+   "gb": "https://www.gtabase.com/gta-6/vehicles/venturas-blvd-elegy-90"
+  },
+  "imponte-phoenix-bloodbath": {
+   "vitesse": 6.2,
+   "acceleration": 6.7,
+   "maniabilite": 3.9,
+   "tout_terrain": 4.8,
+   "solidite": 3.0,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/ripped-shredded/bloodbath-phoenix/",
+   "gl": "https://gta6-life.com/en/database/vehicles/imponte-bloodbath-phoenix/"
+  },
+  "progen-emerus-royal-ruby": {
+   "vitesse": 8.6,
+   "acceleration": 8.4,
+   "maniabilite": 8.4,
+   "tout_terrain": 3.4,
+   "solidite": 3.6,
+   "dx": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/ultra-luxe/royal-ruby-emerus/",
+   "gl": "https://gta6-life.com/en/database/vehicles/progen-royal-ruby-emerus/"
   }
  },
  "_rattachement_12_12": "9 véhicules rattachés le 12/12 par le titre exact de la page (millésime ou nom complet) ou l'image GTA Wiki identique (Schafter S). Non rattachés : Hauler (constructeur Cartright contre JoBuilt), Stanier (sans millésime, 4 fiches possibles), '74 Vamos (pas de fiche). Fiabilité : barres identiques à celles du wiki GTA 6 de Dexerto (Vitello, Alvino V1, Outlaw, Cliffhanger, Schafter S) et de GTABoss (Outlaw) ; l'axe tout-terrain n'existe pas dans GTA V.",
  "_ajout_17_12": "59 véhicules ajoutés le 17/12 depuis le wiki GTA 6 de Dexerto (champs Speed, Acceleration, Asphalt Handling, Off-Road Handling), rattachés uniquement par nom identique (constructeur + modèle, millésime compris) ; aucune valeur reprise d'un modèle de base vers une variante. Concordance avec RankedBoost sur 81 véhicules communs : 0 écart.",
  "_solidite_17_12": "Solidité (Strength) : 5e barre du journal des véhicules du jeu (Dexerto, page « Best vehicles » : 5 barres sur 10). Valeurs relevées le 17/12 sur GTA 6 Life (base véhicules, 428 fiches avec barres). Publiée seulement quand les 4 autres barres de GTA 6 Life sont identiques à nos valeurs déjà sourcées (même jeu de données) ; contrôle indépendant : solidité déduite des totaux Dexerto (total − 4 barres) identique sur 11/11 véhicules. Non publiée pour les 16 véhicules où GTA 6 Life diffère de RankedBoost/Dexerto (nos valeurs conservées). 4 véhicules ajoutés le 17/12 avec deux sources concordantes (GTA 6 Life + Dexerto ou RankedBoost). 40 véhicules renseignés par GTA 6 Life seul restent à confirmer (rapports/vehicules/stats-a-confirmer-17-12.json).",
- "_ajout_17_12_soir": "14 véhicules ajoutés le 17/12 (soir) : 4 barres identiques sur GTA 6 Life et sur GTABase (12) ou NiaDB (2), relevés du 16/12 ; solidité de GTA 6 Life. NiaDB est indépendante de GTA 6 Life (elle concorde tantôt avec elle, tantôt avec RankedBoost/Dexerto) ; GTABase concorde 12/12 avec nos données. Übermacht FCR 1000 non publié (GTABase 6.4/3.3 contre GTA 6 Life 6.5/2.3)."
+ "_ajout_17_12_soir": "14 véhicules ajoutés le 17/12 (soir) : 4 barres identiques sur GTA 6 Life et sur GTABase (12) ou NiaDB (2), relevés du 16/12 ; solidité de GTA 6 Life. NiaDB est indépendante de GTA 6 Life (elle concorde tantôt avec elle, tantôt avec RankedBoost/Dexerto) ; GTABase concorde 12/12 avec nos données. Übermacht FCR 1000 non publié (GTABase 6.4/3.3 contre GTA 6 Life 6.5/2.3).",
+ "_ajout_17_12_lot3": "3 véhicules ajoutés le 17/12 (lot 3) avec deux sources concordantes : Annis Venturas BLVD Elegy '90 (GTA 6 Life = GTABase), Bloodbath Phoenix et Royal Ruby Emerus (GTA 6 Life = Dexerto, pages des versions uniques, rattachées par nom complet identique). Solidité de GTA 6 Life (4 autres barres identiques). Non retenus : GTA 6 Life seul (19 véhicules, 16 écarts mesurés avec RankedBoost/Dexerto, GTABase concordant avec nos valeurs 3 fois sur 3) ; GTABase « Phantom 1776 » (version unique, pas la JoBuilt Phantom) ; titres GTABase différents de nos fiches (Reynolds Kit Car / Kellison J4, Street Blazer / Blazer, Zombie Bobber / Zombie Chopper, HVY / MTL Wastelander, Riata '70 / Riata Classic) ; versions police, taxi ou personnalisées (aucune reprise du modèle standard)."
 }
