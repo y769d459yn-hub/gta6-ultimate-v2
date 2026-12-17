@@ -1,0 +1,19 @@
+{
+ "_note": "Paires de véhicules autorisées à partager la même photo : même véhicule vérifié (tools/controle_photos.py, scripts/verifier.mjs).",
+ "paires": [
+  {
+   "ids": [
+    "lapwing-300-h",
+    "lapwing-stolen-valor"
+   ],
+   "motif": "Stolen Valor = Lapwing 300-H (même appareil), vérifié le 17/12"
+  },
+  {
+   "ids": [
+    "hauners-p-996-lazer",
+    "jets-militaires"
+   ],
+   "motif": "photo du P-996 LAZER (jets militaires), vérifié le 17/12"
+  }
+ ]
+}

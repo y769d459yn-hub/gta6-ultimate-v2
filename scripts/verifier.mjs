@@ -2,6 +2,7 @@
 // Usage : node scripts/verifier.mjs  (code de sortie 1 si une erreur bloquante est trouvée)
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -189,6 +190,47 @@ for (const x of lire('vehicules.json')) {
 }
 if ([...pages.values()].some((h) => /Consultées le \d/.test(h))) err('date de consultation des sources affichée sans être réelle');
 if (!fs.existsSync(path.join(OUT, 'llms.txt'))) err('llms.txt absent');
+
+// photos de véhicules : empreintes à jour (tools/controle_photos.py), aucun doublon entre véhicules différents,
+// aucune photo de variante manquante, aucun véhicule unique illustré par la photo du modèle standard
+{
+  const lire = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
+  const fE = path.join(ROOT, 'data', 'photos-empreintes.json');
+  if (fs.existsSync(fE)) {
+    const { photos: E, seuils: S } = lire('photos-empreintes.json');
+    const PV = fs.existsSync(path.join(ROOT, 'data', 'photos-variantes.json')) ? lire('photos-variantes.json') : { reperes: {} };
+    const valides = new Set(lire('photos-partages-valides.json').paires.map((p) => [...p.ids].sort().join('|')));
+    const u = new Map(), repr = new Set();
+    const add = (f, s) => { if (fs.existsSync(path.join(ROOT, 'src', f))) (u.get(f) || u.set(f, new Set()).get(f)).add(s); };
+    for (const v of lire('catalogue.json').vehicules) { if (v.img) add('catalogue/' + v.img, v.slug); if (v.visuel) repr.add(v.slug); }
+    for (const [s, p] of Object.entries(lire('photos.json'))) if (p && p.fichier) add('photos/' + p.fichier, s);
+    for (const [id, x] of Object.entries(PV.reperes)) {
+      const f = x.includes('/') ? x : `variantes/${x}.webp`;
+      if (!fs.existsSync(path.join(ROOT, 'src', f))) err(`photo de variante absente pour le repère ${id} : ${f}`);
+      else if (!x.includes('/')) add(f, 'variante:' + x);
+    }
+    for (const [f, ids] of u) {
+      const h = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'src', f))).digest('hex');
+      if (!E[f] || E[f].sha1 !== h) err(`photo véhicule sans empreinte à jour : ${f} (lancer python3 tools/controle_photos.py)`);
+      else E[f].ids = [...ids];
+    }
+    const bits = (a, b) => { let n = 0, x = BigInt('0x' + a) ^ BigInt('0x' + b); while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
+    const ecart = (a, b) => { const A = Buffer.from(a, 'hex'), B = Buffer.from(b, 'hex'); let t = 0; for (let i = 0; i < A.length; i++) t += Math.abs(A[i] - B[i]); return t / A.length; };
+    const ok = (x, y) => x === y || repr.has(x) || repr.has(y) || valides.has([x, y].sort().join('|'));
+    const fs_ = [...u.keys()].filter((f) => E[f] && E[f].ids);
+    for (const f of fs_) { const ids = E[f].ids; for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) if (!ok(ids[i], ids[j]) && !ids[i].startsWith('variante:') && !ids[j].startsWith('variante:')) err(`même photo pour deux véhicules différents : ${ids[i]} / ${ids[j]} (${f})`); }
+    for (let i = 0; i < fs_.length; i++) for (let j = i + 1; j < fs_.length; j++) {
+      const A = E[fs_[i]], B = E[fs_[j]];
+      if (A.sha1 !== B.sha1 && !(bits(A.ph, B.ph) <= S.ph && bits(A.dh, B.dh) <= S.dh && ecart(A.c, B.c) <= S.c)) continue;
+      for (const x of A.ids) for (const y of B.ids) if (!ok(x, y)) err(`photo en double entre véhicules différents : ${x} (${fs_[i]}) / ${y} (${fs_[j]})`);
+    }
+  }
+  const fC = path.join(OUT, 'data', 'carte.json');
+  if (fs.existsSync(fC)) for (const f of JSON.parse(fs.readFileSync(fC, 'utf8')).features) {
+    const p = f.properties;
+    if (p.cat === 'vehicules' && p.id.startsWith('o-standout') && p.img && p.imgT === 'modele') err(`véhicule unique illustré par la photo du modèle standard : ${p.id} (${p.nom})`);
+  }
+}
 
 console.log(`${pages.size} pages · ${urls.length} dans le plan du site · ${erreurs.length} erreur(s) · ${alertes.length} alerte(s)`);
 for (const a of alertes.slice(0, 20)) console.log('  alerte :', a);
