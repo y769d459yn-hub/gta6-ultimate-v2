@@ -36,16 +36,19 @@ Build, `verifier.mjs` 0 erreur, `controle_photos.py` 0 doublon non autorisé, m�
 ## Contrôle visuel (17/12, 2e passe)
 Méthode : 22 planches de 20 vignettes, soit **439 images distinctes** couvrant les **659 repères véhicules illustrés**, chacune comparée au nom, à la variante, à la livrée et à la couleur indiquée dans la description de chaque repère. 97 repères sans photo vérifiés sur leur nom. Les photos exactes (variantes) correspondent toutes au nom de leur livrée.
 
-**32 repères passés en pictogramme** (liste et motif dans `data/photos-variantes.json`, `sans_photo_exacte`) :
+**29 repères passés en pictogramme** (liste et motif dans `data/photos-variantes.json`, `sans_photo_exacte`) :
 - couleur indiquée contraire à la photo (21) : Toros rouge/orange/grise (photo verte) ; Jugular verte/bleue/noire/argent/violette ; Gauntlet Hellfire marron clair, rouge, blanche à bandes (photo grise) ; Neon orange ; Chino noire et beige, lowrider noir et or ; Crawler '82 rouge et jaune ; Youga XL vert et jaune ; Gauntlet Custom '69 noire ; Bobcat 500 '55 bordeaux ; kayaks rouge et bleu ; Comet S2 cabriolet vert ; Montagne pick-up rose (photo : SUV) ;
-- version spéciale différente de la photo (11) : Emperor '85 épave, Animus à mandala, Yosemite '67 de la laiterie, Bobcat XL et Contender à livrée spéciale, Rumpo drapeau américain, 2 Hustler '32 standard (la photo montre une version personnalisée à flammes), Marshall standard (photo : livrée « Raptoraid »), Penumbra FF verte hommage à Paul Walker (2 repères ; photo : Penumbra FF bleue).
+- version spéciale différente de la photo (8) : Emperor '85 épave, Animus à mandala, Yosemite '67 de la laiterie, Bobcat XL et Contender à livrée spéciale, Rumpo drapeau américain, Penumbra FF verte hommage à Paul Walker (2 repères ; photo : Penumbra FF bleue).
 
 Vérifiés et conservés : Banshee (photo bleue à bandes blanches = « doubles bandes bleues » indiquées), Vitello et Itali RSX (aucune couleur indiquée ; versions spéciales déjà en photo exacte ou pictogramme), Gauntlet Hellfire de police (photo exacte), Toros verte, Jugular argent/grises. Ressemblances entre fichiers différents : aucune image réutilisée sous un autre nom (contrôle par empreintes + planches).
 
 Batte « Los Santos Corkers » : GTA Wiki ne recense aucune variante Corkers (variantes : Candy Suxxx, Buntosaurus, Bae Luxes, batte aluminium) ; le nom vient de la description communautaire → batte standard, photo conservée.
 
-Compteurs véhicules après correction : exactes **361**, modèle standard **243**, pictogramme « recherche en cours » **97**, fiches/guide 71.
+Compteurs véhicules réconciliés (772 repères, chacun compté une fois) : exactes **361** · modèle standard **246** · pictogramme « recherche en cours » **94** · sans image (repères sans modèle identifié) **48** · fiches/guide avec photo **23**. Écart avec le 17/12 matin (367/269/64/48/24) : +1 exacte (HVY Wastelander), −7 exactes, −23 standard et −1 fiche passés en pictogramme, +1 Golfer Infernale.
 
-À signaler (hors carte, non modifié) : les fiches Vapid Hustler '32 et Vapid Marshall utilisent une photo de version personnalisée ; Vapid Slamvan de Grady décrit « bleu » alors que la variante exacte est blanche (description probablement erronée).
+Vérifications complémentaires :
+- Hustler '32 et Marshall : GTA Wiki présente ces photos comme le modèle de base de GTA VI (« A 1932 Hustler in GTA VI », « A Marshall in GTA VI » ; le Marshall existe en plusieurs livrées : drapeau, rouge-blanc-jaune, blanc-vert). Les seules versions spéciales nommées (Red Hot, DriveShaft, Beer Monster, Venomous) ont d'autres couleurs et leur propre photo. Photos conservées sur les fiches et les 3 repères ; aucune autre photo publiée ne montre ces modèles.
+- Slamvan de Grady : blanc et rouillé selon la capture du jeu de GTA Wiki (page « Grady's Slamvan ») et le rendu GTA Life ; la description « Bleu » (relevé communautaire) est corrigée en « Blanc et rouillé » (`data/carte-ogm-retouches.json`).
+- Batte Los Santos Corkers : ni GTA Wiki ni la base d'armes de GTABase ne recensent de variante Corkers (variantes : Bae-Luxe's, Buntosaurus, Candy Suxxx) → batte standard, photo conservée.
 
 Captures avant/après (ordinateur et iPhone) : `rapports/carte/avant-apres-ordi.jpg`, `avant-apres-iphone.jpg`.
