@@ -38,7 +38,7 @@ Suivre `PUBLIER-DEPUIS-IPHONE.md` étapes 2 à 4 (l'étape 1, achat du compte, e
 Suivre `PUBLIER-DEPUIS-IPHONE.md` étapes 5 et 6 (compte déjà payé).
 1. Play Console : créer l'app, « Gratuite », sans annonces, questionnaire de classification et sécurité des données.
 2. Envoyer l'AAB de la CI en **test fermé** sur accord. Un compte personnel récent doit tenir un test fermé avec au moins 12 testeurs pendant 14 jours avant de demander la production : prévoir la liste des testeurs (adresses Google).
-3. Taille : appli 127,2 Mo au 17/12 (`--images-1280`, miniatures 720 px, WebP q78) ; avant : 136 Mo ; limite Google Play du module de base 200 Mo compressés (ancienne limite APK : 150 Mo). `app-verifier` refuse au-delà de 140 Mo pour éviter toute dérive.
+3. Taille mesurée par la CI le 17/12 (soir) : AAB 89,3 Mo ; téléchargement initial Google Play 88,1 Mo (bundletool `get-size total`) ; contenu brut 128,0 Mo. Avant : appli 127,2 Mo au 17/12 (`--images-1280`, miniatures 720 px, WebP q78) ; avant : 136 Mo ; limite Google Play du module de base 200 Mo compressés (ancienne limite APK : 150 Mo). `app-verifier` refuse au-delà de 140 Mo pour éviter toute dérive.
 
 ## 5. Avant l'intégration définitive des photos
 La copie de l'autorisation doit couvrir le site, les applications, la diffusion des fichiers et les captures promotionnelles des stores.
@@ -54,4 +54,9 @@ Reste, dans l'ordre, chaque étape sur accord du propriétaire :
 2. Secrets GitHub de signature, saisis par le propriétaire uniquement : `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, clé `ASC_KEY_P…`. Pour Android : `ANDROID_KEYSTORE_B…`, `ANDROID_KEYSTORE_PASSWORD`.
 3. TestFlight : CI `tache = testflight`, test interne, puis essais du § 1 sur un vrai iPhone et un vrai iPad.
 4. Google Play : création de l'app, puis AAB de la CI (`tache = play`) en test fermé (12 testeurs pendant 14 jours).
-5. Décisions encore ouvertes : nom sur les stores (§ 3 de `DROITS-ET-STORES.md`) et droits des images Rockstar (autorisation Take-Two non obtenue ; brouillon non envoyé).
+5. Décisions encore ouvertes : nom sur les stores (§ 3 de `DROITS-ET-STORES.md`) et droits des images Rockstar (demande envoyée à Take-Two le 17/12, réponse attendue ; relance préparée le 04/01/2027).
+
+## 7. Performances des véhicules (chantier clos provisoirement le 17/12)
+- Site et appli identiques : 184 véhicules avec statistiques, dont 158 avec la solidité ; contrôle valeur par valeur entre les fiches en ligne et `ui-donnees.json` : 0 écart.
+- L'appli n'a plus de repli de statistiques propre (NiaDB/GTABase) : elle reprend uniquement les données recoupées du site (`data/vehicules-stats-jeu.json`).
+- Restent en interne (`rapports/vehicules/stats-a-confirmer-17-12.json`) : 26 véhicules GTA 6 Life seul, 19 contradictions entre sources, 8 pistes au nom différent, 151 fiches sans source.
