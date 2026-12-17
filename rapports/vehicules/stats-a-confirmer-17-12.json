@@ -24,17 +24,6 @@
     "solidite": 3.0
    }
   },
-  "annis-venturas-blvd-elegy-90": {
-   "nom": "Annis Venturas BLVD Elegy '90",
-   "gl": "https://gta6-life.com/en/database/vehicles/annis-venturas-blvd-elegy-90/",
-   "valeurs_gl": {
-    "vitesse": 7.6,
-    "acceleration": 8.6,
-    "maniabilite": 6.8,
-    "tout_terrain": 4.0,
-    "solidite": 3.8
-   }
-  },
   "bf-bandito-77": {
    "nom": "BF ’77 Bandito",
    "gl": "https://gta6-life.com/en/database/vehicles/bf-bandito-77/",
@@ -145,17 +134,6 @@
     "solidite": 8.0
    }
   },
-  "imponte-phoenix-bloodbath": {
-   "nom": "Imponte Phoenix « Bloodbath »",
-   "gl": "https://gta6-life.com/en/database/vehicles/imponte-bloodbath-phoenix/",
-   "valeurs_gl": {
-    "vitesse": 6.2,
-    "acceleration": 6.7,
-    "maniabilite": 3.9,
-    "tout_terrain": 4.8,
-    "solidite": 3.0
-   }
-  },
   "interstate-stockade-99": {
    "nom": "Interstate Stockade '99",
    "gl": "https://gta6-life.com/en/database/vehicles/interstate-stockade-99/",
@@ -198,17 +176,6 @@
     "maniabilite": 2.7,
     "tout_terrain": 6.7,
     "solidite": 3.0
-   }
-  },
-  "progen-emerus-royal-ruby": {
-   "nom": "Progen Emerus « Royal Ruby »",
-   "gl": "https://gta6-life.com/en/database/vehicles/progen-royal-ruby-emerus/",
-   "valeurs_gl": {
-    "vitesse": 8.6,
-    "acceleration": 8.4,
-    "maniabilite": 8.4,
-    "tout_terrain": 3.4,
-    "solidite": 3.6
    }
   },
   "reynolds-kit-car": {
@@ -778,5 +745,14 @@
   "jobuilt-phantom": "« JoBuilt Phantom 1776 »",
   "jobuilt-hauler": "« Cartright Hauler »"
  },
- "maj": "2026-12-17 soir : 14 véhicules publiés (GTA 6 Life + GTABase/NiaDB)"
+ "maj": "2026-12-17 nuit (lot 3) : 3 véhicules publiés (deux sources concordantes) ; GTA 6 Life seul non retenu (fiabilité mesurée)",
+ "non_rattaches_lot3": {
+  "jobuilt-phantom": "GTABase « Phantom 1776 » = version unique",
+  "kellison-j4": "GTABase « Reynolds Kit Car »",
+  "nagasaki-blazer": "GTABase « Nagasaki Street Blazer »",
+  "western-zombie-chopper": "GTABase « Western Zombie Bobber »",
+  "mtl-wastelander": "GTABase « HVY Wastelander »",
+  "vapid-riata-classic": "GTABase et GTA 6 Life « Vapid Riata '70 »",
+  "brute-rental-bus": "Dexerto « Brute Rental Bus », fiche « Declasse Rental Bus » : constructeur à vérifier"
+ }
 }
