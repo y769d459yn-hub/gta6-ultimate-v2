@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-13",
+ "date": "2026-12-17",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -332,5 +332,35 @@
   ],
   "note": "avant #268 : 366 exactes réelles (Stolen Valor faussement exacte)",
   "miniatures_vehicules": 658
+ },
+ "controle_19h51_17_12": {
+  "prod": "e173fdc (#280)",
+  "sitemap": "811/811 en 200",
+  "armes": {
+   "urls_sitemap": 82,
+   "photos_200": 202,
+   "fiches_avec_performances": 51,
+   "elements_avec_barres": "148/231 (64,1 %)",
+   "chargeur": 133
+  },
+  "vehicules_performances": {
+   "fiches": 184,
+   "solidite": 158
+  },
+  "reseaux": "6 liens, data-evt reseau/*, LG_EVT ok (ordi, iPhone 15, Pixel 7), 0 erreur JS",
+  "version_jeu": "01.003.001 (aucune version plus récente au 17/12)",
+  "glitch_public": "g15 fonctionnel ; aucun signalement de correctif propre à la méthode ; gamesradar/dualshockers non joignables (réseau de la session)",
+  "images": "aucun nouveau fichier image depuis 1e092cc ; images-retirees.json vide",
+  "deploiement": "0 erreur, 0 alerte (aucun avertissement coffres ni administration)",
+  "appli": {
+   "app-finalisation": "0 commit de retard, paquet 127,6 Mo, CI run 50132388544",
+   "retards": {
+    "app-mobile": 38,
+    "claude/app-publication": 38,
+    "claude/appli-images-1280": 38,
+    "claude/app-candidate-1.0.0-rc1": 12
+   },
+   "candidate_rc1": "commits ajoutés sur app-finalisation après 86255e9 (performances véhicules et armes) : hors candidate"
+  }
  }
 }
