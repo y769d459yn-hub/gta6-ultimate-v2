@@ -1042,7 +1042,8 @@
     }
    ],
    "au_sol": [
-    "o-weapon-spawn-213"
+    "o-weapon-spawn-213",
+    "o-weapon-spawn-038"
    ]
   },
   {
@@ -3389,7 +3390,6 @@
       "o-unique-weapon-090",
       "o-unique-weapon-095",
       "o-weapon-spawn-009",
-      "o-weapon-spawn-004",
       "o-weapon-spawn-047"
      ],
      "description_en": "One-off sniper rifle with a patriotic custom wrap. Taken from the home of a firearms enthusiast."

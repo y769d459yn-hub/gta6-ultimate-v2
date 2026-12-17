@@ -42,3 +42,13 @@ Méthode : comparaison de chaque repère restant avec les repères voisins (moin
 - Écartés : Gauntlet à vendre / DriveShaft Gauntlet (identité non prouvée), Interceptor / Valiant Tempesta, Seashark Leonida Man / Westbound Azure, Elegy épave / Venturas BLVD, 556 Shortcut / Clunker 556, armureries et stands de tir / armes voisines.
 
 Bilan : 263 → 236 (#271) → **234**. Les 234 repères correspondent à **195 images réellement nécessaires** (sans doublon) : 89 versions exactes de véhicules, 33 véhicules, 33 lieux, 12 armes standard, 1 arme unique, 27 éléments à identifier. Le détail est dans `images_necessaires` de `images-manquantes-17-12.json`.
+
+## Lot 3 (identifications, 17/12)
+
+GTA Wiki (402) et GTABase (403) refusent la lecture automatisée : identifications faites uniquement à partir des données sourcées du dépôt (catalogue, armes.json), par nom et marque concordants.
+- Retirés : « Martha's Declasse » (023) — aucune source ne cite ce nom, la proximité de la Martha's Vamos ne prouve pas l'identité ; « La maison du fou d'armes » (004) — repère de lieu sans arme nommée.
+- Rattachés (photo du modèle) : Lapwing « Millard » → Lapwing Mallard (nom corrigé), MTL Dumper et camion-benne MTL → MTL Dump, Principe Alvino → Principe Alvino V1, « Pistolet .50 » → Kalinga .50 (seul pistolet .50 du catalogue).
+- Doublons masqués (même arme unique, même endroit) : 009, 047, 074, 096, 130 → repères nommés de l'arme.
+- Gel SEO : titres et descriptions de 3 fiches figés (Alvino V1, MTL Dump, Kalinga .50).
+
+Bilan : 234 → **231** repères sans image, **192** images réellement nécessaires. Identification détaillée des véhicules non rattachés : champ `identification` de la liste interne.

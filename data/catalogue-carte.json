@@ -885,7 +885,8 @@
 "o-standout-vehicle-177",
 "o-standout-vehicle-184",
 "o-standout-vehicle-199",
-"o-standout-vehicle-315"
+"o-standout-vehicle-315",
+"o-vehicle-spawn-377"
 ],
 "western-zombie-bobber": [
 "o-standout-vehicle-155",
@@ -962,5 +963,12 @@
 ],
 "hvy-mixer": [
 "o-vehicle-spawn-187"
+],
+"mtl-dump": [
+"o-vehicle-spawn-192",
+"o-vehicle-spawn-417"
+],
+"principe-alvino-v1": [
+"o-vehicle-spawn-097"
 ]
 }

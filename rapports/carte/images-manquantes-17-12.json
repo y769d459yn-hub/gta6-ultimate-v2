@@ -1,6 +1,6 @@
 {
  "_note": "",
- "maj": "2026-12-17 (rapprochements #271 et lot 2, regroupement par image nécessaire)",
+ "maj": "2026-12-17 (lot 3 : identifications par nom et marque, Martha retirée, doublons d'armes)",
  "vehicules_recherche_en_cours": [
   {
    "id": "v-maibatsu-penumbra-ff",
@@ -548,193 +548,211 @@
    "id": "o-vehicle-spawn-003",
    "nom": "Voiture de sport Pfister",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Pfister non précisé (Astron, Comet, Growler, Neon… au catalogue)"
   },
   {
    "id": "o-vehicle-spawn-005",
    "nom": "Voiture de sport façon Skyline R33",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Annis Elegy '90 probable (Skyline GT-R) mais génération R33 non confirmée"
   },
   {
    "id": "o-vehicle-spawn-006",
    "nom": "Hélicoptère",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "hélicoptère non précisé"
   },
   {
    "id": "o-vehicle-spawn-015",
    "nom": "Buzzard (hélicoptère)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "deux Buzzard au catalogue (attaque, police) : version non précisée"
   },
   {
    "id": "o-vehicle-spawn-028",
    "nom": "Voiture en kit (projet)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Reynolds Kit Car possible, mais modèle lui-même « à confirmer » au catalogue"
   },
   {
    "id": "o-vehicle-spawn-031",
    "nom": "Hélicoptère militaire",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "hélicoptère militaire absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-037",
    "nom": "Hélicoptère des garde-côtes",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "hélicoptère des garde-côtes absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-042",
    "nom": "Camion (garage)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "camion non précisé"
   },
   {
    "id": "o-vehicle-spawn-047",
    "nom": "National Park Rangers Maverick",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Maverick à livrée des gardes forestiers : livrée absente des photos publiées"
   },
   {
    "id": "o-vehicle-spawn-051",
    "nom": "Hélicoptère amphibie",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Sea Sparrow possible (flotteurs) mais non confirmé"
   },
   {
    "id": "o-vehicle-spawn-058",
    "nom": "Hélicoptère militaire",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "hélicoptère militaire absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-061",
    "nom": "Lowrider (garage)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "lowrider non précisé"
   },
   {
    "id": "o-vehicle-spawn-080",
    "nom": "Tags des plaques d'égout : voiture en récompense",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "voiture récompense non précisée"
   },
   {
    "id": "o-vehicle-spawn-083",
    "nom": "Les tigres du garage",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "quatre voitures de sport non précisées"
   },
   {
    "id": "o-vehicle-spawn-088",
    "nom": "Hélicoptère des garde-côtes",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "hélicoptère des garde-côtes absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-108",
    "nom": "Hydravions et hélicoptères (île)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "plusieurs hydravions et hélicoptères"
   },
   {
    "id": "o-vehicle-request-019",
    "nom": "Mamba GT Shell (demande de Wyman)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "« Mamba GT shell » : carrosserie à restaurer, distincte de la photo de la Mamba GT"
   },
   {
    "id": "o-vehicle-spawn-115",
    "nom": "Cargo (pilotable)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
-  },
-  {
-   "id": "o-vehicle-spawn-097",
-   "nom": "Principe Alvino",
-   "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "cargo absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-122",
    "nom": "Jet-ski (caravane)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Seashark non précisé"
   },
   {
    "id": "o-vehicle-spawn-134",
    "nom": "Bus de location (église)",
    "motif": "",
-   "cause": "rejeté au contrôle visuel : photo publiée : livrée Key Lento Community Transportation, livrée du repère inconnue"
+   "cause": "rejeté au contrôle visuel : photo publiée : livrée Key Lento Community Transportation, livrée du repère inconnue",
+   "identification": "Rental Bus : livrée du repère inconnue (photo Key Lento)"
   },
   {
    "id": "o-vehicle-spawn-183",
    "nom": "Semi-remorque",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "semi-remorque non précisé"
   },
   {
    "id": "o-vehicle-spawn-184",
    "nom": "Camion nacelle",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "nacelle : Jobuilt MB2-10 ou Brute Utility Truck, non tranché"
   },
   {
    "id": "o-vehicle-spawn-186",
    "nom": "Pelleteuse HVY B3000",
    "motif": "",
-   "cause": "rejeté au contrôle visuel : marque différente (repère HVY, photo Dinka B3000)"
+   "cause": "rejeté au contrôle visuel : marque différente (repère HVY, photo Dinka B3000)",
+   "identification": "marque différente (HVY / Dinka B3000)"
   },
   {
    "id": "o-vehicle-spawn-190",
    "nom": "Camion à grappin",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
-  },
-  {
-   "id": "o-vehicle-spawn-192",
-   "nom": "MTL Dumper",
-   "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "camion à grappin absent du catalogue"
   },
   {
    "id": "o-vehicle-spawn-195",
    "nom": "Bravado Gauntlet (à vendre)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Gauntlet non précisée (identité avec la DriveShaft voisine non prouvée)"
   },
   {
    "id": "o-vehicle-spawn-207",
    "nom": "Vélo rare",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "vélo non précisé"
   },
   {
    "id": "o-vehicle-spawn-220",
    "nom": "Petit avion (hangar)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "petit avion non précisé"
   },
   {
    "id": "o-vehicle-spawn-234",
    "nom": "Pegassi Interceptor (événement de recrutement de la police)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "Pegassi Interceptor absente du catalogue"
   },
   {
    "id": "o-vehicle-spawn-235",
    "nom": "Jet-ski doré (garage)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "jet-ski doré absent des photos publiées"
   },
   {
    "id": "o-vehicle-spawn-241",
    "nom": "Taxis (Stanier G2 et Karin Vivanite)",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
+   "identification": "deux taxis (Stanier G2, Vivanite)"
   },
   {
    "id": "o-car-dealership-001",
@@ -752,7 +770,8 @@
    "id": "o-vehicle-spawn-326",
    "nom": "Bravado Bison 1800 de police",
    "motif": "",
-   "cause": "rejeté au contrôle visuel : photo publiée : livrée Kelly County, repère : shérif du comté de Mariana"
+   "cause": "rejeté au contrôle visuel : photo publiée : livrée Kelly County, repère : shérif du comté de Mariana",
+   "identification": "livrée Mariana County absente (photo publiée : Kelly County)"
   },
   {
    "id": "o-car-dealership-003",
@@ -773,16 +792,10 @@
    "cause": "lieu (concession) : aucune photo publiée"
   },
   {
-   "id": "o-vehicle-spawn-377",
-   "nom": "Lapwing Millard",
+   "id": "o-vehicle-spawn-023",
+   "nom": "Martha's Declasse",
    "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
-  },
-  {
-   "id": "o-vehicle-spawn-417",
-   "nom": "Camion-benne MTL",
-   "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue"
+   "cause": "modèle Declasse non identifié : aucune source ne cite ce nom ; la proximité de la Martha's Vamos (5 m) ne prouve pas qu'il s'agit du même véhicule (association retirée le 17/12)"
   }
  ],
  "armes_sans_image": [
@@ -1053,12 +1066,6 @@
   {
    "id": "o-weapon-spawn-034",
    "nom": "556 Shortcut",
-   "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
-  },
-  {
-   "id": "o-weapon-spawn-038",
-   "nom": "Pistolet .50",
    "motif": "",
    "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
   },
@@ -1409,21 +1416,28 @@
    "nom": "Raquette de tennis",
    "motif": "",
    "cause": "absence réelle : aucune photo publiée pour tennis-racket"
+  },
+  {
+   "id": "o-weapon-spawn-004",
+   "nom": "La maison du fou d'armes",
+   "motif": "",
+   "cause": "lieu sans arme nommée : la photo du SMS-01 ne correspond pas à un repère de maison (association retirée le 17/12)"
   }
  ],
  "bilan": {
   "avant_rapprochement": 263,
   "apres_271": 236,
   "apres_lot_2": 234,
-  "images_necessaires": 195,
+  "images_necessaires": 192,
   "par_type": {
    "version exacte": 89,
-   "véhicule": 33,
-   "lieu": 33,
-   "à identifier": 27,
+   "véhicule": 30,
+   "lieu": 34,
+   "à identifier": 26,
    "arme standard": 12,
    "arme unique": 1
-  }
+  },
+  "apres_lot_3": 231
  },
  "images_necessaires": [
   {
@@ -2140,7 +2154,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Voiture de sport pfister",
+   "image": "Véhicule : Voiture de sport Pfister",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-003"
@@ -2148,7 +2162,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Voiture de sport façon skyline r33",
+   "image": "Véhicule : Voiture de sport façon Skyline R33",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-005"
@@ -2206,7 +2220,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : National park rangers maverick",
+   "image": "Véhicule : National Park Rangers Maverick",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-047"
@@ -2254,7 +2268,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Mamba gt shell (demande de wyman)",
+   "image": "Véhicule : Mamba GT Shell (demande de Wyman)",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-request-019"
@@ -2266,14 +2280,6 @@
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-115"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Véhicule : Principe alvino",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-097"
    ],
    "nb": 1
   },
@@ -2310,7 +2316,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Pelleteuse hvy b3000",
+   "image": "Véhicule : Pelleteuse HVY B3000",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-186"
@@ -2326,15 +2332,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Mtl dumper",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-192"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Véhicule : Bravado gauntlet (à vendre)",
+   "image": "Véhicule : Bravado Gauntlet (à vendre)",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-195"
@@ -2358,7 +2356,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Pegassi interceptor (événement de recrutement de la police)",
+   "image": "Véhicule : Pegassi Interceptor (événement de recrutement de la police)",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-234"
@@ -2374,7 +2372,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Taxis (stanier g2 et karin vivanite)",
+   "image": "Véhicule : Taxis (Stanier G2 et Karin Vivanite)",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-241"
@@ -2382,7 +2380,7 @@
    "nb": 1
   },
   {
-   "image": "Lieu : Status auto imports",
+   "image": "Lieu : Status Auto Imports",
    "type": "lieu",
    "reperes": [
     "o-car-dealership-001"
@@ -2390,7 +2388,7 @@
    "nb": 1
   },
   {
-   "image": "Lieu : Übermacht showroom",
+   "image": "Lieu : Übermacht Showroom",
    "type": "lieu",
    "reperes": [
     "o-car-dealership-002"
@@ -2398,7 +2396,7 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Bravado bison 1800 de police",
+   "image": "Véhicule : Bravado Bison 1800 de police",
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-326"
@@ -2406,7 +2404,7 @@
    "nb": 1
   },
   {
-   "image": "Lieu : Marlin motors",
+   "image": "Lieu : Marlin Motors",
    "type": "lieu",
    "reperes": [
     "o-car-dealership-003"
@@ -2414,7 +2412,7 @@
    "nb": 1
   },
   {
-   "image": "Lieu : Sunrise premium autos",
+   "image": "Lieu : Sunrise Premium Autos",
    "type": "lieu",
    "reperes": [
     "o-car-dealership-004"
@@ -2422,7 +2420,7 @@
    "nb": 1
   },
   {
-   "image": "Lieu : Vapid dealership (southside)",
+   "image": "Lieu : Vapid Dealership (Southside)",
    "type": "lieu",
    "reperes": [
     "o-car-dealership-005"
@@ -2430,18 +2428,10 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Lapwing millard",
+   "image": "Véhicule : Martha's Declasse",
    "type": "véhicule",
    "reperes": [
-    "o-vehicle-spawn-377"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Véhicule : Camion-benne mtl",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-417"
+    "o-vehicle-spawn-023"
    ],
    "nb": 1
   },
@@ -2704,14 +2694,6 @@
    "type": "à identifier",
    "reperes": [
     "o-weapon-spawn-034"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Arme à identifier : Pistolet .50",
-   "type": "à identifier",
-   "reperes": [
-    "o-weapon-spawn-038"
    ],
    "nb": 1
   },
@@ -3022,6 +3004,14 @@
    "type": "arme standard",
    "reperes": [
     "o-weapon-spawn-251"
+   ],
+   "nb": 1
+  },
+  {
+   "image": "Lieu : La maison du fou d'armes",
+   "type": "lieu",
+   "reperes": [
+    "o-weapon-spawn-004"
    ],
    "nb": 1
   }
