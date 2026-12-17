@@ -102,19 +102,21 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Écart site / appli (#260) : seul contenu propre à l'appli = 241 photos GTABase de véhicules (app/photos-gtabase) ; ne pas les publier sur le site sans accord écrit du propriétaire sur les droits (voir rapports/optimisations/PLAN-16-12.md).
 
 ## Ajouts du 16/12 (soir) — photos véhicules (#265)
-- Référence : 362 véhicules = 325 avec véritable photo GTA 6 du modèle exact, 36 visuels représentatifs (25 d'anciens GTA, 11 variante ou modèle GTA 6 proche), 1 sans photo (fishing-boat). Calcul : app/www/assets/ui-donnees.json (im/ip) croisé avec data/catalogue.json « visuel » et data/photos.json « note ». Signaler tout écart.
+- [Remplacé le 17/12, voir « Ajouts du 17/12 »] Référence : 362 véhicules = 325 avec véritable photo GTA 6 du modèle exact, 36 visuels représentatifs (25 d'anciens GTA, 11 variante ou modèle GTA 6 proche), 1 sans photo (fishing-boat). Calcul : app/www/assets/ui-donnees.json (im/ip) croisé avec data/catalogue.json « visuel » et data/photos.json « note ». Signaler tout écart.
 - Site et appli doivent montrer la même photo : sur #260, « photos GTABase : 0 » dans la sortie d'app-bundle (choix du site repris, aucune copie en double) ; signaler toute réapparition de v.pg.
 - data/photos-gtabase-vehicules.json : 22 remplacées, 219 conservées, 27 à confirmer (22 non studio + 5 modèles incertains) jamais publiées sans accord écrit de GTABase. Signaler tout changement de ces listes.
 - Pas de nouveau contrôle visuel des photos si data/catalogue.json, data/photos.json et src/catalogue/ n'ont pas changé.
 
 ## Ajouts du 17/12 — photos des variantes (#266)
-- Référence (data/carte.json, véhicules) : 772 repères = 354 photo exacte, 270 photo du modèle standard (même véhicule), 76 statut « Photo exacte de cette version : recherche en cours », 48 sans image ; versions uniques 287/312 exactes ; 645 miniatures véhicules ; fiches 326 exactes / 33 représentatives / 3 sans photo.
+- [Remplacé le 17/12] Référence (data/carte.json, véhicules) : 772 repères = 354 photo exacte, 270 photo du modèle standard (même véhicule), 76 statut « Photo exacte de cette version : recherche en cours », 48 sans image ; versions uniques 287/312 exactes ; 645 miniatures véhicules ; fiches 326 exactes / 33 représentatives / 3 sans photo.
 - Règle : aucune version visuellement différente ne doit afficher la photo du modèle standard (imgNote « pas cette livrée spéciale » = 0). Signaler toute réapparition et tout fichier src/variantes en erreur.
-- Appli #260 sous 140 Mo (138,5 Mo au 17/12) : signaler si l'écart se réduit à moins de 1 Mo.
+- [Remplacé le 17/12] Appli #260 sous 140 Mo (138,5 Mo au 17/12) : signaler si l'écart se réduit à moins de 1 Mo.
 - Recherche continue des photos manquantes : rapports/photos-vehicules-17-12/RAPPORT.md (rechercher seulement les nouveautés GTABase/GTA Life, pas de nouvel audit complet).
 
-## Ajouts du 17/12 (matin, #267)
+## Ajouts du 17/12 (matin, #267 + #268) — chiffres de référence en vigueur
 - Repères véhicules (772) : 367 photos exactes · 269 photo du modèle standard (même véhicule) · 64 « recherche en cours » · 48 sans image · 24 photos guide. Uniques : 292/312 exacts.
-- Fiches (362) : 326 exactes · 33 visuel représentatif · 3 sans photo.
+- Fiches (362) : 327 exactes · 32 visuels représentatifs (29 du catalogue + 3 photos d'exemple : vedette, moto-sportive, helicoptere-toits) · 3 sans photo (fishing-boat, endurex-race-bike, kellison-j4).
+- #268 : la Stolen Valor 300-H affichait le 300-H standard, et son repère était compté « exact » à tort ; elle a maintenant sa photo exacte. Les 367 exactes et les 292 uniques sont désormais réels (avant #268, le vrai total était 366 et 291).
+- Partages autorisés : uniquement P-996 LAZER / jets militaires (seul jet militaire de GTA VI selon GTA Wiki). Windsor = visuel représentatif (Windsor Drop) affiché comme tel. Ne pas relancer les recherches déjà faites (GTA Life 587 slugs, GTA Wiki 112 cibles) ; ne revérifier que les nouveaux fichiers ou slugs.
 - Contrôle permanent : `npm test` échoue si une photo n'a pas d'empreinte à jour (`python3 tools/controle_photos.py`), si deux véhicules différents partagent une photo hors `data/photos-partages-valides.json`, si une photo de variante manque ou si un unique est illustré par la photo standard. Signaler toute baisse des chiffres ci-dessus.
 - Appli (#260) : 127,2 Mo (seuil d'alerte 130 Mo).

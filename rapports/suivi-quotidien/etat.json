@@ -304,10 +304,14 @@
   "fiches_sans_photo": 3,
   "miniatures_vehicules": 645,
   "fichiers_variantes": 284,
-  "appli_mo": 138.5
+  "appli_mo": 138.5,
+  "note": "remplacé par photos_vehicules_17_12_v3 ; miniatures 645 (le rapport du 17/12 indiquait 646, erreur de saisie)"
  },
  "photos_vehicules_17_12_v3": {
-  "pr": 267,
+  "pr": [
+   267,
+   268
+  ],
   "merge": "cdf6c6d",
   "reperes": 772,
   "exactes": 367,
@@ -317,11 +321,16 @@
   "guide": 24,
   "uniques_exacts": "292/312",
   "fiches": {
-   "exactes": 326,
-   "representatives": 33,
+   "exactes": 327,
+   "representatives": 32,
    "sans_photo": 3
   },
   "appli_mo": 127.2,
-  "controle": "tools/controle_photos.py + verifier.mjs (0 doublon non autorisé)"
+  "controle": "tools/controle_photos.py + verifier.mjs (0 doublon non autorisé)",
+  "partages_autorises": [
+   "hauners-p-996-lazer/jets-militaires"
+  ],
+  "note": "avant #268 : 366 exactes réelles (Stolen Valor faussement exacte)",
+  "miniatures_vehicules": 658
  }
 }
