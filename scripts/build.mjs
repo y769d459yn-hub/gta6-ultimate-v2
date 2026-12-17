@@ -253,7 +253,7 @@ const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const
 // carte « Performances » sous la photo : notes du jeu sur 10, barre de 10 segments remplie au dixième près (aucune valeur estimée)
 const perfCard = (slug) => {
   const z = STATS_JEU[slug]; if (!z) return '';
-  const L = [['Vitesse', z.vitesse, 'bolt'], ['Accélération', z.acceleration, 'replay'], ['Tenue de route', z.maniabilite, 'sliders'], ['Tout-terrain', z.tout_terrain, 'pin']].filter(([, v]) => typeof v === 'number');
+  const L = [['Vitesse', z.vitesse, 'bolt'], ['Accélération', z.acceleration, 'replay'], ['Tenue de route', z.maniabilite, 'sliders'], ['Tout-terrain', z.tout_terrain, 'pin'], ['Solidité', z.solidite, 'shield']].filter(([, v]) => typeof v === 'number');
   if (!L.length) return '';
   const f = (n) => n.toFixed(1).replace('.', ',');
   const seg = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
@@ -2107,6 +2107,7 @@ for (const v of VEHICULES) {
       <span class="v3d-hint" aria-hidden="true">${icon('refresh')}Glisse pour le faire tourner</span></div>`
     : `<div class="veh-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}</div>`}
     ${vehCredit(v)}
+    ${perfCard(v.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a>${badge(v.dispo)}</div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>
   </header>
