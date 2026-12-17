@@ -1,0 +1,3585 @@
+{
+ "_note": "Performances des armes et variantes (17/12/2026). Barres du menu des armes (Dégâts, Précision, Maniabilité, Portée, sur 10) et capacité du chargeur, version de base sans accessoire. Sources : GTABase (pages armes, relevé du 17/12), GTA 6 Life (base armes, 17/12), NiaDB (relevé du 16/12, data/armes-stats.json), Dexerto (capacité du chargeur). Barres publiées si GTABase et GTA 6 Life sont identiques, si GTABase seul (source reconnue), ou si GTA 6 Life et NiaDB concordent ; toute divergence avec NiaDB masque la valeur. Note globale : valeur « Overall » de GTABase/GTA 6 Life = moyenne des quatre barres arrondie au dixième (vérifié sur les 167 armes chiffrées ; les 6 écarts d'affichage portent sur des moyennes en x,x5, la source calculant sur des valeurs non arrondies) ; publiée seulement si elle est à 0,05 près de la moyenne des barres affichées. Chargeur publié seulement si au moins deux sources concordent et qu'aucune ne le contredit. Variantes aux valeurs identiques à leur modèle de base : non publiées (reprise possible par la source).",
+ "date": "2026-12-17",
+ "sources": {
+  "gtabase": "https://www.gtabase.com/gta-6/weapons/",
+  "gta6life": "https://gta6-life.com/en/database/weapons/",
+  "niadb": "https://meowdb.com/gta6/weapons",
+  "dexerto": "https://www.dexerto.com/wikis/gta-6/weapons/"
+ },
+ "armes": {
+  "38": {
+   "st": [
+    2.5,
+    5.0,
+    8.6,
+    4.5
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "38",
+   "gta6life": "hawk-little-38"
+  },
+  "1922": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "duke-arms-1922"
+  },
+  "akulus": {
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    6.0
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "akulus",
+   "gta6life": "scorpio-akulus"
+  },
+  "drx": {
+   "st": [
+    4.0,
+    4.2,
+    8.2,
+    4.2
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "drx",
+   "gta6life": "schlamm-drx"
+  },
+  "es9": {
+   "st": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "girardi-es9"
+  },
+  "es18": {
+   "st": [
+    4.2,
+    4.4,
+    8.2,
+    4.8
+   ],
+   "globale": 5.4,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "es18",
+   "gta6life": "girardi-es18"
+  },
+  "k17": {
+   "st": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "klose-k17"
+  },
+  "k17-mcd": {
+   "st": [
+    4.0,
+    3.2,
+    8.0,
+    4.2
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "k17-mcd",
+   "gta6life": "klose-k17-mcd"
+  },
+  "kalinga-50": {
+   "st": [
+    7.0,
+    4.0,
+    7.8,
+    5.0
+   ],
+   "globale": 6.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "kalinga-50",
+   "gta6life": "fairview-kalinga-50"
+  },
+  "morgan": {
+   "st": [
+    5.7,
+    5.4,
+    7.8,
+    6.0
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "hawk-little-morgan-revolver"
+  },
+  "mustang-357": {
+   "st": [
+    5.7,
+    4.5,
+    8.0,
+    5.5
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "duke-arms-mustang-357"
+  },
+  "nipper-38": {
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "scorpio-nipper-38"
+  },
+  "wcr1": {
+   "st": [
+    2.2,
+    3.8,
+    9.0,
+    4.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "wcr1",
+   "gta6life": "wortham-wcr1"
+  },
+  "moreland-850": {
+   "st": [
+    7.5,
+    4.2,
+    5.6,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "fortune-son-moreland-850"
+  },
+  "gorse-425": {
+   "st": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "gorse-425",
+   "gta6life": "fortune-son-gorse-425"
+  },
+  "longshot": {
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "longshot",
+   "gta6life": "mason-keen-longshot"
+  },
+  "shortstraw": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "shortstraw",
+   "gta6life": "mason-keen-shortstraw"
+  },
+  "drifter": {
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "shrewsbury-drifter"
+  },
+  "hobo": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "hobo",
+   "gta6life": "shrewsbury-hobo"
+  },
+  "az1200": {
+   "st": [
+    7.4,
+    4.5,
+    5.8,
+    2.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "az1200",
+   "gta6life": "girardi-az1200"
+  },
+  "verro": {
+   "st": [
+    7.4,
+    3.9,
+    6.5,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "verro",
+   "gta6life": "girardi-verro"
+  },
+  "super400": {
+   "st": [
+    7.4,
+    4.2,
+    5.3,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "super400",
+   "gta6life": "girardi-super400"
+  },
+  "kvga-12": {
+   "st": [
+    7.2,
+    4.5,
+    5.1,
+    2.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "kvga-12",
+   "gta6life": "kozlov-kvga-12"
+  },
+  "comshot-12": {
+   "st": [
+    7.7,
+    4.2,
+    4.0,
+    2.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "comshot-12",
+   "gta6life": "goodwin-comshot-12"
+  },
+  "type-9": {
+   "st": [
+    4.2,
+    3.8,
+    7.8,
+    3.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "type-9",
+   "gta6life": "zhang-wu-type-9"
+  },
+  "vf5": {
+   "st": [
+    4.2,
+    5.0,
+    6.7,
+    4.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "vom-feuer-vf5"
+  },
+  "vf5c": {
+   "st": [
+    4.2,
+    5.0,
+    6.9,
+    4.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "vf5c",
+   "gta6life": "vom-feuer-vf5c"
+  },
+  "w-10": {
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "wortham-w-10"
+  },
+  "vatra": {
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    4.0
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gta6life",
+    "nous"
+   ],
+   "gta6life": "bzi-vatra"
+  },
+  "pd-90": {
+   "st": [
+    4.2,
+    4.8,
+    6.6,
+    4.2
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "pd-90",
+   "gta6life": "adb-pd-90"
+  },
+  "556": {
+   "st": [
+    5.0,
+    6.0,
+    5.8,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "duke-arms-556-assault-rifle"
+  },
+  "heathen": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "heathen",
+   "gta6life": "hillinger-heathen"
+  },
+  "vf-g1": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.5
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "vf-g1",
+   "gta6life": "vom-feuer-vf-g1"
+  },
+  "kz-59": {
+   "st": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "assault-rifle",
+   "gta6life": "kozlov-kz-59"
+  },
+  "fra": {
+   "st": [
+    5.8,
+    5.0,
+    5.3,
+    6.9
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "fra",
+   "gta6life": "adb-fra"
+  },
+  "mediator": {
+   "st": [
+    4.8,
+    7.8,
+    5.6,
+    7.0
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "mediator",
+   "gta6life": "hawk-little-mediator"
+  },
+  "w-14": {
+   "st": [
+    5.8,
+    7.5,
+    5.2,
+    7.2
+   ],
+   "globale": 6.4,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "w-14",
+   "gta6life": "wortham-w-14"
+  },
+  "m306": {
+   "chargeur_conteste": true,
+   "gtabase": "m306-tmr",
+   "gta6life": "hillinger-m306"
+  },
+  "m306-tmr": {
+   "st": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "m306-tmr",
+   "gta6life": "hillinger-m306-tmr"
+  },
+  "w-22": {
+   "st": [
+    1.5,
+    8.0,
+    5.8,
+    7.0
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "wortham-w-22"
+  },
+  "laird-350": {
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "bolt-action-sniper",
+   "gta6life": "fortune-son-laird-350"
+  },
+  "sm-69": {
+   "st": [
+    6.8,
+    7.6,
+    4.0,
+    7.5
+   ],
+   "globale": 6.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "sm-69",
+   "gta6life": "shrewsbury-sm-69"
+  },
+  "sms-01": {
+   "st": [
+    6.8,
+    8.6,
+    3.3,
+    8.4
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "sms-01",
+   "gta6life": "shrewsbury-sms-01"
+  },
+  "ff-sr": {
+   "st": [
+    8.0,
+    7.5,
+    3.8,
+    7.5
+   ],
+   "globale": 6.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "ff-sr",
+   "gta6life": "fairview-ff-sr"
+  },
+  "ff-50": {
+   "st": [
+    8.5,
+    7.0,
+    3.5,
+    7.5
+   ],
+   "globale": 6.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "ff-50",
+   "gta6life": "fairview-ff-50"
+  },
+  "m350": {
+   "st": [
+    6.5,
+    3.0,
+    3.2,
+    6.2
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gta6life",
+    "niadb"
+   ],
+   "gta6life": "adb-m350"
+  },
+  "lmg-6": {
+   "st": [
+    6.8,
+    2.8,
+    2.8,
+    6.5
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "lmg-6",
+   "gta6life": "goodwin-lmg-6"
+  },
+  "boomer": {
+   "st": [
+    9.2,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 1,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "nous"
+   ],
+   "gtabase": "boomer",
+   "gta6life": "hillinger-boomer"
+  },
+  "h-at": {
+   "chargeur": 1,
+   "sources_chargeur": [
+    "gta6life",
+    "nous"
+   ],
+   "gta6life": "hauners-h-at"
+  },
+  "cargo-h-l-38": {
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "cargo-h-l-38"
+  },
+  "donnies-h-l-38": {
+   "st": [
+    2.5,
+    5.0,
+    9.0,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "donnies-h-l-38",
+   "gta6life": "hawk-little-donnies-h-l-38"
+  },
+  "jack-sheepe-h-l-38": {
+   "st": [
+    2.5,
+    5.2,
+    8.0,
+    4.9
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "jack-sheepe-h-l-38",
+   "gta6life": "hawk-little-jack-sheepe-h-l-38"
+  },
+  "lyles-h-l-38": {
+   "st": [
+    2.5,
+    5.0,
+    9.0,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "lyles-h-l-38"
+  },
+  "ride-free-h-l-38": {
+   "st": [
+    2.5,
+    5.3,
+    8.2,
+    4.9
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "ride-free-h-l-38",
+   "gta6life": "hawk-little-ride-free-h-l-38"
+  },
+  "brainwasher-1992": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "brainwasher-1992",
+   "gta6life": "duke-arms-brainwasher-1922"
+  },
+  "brians-1992": {
+   "st": [
+    5.5,
+    5.1,
+    8.1,
+    4.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "brians-1992",
+   "gta6life": "duke-arms-brians-1922"
+  },
+  "deadringer-1992": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "deadringer-1992",
+   "gta6life": "duke-arms-deadringer-1922"
+  },
+  "money-bag-1992": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "money-bag-1992",
+   "gta6life": "duke-arms-money-bag-1922"
+  },
+  "montys-1992": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "montys-1992",
+   "gta6life": "duke-arms-montys-1922"
+  },
+  "rauls-1992": {
+   "st": [
+    5.5,
+    5.3,
+    7.6,
+    4.9
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "rauls-1992"
+  },
+  "russos-1992": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "russos-1992",
+   "gta6life": "duke-arms-russos-1922"
+  },
+  "the-silver-1922": {
+   "st": [
+    5.5,
+    5.1,
+    8.1,
+    4.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "the-silver-1922",
+   "gta6life": "duke-arms-the-silver-1922"
+  },
+  "kingfishers-akulus": {
+   "st": [
+    7.0,
+    5.3,
+    7.2,
+    6.4
+   ],
+   "globale": 6.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "kingfishers-akulus",
+   "gta6life": "scorpio-kingfishers-akulus"
+  },
+  "swamp-bait-akulus": {
+   "st": [
+    7.0,
+    4.2,
+    7.2,
+    6.4
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "swamp-bait-akulus"
+  },
+  "rogue-alpha-drx": {
+   "st": [
+    4.0,
+    4.4,
+    8.0,
+    4.2
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "rogue-alpha-drx",
+   "gta6life": "schlamm-rogue-alpha-drx"
+  },
+  "the-patriarch-drx": {
+   "st": [
+    4.0,
+    4.9,
+    7.2,
+    4.2
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 21,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "the-patriarch-drx"
+  },
+  "duval-signature-es9": {
+   "st": [
+    4.2,
+    5.5,
+    8.2,
+    4.7
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "duval-signature-es9",
+   "gta6life": "girardi-duval-signature-es9"
+  },
+  "quarter-mile-es9": {
+   "st": [
+    4.2,
+    5.6,
+    8.3,
+    4.2
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "quarter-mile-es9",
+   "gta6life": "girardi-quarter-mile-es9"
+  },
+  "sand-storm-es9": {
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "sand-storm-es9",
+   "gta6life": "girardi-sand-storm-es9"
+  },
+  "the-guardian-es18": {
+   "st": [
+    4.2,
+    4.6,
+    7.7,
+    4.8
+   ],
+   "globale": 5.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "the-guardian-es18",
+   "gta6life": "girardi-the-guardian-es18"
+  },
+  "dwnplys-k17": {
+   "st": [
+    4.0,
+    4.5,
+    8.2,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "dwnplys-k17",
+   "gta6life": "klose-dwnplys-k17"
+  },
+  "ejs-k17": {
+   "st": [
+    4.0,
+    4.5,
+    8.5,
+    3.8
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "ejs-k17",
+   "gta6life": "klose-ejs-k17"
+  },
+  "nite-raptor-k17": {
+   "st": [
+    4.0,
+    4.9,
+    8.0,
+    4.1
+   ],
+   "globale": 5.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "nite-raptor-k17",
+   "gta6life": "klose-nite-raptor-k17"
+  },
+  "ptt-youngin-k17": {
+   "st": [
+    4.0,
+    4.5,
+    7.9,
+    4.1
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "ptt-youngin-k17",
+   "gta6life": "klose-ptt-youngin-k17"
+  },
+  "san4san-k17": {
+   "st": [
+    4.0,
+    4.6,
+    7.8,
+    3.8
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "san4san-k17",
+   "gta6life": "klose-san4san-k17"
+  },
+  "dumpster-k17-mcd": {
+   "st": [
+    4.0,
+    3.7,
+    6.8,
+    4.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "dumpster-k17-mcd",
+   "gta6life": "klose-dumpster-k17-mcd"
+  },
+  "stoner-k17-mcd": {
+   "st": [
+    4.0,
+    3.2,
+    7.3,
+    4.2
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "stoner-k17-mcd"
+  },
+  "black-eagle-import-kalinga": {
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    5.0
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "black-eagle-import-kalinga",
+   "gta6life": "fairview-black-eagle-import-kalinga"
+  },
+  "convict-kalinga-50": {
+   "st": [
+    7.0,
+    4.2,
+    7.4,
+    5.0
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "convict-kalinga-50",
+   "gta6life": "fairview-convict-kalinga-50"
+  },
+  "gils-kalinga-50": {
+   "st": [
+    7.0,
+    4.3,
+    7.9,
+    5.0
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "gils-kalinga-50",
+   "gta6life": "fairview-gils-kalinga-50"
+  },
+  "couch-potato-mustang-357": {
+   "st": [
+    5.7,
+    4.5,
+    8.4,
+    5.1
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "couch-potato-mustang-357"
+  },
+  "honky-tonk-mustang-357": {
+   "st": [
+    5.7,
+    5.0,
+    7.2,
+    5.9
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "honky-tonk-mustang-357",
+   "gta6life": "duke-arms-honky-tonk-mustang-357"
+  },
+  "assassin-nipper-38": {
+   "st": [
+    2.8,
+    3.5,
+    8.7,
+    2.7
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "assassin-nipper-38"
+  },
+  "mahi-nipper-38": {
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "mahi-nipper-38",
+   "gta6life": "scorpio-mahi-nipper-38"
+  },
+  "turnt-nipper-38": {
+   "st": [
+    2.8,
+    3.2,
+    8.8,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "turnt-nipper-38"
+  },
+  "zodiac-nipper-38": {
+   "st": [
+    2.8,
+    3.5,
+    8.8,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "zodiac-nipper-38",
+   "gta6life": "scorpio-zodiac-nipper-38"
+  },
+  "iron-oak-wcr-1": {
+   "st": [
+    2.2,
+    4.1,
+    8.8,
+    4.7
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "iron-oak-wcr-1",
+   "gta6life": "wortham-iron-oak-wcr-1"
+  },
+  "cpd-moreland-850": {
+   "st": [
+    7.5,
+    4.9,
+    4.9,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "cpd-moreland-850",
+   "gta6life": "fortune-son-cpd-moreland-850"
+  },
+  "gutterball-moreland-850": {
+   "st": [
+    7.5,
+    5.7,
+    3.6,
+    2.9
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "gutterball-moreland-850",
+   "gta6life": "fortune-son-gutterball-moreland-850"
+  },
+  "watcher-pro-moreland-850": {
+   "st": [
+    7.5,
+    4.4,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "watcher-pro-moreland-850",
+   "gta6life": "fortune-son-watcher-pro-moreland-850"
+  },
+  "basher-gorse-425": {
+   "st": [
+    7.5,
+    4.1,
+    5.9,
+    2.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "basher-gorse-425",
+   "gta6life": "fortune-son-basher-gorse-425"
+  },
+  "san4san-gorse-425": {
+   "st": [
+    7.5,
+    3.6,
+    6.7,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "san4san-gorse-425",
+   "gta6life": "fortune-son-san4san-gorse-425"
+  },
+  "smuggler-gorse-425": {
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "smuggler-gorse-425"
+  },
+  "woodhatch-longshot": {
+   "st": [
+    8.0,
+    4.4,
+    5.0,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "woodhatch-longshot",
+   "gta6life": "mason-keen-woodhatch-longshot"
+  },
+  "final-chapter-shortstraw": {
+   "st": [
+    8.0,
+    3.6,
+    6.0,
+    2.4
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "final-chapter-shortstraw",
+   "gta6life": "mason-keen-final-chapter-shortstraw"
+  },
+  "darknite-drifter": {
+   "st": [
+    8.0,
+    4.7,
+    4.7,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "darknite-drifter",
+   "gta6life": "shrewsbury-darknite-drifter"
+  },
+  "dirty-drifter": {
+   "st": [
+    8.0,
+    4.3,
+    4.8,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "dirty-drifter"
+  },
+  "backdoor-hobo": {
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "backdoor-hobo",
+   "gta6life": "shrewsbury-backdoor-hobo"
+  },
+  "marabunta-grande-hobo": {
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "marabunta-grande-hobo",
+   "gta6life": "shrewsbury-marabunta-grande-hobo"
+  },
+  "nitepower-az1200": {
+   "st": [
+    7.4,
+    5.1,
+    5.8,
+    2.1
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "nitepower-az1200",
+   "gta6life": "girardi-nitepower-az1200"
+  },
+  "throttler-verro": {
+   "st": [
+    7.4,
+    4.2,
+    6.6,
+    2.0
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "throttler-verro",
+   "gta6life": "girardi-throttler-verro"
+  },
+  "bruiser-super400": {
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "bruiser-super400",
+   "gta6life": "girardi-bruiser-super400"
+  },
+  "hostile-super400": {
+   "st": [
+    7.4,
+    4.3,
+    5.3,
+    3.3
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "hostile-super400",
+   "gta6life": "girardi-hostile-super400"
+  },
+  "final-chapter-kvga-12": {
+   "st": [
+    7.2,
+    5.5,
+    4.5,
+    2.1
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 12,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "final-chapter-kvga-12",
+   "gta6life": "kozlov-final-chapter-kvga-12"
+  },
+  "hellspawn-comshot-12": {
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "hellspawn-comshot-12",
+   "gta6life": "goodwin-hellspawn-comshot-12"
+  },
+  "unpacked-comshot-12": {
+   "st": [
+    7.7,
+    4.5,
+    3.7,
+    2.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "unpacked-comshot-12"
+  },
+  "conspiracist-type-9": {
+   "st": [
+    4.2,
+    5.0,
+    5.8,
+    3.9
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 21,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "conspiracist-type-9"
+  },
+  "marabunta-grande-type-9": {
+   "st": [
+    4.2,
+    4.5,
+    6.7,
+    3.5
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "marabunta-grande-type-9",
+   "gta6life": "zhang-wu-marabunta-grande-type-9"
+  },
+  "neon-sunset-type-9": {
+   "st": [
+    4.2,
+    4.3,
+    6.6,
+    3.9
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "neon-sunset-type-9",
+   "gta6life": "zhang-wu-neon-sunset-type-9"
+  },
+  "crabshack-vf5": {
+   "st": [
+    4.2,
+    4.2,
+    7.1,
+    4.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "crabshack-vf5"
+  },
+  "guardia-brothers-vf5": {
+   "st": [
+    4.2,
+    6.7,
+    4.5,
+    4.2
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "guardia-brothers-vf5",
+   "gta6life": "vom-feuer-guardia-brothers-vf5"
+  },
+  "midlife-crisis-vf5": {
+   "st": [
+    4.2,
+    5.3,
+    6.0,
+    4.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "midlife-crisis-vf5",
+   "gta6life": "vom-feuer-midlife-crisis-vf5"
+  },
+  "scrapper-vf5c": {
+   "st": [
+    4.2,
+    3.5,
+    8.2,
+    3.7
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "scrapper-vf5c",
+   "gta6life": "vom-feuer-scrapper-vf5c"
+  },
+  "bae-luxs-w-10": {
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "bae-luxs-w-10",
+   "gta6life": "wortham-bae-luxes-w-10"
+  },
+  "chromium-w-10": {
+   "st": [
+    4.2,
+    3.1,
+    6.9,
+    3.2
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "chromium-w-10",
+   "gta6life": "wortham-chromium-w-10"
+  },
+  "little-friend-w-10": {
+   "st": [
+    4.2,
+    3.4,
+    6.6,
+    3.2
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "little-friend-w-10"
+  },
+  "moneymaker-w-10": {
+   "st": [
+    4.2,
+    3.2,
+    6.5,
+    3.9
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "moneymaker-w-10",
+   "gta6life": "wortham-moneymaker-w-10"
+  },
+  "roxys-w-10": {
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "roxys-w-10",
+   "gta6life": "wortham-roxys-w-10"
+  },
+  "tyrones-w-10": {
+   "st": [
+    4.2,
+    4.7,
+    5.4,
+    3.5
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "tyrones-w-10",
+   "gta6life": "wortham-tyrones-w-10"
+  },
+  "eris-fresh-dsg": {
+   "st": [
+    4.2,
+    3.8,
+    7.3,
+    4.0
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "eris-fresh-dsg",
+   "gta6life": "deever-tech-eris-fresh-dsg"
+  },
+  "pocketblast-dsg": {
+   "st": [
+    4.2,
+    5.2,
+    5.9,
+    4.4
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "pocketblast-dsg",
+   "gta6life": "deever-tech-pocketblast-dsg"
+  },
+  "dazzler-dw-9": {
+   "st": [
+    4.2,
+    6.3,
+    4.6,
+    4.2
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "dazzler-dw-9",
+   "gta6life": "schlamm-dazzler-dw-9"
+  },
+  "furry-dw-9": {
+   "st": [
+    4.2,
+    4.2,
+    7.1,
+    4.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "furry-dw-9"
+  },
+  "chronic-vatra": {
+   "st": [
+    4.2,
+    5.5,
+    4.6,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "chronic-vatra",
+   "gta6life": "bzi-chronic-vatra"
+  },
+  "double-cross-vatra": {
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 36,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "double-cross-vatra"
+  },
+  "kolt-associates-vatra": {
+   "st": [
+    4.2,
+    4.8,
+    5.3,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "kolt-associates-vatra",
+   "gta6life": "bzi-kolt-associates-vatra"
+  },
+  "spangled-vatra": {
+   "st": [
+    4.2,
+    4.0,
+    6.3,
+    4.0
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "spangled-vatra",
+   "gta6life": "bzi-spangled-vatra"
+  },
+  "clunker-556": {
+   "st": [
+    5.0,
+    5.8,
+    6.8,
+    5.8
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "clunker-556",
+   "gta6life": "duke-arms-clunker-556"
+  },
+  "cockroach-xtreme-556": {
+   "st": [
+    5.0,
+    6.1,
+    6.1,
+    5.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "cockroach-xtreme-556"
+  },
+  "cold-war-556": {
+   "st": [
+    5.0,
+    7.5,
+    4.0,
+    7.3
+   ],
+   "globale": 6.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "cold-war-556",
+   "gta6life": "duke-arms-cold-war-556"
+  },
+  "grx-556": {
+   "st": [
+    5.0,
+    6.3,
+    5.9,
+    5.8
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "grx-556",
+   "gta6life": "duke-arms-grx-556"
+  },
+  "kolt-associates-556": {
+   "st": [
+    5.0,
+    7.5,
+    5.2,
+    6.1
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "kolt-associates-556",
+   "gta6life": "duke-arms-kolt-associates-556"
+  },
+  "rauls-cqb-556": {
+   "st": [
+    5.0,
+    5.7,
+    6.9,
+    5.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "rauls-cqb-556",
+   "gta6life": "duke-arms-rauls-cqb-556"
+  },
+  "rauls-heist-556": {
+   "st": [
+    5.0,
+    6.5,
+    6.5,
+    6.5
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "rauls-heist-556",
+   "gta6life": "duke-arms-rauls-heist-556"
+  },
+  "star-spangled-556": {
+   "st": [
+    5.0,
+    6.6,
+    5.3,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "star-spangled-556",
+   "gta6life": "duke-arms-star-spangled-556"
+  },
+  "kingpin-heathen": {
+   "st": [
+    5.0,
+    6.9,
+    5.1,
+    6.6
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "kingpin-heathen",
+   "gta6life": "hillinger-kingpin-heathen"
+  },
+  "vice-city-heathen": {
+   "st": [
+    5.0,
+    7.4,
+    5.1,
+    6.2
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "vice-city-heathen",
+   "gta6life": "hillinger-vice-city-heathen"
+  },
+  "la-polilla-negra-vf-g1": {
+   "st": [
+    5.0,
+    6.2,
+    6.2,
+    5.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "la-polilla-negra-vf-g1",
+   "gta6life": "vom-feuer-la-polilla-negra-vf-g1"
+  },
+  "drug-mule-kz-59": {
+   "st": [
+    5.4,
+    4.5,
+    5.9,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "drug-mule-kz-59"
+  },
+  "la-polilla-negra-kz-59": {
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "la-polilla-negra-kz-59",
+   "gta6life": "kozlov-la-polilla-negra-kz-59"
+  },
+  "marabunta-grande-kz-59": {
+   "st": [
+    5.4,
+    4.5,
+    6.0,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "marabunta-grande-kz-59",
+   "gta6life": "kozlov-marabunta-grande-kz-59"
+  },
+  "nightmare-kz-59": {
+   "st": [
+    5.4,
+    6.3,
+    4.8,
+    5.9
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "nightmare-kz-59",
+   "gta6life": "kozlov-nightmare-kz-59"
+  },
+  "petes-kz-59": {
+   "st": [
+    5.4,
+    5.5,
+    5.7,
+    6.1
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "petes-kz-59",
+   "gta6life": "kozlov-petes-kz-59"
+  },
+  "san4san-kz-59": {
+   "st": [
+    5.4,
+    5.3,
+    5.5,
+    6.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "san4san-kz-59",
+   "gta6life": "kozlov-san4san-kz-59"
+  },
+  "little-cuba-hind": {
+   "st": [
+    5.4,
+    2.5,
+    7.8,
+    4.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "little-cuba-hind",
+   "gta6life": "kozlov-little-cuba-hind"
+  },
+  "guardia-brothers-fra": {
+   "st": [
+    5.8,
+    4.6,
+    6.0,
+    6.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "guardia-brothers-fra",
+   "gta6life": "adb-guardia-brothers-fra"
+  },
+  "mossy-mediator": {
+   "st": [
+    4.8,
+    8.1,
+    5.1,
+    7.0
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "mossy-mediator",
+   "gta6life": "wortham-mossy-mediator"
+  },
+  "copperheads-w-14": {
+   "st": [
+    5.8,
+    7.9,
+    5.2,
+    6.3
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "copperheads-w-14",
+   "gta6life": "wortham-copperheads-w-14"
+  },
+  "shack-attack-w-14": {
+   "st": [
+    5.8,
+    7.2,
+    5.5,
+    6.8
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "shack-attack-w-14",
+   "gta6life": "wortham-shack-attack-w-14"
+  },
+  "black-eagle-import-m306-tmr": {
+   "st": [
+    6.2,
+    9.5,
+    4.1,
+    7.5
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "black-eagle-import-m306-tmr"
+  },
+  "kingfishers-w-22": {
+   "st": [
+    1.5,
+    8.4,
+    5.4,
+    6.7
+   ],
+   "globale": 5.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur_conteste": true,
+   "gtabase": "kingfishers-w-22",
+   "gta6life": "wortham-kingfishers-w-22"
+  },
+  "redneck-w-22": {
+   "st": [
+    1.5,
+    8.3,
+    5.6,
+    7.0
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "redneck-w-22"
+  },
+  "fincredible-laird-350": {
+   "st": [
+    6.5,
+    9.2,
+    3.1,
+    9.4
+   ],
+   "globale": 7.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "fincredible-laird-350",
+   "gta6life": "fortune-son-fincredible-laird-350"
+  },
+  "hunters-laird-350": {
+   "st": [
+    6.5,
+    9.6,
+    3.1,
+    8.9
+   ],
+   "globale": 7.0,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "hunters-laird-350"
+  },
+  "kingfishers-laird-350": {
+   "st": [
+    6.5,
+    8.6,
+    3.9,
+    8.4
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "kingfishers-laird-350",
+   "gta6life": "fortune-son-kingfishers-laird-350"
+  },
+  "mister-mangrove-laird-350": {
+   "st": [
+    6.5,
+    9.2,
+    3.8,
+    8.7
+   ],
+   "globale": 7.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "mister-mangrove-laird-350",
+   "gta6life": "fortune-son-mister-mangrove-laird-350"
+  },
+  "twins-laird-350": {
+   "st": [
+    6.5,
+    9.1,
+    3.7,
+    8.0
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "twins-laird-350"
+  },
+  "cruel-huntsmans-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    2.3,
+    9.2
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "cruel-huntsmans-sm-69"
+  },
+  "fib-sm-69": {
+   "st": [
+    6.8,
+    8.6,
+    2.2,
+    8.8
+   ],
+   "globale": 6.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "fib-sm-69",
+   "gta6life": "shrewsbury-fib-sm-69"
+  },
+  "firebreak-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    1.7,
+    9.8
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "firebreak-sm-69",
+   "gta6life": "shrewsbury-firebreak-sm-69"
+  },
+  "killtelligence-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    1.8,
+    9.3
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "killtelligence-sm-69",
+   "gta6life": "shrewsbury-killtelligence-sm-69"
+  },
+  "gun-nut-sms-01": {
+   "st": [
+    6.8,
+    9.4,
+    1.9,
+    9.2
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "gun-nut-sms-01"
+  },
+  "iaa-sms-01": {
+   "st": [
+    6.8,
+    8.8,
+    2.8,
+    8.0
+   ],
+   "globale": 6.6,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "iaa-sms-01"
+  },
+  "internal-affairs-ff-sr": {
+   "st": [
+    8.0,
+    9.3,
+    2.0,
+    8.7
+   ],
+   "globale": 7.0,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "internal-affairs-ff-sr"
+  },
+  "island-poacher-ff-50": {
+   "st": [
+    8.5,
+    9.0,
+    1.4,
+    8.5
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase"
+   ],
+   "gtabase": "island-poacher-ff-50"
+  },
+  "franciscos-lmg-6": {
+   "st": [
+    6.8,
+    3.9,
+    2.0,
+    6.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "franciscos-lmg-6",
+   "gta6life": "goodwin-franciscos-lmg-6"
+  },
+  "mercenary-lmg-6": {
+   "st": [
+    6.8,
+    3.6,
+    2.3,
+    6.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "mercenary-lmg-6"
+  }
+ },
+ "a_confirmer": {
+  "baseball-bat": {
+   "nom": "Batte de baseball",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "bushcraft-knife": {
+   "nom": "Couteau de bushcraft",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "combat-knife": {
+   "nom": "Couteau de combat",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "diving-knife": {
+   "nom": "Couteau de plongée",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "edc-knife": {
+   "nom": "Couteau EDC",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "knuckle-dusters": {
+   "nom": "Poing américain",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "pipe-wrench": {
+   "nom": "Clé à tube",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "hammer": {
+   "nom": "Marteau",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "hunting-knife": {
+   "nom": "Couteau de chasse",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "pool-cue": {
+   "nom": "Queue de billard",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "switchblade": {
+   "nom": "Cran d'arrêt",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "mini-golf-club": {
+   "nom": "Club de mini-golf",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "flasher": {
+   "nom": "Flasher",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "shocker": {
+   "nom": "Shocker",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "bullhead": {
+   "nom": "Bullhead",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "flashbangs": {
+   "nom": "Grenades aveuglantes",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "frag-grenade": {
+   "nom": "Grenade à fragmentation",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "sticky-bombs": {
+   "nom": "Bombes collantes",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "molotovs": {
+   "nom": "Cocktails Molotov",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "jerry-can": {
+   "nom": "Bidon d'essence",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "golf-club": {
+   "nom": "Club de golf",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "heavy-duty-blade": {
+   "nom": "Machette (lame robuste)",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "knife": {
+   "nom": "Couteau Hawk & Little",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "baton": {
+   "nom": "Matraque",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "survival-knife": {
+   "nom": "Couteau de survie",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "crowbar": {
+   "nom": "Pied-de-biche",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "aluminum-bat": {
+   "nom": "Batte en aluminium",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "cleaver": {
+   "nom": "Couperet",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "club-hammer": {
+   "nom": "Massette",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "sledgehammer": {
+   "nom": "Masse",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "shovel": {
+   "nom": "Pelle",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "spade": {
+   "nom": "Bêche",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "pipe": {
+   "nom": "Tuyau",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "wrench": {
+   "nom": "Clé à molette",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "torque-wrench": {
+   "nom": "Clé dynamométrique",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "chefs-knife": {
+   "nom": "Couteau de chef",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "fillet-knife": {
+   "nom": "Couteau à filet",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "vegetable-knife": {
+   "nom": "Couteau à légumes",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "mallet": {
+   "nom": "Maillet",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "tennis-racket": {
+   "nom": "Raquette de tennis",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "basketball": {
+   "nom": "Ballon de basket",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "football": {
+   "nom": "Ballon de football américain",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "mini-football": {
+   "nom": "Mini ballon de football américain",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "volleyball": {
+   "nom": "Ballon de volley",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "wheee-disc": {
+   "nom": "Disque Wheee",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "easter-egg": {
+   "nom": "Œuf de Pâques",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "bae-luxes-bat": {
+   "nom": "Bae-Luxe's Bat",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "brontasaurus-bat": {
+   "nom": "Buntosaurus Bat",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "candy-suxxx-bat": {
+   "nom": "Candy Suxxx Bat",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "explorers-knife": {
+   "nom": "Explorer's Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "shark-knife": {
+   "nom": "Shark Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "soldiers-combat-knife": {
+   "nom": "Soldier's Combat Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "cargo-h-l-38": {
+   "nom": "Cargo H&L .38",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    2.5,
+    5.0,
+    8.6,
+    4.5
+   ],
+   "globale": 5.2
+  },
+  "brainwasher-1992": {
+   "nom": "Brainwasher 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "deadringer-1992": {
+   "nom": "Deadringer 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "marthas-1992": {
+   "nom": "Martha's 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "money-bag-1992": {
+   "nom": "Money Bag 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "montys-1992": {
+   "nom": "Monty's 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "russos-1992": {
+   "nom": "Russo's 1922",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7
+  },
+  "sand-storm-es9": {
+   "nom": "Sand Storm ES9",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ],
+   "globale": 5.6
+  },
+  "caminos-signature-k17": {
+   "nom": "Caminos Signature K17",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ],
+   "globale": 5.1
+  },
+  "jason-morgan": {
+   "nom": "Morgan de Jason",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "lucia-morgan": {
+   "nom": "Morgan de Lucia",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "low-point-nipper-38": {
+   "nom": "Low Point Nipper .38",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5
+  },
+  "mahi-nipper-38": {
+   "nom": "Mahi Nipper .38",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5
+  },
+  "smuggler-gorse-425": {
+   "nom": "Smuggler Gorse 425",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ],
+   "globale": 4.9
+  },
+  "backdoor-hobo": {
+   "nom": "Backdoor Hobo",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0
+  },
+  "marabunta-grande-hobo": {
+   "nom": "Marabunta Grande Hobo",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0
+  },
+  "bruiser-super400": {
+   "nom": "Bruiser Super400",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    7.4,
+    4.2,
+    5.3,
+    2.5
+   ],
+   "globale": 4.9
+  },
+  "hellspawn-comshot-12": {
+   "nom": "Hellspawn Comshot 12",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    7.7,
+    4.2,
+    4.0,
+    2.5
+   ],
+   "globale": 4.6
+  },
+  "bae-luxs-w-10": {
+   "nom": "Bae-Luxe's W-10",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6
+  },
+  "roxys-w-10": {
+   "nom": "Roxy's W-10",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6
+  },
+  "la-polilla-negra-kz-59": {
+   "nom": "La Polilla Negra KZ-59",
+   "motif": "valeurs identiques au modèle de base sur la source : reprise possible, à confirmer",
+   "valeurs": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ],
+   "globale": 5.6
+  },
+  "cursed-knife": {
+   "nom": "Cursed Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "donnies-knife": {
+   "nom": "Donnie's Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  },
+  "tallaloko-knife": {
+   "nom": "Tallaloko Knife",
+   "motif": "aucune statistique publiée par les sources consultées"
+  }
+ },
+ "contradictions": {
+  "es18": {
+   "nom": "ES18",
+   "chargeur": {
+    "gtabase": 30,
+    "gta6life": 15,
+    "nous": 30
+   }
+  },
+  "k17-mcd": {
+   "nom": "K17 MCD",
+   "chargeur": {
+    "gtabase": 24,
+    "gta6life": 12,
+    "nous": 24
+   }
+  },
+  "vf5c": {
+   "nom": "VF5C",
+   "chargeur": {
+    "gtabase": 30,
+    "gta6life": 12,
+    "nous": 30
+   }
+  },
+  "hind": {
+   "nom": "Hind",
+   "gta6life": [
+    5.4,
+    4.5,
+    6.1,
+    4.5
+   ],
+   "gtabase": null,
+   "niadb": [
+    5.4,
+    3.5,
+    7.1,
+    4.5
+   ]
+  },
+  "m306": {
+   "nom": "M306",
+   "gta6life": [
+    6.2,
+    7.5,
+    4.8,
+    7.5
+   ],
+   "gtabase": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "niadb": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "chargeur": {
+    "gtabase": 20,
+    "gta6life": 30
+   }
+  },
+  "m306-tmr": {
+   "nom": "M306 TMR",
+   "chargeur": {
+    "gtabase": 20,
+    "gta6life": 30,
+    "nous": 20
+   }
+  },
+  "laird-350": {
+   "nom": "Laird 350",
+   "gta6life": [
+    6.5,
+    8.0,
+    4.5,
+    7.5
+   ],
+   "gtabase": [
+    6.5,
+    8.0,
+    4.5,
+    7.5
+   ],
+   "niadb": [
+    6.5,
+    8.8,
+    3.6,
+    8.4
+   ]
+  },
+  "the-guardian-es18": {
+   "nom": "The Guardian ES18",
+   "chargeur": {
+    "gtabase": 30,
+    "gta6life": 15
+   }
+  },
+  "nite-raptor-k17": {
+   "nom": "Nite Raptor K17",
+   "chargeur": {
+    "gtabase": 17,
+    "gta6life": 12,
+    "dexerto": 17
+   }
+  },
+  "dazzler-dw-9": {
+   "nom": "Dazzler DW-9",
+   "chargeur": {
+    "gtabase": 30,
+    "gta6life": 15,
+    "dexerto": 30
+   }
+  },
+  "kingfishers-w-22": {
+   "nom": "Kingfishers W-22",
+   "chargeur": {
+    "gtabase": 15,
+    "gta6life": 20,
+    "dexerto": 15
+   }
+  }
+ }
+}
