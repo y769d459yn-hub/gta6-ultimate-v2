@@ -32,6 +32,61 @@
    "title": "Hind GTA 6 : prix, stats et emplacements",
    "desc": "Hind dans GTA 6 : prix 1 700 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
    "_motif": "17/12 : barres de la Hind masquées (sources contradictoires, data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "dsg": {
+   "title": "DSG GTA 6 : prix et emplacements",
+   "desc": "DSG dans GTA 6 : prix 1 950 $, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "dw9": {
+   "title": "DW9 GTA 6 : prix et emplacements",
+   "desc": "DW9 dans GTA 6 : prix 1 750 $, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "es18": {
+   "title": "ES18 GTA 6 : prix, stats et emplacements",
+   "desc": "ES18 dans GTA 6 : arme de poing, prix 1 550 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "ff-50": {
+   "title": "FF-50 GTA 6 : prix, stats et emplacements",
+   "desc": "FF-50 dans GTA 6 : fusil de précision, prix 3 975 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "ff-sr": {
+   "title": "FF-SR GTA 6 : prix, stats et emplacements",
+   "desc": "FF-SR dans GTA 6 : fusil de précision, prix 2 950 $, statistiques, 2 emplacements gratuits, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "glr40": {
+   "title": "GLR40 GTA 6 : emplacements et obtention",
+   "desc": "GLR40 dans GTA 6 : . Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "h-at": {
+   "title": "H-AT GTA 6 : emplacements et obtention",
+   "desc": "H-AT dans GTA 6 : lance-projectiles, 11 emplacements gratuits. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "k17-mcd": {
+   "title": "K17 MCD GTA 6 : prix, stats et emplacements",
+   "desc": "K17 MCD dans GTA 6 : arme de poing, prix 1 700 $, statistiques, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "m306": {
+   "title": "M306 GTA 6 : prix et emplacements",
+   "desc": "M306 dans GTA 6 : prix 2 375 $. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "sm-69": {
+   "title": "SM-69 GTA 6 : prix, stats et emplacements",
+   "desc": "SM-69 dans GTA 6 : fusil de précision, prix 1 850 $, statistiques, 6 emplacements gratuits, 4 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "vf5c": {
+   "title": "VF5C GTA 6 : prix, stats et emplacements",
+   "desc": "VF5C dans GTA 6 : mitraillette, prix 2 600 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
   }
  }
 }
