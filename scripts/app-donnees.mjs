@@ -83,16 +83,22 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const PA = existe('data', 'photos-armes.json') ? lire('data', 'photos-armes.json') : null; // photos partagées avec le site
   const phSite = (t, id) => { if (!PA || !(PA[t === 'v' ? 'variantes' : 'armes'] || {})[id]) return undefined; const f = t === 'v' ? id : (PA.fichiers || {})[id] || id; return fs.existsSync(path.join(docs, 'photos', 'armes', ...(t === 'v' ? ['v'] : []), f + '.webp')) ? `photos/armes/${t === 'v' ? 'v/' : ''}${f}.webp` : undefined; }; // mêmes noms publics que le site (data/photos-armes.json → fichiers)
   const varCarte = new Set(A.armes.flatMap((w) => (w.variantes || []).flatMap((v) => v.carte || [])));
-  const statOk = (id) => AS.armes[id] && !AS.armes[id].douteux && !AS.armes[id].ecart_gtabase; // douteux / écart entre sources : non affiché
+  // performances vérifiées, partagées avec le site (data/armes-perf.json) : barres, note globale, chargeur ; jamais reprises d'un modèle à sa variante
+  const PF = existe('data', 'armes-perf.json') ? lire('data', 'armes-perf.json').armes : null;
+  const statOk = (id) => (PF ? !!(PF[id] && PF[id].st) : !!(AS.armes[id] && !AS.armes[id].douteux && !AS.armes[id].ecart_gtabase)); // douteux / écart entre sources : non affiché
+  const stDe = (id) => (PF ? (PF[id] && PF[id].st) || undefined : statOk(id) ? AS.armes[id].st : undefined);
+  const perfDe = (id) => { const e = PF && PF[id]; return e ? { st: e.st || undefined, g: e.st && typeof e.globale === 'number' ? e.globale : undefined, cp: e.chargeur || undefined } : {}; };
+  const conteste = (id) => !!(PF && PF[id] && PF[id].chargeur_conteste);
+  const sgDe = (id) => (PF ? !!(PF[id] && PF[id].st && !((PF[id].sources || []).includes('niadb') && !(PF[id].sources || []).includes('gtabase'))) : statOk(id) && (AS.armes[id].src === 'gtabase' || AS.armes[id].gtabase_concorde));
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
     id: w.id, n: w.nom, fam: w.famille, ok: w.statut === 'confirme' ? 1 : undefined, cond: w.condition,
-    st: statOk(w.id) ? AS.armes[w.id].st : undefined,
-    sg: statOk(w.id) && (AS.armes[w.id].src === 'gtabase' || AS.armes[w.id].gtabase_concorde) ? 1 : undefined, // sg : relevé GTABase (sinon crédit NiaDB avec lien)
+    st: stDe(w.id), g: perfDe(w.id).g, cp: perfDe(w.id).cp,
+    sg: sgDe(w.id) ? 1 : undefined, // sg : relevé GTABase (sinon crédit NiaDB avec lien)
     px: (w.achat || []).length ? Math.min(...w.achat.map((x) => x.prix).filter(Number.isFinite)) : undefined,
     ach: (w.achat || []).map((x) => ({ b: x.boutique, p: x.prix, c: lieu(x.carte) })),
-    un: [...(w.variantes || []).map((v) => Object.fromEntries(Object.entries({ id: v.id, n: v.nom, c: lieu((v.carte || [])[0]), t: v.type, o: v.obtention, b: v.boutique, ph: phSite('v', v.id) }).filter(([, x]) => x))),
+    un: [...(w.variantes || []).map((v) => Object.fromEntries(Object.entries({ id: v.id, n: v.nom, c: lieu((v.carte || [])[0]), t: v.type, o: v.obtention, b: v.boutique, ph: phSite('v', v.id), ...perfDe(v.id) }).filter(([, x]) => x))),
       ...(w.uniques_carte || []).filter((x) => !varCarte.has(x.carte)).map((x) => ({ n: x.nom, c: lieu(x.carte) }))],
-    cl: w.fiche && w.fiche.classe, fb: w.fiche && w.fiche.fabricant, ch: w.fiche && w.fiche.chargeur, d: w.fiche && w.fiche.description,
+    cl: w.fiche && w.fiche.classe, fb: w.fiche && w.fiche.fabricant, ch: !conteste(w.id) && w.fiche && w.fiche.chargeur || undefined, d: w.fiche && w.fiche.description,
     fi: fs.existsSync(path.join(docs, 'armes', w.id, 'index.html')) ? 1 : undefined, // fiche complète du site embarquée
     phs: phSite('a', w.id),
   }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length) && !(typeof x === 'number' && !Number.isFinite(x)))));
