@@ -2791,6 +2791,29 @@
   "standout-vehicle-149": {
    "n": "Declasse Battler Picador",
    "d": "Second emplacement de la Battler Picador (Picador '72 renforcée et préparée pour la course) : dans le bâtiment aux portes vertes."
+  },
+  "standout-vehicle-117": {
+   "n": "Declasse Mud Crasher Rancher",
+   "d": "Declasse Rancher '86 modifiée aux couleurs patriotiques (drapeau américain), avec un barbecue, dans un box de Port Gellhorn."
+  },
+  "standout-vehicle-119": {
+   "n": "Gallivanter Pink Sunset Baller",
+   "d": "Gallivanter Baller personnalisé à finition or rose, dans le garage d'une maison de banlieue à Belville."
+  },
+  "standout-vehicle-126": {
+   "n": "BF Beer Buggy Bandito",
+   "d": "BF Bandito '77 aux couleurs de la bière Patriot (drapeau américain), devant une maison de Wild Hog Point."
+  },
+  "standout-vehicle-136": {
+   "n": "Maibatsu Pacific Manchez",
+   "d": "Maibatsu Manchez de course aux couleurs de Leonida (rose et bleu), au fond du garage d'une station-service du sud de Kelly County."
+  },
+  "unique-weapon-090": {
+   "d": "Fusil de précision unique, dans l'étui sur le plan de travail de la cuisine. Il n'y est que lorsque le propriétaire est absent : si son bateau est dans le garage, reviens plus tard."
+  },
+  "vehicle-spawn-005": {
+   "n": "Annis Elegy '90 (façon Skyline R33)",
+   "d": "Caché derrière un garage et des buissons. Modèle inspiré de la Nissan Skyline GT-R ; couleur non précisée."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",

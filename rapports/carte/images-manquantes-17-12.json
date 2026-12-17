@@ -24,7 +24,8 @@
    "id": "o-standout-vehicle-099",
    "nom": "Imponte Phoenix ('77)",
    "motif": "Imponte Phoenix ('77)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Photo imponte-phoenix-77 bleu clair, ne correspond pas (noire, oiseau doré) : pictogramme."
   },
   {
    "id": "o-vehicle-spawn-010",
@@ -36,7 +37,8 @@
    "id": "o-standout-vehicle-101",
    "nom": "Cheetah (POUNCE plate)",
    "motif": "Cheetah (POUNCE plate)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Probablement la Piccia Big Cat Furia (Dexerto, 2 m, imprimé léopard) mais notre source dit « Cheetah » : non résolu."
   },
   {
    "id": "o-standout-vehicle-102",
@@ -54,7 +56,8 @@
    "id": "o-standout-vehicle-109",
    "nom": "Seashark Sedna (Graffiti)",
    "motif": "Seashark Sedna (Graffiti)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Repère Dexerto le plus proche (8 m) : Seashark Revolutionary Azure (drapeau), incompatible avec « graffiti » : non résolu."
   },
   {
    "id": "o-vehicle-spawn-018",
@@ -72,7 +75,8 @@
    "id": "o-standout-vehicle-117",
    "nom": "Declasse '86 Rancher (drapeau américain)",
    "motif": "Declasse '86 Rancher (drapeau américain)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Identifié : Declasse Mud Crasher Rancher (Dexerto, repère à 3 m) ; aucune photo exacte."
   },
   {
    "id": "o-standout-vehicle-120",
@@ -90,7 +94,8 @@
    "id": "o-standout-vehicle-119",
    "nom": "Pink Gallivanter Baller II",
    "motif": "Pink Gallivanter Baller II",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Identifié : Gallivanter Pink Sunset Baller (Dexerto, 4 m) ; aucune photo exacte."
   },
   {
    "id": "o-standout-vehicle-125",
@@ -102,7 +107,8 @@
    "id": "o-standout-vehicle-126",
    "nom": "BF '77 Bandito (drapeau américain)",
    "motif": "BF '77 Bandito (drapeau américain)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Identifié : BF Beer Buggy Bandito (Dexerto, 3 m) ; aucune photo exacte."
   },
   {
    "id": "o-standout-vehicle-127",
@@ -126,7 +132,8 @@
    "id": "o-standout-vehicle-136",
    "nom": "Maibatsu Manchez (rose et bleu)",
    "motif": "Maibatsu Manchez (rose et bleu)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Identifié : Maibatsu Pacific Manchez (Dexerto, 2 m) ; aucune photo exacte."
   },
   {
    "id": "o-standout-vehicle-137",
@@ -306,7 +313,8 @@
    "id": "o-vehicle-spawn-231",
    "nom": "Albany Manana (voiture de Scarface)",
    "motif": "Albany Manana (voiture de Scarface)",
-   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée"
+   "cause": "absence réelle : la photo publiée montre une autre version, couleur ou livrée",
+   "identification": "Easter egg « Tony Montana's car & shirt » confirmé par Dexerto (11 m) ; livrée exacte inconnue : pictogramme."
   },
   {
    "id": "o-vehicle-spawn-236",
@@ -546,13 +554,6 @@
    "identification": "Pfister non précisé (Astron, Comet, Growler, Neon… au catalogue)"
   },
   {
-   "id": "o-vehicle-spawn-005",
-   "nom": "Voiture de sport façon Skyline R33",
-   "motif": "",
-   "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "Annis Elegy '90 probable (Skyline GT-R) mais génération R33 non confirmée"
-  },
-  {
    "id": "o-vehicle-spawn-006",
    "nom": "Hélicoptère",
    "motif": "",
@@ -627,7 +628,7 @@
    "nom": "Tags des plaques d'égout : voiture en récompense",
    "motif": "",
    "cause": "pas de fiche correspondante : nom générique, plusieurs véhicules ou modèle absent du catalogue",
-   "identification": "voiture récompense non précisée"
+   "identification": "À 16 m de la Thrax d'Andrew Node (Dexerto) ; lien avec les tags d'égout non prouvé : non résolu."
   },
   {
    "id": "o-vehicle-spawn-083",
@@ -1379,7 +1380,7 @@
   "avant_rapprochement": 263,
   "apres_271": 236,
   "apres_lot_2": 234,
-  "images_necessaires": 185,
+  "images_necessaires": 184,
   "par_type": {
    "version exacte": 89,
    "véhicule": 30,
@@ -1391,7 +1392,8 @@
   "apres_lot_3": 231,
   "apres_lot_4": 226,
   "apres_lot_5": 223,
-  "sms01": "4 repères SMS-01 du fana d'armes : 2 maisons dans les Keys (038, 069), 1 à Ambrosia (090) ; 095 (Watson Bay) n'apparaîtrait que si l'arme des Keys a été manquée — non confirmé par une source, conservé avec sa mention conditionnelle."
+  "sms01": "4 repères SMS-01 du fana d'armes : 2 maisons dans les Keys (038, 069), 1 à Ambrosia (090) ; 095 (Watson Bay) n'apparaîtrait que si l'arme des Keys a été manquée — non confirmé par une source, conservé avec sa mention conditionnelle. GameTrek (17/12) ne décrit qu'une maison (sud de Key Lento) ; LibertyCity et GTABoss reprennent les données Open GTA 6 Map (non indépendants) : 095 non résolu.",
+  "apres_lot_6": 222
  },
  "images_necessaires": [
   {
@@ -2104,14 +2106,6 @@
    "type": "véhicule",
    "reperes": [
     "o-vehicle-spawn-003"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Véhicule : Voiture de sport façon Skyline R33",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-005"
    ],
    "nb": 1
   },

@@ -3384,7 +3384,7 @@
      "id": "gun-nut-sms-01",
      "nom": "Gun Nut SMS-01",
      "type": "monde",
-     "obtention": "Dans un étui sur le plan de travail de la cuisine d'une maison de fana d'armes : deux dans les Leonida Keys (monte l'escalier extérieur et enfonce la porte) et une à Ambrosia. Le fusil n'y est que lorsque le propriétaire est chez lui.",
+     "obtention": "Dans un étui sur le plan de travail de la cuisine d'une maison de fana d'armes : deux dans les Leonida Keys (monte l'escalier extérieur et enfonce la porte) et une à Ambrosia. Le fusil n'y est que lorsque le propriétaire est absent : si son bateau est dans le garage, reviens plus tard.",
      "carte": [
       "o-unique-weapon-038",
       "o-unique-weapon-069",
