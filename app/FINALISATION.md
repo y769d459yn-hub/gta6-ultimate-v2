@@ -38,8 +38,20 @@ Suivre `PUBLIER-DEPUIS-IPHONE.md` étapes 2 à 4 (l'étape 1, achat du compte, e
 Suivre `PUBLIER-DEPUIS-IPHONE.md` étapes 5 et 6 (compte déjà payé).
 1. Play Console : créer l'app, « Gratuite », sans annonces, questionnaire de classification et sécurité des données.
 2. Envoyer l'AAB de la CI en **test fermé** sur accord. Un compte personnel récent doit tenir un test fermé avec au moins 12 testeurs pendant 14 jours avant de demander la production : prévoir la liste des testeurs (adresses Google).
-3. Taille : AAB intégré (armes + finalisation) 136 Mo avec `--images-1280` ; limite Google Play du module de base 200 Mo compressés (ancienne limite APK : 150 Mo). `app-verifier` refuse au-delà de 140 Mo pour éviter toute dérive.
+3. Taille : appli 127,2 Mo au 17/12 (`--images-1280`, miniatures 720 px, WebP q78) ; avant : 136 Mo ; limite Google Play du module de base 200 Mo compressés (ancienne limite APK : 150 Mo). `app-verifier` refuse au-delà de 140 Mo pour éviter toute dérive.
 
 ## 5. Avant l'intégration définitive des photos
 La copie de l'autorisation doit couvrir le site, les applications, la diffusion des fichiers et les captures promotionnelles des stores.
 - Tant qu'elle n'est pas vérifiée, les fichiers images restent hors du dépôt public.
+
+## 6. Prêt pour TestFlight et Google Play (état au 17/12, rien n'est soumis)
+Fait :
+- Compilations iOS (sans signature, simulateur) et Android (APK de test) vertes dans la CI.
+- Contenu de l'appli contrôlé à chaque compilation. Essais émulés (iPhone 15, Pixel 7) : favoris, garage, carte hors ligne, images.
+
+Reste, dans l'ordre, chaque étape sur accord du propriétaire :
+1. Apple : validation d'identité en cours. Ensuite, étape 2 de `PUBLIER-DEPUIS-IPHONE.md` (créer l'app `fr.gta6facile.app` dans App Store Connect).
+2. Secrets GitHub de signature, saisis par le propriétaire uniquement : `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, clé `ASC_KEY_P…`. Pour Android : `ANDROID_KEYSTORE_B…`, `ANDROID_KEYSTORE_PASSWORD`.
+3. TestFlight : CI `tache = testflight`, test interne, puis essais du § 1 sur un vrai iPhone et un vrai iPad.
+4. Google Play : création de l'app, puis AAB de la CI (`tache = play`) en test fermé (12 testeurs pendant 14 jours).
+5. Décisions encore ouvertes : nom sur les stores (§ 3 de `DROITS-ET-STORES.md`) et droits des images Rockstar (autorisation Take-Two non obtenue ; brouillon non envoyé).
