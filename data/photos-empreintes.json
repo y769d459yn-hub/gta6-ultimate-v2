@@ -4920,15 +4920,6 @@
 "variante:ocelot-bloodless-jugular"
 ]
 },
-"variantes/ocelot-jugular.webp": {
-"sha1": "c1f919b9f8b9ffd3bbc8921c18e17da82b4cadd4",
-"ph": "b49ac76d3892671c",
-"dh": "fffdfffafffafff4f606e4e0c1f0cf98cb18ca1cc05cd878ce68e708e708e618",
-"c": "acadc9b9bad5c6c6dcd0d0e3d5d5e7d8d8eadad9ebdbdaeca0a1c0a5a6c0716d8384838ba3a3acc0c0d1c6c6dcc0c1d9c5c6dcbbbacf727186524e623f3e4642434cc7c6d8cacadebabad5c0c1d9bdbdd7c0c0d9bfc0d9bbbbd5c2c3dababbd5",
-"ids": [
-"variante:ocelot-jugular"
-]
-},
 "variantes/osprey-driveshaft-journey.webp": {
 "sha1": "90c95767f0101fd21bffa605e3d88ffb37175bfc",
 "ph": "b49ac3e11c666d99",
@@ -5053,15 +5044,6 @@
 "c": "b3b4cec0c0d8cbcbdfd4d3e5d9d8e9dcdaebdddceddeddedadadc8a7aac0747b876773768b939cb5bbc8c8c8dbc7c6dccbcadea8a2b2727385453f4b4b5a6142545ba9acbbcecee0c1c1d9c5c4dbc3c3dabcbcd3b2b2cab5b5cec4c4dac1c1d9",
 "ids": [
 "variante:pfister-class-act-comet"
-]
-},
-"variantes/pfister-comet-s2.webp": {
-"sha1": "282332a0fbd20b02b02cdf915a6b01762479cf83",
-"ph": "b192c46d9ee3619a",
-"dh": "fffafff4fff8ff38f5e0e5f0d5709ea49a94db44c26cf0ccdc7cdb04da0cdb04",
-"c": "a7a8c6b5b6d2c2c3dbcecee1d3d3e6d7d7e9d9d8eadad9ea9fa0bfa8a6c1958fa0848389a6a8b5c7c8d7c3c3dabebfd8c4c4dc9f9cb28e86a17a748684848c8f8f96aeaebcc8c9debdbdd7c0c1dac2c3dbaeafc7a4a5bfa5a6c1bdbdd6bdbdd7",
-"ids": [
-"variante:pfister-comet-s2"
 ]
 },
 "variantes/pfister-gentrifier-comet.webp": {
@@ -5467,15 +5449,6 @@
 "c": "adadc9babbd5c7c7ddd1d1e3d7d6e8dbdaebdddcecdeddeda4a5c2aba9c27b7f987e7c8ea0a2b6c5c7dacacadec5c5dbc9c8dda5a2b67a738f3c405e444e6c3e4866bebfd2cecde0bfbfd7c3c3dac2c2d9c1c1d8b6b6cdb8b8d1c5c5dbbfbfd7",
 "ids": [
 "variante:vapid-kinetic-dominator"
-]
-},
-"variantes/vapid-montagne.webp": {
-"sha1": "d2bdd2f756e465cb29d39fa9f38ef7bccf0f7ff3",
-"ph": "b59ac36d9c93609c",
-"dh": "fff4fffcfffcff98ef6cc5f0c1f0cf98cadcca4cc83cc0c8c8d8ce2cc90ccf0c",
-"c": "acadcab9bad5c6c6dcd0d0e3d5d5e7d9d8eadbdaebdbdaec999ab99392ad70697f7b777d929099b8b7c8c4c4dbbfc0d8c3c4dba5a3b85c5970544b624849554b4b56bebecfc9c9debebfd8c1c2dabcbdd79d9db69b9cb7a1a1bdc6c6dcbebfd8",
-"ids": [
-"variante:vapid-montagne"
 ]
 },
 "variantes/vapid-murica-dominator.webp": {

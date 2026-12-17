@@ -32,3 +32,20 @@ Compteurs véhicules : exactes 367 → **368**, modèle standard 269 → **267**
 
 ## Tests
 Build, `verifier.mjs` 0 erreur, `controle_photos.py` 0 doublon non autorisé, méta SEO 0 différence (titres, descriptions, H1, URL), essai navigateur (ordinateur et iPhone) sans erreur JS. `app-verifier` : seule alerte, le poids de 156 Mo, qui vient déjà de `main` (corrigé dans #260, 127,2 Mo).
+
+## Contrôle visuel (17/12, 2e passe)
+Méthode : 22 planches de 20 vignettes, soit **439 images distinctes** couvrant les **659 repères véhicules illustrés**, chacune comparée au nom, à la variante, à la livrée et à la couleur indiquée dans la description de chaque repère. 97 repères sans photo vérifiés sur leur nom. Les photos exactes (variantes) correspondent toutes au nom de leur livrée.
+
+**32 repères passés en pictogramme** (liste et motif dans `data/photos-variantes.json`, `sans_photo_exacte`) :
+- couleur indiquée contraire à la photo (21) : Toros rouge/orange/grise (photo verte) ; Jugular verte/bleue/noire/argent/violette ; Gauntlet Hellfire marron clair, rouge, blanche à bandes (photo grise) ; Neon orange ; Chino noire et beige, lowrider noir et or ; Crawler '82 rouge et jaune ; Youga XL vert et jaune ; Gauntlet Custom '69 noire ; Bobcat 500 '55 bordeaux ; kayaks rouge et bleu ; Comet S2 cabriolet vert ; Montagne pick-up rose (photo : SUV) ;
+- version spéciale différente de la photo (11) : Emperor '85 épave, Animus à mandala, Yosemite '67 de la laiterie, Bobcat XL et Contender à livrée spéciale, Rumpo drapeau américain, 2 Hustler '32 standard (la photo montre une version personnalisée à flammes), Marshall standard (photo : livrée « Raptoraid »), Penumbra FF verte hommage à Paul Walker (2 repères ; photo : Penumbra FF bleue).
+
+Vérifiés et conservés : Banshee (photo bleue à bandes blanches = « doubles bandes bleues » indiquées), Vitello et Itali RSX (aucune couleur indiquée ; versions spéciales déjà en photo exacte ou pictogramme), Gauntlet Hellfire de police (photo exacte), Toros verte, Jugular argent/grises. Ressemblances entre fichiers différents : aucune image réutilisée sous un autre nom (contrôle par empreintes + planches).
+
+Batte « Los Santos Corkers » : GTA Wiki ne recense aucune variante Corkers (variantes : Candy Suxxx, Buntosaurus, Bae Luxes, batte aluminium) ; le nom vient de la description communautaire → batte standard, photo conservée.
+
+Compteurs véhicules après correction : exactes **361**, modèle standard **243**, pictogramme « recherche en cours » **97**, fiches/guide 71.
+
+À signaler (hors carte, non modifié) : les fiches Vapid Hustler '32 et Vapid Marshall utilisent une photo de version personnalisée ; Vapid Slamvan de Grady décrit « bleu » alors que la variante exacte est blanche (description probablement erronée).
+
+Captures avant/après (ordinateur et iPhone) : `rapports/carte/avant-apres-ordi.jpg`, `avant-apres-iphone.jpg`.
