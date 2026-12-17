@@ -118,6 +118,13 @@ jobs:
         run: |
           for i in 1 2 3; do ./gradlew --no-daemon bundleRelease && break; sleep 60; done
           python3 ../scripts-ci/controle-paquet.py app/build/outputs/bundle/release/app-release.aab app/build/outputs/apk/debug/app-debug.apk
+      - name: Taille réelle du téléchargement Google Play (bundletool, aucun envoi)
+        working-directory: app/android
+        run: |
+          curl -sSfL -o /tmp/bundletool.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          java -jar /tmp/bundletool.jar build-apks --bundle=app/build/outputs/bundle/release/app-release.aab --output=/tmp/app.apks
+          echo "Téléchargement initial (octets, min/max selon l'appareil) :"
+          java -jar /tmp/bundletool.jar get-size total --apks=/tmp/app.apks
       - uses: actions/upload-artifact@v4
         with:
           name: android-apk-test

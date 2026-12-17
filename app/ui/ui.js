@@ -176,7 +176,7 @@
     const F = [v.px && ['Prix d’immat.', fr(v.px) + ' $'], v.pl && ['Places', v.pl], v.po && ['Poids', v.po], v.ra && ['Rapports', v.ra], v.tr && ['Transmission', v.tr]].filter(Boolean);
     const carteU = v.focus ? `carte/index.html?focus=${encodeURIComponent(v.focus)}` : null;
     const sv = D.sourceVeh, credit = (v.sts || v.pxs) && sv ? `<div class="src">${v.sts ? esc(sv.credit) : 'Prix : NiaDB'} · <a href="${esc(sv.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : '';
-    const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Maniabilité', 'Tout-terrain'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
+    const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
     return `<div class="fh${v.pg ? ' pg' : ''}"><div class="ph">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async">` : ''}</div>
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>

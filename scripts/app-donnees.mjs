@@ -40,7 +40,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     return Object.fromEntries(Object.entries({
       s: v.slug, n: v.nom, f: v.fabricant, m: v.modele, c: v.classe, g: v.groupe, t: v.type,
       im, nm, cr: im ? v.credit : undefined,
-      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain].map((x) => num(x) ?? null) : ni.st || gb.st,
+      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain, ...(num(st.solidite) != null ? [st.solidite] : [])].map((x) => num(x) ?? null) : ni.st || gb.st,
       sts: !st && ni.st ? 1 : undefined,
       px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
       sg: (!st && !ni.st && gb.st) || (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
@@ -63,6 +63,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     const g = guide.get(s), r = rep.get(s);
     vehicules.push(Object.fromEntries(Object.entries({
       s, n, c: (g && g.sous) || 'Spécial', g: 'speciaux', x: 1,
+      st: stats[s] ? [stats[s].vitesse, stats[s].acceleration, stats[s].maniabilite, stats[s].tout_terrain, ...(num(stats[s].solidite) != null ? [stats[s].solidite] : [])].map((x) => num(x) ?? null) : undefined,
       ip: src && fs.existsSync(path.join(docs, src)) ? src : undefined, cr: src ? cr || undefined : undefined,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
     }).filter(([, x]) => x !== undefined && x !== null && x !== '')));
