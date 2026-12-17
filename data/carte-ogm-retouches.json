@@ -2783,6 +2783,10 @@
   },
   "vehicle-spawn-377": {
    "n": "Lapwing Mallard"
+  },
+  "weapon-spawn-025": {
+   "n": "Swamp Bait Akulus",
+   "d": "Revolver unique, par terre dans le plus grand bâtiment au bord de l'eau, dans le marais au sud-ouest de Hamlet (Pelican Valley), à côté du SM-69 du chasseur cruel."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",

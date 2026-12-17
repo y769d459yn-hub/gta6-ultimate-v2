@@ -64,6 +64,26 @@
   "o-weapon-spawn-130": {
    "garde": "o-unique-weapon-034",
    "raison": "Même San4San KZ-59 de l'opération illégale du Janjak's Garage, signalé deux fois à 24 m. (17/12/2026)"
+  },
+  "o-vehicle-spawn-023": {
+   "garde": "o-standout-vehicle-001",
+   "raison": "Même Martha's Vamos, garée dans la vieille grange au bout d'un chemin de Bonanza (coffre contenant le H&L .38 de Lyle) : Timesaver, Shacknews, GTABase. (17/12/2026)"
+  },
+  "o-weapon-spawn-081": {
+   "garde": "o-unique-weapon-002",
+   "raison": "Même Gutterball Moreland 850, posé sur le billard du Kingpin Bowling (même position) : PowerPyx, TheGameHaus. (17/12/2026)"
+  },
+  "o-weapon-spawn-026": {
+   "garde": "o-unique-weapon-036",
+   "raison": "Même SM-69 du chasseur cruel, sur la passerelle de la cabane de chasseur au sud-ouest de Hamlet (12 m) : GameTrek, KeenGamer. (17/12/2026)"
+  },
+  "o-weapon-spawn-055": {
+   "garde": "o-weapon-spawn-025",
+   "raison": "Swamp Bait Akulus unique : les sources le placent dans la cabane du marais au sud-ouest de Hamlet (repère 025), pas à cet emplacement : Dexerto, GameTrek, GTABase. (17/12/2026)"
+  },
+  "o-weapon-spawn-132": {
+   "garde": "o-weapon-spawn-033",
+   "raison": "Même batte du Dino Golf (Buntosaurus Bat), dans les cages de frappe (17 m) : GamingDeputy, GTABoss. (17/12/2026)"
   }
  },
  "noms": {

@@ -581,7 +581,7 @@
    "uniques_carte": [
     {
      "nom": "Swamp Bait Akulus",
-     "carte": "o-weapon-spawn-055"
+     "carte": "o-weapon-spawn-025"
     },
     {
      "nom": "Kingfishers Akulus",
@@ -618,7 +618,7 @@
      "type": "monde",
      "obtention": "Par terre dans le plus grand bâtiment au bord de l'eau, dans le marais au sud-ouest de Hamlet.",
      "carte": [
-      "o-weapon-spawn-055"
+      "o-weapon-spawn-025"
      ],
      "description_en": "Heavy revolver with a customized grip, discovered at the scene of an ill-fated hunting trip in Pelican Valley."
     }
@@ -1340,7 +1340,8 @@
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « Kingpin Bowling », dans le bowling abandonné du sud de Port Gellhorn.",
      "carte": [
-      "o-unique-weapon-002"
+      "o-unique-weapon-002",
+      "o-weapon-spawn-081"
      ],
      "description_en": "Unique pump-action shotgun with a custom design, stolen from Kolt & Associates at a bowling alley in Port Gellhorn."
     },

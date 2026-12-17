@@ -790,12 +790,6 @@
    "nom": "Vapid Dealership (Southside)",
    "motif": "",
    "cause": "lieu (concession) : aucune photo publiée"
-  },
-  {
-   "id": "o-vehicle-spawn-023",
-   "nom": "Martha's Declasse",
-   "motif": "",
-   "cause": "modèle Declasse non identifié : aucune source ne cite ce nom ; la proximité de la Martha's Vamos (5 m) ne prouve pas qu'il s'agit du même véhicule (association retirée le 17/12)"
   }
  ],
  "armes_sans_image": [
@@ -1046,18 +1040,6 @@
    "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
   },
   {
-   "id": "o-weapon-spawn-025",
-   "nom": "Revolver en or",
-   "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
-  },
-  {
-   "id": "o-weapon-spawn-026",
-   "nom": "Fusil de précision",
-   "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
-  },
-  {
    "id": "o-weapon-spawn-029",
    "nom": "Lance-grenades",
    "motif": "",
@@ -1080,12 +1062,6 @@
    "nom": "Pistolet lance-fusées",
    "motif": "",
    "cause": "absence réelle : aucune photo publiée pour flasher"
-  },
-  {
-   "id": "o-weapon-spawn-081",
-   "nom": "Fusil à pompe (Kingpin Bowling)",
-   "motif": "",
-   "cause": "rejeté au contrôle visuel : Kingpin Heathen publiée à un autre endroit, arme du repère non identifiée"
   },
   {
    "id": "o-weapon-spawn-082",
@@ -1182,12 +1158,6 @@
    "nom": "ES9 (Quarter Mile)",
    "motif": "",
    "cause": "rejeté au contrôle visuel : Quarter Mile ES9 publiée à un autre endroit (1,2 km), arme du repère non confirmée"
-  },
-  {
-   "id": "o-weapon-spawn-132",
-   "nom": "Batte de baseball (souvenir)",
-   "motif": "",
-   "cause": "arme non identifiée avec certitude (nom générique ou plusieurs armes)"
   },
   {
    "id": "o-weapon-spawn-133",
@@ -1428,7 +1398,7 @@
   "avant_rapprochement": 263,
   "apres_271": 236,
   "apres_lot_2": 234,
-  "images_necessaires": 192,
+  "images_necessaires": 188,
   "par_type": {
    "version exacte": 89,
    "véhicule": 30,
@@ -1437,7 +1407,8 @@
    "arme standard": 12,
    "arme unique": 1
   },
-  "apres_lot_3": 231
+  "apres_lot_3": 231,
+  "apres_lot_4": 226
  },
  "images_necessaires": [
   {
@@ -2428,14 +2399,6 @@
    "nb": 1
   },
   {
-   "image": "Véhicule : Martha's Declasse",
-   "type": "véhicule",
-   "reperes": [
-    "o-vehicle-spawn-023"
-   ],
-   "nb": 1
-  },
-  {
    "image": "Lieu : Phil's Ammu-Nation",
    "type": "lieu",
    "reperes": [
@@ -2631,10 +2594,9 @@
    "image": "Arme à identifier : Fusil de précision",
    "type": "à identifier",
    "reperes": [
-    "o-weapon-spawn-001",
-    "o-weapon-spawn-026"
+    "o-weapon-spawn-001"
    ],
-   "nb": 2
+   "nb": 1
   },
   {
    "image": "Lieu : stand de tir Rodgers Ranch",
@@ -2674,14 +2636,6 @@
    "nb": 1
   },
   {
-   "image": "Arme à identifier : Revolver en or",
-   "type": "à identifier",
-   "reperes": [
-    "o-weapon-spawn-025"
-   ],
-   "nb": 1
-  },
-  {
    "image": "Arme à identifier : Lance-grenades",
    "type": "à identifier",
    "reperes": [
@@ -2713,14 +2667,6 @@
     "o-weapon-spawn-082"
    ],
    "nb": 2
-  },
-  {
-   "image": "Arme à identifier : Fusil à pompe (Kingpin Bowling)",
-   "type": "à identifier",
-   "reperes": [
-    "o-weapon-spawn-081"
-   ],
-   "nb": 1
   },
   {
    "image": "Arme unique : Deever Tech GLR40",
@@ -2833,14 +2779,6 @@
    "type": "à identifier",
    "reperes": [
     "o-weapon-spawn-125"
-   ],
-   "nb": 1
-  },
-  {
-   "image": "Arme à identifier : Batte de baseball (souvenir)",
-   "type": "à identifier",
-   "reperes": [
-    "o-weapon-spawn-132"
    ],
    "nb": 1
   },
