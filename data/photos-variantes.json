@@ -348,7 +348,8 @@
   "o-standout-vehicle-042": "catalogue/pegassi-valiant-tempesta.webp",
   "o-vehicle-spawn-261": "wiki-stanier-g2-taxi",
   "o-vehicle-request-018": "wiki-transgressor-epave-wyman",
-  "o-vehicle-spawn-012": "bombora-s23-ccs"
+  "o-vehicle-spawn-012": "bombora-s23-ccs",
+  "o-standout-vehicle-066": "photos/lapwing-stolen-valor.webp"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -359,7 +360,6 @@
   "o-standout-vehicle-023",
   "o-standout-vehicle-057",
   "o-standout-vehicle-063",
-  "o-standout-vehicle-066",
   "o-standout-vehicle-069",
   "o-standout-vehicle-072",
   "o-standout-vehicle-080",
@@ -450,7 +450,13 @@
   "_note": "Fiches dont la photo montrait le modèle standard : remplacée par la photo exacte de la version (data/photos.json).",
   "mallard-flammes": "lapwing-blazing-mallard",
   "progen-emerus-royal-ruby": "progen-royal-ruby-emerus",
-  "imponte-phoenix-bloodbath": "imponte-bloodbath-phoenix"
+  "imponte-phoenix-bloodbath": "imponte-bloodbath-phoenix",
+  "lapwing-stolen-valor": {
+   "fichier": "photos/lapwing-stolen-valor.webp",
+   "source": "gta6-life lapwing-stolen-valor-300-h",
+   "verifie": "2026-12-17",
+   "motif": "livrée camouflage à gueule de requin, différente du 300-H standard"
+  }
  },
  "fiches_sans_photo": {
   "_note": "Photo retirée : elle montrait un autre véhicule (mauvaise association).",
