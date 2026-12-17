@@ -2,17 +2,6 @@
  "date": "2026-12-17",
  "regle": "Publication seulement avec deux sources concordantes, ou une source dont le jeu de données est validé ; jamais de reprise du modèle de base vers une variante.",
  "gl_seul_a_confirmer": {
-  "albany-buccaneer-65": {
-   "nom": "Albany Buccaneer '65",
-   "gl": "https://gta6-life.com/en/database/vehicles/albany-buccaneer-65/",
-   "valeurs_gl": {
-    "vitesse": 4.2,
-    "acceleration": 4.1,
-    "maniabilite": 3.2,
-    "tout_terrain": 3.9,
-    "solidite": 3.0
-   }
-  },
   "albany-devanity-59": {
    "nom": "Albany DeVanity '59",
    "gl": "https://gta6-life.com/en/database/vehicles/albany-devanity-59/",
@@ -24,28 +13,6 @@
     "solidite": 3.0
    }
   },
-  "bf-bandito-77": {
-   "nom": "BF ’77 Bandito",
-   "gl": "https://gta6-life.com/en/database/vehicles/bf-bandito-77/",
-   "valeurs_gl": {
-    "vitesse": 3.6,
-    "acceleration": 6.0,
-    "maniabilite": 3.5,
-    "tout_terrain": 7.6,
-    "solidite": 3.5
-   }
-  },
-  "bf-injection-73": {
-   "nom": "BF Injection '73",
-   "gl": "https://gta6-life.com/en/database/vehicles/bf-injection-73/",
-   "valeurs_gl": {
-    "vitesse": 5.0,
-    "acceleration": 6.0,
-    "maniabilite": 3.9,
-    "tout_terrain": 7.3,
-    "solidite": 3.0
-   }
-  },
   "brute-taco-van": {
    "nom": "Brute Taco Van",
    "gl": "https://gta6-life.com/en/database/vehicles/brute-taco-van/",
@@ -54,17 +21,6 @@
     "acceleration": 2.4,
     "maniabilite": 2.7,
     "tout_terrain": 3.1,
-    "solidite": 3.0
-   }
-  },
-  "classique-stallion-68": {
-   "nom": "Classique Stallion '68",
-   "gl": "https://gta6-life.com/en/database/vehicles/classique-stallion-68/",
-   "valeurs_gl": {
-    "vitesse": 5.5,
-    "acceleration": 5.7,
-    "maniabilite": 3.7,
-    "tout_terrain": 4.5,
     "solidite": 3.0
    }
   },
@@ -134,28 +90,6 @@
     "solidite": 8.0
    }
   },
-  "interstate-stockade-99": {
-   "nom": "Interstate Stockade '99",
-   "gl": "https://gta6-life.com/en/database/vehicles/interstate-stockade-99/",
-   "valeurs_gl": {
-    "vitesse": 2.4,
-    "acceleration": 1.4,
-    "maniabilite": 2.9,
-    "tout_terrain": 2.4,
-    "solidite": 4.3
-   }
-  },
-  "jacksheepe-fieldmaster-99": {
-   "nom": "Jacksheepe Fieldmaster '99",
-   "gl": "https://gta6-life.com/en/database/vehicles/jacksheepe-fieldmaster-99/",
-   "valeurs_gl": {
-    "vitesse": 0.9,
-    "acceleration": 0.3,
-    "maniabilite": 0.9,
-    "tout_terrain": 2.7,
-    "solidite": 3.0
-   }
-  },
   "maibatsu-caddy-82": {
    "nom": "Maibatsu Caddy '82",
    "gl": "https://gta6-life.com/en/database/vehicles/maibatsu-caddy-82/",
@@ -175,17 +109,6 @@
     "acceleration": 1.8,
     "maniabilite": 2.7,
     "tout_terrain": 6.7,
-    "solidite": 3.0
-   }
-  },
-  "reynolds-kit-car": {
-   "nom": "Reynolds Kit Car",
-   "gl": "https://gta6-life.com/en/database/vehicles/reynolds-kit-car/",
-   "valeurs_gl": {
-    "vitesse": 6.0,
-    "acceleration": 6.5,
-    "maniabilite": 5.5,
-    "tout_terrain": 3.8,
     "solidite": 3.0
    }
   },
@@ -240,17 +163,6 @@
     "vitesse": 4.7,
     "acceleration": 4.9,
     "maniabilite": 4.2,
-    "tout_terrain": 3.7,
-    "solidite": 3.0
-   }
-  },
-  "vapid-stanier-55": {
-   "nom": "Vapid Stanier '55",
-   "gl": "https://gta6-life.com/en/database/vehicles/vapid-stanier-55/",
-   "valeurs_gl": {
-    "vitesse": 3.9,
-    "acceleration": 3.7,
-    "maniabilite": 3.2,
     "tout_terrain": 3.7,
     "solidite": 3.0
    }
@@ -580,7 +492,8 @@
     6.5,
     2.3
    ]
-  }
+  },
+  "reynolds-kit-car": "tout-terrain : GTA 6 Life 3.8 / GTABase 3.5 (page kellison-j4 titrée Reynolds Kit Car)"
  },
  "sans_source": [
   "airgator-airboat-09",
@@ -745,7 +658,7 @@
   "jobuilt-phantom": "« JoBuilt Phantom 1776 »",
   "jobuilt-hauler": "« Cartright Hauler »"
  },
- "maj": "2026-12-17 nuit (lot 3) : 3 véhicules publiés (deux sources concordantes) ; GTA 6 Life seul non retenu (fiabilité mesurée)",
+ "maj": "17/12 audit : +11 publiés (187 → 198/361), 163 restants réconciliés par catégorie",
  "non_rattaches_lot3": {
   "jobuilt-phantom": "GTABase « Phantom 1776 » = version unique",
   "kellison-j4": "GTABase « Reynolds Kit Car »",
@@ -754,5 +667,233 @@
   "mtl-wastelander": "GTABase « HVY Wastelander »",
   "vapid-riata-classic": "GTABase et GTA 6 Life « Vapid Riata '70 »",
   "brute-rental-bus": "Dexerto « Brute Rental Bus », fiche « Declasse Rental Bus » : constructeur à vérifier"
+ },
+ "reconciliation_174": {
+  "total_sans_stats_avant": 174,
+  "publies_audit": [
+   "albany-buccaneer-65",
+   "bf-bandito-77",
+   "bf-injection-73",
+   "brute-rental-bus",
+   "classique-stallion-68",
+   "interstate-stockade-99",
+   "jacksheepe-fieldmaster-99",
+   "jobuilt-hauler",
+   "mtl-wastelander",
+   "vapid-riata-classic",
+   "vapid-stanier-55"
+  ],
+  "restants": 163,
+  "par_categorie": {
+   "sans_source": {
+    "nombre": 126,
+    "libelle": "aucune source avec barres (GTABase, GTA 6 Life, Dexerto, RankedBoost)",
+    "liste": [
+     "airgator-airboat-09",
+     "albany-alpha",
+     "albany-buccaneer-custom",
+     "amloco",
+     "bf-surfer",
+     "blade-500",
+     "blimp",
+     "bombora-s23",
+     "bottcher-015a",
+     "bottcher-020",
+     "bottcher-buzzard-attack-chopper",
+     "bottcher-police-buzzard",
+     "bravado-bison-900-95-lifted",
+     "bravado-police-buffalo-stx-pursuit",
+     "bravado-police-gauntlet-interceptor",
+     "bravado-rumpo-custom",
+     "bravado-sojourn-taxi",
+     "bravado-youga",
+     "brute-camper",
+     "brute-tipper-6-wheels",
+     "brute-utility-truck",
+     "buckingham-luxor",
+     "buckingham-maverick",
+     "buckingham-police-maverick",
+     "buckingham-shamal",
+     "buckingham-supervolito",
+     "buckingham-swift",
+     "buckingham-valkyrie",
+     "buckingham-volatus",
+     "buckingham-windsor",
+     "calder-cb69",
+     "calder-dibnah",
+     "calder-torlan",
+     "calder-yakuruna",
+     "canis-seminole-frontier",
+     "canis-terminus",
+     "cargobob",
+     "clarion",
+     "cruise-ship",
+     "decker-crake",
+     "declasse-moonbeam",
+     "declasse-sabre-turbo",
+     "declasse-tornado",
+     "del-perro-erode",
+     "dingus-como",
+     "dingus-nepa",
+     "dinka-marquis",
+     "dundreary-regina",
+     "endurex-aerobike",
+     "endurex-race-bike",
+     "ferry",
+     "fishing-boat",
+     "grotti-bestia-gts",
+     "grotti-itali-gto",
+     "hauners-p-996-lazer",
+     "helicoptere-toits",
+     "hulls-flatdeck",
+     "hulls-pontoon",
+     "hulls-sea-enchantress",
+     "hulls-seacab",
+     "hvy-mixer",
+     "hydroglisseur",
+     "imponte-df8-90",
+     "jet",
+     "jet-ski",
+     "jets-militaires",
+     "jobuilt-flatbed",
+     "kayak-crest",
+     "lampadati-novak",
+     "lapwing-300-h",
+     "lapwing-mallard",
+     "lapwing-mammatus",
+     "lapwing-nimbus",
+     "lapwing-stolen-valor",
+     "lapwing-streamer-216-c",
+     "lombike",
+     "lure-predator-l20s",
+     "lure-predator-l35p",
+     "lure-predator-l35p-police-boat",
+     "maibatsu-penumbra-shirley",
+     "mallard-flammes",
+     "mammoth-dodo",
+     "mammoth-streamer216",
+     "moto-sportive",
+     "nagasaki-tao",
+     "obey-omnis-e-gt",
+     "obey-tailgater",
+     "ocelot-locust",
+     "ped-scorcher",
+     "pegassi-bati-801",
+     "pegassi-speeder",
+     "rugger-fortune",
+     "rugger-hemming",
+     "rugger-rhode",
+     "rugger-rhode-police",
+     "sea-sparrow",
+     "seashark-azure",
+     "seashark-hydroblast",
+     "seashark-sedna",
+     "shasa",
+     "shitzu-squalo",
+     "shitzu-tropic",
+     "speeder-700-gt",
+     "tuff-bmx",
+     "ubermacht-apoc-cabrio",
+     "ubermacht-sentinel-xs",
+     "vapid-caracara",
+     "vapid-dominator-gtx",
+     "vapid-liberator",
+     "vapid-minivan",
+     "vapid-montagne-pickup-lifeguard",
+     "vapid-police-cruiser-stanier-le",
+     "vapid-police-lowline-interceptor",
+     "vapid-police-montagne",
+     "vapid-sadler",
+     "vapid-stanier-taxi",
+     "vedette",
+     "vulcar-ingot",
+     "vysser-neo",
+     "walter-cruiser",
+     "western-company-duster",
+     "western-sovereign-107-police",
+     "willard-faction-custom-donk",
+     "zirconium-journey-ii",
+     "zirconium-stratum",
+     "zoot"
+    ]
+   },
+   "gl_seul": {
+    "nombre": 14,
+    "libelle": "GTA 6 Life seul, non confirmé (page GTABase sans barres ou absente)",
+    "liste": [
+     "albany-devanity-59",
+     "brute-taco-van",
+     "declasse-impaler-20",
+     "declasse-impaler-80",
+     "dinka-b3000-excavator",
+     "hauners-ridgway",
+     "hvy-bulldozer",
+     "hvy-lifta",
+     "maibatsu-caddy-82",
+     "mammoth-patriot-92",
+     "schyster-woodland-85",
+     "sirius-sungrazer-61",
+     "sirius-transgressor-67",
+     "ubermacht-sentinel-85"
+    ]
+   },
+   "gb_non_liste": {
+    "nombre": 13,
+    "libelle": "page GTABase existante sans barres (versions police/taxi, engins, trains)",
+    "liste": [
+     "bravado-bison-1800-police",
+     "bravado-police-cruiser-buffalo",
+     "declasse-granger-police",
+     "declasse-granger-taxi",
+     "dundreary-police-landstalker-xl",
+     "freight-train",
+     "metromule",
+     "mtl-dump",
+     "pegassi-faggio",
+     "rb-s-ii",
+     "vapid-police-ghost-stanier-le",
+     "vapid-tow-truck",
+     "water-taxi"
+    ]
+   },
+   "piste_nom_different": {
+    "nombre": 3,
+    "libelle": "piste de correspondance non retenue (source unique ou véhicule distinct)",
+    "liste": [
+     "hvy-ripley",
+     "pegassi-infernus",
+     "vapid-golfer"
+    ]
+   },
+   "nom_different_gtabase": {
+    "nombre": 4,
+    "libelle": "nom différent chez les sources",
+    "liste": [
+     "jobuilt-phantom",
+     "kellison-j4",
+     "nagasaki-blazer",
+     "western-zombie-chopper"
+    ]
+   },
+   "contradiction": {
+    "nombre": 3,
+    "libelle": "valeurs contradictoires entre sources",
+    "liste": [
+     "pfister-comet-s2",
+     "reynolds-kit-car",
+     "ubermacht-fcr-1000"
+    ]
+   }
+  }
+ },
+ "decisions_noms_differents": {
+  "brute-rental-bus": "publié : GTA 6 Life declasse-rental-bus = Dexerto Brute Rental Bus (valeurs identiques)",
+  "mtl-wastelander": "publié : GTA 6 Life = Dexerto = GTABase HVY Wastelander",
+  "jobuilt-hauler": "publié : fabricant Cartwright sur la fiche ; GTA 6 Life cartwright-hauler = Dexerto Cartright Hauler",
+  "vapid-riata-classic": "publié : GTABase riata-classic titrée Vapid Riata '70 = GTA 6 Life vapid-riata-70",
+  "nagasaki-blazer": "non publié : les sources ne notent que le Street Blazer (véhicule distinct)",
+  "western-zombie-chopper": "non publié : la page GTABase correspond au Zombie Bobber (fiche distincte)",
+  "jobuilt-phantom": "non publié : seuls Phantom 1776 et Phantom Custom '81 sont notés",
+  "kellison-j4": "non publié : aucune source ; la page GTABase kellison-j4 est titrée Reynolds Kit Car"
  }
 }

@@ -3581,231 +3581,464 @@
  "a_confirmer": {
   "baseball-bat": {
    "nom": "Batte de baseball",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "bushcraft-knife": {
    "nom": "Couteau de bushcraft",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "combat-knife": {
    "nom": "Couteau de combat",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "diving-knife": {
    "nom": "Couteau de plongée",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "edc-knife": {
    "nom": "Couteau EDC",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "knuckle-dusters": {
    "nom": "Poing américain",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "Dexerto"
+   ]
   },
   "pipe-wrench": {
    "nom": "Clé à tube",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
   },
   "hammer": {
    "nom": "Marteau",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
   },
   "hunting-knife": {
    "nom": "Couteau de chasse",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "pool-cue": {
    "nom": "Queue de billard",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "switchblade": {
    "nom": "Cran d'arrêt",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "mini-golf-club": {
    "nom": "Club de mini-golf",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
   },
   "flasher": {
    "nom": "Flasher",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "shocker": {
    "nom": "Shocker",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase"
+   ]
   },
   "bullhead": {
    "nom": "Bullhead",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "flashbangs": {
    "nom": "Grenades aveuglantes",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "frag-grenade": {
    "nom": "Grenade à fragmentation",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "sticky-bombs": {
    "nom": "Bombes collantes",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "molotovs": {
    "nom": "Cocktails Molotov",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "jerry-can": {
    "nom": "Bidon d'essence",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
   },
   "golf-club": {
    "nom": "Club de golf",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "heavy-duty-blade": {
    "nom": "Machette (lame robuste)",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "knife": {
    "nom": "Couteau Hawk & Little",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "baton": {
    "nom": "Matraque",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "survival-knife": {
    "nom": "Couteau de survie",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "crowbar": {
    "nom": "Pied-de-biche",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "aluminum-bat": {
    "nom": "Batte en aluminium",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "cleaver": {
    "nom": "Couperet",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "club-hammer": {
    "nom": "Massette",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "sledgehammer": {
    "nom": "Masse",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "shovel": {
    "nom": "Pelle",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "spade": {
    "nom": "Bêche",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "pipe": {
    "nom": "Tuyau",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "wrench": {
    "nom": "Clé à molette",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "torque-wrench": {
    "nom": "Clé dynamométrique",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "chefs-knife": {
    "nom": "Couteau de chef",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "fillet-knife": {
    "nom": "Couteau à filet",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "vegetable-knife": {
    "nom": "Couteau à légumes",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "mallet": {
    "nom": "Maillet",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "tennis-racket": {
    "nom": "Raquette de tennis",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "basketball": {
    "nom": "Ballon de basket",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "football": {
    "nom": "Ballon de football américain",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "mini-football": {
    "nom": "Mini ballon de football américain",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "volleyball": {
    "nom": "Ballon de volley",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "wheee-disc": {
    "nom": "Disque Wheee",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "easter-egg": {
    "nom": "Œuf de Pâques",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "bae-luxes-bat": {
    "nom": "Bae-Luxe's Bat",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "brontasaurus-bat": {
    "nom": "Buntosaurus Bat",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "candy-suxxx-bat": {
    "nom": "Candy Suxxx Bat",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
   },
   "explorers-knife": {
    "nom": "Explorer's Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "shark-knife": {
    "nom": "Shark Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "Dexerto"
+   ]
   },
   "soldiers-combat-knife": {
    "nom": "Soldier's Combat Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "Dexerto"
+   ]
   },
   "jason-morgan": {
    "nom": "Morgan de Jason",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
   },
   "lucia-morgan": {
    "nom": "Morgan de Lucia",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
   },
   "cursed-knife": {
    "nom": "Cursed Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   },
   "donnies-knife": {
    "nom": "Donnie's Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
   },
   "tallaloko-knife": {
    "nom": "Tallaloko Knife",
-   "motif": "aucune barre publiée par GTABase, GTA 6 Life, Dexerto ni NiaDB (armes de mêlée et objets : le menu du jeu n’en affiche pas selon ces sources)"
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
   }
  },
  "contradictions": {
@@ -3989,5 +4222,6 @@
     8.5
    ]
   }
- }
+ },
+ "_audit_17_12": "a_confirmer classé : 53 sans barres en jeu (pages sources sans statistiques), 4 introuvables"
 }
