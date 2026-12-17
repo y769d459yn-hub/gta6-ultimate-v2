@@ -4168,6 +4168,8 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
   // elle montre le bon modèle et la bonne version ; sinon le pictogramme reste
   if (p.img && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', p.img)) && (p.cat === 'armes' ? p.img.startsWith('photos/armes/') : p.cat === 'vehicules' && !p.img3d && (p.imgT === 'exacte' || p.imgNote === 'Photo du modèle standard' || !p.imgNote))) p.th = 'carte-mini/' + p.img;
+  // fenêtre du repère : version 960 px de la photo du catalogue proposée au navigateur (srcset), l'originale reste pour les grands écrans
+  if (p.img && p.img.startsWith('catalogue/') && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', p.img.slice(10)))) { const a = dimImg(p.img), b = dimImg('catalogue-mini/' + p.img.slice(10)); if (a && b && b[0] < a[0]) p.imgS = `catalogue-mini/${p.img.slice(10)} ${b[0]}w, ${p.img} ${a[0]}w`; }
   const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }

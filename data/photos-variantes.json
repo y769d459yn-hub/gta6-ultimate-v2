@@ -349,7 +349,8 @@
   "o-vehicle-spawn-261": "wiki-stanier-g2-taxi",
   "o-vehicle-request-018": "wiki-transgressor-epave-wyman",
   "o-vehicle-spawn-012": "bombora-s23-ccs",
-  "o-standout-vehicle-066": "photos/lapwing-stolen-valor.webp"
+  "o-standout-vehicle-066": "photos/lapwing-stolen-valor.webp",
+  "o-vehicle-spawn-011": "hvy-wastelander"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -436,7 +437,8 @@
   "o-vehicle-spawn-385": "EJ's Sanchez",
   "o-vehicle-spawn-387": "Emperor Sultan (rally build)",
   "o-vehicle-spawn-418": "Emperor Sultan (tout-terrain)",
-  "w-bravado-bison-900-95-1": "Bison 900 noir (baignoire et autocollants MyWays)"
+  "w-bravado-bison-900-95-1": "Bison 900 noir (baignoire et autocollants MyWays)",
+  "o-vehicle-spawn-043": "Vapid Golfer « Infernale » (livrée non identifiée)"
  },
  "a_confirmer": {
   "_note": "Captures non studio : droits à confirmer auprès de GTABase, non publiées.",
