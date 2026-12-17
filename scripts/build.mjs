@@ -2824,9 +2824,22 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   // statistiques affichées : relevées sur GTABase ou concordantes avec GTABase (les autres exigent un lien public vers NiaDB : non affichées)
   // statistiques : GTABase ou NiaDB (accord du propriétaire du 16/12 : crédit + lien discret, condition de réutilisation de NiaDB) ;
   // exclues : relevés douteux et écarts entre les deux sources (à approfondir avant publication)
-  const stats = (id) => { const s = ST[id]; return s && !s.douteux && !s.ecart_gtabase ? s.st : null; };
+  const statsAnc = (id) => { const s = ST[id]; return s && !s.douteux && !s.ecart_gtabase ? s.st : null; }; // ancien critère : sert seulement à garder les fiches existantes (gel SEO)
+  // performances vérifiées (data/armes-perf.json) : barres, note globale et chargeur recoupés ; rien n'est repris d'un modèle à sa variante
+  const PF = fs.existsSync(path.join(ROOT, 'data', 'armes-perf.json')) ? read('armes-perf.json').armes : {};
+  const stats = (id) => (PF[id] && PF[id].st) || null;
+  const chargeurConteste = (id) => !!(PF[id] && PF[id].chargeur_conteste);
+  const fmt10 = (n) => n.toFixed(1).replace('.', ',');
+  const seg10 = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
+  const perfArme = (id, nom, petit) => {
+    const e = PF[id]; if (!e || (!e.st && !e.chargeur)) return '';
+    const L = e.st ? [['Dégâts', e.st[0], 'flame'], ['Précision', e.st[1], 'target'], ['Maniabilité', e.st[2], 'sliders'], ['Portée', e.st[3], 'map']] : [];
+    if (e.st && typeof e.globale === 'number') L.push(['Note globale', e.globale, 'star']);
+    const hid = 'perf-' + id;
+    return `<section class="perf${petit ? ' perf--mini' : ''}" aria-labelledby="${hid}"><h${petit ? 4 : 2} id="${hid}" class="perf-h">${icon('bolt')}Performances${petit ? `<span class="sr-only"> : ${esc(nom)}</span>` : ''} <small>menu des armes, sur 10</small></h${petit ? 4 : 2}>${e.chargeur ? `<p class="perf-cap">${icon('stack')}<span>Capacité du chargeur</span><b>${e.chargeur}</b></p>` : ''}${L.length ? `<ul class="perf-l">${L.map(([k, v, ic]) => `<li class="perf-r${k === 'Note globale' ? ' perf-r--g' : ''}"><span class="perf-k">${icon(ic)}${k}</span><b class="perf-n">${fmt10(v)}<small>/10</small></b><span class="perf-b" role="img" aria-label="${k} : ${fmt10(v)} sur 10">${seg10(v)}</span></li>`).join('')}</ul>` : ''}</section>`;
+  };
   const NIA = (fs.existsSync(path.join(ROOT, 'data', 'armes-stats.json')) && read('armes-stats.json').source) || null;
-  const niaSeule = (id) => !!(stats(id) && ST[id].src !== 'gtabase' && !ST[id].gtabase_concorde);
+  const niaSeule = (id) => !!(stats(id) && (PF[id].sources || []).includes('niadb') && !(PF[id].sources || []).includes('gtabase'));
   const creditNia = NIA ? `<a href="${NIA.url}" rel="noopener nofollow" target="_blank">NiaDB</a>` : 'NiaDB';
   const LIB_ST = ['Dégâts', 'Précision', 'Maniabilité', 'Portée'];
   const fichierPh = (id) => (PHA.fichiers || {})[id] || id; // noms publics (Google Images) pour les identifiants numériques
@@ -2845,7 +2858,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   const boutiques = (a) => (a.achat || []).map((x) => ({ ...x, carte: x.carte && mapIndex[x.carte] ? x.carte : null }));
   const auSol = (a) => (a.au_sol || []).filter((id) => mapIndex[id]);
   // une fiche n'est créée que si elle apporte de vraies informations (pas de page vide)
-  const aFiche = (a) => !!(a.achat || (a.variantes || []).length || (a.uniques_carte || []).length || auSol(a).length || stats(a.id) || (a.fiche && a.fiche.description));
+  const aFiche = (a) => !!(a.achat || (a.variantes || []).length || (a.uniques_carte || []).length || auSol(a).length || stats(a.id) || statsAnc(a.id) || (a.fiche && a.fiche.description));
   const FICHES = D.armes.filter(aFiche);
   const url = (a) => (aFiche(a) ? `armes/${a.id}/` : null);
   const TYPES_V = { boutique: ['Boutique', 'store'], defi: ['Défi de tir', 'target'], monde: ['Cachée dans le monde', 'pin'], operation: ['Opération illégale', 'money'], histoire: ['Histoire principale', 'flag'], annexe: ['Mission ou secret', 'secret'], evenement: ['Événement aléatoire', 'bolt'], edition: ['Édition Ultimate', 'star'] };
@@ -2858,7 +2871,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
       const chiffres = fam.filter((x) => stats(x.id));
       if (chiffres.length > 2) LIB_ST.forEach((lib, i) => { const max = Math.max(...chiffres.map((x) => stats(x.id)[i])); if (s[i] === max) l.push(`${lib} : meilleure valeur de sa famille (${s[i]} / 10, parmi ${chiffres.length} armes chiffrées)`); });
     }
-    const c = a.fiche && a.fiche.chargeur;
+    const c = !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur;
     if (c) { const cs = fam.map((x) => x.fiche && x.fiche.chargeur).filter(Boolean); if (cs.length > 2 && c === Math.max(...cs)) l.push(`Plus grand chargeur de sa famille (${c} munitions)`); }
     const pm = prixMin(a); if (pm) { const ps = fam.map(prixMin).filter(Boolean); if (ps.length > 2 && pm === Math.min(...ps)) l.push(`La moins chère de sa famille en boutique (${$f(pm)})`); }
     if (a.fiche && a.fiche.chargeur_etendu) l.push(`Chargeur étendu disponible (${a.fiche.chargeur_etendu} munitions)`);
@@ -2889,7 +2902,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     for (const v of a.variantes || []) for (const id of v.carte || []) pose(id, photoV(v.id));
     for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle standard');
   }
-  const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
+  const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
   const parType = Object.keys(TYPES_V).map((t) => [t, VAR.filter((v) => v.type === t)]).filter(([, l]) => l.length);
   const ligneV = (v, R) => `<li data-ar-item data-id="${esc(v.id)}" data-v="1"><a href="${R}${url(v.arme)}#v-${esc(v.id)}">${photoV(v.id) ? `<img src="${R}${photoV(v.id)}" alt="" width="120" height="60" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(v.arme.famille))}</span>`}<span><b>${esc(v.nom)}</b><small>${esc(v.arme.nom)}${v.boutique ? ' · ' + esc(v.boutique) : ''}</small></span></a>${(v.carte || []).length ? `<a class="ar-map" href="${R}carte/?focus=${v.carte[0]}" aria-label="${esc(v.nom)} sur la carte">${icon('map')}</a>` : ''}<button type="button" class="ar-own ar-own--mini" data-ar-own aria-pressed="false" aria-label="J’ai ${esc(v.nom)}">${icon('check')}</button></li>`;
   const faq = [
@@ -2971,17 +2984,17 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     <p class="lead">${esc([f.classe && `${f.classe}${f.fabricant ? ` de la marque ${f.fabricant}` : ''}.`, bt.length ? `Prix en boutique : ${$f(prixMin(a))}${bt.length > 1 ? ` (le plus bas, ${bt.length} boutiques)` : ''}.` : vs.length || sol.length ? 'Non vendue en boutique : à trouver dans le monde.' : ''].filter(Boolean).join(' '))}</p>
     <div class="ar-fh-acts">${focus ? `<a class="btn btn--primary" href="${Ra}carte/?focus=${focus}">${icon('map')}Trouver sur la carte</a>` : ''}<button type="button" class="btn btn--ghost ar-own" data-ar-own data-own-id="${esc(a.id)}" aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>${favBtn({ id: a.id, type: 'arme', t: a.nom, u: pa, i: famIc(a.famille), c: '#ff6b3d' })}</div>
   </header>
+  ${perfArme(a.id, a.nom)}${niaSeule(a.id) ? `<p class="muted small perf-src">Données : ${creditNia}.</p>` : ''}
   ${f.description ? `<blockquote class="ar-desc"><p>« ${esc(f.description)} »</p><footer>Description de l’arme dans le jeu</footer></blockquote>` : ''}
   <dl class="facts">
     ${bt.length ? `<div><dt>${icon('dollar')}Prix</dt><dd>${bt.map((x) => `${$f(x.prix)}${x.boutique ? ` chez ${x.carte ? `<a href="${Ra}carte/?focus=${x.carte}">${esc(x.boutique)}</a>` : esc(x.boutique)}` : ' (Ammu-Nation)'}`).join('<br>')}</dd></div>` : ''}
     ${f.classe ? `<div><dt>${icon('layers')}Catégorie</dt><dd>${esc(f.classe)}</dd></div>` : ''}
     ${f.fabricant ? `<div><dt>${icon('badge')}Fabricant</dt><dd>${esc(f.fabricant)}</dd></div>` : ''}
     ${f.modele_reel ? `<div><dt>${icon('gun')}Inspirée de</dt><dd>${esc(f.modele_reel)}</dd></div>` : ''}
-    ${f.chargeur ? `<div><dt>${icon('stack')}Chargeur</dt><dd>${f.chargeur} munitions${f.chargeur_etendu ? ` (${f.chargeur_etendu} avec le chargeur étendu)` : ''}</dd></div>` : ''}
+    ${f.chargeur && !chargeurConteste(a.id) ? `<div><dt>${icon('stack')}Chargeur</dt><dd>${f.chargeur} munitions${f.chargeur_etendu ? ` (${f.chargeur_etendu} avec le chargeur étendu)` : ''}</dd></div>` : ''}
     ${f.modifiable ? `<div><dt>${icon('wrench')}Personnalisation</dt><dd>${{ oui: 'Accessoires et peintures', non: 'Aucune modification', peinture: 'Peinture uniquement' }[f.modifiable]}</dd></div>` : ''}
     ${'requise_100' in f ? `<div><dt>${icon('trophy')}100 %</dt><dd>${f.requise_100 ? 'Requise pour terminer le jeu à 100 %' : 'Non requise pour le 100 %'}</dd></div>` : ''}
   </dl>
-  ${s ? `<section class="vf-bloc ar-stats" aria-labelledby="st-t"><h2 class="h3" id="st-t">${icon('sliders')}Statistiques</h2>${barres(s)}<p class="muted small">Valeurs du menu des armes, sur 10, version de base sans accessoire.${niaSeule(a.id) ? ` Données : ${creditNia}.` : ''}</p></section>` : ''}
   ${pf.length ? `<section class="vf-bloc" aria-labelledby="pf-t"><h2 class="h3" id="pf-t">${icon('bolt')}Points forts et particularités</h2><ul class="ar-pf">${pf.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul></section>` : ''}
   <section class="vf-bloc" id="ou" aria-labelledby="ou-t"><h2 class="h3" id="ou-t">${icon('pin')}Où trouver l’arme ${esc(a.nom)} ?</h2>
     ${bt.length ? `<h3 class="h4">En boutique</h3><ul class="ar-lieux">${bt.map((x) => `<li><span>${icon('store')}<b>${esc(x.boutique || 'Ammu-Nation')}</b> · ${$f(x.prix)}</span>${x.carte ? `<a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>` : ''}
@@ -2993,6 +3006,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     <ul class="ar-var">${vs.map((v) => `<li class="ar-vc" id="v-${esc(v.id)}" data-ar-item data-id="${esc(v.id)}" data-v="1">
       <div class="ar-vc-vis">${photoV(v.id) ? `<img src="${Ra}${photoV(v.id)}" alt="${esc(v.nom)}, variante unique de l’arme ${esc(a.nom)} dans GTA 6" width="600" height="300" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
       <div class="ar-vc-txt"><p class="ar-vt-b">${icon(TYPES_V[v.type][1])}${TYPES_V[v.type][0]}</p><h3 class="h4">${esc(nomV(v))}</h3>
+      ${perfArme(v.id, v.nom, true)}
       ${SPOIL.has(v.type) ? `<details class="ar-spoil"><summary>Voir comment l’obtenir (révèle un élément de l’histoire)</summary><p>${lienMission(v.obtention, Ra)}</p></details>` : `<p>${lienMission(v.obtention, Ra)}</p>`}
       <div class="ar-acts">${(v.carte || []).filter((c) => mapIndex[c]).map((c, i) => `<a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${c}">${icon('map')}${i ? `Autre emplacement ${i + 1}` : 'Trouver sur la carte'}</a>`).join('')}<button type="button" class="btn btn--ghost btn--sm ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button></div></div></li>`).join('')}
     ${uniqHors.map((u) => `<li class="ar-vc ar-vc--min"><div class="ar-vc-txt"><h3 class="h4">${esc(u.nom)}</h3><div class="ar-acts"><a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${u.carte}">${icon('map')}Trouver sur la carte</a></div></div></li>`).join('')}</ul>
