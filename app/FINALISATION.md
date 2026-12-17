@@ -60,3 +60,7 @@ Reste, dans l'ordre, chaque étape sur accord du propriétaire :
 - Site et appli identiques : 184 véhicules avec statistiques, dont 158 avec la solidité ; contrôle valeur par valeur entre les fiches en ligne et `ui-donnees.json` : 0 écart.
 - L'appli n'a plus de repli de statistiques propre (NiaDB/GTABase) : elle reprend uniquement les données recoupées du site (`data/vehicules-stats-jeu.json`).
 - Restent en interne (`rapports/vehicules/stats-a-confirmer-17-12.json`) : 26 véhicules GTA 6 Life seul, 18 contradictions entre sources, 8 pistes au nom différent, 151 fiches sans source.
+
+## 8. Performances des armes (17/12)
+- Carte « Performances » (chargeur, Dégâts, Précision, Maniabilité, Portée, note globale) sur les fiches armes et chaque variante, même source que le site : `data/armes-perf.json`.
+- 148 armes et variantes sur 231 avec barres (64,1 %), 133 avec chargeur ; valeurs contradictoires masquées (conservées en interne).
