@@ -349,7 +349,8 @@
   "o-standout-vehicle-089": "pegassi-gold-rush-tempesta",
   "o-vehicle-spawn-384": "catalogue/bravado-bison-900-95-lifted.webp",
   "o-vehicle-spawn-019": "wiki-akane-anime",
-  "o-vehicle-spawn-023": "declasse-marthas-vamos"
+  "o-vehicle-spawn-023": "declasse-marthas-vamos",
+  "o-standout-vehicle-149": "declasse-battler-picador"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -391,7 +392,6 @@
   "o-standout-vehicle-134": "Seashark (Leonida Man)",
   "o-standout-vehicle-136": "Maibatsu Manchez (rose et bleu)",
   "o-standout-vehicle-137": "Pegassi Vitello (Orange)",
-  "o-standout-vehicle-149": "Voiture de course Delaney",
   "o-vehicle-spawn-018": "Pegassi Tempesta (kit tout-terrain)",
   "o-vehicle-spawn-032": "Vapid Guardian TX2 (Lowrider)",
   "o-vehicle-spawn-040": "Mer-Can Outlaw UTV (violette)",
