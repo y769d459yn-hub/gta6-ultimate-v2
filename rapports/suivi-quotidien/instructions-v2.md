@@ -120,3 +120,9 @@ Tâches (chacune seulement s'il y a du nouveau ou du retard dans etat.json) :
 - Partages autorisés : uniquement P-996 LAZER / jets militaires (seul jet militaire de GTA VI selon GTA Wiki). Windsor = visuel représentatif (Windsor Drop) affiché comme tel. Ne pas relancer les recherches déjà faites (GTA Life 587 slugs, GTA Wiki 112 cibles) ; ne revérifier que les nouveaux fichiers ou slugs.
 - Contrôle permanent : `npm test` échoue si une photo n'a pas d'empreinte à jour (`python3 tools/controle_photos.py`), si deux véhicules différents partagent une photo hors `data/photos-partages-valides.json`, si une photo de variante manque ou si un unique est illustré par la photo standard. Signaler toute baisse des chiffres ci-dessus.
 - Appli (#260) : 127,2 Mo (seuil d'alerte 130 Mo).
+
+## Ajouts du 17/12 (après-midi) — droits des images, candidate rc1
+- **Gel des nouvelles photos** : aucune nouvelle image d'origine Rockstar (GTA Wiki, GTABase, GTA Life, Tracker.gg, timesaver.gg, site officiel) n'est publiée avant autorisation écrite de Take-Two. Signaler tout nouveau fichier dans src/catalogue, src/photos, src/variantes, src/photos-lieux ou photos/armes ajouté après 1e092cc. Inventaire : `rapports/images/inventaire-droits-17-12.*` ; demande à envoyer par le propriétaire : `rapports/images/demande-autorisation-take-two-17-12.md`.
+- Aucune suppression massive de photos sans accord (options A–D dans l'inventaire).
+- Candidate applis : `claude/app-candidate-1.0.0-rc1` = 86255e9 (CI verte, run 49996274453). Signaler tout commit sur `claude/app-finalisation` après 86255e9 : il ne fait plus partie de la candidate. Ne pas recompiler sans besoin. Mode de remplacement prêt : `claude/app-remplacement-images` (89,7 Mo, 0 image Rockstar).
+- Priorité : TestFlight et Google Play (essais physiques : `rapports/appli/candidate-rc1-essais-appareils.md`). Aucun envoi sans accord.

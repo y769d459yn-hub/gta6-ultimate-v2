@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "base": "main après #268 (1e092cc) ; app : candidate claude/app-candidate-1.0.0-rc1 (86255e9)",
+  "regle": "Aucune nouvelle photo d'origine Rockstar (GTA Wiki, GTABase, GTA Life, Tracker.gg, timesaver.gg, site officiel) publiée avant autorisation écrite de Take-Two.",
+  "droits_incertains_site": {
+    "catalogue_fiches": {"fichiers": 329, "taille_mo": 57.6, "credits": {"Rockstar Games": 5, "via GTA Wiki": 256, "via GTA Wiki (Fandom)": 1, "via GTABase": 65}},
+    "catalogue_hd": {"fichiers": 174, "taille_mo": 90.4, "derive_de": "catalogue"},
+    "catalogue_mini": {"fichiers": 261, "taille_mo": 18.3, "derive_de": "catalogue"},
+    "photos_vehicules_lieux": {"fichiers": 232, "taille_mo": 6.8, "credits_photos_json": {"Rockstar Games": 4, "site officiel via GTA Wiki": 4, "via GTA Wiki": 7, "via GTABase": 11, "via Tracker.gg": 2, "via timesaver.gg": 2}},
+    "photos_hd": {"fichiers": 12, "taille_mo": 5.6, "derive_de": "photos"},
+    "photos_lieux": {"fichiers": 12, "taille_mo": 1.3, "credit": "site officiel via GTA Wiki (6 fiches)"},
+    "armes": {"fichiers": 202, "taille_mo": 4.4, "credit": "Photo : GTABase"},
+    "variantes_reperes": {"fichiers": 291, "taille_mo": 4.8, "credits": {"via GTABase (origine GTA Life)": 284, "via GTA Wiki": 7}},
+    "carte_mini": {"fichiers": 608, "taille_mo": 1.3, "derive_de": "photos/catalogue/variantes (miniatures des repères)"},
+    "bandeaux_src_img": {"fichiers": 51, "detail": "11 glitch-, 18 hx-, 3 actu-, 18 m-, og.png (captures Rockstar)"}
+  },
+  "droits_etablis": {
+    "tuiles_carte_et_vignettes": "fond de carte sous licence CC BY (crédit NiaDB affiché)",
+    "rendus_3d": {"fichiers": 30, "taille_mo": 1.1, "origine": "modèles 3D générés par le site (tools/3d)"},
+    "icones_pictogrammes_polices": "créations du site ou licences libres"
+  },
+  "applications": {
+    "mode_normal": "mêmes images que le site, réduites (1280 px / 720 px) — 127,2 Mo",
+    "mode_originales": {"branche": "claude/app-remplacement-images", "images_remplacees": 2229, "images_rockstar_restantes": 0, "taille_mo": 89.7, "essais": "app-verifier 0 erreur ; essais émulés 0 image cassée, 0 erreur JS"}
+  }
+}
