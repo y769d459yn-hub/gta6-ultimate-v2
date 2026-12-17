@@ -2,7 +2,9 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Manifeste de confidentialité de GTA 6 Facile : aucun pistage, aucune publicité.
      Données liées au compte (facultatif) : adresse e-mail, identifiant, nom (si partagé par Google ou Apple)
-     et favoris / progression, pour la synchronisation entre appareils. -->
+     et favoris / progression, pour la synchronisation entre appareils.
+     Statistiques anonymes (non liées) : une ouverture par jour au plus (système et version), sans identifiant ni cookie,
+     refusables depuis les mentions légales. -->
 <plist version="1.0">
 <dict>
 	<key>NSPrivacyTracking</key>
@@ -57,6 +59,18 @@
 			<key>NSPrivacyCollectedDataTypePurposes</key>
 			<array>
 				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeProductInteraction</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
 			</array>
 		</dict>
 	</array>
