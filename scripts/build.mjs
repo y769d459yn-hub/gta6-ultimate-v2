@@ -98,6 +98,12 @@ const GLX = read('glitchs.json');
 // Droits d'image (audit du 06/12/2026) : images d'origine non vérifiable ou ne venant pas de GTA 6
 // (dont une illustration de GTA V) retirées ; la fiche affiche alors la carte du lieu ou l'icône.
 // Les captures officielles de GTA 6 restent, avec leur crédit.
+// Retrait rapide à la demande d'un ayant droit (data/images-retirees.json) : même adresse, image neutre, hors sitemap
+const cleImg = (p) => p.replace(/\\/g, '/').replace(/^carte-mini\//, '').replace(/^(catalogue|photos)-(?:hd|mini)\//, '$1/').replace(/\.[a-z0-9]+$/i, '');
+const IMG_RETRAIT = fs.existsSync(path.join(ROOT, 'data', 'images-retirees.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'images-retirees.json'), 'utf8')).images : [];
+for (const r of IMG_RETRAIT) if (!r.chemin || !fs.existsSync(path.join(ROOT, 'src', r.chemin))) throw new Error(`images-retirees.json : ${r.chemin} introuvable dans src/`);
+const IMG_RETIREES = new Set(IMG_RETRAIT.map((r) => cleImg(r.chemin)));
+const IMG_NEUTRE = path.join(ROOT, 'src', 'img', 'image-retiree.webp');
 const GL_IMG_RETIREES = ['assets/glitch-g7.webp', 'assets/glitch-g3.webp', 'assets/glitch-g12.webp', 'assets/glitch-g13.webp', 'assets/glitch-g14.webp', 'assets/glitch-grange-rouge-v25.webp'];
 const GL_IMG_ROCKSTAR = ['assets/glitch-g5.webp', 'assets/glitch-g9.webp', 'assets/glitch-g10.webp', 'assets/glitch-g11.webp'];
 for (const g of GLX.glitchs) if (GL_IMG_RETIREES.includes(g.image)) g.image = '';
@@ -244,6 +250,15 @@ if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (co
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
 const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
 const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
+// carte « Performances » sous la photo : notes du jeu sur 10, barre de 10 segments remplie au dixième près (aucune valeur estimée)
+const perfCard = (slug) => {
+  const z = STATS_JEU[slug]; if (!z) return '';
+  const L = [['Vitesse', z.vitesse, 'bolt'], ['Accélération', z.acceleration, 'replay'], ['Tenue de route', z.maniabilite, 'sliders'], ['Tout-terrain', z.tout_terrain, 'pin']].filter(([, v]) => typeof v === 'number');
+  if (!L.length) return '';
+  const f = (n) => n.toFixed(1).replace('.', ',');
+  const seg = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
+  return `<section class="perf" aria-labelledby="perf-t"><h2 id="perf-t" class="perf-h">${icon('bolt')}Performances <small>fiche du jeu, sur 10</small></h2><ul class="perf-l">${L.map(([k, v, ic]) => `<li class="perf-r"><span class="perf-k">${icon(ic)}${k}</span><b class="perf-n">${f(v)}<small>/10</small></b><span class="perf-b" role="img" aria-label="${k} : ${f(v)} sur 10">${seg(v)}</span></li>`).join('')}</ul></section>`;
+};
 const CARROSSERIES = fs.existsSync(path.join(ROOT, 'data', 'carrosseries.json')) ? read('carrosseries.json').vehicules || {} : {};
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
@@ -2026,6 +2041,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   <header class="fiche-head fiche-head--veh" data-reveal-group>
     <div class="veh-hero vf-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${!PHOTOS[v.slug] && v.catImg ? `<img class="veh-photo" src="${R}catalogue/${v.catImg}" alt="${esc(v.nom)}"${wh('catalogue/' + v.catImg)} fetchpriority="high" decoding="async">` : vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${lieuT ? `<span class="veh-pin">${icon('pin')}${esc(lieuT)}</span>` : ''}</div>
     ${!PHOTOS[v.slug] && v.catImg ? (v.catCredit ? `<p class="veh-credit">Image : ${v.catCreditUrl ? `<a href="${esc(v.catCreditUrl)}" target="_blank" rel="noopener">${esc(v.catCredit)}</a>` : esc(v.catCredit)}</p>` : '') : vehCredit(v)}
+    ${perfCard(v.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a></div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>${alerteNC(v.slug, p)}
     <p class="vf-resume">${l || principal ? `Emplacement principal signalé à ${esc(reg || (l ? l.nom : ''))}${sur ? '.' : ', encore à vérifier.'}` : `Aucun emplacement fixe connu pour l'instant.`}</p>
@@ -2069,7 +2085,6 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
       ${fx.fabricant ? `<div><dt>${icon('badge')}Marque</dt><dd>${esc(fx.fabricant)}</dd></div>` : ''}
       ${fx.inspiration ? `<div><dt>${icon('layers')}Inspirée de</dt><dd>${esc(fx.inspiration)}</dd></div>` : ''}
       ${fx.transmission || fx.poids || fx.places ? `<div><dt>${icon('sliders')}Fiche technique</dt><dd>${[fx.places ? `${fx.places} places` : '', fx.transmission, fx.poids].filter(Boolean).map(esc).join(' · ')}</dd></div>` : ''}
-      ${statsJeu(v.slug) ? `<div><dt>${icon('bolt')}Fiche du jeu (sur 10)</dt><dd>${statsJeu(v.slug)}</dd></div>` : ''}
       ${fx.aussi ? `<div class="vf-infos-l"><dt>${icon('gamepad')}Ancien GTA</dt><dd>Déjà présente dans ${esc(fx.aussi)}</dd></div>` : ''}
     </dl>
   </section>
@@ -2213,8 +2228,7 @@ for (const x of CATALOGUE.vehicules) {
     x.places && ['user', 'Places', esc(x.places)],
     (x.transmission || x.rapports) && ['sliders', 'Transmission', [x.transmission, x.rapports ? `${x.rapports} rapports` : ''].filter(Boolean).map(esc).join(' · ')],
     x.poids && ['shield', 'Poids', esc(x.poids)],
-    statsJeu(x.slug) && ['bolt', 'Fiche du jeu (sur 10)', statsJeu(x.slug)],
-    x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
+        x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
   ].filter(Boolean);
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head fiche-head--veh" data-reveal-group>
@@ -2224,6 +2238,7 @@ for (const x of CATALOGUE.vehicules) {
       const hd = x.hd && fs.existsSync(path.join(ROOT, 'src', 'catalogue-hd', x.hd)) ? `catalogue-hd/${x.hd}` : `catalogue/${x.img}`;
       return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)}${x.visuel ? ' : visuel représentatif' : ' dans GTA 6'}"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}${x.visuel ? ` · <span class="veh-repr" title="Image d’un modèle très proche : ce n’est pas exactement ce véhicule">Visuel représentatif (${esc(x.visuel)})</span>` : ''}</figcaption>` : ''}</figure>`;
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
+    ${perfCard(x.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>${alerteNC(x.slug, p)}
     ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
@@ -2989,7 +3004,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     const sujet = bt.length && s ? 'prix, stats et emplacements' : bt.length ? 'prix et emplacements' : s ? 'stats et emplacements' : 'emplacements et obtention';
     const title = titreSEO(`${a.nom} GTA 6 : ${sujet}`, `${a.nom} GTA 6 : ${bt.length ? 'prix et emplacements' : 'emplacements'}`, `${a.nom} dans GTA 6`);
     const desc = descSEO(`${a.nom} dans GTA 6 :`, [f.classe && f.classe.toLowerCase(), prixTxt && `prix ${prixTxt}`, s && 'statistiques', sol.length && `${sol.length} emplacement${sol.length > 1 ? 's' : ''} gratuit${sol.length > 1 ? 's' : ''}`, vs.length && `${vs.length} variante${vs.length > 1 ? 's' : ''} unique${vs.length > 1 ? 's' : ''}`].filter(Boolean).join(', ') + '.', 'Carte et conditions d’obtention.');
-    emit(pa, layout({ p: pa, title, desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
+    const gfA = (GEL.fiches || {})[a.id] || {}; // gel SEO : titre et description figés quand seul le nombre d'emplacements change
+    emit(pa, layout({ p: pa, title: gfA.title || title, desc: gfA.desc || desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
       schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${a.nom} dans GTA 6`, url: `${site.url}/${pa}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(ph ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/${ph}`, creditText: PHA.credit.replace(/^Photos?\s*:\s*/, '') } } : {}) }] }));
   }
 }
@@ -4159,9 +4175,13 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
+  // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
+  if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
   // elle montre le bon modèle et la bonne version ; sinon le pictogramme reste
   if (p.img && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', p.img)) && (p.cat === 'armes' ? p.img.startsWith('photos/armes/') : p.cat === 'vehicules' && !p.img3d && (p.imgT === 'exacte' || p.imgNote === 'Photo du modèle standard' || !p.imgNote))) p.th = 'carte-mini/' + p.img;
+  // fenêtre du repère : version 960 px de la photo du catalogue proposée au navigateur (srcset), l'originale reste pour les grands écrans
+  if (p.img && p.img.startsWith('catalogue/') && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', p.img.slice(10)))) { const a = dimImg(p.img), b = dimImg('catalogue-mini/' + p.img.slice(10)); if (a && b && b[0] < a[0]) p.imgS = `catalogue-mini/${p.img.slice(10)} ${b[0]}w, ${p.img} ${a[0]}w`; }
   const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
@@ -4189,6 +4209,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   const full = path.join(ROOT, 'src', f);
   if (!fs.statSync(full).isFile()) continue;
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
+  if (IMG_RETIREES.size && /\.(?:webp|jpe?g|png|avif)$/i.test(f) && IMG_RETIREES.has(cleImg(f))) { const d = path.join(OUT, f); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(IMG_NEUTRE, d); continue; }
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
   write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
@@ -4286,7 +4307,7 @@ for (const { p, html } of indexable) {
   LM2[p] = { h, d: old && old.h === h ? old.d : old ? (process.env.CI ? site.majLe : today) : (actu || verifie || site.majLe) };
 }
 if (!process.env.CI) fs.writeFileSync(LM_F, JSON.stringify(LM2, null, 0).replace(/},"/g, '},\n"') + '\n');
-const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
+const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f && !IMG_RETIREES.has(cleImg(f)) ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map(({ p }) => `<url><loc>${site.url}/${p}</loc><lastmod>${LM2[p].d}</lastmod>${imgDe(p)}</url>`).join('\n')}\n</urlset>\n`);
 write('.nojekyll', '');
 write('llms.txt', `# ${M}

@@ -9,5 +9,24 @@
   "ecart": "Validée le 16/12 sous réserve des chiffres définitifs : 99 armes recensées dont 92 confirmées et 7 à confirmer ; les 132 variantes appartiennent toutes à des armes confirmées (125 ont un repère sur la carte, 7 n'en ont pas : 3 récompenses de mission, 4 exclusives à l'Édition Ultimate). Le build vérifie ces nombres avant application.",
   "appliquer": true,
   "applique_le": "2026-12-16 (exception au gel accordée par le propriétaire)"
+ },
+ "fiches": {
+  "_note": "Gel SEO (17/12) : titre et description des fiches dont seul le nombre d'emplacements gratuits a changé (rapprochement des images de la carte). Retirer après accord du propriétaire.",
+  "w-10": {
+   "title": "W-10 GTA 6 : prix, stats et emplacements",
+   "desc": "W-10 dans GTA 6 : prix 825 $, statistiques, 1 emplacement gratuit, 6 variantes uniques. Carte et conditions d’obtention."
+  },
+  "hobo": {
+   "title": "Hobo GTA 6 : prix, stats et emplacements",
+   "desc": "Hobo dans GTA 6 : fusil à pompe, prix 1 325 $, statistiques, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention."
+  },
+  "baseball-bat": {
+   "title": "Batte de baseball GTA 6 : emplacements et obtention",
+   "desc": "Batte de baseball dans GTA 6 : corps à corps, 11 emplacements gratuits, 3 variantes uniques. Carte et conditions d’obtention."
+  },
+  "kalinga-50": {
+   "title": "Kalinga .50 GTA 6 : prix, stats et emplacements",
+   "desc": "Kalinga .50 dans GTA 6 : arme de poing, prix 3 100 $, statistiques, 1 emplacement gratuit, 3 variantes uniques. Carte et conditions d’obtention."
+  }
  }
 }

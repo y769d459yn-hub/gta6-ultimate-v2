@@ -67,7 +67,11 @@
     "o-weapon-spawn-209",
     "o-weapon-spawn-212",
     "o-weapon-spawn-219",
-    "o-weapon-spawn-240"
+    "o-weapon-spawn-240",
+    "o-weapon-spawn-116",
+    "o-weapon-spawn-137",
+    "o-weapon-spawn-167",
+    "o-weapon-spawn-168"
    ]
   },
   {
@@ -577,7 +581,7 @@
    "uniques_carte": [
     {
      "nom": "Swamp Bait Akulus",
-     "carte": "o-weapon-spawn-055"
+     "carte": "o-weapon-spawn-025"
     },
     {
      "nom": "Kingfishers Akulus",
@@ -614,7 +618,7 @@
      "type": "monde",
      "obtention": "Par terre dans le plus grand bâtiment au bord de l'eau, dans le marais au sud-ouest de Hamlet.",
      "carte": [
-      "o-weapon-spawn-055"
+      "o-weapon-spawn-025"
      ],
      "description_en": "Heavy revolver with a customized grip, discovered at the scene of an ill-fated hunting trip in Pelican Valley."
     }
@@ -1038,7 +1042,8 @@
     }
    ],
    "au_sol": [
-    "o-weapon-spawn-213"
+    "o-weapon-spawn-213",
+    "o-weapon-spawn-038"
    ]
   },
   {
@@ -1335,7 +1340,8 @@
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « Kingpin Bowling », dans le bowling abandonné du sud de Port Gellhorn.",
      "carte": [
-      "o-unique-weapon-002"
+      "o-unique-weapon-002",
+      "o-weapon-spawn-081"
      ],
      "description_en": "Unique pump-action shotgun with a custom design, stolen from Kolt & Associates at a bowling alley in Port Gellhorn."
     },
@@ -1561,7 +1567,8 @@
      "obtention": "Vendu uniquement chez Gellhorn Outfitters.",
      "boutique": "Gellhorn Outfitters",
      "carte": [
-      "o-ammu-nation-023"
+      "o-ammu-nation-023",
+      "o-weapon-spawn-021"
      ],
      "description_en": "Side-by-side shotgun with promotional John Samuels liquor branding. Purchased at Gellhorn Outfitters."
     },
@@ -1621,7 +1628,8 @@
      "boutique": "Prêteur sur gages Zenon’s",
      "carte": [
       "o-ammu-nation-019",
-      "o-unique-weapon-058"
+      "o-unique-weapon-058",
+      "o-weapon-spawn-074"
      ],
      "description_en": "Sawed-off shotgun haphazardly repaired with electrical tape. Purchased at Zenon's Pawn Shop in La Perle."
     },
@@ -1637,7 +1645,9 @@
     }
    ],
    "au_sol": [
-    "o-weapon-spawn-204"
+    "o-weapon-spawn-204",
+    "o-weapon-spawn-007",
+    "o-weapon-spawn-217"
    ]
   },
   {
@@ -2088,7 +2098,8 @@
      "obtention": "Butin de l'Opération illégale « La Cascara Motel » à Port Gellhorn, au bord de Draper Bay, au sud-ouest de Gellhorn Outfitters.",
      "description_en": "Heavily-worn suppressed SMG covered in crude graffiti. Stolen from Kolt & Associates at a derelict hotel in Port Gellhorn.",
      "carte": [
-      "o-gang-operation-006"
+      "o-gang-operation-006",
+      "o-weapon-spawn-048"
      ]
     }
    ]
@@ -2186,7 +2197,8 @@
     }
    ],
    "au_sol": [
-    "o-weapon-spawn-215"
+    "o-weapon-spawn-215",
+    "o-weapon-spawn-120"
    ]
   },
   {
@@ -2774,7 +2786,8 @@
      "type": "operation",
      "obtention": "Butin de l'Opération illégale « Janjak's Garage », au sud de La Perle, Vice City.",
      "carte": [
-      "o-unique-weapon-034"
+      "o-unique-weapon-034",
+      "o-weapon-spawn-130"
      ],
      "description_en": "Unique assault rifle stolen from San4San at a garage in La Perle. Decorated with a striking custom wrap."
     }
@@ -3072,7 +3085,8 @@
      "obtention": "Butin de l'Opération illégale « Fishing Shacks » à Wetman Bay, le marais au sud-ouest de Hamlet.",
      "description_en": "Modified tactical rifle with an uncommon swamp camo design. Stolen from the Kingfishers on a remote island in Wetman Bay.",
      "carte": [
-      "o-gang-operation-001"
+      "o-gang-operation-001",
+      "o-weapon-spawn-014"
      ]
     },
     {
@@ -3168,7 +3182,8 @@
      "obtention": "Récompense d'un événement aléatoire dans le marais de Grassrivers, au sud-ouest de Hamlet : aide les deux chasseurs ; une fois le chasseur blessé déposé à l'hôpital, le fusil est à toi.",
      "carte": [
       "o-unique-weapon-041",
-      "o-unique-weapon-079"
+      "o-unique-weapon-079",
+      "o-weapon-spawn-016"
      ],
      "description_en": "Sniper rifle with a unique design, acquired from some hunters following an unfortunate accident."
     },
@@ -3198,7 +3213,8 @@
      "type": "monde",
      "obtention": "Par terre près d'une petite plateforme de chasse, dans les bois à l'est du réservoir de Kalaga, comté de Lummox.",
      "carte": [
-      "o-unique-weapon-013"
+      "o-unique-weapon-013",
+      "o-weapon-spawn-096"
      ],
      "description_en": "Custom sniper rifle, formerly owned by one of two ill-fated brothers. Found at their hunting shelter near Kalaga Reservoir."
     }
@@ -3368,12 +3384,14 @@
      "id": "gun-nut-sms-01",
      "nom": "Gun Nut SMS-01",
      "type": "monde",
-     "obtention": "Dans un étui sur le plan de travail de la cuisine d'une maison de fana d'armes : deux dans les Leonida Keys (monte l'escalier extérieur et enfonce la porte) et une à Ambrosia. Le fusil n'y est que lorsque le propriétaire est chez lui.",
+     "obtention": "Dans un étui sur le plan de travail de la cuisine d'une maison de fana d'armes : deux dans les Leonida Keys (monte l'escalier extérieur et enfonce la porte) et une à Ambrosia. Le fusil n'y est que lorsque le propriétaire est absent : si son bateau est dans le garage, reviens plus tard.",
      "carte": [
       "o-unique-weapon-038",
       "o-unique-weapon-069",
       "o-unique-weapon-090",
-      "o-unique-weapon-095"
+      "o-unique-weapon-095",
+      "o-weapon-spawn-009",
+      "o-weapon-spawn-047"
      ],
      "description_en": "One-off sniper rifle with a patriotic custom wrap. Taken from the home of a firearms enthusiast."
     },
