@@ -40,10 +40,9 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     return Object.fromEntries(Object.entries({
       s: v.slug, n: v.nom, f: v.fabricant, m: v.modele, c: v.classe, g: v.groupe, t: v.type,
       im, nm, cr: im ? v.credit : undefined,
-      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain, ...(num(st.solidite) != null ? [st.solidite] : [])].map((x) => num(x) ?? null) : ni.st || gb.st,
-      sts: !st && ni.st ? 1 : undefined,
+      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain, ...(num(st.solidite) != null ? [st.solidite] : [])].map((x) => num(x) ?? null) : undefined, // mêmes statistiques que le site (sources recoupées) : plus de repli NiaDB/GTABase propre à l'appli
       px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
-      sg: (!st && !ni.st && gb.st) || (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
+      sg: (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
       va: variantes.get(v.slug), pl: v.places, po: tech(v, 'poids'), tr: tech(v, 'transmission'), ra: tech(v, 'rapports'), ins: v.inspiration,
     }).filter(([, x]) => x !== undefined && x !== null && x !== ''));

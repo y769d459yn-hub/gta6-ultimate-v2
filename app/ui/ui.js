@@ -69,7 +69,8 @@
   }
 
   // ---------- cartes véhicule ----------
-  const stat = (l, v) => `<div class="sr"><span>${l}</span><div class="bar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%"></i></div><b>${Number(v).toFixed(1)}</b></div>`;
+  // même présentation que la carte « Performances » du site : 10 segments remplis au dixième près, note avec virgule
+  const stat = (l, v) => { const x = Math.max(0, Math.min(10, Number(v))), f = x.toFixed(1).replace('.', ','); return `<div class="sr"><span>${l}</span><b>${f}<small>/10</small></b><div class="seg" role="img" aria-label="${l} : ${f} sur 10">${Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, x - i)).toFixed(2)}"></i>`).join('')}</div></div>`; };
   const carteVeh = (v, courant) => `<a class="card vc" href="#/v/${v.s}"${courant ? ' aria-current="true"' : ''}>
     <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : ic('car')}<span class="bdg cl">${esc(v.c)}</span>${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
     <div class="bd"><div class="mk">${esc(v.f || '')}</div><div class="nm">${esc(v.m || v.n)}</div>
