@@ -9,11 +9,12 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   try { const wv = await dev.webView({ pkg: 'fr.gta6facile.app' }, { timeout: 60000 }); page = await wv.page(); }
   catch (e) { console.log('::warning::WebView non pilotable :', e.message); await dev.close(); process.exit(0); }
   const errs = []; page.on('pageerror', (e) => errs.push(page.url() + ' :: ' + e.message));
-  const gc = []; page.on('request', (r) => { if (/goatcounter\.com/.test(r.url())) gc.push(r.url()); }); // statistiques : jamais le compteur du site
+  // statistiques : requêtes GoatCounter relevées dans la page (Resource Timing ; l'écoute réseau de Playwright fait planter le WebView de l'émulateur)
+  const gc = new Set(); const releveGC = async () => { try { (await page.evaluate(() => performance.getEntriesByType('resource').map((e) => e.name).filter((u) => /goatcounter\.com/.test(u)))).forEach((u) => gc.add(u)); } catch (e) {} };
   const base = new URL(page.url()).origin + '/'; const res = []; let ko = 0;
   for (const [i, p] of PAGES.entries()) {
     try {
-      await page.goto(base + p, { timeout: 30000 }); await page.waitForTimeout(p.startsWith('carte') ? 4000 : 1500);
+      await page.goto(base + p, { timeout: 30000 }); await page.waitForTimeout(p.startsWith('carte') ? 4000 : 1500); await releveGC();
       const t = await page.title(); const ok = !!t && !/^Guides GTA 6 : astuces/.test(t) || p === 'index.html';
       if (!ok) ko++;
       res.push(`${ok ? '✓' : '✗'} ${p} — ${t}`);
@@ -105,7 +106,7 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     const e0 = errs.length;
     await dev.shell('cmd connectivity airplane-mode enable'); await page.waitForTimeout(3000);
     for (const p of ['index.html', 'index.html#/profil', 'carte/index.html', 'vehicules/pegassi-infernus/index.html', 'favoris/index.html']) {
-      await page.goto(base + p, { timeout: 30000 }); await page.waitForTimeout(p.startsWith('carte') ? 4000 : 1500);
+      await page.goto(base + p, { timeout: 30000 }); await page.waitForTimeout(p.startsWith('carte') ? 4000 : 1500); await releveGC();
       const t = await page.title(); const vide = await page.evaluate(() => document.body.innerText.trim().length < 50);
       const ok = !!t && !vide; if (!ok) ko++;
       hl.push(`${ok ? '✓' : '✗'} hors connexion : ${p} — ${t}`);
@@ -114,9 +115,9 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     if (errs.length > e0) { ko++; hl.push(`✗ hors connexion : ${errs.length - e0} erreur(s) JavaScript`); }
   } catch (e) { ko++; hl.push('✗ hors connexion : ' + e.message); }
   finally { await dev.shell('cmd connectivity airplane-mode disable').catch(() => {}); }
-  const ancien = gc.filter((u) => /\/\/gta6facile\.goatcounter\.com/.test(u));
+  const ancien = [...gc].filter((u) => /\/\/gta6facile\.goatcounter\.com/.test(u));
   if (ancien.length) ko++;
-  hl.push(`${ancien.length ? '✗' : '✓'} statistiques : ${gc.length} requête(s) GoatCounter (désactivées par défaut), ${ancien.length} vers le compteur du site`);
+  hl.push(`${ancien.length ? '✗' : '✓'} statistiques : ${gc.size} requête(s) GoatCounter (désactivées par défaut), ${ancien.length} vers le compteur du site`);
   res.push(hl.join('\n'));
   try {
     await page.evaluate(async () => {
