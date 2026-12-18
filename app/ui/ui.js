@@ -474,6 +474,7 @@
     const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length, gar = [...t].filter((x) => x.startsWith('possede:veh:')).length, lu = D.astuces.filter((a) => lues().has(a.s)).length;
     let co = false; try { co = !!localStorage.getItem('lg:sb-uid'); } catch (e) { /* */ }
     const sp = sansSpoil(), favs = lire('favs', []).length;
+    let st = false; try { st = localStorage.getItem('lg:stats-appli') === '1'; } catch (e) { /* */ }
     const P = [['flag', 'Histoire', fH, H.length, '#ff2d87', '#/missions'], ['box', 'Collections', obj, tot, '#9b5cff', '#/collections'], ['gun', 'Armes', arm, conf.length, '#ff5a3c', '#/armes'], ['bulb', 'Astuces', lu, D.astuces.length, '#19e3e3', '#/astuces']];
     const lien = (n, l, s, u, k = '#9b5cff', ext) => `<a class="card li" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ''} style="--k:${k}"><span class="pi">${ic(n)}</span><span><b>${l}</b>${s ? `<small class="mu">${s}</small>` : ''}</span>${ic('chev')}</a>`;
     return `${tete('Profil', 'Ta progression, sur tous tes appareils')}
@@ -482,7 +483,7 @@
       <div class="pgrid">${P.map(([n, l, a, b, k, u]) => `<a class="card pg" href="${u}" style="--k:${k}"><span class="pi">${ic(n)}</span><b>${pct(a, b)} %</b><small>${l} · ${fr(a)}/${fr(b)}</small>${barreP(a, b, k)}</a>`).join('')}</div>
       <div class="lst" style="margin-top:8px">${lien('gar', 'Mon garage', `${gar} véhicule${gar > 1 ? 's' : ''}`, '#/garage', '#ffb547')}${lien('heart', 'Mes favoris', `${favs} favori${favs > 1 ? 's' : ''}`, 'favoris/index.html', '#ff2d87')}</div>
       <div class="sec">Préférences</div>
-      <div class="lst"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button></div>
+      <div class="lst"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button><button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic('star')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? 'Activées : une ouverture par jour au plus, sans identifiant' : 'Désactivées (par défaut) : rien n’est envoyé'}</small></span><span class="sw${st ? ' on' : ''}"><i></i></span></button></div>
       <div class="sec">Compte et informations</div>
       <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
         ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}
@@ -572,6 +573,7 @@
     }
     if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
     if (ecran === 'profil') {
+      const bs = $('[data-pstats]'); bs && bs.addEventListener('click', () => { let on = false; try { on = localStorage.getItem('lg:stats-appli') === '1'; if (on) localStorage.removeItem('lg:stats-appli'); else { localStorage.setItem('lg:stats-appli', '1'); localStorage.removeItem('lg:sans-mesure'); } } catch (e) { /* stockage bloqué : rien n'est envoyé */ } toast(on ? 'Statistiques désactivées' : 'Statistiques activées'); aller(); });
       const b = $('[data-pspoil]'); b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Mode sans spoiler activé' : 'Mode sans spoiler désactivé'); aller(); });
     }
     if (ecran === 'accueil') { const a = $('[data-tri-vitesse]', app); a && a.addEventListener('click', () => { G.tri = 'vitesse'; G.g = ''; garderG(); }); }

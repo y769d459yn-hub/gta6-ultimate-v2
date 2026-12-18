@@ -77,38 +77,42 @@ Guide Facile (GTA 6 Facile) est un guide de fan indépendant. Il n'est ni affili
 Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY), missions, astuces, collections, codes, compte. Apple exige d'avoir les droits sur tout ce qui apparaît dans les captures (règle 2.3.9).
 
 ## 6. Confidentialité : réponses aux questionnaires
-**Apple, « Confidentialité de l'app »** (réponses définitives, audit du 18/12, code de la RC2) :
-- « Collectez-vous des données ? » : **Oui**. Pistage : **Non** pour toutes les données (aucune demande ATT, aucun SDK publicitaire dans le binaire).
-- Cases à cocher, finalité unique et liaison :
+**Apple, « Confidentialité de l'app »** (réponses définitives du 18/12, RC2, source : developer.apple.com/app-store/app-privacy-details) :
+- « Collectez-vous des données ? » : **Oui**. Pistage : **Non** pour toutes les données (aucune demande ATT, aucun SDK publicitaire).
 
-| Catégorie → donnée | Finalité | Liée à l'utilisateur | Pistage |
+| Catégorie → donnée | Finalités | Liée à l'utilisateur | Pistage |
 |---|---|---|---|
 | Coordonnées → Adresse e-mail | Fonctionnalité de l'app | Oui | Non |
 | Coordonnées → Nom (si Apple ou Google le transmet) | Fonctionnalité de l'app | Oui | Non |
-| Identifiants → Identifiant de l'utilisateur (identifiant Supabase) | Fonctionnalité de l'app | Oui | Non |
+| Identifiants → Identifiant de l'utilisateur (Supabase) | Fonctionnalité de l'app | Oui | Non |
 | Contenu de l'utilisateur → Autre contenu de l'utilisateur (favoris, cases cochées, missions, repères trouvés) | Fonctionnalité de l'app | Oui | Non |
-| Données d'utilisation → Interaction avec le produit (ouvertures comptées par GoatCounter) | Analyses | Non | Non |
+| Données d'utilisation → Interaction avec le produit (progression synchronisée ; ouvertures GoatCounter si activées) | Fonctionnalité de l'app, Analyses | Oui | Non |
+| Localisation → Localisation approximative (pays déduit par GoatCounter, si statistiques activées) | Analyses | Non | Non |
 
-- Progression synchronisée : seulement ce que l'utilisateur marque lui-même (favoris, cases, missions, repères), rien de passif (ni pages vues, ni clics, ni durée). Elle relève donc d'« Autre contenu de l'utilisateur », pas d'« Interaction avec le produit » liée. Si un jour l'appli synchronise un historique ou une position de lecture, ajouter Interaction avec le produit liée (Fonctionnalité de l'app).
-- Adresses IP et journaux techniques (hébergeur, Supabase, GoatCounter) : Apple demande de déclarer l'IP selon son usage (localisation, identifiant, diagnostics). Elle n'est utilisée pour aucun de ces usages ; rien à cocher. La sécurité relève de la finalité Fonctionnalité de l'app, déjà cochée.
-- `PrivacyInfo.xcprivacy` déclare exactement ces cinq données ; sa présence dans App.app est contrôlée par la CI (étape « Manifeste de confidentialité présent dans l'appli compilée »).
-- Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6) : le SDK Google Mobile Ads n'est pas dans le binaire actuel.
+- Interaction avec le produit : Apple demande la liaison une fois par type de donnée ; la progression synchronisée étant liée au compte, le type entier est déclaré « lié », y compris la part GoatCounter (qui, elle, ne contient aucun identifiant).
+- Localisation approximative : notre politique indique que GoatCounter déduit le pays de l'adresse IP. Si le propriétaire désactive la collecte du pays dans les réglages GoatCounter, cette ligne peut être retirée (et du manifeste).
+- `PrivacyInfo.xcprivacy` déclare exactement ces six données ; présence et contenu vérifiés dans App.app par la CI.
+- Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
 
-**Google Play, « Sécurité des données »** (réponses définitives, audit du 18/12) :
+**Google Play, « Sécurité des données »** (réponses définitives du 18/12, source : support.google.com/googleplay/android-developer/answer/10787469) :
 - « Votre appli collecte-t-elle ou partage-t-elle des données ? » : **Oui**. Chiffrées en transit : **Oui**. Suppression sur demande : **Oui** (dans l'appli, sur le site, par e-mail).
-- Partage avec des tiers : **Non** pour toutes les données (Supabase et GoatCounter traitent les données pour notre compte ; aucune publicité).
+- Partagées avec des tiers : **Non** pour toutes les données (Supabase et GoatCounter sont des prestataires qui traitent les données pour notre compte ; aucune publicité).
 
 | Catégorie → donnée | Collectée | Facultative | Finalités |
 |---|---|---|---|
 | Informations personnelles → Adresse e-mail | Oui | Oui (compte facultatif) | Fonctionnalités de l'appli, Gestion du compte |
 | Informations personnelles → Nom | Oui | Oui | Fonctionnalités de l'appli, Gestion du compte |
 | Informations personnelles → ID utilisateur | Oui | Oui | Fonctionnalités de l'appli, Gestion du compte |
-| Activité dans l'appli → Autre contenu généré par l'utilisateur (favoris, progression) | Oui | Oui | Fonctionnalités de l'appli |
-| Activité dans l'appli → Interactions avec l'appli (ouvertures GoatCounter) | Oui | Oui (refus dans les mentions légales) | Analyse |
+| Activité dans l'appli → Autre contenu généré par l'utilisateur | Oui | Oui | Fonctionnalités de l'appli |
+| Activité dans l'appli → Interactions avec l'appli (progression ; ouvertures GoatCounter) | Oui | Oui (statistiques désactivées par défaut, compte facultatif) | Fonctionnalités de l'appli, Analyse |
+| Position → Position approximative (pays, GoatCounter) | Oui | Oui | Analyse |
 
-- Correction du 18/12 : les ouvertures comptées par GoatCounter ne sont plus présentées comme « à ne pas déclarer ». Google définit les interactions avec l'appli comme « le nombre de fois où l'utilisateur consulte une page » : elles sont déclarées. Une éventuelle exemption des données anonymisées n'a pas pu être vérifiée (page d'aide Google inaccessible) : déclarer est la réponse sûre.
-- À relire dans la Play Console au moment de remplir : l'aide intégrée confirme si le refus (opt-out) suffit pour répondre « facultative » ; sinon répondre « obligatoire » pour cette seule ligne.
-- Adresses IP et journaux techniques : pas de case, l'IP ne sert pas à estimer une localisation ni à identifier l'appareil.
+**Prestataires et journaux techniques (audit du 18/12)** :
+- Code vérifié : aucune partie de l'appli, du SQL Supabase ni de la fonction « apple » ne lit, n'enregistre ni n'exploite une adresse IP. Nous n'utilisons pas les journaux pour localiser, identifier ou profiler.
+- Journaux des prestataires : Supabase (authentification, API), GitHub Pages (mises à jour du contenu) et GoatCounter reçoivent l'adresse IP à chaque requête et peuvent conserver des journaux techniques pour la sécurité et le fonctionnement. Sans usage de notre part, rien de plus à déclarer (Apple : déclarer l'IP selon son usage).
+- Rôle de prestataire de Supabase et GoatCounter (traitement pour notre compte uniquement) : leurs pages officielles (supabase.com/legal/dpa, goatcounter.com/help/privacy) ne sont pas accessibles depuis l'environnement d'audit ; à vérifier par le propriétaire avant la soumission (DPA Supabase acceptée dans le tableau de bord ; réglages de collecte GoatCounter : pays, région).
+
+**Politique publique (`gta6facile.fr/mentions-legales/#appli`)** : elle indique encore que l'appli compte ses ouvertures sans activation. L'appli affiche déjà le texte corrigé ; la page du site est à mettre à jour avant la soumission, avec l'accord du propriétaire (texte dans `app/sans-commerce.js`, constante `TEXTE_STATS`).
 
 ## 7. Classification par âge (proposition, à confirmer honnêtement)
 Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions criminelles, armes dans les codes de triche), sans images violentes ni contenu sexuel.

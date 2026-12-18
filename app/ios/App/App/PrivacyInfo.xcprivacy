@@ -3,8 +3,10 @@
 <!-- Manifeste de confidentialité de GTA 6 Facile : aucun pistage, aucune publicité.
      Données liées au compte (facultatif) : adresse e-mail, identifiant, nom (si partagé par Google ou Apple)
      et favoris / progression, pour la synchronisation entre appareils.
-     Statistiques anonymes (non liées) : une ouverture par jour au plus (système et version), sans identifiant ni cookie,
-     refusables depuis les mentions légales. -->
+     Interaction avec le produit, liée : progression synchronisée (fonctionnalité de l'app) ; la même catégorie couvre
+     les statistiques GoatCounter (analyses), désactivées par défaut, activables et désactivables dans Profil > Préférences :
+     une ouverture par jour au plus (système et version), sans identifiant ni cookie ; GoatCounter en déduit au plus le pays
+     (localisation approximative, non liée, analyses). -->
 <plist version="1.0">
 <dict>
 	<key>NSPrivacyTracking</key>
@@ -64,6 +66,19 @@
 		<dict>
 			<key>NSPrivacyCollectedDataType</key>
 			<string>NSPrivacyCollectedDataTypeProductInteraction</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+				<string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeCoarseLocation</string>
 			<key>NSPrivacyCollectedDataTypeLinked</key>
 			<false/>
 			<key>NSPrivacyCollectedDataTypeTracking</key>
