@@ -45,7 +45,7 @@
     try { await fetch(u, { mode: 'no-cors', credentials: 'omit', cache: 'no-store' }); } catch (e) { ls.set('natif.stat.jour', null); }
   }
 
-  const TEXTE_STATS = "l'application peut compter ses ouvertures (au plus une par jour) avec GoatCounter, uniquement si tu l'actives dans Profil, puis Préférences, « Statistiques anonymes » : elles sont désactivées par défaut et tu peux les désactiver à tout moment au même endroit. Aucun cookie, aucun identifiant de l'appareil ou de la personne ; seuls le système (iPhone ou Android) et la version de l'application sont transmis, et GoatCounter en déduit au plus le pays (l'adresse IP n'est pas conservée). Les téléchargements et les achats sont comptés par l'App Store et Google Play.";
+  const TEXTE_STATS = "l'application peut compter ses ouvertures (au plus une par jour) avec GoatCounter, uniquement si tu l'actives dans Profil, puis Préférences, « Statistiques anonymes » : elles sont désactivées par défaut et tu peux les désactiver à tout moment au même endroit. Aucun cookie, aucun identifiant de l'appareil ou de la personne ; seuls le système (iPhone ou Android) et la version de l'application sont transmis, et aucune localisation (ni pays, ni région) n'est enregistrée. Les téléchargements et les achats sont comptés par l'App Store et Google Play.";
   function politiqueAppli() {
     const p = [...document.querySelectorAll('#appli p')].find((x) => /^\s*Statistiques/.test(x.textContent));
     if (!p) return;

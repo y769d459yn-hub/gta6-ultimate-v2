@@ -210,12 +210,11 @@ jobs:
           t = {x['NSPrivacyCollectedDataType']: (x['NSPrivacyCollectedDataTypeLinked'], x['NSPrivacyCollectedDataTypeTracking'], x['NSPrivacyCollectedDataTypePurposes']) for x in d['NSPrivacyCollectedDataTypes']}
           for k, v in t.items(): print(k, v)
           attendu = {'NSPrivacyCollectedDataTypeEmailAddress': True, 'NSPrivacyCollectedDataTypeName': True, 'NSPrivacyCollectedDataTypeUserID': True,
-                     'NSPrivacyCollectedDataTypeOtherUserContent': True, 'NSPrivacyCollectedDataTypeProductInteraction': True,
-                     'NSPrivacyCollectedDataTypeCoarseLocation': False}
+                     'NSPrivacyCollectedDataTypeOtherUserContent': True, 'NSPrivacyCollectedDataTypeProductInteraction': True}
           assert d['NSPrivacyTracking'] is False and not d['NSPrivacyTrackingDomains'], 'pistage déclaré'
           assert {k: v[0] for k, v in t.items()} == attendu, 'données déclarées différentes'
           assert not any(v[1] for v in t.values()), 'donnée utilisée pour le pistage'
-          print('manifeste conforme : 6 données, aucun pistage')
+          print('manifeste conforme : 5 données, aucun pistage')
           PY
           find App.app -name '*.xcprivacy' -print
           if find App.app -iname '*GoogleMobileAds*' -o -iname '*UserMessagingPlatform*' | grep -q .; then echo "::error::SDK publicitaire présent"; exit 1; fi

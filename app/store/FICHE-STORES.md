@@ -87,11 +87,10 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 | Identifiants → Identifiant de l'utilisateur (Supabase) | Fonctionnalité de l'app | Oui | Non |
 | Contenu de l'utilisateur → Autre contenu de l'utilisateur (favoris, cases cochées, missions, repères trouvés) | Fonctionnalité de l'app | Oui | Non |
 | Données d'utilisation → Interaction avec le produit (progression synchronisée ; ouvertures GoatCounter si activées) | Fonctionnalité de l'app, Analyses | Oui | Non |
-| Localisation → Localisation approximative (pays déduit par GoatCounter, si statistiques activées) | Analyses | Non | Non |
 
 - Interaction avec le produit : Apple demande la liaison une fois par type de donnée ; la progression synchronisée étant liée au compte, le type entier est déclaré « lié », y compris la part GoatCounter (qui, elle, ne contient aucun identifiant).
-- Localisation approximative : notre politique indique que GoatCounter déduit le pays de l'adresse IP. Si le propriétaire désactive la collecte du pays dans les réglages GoatCounter, cette ligne peut être retirée (et du manifeste).
-- `PrivacyInfo.xcprivacy` déclare exactement ces six données ; présence et contenu vérifiés dans App.app par la CI.
+- Localisation : aucune. L'appli n'utilise aucune API de localisation (ni permission iOS ou Android) et la collecte du pays et de la région est désactivée dans GoatCounter depuis le 18/12. Ne pas recocher Country/Region sur le compteur `gta6facile` tant que l'appli l'utilise (sinon redéclarer Localisation approximative).
+- `PrivacyInfo.xcprivacy` déclare exactement ces cinq données ; présence et contenu vérifiés dans App.app par la CI.
 - Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
 
 **Google Play, « Sécurité des données »** (réponses définitives du 18/12, source : support.google.com/googleplay/android-developer/answer/10787469) :
@@ -105,13 +104,12 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 | Informations personnelles → ID utilisateur | Oui | Oui | Fonctionnalités de l'appli, Gestion du compte |
 | Activité dans l'appli → Autre contenu généré par l'utilisateur | Oui | Oui | Fonctionnalités de l'appli |
 | Activité dans l'appli → Interactions avec l'appli (progression ; ouvertures GoatCounter) | Oui | Oui (statistiques désactivées par défaut, compte facultatif) | Fonctionnalités de l'appli, Analyse |
-| Position → Position approximative (pays, GoatCounter) | Oui | Oui | Analyse |
 
 **Prestataires et journaux techniques (audit du 18/12)** :
 - Code vérifié : aucune partie de l'appli, du SQL Supabase ni de la fonction « apple » ne lit, n'enregistre ni n'exploite une adresse IP. Nous n'utilisons pas les journaux pour localiser, identifier ou profiler.
 - Journaux des prestataires : Supabase (authentification, API), GitHub Pages (mises à jour du contenu) et GoatCounter reçoivent l'adresse IP à chaque requête et peuvent conserver des journaux techniques pour la sécurité et le fonctionnement. Sans usage de notre part, rien de plus à déclarer (Apple : déclarer l'IP selon son usage).
 - Rôle de prestataire de Supabase et GoatCounter (traitement pour notre compte uniquement) : non vérifié, leurs pages officielles (supabase.com/legal/dpa, goatcounter.com/help/privacy) étant inaccessibles depuis l'environnement d'audit. À vérifier par le propriétaire avant la soumission.
-- Localisation approximative : à garder tant que l'appli envoie ses statistiques au site GoatCounter du site web (réglage commun : pays déduit de l'IP). Pour la retirer : créer un site GoatCounter dédié à l'appli avec la collecte du pays et de la région désactivée, faire pointer l'appli dessus, vérifier, puis retirer la ligne (questionnaires et manifeste).
+- Compteur GoatCounter dédié à l'appli (pour rendre au site ses statistiques géographiques) : le propriétaire crée un second site dans son compte GoatCounter (code proposé `gta6facile-appli`), y décoche Country et Region, et transmet le code ; l'appli est alors basculée dessus (constante dans `app/sans-commerce.js`), testée, et seulement ensuite Country/Region peuvent être recochés sur le compteur du site.
 
 **Politique publique** : `https://gta6facile.fr/mentions-legales/#appli` (et `#confidentialite`), mise à jour le 18/12 (#286) : statistiques de l'appli désactivées par défaut, distinction site / application ; même texte que dans l'appli. URL vérifiée : réponse 200, indexable.
 
