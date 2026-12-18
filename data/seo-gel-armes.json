@@ -1,0 +1,92 @@
+{
+ "_note": "Gel SEO (jusqu’au 24/12/2026 et au-delà sans accord) : titre et description de la page armes/ conservés à l’identique de la production du 16/12/2026, même si le nombre d’armes change.",
+ "titre": "Armes GTA 6 : liste complète, prix et boutiques",
+ "description": "Les 73 armes de GTA 6 par famille : prix, boutiques, 108 armes uniques sur la carte et suivi des armes obtenues.",
+ "apres_gel": {
+  "_note": "À appliquer seulement après le 24/12 et sur accord explicite du propriétaire. Le build signale tout écart entre les nombres de la description et les données (armes, variantes).",
+  "description_validee_16_12": "Découvrez les 99 armes de GTA 6 : prix, statistiques, boutiques, emplacements des 130 variantes uniques, carte interactive et comparateur.",
+  "description_proposee": "Découvrez les 92 armes confirmées de GTA 6 : prix, statistiques, boutiques, 132 variantes uniques et où les obtenir, carte interactive et comparateur.",
+  "ecart": "Validée le 16/12 sous réserve des chiffres définitifs : 99 armes recensées dont 92 confirmées et 7 à confirmer ; les 132 variantes appartiennent toutes à des armes confirmées (125 ont un repère sur la carte, 7 n'en ont pas : 3 récompenses de mission, 4 exclusives à l'Édition Ultimate). Le build vérifie ces nombres avant application.",
+  "appliquer": true,
+  "applique_le": "2026-12-16 (exception au gel accordée par le propriétaire)"
+ },
+ "fiches": {
+  "_note": "Gel SEO (17/12) : titre et description des fiches dont seul le nombre d'emplacements gratuits a changé (rapprochement des images de la carte). Retirer après accord du propriétaire.",
+  "w-10": {
+   "title": "W-10 GTA 6 : prix, stats et emplacements",
+   "desc": "W-10 dans GTA 6 : prix 825 $, statistiques, 1 emplacement gratuit, 6 variantes uniques. Carte et conditions d’obtention."
+  },
+  "hobo": {
+   "title": "Hobo GTA 6 : prix, stats et emplacements",
+   "desc": "Hobo dans GTA 6 : fusil à pompe, prix 1 325 $, statistiques, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention."
+  },
+  "baseball-bat": {
+   "title": "Batte de baseball GTA 6 : emplacements et obtention",
+   "desc": "Batte de baseball dans GTA 6 : corps à corps, 11 emplacements gratuits, 3 variantes uniques. Carte et conditions d’obtention."
+  },
+  "kalinga-50": {
+   "title": "Kalinga .50 GTA 6 : prix, stats et emplacements",
+   "desc": "Kalinga .50 dans GTA 6 : arme de poing, prix 3 100 $, statistiques, 1 emplacement gratuit, 3 variantes uniques. Carte et conditions d’obtention."
+  },
+  "hind": {
+   "title": "Hind GTA 6 : prix, stats et emplacements",
+   "desc": "Hind dans GTA 6 : prix 1 700 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 : barres de la Hind masquées (sources contradictoires, data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "dsg": {
+   "title": "DSG GTA 6 : prix et emplacements",
+   "desc": "DSG dans GTA 6 : prix 1 950 $, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "dw9": {
+   "title": "DW9 GTA 6 : prix et emplacements",
+   "desc": "DW9 dans GTA 6 : prix 1 750 $, 1 emplacement gratuit, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "es18": {
+   "title": "ES18 GTA 6 : prix, stats et emplacements",
+   "desc": "ES18 dans GTA 6 : arme de poing, prix 1 550 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "ff-50": {
+   "title": "FF-50 GTA 6 : prix, stats et emplacements",
+   "desc": "FF-50 dans GTA 6 : fusil de précision, prix 3 975 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "ff-sr": {
+   "title": "FF-SR GTA 6 : prix, stats et emplacements",
+   "desc": "FF-SR dans GTA 6 : fusil de précision, prix 2 950 $, statistiques, 2 emplacements gratuits, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "glr40": {
+   "title": "GLR40 GTA 6 : emplacements et obtention",
+   "desc": "GLR40 dans GTA 6 : . Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "h-at": {
+   "title": "H-AT GTA 6 : emplacements et obtention",
+   "desc": "H-AT dans GTA 6 : lance-projectiles, 11 emplacements gratuits. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "k17-mcd": {
+   "title": "K17 MCD GTA 6 : prix, stats et emplacements",
+   "desc": "K17 MCD dans GTA 6 : arme de poing, prix 1 700 $, statistiques, 2 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "m306": {
+   "title": "M306 GTA 6 : prix et emplacements",
+   "desc": "M306 dans GTA 6 : prix 2 375 $. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "sm-69": {
+   "title": "SM-69 GTA 6 : prix, stats et emplacements",
+   "desc": "SM-69 dans GTA 6 : fusil de précision, prix 1 850 $, statistiques, 6 emplacements gratuits, 4 variantes uniques. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "vf5c": {
+   "title": "VF5C GTA 6 : prix, stats et emplacements",
+   "desc": "VF5C dans GTA 6 : mitraillette, prix 2 600 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
+   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  }
+ }
+}

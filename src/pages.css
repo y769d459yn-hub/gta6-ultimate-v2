@@ -1047,3 +1047,40 @@ html[data-spoil="off"] .spoil:not(.is-vu) { filter: blur(6px); user-select: none
 
 .note-confirmer { display: flex; gap: 8px; align-items: flex-start; margin: 14px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255, 181, 71, .45); background: rgba(255, 181, 71, .08); font-size: .9rem; }
 .note-confirmer .ic { width: 18px; height: 18px; flex: none; color: #ffb547; margin-top: 2px; }
+/* fiche véhicule : photo propre à la variante signalée */
+.vf-sig-ph { display: block; width: 100%; max-width: 240px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; margin-bottom: 8px; background: #0d0b16; }
+/* Performances (fiche du jeu, sur 10) : carte sombre sous la photo, barres segmentées au dixième près */
+.perf { --pf1: var(--pink, #ff2d87); --pf2: var(--violet, #8a3ffc); --pf3: var(--teal, #19e3d1); position: relative; margin: 14px 0 18px; padding: 16px 18px 18px; border-radius: 18px; color: #f4ecff; background: radial-gradient(120% 140% at 0% 0%, rgba(255,45,135,.22), transparent 55%), radial-gradient(120% 140% at 100% 100%, rgba(25,227,209,.16), transparent 55%), linear-gradient(160deg, #1d0f33, #120a1f 70%); border: 1px solid rgba(255,255,255,.1); box-shadow: 0 10px 30px rgba(10,4,24,.35), inset 0 1px 0 rgba(255,255,255,.06); overflow: hidden; }
+.perf::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--pf1), var(--pf2), var(--pf3)); }
+.perf-h { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 12px; font-size: 1.02rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; color: #fff; }
+.perf-h svg { width: 18px; height: 18px; color: var(--pf3); }
+.perf-h small { font-size: .74rem; font-weight: 600; text-transform: none; letter-spacing: 0; color: rgba(244,236,255,.62); }
+.perf-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.perf-r { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "k n" "b b"; align-items: end; gap: 6px 10px; }
+.perf-k { grid-area: k; display: flex; align-items: center; gap: 7px; font-weight: 700; font-size: .92rem; color: rgba(244,236,255,.88); min-width: 0; }
+.perf-k svg { width: 15px; height: 15px; flex: none; color: var(--pf1); }
+.perf-n { grid-area: n; font-size: 1.32rem; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; }
+.perf-n small { font-size: .7rem; font-weight: 700; margin-left: 2px; color: rgba(244,236,255,.55); }
+.perf-b { grid-area: b; display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); gap: 4px; }
+.perf-b i { position: relative; display: block; height: 10px; border-radius: 4px; background: rgba(255,255,255,.08); overflow: hidden; }
+.perf-b i::after { content: ""; position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--f)); background: linear-gradient(90deg, var(--pf1), var(--pf2) 55%, var(--pf3)); background-size: 1000% 100%; border-radius: inherit; }
+.perf-b i:nth-child(1)::after{background-position:0 0}.perf-b i:nth-child(2)::after{background-position:11% 0}.perf-b i:nth-child(3)::after{background-position:22% 0}.perf-b i:nth-child(4)::after{background-position:33% 0}.perf-b i:nth-child(5)::after{background-position:44% 0}.perf-b i:nth-child(6)::after{background-position:55% 0}.perf-b i:nth-child(7)::after{background-position:66% 0}.perf-b i:nth-child(8)::after{background-position:77% 0}.perf-b i:nth-child(9)::after{background-position:88% 0}.perf-b i:nth-child(10)::after{background-position:100% 0}
+@media (min-width: 720px) { .perf { padding: 20px 24px 22px; } .perf-l { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px 28px; } .perf-b i { height: 12px; } .perf-r:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: no-preference) { .perf-b i::after { transition: transform .5s ease; } }
+/* Performances des armes : capacité du chargeur (valeur seule), note globale mise en avant, version compacte dans les variantes */
+.perf-cap { display: flex; align-items: center; gap: 7px; margin: 0 0 14px; padding: 9px 12px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); font-weight: 700; font-size: .92rem; color: rgba(244,236,255,.88); }
+.perf-cap svg { width: 15px; height: 15px; flex: none; color: var(--pf1); }
+.perf-cap b { margin-left: auto; font-size: 1.32rem; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; }
+.perf-r--g { padding-top: 12px; border-top: 1px solid rgba(255,255,255,.1); }
+.perf-r--g .perf-k { color: #fff; }
+.perf-r--g .perf-k svg { color: var(--pf3); }
+.perf-r--g .perf-n { font-size: 1.6rem; background: linear-gradient(90deg, var(--pf1), var(--pf3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.perf-r--g .perf-n small { -webkit-text-fill-color: rgba(244,236,255,.55); }
+.perf--mini { margin: 10px 0 8px; padding: 12px 14px 14px; border-radius: 14px; }
+.perf--mini .perf-h { font-size: .86rem; margin-bottom: 10px; }
+.perf--mini .perf-l { gap: 10px; }
+.perf--mini .perf-n { font-size: 1.1rem; }
+.perf--mini .perf-r--g .perf-n { font-size: 1.3rem; }
+.perf--mini .perf-cap { margin-bottom: 10px; padding: 7px 10px; }
+.perf--mini .perf-cap b { font-size: 1.1rem; }
+.perf-src { margin: -8px 0 16px; }

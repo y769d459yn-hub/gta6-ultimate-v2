@@ -91,6 +91,17 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": 262,
+      "date_accord": "2026-12-16",
+      "note": "Exception au gel accordée par le propriétaire : nouvelle méta-description de armes/ (92 armes confirmées, 132 variantes). Titre, H1 et URL inchangés.",
+      "pages": [
+        "armes/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }

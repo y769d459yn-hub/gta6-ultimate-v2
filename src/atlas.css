@@ -860,3 +860,14 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 @media (max-width: 899px) { .atp-panel.pn-veh[data-taille="compact"] .pn-h h2 { -webkit-line-clamp: 2; } }
 .pn-vmini-a.pn-gv { border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: .88rem; }
 .pn-vmini-a.pn-gv.is-on { background: rgba(61, 220, 132, .2); color: #3ddc84; }
+
+/* Repères d'armes et de véhicules avec photo : miniature dans le cadre du repère (couleur de la catégorie conservée) */
+.at-dot--ph { width: 62px; height: 40px; }
+.at-dot--ph::after { inset: 2px 0; border-radius: 12px; }
+.at-dot-i--ph { width: 60px; height: 34px; border-radius: 10px; padding: 0; overflow: hidden; background: #0d0b16; }
+.at-dot-i--ph img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.at-dot--ph:hover .at-dot-i--ph, .at-dot--ph.is-on .at-dot-i--ph { background: #0d0b16; }
+.at-dot--ph .at-dot-ok { right: -2px; top: -2px; }
+/* repère sans photo exacte : statut du visuel affiché sous le pictogramme */
+.atp-panel .pn-hero--vide { gap: 4px; align-content: center; }
+.atp-panel .pn-hero-st { font-size: .72rem; line-height: 1.25; color: rgba(255, 255, 255, .72); text-align: center; padding: 0 12px; }
