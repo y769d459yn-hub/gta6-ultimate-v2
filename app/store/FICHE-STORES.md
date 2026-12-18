@@ -40,7 +40,7 @@ TON 100 %
 • Connexion par e-mail, Google ou Apple
 
 RESPECT DE TA VIE PRIVÉE
-• Aucun pistage, aucun cookie de mesure : seule l'ouverture de l'appli est comptée, de façon anonyme
+• Aucun pistage, aucune publicité : statistiques anonymes facultatives, désactivées par défaut
 • Suppression du compte en un geste, depuis l'appli
 
 Le contenu est mis à jour régulièrement, sans attendre une nouvelle version de l'appli.
@@ -126,7 +126,7 @@ Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions crimi
 
 ## 8. Autres réponses
 - **Chiffrement (export)** : HTTPS standard seulement. Déjà déclaré dans l'appli (`ITSAppUsesNonExemptEncryption = NO`), donc aucune question à la publication.
-- **Publicité** : **Non** tant que la publicité est en mode test (visible seulement des testeurs). Passe à **Oui** avec le mode commercial (voir `MONETISATION.md` § 6, et la description : remplacer la ligne « Aucun pistage… » par « Publicités discrètes, retirées par Premium (2,99 €, achat unique) »).
+- **Publicité** : **Non** (la version 1.0.0 ne contient ni publicité ni SDK publicitaire). Passe à **Oui** seulement avec un futur mode commercial (voir `MONETISATION.md` § 6), après mise à jour de la description et des déclarations.
 - **Achats intégrés** : Premium `fr.gta6facile.app.premium` (Apple) / `premium` (Google), 2,99 €, non consommable. À déclarer seulement au passage en mode commercial.
 - **Accès aux fonctions** (Google Play, « Accès aux applications ») : tout est accessible sans compte. Le compte sert seulement à synchroniser.
 - **Public cible** (Google Play) : 13 ans et plus, ou 16 ans et plus. **Ne pas** cocher « enfants ».
@@ -139,9 +139,10 @@ progression avec le site gta6facile.fr. Suppression du compte : Profil > Mon esp
 Mises à jour du contenu : l'appli télécharge depuis gta6facile.fr uniquement des pages HTML, des données
 JSON et des images, contrôlées (empreinte SHA-256, aucun script nouveau accepté). Aucun code exécutable
 n'est téléchargé : toute évolution du code passe par une nouvelle version soumise à l'App Store.
-Cette version ne contient ni publicité ni achat intégré.
+Cette version ne contient ni publicité ni achat intégré. Statistiques anonymes facultatives, désactivées
+par défaut (Profil > Préférences).
 Compte de démonstration : [à créer avant l'envoi : adresse et mot de passe]
 ```
-Note du 12/12 : la version envoyée en vérification doit être construite avec `APP_COMMERCE=off` (workflow « Application mobile », choix « commerce : off »). Ne jamais mentionner ni laisser de mode testeur caché dans une version vérifiée (règle Apple 2.3.1).
+Note du 18/12 : la version 1.0.0 est toujours construite sans publicité ni achat (`app/sans-commerce.js` livré à la place de `commerce.js` par `scripts/app-bundle.mjs`) ; aucun réglage à choisir.
 
 Crée le compte de démonstration sur le site avec une adresse dédiée, puis indique-le ici. Il n'est pas obligatoire, puisque tout marche sans compte, mais il évite un aller-retour avec Apple.
