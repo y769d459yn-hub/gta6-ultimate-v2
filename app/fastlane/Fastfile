@@ -9,6 +9,8 @@
 #     (jamais affiché, jamais publié en artefact, jamais écrit dans le dépôt).
 # Secrets GitHub (jamais dans le dépôt) : ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (clé App Store Connect, rôle Admin),
 # APPLE_TEAM_ID, et DIST_CERT_P12_B64 + DIST_CERT_PASSWORD (ou, la première fois, GH_SECRETS_TOKEN).
+# Ne JAMAIS afficher une valeur secrète, même pour la masquer : fastlane préfixe chaque ligne par l'heure,
+# donc « ::add-mask:: » n'est pas reconnu par GitHub et la valeur apparaît en clair (fuite du 18/12, corrigée).
 require "securerandom"
 require "base64"
 require "tmpdir"
@@ -38,7 +40,6 @@ platform :ios do
     else
       UI.user_error!("Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat créé (voir app/INSTALLER-SUR-IPHONE.md)") if ENV["GH_SECRETS_TOKEN"].to_s == ""
       mdp = SecureRandom.hex(24)
-      puts "::add-mask::#{mdp}"
       cle_privee = File.join(dossier, "cle.pem"); csr = File.join(dossier, "demande.csr"); cer = File.join(dossier, "cert.cer"); pem = File.join(dossier, "cert.pem")
       sh("/usr/bin/openssl", "genrsa", "-out", cle_privee, "2048", log: false)
       File.chmod(0o600, cle_privee)
@@ -55,7 +56,6 @@ platform :ios do
       sh("/usr/bin/openssl", "pkcs12", "-export", "-inkey", cle_privee, "-in", pem, "-out", p12, "-passout", "env:P12_MDP", log: false)
       ENV.delete("P12_MDP")
       b64 = Base64.strict_encode64(File.binread(p12))
-      puts "::add-mask::#{b64}"
       # enregistrement immédiat (avant la compilation) : même si la suite échoue, le certificat reste réutilisable
       { "DIST_CERT_P12_B64" => b64, "DIST_CERT_PASSWORD" => mdp }.each do |nom, valeur|
         f = File.join(dossier, nom); File.write(f, valeur); File.chmod(0o600, f)
