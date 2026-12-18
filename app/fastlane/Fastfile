@@ -24,11 +24,15 @@ default_platform(:ios)
 
 APPLI = "fr.gta6facile.app"
 
-# masque une valeur dans les journaux GitHub (chaque ligne de 4 caractères ou plus, hors en-têtes PEM)
-def masquer(valeur)
+# masque une valeur dans les journaux GitHub (chaque ligne de 4 caractères ou plus, hors en-têtes PEM).
+# prefixes: true masque aussi chaque début de 12 caractères ou plus : les tableaux récapitulatifs de fastlane
+# tronquent les textes, et GitHub ne masque que les valeurs complètes.
+def masquer(valeur, prefixes: false)
   valeur.to_s.each_line do |l|
     l = l.strip
-    STDOUT.write("\n::add-mask::#{l}\n") if l.length >= 4 && !l.start_with?("-----")
+    next if l.length < 4 || l.start_with?("-----")
+    STDOUT.write("\n::add-mask::#{l}\n")
+    (12...l.length).each { |n| STDOUT.write("::add-mask::#{l[0, n]}\n") } if prefixes
   end
   STDOUT.flush
 end
@@ -37,7 +41,7 @@ end
 # Renvoie [p12 en base64, mot de passe], masqués dès leur création.
 def creer_p12(dossier, prefixe_mdp = "")
   mdp = prefixe_mdp + SecureRandom.hex(24)
-  masquer(mdp)
+  masquer(mdp, prefixes: true)
   cle_privee = File.join(dossier, "cle.pem"); csr = File.join(dossier, "demande.csr"); cer = File.join(dossier, "cert.cer"); pem = File.join(dossier, "cert.pem"); p12 = File.join(dossier, "distribution.p12")
   File.write(cle_privee, ""); File.chmod(0o600, cle_privee)
   sh("/usr/bin/openssl genrsa -out #{cle_privee.shellescape} 2048 2>/dev/null", log: false)
@@ -79,7 +83,7 @@ platform :ios do
     api_key = app_store_connect_api_key(key_id: ENV.fetch("ASC_KEY_ID"), issuer_id: ENV.fetch("ASC_ISSUER_ID"), key_filepath: cle)
     Spaceship::ConnectAPI.token = Spaceship::ConnectAPI::Token.from(hash: api_key)
     masquer(Spaceship::ConnectAPI.token.text) # jeton de session App Store Connect (20 minutes)
-    %w[ASC_KEY_P8 DIST_CERT_P12_B64 DIST_CERT_PASSWORD].each { |v| masquer(ENV[v]) } # déjà masqués par GitHub : double sécurité
+    masquer(ENV["ASC_KEY_P8"]); masquer(ENV["DIST_CERT_P12_B64"]); masquer(ENV["DIST_CERT_PASSWORD"], prefixes: true) # déjà masqués par GitHub : double sécurité
     equipe = ENV.fetch("APPLE_TEAM_ID")
     trousseau = ENV.fetch("MATCH_KEYCHAIN_NAME")
     p12 = File.join(dossier, "distribution.p12")
