@@ -304,7 +304,7 @@ jobs:
   masquage:
     name: Essai du masquage (valeurs fictives)
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'masquage'
-    runs-on: macos-15
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
