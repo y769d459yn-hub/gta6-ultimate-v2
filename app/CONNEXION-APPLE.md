@@ -15,7 +15,7 @@ Essais faits sans compte Apple, sur un iPhone simulé avec un faux Supabase :
 
 La signature du secret Apple est vérifiée. Le module natif compile avec Xcode 26.
 
-**État au 18/12** : étapes 1 à 3 faites (fournisseur Apple actif dans Supabase, clé `.p8` créée). Contrôlé en ligne : la table `apple_jetons` et la fonction `apple` ne sont pas encore créées → **reste l'étape 4, puis l'étape 5**. Corrigé le 18/12 : l'iPhone n'enregistrait pas les modules natifs (connexion Apple, mises à jour du contenu) ; la CI le vérifie désormais.
+**État au 18/12 (soir)** : étapes 1 à 4 faites et contrôlées en ligne (fonction `apple` déployée sans « Verify JWT » legacy, secrets présents, table inaccessible depuis l'appli et le site). Si la révocation Apple échoue à la suppression du compte, l'appli réessaie puis conserve le compte (et le jeton) sauf accord explicite. **Reste l'étape 5 (TestFlight).**
 
 Il reste 5 étapes, toutes faisables depuis l'iPhone (Safari), **après** l'inscription Apple Developer. Compte environ 20 minutes.
 

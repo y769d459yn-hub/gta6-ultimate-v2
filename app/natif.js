@@ -337,7 +337,8 @@
       const { data } = await c.auth.getSession(); const s = data && data.session;
       if (!s) return false;
       const r = await fetch(FONCTION_APPLE, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + s.access_token }, body: JSON.stringify(Object.assign({ action }, extra)) });
-      return r.ok;
+      const corps = await r.json().catch(() => ({}));
+      return r.ok && corps.ok === true;
     } catch (e) { return false; }
   }
   async function connexionApple(c, bouton) {
@@ -367,12 +368,24 @@
     };
     if (!poser()) { const mo = new MutationObserver(() => { if (poser()) mo.disconnect(); }); mo.observe(document.documentElement, { childList: true, subtree: true }); }
   }
-  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple), sans bloquer la suppression
+  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple).
+  // Si la révocation échoue, le compte (et donc le jeton Apple, nécessaire pour réessayer) est conservé :
+  // un second essai est fait, puis la suppression n'a lieu qu'avec l'accord explicite de l'utilisateur.
+  const ATTENTE_APPLE = 2000;
+  const MSG_APPLE = 'L’accès « Se connecter avec Apple » n’a pas pu être retiré (réseau ou service Apple indisponible).\n\n'
+    + 'OK : supprimer quand même le compte. Il faudra alors retirer l’accès toi-même : Réglages de l’iPhone > [ton nom] > Connexion et sécurité > Se connecter avec Apple > GTA 6 Facile.\n\n'
+    + 'Annuler : garder le compte pour réessayer plus tard.';
   function proteger(c) {
     const rpc = c.rpc.bind(c);
     c.rpc = async (nom, ...args) => {
       if (nom === 'supprimer_mon_compte') {
-        try { const { data } = await c.auth.getUser(); const ids = (data && data.user && data.user.identities) || []; if (ids.some((i) => i.provider === 'apple')) await appelApple(c, 'revoquer'); } catch (e) {}
+        let apple = false;
+        try { const { data } = await c.auth.getUser(); apple = ((data && data.user && data.user.identities) || []).some((i) => i.provider === 'apple'); } catch (e) {}
+        if (apple) {
+          let ok = await appelApple(c, 'revoquer');
+          if (!ok) { await new Promise((r) => setTimeout(r, ATTENTE_APPLE)); ok = await appelApple(c, 'revoquer'); }
+          if (!ok && !confirm(MSG_APPLE)) return { data: null, error: { message: 'Compte conservé : l’accès Apple n’a pas pu être retiré. Réessaie dans un instant.' } };
+        }
       }
       return rpc(nom, ...args);
     };
