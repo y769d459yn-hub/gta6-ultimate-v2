@@ -79,15 +79,15 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 ## 6. Confidentialité : réponses aux questionnaires
 **Apple, « Confidentialité de l'app »** :
 - Pistage : **Non**.
-- Données collectées, toutes **liées à l'utilisateur**, utilisées pour la **fonctionnalité de l'app**, jamais pour le pistage ni la publicité :
+- Données **liées à l'utilisateur**, utilisées pour la **fonctionnalité de l'app**, jamais pour le pistage ni la publicité (compte facultatif, synchronisation Supabase) :
   - Coordonnées → **Adresse e-mail** ;
   - Coordonnées → **Nom** (seulement si Google ou Apple le partagent) ;
   - Identifiants → **Identifiant utilisateur** ;
   - Contenu utilisateur → **Autre contenu utilisateur** (favoris, progression).
-- **Usage** → aucune donnée liée : l'ouverture de l'appli est comptée sans identifiant (GoatCounter, au plus une fois par jour, système et version seulement). Elle n'est donc pas « collectée » au sens d'Apple. Si tu préfères être très prudent : Données d'utilisation → Interaction avec le produit, **non liée**, Analytique.
-- Le fichier `PrivacyInfo.xcprivacy` de l'appli déclare la même chose.
+- Données **non liées à l'utilisateur** : Données d'utilisation → **Interaction avec le produit**, finalité **Analyses**, pistage Non (ouverture de l'appli comptée par GoatCounter, au plus une fois par jour, système et version seulement, sans identifiant ni cookie, refusable dans les mentions légales). Audit du 17/12 : ces comptages sont conservés par GoatCounter, donc « collectés » au sens d'Apple ; à cocher.
+- Le fichier `PrivacyInfo.xcprivacy` de l'appli déclare exactement ces cinq données (audit du 17/12).
 - Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
-- **Mise à jour du 12/12 (audit de publication)** : ces réponses ne valent que pour une version construite avec `APP_COMMERCE=off` (aucun appel publicitaire). Le SDK Google Mobile Ads reste toutefois inclus dans le binaire : avant l'envoi, soit le retirer de la version de vérification, soit déclarer dès maintenant les données AdMob (identifiant de l'appareil, données d'utilisation, diagnostics ; Pistage : Oui si l'ATT est demandé). Décision du propriétaire, voir `rapports/appli/publication/AUDIT-PUBLICATION.md`.
+- **Mise à jour du 17/12** : le SDK Google Mobile Ads n'est plus dans le binaire (absent de `CapApp-SPM/Package.swift` et du projet Android ; `commerce.js` et `vendor/admob.js` ne sont pas livrés). Ces réponses valent pour la version actuelle ; au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
 
 **Google Play, « Sécurité des données »** :
 - Données collectées : **Informations personnelles** (adresse e-mail, nom, identifiants utilisateur) et **Activité dans l'appli** (autre contenu généré par l'utilisateur : favoris, progression).
