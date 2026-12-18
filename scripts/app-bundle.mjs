@@ -118,6 +118,8 @@ const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
   fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
 // version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
 // commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
+// mesure du site neutralisée dans l'appli : aucune requête vers le compteur du site, même après une mise à jour distante
+fs.writeFileSync(path.join(OUT, 'assets', 'mesure.js'), lire('mesure-appli.js'));
 fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js'), lire('ui', 'appli.js')].join('\n'));
 // nouvelle interface de l'appli (app/ui, refonte) : l'accueil du site devient guide.html (rien n'est perdu),
 // index.html devient l'interface de l'appli ; ses données viennent des mêmes sources que le site (scripts/app-donnees.mjs)

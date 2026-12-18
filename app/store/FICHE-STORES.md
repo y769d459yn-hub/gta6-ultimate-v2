@@ -89,7 +89,7 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 | Données d'utilisation → Interaction avec le produit (progression synchronisée ; ouvertures GoatCounter si activées) | Fonctionnalité de l'app, Analyses | Oui | Non |
 
 - Interaction avec le produit : Apple demande la liaison une fois par type de donnée ; la progression synchronisée étant liée au compte, le type entier est déclaré « lié », y compris la part GoatCounter (qui, elle, ne contient aucun identifiant).
-- Localisation : aucune. L'appli n'utilise aucune API de localisation (ni permission iOS ou Android) et la collecte du pays et de la région est désactivée dans GoatCounter depuis le 18/12. Ne pas recocher Country/Region sur le compteur `gta6facile` tant que l'appli l'utilise (sinon redéclarer Localisation approximative).
+- Localisation : aucune. L'appli n'utilise aucune API de localisation (ni permission iOS ou Android). Ses statistiques vont exclusivement au compteur `gta6facile-appli` (User-Agent seul ; pays, région et sessions désactivés) ; le script de mesure du site est neutralisé dans l'appli (`app/mesure-appli.js`, dans assets/, jamais remplacé par les mises à jour distantes). Contrôlé par la CI et par un essai avec une page de mise à jour distante réelle.
 - `PrivacyInfo.xcprivacy` déclare exactement ces cinq données ; présence et contenu vérifiés dans App.app par la CI.
 - Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
 
@@ -109,7 +109,7 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 - Code vérifié : aucune partie de l'appli, du SQL Supabase ni de la fonction « apple » ne lit, n'enregistre ni n'exploite une adresse IP. Nous n'utilisons pas les journaux pour localiser, identifier ou profiler.
 - Journaux des prestataires : Supabase (authentification, API), GitHub Pages (mises à jour du contenu) et GoatCounter reçoivent l'adresse IP à chaque requête et peuvent conserver des journaux techniques pour la sécurité et le fonctionnement. Sans usage de notre part, rien de plus à déclarer (Apple : déclarer l'IP selon son usage).
 - Rôle de prestataire de Supabase et GoatCounter (traitement pour notre compte uniquement) : non vérifié, leurs pages officielles (supabase.com/legal/dpa, goatcounter.com/help/privacy) étant inaccessibles depuis l'environnement d'audit. À vérifier par le propriétaire avant la soumission.
-- Compteur GoatCounter dédié à l'appli (pour rendre au site ses statistiques géographiques) : le propriétaire crée un second site dans son compte GoatCounter (code proposé `gta6facile-appli`), y décoche Country et Region, et transmet le code ; l'appli est alors basculée dessus (constante dans `app/sans-commerce.js`), testée, et seulement ensuite Country/Region peuvent être recochés sur le compteur du site.
+- Compteurs GoatCounter : site `gta6facile` (historique conservé) ; appli `gta6facile-appli` depuis le 18/12. Country/Region peuvent être réactivés sur le compteur du site sans effet sur l'appli.
 
 **Politique publique** : `https://gta6facile.fr/mentions-legales/#appli` (et `#confidentialite`), mise à jour le 18/12 (#286) : statistiques de l'appli désactivées par défaut, distinction site / application ; même texte que dans l'appli. URL vérifiée : réponse 200, indexable.
 

@@ -219,6 +219,8 @@ jobs:
           find App.app -name '*.xcprivacy' -print
           if find App.app -iname '*GoogleMobileAds*' -o -iname '*UserMessagingPlatform*' | grep -q .; then echo "::error::SDK publicitaire présent"; exit 1; fi
           echo "aucun SDK publicitaire dans App.app"
+          if grep -rlE 'gta6facile\.goatcounter\.com/count|[$][{]code[}]\.goatcounter' App.app/public; then echo "::error::l'appli peut appeler le compteur du site"; exit 1; fi
+          grep -rl 'gta6facile-appli.goatcounter.com/count' App.app/public | grep -q . && echo "statistiques : compteur de l'appli seulement"
       - name: Essai sur un iPhone virtuel
         run: bash app/scripts-ci/essai-ios.sh
       - name: Appli pour simulateur en .zip (à envoyer sur Appetize pour l'essayer dans Safari)

@@ -322,7 +322,7 @@
     ls.set('natif.stat.jour', jour);
     let v = ''; try { v = (await P.App.getInfo()).version || ''; } catch (e) {}
     const p = `appli/ouverture/${OS}/${String(v).replace(/[^0-9.]/g, '').slice(0, 12) || 'inconnue'}`;
-    const u = `https://gta6facile.goatcounter.com/count?${new URLSearchParams({ p, t: p, e: 'true', rnd: Math.random().toString(36).slice(2) })}`;
+    const u = `https://gta6facile-appli.goatcounter.com/count?${new URLSearchParams({ p, t: p, e: 'true', rnd: Math.random().toString(36).slice(2) })}`;
     try { await fetch(u, { mode: 'no-cors', credentials: 'omit', cache: 'no-store' }); } catch (e) { ls.set('natif.stat.jour', null); }
   }
 
