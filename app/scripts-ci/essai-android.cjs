@@ -131,5 +131,5 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   res.push(maj);
   const rapport = [...res, `images chargées sur la fiche Infernus : ${img[0]}/${img[1]}`, `erreurs JavaScript : ${errs.length}`, ...errs.slice(0, 10)].join('\n');
   fs.writeFileSync(`${OUT}/rapport.txt`, rapport); console.log(rapport);
-  await dev.close(); process.exit(ko || errs.length || (img[1] && img[0] < img[1]) ? 1 : 0);
+  await Promise.race([dev.close(), new Promise((r) => setTimeout(r, 10000))]); process.exit(ko || errs.length || (img[1] && img[0] < img[1]) ? 1 : 0);
 })();
