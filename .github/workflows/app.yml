@@ -337,7 +337,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" --jq '.jobs[]|select(.name|startswith("Essai du masquage"))|.id')
-          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$id/logs" > journal.txt
+          curl -sSfL -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/jobs/$id/logs" -o journal.txt
+          test -s journal.txt
           python3 - <<'P'
           import json, sys
           v = json.load(open('valeurs.json')); j = open('journal.txt', encoding='utf-8', errors='replace').read()
