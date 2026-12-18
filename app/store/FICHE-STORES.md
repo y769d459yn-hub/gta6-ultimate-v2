@@ -110,9 +110,10 @@ Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY)
 **Prestataires et journaux techniques (audit du 18/12)** :
 - Code vérifié : aucune partie de l'appli, du SQL Supabase ni de la fonction « apple » ne lit, n'enregistre ni n'exploite une adresse IP. Nous n'utilisons pas les journaux pour localiser, identifier ou profiler.
 - Journaux des prestataires : Supabase (authentification, API), GitHub Pages (mises à jour du contenu) et GoatCounter reçoivent l'adresse IP à chaque requête et peuvent conserver des journaux techniques pour la sécurité et le fonctionnement. Sans usage de notre part, rien de plus à déclarer (Apple : déclarer l'IP selon son usage).
-- Rôle de prestataire de Supabase et GoatCounter (traitement pour notre compte uniquement) : leurs pages officielles (supabase.com/legal/dpa, goatcounter.com/help/privacy) ne sont pas accessibles depuis l'environnement d'audit ; à vérifier par le propriétaire avant la soumission (DPA Supabase acceptée dans le tableau de bord ; réglages de collecte GoatCounter : pays, région).
+- Rôle de prestataire de Supabase et GoatCounter (traitement pour notre compte uniquement) : non vérifié, leurs pages officielles (supabase.com/legal/dpa, goatcounter.com/help/privacy) étant inaccessibles depuis l'environnement d'audit. À vérifier par le propriétaire avant la soumission.
+- Localisation approximative : à garder tant que l'appli envoie ses statistiques au site GoatCounter du site web (réglage commun : pays déduit de l'IP). Pour la retirer : créer un site GoatCounter dédié à l'appli avec la collecte du pays et de la région désactivée, faire pointer l'appli dessus, vérifier, puis retirer la ligne (questionnaires et manifeste).
 
-**Politique publique (`gta6facile.fr/mentions-legales/#appli`)** : elle indique encore que l'appli compte ses ouvertures sans activation. L'appli affiche déjà le texte corrigé ; la page du site est à mettre à jour avant la soumission, avec l'accord du propriétaire (texte dans `app/sans-commerce.js`, constante `TEXTE_STATS`).
+**Politique publique** : `https://gta6facile.fr/mentions-legales/#appli` (et `#confidentialite`), mise à jour le 18/12 (#286) : statistiques de l'appli désactivées par défaut, distinction site / application ; même texte que dans l'appli. URL vérifiée : réponse 200, indexable.
 
 ## 7. Classification par âge (proposition, à confirmer honnêtement)
 Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions criminelles, armes dans les codes de triche), sans images violentes ni contenu sexuel.
