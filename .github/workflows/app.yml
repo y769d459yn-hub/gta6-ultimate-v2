@@ -250,12 +250,20 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      # certificat de distribution réutilisé ; GH_SECRETS_TOKEN (jeton limité aux secrets de ce dépôt) sert une seule fois à l'enregistrer
+      DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+      DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+      GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
     steps:
       - name: Secrets Apple présents ?
         run: |
           for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
             if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/INSTALLER-SUR-IPHONE.md"; exit 1; fi
           done
+          if [ -n "$DIST_CERT_P12_B64" ] && [ -n "$DIST_CERT_PASSWORD" ]; then echo "certificat de distribution : réutilisé (aucun nouveau certificat)"
+          elif [ -n "$GH_SECRETS_TOKEN" ]; then echo "certificat de distribution : sera créé une seule fois puis enregistré dans les secrets"
+          else echo "::error::Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat ne sera créé (voir app/INSTALLER-SUR-IPHONE.md)"; exit 1; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
