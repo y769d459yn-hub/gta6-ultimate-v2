@@ -14,7 +14,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, play]
+        options: [aucune, testflight, play, masquage]
       mac:
         description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
         type: choice
@@ -245,18 +245,17 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
     runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 60
-    env:
-      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-      # certificat de distribution réutilisé ; GH_SECRETS_TOKEN (jeton limité aux secrets de ce dépôt) sert une seule fois à l'enregistrer
-      DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
-      DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
-      GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
-      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+    # secrets transmis UNIQUEMENT aux deux étapes qui en ont besoin (jamais à npm, gem ni aux actions tierces)
     steps:
       - name: Secrets Apple présents ?
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
           for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
             if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/INSTALLER-SUR-IPHONE.md"; exit 1; fi
@@ -288,7 +287,73 @@ jobs:
         run: gem install fastlane --no-document
       - name: Compiler, signer et envoyer sur TestFlight
         working-directory: app
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          # certificat de distribution réutilisé ; GH_SECRETS_TOKEN (jeton limité aux secrets de ce dépôt) sert une seule fois à l'enregistrer
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: fastlane ios testflight_ci
+
+  # Essai du masquage avec des valeurs FICTIVES (aucun secret transmis) : même code que la signature réelle,
+  # tentatives de fuite volontaires, puis contrôle automatique du journal par le travail suivant.
+  masquage:
+    name: Essai du masquage (valeurs fictives)
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'masquage'
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer fastlane
+        run: gem install fastlane --no-document
+      - name: Parcours complet avec valeurs fictives et tentatives de fuite
+        working-directory: app
+        env:
+          ESSAI_SORTIE: ${{ runner.temp }}
+        run: fastlane ios essai_masquage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: essai-masquage-valeurs-fictives
+          path: ${{ runner.temp }}/valeurs.json
+          retention-days: 1
+  masquage-controle:
+    name: Contrôle du journal de l'essai de masquage
+    needs: masquage
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: essai-masquage-valeurs-fictives
+      - name: Aucune valeur fictive en clair dans le journal
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" --jq '.jobs[]|select(.name|startswith("Essai du masquage"))|.id')
+          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$id/logs" > journal.txt
+          python3 - <<'P'
+          import json, sys
+          v = json.load(open('valeurs.json')); j = open('journal.txt', encoding='utf-8', errors='replace').read()
+          mdp, b64 = v['mdp'], v['b64']
+          assert mdp.startswith('FAUXMDP') and len(b64) > 1000, 'valeurs fictives inattendues'
+          fuites = []
+          if mdp in j or mdp[7:] in j: fuites.append('mot de passe')
+          if any(b64[i:i + 40] in j for i in range(0, len(b64) - 40, 40)): fuites.append('certificat (p12)')
+          if 'FAUXMDP' in j: fuites.append('préfixe du mot de passe')
+          if 'PRIVATE KEY' in j: fuites.append('clé privée')
+          sondes = [n for n in range(1, 8) if f'SONDE-{n}' in j]
+          print('sondes vues dans le journal :', sondes, '— masques *** :', j.count('***'))
+          if len(sondes) < 6 or j.count('***') < 6: sys.exit('::error::tentatives de fuite non exécutées : essai non probant')
+          if fuites: sys.exit('::error::FUITE dans le journal : ' + ', '.join(fuites))
+          print('aucune valeur fictive en clair : masquage validé')
+          P
 
   # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
   # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
