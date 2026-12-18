@@ -69,5 +69,6 @@ Reste, dans l'ordre, chaque étape sur accord du propriétaire :
 - Branche `claude/app-candidate-1.0.0-rc2` = état d'app-finalisation après synchronisation avec main (#280 à #284) et CI verte. Remplace la RC1 (86255e9) pour les essais.
 - Contenu ajouté depuis la RC1 : cartes Performances des véhicules (187, dont solidité) et des armes (166 avec barres, 166 chargeurs), design identique au site ; paquet 127,7 Mo (--images-1280).
 - Mise à jour 17/12 (audit #284) : 198 véhicules avec performances (solidité 172) ; site = appli : 0 écart (231 armes, 198 véhicules) ; CI 50152469299 verte (Contenu, Site non modifié, Android, iOS).
+- Mise à jour 18/12 (confidentialité, #285) : manifeste iOS à 5 données (dont Interaction avec le produit, non liée, Analyses), présence et contenu vérifiés dans App.app par la CI ; réponses Apple et Google Play définitives dans `store/FICHE-STORES.md` § 6 ; CI 50223589181 verte (Contenu, Site non modifié, Android, iOS).
 - Aucun envoi TestFlight ni Google Play : compilation de test seulement (app.yml, tache=aucune). Publicités et Premium désactivés.
 - Essais sur appareils physiques : même protocole que la RC1 (rapports/appli/candidate-rc1-essais-appareils.md) ; points à regarder en plus : cartes Performances (fiche arme, variantes, fiche véhicule) sur iPhone, Android et iPad.

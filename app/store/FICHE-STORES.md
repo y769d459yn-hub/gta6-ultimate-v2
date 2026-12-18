@@ -77,26 +77,38 @@ Guide Facile (GTA 6 Facile) est un guide de fan indépendant. Il n'est ni affili
 Les captures ne montrent **aucune image Rockstar** : carte (licence libre CC BY), missions, astuces, collections, codes, compte. Apple exige d'avoir les droits sur tout ce qui apparaît dans les captures (règle 2.3.9).
 
 ## 6. Confidentialité : réponses aux questionnaires
-**Apple, « Confidentialité de l'app »** :
-- Pistage : **Non**.
-- Données **liées à l'utilisateur**, utilisées pour la **fonctionnalité de l'app**, jamais pour le pistage ni la publicité (compte facultatif, synchronisation Supabase) :
-  - Coordonnées → **Adresse e-mail** ;
-  - Coordonnées → **Nom** (seulement si Google ou Apple le partagent) ;
-  - Identifiants → **Identifiant utilisateur** ;
-  - Contenu utilisateur → **Autre contenu utilisateur** (favoris, progression).
-- Données **non liées à l'utilisateur** : Données d'utilisation → **Interaction avec le produit**, finalité **Analyses**, pistage Non (ouverture de l'appli comptée par GoatCounter, au plus une fois par jour, système et version seulement, sans identifiant ni cookie, refusable dans les mentions légales). Audit du 17/12 : ces comptages sont conservés par GoatCounter, donc « collectés » au sens d'Apple ; à cocher.
-- Le fichier `PrivacyInfo.xcprivacy` de l'appli déclare exactement ces cinq données (audit du 17/12).
-- Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
-- **Mise à jour du 17/12** : le SDK Google Mobile Ads n'est plus dans le binaire (absent de `CapApp-SPM/Package.swift` et du projet Android ; `commerce.js` et `vendor/admob.js` ne sont pas livrés). Ces réponses valent pour la version actuelle ; au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6).
+**Apple, « Confidentialité de l'app »** (réponses définitives, audit du 18/12, code de la RC2) :
+- « Collectez-vous des données ? » : **Oui**. Pistage : **Non** pour toutes les données (aucune demande ATT, aucun SDK publicitaire dans le binaire).
+- Cases à cocher, finalité unique et liaison :
 
-**Google Play, « Sécurité des données »** :
-- Données collectées : **Informations personnelles** (adresse e-mail, nom, identifiants utilisateur) et **Activité dans l'appli** (autre contenu généré par l'utilisateur : favoris, progression).
-- Partagées avec des tiers : **Non** (version sans publicité ; avec AdMob : identifiant publicitaire, activité et diagnostics partagés avec Google pour la publicité et l'analyse).
-- Facultatives : **Oui** (le compte est facultatif).
-- Finalité : **Fonctionnalités de l'appli** et **Gestion du compte**.
-- Statistiques d'ouverture : anonymes, sans identifiant ni donnée personnelle (pas à déclarer comme donnée collectée).
-- Chiffrées en transit : **Oui**.
-- Suppression sur demande : **Oui** (dans l'appli, sur le site, par e-mail).
+| Catégorie → donnée | Finalité | Liée à l'utilisateur | Pistage |
+|---|---|---|---|
+| Coordonnées → Adresse e-mail | Fonctionnalité de l'app | Oui | Non |
+| Coordonnées → Nom (si Apple ou Google le transmet) | Fonctionnalité de l'app | Oui | Non |
+| Identifiants → Identifiant de l'utilisateur (identifiant Supabase) | Fonctionnalité de l'app | Oui | Non |
+| Contenu de l'utilisateur → Autre contenu de l'utilisateur (favoris, cases cochées, missions, repères trouvés) | Fonctionnalité de l'app | Oui | Non |
+| Données d'utilisation → Interaction avec le produit (ouvertures comptées par GoatCounter) | Analyses | Non | Non |
+
+- Progression synchronisée : seulement ce que l'utilisateur marque lui-même (favoris, cases, missions, repères), rien de passif (ni pages vues, ni clics, ni durée). Elle relève donc d'« Autre contenu de l'utilisateur », pas d'« Interaction avec le produit » liée. Si un jour l'appli synchronise un historique ou une position de lecture, ajouter Interaction avec le produit liée (Fonctionnalité de l'app).
+- Adresses IP et journaux techniques (hébergeur, Supabase, GoatCounter) : Apple demande de déclarer l'IP selon son usage (localisation, identifiant, diagnostics). Elle n'est utilisée pour aucun de ces usages ; rien à cocher. La sécurité relève de la finalité Fonctionnalité de l'app, déjà cochée.
+- `PrivacyInfo.xcprivacy` déclare exactement ces cinq données ; sa présence dans App.app est contrôlée par la CI (étape « Manifeste de confidentialité présent dans l'appli compilée »).
+- Au passage en mode commercial, ajouter les données du SDK publicitaire (`MONETISATION.md` § 6) : le SDK Google Mobile Ads n'est pas dans le binaire actuel.
+
+**Google Play, « Sécurité des données »** (réponses définitives, audit du 18/12) :
+- « Votre appli collecte-t-elle ou partage-t-elle des données ? » : **Oui**. Chiffrées en transit : **Oui**. Suppression sur demande : **Oui** (dans l'appli, sur le site, par e-mail).
+- Partage avec des tiers : **Non** pour toutes les données (Supabase et GoatCounter traitent les données pour notre compte ; aucune publicité).
+
+| Catégorie → donnée | Collectée | Facultative | Finalités |
+|---|---|---|---|
+| Informations personnelles → Adresse e-mail | Oui | Oui (compte facultatif) | Fonctionnalités de l'appli, Gestion du compte |
+| Informations personnelles → Nom | Oui | Oui | Fonctionnalités de l'appli, Gestion du compte |
+| Informations personnelles → ID utilisateur | Oui | Oui | Fonctionnalités de l'appli, Gestion du compte |
+| Activité dans l'appli → Autre contenu généré par l'utilisateur (favoris, progression) | Oui | Oui | Fonctionnalités de l'appli |
+| Activité dans l'appli → Interactions avec l'appli (ouvertures GoatCounter) | Oui | Oui (refus dans les mentions légales) | Analyse |
+
+- Correction du 18/12 : les ouvertures comptées par GoatCounter ne sont plus présentées comme « à ne pas déclarer ». Google définit les interactions avec l'appli comme « le nombre de fois où l'utilisateur consulte une page » : elles sont déclarées. Une éventuelle exemption des données anonymisées n'a pas pu être vérifiée (page d'aide Google inaccessible) : déclarer est la réponse sûre.
+- À relire dans la Play Console au moment de remplir : l'aide intégrée confirme si le refus (opt-out) suffit pour répondre « facultative » ; sinon répondre « obligatoire » pour cette seule ligne.
+- Adresses IP et journaux techniques : pas de case, l'IP ne sert pas à estimer une localisation ni à identifier l'appareil.
 
 ## 7. Classification par âge (proposition, à confirmer honnêtement)
 Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions criminelles, armes dans les codes de triche), sans images violentes ni contenu sexuel.
