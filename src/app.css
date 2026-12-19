@@ -812,3 +812,6 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 .part-encart a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 .part-encart p:not(.part-encart-t) + p { margin-top: 6px; }
 .foot-cmp { padding: 0; background: none; border: 0; font: inherit; color: inherit; opacity: .8; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+/* logo GF de l'en-tête et du pied de page */
+.mark--gf { width: 44px; height: 34px; display: block; object-fit: contain; }
