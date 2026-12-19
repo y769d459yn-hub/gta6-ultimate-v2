@@ -10,7 +10,7 @@
 | Textes rédigés à partir de GTA Wiki | fiches véhicules, trophées | GTA Wiki | les textes du wiki sont sous licence libre avec attribution ; nos textes sont réécrits en français et la source est citée | faible |
 | Polices | Anton, Inter, Inter Tight, JetBrains Mono | Google Fonts | SIL Open Font License : usage libre, y compris dans une appli | aucun |
 | Modèles 3D des véhicules | fiches véhicules | fabriqués par le site (`data/modeles3d.json`) | à nous ; ils imitent toutefois des véhicules du jeu | faible |
-| Icône, écran de démarrage, logo « soleil néon » | `app/assets/` | création originale, sans logo Rockstar | à nous | aucun |
+| Icône, écran de démarrage, bannière Google Play : logo « GF » (depuis le 19/12/2026, fourni par le propriétaire) | `app/assets/`, `app/store/` | création originale, sans logo Rockstar | à nous | aucun |
 | **Images de véhicules** | 254 images du catalogue | captures **Rockstar Games**, récupérées via GTA Wiki (124), GTABase (114), Tracker.gg (3), site officiel (12)… | **droits de Rockstar / Take-Two.** Les sites relais n'ont pas le droit d'en accorder l'usage. La mention « non officiel » ne vaut pas autorisation. | **élevé** |
 | **Photos de lieux et photos HD** | 30 + 6 | Rockstar Games (site officiel), via GTA Wiki ; 1 capture via PC Gamer | mêmes droits Rockstar / Take-Two ; PC Gamer : droits de la capture à vérifier | **élevé** |
 | **3 images créditées « gta6guide.fr »** | `grotti-bestia-gts`, `western-cliffhanger`, `vysser-neo` | site concurrent | aucun droit connu | **à retirer ou remplacer avant toute publication** |
