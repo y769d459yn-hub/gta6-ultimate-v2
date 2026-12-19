@@ -55,3 +55,9 @@ gtabase.com/fr, gameblog.fr, gamingdeputy.com/france (une page par arme), dexert
 ## 16/12/2026 — #262 : méta-description de armes/
 - Exception au gel accordée par le propriétaire : nouvelle description (92 armes confirmées, 132 variantes). Seul changement sur les 826 pages (comparaison complète du build). Titre, H1, canonical inchangés.
 - Sauvegarde complète avant fusion (18:03 UTC, succès) ; tag production-avant-262 → 9709411 ; fusion 787cf37 ; en ligne vérifiée (sitemap 811 URL dont 82 armes).
+
+## 19/12/2026 — suivi J+3
+- Sitemap : 82 URL armes (armes/ + 81 fiches), toutes en 200 ; temps moyen 0,22 s (max 0,73 s) ; aucune 404/5xx.
+- armes/ en ligne : titre, H1, canonical inchangés ; description de #262 (92 armes, 132 variantes) conforme à la page ; robots max-image-preview:large.
+- Indexation : aucun export GSC fourni, pas d'inspection possible. Recherche web « armes GTA 6 liste complète prix boutiques » : gta6facile.fr absent des premiers résultats (GTABase, Gameblog, GamingDeputy, Dexerto) — indicatif seulement, Google Images non mesurable sans outil.
+- Aucune modification SEO.
