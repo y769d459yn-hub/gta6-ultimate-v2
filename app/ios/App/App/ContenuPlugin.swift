@@ -2,13 +2,52 @@ import Foundation
 import Capacitor
 import CryptoKit
 import AuthenticationServices
+import WebKit
 
 /// Contrôleur de l'appli : identique à celui de Capacitor, avec le module « Contenu » en plus.
 class ControleurAppli: CAPBridgeViewController {
+    private var dialogues: DialoguesFrancais?
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(ContenuPlugin())
         bridge?.registerPluginInstance(ApplePlugin())
-        NSLog("GTA6Facile : modules natifs enregistrés (Contenu, AppleConnexion)")
+        if let origine = webView?.uiDelegate as? WebViewDelegationHandler {
+            let d = DialoguesFrancais(origine: origine, controleur: self)
+            dialogues = d // la vue web ne garde qu'une référence faible
+            webView?.uiDelegate = d
+        }
+        NSLog("GTA6Facile : modules natifs enregistrés (Contenu, AppleConnexion)%@", dialogues != nil ? " ; dialogues en français" : "")
+    }
+}
+
+/// Fenêtres alert() et confirm() en français (Capacitor affiche « Ok » et « Cancel » en dur).
+/// Tout le reste (prompt et témoins de Capacitor, nouvelles fenêtres, autorisations) est confié au gestionnaire d'origine.
+final class DialoguesFrancais: NSObject, WKUIDelegate {
+    private let origine: WebViewDelegationHandler
+    private weak var controleur: UIViewController?
+    init(origine: WebViewDelegationHandler, controleur: UIViewController) { self.origine = origine; self.controleur = controleur }
+
+    override func responds(to aSelector: Selector!) -> Bool { super.responds(to: aSelector) || origine.responds(to: aSelector) }
+    override func forwardingTarget(for aSelector: Selector!) -> Any? { origine.responds(to: aSelector) ? origine : super.forwardingTarget(for: aSelector) }
+
+    private func presenter(_ alerte: UIAlertController) -> Bool {
+        guard var vc = controleur, vc.viewIfLoaded?.window != nil else { return false }
+        if let p = vc.presentedViewController, !p.isBeingDismissed { vc = p }
+        vc.present(alerte, animated: true)
+        return true
+    }
+    func webView(_ webView: WKWebView, runJavaScriptAlertPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping () -> Void) {
+        let a = UIAlertController(title: nil, message: message, preferredStyle: .alert)
+        a.addAction(UIAlertAction(title: "OK", style: .default) { _ in completionHandler() })
+        if !presenter(a) { completionHandler() }
+    }
+    func webView(_ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (Bool) -> Void) {
+        let a = UIAlertController(title: nil, message: message, preferredStyle: .alert)
+        a.addAction(UIAlertAction(title: "Annuler", style: .cancel) { _ in completionHandler(false) })
+        a.addAction(UIAlertAction(title: "OK", style: .default) { _ in completionHandler(true) })
+        if !presenter(a) { completionHandler(false) }
+    }
+    func webView(_ webView: WKWebView, runJavaScriptTextInputPanelWithPrompt prompt: String, defaultText: String?, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (String?) -> Void) {
+        origine.webView(webView, runJavaScriptTextInputPanelWithPrompt: prompt, defaultText: defaultText, initiatedByFrame: frame, completionHandler: completionHandler)
     }
 }
 
