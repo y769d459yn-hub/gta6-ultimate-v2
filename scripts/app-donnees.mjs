@@ -14,6 +14,9 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const cat = lire('data', 'catalogue.json');
   const stats = existe('data', 'vehicules-stats-jeu.json') ? lire('data', 'vehicules-stats-jeu.json').vehicules || {} : {};
   const comp = existe('data', 'vehicules-complements.json') ? lire('data', 'vehicules-complements.json') : {};
+  // mêmes règles que le site : poids et rapports affichés seulement s'ils sont vérifiés (data/catalogue-correctifs.json, accord du 11/12), transmission corrigée ou masquée (null)
+  const corr = existe('data', 'catalogue-correctifs.json') ? lire('data', 'catalogue-correctifs.json').vehicules || {} : {};
+  const tech = (v, k) => { const c = corr[v.slug] || {}; return k in c ? c[k] ?? undefined : k === 'transmission' ? v[k] : undefined; };
   const obs = new Map((comp.correctifs || []).map((x) => [x.slug, x.observation_exemplaire || {}]));
   const variantes = new Map(); for (const v of comp.variantes_et_exemplaires || []) variantes.set(v.slug_parent, (variantes.get(v.slug_parent) || 0) + 1);
   // repères de la carte publiée (même fichier que la carte de l'appli)
@@ -37,12 +40,11 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     return Object.fromEntries(Object.entries({
       s: v.slug, n: v.nom, f: v.fabricant, m: v.modele, c: v.classe, g: v.groupe, t: v.type,
       im, nm, cr: im ? v.credit : undefined,
-      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain].map((x) => num(x) ?? null) : ni.st || gb.st,
-      sts: !st && ni.st ? 1 : undefined,
+      st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain, ...(num(st.solidite) != null ? [st.solidite] : [])].map((x) => num(x) ?? null) : undefined, // mêmes statistiques que le site (sources recoupées) : plus de repli NiaDB/GTABase propre à l'appli
       px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
-      sg: (!st && !ni.st && gb.st) || (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
+      sg: (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
-      va: variantes.get(v.slug), pl: v.places, po: v.poids, tr: v.transmission, ra: v.rapports, ins: v.inspiration,
+      va: variantes.get(v.slug), pl: v.places, po: tech(v, 'poids'), tr: tech(v, 'transmission'), ra: tech(v, 'rapports'), ins: v.inspiration,
     }).filter(([, x]) => x !== undefined && x !== null && x !== ''));
   });
   // fiches du site hors catalogue (véhicules uniques et repères du guide : data/vehicules.json, fiches spéciales) :
@@ -60,6 +62,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     const g = guide.get(s), r = rep.get(s);
     vehicules.push(Object.fromEntries(Object.entries({
       s, n, c: (g && g.sous) || 'Spécial', g: 'speciaux', x: 1,
+      st: stats[s] ? [stats[s].vitesse, stats[s].acceleration, stats[s].maniabilite, stats[s].tout_terrain, ...(num(stats[s].solidite) != null ? [stats[s].solidite] : [])].map((x) => num(x) ?? null) : undefined,
       ip: src && fs.existsSync(path.join(docs, src)) ? src : undefined, cr: src ? cr || undefined : undefined,
       rep: r ? r.n : undefined, ok: r ? r.ok : undefined, focus: r ? r.focus : undefined,
     }).filter(([, x]) => x !== undefined && x !== null && x !== '')));
@@ -71,17 +74,35 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // armes : data/armes.json (liste, boutiques, prix, versions uniques) + statistiques du menu des armes
   // (app/donnees/armes-stats.json, source citée dans le fichier ; affichées avec leur crédit)
   const A = existe('data', 'armes.json') ? lire('data', 'armes.json') : { armes: [] };
-  const AS = existe('app', 'donnees', 'armes-stats.json') ? lire('app', 'donnees', 'armes-stats.json') : { armes: {} };
+  // source unique : data/armes-stats.json (partagé avec la rubrique Armes du site) dès qu'il existe, sinon l'ancienne copie de l'appli
+  const AS = existe('data', 'armes-stats.json') ? lire('data', 'armes-stats.json') : existe('app', 'donnees', 'armes-stats.json') ? lire('app', 'donnees', 'armes-stats.json') : { armes: {} };
   const ids = new Set(carte.features.map((f) => f.properties.id));
   const lieu = (c) => (c && ids.has(c) ? c : undefined);
+  // variantes uniques (format de la rubrique Armes du site, data/armes.json « variantes ») ; l'ancien format « uniques_carte »
+  // reste lu, sans doublon (même règle que le site : un repère déjà couvert par une variante n'est pas répété)
+  const PA = existe('data', 'photos-armes.json') ? lire('data', 'photos-armes.json') : null; // photos partagées avec le site
+  const phSite = (t, id) => { if (!PA || !(PA[t === 'v' ? 'variantes' : 'armes'] || {})[id]) return undefined; const f = t === 'v' ? id : (PA.fichiers || {})[id] || id; return fs.existsSync(path.join(docs, 'photos', 'armes', ...(t === 'v' ? ['v'] : []), f + '.webp')) ? `photos/armes/${t === 'v' ? 'v/' : ''}${f}.webp` : undefined; }; // mêmes noms publics que le site (data/photos-armes.json → fichiers)
+  const varCarte = new Set(A.armes.flatMap((w) => (w.variantes || []).flatMap((v) => v.carte || [])));
+  // performances vérifiées, partagées avec le site (data/armes-perf.json) : barres, note globale, chargeur ; jamais reprises d'un modèle à sa variante
+  const PF = existe('data', 'armes-perf.json') ? lire('data', 'armes-perf.json').armes : null;
+  const statOk = (id) => (PF ? !!(PF[id] && PF[id].st) : !!(AS.armes[id] && !AS.armes[id].douteux && !AS.armes[id].ecart_gtabase)); // douteux / écart entre sources : non affiché
+  const stDe = (id) => (PF ? (PF[id] && PF[id].st) || undefined : statOk(id) ? AS.armes[id].st : undefined);
+  const perfDe = (id) => { const e = PF && PF[id]; return e ? { st: e.st || undefined, g: e.st && typeof e.globale === 'number' ? e.globale : undefined, cp: e.chargeur || undefined } : {}; };
+  const conteste = (id) => !!(PF && PF[id] && PF[id].chargeur_conteste);
+  const sgDe = (id) => (PF ? !!(PF[id] && PF[id].st && !((PF[id].sources || []).includes('niadb') && !(PF[id].sources || []).includes('gtabase'))) : statOk(id) && (AS.armes[id].src === 'gtabase' || AS.armes[id].gtabase_concorde));
   const armes = A.armes.map((w) => Object.fromEntries(Object.entries({
     id: w.id, n: w.nom, fam: w.famille, ok: w.statut === 'confirme' ? 1 : undefined, cond: w.condition,
-    st: AS.armes[w.id] ? AS.armes[w.id].st : undefined, sg: AS.armes[w.id] && AS.armes[w.id].src === 'gtabase' ? 1 : undefined, // sg : relevé GTABase (source gardée en interne, sans lien public)
+    st: stDe(w.id), g: perfDe(w.id).g, cp: perfDe(w.id).cp,
+    sg: sgDe(w.id) ? 1 : undefined, // sg : relevé GTABase (sinon crédit NiaDB avec lien)
     px: (w.achat || []).length ? Math.min(...w.achat.map((x) => x.prix).filter(Number.isFinite)) : undefined,
     ach: (w.achat || []).map((x) => ({ b: x.boutique, p: x.prix, c: lieu(x.carte) })),
-    un: (w.uniques_carte || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })),
+    un: [...(w.variantes || []).map((v) => Object.fromEntries(Object.entries({ id: v.id, n: v.nom, c: lieu((v.carte || [])[0]), t: v.type, o: v.obtention, b: v.boutique, ph: phSite('v', v.id), ...perfDe(v.id) }).filter(([, x]) => x))),
+      ...(w.uniques_carte || []).filter((x) => !varCarte.has(x.carte)).map((x) => ({ n: x.nom, c: lieu(x.carte) }))],
+    cl: w.fiche && w.fiche.classe, fb: w.fiche && w.fiche.fabricant, ch: !conteste(w.id) && w.fiche && w.fiche.chargeur || undefined, d: w.fiche && w.fiche.description,
+    fi: fs.existsSync(path.join(docs, 'armes', w.id, 'index.html')) ? 1 : undefined, // fiche complète du site embarquée
+    phs: phSite('a', w.id),
   }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length) && !(typeof x === 'number' && !Number.isFinite(x)))));
-  const armesInfo = { familles: [...new Set(armes.map((w) => w.fam))], regles: A.regles || [], uniques: (A.autres_uniques || []).map((x) => ({ n: x.nom, c: lieu(x.carte) })), stats: AS.source || null };
+  const armesInfo = { familles: [...new Set(armes.map((w) => w.fam))], regles: A.regles || [], uniques: (A.autres_uniques || []).filter((x) => !varCarte.has(x.carte)).map((x) => ({ n: x.nom, c: lieu(x.carte) })), stats: AS.source || null, creditPhotos: PA ? PA.credit : undefined };
 
   // missions : data/missions.json (ordre, chapitres, étapes) ; la fiche complète reste la page du site
   const M = existe('data', 'missions.json') ? lire('data', 'missions.json') : { chapitres: [], missions: [] };
@@ -129,8 +150,10 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // photo principale de l'appli quand elle existe ; l'image du site reste affichée dans la fiche (« Dans le jeu »)
   const PG = existe('app', 'donnees', 'photos-gtabase.json') ? lire('app', 'donnees', 'photos-gtabase.json') : null;
   const pgOk = (t, id) => PG && existe('app', 'photos-gtabase', t, id + '.webp');
-  for (const v of vehicules) if (pgOk('v', v.s)) v.pg = 1;
-  for (const w of armes) if (pgOk('a', w.id)) w.ph = 1;
+  // véhicules : quand le site a fait le choix photo par photo (data/photos-gtabase-vehicules.json), l'appli reprend la photo du site (pas de doublon)
+  const PGV = existe('data', 'photos-gtabase-vehicules.json');
+  for (const v of vehicules) if (!PGV && pgOk('v', v.s)) v.pg = 1;
+  for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
   return {
     genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },

@@ -7,6 +7,7 @@
 
   function Atlas(stage, o) {
     const ROOT = o.root || './';
+    const vig = (f) => (o.vignette && o.vignette(f)) || ''; // miniature photo d'un repère (sinon pictogramme)
     const T = o.tuiles; const C = o.carte;
     const g = window.gsap;
     const tilesEl = document.createElement('div'); tilesEl.className = 'at-tiles';
@@ -178,9 +179,10 @@
         const x = c.m.reduce((s, a) => s + a.x, 0) / c.m.length, y = c.m.reduce((s, a) => s + a.y, 0) / c.m.length;
         if (c.m.length === 1) {
           const f = c.m[0], col = (cats[f.cat] || {}).color || '#ff2bd6';
-          el.className = 'at-dot' + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '');
+          const th = vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
+          el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '');
           const icn = window.LG && window.LG.ic ? window.LG.ic(f.icon) : '';
-          el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}<span class="at-dot-i">${icn}</span>${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
+          el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}${th ? `<span class="at-dot-i at-dot-i--ph"><img src="${ROOT}${escH(th)}" alt="" width="60" height="34" decoding="async"></span>` : `<span class="at-dot-i">${icn}</span>`}${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
           c.el = el; c.f = f;
           el.style.setProperty('--c', col); el.style.setProperty('--d', (i % 7) * .35 + 's');
           el.setAttribute('aria-label', `${f.nom} (${(cats[f.cat] || {}).nom || ''})`);

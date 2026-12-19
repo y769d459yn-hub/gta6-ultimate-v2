@@ -1,0 +1,4227 @@
+{
+ "_note": "Performances des armes et variantes (lot 2, 17/12/2026). Barres du menu des armes (Dégâts, Précision, Maniabilité, Portée, sur 10) et capacité du chargeur. Sources : GTABase (pages /gta-6/weapons/ et fiches de base /weapons/gta-6/, relevé du 17/12), GTA 6 Life (17/12), Dexerto (fiches armes avec barres et chargeur, relevé du 17/12 soir), NiaDB (relevé du 16/12 : seules les entrées sans champ « src » de data/armes-stats.json sont des données NiaDB). Barres publiées quand toutes les sources disponibles sont identiques (une seule source reconnue suffit) ; toute divergence masque l'arme (champ contradictions). Accords mesurés : GTABase = GTA 6 Life 141/141, GTABase = Dexerto 126/134, Dexerto = NiaDB 25/25 ; les 8 écarts GTABase/Dexerto suivent le même schéma (précision et portée plus hautes, maniabilité plus basse chez Dexerto/NiaDB, probablement avec accessoire) : non tranchés. Note globale : « Overall » de la source = moyenne des quatre barres arrondie au dixième (vérifié) ; à défaut, moyenne calculée, sauf arrondi ambigu (x,x5). Chargeur : GTABase et Dexerto (128 accords sur 128) ; GTA 6 Life seul non retenu (13 désaccords sur 134). Variantes : valeurs relevées sur la page propre de la variante ; « identique_base » signale des valeurs égales à celles du modèle de base, relevées sur la page de la variante.",
+ "date": "2026-12-17",
+ "sources": {
+  "gtabase": "https://www.gtabase.com/gta-6/weapons/",
+  "gta6life": "https://gta6-life.com/en/database/weapons/",
+  "niadb": "https://meowdb.com/gta6/weapons",
+  "dexerto": "https://www.dexerto.com/wikis/gta-6/weapons/"
+ },
+ "armes": {
+  "38": {
+   "st": [
+    2.5,
+    5.0,
+    8.6,
+    4.5
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/38",
+   "gta6life": "hawk-little-38",
+   "dexerto": "hawk-little-38"
+  },
+  "1922": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/heavy-pistol",
+   "gta6life": "duke-arms-1922",
+   "dexerto": "duke-1922"
+  },
+  "akulus": {
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    6.0
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/akulus",
+   "gta6life": "scorpio-akulus",
+   "dexerto": "scorpio-akulus"
+  },
+  "drx": {
+   "st": [
+    4.0,
+    4.2,
+    8.2,
+    4.2
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/drx",
+   "gta6life": "schlamm-drx",
+   "dexerto": "schlamm-drx"
+  },
+  "es9": {
+   "st": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/girardi-es9",
+   "gta6life": "girardi-es9",
+   "dexerto": "girardi-es9"
+  },
+  "es18": {
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 15,
+   "gtabase": "/gta-6/weapons/es18",
+   "gta6life": "girardi-es18",
+   "dexerto": "girardi-es18"
+  },
+  "k17": {
+   "st": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 12,
+   "gtabase": "/weapons/gta-6/klose-k17",
+   "gta6life": "klose-k17",
+   "dexerto": "klose-k17"
+  },
+  "k17-mcd": {
+   "chargeur": 24,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 12,
+   "gtabase": "/gta-6/weapons/k17-mcd",
+   "gta6life": "klose-k17-mcd",
+   "dexerto": "klose-k17-mcd"
+  },
+  "kalinga-50": {
+   "st": [
+    7.0,
+    4.0,
+    7.8,
+    5.0
+   ],
+   "globale": 6.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/kalinga-50",
+   "gta6life": "fairview-kalinga-50",
+   "dexerto": "fairview-kalinga-50"
+  },
+  "morgan": {
+   "st": [
+    5.7,
+    5.4,
+    7.8,
+    6.0
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/morgan-revolver",
+   "gta6life": "hawk-little-morgan-revolver",
+   "dexerto": "hawk-little-morgan"
+  },
+  "mustang-357": {
+   "st": [
+    5.7,
+    4.5,
+    8.0,
+    5.5
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/mustang-357-revolver",
+   "gta6life": "duke-arms-mustang-357",
+   "dexerto": "duke-mustang-357"
+  },
+  "nipper-38": {
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/nipper-38",
+   "gta6life": "scorpio-nipper-38",
+   "dexerto": "scorpio-nipper-38"
+  },
+  "wcr1": {
+   "st": [
+    2.2,
+    3.8,
+    9.0,
+    4.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/wcr1",
+   "gta6life": "wortham-wcr1",
+   "dexerto": "wortham-wcr1"
+  },
+  "moreland-850": {
+   "st": [
+    7.5,
+    4.2,
+    5.6,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/moreland-850",
+   "gta6life": "fortune-son-moreland-850",
+   "dexerto": "fortune-son-moreland-850"
+  },
+  "gorse-425": {
+   "st": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/gorse-425",
+   "gta6life": "fortune-son-gorse-425",
+   "dexerto": "fortune-son-gorse-425"
+  },
+  "longshot": {
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/longshot",
+   "gta6life": "mason-keen-longshot",
+   "dexerto": "mason-keen-longshot"
+  },
+  "shortstraw": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/shortstraw",
+   "gta6life": "mason-keen-shortstraw",
+   "dexerto": "mason-keen-shortstraw"
+  },
+  "drifter": {
+   "st": [
+    8.0,
+    4.1,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/double-barrel-shotgun",
+   "gta6life": "shrewsbury-drifter",
+   "dexerto": "shrewsbury-drifter"
+  },
+  "hobo": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/hobo",
+   "gta6life": "shrewsbury-hobo",
+   "dexerto": "shrewsbury-hobo"
+  },
+  "az1200": {
+   "st": [
+    7.4,
+    4.5,
+    5.8,
+    2.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/az1200",
+   "gta6life": "girardi-az1200",
+   "dexerto": "girardi-az1200"
+  },
+  "verro": {
+   "st": [
+    7.4,
+    3.9,
+    6.5,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/verro",
+   "gta6life": "girardi-verro",
+   "dexerto": "girardi-verro"
+  },
+  "super400": {
+   "st": [
+    7.4,
+    4.2,
+    5.3,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/super400",
+   "gta6life": "girardi-super400",
+   "dexerto": "girardi-super400"
+  },
+  "kvga-12": {
+   "st": [
+    7.2,
+    4.5,
+    5.1,
+    2.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/kvga-12",
+   "gta6life": "kozlov-kvga-12",
+   "dexerto": "kozlov-kvga-12"
+  },
+  "comshot-12": {
+   "st": [
+    7.7,
+    4.2,
+    4.0,
+    2.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/comshot-12",
+   "gta6life": "goodwin-comshot-12",
+   "dexerto": "goodwin-comshot-12"
+  },
+  "type-9": {
+   "st": [
+    4.2,
+    3.8,
+    7.8,
+    3.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/type-9",
+   "gta6life": "zhang-wu-type-9",
+   "dexerto": "zhang-wu-type-9"
+  },
+  "vf5": {
+   "st": [
+    4.2,
+    5.0,
+    6.7,
+    4.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 12,
+   "gtabase": "/weapons/gta-6/smg",
+   "gta6life": "vom-feuer-vf5",
+   "dexerto": "vom-feuer-vf5"
+  },
+  "vf5c": {
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 12,
+   "gtabase": "/gta-6/weapons/vf5c",
+   "gta6life": "vom-feuer-vf5c",
+   "dexerto": "vom-feuer-vf5c"
+  },
+  "w-10": {
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/mac-11",
+   "gta6life": "wortham-w-10",
+   "dexerto": "wortham-w-10"
+  },
+  "dsg": {
+   "st": [
+    4.2,
+    4.2,
+    6.9,
+    4.0
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/spp-mp9",
+   "gta6life": "deever-tech-dsg",
+   "dexerto": "deever-tech-dsg"
+  },
+  "dw9": {
+   "st": [
+    4.2,
+    4.5,
+    6.8,
+    4.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 15,
+   "gtabase": "/weapons/gta-6/dw9",
+   "gta6life": "schlamm-dw-9",
+   "dexerto": "schlamm-dw-9"
+  },
+  "vatra": {
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    4.0
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "dexerto"
+   ],
+   "gta6life": "bzi-vatra",
+   "dexerto": "bzi-vatra"
+  },
+  "pd-90": {
+   "st": [
+    4.2,
+    4.8,
+    6.6,
+    4.2
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/pd-90",
+   "gta6life": "adb-pd-90",
+   "dexerto": "adb-pd-90"
+  },
+  "556": {
+   "st": [
+    5.0,
+    6.0,
+    5.8,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/service-carbine",
+   "gta6life": "duke-arms-556-assault-rifle",
+   "dexerto": "duke-556"
+  },
+  "heathen": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/heathen",
+   "gta6life": "hillinger-heathen",
+   "dexerto": "hillinger-heathen"
+  },
+  "vf-g1": {
+   "st": [
+    5.0,
+    6.2,
+    5.8,
+    6.5
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/vf-g1",
+   "gta6life": "vom-feuer-vf-g1",
+   "dexerto": "vom-feuer-vf-g1"
+  },
+  "kz-59": {
+   "st": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/assault-rifle",
+   "gta6life": "kozlov-kz-59",
+   "dexerto": "kozlov-kz-59"
+  },
+  "hind": {
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/compact-rifle",
+   "gta6life": "kozlov-hind",
+   "dexerto": "kozlov-hind"
+  },
+  "fra": {
+   "st": [
+    5.8,
+    5.0,
+    5.3,
+    6.9
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/fra",
+   "gta6life": "adb-fra",
+   "dexerto": "adb-fra"
+  },
+  "mediator": {
+   "st": [
+    4.8,
+    7.8,
+    5.6,
+    7.0
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/mediator",
+   "gta6life": "hawk-little-mediator",
+   "dexerto": "hawk-little-mediator"
+  },
+  "w-14": {
+   "st": [
+    5.8,
+    7.5,
+    5.2,
+    7.2
+   ],
+   "globale": 6.4,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/w-14",
+   "gta6life": "wortham-w-14",
+   "dexerto": "wortham-w-14"
+  },
+  "m306": {
+   "st": [
+    6.2,
+    7.5,
+    4.8,
+    7.5
+   ],
+   "globale": 6.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 30,
+   "gtabase": "/weapons/gta-6/springfield-armory-m1a-sniper",
+   "gta6life": "hillinger-m306",
+   "dexerto": "hillinger-m306"
+  },
+  "m306-tmr": {
+   "st": [
+    6.2,
+    7.8,
+    5.5,
+    7.5
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 30,
+   "gtabase": "/gta-6/weapons/m306-tmr",
+   "gta6life": "hillinger-m306-tmr",
+   "dexerto": "hillinger-m306-tmr"
+  },
+  "w-22": {
+   "st": [
+    1.5,
+    8.0,
+    5.8,
+    7.0
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "niadb"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "chargeur_gta6life_ecarte": 20,
+   "gtabase": "/weapons/gta-6/wortham-w22",
+   "gta6life": "wortham-w-22"
+  },
+  "laird-350": {
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/bolt-action-sniper",
+   "gta6life": "fortune-son-laird-350",
+   "dexerto": "fortune-son-laird-350"
+  },
+  "sm-69": {
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/sm-69",
+   "gta6life": "shrewsbury-sm-69",
+   "dexerto": "shrewsbury-sm-69"
+  },
+  "sms-01": {
+   "st": [
+    6.8,
+    8.6,
+    3.3,
+    8.4
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/sms-01",
+   "gta6life": "shrewsbury-sms-01",
+   "dexerto": "shrewsbury-sms-01"
+  },
+  "ff-sr": {
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/ff-sr",
+   "gta6life": "fairview-ff-sr",
+   "dexerto": "fairview-ff-sr"
+  },
+  "ff-50": {
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/ff-50",
+   "gta6life": "fairview-ff-50",
+   "dexerto": "fairview-ff-50"
+  },
+  "m350": {
+   "st": [
+    6.5,
+    3.0,
+    3.2,
+    6.2
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/combat-mg",
+   "gta6life": "adb-m350",
+   "dexerto": "adb-m350"
+  },
+  "lmg-6": {
+   "st": [
+    6.8,
+    2.8,
+    2.8,
+    6.5
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/lmg-6",
+   "gta6life": "goodwin-lmg-6",
+   "dexerto": "goodwin-lmg-6"
+  },
+  "glr40": {
+   "st": [
+    9.2,
+    6.0,
+    5.0,
+    4.0
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/weapons/gta-6/grenade-launcher",
+   "gta6life": "deever-tech-glr40",
+   "dexerto": "deever-tech-glr40"
+  },
+  "boomer": {
+   "st": [
+    9.2,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto",
+    "niadb"
+   ],
+   "chargeur": 1,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/boomer",
+   "gta6life": "hillinger-boomer",
+   "dexerto": "hillinger-boomer"
+  },
+  "h-at": {
+   "st": [
+    9.6,
+    4.5,
+    3.0,
+    8.0
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 1,
+   "sources_chargeur": [
+    "dexerto"
+   ],
+   "gta6life": "hauners-h-at",
+   "dexerto": "hauners-h-at"
+  },
+  "cargo-h-l-38": {
+   "st": [
+    2.5,
+    5.0,
+    8.6,
+    4.5
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/cargo-h-l-38",
+   "dexerto": "cargo-hl-38"
+  },
+  "donnies-h-l-38": {
+   "st": [
+    2.5,
+    5.0,
+    9.0,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/donnies-h-l-38",
+   "gta6life": "hawk-little-donnies-h-l-38",
+   "dexerto": "donnies-hl-38"
+  },
+  "jack-sheepe-h-l-38": {
+   "st": [
+    2.5,
+    5.2,
+    8.0,
+    4.9
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/jack-sheepe-h-l-38",
+   "gta6life": "hawk-little-jack-sheepe-h-l-38",
+   "dexerto": "jack-sheepe-hl-38"
+  },
+  "lyles-h-l-38": {
+   "st": [
+    2.5,
+    5.0,
+    9.0,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/lyles-h-l-38",
+   "dexerto": "lyles-hl-38"
+  },
+  "ride-free-h-l-38": {
+   "st": [
+    2.5,
+    5.3,
+    8.2,
+    4.9
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/ride-free-h-l-38",
+   "gta6life": "hawk-little-ride-free-h-l-38"
+  },
+  "brainwasher-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/brainwasher-1992",
+   "gta6life": "duke-arms-brainwasher-1922"
+  },
+  "brians-1992": {
+   "st": [
+    5.5,
+    5.1,
+    8.1,
+    4.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/brians-1992",
+   "gta6life": "duke-arms-brians-1922"
+  },
+  "deadringer-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/deadringer-1992",
+   "gta6life": "duke-arms-deadringer-1922",
+   "dexerto": "deadringer-1992"
+  },
+  "marthas-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/marthas-1992",
+   "dexerto": "marthas-1992"
+  },
+  "money-bag-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/money-bag-1992",
+   "gta6life": "duke-arms-money-bag-1922",
+   "dexerto": "money-bag-1992"
+  },
+  "montys-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/montys-1992",
+   "gta6life": "duke-arms-montys-1922"
+  },
+  "rauls-1992": {
+   "st": [
+    5.5,
+    5.3,
+    7.6,
+    4.9
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/rauls-1992"
+  },
+  "russos-1992": {
+   "st": [
+    5.5,
+    4.8,
+    8.0,
+    4.6
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/russos-1992",
+   "gta6life": "duke-arms-russos-1922"
+  },
+  "the-silver-1922": {
+   "st": [
+    5.5,
+    5.1,
+    8.1,
+    4.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/the-silver-1922",
+   "gta6life": "duke-arms-the-silver-1922",
+   "dexerto": "the-silver-1992"
+  },
+  "kingfishers-akulus": {
+   "st": [
+    7.0,
+    5.3,
+    7.2,
+    6.4
+   ],
+   "globale": 6.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/kingfishers-akulus",
+   "gta6life": "scorpio-kingfishers-akulus"
+  },
+  "swamp-bait-akulus": {
+   "st": [
+    7.0,
+    4.2,
+    7.2,
+    6.4
+   ],
+   "globale": 6.2,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/swamp-bait-akulus",
+   "dexerto": "swamp-bait-akulus"
+  },
+  "rogue-alpha-drx": {
+   "st": [
+    4.0,
+    4.4,
+    8.0,
+    4.2
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/rogue-alpha-drx",
+   "gta6life": "schlamm-rogue-alpha-drx",
+   "dexerto": "rogue-alpha-drx"
+  },
+  "the-patriarch-drx": {
+   "st": [
+    4.0,
+    4.9,
+    7.2,
+    4.2
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 21,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/the-patriarch-drx",
+   "dexerto": "the-patriarch-drx"
+  },
+  "duval-signature-es9": {
+   "st": [
+    4.2,
+    5.5,
+    8.2,
+    4.7
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/duval-signature-es9",
+   "gta6life": "girardi-duval-signature-es9",
+   "dexerto": "duval-signature-es9"
+  },
+  "quarter-mile-es9": {
+   "st": [
+    4.2,
+    5.6,
+    8.3,
+    4.2
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/quarter-mile-es9",
+   "gta6life": "girardi-quarter-mile-es9"
+  },
+  "sand-storm-es9": {
+   "st": [
+    4.2,
+    5.2,
+    8.4,
+    4.4
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/sand-storm-es9",
+   "gta6life": "girardi-sand-storm-es9",
+   "dexerto": "sand-storm-es9"
+  },
+  "the-guardian-es18": {
+   "st": [
+    4.2,
+    4.6,
+    7.7,
+    4.8
+   ],
+   "globale": 5.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "chargeur_gta6life_ecarte": 15,
+   "gtabase": "/gta-6/weapons/the-guardian-es18",
+   "gta6life": "girardi-the-guardian-es18"
+  },
+  "caminos-signature-k17": {
+   "st": [
+    4.0,
+    4.2,
+    8.5,
+    3.8
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "gtabase": "/gta-6/weapons/caminos-signature-k17",
+   "gta6life": "klose-caminos-signature-k17",
+   "dexerto": "caminos-signature-k17"
+  },
+  "dwnplys-k17": {
+   "st": [
+    4.0,
+    4.5,
+    8.2,
+    4.1
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "/gta-6/weapons/dwnplys-k17",
+   "gta6life": "klose-dwnplys-k17"
+  },
+  "ejs-k17": {
+   "st": [
+    4.0,
+    4.5,
+    8.5,
+    3.8
+   ],
+   "globale": 5.2,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "/gta-6/weapons/ejs-k17",
+   "gta6life": "klose-ejs-k17"
+  },
+  "nite-raptor-k17": {
+   "st": [
+    4.0,
+    4.9,
+    8.0,
+    4.1
+   ],
+   "globale": 5.3,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 12,
+   "gtabase": "/gta-6/weapons/nite-raptor-k17",
+   "gta6life": "klose-nite-raptor-k17",
+   "dexerto": "nite-raptor-k17"
+  },
+  "ptt-youngin-k17": {
+   "st": [
+    4.0,
+    4.5,
+    7.9,
+    4.1
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/ptt-youngin-k17",
+   "gta6life": "klose-ptt-youngin-k17",
+   "dexerto": "ptt-youngin-k17"
+  },
+  "san4san-k17": {
+   "st": [
+    4.0,
+    4.6,
+    7.8,
+    3.8
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/san4san-k17",
+   "gta6life": "klose-san4san-k17",
+   "dexerto": "san4san-k17"
+  },
+  "dumpster-k17-mcd": {
+   "st": [
+    4.0,
+    3.7,
+    6.8,
+    4.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "gtabase": "/gta-6/weapons/dumpster-k17-mcd",
+   "gta6life": "klose-dumpster-k17-mcd"
+  },
+  "stoner-k17-mcd": {
+   "st": [
+    4.0,
+    3.2,
+    7.3,
+    4.2
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/stoner-k17-mcd",
+   "dexerto": "stoner-k17-mcd"
+  },
+  "black-eagle-import-kalinga": {
+   "st": [
+    7.0,
+    4.2,
+    7.6,
+    5.0
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/black-eagle-import-kalinga",
+   "gta6life": "fairview-black-eagle-import-kalinga",
+   "dexerto": "black-eagle-import-kalinga"
+  },
+  "convict-kalinga-50": {
+   "st": [
+    7.0,
+    4.2,
+    7.4,
+    5.0
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/convict-kalinga-50",
+   "gta6life": "fairview-convict-kalinga-50"
+  },
+  "gils-kalinga-50": {
+   "st": [
+    7.0,
+    4.3,
+    7.9,
+    5.0
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/gils-kalinga-50",
+   "gta6life": "fairview-gils-kalinga-50",
+   "dexerto": "gils-kalinga-50"
+  },
+  "couch-potato-mustang-357": {
+   "st": [
+    5.7,
+    4.5,
+    8.4,
+    5.1
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/couch-potato-mustang-357",
+   "dexerto": "couch-potato-mustang-357"
+  },
+  "honky-tonk-mustang-357": {
+   "st": [
+    5.7,
+    5.0,
+    7.2,
+    5.9
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/honky-tonk-mustang-357",
+   "gta6life": "duke-arms-honky-tonk-mustang-357",
+   "dexerto": "honky-tonk-mustang-357"
+  },
+  "assassin-nipper-38": {
+   "st": [
+    2.8,
+    3.5,
+    8.7,
+    2.7
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/assassin-nipper-38",
+   "dexerto": "assassin-nipper-38"
+  },
+  "low-point-nipper-38": {
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/low-point-nipper-38"
+  },
+  "mahi-nipper-38": {
+   "st": [
+    2.8,
+    3.0,
+    9.0,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/mahi-nipper-38",
+   "gta6life": "scorpio-mahi-nipper-38"
+  },
+  "turnt-nipper-38": {
+   "st": [
+    2.8,
+    3.2,
+    8.8,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/turnt-nipper-38",
+   "dexerto": "turnt-nipper-38"
+  },
+  "zodiac-nipper-38": {
+   "st": [
+    2.8,
+    3.5,
+    8.8,
+    3.0
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/zodiac-nipper-38",
+   "gta6life": "scorpio-zodiac-nipper-38"
+  },
+  "iron-oak-wcr-1": {
+   "st": [
+    2.2,
+    4.1,
+    8.8,
+    4.7
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/iron-oak-wcr-1",
+   "gta6life": "wortham-iron-oak-wcr-1",
+   "dexerto": "iron-oak-wcr-1"
+  },
+  "cpd-moreland-850": {
+   "st": [
+    7.5,
+    4.9,
+    4.9,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/cpd-moreland-850",
+   "gta6life": "fortune-son-cpd-moreland-850"
+  },
+  "gutterball-moreland-850": {
+   "st": [
+    7.5,
+    5.7,
+    3.6,
+    2.9
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/gutterball-moreland-850",
+   "gta6life": "fortune-son-gutterball-moreland-850",
+   "dexerto": "gutterball-moreland-850"
+  },
+  "watcher-pro-moreland-850": {
+   "st": [
+    7.5,
+    4.4,
+    5.0,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 8,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/watcher-pro-moreland-850",
+   "gta6life": "fortune-son-watcher-pro-moreland-850",
+   "dexerto": "watcher-pro-moreland-850"
+  },
+  "basher-gorse-425": {
+   "st": [
+    7.5,
+    4.1,
+    5.9,
+    2.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/basher-gorse-425",
+   "gta6life": "fortune-son-basher-gorse-425",
+   "dexerto": "basher-gorse-425"
+  },
+  "san4san-gorse-425": {
+   "st": [
+    7.5,
+    3.6,
+    6.7,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/san4san-gorse-425",
+   "gta6life": "fortune-son-san4san-gorse-425",
+   "dexerto": "san4san-gorse-425"
+  },
+  "smuggler-gorse-425": {
+   "st": [
+    7.5,
+    3.8,
+    6.2,
+    2.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/smuggler-gorse-425",
+   "dexerto": "smuggler-gorse-425"
+  },
+  "woodhatch-longshot": {
+   "st": [
+    8.0,
+    4.4,
+    5.0,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/woodhatch-longshot",
+   "gta6life": "mason-keen-woodhatch-longshot",
+   "dexerto": "woodhatch-longshot"
+  },
+  "final-chapter-shortstraw": {
+   "st": [
+    8.0,
+    3.6,
+    6.0,
+    2.4
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/final-chapter-shortstraw",
+   "gta6life": "mason-keen-final-chapter-shortstraw",
+   "dexerto": "final-chapter-shortstraw"
+  },
+  "darknite-drifter": {
+   "st": [
+    8.0,
+    4.7,
+    4.7,
+    2.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/darknite-drifter",
+   "gta6life": "shrewsbury-darknite-drifter",
+   "dexerto": "darknite-drifter"
+  },
+  "dirty-drifter": {
+   "st": [
+    8.0,
+    4.3,
+    4.8,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/dirty-drifter",
+   "dexerto": "dirty-drifter"
+  },
+  "backdoor-hobo": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/backdoor-hobo",
+   "gta6life": "shrewsbury-backdoor-hobo",
+   "dexerto": "backdoor-hobo"
+  },
+  "marabunta-grande-hobo": {
+   "st": [
+    8.0,
+    3.6,
+    6.4,
+    2.0
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 2,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/marabunta-grande-hobo",
+   "gta6life": "shrewsbury-marabunta-grande-hobo"
+  },
+  "nitepower-az1200": {
+   "st": [
+    7.4,
+    5.1,
+    5.8,
+    2.1
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/nitepower-az1200",
+   "gta6life": "girardi-nitepower-az1200",
+   "dexerto": "nitepower-az1200"
+  },
+  "throttler-verro": {
+   "st": [
+    7.4,
+    4.2,
+    6.6,
+    2.0
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/throttler-verro",
+   "gta6life": "girardi-throttler-verro",
+   "dexerto": "throttler-verro"
+  },
+  "bruiser-super400": {
+   "st": [
+    7.4,
+    4.2,
+    5.3,
+    2.5
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/bruiser-super400",
+   "gta6life": "girardi-bruiser-super400",
+   "dexerto": "bruiser-super400"
+  },
+  "hostile-super400": {
+   "st": [
+    7.4,
+    4.3,
+    5.3,
+    3.3
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/hostile-super400",
+   "gta6life": "girardi-hostile-super400",
+   "dexerto": "hostile-super400"
+  },
+  "final-chapter-kvga-12": {
+   "st": [
+    7.2,
+    5.5,
+    4.5,
+    2.1
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 12,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/final-chapter-kvga-12",
+   "gta6life": "kozlov-final-chapter-kvga-12",
+   "dexerto": "final-chapter-kvga-12"
+  },
+  "hellspawn-comshot-12": {
+   "st": [
+    7.7,
+    4.2,
+    4.0,
+    2.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/hellspawn-comshot-12",
+   "gta6life": "goodwin-hellspawn-comshot-12",
+   "dexerto": "hellspawn-comshot-12"
+  },
+  "unpacked-comshot-12": {
+   "st": [
+    7.7,
+    4.5,
+    3.7,
+    2.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 7,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/unpacked-comshot-12",
+   "dexerto": "unpacked-comshot-12"
+  },
+  "conspiracist-type-9": {
+   "st": [
+    4.2,
+    5.0,
+    5.8,
+    3.9
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 21,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/conspiracist-type-9",
+   "dexerto": "conspiracist-type-9"
+  },
+  "marabunta-grande-type-9": {
+   "st": [
+    4.2,
+    4.5,
+    6.7,
+    3.5
+   ],
+   "globale": 4.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/marabunta-grande-type-9",
+   "gta6life": "zhang-wu-marabunta-grande-type-9",
+   "dexerto": "marabunta-grande-type-9"
+  },
+  "neon-sunset-type-9": {
+   "st": [
+    4.2,
+    4.3,
+    6.6,
+    3.9
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/neon-sunset-type-9",
+   "gta6life": "zhang-wu-neon-sunset-type-9",
+   "dexerto": "neon-sunset-type-9"
+  },
+  "crabshack-vf5": {
+   "st": [
+    4.2,
+    4.2,
+    7.1,
+    4.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/crabshack-vf5",
+   "dexerto": "crabshack-vf5"
+  },
+  "guardia-brothers-vf5": {
+   "st": [
+    4.2,
+    6.7,
+    4.5,
+    4.2
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/guardia-brothers-vf5",
+   "gta6life": "vom-feuer-guardia-brothers-vf5",
+   "dexerto": "guardia-brothers-vf5"
+  },
+  "midlife-crisis-vf5": {
+   "st": [
+    4.2,
+    5.3,
+    6.0,
+    4.5
+   ],
+   "globale": 5.0,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/midlife-crisis-vf5",
+   "gta6life": "vom-feuer-midlife-crisis-vf5"
+  },
+  "scrapper-vf5c": {
+   "st": [
+    4.2,
+    3.5,
+    8.2,
+    3.7
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/scrapper-vf5c",
+   "gta6life": "vom-feuer-scrapper-vf5c",
+   "dexerto": "scrapper-vf5c"
+  },
+  "bae-luxs-w-10": {
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/bae-luxs-w-10",
+   "gta6life": "wortham-bae-luxes-w-10"
+  },
+  "chromium-w-10": {
+   "st": [
+    4.2,
+    3.1,
+    6.9,
+    3.2
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/chromium-w-10",
+   "gta6life": "wortham-chromium-w-10",
+   "dexerto": "chromium-w-10"
+  },
+  "little-friend-w-10": {
+   "st": [
+    4.2,
+    3.4,
+    6.6,
+    3.2
+   ],
+   "globale": 4.4,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/little-friend-w-10",
+   "dexerto": "little-friend-w-10"
+  },
+  "moneymaker-w-10": {
+   "st": [
+    4.2,
+    3.2,
+    6.5,
+    3.9
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/moneymaker-w-10",
+   "gta6life": "wortham-moneymaker-w-10",
+   "dexerto": "moneymaker-w-10"
+  },
+  "roxys-w-10": {
+   "st": [
+    4.2,
+    3.2,
+    7.5,
+    3.5
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "identique_base": true,
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/roxys-w-10",
+   "gta6life": "wortham-roxys-w-10"
+  },
+  "tyrones-w-10": {
+   "st": [
+    4.2,
+    4.7,
+    5.4,
+    3.5
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/tyrones-w-10",
+   "gta6life": "wortham-tyrones-w-10"
+  },
+  "eris-fresh-dsg": {
+   "st": [
+    4.2,
+    3.8,
+    7.3,
+    4.0
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/eris-fresh-dsg",
+   "gta6life": "deever-tech-eris-fresh-dsg"
+  },
+  "pocketblast-dsg": {
+   "st": [
+    4.2,
+    5.2,
+    5.9,
+    4.4
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/pocketblast-dsg",
+   "gta6life": "deever-tech-pocketblast-dsg"
+  },
+  "dazzler-dw-9": {
+   "st": [
+    4.2,
+    6.3,
+    4.6,
+    4.2
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 15,
+   "gtabase": "/gta-6/weapons/dazzler-dw-9",
+   "gta6life": "schlamm-dazzler-dw-9",
+   "dexerto": "dazzler-dw-9"
+  },
+  "furry-dw-9": {
+   "st": [
+    4.2,
+    4.2,
+    7.1,
+    4.0
+   ],
+   "globale": 4.9,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/furry-dw-9"
+  },
+  "chronic-vatra": {
+   "st": [
+    4.2,
+    5.5,
+    4.6,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/chronic-vatra",
+   "gta6life": "bzi-chronic-vatra",
+   "dexerto": "chronic-vatra"
+  },
+  "double-cross-vatra": {
+   "st": [
+    4.2,
+    3.8,
+    6.5,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 36,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/double-cross-vatra",
+   "dexerto": "double-cross-vatra"
+  },
+  "kolt-associates-vatra": {
+   "st": [
+    4.2,
+    4.8,
+    5.3,
+    3.6
+   ],
+   "globale": 4.5,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 50,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/kolt-associates-vatra",
+   "gta6life": "bzi-kolt-associates-vatra"
+  },
+  "spangled-vatra": {
+   "st": [
+    4.2,
+    4.0,
+    6.3,
+    4.0
+   ],
+   "globale": 4.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/spangled-vatra",
+   "gta6life": "bzi-spangled-vatra",
+   "dexerto": "spangled-vatra"
+  },
+  "clunker-556": {
+   "st": [
+    5.0,
+    5.8,
+    6.8,
+    5.8
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/clunker-556",
+   "gta6life": "duke-arms-clunker-556",
+   "dexerto": "clunker-556"
+  },
+  "cockroach-xtreme-556": {
+   "st": [
+    5.0,
+    6.1,
+    6.1,
+    5.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/cockroach-xtreme-556",
+   "dexerto": "cockroach-xtreme-556"
+  },
+  "cold-war-556": {
+   "st": [
+    5.0,
+    7.5,
+    4.0,
+    7.3
+   ],
+   "globale": 6.0,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/cold-war-556",
+   "gta6life": "duke-arms-cold-war-556",
+   "dexerto": "cold-war-556"
+  },
+  "grx-556": {
+   "st": [
+    5.0,
+    6.3,
+    5.9,
+    5.8
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/grx-556",
+   "gta6life": "duke-arms-grx-556",
+   "dexerto": "grx-556"
+  },
+  "kolt-associates-556": {
+   "st": [
+    5.0,
+    7.5,
+    5.2,
+    6.1
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/kolt-associates-556",
+   "gta6life": "duke-arms-kolt-associates-556",
+   "dexerto": "kolt-associates-556"
+  },
+  "rauls-cqb-556": {
+   "st": [
+    5.0,
+    5.7,
+    6.9,
+    5.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/rauls-cqb-556",
+   "gta6life": "duke-arms-rauls-cqb-556"
+  },
+  "rauls-heist-556": {
+   "st": [
+    5.0,
+    6.5,
+    6.5,
+    6.5
+   ],
+   "globale": 6.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/rauls-heist-556",
+   "gta6life": "duke-arms-rauls-heist-556"
+  },
+  "star-spangled-556": {
+   "st": [
+    5.0,
+    6.6,
+    5.3,
+    6.2
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/star-spangled-556",
+   "gta6life": "duke-arms-star-spangled-556",
+   "dexerto": "star-spangled-556"
+  },
+  "kingpin-heathen": {
+   "st": [
+    5.0,
+    6.9,
+    5.1,
+    6.6
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/kingpin-heathen",
+   "gta6life": "hillinger-kingpin-heathen",
+   "dexerto": "kingpin-heathen"
+  },
+  "vice-city-heathen": {
+   "st": [
+    5.0,
+    7.4,
+    5.1,
+    6.2
+   ],
+   "globale": 5.9,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/vice-city-heathen",
+   "gta6life": "hillinger-vice-city-heathen"
+  },
+  "la-polilla-negra-vf-g1": {
+   "st": [
+    5.0,
+    6.2,
+    6.2,
+    5.6
+   ],
+   "globale": 5.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/la-polilla-negra-vf-g1",
+   "gta6life": "vom-feuer-la-polilla-negra-vf-g1",
+   "dexerto": "la-polilla-negra-vf-g1"
+  },
+  "drug-mule-kz-59": {
+   "st": [
+    5.4,
+    4.5,
+    5.9,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/drug-mule-kz-59",
+   "dexerto": "drug-mule-kz-59"
+  },
+  "la-polilla-negra-kz-59": {
+   "st": [
+    5.4,
+    5.2,
+    5.2,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "identique_base": true,
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/la-polilla-negra-kz-59",
+   "gta6life": "kozlov-la-polilla-negra-kz-59",
+   "dexerto": "la-polilla-negra-kz-59"
+  },
+  "marabunta-grande-kz-59": {
+   "st": [
+    5.4,
+    4.5,
+    6.0,
+    6.5
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/marabunta-grande-kz-59",
+   "gta6life": "kozlov-marabunta-grande-kz-59",
+   "dexerto": "marabunta-grande-kz-59"
+  },
+  "nightmare-kz-59": {
+   "st": [
+    5.4,
+    6.3,
+    4.8,
+    5.9
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/nightmare-kz-59",
+   "gta6life": "kozlov-nightmare-kz-59",
+   "dexerto": "nightmare-kz-59"
+  },
+  "petes-kz-59": {
+   "st": [
+    5.4,
+    5.5,
+    5.7,
+    6.1
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/petes-kz-59",
+   "gta6life": "kozlov-petes-kz-59",
+   "dexerto": "petes-kz-59"
+  },
+  "san4san-kz-59": {
+   "st": [
+    5.4,
+    5.3,
+    5.5,
+    6.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/san4san-kz-59",
+   "gta6life": "kozlov-san4san-kz-59",
+   "dexerto": "san4san-kz-59"
+  },
+  "little-cuba-hind": {
+   "st": [
+    5.4,
+    2.5,
+    7.8,
+    4.5
+   ],
+   "globale": 5.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 40,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/little-cuba-hind",
+   "gta6life": "kozlov-little-cuba-hind",
+   "dexerto": "little-cuba-hind"
+  },
+  "guardia-brothers-fra": {
+   "st": [
+    5.8,
+    4.6,
+    6.0,
+    6.5
+   ],
+   "globale": 5.7,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/guardia-brothers-fra",
+   "gta6life": "adb-guardia-brothers-fra"
+  },
+  "mossy-mediator": {
+   "st": [
+    4.8,
+    8.1,
+    5.1,
+    7.0
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 17,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/mossy-mediator",
+   "gta6life": "wortham-mossy-mediator",
+   "dexerto": "mossy-mediator"
+  },
+  "copperheads-w-14": {
+   "st": [
+    5.8,
+    7.9,
+    5.2,
+    6.3
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/copperheads-w-14",
+   "gta6life": "wortham-copperheads-w-14"
+  },
+  "shack-attack-w-14": {
+   "st": [
+    5.8,
+    7.2,
+    5.5,
+    6.8
+   ],
+   "globale": 6.3,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 30,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/shack-attack-w-14",
+   "gta6life": "wortham-shack-attack-w-14"
+  },
+  "black-eagle-import-m306-tmr": {
+   "st": [
+    6.2,
+    9.5,
+    4.1,
+    7.5
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 20,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/black-eagle-import-m306-tmr",
+   "dexerto": "black-eagle-import-m306-tmr"
+  },
+  "kingfishers-w-22": {
+   "st": [
+    1.5,
+    8.4,
+    5.4,
+    6.7
+   ],
+   "globale": 5.5,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur_gta6life_ecarte": 20,
+   "gtabase": "/gta-6/weapons/kingfishers-w-22",
+   "gta6life": "wortham-kingfishers-w-22",
+   "dexerto": "kingfishers-w-22"
+  },
+  "redneck-w-22": {
+   "st": [
+    1.5,
+    8.3,
+    5.6,
+    7.0
+   ],
+   "globale": 5.6,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 15,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/redneck-w-22",
+   "dexerto": "redneck-w-22"
+  },
+  "fincredible-laird-350": {
+   "st": [
+    6.5,
+    9.2,
+    3.1,
+    9.4
+   ],
+   "globale": 7.1,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/fincredible-laird-350",
+   "gta6life": "fortune-son-fincredible-laird-350",
+   "dexerto": "fincredible-laird-350"
+  },
+  "hunters-laird-350": {
+   "st": [
+    6.5,
+    9.6,
+    3.1,
+    8.9
+   ],
+   "globale": 7.0,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/hunters-laird-350"
+  },
+  "kingfishers-laird-350": {
+   "st": [
+    6.5,
+    8.6,
+    3.9,
+    8.4
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/kingfishers-laird-350",
+   "gta6life": "fortune-son-kingfishers-laird-350",
+   "dexerto": "kingfishers-laird-350"
+  },
+  "mister-mangrove-laird-350": {
+   "st": [
+    6.5,
+    9.2,
+    3.8,
+    8.7
+   ],
+   "globale": 7.1,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/mister-mangrove-laird-350",
+   "gta6life": "fortune-son-mister-mangrove-laird-350"
+  },
+  "twins-laird-350": {
+   "st": [
+    6.5,
+    9.1,
+    3.7,
+    8.0
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/twins-laird-350",
+   "dexerto": "twins-laird-350"
+  },
+  "cruel-huntsmans-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    2.3,
+    9.2
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/cruel-huntsmans-sm-69",
+   "dexerto": "cruel-huntsmans-sm-69"
+  },
+  "fib-sm-69": {
+   "st": [
+    6.8,
+    8.6,
+    2.2,
+    8.8
+   ],
+   "globale": 6.6,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 6,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/fib-sm-69",
+   "gta6life": "shrewsbury-fib-sm-69",
+   "dexerto": "fib-sm-69"
+  },
+  "firebreak-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    1.7,
+    9.8
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/firebreak-sm-69",
+   "gta6life": "shrewsbury-firebreak-sm-69",
+   "dexerto": "firebreak-sm-69"
+  },
+  "killtelligence-sm-69": {
+   "st": [
+    6.8,
+    9.2,
+    1.8,
+    9.3
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase",
+    "gta6life",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/killtelligence-sm-69",
+   "gta6life": "shrewsbury-killtelligence-sm-69",
+   "dexerto": "killtelligence-sm-69"
+  },
+  "gun-nut-sms-01": {
+   "st": [
+    6.8,
+    9.4,
+    1.9,
+    9.2
+   ],
+   "globale": 6.8,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/gun-nut-sms-01"
+  },
+  "iaa-sms-01": {
+   "st": [
+    6.8,
+    8.8,
+    2.8,
+    8.0
+   ],
+   "globale": 6.6,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/iaa-sms-01",
+   "dexerto": "iaa-sms-01"
+  },
+  "internal-affairs-ff-sr": {
+   "st": [
+    8.0,
+    9.3,
+    2.0,
+    8.7
+   ],
+   "globale": 7.0,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 10,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/internal-affairs-ff-sr",
+   "dexerto": "internal-affairs-ff-sr"
+  },
+  "island-poacher-ff-50": {
+   "st": [
+    8.5,
+    9.0,
+    1.4,
+    8.5
+   ],
+   "globale": 6.9,
+   "sources": [
+    "gtabase"
+   ],
+   "chargeur": 5,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/island-poacher-ff-50"
+  },
+  "franciscos-lmg-6": {
+   "st": [
+    6.8,
+    3.9,
+    2.0,
+    6.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "gta6life"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase"
+   ],
+   "gtabase": "/gta-6/weapons/franciscos-lmg-6",
+   "gta6life": "goodwin-franciscos-lmg-6"
+  },
+  "mercenary-lmg-6": {
+   "st": [
+    6.8,
+    3.6,
+    2.3,
+    6.5
+   ],
+   "globale": 4.8,
+   "sources": [
+    "gtabase",
+    "dexerto"
+   ],
+   "chargeur": 100,
+   "sources_chargeur": [
+    "gtabase",
+    "dexerto"
+   ],
+   "gtabase": "/gta-6/weapons/mercenary-lmg-6",
+   "dexerto": "mercenary-lmg-6"
+  }
+ },
+ "a_confirmer": {
+  "baseball-bat": {
+   "nom": "Batte de baseball",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "bushcraft-knife": {
+   "nom": "Couteau de bushcraft",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "combat-knife": {
+   "nom": "Couteau de combat",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "diving-knife": {
+   "nom": "Couteau de plongée",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "edc-knife": {
+   "nom": "Couteau EDC",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "knuckle-dusters": {
+   "nom": "Poing américain",
+   "motif": "pages sources existantes (GTABase, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "Dexerto"
+   ]
+  },
+  "pipe-wrench": {
+   "nom": "Clé à tube",
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
+  },
+  "hammer": {
+   "nom": "Marteau",
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
+  },
+  "hunting-knife": {
+   "nom": "Couteau de chasse",
+   "motif": "pages sources existantes (GTABase, GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "pool-cue": {
+   "nom": "Queue de billard",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "switchblade": {
+   "nom": "Cran d'arrêt",
+   "motif": "pages sources existantes (GTABase, GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "mini-golf-club": {
+   "nom": "Club de mini-golf",
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
+  },
+  "flasher": {
+   "nom": "Flasher",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "shocker": {
+   "nom": "Shocker",
+   "motif": "pages sources existantes (GTABase) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase"
+   ]
+  },
+  "bullhead": {
+   "nom": "Bullhead",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "flashbangs": {
+   "nom": "Grenades aveuglantes",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "frag-grenade": {
+   "nom": "Grenade à fragmentation",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "sticky-bombs": {
+   "nom": "Bombes collantes",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "molotovs": {
+   "nom": "Cocktails Molotov",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "jerry-can": {
+   "nom": "Bidon d'essence",
+   "motif": "pages sources existantes (GTABase, GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTABase",
+    "GTA 6 Life"
+   ]
+  },
+  "golf-club": {
+   "nom": "Club de golf",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "heavy-duty-blade": {
+   "nom": "Machette (lame robuste)",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "knife": {
+   "nom": "Couteau Hawk & Little",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "baton": {
+   "nom": "Matraque",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "survival-knife": {
+   "nom": "Couteau de survie",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "crowbar": {
+   "nom": "Pied-de-biche",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "aluminum-bat": {
+   "nom": "Batte en aluminium",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "cleaver": {
+   "nom": "Couperet",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "club-hammer": {
+   "nom": "Massette",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "sledgehammer": {
+   "nom": "Masse",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "shovel": {
+   "nom": "Pelle",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "spade": {
+   "nom": "Bêche",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "pipe": {
+   "nom": "Tuyau",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "wrench": {
+   "nom": "Clé à molette",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "torque-wrench": {
+   "nom": "Clé dynamométrique",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "chefs-knife": {
+   "nom": "Couteau de chef",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "fillet-knife": {
+   "nom": "Couteau à filet",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "vegetable-knife": {
+   "nom": "Couteau à légumes",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "mallet": {
+   "nom": "Maillet",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "tennis-racket": {
+   "nom": "Raquette de tennis",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "basketball": {
+   "nom": "Ballon de basket",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "football": {
+   "nom": "Ballon de football américain",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "mini-football": {
+   "nom": "Mini ballon de football américain",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "volleyball": {
+   "nom": "Ballon de volley",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "wheee-disc": {
+   "nom": "Disque Wheee",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "easter-egg": {
+   "nom": "Œuf de Pâques",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "bae-luxes-bat": {
+   "nom": "Bae-Luxe's Bat",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "brontasaurus-bat": {
+   "nom": "Buntosaurus Bat",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "candy-suxxx-bat": {
+   "nom": "Candy Suxxx Bat",
+   "motif": "pages sources existantes (GTA 6 Life) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life"
+   ]
+  },
+  "explorers-knife": {
+   "nom": "Explorer's Knife",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "shark-knife": {
+   "nom": "Shark Knife",
+   "motif": "pages sources existantes (Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "Dexerto"
+   ]
+  },
+  "soldiers-combat-knife": {
+   "nom": "Soldier's Combat Knife",
+   "motif": "pages sources existantes (Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "Dexerto"
+   ]
+  },
+  "jason-morgan": {
+   "nom": "Morgan de Jason",
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
+  },
+  "lucia-morgan": {
+   "nom": "Morgan de Lucia",
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
+  },
+  "cursed-knife": {
+   "nom": "Cursed Knife",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  },
+  "donnies-knife": {
+   "nom": "Donnie's Knife",
+   "motif": "aucune page trouvée chez GTABase, GTA 6 Life, Dexerto ni NiaDB : statistiques introuvables, non publiées",
+   "statut": "introuvable"
+  },
+  "tallaloko-knife": {
+   "nom": "Tallaloko Knife",
+   "motif": "pages sources existantes (GTA 6 Life, Dexerto) sans aucune barre : le menu du jeu n’affiche pas de statistiques pour cet objet",
+   "statut": "sans_barres_en_jeu",
+   "pages_sans_barres": [
+    "GTA 6 Life",
+    "Dexerto"
+   ]
+  }
+ },
+ "contradictions": {
+  "es18": {
+   "nom": "ES18",
+   "gtabase": [
+    4.2,
+    4.4,
+    8.2,
+    4.8
+   ],
+   "gta6life": [
+    4.2,
+    4.4,
+    8.2,
+    4.8
+   ],
+   "dexerto": [
+    4.2,
+    4.6,
+    7.7,
+    4.8
+   ]
+  },
+  "k17-mcd": {
+   "nom": "K17 MCD",
+   "gtabase": [
+    4.0,
+    3.2,
+    8.0,
+    4.2
+   ],
+   "gta6life": [
+    4.0,
+    3.2,
+    8.0,
+    4.2
+   ],
+   "dexerto": [
+    4.0,
+    3.2,
+    7.7,
+    4.2
+   ]
+  },
+  "vf5c": {
+   "nom": "VF5C",
+   "gtabase": [
+    4.2,
+    5.0,
+    6.9,
+    4.0
+   ],
+   "gta6life": [
+    4.2,
+    5.0,
+    6.9,
+    4.0
+   ],
+   "dexerto": [
+    4.2,
+    4.0,
+    7.9,
+    4.0
+   ]
+  },
+  "hind": {
+   "nom": "Hind",
+   "gtabase": [
+    5.4,
+    4.5,
+    6.1,
+    4.5
+   ],
+   "gta6life": [
+    5.4,
+    4.5,
+    6.1,
+    4.5
+   ],
+   "dexerto": [
+    5.4,
+    3.5,
+    7.1,
+    4.5
+   ],
+   "niadb": [
+    5.4,
+    3.5,
+    7.1,
+    4.5
+   ]
+  },
+  "laird-350": {
+   "nom": "Laird 350",
+   "gtabase": [
+    6.5,
+    8.0,
+    4.5,
+    7.5
+   ],
+   "gta6life": [
+    6.5,
+    8.0,
+    4.5,
+    7.5
+   ],
+   "dexerto": [
+    6.5,
+    8.8,
+    3.6,
+    8.4
+   ],
+   "niadb": [
+    6.5,
+    8.8,
+    3.6,
+    8.4
+   ]
+  },
+  "sm-69": {
+   "nom": "SM-69",
+   "gtabase": [
+    6.8,
+    7.6,
+    4.0,
+    7.5
+   ],
+   "gta6life": [
+    6.8,
+    7.6,
+    4.0,
+    7.5
+   ],
+   "dexerto": [
+    6.8,
+    8.4,
+    3.1,
+    8.4
+   ]
+  },
+  "ff-sr": {
+   "nom": "FF-SR",
+   "gtabase": [
+    8.0,
+    7.5,
+    3.8,
+    7.5
+   ],
+   "gta6life": [
+    8.0,
+    7.5,
+    3.8,
+    7.5
+   ],
+   "dexerto": [
+    8.0,
+    8.3,
+    2.9,
+    8.4
+   ]
+  },
+  "ff-50": {
+   "nom": "FF-50",
+   "gtabase": [
+    8.5,
+    7.0,
+    3.5,
+    7.5
+   ],
+   "gta6life": [
+    8.5,
+    7.0,
+    3.5,
+    7.5
+   ],
+   "dexerto": [
+    8.5,
+    7.8,
+    2.5,
+    8.5
+   ]
+  }
+ },
+ "_audit_17_12": "a_confirmer classé : 53 sans barres en jeu (pages sources sans statistiques), 4 introuvables"
+}

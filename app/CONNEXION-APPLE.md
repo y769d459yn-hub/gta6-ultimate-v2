@@ -15,6 +15,8 @@ Essais faits sans compte Apple, sur un iPhone simulé avec un faux Supabase :
 
 La signature du secret Apple est vérifiée. Le module natif compile avec Xcode 26.
 
+**État au 18/12 (soir)** : étapes 1 à 4 faites et contrôlées en ligne (fonction `apple` déployée sans « Verify JWT » legacy, secrets présents, table inaccessible depuis l'appli et le site). Si la révocation Apple échoue à la suppression du compte, l'appli réessaie puis conserve le compte (et le jeton) sauf accord explicite. **Reste l'étape 5 (TestFlight).**
+
 Il reste 5 étapes, toutes faisables depuis l'iPhone (Safari), **après** l'inscription Apple Developer. Compte environ 20 minutes.
 
 ## 1. App ID : cocher « Sign In with Apple »

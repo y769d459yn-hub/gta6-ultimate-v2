@@ -98,6 +98,12 @@ const GLX = read('glitchs.json');
 // Droits d'image (audit du 06/12/2026) : images d'origine non vérifiable ou ne venant pas de GTA 6
 // (dont une illustration de GTA V) retirées ; la fiche affiche alors la carte du lieu ou l'icône.
 // Les captures officielles de GTA 6 restent, avec leur crédit.
+// Retrait rapide à la demande d'un ayant droit (data/images-retirees.json) : même adresse, image neutre, hors sitemap
+const cleImg = (p) => p.replace(/\\/g, '/').replace(/^carte-mini\//, '').replace(/^(catalogue|photos)-(?:hd|mini)\//, '$1/').replace(/\.[a-z0-9]+$/i, '');
+const IMG_RETRAIT = fs.existsSync(path.join(ROOT, 'data', 'images-retirees.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'images-retirees.json'), 'utf8')).images : [];
+for (const r of IMG_RETRAIT) if (!r.chemin || !fs.existsSync(path.join(ROOT, 'src', r.chemin))) throw new Error(`images-retirees.json : ${r.chemin} introuvable dans src/`);
+const IMG_RETIREES = new Set(IMG_RETRAIT.map((r) => cleImg(r.chemin)));
+const IMG_NEUTRE = path.join(ROOT, 'src', 'img', 'image-retiree.webp');
 const GL_IMG_RETIREES = ['assets/glitch-g7.webp', 'assets/glitch-g3.webp', 'assets/glitch-g12.webp', 'assets/glitch-g13.webp', 'assets/glitch-g14.webp', 'assets/glitch-grange-rouge-v25.webp'];
 const GL_IMG_ROCKSTAR = ['assets/glitch-g5.webp', 'assets/glitch-g9.webp', 'assets/glitch-g10.webp', 'assets/glitch-g11.webp'];
 for (const g of GLX.glitchs) if (GL_IMG_RETIREES.includes(g.image)) g.image = '';
@@ -235,12 +241,25 @@ const CAT_CARTE = fs.existsSync(path.join(ROOT, 'data', 'catalogue-carte.json'))
 const CATALOGUE = fs.existsSync(path.join(ROOT, 'data', 'catalogue.json')) ? read('catalogue.json') : { vehicules: [], fiches: {} };
 // corrections sourcées des caractéristiques (data/catalogue-correctifs.json), prioritaires sur le relevé du 22/11
 if (fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json'))) for (const [slug, champs] of Object.entries(read('catalogue-correctifs.json').vehicules || {})) {
-  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) Object.assign(cible, champs);
+  for (const cible of [CATALOGUE.vehicules.find((x) => x.slug === slug), CATALOGUE.fiches[slug]]) if (cible) {
+    if (champs.transmission === null && cible.transmission && cible.resume) cible.resume = cible.resume.replace(`, ${cible.transmission}`, ''); // donnée douteuse masquée, retirée aussi du résumé
+    Object.assign(cible, champs);
+  }
 }
 // masquage (accord du 11/12) : poids et rapports du relevé du 22/11 (valeurs provisoires GTA V/Online) non affichés tant qu'ils ne sont pas vérifiés pour GTA 6
 // barres de la fiche du véhicule dans le jeu (0 à 10), relevées par source (data/vehicules-stats-jeu.json)
 const STATS_JEU = fs.existsSync(path.join(ROOT, 'data', 'vehicules-stats-jeu.json')) ? read('vehicules-stats-jeu.json').vehicules || {} : {};
 const statsJeu = (slug) => { const z = STATS_JEU[slug]; if (!z) return ''; const f = (n) => String(n).replace('.', ','); return [['Vitesse', z.vitesse], ['Accélération', z.acceleration], ['Maniabilité', z.maniabilite], ['Tout-terrain', z.tout_terrain]].filter(([, v]) => v != null).map(([k, v]) => `${k} ${f(v)}`).join(' · '); };
+// carte « Performances » sous la photo : notes du jeu sur 10, barre de 10 segments remplie au dixième près (aucune valeur estimée)
+const perfCard = (slug) => {
+  const z = STATS_JEU[slug]; if (!z) return '';
+  const L = [['Vitesse', z.vitesse, 'bolt'], ['Accélération', z.acceleration, 'replay'], ['Tenue de route', z.maniabilite, 'sliders'], ['Tout-terrain', z.tout_terrain, 'pin'], ['Solidité', z.solidite, 'shield']].filter(([, v]) => typeof v === 'number');
+  if (!L.length) return '';
+  const f = (n) => n.toFixed(1).replace('.', ',');
+  const seg = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
+  return `<section class="perf" aria-labelledby="perf-t"><h2 id="perf-t" class="perf-h">${icon('bolt')}Performances <small>fiche du jeu, sur 10</small></h2><ul class="perf-l">${L.map(([k, v, ic]) => `<li class="perf-r"><span class="perf-k">${icon(ic)}${k}</span><b class="perf-n">${f(v)}<small>/10</small></b><span class="perf-b" role="img" aria-label="${k} : ${f(v)} sur 10">${seg(v)}</span></li>`).join('')}</ul></section>`;
+};
+const CARROSSERIES = fs.existsSync(path.join(ROOT, 'data', 'carrosseries.json')) ? read('carrosseries.json').vehicules || {} : {};
 const TECH_VERIF = fs.existsSync(path.join(ROOT, 'data', 'catalogue-correctifs.json')) ? read('catalogue-correctifs.json').vehicules || {} : {};
 for (const [slug, x] of [...CATALOGUE.vehicules.map((v) => [v.slug, v]), ...Object.entries(CATALOGUE.fiches)]) {
   const ok = TECH_VERIF[slug] || {}, m = {};
@@ -426,6 +445,10 @@ const TUILES = read('tuiles.json');
 const VIGN = new Set(fs.existsSync(path.join(ROOT, 'data', 'vignettes.json')) ? read('vignettes.json').ids : []);
 // url() dans une variable CSS est résolue par rapport à la feuille de style (assets/) : chemin relatif à assets/
 // Photos des véhicules : src/photos/<slug>.webp, origine et note dans data/photos.json (préparées par tools/photos.py)
+// Photos propres aux variantes (repères de la carte) : data/photos-variantes.json, fichiers src/variantes/
+const PV = fs.existsSync(path.join(ROOT, 'data', 'photos-variantes.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos-variantes.json'), 'utf8')) : { reperes: {}, modele_identique: [], sans_photo_exacte: {} };
+const PV_IDENT = new Set(PV.modele_identique || []);
+const pvImg = (id) => { const x = PV.reperes[id]; if (!x) return null; const f = x.includes('/') ? x : `variantes/${x}.webp`; return fs.existsSync(path.join(ROOT, 'src', f)) ? f : null; };
 const PHOTOS = fs.existsSync(path.join(ROOT, 'data', 'photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'photos.json'), 'utf8')) : {};
 for (const f of fs.existsSync(path.join(ROOT, 'src', 'photos')) ? fs.readdirSync(path.join(ROOT, 'src', 'photos')) : []) {
   const k = f.replace(/\.(webp|jpe?g|png)$/i, '');
@@ -576,7 +599,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const vus = [];
   for (const o of OGM.lieux) {
     // un repère du guide au même endroit (même catégorie, ou même nom) : on garde le nôtre
-    if (features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
+    if (o.s !== 'Coffre-fort' && features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
     // doublon interne d'Open GTA 6 Map (même nom, même catégorie, au même endroit)
     if (vus.some((v) => v.c === o.c && v.s === o.s && norm(v.n) === norm(o.n) && Math.hypot(v.x - o.x, v.y - o.y) < 15)) continue;
     vus.push(o);
@@ -783,9 +806,9 @@ for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= [])
 const ASTUCE_MAP_EXTRA = { 'vitello-cyberlines': 'focus=o-landmark-004', 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
-const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
 const NOUVEAU = ACTUS.length && (new Date(site.majLe) - new Date(ACTUS[0].date)) / 864e5 <= 7;
-const BRAND_PALM = `<svg class="mark mark--palm" viewBox="0 0 48 40" aria-hidden="true"><defs><linearGradient id="pm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a3d"/><stop offset=".5" stop-color="#ff2bd6"/><stop offset="1" stop-color="#b44dff"/></linearGradient></defs><path fill="url(#pm-g)" d="M23 13c-5-6-13-7-19-3 6-1 11 0 16 4-7-1-13 2-16 8 5-4 11-5 16-3-4 3-6 8-5 14l2 .5c-.5-6 1.5-10 5-13 .7 6 1 12 .2 19h3.4c.6-8 .2-14-1-20 4 2 7 6 7.5 11 2-6-1-11-6-14 6-1 11 1 15 5-2-7-9-10-16-8 4-4 10-5 15-3-5-5-13-4-18 1-1-4-4-7-8-8 3 2 5 5 5 8z"/></svg>`;
+// logo GF définitif (calque transparent fourni, seules les dimensions sont adaptées)
+const BRAND_GF = (R) => `<img class="mark mark--gf" src="${R}assets/logo-gf.webp" width="44" height="34" alt="" decoding="async">`;
 // V198 : métadonnées ciblées, sans modification du contenu ni de l’indexation.
 const SEO_V198 = {
   "astuces/codes-coffres/": {title: "Comment ouvrir un coffre-fort dans GTA 6 : solution pas à pas", desc: "Comment trouver les codes des coffres dans GTA 6 : indices, liste des combinaisons signalées et carte. Méthodes à vérifier en jeu."},
@@ -1105,6 +1128,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : `<meta name="robo
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 ${p === 'astuces/billets-marques/' ? `<style>.actions-billets-v1991 > .btn{flex:0 1 auto;min-width:0;min-height:44px;white-space:normal;text-align:center;justify-content:center}@media(max-width:600px){.actions-billets-v1991 > .btn{flex:1 1 100%;width:100%;box-sizing:border-box}}</style>` : ''}
+<link rel="icon" href="${R}favicon.ico" sizes="48x48">
 <link rel="icon" href="${R}favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}manifest.webmanifest">
 <link rel="apple-touch-icon" href="${R}assets/apple-touch-icon.png">
@@ -1120,7 +1144,7 @@ ${schema.map(ld).join('\n')}
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
   <a class="brand" href="${R}" aria-label="${esc(M)} — accueil">
-    ${v2 ? BRAND_PALM : '<span class="brand-sun" aria-hidden="true"></span>'}
+    ${BRAND_GF(R)}
     <span class="brand-txt"><b>GTA 6</b><i>facile</i></span>
   </a>
   <button class="search-trigger" type="button" data-open-search aria-label="Rechercher">
@@ -1159,7 +1183,7 @@ ${(cls === 'p-fiche' || cls === 'p-fiche p-vfiche') && site.editeur && site.edit
 </main>
 <footer class="foot">
   <div class="foot-in">
-    <a class="brand brand--foot" href="${R}">${v2 ? BRAND_PALM.replace(/pm-g/g, 'pm-f') : '<span class="brand-sun" aria-hidden="true"></span>'}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
+    <a class="brand brand--foot" href="${R}">${BRAND_GF(R)}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
     <nav aria-label="Pied de page">
       <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>${PUB ? `<button class="foot-cmp" type="button" data-cmp>Gérer mes cookies</button>` : ''}
       <button class="foot-inst" type="button" data-install data-install-zone hidden>${icon('download')}Installer l’appli</button>
@@ -1529,7 +1553,7 @@ function homePalms() {
     p, title: H.meta.title, desc: H.meta.description, cls: 'home', body, v2: true, scripts: ['home.js'],
     schema: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: M, url: site.url + '/', inLanguage: 'fr-FR', potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/recherche/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: M, url: site.url + '/', logo: `${site.url}/favicon.svg` },
+      { '@context': 'https://schema.org', '@type': 'Organization', name: M, url: site.url + '/', logo: `${site.url}/assets/icon-512.png` },
       { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Rubriques du guide', itemListElement: H.tuiles.map((t, i) => ({ '@type': 'SiteNavigationElement', position: i + 1, name: t.label, url: `${site.url}/${t.href}` })) }
     ]
   }));
@@ -2018,6 +2042,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   <header class="fiche-head fiche-head--veh" data-reveal-group>
     <div class="veh-hero vf-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${!PHOTOS[v.slug] && v.catImg ? `<img class="veh-photo" src="${R}catalogue/${v.catImg}" alt="${esc(v.nom)}"${wh('catalogue/' + v.catImg)} fetchpriority="high" decoding="async">` : vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${lieuT ? `<span class="veh-pin">${icon('pin')}${esc(lieuT)}</span>` : ''}</div>
     ${!PHOTOS[v.slug] && v.catImg ? (v.catCredit ? `<p class="veh-credit">Image : ${v.catCreditUrl ? `<a href="${esc(v.catCreditUrl)}" target="_blank" rel="noopener">${esc(v.catCredit)}</a>` : esc(v.catCredit)}</p>` : '') : vehCredit(v)}
+    ${perfCard(v.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a></div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>${alerteNC(v.slug, p)}
     <p class="vf-resume">${l || principal ? `Emplacement principal signalé à ${esc(reg || (l ? l.nom : ''))}${sur ? '.' : ', encore à vérifier.'}` : `Aucun emplacement fixe connu pour l'instant.`}</p>
@@ -2039,7 +2064,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
   </section>
   ${autres.length ? `<details class="vf-autres" id="autres" open><summary>${icon('layers')}<span>Autres signalements (${autres.length})</span>${icon('chevron')}</summary>
     <ul>${autres.map((f, i) => { const [g, gt] = genre(f); const d = f.properties.desc && f.properties.desc !== v.emplacement ? traduit(f.properties.desc) : ''; return `<li class="vf-sig" id="sig-${esc(f.properties.id)}">
-      <p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
+      ${pvImg(f.properties.id) && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', pvImg(f.properties.id))) ? `<img class="vf-sig-ph" src="${R}carte-mini/${pvImg(f.properties.id)}" alt="${esc(f.properties.nom)}" width="192" height="108" loading="lazy" decoding="async">` : ''}<p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
       <p class="vf-sig-m">${f.properties.zone ? `${icon('pin')}${esc(f.properties.zone)} · ` : ''}${esc(statutF(f))}</p>
       <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(d)}` : ''}</p>
       <p class="vf-sig-s"><a class="btn veh-location-map" href="${R}carte/?focus=${f.properties.id}">${icon('map')}Voir sur la carte</a></p>
@@ -2061,7 +2086,6 @@ ${liens.filter(([, xs]) => xs.length).map(([t, xs]) => `<section class="related"
       ${fx.fabricant ? `<div><dt>${icon('badge')}Marque</dt><dd>${esc(fx.fabricant)}</dd></div>` : ''}
       ${fx.inspiration ? `<div><dt>${icon('layers')}Inspirée de</dt><dd>${esc(fx.inspiration)}</dd></div>` : ''}
       ${fx.transmission || fx.poids || fx.places ? `<div><dt>${icon('sliders')}Fiche technique</dt><dd>${[fx.places ? `${fx.places} places` : '', fx.transmission, fx.poids].filter(Boolean).map(esc).join(' · ')}</dd></div>` : ''}
-      ${statsJeu(v.slug) ? `<div><dt>${icon('bolt')}Fiche du jeu (sur 10)</dt><dd>${statsJeu(v.slug)}</dd></div>` : ''}
       ${fx.aussi ? `<div class="vf-infos-l"><dt>${icon('gamepad')}Ancien GTA</dt><dd>Déjà présente dans ${esc(fx.aussi)}</dd></div>` : ''}
     </dl>
   </section>
@@ -2084,6 +2108,7 @@ for (const v of VEHICULES) {
       <span class="v3d-hint" aria-hidden="true">${icon('refresh')}Glisse pour le faire tourner</span></div>`
     : `<div class="veh-hero"${vign('v-' + v.slug, R) ? ` style="--img:url(${vign('v-' + v.slug, R)})"` : ''}>${vehVisuel(v, R, 'veh-svg--xl').replace(' loading="lazy"', ' fetchpriority="high"')}<span class="veh-type">${esc(v.sous)}</span>${l ? `<span class="veh-pin">${esc(l.nom)}</span>` : ''}</div>`}
     ${vehCredit(v)}
+    ${perfCard(v.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${v.type}">${icon(c.icon)}${esc(c.nom)}</a>${badge(v.dispo)}</div>
     <h1 class="h1 h1--fiche">${esc(v.nom)}</h1>
   </header>
@@ -2205,8 +2230,7 @@ for (const x of CATALOGUE.vehicules) {
     x.places && ['user', 'Places', esc(x.places)],
     (x.transmission || x.rapports) && ['sliders', 'Transmission', [x.transmission, x.rapports ? `${x.rapports} rapports` : ''].filter(Boolean).map(esc).join(' · ')],
     x.poids && ['shield', 'Poids', esc(x.poids)],
-    statsJeu(x.slug) && ['bolt', 'Fiche du jeu (sur 10)', statsJeu(x.slug)],
-    x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
+        x.aussi && ['replay', 'Déjà présent dans', esc(x.aussi)]
   ].filter(Boolean);
   const body = `<article class="wrap fiche" style="--c:${c.color}">
   <header class="fiche-head fiche-head--veh" data-reveal-group>
@@ -2216,6 +2240,7 @@ for (const x of CATALOGUE.vehicules) {
       const hd = x.hd && fs.existsSync(path.join(ROOT, 'src', 'catalogue-hd', x.hd)) ? `catalogue-hd/${x.hd}` : `catalogue/${x.img}`;
       return `<figure class="veh-show"><div class="veh-show-img"><img class="veh-photo" src="${R}catalogue/${x.img}"${mini ? ` srcset="${R}catalogue-mini/${x.img} 960w, ${R}catalogue/${x.img} ${L}w" sizes="(min-width: 1180px) 1100px, 94vw"` : ''} alt="${esc(x.nom)}${x.visuel ? ' : visuel représentatif' : ' dans GTA 6'}"${wh('catalogue/' + x.img)} fetchpriority="high" decoding="async"><button class="veh-plein" type="button" data-plein="${R}${hd}" data-plein-alt="${esc(x.nom)}" aria-label="Voir l'image de ${esc(x.nom)} en plein écran">${icon('expand')}</button></div>${x.credit ? `<figcaption class="veh-credit">Image : ${x.creditUrl ? `<a href="${esc(x.creditUrl)}" target="_blank" rel="noopener nofollow">${esc(x.credit)}</a>` : esc(x.credit)}${x.visuel ? ` · <span class="veh-repr" title="Image d’un modèle très proche : ce n’est pas exactement ce véhicule">Visuel représentatif (${esc(x.visuel)})</span>` : ''}</figcaption>` : ''}</figure>`;
     })() : `<div class="veh-hero">${silhouette({ slug: '', type: x.type }, 'veh-svg--xl')}</div>`}
+    ${perfCard(x.slug)}
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}vehicules/?cat=${x.type}">${icon(c.icon)}${esc(c.nom)}</a>${grp ? `<a class="pill" href="${R}vehicules/#cat-${x.groupe}">${esc(grp.nom)}</a>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(x.nom)}</h1>${alerteNC(x.slug, p)}
     ${x.resume && !resumeGenerique(x.resume) ? `<div class="veh-summary">${(x.slug === 'benefactor-dubsta' ? [x.resume] : String(x.resume).split(/\n+/).filter(Boolean)).map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
@@ -2238,6 +2263,7 @@ for (const x of CATALOGUE.vehicules) {
   ${comparatifCatalogue(x, R, lo.length)}
   ${(() => { const w = APPAR.vehicules[x.slug]; if (!w || !(w.apparitions || w.design)) return '';
     return `<section class="veh-tech veh-medias" aria-labelledby="veh-med-t"><h2 id="veh-med-t" class="h3">${icon('eye')}Dans les médias officiels</h2>${w.design ? `<p>${esc(w.design)}</p>` : ''}${w.apparitions ? `<ul>${w.apparitions.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<p class="muted small">Apparitions dans les bandes-annonces et captures publiées par Rockstar Games, relevées par GTA Wiki. Les vidéos ayant fuité ne sont pas reprises.</p></section>`; })()}
+  ${(() => { const k = CARROSSERIES[x.slug]; return k ? `<section class="veh-tech veh-carrosseries" aria-labelledby="veh-car-t"><h2 id="veh-car-t" class="h3">${icon('layers')}Autres carrosseries</h2><p>Le même modèle existe en plusieurs carrosseries dans GTA 6. La photo principale montre la version ${esc(k.principale)}.</p><ul>${k.liste.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></section>` : ''; })()}
   ${MOSES_FICHES_V2012.some(v=>v.slug===x.slug) ? `<section class="related"><h2 class="h3">${icon('money')}Demande de Moses</h2><a class="btn" href="${R}astuces/vendre-voitures-moses/">Voir les véhicules recherchés par Moses</a></section>` : ''}
   ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes(x.slug)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Guides pour ce véhicule</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
@@ -2785,57 +2811,219 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   emit(p, layout({ p, title: 'Glitchs GTA 6 : argent infini, véhicules et tutoriels', desc: `Glitchs GTA 6 : argent infini, duplication de sacs et véhicules rares. Tutoriels en français, gains rapportés et statut après les mises à jour.`, body, cls: 'p-list p-glitchs', scripts: ['glitchs.js'], crumbs: [['Accueil', ''], ['Astuces', 'astuces/'], ['Glitchs', 'glitchs/']],
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: glFaq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }, ...(GLITCHS.length ? [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Glitchs GTA 6', itemListElement: GLITCHS.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/glitchs/${g.slug}/`, name: g.titre })) }] : [])] }));
 }
-// ---------- ARMES (data/armes.json) : catalogue, boutiques et prix, variantes uniques de la carte, suivi des armes obtenues ----------
-// Arme obtenue : « possede:arme:<id> » dans lg:carte-trouves (liste déjà synchronisée avec le compte ; la carte l'ignore).
+// ---------- ARMES (data/armes.json) : catalogue, fiches par arme, variantes uniques, comparateur, suivi des armes obtenues ----------
+// Arme obtenue : « possede:arme:<id> » dans lg:carte-trouves (liste déjà synchronisée avec le compte et l'appli ; la carte l'ignore).
+// Les variantes uniques utilisent le même préfixe avec leur propre identifiant. Favoris : type « arme » dans lg:favs.
+// Gel SEO : titre, H1 et description de armes/ figés (data/seo-gel-armes.json) ; les fiches armes/<id>/ sont de nouvelles URL.
 if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   const D = read('armes.json'), p = 'armes/', R = R_(p);
-  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
-  const srcs = (ids) => ids.filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
+  const GEL = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-armes.json')) ? read('seo-gel-armes.json') : {};
+  const ST = fs.existsSync(path.join(ROOT, 'data', 'armes-stats.json')) ? read('armes-stats.json').armes : {};
+  const PHA = fs.existsSync(path.join(ROOT, 'data', 'photos-armes.json')) ? read('photos-armes.json') : { armes: {}, variantes: {} };
+  const MIS_EN = Object.fromEntries((MISSIONS.missions || []).filter((m) => m.nomEn).map((m) => [m.nomEn, m]));
+  const $f = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
+  // statistiques affichées : relevées sur GTABase ou concordantes avec GTABase (les autres exigent un lien public vers NiaDB : non affichées)
+  // statistiques : GTABase ou NiaDB (accord du propriétaire du 16/12 : crédit + lien discret, condition de réutilisation de NiaDB) ;
+  // exclues : relevés douteux et écarts entre les deux sources (à approfondir avant publication)
+  const statsAnc = (id) => { const s = ST[id]; return s && !s.douteux && !s.ecart_gtabase ? s.st : null; }; // ancien critère : sert seulement à garder les fiches existantes (gel SEO)
+  // performances vérifiées (data/armes-perf.json) : barres, note globale et chargeur recoupés ; rien n'est repris d'un modèle à sa variante
+  const PF = fs.existsSync(path.join(ROOT, 'data', 'armes-perf.json')) ? read('armes-perf.json').armes : {};
+  const stats = (id) => (PF[id] && PF[id].st) || null;
+  const chargeurConteste = (id) => !!(PF[id] && PF[id].chargeur_conteste);
+  const fmt10 = (n) => n.toFixed(1).replace('.', ',');
+  const seg10 = (v) => Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, v - i)).toFixed(2)}"></i>`).join('');
+  const perfArme = (id, nom, petit) => {
+    const e = PF[id]; if (!e || (!e.st && !e.chargeur)) return '';
+    const L = e.st ? [['Dégâts', e.st[0], 'flame'], ['Précision', e.st[1], 'target'], ['Maniabilité', e.st[2], 'sliders'], ['Portée', e.st[3], 'map']] : [];
+    if (e.st && typeof e.globale === 'number') L.push(['Note globale', e.globale, 'star']);
+    const hid = 'perf-' + id;
+    return `<section class="perf${petit ? ' perf--mini' : ''}" aria-labelledby="${hid}"><h${petit ? 4 : 2} id="${hid}" class="perf-h">${icon('bolt')}Performances${petit ? `<span class="sr-only"> : ${esc(nom)}</span>` : ''} <small>menu des armes${e.st ? ', sur 10' : ''}</small></h${petit ? 4 : 2}>${e.chargeur ? `<p class="perf-cap">${icon('stack')}<span>Capacité du chargeur</span><b>${e.chargeur}</b></p>` : ''}${L.length ? `<ul class="perf-l">${L.map(([k, v, ic]) => `<li class="perf-r${k === 'Note globale' ? ' perf-r--g' : ''}"><span class="perf-k">${icon(ic)}${k}</span><b class="perf-n">${fmt10(v)}<small>/10</small></b><span class="perf-b" role="img" aria-label="${k} : ${fmt10(v)} sur 10">${seg10(v)}</span></li>`).join('')}</ul>` : ''}</section>`;
+  };
+  const NIA = (fs.existsSync(path.join(ROOT, 'data', 'armes-stats.json')) && read('armes-stats.json').source) || null;
+  const niaSeule = (id) => !!(stats(id) && (PF[id].sources || []).includes('niadb') && !(PF[id].sources || []).includes('gtabase'));
+  const creditNia = NIA ? `<a href="${NIA.url}" rel="noopener nofollow" target="_blank">NiaDB</a>` : 'NiaDB';
+  const LIB_ST = ['Dégâts', 'Précision', 'Maniabilité', 'Portée'];
+  const fichierPh = (id) => (PHA.fichiers || {})[id] || id; // noms publics (Google Images) pour les identifiants numériques
+  const photo = (id) => (PHA.armes[id] && fs.existsSync(path.join(ROOT, 'src', 'photos', 'armes', fichierPh(id) + '.webp')) ? `photos/armes/${fichierPh(id)}.webp` : null);
+  const photoV = (id) => (PHA.variantes[id] && fs.existsSync(path.join(ROOT, 'src', 'photos', 'armes', 'v', id + '.webp')) ? `photos/armes/v/${id}.webp` : null);
+  const FAM_IC = { 'Corps à corps': 'wrench', 'Objets à lancer': 'ball', 'Armes de jet': 'flame', Bidon: 'flame', 'Lance-projectiles': 'target' };
+  const famIc = (f) => FAM_IC[f] || 'gun';
   const familles = [...new Set(D.armes.map((a) => a.famille))];
   const conf = D.armes.filter((a) => a.statut === 'confirme');
+  const ids = new Set(D.armes.map((a) => a.id));
+  for (const a of D.armes) for (const v of a.variantes || []) if (ids.has(v.id)) throw new Error(`armes : identifiant de variante déjà pris par une arme (${v.id})`);
+  const VAR = D.armes.flatMap((a) => (a.variantes || []).map((v) => ({ ...v, arme: a })));
+  const varCarte = new Set(VAR.flatMap((v) => v.carte || []));
   const nUniq = D.armes.reduce((s, a) => s + (a.uniques_carte || []).length, 0) + D.autres_uniques.length;
   const prixMin = (a) => (a.achat ? Math.min(...a.achat.map((x) => x.prix)) : 0);
-  const carte = (a) => `<li class="ar-it" data-ar-item data-id="${esc(a.id)}" data-fam="${esc(a.famille)}" data-prix="${prixMin(a)}" data-conf="${a.statut === 'confirme' ? 1 : 0}" data-text="${esc(norm([a.nom, a.famille, ...(a.uniques_carte || []).map((u) => u.nom), ...(a.achat || []).map((x) => x.boutique)].join(' ')))}">
-    <div class="ar-top"><span class="ar-fam">${esc(a.famille)}</span>${a.statut === 'confirme' ? '' : '<span class="ar-ac">présence à confirmer</span>'}</div>
-    <h3 class="ar-n">${esc(a.nom)}</h3>
-    ${a.achat ? `<ul class="ar-shops">${a.achat.map((x) => `<li><b>${$f(x.prix)}</b> · ${x.carte && mapIndex[x.carte] ? `<a href="${R}carte/?focus=${x.carte}">${esc(x.boutique)}</a>` : esc(x.boutique || 'boutique non précisée')}</li>`).join('')}</ul>` : '<p class="ar-muted">Prix en boutique non relevé.</p>'}
-    ${a.condition ? `<p class="ar-cond">${icon('alert')}${esc(a.condition)}</p>` : ''}
-    ${a.uniques_carte ? `<details class="ar-uniq"><summary>${a.uniques_carte.length} variante${a.uniques_carte.length > 1 ? 's' : ''} unique${a.uniques_carte.length > 1 ? 's' : ''} sur la carte</summary><ul>${a.uniques_carte.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul></details>` : ''}
-    <button type="button" class="btn btn--ghost ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>
+  const boutiques = (a) => (a.achat || []).map((x) => ({ ...x, carte: x.carte && mapIndex[x.carte] ? x.carte : null }));
+  const auSol = (a) => (a.au_sol || []).filter((id) => mapIndex[id]);
+  // une fiche n'est créée que si elle apporte de vraies informations (pas de page vide)
+  const aFiche = (a) => !!(a.achat || (a.variantes || []).length || (a.uniques_carte || []).length || auSol(a).length || stats(a.id) || statsAnc(a.id) || (a.fiche && a.fiche.description));
+  const FICHES = D.armes.filter(aFiche);
+  const url = (a) => (aFiche(a) ? `armes/${a.id}/` : null);
+  const TYPES_V = { boutique: ['Boutique', 'store'], defi: ['Défi de tir', 'target'], monde: ['Cachée dans le monde', 'pin'], operation: ['Opération illégale', 'money'], histoire: ['Histoire principale', 'flag'], annexe: ['Mission ou secret', 'secret'], evenement: ['Événement aléatoire', 'bolt'], edition: ['Édition Ultimate', 'star'] };
+  const SPOIL = new Set(['histoire', 'annexe']);
+  const lienMission = (t, R) => esc(t).replace(/« ([^»]+) »/g, (m, q) => (MIS_EN[q.replace(/&#39;/g, "'")] ? `« <a href="${R}missions/${MIS_EN[q.replace(/&#39;/g, "'")].id}/">${q}</a> »` : m));
+  // points forts calculés à partir des données (aucune appréciation inventée)
+  const forts = (a) => {
+    const l = [], s = stats(a.id), fam = D.armes.filter((x) => x.famille === a.famille);
+    if (s) {
+      const chiffres = fam.filter((x) => stats(x.id));
+      if (chiffres.length > 2) LIB_ST.forEach((lib, i) => { const max = Math.max(...chiffres.map((x) => stats(x.id)[i])); if (s[i] === max) l.push(`${lib} : meilleure valeur de sa famille (${s[i]} / 10, parmi ${chiffres.length} armes chiffrées)`); });
+    }
+    const c = !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur;
+    if (c) { const cs = fam.map((x) => x.fiche && x.fiche.chargeur).filter(Boolean); if (cs.length > 2 && c === Math.max(...cs)) l.push(`Plus grand chargeur de sa famille (${c} munitions)`); }
+    const pm = prixMin(a); if (pm) { const ps = fam.map(prixMin).filter(Boolean); if (ps.length > 2 && pm === Math.min(...ps)) l.push(`La moins chère de sa famille en boutique (${$f(pm)})`); }
+    if (a.fiche && a.fiche.chargeur_etendu) l.push(`Chargeur étendu disponible (${a.fiche.chargeur_etendu} munitions)`);
+    if (a.fiche && a.fiche.modifiable === 'oui') l.push('Personnalisable : accessoires et peintures');
+    if ((a.variantes || []).length) l.push(`${a.variantes.length} variante${a.variantes.length > 1 ? 's' : ''} unique${a.variantes.length > 1 ? 's' : ''} à collectionner`);
+    return l;
+  };
+  const barres = (s) => `<div class="ar-st">${LIB_ST.map((l, i) => `<div><span>${l}</span><b style="--v:${s[i] * 10}%"><i></i></b><em>${s[i]}</em></div>`).join('')}</div>`;
+  const visuel = (a, R, cls = '') => { const ph = photo(a.id); return ph ? `<img class="ar-ph${cls}" src="${R}${ph}" alt="${esc(a.nom)} (${esc(a.famille.toLowerCase())}) dans GTA 6" width="900" height="450" loading="lazy" decoding="async">` : `<span class="ar-pic${cls}" aria-hidden="true">${icon(famIc(a.famille))}</span>`; };
+
+  // ---------- page catalogue ----------
+  const carte = (a) => {
+    const s = stats(a.id), u = url(a), pm = prixMin(a);
+    return `<li class="ar-it${photo(a.id) ? ' has-ph' : ''}" id="arme-${esc(a.id)}" data-ar-item data-id="${esc(a.id)}" data-fam="${esc(a.famille)}" data-prix="${pm}" data-conf="${a.statut === 'confirme' ? 1 : 0}" data-cent="${a.fiche && a.fiche.requise_100 ? 1 : 0}" data-uniq="${(a.variantes || []).length}"${s ? ` data-st="${s.join(',')}"` : ''} data-text="${esc(norm([a.nom, a.famille, a.fiche && a.fiche.fabricant, a.fiche && a.fiche.modele_reel, ...(a.variantes || []).map((v) => v.nom), ...(a.uniques_carte || []).map((x) => x.nom), ...(a.achat || []).map((x) => x.boutique)].filter(Boolean).join(' ')))}">
+    ${u ? `<a class="ar-vis" href="${R}${u}" tabindex="-1" aria-hidden="true">${visuel(a, R)}</a>` : `<span class="ar-vis">${visuel(a, R)}</span>`}
+    <div class="ar-top"><span class="ar-fam">${esc(a.famille)}</span>${a.fiche && a.fiche.requise_100 ? '<span class="ar-100" title="Requise pour le 100 %">100 %</span>' : ''}${a.statut === 'confirme' ? '' : '<span class="ar-ac">présence à confirmer</span>'}</div>
+    <h3 class="ar-n">${u ? `<a href="${R}${u}">${esc(a.nom)}</a>` : esc(a.nom)}</h3>
+    ${pm ? `<p class="ar-prix"><b>${$f(pm)}</b>${a.achat.length > 1 ? ` · ${a.achat.length} boutiques` : a.achat[0].boutique ? ` · ${esc(a.achat[0].boutique)}` : ''}</p>` : `<p class="ar-muted">${(a.variantes || []).length || auSol(a).length ? 'Non vendue : à trouver' : 'Prix en boutique non relevé'}</p>`}
+    ${!u && a.condition ? `<p class="ar-muted ar-cond-c">${esc(a.condition)}</p>` : ''}
+    ${s ? barres(s) : ''}
+    ${(a.variantes || []).length ? `<p class="ar-nv">${icon('star')}${a.variantes.length} variante${a.variantes.length > 1 ? 's' : ''} unique${a.variantes.length > 1 ? 's' : ''}</p>` : ''}
+    <div class="ar-acts"><button type="button" class="btn btn--ghost ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>${s || (a.fiche && a.fiche.chargeur) ? `<label class="ar-cmp"><input type="checkbox" data-ar-cmp value="${esc(a.id)}"> Comparer</label>` : ''}</div>
   </li>`;
+  };
+  // carte : les fenêtres des repères d'armes reprennent la photo exacte de la variante, ou celle de l'arme standard pour une arme au sol (jamais pour une autre version unique)
+  for (const a of D.armes) {
+    const pose = (id, img, note) => { const f = mapIndex[id]; if (f && img && !f.properties.img && ['Arme au sol', 'Arme unique'].includes(f.properties.sous)) Object.assign(f.properties, { img, imgCredit: PHA.credit.replace(/^Photos?\s*:\s*/, ''), ...(note ? { imgNote: note } : {}) }); };
+    for (const v of a.variantes || []) for (const id of v.carte || []) pose(id, photoV(v.id));
+    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle standard');
+  }
+  const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
+  const parType = Object.keys(TYPES_V).map((t) => [t, VAR.filter((v) => v.type === t)]).filter(([, l]) => l.length);
+  const ligneV = (v, R) => `<li data-ar-item data-id="${esc(v.id)}" data-v="1"><a href="${R}${url(v.arme)}#v-${esc(v.id)}">${photoV(v.id) ? `<img src="${R}${photoV(v.id)}" alt="" width="120" height="60" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(v.arme.famille))}</span>`}<span><b>${esc(v.nom)}</b><small>${esc(v.arme.nom)}${v.boutique ? ' · ' + esc(v.boutique) : ''}</small></span></a>${(v.carte || []).length ? `<a class="ar-map" href="${R}carte/?focus=${v.carte[0]}" aria-label="${esc(v.nom)} sur la carte">${icon('map')}</a>` : ''}<button type="button" class="ar-own ar-own--mini" data-ar-own aria-pressed="false" aria-label="J’ai ${esc(v.nom)}">${icon('check')}</button></li>`;
   const faq = [
-    ['Combien y a-t-il d’armes dans GTA 6 ?', `Notre catalogue recense ${D.armes.length} modèles, dont ${conf.length} confirmés en jeu, et ${nUniq} armes uniques placées sur la carte. Les totaux annoncés par les guides varient, car ils comptent différemment les variantes.`],
-    ['Où acheter des armes dans GTA 6 ?', `Dans les armureries et magasins de chasse de Leonida. Chaque fiche indique la boutique et le prix relevés (Iron & Oak, Big Shots, Chuck’s Tackle & Shot…). Ces prix viennent d’une seule source et restent à confirmer.`],
+    ['Combien y a-t-il d’armes dans GTA 6 ?', `Notre catalogue recense ${D.armes.length} armes de base, dont ${conf.length} confirmées en jeu, et ${VAR.length} variantes uniques. Les totaux annoncés par les guides varient, car ils comptent différemment les variantes et les objets à lancer.`],
+    ['Où acheter des armes dans GTA 6 ?', `Dans les armureries Ammu-Nation et les magasins de chasse de Leonida (Iron & Oak, Big Shots, Chuck’s Tackle & Shot…). Chaque fiche indique les boutiques, les prix et un lien vers la carte. Certaines variantes uniques ne sont vendues que dans une seule boutique.`],
+    ['Quelles armes sont requises pour le 100 % ?', `${D.armes.filter((a) => a.fiche && a.fiche.requise_100).length} armes de notre catalogue sont signalées comme requises pour le 100 %. Elles portent la mention « 100 % » dans la liste.`],
+    ['Comment obtenir les armes uniques ?', `Les ${VAR.length} variantes uniques s’obtiennent de plusieurs façons : achat dans une boutique précise, objet caché dans le monde, butin d’une Opération illégale, récompense de mission ou d’événement aléatoire, ou bonus de l’Édition Ultimate. Chaque fiche détaille la méthode et l’emplacement.`],
     ['Combien d’armes peut-on porter ?', D.regles[0]]
   ];
-  const body = `<section class="wrap section ar-page" data-ar data-total="${conf.length}">
+  const nOwnTotal = conf.length;
+  const body = `<section class="wrap section ar-page" data-ar data-total="${nOwnTotal}" data-total-v="${VAR.length}">
   <header class="ar-head">
     <p class="kicker">${icon('shield')}Guide pratique</p>
     <h1 class="h1">Armes de GTA 6</h1>
-    <p class="lead">Tous les modèles d’armes connus, classés par famille : où les acheter, à quel prix, et où trouver leurs ${nUniq} variantes uniques sur la carte. Coche celles que tu as déjà.</p>
+    <p class="lead">Les ${D.armes.length} armes de GTA 6 et leurs ${VAR.length} variantes uniques : prix en boutique, statistiques, emplacements sur la carte et conditions d’obtention. Compare-les et coche celles que tu as déjà.</p>
   </header>
-  <div class="ar-suivi" aria-live="polite"><p><b data-ar-n>0</b> / ${conf.length} armes confirmées obtenues</p><div class="ar-bar"><span data-ar-bar style="width:0%"></span></div><p class="ar-sync">Ta progression est sauvegardée avec ton compte.</p></div>
-  <label class="field ar-q">${icon('search')}<span class="sr-only">Rechercher une arme</span><input type="search" placeholder="Rechercher une arme, une boutique…" data-ar-q autocomplete="off" enterkeyhint="search"></label>
+  <div class="ar-suivi" aria-live="polite">
+    <p><b data-ar-n>0</b> / ${nOwnTotal} armes confirmées obtenues · <b data-ar-nv>0</b> / ${VAR.length} variantes uniques</p>
+    <div class="ar-bar"><span data-ar-bar style="width:0%"></span></div>
+    <p class="ar-sync">Ta progression est sauvegardée avec ton compte et l’application.</p>
+  </div>
+  <nav class="ar-ancres" aria-label="Dans cette page"><a href="#liste">${icon('list')}Toutes les armes</a><a href="#uniques">${icon('star')}Armes uniques et rares</a><a href="#comparateur">${icon('sliders')}Comparateur</a><a href="${R}carte/?cat=armes">${icon('map')}Sur la carte</a></nav>
+  <label class="field ar-q" id="liste">${icon('search')}<span class="sr-only">Rechercher une arme</span><input type="search" placeholder="Rechercher une arme, une variante, une boutique…" data-ar-q autocomplete="off" enterkeyhint="search"></label>
   <div class="ar-filtres" role="group" aria-label="Filtrer les armes">
     <div class="ar-chips"><button type="button" class="chip" data-ar-fam="" aria-pressed="true">Toutes <small>${D.armes.length}</small></button>${familles.map((f) => `<button type="button" class="chip" data-ar-fam="${esc(f)}" aria-pressed="false">${esc(f)} <small>${D.armes.filter((a) => a.famille === f).length}</small></button>`).join('')}</div>
     <div class="ar-sel">
       <label>Budget <input type="number" inputmode="numeric" min="0" step="100" placeholder="illimité" data-ar-budget> $</label>
-      <label>Trier <select data-ar-tri><option value="">Par famille</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option></select></label>
+      <label>Trier <select data-ar-tri><option value="">Par famille</option><option value="prix">Prix croissant</option><option value="-prix">Prix décroissant</option><option value="st0">Dégâts</option><option value="st1">Précision</option><option value="st2">Maniabilité</option><option value="st3">Portée</option><option value="uniq">Variantes uniques</option><option value="nom">Nom (A-Z)</option></select></label>
       <label class="ar-check"><input type="checkbox" data-ar-masq> Masquer celles que j’ai</label>
+      <label class="ar-check"><input type="checkbox" data-ar-cent> Requises pour le 100 %</label>
       <label class="ar-check"><input type="checkbox" data-ar-conf> Confirmées seulement</label>
     </div>
   </div>
   <p class="ar-vide" data-ar-vide hidden>Aucune arme ne correspond.</p>
   <ul class="ar-grid" data-ar-list>${D.armes.map(carte).join('')}</ul>
-  <section class="ar-sec"><h2 class="h3">${icon('eye')}Autres armes uniques de la carte</h2>
-    <ul class="ar-autres">${D.autres_uniques.map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul>
-    <p>La liste complète des ${nUniq} armes uniques, rangée par secteur, est dans <a href="${R}astuces/armes-gratuites/">notre guide des armes gratuites</a>.</p></section>
-  <section class="ar-sec"><h2 class="h3">${icon('info')}À savoir</h2><ul>${D.regles.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></section>
+  <section class="ar-sec ar-cmpz" id="comparateur" aria-labelledby="cmp-t"><h2 class="h3" id="cmp-t">${icon('sliders')}Comparateur d’armes</h2>
+    <p data-cmp-aide>Coche « Comparer » sur deux à quatre armes de la liste pour afficher leurs prix, chargeurs et statistiques côte à côte.</p>
+    <div class="ar-cmp-t" data-cmp-out hidden></div>
+    <p class="muted small">Statistiques du menu des armes, sur 10. Données : GTABase et ${creditNia}.</p>
+    <script type="application/json" data-cmp-data>${JSON.stringify(CMP).replace(/</g, '\\u003c')}</script>
+  </section>
+  <section class="ar-sec" id="uniques" aria-labelledby="uq-t"><h2 class="h3" id="uq-t">${icon('star')}Armes uniques et rares</h2>
+    <p>Les ${VAR.length} variantes uniques ont une peinture ou des accessoires propres. Elles ne s’achètent pas toutes : certaines sont cachées, d’autres se gagnent pendant une mission. Les méthodes liées à l’histoire sont dans les fiches, sous un repli pour éviter les révélations.</p>
+    ${parType.map(([t, l]) => `<details class="ar-vt"${t === 'monde' ? ' open' : ''}><summary>${icon(TYPES_V[t][1])}<b>${TYPES_V[t][0]}</b><small>${l.length}</small></summary><ul class="ar-vl">${l.map((v) => ligneV(v, R)).join('')}</ul></details>`).join('')}
+    ${D.autres_uniques.filter((u) => !varCarte.has(u.carte)).length ? `<h3 class="h4">Autres armes uniques signalées sur la carte</h3><ul class="ar-autres">${D.autres_uniques.filter((u) => !varCarte.has(u.carte)).map((u) => `<li><a href="${R}carte/?focus=${u.carte}">${icon('map')}${esc(u.nom)}</a></li>`).join('')}</ul>` : ''}
+    <p>La liste des armes uniques gratuites, rangée par secteur, est dans <a href="${R}astuces/armes-gratuites/">notre guide des armes gratuites</a>.</p></section>
+  <section class="ar-sec"><h2 class="h3">${icon('info')}À savoir</h2><ul>${D.regles.map((r) => `<li>${esc(r.replace(/ \(NiaMeowDB, à confirmer\)/, ' (à confirmer)'))}</li>`).join('')}</ul></section>
+  <section class="ar-sec"><h2 class="h3">${icon('book')}Guides liés</h2><div class="minis">${[['astuces/armes-gratuites/', 'Armes gratuites', 'Astuce'], ['astuces/meilleures-armes-debut/', 'Meilleures armes en début de partie', 'Astuce'], ['astuces/armes-perdues/', 'Récupérer une arme perdue', 'Astuce'], ['carte/?cat=armes', 'Armureries et armes sur la carte', 'Carte']].filter(([u]) => u.startsWith('carte') || pages.some((x) => x.p === u) || ASTUCES.some((a) => `astuces/${a.slug}/` === u)).map(([u, t, k]) => `<a class="mini" href="${R}${u}" style="--c:#ff6b3d"><span class="mini-ico">${icon(u.startsWith('carte') ? 'map' : 'bolt')}</span><span><small>${k}</small><b>${t}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>
   <section class="gl-guide"><h2 class="h3">${icon('question')}Questions fréquentes</h2><div class="gl-faq">${faq.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('')}</div></section>
-  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Un modèle est « confirmé » quand il est relevé dans le jeu sorti (NiaMeowDB) ou par une arme unique de notre carte ; la liste de GTA Wiki mêle jeu et anciennes fuites. Les prix et boutiques ne viennent que de NiaMeowDB : à confirmer. Sources : ${srcs(D.sources)}.</p>
+  <p class="ar-src">Vérifié le ${D.verifie.split('-').reverse().join('/')}. Données relevées dans le jeu par des bases spécialisées (catégories, prix, chargeurs, emplacements) ; une arme « à confirmer » n’a pas encore été relevée dans le jeu sorti.${Object.keys(PHA.armes).some(photo) ? ` ${esc(PHA.credit)}.` : ''}${D.armes.some((a) => photo(a.id)) ? ` ${esc(PHA.credit.replace(/^Photo :/, 'Photos :'))}.` : ''}</p>
 </section>`;
-  emit(p, layout({ p, title: 'Armes GTA 6 : liste complète, prix et boutiques', desc: descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`), body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
-    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) }] }));
+  if (GEL.apres_gel) { // contrôle : la description préparée pour l'après-gel doit annoncer les vrais nombres
+    const nV = D.armes.reduce((n, a) => n + (a.variantes || []).length, 0), txt = GEL.apres_gel.appliquer ? GEL.apres_gel.description_proposee : GEL.apres_gel.description_proposee || '';
+    const m = txt.match(/(\d+) armes( confirmées)?.*?(\d+) variantes/), nA = m && m[2] ? D.armes.filter((a) => a.statut === 'confirme').length : D.armes.length;
+    if (m && (+m[1] !== nA || +m[3] !== nV)) console.warn(`⚠ armes/ : la description préparée annonce ${m[1]} armes${m[2] || ''} et ${m[3]} variantes, les données en comptent ${nA} et ${nV}`);
+  }
+  const descArmes = (GEL.apres_gel && GEL.apres_gel.appliquer && GEL.apres_gel.description_proposee) || GEL.description || descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`);
+  emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
+    schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Armes de GTA 6', numberOfItems: FICHES.length, itemListElement: FICHES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/${url(a)}`, name: a.nom })) }] }));
+
+  // ---------- fiches ----------
+  for (const a of FICHES) {
+    const pa = url(a), Ra = R_(pa), f = a.fiche || {}, s = stats(a.id), ph = photo(a.id);
+    const bt = boutiques(a), sol = auSol(a), vs = a.variantes || [];
+    const uniqHors = (a.uniques_carte || []).filter((u) => !varCarte.has(u.carte) && mapIndex[u.carte]);
+    const lieux = [...bt.filter((x) => x.carte).map((x) => x.carte), ...sol];
+    const focus = lieux[0] || (vs.find((v) => (v.carte || []).length) || {}).carte?.[0] || (uniqHors[0] || {}).carte;
+    const memeFam = FICHES.filter((x) => x.famille === a.famille && x.id !== a.id);
+    const cmpAvec = memeFam.filter((x) => stats(x.id) || (x.fiche && x.fiche.chargeur)).slice(0, 3);
+    const pf = forts(a);
+    const nomV = (v) => v.nom;
+    const bodyF = `<article class="wrap fiche ar-fiche" data-ar data-arme="${esc(a.id)}" style="--c:#ff6b3d">
+  <header class="ar-fh">
+    <div class="ar-fh-vis${ph ? ' has-ph' : ''}">${ph ? `<img src="${Ra}${ph}" alt="${esc(a.nom)} (${esc(a.famille.toLowerCase())}) dans GTA 6" width="900" height="450" fetchpriority="high" decoding="async">` : `<span class="ar-pic ar-pic--xl" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
+    ${ph ? `<p class="ar-cr">${esc(PHA.credit)}</p>` : ''}
+    <div class="fiche-tags"><a class="pill pill--cat" href="${Ra}armes/#liste">${icon(famIc(a.famille))}${esc(a.famille)}</a>${f.requise_100 ? '<span class="pill">Requise pour le 100 %</span>' : ''}${a.statut === 'confirme' ? '' : '<span class="pill pill--warn">Présence à confirmer</span>'}</div>
+    <h1 class="h1 h1--fiche">${esc(a.nom)}</h1>
+    <p class="lead">${esc([f.classe && `${f.classe}${f.fabricant ? ` de la marque ${f.fabricant}` : ''}.`, bt.length ? `Prix en boutique : ${$f(prixMin(a))}${bt.length > 1 ? ` (le plus bas, ${bt.length} boutiques)` : ''}.` : vs.length || sol.length ? 'Non vendue en boutique : à trouver dans le monde.' : ''].filter(Boolean).join(' '))}</p>
+    <div class="ar-fh-acts">${focus ? `<a class="btn btn--primary" href="${Ra}carte/?focus=${focus}">${icon('map')}Trouver sur la carte</a>` : ''}<button type="button" class="btn btn--ghost ar-own" data-ar-own data-own-id="${esc(a.id)}" aria-pressed="false">${icon('check')}<span>Je l’ai</span></button>${favBtn({ id: a.id, type: 'arme', t: a.nom, u: pa, i: famIc(a.famille), c: '#ff6b3d' })}</div>
+  </header>
+  ${perfArme(a.id, a.nom)}${niaSeule(a.id) ? `<p class="muted small perf-src">Données : ${creditNia}.</p>` : ''}
+  ${f.description ? `<blockquote class="ar-desc"><p>« ${esc(f.description)} »</p><footer>Description de l’arme dans le jeu</footer></blockquote>` : ''}
+  <dl class="facts">
+    ${bt.length ? `<div><dt>${icon('dollar')}Prix</dt><dd>${bt.map((x) => `${$f(x.prix)}${x.boutique ? ` chez ${x.carte ? `<a href="${Ra}carte/?focus=${x.carte}">${esc(x.boutique)}</a>` : esc(x.boutique)}` : ' (Ammu-Nation)'}`).join('<br>')}</dd></div>` : ''}
+    ${f.classe ? `<div><dt>${icon('layers')}Catégorie</dt><dd>${esc(f.classe)}</dd></div>` : ''}
+    ${f.fabricant ? `<div><dt>${icon('badge')}Fabricant</dt><dd>${esc(f.fabricant)}</dd></div>` : ''}
+    ${f.modele_reel ? `<div><dt>${icon('gun')}Inspirée de</dt><dd>${esc(f.modele_reel)}</dd></div>` : ''}
+    ${f.chargeur && !chargeurConteste(a.id) ? `<div><dt>${icon('stack')}Chargeur</dt><dd>${f.chargeur} munitions${f.chargeur_etendu ? ` (${f.chargeur_etendu} avec le chargeur étendu)` : ''}</dd></div>` : ''}
+    ${f.modifiable ? `<div><dt>${icon('wrench')}Personnalisation</dt><dd>${{ oui: 'Accessoires et peintures', non: 'Aucune modification', peinture: 'Peinture uniquement' }[f.modifiable]}</dd></div>` : ''}
+    ${'requise_100' in f ? `<div><dt>${icon('trophy')}100 %</dt><dd>${f.requise_100 ? 'Requise pour terminer le jeu à 100 %' : 'Non requise pour le 100 %'}</dd></div>` : ''}
+  </dl>
+  ${pf.length ? `<section class="vf-bloc" aria-labelledby="pf-t"><h2 class="h3" id="pf-t">${icon('bolt')}Points forts et particularités</h2><ul class="ar-pf">${pf.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')}</ul></section>` : ''}
+  <section class="vf-bloc" id="ou" aria-labelledby="ou-t"><h2 class="h3" id="ou-t">${icon('pin')}Où trouver l’arme ${esc(a.nom)} ?</h2>
+    ${bt.length ? `<h3 class="h4">En boutique</h3><ul class="ar-lieux">${bt.map((x) => `<li><span>${icon('store')}<b>${esc(x.boutique || 'Ammu-Nation')}</b> · ${$f(x.prix)}</span>${x.carte ? `<a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>` : ''}
+    ${sol.length ? `<h3 class="h4">Au sol, gratuitement (${sol.length} emplacement${sol.length > 1 ? 's' : ''} signalé${sol.length > 1 ? 's' : ''})</h3><ul class="ar-lieux">${sol.map((id) => { const pr = mapIndex[id].properties; return `<li><span>${icon('pin')}<b>${esc(pr.nom)}</b>${pr.desc ? ` · ${esc(pr.desc)}` : ''}</span><a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${id}">${icon('map')}Carte</a></li>`; }).join('')}</ul>` : ''}
+    ${!bt.length && !sol.length ? `<p>${vs.length || uniqHors.length ? 'Pas de vente en boutique relevée : cette arme s’obtient sous forme de variante unique (voir ci-dessous).' : 'Aucun emplacement relevé pour l’instant.'}</p>` : ''}
+    ${a.condition ? `<p class="ar-cond">${icon('alert')}${esc(a.condition)}</p>` : ''}
+  </section>
+  ${vs.length || uniqHors.length ? `<section class="vf-bloc" id="uniques" aria-labelledby="vu-t"><h2 class="h3" id="vu-t">${icon('star')}Variantes uniques (${vs.length + uniqHors.length})</h2>
+    <ul class="ar-var">${vs.map((v) => `<li class="ar-vc" id="v-${esc(v.id)}" data-ar-item data-id="${esc(v.id)}" data-v="1">
+      <div class="ar-vc-vis">${photoV(v.id) ? `<img src="${Ra}${photoV(v.id)}" alt="${esc(v.nom)}, variante unique de l’arme ${esc(a.nom)} dans GTA 6" width="600" height="300" loading="lazy" decoding="async">` : `<span class="ar-pic" aria-hidden="true">${icon(famIc(a.famille))}</span>`}</div>
+      <div class="ar-vc-txt"><p class="ar-vt-b">${icon(TYPES_V[v.type][1])}${TYPES_V[v.type][0]}</p><h3 class="h4">${esc(nomV(v))}</h3>
+      ${perfArme(v.id, v.nom, true)}
+      ${SPOIL.has(v.type) ? `<details class="ar-spoil"><summary>Voir comment l’obtenir (révèle un élément de l’histoire)</summary><p>${lienMission(v.obtention, Ra)}</p></details>` : `<p>${lienMission(v.obtention, Ra)}</p>`}
+      <div class="ar-acts">${(v.carte || []).filter((c) => mapIndex[c]).map((c, i) => `<a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${c}">${icon('map')}${i ? `Autre emplacement ${i + 1}` : 'Trouver sur la carte'}</a>`).join('')}<button type="button" class="btn btn--ghost btn--sm ar-own" data-ar-own aria-pressed="false">${icon('check')}<span>Je l’ai</span></button></div></div></li>`).join('')}
+    ${uniqHors.map((u) => `<li class="ar-vc ar-vc--min"><div class="ar-vc-txt"><h3 class="h4">${esc(u.nom)}</h3><div class="ar-acts"><a class="btn btn--ghost btn--sm" href="${Ra}carte/?focus=${u.carte}">${icon('map')}Trouver sur la carte</a></div></div></li>`).join('')}</ul>
+    ${vs.some((v) => photoV(v.id)) ? `<p class="ar-cr">${esc(PHA.credit)}</p>` : ''}</section>` : ''}
+  ${cmpAvec.length ? `<section class="vf-bloc" aria-labelledby="cp-t"><h2 class="h3" id="cp-t">${icon('sliders')}Comparer avec</h2><div class="minis">${cmpAvec.map((x) => `<a class="mini" href="${Ra}armes/?comparer=${a.id},${x.id}#comparateur" style="--c:#ff6b3d"><span class="mini-ico">${icon('sliders')}</span><span><small>Comparatif</small><b>${esc(a.nom)} ou ${esc(x.nom)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>` : ''}
+  ${memeFam.length ? `<section class="related" aria-labelledby="mf-t"><h2 class="h3" id="mf-t">${icon(famIc(a.famille))}Autres armes : ${esc(a.famille.toLowerCase())}</h2><p class="ar-fam-l">${memeFam.map((x) => `<a href="${Ra}${url(x)}">${esc(x.nom)}</a>`).join(' · ')}</p></section>` : ''}
+  <p class="ar-src">Vérifié le ${esc((f.verifie || D.verifie).split('-').reverse().join('/'))}. <a href="${Ra}armes/">Toutes les armes de GTA 6</a> · <a href="${Ra}astuces/armes-gratuites/">Armes gratuites</a></p>
+</article>`;
+    const prixTxt = bt.length ? `${$f(prixMin(a))}` : '';
+    const sujet = bt.length && s ? 'prix, stats et emplacements' : bt.length ? 'prix et emplacements' : s ? 'stats et emplacements' : 'emplacements et obtention';
+    const title = titreSEO(`${a.nom} GTA 6 : ${sujet}`, `${a.nom} GTA 6 : ${bt.length ? 'prix et emplacements' : 'emplacements'}`, `${a.nom} dans GTA 6`);
+    const desc = descSEO(`${a.nom} dans GTA 6 :`, [f.classe && f.classe.toLowerCase(), prixTxt && `prix ${prixTxt}`, s && 'statistiques', sol.length && `${sol.length} emplacement${sol.length > 1 ? 's' : ''} gratuit${sol.length > 1 ? 's' : ''}`, vs.length && `${vs.length} variante${vs.length > 1 ? 's' : ''} unique${vs.length > 1 ? 's' : ''}`].filter(Boolean).join(', ') + '.', 'Carte et conditions d’obtention.');
+    const gfA = (GEL.fiches || {})[a.id] || {}; // gel SEO : titre et description figés quand seul le nombre d'emplacements change
+    emit(pa, layout({ p: pa, title: gfA.title || title, desc: gfA.desc || desc, body: bodyF, cls: 'p-fiche p-armes p-arfiche', ogType: 'article', image: ph || '', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', 'armes/'], [a.nom, pa]],
+      schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${a.nom} dans GTA 6`, url: `${site.url}/${pa}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(ph ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/${ph}`, creditText: PHA.credit.replace(/^Photos?\s*:\s*/, '') } } : {}) }] }));
+  }
 }
 
 // ---------- GARAGES ET PROPRIÉTÉS (data/garages.json) : comparateur placé dans la fiche encyclopedie/garages/ ----------
@@ -3700,7 +3888,7 @@ if (site.editeur && site.editeur.nom) {
   <section class="related" id="confidentialite"><h2 class="h3">${icon('user')}Données personnelles</h2>
     <p><b>Responsable du traitement :</b> ${esc(E.nom)} — ${mail}.</p>
     <p><b>Sans compte</b>, le site n'enregistre rien sur toi : tes favoris, ta progression et tes préférences restent dans la mémoire de ton navigateur (stockage local), sur ton appareil. ${PUB ? `Le site n'utilise aucun bouton de réseau social. Les seuls cookies sont ceux de la publicité, décrits ci-dessous, et seulement avec ton accord.` : `Le site n'utilise ni cookie, ni publicité, ni bouton de réseau social${MESURE ? '' : ", ni outil de mesure d'audience"}.`}</p>
-    ${MESURE ? `<div id="mesure" class="mesure-box"><p><b>Mesure d'audience.</b> Pour savoir quelles pages sont utiles, on compte les visites avec <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">GoatCounter</a> (exploitant : Martin Tournoij, Irlande ; données sur des serveurs situés en Finlande et en Allemagne, dans l'Union européenne). <b>Aucun cookie</b> et rien n'est enregistré sur ton appareil. Sont transmis : la page vue, la page d'où tu viens, la taille de l'écran, le navigateur et le pays (déduit de l'adresse IP, qui n'est pas conservée). Sont aussi comptés, de façon anonyme, les recherches du site et de la carte qui ne donnent aucun résultat (le texte cherché, pour savoir quels guides manquent), les raccourcis « Recherches populaires » de la carte utilisés (pour les classer un jour selon les vrais usages) et les combinaisons de codes copiées. Si tu votes sur un glitch (« Ce glitch fonctionne-t-il encore ? »), ton vote est enregistré avec ton compte : ta réponse et ta console. Seuls des totaux sont affichés publiquement ; le détail n'est visible que par l'administrateur du site. On n'obtient que des statistiques globales et anonymes, utilisées uniquement par ${M}, jamais croisées avec d'autres données ni utilisées pour de la publicité. Elles sont conservées ${site.mesure.conservationMois} mois au maximum. Rien n'est compté si ton navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »).</p>
+    ${MESURE ? `<div id="mesure" class="mesure-box"><p><b>Mesure d'audience du site.</b> Pour savoir quelles pages sont utiles, on compte les visites du site avec <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">GoatCounter</a> (exploitant : Martin Tournoij, Irlande ; données sur des serveurs situés en Finlande et en Allemagne, dans l'Union européenne). <b>Aucun cookie</b> et rien n'est enregistré sur ton appareil. Sont transmis : la page vue, la page d'où tu viens, la taille de l'écran, le navigateur et le pays (déduit de l'adresse IP, qui n'est pas conservée). Sont aussi comptés, de façon anonyme, les recherches du site et de la carte qui ne donnent aucun résultat (le texte cherché, pour savoir quels guides manquent), les raccourcis « Recherches populaires » de la carte utilisés (pour les classer un jour selon les vrais usages) et les combinaisons de codes copiées. Si tu votes sur un glitch (« Ce glitch fonctionne-t-il encore ? »), ton vote est enregistré avec ton compte : ta réponse et ta console. Seuls des totaux sont affichés publiquement ; le détail n'est visible que par l'administrateur du site. On n'obtient que des statistiques globales et anonymes, utilisées uniquement par ${M}, jamais croisées avec d'autres données ni utilisées pour de la publicité. Elles sont conservées ${site.mesure.conservationMois} mois au maximum. Rien n'est compté si ton navigateur demande à ne pas être suivi (« Do Not Track » ou « Global Privacy Control »).</p>
       <p><b>Tu peux refuser à tout moment</b> : <button class="btn btn--ghost" type="button" data-mesure-refus aria-pressed="false">${icon('eye')}<span data-on="Tes visites ne sont plus comptées (annuler)" data-off="Ne pas compter mes visites">Ne pas compter mes visites</span></button></p></div>` : ''}
     <p><b>Avec un compte</b>, on enregistre ton adresse e-mail, ton mot de passe (chiffré, illisible même pour nous ; aucun mot de passe si tu te connectes avec Google ou Apple), tes favoris et ta progression, dans le seul but de te les rendre sur tous tes appareils. Avec <b>Google</b> ou <b>Apple</b>, on reçoit seulement ton adresse e-mail (avec Apple, éventuellement une adresse relais qui masque la tienne), ton nom si tu acceptes de le partager, et un identifiant technique. Base légale : l'exécution du service que tu demandes en créant ton compte. Ces données ne sont ni vendues, ni partagées, ni utilisées pour de la publicité. Elles sont conservées tant que ton compte existe et effacées quand tu le supprimes depuis <a href="${R}compte/">Mon espace</a>.</p>
     <div id="publicite"><p><b>Publicité.</b> ${PUB ? `Certaines pages affichent des annonces fournies par <b>Google AdSense</b> (Google Ireland Limited). Aucune annonce n'est affichée sur la carte interactive ni dans Mon espace.` : `Aucune publicité n'est affichée aujourd'hui. Si des annonces Google AdSense (Google Ireland Limited) sont ajoutées, voici comment elles fonctionneront, et cette page sera mise à jour avant leur activation :`}</p>
@@ -3714,8 +3902,8 @@ if (site.editeur && site.editeur.nom) {
     <p><b>Tes droits :</b> accès, rectification, effacement, portabilité, limitation et opposition. Écris à ${mail}. Tu peux aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">CNIL</a>.</p>
   </section>
   <section class="related" id="appli"><h2 class="h3">${icon('user')}Application mobile ${M}</h2>
-    <p>L'application (iPhone et Android) reprend le contenu du site et suit les mêmes règles : aucun pistage, aucune donnée vendue. Sans compte, tes favoris, ta progression et tes réglages restent sur ton téléphone.</p>
-    <p><b>Statistiques :</b> l'application compte de façon anonyme ses ouvertures (au plus une par jour), avec GoatCounter, comme le site : aucun cookie, aucun identifiant de l'appareil ou de la personne ; seuls le système (iPhone ou Android) et la version de l'application sont transmis. Les téléchargements et les achats sont comptés par l'App Store et Google Play.</p>
+    <p>L'application (iPhone et Android) reprend le contenu du site et suit les mêmes règles : aucun pistage, aucune donnée vendue. Sans compte, tes favoris, ta progression et tes réglages restent sur ton téléphone. Différence avec le site : ses statistiques sont désactivées par défaut (la mesure d'audience du site, décrite plus haut, ne s'applique pas dans l'application).</p>
+    <p><b>Statistiques (désactivées par défaut) :</b> l'application peut compter ses ouvertures (au plus une par jour) avec GoatCounter, uniquement si tu l'actives dans Profil, puis Préférences, « Statistiques anonymes » : elles sont désactivées par défaut et tu peux les désactiver à tout moment au même endroit. Aucun cookie, aucun identifiant de l'appareil ou de la personne ; sont enregistrés seulement le système (iPhone ou Android), la version de l'application et le type de navigateur intégré (User-Agent), sur un compteur réservé à l'application, distinct de celui du site : aucune localisation (ni pays, ni région) et aucune session ne sont enregistrées. Les téléchargements et les achats sont comptés par l'App Store et Google Play.</p>
     <p><b>Publicité :</b> aucune aujourd'hui. Si une version gratuite avec publicité (Google AdMob) est proposée, l'application te demandera d'abord ton accord, avec la possibilité de refuser les publicités personnalisées, et cette page sera complétée avant. Une option Premium, achetée une fois, retirera toute publicité.</p>
     <p><b>Compte dans l'application :</b> connexion par e-mail, avec Google ou avec Apple, comme décrit ci-dessus. Avec Apple, on conserve aussi un jeton technique fourni par Apple, uniquement pour pouvoir révoquer l'accès quand tu supprimes ton compte ; il est effacé avec ton compte.</p>
     <p><b>Mises à jour du contenu :</b> l'application consulte régulièrement ${site.url.replace('https://', '')} pour télécharger les guides, données et images mis à jour. Comme pour toute page web, l'hébergeur (GitHub) peut conserver des journaux techniques (dont l'adresse IP).</p>
@@ -3957,12 +4145,17 @@ function noterVehicules(lie) {
     // photo : celle de la fiche du modèle pour un point d'apparition ou une demande (même modèle) ;
     // une version unique (livrée spéciale) n'en reçoit une que si la photo montre cette version
     const MEME_VERSION = { 'o-standout-vehicle-086': 'maibatsu-penumbra-ff' };
+    // photo exacte de la variante (rendu GTABase vérifié) : prioritaire ; une variante visuellement différente sans photo exacte n'affiche pas celle du modèle standard
+    const pvf = kind !== 'guide' && pvImg(id);
+    if (pvf) { p.img = pvf; p.imgT = 'exacte'; p.imgCredit = (PV.credits || {})[PV.reperes[id]] || PV.credit; delete p.imgNote; }
+    else if (kind !== 'guide' && !p.img && PV.sans_photo_exacte[id]) { delete p.img; delete p.imgCredit; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
     const ph = MEME_VERSION[id] || (['spawn', 'demande', 'location', 'unique'].includes(kind) && slug);
-    if (!p.img && ph) {
+    if (!p.img && ph && p.imgT !== 'aucune') {
       const x = CATALOGUE.vehicules.find((y) => y.slug === ph);
       if (PHOTOS[ph]) { p.img = `photos/${PHOTOS[ph].fichier}`; if (PHOTOS[ph].credit) p.imgCredit = PHOTOS[ph].credit; }
       else if (x && x.img) { p.img = `catalogue/${x.img}`; if (x.credit) p.imgCredit = x.credit; }
-      if (p.img) { p.imgT = MEME_VERSION[id] ? 'exacte' : 'modele'; if (!MEME_VERSION[id]) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
+      // modele_identique : version unique dont le nom est celui du modèle standard (même apparence)
+      if (p.img) { const exacte = MEME_VERSION[id] || PV_IDENT.has(id); p.imgT = exacte ? 'exacte' : 'modele'; if (!exacte) p.imgNote = kind === 'unique' ? 'Modèle standard : pas cette livrée spéciale' : 'Photo du modèle standard'; }
     }
     if (kind !== 'guide') p.precision = 'exacte'; // repère posé au point précis par la source (pas une zone)
     p.nt = note; p.ntc = classe; if (fi) p.fi = fi; p.dv = VERIF_DATE;
@@ -3997,7 +4190,15 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   const db = DOUBLONS.doublons[p.id]; if (db) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
-  const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id]; const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
+  const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
+  // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
+  if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
+  // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
+  // elle montre le bon modèle et la bonne version ; sinon le pictogramme reste
+  if (p.img && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', p.img)) && (p.cat === 'armes' ? p.img.startsWith('photos/armes/') : p.cat === 'vehicules' && !p.img3d && (p.imgT === 'exacte' || p.imgNote === 'Photo du modèle standard' || !p.imgNote))) p.th = 'carte-mini/' + p.img;
+  // fenêtre du repère : version 960 px de la photo du catalogue proposée au navigateur (srcset), l'originale reste pour les grands écrans
+  if (p.img && p.img.startsWith('catalogue/') && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', p.img.slice(10)))) { const a = dimImg(p.img), b = dimImg('catalogue-mini/' + p.img.slice(10)); if (a && b && b[0] < a[0]) p.imgS = `catalogue-mini/${p.img.slice(10)} ${b[0]}w, ${p.img} ${a[0]}w`; }
+  const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
 if (GV_JSON) write('data/garage-vehicules.json', GV_JSON);
@@ -4024,8 +4225,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   const full = path.join(ROOT, 'src', f);
   if (!fs.statSync(full).isFile()) continue;
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
+  if (IMG_RETIREES.size && /\.(?:webp|jpe?g|png|avif)$/i.test(f) && IMG_RETIREES.has(cleImg(f))) { const d = path.join(OUT, f); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(IMG_NEUTRE, d); continue; }
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
-  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
+  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
@@ -4036,7 +4238,9 @@ fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.
 const compteJs = path.join(OUT, 'assets', 'compte.js');
 fs.writeFileSync(compteJs, `window.LG_SB=${JSON.stringify(site.comptes || {})};\n` + fs.readFileSync(compteJs, 'utf8'));
 
-const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff2d87"/><stop offset="1" stop-color="#8a3ffc"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#140a22"/><circle cx="32" cy="30" r="18" fill="url(#g)"/><path d="M14 36h36M16 41h32M20 46h24" stroke="#140a22" stroke-width="3"/></svg>`;
+// favicon : logo GF (image fournie, réduite à 96 px) dans une enveloppe SVG ; favicon.ico (16, 32, 48 px) à la racine pour Google et les anciens navigateurs
+const favicon = `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><image width="96" height="96" href="data:image/png;base64,${fs.readFileSync(path.join(ROOT, 'src', 'img', 'favicon-96.png')).toString('base64')}"/></svg>`;
+write('favicon.ico', fs.readFileSync(path.join(ROOT, 'src', 'img', 'favicon.ico')));
 write('favicon.svg', favicon);
 const BASEP = new URL(site.url).pathname.replace(/\/$/, '') + '/';
 write('manifest.webmanifest', JSON.stringify({
@@ -4062,7 +4266,7 @@ write('sw.js', `/* GTA 6 Facile, service worker (version ${SW_VERSION}) */
 'use strict';
 const V = '${SW_VERSION}', BASE = '${BASEP}';
 const PAGES = 'lg-pages-' + V, FICHIERS = 'lg-fichiers-' + V, IMAGES = 'lg-images-' + V;
-const ESSENTIELS = [BASE, BASE + 'hors-ligne.html', BASE + 'assets/app.css', BASE + 'assets/app.js', BASE + 'favicon.svg', BASE + 'assets/icon-192.png'];
+const ESSENTIELS = [BASE, BASE + 'hors-ligne.html', BASE + 'assets/app.css', BASE + 'assets/app.js', BASE + 'favicon.svg', BASE + 'assets/icon-192.png', BASE + 'assets/logo-gf.webp'];
 const JAMAIS = /\\/(admin|compte)\\/|publication\\.json|admin-donnees\\.json|sw\\.js$/;
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(PAGES).then((c) => c.addAll(ESSENTIELS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
@@ -4121,7 +4325,7 @@ for (const { p, html } of indexable) {
   LM2[p] = { h, d: old && old.h === h ? old.d : old ? (process.env.CI ? site.majLe : today) : (actu || verifie || site.majLe) };
 }
 if (!process.env.CI) fs.writeFileSync(LM_F, JSON.stringify(LM2, null, 0).replace(/},"/g, '},\n"') + '\n');
-const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
+const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f && !IMG_RETIREES.has(cleImg(f)) ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map(({ p }) => `<url><loc>${site.url}/${p}</loc><lastmod>${LM2[p].d}</lastmod>${imgDe(p)}</url>`).join('\n')}\n</urlset>\n`);
 write('.nojekyll', '');
 write('llms.txt', `# ${M}

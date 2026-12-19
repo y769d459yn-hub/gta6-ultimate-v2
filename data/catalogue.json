@@ -995,7 +995,7 @@
       "rapports": "5",
       "aussi": "GTA V",
       "obtenir": null,
-      "resume": "Interstate Benson '97 — un utilitaire recensé dans le catalogue GTA 6. Consultez les indications disponibles sur la fiche ; les conditions d’apparition et de récupération restent à confirmer en jeu. Inspiration réelle : International 4700 Delivery Truck Chassis. 2 places, quatre roues motrices, 5 rapports, 7 000 kg. Déjà présent dans GTA V.",
+      "resume": "Interstate Benson '97 — un utilitaire recensé dans le catalogue GTA 6. Consultez les indications disponibles sur la fiche ; les conditions d’apparition et de récupération restent à confirmer en jeu. Inspiration réelle : International 4700 Delivery Truck Chassis. 2 places, propulsion, 6 rapports, 6 250 kg. Déjà présent dans GTA V.",
       "sources": [
         {
           "nom": "GTABase",
@@ -1576,11 +1576,9 @@
       ],
       "img": "albany-buccaneer-65.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/buccaneer",
-      "nettete": 957,
       "taille": [
-        960,
-        540
+        832,
+        468
       ]
     },
     {
@@ -2010,12 +2008,10 @@
         }
       ],
       "img": "nagasaki-carbon-rs.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:UnnamedCarbonRSStockMotorcycle-GTAVI-AnExtendedLook.png",
-      "nettete": 616,
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        960,
-        540
+        832,
+        468
       ]
     },
     {
@@ -2179,13 +2175,11 @@
         }
       ],
       "img": "clarion.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:Clarion-GTAVI-FrontQuarter.png",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "source": "https://gta.wiki/images/Clarion-GTAVI-FrontQuarter.png?22612"
+        832,
+        468
+      ]
     },
     {
       "slug": "western-cliffhanger",
@@ -2688,11 +2682,9 @@
       ],
       "img": "albany-devanity-59.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/vehicles/gta-6/cadillac-eldorado-1959",
-      "nettete": 225,
       "taille": [
-        640,
-        305
+        832,
+        468
       ]
     },
     {
@@ -2787,8 +2779,6 @@
       ],
       "img": "vapid-dominator-65.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/dominator-67",
-      "nettete": 74,
       "taille": [
         832,
         468
@@ -3136,16 +3126,7 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/endurex-race-bike"
         }
-      ],
-      "img": "endurex-race-bike.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:Aerobike-GTAVI-FrontQuarter.png",
-      "source": "https://gta.wiki/images/Aerobike-GTAVI-FrontQuarter.png",
-      "taille": [
-        1920,
-        1080
-      ],
-      "hd": "endurex-race-bike.webp"
+      ]
     },
     {
       "slug": "principe-esskey",
@@ -4060,11 +4041,9 @@
       ],
       "img": "declasse-impaler-80.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/impaler-lx",
-      "nettete": 888,
       "taille": [
-        1403,
-        811
+        832,
+        468
       ]
     },
     {
@@ -4471,14 +4450,11 @@
         }
       ],
       "img": "canis-kamacho.webp",
-      "credit": "Rockstar Games (site officiel), via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-OneEyedWillie01.jpg",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "hd": "canis-kamacho.webp",
-      "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-OneEyedWillie01.jpg"
+        832,
+        468
+      ]
     },
     {
       "slug": "kellison-j4",
@@ -4505,16 +4481,7 @@
           "nom": "gta6guide.fr",
           "url": "https://gta6guide.fr/gta-6/vehicules/kellison-j4"
         }
-      ],
-      "img": "kellison-j4.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "taille": [
-        1920,
-        1080
-      ],
-      "creditUrl": "https://gta.wiki/w/File:KitCar-GTAVI-FrontQuarter.png",
-      "source": "https://gta.wiki/images/KitCar-GTAVI-FrontQuarter.png?d44d6",
-      "hd": "kellison-j4.webp"
+      ]
     },
     {
       "slug": "lure-predator-l35p",
@@ -4993,14 +4960,11 @@
         }
       ],
       "img": "albany-manana-77.webp",
-      "credit": "Rockstar Games (site officiel), via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-RideoutCustoms01.jpg",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "hd": "albany-manana-77.webp",
-      "source": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-RideoutCustoms01.jpg"
+        832,
+        468
+      ]
     },
     {
       "slug": "maibatsu-manchez",
@@ -5612,11 +5576,9 @@
       ],
       "img": "western-nightblade.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/gta-6/vehicles/nightblade",
-      "nettete": 110,
       "taille": [
         832,
-        470
+        468
       ]
     },
     {
@@ -5787,8 +5749,6 @@
       ],
       "img": "mer-can-outlaw.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/gta-6/vehicules/outlaw",
-      "nettete": 797,
       "taille": [
         832,
         468
@@ -7368,11 +7328,9 @@
       ],
       "img": "seashark-sedna.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/sea-doo-rxt-x-300",
-      "nettete": 11,
       "taille": [
-        271,
-        123
+        832,
+        468
       ]
     },
     {
@@ -7902,8 +7860,6 @@
       ],
       "img": "classique-stallion-68.webp",
       "credit": "Rockstar Games, via GTABase",
-      "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/stallion",
-      "nettete": 503,
       "taille": [
         832,
         468
@@ -8984,13 +8940,11 @@
         }
       ],
       "img": "dinka-verus.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:Verus-GTAVI-PhilJrsVerus.png",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "source": "https://gta.wiki/images/Verus-GTAVI-PhilJrsVerus.png"
+        832,
+        468
+      ]
     },
     {
       "slug": "declasse-vigero-zx-convertible",
@@ -10157,16 +10111,12 @@
           "url": "https://gta6intel.com/vehicles/lapwing-mallard"
         }
       ],
-      "visuel": "version de GTA V",
       "img": "lapwing-mallard.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:Mallard-GTAVee-FrontView.jpg",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "source": "https://gta.wiki/images/Mallard-GTAVee-FrontView.jpg?793f3",
-      "hd": "lapwing-mallard.webp"
+        832,
+        468
+      ]
     },
     {
       "slug": "imponte-phoenix-77",
@@ -10672,7 +10622,7 @@
       "rapports": null,
       "aussi": null,
       "obtenir": null,
-      "resume": "Le Jobuilt MB2-10 est un camion porteur inspiré du Freightliner Business Class M2. Il existe en plusieurs carrosseries : nacelle élévatrice, plateau, benne à ordures ou dépanneuse. Nouveau modèle de GTA 6.",
+      "resume": "Le Jobuilt MB2-10 est un camion porteur inspiré du Freightliner Business Class M2. Il existe en plusieurs carrosseries : nacelle élévatrice, fourgon, plateau, benne à ordures, toupie à béton et citerne. Nouveau modèle de GTA 6.",
       "sources": [
         {
           "nom": "GTA Wiki",
@@ -10933,6 +10883,12 @@
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Hemming"
         }
+      ],
+      "img": "rugger-hemming.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "taille": [
+        832,
+        468
       ]
     },
     {
@@ -10960,6 +10916,12 @@
           "nom": "GTABase",
           "url": "https://www.gtabase.com/gta-6/vehicles/best-boats/"
         }
+      ],
+      "img": "rugger-fortune.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "taille": [
+        832,
+        468
       ]
     },
     {
@@ -10989,13 +10951,11 @@
         }
       ],
       "img": "blade-500.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:500-GTAVI-OfficialScreenshot-LeonidaKeys05.png",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        722,
-        407
-      ],
-      "source": "https://gta.wiki/images/500-GTAVI-OfficialScreenshot-LeonidaKeys05.png"
+        832,
+        468
+      ]
     },
     {
       "slug": "declasse-bobcat-500-55",
@@ -11018,6 +10978,12 @@
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Bobcat_500"
         }
+      ],
+      "img": "declasse-bobcat-500-55.webp",
+      "credit": "Rockstar Games, via GTABase",
+      "taille": [
+        832,
+        468
       ]
     },
     {
@@ -11073,15 +11039,12 @@
           "url": "https://gta.wiki/w/Taco_Van"
         }
       ],
-      "visuel": "version de GTA V",
       "img": "brute-taco-van.webp",
-      "credit": "Rockstar Games, via GTA Wiki",
-      "creditUrl": "https://gta.wiki/w/File:TacoVan-GTAV-front.png",
+      "credit": "Rockstar Games, via GTABase",
       "taille": [
-        1920,
-        1080
-      ],
-      "source": "https://gta.wiki/images/TacoVan-GTAV-front.png?76ff7"
+        832,
+        468
+      ]
     },
     {
       "slug": "cargobob",

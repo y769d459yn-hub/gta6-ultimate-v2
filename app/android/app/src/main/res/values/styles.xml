@@ -18,5 +18,7 @@
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
+        <!-- Android 12 et plus : écran de démarrage du système (icône GF de l'appli sur le fond de l'appli) -->
+        <item name="windowSplashScreenBackground">@color/fond_demarrage</item>
     </style>
 </resources>

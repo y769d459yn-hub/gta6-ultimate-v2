@@ -331,14 +331,30 @@
   try { Object.defineProperty(window, 'supabase', { configurable: true, get: () => libSb, set: (v) => { libSb = envelopper(v); } }); } catch (e) {}
   // « Se connecter avec Apple » (iPhone) : fenêtre native d'Apple, puis session Supabase à partir du jeton Apple
   const FONCTION_APPLE = 'https://shpzxvdubrqkastpvcgz.supabase.co/functions/v1/apple'; // révocation à la suppression du compte
+  const CLE_PUBLIQUE_APPLE = 'sb_publishable_F8BtniSVSlVktxL32CzckQ_Lz4j7GcW'; // clé publique du projet (déjà présente dans le site), attendue par la passerelle Supabase
   const aleatoire = () => hex(crypto.getRandomValues(new Uint8Array(32)));
+  // réponse de la fonction Apple ; ok vaut true seulement si la fonction le confirme explicitement
   async function appelApple(c, action, extra) {
     try {
       const { data } = await c.auth.getSession(); const s = data && data.session;
-      if (!s) return false;
-      const r = await fetch(FONCTION_APPLE, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + s.access_token }, body: JSON.stringify(Object.assign({ action }, extra)) });
-      return r.ok;
-    } catch (e) { return false; }
+      if (!s) return { ok: false, etape: 'session', erreur: 'non connecté' };
+      const r = await fetch(FONCTION_APPLE, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + s.access_token, apikey: CLE_PUBLIQUE_APPLE }, body: JSON.stringify(Object.assign({ action }, extra)) });
+      const corps = await r.json().catch(() => ({}));
+      return Object.assign({}, corps, { ok: r.ok && corps.ok === true, statut: r.status });
+    } catch (e) { return { ok: false, etape: 'reseau', erreur: String((e && e.message) || e).slice(0, 80) }; }
+  }
+  // révocation : avec le jeton enregistré à la connexion ; s'il manque, nouvelle autorisation Apple (fenêtre d'Apple)
+  async function revoquerApple(c) {
+    let r = await appelApple(c, 'revoquer');
+    if (!r.ok && r.motif === 'aucun_jeton') {
+      let code = '';
+      try { const a = await P.AppleConnexion.connecter({ nonce: await shaTexte(aleatoire()) }); code = (a && a.code) || ''; }
+      catch (e) { return { ok: false, etape: 'autorisation', erreur: /annul/i.test((e && e.message) || '') ? 'autorisation Apple annulée' : 'autorisation Apple impossible', definitif: true }; }
+      if (!code) return { ok: false, etape: 'autorisation', erreur: 'aucun code Apple reçu', definitif: true };
+      r = await appelApple(c, 'revoquer', { code });
+      if (!r.ok) r.definitif = true; // le code Apple ne sert qu'une fois : pas de nouvel essai automatique
+    }
+    return Object.assign(r, { ok: r.ok && r.revoque === true });
   }
   async function connexionApple(c, bouton) {
     const nonce = aleatoire();
@@ -350,7 +366,7 @@
     // Apple ne donne le nom qu'à la première connexion : on le garde dans le profil
     const nom = [rep.prenom, rep.nom].filter(Boolean).join(' ');
     if (nom) c.auth.updateUser({ data: { full_name: nom } }).catch(() => {});
-    if (rep.code) appelApple(c, 'enregistrer', { code: rep.code });
+    if (rep.code) appelApple(c, 'enregistrer', { code: rep.code }).then((r) => { if (!r.ok) console.warn('GTA6Facile : jeton Apple non enregistré', r.statut || '', r.etape || '', r.erreur || ''); });
     if (bouton) bouton.disabled = false;
   }
   function ajouterApple(c) {
@@ -367,12 +383,25 @@
     };
     if (!poser()) { const mo = new MutationObserver(() => { if (poser()) mo.disconnect(); }); mo.observe(document.documentElement, { childList: true, subtree: true }); }
   }
-  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple), sans bloquer la suppression
+  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple).
+  // Si la révocation échoue, le compte (et donc le jeton Apple, nécessaire pour réessayer) est conservé :
+  // un second essai est fait, puis la suppression n'a lieu qu'avec l'accord explicite de l'utilisateur.
+  const ATTENTE_APPLE = 2000;
+  const MSG_APPLE = 'L’accès « Se connecter avec Apple » n’a pas pu être retiré (réseau ou service Apple indisponible).\n\n'
+    + 'OK : supprimer quand même le compte. Il faudra alors retirer l’accès toi-même : Réglages de l’iPhone > [ton nom] > Connexion et sécurité > Se connecter avec Apple > GTA 6 Facile.\n\n'
+    + 'Annuler : garder le compte pour réessayer plus tard.';
   function proteger(c) {
     const rpc = c.rpc.bind(c);
     c.rpc = async (nom, ...args) => {
       if (nom === 'supprimer_mon_compte') {
-        try { const { data } = await c.auth.getUser(); const ids = (data && data.user && data.user.identities) || []; if (ids.some((i) => i.provider === 'apple')) await appelApple(c, 'revoquer'); } catch (e) {}
+        let apple = false;
+        try { const { data } = await c.auth.getUser(); apple = ((data && data.user && data.user.identities) || []).some((i) => i.provider === 'apple'); } catch (e) {}
+        if (apple) {
+          let r = await revoquerApple(c);
+          if (!r.ok && !r.definitif) { await new Promise((t) => setTimeout(t, ATTENTE_APPLE)); r = await revoquerApple(c); }
+          if (!r.ok) console.warn('GTA6Facile : révocation Apple impossible', r.statut || '', r.etape || '', r.erreur || '', r.detail || '');
+          if (!r.ok && !confirm(MSG_APPLE + '\n\n(Détail : ' + [r.etape, r.statut, r.erreur, r.detail].filter(Boolean).join(' · ').slice(0, 160) + ')')) return { data: null, error: { message: 'Compte conservé : l’accès Apple n’a pas pu être retiré. Réessaie dans un instant.' } };
+        }
       }
       return rpc(nom, ...args);
     };

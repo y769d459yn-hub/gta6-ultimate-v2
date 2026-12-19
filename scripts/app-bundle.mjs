@@ -118,6 +118,8 @@ const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
   fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
 // version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
 // commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
+// mesure du site neutralisée dans l'appli : aucune requête vers le compteur du site, même après une mise à jour distante
+fs.writeFileSync(path.join(OUT, 'assets', 'mesure.js'), lire('mesure-appli.js'));
 fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js'), lire('ui', 'appli.js')].join('\n'));
 // nouvelle interface de l'appli (app/ui, refonte) : l'accueil du site devient guide.html (rien n'est perdu),
 // index.html devient l'interface de l'appli ; ses données viennent des mêmes sources que le site (scripts/app-donnees.mjs)
@@ -144,18 +146,23 @@ fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.string
 const REDUITES = {};
 if (process.argv.includes('--images-1280')) {
   const avant = n.octets;
-  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6 }).toString()));
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
+  // miniatures des listes (catalogue-mini, 960 px sur le site) : 720 px suffisent aux cartes de l'appli (2 colonnes sur téléphone,
+  // 3 sur iPad) ; la photo plein écran de la fiche reste en 1280 px
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '720', 'catalogue-mini'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
   const gain = Object.keys(REDUITES).reduce((s, rel) => s + fs.statSync(path.join(SRC, rel)).size - REDUITES[rel].taille, 0);
   n.octets = avant - gain;
-  console.log(`images réduites à 1280 px : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
+  console.log(`images réduites (1280 px, miniatures 720 px) : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
 // photos GTABase de l'appli (app/photos-gtabase : véhicules v/, armes a/) : embarquées, disponibles hors connexion
 {
   const src = path.join(ROOT, 'app', 'photos-gtabase');
   if (fs.existsSync(src)) {
-    fs.cpSync(src, path.join(OUT, 'assets', 'pg'), { recursive: true });
-    let o = 0, k = 0; for (const t of ['v', 'a']) for (const x of fs.readdirSync(path.join(src, t))) { o += fs.statSync(path.join(src, t, x)).size; k++; }
+    // armes : quand la rubrique Armes du site fournit ses photos (data/photos-armes.json, photos/armes/ déjà embarqué), pas de copie en double
+    // véhicules : idem quand le site a retenu les meilleures photos GTABase (data/photos-gtabase-vehicules.json)
+    const types = [['v', 'photos-gtabase-vehicules.json'], ['a', 'photos-armes.json']].filter(([, f]) => !fs.existsSync(path.join(ROOT, 'data', f))).map(([t]) => t);
+    let o = 0, k = 0; for (const t of types) { fs.cpSync(path.join(src, t), path.join(OUT, 'assets', 'pg', t), { recursive: true }); for (const x of fs.readdirSync(path.join(src, t))) { o += fs.statSync(path.join(src, t, x)).size; k++; } }
     n.octets += o; console.log(`photos GTABase : ${k}, ${(o / 1048576).toFixed(1)} Mo`);
   }
 }

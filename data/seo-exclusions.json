@@ -14,6 +14,8 @@
   "lieux/act-peche/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Activités nautiques ».",
   "lieux/act-chasse/": "Repère d'activité d'une phrase, une seule source ; le sujet est traité par l'astuce « Chasse ».",
   "lieux/crimson-palms/": "Une phrase, une seule source (Games.gg), position inconnue ; aucune page GTA Wiki ni média officiel trouvé.",
-  "vehicules/rb-s/": "Aucun emplacement, aucune condition d'obtention, aucune apparition officielle ni page GTA Wiki trouvée."
+  "vehicules/rb-s/": "Aucun emplacement, aucune condition d'obtention, aucune apparition officielle ni page GTA Wiki trouvée.",
+  "armes/glr40/": "Nouvelle fiche arme (16/12) : moins de 100 mots, seule donnée fiable = un repère d'arme unique (Deever Tech GLR40). Accessible depuis la liste et la carte ; retour dans l'index dès qu'une source fiable apporte prix, statistiques ou description.",
+  "armes/wheee-disc/": "Nouvelle fiche arme (16/12) : moins de 100 mots, seule donnée fiable = un repère au sol. Accessible depuis la liste et la carte ; retour dans l'index dès qu'une source fiable apporte d'autres informations."
  }
 }

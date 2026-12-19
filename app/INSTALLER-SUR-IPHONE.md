@@ -38,6 +38,8 @@ Safari → https://github.com/y769d459yn-hub/gta6-ultimate-v2/settings/secrets/a
 | `ASC_KEY_P8` | tout le texte copié (de `-----BEGIN PRIVATE KEY-----` à `-----END PRIVATE KEY-----`) |
 | `APPLE_TEAM_ID` | Team ID |
 
+**Certificat de distribution (signature App Store, sans appareil enregistré)** : créé une seule fois par la première compilation TestFlight, puis réutilisé. Pour cette première fois seulement, ajoute le secret `GH_SECRETS_TOKEN` : github.com → photo de profil → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token ; Repository access : *Only select repositories* → `gta6-ultimate-v2` ; Permissions → Repository → **Secrets : Read and write** (rien d'autre) ; expiration 7 jours. Copie le jeton dans le secret `GH_SECRETS_TOKEN`. La compilation enregistre alors elle-même `DIST_CERT_P12_B64` et `DIST_CERT_PASSWORD` (clé privée générée sur la machine de compilation, jamais affichée). Ensuite, supprime `GH_SECRETS_TOKEN` et le jeton.
+
 Puis supprime le fichier `.txt` de ton iPhone. Les secrets ne sont jamais visibles dans le dépôt public.
 
 ### 5. Recevoir l'appli

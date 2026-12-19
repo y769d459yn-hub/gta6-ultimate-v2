@@ -12,6 +12,9 @@ xcrun simctl launch "$DEV" fr.gta6facile.app
 sleep 20
 xcrun simctl io "$DEV" screenshot "$OUT/01-lancement.png"
 xcrun simctl spawn "$DEV" log show --last 2m --predicate 'process == "App"' --style compact > "$OUT/journal.txt" 2>/dev/null || true
+# modules natifs (mises à jour du contenu, connexion Apple) : le contrôleur de l'appli doit les avoir enregistrés
+if grep -q 'modules natifs enregistrés (Contenu, AppleConnexion)' "$OUT/journal.txt"; then echo "✓ modules natifs Contenu et AppleConnexion enregistrés"; else echo "::error::modules natifs non enregistrés (SceneDelegate)"; exit 1; fi
+if grep -q 'modules natifs enregistrés (Contenu, AppleConnexion) ; dialogues en français' "$OUT/journal.txt"; then echo "✓ fenêtres alert/confirm en français (Annuler / OK)"; else echo "::error::fenêtres alert/confirm non traduites"; exit 1; fi
 python3 - "$OUT/01-lancement.png" <<'P'
 import sys, zlib, struct
 d = open(sys.argv[1], 'rb').read()

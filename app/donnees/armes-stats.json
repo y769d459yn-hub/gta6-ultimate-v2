@@ -4,7 +4,7 @@
   "nom": "NiaDB",
   "url": "https://meowdb.com/gta6/weapons",
   "date": "2026-12-16",
-  "credit": "Statistiques : NiaDB"
+  "credit": "Données : NiaDB"
  },
  "champs": [
   "degats",
@@ -432,7 +432,8 @@
    ],
    "src": "gtabase",
    "page": "https://www.gtabase.com/gta-6/weapons/m306-tmr",
-   "titre": "Hillinger M306 TMR"
+   "titre": "Hillinger M306 TMR",
+   "douteux": true
   },
   "m306-tmr": {
    "st": [

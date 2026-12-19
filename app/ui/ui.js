@@ -69,7 +69,10 @@
   }
 
   // ---------- cartes véhicule ----------
-  const stat = (l, v) => `<div class="sr"><span>${l}</span><div class="bar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%"></i></div><b>${Number(v).toFixed(1)}</b></div>`;
+  // même présentation que la carte « Performances » du site : 10 segments remplis au dixième près, note avec virgule
+  // carte Performances des armes (même présentation que le site) : chargeur, 4 barres sur 10, note globale
+  const perfA = (x, mini) => (x.st || x.cp ? `<div class="card stats pfa${mini ? ' mini' : ''}"><h3><span>Performances</span><span class="sub">menu des armes${x.st ? ', sur 10' : ''}</span></h3>${x.cp ? `<div class="cap"><span>Capacité du chargeur</span><b>${x.cp}</b></div>` : ''}${x.st ? ['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, x.st[i])).join('') : ''}${x.st && typeof x.g === 'number' ? `<div class="glob">${stat('Note globale', x.g)}</div>` : ''}</div>` : '');
+  const stat = (l, v) => { const x = Math.max(0, Math.min(10, Number(v))), f = x.toFixed(1).replace('.', ','); return `<div class="sr"><span>${l}</span><b>${f}<small>/10</small></b><div class="seg" role="img" aria-label="${l} : ${f} sur 10">${Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, x - i)).toFixed(2)}"></i>`).join('')}</div></div>`; };
   const carteVeh = (v, courant) => `<a class="card vc" href="#/v/${v.s}"${courant ? ' aria-current="true"' : ''}>
     <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : ic('car')}<span class="bdg cl">${esc(v.c)}</span>${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
     <div class="bd"><div class="mk">${esc(v.f || '')}</div><div class="nm">${esc(v.m || v.n)}</div>
@@ -128,7 +131,7 @@
         .map(([n, l, c, u]) => `<a href="${u}" style="--k:${c}"><span>${ic(n)}</span>${l}</a>`).join('')}</div>
       ${garage.length ? `<div class="sec">Mon garage · ${gar}<a href="#/garage">Tout voir</a></div><div class="strip">${garage.map((v) => carteVeh(v)).join('')}</div>` : ''}
       <div class="sec">Les plus rapides<a href="#/vehicules" data-tri-vitesse>Tout voir</a></div><div class="strip">${rapides.map((v) => carteVeh(v)).join('')}</div>
-      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
+      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : f.type === 'arme' && A(f.id) ? '#/a/' + esc(f.id) : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : f.type === 'arme' ? fam((A(f.id) || {}).fam)[0] : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
       <div class="sec">Tout le guide</div><a class="card res" style="margin:0 var(--g)" href="guide.html"><span class="pi" style="--k:#9b5cff">${ic('news')}</span><span><b>Actualités, dossiers et guides</b><small>L'ensemble des rubriques du guide</small></span>${ic('chev')}</a>`;
     },
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
@@ -176,7 +179,7 @@
     const F = [v.px && ['Prix d’immat.', fr(v.px) + ' $'], v.pl && ['Places', v.pl], v.po && ['Poids', v.po], v.ra && ['Rapports', v.ra], v.tr && ['Transmission', v.tr]].filter(Boolean);
     const carteU = v.focus ? `carte/index.html?focus=${encodeURIComponent(v.focus)}` : null;
     const sv = D.sourceVeh, credit = (v.sts || v.pxs) && sv ? `<div class="src">${v.sts ? esc(sv.credit) : 'Prix : NiaDB'} · <a href="${esc(sv.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : '';
-    const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Maniabilité', 'Tout-terrain'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
+    const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
     return `<div class="fh${v.pg ? ' pg' : ''}"><div class="ph">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async">` : ''}</div>
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>
@@ -224,9 +227,13 @@
   const aObt = (id) => trouves().has('possede:arme:' + id);
   const basculerArme = (id) => { const t = trouves(), k = 'possede:arme:' + id; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); return t.has(k); };
   const A = (id) => D.armes.find((w) => w.id === id);
+  // photo : 1 = ancienne photo de l'appli (assets/pg/a), sinon chemin de la photo partagée avec le site (photos/armes/…)
+  const imgA = (w) => (w.ph === 1 ? `assets/pg/a/${encodeURIComponent(w.id)}.webp` : esc(w.ph));
+  const creditA = (w) => (w.ph === 1 ? D.creditPG : D.armesInfo.creditPhotos || D.creditPG);
+  const TV = { boutique: 'Boutique', monde: 'Dans le monde', operation: 'Opération', histoire: 'Histoire', annexe: 'Mission annexe', evenement: 'Événement', edition: 'Édition Ultimate', defi: 'Défi' };
   const carteU = (c) => `carte/index.html?focus=${encodeURIComponent(c)}`;
   const carteArme = (w, courant) => { const [n, c] = fam(w.fam); return `<a class="card vc ac" href="#/a/${encodeURIComponent(w.id)}"${courant ? ' aria-current="true"' : ''} style="--k:${c}">
-    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
+    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
     <div class="bd"><div class="nm">${esc(w.n)}</div><div class="mt">${w.st ? `${ic('bolt')}<div class="bar"><i style="width:${w.st[0] * 10}%"></i></div>${w.st[0].toFixed(1)}` : w.un ? `${ic('star')}${w.un.length} unique${w.un.length > 1 ? 's' : ''}` : ''}${w.px ? `<span class="px">${fr(w.px)} $</span>` : ''}</div></div></a>`; };
   const AG = { q: '', fam: '', tri: 'defaut', f: new Set() };
   try { const x = JSON.parse(sessionStorage.getItem('ui:armes') || '{}'); Object.assign(AG, x); AG.f = new Set(x.f || []); } catch (e) { /* */ }
@@ -262,19 +269,19 @@
   }
   function ficheArme(w) {
     const [n, c] = fam(w.fam), src = D.armesInfo.stats;
-    const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length]].filter(Boolean);
+    const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length], w.ch && ['Chargeur', w.ch + ' coups'], w.fb && ['Fabricant', w.fb]].filter(Boolean);
     const lien = (x) => x.c ? `<a class="pinl" href="${carteU(x.c)}" aria-label="Voir sur la carte">${ic('pin')}</a>` : '';
-    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="assets/pg/a/${encodeURIComponent(w.id)}.webp" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
-      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a></div></div>
-      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && D.creditPG ? `<div class="veh-credit">${esc(D.creditPG)}</div>` : ''}</div>
+    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
+      <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a>${favBtn({ id: w.id, type: 'arme', t: w.n, u: w.fi ? `armes/${w.id}/` : 'armes/', i: n, c })}</div></div>
+      <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && creditA(w) ? `<div class="veh-credit">${esc(creditA(w))}</div>` : ''}${w.d ? `<p class="sub" style="margin-top:6px">${esc(w.d)}</p>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
-      ${w.st ? `<div class="duo"><div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, w.st[i])).join('')}${src && !w.sg ? `<div class="src">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div></div>` : ''}
+      ${w.st || w.cp ? `<div class="duo">${perfA(w)}${w.st && src && !w.sg ? `<div class="src" style="margin:4px var(--g) 0">${esc(src.credit)} · <a href="${esc(src.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : ''}</div>` : ''}
       <div class="acts"><button class="btn${aObt(w.id) ? ' p' : ''}" data-obt aria-pressed="${aObt(w.id)}">${ic('check')}<span>${aObt(w.id) ? 'Obtenue' : 'Je l’ai'}</span></button>${w.ach && w.ach[0].c ? `<a class="btn" href="${carteU(w.ach[0].c)}">${ic('pin')}Boutique la plus proche</a>` : ''}</div>
       ${w.ach ? `<div class="sec">Où l’acheter</div><div class="lst">${w.ach.map((x) => `<div class="card li"><span class="pi" style="--k:#ffb547">${ic('money')}</span><span><b>${esc(x.b)}</b>${Number.isFinite(x.p) ? `<small>${fr(x.p)} $</small>` : ''}</span>${lien(x)}</div>`).join('')}</div>` : ''}
-      ${w.un ? `<div class="sec">Versions uniques · ${w.un.length}</div><div class="lst">${w.un.map((x) => `<div class="card li"><span class="pi" style="--k:${c}">${ic('star')}</span><span><b>${esc(x.n)}</b></span>${lien(x)}</div>`).join('')}</div>` : ''}
+      ${w.un ? `<div class="sec">Versions uniques · ${w.un.length}</div><div class="lst">${w.un.map((x) => `<div class="card li">${x.ph ? `<img class="pi" src="${esc(x.ph)}" alt="" loading="lazy" decoding="async" style="object-fit:contain;background:#1b1530">` : `<span class="pi" style="--k:${c}">${ic('star')}</span>`}<span><b>${esc(x.n)}</b>${x.t || x.b ? `<small style="display:block">${esc([TV[x.t], x.b].filter(Boolean).join(' · '))}</small>` : ''}${x.o ? (['histoire', 'annexe'].includes(x.t) ? `<details class="ob"><summary>Comment l’obtenir (spoiler)</summary><span class="ob">${esc(x.o)}</span></details>` : `<span class="ob">${esc(x.o)}</span>`) : ''}</span>${lien(x)}</div>${perfA(x, 1)}`).join('')}</div>` : ''}
       ${w.cond ? `<details class="card acc" open><summary>Condition</summary><div class="acc-c">${esc(w.cond)}</div></details>` : ''}
       ${!w.ach && !w.un ? '<p class="vide-msg" style="padding:16px var(--g)">Emplacement et prix pas encore relevés.</p>' : ''}
-      <a class="lien-fiche" href="armes/index.html">Guide complet des armes ›</a>`;
+      <a class="lien-fiche" href="${w.fi ? `armes/${encodeURIComponent(w.id)}/index.html` : 'armes/index.html'}">${w.fi ? 'Ouvrir la fiche complète' : 'Guide complet des armes'} ›</a>`;
   }
 
   // ---------- missions : liste compacte par chapitre, progression, mode sans spoiler (préférence du site : lg:prefs.spoil) ----------
@@ -467,6 +474,7 @@
     const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length, gar = [...t].filter((x) => x.startsWith('possede:veh:')).length, lu = D.astuces.filter((a) => lues().has(a.s)).length;
     let co = false; try { co = !!localStorage.getItem('lg:sb-uid'); } catch (e) { /* */ }
     const sp = sansSpoil(), favs = lire('favs', []).length;
+    let st = false; try { st = localStorage.getItem('lg:stats-appli') === '1'; } catch (e) { /* */ }
     const P = [['flag', 'Histoire', fH, H.length, '#ff2d87', '#/missions'], ['box', 'Collections', obj, tot, '#9b5cff', '#/collections'], ['gun', 'Armes', arm, conf.length, '#ff5a3c', '#/armes'], ['bulb', 'Astuces', lu, D.astuces.length, '#19e3e3', '#/astuces']];
     const lien = (n, l, s, u, k = '#9b5cff', ext) => `<a class="card li" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ''} style="--k:${k}"><span class="pi">${ic(n)}</span><span><b>${l}</b>${s ? `<small class="mu">${s}</small>` : ''}</span>${ic('chev')}</a>`;
     return `${tete('Profil', 'Ta progression, sur tous tes appareils')}
@@ -475,7 +483,7 @@
       <div class="pgrid">${P.map(([n, l, a, b, k, u]) => `<a class="card pg" href="${u}" style="--k:${k}"><span class="pi">${ic(n)}</span><b>${pct(a, b)} %</b><small>${l} · ${fr(a)}/${fr(b)}</small>${barreP(a, b, k)}</a>`).join('')}</div>
       <div class="lst" style="margin-top:8px">${lien('gar', 'Mon garage', `${gar} véhicule${gar > 1 ? 's' : ''}`, '#/garage', '#ffb547')}${lien('heart', 'Mes favoris', `${favs} favori${favs > 1 ? 's' : ''}`, 'favoris/index.html', '#ff2d87')}</div>
       <div class="sec">Préférences</div>
-      <div class="lst"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button></div>
+      <div class="lst"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button><button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic('star')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? 'Activées : une ouverture par jour au plus, sans identifiant' : 'Désactivées (par défaut) : rien n’est envoyé'}</small></span><span class="sw${st ? ' on' : ''}"><i></i></span></button></div>
       <div class="sec">Compte et informations</div>
       <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
         ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}
@@ -523,6 +531,7 @@
     if (ecran === 'armes' || (ecran === 'a' && large())) brancherArmes(ecran === 'a' ? $('.md') : $('[data-arm]'), arg);
     if (ecran === 'a' && A(arg)) {
       const w = A(arg); document.title = w.n + ' · GTA 6 Facile';
+      brancherFavs(app);
       $('[data-obt]', app).addEventListener('click', (e) => { const on = basculerArme(w.id); const b = e.currentTarget; b.setAttribute('aria-pressed', on); b.classList.toggle('p', on); $('span', b).textContent = on ? 'Obtenue' : 'Je l’ai'; toast(on ? 'Arme obtenue' : 'Arme retirée'); });
     }
     if (ecran === 'missions' || (ecran === 'm' && large())) brancherMissions(ecran === 'm' ? $('.md') : $('[data-mis]'), arg);
@@ -564,6 +573,7 @@
     }
     if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
     if (ecran === 'profil') {
+      const bs = $('[data-pstats]'); bs && bs.addEventListener('click', () => { let on = false; try { on = localStorage.getItem('lg:stats-appli') === '1'; if (on) localStorage.removeItem('lg:stats-appli'); else { localStorage.setItem('lg:stats-appli', '1'); localStorage.removeItem('lg:sans-mesure'); } } catch (e) { /* stockage bloqué : rien n'est envoyé */ } toast(on ? 'Statistiques désactivées' : 'Statistiques activées'); aller(); });
       const b = $('[data-pspoil]'); b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Mode sans spoiler activé' : 'Mode sans spoiler désactivé'); aller(); });
     }
     if (ecran === 'accueil') { const a = $('[data-tri-vitesse]', app); a && a.addEventListener('click', () => { G.tri = 'vitesse'; G.g = ''; garderG(); }); }
