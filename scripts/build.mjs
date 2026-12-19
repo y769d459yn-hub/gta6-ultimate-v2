@@ -806,9 +806,9 @@ for (const l of LIEUX) if (l.astuce && onMap(l.id)) (astuceMap[l.astuce] ||= [])
 const ASTUCE_MAP_EXTRA = { 'vitello-cyberlines': 'focus=o-landmark-004', 'billets-marques': 'focus=o-fence-005', 'voiture-rare': 'cat=vehicules', 'activites-eau': 'cat=activites', 'vendre-voitures-moses': 'focus=moses-watkins', 'vendre-voitures-randy': 'focus=o-fence-009', 'plongees-kenton': 'focus=o-fence-014', 'ou-vendre-butin': 'pop=receleurs', 'liste-randy': 'pop=vehicules-randy', 'stocker-vehicules': 'cat=vehicules' };
 
 // ---------- layout ----------
-const BRAND_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff2bd6"/><stop offset="1" stop-color="#2de2e6"/></linearGradient></defs><path d="M5 17a11 11 0 0 1 22 0" fill="none" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/><path d="M3 20.5h26M6 24h20M10 27.5h12" stroke="url(#mk-g)" stroke-width="1.3" stroke-linecap="round"/></svg>`;
 const NOUVEAU = ACTUS.length && (new Date(site.majLe) - new Date(ACTUS[0].date)) / 864e5 <= 7;
-const BRAND_PALM = `<svg class="mark mark--palm" viewBox="0 0 48 40" aria-hidden="true"><defs><linearGradient id="pm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a3d"/><stop offset=".5" stop-color="#ff2bd6"/><stop offset="1" stop-color="#b44dff"/></linearGradient></defs><path fill="url(#pm-g)" d="M23 13c-5-6-13-7-19-3 6-1 11 0 16 4-7-1-13 2-16 8 5-4 11-5 16-3-4 3-6 8-5 14l2 .5c-.5-6 1.5-10 5-13 .7 6 1 12 .2 19h3.4c.6-8 .2-14-1-20 4 2 7 6 7.5 11 2-6-1-11-6-14 6-1 11 1 15 5-2-7-9-10-16-8 4-4 10-5 15-3-5-5-13-4-18 1-1-4-4-7-8-8 3 2 5 5 5 8z"/></svg>`;
+// logo GF définitif (calque transparent fourni, seules les dimensions sont adaptées)
+const BRAND_GF = (R) => `<img class="mark mark--gf" src="${R}assets/logo-gf.webp" width="44" height="34" alt="" decoding="async">`;
 // V198 : métadonnées ciblées, sans modification du contenu ni de l’indexation.
 const SEO_V198 = {
   "astuces/codes-coffres/": {title: "Comment ouvrir un coffre-fort dans GTA 6 : solution pas à pas", desc: "Comment trouver les codes des coffres dans GTA 6 : indices, liste des combinaisons signalées et carte. Méthodes à vérifier en jeu."},
@@ -1128,6 +1128,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : `<meta name="robo
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 ${p === 'astuces/billets-marques/' ? `<style>.actions-billets-v1991 > .btn{flex:0 1 auto;min-width:0;min-height:44px;white-space:normal;text-align:center;justify-content:center}@media(max-width:600px){.actions-billets-v1991 > .btn{flex:1 1 100%;width:100%;box-sizing:border-box}}</style>` : ''}
+<link rel="icon" href="${R}favicon.ico" sizes="48x48">
 <link rel="icon" href="${R}favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}manifest.webmanifest">
 <link rel="apple-touch-icon" href="${R}assets/apple-touch-icon.png">
@@ -1143,7 +1144,7 @@ ${schema.map(ld).join('\n')}
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
   <a class="brand" href="${R}" aria-label="${esc(M)} — accueil">
-    ${v2 ? BRAND_PALM : '<span class="brand-sun" aria-hidden="true"></span>'}
+    ${BRAND_GF(R)}
     <span class="brand-txt"><b>GTA 6</b><i>facile</i></span>
   </a>
   <button class="search-trigger" type="button" data-open-search aria-label="Rechercher">
@@ -1182,7 +1183,7 @@ ${(cls === 'p-fiche' || cls === 'p-fiche p-vfiche') && site.editeur && site.edit
 </main>
 <footer class="foot">
   <div class="foot-in">
-    <a class="brand brand--foot" href="${R}">${v2 ? BRAND_PALM.replace(/pm-g/g, 'pm-f') : '<span class="brand-sun" aria-hidden="true"></span>'}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
+    <a class="brand brand--foot" href="${R}">${BRAND_GF(R)}<span class="brand-txt"><b>GTA 6</b><i>facile</i></span></a>
     <nav aria-label="Pied de page">
       <a href="${R}missions/">Missions et solutions</a><a href="${R}astuces/">Astuces GTA 6</a><a href="${R}vehicules/">Véhicules</a><a href="${R}carte/">Carte interactive</a><a href="${R}lieux/">Lieux</a><a href="${R}encyclopedie/">Encyclopédie</a><a href="${R}codes/">Codes</a><a href="${R}actualites/">Actualités</a><a href="${R}a-propos/">À propos et fiabilité</a>${site.editeur && site.editeur.email ? `<a href="${R}contact/">Contact</a>` : ''}${site.editeur && site.editeur.nom ? `<a href="${R}mentions-legales/">Mentions légales et confidentialité</a>` : ''}<a href="${R}compte/">Mon espace</a>${PUB ? `<button class="foot-cmp" type="button" data-cmp>Gérer mes cookies</button>` : ''}
       <button class="foot-inst" type="button" data-install data-install-zone hidden>${icon('download')}Installer l’appli</button>
@@ -1552,7 +1553,7 @@ function homePalms() {
     p, title: H.meta.title, desc: H.meta.description, cls: 'home', body, v2: true, scripts: ['home.js'],
     schema: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: M, url: site.url + '/', inLanguage: 'fr-FR', potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/recherche/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: M, url: site.url + '/', logo: `${site.url}/favicon.svg` },
+      { '@context': 'https://schema.org', '@type': 'Organization', name: M, url: site.url + '/', logo: `${site.url}/assets/icon-512.png` },
       { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Rubriques du guide', itemListElement: H.tuiles.map((t, i) => ({ '@type': 'SiteNavigationElement', position: i + 1, name: t.label, url: `${site.url}/${t.href}` })) }
     ]
   }));
@@ -4237,7 +4238,9 @@ fs.writeFileSync(appJs, `window.LG_GEL=${JSON.stringify([...GEL_SEO])};\nwindow.
 const compteJs = path.join(OUT, 'assets', 'compte.js');
 fs.writeFileSync(compteJs, `window.LG_SB=${JSON.stringify(site.comptes || {})};\n` + fs.readFileSync(compteJs, 'utf8'));
 
-const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff2d87"/><stop offset="1" stop-color="#8a3ffc"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#140a22"/><circle cx="32" cy="30" r="18" fill="url(#g)"/><path d="M14 36h36M16 41h32M20 46h24" stroke="#140a22" stroke-width="3"/></svg>`;
+// favicon : logo GF (image fournie, réduite à 96 px) dans une enveloppe SVG ; favicon.ico (16, 32, 48 px) à la racine pour Google et les anciens navigateurs
+const favicon = `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><image width="96" height="96" href="data:image/png;base64,${fs.readFileSync(path.join(ROOT, 'src', 'img', 'favicon-96.png')).toString('base64')}"/></svg>`;
+write('favicon.ico', fs.readFileSync(path.join(ROOT, 'src', 'img', 'favicon.ico')));
 write('favicon.svg', favicon);
 const BASEP = new URL(site.url).pathname.replace(/\/$/, '') + '/';
 write('manifest.webmanifest', JSON.stringify({
@@ -4263,7 +4266,7 @@ write('sw.js', `/* GTA 6 Facile, service worker (version ${SW_VERSION}) */
 'use strict';
 const V = '${SW_VERSION}', BASE = '${BASEP}';
 const PAGES = 'lg-pages-' + V, FICHIERS = 'lg-fichiers-' + V, IMAGES = 'lg-images-' + V;
-const ESSENTIELS = [BASE, BASE + 'hors-ligne.html', BASE + 'assets/app.css', BASE + 'assets/app.js', BASE + 'favicon.svg', BASE + 'assets/icon-192.png'];
+const ESSENTIELS = [BASE, BASE + 'hors-ligne.html', BASE + 'assets/app.css', BASE + 'assets/app.js', BASE + 'favicon.svg', BASE + 'assets/icon-192.png', BASE + 'assets/logo-gf.webp'];
 const JAMAIS = /\\/(admin|compte)\\/|publication\\.json|admin-donnees\\.json|sw\\.js$/;
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(PAGES).then((c) => c.addAll(ESSENTIELS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
