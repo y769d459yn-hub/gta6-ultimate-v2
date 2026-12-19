@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -378,6 +378,23 @@
    "app-mobile": 45,
    "appli-images-1280": 45,
    "testflight": "RC2 b7ce63b build 83 envoyé le 18/12, certificat de distribution réutilisé"
+  },
+  "pr_260": "brouillon, non fusionnée"
+ },
+ "controle_19_12": {
+  "site": "sitemap 811/811 en 200 ; logo GF, favicon.ico, manifeste en 200",
+  "fusions_depuis_18_12": [
+   289
+  ],
+  "reseaux": "6 liens data-evt reseau/*, LG_EVT ok, 2 logos GF chargés, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+  "version_jeu": "aucune version après 01.003.001 (08/12)",
+  "glitchs": "g15 double-transfert-sac : aucun signalement de correctif (dernières sources ~09/12)",
+  "appli": {
+   "app-finalisation": "0 commit de retard (edad553, captures GF)",
+   "app-publication": 46,
+   "app-mobile": 46,
+   "appli-images-1280": 46,
+   "testflight": "RC2 edad553 build 87 envoyé le 19/12 (demande du propriétaire), certificat réutilisé, journaux sans fuite"
   },
   "pr_260": "brouillon, non fusionnée"
  }

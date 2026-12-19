@@ -292,6 +292,16 @@
    ],
    "resultat": "Aucune version postérieure à 01.003.001 ; aucun signalement précis de correctif de g15 ; méthode « accroupi » non publiée.",
    "refaire_si": "nouvelle note Rockstar ou signalement précis visant la méthode g15"
+  },
+  {
+   "date": "2026-12-19",
+   "sujet": "Nouvelle version du jeu et correctif de g15",
+   "sources": [
+    "PushSquare, tbreak, Insider Gaming, GameRant (extraits) : dernière version 01.003.001 du 08/12",
+    "Player.one, Keengamer, Power Up Gaming (extraits) : méthode Jason/Lucia active vers le 09/12"
+   ],
+   "resultat": "Aucune version postérieure ; aucun signalement de correctif de g15.",
+   "refaire_si": "nouvelle note Rockstar ou signalement daté de correctif"
   }
  ],
  "a_faire": [
