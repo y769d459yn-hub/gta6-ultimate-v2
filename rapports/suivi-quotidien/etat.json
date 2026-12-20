@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -397,5 +397,18 @@
    "testflight": "RC2 edad553 build 87 envoyé le 19/12 (demande du propriétaire), certificat réutilisé, journaux sans fuite"
   },
   "pr_260": "brouillon, non fusionnée"
+ },
+ "controle_20_12": {
+  "site": "sitemap 811/811 en 200",
+  "fusions_depuis_19_12": [],
+  "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+  "version_jeu": "aucune version après 01.003.001 (08/12) ; 1.004 attendue sans date (GamePro, spéculatif)",
+  "appli": {
+   "app-finalisation": 0,
+   "app-publication": 46,
+   "app-mobile": 46,
+   "appli-images-1280": 46
+  },
+  "pr_260": "brouillon"
  }
 }

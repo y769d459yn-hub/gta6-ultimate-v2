@@ -302,6 +302,16 @@
    ],
    "resultat": "Aucune version postérieure ; aucun signalement de correctif de g15.",
    "refaire_si": "nouvelle note Rockstar ou signalement daté de correctif"
+  },
+  {
+   "date": "2026-12-20",
+   "sujet": "Mise à jour 1.004",
+   "sources": [
+    "GamePro liveticker (extraits)",
+    "Shacknews, Kotaku (extraits)"
+   ],
+   "resultat": "Aucune version après 01.003.001 ; 1.004 sans date.",
+   "refaire_si": "note Rockstar ou article daté annonçant 1.004"
   }
  ],
  "a_faire": [
