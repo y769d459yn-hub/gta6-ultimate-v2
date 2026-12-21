@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -410,5 +410,18 @@
    "appli-images-1280": 46
   },
   "pr_260": "brouillon"
+ },
+ "controle_21_12": {
+  "site": "sitemap 811/811 en 200",
+  "fusions_depuis_20_12": [],
+  "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+  "version_jeu": "aucune version après 01.003.001 (08/12)",
+  "appli": {
+   "app-finalisation": 0,
+   "app-publication": 46,
+   "app-mobile": 46,
+   "appli-images-1280": 46
+  },
+  "bilan_seo_21_12": "rapports/seo-suivi/bilan-2026-12-21.md (2 503 passagères, aucun export GSC)"
  }
 }
