@@ -1,0 +1,9 @@
+// boutons turquoise : texte sombre obligatoire (contraste)
+const { chromium } = require('playwright'); const B = 'http://localhost:8765/';
+const R = ['index.html#/', 'index.html#/guides', 'index.html#/vehicules', 'index.html#/v/grotti-cheetah-95', 'index.html#/garage', 'index.html#/armes', 'index.html#/missions', 'index.html#/m/island-dreams', 'index.html#/collections', 'index.html#/codes', 'index.html#/astuces', 'index.html#/t/argent-debut', 'index.html#/secrets', 'index.html#/profil', 'index.html#/badges', 'index.html#/arsenal', 'index.html#/favoris', 'index.html#/parametres', 'actualites/index.html', 'glitchs/index.html', 'compte/index.html', 'encyclopedie/index.html', 'carte/index.html'];
+(async () => { const br = await chromium.launch(); const c = await br.newContext({ viewport: { width: 393, height: 852 } }); await c.addInitScript(() => { localStorage.setItem('gf:bienvenue', 't'); sessionStorage.setItem('gf:ouv', '1'); }); const p = await c.newPage(); let n = 0;
+  for (const r of R) { await p.goto(B + r); await p.waitForTimeout(900);
+    const bad = await p.evaluate(() => { const lum = (s) => { const m = s.match(/[\d.]+/g); if (!m) return null; const [r, g, b, a = 1] = m.map(Number); return a < .5 ? null : [r, g, b]; }; const out = [];
+      document.querySelectorAll('a,button,[role=switch],[role=radio],.chip,.xbtn').forEach((e) => { const st = getComputedStyle(e); const bg = lum(st.backgroundColor), fg = lum(st.color); if (!bg || !fg || !e.offsetWidth) return; const tq = bg[1] > 170 && bg[2] > 150 && bg[0] < 120; if (tq && (fg[0] + fg[1] + fg[2]) > 450 && e.textContent.trim()) out.push(e.textContent.trim().slice(0, 30) + ' [' + (e.className || e.tagName).toString().slice(0, 30) + ']'); }); return out; });
+    if (bad.length) { n += bad.length; console.log(r, '→', bad.slice(0, 6).join(' | ')); } }
+  console.log(n ? n + ' bouton(s) turquoise à texte clair' : 'contraste : aucun bouton turquoise à texte clair'); await br.close(); })();

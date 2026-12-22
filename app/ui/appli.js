@@ -48,7 +48,22 @@ document.addEventListener('DOMContentLoaded', function () {
   var n = function (v) { return document.querySelectorAll('.card--news[data-cat="' + v + '"]').length; };
   var R = document.createElement('div'); R.className = 'appli-puces'; R.setAttribute('role', 'group'); R.setAttribute('aria-label', 'Source');
   var P = [['', 'Tout', document.querySelectorAll('.card--news').length], ['officiel', 'Officiel Rockstar', n('officiel')], ['a-verifier', 'À confirmer', n('a-verifier')]];
-  R.innerHTML = P.map(function (p) { return '<button type="button" data-ap="' + p[0] + '">' + p[1] + ' <small>' + p[2] + '</small></button>'; }).join('');
+  R.innerHTML = P.filter(function (p) { return p[2]; }).map(function (p) { return '<button type="button" data-ap="' + p[0] + '">' + p[1] + '</button>'; }).join(''); // filtres simplifiés, sans compteurs redondants
+  document.body.classList.add('appli-actu');
+  /* maquette 30 : une actualité illustrée à la une, puis des articles avec miniature (image de l'article, sinon illustration décorative) */
+  fetch('../assets/illu.json').then(function (r) { return r.json(); }).then(function (L) {
+    var S = new Set(L), deco = function (k) { return ['actu-' + k, 'actualites-une', 'encyclopedie-le-jeu', 'explorer-actualites'].find(function (x) { return S.has(x); }); };
+    document.querySelectorAll('.card--news').forEach(function (c, i) {
+      var a = c.querySelector('.card-title a'); if (!a || c.querySelector('.appli-th')) return;
+      var k = ((a.getAttribute('href') || '').match(/actualites\/([^/]+)\//) || [])[1] || '', d = deco(k);
+      var t = document.createElement('a'); t.className = 'appli-th'; t.href = a.getAttribute('href'); t.tabIndex = -1; t.setAttribute('aria-hidden', 'true');
+      var im = new Image(); im.alt = ''; im.decoding = 'async'; im.loading = i ? 'lazy' : 'eager';
+      im.addEventListener('error', function () { if (d && im.src.indexOf('/illu/') < 0) im.src = '../assets/illu/' + d + '.webp'; else t.remove(); });
+      im.src = S.has('actu-' + k) ? '../assets/illu/actu-' + k + '.webp' : '../assets/actu-' + k + '-800.webp';
+      t.appendChild(im); c.insertBefore(t, c.firstChild);
+    });
+    var u = document.querySelector('.card--news'); if (u) u.classList.add('appli-une');
+  }).catch(function () {});
   var maj = function () { var a = portes.querySelector('[aria-pressed="true"]'), v = a ? a.getAttribute('data-value') : ''; R.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-ap') === v)); }); };
   R.addEventListener('click', function (e) {
     var b = e.target.closest('[data-ap]'); if (!b) return; var v = b.getAttribute('data-ap'), a = portes.querySelector('[aria-pressed="true"]');
@@ -77,4 +92,26 @@ document.addEventListener('DOMContentLoaded', function () {
     b.setAttribute('aria-checked', String(P.spoil === 'off'));
   });
   h1.after(B);
+});
+/* Glitchs : emplacement d'illustration immersive à la place du grand pictogramme (visuel propre au glitch, sinon à sa catégorie, sinon décor proche) */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!/^\/glitchs\//.test(location.pathname)) return;
+  var V = document.querySelectorAll('.gl-vis'); if (!V.length) return;
+  fetch('../'.repeat(Math.max(0, location.pathname.split('/').length - 2)) + 'assets/illu.json').then(function (r) { return r.json(); }).then(function (L) {
+    var S = new Set(L), base = '../'.repeat(Math.max(0, location.pathname.split('/').length - 2)) + 'assets/illu/';
+    var secours = { argent: 'astuce-argent', vehicules: 'astuce-vehicules', armes: 'reprendre-armes', exploration: 'astuce-exploration' };
+    V.forEach(function (a) {
+      var c = a.closest('[data-gl-item]'), id = ((a.getAttribute('href') || '').match(/glitchs\/([^/]+)\//) || [])[1] || '', cat = c ? c.dataset.cat : '';
+      var n = ['glitch-' + id, 'glitchs-' + cat, secours[cat] || 'astuce-gameplay'].find(function (x) { return S.has(x); }); if (!n) return;
+      a.classList.add('gl-vis--ill'); a.innerHTML = '<img src="' + base + n + '.webp" alt="" loading="lazy" decoding="async">';
+    });
+  }).catch(function () {});
+});
+/* Compte : « Continuer sans compte » toujours proposé quand on n'est pas connecté (la progression reste sur l'appareil) */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!/^\/compte\//.test(location.pathname)) return;
+  var off = document.querySelector('[data-auth-off]'); if (!off || off.querySelector('.appli-sans')) return;
+  var d = document.createElement('div'); d.className = 'appli-sans';
+  d.innerHTML = '<a class="appli-sans-b" href="../index.html#/profil">Continuer sans compte</a><p>Ta progression et tes favoris restent sur cet appareil.</p>';
+  off.appendChild(d);
 });

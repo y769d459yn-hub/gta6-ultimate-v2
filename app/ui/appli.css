@@ -75,3 +75,20 @@ html.est-appli body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 120px)
 /* 31 : compteurs à l'intérieur des tuiles, lisibles */
 .doors--6 .door{padding:12px!important}
 .doors--6 .door>small{position:absolute!important;top:10px;right:10px;left:auto!important;bottom:auto!important;margin:0!important;min-width:26px;padding:3px 9px;border-radius:99px;background:#07090Dd9!important;border:1px solid #12EBD066;color:#fff!important;font:700 13px/1.2 Inter,system-ui,sans-serif!important;text-align:center;text-shadow:none}
+.gl-vis--ill{position:relative;overflow:hidden;padding:0!important;background:#0C1016!important;min-height:170px}
+.gl-vis--ill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gl-vis--ill::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#06080Bcc)}
+.appli-sans{margin:18px 0 6px;text-align:center}
+.appli-sans-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:99px;border:1.5px solid #12EBD0;color:#12EBD0!important;font:italic 800 17px IT,Inter,system-ui;text-decoration:none!important}
+.appli-sans p{margin:8px 0 0;font-size:13.5px;color:#C9D1D9}
+/* maquette 30 : actualités */
+.appli-actu [data-filter="cat"],.appli-actu .filterbar,.appli-actu .appli-puces small{display:none!important}
+.appli-actu .card--news{display:grid;grid-template-columns:104px 1fr;column-gap:12px;align-items:start;padding:12px!important}
+.appli-actu .card--news>*:not(.appli-th){grid-column:2;min-width:0}
+.appli-actu .appli-th{grid-column:1;grid-row:1 / span 4;width:104px;height:78px;border-radius:12px;overflow:hidden;background:#0C1016}
+.appli-actu .appli-th img{width:100%;height:100%;object-fit:cover;display:block}
+.appli-actu .card--news.appli-une{grid-template-columns:1fr;padding:0!important;overflow:hidden}
+.appli-actu .appli-une>*:not(.appli-th){grid-column:1;padding:0 14px}
+.appli-actu .appli-une .appli-th{grid-row:auto;width:100%;height:auto;aspect-ratio:16/9;border-radius:0;margin-bottom:10px}
+.appli-actu .appli-une .card-title{font-size:22px}
+.appli-actu .appli-une>*:last-child{padding-bottom:14px}

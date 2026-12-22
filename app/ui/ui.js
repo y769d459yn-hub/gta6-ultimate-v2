@@ -448,7 +448,8 @@
 
   // codes de triche : même procédure et mêmes mentions de fiabilité que la page Codes du site
   const DIR = { haut: -90, droite: 0, bas: 90, gauche: 180 }, DIRT = { haut: 'Haut', bas: 'Bas', gauche: 'Gauche', droite: 'Droite' };
-  const seqHtml = (sq) => `<div class="dpad" role="img" aria-label="${sq.map((d) => DIRT[d]).join(', ')}">${sq.map((d) => `<span style="--r:${DIR[d]}deg">${ic('next')}</span>`).join('')}</div>`;
+  const colsK = (n, m) => Math.ceil(n / Math.ceil(n / m)); // lignes équilibrées : jamais une touche seule sur une ligne
+  const seqHtml = (sq) => `<div class="dpad" style="--c:${colsK(sq.length, 7)}" role="img" aria-label="${sq.map((d) => DIRT[d]).join(', ')}">${sq.map((d) => `<span style="--r:${DIR[d]}deg">${ic('next')}</span>`).join('')}</div>`;
   const KG = { q: '', cat: '' }; try { Object.assign(KG, JSON.parse(sessionStorage.getItem('ui:codes') || '{}')); } catch (e) { /* */ }
   function codesHtml() {
     const q = norm(KG.q).split(' ').filter(Boolean), C = D.codes.filter((c) => (!KG.cat || c.cat === KG.cat) && (!q.length || q.every((w) => norm([c.n, c.en, c.e, c.d].join(' ')).includes(w))));
@@ -486,7 +487,7 @@
     const dessiner = () => {
       o.innerHTML = `<div class="kfs-h"><div style="flex:1;min-width:0"><small>${vi >= 0 ? `Version ${'AB'[vi]} (non vérifiée)` : 'Code de triche'}</small><b>${esc(c.n)}</b></div><button class="ib" data-kx aria-label="Fermer">${ic('x')}</button></div>
         <p class="kfs-p">Maintiens <kbd>${pf[0]}</kbd> + <kbd>${pf[1]}</kbd> puis saisis :</p>
-        <div class="kfs-s" aria-live="polite">${sq.map((d, i) => `<span class="${i === k ? 'on' : i < k ? 'ok' : ''}" style="--r:${DIR[d]}deg" aria-label="${i + 1}. ${DIRT[d]}">${ic('next')}<i>${i + 1}</i></span>`).join('')}</div>
+        <div class="kfs-s" aria-live="polite" style="--c:${colsK(sq.length, 5)}">${sq.map((d, i) => `<span class="${i === k ? 'on' : i < k ? 'ok' : ''}" style="--r:${DIR[d]}deg" aria-label="${i + 1}. ${DIRT[d]}">${ic('next')}<i>${i + 1}</i></span>`).join('')}</div>
         <p class="kfs-e">${k >= 0 && k < sq.length ? `Touche ${k + 1} sur ${sq.length} : <b>${DIRT[sq[k]]}</b>` : k >= sq.length ? 'Séquence terminée.' : `${sq.length} touches · ${sq.map((d) => DIRT[d]).join(', ')}`}</p>
         <div class="kfs-c"><button class="btn-p" data-kgo>${tm ? 'Pause' : k >= sq.length ? 'Recommencer' : 'Lecture guidée'}</button>
           <div class="segc" role="radiogroup" aria-label="Vitesse">${[['lent', 'Lent'], ['normal', 'Normal'], ['rapide', 'Rapide']].map(([v, l]) => `<button role="radio" aria-checked="${R.v === v}" data-kv="${v}">${l}</button>`).join('')}</div>
@@ -505,6 +506,7 @@
 
   // astuces : liste par catégorie, « lue » = lg:done (même clé que le bouton de la page du site)
   const ACAT = [['', 'Toutes'], ['argent', 'Argent', 'money'], ['vehicules', 'Véhicules', 'car'], ['gameplay', 'Gameplay', 'bolt'], ['missions', 'Missions', 'flag'], ['debuter', 'Débutants', 'star'], ['exploration', 'Exploration', 'map']];
+  const aIl = (a) => ILL.has('astuce-' + a.s) ? 'astuce-' + a.s : 'astuce-' + a.cat; // visuel propre à l'astuce, sinon celui de sa catégorie
   const aIc = (cat) => (ACAT.find((x) => x[0] === cat) || [])[2] || 'bulb';
   const ST = { confirme: ['ok', '✓ Confirmé'], 'a-verifier': ['av', '● À vérifier'], provisoire: ['tqb', 'Provisoire'] };
   const lues = () => new Set(lire('done', []));
@@ -519,7 +521,7 @@
       <label class="srch">${ic('search')}<input type="search" data-tq placeholder="Argent, voiture, débuter…" value="${esc(TG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chips">${ACAT.map(([v, l, i]) => `<button class="chip" data-tc="${v}" aria-pressed="${TG.cat === v}">${i ? ic(i) : ''}${l}</button>`).join('')}</div>
       <div class="sec">${L.length} astuce${L.length > 1 ? 's' : ''}</div>
-      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi pi-il">${illu('astuce-' + a.cat, '', aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
+      <div class="lst">${((pv) => L.map((a) => { const nI = aIl(a), dbl = nI === pv; pv = nI; return `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi pi-il">${dbl ? `<span class="ill-v">${ic(aIc(a.cat))}</span>` : illu(nI, '', aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`; }).join(''))('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
   }
   function brancherAstuces(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
@@ -583,9 +585,10 @@
     S.sec.forEach((z) => { z.it && z.it.forEach((x) => { x._z = z; }); });
     const n = S.sec.reduce((k, z) => k + (z.it || []).length, 0), nd = S.sec.reduce((k, z) => k + (z.it || []).filter((x) => T.has(sid(z, x))).length, 0);
     return `${tete('Secrets', `${n} secrets et Easter eggs`, '', `<a class="ib" href="dossiers/secrets/index.html" aria-label="Page complète">${ic('book')}</a>`)}
-      <div class="card prog"><div><b>${fr(nd)}</b> sur ${fr(n)} découverts${sp ? ' · mode sans spoiler' : ''}</div>${barreP(nd, n)}</div>
+      <div class="xhero">${illu(ILL.has('secrets-hero') ? 'secrets-hero' : 'secret-les-secrets-les-plus-recherches', '', 'eye')}<div class="xhero-t"><small>Ma progression</small><b>${fr(nd)} / ${fr(n)}</b><span class="xhero-s">découverts</span>${barreP(nd, n)}</div></div>
+      <button class="xsp xsp-c" role="switch" aria-checked="${sp}" data-sspoil><span class="xsp-i">${ic('eyeoff')}</span><span class="xsp-t"><b>Mode anti-spoiler</b><small>Floute les secrets à découvrir</small></span><span class="xsw"><i></i></span></button>
       <div class="chips" role="group" aria-label="Filtrer">${[['', 'Tous'], ['a', 'À découvrir'], ['t', 'Découverts']].map(([v, l]) => `<button class="chip" data-sf="${v}" aria-pressed="${SG.f === v}">${l}</button>`).join('')}</div>
-      <div class="card resume${sp ? ' flou' : ''}"${sp ? ' data-rev tabindex="0"' : ''}>${esc(S.r)}</div>
+      <div class="card resume rs-2${sp ? ' flou' : ''}"${sp ? ' data-rev tabindex="0"' : ''}><p>${esc(S.r)}</p><button class="rs-p" data-rsuite aria-expanded="false">Lire la suite</button></div>
       <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl"><span class="pi pi-il">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'warn')}</span><span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
         return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-il${sp ? ' flou' : ''}">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell${sp ? ' flou' : ''}">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
@@ -595,6 +598,8 @@
     // sans spoiler : résumé, vignettes et introductions floutés ; un toucher (ou Entrée) les révèle
     if (!r._rev) { r._rev = 1; const rev = (e) => { const f = e.target.closest('.resume.flou, .ci.flou, .ell.flou'); if (f && (e.type === 'click' || e.key === 'Enter')) f.classList.remove('flou'); }; r.addEventListener('click', rev); r.addEventListener('keydown', rev); }
     const re = () => { const y = scrollY, ouv = [...r.querySelectorAll('details[open] > summary')].map((x) => x.textContent); r.innerHTML = secretsHtml(); brancherSecrets(r); r.querySelectorAll('details > summary').forEach((x) => { if (ouv.includes(x.textContent)) x.parentNode.open = true; }); scrollTo(0, y); };
+    $$('[data-sspoil]', r).forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Spoilers masqués : touche un élément flou pour le lire' : 'Spoilers affichés'); re(); }));
+    $$('[data-rsuite]', r).forEach((b) => b.addEventListener('click', (e) => { const c = b.closest('.rs-2'); if (c.classList.contains('flou')) return; e.stopPropagation(); const o = c.classList.toggle('ouv'); b.setAttribute('aria-expanded', o); b.textContent = o ? 'Réduire' : 'Lire la suite'; }));
     $$('[data-sf]', r).forEach((b) => b.addEventListener('click', () => { SG.f = b.dataset.sf; re(); }));
     $$('[data-sec-t]', r).forEach((b) => b.addEventListener('click', () => { const t = trouves(), k = b.dataset.secT; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); toast(t.has(k) ? 'Secret découvert' : 'Secret à découvrir'); re(); }));
     let t; $('[data-sq]', r).addEventListener('input', (e) => { SG.q = e.target.value; clearTimeout(t); t = setTimeout(() => { r.innerHTML = secretsHtml(); brancherSecrets(r); const i = $('[data-sq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
@@ -606,14 +611,15 @@
   // bannières : seuils centralisés et ajustables (niveau calculé à partir des validations, comme les badges)
   const BANS = [['Nuit à Vice City', 1], ['Aube sur Leonida', 2], ['Néons de Vice Beach', 3], ['Marais de Grassrivers', 5], ['Keys au crépuscule', 7], ['Légende de Leonida', 10]];
   const moi = () => Object.assign({ p: '', av: 0, ban: 0 }, pref('profil', {}) || {});
-  const avatar = (i, t = '') => { const [n, a, b] = AVATARS[i] || AVATARS[0]; return `<span class="avt ${t}" style="--a:${a};--b:${b}" aria-hidden="true">${ic(n)}</span>`; };
+  const avatar = (i, t = '') => { const [n, a, b] = AVATARS[i] || AVATARS[0]; return `<span class="avt ${t}${ILL.has('avatar-' + i) ? ' avt-im' : ''}" style="--a:${a};--b:${b}" aria-hidden="true">${ILL.has('avatar-' + i) ? `<img src="assets/illu/avatar-${i}.webp" alt="" decoding="async">` : ic(n)}</span>`; };
+  const banIm = (i) => ILL.has('banniere-' + i) ? `<img class="ban-im" src="assets/illu/banniere-${i}.webp" alt="" decoding="async">` : ''; // bannière panoramique si fournie
   function monProfilHtml() {
     const M = moi(), P = progressionXP();
     return `${tete('Mon profil', 'Pseudo, avatar et bannière · sur cet appareil', '#/profil')}
-      <div class="prf2 ban-${M.ban}"><span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b data-mp-apercu>${esc(M.p || 'Joueur de Leonida')}</b><small>Niveau ${P.niv}</small></div></div>
+      <div class="prf2 ban-${M.ban}">${banIm(M.ban)}<span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b data-mp-apercu>${esc(M.p || 'Joueur de Leonida')}</b><small>Niveau ${P.niv}</small></div></div>
       <div class="sec">Pseudo</div><label class="srch" style="margin-top:0"><input data-mp-p maxlength="20" value="${esc(M.p)}" placeholder="Joueur de Leonida" autocomplete="off" aria-label="Pseudo (20 caractères au plus)"></label>
       <div class="sec">Avatar</div><div class="avs" role="radiogroup" aria-label="Avatar">${AVATARS.map((_, i) => `<button role="radio" aria-checked="${M.av === i}" data-mp-av="${i}" aria-label="Avatar ${i + 1}">${avatar(i)}</button>`).join('')}</div>
-      <div class="sec">Bannière</div><div class="bans" role="radiogroup" aria-label="Bannière">${BANS.map(([n, nv], i) => { const ok = P.niv >= nv; return `<button role="radio" class="ban-${i}" aria-checked="${M.ban === i}" data-mp-ban="${i}"${ok ? '' : ' disabled'} aria-label="${esc(n)}${ok ? '' : ', débloquée au niveau ' + nv}"><span class="ban-v" aria-hidden="true"></span><b>${esc(n)}</b><small>${ok ? (M.ban === i ? 'Choisie' : 'Débloquée') : `${ic('lock')} Niveau ${nv}`}</small></button>`; }).join('')}</div>
+      <div class="sec">Bannière</div><div class="bans" role="radiogroup" aria-label="Bannière">${BANS.map(([n, nv], i) => { const ok = P.niv >= nv; return `<button role="radio" class="ban-${i}" aria-checked="${M.ban === i}" data-mp-ban="${i}"${ok ? '' : ' disabled'} aria-label="${esc(n)}${ok ? '' : ', débloquée au niveau ' + nv}">${banIm(i)}<span class="ban-v" aria-hidden="true"></span><b>${esc(n)}</b><small>${ok ? (M.ban === i ? 'Choisie' : 'Débloquée') : `${ic('lock')} Niveau ${nv}`}</small></button>`; }).join('')}</div>
       <div class="act2"><button class="btn-p" data-mp-ok>${ic('check')}Enregistrer</button></div>
       <p class="sub" style="padding:0 var(--g) 16px">Ton pseudo et ton avatar restent sur cet appareil ; ils ne sont ni publiés ni envoyés.</p>`;
   }
@@ -663,7 +669,8 @@
   const MED = { explorateur: ['hex', '#12EBD0', '#0A6F66'], 'as-des-cartes': ['losange', '#7FE7FF', '#1A6A86'], collectionneur: ['etoile', '#FFD24A', '#A86B00'], pilote: ['ecu', '#5EA8FF', '#1D4FA8'],
     armurier: ['oct', '#FF8A3D', '#9C3A00'], chasseur: ['hex', '#C77DFF', '#5B2A99'], lecteur: ['ecu', '#3DDC84', '#11743E'] };
   const FORMES = { hex: 'M40 6l28 16v32L40 70 12 54V22z', losange: 'M40 4l34 34-34 34L6 38z', etoile: 'M40 4l9 20 22 3-16 15 4 22-19-11-19 11 4-22L9 27l22-3z', ecu: 'M40 6l28 8v22c0 18-12 30-28 36C24 66 12 54 12 36V14z', oct: 'M27 6h26l19 19v26L53 70H27L8 51V25z' };
-  const medaille = (x) => { const [f, a, b] = MED[x.id] || ['hex', '#12EBD0', '#0A6F66'], g = 'md-' + x.id;
+  const medaille = (x) => { if (ILL.has('badge-' + x.id)) return `<img class="med med-im" src="assets/illu/badge-${x.id}.webp" alt="" loading="lazy" decoding="async">${x.ok ? '' : `<span class="med-i">${ic('lock')}</span>`}`;
+    const [f, a, b] = MED[x.id] || ['hex', '#12EBD0', '#0A6F66'], g = 'md-' + x.id;
     return `<svg class="med" viewBox="0 0 80 96" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><linearGradient id="${g}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${b}"/><stop offset="1" stop-color="#07090D"/></linearGradient></defs>
       <path d="M26 58l-8 34 12-7 8 9 4-30zM54 58l8 34-12-7-8 9-4-30z" fill="url(#${g}r)"/><path d="${FORMES[f]}" fill="url(#${g})" stroke="#ffffff66" stroke-width="1.5"/><path d="${FORMES[f]}" fill="none" stroke="#07090D55" stroke-width="5" transform="translate(40 38) scale(.78) translate(-40 -38)"/>
       <circle cx="30" cy="22" r="10" fill="#ffffff30"/></svg><span class="med-i">${ic(x.ok ? x.i : 'lock')}</span>`; };
@@ -672,9 +679,9 @@
     const P = progressionXP(), t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const nF = lire('favs', []).length, co = connecte(), ok = P.B.filter((b) => b.ok);
     return `<div class="ut"><div style="flex:1"><h1 class="h1">Mon profil</h1></div><a class="ib" href="#/parametres" aria-label="Paramètres">${ic('gear')}</a></div>
-      ${(() => { const M = moi(); return `<div class="prf2 ban-${M.ban}"><span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b>${esc(M.p || 'Joueur de Leonida')}</b><a href="#/monprofil">${ic('sort')}Modifier mon profil</a></div></div>`; })()}
+      ${(() => { const M = moi(); return `<div class="prf2 ban-${M.ban}">${banIm(M.ban)}<span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b>${esc(M.p || 'Joueur de Leonida')}</b><a href="#/monprofil">${ic('sort')}Modifier mon profil</a></div></div>`; })()}
       <a class="card prf" href="compte/index.html"><span class="pi">${ic('user')}</span><span style="flex:1;min-width:0"><b>${co ? 'Compte connecté' : 'Mode invité'}</b><small>${co ? 'Progression synchronisée' : 'Progression gardée sur cet appareil · Se connecter'}</small></span>${ic('chev')}</a>
-      <a class="card niv" href="#/badges"><span><small>Niveau ${P.niv}</small><b>${fr(P.xp)} XP</b></span>${P.haut ? `<span class="niv-b">${barreP(P.xp - P.bas, P.haut - P.bas)}<small>${fr(P.haut - P.xp)} XP avant le niveau ${P.niv + 1}</small></span>` : '<small>Niveau maximal</small>'}</a>
+      <a class="card niv" href="#/badges"><span><small>Niveau ${P.niv}</small><b>${fr(P.xp)} XP</b></span>${P.haut ? `<span class="niv-b">${barreP(P.xp - P.bas, P.haut - P.bas)}<small>${fr(P.haut - P.xp)} XP avant le niveau ${P.niv + 1}</small></span>` : '<small>Niveau maximal</small>'}${((b) => b ? `<span class="niv-r">${ic('star')}Prochaine récompense : bannière « ${esc(b[0])} » au niveau ${b[1]}</span>` : '')(BANS.find((x) => x[1] > P.niv))}</a>
       <div class="sec">Ma progression</div>
       <div class="lst">${[['flag', 'Histoire', fH, H.length, '#/missions'], ['box', 'Collections', P.obj, tot, '#/collections'], ['gun', 'Armes', P.arm, D.armes.filter((w) => w.ok).length, '#/arsenal'], ['bulb', 'Astuces lues', P.ast, D.astuces.length, '#/astuces']]
         .map(([n, l, a, b, u]) => `<a class="card prg" href="${u}"><span class="pi">${ic(n)}</span><span class="prg-t"><b>${l}</b><small>${fr(a)} / ${fr(b)}</small>${barreP(a, b)}</span><b class="prg-p">${pct(a, b)} %</b></a>`).join('')}</div>
@@ -686,7 +693,7 @@
   function badgesHtml() {
     const P = progressionXP(), ok = P.B.filter((b) => b.ok).length, pro = P.B.filter((b) => !b.ok).sort((a, b) => b.a / b.b - a.a / a.b)[0];
     return `${tete('Mes badges', `${ok} / ${P.B.length} obtenus`, '#/profil')}
-      <div class="card niv big"><span><small>Niveau ${P.niv}</small><b>${fr(P.xp)} XP</b></span>${P.haut ? `<span class="niv-b">${barreP(P.xp - P.bas, P.haut - P.bas)}<small>${fr(P.xp - P.bas)} / ${fr(P.haut - P.bas)} XP</small></span>` : ''}</div>
+      <div class="card niv big"><span><small>Niveau ${P.niv}</small><b>${fr(P.xp)} XP</b></span>${P.haut ? `<span class="niv-b">${barreP(P.xp - P.bas, P.haut - P.bas)}<small>${fr(P.xp - P.bas)} / ${fr(P.haut - P.bas)} XP</small></span>` : ''}${((b) => b ? `<span class="niv-r">${ic('star')}Prochaine récompense : bannière « ${esc(b[0])} » au niveau ${b[1]}</span>` : '')(BANS.find((x) => x[1] > P.niv))}</div>
       ${pro ? `<div class="sec">Prochain objectif</div><div class="card prg" style="margin:0 var(--g)"><span class="pi">${ic(pro.i)}</span><span class="prg-t"><b>${esc(pro.n)}</b><small>${esc(pro.o)} · ${pro.a} / ${pro.b}</small>${barreP(pro.a, pro.b)}</span></div>` : ''}
       <div class="sec">Ma collection</div><div class="bdgs2 grille">${P.B.map((x) => `<div>${badge(x)}<small>${x.ok ? 'Obtenu' : `${esc(x.o)} · ${x.a}/${x.b}`}</small></div>`).join('')}</div>
       <div class="sec">Barème XP</div><p class="sub" style="padding:0 var(--g)">Mission faite ${XP.mission} · objet trouvé ${XP.objet} · arme ${XP.arme} · version unique ${XP.version} · véhicule au garage ${XP.vehicule} · astuce lue ${XP.astuce}. Chaque élément compte une seule fois ; décocher retire ses points. Badges et niveaux propres à l’appli, sans lien avec les trophées du jeu ; seuils ajustables.</p>`;
@@ -799,14 +806,14 @@
     if (k === 'reprendre') {
       const r0 = pref('reprendre', null), r = r0 && r0.h ? r0 : { h: '#/missions', t: 'Missions principales', s: 'Voir la prochaine mission', i: 'flag' };
       const h = r.h, ca = h.startsWith('#/t/') && (D.astuces.find((a) => '#/t/' + a.s === h) || {}).cat;
-      const nomI = /^#\/m/.test(h) ? 'reprendre-missions' : /^#\/(v\/|vehicules|garage|comparer)/.test(h) ? 'reprendre-vehicules' : /^#\/(a\/|armes|arsenal)/.test(h) ? 'reprendre-armes' : /^#\/(c\/|collections)/.test(h) ? 'reprendre-collections' : ca ? 'astuce-' + ca : 'reprendre-guide';
+      const nomI = /^#\/m/.test(h) ? 'reprendre-missions' : /^#\/(v\/|vehicules|garage|comparer)/.test(h) ? 'reprendre-vehicules' : /^#\/(a\/|armes|arsenal)/.test(h) ? 'reprendre-armes' : /^#\/(c\/|collections)/.test(h) ? 'reprendre-collections' : ca ? (ILL.has('astuce-' + h.slice(4)) ? 'astuce-' + h.slice(4) : 'astuce-' + ca) : 'reprendre-guide';
       return `<div class="xk">${ic('hist')}Reprendre</div><a class="xrep" href="${esc(r.h)}"><span class="xrep-i">${r.img ? `<img class="ill" src="${esc(r.img)}" alt="" loading="lazy" decoding="async">` : illu(nomI, '', r.i || 'flag')}</span><span class="xrep-t"><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b><small>${esc(r.s)}${r.ts ? ' · ' + ilya(r.ts) : ''}</small></span>${ic('chev')}</a>`;
     }
     if (k === 'astuces') {
       const L = lues(), nl = D.astuces.filter((a) => !L.has(a.s)), A2 = [nl.find((a) => a.cat === 'argent'), nl.find((a) => a.cat === 'vehicules')].filter(Boolean);
       nl.forEach((a) => { if (A2.length < 2 && !A2.includes(a)) A2.push(a); }); if (!A2.length) return '';
       const photoV = (D.vehicules.find((v) => v.s === 'grotti-cheetah-95' && mini(v)) || {}); // photo réelle du jeu publiée par le site
-      return `${titreSec('Astuces à découvrir', '#/astuces')}<div class="xpop">${A2.map((a) => `<a class="xpc" href="#/t/${esc(a.s)}">${illu('astuce-' + a.cat, a.cat === 'vehicules' && photoV.s ? grande(photoV) || mini(photoV) : '', aIc(a.cat))}<b>${esc(a.c)}</b></a>`).join('')}</div>`;
+      return `${titreSec('Astuces à découvrir', '#/astuces')}<div class="xpop">${A2.map((a) => `<a class="xpc" href="#/t/${esc(a.s)}">${illu(aIl(a), a.cat === 'vehicules' && photoV.s ? grande(photoV) || mini(photoV) : '', aIc(a.cat))}<b>${esc(a.c)}</b></a>`).join('')}</div>`;
     }
     if (k === 'progression') {
       const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
@@ -839,7 +846,7 @@
     const blocs = (await Promise.all(ordre.map(blocAccueil))).join('');
     return `<div class="xv"><header class="xh"><h1 class="xw">GTA <i>6</i> Facile</h1><a class="xib" href="#/favoris" aria-label="Mes favoris">${ic('heart')}</a></header>
       <a class="xs" href="#/recherche">${ic('search')}<span>Rechercher dans le guide</span></a>
-      <a class="xmap" href="carte/index.html">${illu('accueil-carte', 'assets/carte-apercu.webp', 'map')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic('ext')}</span></span></a>
+      <a class="xmap" href="carte/index.html">${illu('carte-reelle', 'assets/carte-apercu.webp', 'map')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic('ext')}</span></span><small class="xmap-cr">Carte : GTADB, CC BY 4.0</small></a>
       <nav class="xr" aria-label="Raccourcis">${c.racc.map((k) => { const [n, l, u] = RACC[k]; return `<a href="${u}">${ic(n)}<span>${l}</span></a>`; }).join('')}</nav>
       ${blocs}
       <p class="xperso"><a href="#/personnaliser">${ic('sort')}Personnaliser l’accueil</a></p></div>`;
