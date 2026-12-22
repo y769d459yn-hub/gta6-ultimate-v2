@@ -79,7 +79,7 @@ function traiterHtml(t, rel) {
     // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
     t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
   }
-  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"');
+  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"').replace('</head>', `<link rel="stylesheet" href="${R}assets/appli-carte.css"></head>`).replace('</body>', `<script src="${R}assets/appli-carte.js" defer></script></body>`); // repère seul, voisins, vue rendue (appli seulement)
   return t;
 }
 function copier(dir) {
@@ -127,6 +127,14 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   fs.renameSync(path.join(OUT, 'index.html'), path.join(OUT, 'guide.html'));
   fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
   for (const f of ['ui.css', 'ui.js', 'appli.css']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  // carte de l'appli : la copie embarquée de carte.js expose son état à appli-carte.js (le fichier du site reste intact)
+  for (const f of ['appli-carte.css', 'appli-carte.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  const fc = path.join(OUT, 'assets', 'carte.js'); let cj = fs.readFileSync(fc, 'utf8');
+  const A1 = 'visible(f, o2.fly ? 1050 : 380); return r; },', A2 = '\n})();';
+  if (!cj.includes(A1) || !cj.trimEnd().endsWith('})();')) { console.error('carte.js : points d\'accroche de l\'appli introuvables (repère seul)'); process.exit(1); }
+  cj = cj.replace(A1, 'visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },');
+  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel };\n})();\n";
+  fs.writeFileSync(fc, cj);
   const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
   console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.pg || v.im || v.ip).length} dont GTABase ${d.vehicules.filter((v) => v.pg).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (photo ${d.armes.filter((w) => w.ph).length}, statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
 }
