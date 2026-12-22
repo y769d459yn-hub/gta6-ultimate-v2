@@ -12,11 +12,11 @@ document.addEventListener('DOMContentLoaded', function () {
   if (!document.querySelector('.appli-retour') || document.documentElement.dataset.appli === 'carte') return;
   var h1 = document.querySelector('h1'); if (!h1) return;
   var lireL = function (k) { try { return JSON.parse(localStorage.getItem('gf:' + k) || '[]'); } catch (e) { return []; } };
-  var ecrireL = function (k, v) { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) {} };
+  var ecrireL = function (k, v) { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) {} if (k === 'plustard') { try { var m = JSON.parse(localStorage.getItem('gf:ea-maj') || '{}'); m[k] = Date.now(); localStorage.setItem('gf:ea-maj', JSON.stringify(m)); } catch (e) {} } };
   var h = location.pathname.replace(/\/$/, '/index.html'), seg = h.split('/')[1] || '';
   var rub = { actualites: 'Actualité', encyclopedie: 'Encyclopédie', dossiers: 'Dossier', astuces: 'Astuce', guides: 'Guide', lieux: 'Lieu', glitchs: 'Glitch', missions: 'Mission' }[seg] || 'Page du guide';
   var o = { h: h, t: h1.textContent.trim().slice(0, 90), s: rub, i: seg === 'actualites' ? 'book' : 'book' };
-  var vus = lireL('vus').filter(function (x) { return x.h !== h; }); vus.unshift(Object.assign({ ts: Date.now() }, o)); ecrireL('vus', vus.slice(0, 40));
+  if (!/^(compte|mentions-legales|a-propos|confidentialite|404\.html)$/.test(seg)) { var vus = lireL('vus').filter(function (x) { return x.h !== h; }); vus.unshift(Object.assign({ ts: Date.now() }, o)); ecrireL('vus', vus.slice(0, 40)); }
   var barre = document.createElement('div'); barre.className = 'appli-outils';
   var svgM = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
   var svgE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
@@ -37,4 +37,41 @@ document.addEventListener('DOMContentLoaded', function () {
     majS(); barre.append(bs);
   }
   if (barre.children.length) h1.after(barre);
+});
+/* Actualités : puces « Tout / Officiel Rockstar / À confirmer » (maquette 30), branchées sur le filtre « Statut » du site et ses compteurs */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!/^\/actualites\/(index\.html)?$/.test(location.pathname)) return;
+  var portes = document.querySelector('[data-filter="cat"]'), h1 = document.querySelector('h1'); if (!portes || !h1) return;
+  var porte = function (v) { return portes.querySelector('[data-value="' + v + '"]'); };
+  var n = function (v) { return document.querySelectorAll('.card--news[data-cat="' + v + '"]').length; };
+  var R = document.createElement('div'); R.className = 'appli-puces'; R.setAttribute('role', 'group'); R.setAttribute('aria-label', 'Source');
+  var P = [['', 'Tout', document.querySelectorAll('.card--news').length], ['officiel', 'Officiel Rockstar', n('officiel')], ['a-verifier', 'À confirmer', n('a-verifier')]];
+  R.innerHTML = P.map(function (p) { return '<button type="button" data-ap="' + p[0] + '">' + p[1] + ' <small>' + p[2] + '</small></button>'; }).join('');
+  var maj = function () { var a = portes.querySelector('[aria-pressed="true"]'), v = a ? a.getAttribute('data-value') : ''; R.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-ap') === v)); }); };
+  R.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-ap]'); if (!b) return; var v = b.getAttribute('data-ap'), a = portes.querySelector('[aria-pressed="true"]');
+    if (v === '') { if (a) a.click(); } else if (!a || a.getAttribute('data-value') !== v) { var p = porte(v); if (p) p.click(); }
+    setTimeout(maj, 0);
+  });
+  new MutationObserver(maj).observe(portes, { attributes: true, subtree: true, attributeFilter: ['aria-pressed'] });
+  h1.after(R); maj();
+});
+/* Encyclopédie (accueil) : « Consultés récemment » (historique de l'appareil) et mode sans spoiler (maquette 31) */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!/^\/encyclopedie\/(index\.html)?$/.test(location.pathname)) return;
+  var h1 = document.querySelector('h1'); if (!h1) return;
+  var lireJ = function (k, d) { try { return JSON.parse(localStorage.getItem(k) || d); } catch (e) { return JSON.parse(d); } };
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var B = document.createElement('div'); B.className = 'appli-ency';
+  var vus = lireJ('gf:vus', '[]').filter(function (x) { return /^\/encyclopedie\/[^/]+\//.test(x.h); }).slice(0, 4);
+  var prefs = function () { return lireJ('lg:prefs', '{}'); };
+  var sw = function () { var off = prefs().spoil === 'off'; return '<button type="button" class="appli-sp" role="switch" aria-checked="' + off + '"><span>Mode anti-spoiler</span><i aria-hidden="true"></i></button>'; };
+  B.innerHTML = sw() + (vus.length ? '<h2 class="appli-h">Consultés récemment</h2><div class="appli-vus">' + vus.map(function (x) { return '<a href="' + esc('.' + x.h.replace(/^\/encyclopedie/, '')) + '"><b>' + esc(x.t) + '</b><small>' + esc(x.s || 'Encyclopédie') + '</small></a>'; }).join('') + '</div>' : '');
+  B.addEventListener('click', function (e) {
+    var b = e.target.closest('.appli-sp'); if (!b) return; var P = prefs(); P.spoil = P.spoil === 'off' ? '' : 'off';
+    try { localStorage.setItem('lg:prefs', JSON.stringify(P)); } catch (er) {}
+    if (P.spoil) document.documentElement.dataset.spoil = 'off'; else delete document.documentElement.dataset.spoil;
+    b.setAttribute('aria-checked', String(P.spoil === 'off'));
+  });
+  h1.after(B);
 });

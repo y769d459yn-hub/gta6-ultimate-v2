@@ -55,7 +55,7 @@
   (() => {
     const st = $('.atp-stage'); if (!st) return;
     const lire = () => { try { return JSON.parse(localStorage.getItem('gf:reperes') || '[]'); } catch (e) { return []; } };
-    const ecrire = (L) => { try { localStorage.setItem('gf:reperes', JSON.stringify(L)); } catch (e) {} };
+    const ecrire = (L) => { try { localStorage.setItem('gf:reperes', JSON.stringify(L)); } catch (e) {} try { const m = JSON.parse(localStorage.getItem('gf:ea-maj') || '{}'); m.reperes = Date.now(); localStorage.setItem('gf:ea-maj', JSON.stringify(m)); } catch (e) {} };
     const svg = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
     const couche = document.createElement('div'); couche.className = 'rp-c'; st.append(couche);
     const b = document.createElement('button'); b.type = 'button'; b.className = 'rp-b'; b.innerHTML = svg + '<span>Mon repère</span>'; b.setAttribute('aria-pressed', 'false'); st.append(b);

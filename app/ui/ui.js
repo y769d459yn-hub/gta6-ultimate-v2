@@ -279,6 +279,17 @@
   const ZB = `<span class="zb" aria-hidden="true">${'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>'}</span>`;
   const OIC = {'mini-golf-club': 'o_putter', 'flasher': 'o_taser', 'shocker': 'o_taser', 'flashbangs': 'o_flash', 'jerry-can': 'o_can', 'crowbar': 'o_crowbar', 'aluminum-bat': 'o_bat', 'cleaver': 'o_cleaver', 'club-hammer': 'o_hammer', 'sledgehammer': 'o_sledge', 'shovel': 'o_shovel', 'spade': 'o_spade', 'pipe': 'o_pipe', 'wrench': 'o_wrench', 'torque-wrench': 'o_torque', 'chefs-knife': 'o_knife', 'fillet-knife': 'o_knife', 'vegetable-knife': 'o_knife', 'mallet': 'o_mallet', 'tennis-racket': 'o_racket', 'basketball': 'o_ball', 'football': 'o_oval', 'mini-football': 'o_oval', 'volleyball': 'o_volley', 'wheee-disc': 'o_disc', 'easter-egg': 'o_egg'};
   const oIc = (w, n) => OIC[w.id] || n;
+  const scene = (cle, k = '#12EBD0') => {
+    let h = 7; for (const ch of String(cle)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const r = (n) => { h = (h * 1103515245 + 12345) >>> 0; return h % n; }, id = 'sc' + h.toString(36), sx = 40 + r(80), pal = r(2);
+    let ville = 'M0 66'; for (let x = 0; x < 160; x += 6 + r(8)) { const y = 44 + r(18); ville += `V${y}H${x + 4 + r(6)}`; } ville += 'V66Z';
+    const palmier = (x, s2, f) => `<g transform="translate(${x} 100) scale(${f ? -s2 : s2} ${s2})"><path d="M0 0C2-18 6-36 14-52" stroke="#07090D" stroke-width="3.4" fill="none"/><path d="M14-52c-10-4-20-2-26 6 8-3 16-3 22-1-9 2-16 8-18 16 7-7 14-10 21-12-4 6-5 13-3 20 3-8 6-14 10-18 3 7 8 12 15 14-3-7-7-13-12-17 8-1 16 2 21 8-3-8-10-13-18-15 6-4 14-5 22-2-7-6-17-6-24-1z" fill="#07090D"/></g>`;
+    return `<svg class="scn" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140d2e"/><stop offset=".55" stop-color="${k}" stop-opacity=".75"/><stop offset=".8" stop-color="#ff8a3d"/></linearGradient>
+      <linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient><linearGradient id="${id}m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${k}" stop-opacity=".55"/><stop offset="1" stop-color="#07090D"/></linearGradient></defs>
+      <rect width="160" height="100" fill="url(#${id}c)"/><circle cx="${sx}" cy="56" r="${20 + r(8)}" fill="url(#${id}s)"/>${[48, 53, 58, 62].map((y, i) => `<rect x="0" y="${y}" width="160" height="${1 + i * .7}" fill="#ff8a3d" opacity=".55"/>`).join('')}
+      <path d="${ville}" fill="#0c0a1c" opacity=".92"/><rect y="66" width="160" height="34" fill="url(#${id}m)"/>${[72, 79, 88].map((y) => `<path d="M${r(60)} ${y}h${30 + r(50)}" stroke="#ffffff" stroke-opacity=".18" stroke-width="1"/>`).join('')}
+      ${palmier(pal ? 14 + r(14) : 130 + r(14), .9 + r(4) / 10, !pal)}${r(2) ? palmier(pal ? 132 : 20, .7, pal) : ''}</svg>`;
+  };
   const vIc = (v) => ({ bateaux: 'boat', motos: 'moto', avions: 'plane' })[v.t] || 'car';
   const picto = (n, l = 'Visuel à venir') => `<span class="pic" role="img" aria-label="${l}">${ic(n)}<small>${l}</small></span>`;
   // signalement par e-mail : aucune donnée personnelle ajoutée, l'écran concerné seulement
@@ -410,9 +421,9 @@
       ${(() => { const r = pref('reprendre', null), rc = r && /^#\/c\//.test(r.h || '') && D.collections.find((c) => '#/c/' + c.s === r.h), c = rc || D.collections.map((x) => [x, x.ids.filter((y) => aT(t, y)).length]).filter(([x, k]) => k && k < x.ids.length).sort((a, b) => b[1] / b[0].ids.length - a[1] / a[0].ids.length).map((x) => x[0])[0];
         if (!c || courant) return ''; const k = c.ids.filter((x) => aT(t, x)).length; return `<div class="sec">À reprendre</div><a class="card prg" href="#/c/${c.s}" style="margin:0 var(--g)"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(k)} / ${fr(c.ids.length)} trouvés</small>${barreP(k, c.ids.length)}</span>${ic('chev')}</a>`; })()}
       <div class="chips" role="group" aria-label="Filtrer les collections">${[['', 'Toutes'], ['en', 'En cours'], ['fin', 'Terminées']].map(([v, l]) => `<button class="chip" data-colf="${v}" aria-pressed="${COLF.f === v}">${l}</button>`).join('')}</div>
-      <div class="lst">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi">${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+      <div class="lst">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-sc">${scene(c.s, c.c)}${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
   }
-  const CG = { f: '', v: '' }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
+  const CG = { f: '', v: '', z: -2 }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
   async function collectionDetail(c) {
     let Z = [];
     try {
@@ -426,12 +437,16 @@
   }
   function collectionHtml(c, Z) {
     const t = trouves(), k = c.ids.filter((x) => aT(t, x)).length;
-    const vis = (it) => !CG.f || (CG.f === 't') === aT(t, it.id);
+    const zi = (id) => (c.z ? c.z[c.ids.indexOf(id)] : -1), zn = (i) => (D.zones && D.zones[i]) || '';
+    const zs = c.z && D.zones ? [...new Set(c.z.filter((i) => i >= 0))].sort((a, b) => zn(a).localeCompare(zn(b), 'fr')) : [];
+    if (CG.z >= 0 && !zs.includes(CG.z)) CG.z = -2;
+    const vis = (it) => (!CG.f || (CG.f === 't') === aT(t, it.id)) && (CG.z < 0 || zi(it.id) === CG.z);
     return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0].split('|')[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
       <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
       <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}<button class="chip" data-cvue aria-pressed="${CG.v === 'album'}">${ic('box')}Album</button></div>
-      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}" style="--k:${esc(c.c)}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><span class="alb-m">GF</span><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : `<small>${esc(c.n)}</small>`}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
-        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
+      ${zs.length > 1 ? `<label class="zsel">${ic('pin')}<select data-cz aria-label="Zone"><option value="-2">Toutes les zones</option>${zs.map((i) => { const n = c.ids.filter((id) => zi(id) === i), m = n.filter((id) => !aT(t, id)).length; return `<option value="${i}"${CG.z === i ? ' selected' : ''}>${esc(zn(i))} · ${m} manquant${m > 1 ? 's' : ''}</option>`; }).join('')}</select></label>` : ''}
+      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}" style="--k:${esc(c.c)}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><span class="alb-m">GF</span><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : `<small>${esc(zn(zi(id)) || c.n)}</small>`}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
+        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}${zn(zi(x.id)) ? `<small class="zt">${ic('pin')}${esc(zn(zi(x.id)))}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
       <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
   }
 
@@ -508,7 +523,7 @@
       <label class="srch">${ic('search')}<input type="search" data-tq placeholder="Argent, voiture, débuter…" value="${esc(TG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chips">${ACAT.map(([v, l, i]) => `<button class="chip" data-tc="${v}" aria-pressed="${TG.cat === v}">${i ? ic(i) : ''}${l}</button>`).join('')}</div>
       <div class="sec">${L.length} astuce${L.length > 1 ? 's' : ''}</div>
-      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi">${ic(aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
+      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi pi-sc">${scene(a.cat + a.s.length % 3, a.k || '#19e3e3')}${ic(aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
   }
   function brancherAstuces(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
@@ -577,7 +592,7 @@
       <div class="card resume">${esc(S.r)}</div>
       <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
-        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci">${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
+        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-sc">${scene(z.t, '#C77DFF')}${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
       ${!q.length && S.faq.length ? `<div class="sec">Questions fréquentes</div><div class="chaps">${S.faq.map(([qq, r]) => `<details class="card acc"><summary>${esc(qq)}</summary><div class="acc-c">${esc(r)}</div></details>`).join('')}</div>` : ''}`;
   }
   function brancherSecrets(r) {
@@ -646,7 +661,15 @@
       .map(([id, n, o, a, b, i]) => ({ id, n, o, a: Math.min(a, b), b, i, ok: a >= b }));
     return { xp, niv: niv + 1, bas: NIVEAUX[niv], haut: NIVEAUX[niv + 1] ?? null, B, mis, obj, arm, ast, veh };
   }
-  const badge = (x) => `<div class="bdg2${x.ok ? ' gagne' : ''}" role="img" aria-label="${esc(x.n)} : ${x.ok ? 'obtenu' : `${x.a} sur ${x.b}`}"><span>${ic(x.ok ? x.i : 'lock')}</span><b>${esc(x.n)}</b></div>`;
+  // médailles : dessins SVG originaux (forme et teinte propres à chaque badge), grisées tant que le badge n'est pas obtenu
+  const MED = { explorateur: ['hex', '#12EBD0', '#0A6F66'], 'as-des-cartes': ['losange', '#FF5C8A', '#8E1A43'], collectionneur: ['etoile', '#FFD24A', '#A86B00'], pilote: ['ecu', '#5EA8FF', '#1D4FA8'],
+    armurier: ['oct', '#FF8A3D', '#9C3A00'], chasseur: ['hex', '#C77DFF', '#5B2A99'], lecteur: ['ecu', '#3DDC84', '#11743E'] };
+  const FORMES = { hex: 'M40 6l28 16v32L40 70 12 54V22z', losange: 'M40 4l34 34-34 34L6 38z', etoile: 'M40 4l9 20 22 3-16 15 4 22-19-11-19 11 4-22L9 27l22-3z', ecu: 'M40 6l28 8v22c0 18-12 30-28 36C24 66 12 54 12 36V14z', oct: 'M27 6h26l19 19v26L53 70H27L8 51V25z' };
+  const medaille = (x) => { const [f, a, b] = MED[x.id] || ['hex', '#12EBD0', '#0A6F66'], g = 'md-' + x.id;
+    return `<svg class="med" viewBox="0 0 80 96" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><linearGradient id="${g}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${b}"/><stop offset="1" stop-color="#07090D"/></linearGradient></defs>
+      <path d="M26 58l-8 34 12-7 8 9 4-30zM54 58l8 34-12-7-8 9-4-30z" fill="url(#${g}r)"/><path d="${FORMES[f]}" fill="url(#${g})" stroke="#ffffff66" stroke-width="1.5"/><path d="${FORMES[f]}" fill="none" stroke="#07090D55" stroke-width="5" transform="translate(40 38) scale(.78) translate(-40 -38)"/>
+      <circle cx="30" cy="22" r="10" fill="#ffffff30"/></svg><span class="med-i">${ic(x.ok ? x.i : 'lock')}</span>`; };
+  const badge = (x) => `<div class="bdg2${x.ok ? ' gagne' : ''}" role="img" aria-label="${esc(x.n)} : ${x.ok ? 'obtenu' : `${x.a} sur ${x.b}`}"><span class="medw">${medaille(x)}</span><b>${esc(x.n)}</b></div>`;
   function profilHtml() {
     const P = progressionXP(), t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const nF = lire('favs', []).length, co = connecte(), ok = P.B.filter((b) => b.ok);
@@ -747,7 +770,7 @@
   // ================= refonte mobile (lot A) : accueil, personnalisation, guides, recherche globale, bienvenue =================
   // préférences propres à l'appli (clé gf:*, jamais synchronisées ni écrasées par une mise à jour du contenu)
   const pref = (k, d) => { try { const v = localStorage.getItem('gf:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
-  const prefW = (k, v) => { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) { /* mode privé */ } };
+  const prefW = (k, v) => { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) { /* mode privé */ } if (['profil', 'reperes', 'plustard'].includes(k)) try { const m = JSON.parse(localStorage.getItem('gf:ea-maj') || '{}'); m[k] = Date.now(); localStorage.setItem('gf:ea-maj', JSON.stringify(m)); } catch (e) {} };
   const reduit = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ilya = (ts) => { const m = Math.round((Date.now() - ts) / 60000); return m < 2 ? 'à l’instant' : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `il y a ${Math.round(m / 1440)} j`; };
   // « Reprendre » : dernière fiche réellement ouverte (jamais d'activité inventée)
@@ -781,7 +804,7 @@
     }
     if (k === 'astuces') {
       const L = lues(), A2 = D.astuces.filter((a) => !L.has(a.s)).slice(0, 6); if (!A2.length) return '';
-      return `${titreSec(BLOCS.astuces, '#/astuces')}<div class="strip">${A2.map((a) => `<a class="card ast-t" href="#/t/${esc(a.s)}" style="--k:${esc(a.k)}"><span class="pi">${ic('bulb')}</span><b>${esc(a.c)}</b><small>${esc(a.ni || '')}${a.du ? ` · ${a.du} min` : ''}</small></a>`).join('')}</div>`;
+      return `${titreSec(BLOCS.astuces, '#/astuces')}<div class="strip">${A2.map((a) => `<a class="card ast-t" href="#/t/${esc(a.s)}" style="--k:${esc(a.k)}"><span class="pi pi-sc">${scene(a.s, a.k)}${ic('bulb')}</span><b>${esc(a.c)}</b><small>${esc(a.ni || '')}${a.du ? ` · ${a.du} min` : ''}</small></a>`).join('')}</div>`;
     }
     if (k === 'progression') {
       const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
@@ -857,7 +880,7 @@
     const ligne = ([n, l, s, u]) => `<a class="card li" href="${u}" data-gq="${esc(norm(l + ' ' + s))}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b><small class="mu">${s}</small></span>${ic('chev')}</a>`;
     return `<div class="ut"><div style="flex:1"><h1 class="h1">Guides</h1><div class="sub">Toutes les rubriques</div></div><span class="bdg ${hl ? 'av' : 'tqb'}" title="Le contenu est intégré à l’appli">${ic('check')}${hl ? 'Hors ligne · tout est disponible' : 'Disponible hors ligne'}</span></div>
       <label class="srch">${ic('search')}<input type="search" data-gs placeholder="Filtrer les rubriques" enterkeyhint="search" autocomplete="off" aria-label="Filtrer les rubriques"></label>
-      <div class="gtil">${T1.map(([l, s, u, im, n]) => `<a class="card gti${im ? '' : ' sans'}" href="${u}" data-gq="${esc(norm(l))}">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : ''}<span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`).join('')}</div>
+      <div class="gtil">${T1.map(([l, s, u, im, n]) => `<a class="card gti${im ? '' : ' illu'}" href="${u}" data-gq="${esc(norm(l))}">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : scene(l, n === 'flag' ? '#FF5C8A' : '#C77DFF')}<span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`).join('')}</div>
       <div class="sec" data-gh>Aide de jeu</div><div class="lst">${L1.map(ligne).join('')}</div>
       <div class="sec" data-gh>Explorer</div><div class="lst">${L2.map(ligne).join('')}</div>
       <p class="vide-msg" data-gv hidden>Aucune rubrique. Essaie la recherche globale.</p>`;
@@ -985,6 +1008,7 @@
   const CMP = { a: '', b: '', pick: '', q: '' };
   const STV = ['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'];
   function comparerHtml() {
+    if (CMP.j == null) CMP.j = 0;
     const va = V(CMP.a), vb = V(CMP.b), u = (x, y) => `#/comparer/${[x, y].filter(Boolean).join(',')}`;
     const slot = (v, k) => v ? `<div class="card cmp-s"><div class="ph">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy">` : ic('car')}</div><small>${esc(v.f || v.c)}</small><b>${esc(v.m || v.n)}</b>${v.vr ? '<span class="bdg vrp">Visuel représentatif</span>' : ''}<button class="btn-s" data-cpick="${k}">${ic('sort')}Changer</button></div>`
       : `<button class="card cmp-s vide" data-cpick="${k}">${ic('plus')}<b>Choisir un véhicule</b></button>`;
@@ -995,7 +1019,9 @@
       const lignes = STV.map((l, i) => [l, va.st ? va.st[i] : null, vb.st ? vb.st[i] : null]).filter(([, x, y]) => x != null && y != null);
       const st = lignes.length ? `<div class="sec">Statistiques du jeu · sur 10</div><div class="card cmp-t">${lignes.map(([l, x, y]) => `<div class="cmp-l"><b class="${x > y ? 'plus' : ''}">${String(x).replace('.', ',')}</b><span>${l}<i><em style="width:${x * 10}%"></em></i><i><em style="width:${y * 10}%"></em></i></span><b class="${y > x ? 'plus' : ''}">${String(y).replace('.', ',')}</b></div>`).join('')}</div>
         <p class="sub cmp-n">Comparaison statistique par statistique. Aucun indice global n’est calculé.</p>` : '<p class="sub cmp-n">Statistiques du jeu non disponibles pour les deux véhicules.</p>';
-      corps = px + st + `<div class="sec">Mon garage</div><div class="act2">${[va, vb].map((v) => `<button class="${possede(v.s) ? 'btn-s' : 'btn-p'}" data-cgar="${v.s}" aria-pressed="${possede(v.s)}">${possede(v.s) ? ic('check') + 'Dans mon garage' : ic('plus') + esc(v.m || v.n)}</button>`).join('')}</div>`;
+      const jauge = (v) => { const x = v.st[CMP.j], a = Math.PI * 1.5 * 34; return `<div class="jg"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" pathLength="${a}" style="stroke-dasharray:${a} 999" class="jg-f"/><circle cx="40" cy="40" r="34" pathLength="${a}" style="stroke-dasharray:${a * x / 10} 999" class="jg-v"/></svg><b>${String(x).replace('.', ',')}<small>/10</small></b><span>${esc(v.m || v.n)}</span></div>`; };
+      const jg = va.st && vb.st ? `<div class="sec">${esc(STV[CMP.j])} · sur 10</div><div class="chips jg-c">${STV.map((l, i) => `<button class="chip" data-cj="${i}" aria-pressed="${CMP.j === i}">${l}</button>`).join('')}</div><div class="card jgs">${jauge(va)}${jauge(vb)}</div>` : '';
+      corps = px + jg + st + `<div class="sec">Mon garage</div><div class="act2">${[va, vb].map((v) => `<button class="${possede(v.s) ? 'btn-s' : 'btn-p'}" data-cgar="${v.s}" aria-pressed="${possede(v.s)}">${possede(v.s) ? ic('check') + 'Dans mon garage' : ic('plus') + esc(v.m || v.n)}</button>`).join('')}</div>`;
     }
     const pick = CMP.pick ? (() => { const q = norm(CMP.q).split(' ').filter(Boolean), autre = CMP.pick === 'a' ? CMP.b : CMP.a;
       const L = D.vehicules.filter((v) => v.s !== autre && (!q.length || q.every((w) => norm([v.n, v.c, v.ins].join(' ')).includes(w)))).sort((x, y) => tierV(x) - tierV(y)).slice(0, 40);
@@ -1006,6 +1032,7 @@
   function brancherComparer() {
     const z = $('[data-cmp]'); if (!z) return; const maj = (f) => { z.innerHTML = comparerHtml(); brancherComparer(); if (f) { const i = $('[data-cq]', z); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } };
     $$('[data-cpick]', z).forEach((b) => b.addEventListener('click', () => { CMP.pick = b.dataset.cpick; CMP.q = ''; maj(true); }));
+    $$('[data-cj]', z).forEach((b) => b.addEventListener('click', () => { CMP.j = Number(b.dataset.cj); maj(); }));
     const i = $('[data-cq]', z); let t; i && i.addEventListener('input', () => { CMP.q = i.value; clearTimeout(t); t = setTimeout(() => maj(true), 150); });
     $$('[data-cgar]', z).forEach((b) => b.addEventListener('click', () => { const on = basculerGarage(b.dataset.cgar); toast(on ? 'Ajouté à ton garage' : 'Retiré de ton garage'); maj(); }));
   }
@@ -1090,6 +1117,7 @@
           const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = collectionsHtml(c.s); l.scrollTop = p; } };
         $$('[data-tr]', z).forEach((b) => b.addEventListener('click', () => { const on = basculerTrouve(b.dataset.tr); toast(on ? 'Objet trouvé' : 'Objet à trouver'); maj(); }));
         $$('[data-cf]', z).forEach((b) => b.addEventListener('click', () => { CG.f = b.dataset.cf; maj(); }));
+        const cz = $('[data-cz]', z); cz && cz.addEventListener('change', () => { CG.z = Number(cz.value); maj(); });
         const bv = $('[data-cvue]', z); bv && bv.addEventListener('click', () => { CG.v = CG.v === 'album' ? '' : 'album'; maj(); });
       };
       brancherC();

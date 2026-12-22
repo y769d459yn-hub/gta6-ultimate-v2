@@ -25,3 +25,7 @@ Structure, couleurs, typographie, barre d'onglets et parcours conformes. Écarts
 ## Possibilités étudiées (non réalisées)
 - Filtre des actualités : faisable sans nouvelle donnée. Chaque article a un statut (`officiel` = annonce Rockstar, 5 ; `a-verifier` = autres sources, 6) et le badge correspondant est dans la page. Libellés exacts proposés : « Officiel Rockstar » / « À confirmer » (« GTA6Facile » serait inexact : tous les articles sont rédigés par le site).
 - Album : nom de la zone sur chaque carte (repère le plus proche des noms de régions de la carte), tri par zone, « manquantes près de moi » ; illustrations réelles toujours impossibles sans images autorisées.
+
+## Mise à jour (22/12, soir)
+Réalisés : puces « Tout / Officiel Rockstar / À confirmer » avec compteurs (30) ; zone de chaque objet (quartier ou région de la carte le plus proche) et filtre « manquants par zone » (14, 15) ; jauges circulaires par statistique du jeu (06, pas d'indice global inventé) ; médailles SVG originales (29) ; « Consultés récemment » et anti-spoiler sur l'accueil de l'encyclopédie (31) ; illustrations décoratives originales (scènes SVG) pour Guides, Collections, Astuces, Secrets et Encyclopédie ; synchronisation `espace_appli` prête (essai local 6 / 6, migration non appliquée).
+Restent : photos réelles (Openverse et Commons bloqués sans clé : erreur 429) ; illustrations décoratives et non photographiques ; 10/18, 13, 20, 32 inchangés.

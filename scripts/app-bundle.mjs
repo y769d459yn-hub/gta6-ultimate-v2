@@ -154,9 +154,10 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     const S2 = "$('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;";
     const S3 = "      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');";
     const S4 = '  async function synchroniser() {';
-    if (![S1, S2, S3, S4].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
+    const S5 = "    sessionStorage.removeItem('lg:rechargé');\n  }";
+    if (![S1, S2, S3, S4, S5].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
     cs = cs.replace(S4, `  // appli : données personnelles propres à l'appareil (clés gf:) suivies avec le compte
-  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette'];
+  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette', 'gf:ea-maj'];
   const perso = () => Object.fromEntries(PERSO.map((k) => [k, ls.get(k)]).filter(([, v]) => v != null));
   const viderPerso = () => PERSO.forEach((k) => ls.del(k));
   const mettreDeCote = (id) => ls.set('gf:sauve:' + id, JSON.stringify({ d: local(), gf: perso(), ts: Date.now() }));
@@ -175,6 +176,30 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
       const sv = lire('gf:sauve:' + user.id, null);
       if (sv) { base = fusion(base, sv.d || {}); Object.entries(sv.gf || {}).forEach(([k, v]) => { if (ls.get(k) == null) ls.set(k, v); }); ls.del('gf:sauve:' + user.id); }
       ecrireLocal(fusion(base, distant));`);
+    // profil de l'appli (pseudo, avatar, bannière), repères, historique et lectures différées : table public.espace_appli
+    // (migration app/supabase/espace-appli.sql). Tant que la table n'existe pas, rien n'est tenté pendant 24 h.
+    // Profil, repères et « plus tard » : la version modifiée en dernier l'emporte (dates gf:ea-maj) ; historique : réunion, 40 plus récents.
+    cs = cs.replace(S5, `    await syncAppli();
+` + S5);
+    cs = cs.replace(S4, `  const EA = { profil: 'gf:profil', reperes: 'gf:reperes', vus: 'gf:vus', plustard: 'gf:plustard' };
+  async function syncAppli() {
+    if (!user || Date.now() - Number(ls.get('gf:ea-absent') || 0) < 864e5) return;
+    const { data, error } = await sb.from('espace_appli').select('profil,reperes,vus,plustard').eq('user_id', user.id).maybeSingle();
+    if (error) { if (/42P01|PGRST20[45]|does not exist|schema cache/i.test((error.code || '') + ' ' + (error.message || ''))) ls.set('gf:ea-absent', String(Date.now())); return; }
+    const majL = lire('gf:ea-maj', {}), majD = (data && data.profil && data.profil._maj) || {}, sortie = {}, maj = {};
+    for (const [k, cle] of Object.entries(EA)) {
+      const l = lire(cle, k === 'profil' ? null : []), d = data ? data[k] : null;
+      if (k === 'vus') { const m = new Map(); [...(d || []), ...(l || [])].forEach((x) => { if (x && x.h && (!m.has(x.h) || m.get(x.h).ts < x.ts)) m.set(x.h, x); }); sortie.vus = [...m.values()].sort((a, b) => b.ts - a.ts).slice(0, 40); continue; }
+      const prendDistant = d != null && (l == null || (majD[k] || 0) > (majL[k] || 0));
+      sortie[k] = prendDistant ? d : (l != null ? l : (k === 'profil' ? {} : [])); maj[k] = Math.max(majD[k] || 0, majL[k] || 0);
+    }
+    const prof = Object.assign({}, sortie.profil); delete prof._maj; sortie.profil = Object.assign({}, prof, { _maj: maj });
+    if (Object.keys(prof).length) ls.set(EA.profil, JSON.stringify(prof));
+    for (const k of ['reperes', 'vus', 'plustard']) ls.set(EA[k], JSON.stringify(sortie[k]));
+    ls.set('gf:ea-maj', JSON.stringify(maj));
+    await sb.from('espace_appli').upsert({ user_id: user.id, ...sortie, maj: new Date().toISOString() });
+  }
+` + S4);
     cs = cs.replace(S2, "$('[data-auth-out]', page).addEventListener('click', async () => { await quitterCompte(true);");
     cs = cs.replace(S3, "      await quitterCompte(false); afficher(); vue('connexion'); toast('Compte supprimé');");
     fs.writeFileSync(fp, cs);

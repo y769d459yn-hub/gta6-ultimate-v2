@@ -5,7 +5,7 @@
 
 create table if not exists public.espace_appli (
   user_id  uuid primary key default auth.uid() references auth.users (id) on delete cascade,
-  profil   jsonb not null default '{}'::jsonb,  -- {"p": pseudo (20 car. max), "av": avatar 0-7, "ban": bannière 0-5}
+  profil   jsonb not null default '{}'::jsonb,  -- {"p": pseudo (20 car. max), "av": avatar 0-7, "ban": bannière 0-5, "_maj": dates de modification par rubrique}
   reperes  jsonb not null default '[]'::jsonb,  -- [{"id","n","x","y","ts"}] repères posés sur la carte
   vus      jsonb not null default '[]'::jsonb,  -- 40 dernières fiches consultées [{"h","t","s","i","ts"}]
   plustard jsonb not null default '[]'::jsonb,  -- lectures différées [{"h","t","s","i","ts"}]

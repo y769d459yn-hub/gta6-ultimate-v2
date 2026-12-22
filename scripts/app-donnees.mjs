@@ -119,6 +119,12 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     const t = brut(h), m = t.match(/^([\d\s ]+)emplacements?\s*(.+)$/);
     return { s, c, n: m ? m[2] : t, ids: l.split(/\s+/).filter(Boolean) }; // liste exacte du site (même compteur que sa page Collections)
   }).filter((x) => x.ids.length && fs.existsSync(path.join(docs, 'collection', x.s, 'index.html')));
+  // zone de chaque emplacement : nom de quartier ou de région de la carte le plus proche (mêmes repères que les étiquettes de la carte du site)
+  const carteD = fs.existsSync(path.join(docs, 'data', 'carte.json')) ? JSON.parse(fs.readFileSync(path.join(docs, 'data', 'carte.json'), 'utf8')) : { features: [] };
+  const posC = new Map(carteD.features.map((f) => [f.properties.id, f.geometry.coordinates]));
+  const etiq = carteD.features.filter((f) => ['quartier', 'region'].includes(f.properties.sous)).map((f) => [f.properties.nom, ...f.geometry.coordinates]);
+  const zones = etiq.map((e) => e[0]);
+  for (const c of collections) c.z = c.ids.map((id) => { const p = posC.get(id.split('|')[0]); if (!p || !etiq.length) return -1; let b = 0, m = Infinity; etiq.forEach((e, i) => { const d2 = (e[1] - p[0]) ** 2 + (e[2] - p[1]) ** 2; if (d2 < m) { m = d2; b = i; } }); return b; });
   // codes : data/codes.json ; fiabilité = libellé exact de la page Codes du site (même règle de recoupement)
   const CO = existe('data', 'codes.json') ? lire('data', 'codes.json') : { categories: [], codes: [] };
   const pCodes = fs.existsSync(path.join(docs, 'codes', 'index.html')) ? fs.readFileSync(path.join(docs, 'codes', 'index.html'), 'utf8') : '';
@@ -158,7 +164,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
-    collections, codes, codesCat, astuces, secrets,
+    collections, zones, codes, codesCat, astuces, secrets,
   };
 }
 
