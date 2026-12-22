@@ -10,6 +10,36 @@
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const fr = (n) => Number(n).toLocaleString('fr-FR');
   const I = {
+    o_putter: '<path d="M15 3l-6 15"/><path d="M9 18h-4.5a1.5 1.5 0 0 0 0 3H11l-2-3"/>',
+    o_bat: '<path d="M19.5 3.5c1 1 1 2.6 0 3.6l-9.4 9.4-2.6-2.6 9.4-9.4c1-1 2.6-1 2.6-1z"/><path d="M7.5 13.9l-3 3a1.4 1.4 0 0 0 2 2l3-3"/>',
+    o_knife: '<path d="M20 4L9 15l-2-2L18 3c1 0 2 0 2 1z"/><path d="M8.5 13.5L4 18a1.4 1.4 0 0 0 2 2l4.5-4.5"/>',
+    o_cleaver: '<path d="M9 4h11v9H11l-2-2z"/><path d="M9 8.5H4.5a1.5 1.5 0 0 0 0 3H9"/><circle cx="17" cy="7" r=".8"/>',
+    o_hammer: '<path d="M7 4h8l2 2v3H7z"/><path d="M11 9v11"/>',
+    o_sledge: '<rect x="5" y="3" width="14" height="6" rx="1.5"/><path d="M12 9v12"/>',
+    o_shovel: '<path d="M12 3v10"/><path d="M9 3h6"/><path d="M8 13h8v4a4 4 0 0 1-8 0z"/>',
+    o_spade: '<path d="M12 3v10"/><path d="M9 3h6"/><path d="M8 13h8v6l-4 2-4-2z"/>',
+    o_pipe: '<rect x="3" y="9.5" width="18" height="5" rx="1"/><path d="M6 9.5v5M18 9.5v5"/>',
+    o_wrench: '<path d="M14.5 4.5a4 4 0 0 0 4.9 5.2L10 19a2 2 0 0 1-3-3l9.3-9.3"/><path d="M14.5 4.5L16 8l3.4 1.7"/>',
+    o_torque: '<path d="M4 20l13-13"/><circle cx="18.5" cy="5.5" r="2.5"/><path d="M8 13l3 3"/>',
+    o_mallet: '<rect x="4" y="4" width="11" height="7" rx="2"/><path d="M12 11l7 9"/>',
+    o_racket: '<ellipse cx="14" cy="9" rx="6" ry="6.5" transform="rotate(35 14 9)"/><path d="M9.5 14L4 20"/><path d="M11 6l6 6M10 9l4.5 4.5M13 5l4.5 4.5"/>',
+    o_ball: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5v17"/><path d="M6 6c3 3 3 9 0 12M18 6c-3 3-3 9 0 12"/>',
+    o_volley: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c-1 4 0 7 3 9.5M20.3 13.5c-4 0-7 1-9.3 4.5M5 17c2-3.5 2-7 .5-11"/>',
+    o_oval: '<path d="M4.5 19.5C2 17 3 9 8 5s11-1.5 11.5-1S21 11.5 16 16s-9 6-11.5 3.5z"/><path d="M9 15l6-6M10.5 10.5l3 3M12 9l1.5 1.5"/>',
+    o_disc: '<ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="11.4" rx="5" ry="1.8"/>',
+    o_egg: '<path d="M12 3c3.5 0 6.5 6 6.5 10a6.5 6.5 0 0 1-13 0C5.5 9 8.5 3 12 3z"/><path d="M6.5 11l2.5 1.5L12 11l3 1.5 2.5-1.5"/>',
+    o_can: '<path d="M6 6h9l3 3v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M15 6V3h-3v3M9 10h6v7H9z"/>',
+    o_crowbar: '<path d="M6 20L18 5c1-1 3-.5 3 1"/><path d="M6 20c-1 1-3 0-3-1.5S4 16 5 17"/>',
+    o_flash: '<rect x="7" y="7" width="10" height="14" rx="3"/><path d="M10 7V4h4v3M14 4l3-1.5"/><path d="M12 11v2M12 16v1"/>',
+    o_taser: '<path d="M3 8h13l2 2v2H9l-1 7H4l1-7H3z"/><path d="M18 9h3M18 11h3"/>',
+
+    boat: '<path d="M3 17l2 3h14l2-3"/><path d="M5 17l1-6h12l1 6"/><path d="M12 11V4l5 4h-5"/>',
+    moto: '<circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M8.5 16.5h5l3-6h-4l-2 3H7"/><path d="M15 6h3l1.5 4.5"/>',
+    plane: '<path d="M2 13l8-2 4-7h2l-1.5 7 6 1.5v2L14.5 14 16 20h-2l-4-5-8-1z"/>',
+    hist: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/>',
+    mark: '<path d="M6 3h12v18l-6-4-6 4z"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    zoom: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/>',
     gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
     home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>', map: '<path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z"/><path d="M9 4v16M15 6v16"/>',
     car: '<path d="M3 15l2-6a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 6v4h-3v-2H6v2H3z"/><circle cx="7.5" cy="15" r="1.3"/><circle cx="16.5" cy="15" r="1.3"/>',
@@ -62,7 +92,7 @@
 
   // ---------- barre de navigation ----------
   const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', 'Chercher', 'search'], ['#/guides', 'Guides', 'book'], ['#/profil', 'Profil', 'user']];
-  const ACTIF = { accueil: '#/', personnaliser: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil', arsenal: '#/profil', parametres: '#/profil', badges: '#/profil', favoris: '#/profil', horsligne: '#/profil' };
+  const ACTIF = { accueil: '#/', personnaliser: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil', arsenal: '#/profil', monprofil: '#/profil', historique: '#/profil', plustard: '#/profil', reperes: '#/profil', parametres: '#/profil', badges: '#/profil', favoris: '#/profil', horsligne: '#/profil' };
   const actifDe = (e) => ACTIF[e] || (e === 'recherche' ? '' : '#/guides');
   const ongletDe = (e) => (e === 'recherche' ? '#/recherche' : actifDe(e));
   function barre(actif) {
@@ -77,7 +107,7 @@
   const perfA = (x, mini) => (x.st || x.cp ? `<div class="card stats pfa${mini ? ' mini' : ''}"><h3><span>Performances</span><span class="sub">menu des armes${x.st ? ', sur 10' : ''}</span></h3>${x.cp ? `<div class="cap"><span>Capacité du chargeur</span><b>${x.cp}</b></div>` : ''}${x.st ? ['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, x.st[i])).join('') : ''}${x.st && typeof x.g === 'number' ? `<div class="glob">${stat('Note globale', x.g)}</div>` : ''}</div>` : '');
   const stat = (l, v) => { const x = Math.max(0, Math.min(10, Number(v))), f = x.toFixed(1).replace('.', ','); return `<div class="sr"><span>${l}</span><b>${f}<small>/10</small></b><div class="seg" role="img" aria-label="${l} : ${f} sur 10">${Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, x - i)).toFixed(2)}"></i>`).join('')}</div></div>`; };
   const carteVeh = (v, courant) => `<a class="card vc" href="#/v/${v.s}"${courant ? ' aria-current="true"' : ''}>
-    <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : ic('car')}<span class="bdg cl">${esc(v.c)}</span>${v.vr ? '<span class="bdg vrp">Visuel représentatif</span>' : ''}${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
+    <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : picto(vIc(v))}<span class="bdg cl">${esc(v.c)}</span>${v.vr ? '<span class="bdg vrp">Visuel représentatif</span>' : ''}${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
     <div class="bd"><div class="mk">${esc(v.f || '')}</div><div class="nm">${esc(v.m || v.n)}</div>
     <div class="mt">${v.st && v.st[0] != null ? `${ic('bolt')}<div class="bar"><i style="width:${v.st[0] * 10}%"></i></div>${v.st[0]}` : v.rep ? `${ic('pin')}${v.rep} repère${v.rep > 1 ? 's' : ''}` : ''}${v.px ? `<span class="px">${fr(v.px)} $</span>` : ''}</div></div></a>`;
 
@@ -169,6 +199,10 @@
       return large() ? `<div class="md"><div class="liste" data-ast>${astucesHtml(slug)}</div><div class="fiche ftA">${ficheAstuce(a)}</div></div>` : `<div class="fiche ftA">${ficheAstuce(a)}</div>`;
     },
     async secrets() { return `<div data-sec>${secretsHtml()}</div>`; },
+    async monprofil() { return monProfilHtml(); },
+    async historique() { return listeHtml('Historique', 'Fiches et pages consultées sur cet appareil', pref('vus', []) || [], 'vus', 'Aucune fiche consultée pour l’instant.'); },
+    async plustard() { return listeHtml('À lire plus tard', 'Astuces, actualités et dossiers mis de côté', plusTard(), 'plustard', 'Rien à lire plus tard. Touche « Lire plus tard » sur une astuce ou un article.'); },
+    async reperes() { return reperesHtml(); },
     async profil() { return `<div data-prof>${profilHtml()}</div>`; },
     async parametres() { return `<div data-prof>${parametresHtml()}</div>`; },
     async badges() { return badgesHtml(); },
@@ -184,7 +218,7 @@
     const carteU = v.focus ? `carte/index.html?focus=${encodeURIComponent(v.focus)}` : null;
     const sv = D.sourceVeh, credit = (v.sts || v.pxs) && sv ? `<div class="src">${v.sts ? esc(sv.credit) : 'Prix : NiaDB'} · <a href="${esc(sv.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : '';
     const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
-    return `<div class="fh${v.pg ? ' pg' : ''}"><div class="ph">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async">` : ''}</div>
+    return `<div class="fh${v.pg ? ' pg' : ''}"><div class="ph${grande(v) ? '' : ' vide'}">${grande(v) ? `<img src="${grande(v)}" alt="${esc(v.n)}" decoding="async" data-zoom>${ZB}` : picto(vIc(v), 'Visuel à venir')}</div>
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(v.c)}</span>${statut(v)}${v.rep ? `<span class="bdg tqb">${v.rep} repère${v.rep > 1 ? 's' : ''}</span>` : ''}${v.va ? `<span class="bdg tqb">${v.va} variante${v.va > 1 ? 's' : ''}</span>` : ''}</div>
@@ -238,9 +272,21 @@
   const TV = { boutique: 'Boutique', monde: 'Dans le monde', operation: 'Opération', histoire: 'Histoire', annexe: 'Mission annexe', evenement: 'Événement', edition: 'Édition Ultimate', defi: 'Défi' };
   const carteU = (c) => `carte/index.html?focus=${encodeURIComponent(c)}`;
   const carteArme = (w, courant) => { const [n, c] = fam(w.fam); return `<a class="card vc ac" href="#/a/${encodeURIComponent(w.id)}"${courant ? ' aria-current="true"' : ''} style="--k:${c}">
-    <div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="" loading="lazy" decoding="async">` : ic(n)}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
+    <div class="ph pa${w.ph ? ' ph-a' : ' vide'}">${w.ph ? `<img src="${imgA(w)}" alt="" loading="lazy" decoding="async">` : picto(oIc(w, n))}<span class="bdg cl">${esc(w.fam)}</span>${aObt(w.id) ? `<span class="own" title="Obtenue">${ic('check')}</span>` : ''}${w.ok ? '' : '<span class="bdg av mini">À confirmer</span>'}</div>
     <div class="bd"><div class="nm">${esc(w.n)}</div><div class="mt">${w.st ? `${ic('bolt')}<div class="bar"><i style="width:${w.st[0] * 10}%"></i></div>${w.st[0].toFixed(1)}` : w.un ? `${ic('star')}${w.un.length} unique${w.un.length > 1 ? 's' : ''}` : ''}${w.px ? `<span class="px">${fr(w.px)} $</span>` : ''}</div></div></a>`; };
   const AG = { q: '', fam: '', tri: 'defaut', f: new Set() };
+  // pictogramme soigné pour les fiches sans visuel fiable (jamais de case vide)
+  const ZB = `<span class="zb" aria-hidden="true">${'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>'}</span>`;
+  const OIC = {'mini-golf-club': 'o_putter', 'flasher': 'o_taser', 'shocker': 'o_taser', 'flashbangs': 'o_flash', 'jerry-can': 'o_can', 'crowbar': 'o_crowbar', 'aluminum-bat': 'o_bat', 'cleaver': 'o_cleaver', 'club-hammer': 'o_hammer', 'sledgehammer': 'o_sledge', 'shovel': 'o_shovel', 'spade': 'o_spade', 'pipe': 'o_pipe', 'wrench': 'o_wrench', 'torque-wrench': 'o_torque', 'chefs-knife': 'o_knife', 'fillet-knife': 'o_knife', 'vegetable-knife': 'o_knife', 'mallet': 'o_mallet', 'tennis-racket': 'o_racket', 'basketball': 'o_ball', 'football': 'o_oval', 'mini-football': 'o_oval', 'volleyball': 'o_volley', 'wheee-disc': 'o_disc', 'easter-egg': 'o_egg'};
+  const oIc = (w, n) => OIC[w.id] || n;
+  const vIc = (v) => ({ bateaux: 'boat', motos: 'moto', avions: 'plane' })[v.t] || 'car';
+  const picto = (n, l = 'Visuel à venir') => `<span class="pic" role="img" aria-label="${l}">${ic(n)}<small>${l}</small></span>`;
+  // signalement par e-mail : aucune donnée personnelle ajoutée, l'écran concerné seulement
+  const signaler = (quoi) => 'mailto:contact@gta6facile.fr?subject=' + encodeURIComponent('Signalement appli : ' + quoi) + '&body=' + encodeURIComponent(`Écran : ${quoi}\nAdresse : ${location.hash || '#/'}\n\nDécris le problème :\n`);
+  // historique des fiches consultées (gf:vus, sur cet appareil) et lecture différée (gf:plustard)
+  const noterVu = (o) => { const L = (pref('vus', []) || []).filter((x) => x.h !== o.h); L.unshift({ ...o, ts: Date.now() }); prefW('vus', L.slice(0, 40)); };
+  const plusTard = () => pref('plustard', []) || [];
+  const basculerPlusTard = (o) => { const L = plusTard(), i = L.findIndex((x) => x.h === o.h); if (i >= 0) L.splice(i, 1); else L.unshift({ ...o, ts: Date.now() }); prefW('plustard', L); return i < 0; };
   try { const x = JSON.parse(sessionStorage.getItem('ui:armes') || '{}'); Object.assign(AG, x); AG.f = new Set(x.f || []); } catch (e) { /* */ }
   const garderA = () => { try { sessionStorage.setItem('ui:armes', JSON.stringify({ ...AG, f: [...AG.f] })); } catch (e) { /* */ } };
   const ATRIS = [['defaut', 'Par famille'], ['degats', 'Dégâts'], ['prix', 'Prix'], ['nom', 'A → Z']];
@@ -278,7 +324,7 @@
     const [n, c] = fam(w.fam), src = D.armesInfo.stats;
     const F = [w.px && ['Prix dès', fr(w.px) + ' $'], w.ach && ['Boutique' + (w.ach.length > 1 ? 's' : ''), w.ach.length], w.un && ['Unique' + (w.un.length > 1 ? 's' : ''), w.un.length], w.ch && ['Chargeur', w.ch + ' coups'], w.fb && ['Fabricant', w.fb]].filter(Boolean);
     const lien = (x) => x.c ? `<a class="pinl" href="${carteU(x.c)}" aria-label="Voir sur la carte">${ic('pin')}</a>` : '';
-    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ''}">${w.ph ? `<img src="${imgA(w)}" alt="${esc(w.n)}" decoding="async">` : ic(n)}</div>
+    return `<div class="fh fa" style="--k:${c}"><div class="ph pa${w.ph ? ' ph-a' : ' vide'}">${w.ph ? `<img src="${imgA(w)}" alt="${esc(w.n)}" decoding="async" data-zoom>${ZB}` : picto(oIc(w, n), 'Visuel à venir')}</div>
       <div class="nav"><a class="ib" href="#/armes" aria-label="Retour">${ic('back')}</a>${favBtn({ id: w.id, type: 'arme', t: w.n, u: w.fi ? `armes/${w.id}/` : 'armes/', i: n, c })}</div></div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(w.fam)}</span>${w.ok ? '<span class="bdg ok">✓ Confirmée</span>' : '<span class="bdg av">● Présence à confirmer</span>'}</div><h1 class="h1">${esc(w.n)}</h1>${w.ph && creditA(w) ? `<div class="veh-credit">${esc(creditA(w))}</div>` : ''}${w.d ? `<p class="sub" style="margin-top:6px">${esc(w.d)}</p>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
@@ -384,7 +430,7 @@
     return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0].split('|')[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
       <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
       <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}<button class="chip" data-cvue aria-pressed="${CG.v === 'album'}">${ic('box')}Album</button></div>
-      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : ''}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
+      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}" style="--k:${esc(c.c)}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><span class="alb-m">GF</span><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : `<small>${esc(c.n)}</small>`}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
         return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
       <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
   }
@@ -474,6 +520,18 @@
   }
   const basculerLue = (s) => { const L = lire('done', []), i = L.indexOf(s); if (i >= 0) L.splice(i, 1); else L.push(s); ecrire('done', L); return i < 0; };
   let majFicheAstuce = () => {};
+  document.addEventListener('click', (e) => {
+    const im = e.target.closest && e.target.closest('.fh .ph'); const img = im && im.querySelector('img[data-zoom]'); if (!img) return;
+    const o = document.createElement('div'); o.className = 'zm'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Photo agrandie');
+    o.innerHTML = `<div class="zm-s"><img src="${img.getAttribute('src')}" alt="${esc(img.alt || '')}"></div><button class="ib zm-x" aria-label="Fermer">${ic('x')}</button><p class="zm-a">Touche deux fois pour zoomer</p>`;
+    const sc = o.querySelector('.zm-s'), ret = document.activeElement;
+    const fermer = () => { if (o.parentNode) o.parentNode.removeChild(o); document.body.classList.remove('kfs-on'); document.removeEventListener('keydown', ech); if (ret && ret.focus) ret.focus(); };
+    const ech = (k) => { if (k.key === 'Escape') fermer(); };
+    let t0 = 0; sc.addEventListener('click', (k) => { const n = Date.now(); if (n - t0 < 320) { const r = sc.getBoundingClientRect(), fx = (k.clientX - r.left + sc.scrollLeft) / sc.scrollWidth, fy = (k.clientY - r.top + sc.scrollTop) / sc.scrollHeight;
+      o.classList.toggle('x2'); requestAnimationFrame(() => { sc.scrollLeft = fx * sc.scrollWidth - r.width / 2; sc.scrollTop = fy * sc.scrollHeight - r.height / 2; }); t0 = 0; } else t0 = n; });
+    o.querySelector('.zm-x').addEventListener('click', fermer); document.addEventListener('keydown', ech); addEventListener('hashchange', fermer, { once: true });
+    document.body.append(o); document.body.classList.add('kfs-on'); o.querySelector('.zm-x').focus();
+  });
   // tutoriel pas à pas : l'étape en cours est gardée par astuce (gf:etapes) et reprise au retour ; « Terminer » marque l'astuce comme lue
   const PAS = { s: '', i: 0 };
   document.addEventListener('click', (e) => {
@@ -494,31 +552,80 @@
         <div class="act2"><button class="btn-s" data-pas="prec"${i ? '' : ' disabled'}>${ic('back')}Retour</button><button class="btn-p" data-pas="suiv">${i < a.et.length - 1 ? 'Étape suivante' : 'Terminer'}${ic('next')}</button></div></div>`; })()
         : a.et ? `<div class="sec">Étapes · ${a.et.length}${a.et.length > 1 ? '<button class="lnk" data-pas="go">Pas à pas</button>' : ''}</div><ol class="steps">${a.et.map((e) => `<li>${esc(e)}</li>`).join('')}</ol>` : ''}
       ${a.as ? `<p class="warnl" style="margin:12px var(--g)">${ic('bulb')}<span><b>À savoir :</b> ${esc(a.as)}</span></p>` : ''}
-      <div class="acts"><button class="btn${lu ? ' p' : ''}" data-tlu aria-pressed="${lu}">${ic('check')}<span>${lu ? 'Astuce lue' : 'Marquer comme lue'}</span></button><a class="btn" href="astuces/${a.s}/index.html">${ic('book')}Fiche complète</a></div>`;
+      <div class="acts"><button class="btn${lu ? ' p' : ''}" data-tlu aria-pressed="${lu}">${ic('check')}<span>${lu ? 'Astuce lue' : 'Marquer comme lue'}</span></button><button class="btn" data-tpl aria-pressed="${plusTard().some((x) => x.h === '#/t/' + a.s)}">${ic('mark')}<span>${plusTard().some((x) => x.h === '#/t/' + a.s) ? 'Dans « Plus tard »' : 'Lire plus tard'}</span></button><a class="btn" href="astuces/${a.s}/index.html">${ic('book')}Fiche complète</a></div>`;
   }
 
   // secrets : le dossier du site, en volets ; chaque secret s'ouvre et mène à la carte quand l'emplacement est connu
-  const SG = { q: '' };
+  const SG = { q: '', f: '' };
+  // identifiant stable d'un secret : rubrique + titre normalisés (le même sur tous les appareils et après mise à jour du texte)
+  const h32 = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const sid = (z, x) => 'secret:' + h32(norm(z.t) + '|' + norm(x.t));
   const decoupe = (d) => { // « Où : … Avant : … 1) … 2) … » → paragraphe + étapes numérotées
     const p = String(d).split(/\s(?=\d{1,2}\)\s)/), tete2 = p.shift();
     return `<p>${esc(tete2).replace(/(Où|Avant|Récompense|Quand|Astuce) :/g, '<b>$1 :</b>')}</p>${p.length ? `<ol class="steps">${p.map((x) => `<li>${esc(x.replace(/^\d{1,2}\)\s/, ''))}</li>`).join('')}</ol>` : ''}`;
   };
   function secretsHtml() {
     const S = D.secrets; if (!S) return `${tete('Secrets', '', '#/guides')}<p class="vide-msg">Rubrique indisponible.</p>`;
-    const q = norm(SG.q).split(' ').filter(Boolean), ok = (x) => !q.length || q.every((w) => norm(x.t + ' ' + x.d).includes(w));
-    const n = S.sec.reduce((k, z) => k + (z.it || []).length, 0);
+    const T = trouves(), sp = ((lire('prefs', {}) || {}).spoil === 'off');
+    const q = norm(SG.q).split(' ').filter(Boolean), okq = (x) => !q.length || q.every((w) => norm(x.t + ' ' + x.d).includes(w));
+    let zc = null; const ok = (x) => okq(x) && (!SG.f || (SG.f === 't') === T.has(sid(zc, x)));
+    S.sec.forEach((z) => { z.it && z.it.forEach((x) => { x._z = z; }); });
+    const n = S.sec.reduce((k, z) => k + (z.it || []).length, 0), nd = S.sec.reduce((k, z) => k + (z.it || []).filter((x) => T.has(sid(z, x))).length, 0);
     return `${tete('Secrets', `${n} secrets et Easter eggs`, '', `<a class="ib" href="dossiers/secrets/index.html" aria-label="Page complète">${ic('book')}</a>`)}
+      <div class="card prog"><div><b>${fr(nd)}</b> sur ${fr(n)} découverts${sp ? ' · mode sans spoiler' : ''}</div>${barreP(nd, n)}</div>
+      <div class="chips" role="group" aria-label="Filtrer">${[['', 'Tous'], ['a', 'À découvrir'], ['t', 'Découverts']].map(([v, l]) => `<button class="chip" data-sf="${v}" aria-pressed="${SG.f === v}">${l}</button>`).join('')}</div>
       <div class="card resume">${esc(S.r)}</div>
       <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
-      <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; const L = (z.it || []).filter(ok); if (!L.length) return '';
-        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci">${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx"><summary><span>${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc">${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
+      <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
+        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci">${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
       ${!q.length && S.faq.length ? `<div class="sec">Questions fréquentes</div><div class="chaps">${S.faq.map(([qq, r]) => `<details class="card acc"><summary>${esc(qq)}</summary><div class="acc-c">${esc(r)}</div></details>`).join('')}</div>` : ''}`;
   }
   function brancherSecrets(r) {
+    const re = () => { const y = scrollY, ouv = [...r.querySelectorAll('details[open] > summary')].map((x) => x.textContent); r.innerHTML = secretsHtml(); brancherSecrets(r); r.querySelectorAll('details > summary').forEach((x) => { if (ouv.includes(x.textContent)) x.parentNode.open = true; }); scrollTo(0, y); };
+    $$('[data-sf]', r).forEach((b) => b.addEventListener('click', () => { SG.f = b.dataset.sf; re(); }));
+    $$('[data-sec-t]', r).forEach((b) => b.addEventListener('click', () => { const t = trouves(), k = b.dataset.secT; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); toast(t.has(k) ? 'Secret découvert' : 'Secret à découvrir'); re(); }));
     let t; $('[data-sq]', r).addEventListener('input', (e) => { SG.q = e.target.value; clearTimeout(t); t = setTimeout(() => { r.innerHTML = secretsHtml(); brancherSecrets(r); const i = $('[data-sq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
   }
 
   // profil : progression, préférences, compte (connexion, synchronisation et suppression restent sur la page Compte)
+  // ================= profil personnalisé : pseudo, avatars prédéfinis, bannières déblocables (gf:profil, sur cet appareil) =================
+  const AVATARS = [['car', '#12EBD0', '#0A6F66'], ['gun', '#FF8A3D', '#B33A00'], ['map', '#5EA8FF', '#1D4FA8'], ['star', '#FFD24A', '#B07A00'], ['bolt', '#C77DFF', '#5B2A99'], ['city', '#FF5C8A', '#9E1840'], ['boat', '#3DDC84', '#11743E'], ['moto', '#F2F2F2', '#6B7480']];
+  // bannières : seuils centralisés et ajustables (niveau calculé à partir des validations, comme les badges)
+  const BANS = [['Nuit à Vice City', 1], ['Aube sur Leonida', 2], ['Néons de Vice Beach', 3], ['Marais de Grassrivers', 5], ['Keys au crépuscule', 7], ['Légende de Leonida', 10]];
+  const moi = () => Object.assign({ p: '', av: 0, ban: 0 }, pref('profil', {}) || {});
+  const avatar = (i, t = '') => { const [n, a, b] = AVATARS[i] || AVATARS[0]; return `<span class="avt ${t}" style="--a:${a};--b:${b}" aria-hidden="true">${ic(n)}</span>`; };
+  function monProfilHtml() {
+    const M = moi(), P = progressionXP();
+    return `${tete('Mon profil', 'Pseudo, avatar et bannière · sur cet appareil', '#/profil')}
+      <div class="prf2 ban-${M.ban}"><span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b data-mp-apercu>${esc(M.p || 'Joueur de Leonida')}</b><small>Niveau ${P.niv}</small></div></div>
+      <div class="sec">Pseudo</div><label class="srch" style="margin-top:0"><input data-mp-p maxlength="20" value="${esc(M.p)}" placeholder="Joueur de Leonida" autocomplete="off" aria-label="Pseudo (20 caractères au plus)"></label>
+      <div class="sec">Avatar</div><div class="avs" role="radiogroup" aria-label="Avatar">${AVATARS.map((_, i) => `<button role="radio" aria-checked="${M.av === i}" data-mp-av="${i}" aria-label="Avatar ${i + 1}">${avatar(i)}</button>`).join('')}</div>
+      <div class="sec">Bannière</div><div class="bans" role="radiogroup" aria-label="Bannière">${BANS.map(([n, nv], i) => { const ok = P.niv >= nv; return `<button role="radio" class="ban-${i}" aria-checked="${M.ban === i}" data-mp-ban="${i}"${ok ? '' : ' disabled'} aria-label="${esc(n)}${ok ? '' : ', débloquée au niveau ' + nv}"><span class="ban-v" aria-hidden="true"></span><b>${esc(n)}</b><small>${ok ? (M.ban === i ? 'Choisie' : 'Débloquée') : `${ic('lock')} Niveau ${nv}`}</small></button>`; }).join('')}</div>
+      <div class="act2"><button class="btn-p" data-mp-ok>${ic('check')}Enregistrer</button></div>
+      <p class="sub" style="padding:0 var(--g) 16px">Ton pseudo et ton avatar restent sur cet appareil ; ils ne sont ni publiés ni envoyés.</p>`;
+  }
+  function brancherMonProfil() {
+    const M = moi(), i = $('[data-mp-p]'), ap = $('[data-mp-apercu]');
+    i.addEventListener('input', () => { ap.textContent = i.value.trim() || 'Joueur de Leonida'; });
+    const choix = (sel, k) => $$(sel).forEach((b) => b.addEventListener('click', () => { if (b.disabled) return; M[k] = Number(b.dataset[k === 'av' ? 'mpAv' : 'mpBan']); $$(sel).forEach((x) => x.setAttribute('aria-checked', String(x === b))); const h = $('.prf2'); if (k === 'ban') h.className = 'prf2 ban-' + M.ban; else h.querySelector(".avt").outerHTML = avatar(M.av, 'lg'); }));
+    choix('[data-mp-av]', 'av'); choix('[data-mp-ban]', 'ban');
+    $('[data-mp-ok]').addEventListener('click', () => { M.p = i.value.replace(/[<>]/g, '').trim().slice(0, 20); prefW('profil', M); toast('Profil enregistré'); location.hash = '#/profil'; });
+  }
+  // listes locales : historique, lecture différée (entrées de l'interface « #/… » ou pages du guide)
+  function listeHtml(titre, sous, L, k, vide) {
+    const lienL = (x) => (x.h.startsWith('#/') ? x.h : x.h.replace(/^\//, ''));
+    return `${tete(titre, sous, '#/profil', L.length ? `<button class="ib" data-ltout="${k}" aria-label="Tout effacer">${ic('x')}</button>` : '')}
+      ${L.length ? `<div class="lst">${L.map((x, i) => `<div class="res res2"><a href="${esc(lienL(x))}"><span class="pi">${ic(x.i || 'book')}</span><span><b>${esc(x.t)}</b><small>${esc(x.s || 'Page du guide')} · ${ilya(x.ts)}</small></span></a><button class="ib sm" data-ldel="${i}" data-lk="${k}" aria-label="Retirer ${esc(x.t)}">${ic('x')}</button></div>`).join('')}</div>`
+        : `<div class="vide-msg">${ic(k === 'vus' ? 'hist' : 'mark')}<p style="margin-top:8px">${vide}</p></div>`}`;
+  }
+  // repères personnels : posés sur la carte (gf:reperes, sur cet appareil)
+  function reperesHtml() {
+    const L = pref('reperes', []) || [];
+    return `${tete('Mes repères', `${L.length} repère${L.length > 1 ? 's' : ''} personnel${L.length > 1 ? 's' : ''}`, '#/profil')}
+      <div class="act2"><a class="btn-p" href="carte/index.html?perso=nouveau">${ic('plus')}Poser un repère sur la carte</a></div>
+      ${L.length ? `<div class="lst">${L.map((x, i) => `<div class="res res2"><a href="carte/index.html?perso=${esc(x.id)}"><span class="pi" style="color:var(--ac)">${ic('pin')}</span><span><b>${esc(x.n)}</b><small>Posé ${ilya(x.ts)}</small></span></a><button class="ib sm" data-ldel="${i}" data-lk="reperes" aria-label="Supprimer ${esc(x.n)}">${ic('x')}</button></div>`).join('')}</div>`
+        : `<div class="vide-msg">${ic('pin')}<p style="margin-top:8px">Aucun repère personnel.<br>Sur la carte, touche « Mon repère » pour marquer un endroit.</p></div>`}`;
+  }
   // ================= lot E : profil (21), favoris (27), badges et XP (29), hors ligne (32) =================
   const connecte = () => { try { return !!localStorage.getItem('lg:sb-uid'); } catch (e) { return false; } };
   // XP et badges internes à l'appli, calculés à partir des validations (ensembles) : un même élément ne compte qu'une fois,
@@ -544,7 +651,8 @@
     const P = progressionXP(), t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const nF = lire('favs', []).length, co = connecte(), ok = P.B.filter((b) => b.ok);
     return `<div class="ut"><div style="flex:1"><h1 class="h1">Mon profil</h1></div><a class="ib" href="#/parametres" aria-label="Paramètres">${ic('gear')}</a></div>
-      <a class="card prf" href="compte/index.html"><img src="assets/logo-gf.webp" alt="" width="56" height="56"><span style="flex:1;min-width:0"><b>${co ? 'Compte connecté' : 'Mode invité'}</b><small>${co ? 'Progression synchronisée' : 'Progression gardée sur cet appareil · Se connecter'}</small></span>${ic('chev')}</a>
+      ${(() => { const M = moi(); return `<div class="prf2 ban-${M.ban}"><span class="ban-v" aria-hidden="true"></span>${avatar(M.av, 'lg')}<div class="prf2-t"><b>${esc(M.p || 'Joueur de Leonida')}</b><a href="#/monprofil">${ic('sort')}Modifier mon profil</a></div></div>`; })()}
+      <a class="card prf" href="compte/index.html"><span class="pi">${ic('user')}</span><span style="flex:1;min-width:0"><b>${co ? 'Compte connecté' : 'Mode invité'}</b><small>${co ? 'Progression synchronisée' : 'Progression gardée sur cet appareil · Se connecter'}</small></span>${ic('chev')}</a>
       <a class="card niv" href="#/badges"><span><small>Niveau ${P.niv}</small><b>${fr(P.xp)} XP</b></span>${P.haut ? `<span class="niv-b">${barreP(P.xp - P.bas, P.haut - P.bas)}<small>${fr(P.haut - P.xp)} XP avant le niveau ${P.niv + 1}</small></span>` : '<small>Niveau maximal</small>'}</a>
       <div class="sec">Ma progression</div>
       <div class="lst">${[['flag', 'Histoire', fH, H.length, '#/missions'], ['box', 'Collections', P.obj, tot, '#/collections'], ['gun', 'Armes', P.arm, D.armes.filter((w) => w.ok).length, '#/arsenal'], ['bulb', 'Astuces lues', P.ast, D.astuces.length, '#/astuces']]
@@ -552,7 +660,7 @@
       <div class="sec">Mes badges · ${ok.length} / ${P.B.length}<a href="#/badges">Tout voir</a></div>
       <div class="bdgs2">${(ok.length ? ok : P.B).slice(0, 3).map(badge).join('')}</div>
       <div class="gtil" style="padding-top:12px"><a class="card gti sans" href="#/garage"><span class="pi">${ic('gar')}</span><b>Mon garage</b><small>${P.veh} véhicule${P.veh > 1 ? 's' : ''}</small></a><a class="card gti sans" href="#/favoris"><span class="pi">${ic('heart')}</span><b>Mes favoris</b><small>${nF} favori${nF > 1 ? 's' : ''}</small></a></div>
-      <div class="lst" style="margin-top:10px">${[['gun', 'Mon arsenal', '#/arsenal'], ['sort', 'Personnaliser mon accueil', '#/personnaliser'], ['box', 'Contenu hors ligne', '#/horsligne'], ['user', 'Paramètres', '#/parametres']].map(([n, l, u]) => `<a class="card li" href="${u}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b></span>${ic('chev')}</a>`).join('')}</div>`;
+      <div class="lst" style="margin-top:10px">${[['gun', 'Mon arsenal', '#/arsenal'], ['pin', 'Mes repères', '#/reperes'], ['hist', 'Historique', '#/historique'], ['mark', 'À lire plus tard', '#/plustard'], ['sort', 'Personnaliser mon accueil', '#/personnaliser'], ['box', 'Contenu hors ligne', '#/horsligne'], ['user', 'Paramètres', '#/parametres']].map(([n, l, u]) => `<a class="card li" href="${u}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b></span>${ic('chev')}</a>`).join('')}</div>`;
   }
   function badgesHtml() {
     const P = progressionXP(), ok = P.B.filter((b) => b.ok).length, pro = P.B.filter((b) => !b.ok).sort((a, b) => b.a / b.b - a.a / a.b)[0];
@@ -630,7 +738,7 @@
       <div class="lst" style="margin-top:8px"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button><button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic('star')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? 'Activées : une ouverture par jour au plus, sans identifiant' : 'Désactivées (par défaut) : rien n’est envoyé'}</small></span><span class="sw${st ? ' on' : ''}"><i></i></span></button></div>
       <div class="sec">Compte et informations</div>
       <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
-        ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}
+        ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}${lien('mail', 'Signaler un problème', 'Par e-mail à contact@gta6facile.fr', signaler('Paramètres'), '#12EBD0')}
         ${lien('star', 'Instagram', '@gta6facile', 'https://www.instagram.com/gta6facile/', '#ff2d87', 1)}</div>
       <p class="sub" style="padding:16px var(--g);text-align:center">Application indépendante, non affiliée à Rockstar Games ni Take-Two.</p>`;
   }
@@ -650,7 +758,7 @@
     else if (ecran === 'm') { const m = D.missions.find((x) => x.id === arg); if (m) o = { t: m.n, s: 'Mission', i: 'flag', mis: m.id }; }
     else if (ecran === 'c') { const c = D.collections.find((x) => x.s === arg); if (c) o = { t: c.n, s: 'Collection', i: 'box' }; }
     else if (ecran === 't') { const a = D.astuces.find((x) => x.s === arg); if (a) o = { t: a.c, s: 'Astuce', i: 'bulb' }; }
-    if (o) prefW('reprendre', { ...o, h: location.hash, ts: Date.now() });
+    if (o) { prefW('reprendre', { ...o, h: location.hash, ts: Date.now() }); noterVu({ h: location.hash, t: o.t, s: o.s, i: o.i }); }
   }
   const RACC = { vehicules: ['car', 'Véhicules', '#/vehicules'], armes: ['gun', 'Armes', '#/armes'], codes: ['key', 'Codes', '#/codes'], secrets: ['eye', 'Secrets', '#/secrets'],
     missions: ['flag', 'Missions', '#/missions'], collections: ['box', 'Collections', '#/collections'], astuces: ['bulb', 'Astuces', '#/astuces'], garage: ['gar', 'Mon garage', '#/garage'],
@@ -936,7 +1044,8 @@
     const html = await R[ecran](arg ? decodeURIComponent(arg) : undefined);
     const garderListe = ['v', 'a', 'm', 'c', 't'].includes(ecran) && large() && dernierE === ecran && $('.md .liste');
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
-    app.innerHTML = html; barre(ecran);
+    app.innerHTML = html + (['v', 'a', 'm', 't', 'c'].includes(ecran) ? `<a class="lien-fiche sig" href="${signaler((document.querySelector('#app h1') || {}).textContent || ecran)}">${ic('mail')}Signaler une erreur sur cette fiche</a>` : ''); barre(ecran);
+    const sg = app.querySelector('.sig'); if (sg) { const h = app.querySelector('h1'); sg.href = signaler((h && h.textContent.trim()) || ecran); }
     if (garderListe) $('.md .liste').scrollTop = pos; else window.scrollTo(0, navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0);
     navNeuve = false; try { sessionStorage.setItem('gf:tab:' + ongletDe(ecran), location.hash || '#/'); } catch (e) { /* */ }
     noterActivite(ecran, arg);
@@ -993,12 +1102,17 @@
         document.title = a.c + ' · GTA 6 Facile';
         const Ep = pref('etapes', {}) || {}, reprise = Ep[a.s] != null && PAS.s !== a.s; if (reprise) { PAS.s = a.s; PAS.i = Ep[a.s]; }
         majFicheAstuce = () => { const z = $('.ftA'); if (!z) return; z.innerHTML = ficheAstuce(a); brancherFA(); };
-        const brancherFA = () => { brancherFavs($('.ftA')); const b = $('.ftA [data-tlu]'); b && b.addEventListener('click', () => { const on = basculerLue(a.s); toast(on ? 'Astuce marquée comme lue' : 'Astuce marquée à lire'); majFicheAstuce(); const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = astucesHtml(a.s); brancherAstuces($('.md'), a.s); l.scrollTop = p; } }); };
+        const brancherFA = () => { brancherFavs($('.ftA')); const bp = $('.ftA [data-tpl]'); bp && bp.addEventListener('click', () => { const on = basculerPlusTard({ h: '#/t/' + a.s, t: a.c, s: 'Astuce', i: 'bulb' }); toast(on ? 'Ajoutée à « Plus tard »' : 'Retirée de « Plus tard »'); majFicheAstuce(); }); const b = $('.ftA [data-tlu]'); b && b.addEventListener('click', () => { const on = basculerLue(a.s); toast(on ? 'Astuce marquée comme lue' : 'Astuce marquée à lire'); majFicheAstuce(); const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = astucesHtml(a.s); brancherAstuces($('.md'), a.s); l.scrollTop = p; } }); };
         if (reprise) majFicheAstuce(); else brancherFA(); // tutoriel en cours : reprise à la même étape (retour de la carte, réouverture)
       }
     }
     if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
     if (ecran === 'favoris') brancherFavoris();
+    if (ecran === 'monprofil') brancherMonProfil();
+    if (ecran === 'historique' || ecran === 'plustard' || ecran === 'reperes') {
+      $$('[data-ldel]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.lk, L = pref(k, []) || [], i = Number(b.dataset.ldel), [o] = L.splice(i, 1); prefW(k, L); aller(); toastAnnuler('Retiré', () => { const M = pref(k, []) || []; M.splice(i, 0, o); prefW(k, M); aller(); }); }));
+      const tt = $('[data-ltout]'); tt && tt.addEventListener('click', () => { if (confirm('Tout effacer ?')) { prefW(tt.dataset.ltout, []); aller(); } });
+    }
     if (ecran === 'garage') {
       $$('[data-gtri]').forEach((b) => b.addEventListener('click', () => { GTRI.t = b.dataset.gtri; aller(); }));
       const sv = $('[data-gved]'); sv && sv.addEventListener('change', () => { prefW('vedette', sv.value); aller(); });

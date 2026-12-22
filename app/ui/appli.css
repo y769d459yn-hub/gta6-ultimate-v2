@@ -42,3 +42,7 @@ body{padding-left:88px}
 /* titres des pages du guide dans l'appli : même style sportif condensé, légèrement italique, que l'interface (maquettes 20, 26, 30, 31) */
 @font-face{font-family:A;src:url(anton-latin.woff2) format('woff2');font-display:swap}
 h1.h1{font-family:A,Impact,sans-serif!important;font-weight:400!important;font-style:italic;transform:skewX(-6deg);transform-origin:left;text-transform:uppercase;letter-spacing:.3px!important;line-height:1.05!important}
+/* outils des pages du guide dans l'appli */
+.appli-outils{opacity:1!important;transform:none!important;visibility:visible!important;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.appli-outils button{display:inline-flex;gap:6px;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff0d;color:inherit;font:600 13px system-ui,sans-serif}
+.appli-outils button[aria-pressed=true]{background:#12EBD0;color:#07090D;border-color:#12EBD0}

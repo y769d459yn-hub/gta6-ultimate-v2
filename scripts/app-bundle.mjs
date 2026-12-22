@@ -60,6 +60,8 @@ const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigat
   `<a class="tab${cl ? ' ' + cl : ''}" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}${cl ? ` aria-label="${t}"` : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
 
 let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
+// encyclopédie : fiches dont le contenu révèle l'histoire (catégories des données du site)
+const SPOIL_ENC = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'encyclopedie.json'), 'utf8')).filter((e) => ['personnages', 'histoire'].includes(e.cat)).map((e) => e.slug));
 function traiterHtml(t, rel) {
   const prof = rel.split('/').length - 1, R = prof ? '../'.repeat(prof) : './';
   t = t.replace(distants, versDistant);
@@ -69,7 +71,9 @@ function traiterHtml(t, rel) {
   t = t.replace(/<button class="foot-cmp"[^>]*>[^<]*<\/button>/g, ''); // ni le bouton de consentement AdSense (l'appli a son propre consentement AdMob)
   t = t.replace(/<meta name="google-adsense-account"[^>]*>\n?/g, '');
   t = t.replace(/(http-equiv="refresh" content="0; url=|location\.replace\(")([^"]*\/)"/g, '$1$2index.html"'); // redirections des fiches regroupées : vers le fichier, pas le dossier
-  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, ''); // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
+  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, '');
+  // encyclopédie : fiches « personnages » et « histoire » floutables en mode sans spoiler (appli.js)
+  { const m = rel.match(/^encyclopedie\/([a-z0-9-]+)\/index\.html$/); if (m && SPOIL_ENC.has(m[1])) t = t.replace('<article class="wrap fiche"', '<article data-spoil-zone class="wrap fiche"'); } // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
   t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
@@ -152,7 +156,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     const S4 = '  async function synchroniser() {';
     if (![S1, S2, S3, S4].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
     cs = cs.replace(S4, `  // appli : données personnelles propres à l'appareil (clés gf:) suivies avec le compte
-  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre'];
+  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette'];
   const perso = () => Object.fromEntries(PERSO.map((k) => [k, ls.get(k)]).filter(([, v]) => v != null));
   const viderPerso = () => PERSO.forEach((k) => ls.del(k));
   const mettreDeCote = (id) => ls.set('gf:sauve:' + id, JSON.stringify({ d: local(), gf: perso(), ts: Date.now() }));

@@ -11,3 +11,11 @@
 .ac-n{position:fixed;z-index:30;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 118px);padding:7px 14px;border-radius:99px;background:#07090Dee;border:1px solid #262C36;color:#FAFAF6;font-size:13px;font-weight:700;pointer-events:none}
 .ac-seg button:focus-visible,.ac-v button:focus-visible,.ac-f:focus-visible{outline:2px solid #12EBD0;outline-offset:2px}
 html[data-appli=carte] [data-solo]{display:none!important} /* remplacé par la pastille et le bloc « Autour de ce repère » */
+/* repères personnels */
+.rp-c{position:absolute;inset:0;pointer-events:none;z-index:4}
+.rp{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;display:flex;flex-direction:column;align-items:center;gap:2px;color:#FFD24A;filter:drop-shadow(0 2px 4px #000)}
+.rp svg{width:30px;height:30px;fill:#FFD24A33}.rp span{font:600 11px/1.2 system-ui,sans-serif;color:#fff;background:#000b;border-radius:6px;padding:2px 6px;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp-b{position:absolute;left:12px;bottom:calc(env(safe-area-inset-bottom) + 196px);z-index:5;display:flex;gap:6px;align-items:center;padding:9px 12px;border-radius:999px;background:#0B0E13e6;border:1px solid #ffffff22;color:#fff;font:600 13px system-ui,sans-serif}
+.rp-b[aria-pressed=true]{background:#FFD24A;color:#07090D}
+.rp-a{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 120px);transform:translateX(-50%);z-index:5;background:#FFD24A;color:#07090D;font:600 13px system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.rp-pose{cursor:crosshair}

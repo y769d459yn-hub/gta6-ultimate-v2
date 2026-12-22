@@ -17,6 +17,13 @@ La signature du secret Apple est vérifiée. Le module natif compile avec Xcode 
 
 **État au 18/12 (soir)** : étapes 1 à 4 faites et contrôlées en ligne (fonction `apple` déployée sans « Verify JWT » legacy, secrets présents, table inaccessible depuis l'appli et le site). Si la révocation Apple échoue à la suppression du compte, l'appli réessaie puis conserve le compte (et le jeton) sauf accord explicite. **Reste l'étape 5 (TestFlight).**
 
+**Contrôle du 22/12 (lecture seule, sans connexion)** : fournisseur Apple activé dans Supabase ; fonction `apple` en ligne, secrets présents (elle répond « non connecté » et non « configuration incomplète ») ; droit `com.apple.developer.applesignin` présent et accepté par la signature TestFlight. Le bouton « Continuer avec Apple » s'affiche sur iPhone dans l'écran Compte, au-dessus de Google.
+
+Interventions restantes :
+1. Si la fonction n'a pas été redéployée depuis le 19/12 : Supabase → Edge Functions → `apple` → coller `app/supabase/functions/apple/index.ts` → Deploy (révocation plus fiable à la suppression du compte).
+2. Essai réel sur TestFlight : Profil → compte → « Continuer avec Apple », puis Paramètres → supprimer le compte d'essai (la révocation Apple doit passer avant la suppression).
+3. En cas d'erreur « provider not enabled » ou « invalid audience » : vérifier que Client IDs contient exactement `fr.gta6facile.app` (étape 3).
+
 Il reste 5 étapes, toutes faisables depuis l'iPhone (Safari), **après** l'inscription Apple Developer. Compte environ 20 minutes.
 
 ## 1. App ID : cocher « Sign In with Apple »

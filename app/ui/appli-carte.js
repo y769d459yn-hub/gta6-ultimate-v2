@@ -50,5 +50,45 @@
     if (!avant) avant = photo(); // vue d'avant le premier repère choisi : rendue à la fermeture
     cur = f; mode = 'seul'; zone = null; appliquer();
   };
+
+  // repères personnels (gf:reperes, sur cet appareil) : « Mon repère », puis toucher la carte ; toucher un repère pour le renommer ou le supprimer
+  (() => {
+    const st = $('.atp-stage'); if (!st) return;
+    const lire = () => { try { return JSON.parse(localStorage.getItem('gf:reperes') || '[]'); } catch (e) { return []; } };
+    const ecrire = (L) => { try { localStorage.setItem('gf:reperes', JSON.stringify(L)); } catch (e) {} };
+    const svg = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+    const couche = document.createElement('div'); couche.className = 'rp-c'; st.append(couche);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'rp-b'; b.innerHTML = svg + '<span>Mon repère</span>'; b.setAttribute('aria-pressed', 'false'); st.append(b);
+    const aide = document.createElement('p'); aide.className = 'rp-a'; aide.hidden = true; aide.textContent = 'Touche la carte pour poser ton repère'; st.append(aide);
+    let pose = false, cle = '';
+    const mode = (on) => { pose = on; b.setAttribute('aria-pressed', String(on)); aide.hidden = !on; st.classList.toggle('rp-pose', on); };
+    const monde = (sx, sy) => { const c = C.atlas.cam, [ox, oy] = C.atlas.toScreen(c.x, c.y); return [c.x + (sx - ox) / c.s, c.y - (sy - oy) / c.s]; };
+    function dessiner() {
+      if (!C.atlas || !C.atlas.cam) { requestAnimationFrame(dessiner); return; }
+      const L = lire(), c = C.atlas.cam, k = c.x + ':' + c.y + ':' + c.s + ':' + L.length + ':' + L.map((x) => x.n).join();
+      if (k !== cle) { cle = k; couche.innerHTML = L.map((x) => { const [sx, sy] = C.atlas.toScreen(x.x, x.y); return `<button class="rp" data-rp="${esc(x.id)}" style="left:${sx}px;top:${sy}px" aria-label="Mon repère : ${esc(x.n)}">${svg}<span>${esc(x.n)}</span></button>`; }).join(''); }
+      requestAnimationFrame(dessiner);
+    }
+    requestAnimationFrame(dessiner);
+    b.addEventListener('click', () => mode(!pose));
+    let d0 = null;
+    st.addEventListener('pointerdown', (e) => { d0 = pose ? [e.clientX, e.clientY] : null; }, true);
+    st.addEventListener('pointerup', (e) => {
+      if (!pose || !d0 || Math.hypot(e.clientX - d0[0], e.clientY - d0[1]) > 8 || e.target.closest('button')) return;
+      e.stopPropagation(); const r = st.getBoundingClientRect(), [x, y] = monde(e.clientX - r.left, e.clientY - r.top);
+      const L = lire(), n = (prompt('Nom du repère', 'Repère ' + (L.length + 1)) || '').replace(/[<>]/g, '').trim().slice(0, 40);
+      mode(false); if (!n) return;
+      L.unshift({ id: 'r' + Date.now().toString(36), n, x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10, ts: Date.now() }); ecrire(L);
+    }, true);
+    couche.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-rp]'); if (!t) return; e.stopPropagation();
+      const L = lire(), i = L.findIndex((x) => x.id === t.dataset.rp); if (i < 0) return;
+      const n = prompt('Renommer le repère (laisser vide pour le supprimer)', L[i].n); if (n === null) return;
+      if (n.trim()) L[i].n = n.replace(/[<>]/g, '').trim().slice(0, 40); else L.splice(i, 1); ecrire(L);
+    });
+    const q = new URLSearchParams(location.search).get('perso');
+    if (q === 'nouveau') mode(true);
+    else if (q) { const r = lire().find((x) => x.id === q); if (r) setTimeout(() => C.atlas.flyTo(r.x, r.y, Math.max(C.atlas.cam.s, 0.6), 0.6), 300); }
+  })();
   new MutationObserver(() => { if (panel.hidden) rendre(); }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
 })();
