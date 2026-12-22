@@ -34,3 +34,6 @@ body{padding-left:88px}
 @view-transition{navigation:none}
 /* refonte 2026 : surfaces et textes des pages embarquées alignés sur l'interface de l'appli (thème nuit seulement ; les accents du site restent) */
 :root:not([data-theme="day"]),:root[data-theme="night"]{--bg:#07090D;--bg2:#0E1117;--card:#14181F;--card2:#1B2028;--tx:#FAFAF6;--tx2:#D9DEE3;--muted:#B9C1CA}
+
+/* refonte : onglet actif en turquoise (icône comprise) sur les pages du guide intégrées */
+.tabbar--appli .tab[aria-current]:not(.tab--fab),.tabbar--appli .tab[aria-current]:not(.tab--fab) .ic{color:#12EBD0!important;filter:none!important}

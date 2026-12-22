@@ -502,7 +502,7 @@
       .map(([id, n, o, a, b, i]) => ({ id, n, o, a: Math.min(a, b), b, i, ok: a >= b }));
     return { xp, niv: niv + 1, bas: NIVEAUX[niv], haut: NIVEAUX[niv + 1] ?? null, B, mis, obj, arm, ast, veh };
   }
-  const badge = (x) => `<div class="bdg2${x.ok ? ' ok' : ''}" role="img" aria-label="${esc(x.n)} : ${x.ok ? 'obtenu' : `${x.a} sur ${x.b}`}"><span>${ic(x.ok ? x.i : 'lock')}</span><b>${esc(x.n)}</b></div>`;
+  const badge = (x) => `<div class="bdg2${x.ok ? ' gagne' : ''}" role="img" aria-label="${esc(x.n)} : ${x.ok ? 'obtenu' : `${x.a} sur ${x.b}`}"><span>${ic(x.ok ? x.i : 'lock')}</span><b>${esc(x.n)}</b></div>`;
   function profilHtml() {
     const P = progressionXP(), t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const nF = lire('favs', []).length, co = connecte(), ok = P.B.filter((b) => b.ok);
@@ -954,10 +954,10 @@
       const a = D.astuces.find((x) => x.s === arg);
       if (a) {
         document.title = a.c + ' · GTA 6 Facile';
-        { const E = pref('etapes', {}) || {}; if (E[a.s] != null && PAS.s !== a.s) { PAS.s = a.s; PAS.i = E[a.s]; } }
+        const Ep = pref('etapes', {}) || {}, reprise = Ep[a.s] != null && PAS.s !== a.s; if (reprise) { PAS.s = a.s; PAS.i = Ep[a.s]; }
         majFicheAstuce = () => { const z = $('.ftA'); if (!z) return; z.innerHTML = ficheAstuce(a); brancherFA(); };
         const brancherFA = () => { brancherFavs($('.ftA')); const b = $('.ftA [data-tlu]'); b && b.addEventListener('click', () => { const on = basculerLue(a.s); toast(on ? 'Astuce marquée comme lue' : 'Astuce marquée à lire'); majFicheAstuce(); const l = $('.md .liste'); if (l) { const p = l.scrollTop; l.innerHTML = astucesHtml(a.s); brancherAstuces($('.md'), a.s); l.scrollTop = p; } }); };
-        brancherFA();
+        if (reprise) majFicheAstuce(); else brancherFA(); // tutoriel en cours : reprise à la même étape (retour de la carte, réouverture)
       }
     }
     if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
