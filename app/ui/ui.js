@@ -310,7 +310,7 @@
   }
   function armesHtml(courant) {
     const L = armesFiltrees(), conf = D.armes.filter((w) => w.ok), obt = conf.filter((w) => aObt(w.id)).length;
-    return `<div class="ut"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques</div></div><div style="display:flex;gap:8px"><a class="ib" href="#/arsenal" aria-label="Mon arsenal">${ic('gun')}</a><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div></div>
+    return `<div class="ut"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles, dont ${D.armes.filter((w) => w.ok).length} confirmés · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques recensées</div></div><div style="display:flex;gap:8px"><a class="ib" href="#/arsenal" aria-label="Mon arsenal">${ic('gun')}</a><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div></div>
     <div class="card prog"><div><b>${obt}</b> / ${conf.length} armes confirmées obtenues</div><div class="bar"><i style="width:${conf.length ? obt / conf.length * 100 : 0}%"></i></div></div>
     <label class="srch">${ic('search')}<input type="search" data-aq placeholder="Arme, boutique, version unique…" value="${esc(AG.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips"><button class="chip" data-af="" aria-pressed="${!AG.fam}">Toutes</button>${D.armesInfo.familles.map((f) => `<button class="chip" data-af="${esc(f)}" aria-pressed="${AG.fam === f}">${ic(fam(f)[0])}${esc(f)}</button>`).join('')}</div>
@@ -387,7 +387,7 @@
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${m.rs ? `<div class="card resume${sp ? ' flou' : ''}" data-rev>${esc(m.rs)}</div>` : ''}
       <div class="acts"><button class="btn${f.has(m.id) ? ' p' : ''}" data-mfait aria-pressed="${f.has(m.id)}">${ic('check')}<span>${f.has(m.id) ? 'Mission faite' : 'Marquer comme faite'}</span></button></div>
-      ${m.et ? (() => { const O = new Set((pref('obj', {}) || {})[m.id] || []); return `<div class="sec">Objectifs · ${O.size} / ${m.et.length}</div><ol class="steps obj${sp ? ' flou' : ''}" data-rev>${m.et.map((e, i) => `<li><button class="ob-c" data-mo="${i}" aria-pressed="${O.has(i)}" aria-label="Objectif ${i + 1}${O.has(i) ? ' fait' : ''}">${O.has(i) ? ic('check') : ''}</button><span>${esc(e)}</span></li>`).join('')}</ol>`; })() : ''}
+      ${m.et ? (() => { const O = new Set((pref('obj', {}) || {})[m.id] || []); return `<div class="sec">Objectifs cochés · ${O.size} / ${m.et.length}</div><p class="sub obj-n">Suivi facultatif, pour t’y retrouver pendant la mission. Seul « Mission faite » compte dans ta progression.</p><ol class="steps obj${sp ? ' flou' : ''}" data-rev>${m.et.map((e, i) => `<li><button class="ob-c" data-mo="${i}" aria-pressed="${O.has(i)}" aria-label="Objectif ${i + 1}${O.has(i) ? ' fait' : ''}">${O.has(i) ? ic('check') : ''}</button><span>${esc(e)}</span></li>`).join('')}</ol>`; })() : ''}
       ${m.bl ? `<details class="card acc"><summary>Si tu bloques</summary><div class="acc-c"><ul>${m.bl.map((e) => `<li>${esc(e)}</li>`).join('')}</ul></div></details>` : ''}
       <div class="pn">${av ? `<a class="card" href="#/m/${av.id}">${ic('back')}<span>Précédente</span></a>` : '<span></span>'}${ap ? `<a class="card" href="#/m/${ap.id}"><span>Suivante</span>${ic('chev')}</a>` : '<span></span>'}</div>
       <a class="lien-fiche" href="missions/${m.id}/index.html">Ouvrir la fiche complète ›</a>`;
@@ -585,13 +585,15 @@
     return `${tete('Secrets', `${n} secrets et Easter eggs`, '', `<a class="ib" href="dossiers/secrets/index.html" aria-label="Page complète">${ic('book')}</a>`)}
       <div class="card prog"><div><b>${fr(nd)}</b> sur ${fr(n)} découverts${sp ? ' · mode sans spoiler' : ''}</div>${barreP(nd, n)}</div>
       <div class="chips" role="group" aria-label="Filtrer">${[['', 'Tous'], ['a', 'À découvrir'], ['t', 'Découverts']].map(([v, l]) => `<button class="chip" data-sf="${v}" aria-pressed="${SG.f === v}">${l}</button>`).join('')}</div>
-      <div class="card resume">${esc(S.r)}</div>
+      <div class="card resume${sp ? ' flou' : ''}"${sp ? ' data-rev tabindex="0"' : ''}>${esc(S.r)}</div>
       <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
-      <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
-        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-il">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
+      <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl"><span class="pi pi-il">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'warn')}</span><span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
+        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-il${sp ? ' flou' : ''}">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell${sp ? ' flou' : ''}">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
       ${!q.length && S.faq.length ? `<div class="sec">Questions fréquentes</div><div class="chaps">${S.faq.map(([qq, r]) => `<details class="card acc"><summary>${esc(qq)}</summary><div class="acc-c">${esc(r)}</div></details>`).join('')}</div>` : ''}`;
   }
   function brancherSecrets(r) {
+    // sans spoiler : résumé, vignettes et introductions floutés ; un toucher (ou Entrée) les révèle
+    if (!r._rev) { r._rev = 1; const rev = (e) => { const f = e.target.closest('.resume.flou, .ci.flou, .ell.flou'); if (f && (e.type === 'click' || e.key === 'Enter')) f.classList.remove('flou'); }; r.addEventListener('click', rev); r.addEventListener('keydown', rev); }
     const re = () => { const y = scrollY, ouv = [...r.querySelectorAll('details[open] > summary')].map((x) => x.textContent); r.innerHTML = secretsHtml(); brancherSecrets(r); r.querySelectorAll('details > summary').forEach((x) => { if (ouv.includes(x.textContent)) x.parentNode.open = true; }); scrollTo(0, y); };
     $$('[data-sf]', r).forEach((b) => b.addEventListener('click', () => { SG.f = b.dataset.sf; re(); }));
     $$('[data-sec-t]', r).forEach((b) => b.addEventListener('click', () => { const t = trouves(), k = b.dataset.secT; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); toast(t.has(k) ? 'Secret découvert' : 'Secret à découvrir'); re(); }));
@@ -796,8 +798,9 @@
     const t = trouves();
     if (k === 'reprendre') {
       const r0 = pref('reprendre', null), r = r0 && r0.h ? r0 : { h: '#/missions', t: 'Missions principales', s: 'Voir la prochaine mission', i: 'flag' };
-      const nomI = r.h.startsWith('#/m') ? 'reprendre-missions' : r.h.startsWith('#/c/') ? 'collection-' + r.h.slice(4) : r.h.startsWith('#/t/') ? 'astuce-' + ((D.astuces.find((a) => '#/t/' + a.s === r.h) || {}).cat || '') : 'reprendre-' + (r.i || 'guide');
-      return `<div class="xk">${ic('hist')}Reprendre</div><a class="xrep" href="${esc(r.h)}"><span class="xrep-i">${illu(nomI, r.img, r.i || 'flag')}</span><span class="xrep-t"><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b><small>${esc(r.s)}${r.ts ? ' · ' + ilya(r.ts) : ''}</small></span>${ic('chev')}</a>`;
+      const h = r.h, ca = h.startsWith('#/t/') && (D.astuces.find((a) => '#/t/' + a.s === h) || {}).cat;
+      const nomI = /^#\/m/.test(h) ? 'reprendre-missions' : /^#\/(v\/|vehicules|garage|comparer)/.test(h) ? 'reprendre-vehicules' : /^#\/(a\/|armes|arsenal)/.test(h) ? 'reprendre-armes' : /^#\/(c\/|collections)/.test(h) ? 'reprendre-collections' : ca ? 'astuce-' + ca : 'reprendre-guide';
+      return `<div class="xk">${ic('hist')}Reprendre</div><a class="xrep" href="${esc(r.h)}"><span class="xrep-i">${r.img ? `<img class="ill" src="${esc(r.img)}" alt="" loading="lazy" decoding="async">` : illu(nomI, '', r.i || 'flag')}</span><span class="xrep-t"><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b><small>${esc(r.s)}${r.ts ? ' · ' + ilya(r.ts) : ''}</small></span>${ic('chev')}</a>`;
     }
     if (k === 'astuces') {
       const L = lues(), nl = D.astuces.filter((a) => !L.has(a.s)), A2 = [nl.find((a) => a.cat === 'argent'), nl.find((a) => a.cat === 'vehicules')].filter(Boolean);
@@ -989,7 +992,8 @@
       const fin = () => { const P = lire('prefs', {}) || {}; P.pf = st.pf; if (st.sp) P.spoil = 'off'; ecrire('prefs', P); localStorage.setItem('gf:bienvenue', new Date().toISOString().slice(0, 10)); d.remove(); aller(); };
       $('[data-bgo]', d).addEventListener('click', fin); $('[data-bco]', d).addEventListener('click', fin); $('[data-bskip]', d).addEventListener('click', fin);
     };
-    rendu(); document.body.append(d); setTimeout(() => { const t = $('#bv-t', d); if (t) { t.tabIndex = -1; t.focus(); } }, 50);
+    rendu(); if (!ILL.size) charger().then(() => { if (d.isConnected && ILL.size) { rendu(); const t = $('#bv-t', d); if (t) { t.tabIndex = -1; t.focus(); } } }).catch(() => {}); // illustrations connues après chargement
+    document.body.append(d); setTimeout(() => { const t = $('#bv-t', d); if (t) { t.tabIndex = -1; t.focus(); } }, 50);
   }
   function ouverture() {
     try { if (sessionStorage.getItem('gf:ouv')) return; sessionStorage.setItem('gf:ouv', '1'); } catch (e) { return; }
@@ -1050,7 +1054,8 @@
     const L = (AR.f === 'obt' ? obt : AR.f === 'non' ? conf.filter((w) => !t.has('possede:arme:' + w.id)) : conf).slice().sort((a, b) => !a.ph - !b.ph);
     const reste = V2.filter((x) => !t.has('possede:arme:' + x.id)), sp = sansSpoil();
     return `${tete('Mon arsenal', 'Armes obtenues et versions uniques', '#/armes')}
-      <div class="gstat"><div class="card"><small>Armes obtenues</small><b>${obt.length} / ${conf.length}</b></div><div class="card"><small>Versions uniques trouvées</small><b>${vt.length} / ${V2.length}</b></div></div>
+      <div class="gstat"><div class="card"><small>Armes confirmées obtenues</small><b>${obt.length} / ${conf.length}</b></div><div class="card"><small>Versions uniques suivies</small><b>${vt.length} / ${V2.length}</b></div></div>
+      <p class="sub" style="padding:2px var(--g) 0">${conf.length} armes confirmées sur ${D.armes.length} modèles ; ${V2.length} versions uniques avec une fiche à cocher sur ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} recensées.</p>
       <div class="chips" role="group" aria-label="Filtrer">${[['', 'Toutes'], ['obt', 'Obtenues'], ['non', 'À obtenir']].map(([k, l]) => `<button class="chip" data-arf="${k}" aria-pressed="${AR.f === k}">${l}</button>`).join('')}</div>
       <div class="sec">Mes armes · ${L.length}<a href="#/armes">Catalogue</a></div>
       ${L.length ? `<div class="grid">${L.map((w) => carteArme(w)).join('')}</div>` : '<p class="vide-msg">Aucune arme dans cette liste.</p>'}

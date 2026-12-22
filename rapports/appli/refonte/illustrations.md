@@ -2,7 +2,9 @@
 
 Dépôt : `app/ui/illu/<nom>.webp` (WebP, qualité 80, ≤ 300 Ko, sRGB). Les dimensions sont en pixels @3x ; un visuel plus grand au même ratio convient. Le build copie le dossier dans l'appli et remplit l'emplacement automatiquement : un visuel absent garde un emplacement neutre (fond sombre, pictogramme turquoise), jamais d'image trompeuse.
 
-Règles : création originale ou visuel dont tu détiens les droits ; ni image IA, ni capture d'origine Rockstar sans l'accord écrit de Take-Two (CLAUDE.md) ; texte jamais intégré à l'image (l'appli l'affiche) ; zone sombre là où le texte se superpose (bas des tuiles, gauche de la carte d'accueil).
+État au 22/12/2026 : les 66 visuels sont fournis et intégrés. Ce sont des illustrations générées par IA, autorisées par le propriétaire le 22/12/2026 uniquement pour ces emplacements décoratifs : elles ne remplacent jamais une photo authentique du jeu (fiches, variantes, objets, repères, carte) et ne servent de preuve d'aucun contenu du jeu ; en mode sans spoiler, les vignettes des secrets sont floutées.
+
+Règles : création originale ou visuel dont tu détiens les droits ; image IA uniquement pour ces emplacements décoratifs (autorisation du 22/12/2026), jamais de capture d'origine Rockstar sans l'accord écrit de Take-Two (CLAUDE.md) ; texte jamais intégré à l'image (l'appli l'affiche) ; zone sombre là où le texte se superpose (bas des tuiles, gauche de la carte d'accueil).
 
 66 visuels, dont 21 collections et 12 chapitres de secrets. Priorité : les visuels des écrans 25, 01 et 02, en tête de liste.
 
