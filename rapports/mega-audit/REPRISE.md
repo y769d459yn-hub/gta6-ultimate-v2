@@ -29,7 +29,7 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 2. Lot 15 : porter les scénarios utilisateur de 20 à 50 ou plus (non fait ; banc-parcours = 20).
 3. Lot 21 : concurrence. Fait de façon sommaire (recherche web : guides Gamingdeputy, Gameblog, VGTimes ; carte communautaire LibertyCity de plus de 1 000 lieux ; GTABase) ; aucune comparaison détaillée.
 4. Lot 14 : relecture humaine (contrôles automatiques non concluants, voir donnees/b12-redaction.json).
-5. Lot 16 : relire le résultat 320/393/430 (scratchpad aud/l16/audit.log ; si la session est perdue, relancer : `SAFE=1 DEMO=1 node banc-audit-visuel.cjs <dossier> 320x568,393x852,430x932`).
+5. Lot 16 : 320×568, 393×852 et 430×932 : aucune anomalie (donnees/appli-l16-audit.log).
 6. Hors environnement : WebKit, iPhone réel, Firefox, pages Play Console (support.google.com non autorisé ici).
 
 Reprise : sur la branche claude/mega-audit, lire ce fichier puis ANOMALIES.csv ; les caches externes (scratchpad ext/) ne sont pas commités : les outils b*.py les reconstruisent.

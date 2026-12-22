@@ -17,7 +17,7 @@ Moteur : Chromium uniquement (WebKit bloqué par le proxy, non contourné ; pas 
   - portrait 320, 360, 375, 393, 412, 430 et 440 px ;
   - iPad 820×1180 et 1024×1366 ;
   - paysage 667×375, 844×390, 956×440 et 1366×1024.
-- Résultat du passage 320/393/430 : voir `donnees/appli-l16-audit.log`.
+- 320×568, 393×852 et 430×932 : aucune anomalie (`donnees/appli-l16-audit.log`).
 - Non couvert : taille de texte agrandie (Dynamic Type n’a pas d’équivalent dans Chromium), Firefox (non installé), WebKit.
 
 ## Performance et stabilité (lot 17, local)
