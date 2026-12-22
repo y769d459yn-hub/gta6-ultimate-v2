@@ -225,7 +225,7 @@
     if (enCours || !CT || !PREF || !window.natifVerif || !crypto.subtle) return; enCours = true;
     try {
       await pret;
-      if (!force && Date.now() - (etat.verif || 0) < INTERVALLE) return;
+      if (!force && (Date.now() - (etat.verif || 0) < INTERVALLE || localStorage.getItem('gf:majauto') === '0')) return; // mises à jour automatiques désactivables (Paramètres)
       const reseau = P.Network ? await P.Network.getStatus() : { connected: true, connectionType: 'unknown' };
       if (!reseau.connected) return;
       const r = await fetch(DISTANT + 'appli/contenu/manifeste.json', { cache: 'no-store' });
@@ -239,7 +239,7 @@
       const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => rel !== 'index.html' && (memeCode || !EST_PAGE.test(rel)) && !(exclus && exclus.test(rel)) && f.sha256 !== courant(rel));
       const total = aPrendre.reduce((s, [, f]) => s + f.taille, 0);
       if (total > MAX_TOTAL) return;
-      if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour : en Wi-Fi seulement
+      if ((total > MAX_SANS_WIFI || localStorage.getItem('gf:wifi') === '1') && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour, ou préférence « Wi-Fi uniquement » : en Wi-Fi seulement
       etat.verif = Date.now(); await prefEcrire('contenu.etat', etat);
       // pages livrées avec l'appli mais absentes du nouveau paquet : retirées du site (ex. glitch corrigé)
       try { localStorage.setItem('natif.retires', JSON.stringify(Object.keys(embarque.fichiers || {}).filter((rel) => EST_PAGE.test(rel) && !m.fichiers[rel]).map((rel) => '/' + rel))); } catch (e) {}
@@ -277,6 +277,9 @@
       /* réseau coupé ou paquet illisible : on garde le contenu actuel */
     } finally { enCours = false; }
   }
+  // état du contenu pour l'écran « Contenu hors ligne » de l'interface (lecture seule + vérification manuelle)
+  window.natifContenu = { etat: async () => { await pret; return { embarque: embarque.version || 0, actif: etat.actif ? etat.actif.version : null, precedent: etat.precedent ? etat.precedent.version : null, verif: etat.verif || 0, echec: etat.dernierEchec ? etat.dernierEchec.version : null }; },
+    verifier: async () => { await chercherMiseAJour(true); return window.natifContenu.etat(); } };
   if (ESSAI) window.natifEssaiMaj = async () => { await chercherMiseAJour(true); return { etat, natif }; };
 
   // retour dans l'appli après une longue absence : la version téléchargée est appliquée tout de suite

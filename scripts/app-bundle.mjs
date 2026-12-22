@@ -190,4 +190,12 @@ fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringif
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(m));
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-regles.json'), JSON.stringify(r));
 }
+// volumes réellement livrés, par catégorie, pour l'écran « Contenu hors ligne » (mesurés sur app/www, pas sur le site)
+{
+  const T = { pages: 0, donnees: 0, photos: 0, appli: 0 };
+  const tout = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? tout(path.join(d, e.name)) : [path.join(d, e.name)]));
+  for (const f of tout(OUT)) { const rel = path.relative(OUT, f).split(path.sep).join('/'), o = fs.statSync(f).size;
+    T[/\.html$/.test(rel) ? 'pages' : /^data\/|\.json$/.test(rel) ? 'donnees' : /\.(webp|jpe?g|png|avif|gif|svg)$/i.test(rel) && !/^assets\/(icones?|logo)/.test(rel) ? 'photos' : 'appli'] += o; }
+  fs.writeFileSync(path.join(OUT, 'assets', 'app-tailles.json'), JSON.stringify(T));
+}
 console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);
