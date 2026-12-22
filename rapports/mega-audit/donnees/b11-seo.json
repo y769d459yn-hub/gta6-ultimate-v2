@@ -1,0 +1,55 @@
+{
+ "pages_courtes": 182,
+ "avis": {
+  "à enrichir (peu de données concrètes)": 72,
+  "utile mais mince": 80,
+  "utile (fiche de données courte mais complète)": 30
+ },
+ "par_rubrique": {
+  "partenaires": 1,
+  "armes": 22,
+  "collection": 3,
+  "encyclopedie": 12,
+  "vehicules": 95,
+  "astuces": 33,
+  "actualites": 9,
+  "glitchs": 1,
+  "lieux": 6
+ },
+ "profondeur_max": 2,
+ "pages_indexables_inaccessibles_depuis_accueil": [
+  "encyclopedie/mode-focus-ency/index.html",
+  "encyclopedie/sauvegarde/index.html",
+  "encyclopedie/telephone/index.html",
+  "encyclopedie/grassrivers/index.html",
+  "encyclopedie/gangs/index.html",
+  "glitchs/duplication-sacs-butin/index.html"
+ ],
+ "h1_identiques": {
+  "leonida keys": [
+   "encyclopedie/leonida-keys/index.html",
+   "lieux/leonida-keys/index.html"
+  ],
+  "vice city": [
+   "encyclopedie/vice-city/index.html",
+   "lieux/vice-city/index.html"
+  ],
+  "mount kalaga": [
+   "encyclopedie/mount-kalaga/index.html",
+   "lieux/mount-kalaga/index.html"
+  ],
+  "port gellhorn": [
+   "encyclopedie/port-gellhorn/index.html",
+   "lieux/port-gellhorn/index.html"
+  ],
+  "ambrosia": [
+   "encyclopedie/ambrosia/index.html",
+   "lieux/ambrosia/index.html"
+  ]
+ },
+ "profondeur_repartition": {
+  "0": 1,
+  "1": 25,
+  "2": 797
+ }
+}

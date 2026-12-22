@@ -16,5 +16,20 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 | 11 Sources | gta6guide.fr : 33 pages bloquées par Cloudflare (503) ; GTABase véhicules : recherche des nouvelles adresses | donnees/b9*, b1b* |
 | 12 Images | 2 081 images ; gain de recompression estimé | AUDIT-IMAGES.csv |
 
-## Restant (dans l'ordre prévu)
-Lot 8 collections (comptes vs sources), lot 10 secrets/encyclopédie/actualités, lot 13 croisements, lot 14 rédaction, lots 15-17 parcours/compatibilité/performance, lot 18 synchronisation (lecture du SQL espace_appli), lot 19 dépendances, lot 20 SEO, lot 21 concurrence, lot 22 stores, lot 23 détecteurs, lot 24 rapports.
+## Fait (suite, 23/12)
+- Lots 11, 13, 14, 16 à 20, 22 et 23 ; fichiers de synthèse du lot 24 : RAPPORT-GENERAL, INVENTAIRE, ANOMALIES, FIABILITE-INFORMATIONS, AUDIT-SOURCES, AUDIT-SEO, AUDIT-APPLICATION, AUDIT-PUBLICATION, CONTENUS-MANQUANTS, PLAN-ACTION.
+- Nouveaux outils :
+  - b11_seo.py (pages courtes, profondeur, H1 identiques) ;
+  - banc-longue-session.cjs (branche appli, non commité sur main).
+- Lot 23 : copie piégée de app/www (supprimée après usage).
+
+## Restant
+0. Lot 8 : tests de calcul de progression (0, 1, milieu, avant-dernier, 100 %, décocher, recharger) non faits ; comptes des collections : voir S07.
+1. Lot 10 : vérifier un par un secrets, encyclopédie et actualités (non fait).
+2. Lot 15 : porter les scénarios utilisateur de 20 à 50 ou plus (non fait ; banc-parcours = 20).
+3. Lot 21 : concurrence. Fait de façon sommaire (recherche web : guides Gamingdeputy, Gameblog, VGTimes ; carte communautaire LibertyCity de plus de 1 000 lieux ; GTABase) ; aucune comparaison détaillée.
+4. Lot 14 : relecture humaine (contrôles automatiques non concluants, voir donnees/b12-redaction.json).
+5. Lot 16 : relire le résultat 320/393/430 (scratchpad aud/l16/audit.log ; si la session est perdue, relancer : `SAFE=1 DEMO=1 node banc-audit-visuel.cjs <dossier> 320x568,393x852,430x932`).
+6. Hors environnement : WebKit, iPhone réel, Firefox, pages Play Console (support.google.com non autorisé ici).
+
+Reprise : sur la branche claude/mega-audit, lire ce fichier puis ANOMALIES.csv ; les caches externes (scratchpad ext/) ne sont pas commités : les outils b*.py les reconstruisent.
