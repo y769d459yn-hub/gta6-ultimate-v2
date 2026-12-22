@@ -1097,7 +1097,10 @@
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
     app.innerHTML = html + (['v', 'a', 'm', 't', 'c'].includes(ecran) ? `<a class="lien-fiche sig" href="${signaler((document.querySelector('#app h1') || {}).textContent || ecran)}">${ic('mail')}Signaler une erreur sur cette fiche</a>` : ''); barre(ecran);
     const sg = app.querySelector('.sig'); if (sg) { const h = app.querySelector('h1'); sg.href = signaler((h && h.textContent.trim()) || ecran); }
-    if (garderListe) $('.md .liste').scrollTop = pos; else window.scrollTo(0, navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0);
+    if (garderListe) $('.md .liste').scrollTop = pos; else { const cible = navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0; window.scrollTo(0, cible);
+      // retour : la liste se construit par étapes ; on réessaie jusqu'à retrouver la position (1,5 s au plus, abandon au premier geste)
+      if (cible > 0 && Math.abs(scrollY - cible) > 2) { const t0 = performance.now(), h = location.hash; let stop = false; const geste = () => { stop = true; }; addEventListener('touchstart', geste, { once: true, passive: true }); addEventListener('wheel', geste, { once: true, passive: true });
+        const re = () => { if (stop || location.hash !== h || performance.now() - t0 > 1500) return; window.scrollTo(0, cible); if (Math.abs(scrollY - cible) > 2) requestAnimationFrame(re); }; requestAnimationFrame(re); } }
     navNeuve = false; try { sessionStorage.setItem('gf:tab:' + ongletDe(ecran), location.hash || '#/'); } catch (e) { /* */ }
     noterActivite(ecran, arg);
     if (ecran === 'personnaliser') brancherPerso();

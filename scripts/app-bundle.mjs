@@ -141,7 +141,11 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   const A1 = 'visible(f, o2.fly ? 1050 : 380); return r; },', A2 = '\n})();';
   if (!cj.includes(A1) || !cj.trimEnd().endsWith('})();')) { console.error('carte.js : points d\'accroche de l\'appli introuvables (repère seul)'); process.exit(1); }
   cj = cj.replace(A1, 'visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },');
-  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel };\n})();\n";
+  // vue initiale de l'appli (dernière position volontaire validée, sinon Leonida entière) appliquée dès la création de la carte, sans saut visible
+  const A3 = 'onView: countView, onCluster: openCluster\n    });\n';
+  if (!cj.includes(A3)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (vue initiale)'); process.exit(1); }
+  cj = cj.replace(A3, A3 + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
+  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults };\n})();\n";
   fs.writeFileSync(fc, cj);
   // charte de l'appli (#12EBD0) : les copies embarquées des feuilles du site passent du rose au turquoise ; les fonds deviennent
   // un turquoise foncé pour garder un texte blanc lisible. Le site et ses fichiers ne changent pas.

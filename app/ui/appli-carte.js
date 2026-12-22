@@ -85,9 +85,9 @@
         <button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>
         ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button></div>` : ''}`;
     } else if (vue === 'cat' && C.sel.size) {
-      const k = [...C.sel], cat = C.cats[k[0]] || {}, P = picks(grand ? 25 : 1);
+      const k = [...C.sel], cat = C.cats[k[0]] || {}; let P = picks(grand ? 25 : 1); if (!P.length) P = C.atlas.inView().slice(0, grand ? 25 : 1); // liste du site fermée : repères de la zone visible
       sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
-        ${P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère avec ces filtres.</p>'}`;
+        ${P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère de ces catégories dans la zone visible. Dézoome ou déplace la carte.</p>'}`;
     } else { montrer(false); }
   }
   const pleine = (ouvrir) => { montrer(false); document.body.classList.add('acs-full'); if (ouvrir) { const t = $('[data-tg]', panel); if (t && panel.dataset.taille !== 'grand') t.click(); } };
@@ -99,6 +99,7 @@
     else if (t.dataset.acm) { if (mode === 'seul') figer(); mode = t.dataset.acm; appliquer(); }
     else if (t.dataset.acsGo) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsGo); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }
     else if (t.hasAttribute('data-acf')) { const fb = $('[data-filtres]'); montrer(false); if (cur) { rendre(); C.closePanel(); } if (fb) fb.click(); }
+    else if (t.hasAttribute('data-acs-liste') && panel.hidden && C.openResults) { C.openResults(); pleine(true); } // sélection multiple : la liste du site n'est pas encore ouverte
     else if (t.hasAttribute('data-acs-liste') || t.hasAttribute('data-acs-det')) pleine(true);
   });
   // glisser vers le haut : agrandir ; vers le bas : réduire, puis fermer
@@ -117,15 +118,75 @@
     const v = $('[data-voir] span', panel); if (v && v.textContent !== 'Appliquer les filtres') v.textContent = 'Appliquer les filtres';
   }).observe(panel, { childList: true, subtree: true });
 
-  // première ouverture : Leonida entière ; ensuite, dernier zoom et dernière position (sauf lien vers un repère, une recherche ou un filtre précis)
-  (() => {
-    const P = new URLSearchParams(location.search), special = ['cat', 'f', 'focus', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => P.has(k));
-    let k = '';
-    setTimeout(() => {
-      if (!special) { try { const c = JSON.parse(localStorage.getItem('gf:carte-cam') || 'null'); if (c && [c.x, c.y, c.s].every(Number.isFinite)) C.atlas.flyTo(c.x, c.y, c.s, 0.01); } catch (e) {} }
-      setInterval(() => { if (avant || !C.atlas.cam) return; const c = C.atlas.cam, v = [Math.round(c.x), Math.round(c.y), c.s.toFixed(4)].join(); if (v !== k) { k = v; try { localStorage.setItem('gf:carte-cam', JSON.stringify({ x: c.x, y: c.y, s: c.s })); } catch (e) {} } }, 1500);
-    }, 450);
-  })();
+  // ===== vue de la carte (corrige le décalage vers l'océan ~1 s après l'ouverture) =====
+  // Avant : la position était enregistrée toutes les 1,5 s, même sans geste (vol vers un repère d'un lien, états transitoires),
+  // sans contrôle, puis rejouée 450 ms après l'ouverture : saut visible, parfois vers une zone vide.
+  // Maintenant : première ouverture = Leonida entière ; ensuite, la dernière position VOLONTAIRE (glisser, pincer, molette, zoom,
+  // recentrage), vérifiée (centre sur Leonida, zoom valide), appliquée dès la création de la carte, sans animation.
+  const KCAM = 'gf:carte-cam2';
+  const P0 = new URLSearchParams(location.search), special = ['cat', 'f', 'focus', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => P0.has(k));
+  let terre = null; // emprise des repères = Leonida
+  const emprise = (a) => { if (terre) return terre; const F = a.feats().filter((f) => !f.commu && !f.label); if (F.length < 20) return null; const q = (L, p) => L[Math.floor((L.length - 1) * p)]; // 1er et 99e centiles : quelques repères isolés hors des côtes ne comptent pas
+    const xs = F.map((f) => f.x).sort((u, v) => u - v), ys = F.map((f) => f.y).sort((u, v) => u - v); terre = { x0: q(xs, 0.01), x1: q(xs, 0.99), y0: q(ys, 0.01), y1: q(ys, 0.99) }; return terre; };
+  const valide = (a, c) => { const t = emprise(a); return c && [c.x, c.y, c.s].every(Number.isFinite) && c.s > 0.005 && c.s <= 0.76 && (!t || (c.x >= t.x0 && c.x <= t.x1 && c.y >= t.y0 && c.y <= t.y1)); };
+  const lireCam = () => { try { return JSON.parse(localStorage.getItem(KCAM) || 'null'); } catch (e) { return null; } };
+  let voulu = false, pret = false;
+  const vueInitiale = (a) => {
+    if (pret) return; pret = true;
+    try { localStorage.removeItem('gf:carte-cam'); } catch (e) {} // ancienne clé, enregistrée sans geste : jamais rejouée
+    const c = special ? null : lireCam();
+    if (c && valide(a, c)) a.setVue({ x: c.x, y: c.y, s: c.s });
+    // marquer les gestes volontaires ; la position n'est enregistrée qu'après eux
+    const st = a.stage; const vouloir = () => { voulu = true; };
+    st.addEventListener('pointerdown', vouloir, true); st.addEventListener('wheel', vouloir, { capture: true, passive: true });
+    document.addEventListener('click', (e) => { if (e.target.closest('[data-z],[data-recentrer],.at-cl,.at-dot')) voulu = true; }, true);
+    let k0 = ''; // enregistrement une fois la caméra immobile (après l'inertie ou le vol déclenché par le geste)
+    setInterval(() => { if (!voulu || avant || document.querySelector('.atp-stage.is-drag')) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }, k = [Math.round(v.x), Math.round(v.y), v.s.toFixed(4)].join();
+      if (k !== k0) { k0 = k; return; } voulu = false; if (valide(a, v)) try { localStorage.setItem(KCAM, JSON.stringify(v)); } catch (e) {} }, 700);
+  };
+  window.__CARTE_INIT = (a) => { vueInitiale(a); couleurs(a); };
+
+  // ===== couleurs des catégories (identiques sur la carte, les puces, les filtres et la légende) ; le turquoise reste la couleur de l'appli =====
+  const COUL = { vehicules: '#FF8A1F', argent: '#34D17A', armes: '#FF4B55', secrets: '#FF5FC1', collection: '#A47CFF', missions: '#FFD23F', activites: '#4FA3FF', proprietes: '#C9884A', commerces: '#F3EBDD', services: '#98A2B3' };
+  const ORDRE = ['vehicules', 'argent', 'armes', 'secrets', 'collection', 'missions', 'activites', 'proprietes', 'commerces', 'services'];
+  const NOMS = { vehicules: 'Véhicules', argent: 'Argent', armes: 'Armes', secrets: 'Secrets', collection: 'Collections', missions: 'Missions', activites: 'Activités', proprietes: 'Propriétés', commerces: 'Commerces', services: 'Services' };
+  function couleurs(a) {
+    const ORIG = {}; Object.entries(COUL).forEach(([k, c]) => { if (!C.cats[k]) return; ORIG[String(C.cats[k].color).toLowerCase()] = c; C.cats[k].color = c; C.cats[k].court = NOMS[k]; });
+    // tout élément du site coloré par catégorie (puces, filtres, légende, raccourcis, panneaux) reprend la même couleur et le même nom court
+    const teinter = (r = document) => { r.querySelectorAll('[data-cat],[data-fc],[style*="--c"]').forEach((e) => { const k = e.dataset.cat || e.dataset.fc, v = e.style.getPropertyValue('--c').trim().toLowerCase(); const c = COUL[k] || ORIG[v]; if (c && v !== c.toLowerCase()) e.style.setProperty('--c', c); }); };
+    teinter(); new MutationObserver(() => teinter(panel)).observe(panel, { childList: true, subtree: true });
+    const lg = document.querySelector('[data-legende], .atp-leg'); if (lg) new MutationObserver(() => teinter(lg)).observe(lg, { childList: true, subtree: true });
+    barre(a); a.render(true);
+  }
+  // ===== barre des catégories : toutes, défilante, sélection multiple, Tout afficher / Tout masquer ; Filtres reste fixe à droite =====
+  function barre(a) {
+    const bc = document.querySelector('.atp-cats'); if (!bc || bc.dataset.ac) return; bc.dataset.ac = '1';
+    const modele = bc.querySelector('.atp-chip[data-cat]');
+    ORDRE.forEach((k) => { if (!C.cats[k]) return; let b = bc.querySelector(`[data-cat="${k}"]`);
+      if (!b && modele) { b = modele.cloneNode(true); b.dataset.cat = k; b.title = C.cats[k].nom || NOMS[k]; const n = b.querySelector('[data-n]'); if (n) n.dataset.n = k; }
+      if (!b) return; const sp = b.querySelector('span'); if (sp) sp.textContent = NOMS[k]; b.style.setProperty('--c', COUL[k]); b.classList.add('ac-chip'); bc.append(b); });
+    const mk = (cls, txt, fn) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'atp-chip ac-chip-x ' + cls; b.textContent = txt; b.addEventListener('click', fn); bc.append(b); return b; };
+    const tous = mk('ac-tous', 'Tout afficher', () => { C.unsolo(); C.state.pop = ''; C.state.lq = ''; C.sel.clear(); ORDRE.forEach((k) => C.cats[k] && C.sel.add(k)); C.state.vide = false; C.applyFilter(); marquer(); voirFeuille(); });
+    const aucun = mk('ac-aucun', 'Tout masquer', () => { C.unsolo(); C.state.pop = ''; C.sel.clear(); C.state.vide = true; C.applyFilter(); marquer(); voirFeuille(); });
+    const rs = bc.querySelector('[data-reset]'); if (rs) bc.append(rs); // « Réinitialiser » en fin de barre, jamais tronqué
+    // sélection multiple : un toucher ajoute ou retire la catégorie (la logique « catégorie seule » du site est interceptée)
+    bc.addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (!b || !bc.contains(b)) return; e.stopPropagation(); e.preventDefault();
+      const k = b.dataset.cat; C.unsolo(); C.state.pop = ''; C.state.lq = '';
+      if (C.state.vide) C.sel.clear(); if (C.sel.has(k)) C.sel.delete(k); else C.sel.add(k); delete C.subs[k];
+      C.state.vide = !C.sel.size; C.applyFilter(); marquer(); voirFeuille(); b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }, true);
+    const sf = a.setFilter; a.setFilter = (fn) => { sf(fn); queueMicrotask(marquer); };
+    function marquer() { const n = C.state.vide ? 0 : C.sel.size;
+      bc.querySelectorAll('[data-cat]').forEach((b) => { const on = !C.state.vide && !C.state.solo && C.sel.has(b.dataset.cat); b.classList.toggle('ac-on', on); b.setAttribute('aria-pressed', String(on)); });
+      tous.setAttribute('aria-pressed', String(n === ORDRE.length)); aucun.setAttribute('aria-pressed', String(n === 0 && !C.state.solo)); }
+    marquer();
+    const debut = () => { bc.scrollLeft = 0; }; debut(); requestAnimationFrame(debut); setTimeout(debut, 400); // la barre s'ouvre sur Véhicules (le premier)
+  }
+  function voirFeuille() { setTimeout(() => { if (cur) return; if (C.sel.size && !C.state.vide) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 50); }
+  // ===== bouton « Recentrer sur Leonida » =====
+  setTimeout(() => { const ctl = $('.atp-ctrl'); if (!ctl || ctl.querySelector('[data-recentrer]')) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'hm-btn ac-rc'; b.dataset.recentrer = ''; b.setAttribute('aria-label', 'Recentrer sur Leonida'); b.title = 'Recentrer sur Leonida';
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
+    b.addEventListener('click', () => { if (C.atlas) { voulu = true; C.atlas.reset(); } }); ctl.prepend(b); }, 0);
+  if (C.atlas) window.__CARTE_INIT(C.atlas); // carte déjà créée (données en cache)
 
   // repères personnels (gf:reperes, sur cet appareil) : « Mon repère », puis toucher la carte ; toucher un repère pour le renommer ou le supprimer
   (() => {

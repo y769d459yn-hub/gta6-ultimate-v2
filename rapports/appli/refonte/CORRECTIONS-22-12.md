@@ -29,3 +29,24 @@ Tests en Chromium (formats iPhone/Android simulés), pas sur appareil réel ni s
 
 ## Android — signature AAB en attente
 Aucune clé générée, aucun secret modifié. Étapes restantes (propriétaire) : 1) créer le keystore avec `keytool` (étape 6 de `app/PUBLIER-DEPUIS-IPHONE.md`) et le conserver hors du dépôt ; 2) ajouter les secrets GitHub `ANDROID_KEYSTORE_B64` et `ANDROID_KEYSTORE_PASSWORD` ; 3) lancer le workflow « app » avec `tache=play` (compile et signe l'AAB, artefact `google-play-aab`, aucun envoi à Google Play) ; 4) créer l'appli dans la Play Console, test fermé 12 testeurs pendant 14 jours.
+
+# Deuxième série (22/12 soir) — carte, repères, catégories, audit approfondi
+
+## Anomalies confirmées et corrigées
+| Anomalie | Cause | Correction |
+|---|---|---|
+| Carte qui glisse vers l'océan ~1 s après l'ouverture | position enregistrée toutes les 1,5 s même sans geste (vols automatiques, liens vers un repère, états transitoires), sans contrôle, puis rejouée 450 ms après l'ouverture | position enregistrée seulement après un geste volontaire (glisser, pincer, molette, zoom, recentrage) et une fois la carte immobile ; vérifiée (centre sur Leonida, zoom valide) ; appliquée dès la création de la carte, sans animation ; ancienne clé ignorée |
+| Pas de retour rapide à Leonida | absent | bouton « Recentrer sur Leonida » |
+| Repères et regroupements tous turquoise | feuille de l'appli imposait le turquoise | couleur par catégorie (Véhicules orange, Argent vert, Armes rouge, Secrets rose, Collections violet, Missions jaune, Activités bleu, Propriétés brun, Commerces ivoire, Services gris) ; regroupement homogène = anneau plein ; mixte = anneau multicolore + liseré blanc ; mêmes couleurs dans la barre, les Filtres et la légende |
+| 3 catégories seulement, « Réinitialiser » tronqué | barre limitée, sans défilement | les 10 catégories dans une barre défilante (Véhicules, Argent, Armes, Secrets, Collections, Missions en tête), sélection multiple, Tout afficher / Tout masquer, Réinitialiser en fin de barre, Filtres fixe à droite |
+| « Aucun repère avec ces filtres » sous une carte pleine de repères | aperçu lu dans la liste du site, fermée | aperçu tiré des repères de la zone visible ; « Voir la liste » ouvre la liste complète |
+| Noms différents entre barre et Filtres (Objets/Collections, Planques/Propriétés) | libellés du site | mêmes noms courts et même ordre partout |
+
+## Tests ajoutés
+- `banc-carte-camera.cjs` : caméra relevée à 0,25 / 1 / 3 / 5 s (1re ouverture, réouverture, position invalide, lien profond, recentrage).
+- `banc-deplacements-tardifs.cjs` : 30 écrans ouverts, relevés à 0,3 / 1 / 3 / 5 s ; tout élément qui bouge de plus de 6 px, défilement spontané ou caméra déplacée est signalé.
+- `banc-parcours.cjs` : parcours réels (raccourci, filtre, défilement, fiche, favori, retour, onglets répétés, recherche au clavier, mission cochée puis réouverture, carte multi-catégories, aller-retour carte/accueil).
+- `banc-carte.cjs` mis à jour : la mémoire de position exige désormais un geste volontaire.
+
+## Limites
+WebKit et le simulateur iOS ne sont pas disponibles ici (téléchargement de WebKit refusé par le réseau de l'environnement, pas de macOS) : tests en Chromium avec émulation tactile et formats iPhone/Android. La vidéo mentionnée n'a pas été reçue : analyse faite à partir de la description.

@@ -23,8 +23,8 @@ const { chromium } = require('playwright'); const B = 'http://localhost:8765/car
   ok(!c[0] && c[1] === 'Véhicules' && c[2] === 1 && c[3] < 852 * 0.22, 'catégorie : aperçu compact (' + c[3] + ' px = ' + Math.round(c[3] / 8.52) + ' %)');
   await p.click('.acs [data-acs-liste]'); await p.waitForTimeout(400);
   ok(await p.evaluate(() => document.body.classList.contains('acs-full') && !!document.querySelector('[data-panel] [data-pick]')), 'Voir la liste : liste complète');
-  await p.click('[data-panel] [data-x]'); await p.waitForTimeout(500);
-  await p.evaluate(() => window.__CARTE.atlas.flyTo(-500, 900, 0.2, 0.01)); await p.waitForTimeout(2200);
+  await p.click('[data-panel] [data-x]'); await p.waitForTimeout(1200); // la fermeture rend d'abord la vue d'avant (vol de 0,45 s)
+  await p.dispatchEvent('.atp-stage', 'wheel', { deltaY: 0 }); await p.evaluate(() => window.__CARTE.atlas.flyTo(-500, 900, 0.2, 0.01)); await p.waitForTimeout(2200); // geste volontaire (molette) puis déplacement
   await p.goto(B); await p.waitForTimeout(2200);
   const cam = await p.evaluate(() => window.__CARTE.atlas.cam); ok(Math.abs(cam.x + 500) < 30 && Math.abs(cam.s - 0.2) < 0.02, 'position et zoom mémorisés');
   await p.goto(B + '?focus=v-pegassi-infernus'); await p.waitForTimeout(2200);

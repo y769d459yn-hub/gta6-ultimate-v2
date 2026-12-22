@@ -72,7 +72,6 @@ body.acs-on .atp-regions,body.acs-on .at-attrib{visibility:hidden}
 /* puces : Véhicules, Argent, Secrets + Filtres, sans troncature (les autres catégories sont dans Filtres) */
 .atp-cats{display:flex!important;gap:6px!important;overflow:visible!important}
 .atp-cats [data-cat=vehicules]{order:-2}.atp-cats [data-cat=argent]{order:-1}
-.atp-cats [data-cat=armes],.atp-cats [data-cat=collection],.atp-cats [data-cat=missions],
 .atp-chip,.atp-fbtn{padding:0 11px!important;font-size:14px!important;gap:5px!important;flex:none!important;width:auto!important;background:rgba(10,13,18,.9)!important;border:1.5px solid #3A424D!important;color:#fff!important}
 .atp-chip svg,.atp-fbtn svg{width:17px!important;height:17px!important;color:currentColor!important}
 .atp-chip[aria-pressed=true]{border-color:#12EBD0!important}
@@ -124,7 +123,7 @@ body.acs-on .atp-regions,body.acs-on .at-attrib{visibility:hidden}
 .pn-fcats .pn-fcx{display:none!important}
 .pn-h [data-reset-in]{position:static!important;margin-left:auto;border:0!important;background:none!important;color:#12EBD0!important;font-weight:700!important;min-height:44px;padding:0 8px!important;box-shadow:none!important}
 .acs-t h2{font-size:20px}
-html body .atp-row .atp-cats .atp-chip[data-explorer],html body .atp-row .atp-cats .atp-chip[data-cat=armes],html body .atp-row .atp-cats .atp-chip[data-cat=collection],html body .atp-row .atp-cats .atp-chip[data-cat=missions]{display:none!important}
+html body .atp-row .atp-cats .atp-chip[data-explorer]{display:none!important}
 .atp-fbtn{flex:none!important;min-width:max-content!important}
 html body .atp-row>.atp-fbtn,html body .atp-row .atp-fbtn{flex:0 0 auto!important;width:auto!important;max-width:none!important;margin-left:auto!important;position:static!important}
 html body .atp-row .atp-cats{flex:0 1 auto!important;overflow:hidden!important}
@@ -138,3 +137,35 @@ body.acs-on .at-attrib--page,body.acs-full .at-attrib--page{visibility:hidden}
 /* v6 : carte plein écran — en-tête de page masqué (il dépassait en haut à gauche) et commandes sous l'encoche iOS */
 body:has(.atp) .top{display:none!important}
 html.est-appli body .atp .atp-top{top:calc(8px + var(--sat,env(safe-area-inset-top,0px)))!important}
+/* v7 (22/12) : barre de toutes les catégories, défilante ; Filtres fixe à droite ; sélection multiple ; couleurs par catégorie */
+html body .atp-row{display:flex!important;align-items:center!important;gap:8px!important;overflow:visible!important}
+html body .atp-row .atp-cats{flex:1 1 auto!important;min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding:2px 2px 4px!important;mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent)}
+html body .atp-row .atp-cats::-webkit-scrollbar{display:none}
+html body .atp-row .atp-cats>*{flex:none!important;scroll-snap-align:start;order:0!important}
+html body .atp-row .atp-fbtn{flex:none!important;position:relative;z-index:2}
+html body .atp-cats .atp-chip{max-width:none!important;overflow:visible!important;white-space:nowrap!important;text-overflow:clip!important}
+html body .atp-cats .atp-chip span{overflow:visible!important;text-overflow:clip!important;max-width:none!important}
+html body .atp-cats .atp-chip.ac-chip>svg{display:none!important}
+html body .atp-cats .atp-chip.ac-chip::before{content:"";display:inline-block!important;width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(0,0,0,.35);flex:none;margin-right:2px;position:static!important;opacity:1!important}
+html body .atp-cats .atp-chip.ac-chip.ac-on{background:var(--c)!important;border-color:var(--c)!important;color:#07090D!important;font-style:normal!important}
+html body .atp-cats .atp-chip.ac-chip.ac-on::before{background:#07090D;box-shadow:none}
+html body .atp-cats .ac-chip-x{color:#12EBD0!important;border-style:dashed!important;font-style:normal!important}
+html body .atp-cats .ac-chip-x[aria-pressed=true]{background:rgba(18,235,208,.14)!important;border-style:solid!important;border-color:#12EBD0!important}
+html body .atp-cats .atp-chip--reset{display:inline-flex!important;color:#FF8A8A!important;border-color:#5A2A2A!important}
+html body .atp-cats .atp-chip--reset[hidden]{display:none!important}
+/* repères : cercle de la couleur de la catégorie, pictogramme sombre ; regroupements homogènes = anneau plein ; mixtes = anneau multicolore + liseré blanc */
+html body .at-dot-i{background:var(--c,#12EBD0)!important;color:#07090D!important;border:2px solid rgba(7,9,13,.85)!important;box-shadow:0 0 0 2px var(--c,#12EBD0),0 3px 10px rgba(0,0,0,.55)!important}
+html body .at-dot-i .ic{color:#07090D!important;stroke:#07090D!important}
+html body .at-dot-i--ph{background:#0B0E13!important;box-shadow:0 0 0 3px var(--c,#12EBD0),0 3px 10px rgba(0,0,0,.55)!important}
+html body .at-dot.is-on .at-dot-i{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--c,#12EBD0),0 4px 14px rgba(0,0,0,.6)!important}
+html body .at-cl{background:var(--c,#12EBD0)!important;padding:4px!important;box-shadow:0 0 0 2px rgba(7,9,13,.9),0 3px 10px rgba(0,0,0,.5)!important}
+html body .at-cl b{background:#0B0E13!important;color:#fff!important}
+html body .at-cl.at-cl--mix{background:var(--ring)!important;padding:5px!important;box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(7,9,13,.9),0 3px 10px rgba(0,0,0,.5)!important}
+/* bouton « Recentrer sur Leonida » */
+html body .atp-ctrl .ac-rc{display:grid!important;place-items:center}
+/* filtres et légende : pastille de la couleur de la catégorie */
+html body .pn-fcb[data-fc] svg{color:var(--c)!important}
+html body .pn-fcb[data-fc][aria-pressed=true]{border-color:var(--c)!important;box-shadow:inset 0 0 0 1px var(--c)!important}
+html body .atp-leg .hl-dot{background:var(--c)!important;color:#07090D!important;border-radius:50%!important}
+/* même ordre que la barre : Véhicules, Argent, Armes, Secrets, Collections, Missions, puis les autres */
+html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]{order:-9}html body .pn-fcb[data-fc=armes]{order:-8}html body .pn-fcb[data-fc=secrets]{order:-7}html body .pn-fcb[data-fc=collection]{order:-6}html body .pn-fcb[data-fc=missions]{order:-5}html body .pn-fcb[data-fc=activites]{order:-4}html body .pn-fcb[data-fc=proprietes]{order:-3}html body .pn-fcb[data-fc=commerces]{order:-2}html body .pn-fcb[data-fc=services]{order:-1}
