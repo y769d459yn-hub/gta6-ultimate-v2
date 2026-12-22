@@ -632,3 +632,27 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .niv b{color:#fff}
 .bans button{position:relative;overflow:hidden}.bans button>.ban-im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bans button>b,.bans button>small{position:relative;z-index:1}
 .kfs-s span .ic{width:46%;height:46%;margin-top:6px}.kfs-s span i{top:4px;left:7px;font-size:11px}
+/* v6 : missions (recherche, tout déplier, chevrons) */
+.chap>summary .chv{flex:none;display:grid;place-items:center;width:28px;height:28px;margin-left:2px;color:#12EBD0;transition:transform .2s}
+.chap>summary .chv .ic{width:18px;height:18px;transform:rotate(90deg)}
+.chap[open]>summary .chv{transform:rotate(180deg)}
+.mtl{display:flex;align-items:center;gap:6px;padding:6px 16px 2px;font-size:13.5px;color:#C9D1D9}
+.mtl span{flex:1}
+.mtl .lnk{background:none;border:0;color:#12EBD0;font-weight:800;font-size:14px;min-height:40px;padding:0 6px}
+.xhero-m .xhero-t{right:30%}
+.xhero-m .xhero-s{font-size:13px}
+/* v6 : cadrage des catalogues — armes entières (photos 2:1), véhicules sans rognage (photos 16:9) */
+.vc .ph{height:auto!important;aspect-ratio:16/9!important}
+.vc.ac .ph.ph-a{aspect-ratio:2/1!important;background:#0b0a12}
+.vc.ac .ph.ph-a img{object-fit:contain!important;object-position:center}
+.vc.ac .bd{position:static!important;background:none!important;padding:8px 10px 10px!important;pointer-events:auto}
+.vc.ac .nm{font-size:16px}
+.vc .ph .bdg.av.mini{position:absolute;top:8px;left:8px;bottom:auto;right:auto;z-index:3;font-size:11px;padding:3px 8px;background:#07090Dd9;color:#FFD24A;border:1px solid #FFD24A66}
+.res2 .pi img{object-fit:contain!important;background:#0b0e13}
+.vc .ph .bdg.vrp{position:absolute!important;top:8px;left:8px;bottom:auto!important;right:auto;z-index:3;font-size:10.5px;padding:3px 8px;background:#07090Dd9;color:#fff;border:1px solid #ffffff33;max-width:calc(100% - 56px)}
+.vc .ph img{object-fit:contain!important;background:#0b0a12}
+.ved .ph,.card.ved img{object-fit:contain!important}
+.pi:has(>img){width:64px!important;height:40px!important;border-radius:8px;overflow:hidden;background:#0b0e13;flex:none}
+.pi:has(>img)>img,img.pi{object-fit:contain!important;background:#0b0e13}
+.fh:not(.fa) .ph{aspect-ratio:auto!important;padding-top:var(--st,0px)}.fh:not(.fa) .ph>img{height:auto!important;aspect-ratio:16/9;display:block;max-height:60vh}
+.vc .ph .own,.vc .ph.pa .own{background:var(--tq,#12EBD0)!important;color:#03110F!important}

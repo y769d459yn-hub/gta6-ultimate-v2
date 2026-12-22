@@ -353,22 +353,28 @@
   function missionsHtml(courant) {
     const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0, nx = prochaine(), sp = sansSpoil();
     const iNx = nx ? D.missions.indexOf(nx) : D.missions.length;
-    const L = D.missions.filter((m) => MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man));
+    const q = norm(MG.q || '').split(' ').filter(Boolean), Fc = D.missions.filter((m) => m.fac), fF = Fc.filter((m) => f.has(m.id)).length;
+    const L = D.missions.filter((m) => (MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man)) && (!q.length || q.every((w) => norm([m.n, m.en, m.dn].filter(Boolean).join(' ')).includes(w))));
     const cacher = (m) => sp && !f.has(m.id) && D.missions.indexOf(m) > iNx;
     const ligne = (m) => `<div class="mr${f.has(m.id) ? ' fait' : ''}${m.id === courant ? ' cur' : ''}"><button class="ck" data-mf="${m.id}" aria-pressed="${f.has(m.id)}" aria-label="Mission faite">${ic('check')}</button>
-      <a href="#/m/${m.id}"><span class="num">${m.tache ? 'T' : m.k}</span><span class="mn${cacher(m) ? ' flou' : ''}">${esc(m.n)}</span>${m.man ? `<span class="tg w" title="Manquable">${ic('warn')}</span>` : ''}${m.fac ? '<span class="tg">F</span>' : ''}</a></div>`;
+      <a href="#/m/${m.id}"><span class="num">${m.tache ? 'T' : m.k != null ? m.k : ''}</span><span class="mn${cacher(m) ? ' flou' : ''}">${esc(m.n)}</span>${m.man ? `<span class="tg w" title="Manquable">${ic('warn')}</span>` : ''}${m.fac ? '<span class="tg">F</span>' : ''}</a></div>`;
     const ch = D.chapitres.map((c) => { const M = L.filter((m) => m.ch === c.id); if (!M.length) return ''; const d = M.filter((m) => f.has(m.id)).length; const futur = sp && M.every(cacher);
-      return `<details class="card chap"${(nx && nx.ch === c.id) || courant && M.some((m) => m.id === courant) ? ' open' : ''}><summary><span class="ci">${c.id === 'prologue' ? 'P' : c.id}</span><span class="ct"><b class="${futur ? 'flou' : ''}">${esc(c.n)}</b><span class="bar"><i style="width:${d / M.length * 100}%"></i></span></span><small>${d}/${M.length}</small></summary><div class="ml">${M.map(ligne).join('')}</div></details>`; }).join('');
+      return `<details class="card chap"${q.length || MG.tout === 1 || (MG.tout !== 0 && ((nx && nx.ch === c.id) || courant && M.some((m) => m.id === courant))) ? ' open' : ''}><summary><span class="ci">${c.id === 'prologue' ? 'P' : c.id}</span><span class="ct"><b class="${futur ? 'flou' : ''}">${esc(c.n)}</b><span class="bar"><i style="width:${d / M.length * 100}%"></i></span></span><small>${d}/${M.length}</small><span class="chv" aria-hidden="true">${ic('chev')}</span></summary><div class="ml">${M.map(ligne).join('')}</div></details>`; }).join('');
     return `<div class="ut"><div><h1 class="h1">Missions</h1><div class="sub">${H.length} étapes de l’histoire · ${D.missions.length - H.length} facultatives</div></div><button class="ib" data-spoil aria-pressed="${sp}" aria-label="${sp ? 'Afficher les spoilers' : 'Masquer les spoilers'}">${ic(sp ? 'lock' : 'eye')}</button></div>
-      <div class="xhero xhero-m">${illu('missions-hero', '', 'flag')}<div class="xhero-t"><small>Ma progression</small><b>${fH} / ${H.length} étapes</b>${barreP(fH, H.length)}</div></div>
+      <div class="xhero xhero-m">${illu('missions-hero', '', 'flag')}<div class="xhero-t"><small>Histoire principale</small><b>${fH} / ${H.length} étapes</b>${barreP(fH, H.length)}<span class="xhero-s">Facultatives : ${fF} / ${Fc.length} (hors progression principale)</span></div></div>
       <div class="card hero mh"><div style="min-width:0">${nx ? `<div class="sub" style="margin-top:6px">Prochaine</div><a href="#/m/${nx.id}" class="nx"><b>${nx.k}. ${esc(nx.n)}</b>${ic('next')}</a>` : '<b>Histoire terminée</b>'}</div></div>
-      <div class="chips">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}<button class="chip" data-spoil aria-pressed="${sp}">${ic(sp ? 'lock' : 'eye')}${sp ? 'Sans spoiler' : 'Spoilers visibles'}</button></div>
-      <div class="chaps">${ch}</div>`;
+      <button class="xsp xsp-c" role="switch" aria-checked="${sp}" data-spoil><span class="xsp-i">${ic('eyeoff')}</span><span class="xsp-t"><b>Mode anti-spoiler</b><small>Floute les missions à venir</small></span><span class="xsw"><i></i></span></button>
+      <div class="chips" role="group" aria-label="Filtrer">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}</div>
+      <label class="srch">${ic('search')}<input type="search" data-mq placeholder="Rechercher une mission" value="${esc(MG.q || '')}" enterkeyhint="search" autocomplete="off"></label>
+      <div class="mtl"><span>${L.length} mission${L.length > 1 ? 's' : ''}</span><button class="lnk" data-mtout="1">Tout déplier</button><button class="lnk" data-mtout="0">Tout replier</button></div>
+      ${ch ? `<div class="chaps">${ch}</div>` : '<p class="vide-msg">Aucune mission ne correspond.</p>'}`;
   }
   function brancherMissions(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
     const maj = () => { const pos = r === racine ? window.scrollY : r.scrollTop; const ouverts = $$('details.chap', r).map((d) => d.open); r.innerHTML = missionsHtml(courant); $$('details.chap', r).forEach((d, i) => { if (ouverts[i] != null) d.open = ouverts[i]; }); brancherMissions(racine, courant); if (r === racine) window.scrollTo(0, pos); else r.scrollTop = pos; };
     $$('[data-mf]', r).forEach((b) => b.addEventListener('click', () => { const f = faites(), id = b.dataset.mf; f.has(id) ? f.delete(id) : f.add(id); ecrire('missions', [...f]); toast(f.has(id) ? 'Mission marquée comme faite' : 'Mission marquée à faire'); maj(); if (courant) majFicheMission(); }));
+    $$('[data-mtout]', r).forEach((b) => b.addEventListener('click', () => { const o = b.dataset.mtout === '1'; MG.tout = o ? 1 : 0; $$('details.chap', r).forEach((d) => { d.open = o; }); }));
+    let tq; const iq = $('[data-mq]', r); if (iq) iq.addEventListener('input', () => { MG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(); const i = $('[data-mq]', r); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
     $$('[data-mv]', r).forEach((b) => b.addEventListener('click', () => { MG.vue = b.dataset.mv; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
     $$('[data-spoil]', r).forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Spoilers masqués : touche un nom flou pour le lire' : 'Spoilers affichés'); maj(); }));
   }
@@ -382,7 +388,7 @@
     const f = faites(), i = D.missions.indexOf(m), av = D.missions[i - 1], ap = D.missions[i + 1], c = D.chapitres.find((x) => x.id === m.ch);
     const sp = sansSpoil() && !f.has(m.id), nx = prochaine(), apres = sp && nx && i > D.missions.indexOf(nx);
     const F = [m.dn && ['Donneur', m.dn], m.rc && ['Récompense', m.rc], m.pe && ['Personnage', m.pe.split(',').map((x) => x[0].toUpperCase() + x.slice(1)).join(' et ')]].filter(Boolean);
-    return `<div class="ut"><a class="ib" href="#/missions" aria-label="Retour">${ic('back')}</a><div style="flex:1;min-width:0"><div class="sub">${c ? esc(c.id === 'prologue' ? c.n : 'Chapitre ' + c.id + ' · ' + c.n) : ''}</div><h1 class="h1 h1m"><span class="${apres ? 'flou' : ''}">${m.tache ? '' : m.k + '. '}${esc(m.n)}</span></h1>${m.en ? `<div class="sub">${esc(m.en)}</div>` : ''}</div></div>
+    return `<div class="ut"><a class="ib" href="#/missions" aria-label="Retour">${ic('back')}</a><div style="flex:1;min-width:0"><div class="sub">${c ? esc(c.id === 'prologue' ? c.n : 'Chapitre ' + c.id + ' · ' + c.n) : ''}</div><h1 class="h1 h1m"><span class="${apres ? 'flou' : ''}">${m.tache || m.k == null ? '' : m.k + '. '}${esc(m.n)}</span></h1>${m.en ? `<div class="sub">${esc(m.en)}</div>` : ''}</div></div>
       <div class="ft" style="padding-top:0"><div class="bdgs">${m.fac ? '<span class="bdg vio">Facultative</span>' : '<span class="bdg vio">Histoire</span>'}${m.tache ? '<span class="bdg tqb">Tâche</span>' : ''}${m.man ? `<span class="bdg av">${ic('warn')} Manquable</span>` : ''}${f.has(m.id) ? '<span class="bdg ok">✓ Faite</span>' : ''}</div></div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       ${m.rs ? `<div class="card resume${sp ? ' flou' : ''}" data-rev>${esc(m.rs)}</div>` : ''}
@@ -919,12 +925,12 @@
     const it = await index(), L = [], f = faites();
     D.vehicules.forEach((v) => L.push({ g: 'vehicule', t: v.n, k: [v.c, v.f, v.m, v.ins, v.t].join(' '), u: '#/v/' + v.s, img: mini(v), fo: v.focus, d: v.c }));
     D.armes.forEach((w) => L.push({ g: 'arme', t: w.n, k: [w.fam, w.en, (w.un || []).map((x) => x.n).join(' ')].join(' '), u: '#/a/' + w.id, img: w.ph ? imgA(w) : null, fo: (w.ach || [])[0]?.c, d: w.fam }));
-    D.missions.forEach((m) => L.push({ g: 'mission', t: m.n, k: [m.dn, m.en].join(' '), u: '#/m/' + m.id, d: m.dn || 'Mission', sp: !f.has(m.id) && m.k > 1 }));
+    D.missions.forEach((m) => L.push({ g: 'mission', t: m.n, k: [m.dn, m.en].join(' '), u: '#/m/' + m.id, d: m.dn || 'Mission', sp: !f.has(m.id) && (m.fac || m.k > 1) }));
     D.collections.forEach((c) => L.push({ g: 'collection', t: c.n, k: 'collection objets', u: '#/c/' + c.s, d: `${fr(c.ids.length)} objets` }));
     D.codes.forEach((c) => L.push({ g: 'code', t: c.n, k: [c.en, c.fn, c.e].join(' '), u: '#/codes', d: c.fn || 'Code' }));
     const ast = new Set(D.astuces.map((a) => a.s));
     it.filter((x) => x.g !== 'vehicule').forEach((x) => { const s = (x.u.match(/^astuces\/([^/]+)\/$/) || [])[1];
-      L.push({ g: x.g === 'lieu' ? 'lieu' : 'guide', t: x.t, k: [x.q, x.k].join(' '), u: s && ast.has(s) ? '#/t/' + s : page(x.u), d: x.l || x.d || '', fo: x.g === 'lieu' && x.f ? null : null }); });
+      L.push({ g: x.g === 'lieu' ? 'lieu' : 'guide', t: x.t, k: [x.q, x.k].filter(Boolean).join(' '), u: s && ast.has(s) ? '#/t/' + s : page(x.u), d: x.l || x.d || '', fo: x.g === 'lieu' && x.f ? null : null }); });
     L.forEach((x) => { x.nt = norm(x.t); x.nk = norm(x.t + ' ' + x.k + ' ' + x.d); x.tk = [...new Set(x.nk.split(' '))]; });
     return (CORPUS = L);
   }

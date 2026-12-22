@@ -135,3 +135,6 @@ html body .atp-row .atp-chip,html body .atp-row .atp-fbtn{padding:0 8px!importan
 body.acs-on .at-attrib--page,body.acs-full .at-attrib--page{visibility:hidden}
 .acs-l button{min-height:60px;padding:6px 0}.acs-th{width:96px;height:52px}.acs-ct{padding:0 0 4px}.acs-p{height:18px}
 @media (min-width:900px){.acs{left:100px;right:auto;width:420px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);border-radius:22px;border-bottom:1px solid #2C333D}.at-attrib--page{left:100px!important;bottom:16px!important}}
+/* v6 : carte plein écran — en-tête de page masqué (il dépassait en haut à gauche) et commandes sous l'encoche iOS */
+body:has(.atp) .top{display:none!important}
+html.est-appli body .atp .atp-top{top:calc(8px + var(--sat,env(safe-area-inset-top,0px)))!important}

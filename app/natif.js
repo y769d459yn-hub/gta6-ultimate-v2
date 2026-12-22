@@ -527,7 +527,7 @@
   // ---------- démarrage, barre d'état, bouton retour ----------
   const auDemarrage = () => {
     try { P.SplashScreen && P.SplashScreen.hide(); } catch (e) {}
-    try { P.StatusBar && P.StatusBar.setStyle({ style: 'DARK' }); P.StatusBar && plateforme === 'android' && P.StatusBar.setBackgroundColor({ color: '#140a22' }); } catch (e) {}
+    try { P.StatusBar && P.StatusBar.setStyle({ style: 'DARK' }); P.StatusBar && plateforme === 'android' && P.StatusBar.setBackgroundColor({ color: '#07090D' }); } catch (e) {}
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
   // batterie : les animations GSAP qui tournent sans fin (texte qui s'écrit tout seul…) s'arrêtent après un tour de plus
