@@ -343,3 +343,12 @@ body.kfs-on{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.kfs-s span{transition:none}}
 .ast-r{display:grid;gap:4px;margin:8px var(--g);background:linear-gradient(120deg,#12EBD022,#14181F 65%)}.ast-r small{display:flex;gap:6px;align-items:center;color:var(--ac);font-weight:700;text-transform:uppercase;font-size:12px}
 .ast-r b{font-family:A;font-style:italic;font-size:22px}.ast-r>span:not(.btn-p){color:var(--mu);font-size:13px}.ast-r .btn-p{justify-self:start;margin-top:6px}
+/* garage : véhicule en vedette, tri */
+.ved{position:relative;margin:0 var(--g) 10px;padding:150px 0 0;overflow:hidden;min-height:270px;display:flex;flex-direction:column;justify-content:flex-end}
+.ved>img,.ved-0{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ved-0{display:grid;place-items:center;color:var(--mu)}.ved-0 .ic{width:48px;height:48px}
+.ved::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,#07090Dee 78%)}
+.ved-b{position:absolute;top:10px;left:10px;z-index:1;display:flex;gap:4px;align-items:center;padding:4px 10px;border-radius:999px;background:#07090Dcc;font-size:12px;font-weight:700}.ved-b .ic{width:14px;height:14px;color:var(--ac)}
+.ved-t,.ved-a{position:relative;z-index:1;padding:0 14px}.ved-t small{display:block;color:var(--mu);text-transform:uppercase;letter-spacing:.12em;font-size:11px}.ved-t b{font-family:A;font-style:italic;font-size:28px;text-transform:uppercase;line-height:1.05}.ved-t span{display:block;font-family:A;font-style:italic;color:var(--ac);font-size:20px}
+.ved-a{display:flex;gap:8px;padding:10px 14px 14px;flex-wrap:wrap}.ved-a select{flex:1;min-width:120px;min-height:44px;border-radius:14px;background:#14181F;color:var(--tx);border:1px solid #ffffff22;padding:0 10px;font:inherit}
+.sec .gtri{margin:0 0 0 auto;display:inline-flex;font-size:12px}.sec .gtri button{padding:6px 10px;min-height:32px;white-space:nowrap}
+.vh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

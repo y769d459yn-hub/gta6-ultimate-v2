@@ -89,6 +89,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const WWW = path.join(ROOT, 'app', 'www'), DOCS = path.join(ROOT, 'docs');
   const FINAL = path.join(DOCS, 'appli', 'contenu'), TMP = path.join(ROOT, 'app', 'contenu-distant');
   if (!fs.existsSync(path.join(WWW, 'index.html'))) { console.error('app/www absent : lance d\'abord node scripts/app-bundle.mjs'); process.exit(1); }
+  // fiches de la nouvelle interface : produites par app-bundle à partir des données du site, publiées comme donnée (data/ui-donnees.json)
+  if (fs.existsSync(path.join(WWW, 'data', 'ui-donnees.json'))) fs.copyFileSync(path.join(WWW, 'data', 'ui-donnees.json'), path.join(DOCS, 'data', 'ui-donnees.json'));
   const { manifeste: m, regles: reg } = manifeste(WWW, versionMaintenant(), DOCS);
   fs.rmSync(TMP, { recursive: true, force: true });
   let n = 0, taille = 0;

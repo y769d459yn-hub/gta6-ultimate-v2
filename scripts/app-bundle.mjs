@@ -175,7 +175,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     cs = cs.replace(S3, "      await quitterCompte(false); afficher(); vue('connexion'); toast('Compte supprimé');");
     fs.writeFileSync(fp, cs);
   }
-  const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
+  const d = donneesAppli(SRC); fs.mkdirSync(path.join(OUT, 'data'), { recursive: true }); fs.writeFileSync(path.join(OUT, 'data', 'ui-donnees.json'), JSON.stringify(d)); // donnée : mise à jour à distance sans nouvelle version
   console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.pg || v.im || v.ip).length} dont GTABase ${d.vehicules.filter((v) => v.pg).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (photo ${d.armes.filter((w) => w.ph).length}, statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
 }
 // outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
@@ -217,7 +217,8 @@ fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringif
 // vignettes légères des galeries (mémoire et fluidité) : générées après la réduction, à partir des mêmes images
 {
   const r = JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'vignettes-ui.py'), OUT]).toString());
-  const f = path.join(OUT, 'assets', 'ui-donnees.json'), d = JSON.parse(fs.readFileSync(f, 'utf8')); d.vg = 1; fs.writeFileSync(f, JSON.stringify(d));
+  // liste des vignettes présentes dans CE paquet (code) : une fiche reçue plus tard à distance, sans vignette, prend l'image du site
+  fs.writeFileSync(path.join(OUT, 'assets', 'vg.json'), JSON.stringify(fs.readdirSync(path.join(OUT, 'assets', 'vg')).filter((x) => x.endsWith('.webp')).map((x) => x.slice(0, -5)).sort()));
   n.octets += r.octets; console.log(`vignettes des galeries : ${r.vignettes}, ${(r.octets / 1048576).toFixed(1)} Mo`);
 }
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière

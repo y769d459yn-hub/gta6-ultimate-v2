@@ -2,12 +2,12 @@
 """Vignettes légères des galeries de l'appli (véhicules) : 480 px de large, WebP.
 Les grilles affichent des cartes d'environ 200 px : décoder l'image du catalogue (960 à 1280 px) pour chacune
 coûte de la mémoire et ralentit le défilement. La fiche garde l'image du catalogue (pleine qualité).
-Usage : python3 app/vignettes-ui.py <app/www>   (lit assets/ui-donnees.json, écrit assets/vg/<slug>.webp)"""
+Usage : python3 app/vignettes-ui.py <app/www>   (lit data/ui-donnees.json, écrit assets/vg/<slug>.webp)"""
 import json, os, sys
 from PIL import Image
 
 www = sys.argv[1]
-d = json.load(open(os.path.join(www, 'assets', 'ui-donnees.json'), encoding='utf8'))
+d = json.load(open(os.path.join(www, 'data', 'ui-donnees.json'), encoding='utf8'))
 dest = os.path.join(www, 'assets', 'vg'); os.makedirs(dest, exist_ok=True)
 n = octets = 0
 for v in d['vehicules']:

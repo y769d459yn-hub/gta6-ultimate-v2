@@ -1,6 +1,6 @@
 // Données compactes de l'interface de l'appli (app/ui), tirées des MÊMES sources que le site :
 // data/*.json (catalogue, statistiques, compléments) et le site construit (docs/ : carte, compteurs).
-// Aucune saisie propre à l'appli. Le site n'est jamais modifié : sortie dans app/www/assets/ui-donnees.json.
+// Aucune saisie propre à l'appli. Le site n'est jamais modifié : sortie dans app/www/data/ui-donnees.json.
 // Les fiches détaillées restent lues dans les pages du site embarquées (toujours à jour, mises à jour à distance comprises).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -155,7 +155,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   for (const v of vehicules) if (!PGV && pgOk('v', v.s)) v.pg = 1;
   for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
   return {
-    genere: new Date().toISOString(), creditPG: PG ? PG.credit : undefined,
+    creditPG: PG ? PG.credit : undefined,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
     collections, codes, codesCat, astuces, secrets,
@@ -164,7 +164,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const d = donneesAppli();
-  const out = process.argv[2] || path.join(ROOT, 'app', 'www', 'assets', 'ui-donnees.json');
+  const out = process.argv[2] || path.join(ROOT, 'app', 'www', 'data', 'ui-donnees.json');
   fs.writeFileSync(out, JSON.stringify(d));
   const v = d.vehicules;
   console.log(`ui-donnees : ${d.collections.length} collections (${d.collections.reduce((n, c) => n + c.ids.length, 0)} emplacements), ${d.codes.length} codes, ${d.astuces.length} astuces, secrets ${d.secrets ? d.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0}, ${d.armes.length} armes (stats ${d.armes.filter((x) => x.st).length}), ${d.missions.length} missions, ${v.length} véhicules (photo ${v.filter((x) => x.im).length}, stats ${v.filter((x) => x.st).length}, prix ${v.filter((x) => x.px).length}, repères ${v.filter((x) => x.rep).length}) · totaux ${JSON.stringify(d.totaux)}`);

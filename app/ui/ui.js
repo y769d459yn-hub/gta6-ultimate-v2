@@ -1,5 +1,5 @@
 /* GTA 6 Facile — interface de l'appli (refonte mobile 2026 : lots A à E ; avant : refonte, lot 1) : Accueil, Véhicules (galerie, fiche, garage), Recherche.
-   Données : assets/ui-donnees.json (tiré des mêmes sources que le site), data/index.json (recherche du site) et,
+   Données : data/ui-donnees.json (mise à jour à distance avec les données du site) (tiré des mêmes sources que le site), data/index.json (recherche du site) et,
    pour le détail d'une fiche, la page du site embarquée (toujours à jour). Stockage local identique au site (lg:*),
    donc favoris, progression, garage et synchronisation du compte sont conservés. */
 (() => {
@@ -36,6 +36,7 @@
   const ecrire = (k, v) => { try { localStorage.setItem('lg:' + k, JSON.stringify(v)); } catch (e) { /* mode privé */ } };
   const trouves = () => new Set(lire('carte-trouves', []));
   const possede = (s) => trouves().has('possede:veh:' + s);
+  const GTRI = { t: '' };
   const basculerGarage = (s) => { const t = trouves(), k = 'possede:veh:' + s; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); return t.has(k); };
   const estFavori = (id, type) => lire('favs', []).some((x) => x.id === id && x.type === type);
   const basculerFavori = (o) => {
@@ -47,10 +48,11 @@
 
   // ---------- données ----------
   let D = null, IDX = null;
-  const charger = () => D ? Promise.resolve(D) : fetch('assets/ui-donnees.json').then((r) => r.json()).then((d) => (D = d));
+  let VG = new Set();
+  const charger = () => D ? Promise.resolve(D) : Promise.all([fetch('data/ui-donnees.json').then((r) => r.json()), fetch('assets/vg.json').then((r) => r.json()).catch(() => [])]).then(([d, vg]) => { VG = new Set(vg); return (D = d); });
   const index = () => IDX ? Promise.resolve(IDX) : fetch('data/index.json').then((r) => r.json()).then((d) => (IDX = d.items || [])).catch(() => (IDX = []));
   const V = (s) => D.vehicules.find((v) => v.s === s);
-  const mini = (v) => (D.vg && (v.pg || v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
+  const mini = (v) => (VG.has(v.s) && (v.pg || v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
   const enJeu = (v) => v.ip || (v.im ? `catalogue/${v.im}` : null); // image du site (même crédit que la fiche du site)
   const grande = (v) => (v.pg ? `assets/pg/v/${v.s}.webp` : enJeu(v)); // photo GTABase (studio, modèle exact) en priorité
   const creditV = (v) => (v.pg ? D.creditPG : v.cr);
@@ -123,12 +125,18 @@
     async personnaliser() { PERSO = null; return `<div data-perso>${persoHtml()}</div>`; },
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
     async garage() {
-      const L = D.vehicules.filter((v) => possede(v.s));
+      // ordre d'ajout (ordre de la liste enregistrée), tri au choix ; véhicule vedette choisi (gf:vedette) sinon le dernier ajouté
+      const ord = [...trouves()].filter((x) => x.startsWith('possede:veh:')).map((x) => x.slice(12));
+      const L0 = ord.map((s) => V(s)).filter(Boolean), L = GTRI.t === 'prix' ? L0.slice().sort((a, b) => (b.px || -1) - (a.px || -1)) : GTRI.t === 'az' ? L0.slice().sort((a, b) => (a.m || a.n).localeCompare(b.m || b.n, 'fr')) : L0.slice().reverse();
       const P = L.filter((v) => v.px), val = P.reduce((n, v) => n + v.px, 0);
+      const ved = L0.find((v) => v.s === pref('vedette', '')) || L0[L0.length - 1];
       const resume = L.length ? `<div class="gstat"><div class="card"><small>Véhicules</small><b>${L.length}</b></div><div class="card"><small>Valeur d’immatriculation</small><b>${P.length ? fr(val) + ' $' : '—'}</b>${P.length < L.length ? `<small>${P.length} prix connu${P.length > 1 ? 's' : ''} sur ${L.length}</small>` : ''}</div></div>
         <div class="act2"><a class="btn-p" href="#/vehicules">${ic('plus')}Ajouter un véhicule</a><a class="btn-s" href="#/comparer">${ic('sort')}Comparer</a></div>` : '';
       return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
-      ${resume}${L.length ? `<div class="sec">Mes véhicules</div><div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
+      ${ved ? `<div class="card ved">${mini(ved) ? `<img src="${esc(V(ved.s).ip || mini(ved))}" alt="" decoding="async">` : `<span class="ved-0">${ic('car')}</span>`}<span class="ved-b">${ic('star')}En vedette</span>
+        <div class="ved-t"><small>${esc(ved.f || '')}</small><b>${esc(ved.m || ved.n)}</b>${ved.px ? `<span>${fr(ved.px)} $</span>` : ''}</div>
+        <div class="ved-a"><a class="btn-s" href="#/v/${ved.s}">Voir la fiche</a><label class="vh-sr" for="gved">Véhicule en vedette</label><select id="gved" data-gved aria-label="Véhicule en vedette">${L0.map((v) => `<option value="${v.s}"${v.s === ved.s ? ' selected' : ''}>${esc(v.m || v.n)}</option>`).join('')}</select><button class="btn-s" data-gret="${ved.s}">Retirer</button></div></div>` : ''}
+      ${resume}${L.length ? `<div class="sec">Mes véhicules<span class="segc gtri" role="radiogroup" aria-label="Trier">${[['', 'Récents'], ['prix', 'Prix'], ['az', 'A → Z']].map(([v, l]) => `<button role="radio" aria-checked="${GTRI.t === v}" data-gtri="${v}">${l}</button>`).join('')}</span></div><div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
     },
     async v(s) {
       const v = V(s); if (!v) return `<div class="vide-msg">Véhicule introuvable.</div>`;
@@ -991,6 +999,12 @@
     }
     if (ecran === 'secrets') brancherSecrets($('[data-sec]'));
     if (ecran === 'favoris') brancherFavoris();
+    if (ecran === 'garage') {
+      $$('[data-gtri]').forEach((b) => b.addEventListener('click', () => { GTRI.t = b.dataset.gtri; aller(); }));
+      const sv = $('[data-gved]'); sv && sv.addEventListener('change', () => { prefW('vedette', sv.value); aller(); });
+      const br = $('[data-gret]'); br && br.addEventListener('click', () => { const s = br.dataset.gret, t0 = [...trouves()]; basculerGarage(s); aller();
+        toastAnnuler('Retiré du garage', () => { ecrire('carte-trouves', t0); aller(); }); });
+    }
     if (ecran === 'horsligne') brancherHorsLigne();
     if (ecran === 'parametres') {
       $$('[data-kpf]').forEach((x) => x.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.pf = x.dataset.kpf; ecrire('prefs', P); aller(); }));
