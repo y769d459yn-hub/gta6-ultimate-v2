@@ -13,3 +13,15 @@ Faits depuis la première liste : photo agrandissable (04), repères personnels 
 | 32 | Retirer les photos | photos incluses dans l'appli installée |
 | Photos | 27 armes, 3 véhicules, 3 versions uniques | pictogrammes ; captures Rockstar interdites avant l'accord de Take-Two ; Wikimedia Commons limite l'accès (429), autres banques non autorisées dans l'environnement |
 | Profil | Pseudo, avatar, repères, historique et « plus tard » | gardés sur l'appareil (non synchronisés : pas de nouvelle table Supabase) ; séparés par compte |
+
+## Contrôle visuel final (22/12, 33 écrans, planches maquette | appli)
+Structure, couleurs, typographie, barre d'onglets et parcours conformes. Écarts visibles :
+- Cartes illustrées des maquettes (Guides 02, Collections 14, Album 15, Astuces 17, Secrets 19, Encyclopédie 31) : listes ou pictogrammes faute d'images autorisées.
+- 06 Comparateur : jauges circulaires d'indice absentes (barres par statistique).
+- 29 Badges : médailles illustrées remplacées par des pictogrammes.
+- 30 Actualités : pas de puces de filtre ni de compteurs (page du guide intégrée).
+- 31 Encyclopédie : pas de « Consultés récemment » ni d'interrupteur anti-spoiler sur l'accueil (historique dans Profil ; anti-spoiler sur les fiches personnages / histoire).
+
+## Possibilités étudiées (non réalisées)
+- Filtre des actualités : faisable sans nouvelle donnée. Chaque article a un statut (`officiel` = annonce Rockstar, 5 ; `a-verifier` = autres sources, 6) et le badge correspondant est dans la page. Libellés exacts proposés : « Officiel Rockstar » / « À confirmer » (« GTA6Facile » serait inexact : tous les articles sont rédigés par le site).
+- Album : nom de la zone sur chaque carte (repère le plus proche des noms de régions de la carte), tri par zone, « manquantes près de moi » ; illustrations réelles toujours impossibles sans images autorisées.
