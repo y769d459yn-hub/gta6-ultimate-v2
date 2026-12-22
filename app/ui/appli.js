@@ -52,14 +52,15 @@ document.addEventListener('DOMContentLoaded', function () {
   document.body.classList.add('appli-actu');
   /* maquette 30 : une actualité illustrée à la une, puis des articles avec miniature (image de l'article, sinon illustration décorative) */
   fetch('../assets/illu.json').then(function (r) { return r.json(); }).then(function (L) {
-    var S = new Set(L), deco = function (k) { return ['actu-' + k, 'actualites-une', 'encyclopedie-le-jeu', 'explorer-actualites'].find(function (x) { return S.has(x); }); };
+    var S = new Set(L), deco = function (k, une) { return (une ? ['actu-' + k, 'actualites-une'] : ['actu-' + k]).concat(['actualites-une', 'encyclopedie-le-jeu', 'explorer-actualites']).filter(function (x) { return S.has(x); }); };
     document.querySelectorAll('.card--news').forEach(function (c, i) {
       var a = c.querySelector('.card-title a'); if (!a || c.querySelector('.appli-th')) return;
-      var k = ((a.getAttribute('href') || '').match(/actualites\/([^/]+)\//) || [])[1] || '', d = deco(k);
+      // ordre : image propre de l'article, puis sa miniature dédiée, puis l'illustration de une
+      var k = ((a.getAttribute('href') || '').match(/actualites\/([^/]+)\//) || [])[1] || '', d = deco(k, !i), j = 0;
       var t = document.createElement('a'); t.className = 'appli-th'; t.href = a.getAttribute('href'); t.tabIndex = -1; t.setAttribute('aria-hidden', 'true');
       var im = new Image(); im.alt = ''; im.decoding = 'async'; im.loading = i ? 'lazy' : 'eager';
-      im.addEventListener('error', function () { if (d && im.src.indexOf('/illu/') < 0) im.src = '../assets/illu/' + d + '.webp'; else t.remove(); });
-      im.src = S.has('actu-' + k) ? '../assets/illu/actu-' + k + '.webp' : '../assets/actu-' + k + '-800.webp';
+      im.addEventListener('error', function () { if (j < d.length) im.src = '../assets/illu/' + d[j++] + '.webp'; else t.remove(); });
+      im.src = '../assets/actu-' + k + '-800.webp';
       t.appendChild(im); c.insertBefore(t, c.firstChild);
     });
     var u = document.querySelector('.card--news'); if (u) u.classList.add('appli-une');
@@ -111,7 +112,10 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
   if (!/^\/compte\//.test(location.pathname)) return;
   var off = document.querySelector('[data-auth-off]'); if (!off || off.querySelector('.appli-sans')) return;
-  var d = document.createElement('div'); d.className = 'appli-sans';
-  d.innerHTML = '<a class="appli-sans-b" href="../index.html#/profil">Continuer sans compte</a><p>Ta progression et tes favoris restent sur cet appareil.</p>';
-  off.appendChild(d);
+  // juste après les boutons Apple / Google, avant l'e-mail : visible sans défilement, jamais sous la barre du bas
+  off.querySelectorAll('form[data-form="connexion"], form[data-form="inscription"]').forEach(function (f) {
+    var d = document.createElement('div'); d.className = 'appli-sans';
+    d.innerHTML = '<a class="appli-sans-b" href="../index.html#/profil">Continuer sans compte</a><p>Ta progression et tes favoris restent sur cet appareil.</p>';
+    var l = f.querySelector(':scope > label'); if (l) f.insertBefore(d, l); else f.appendChild(d);
+  });
 });

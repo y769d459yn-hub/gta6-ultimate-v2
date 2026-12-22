@@ -1,6 +1,6 @@
 # Illustrations supplémentaires (passe de finition du 22/12/2026)
 
-Même règles que `illustrations.md` : WebP dans `app/ui/illu/`, nom exact, illustrations décoratives uniquement (jamais à la place d'une photo authentique du jeu ni comme preuve d'un contenu). Tant qu'un visuel manque, l'appli garde son secours actuel ; rien n'est à recoder à la livraison.
+Même règles que `illustrations.md` : WebP dans `app/ui/illu/`, nom exact, illustrations décoratives uniquement (jamais à la place d'une photo authentique du jeu ni comme preuve d'un contenu). État au 22/12/2026 : les 99 visuels sont fournis et intégrés (illustrations générées par IA, autorisées par le propriétaire uniquement pour la décoration ; elles n'attestent aucun événement, modèle, emplacement ou résultat en jeu). Tant qu'un visuel manque, l'appli garde son secours actuel ; rien n'est à recoder à la livraison.
 
 | Fichier | Dimensions | Emplacement | Secours actuel |
 |---|---|---|---|
