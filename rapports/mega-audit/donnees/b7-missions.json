@@ -1,0 +1,20 @@
+{
+ "missions_site": 137,
+ "pages_gtabase": 135,
+ "compteurs": {
+  "absente_gtabase": 3,
+  "confirmee": 129,
+  "type": 3,
+  "manquable": 2,
+  "donneur": 1
+ },
+ "gtabase_absentes_du_site": [
+  [
+   "blood-sweat-and-gear",
+   "Blood Sweat and Gear",
+   "Mandatory Mission",
+   "Chapter 4"
+  ]
+ ],
+ "ordre_principal": "GTABase : 108 obligatoires, 19 facultatives, 8 manquables (135)"
+}

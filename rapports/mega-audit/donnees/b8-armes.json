@@ -1,0 +1,32 @@
+{
+ "compteurs": {
+  "modèle:confirmee": 69,
+  "variante:confirmee": 130,
+  "modèle:non_rapprochee": 16,
+  "modèle:indirecte": 14,
+  "variante:non_rapprochee": 2
+ },
+ "gtabase_non_rapprochees": 4,
+ "liste": [
+  [
+   "flashbang",
+   "Flash Grenade",
+   "Throwable"
+  ],
+  [
+   "molotov",
+   "Molotov",
+   "Throwable"
+  ],
+  [
+   "speargun",
+   "Arras Bullhead Speargun",
+   "Throwable"
+  ],
+  [
+   "unarmed-fist",
+   "Unarmed (Fist)",
+   "Melee"
+  ]
+ ]
+}

@@ -1,22 +1,20 @@
-# Méga-audit — fichier de reprise
-Branche : `claude/mega-audit` (depuis main 8cf08373). Audit en lecture seule : aucun code, contenu, SEO, Supabase modifié.
-Outils : `outils/` (relancer depuis la racine du dépôt après `node scripts/build.mjs`) ; résultats bruts : `donnees/` (non versionnés si volumineux).
+# Méga-audit — fichier de reprise (mis à jour le 23/12, nuit)
+Branche : `claude/mega-audit`. Audit en lecture seule, sauf corrections appli autorisées (lot 2, sur `claude/app-refonte-mobile`).
+Outils : `outils/` (lancer depuis la racine du dépôt après `node scripts/build.mjs`, puis restaurer `docs/` et `data/lastmod.json`).
+Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si besoin (les scripts le reconstruisent à 1 requête / 1,5–2 s).
 
-## Lots
-| Lot | Périmètre | État | Couverture |
-|---|---|---|---|
-| 1 Inventaire statique site | 832 pages HTML, 809 URL sitemap, 2 440 images | fait (a1) | 100 % (lecture du build) |
-| 1b Production vs main | 811 URL en ligne | fait (a2) | 100 % |
-| 1c Branches et appli | refonte, finalisation, publication, app-mobile | fait | 100 % |
-| 3 Carte | 8 172 repères | fait (a3) | 100 % contrôles automatiques ; 0 % vérification géographique en jeu |
-| 2 Fiabilité des données | 7 rubriques + 1 110 URL | fait (a4, a4b) | 100 % interne ; externe : échantillon de 4 points |
-| 4 Images | 2 442 fichiers | fait (a5) | 100 % |
-| 5-6 Fonctionnel et visuel | 825 pages × 2 ; appli 42 états × 8 | fait (a6, banc audit) | 100 % de la liste |
-| 7 Comptes | maquette locale | fait (banc sep) | maquette seulement |
-| 9 Technique | npm audit, erreurs JS, CLS/LCP | fait | local |
-| 10 SEO | lecture seule | fait (a1, a2) | 100 % |
-| 11 Sécurité | revue défensive | fait | fichiers du dépôt |
-| 12 Stores | exigences | fait (code) | sans avis juridique |
+## Fait
+| Lot | Résultat | Fichier |
+|---|---|---|
+| 2 Corrections appli | commits 436d43ad + f8ece01a sur claude/app-refonte-mobile ; banc paysage 248/248 ; témoin 121 anomalies | rapports/appli/refonte/CORRECTIONS-22-12.md |
+| 2 Origine SEO | 8 lignes admin du 28/11 (sauvegarde du 11/12), déjà documentées dans journal-modifications.md ; rien à modifier | RAPPORT-GENERAL.md § SEO |
+| 4 Véhicules | 330 fiches ; 260 pages GTABase lues ; poids/rapports/places/transmission/fabricant/inspiration comparés | FIABILITE-VEHICULES.csv, donnees/b1*, b2* |
+| 5 Armes | 99 modèles + 132 variantes vs 203 pages GTABase | FIABILITE-ARMES.csv, donnees/b3*, b8* |
+| 6 Missions | 137 vs 135 pages GTABase | FIABILITE-MISSIONS.csv, donnees/b4*, b7* |
+| 7 Carte | registre des 8 172 repères avec drapeaux | AUDIT-CARTE.csv, donnees/b5* |
+| 9 Codes | 61/61 séquences PS5 et Xbox identiques à GTABase | donnees/b6-codes.json |
+| 11 Sources | gta6guide.fr : 33 pages bloquées par Cloudflare (503) ; GTABase véhicules : recherche des nouvelles adresses | donnees/b9*, b1b* |
+| 12 Images | 2 081 images ; gain de recompression estimé | AUDIT-IMAGES.csv |
 
-## Prochaine étape
-Rapport d’étape : RAPPORT-LOT1.md. Suite possible : vérification externe élément par élément (GTABase, GTA Wiki), puis banc iPad et paysage.
+## Restant (dans l'ordre prévu)
+Lot 8 collections (comptes vs sources), lot 10 secrets/encyclopédie/actualités, lot 13 croisements, lot 14 rédaction, lots 15-17 parcours/compatibilité/performance, lot 18 synchronisation (lecture du SQL espace_appli), lot 19 dépendances, lot 20 SEO, lot 21 concurrence, lot 22 stores, lot 23 détecteurs, lot 24 rapports.

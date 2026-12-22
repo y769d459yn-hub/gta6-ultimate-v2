@@ -1,0 +1,766 @@
+[
+[
+"albany-alpha",
+"2 places, propulsion, 6 rapports, 1 800 kg."
+],
+[
+"albany-buccaneer-65",
+"2 places, propulsion, 5 rapports, 1 600 kg."
+],
+[
+"albany-buccaneer-custom",
+"2 places, propulsion, 5 rapports, 1 600 kg."
+],
+[
+"albany-cavalcade-xl",
+"4 places, quatre roues motrices, 8 rapports, 3 170 kg."
+],
+[
+"albany-emperor-85",
+"4 places, propulsion, 5 rapports, 1 900 kg."
+],
+[
+"albany-manana-77",
+"2 places, propulsion, 4 rapports, 2 100 kg."
+],
+[
+"albany-primo",
+"4 places, propulsion, 5 rapports, 1 800 kg."
+],
+[
+"albany-v-str",
+"4 places, propulsion, 8 rapports, 1 878 kg."
+],
+[
+"annis-elegy-90",
+"2 places, quatre roues motrices, 5 rapports, 1 450 kg."
+],
+[
+"annis-hellion-95",
+"2 places, quatre roues motrices, 5 rapports, 1 900 kg."
+],
+[
+"annis-venturas-blvd-elegy-90",
+"2 places, quatre roues motrices, 5 rapports, 1 450 kg."
+],
+[
+"ascot-paragon",
+"2 places, quatre roues motrices, 8 rapports, 2 415 kg."
+],
+[
+"benefactor-schafter-v12",
+"4 places, propulsion, 6 rapports, 1 500 kg."
+],
+[
+"benefactor-xls",
+"4 places, quatre roues motrices, 6 rapports, 2 600 kg."
+],
+[
+"bf-injection-73",
+"2 places, propulsion, 5 rapports, 1 800 kg."
+],
+[
+"bf-surfer",
+"2 places, propulsion, 4 rapports, 2 500 kg."
+],
+[
+"blimp",
+"4 places, 12 000 kg."
+],
+[
+"bottcher-buzzard-attack-chopper",
+"4 places, 3 800 kg."
+],
+[
+"bottcher-police-buzzard",
+"4 places, 3 800 kg."
+],
+[
+"bravado-bison",
+"6 places, quatre roues motrices, 5 rapports, 2 100 kg."
+],
+[
+"bravado-bison-1800",
+"6 places, quatre roues motrices, 5 rapports, 2 100 kg."
+],
+[
+"bravado-bison-1800-police",
+"6 places, quatre roues motrices, 5 rapports, 2 100 kg."
+],
+[
+"bravado-bison-900-95",
+"6 places, quatre roues motrices, 5 rapports, 2 100 kg."
+],
+[
+"bravado-buffalo-07",
+"4 places, propulsion, 5 rapports, 1 650 kg."
+],
+[
+"bravado-buffalo-19",
+"4 places, propulsion, 8 rapports, 1 800 kg."
+],
+[
+"bravado-dorado",
+"4 places, quatre roues motrices, 4 rapports, 2 150 kg."
+],
+[
+"bravado-gauntlet-custom-69",
+"2 places, propulsion, 5 rapports, 1 350 kg."
+],
+[
+"bravado-police-buffalo-stx-pursuit",
+"4 places, propulsion, 8 rapports, 1 800 kg."
+],
+[
+"bravado-police-cruiser-buffalo",
+"4 places, propulsion, 5 rapports, 1 650 kg."
+],
+[
+"bravado-police-gauntlet-interceptor",
+"2 places, propulsion, 5 rapports, 2 150 kg."
+],
+[
+"bravado-rumpo-custom",
+"4 places, quatre roues motrices, 5 rapports, 2 250 kg."
+],
+[
+"bravado-youga",
+"2 places, propulsion, 5 rapports, 2 500 kg."
+],
+[
+"bravado-youga-74",
+"4 places, propulsion, 5 rapports, 2 500 kg."
+],
+[
+"brute-boxville",
+"4 places, propulsion, 4 rapports, 5 500 kg."
+],
+[
+"brute-camper",
+"2 places, 4 000 kg."
+],
+[
+"brute-police-riot",
+"8 places, propulsion, 5 rapports, 6 500 kg."
+],
+[
+"brute-rental-bus",
+"10 places, propulsion, 4 rapports, 5 500 kg."
+],
+[
+"brute-tipper-6-wheels",
+"2 places, propulsion, 4 rapports, 5 500 kg."
+],
+[
+"brute-utility-truck",
+"2 places, propulsion, 4 rapports, 6 500 kg."
+],
+[
+"buckingham-jubilee",
+"4 places, quatre roues motrices, 8 rapports, 2 660 kg."
+],
+[
+"buckingham-luxor",
+"10 places, FWD, 6 400 kg."
+],
+[
+"buckingham-maverick",
+"4 places, 6 500 kg."
+],
+[
+"buckingham-police-maverick",
+"4 places, 6 500 kg."
+],
+[
+"buckingham-supervolito",
+"4 places, 6 500 kg."
+],
+[
+"buckingham-swift",
+"4 places, 6 500 kg."
+],
+[
+"buckingham-valkyrie",
+"4 places, 6 500 kg."
+],
+[
+"buckingham-windsor",
+"2 places, propulsion, 5 rapports, 2 800 kg."
+],
+[
+"buckingham-windsor-drop",
+"4 places, propulsion, 5 rapports, 3 000 kg."
+],
+[
+"canis-kamacho",
+"4 places, quatre roues motrices, 5 rapports, 2 350 kg."
+],
+[
+"canis-mesa",
+"4 places, quatre roues motrices, 5 rapports, 2 400 kg."
+],
+[
+"canis-seminole-frontier",
+"4 places, quatre roues motrices, 4 rapports, 2 200 kg."
+],
+[
+"canis-terminus",
+"4 places, quatre roues motrices, 6 rapports, 2 000 kg."
+],
+[
+"cartwright-biff",
+"2 places, propulsion, 5 rapports, 9 000 kg."
+],
+[
+"classique-stallion-68",
+"2 places, propulsion, 5 rapports, 1 650 kg."
+],
+[
+"coil-raiden",
+"4 places, quatre roues motrices, 2 100 kg."
+],
+[
+"declasse-bobcat-xl-84",
+"2 places, propulsion, 5 rapports, 2 600 kg."
+],
+[
+"declasse-burrito-98",
+"4 places, propulsion, 5 rapports, 2 500 kg."
+],
+[
+"declasse-granger",
+"8 places, quatre roues motrices, 5 rapports, 2 400 kg."
+],
+[
+"declasse-granger-3600lx",
+"8 places, quatre roues motrices, 4 rapports, 2 100 kg."
+],
+[
+"declasse-granger-police",
+"8 places, quatre roues motrices, 5 rapports, 2 400 kg."
+],
+[
+"declasse-granger-taxi",
+"8 places, quatre roues motrices, 5 rapports, 2 400 kg."
+],
+[
+"declasse-impaler-80",
+"4 places, propulsion, 4 rapports, 1 630 kg."
+],
+[
+"declasse-impaler-sz-95",
+"4 places, propulsion, 4 rapports, 1 830 kg."
+],
+[
+"declasse-mamba-gt",
+"2 places, propulsion, 4 rapports, 1 160 kg."
+],
+[
+"declasse-moonbeam",
+"4 places, propulsion, 4 rapports, 2 400 kg."
+],
+[
+"declasse-rancher-86",
+"4 places, quatre roues motrices, 5 rapports, 2 400 kg."
+],
+[
+"declasse-sabre-turbo",
+"2 places, propulsion, 5 rapports, 1 200 kg."
+],
+[
+"declasse-tornado",
+"2 places, propulsion, 4 rapports, 2 100 kg."
+],
+[
+"declasse-tulip-m-100-78",
+"2 places, propulsion, 3 rapports, 1 400 kg."
+],
+[
+"declasse-vigero-zx-convertible",
+"2 places, propulsion, 6 rapports, 1 890 kg."
+],
+[
+"declasse-walton-81",
+"2 places, quatre roues motrices, 5 rapports, 1 600 kg."
+],
+[
+"declasse-yosemite-1500",
+"2 places, quatre roues motrices, 4 rapports, 1 830 kg."
+],
+[
+"dingus-como",
+"2 places, 2 000 kg."
+],
+[
+"dinka-blista-85",
+"2 places, FWD, 5 rapports, 1 050 kg."
+],
+[
+"dinka-double-t",
+"2 places, propulsion, 5 rapports, 200 kg."
+],
+[
+"dinka-marquis",
+"4 places, 12 200 kg."
+],
+[
+"dinka-sugoi",
+"4 places, FWD, 6 rapports, 1 380 kg."
+],
+[
+"dinka-verus",
+"2 places, quatre roues motrices, 5 rapports, 750 kg."
+],
+[
+"dundreary-chino-65",
+"2 places, propulsion, 4 rapports, 2 300 kg."
+],
+[
+"dundreary-landstalker-xl",
+"4 places, quatre roues motrices, 5 rapports, 2 500 kg."
+],
+[
+"dundreary-police-landstalker-xl",
+"4 places, quatre roues motrices, 5 rapports, 2 500 kg."
+],
+[
+"dundreary-regina",
+"4 places, propulsion, 4 rapports, 1 900 kg."
+],
+[
+"emperor-sultan",
+"4 places, quatre roues motrices, 5 rapports, 1 400 kg."
+],
+[
+"emperor-vectre",
+"2 places, quatre roues motrices, 8 rapports, 1 765 kg."
+],
+[
+"endurex-race-bike",
+"1 place, propulsion, 110 kg."
+],
+[
+"fathom-fr36",
+"2 places, propulsion, 5 rapports, 1 515 kg."
+],
+[
+"freight-train",
+"Propulsion, 4 rapports, 25 084 kg."
+],
+[
+"gallivanter-baller-ii",
+"4 places, quatre roues motrices, 5 rapports, 2 200 kg."
+],
+[
+"gallivanter-baller-st-d",
+"4 places, quatre roues motrices, 7 rapports, 2 600 kg."
+],
+[
+"grotti-bestia-gts",
+"2 places, quatre roues motrices, 6 rapports, 1 800 kg."
+],
+[
+"grotti-carbonizzare",
+"2 places, propulsion, 6 rapports, 1 600 kg."
+],
+[
+"grotti-itali-gto",
+"2 places, quatre roues motrices, 6 rapports, 1 520 kg."
+],
+[
+"hauners-rhino-tank",
+"1 place, quatre roues motrices, 60 000 kg."
+],
+[
+"hvy-bulldozer",
+"1 place, quatre roues motrices, 20 000 kg."
+],
+[
+"hvy-lifta",
+"1 place, propulsion, 6 000 kg."
+],
+[
+"hvy-mixer",
+"2 places, propulsion, 4 rapports, 6 000 kg."
+],
+[
+"imponte-df8-90",
+"4 places, propulsion, 5 rapports, 1 700 kg."
+],
+[
+"interstate-ambulance",
+"4 places, quatre roues motrices, 5 rapports, 2 500 kg."
+],
+[
+"interstate-stockade-99",
+"4 places, propulsion, 5 rapports, 6 500 kg."
+],
+[
+"invetero-coquette",
+"2 places, propulsion, 6 rapports, 1 400 kg."
+],
+[
+"invetero-coquette-64",
+"2 places, propulsion, 4 rapports, 1 400 kg."
+],
+[
+"invetero-coquette-d10",
+"2 places, propulsion, 8 rapports, 1 600 kg."
+],
+[
+"jacksheepe-fieldmaster-99",
+"1 place, propulsion, 5 rapports, 6 500 kg."
+],
+[
+"jet",
+"2 places, 38 000 kg."
+],
+[
+"jobuilt-flatbed",
+"2 places, quatre roues motrices, 5 rapports, 6 500 kg."
+],
+[
+"jobuilt-phantom",
+"2 places, propulsion, 5 rapports, 12 000 kg."
+],
+[
+"jobuilt-phantom-custom-81",
+"5 places, propulsion, 5 rapports, 12 000 kg."
+],
+[
+"jobuilt-rubble",
+"2 places, propulsion, 4 rapports, 6 500 kg."
+],
+[
+"karin-asterope-gz",
+"4 places, propulsion, 5 rapports, 1 500 kg."
+],
+[
+"karin-contender",
+"4 places, quatre roues motrices, 5 rapports, 2 750 kg."
+],
+[
+"karin-feroci-98",
+"4 places, propulsion, 5 rapports, 1 600 kg."
+],
+[
+"karin-futo-85",
+"2 places, propulsion, 5 rapports, 900 kg."
+],
+[
+"karin-intruder",
+"4 places, propulsion, 5 rapports, 1 600 kg."
+],
+[
+"karin-rebel-84",
+"2 places, 2 400 kg."
+],
+[
+"karin-vivanite",
+"4 places, quatre roues motrices, 2 180 kg."
+],
+[
+"lampadati-novak",
+"4 places, quatre roues motrices, 8 rapports, 2 100 kg."
+],
+[
+"lapwing-mammatus",
+"4 places, propulsion, 2 000 kg."
+],
+[
+"lcc-avarus",
+"1 place, propulsion, 5 rapports, 230 kg."
+],
+[
+"maibatsu-caddy-82",
+"2 places, propulsion, 600 kg."
+],
+[
+"maibatsu-manchez",
+"2 places, propulsion, 5 rapports, 190 kg."
+],
+[
+"maibatsu-mule",
+"6 places, propulsion, 5 rapports, 5 500 kg."
+],
+[
+"mammoth-patriot-92",
+"4 places, quatre roues motrices, 4 rapports, 3 430 kg."
+],
+[
+"mammoth-streamer216",
+"4 places, propulsion, 3 400 kg."
+],
+[
+"mer-can-outlaw",
+"2 places, quatre roues motrices, 3 rapports, 850 kg."
+],
+[
+"mtl-packer",
+"2 places, propulsion, 5 rapports, 12 000 kg."
+],
+[
+"mtl-pumper",
+"8 places, propulsion, 5 rapports, 7 500 kg."
+],
+[
+"mtl-wastelander",
+"6 places, quatre roues motrices, 5 rapports, 7 000 kg."
+],
+[
+"nagasaki-blazer",
+"1 place, quatre roues motrices, 5 rapports, 600 kg."
+],
+[
+"nagasaki-carbon-rs",
+"2 places, propulsion, 5 rapports, 250 kg."
+],
+[
+"nagasaki-nimbe",
+"2 places, propulsion, 3 rapports, 110 kg."
+],
+[
+"obey-8f-drafter",
+"2 places, quatre roues motrices, 6 rapports, 1 650 kg."
+],
+[
+"obey-omnis-e-gt",
+"4 places, quatre roues motrices, 2 rapports, 2 350 kg."
+],
+[
+"obey-tailgater",
+"4 places, propulsion, 5 rapports, 1 400 kg."
+],
+[
+"ocelot-locust",
+"2 places, 920 kg."
+],
+[
+"osprey-journey-78",
+"4 000 kg."
+],
+[
+"ped-scorcher",
+"1 place, propulsion, 115 kg."
+],
+[
+"pegassi-bati-801",
+"2 places, propulsion, 6 rapports, 230 kg."
+],
+[
+"pegassi-speeder",
+"4 places, 2 400 kg."
+],
+[
+"pfister-astron",
+"4 places, quatre roues motrices, 7 rapports, 1 970 kg."
+],
+[
+"pfister-comet-88",
+"2 places, propulsion, 5 rapports, 1 200 kg."
+],
+[
+"pfister-neon",
+"4 places, quatre roues motrices, 2 000 kg."
+],
+[
+"principe-lectro",
+"2 places, propulsion, 5 rapports, 250 kg."
+],
+[
+"schyster-deviant-72",
+"2 places, propulsion, 4 rapports, 1 500 kg."
+],
+[
+"schyster-pmp-700",
+"4 places, propulsion, 5 rapports, 1 700 kg."
+],
+[
+"sea-sparrow",
+"2 places, 3 500 kg."
+],
+[
+"seashark-hydroblast",
+"2 places, 400 kg."
+],
+[
+"shitzu-tropic",
+"4 places, 2 000 kg."
+],
+[
+"taci-ragno",
+"2 places, propulsion, 3 rapports, 100 kg."
+],
+[
+"tuff-bmx",
+"1 place, propulsion, 105 kg."
+],
+[
+"ubermacht-apoc",
+"2 places, propulsion, 6 rapports, 1 400 kg."
+],
+[
+"ubermacht-apoc-cabrio",
+"2 places, propulsion, 6 rapports, 1 400 kg."
+],
+[
+"ubermacht-cypher",
+"2 places, propulsion, 6 rapports, 1 625 kg."
+],
+[
+"ubermacht-fcr-1000",
+"1 place, propulsion, 6 rapports, 210 kg."
+],
+[
+"ubermacht-rebla-gts",
+"4 places, quatre roues motrices, 8 rapports, 2 185 kg."
+],
+[
+"ubermacht-sentinel-85",
+"2 places, propulsion, 5 rapports, 1 100 kg."
+],
+[
+"ubermacht-sentinel-xs",
+"2 places, propulsion, 6 rapports, 1 400 kg."
+],
+[
+"vapid-aleutian",
+"4 places, quatre roues motrices, 8 rapports, 2 550 kg."
+],
+[
+"vapid-caracara",
+"5 places, quatre roues motrices, 5 rapports, 3 500 kg."
+],
+[
+"vapid-caracara-4x4",
+"4 places, quatre roues motrices, 6 rapports, 2 480 kg."
+],
+[
+"vapid-dominator-asp",
+"2 places, propulsion, 5 rapports, 1 665 kg."
+],
+[
+"vapid-dominator-gt",
+"2 places, propulsion, 6 rapports, 1 820 kg."
+],
+[
+"vapid-dominator-gtx",
+"2 places, propulsion, 5 rapports, 1 670 kg."
+],
+[
+"vapid-hustler-32",
+"2 places, propulsion, 5 rapports, 1 000 kg."
+],
+[
+"vapid-liberator",
+"2 places, quatre roues motrices, 3 rapports, 4 000 kg."
+],
+[
+"vapid-minivan",
+"4 places, quatre roues motrices, 4 rapports, 2 000 kg."
+],
+[
+"vapid-police-cruiser-stanier-le",
+"4 places, propulsion, 5 rapports, 1 400 kg."
+],
+[
+"vapid-police-ghost-stanier-le",
+"4 places, propulsion, 5 rapports, 1 400 kg."
+],
+[
+"vapid-police-lowline-interceptor",
+"4 places, propulsion, 5 rapports, 1 450 kg."
+],
+[
+"vapid-rumpo",
+"4 places, propulsion, 5 rapports, 2 500 kg."
+],
+[
+"vapid-sadler",
+"4 places, quatre roues motrices, 5 rapports, 2 100 kg."
+],
+[
+"vapid-sandking-xl",
+"4 places, quatre roues motrices, 6 rapports, 2 400 kg."
+],
+[
+"vapid-sandking-xt",
+"4 places, quatre roues motrices, 6 rapports, 2 400 kg."
+],
+[
+"vapid-slamvan-56",
+"2 places, propulsion, 4 rapports, 1 200 kg."
+],
+[
+"vapid-speedo",
+"4 places, propulsion, 5 rapports, 2 500 kg."
+],
+[
+"vapid-stanier-98",
+"4 places, propulsion, 5 rapports, 1 800 kg."
+],
+[
+"vapid-stanier-taxi",
+"4 places, propulsion, 5 rapports, 1 400 kg."
+],
+[
+"vapid-tow-truck",
+"2 places, propulsion, 4 rapports, 5 000 kg."
+],
+[
+"vulcar-ingot",
+"4 places, FWD, 5 rapports, 1 400 kg."
+],
+[
+"vysser-neo",
+"2 places, quatre roues motrices, 6 rapports, 1 390 kg."
+],
+[
+"walter-cruiser",
+"1 place, propulsion, 120 kg."
+],
+[
+"western-cliffhanger",
+"2 places, propulsion, 4 rapports, 140 kg."
+],
+[
+"western-company-duster",
+"2 places, propulsion, 2 000 kg."
+],
+[
+"western-nightblade",
+"2 places, propulsion, 5 rapports, 205 kg."
+],
+[
+"western-sovereign-107",
+"1 place, propulsion, 4 rapports, 250 kg."
+],
+[
+"western-sovereign-107-police",
+"1 place, propulsion, 4 rapports, 250 kg."
+],
+[
+"western-zombie-chopper",
+"2 places, propulsion, 5 rapports, 225 kg."
+],
+[
+"whiffler-airport-bus",
+"16 places, quatre roues motrices, 4 rapports, 9 000 kg."
+],
+[
+"whiffler-bus",
+"16 places, quatre roues motrices, 4 rapports, 9 000 kg."
+],
+[
+"whiffler-dashound",
+"10 places, quatre roues motrices, 4 rapports, 8 500 kg."
+],
+[
+"willard-faction-custom-donk",
+"2 places, propulsion, 5 rapports, 1 400 kg."
+],
+[
+"zirconium-stratum",
+"4 places, quatre roues motrices, 5 rapports, 1 800 kg."
+]
+]

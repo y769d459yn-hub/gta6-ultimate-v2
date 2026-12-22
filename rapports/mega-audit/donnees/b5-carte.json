@@ -1,0 +1,13 @@
+{
+ "reperes": 8172,
+ "drapeaux": {
+  "coord_identiques": 70,
+  "eau_sans_justification": 246,
+  "inversion_xy_possible": 204,
+  "doublon_proche": 12,
+  "sous_categorie_inconnue": 8,
+  "hors_bornes": 46
+ },
+ "en_mer": 802,
+ "sous_categories_sans_repere": []
+}
