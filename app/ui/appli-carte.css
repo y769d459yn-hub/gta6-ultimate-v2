@@ -169,3 +169,6 @@ html body .pn-fcb[data-fc][aria-pressed=true]{border-color:var(--c)!important;bo
 html body .atp-leg .hl-dot{background:var(--c)!important;color:#07090D!important;border-radius:50%!important}
 /* même ordre que la barre : Véhicules, Argent, Armes, Secrets, Collections, Missions, puis les autres */
 html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]{order:-9}html body .pn-fcb[data-fc=armes]{order:-8}html body .pn-fcb[data-fc=secrets]{order:-7}html body .pn-fcb[data-fc=collection]{order:-6}html body .pn-fcb[data-fc=missions]{order:-5}html body .pn-fcb[data-fc=activites]{order:-4}html body .pn-fcb[data-fc=proprietes]{order:-3}html body .pn-fcb[data-fc=commerces]{order:-2}html body .pn-fcb[data-fc=services]{order:-1}
+/* paysage : crédits et panneau hors de la zone de l'encoche latérale */
+.at-attrib--page{left:calc(12px + var(--sal,0px))!important;max-width:calc(100vw - 24px - var(--sal,0px) - var(--sar,0px))}
+@media (min-width:900px){.at-attrib--page{left:calc(100px + var(--sal,0px))!important;max-width:calc(100vw - 112px - var(--sal,0px) - var(--sar,0px))}.acs{left:calc(100px + var(--sal,0px))}}

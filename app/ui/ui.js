@@ -1097,7 +1097,7 @@
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
     app.innerHTML = html + (['v', 'a', 'm', 't', 'c'].includes(ecran) ? `<a class="lien-fiche sig" href="${signaler((document.querySelector('#app h1') || {}).textContent || ecran)}">${ic('mail')}Signaler une erreur sur cette fiche</a>` : ''); barre(ecran);
     const sg = app.querySelector('.sig'); if (sg) { const h = app.querySelector('h1'); sg.href = signaler((h && h.textContent.trim()) || ecran); }
-    if (garderListe) $('.md .liste').scrollTop = pos; else { const cible = navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0; window.scrollTo(0, cible);
+    const lg = garderListe && $('.md .liste'); if (lg) lg.scrollTop = pos; else { const cible = navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0; window.scrollTo(0, cible);
       // retour : la liste se construit par étapes ; on réessaie jusqu'à retrouver la position (1,5 s au plus, abandon au premier geste)
       if (cible > 0 && Math.abs(scrollY - cible) > 2) { const t0 = performance.now(), h = location.hash; let stop = false; const geste = () => { stop = true; }; addEventListener('touchstart', geste, { once: true, passive: true }); addEventListener('wheel', geste, { once: true, passive: true });
         const re = () => { if (stop || location.hash !== h || performance.now() - t0 > 1500) return; window.scrollTo(0, cible); if (Math.abs(scrollY - cible) > 2) requestAnimationFrame(re); }; requestAnimationFrame(re); } }
@@ -1109,19 +1109,19 @@
     if (ecran === 'codes') $$('[data-kpf]').forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.pf = b.dataset.kpf; ecrire('prefs', P); aller(); }));
     if (ecran === 'arsenal') brancherArsenal();
     if (ecran === 'guides') brancherGuides();
-    if (ecran === 'vehicules' || (ecran === 'v' && large())) brancherGalerie(ecran === 'v' ? $('.md') : $('[data-gal]'), arg);
+    if (ecran === 'vehicules' || (ecran === 'v' && large() && $('.md'))) brancherGalerie(ecran === 'v' ? $('.md') : $('[data-gal]'), arg);
     if (ecran === 'v' && V(arg)) {
       const v = V(arg); sections(v, app);
       $('[data-garage]', app).addEventListener('click', (e) => { const on = basculerGarage(v.s); const b = e.currentTarget; b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? 'Dans mon garage' : 'Mon garage'; toast(on ? 'Ajouté à ton garage' : 'Retiré de ton garage'); });
       document.title = v.n + ' · GTA 6 Facile';
     } else document.title = 'GTA 6 Facile';
-    if (ecran === 'armes' || (ecran === 'a' && large())) brancherArmes(ecran === 'a' ? $('.md') : $('[data-arm]'), arg);
+    if (ecran === 'armes' || (ecran === 'a' && large() && $('.md'))) brancherArmes(ecran === 'a' ? $('.md') : $('[data-arm]'), arg);
     if (ecran === 'a' && A(arg)) {
       const w = A(arg); document.title = w.n + ' · GTA 6 Facile';
       brancherFavs(app);
       $('[data-obt]', app).addEventListener('click', (e) => { const on = basculerArme(w.id); const b = e.currentTarget; b.setAttribute('aria-pressed', on); b.classList.toggle('p', on); $('span', b).textContent = on ? 'Obtenue' : 'Je l’ai'; toast(on ? 'Arme obtenue' : 'Arme retirée'); });
     }
-    if (ecran === 'missions' || (ecran === 'm' && large())) brancherMissions(ecran === 'm' ? $('.md') : $('[data-mis]'), arg);
+    if (ecran === 'missions' || (ecran === 'm' && large() && $('.md'))) brancherMissions(ecran === 'm' ? $('.md') : $('[data-mis]'), arg);
     if (ecran === 'm') {
       const m = D.missions.find((x) => x.id === arg);
       if (m) {
@@ -1150,7 +1150,7 @@
       brancherC();
     }
     if (ecran === 'codes') brancherCodes($('[data-cod]'));
-    if (ecran === 'astuces' || (ecran === 't' && large())) brancherAstuces(ecran === 't' ? $('.md') : $('[data-ast]'), arg);
+    if (ecran === 'astuces' || (ecran === 't' && large() && $('.md'))) brancherAstuces(ecran === 't' ? $('.md') : $('[data-ast]'), arg);
     if (ecran === 't') {
       const a = D.astuces.find((x) => x.s === arg);
       if (a) {

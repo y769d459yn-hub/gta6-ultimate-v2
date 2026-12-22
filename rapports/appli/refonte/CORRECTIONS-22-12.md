@@ -50,3 +50,11 @@ Aucune clé générée, aucun secret modifié. Étapes restantes (propriétaire)
 
 ## Limites
 WebKit et le simulateur iOS ne sont pas disponibles ici (téléchargement de WebKit refusé par le réseau de l'environnement, pas de macOS) : tests en Chromium avec émulation tactile et formats iPhone/Android. La vidéo mentionnée n'a pas été reçue : analyse faite à partir de la description.
+
+## Troisième série (23/12) : iPad et paysage
+- Fiches arme, véhicule, mission et astuce en écran large (iPad, iPhone en paysage ≥ 900 px) : plus d'erreur JS quand l'identifiant est inconnu (ancien lien), ni au retour depuis une telle fiche (`ui.js`, garde sur `.md` et sur `.md .liste`).
+- Cause de la non-détection : le banc ouvrait `#/a/pistolet`, une arme qui n'existe pas ; la fiche arme réelle n'était donc jamais testée. Le banc utilise désormais `#/a/38`.
+- Marges sûres latérales (encoche ou Dynamic Island à gauche ou à droite) : contenu, barre de navigation, rail latéral, écran de bienvenue, plein écran des codes, carte, crédits de la carte et lien d'évitement (`ui.css`, `appli.css`, `appli-carte.css`). Aucun effet en portrait (marges nulles).
+- Nouveau banc `banc-paysage.cjs` : 31 écrans (dont fiches réelles et identifiants inconnus) × 8 formats (956×440 et 844×390 avec encoche à gauche puis à droite, 667×375, iPad 1024×1366 et 1366×1024, 820×1180) ; 248 contrôles, 0 anomalie. Témoin (marges désactivées) : 121 anomalies, donc le banc détecte bien le défaut.
+- Non-régression portrait : audit visuel (4 formats, encoche simulée) 0 anomalie ; déplacements tardifs 0 ; parcours 20/20 ; caméra et carte OK ; npm test et app-verifier 0 erreur.
+- Limite : Chromium seulement (WebKit bloqué par le proxy), encoche simulée par variables CSS ; à confirmer sur iPhone réel en paysage.

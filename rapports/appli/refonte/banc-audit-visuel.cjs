@@ -9,7 +9,7 @@ const clic = (sel) => async (p) => { const e = await p.$(sel); if (e) { await e.
 const saisir = (sel, t) => async (p) => { const e = await p.$(sel); if (e) { await e.fill(t); await p.waitForTimeout(700); } };
 const E = [
   ['accueil', '#/'], ['guides', '#/guides'], ['vehicules', '#/vehicules'], ['vehicule', '#/v/grotti-cheetah-95'], ['garage', '#/garage'], ['comparer', '#/comparer'],
-  ['armes', '#/armes'], ['arme', '#/a/pistolet'], ['arsenal', '#/arsenal'], ['arsenal-obt', '#/arsenal', clic('[data-arf="obt"]')],
+  ['armes', '#/armes'], ['arme', '#/a/38'], ['arsenal', '#/arsenal'], ['arsenal-obt', '#/arsenal', clic('[data-arf="obt"]')],
   ['missions-hist', '#/missions', clic('[data-mv="histoire"]'), ouvrir], ['missions-fac', '#/missions', clic('[data-mv="fac"]'), ouvrir], ['missions-man', '#/missions', clic('[data-mv="man"]'), ouvrir], ['missions-toutes', '#/missions', clic('[data-mv="toutes"]'), ouvrir],
   ['missions-rech', '#/missions', saisir('[data-mq]', 'lucia')], ['mission', '#/m/island-dreams'], ['mission-fac', '#/missions', clic('[data-mv="fac"]'), ouvrir, clic('.mr a')],
   ['collections', '#/collections'], ['collection', '#/c/cartes-a-collectionner'], ['album', '#/c/cartes-a-collectionner', clic('[data-alb]')],

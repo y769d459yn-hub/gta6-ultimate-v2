@@ -97,3 +97,14 @@ html.est-appli body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 120px)
 footer.foot{border:0!important;background:none!important;padding:8px 0 0!important;margin:0!important}
 footer.foot .foot-in>a,footer.foot nav,footer.foot .foot-social{display:none!important}
 footer.foot .disclaimer{font-size:12px;color:#8B95A1;text-align:center;margin:0 16px!important}
+/* paysage : marges sûres latérales (encoche à gauche ou à droite). 0 en portrait. */
+:root{--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+body{padding-left:var(--sal);padding-right:var(--sar)}
+@media (orientation:landscape){.tabbar.tabbar--appli{left:calc(12px + var(--sal));right:calc(12px + var(--sar))}}
+.atp,.map-page{left:var(--sal)!important;right:var(--sar)!important}
+@media (min-width:900px){
+  body{padding-left:calc(88px + var(--sal))}
+  .tabbar.tabbar--appli{left:0;right:auto;width:calc(88px + var(--sal));padding-left:var(--sal);box-sizing:border-box}
+  .atp,.map-page{left:calc(88px + var(--sal))!important}
+}
+.skip{left:calc(8px + var(--sal))}

@@ -656,3 +656,13 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .pi:has(>img)>img,img.pi{object-fit:contain!important;background:#0b0e13}
 .fh:not(.fa) .ph{aspect-ratio:auto!important;padding-top:var(--st,0px)}.fh:not(.fa) .ph>img{height:auto!important;aspect-ratio:16/9;display:block;max-height:60vh}
 .vc .ph .own,.vc .ph.pa .own{background:var(--tq,#12EBD0)!important;color:#03110F!important}
+/* paysage : marges sûres latérales (encoche / Dynamic Island à gauche ou à droite selon le sens de rotation). 0 en portrait. */
+:root{--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+#app{padding-left:var(--sal);padding-right:var(--sar)}
+.tab{left:calc(12px + var(--sal));right:calc(12px + var(--sar))}
+.bv,.kfs,.bv:has(.xbv){padding-left:var(--sal);padding-right:var(--sar)}
+.zm-x{right:calc(12px + var(--sar))}
+@media (min-width:900px){
+  #app{padding-left:calc(104px + var(--sal));padding-right:var(--sar)}
+  .tab{left:0;right:auto;width:calc(88px + var(--sal));padding-left:var(--sal)}
+}
