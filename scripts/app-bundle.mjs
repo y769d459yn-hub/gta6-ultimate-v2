@@ -52,7 +52,7 @@ const SVG = (d) => `<svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focu
 const ONGLETS = [
   ['index.html#/', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html' || p === 'guide.html'],
   ['carte/', 'Carte', '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>', (p) => /^(carte|lieux)\//.test(p)],
-  ['index.html#/recherche', 'Rechercher', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', () => false, 'tab--fab'],
+  ['index.html#/recherche', 'Chercher', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', () => false, 'tab--fab'],
   ['index.html#/guides', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|armes|encyclopedie|actualites)\//.test(p)],
   ['index.html#/profil', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => /^(compte|favoris)\//.test(p)],
 ];

@@ -1,4 +1,4 @@
-/* GTA 6 Facile — interface de l'appli (refonte, lot 1) : Accueil, Véhicules (galerie, fiche, garage), Recherche.
+/* GTA 6 Facile — interface de l'appli (refonte mobile 2026 : lots A à E ; avant : refonte, lot 1) : Accueil, Véhicules (galerie, fiche, garage), Recherche.
    Données : assets/ui-donnees.json (tiré des mêmes sources que le site), data/index.json (recherche du site) et,
    pour le détail d'une fiche, la page du site embarquée (toujours à jour). Stockage local identique au site (lg:*),
    donc favoris, progression, garage et synchronisation du compte sont conservés. */
@@ -58,14 +58,14 @@
   const page = (u) => { const [p, q = ''] = u.split(/(?=[?#])/); return (p.endsWith('/') ? p + 'index.html' : p) + q; };
 
   // ---------- barre de navigation ----------
-  const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', '', 'search'], ['#/guides', 'Guides', 'book'], ['#/profil', 'Profil', 'user']];
-  const ACTIF = { accueil: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil' };
+  const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', 'Chercher', 'search'], ['#/guides', 'Guides', 'book'], ['#/profil', 'Profil', 'user']];
+  const ACTIF = { accueil: '#/', personnaliser: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil' };
   const actifDe = (e) => ACTIF[e] || (e === 'recherche' ? '' : '#/guides');
+  const ongletDe = (e) => (e === 'recherche' ? '#/recherche' : actifDe(e));
   function barre(actif) {
     let t = $('.tab'); if (!t) { t = document.createElement('nav'); t.className = 'tab'; t.setAttribute('aria-label', 'Navigation principale'); document.body.append(t); }
-    t.innerHTML = ONG.map(([u, l, n]) => n === 'search'
-      ? `<a class="fab" href="${u}" aria-label="Rechercher"${actif === 'recherche' ? ' aria-current="page"' : ''}>${ic(n)}</a>`
-      : `<a href="${u}"${actifDe(actif) === u ? ' aria-current="page"' : ''}>${ic(n)}${l}</a>`).join('');
+    const cur = ongletDe(actif), mem = (u) => { try { return u !== cur && u.startsWith('#/') && sessionStorage.getItem('gf:tab:' + u) || u; } catch (e) { return u; } }; // chaque onglet rouvre là où on l'avait laissé
+    t.innerHTML = ONG.map(([u, l, n]) => `<a${n === 'search' ? ' class="fab"' : ''} href="${mem(u)}" data-tab${cur === u ? ' aria-current="page"' : ''}>${n === 'search' ? `<span>${ic(n)}</span>` : ic(n)}${l}</a>`).join('');
   }
 
   // ---------- cartes véhicule ----------
@@ -115,25 +115,8 @@
   // ---------- écrans ----------
   const large = () => matchMedia('(min-width: 900px)').matches;
   const R = {
-    async accueil() {
-      const T = D.totaux, mis = lire('missions', []).length, t = [...trouves()], obj = t.filter((x) => !x.startsWith('possede:')).length;
-      const gar = t.filter((x) => x.startsWith('possede:veh:')).length, ast = D.astuces.filter((a) => lire('done', []).includes(a.s)).length, favs = lire('favs', []);
-      const H = histoire(), f = faites(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0; // même calcul que l'écran Missions
-      const rapides = D.vehicules.filter((v) => v.im && v.st && v.st[0] != null).sort((a, b) => b.st[0] - a.st[0]).slice(0, 8);
-      const garage = D.vehicules.filter((v) => t.includes('possede:veh:' + v.s)).slice(0, 10);
-      return `<div class="ut"><div><div class="sub">GTA 6 Facile</div><h1 class="h1">Ton aventure</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Favoris">${ic('heart')}</a><a class="ib" href="#/profil" aria-label="Profil">${ic('user')}</a></div></div>
-      <a class="card hero" href="#/missions"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div><div style="font-weight:700;font-size:16px">Histoire</div><div class="sub" style="margin:4px 0 0">${fH} / ${H.length} étapes de l’histoire</div><div class="sub" style="margin-top:8px;color:var(--rose);font-weight:700">Voir les missions ›</div></div></a>
-      <div class="tiles">${[['flag', mis, '/' + fr(T.missions), '#ff2d87', '#/missions'], ['box', obj, '/' + fr(T.objets), '#9b5cff', '#/collections'], ['gar', gar, 'garage', '#ffb547', '#/garage'], ['bulb', ast, '/' + D.astuces.length, '#19e3e3', '#/astuces']]
-        .map(([n, a, b, c, u]) => `<a class="card tile" href="${u}" style="color:${c}">${ic(n)}<b style="color:var(--tx)">${fr(a)}</b><small>${b}</small></a>`).join('')}</div>
-      <div class="sec">Raccourcis</div>
-      <div class="short">${[['map', 'Carte', '#19e3e3', 'carte/index.html'], ['car', 'Véhicules', '#ffb547', '#/vehicules'], ['gun', 'Armes', '#ff5a3c', '#/armes'], ['flag', 'Missions', '#ff2d87', '#/missions'],
-        ['box', 'Collections', '#9b5cff', '#/collections'], ['key', 'Codes', '#3ddc84', '#/codes'], ['bulb', 'Astuces', '#19e3e3', '#/astuces'], ['eye', 'Secrets', '#9d7bff', '#/secrets']]
-        .map(([n, l, c, u]) => `<a href="${u}" style="--k:${c}"><span>${ic(n)}</span>${l}</a>`).join('')}</div>
-      ${garage.length ? `<div class="sec">Mon garage · ${gar}<a href="#/garage">Tout voir</a></div><div class="strip">${garage.map((v) => carteVeh(v)).join('')}</div>` : ''}
-      <div class="sec">Les plus rapides<a href="#/vehicules" data-tri-vitesse>Tout voir</a></div><div class="strip">${rapides.map((v) => carteVeh(v)).join('')}</div>
-      ${favs.length ? `<div class="sec">Mes favoris · ${favs.length}<a href="favoris/index.html">Tout voir</a></div><div style="padding:0 var(--g)">${favs.slice(0, 4).map((f) => `<a class="card res" style="margin-bottom:8px" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : f.type === 'arme' && A(f.id) ? '#/a/' + esc(f.id) : page(esc(f.u))}"><span class="pi" style="--k:${esc(f.c || '#ff2d87')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : f.type === 'arme' ? fam((A(f.id) || {}).fam)[0] : 'star')}</span><span><b>${esc(f.t)}</b></span></a>`).join('')}</div>` : ''}
-      <div class="sec">Tout le guide</div><a class="card res" style="margin:0 var(--g)" href="guide.html"><span class="pi" style="--k:#9b5cff">${ic('news')}</span><span><b>Actualités, dossiers et guides</b><small>L'ensemble des rubriques du guide</small></span>${ic('chev')}</a>`;
-    },
+    async accueil() { return accueilHtml(); },
+    async personnaliser() { PERSO = null; return `<div data-perso>${persoHtml()}</div>`; },
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
     async garage() {
       const L = D.vehicules.filter((v) => possede(v.s));
@@ -171,7 +154,7 @@
     async secrets() { return `<div data-sec>${secretsHtml()}</div>`; },
     async profil() { return `<div data-prof>${profilHtml()}</div>`; },
     async recherche() {
-      return `<div class="ut"><h1 class="h1">Recherche</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Mission, véhicule, lieu, code…" enterkeyhint="search" autocomplete="off" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div data-rr></div>`;
+      return `<div class="ut"><h1 class="h1">Chercher</h1></div><label class="srch">${ic('search')}<input type="search" data-rq placeholder="Véhicule, arme, mission, lieu, code…" enterkeyhint="search" autocomplete="off" aria-label="Rechercher dans tout le guide" value="${esc(sessionStorage.getItem('ui:rq') || '')}"></label><div class="chips" data-rf role="group" aria-label="Filtrer les résultats"></div><div data-rr aria-live="polite"></div>`;
     },
   };
   const statut = (v) => v.ok ? '<span class="bdg ok">✓ Repère confirmé</span>' : v.rep ? '<span class="bdg av">● Repère à vérifier</span>' : '';
@@ -340,18 +323,7 @@
   const basculerTrouve = (k) => { const t = trouves(), L = k.split('|'); const on = !aT(t, k); if (on) t.add(L[0]); else L.forEach((x) => t.delete(x)); ecrire('carte-trouves', [...t]); return on; };
 
   // guides : toutes les rubriques en un écran
-  function guidesHtml() {
-    const t = trouves(), T = D.totaux, f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
-    const R1 = [['car', 'Véhicules', `${D.vehicules.length} fiches`, '#ffb547', '#/vehicules'], ['gun', 'Armes', `${D.armes.length} modèles`, '#ff5a3c', '#/armes'],
-      ['flag', 'Missions', `${f.size} / ${D.missions.length} faites`, '#ff2d87', '#/missions'], ['box', 'Collections', `${obj} / ${fr(nb)} trouvés`, '#9b5cff', '#/collections'],
-      ['key', 'Codes de triche', `${D.codes.length} codes`, '#3ddc84', '#/codes'], ['bulb', 'Astuces', `${lire('done', []).length} / ${D.astuces.length} lues`, '#19e3e3', '#/astuces'],
-      ['eye', 'Secrets', `${D.secrets ? D.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0} secrets`, '#9d7bff', '#/secrets'], ['gar', 'Mon garage', `${[...t].filter((x) => x.startsWith('possede:veh:')).length} véhicules`, '#ffb547', '#/garage']];
-    const R2 = [['map', 'Carte interactive', `${fr(T.reperes)} repères`, '#19e3e3', 'carte/index.html'], ['city', 'Lieux', 'Quartiers et adresses', '#ff2d87', 'lieux/index.html'],
-      ['book', 'Encyclopédie', 'Personnages, marques, garages', '#9b5cff', 'encyclopedie/index.html'], ['bolt', 'Glitchs', 'Méthodes vérifiées', '#ffb547', 'glitchs/index.html'],
-      ['news', 'Actualités', 'Mises à jour du jeu', '#ff5a3c', 'actualites/index.html'], ['star', 'Tout le guide', 'Dossiers et pages du site', '#3ddc84', 'guide.html']];
-    const tuile = ([n, l, s, c, u]) => `<a class="card gt" href="${u}" style="--k:${c}"><span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`;
-    return `${tete('Guides', 'Toutes les rubriques, hors ligne')}<div class="gtg">${R1.map(tuile).join('')}</div><div class="sec">Plus de guides</div><div class="gtg">${R2.map(tuile).join('')}</div>`;
-  }
+
 
   // collections : index et détail (secteurs lus dans la page du type embarquée, toujours identique au site)
   function collectionsHtml(courant) {
@@ -492,36 +464,260 @@
   }
 
   // ---------- recherche ----------
-  const G2I = { vehicule: 'car', astuce: 'bulb', lieu: 'city', page: 'book', ency: 'book', actu: 'news', activite: 'star', personnage: 'user' };
+  // ================= refonte mobile (lot A) : accueil, personnalisation, guides, recherche globale, bienvenue =================
+  // préférences propres à l'appli (clé gf:*, jamais synchronisées ni écrasées par une mise à jour du contenu)
+  const pref = (k, d) => { try { const v = localStorage.getItem('gf:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+  const prefW = (k, v) => { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) { /* mode privé */ } };
+  const reduit = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ilya = (ts) => { const m = Math.round((Date.now() - ts) / 60000); return m < 2 ? 'à l’instant' : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `il y a ${Math.round(m / 1440)} j`; };
+  // « Reprendre » : dernière fiche réellement ouverte (jamais d'activité inventée)
+  function noterActivite(ecran, arg) {
+    let o = null;
+    if (ecran === 'v' && V(arg)) { const v = V(arg); o = { t: v.n, s: 'Fiche véhicule · ' + v.c, i: 'car', img: mini(v) }; }
+    else if (ecran === 'a' && A(arg)) { const w = A(arg); o = { t: w.n, s: 'Fiche arme · ' + w.fam, i: 'gun', img: w.ph ? imgA(w) : null }; }
+    else if (ecran === 'm') { const m = D.missions.find((x) => x.id === arg); if (m) o = { t: m.n, s: 'Mission', i: 'flag', mis: m.id }; }
+    else if (ecran === 'c') { const c = D.collections.find((x) => x.s === arg); if (c) o = { t: c.n, s: 'Collection', i: 'box' }; }
+    else if (ecran === 't') { const a = D.astuces.find((x) => x.s === arg); if (a) o = { t: a.c, s: 'Astuce', i: 'bulb' }; }
+    if (o) prefW('reprendre', { ...o, h: location.hash, ts: Date.now() });
+  }
+  const RACC = { vehicules: ['car', 'Véhicules', '#/vehicules'], armes: ['gun', 'Armes', '#/armes'], codes: ['key', 'Codes', '#/codes'], secrets: ['eye', 'Secrets', '#/secrets'],
+    missions: ['flag', 'Missions', '#/missions'], collections: ['box', 'Collections', '#/collections'], astuces: ['bulb', 'Astuces', '#/astuces'], garage: ['gar', 'Mon garage', '#/garage'],
+    carte: ['map', 'Carte', 'carte/index.html'], favoris: ['heart', 'Favoris', 'favoris/index.html'], glitchs: ['bolt', 'Glitchs', 'glitchs/index.html'], lieux: ['city', 'Lieux', 'lieux/index.html'] };
+  const BLOCS = { reprendre: 'Reprendre', astuces: 'Astuces à lire', progression: 'Ma progression', garage: 'Mon garage', favoris: 'Mes favoris', collections: 'Collections', actus: 'Actualités' };
+  const DEF = { mode: 'auto', ordre: Object.keys(BLOCS), off: [], racc: ['vehicules', 'armes', 'codes', 'secrets'] };
+  function confAccueil() {
+    const c = pref('accueil', {}) || {}, ordre = (Array.isArray(c.ordre) ? c.ordre : []).filter((k) => BLOCS[k]);
+    Object.keys(BLOCS).forEach((k) => { if (!ordre.includes(k)) ordre.push(k); }); // nouveaux blocs ajoutés à la fin, l'ordre choisi reste intact
+    const racc = (Array.isArray(c.racc) ? c.racc : []).filter((k) => RACC[k]).slice(0, 4);
+    return { mode: c.mode === 'manuel' ? 'manuel' : 'auto', ordre, off: (Array.isArray(c.off) ? c.off : []).filter((k) => BLOCS[k]), racc: racc.length === 4 ? racc : DEF.racc.slice() };
+  }
+  const titreSec = (t, u, l = 'Tout voir') => `<div class="sec">${t}${u ? `<a href="${u}">${l}</a>` : ''}</div>`;
+  const ligneFav = (f) => `<a class="card res" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : f.type === 'arme' && A(f.id) ? '#/a/' + esc(f.id) : page(esc(f.u || ''))}"><span class="pi" style="--k:${esc(f.c || '#12EBD0')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : f.type === 'arme' ? 'gun' : 'star')}</span><span><b>${esc(f.t)}</b></span>${ic('chev')}</a>`;
+  async function blocAccueil(k) {
+    const t = trouves();
+    if (k === 'reprendre') {
+      const r = pref('reprendre', null); if (!r || !r.h) return '';
+      return `${titreSec('Reprendre')}<a class="card rep" href="${esc(r.h)}">${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy">` : `<span class="pi">${ic(r.i)}</span>`}<span class="rep-t"><small>${esc(r.s)} · ${ilya(r.ts)}</small><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b></span><span class="btn-p">Reprendre</span></a>`;
+    }
+    if (k === 'astuces') {
+      const L = lues(), A2 = D.astuces.filter((a) => !L.has(a.s)).slice(0, 6); if (!A2.length) return '';
+      return `${titreSec(BLOCS.astuces, '#/astuces')}<div class="strip">${A2.map((a) => `<a class="card ast-t" href="#/t/${esc(a.s)}" style="--k:${esc(a.k)}"><span class="pi">${ic('bulb')}</span><b>${esc(a.c)}</b><small>${esc(a.ni || '')}${a.du ? ` · ${a.du} min` : ''}</small></a>`).join('')}</div>`;
+    }
+    if (k === 'progression') {
+      const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
+      const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length;
+      const P = [['flag', 'Histoire', fH, H.length, '#/missions'], ['box', 'Collections', obj, tot, '#/collections'], ['gun', 'Armes', arm, conf.length, '#/armes'], ['bulb', 'Astuces lues', lues().size, D.astuces.length, '#/astuces']];
+      return `${titreSec(BLOCS.progression, '#/profil', 'Profil')}<div class="lst">${P.map(([n, l, a, b, u]) => `<a class="card prg" href="${u}"><span class="pi">${ic(n)}</span><span class="prg-t"><b>${l}</b><small>${fr(a)} / ${fr(b)}</small>${barreP(a, b)}</span><b class="prg-p">${pct(a, b)} %</b></a>`).join('')}</div>`;
+    }
+    if (k === 'garage') {
+      const G = D.vehicules.filter((v) => t.has('possede:veh:' + v.s)); if (!G.length) return '';
+      return `${titreSec(`${BLOCS.garage} · ${G.length}`, '#/garage')}<div class="strip">${G.slice(0, 10).map((v) => carteVeh(v)).join('')}</div>`;
+    }
+    if (k === 'favoris') {
+      const F = lire('favs', []); if (!F.length) return '';
+      return `${titreSec(`${BLOCS.favoris} · ${F.length}`, 'favoris/index.html')}<div class="lst">${F.slice(0, 4).map(ligneFav).join('')}</div>`;
+    }
+    if (k === 'collections') {
+      const C = D.collections.map((c) => [c, c.ids.filter((x) => aT(t, x)).length]).sort((a, b) => (b[1] > 0) - (a[1] > 0) || b[1] / b[0].ids.length - a[1] / a[0].ids.length).slice(0, 4);
+      return `${titreSec(BLOCS.collections, '#/collections')}<div class="lst">${C.map(([c, n]) => `<a class="card prg" href="#/c/${esc(c.s)}"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(n)} / ${fr(c.ids.length)} trouvés</small>${barreP(n, c.ids.length)}</span>${ic('chev')}</a>`).join('')}</div>`;
+    }
+    if (k === 'actus') {
+      const N = (await index()).filter((x) => x.g === 'actu').slice(0, 3); if (!N.length) return '';
+      return `${titreSec(BLOCS.actus, 'actualites/index.html')}<div class="lst">${N.map((x) => `<a class="card res" href="${page(x.u)}"><span class="pi">${ic('news')}</span><span><b>${esc(x.t)}</b><small>${esc(x.d || '')}</small></span>${ic('chev')}</a>`).join('')}</div>`;
+    }
+    return '';
+  }
+  async function accueilHtml() {
+    const c = confAccueil(), T = D.totaux;
+    let ordre = c.mode === 'manuel' ? c.ordre : DEF.ordre.slice();
+    ordre = ordre.filter((k) => !c.off.includes(k));
+    const blocs = (await Promise.all(ordre.map(blocAccueil))).join('');
+    return `<header class="ut acc-h"><div class="marque"><img src="assets/logo-gf.webp" alt="" width="40" height="40"><h1 class="h1">GTA 6 Facile</h1></div><div style="display:flex;gap:8px"><a class="ib" href="favoris/index.html" aria-label="Mes favoris">${ic('heart')}</a><a class="ib" href="#/personnaliser" aria-label="Personnaliser l’accueil">${ic('sort')}</a></div></header>
+      <a class="srch srch-b" href="#/recherche">${ic('search')}<span>Véhicule, arme, mission, lieu, code…</span></a>
+      <a class="card carte-c" href="carte/index.html"><img src="assets/carte-apercu.webp" alt="" loading="eager"><span class="carte-t"><b>Carte interactive</b><small>${fr(T.reperes)} repères · Leonida</small></span><span class="btn-p">Explorer</span></a>
+      <nav class="racc" aria-label="Raccourcis">${c.racc.map((k) => { const [n, l, u] = RACC[k]; return `<a href="${u}"><span>${ic(n)}</span>${l}</a>`; }).join('')}</nav>
+      ${blocs}
+      <p class="sub perso"><a href="#/personnaliser">${ic('sort')} Personnaliser l’accueil</a></p>`;
+  }
+  // écran 22 : personnalisation de l'accueil (l'ordre manuel n'est jamais écrasé par le mode automatique)
+  let PERSO = null;
+  function persoHtml() {
+    const c = PERSO || (PERSO = confAccueil()), man = c.mode === 'manuel';
+    return `${tete('Personnaliser', 'Accueil : blocs et raccourcis', '#/')}
+      <div class="segc" role="radiogroup" aria-label="Ordre des blocs">${[['auto', 'Automatique'], ['manuel', 'Manuel']].map(([v, l]) => `<button role="radio" aria-checked="${c.mode === v}" data-pmode="${v}">${l}</button>`).join('')}</div>
+      <p class="sub" style="padding:8px var(--g) 0">${man ? 'Ton ordre est conservé tel quel. Utilise les flèches pour déplacer un bloc.' : 'Ordre conseillé ; les blocs vides restent masqués. Ton ordre manuel est gardé de côté.'}</p>
+      <div class="sec">Blocs de l’accueil</div>
+      <ol class="lst perso-l">${(man ? c.ordre : DEF.ordre).map((k, i, L) => `<li class="card li"><span class="pi">${ic('sort')}</span><span style="flex:1"><b>${BLOCS[k]}</b></span>
+        ${man ? `<button class="ib" data-pmv="${k}" data-d="-1" aria-label="Monter ${BLOCS[k]}"${i ? '' : ' disabled'}>▲</button><button class="ib" data-pmv="${k}" data-d="1" aria-label="Descendre ${BLOCS[k]}"${i < L.length - 1 ? '' : ' disabled'}>▼</button>` : ''}
+        <button class="sw${c.off.includes(k) ? '' : ' on'}" role="switch" aria-checked="${!c.off.includes(k)}" aria-label="Afficher ${BLOCS[k]}" data-pon="${k}"><i></i></button></li>`).join('')}</ol>
+      <div class="sec">Raccourcis · ${c.racc.length} / 4</div>
+      <div class="chips" style="flex-wrap:wrap">${Object.entries(RACC).map(([k, [n, l]]) => `<button class="chip" aria-pressed="${c.racc.includes(k)}" data-prac="${k}">${ic(n)}${l}${c.racc.includes(k) ? ` · ${c.racc.indexOf(k) + 1}` : ''}</button>`).join('')}</div>
+      <div class="act2"><button class="btn-s" data-preset>Réinitialiser</button><button class="btn-p" data-psave${c.racc.length === 4 ? '' : ' disabled'}>Enregistrer</button></div>`;
+  }
+  function brancherPerso() {
+    const z = $('[data-perso]'), maj = () => { z.innerHTML = persoHtml(); brancherPerso(); }, c = PERSO;
+    $$('[data-pmode]', z).forEach((b) => b.addEventListener('click', () => { c.mode = b.dataset.pmode; maj(); }));
+    $$('[data-pmv]', z).forEach((b) => b.addEventListener('click', () => { const i = c.ordre.indexOf(b.dataset.pmv), j = i + Number(b.dataset.d); [c.ordre[i], c.ordre[j]] = [c.ordre[j], c.ordre[i]]; maj(); $(`[data-pmv="${b.dataset.pmv}"][data-d="${b.dataset.d}"]`)?.focus(); }));
+    $$('[data-pon]', z).forEach((b) => b.addEventListener('click', () => { const k = b.dataset.pon; c.off = c.off.includes(k) ? c.off.filter((x) => x !== k) : [...c.off, k]; maj(); }));
+    $$('[data-prac]', z).forEach((b) => b.addEventListener('click', () => { const k = b.dataset.prac; if (c.racc.includes(k)) c.racc = c.racc.filter((x) => x !== k); else if (c.racc.length < 4) c.racc.push(k); else { toast('4 raccourcis au maximum'); return; } maj(); }));
+    $('[data-preset]', z).addEventListener('click', () => { if (!confirm('Revenir à l’accueil d’origine ? Ton ordre manuel sera remplacé.')) return; PERSO = { ...DEF, ordre: DEF.ordre.slice(), off: [], racc: DEF.racc.slice() }; prefW('accueil', PERSO); toast('Accueil réinitialisé'); maj(); });
+    $('[data-psave]', z).addEventListener('click', () => { prefW('accueil', c); PERSO = null; toast('Accueil enregistré'); location.hash = '#/'; });
+  }
+  // écran 02 : guides (tuiles illustrées, recherche locale, état hors ligne réel)
+  function guidesHtml() {
+    const t = trouves(), f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
+    const vImg = D.vehicules.find((v) => v.s === 'grotti-cheetah-95' && mini(v)) || D.vehicules.find((v) => v.ok && mini(v)), wImg = D.armes.find((w) => w.ph);
+    const T1 = [['Véhicules', `${D.vehicules.length} fiches`, '#/vehicules', vImg ? mini(vImg) : '', 'car'], ['Armes', `${D.armes.length} modèles`, '#/armes', wImg ? imgA(wImg) : '', 'gun'],
+      ['Missions', `${f.size} / ${D.missions.length} faites`, '#/missions', '', 'flag'], ['Collections', `${fr(obj)} / ${fr(nb)} trouvés`, '#/collections', '', 'box']];
+    const nSec = D.secrets ? D.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0;
+    const L1 = [['key', 'Codes de triche', `${D.codes.length} codes`, '#/codes'], ['bulb', 'Astuces', `${lues().size} / ${D.astuces.length} lues`, '#/astuces'], ['eye', 'Secrets', `${nSec} secrets`, '#/secrets'], ['bolt', 'Glitchs', 'Méthodes vérifiées', 'glitchs/index.html']];
+    const L2 = [['map', 'Carte interactive', `${fr(D.totaux.reperes)} repères`, 'carte/index.html'], ['city', 'Lieux', 'Régions, quartiers et adresses', 'lieux/index.html'], ['book', 'Encyclopédie', 'Personnages, marques, garages', 'encyclopedie/index.html'],
+      ['news', 'Actualités', 'Mises à jour du jeu', 'actualites/index.html'], ['gar', 'Mon garage', `${[...t].filter((x) => x.startsWith('possede:veh:')).length} véhicules`, '#/garage'], ['star', 'Tout le guide', 'Dossiers et pages du site', 'guide.html']];
+    const hl = navigator.onLine === false;
+    const ligne = ([n, l, s, u]) => `<a class="card li" href="${u}" data-gq="${esc(norm(l + ' ' + s))}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b><small class="mu">${s}</small></span>${ic('chev')}</a>`;
+    return `<div class="ut"><div style="flex:1"><h1 class="h1">Guides</h1><div class="sub">Toutes les rubriques</div></div><span class="bdg ${hl ? 'av' : 'tqb'}" title="Le contenu est intégré à l’appli">${ic('check')}${hl ? 'Hors ligne · tout est disponible' : 'Disponible hors ligne'}</span></div>
+      <label class="srch">${ic('search')}<input type="search" data-gs placeholder="Filtrer les rubriques" enterkeyhint="search" autocomplete="off" aria-label="Filtrer les rubriques"></label>
+      <div class="gtil">${T1.map(([l, s, u, im, n]) => `<a class="card gti${im ? '' : ' sans'}" href="${u}" data-gq="${esc(norm(l))}">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : ''}<span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`).join('')}</div>
+      <div class="sec" data-gh>Aide de jeu</div><div class="lst">${L1.map(ligne).join('')}</div>
+      <div class="sec" data-gh>Explorer</div><div class="lst">${L2.map(ligne).join('')}</div>
+      <p class="vide-msg" data-gv hidden>Aucune rubrique. Essaie la recherche globale.</p>`;
+  }
+  function brancherGuides() {
+    const i = $('[data-gs]'); if (!i) return;
+    i.addEventListener('input', () => { const q = norm(i.value).split(' ').filter(Boolean); let n = 0;
+      $$('[data-gq]').forEach((e) => { const ok = q.every((w) => e.dataset.gq.includes(w)); e.hidden = !ok; n += ok; });
+      $$('[data-gh]').forEach((h) => { h.hidden = !!q.length; }); $('[data-gv]').hidden = n > 0; });
+  }
+  // écran 23 : recherche globale hors ligne (accents, fautes de frappe, synonymes, historique effaçable, sans spoiler)
+  const SYN = {}; // groupes de synonymes, valables dans les deux sens
+  ['voiture voitures vehicule auto bagnole caisse', 'moto motos scooter bike', 'bateau bateaux navire yacht', 'avion avions jet', 'helico helicoptere', 'argent dollars cash fric money',
+    'arme armes flingue', 'code codes triche cheat', 'secret secrets easter cachette', 'mission missions quete', 'garage garages planque propriete', 'tenue tenues vetement habit', 'carte map plan']
+    .forEach((g) => { const L = g.split(' '); L.forEach((w) => { SYN[w] = L.filter((x) => x !== w).join(' '); }); });
+  const lev = (a, b, max) => { if (Math.abs(a.length - b.length) > max) return max + 1; let p = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) { const c = [i]; let m = i; for (let j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); m = Math.min(m, c[j]); } if (m > max) return max + 1; p = c; } return p[b.length]; };
+  let CORPUS = null;
+  async function corpus() {
+    if (CORPUS) return CORPUS;
+    const it = await index(), L = [], f = faites();
+    D.vehicules.forEach((v) => L.push({ g: 'vehicule', t: v.n, k: [v.c, v.f, v.m, v.ins, v.t].join(' '), u: '#/v/' + v.s, img: mini(v), fo: v.focus, d: v.c }));
+    D.armes.forEach((w) => L.push({ g: 'arme', t: w.n, k: [w.fam, w.en, (w.un || []).map((x) => x.n).join(' ')].join(' '), u: '#/a/' + w.id, img: w.ph ? imgA(w) : null, fo: (w.ach || [])[0]?.c, d: w.fam }));
+    D.missions.forEach((m) => L.push({ g: 'mission', t: m.n, k: [m.dn, m.en].join(' '), u: '#/m/' + m.id, d: m.dn || 'Mission', sp: !f.has(m.id) && m.k > 1 }));
+    D.collections.forEach((c) => L.push({ g: 'collection', t: c.n, k: 'collection objets', u: '#/c/' + c.s, d: `${fr(c.ids.length)} objets` }));
+    D.codes.forEach((c) => L.push({ g: 'code', t: c.n, k: [c.en, c.fn, c.e].join(' '), u: '#/codes', d: c.fn || 'Code' }));
+    const ast = new Set(D.astuces.map((a) => a.s));
+    it.filter((x) => x.g !== 'vehicule').forEach((x) => { const s = (x.u.match(/^astuces\/([^/]+)\/$/) || [])[1];
+      L.push({ g: x.g === 'lieu' ? 'lieu' : 'guide', t: x.t, k: [x.q, x.k].join(' '), u: s && ast.has(s) ? '#/t/' + s : page(x.u), d: x.l || x.d || '', fo: x.g === 'lieu' && x.f ? null : null }); });
+    L.forEach((x) => { x.nt = norm(x.t); x.nk = norm(x.t + ' ' + x.k + ' ' + x.d); x.tk = [...new Set(x.nk.split(' '))]; });
+    return (CORPUS = L);
+  }
+  const FILTRES_R = [['', 'Tout'], ['vehicule', 'Véhicules'], ['arme', 'Armes'], ['mission', 'Missions'], ['lieu', 'Carte et lieux'], ['guide', 'Guides']];
+  const GI = { vehicule: 'car', arme: 'gun', mission: 'flag', collection: 'box', code: 'key', lieu: 'pin', guide: 'book' };
+  const GN = { vehicule: 'Véhicules', arme: 'Armes', mission: 'Missions', collection: 'Collections', code: 'Codes', lieu: 'Carte et lieux', guide: 'Guides et astuces' };
+  function chercher(L, brut, filtre) {
+    const qn = norm(brut), q = qn.split(' ').filter(Boolean); if (!q.length) return [];
+    const alt = q.map((w) => [w, ...(SYN[w] || '').split(' ').filter(Boolean)]);
+    const sp = sansSpoil(), R2 = [];
+    for (const x of L) {
+      if (filtre && (filtre === 'guide' ? !['guide', 'collection', 'code'].includes(x.g) : x.g !== filtre)) continue;
+      let s = 0, flou = 0;
+      if (x.nt === qn) s = 1000; else if (x.nt.startsWith(qn)) s = 600; else if (x.nt.includes(qn)) s = 400;
+      else { let ok = true; for (const a of alt) { if (a.some((w) => x.nk.includes(w))) continue; const w = a[0];
+          if (w.length >= 4 && x.tk.some((t) => lev(w, t.slice(0, w.length + 1), w.length >= 8 ? 2 : 1) <= (w.length >= 8 ? 2 : 1))) { flou = 1; continue; } ok = false; break; }
+        if (!ok) continue; s = 200 - flou * 80 + (q.every((w) => x.nt.includes(w)) ? 100 : 0); }
+      if (sp && x.sp && s < 1000) continue; // sans spoiler : une mission à venir n'apparaît que si son nom exact est saisi
+      R2.push([s, x]);
+    }
+    return R2.sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t, 'fr')).map((r) => ({ ...r[1], s: r[0] }));
+  }
+  let RQF = '';
   async function brancherRecherche(racine) {
-    const inp = $('[data-rq]', racine), out = $('[data-rr]', racine); const items = await index();
+    const inp = $('[data-rq]', racine), out = $('[data-rr]', racine), fl = $('[data-rf]', racine), L = await corpus();
+    const hist = () => pref('hist', []) || [], garder = (v) => { v = v.trim(); if (v.length < 2) return; prefW('hist', [v, ...hist().filter((x) => norm(x) !== norm(v))].slice(0, 10)); };
+    const carteM = (x) => `carte/index.html?focus=${encodeURIComponent(x.fo)}`;
+    const ligne = (x) => `<div class="res res2"><a href="${esc(x.u)}" data-go><span class="pi">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy">` : ic(GI[x.g])}</span><span><b>${esc(x.t)}</b><small>${esc(x.d || '')}</small></span></a>${x.fo ? `<a class="ib sm" href="${carteM(x)}" aria-label="${esc(x.t)} sur la carte" data-go>${ic('pin')}</a>` : ''}</div>`;
     const rendu = () => {
-      const q = norm(inp.value).split(' ').filter(Boolean); sessionStorage.setItem('ui:rq', inp.value);
-      if (!q.length) { out.innerHTML = `<div class="sec">Accès rapide</div><div class="chips" style="flex-wrap:wrap">${['argent', 'voiture rare', 'flamants', 'code', 'coffre', 'Randy', 'trophée'].map((x) => `<button class="chip" data-x="${x}">${x}</button>`).join('')}</div>`; $$('[data-x]', out).forEach((b) => b.addEventListener('click', () => { inp.value = b.dataset.x; rendu(); })); return; }
-      const ok = (s) => { const n = norm(s); return q.every((w) => n.includes(w)); };
-      const veh = D.vehicules.filter((v) => ok([v.n, v.c, v.ins].join(' '))).slice(0, 12);
-      const res = items.filter((x) => x.g !== 'vehicule' && ok([x.t, x.q, x.k, x.d].join(' '))).slice(0, 40);
-      out.innerHTML = (veh.length ? `<div class="sec">Véhicules · ${veh.length}</div><div class="strip">${veh.map((v) => carteVeh(v).replace('class="card vc"', 'class="card vc rv"')).join('')}</div>` : '')
-        + (res.length ? `<div class="sec">Guides et lieux · ${res.length}</div>${res.map((x) => `<a class="res" href="${page(x.u)}"><span class="pi" style="--k:${esc(x.c || '#ff2d87')}">${ic(G2I[x.g] || 'star')}</span><span><b>${esc(x.t)}</b><small>${esc(x.d || '')}</small></span></a>`).join('')}` : '')
-        || '<p class="vide-msg">Aucun résultat. Essaie un autre mot.</p>';
+      sessionStorage.setItem('ui:rq', inp.value);
+      fl.innerHTML = FILTRES_R.map(([v, l]) => `<button class="chip" aria-pressed="${RQF === v}" data-f="${v}">${l}</button>`).join('');
+      $$('[data-f]', fl).forEach((b) => b.addEventListener('click', () => { RQF = b.dataset.f; rendu(); }));
+      if (!norm(inp.value)) {
+        const H = hist();
+        out.innerHTML = (H.length ? `<div class="sec">Recherches récentes<button class="lnk" data-hclr>Tout effacer</button></div><div class="lst">${H.map((h) => `<div class="card li"><button class="hq" data-x="${esc(h)}">${ic('search')}<span>${esc(h)}</span></button><button class="ib sm" data-hdel="${esc(h)}" aria-label="Effacer ${esc(h)}">${ic('x')}</button></div>`).join('')}</div>` : '')
+          + `<div class="sec">Idées de recherche</div><div class="chips" style="flex-wrap:wrap">${['argent', 'voiture rare', 'flamants', 'coffre', 'garage', 'tenue', 'trophée'].map((x) => `<button class="chip" data-x="${x}">${x}</button>`).join('')}</div>`;
+        $$('[data-x]', out).forEach((b) => b.addEventListener('click', () => { inp.value = b.dataset.x; rendu(); }));
+        $$('[data-hdel]', out).forEach((b) => b.addEventListener('click', () => { prefW('hist', hist().filter((x) => x !== b.dataset.hdel)); rendu(); }));
+        const c = $('[data-hclr]', out); c && c.addEventListener('click', () => { prefW('hist', []); toast('Historique effacé'); rendu(); });
+        return;
+      }
+      const R2 = chercher(L, inp.value, RQF);
+      if (!R2.length) { out.innerHTML = '<p class="vide-msg">Aucun résultat. Vérifie l’orthographe ou essaie un autre mot.</p>'; return; }
+      const top = R2[0].s >= 1000 || (R2[0].s >= 400 && !(R2[1] && R2[1].s >= R2[0].s)) ? R2[0] : null, reste = top ? R2.slice(1) : R2, grp = {};
+      reste.forEach((x) => { (grp[x.g] = grp[x.g] || []).push(x); });
+      out.innerHTML = `<p class="sub" style="padding:4px var(--g)">${R2.length} résultat${R2.length > 1 ? 's' : ''}</p>`
+        + (top ? `<div class="card top-r">${top.img ? `<img src="${esc(top.img)}" alt="">` : `<span class="pi">${ic(GI[top.g])}</span>`}<div><small>${esc(GN[top.g])}</small><b>${esc(top.t)}</b><small class="mu">${esc(top.d || '')}</small></div>
+          <div class="act2"><a class="btn-p" href="${esc(top.u)}" data-go>Voir la fiche</a>${top.fo ? `<a class="btn-s" href="${carteM(top)}" data-go>${ic('pin')}Sur la carte</a>` : ''}</div></div>` : '')
+        + Object.keys(GN).filter((g) => grp[g]).map((g) => `<div class="sec">${GN[g]} · ${grp[g].length}</div><div class="lst">${grp[g].slice(0, RQF ? 60 : 8).map(ligne).join('')}</div>${!RQF && grp[g].length > 8 ? `<button class="lnk more" data-plus="${g}">Voir les ${grp[g].length} résultats</button>` : ''}`).join('');
+      $$('[data-plus]', out).forEach((b) => b.addEventListener('click', () => { RQF = b.dataset.plus === 'collection' || b.dataset.plus === 'code' ? 'guide' : b.dataset.plus; rendu(); window.scrollTo(0, 0); }));
+      $$('[data-go]', out).forEach((a) => a.addEventListener('click', (e) => { e.stopPropagation(); garder(inp.value); }));
     };
-    let t; inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(rendu, 150); }); rendu();
-    if (!inp.value) setTimeout(() => inp.focus(), 50);
+    let tm; inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(rendu, 120); });
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { garder(inp.value); inp.blur(); } });
+    rendu(); setTimeout(() => inp.focus(), 60);
+  }
+  // écrans 25 et 33 : bienvenue (facultatif, une seule fois) et ouverture animée (démarrage à froid uniquement)
+  function bienvenue() {
+    if (localStorage.getItem('gf:bienvenue')) return;
+    const existant = ['lg:favs', 'lg:missions', 'lg:done', 'lg:carte-trouves', 'lg:prefs', 'lg:sb-uid'].some((k) => localStorage.getItem(k));
+    if (existant) { localStorage.setItem('gf:bienvenue', 'existant'); return; } // utilisateur existant : ses préférences restent intactes
+    const st = { pf: 'ps5', sp: true }, d = document.createElement('div');
+    d.className = 'bv'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'bv-t');
+    const rendu = () => { d.innerHTML = `<div class="bv-in"><img src="assets/logo-gf.webp" alt="GTA 6 Facile" width="88" height="88"><h1 class="h1" id="bv-t">Bienvenue à Leonida</h1>
+      <p class="sub">Le guide complet de GTA 6, utilisable hors ligne. Deux réglages, et c’est parti.</p>
+      <div class="sec">Ta console</div><div class="segc" role="radiogroup" aria-label="Ta console">${[['ps5', 'PS5'], ['xbox', 'Xbox Series']].map(([v, l]) => `<button role="radio" aria-checked="${st.pf === v}" data-bpf="${v}">${l}</button>`).join('')}</div>
+      <button class="card li bv-sp" role="switch" aria-checked="${st.sp}" data-bsp><span class="pi">${ic(st.sp ? 'lock' : 'eye')}</span><span style="flex:1;text-align:left"><b>Mode sans spoiler</b><small class="mu">Floute les missions que tu n’as pas encore faites</small></span><span class="sw${st.sp ? ' on' : ''}"><i></i></span></button>
+      <button class="btn-p bv-go" data-bgo>Commencer</button><p class="sub" style="text-align:center">Aucun compte requis. <a href="compte/index.html" data-bco>Se connecter</a> pour synchroniser plus tard.</p></div>`;
+      $$('[data-bpf]', d).forEach((b) => b.addEventListener('click', () => { st.pf = b.dataset.bpf; rendu(); $(`[data-bpf="${st.pf}"]`, d).focus(); }));
+      $('[data-bsp]', d).addEventListener('click', () => { st.sp = !st.sp; rendu(); $('[data-bsp]', d).focus(); });
+      const fin = () => { const P = lire('prefs', {}) || {}; P.pf = st.pf; if (st.sp) P.spoil = 'off'; ecrire('prefs', P); localStorage.setItem('gf:bienvenue', new Date().toISOString().slice(0, 10)); d.remove(); aller(); };
+      $('[data-bgo]', d).addEventListener('click', fin); $('[data-bco]', d).addEventListener('click', fin);
+    };
+    rendu(); document.body.append(d); setTimeout(() => $('[data-bgo]', d)?.focus(), 50);
+  }
+  function ouverture() {
+    try { if (sessionStorage.getItem('gf:ouv')) return; sessionStorage.setItem('gf:ouv', '1'); } catch (e) { return; }
+    if (reduit()) return; // mouvement réduit : aucune animation
+    const o = document.createElement('div'); o.className = 'ouv'; o.setAttribute('aria-hidden', 'true');
+    o.innerHTML = '<canvas></canvas><img src="assets/logo-gf.webp" alt=""><b>GTA 6 FACILE</b><i></i>';
+    document.body.append(o);
+    const c = $('canvas', o), x = c.getContext('2d'), W = c.width = innerWidth * Math.min(2, devicePixelRatio || 1), H = c.height = innerHeight * Math.min(2, devicePixelRatio || 1), h0 = H * 0.69;
+    let seed = 323; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647, box = (a, b, w, h, col) => { x.fillStyle = col; x.fillRect(a, b, w, h); };
+    const g = x.createLinearGradient(0, 0, 0, H); [['#040810', 0], ['#092031', .33], ['#164357', .55], ['#de795a', .68], ['#061e2b', .69], ['#030811', 1]].forEach(([k, p]) => g.addColorStop(p, k)); box(0, 0, W, H, g);
+    for (let i = 0; i < 90; i++) box(rnd() * W, rnd() * h0 * .7, 2, 2, '#bdeeff55');
+    const u = W / 852; for (let k = 0; k < 2; k++) for (let a = -10; a < W;) { const w = (18 + rnd() * 53) * u, hh = (40 + rnd() ** 2 * (k ? 170 : 205)) * u; box(a, h0 - hh, w, hh, k ? '#06111c' : '#132839');
+      for (let j = 6 * u; j < w - 4 * u; j += 8 * u) for (let l = 10 * u; l < hh; l += 12 * u) if (rnd() > .66) box(a + j, h0 - hh + l, 4 * u, 5 * u, rnd() > .5 ? '#ffd69d99' : '#8de6ed88'); a += w + u; }
+    box(0, h0, W, 3 * u, '#ecb284');
+    for (let i = 0; i < 1400; i++) { const y = rnd() ** 2 * (H - h0), a = rnd() * W; x.globalAlpha = (1 - y / (H - h0)) * rnd() * .6; box(a, h0 + 4 + y, (3 + rnd() * 28) * u, (1 + rnd() * 2) * u, Math.cos(a * .047) > .1 ? '#23dacc' : '#ffb178'); }
+    const fin = () => { o.classList.add('fin'); setTimeout(() => o.remove(), 320); };
+    o.addEventListener('pointerdown', fin); setTimeout(fin, 1250); // aucun délai imposé : toucher l'écran passe l'animation
   }
 
   // ---------- routeur ----------
   let ZC = null; // secteurs de la collection affichée
-  let dernier = '', dernierE = ''; const POS = {}, FICHE = { vehicules: 'v', armes: 'a', missions: 'm', collections: 'c', astuces: 't' };
+  let dernier = '', dernierE = '', dernierH = '', navNeuve = false; const POS = {};
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[href^="#/"]'); if (a) navNeuve = !a.hasAttribute('data-tab'); }, true); // lien suivi : haut de page ; onglet ou retour : position gardée
   async function aller() {
     await charger();
-    if (dernierE) POS[dernierE] = window.scrollY;
+    if (dernierH) POS[dernierH] = window.scrollY;
     const h = location.hash.replace(/^#\/?/, ''); const [nom, arg] = h.split('/');
     const ecran = R[nom || 'accueil'] ? (nom || 'accueil') : 'accueil';
     const html = await R[ecran](arg ? decodeURIComponent(arg) : undefined);
     const garderListe = ['v', 'a', 'm', 'c', 't'].includes(ecran) && large() && dernierE === ecran && $('.md .liste');
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
     app.innerHTML = html; barre(ecran);
-    if (garderListe) $('.md .liste').scrollTop = pos; else window.scrollTo(0, FICHE[ecran] && dernierE === FICHE[ecran] ? POS[ecran] || 0 : 0);
+    if (garderListe) $('.md .liste').scrollTop = pos; else window.scrollTo(0, navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0);
+    navNeuve = false; try { sessionStorage.setItem('gf:tab:' + ongletDe(ecran), location.hash || '#/'); } catch (e) { /* */ }
+    noterActivite(ecran, arg);
+    if (ecran === 'personnaliser') brancherPerso();
+    if (ecran === 'guides') brancherGuides();
     if (ecran === 'vehicules' || (ecran === 'v' && large())) brancherGalerie(ecran === 'v' ? $('.md') : $('[data-gal]'), arg);
     if (ecran === 'v' && V(arg)) {
       const v = V(arg); sections(v, app);
@@ -576,9 +772,9 @@
       const bs = $('[data-pstats]'); bs && bs.addEventListener('click', () => { let on = false; try { on = localStorage.getItem('lg:stats-appli') === '1'; if (on) localStorage.removeItem('lg:stats-appli'); else { localStorage.setItem('lg:stats-appli', '1'); localStorage.removeItem('lg:sans-mesure'); } } catch (e) { /* stockage bloqué : rien n'est envoyé */ } toast(on ? 'Statistiques désactivées' : 'Statistiques activées'); aller(); });
       const b = $('[data-pspoil]'); b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Mode sans spoiler activé' : 'Mode sans spoiler désactivé'); aller(); });
     }
-    if (ecran === 'accueil') { const a = $('[data-tri-vitesse]', app); a && a.addEventListener('click', () => { G.tri = 'vitesse'; G.g = ''; garderG(); }); }
-    dernier = ecran + (arg || ''); dernierE = ecran;
+    dernier = ecran + (arg || ''); dernierE = ecran; dernierH = location.hash;
   }
+  ouverture(); bienvenue();
   addEventListener('hashchange', aller);
   document.addEventListener('lg:remote', () => { if (!location.hash.startsWith('#/recherche')) aller(); }); // synchronisation du compte : affichage à jour
   aller();

@@ -1,7 +1,8 @@
 /* GTA 6 Facile — ajustements des pages du guide dans l'appli uniquement (jamais sur le site).
    Barre du bas identique à la nouvelle interface ; carte en plein écran, plus lisible sur téléphone. */
-.tabbar--appli .tab--fab{display:grid;place-items:center;justify-self:center;width:56px;height:56px;margin-top:-26px;border-radius:20px;background:linear-gradient(135deg,#ff2d87,#9b5cff);color:#fff;box-shadow:0 8px 24px #ff2d8766}
-.tabbar--appli .tab--fab .ic{width:26px;height:26px}.tabbar--appli .tab--fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tabbar--appli .tab--fab{display:flex;flex-direction:column;align-items:center;justify-self:center;background:none;box-shadow:none;color:inherit} /* refonte 2026 : loupe dans un cercle turquoise, libellé « Chercher » */
+.tabbar--appli .tab--fab .ic{box-sizing:content-box;width:26px;height:26px;padding:16px;margin-top:-30px;border-radius:50%;background:#12EBD0;color:#07090D;stroke-width:2.6;box-shadow:0 0 0 5px #07090D,0 8px 24px #12ebd055}
+.tabbar--appli .tab[aria-current]{color:#12EBD0}
 /* carte : l'en-tête du site disparaît (la barre du bas mène partout), la carte prend tout l'écran
    (téléphone seulement : sur tablette, l'en-tête du site porte la navigation) */
 @media (max-width:899px){
@@ -23,7 +24,7 @@ html[data-appli=carte] .hm-btn{width:44px;height:44px}
 @media (min-width:900px){
 .tabbar.tabbar--appli{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:14px;left:0;right:auto;top:0;bottom:0;width:88px;height:auto;padding-top:calc(env(safe-area-inset-top,0px) + 28px);border-radius:0;border-width:0 1px 0 0;box-shadow:none;background:rgba(22,18,42,.97)}
 .tabbar--appli .tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;min-width:56px;padding:6px 0}
-.tabbar--appli .tab--fab{margin:6px 0;width:56px;height:56px}
+.tabbar--appli .tab--fab{margin:6px 0}.tabbar--appli .tab--fab .ic{margin-top:0}
 body{padding-left:88px}
 .nav-desktop,.top-actions .ibtn--instagram,.top-actions .ibtn--facebook{display:none!important}
 .top .search-trigger{flex:1 1 auto;max-width:520px}

@@ -74,6 +74,7 @@ export function regles(www) {
 export function manifeste(www, version, origine) {
   const reg = regles(www), fichiers = {};
   for (const rel of lister(www)) {
+    if (rel === 'index.html') continue; // coquille de l'interface mobile : livrée seulement avec l'appli, jamais remplacée à distance
     let b, src = rel;
     if (EST_PAGE.test(rel)) { b = Buffer.from(formePaquet(fs.readFileSync(path.join(www, rel), 'utf8'), rel)); src = 'appli/contenu/pages/' + rel; }
     else if (EST_DONNEE.test(rel)) { b = fs.readFileSync(path.join(www, rel)); JSON.parse(b.toString('utf8')); }

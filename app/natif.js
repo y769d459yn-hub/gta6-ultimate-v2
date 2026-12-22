@@ -236,7 +236,7 @@
       const memeCode = m.code === embarque.code;
       // appli fabriquée avec des illustrations originales : les images d'origine Rockstar ne sont jamais téléchargées
       const exclus = embarque.exclus ? new RegExp(embarque.exclus) : null;
-      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (memeCode || !EST_PAGE.test(rel)) && !(exclus && exclus.test(rel)) && f.sha256 !== courant(rel));
+      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => rel !== 'index.html' && (memeCode || !EST_PAGE.test(rel)) && !(exclus && exclus.test(rel)) && f.sha256 !== courant(rel));
       const total = aPrendre.reduce((s, [, f]) => s + f.taille, 0);
       if (total > MAX_TOTAL) return;
       if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour : en Wi-Fi seulement
