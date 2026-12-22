@@ -300,3 +300,18 @@ html,body{background:var(--bg)}body{color:var(--tx);font-family:I,system-ui,sans
 .cmp-l span{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:12px;color:var(--mu);text-align:center}.cmp-l span>:first-child{grid-column:1/-1}
 .cmp-l i{display:block;height:5px;border-radius:9px;background:#ffffff14;overflow:hidden}.cmp-l i:first-of-type{transform:scaleX(-1)}.cmp-l em{display:block;height:100%;background:var(--ac)}
 .ars-v .ib{flex:none}
+/* lot D : album, pas à pas, objectifs, console */
+.alb{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;padding:8px var(--g)}
+.alb-c{position:relative;aspect-ratio:3/4;border-radius:14px;background:repeating-linear-gradient(135deg,#14181F 0 8px,#171c24 8px 16px);border:1px solid var(--ln);overflow:hidden}
+.alb-c>button{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:4px;font:inherit;color:var(--mu)}
+.alb-c b{font-family:A;font-style:italic;font-size:26px;color:var(--tx)}.alb-c>button .ic{color:#07090D}
+.alb-c.fait{background:var(--ac);border-color:var(--ac)}.alb-c.fait b{color:#07090D}
+@media (prefers-reduced-motion:no-preference){.alb-c.fait{animation:retourne .35s ease-out}@keyframes retourne{from{transform:rotateY(90deg)}}}
+.alb-c>a{position:absolute;right:4px;bottom:4px;width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#07090Dcc;color:var(--ac)}.alb-c>a .ic{width:16px;height:16px}
+.pas{margin:8px var(--g);padding:14px;border-radius:16px;background:var(--c1);border:1px solid var(--ln)}
+.pas-h{display:flex;justify-content:space-between;align-items:center}.pas-h b{font-family:A;font-style:italic;font-size:20px;text-transform:uppercase}
+.pas-b{display:flex;gap:4px;margin:10px 0}.pas-b i{flex:1;height:4px;border-radius:4px;background:#ffffff1a}.pas-b i.on{background:var(--ac)}
+.pas-t{font-size:16px;line-height:1.5;min-height:72px}.pas .act2{padding:12px 0 0}.sec .lnk{margin-left:auto}
+.steps.obj{list-style:none}.steps.obj li{display:flex;gap:10px;align-items:flex-start}
+.ob-c{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--ln);display:grid;place-items:center;margin-top:1px}.ob-c[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#07090D}.ob-c .ic{width:16px;height:16px}
+[data-cod]>.segc{margin-top:4px}

@@ -4,13 +4,13 @@ Le site est inchangé : `src/carte.js` et `src/atlas.js` ne sont pas modifiés. 
 
 ## Fait
 - Repère choisi (toucher, recherche, liste, lien d'une fiche `?focus=`) : **lui seul** est affiché, pastille « 1 repère affiché ».
-- Bloc « Autour de ce repère » dans le panneau : Lui seul · <catégorie du repère> · Tout, liste des voisins (8 au plus, du plus proche au plus loin), « Choisir les catégories » (ouvre les filtres existants). Toucher un voisin l'affiche seul à son tour.
+- Bloc « Autour de ce repère » dans le panneau : Lui seul · <catégorie du repère> · Tout (repère choisi toujours affiché), liste des voisins (8 au plus, du plus proche au plus loin), « Choisir les catégories » (ouvre les filtres existants). Toucher un voisin l'affiche seul à son tour.
 - Fermer le panneau rend les filtres, catégories, options, le centre et le zoom d'avant le premier repère choisi.
 - Fond de carte, coordonnées, régions, catégories, regroupement des repères, filtres à compteurs réels, liste, plein écran, favoris, « masquer les trouvés » : ceux du site, conservés tels quels.
 - Pages embarquées : surfaces et textes aux couleurs de l'appli (thème nuit) ; le bandeau « seul le lieu de ta mission » du site est remplacé par la pastille.
 
 ## Écart assumé
-- Rayon : **aucune échelle en mètres validée** (ni dans les données ni dans une source officielle). La zone proche = 3,5 % de la largeur de la carte, affichée « zone proche » sans chiffre. 250 m / 500 m / 1 km / 2 km resteront masqués tant que l'échelle n'est pas validée.
+- Rayon : **aucune échelle en mètres validée**. Les voisins sont ceux de la zone affichée au moment du choix (« zone affichée », aucune distance chiffrée) ; 250 m à 2 km restent masqués tant que l’échelle n’est pas validée.
 
 ## Tests (Chromium 390×844, pas d'appareil réel)
 - Lui seul : 1 repère ; catégorie : 5 ; tout : 30 ; voisin → 1 ; fermeture → filtres, centre et zoom identiques à l'état initial (vérifié par script).
