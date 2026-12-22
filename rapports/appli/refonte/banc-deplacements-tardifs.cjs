@@ -4,7 +4,7 @@
 const { chromium } = require('playwright'); const fs = require('fs'); const B = 'http://localhost:8765/';
 const [w, h] = (process.argv[2] || '440x956').split('x').map(Number);
 const demo = process.env.DEMO ? JSON.parse(fs.readFileSync(__dirname + '/demo.json', 'utf8')) : null;
-const R = ['#/', '#/guides', '#/vehicules', '#/v/grotti-cheetah-95', '#/garage', '#/comparer', '#/armes', '#/a/pistolet', '#/arsenal', '#/missions', '#/m/island-dreams', '#/collections', '#/c/cartes-a-collectionner',
+const R = ['#/', '#/guides', '#/vehicules', '#/v/grotti-cheetah-95', '#/garage', '#/comparer', '#/armes', '#/a/38', '#/arsenal', '#/missions', '#/m/island-dreams', '#/collections', '#/c/cartes-a-collectionner',
   '#/codes', '#/astuces', '#/t/argent-debut', '#/secrets', '#/favoris', '#/profil', '#/monprofil', '#/badges', '#/parametres', '#/personnaliser', '#/horsligne', '#/recherche',
   'encyclopedie/index.html', 'glitchs/index.html', 'actualites/index.html', 'compte/index.html', 'carte/index.html'];
 (async () => { const br = await chromium.launch(); const c = await br.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, hasTouch: true, isMobile: w < 700 });
