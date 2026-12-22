@@ -59,7 +59,7 @@
 
   // ---------- barre de navigation ----------
   const ONG = [['#/', 'Accueil', 'home'], ['carte/index.html', 'Carte', 'map'], ['#/recherche', 'Chercher', 'search'], ['#/guides', 'Guides', 'book'], ['#/profil', 'Profil', 'user']];
-  const ACTIF = { accueil: '#/', personnaliser: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil' };
+  const ACTIF = { accueil: '#/', personnaliser: '#/', guides: '#/guides', profil: '#/profil', garage: '#/profil', arsenal: '#/profil' };
   const actifDe = (e) => ACTIF[e] || (e === 'recherche' ? '' : '#/guides');
   const ongletDe = (e) => (e === 'recherche' ? '#/recherche' : actifDe(e));
   function barre(actif) {
@@ -74,7 +74,7 @@
   const perfA = (x, mini) => (x.st || x.cp ? `<div class="card stats pfa${mini ? ' mini' : ''}"><h3><span>Performances</span><span class="sub">menu des armes${x.st ? ', sur 10' : ''}</span></h3>${x.cp ? `<div class="cap"><span>Capacité du chargeur</span><b>${x.cp}</b></div>` : ''}${x.st ? ['Dégâts', 'Précision', 'Maniabilité', 'Portée'].map((l, i) => stat(l, x.st[i])).join('') : ''}${x.st && typeof x.g === 'number' ? `<div class="glob">${stat('Note globale', x.g)}</div>` : ''}</div>` : '');
   const stat = (l, v) => { const x = Math.max(0, Math.min(10, Number(v))), f = x.toFixed(1).replace('.', ','); return `<div class="sr"><span>${l}</span><b>${f}<small>/10</small></b><div class="seg" role="img" aria-label="${l} : ${f} sur 10">${Array.from({ length: 10 }, (_, i) => `<i style="--f:${Math.max(0, Math.min(1, x - i)).toFixed(2)}"></i>`).join('')}</div></div>`; };
   const carteVeh = (v, courant) => `<a class="card vc" href="#/v/${v.s}"${courant ? ' aria-current="true"' : ''}>
-    <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : ic('car')}<span class="bdg cl">${esc(v.c)}</span>${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
+    <div class="ph${mini(v) ? '' : ' vide'}">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy" decoding="async">` : ic('car')}<span class="bdg cl">${esc(v.c)}</span>${v.vr ? '<span class="bdg vrp">Visuel représentatif</span>' : ''}${possede(v.s) ? `<span class="own" title="Dans mon garage">${ic('gar')}</span>` : ''}</div>
     <div class="bd"><div class="mk">${esc(v.f || '')}</div><div class="nm">${esc(v.m || v.n)}</div>
     <div class="mt">${v.st && v.st[0] != null ? `${ic('bolt')}<div class="bar"><i style="width:${v.st[0] * 10}%"></i></div>${v.st[0]}` : v.rep ? `${ic('pin')}${v.rep} repère${v.rep > 1 ? 's' : ''}` : ''}${v.px ? `<span class="px">${fr(v.px)} $</span>` : ''}</div></div></a>`;
 
@@ -90,13 +90,16 @@
     const k = { vitesse: (v) => -(v.st ? v.st[0] ?? -1 : -1), prix: (v) => -(v.px || 0), nom: null, reperes: (v) => -(v.rep || 0) }[G.tri];
     if (G.tri === 'nom') L = L.slice().sort((a, b) => a.n.localeCompare(b.n, 'fr'));
     else if (k) L = L.slice().sort((a, b) => k(a) - k(b) || a.n.localeCompare(b.n, 'fr'));
+    else L = L.slice().sort((a, b) => tierV(a) - tierV(b)); // par défaut : photo exacte, puis visuel représentatif, puis sans photo (tri stable)
+    const qn = norm(G.q); if (qn) L.sort((a, b) => (norm(b.n) === qn || norm(b.m) === qn) - (norm(a.n) === qn || norm(a.m) === qn)); // nom exact en tête
     return L;
   }
-  const TRIS = [['defaut', 'Par catégorie'], ['vitesse', 'Vitesse'], ['prix', 'Prix'], ['reperes', 'Repères'], ['nom', 'A → Z']];
+  const tierV = (v) => (!mini(v) ? 2 : v.vr ? 1 : 0);
+  const TRIS = [['defaut', 'Photos d’abord'], ['vitesse', 'Vitesse'], ['prix', 'Prix'], ['reperes', 'Repères'], ['nom', 'A → Z']];
   const FILTRES = [['rep', 'pin', 'Emplacement connu'], ['px', 'money', 'Prix connu'], ['st', 'bolt', 'Statistiques'], ['own', 'gar', 'Mon garage']];
   function galerieHtml(courant) {
     const L = filtrer();
-    return `<div class="ut"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} fiches · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div>
+    return `<div class="ut"><div><h1 class="h1">Véhicules</h1><div class="sub">${D.totaux.vehicules} fiches · ${D.vehicules.filter((v) => v.st).length} avec statistiques du jeu</div></div><div style="display:flex;gap:8px"><a class="ib" href="#/comparer" aria-label="Comparer deux véhicules">${ic('sort')}</a><a class="ib" href="#/garage" aria-label="Mon garage">${ic('gar')}</a></div></div>
     <label class="srch">${ic('search')}<input type="search" data-q placeholder="Nom, marque, vraie voiture…" value="${esc(G.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips" data-groupes><button class="chip" data-g="" aria-pressed="${!G.g}">Tous</button>${D.groupes.map((g) => `<button class="chip" data-g="${g.id}" aria-pressed="${G.g === g.id}">${esc(g.n)}</button>`).join('')}</div>
     <div class="chips"><button class="chip" data-tri aria-label="Trier">${ic('sort')}${TRIS.find((t) => t[0] === G.tri)[1]}</button>${FILTRES.map(([k, n, l]) => `<button class="chip" data-f="${k}" aria-pressed="${G.f.has(k)}">${ic(n)}${l}</button>`).join('')}</div>
@@ -120,8 +123,11 @@
     async vehicules() { return `<div data-gal>${galerieHtml()}</div>`; },
     async garage() {
       const L = D.vehicules.filter((v) => possede(v.s));
+      const P = L.filter((v) => v.px), val = P.reduce((n, v) => n + v.px, 0);
+      const resume = L.length ? `<div class="gstat"><div class="card"><small>Véhicules</small><b>${L.length}</b></div><div class="card"><small>Valeur d’immatriculation</small><b>${P.length ? fr(val) + ' $' : '—'}</b>${P.length < L.length ? `<small>${P.length} prix connu${P.length > 1 ? 's' : ''} sur ${L.length}</small>` : ''}</div></div>
+        <div class="act2"><a class="btn-p" href="#/vehicules">${ic('plus')}Ajouter un véhicule</a><a class="btn-s" href="#/comparer">${ic('sort')}Comparer</a></div>` : '';
       return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
-      ${L.length ? `<div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
+      ${resume}${L.length ? `<div class="sec">Mes véhicules</div><div class="grid">${L.map((v) => carteVeh(v)).join('')}</div>` : `<div class="vide-msg">${ic('gar')}<p style="margin-top:8px">Ton garage est vide.<br>Sur une fiche, touche « Mon garage » pour ajouter un véhicule que tu possèdes.</p><a class="btn p" style="margin-top:16px" href="#/vehicules">${ic('car')}Parcourir les véhicules</a></div>`}`;
     },
     async v(s) {
       const v = V(s); if (!v) return `<div class="vide-msg">Véhicule introuvable.</div>`;
@@ -129,6 +135,8 @@
       return large() ? `<div class="md"><div class="liste" data-gal>${galerieHtml(s)}</div><div class="fiche">${fiche}</div></div>` : `<div class="fiche">${fiche}</div>`;
     },
     async armes() { return `<div data-arm>${armesHtml()}</div>`; },
+    async comparer(arg) { const [a, b] = (arg || '').split(','); CMP.a = V(a) ? a : CMP.a && V(CMP.a) ? CMP.a : ''; CMP.b = V(b) ? b : ''; if (CMP.a === CMP.b) CMP.b = ''; CMP.pick = !CMP.a ? 'a' : !CMP.b ? 'b' : ''; CMP.q = ''; return `<div data-cmp>${comparerHtml()}</div>`; },
+    async arsenal() { return `<div data-ars>${arsenalHtml()}</div>`; },
     async a(id) {
       const w = A(id); if (!w) return `<div class="vide-msg">Arme introuvable.</div>`;
       return large() ? `<div class="md"><div class="liste" data-arm>${armesHtml(id)}</div><div class="fiche">${ficheArme(w)}</div></div>` : `<div class="fiche">${ficheArme(w)}</div>`;
@@ -167,11 +175,12 @@
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(v.c)}</span>${statut(v)}${v.rep ? `<span class="bdg tqb">${v.rep} repère${v.rep > 1 ? 's' : ''}</span>` : ''}${v.va ? `<span class="bdg tqb">${v.va} variante${v.va > 1 ? 's' : ''}</span>` : ''}</div>
-      <div class="mk">${esc(v.f || '')}</div><h1 class="h1">${esc(v.m || v.n)}</h1>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && creditV(v) ? `<div class="veh-credit">${v.pg ? '' : 'Image : '}${esc(creditV(v))}</div>` : ''}</div>
+      <div class="mk">${esc(v.f || '')}</div><h1 class="h1">${esc(v.m || v.n)}</h1>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && creditV(v) ? `<div class="veh-credit">${v.vr ? 'Visuel représentatif · ' : ''}${v.pg ? '' : 'Image : '}${esc(creditV(v))}</div>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
       <div class="duo">${stats}</div>
       <div class="acts">${carteU ? `<a class="btn p" href="${carteU}">${ic('pin')}Voir sur la carte</a>` : `<a class="btn p" href="vehicules/${v.s}/index.html">${ic('book')}Fiche complète</a>`}<button class="btn" data-garage aria-pressed="${possede(v.s)}">${ic('gar')}<span>${possede(v.s) ? 'Dans mon garage' : 'Mon garage'}</span></button></div>
       ${photoJeu(v) ? `<figure class="card jeu"><img src="${photoJeu(v)}" alt="${esc(v.n)} dans le jeu" loading="lazy" decoding="async"><figcaption><b>Dans le jeu</b><span>Image : ${esc(v.cr || '')}</span></figcaption></figure>` : ''}
+      <div class="act2"><a class="btn-s" href="#/comparer/${v.s}">${ic('sort')}Comparer</a></div>
       <div data-sections><p class="lien-fiche">Chargement des détails…</p></div>
       <a class="lien-fiche" href="vehicules/${v.s}/index.html">Ouvrir la fiche complète ›</a>`;
   }
@@ -230,11 +239,13 @@
     if (AG.tri === 'degats') L = L.slice().sort((a, b) => (b.st ? b.st[0] : -1) - (a.st ? a.st[0] : -1) || a.n.localeCompare(b.n, 'fr'));
     else if (AG.tri === 'prix') L = L.slice().sort((a, b) => (b.px || 0) - (a.px || 0) || a.n.localeCompare(b.n, 'fr'));
     else if (AG.tri === 'nom') L = L.slice().sort((a, b) => a.n.localeCompare(b.n, 'fr'));
+    else L = L.slice().sort((a, b) => !a.ph - !b.ph); // par défaut : armes avec photo d'abord (tri stable)
+    const qn = norm(AG.q); if (qn) L.sort((a, b) => (norm(b.n) === qn) - (norm(a.n) === qn)); // nom exact en tête
     return L;
   }
   function armesHtml(courant) {
     const L = armesFiltrees(), conf = D.armes.filter((w) => w.ok), obt = conf.filter((w) => aObt(w.id)).length;
-    return `<div class="ut"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques</div></div><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div>
+    return `<div class="ut"><div><h1 class="h1">Armes</h1><div class="sub">${D.armes.length} modèles · ${D.armes.reduce((n, w) => n + (w.un ? w.un.length : 0), 0) + D.armesInfo.uniques.length} versions uniques</div></div><div style="display:flex;gap:8px"><a class="ib" href="#/arsenal" aria-label="Mon arsenal">${ic('gun')}</a><a class="ib" href="armes/index.html" aria-label="Guide complet des armes">${ic('book')}</a></div></div>
     <div class="card prog"><div><b>${obt}</b> / ${conf.length} armes confirmées obtenues</div><div class="bar"><i style="width:${conf.length ? obt / conf.length * 100 : 0}%"></i></div></div>
     <label class="srch">${ic('search')}<input type="search" data-aq placeholder="Arme, boutique, version unique…" value="${esc(AG.q)}" enterkeyhint="search" autocomplete="off"></label>
     <div class="chips"><button class="chip" data-af="" aria-pressed="${!AG.fam}">Toutes</button>${D.armesInfo.familles.map((f) => `<button class="chip" data-af="${esc(f)}" aria-pressed="${AG.fam === f}">${ic(fam(f)[0])}${esc(f)}</button>`).join('')}</div>
@@ -700,6 +711,58 @@
     o.addEventListener('pointerdown', fin); setTimeout(fin, 1250); // aucun délai imposé : toucher l'écran passe l'animation
   }
 
+  // ================= lot C : comparateur (06) et arsenal (28) =================
+  // comparateur : statistiques du jeu une par une, prix d'immatriculation ; aucun indice global inventé
+  const CMP = { a: '', b: '', pick: '', q: '' };
+  const STV = ['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'];
+  function comparerHtml() {
+    const va = V(CMP.a), vb = V(CMP.b), u = (x, y) => `#/comparer/${[x, y].filter(Boolean).join(',')}`;
+    const slot = (v, k) => v ? `<div class="card cmp-s"><div class="ph">${mini(v) ? `<img src="${mini(v)}" alt="" loading="lazy">` : ic('car')}</div><small>${esc(v.f || v.c)}</small><b>${esc(v.m || v.n)}</b>${v.vr ? '<span class="bdg vrp">Visuel représentatif</span>' : ''}<button class="btn-s" data-cpick="${k}">${ic('sort')}Changer</button></div>`
+      : `<button class="card cmp-s vide" data-cpick="${k}">${ic('plus')}<b>Choisir un véhicule</b></button>`;
+    let corps = '';
+    if (va && vb) {
+      const px = va.px && vb.px ? `<div class="sec">Prix d’immatriculation</div><div class="card cmp-r">${[va, vb].map((v) => `<div><b class="cmp-v">${fr(v.px)} $</b><div class="bar"><i style="width:${v.px / Math.max(va.px, vb.px) * 100}%"></i></div></div>`).join('')}</div>
+        <p class="sub cmp-n">${va.px === vb.px ? 'Même prix.' : `${esc((va.px < vb.px ? va : vb).m || (va.px < vb.px ? va : vb).n)} coûte ${fr(Math.abs(va.px - vb.px))} $ de moins.`}</p>` : `<p class="sub cmp-n">Prix connu pour ${[va, vb].filter((v) => v.px).length} des 2 véhicules : pas de comparaison.</p>`;
+      const lignes = STV.map((l, i) => [l, va.st ? va.st[i] : null, vb.st ? vb.st[i] : null]).filter(([, x, y]) => x != null && y != null);
+      const st = lignes.length ? `<div class="sec">Statistiques du jeu · sur 10</div><div class="card cmp-t">${lignes.map(([l, x, y]) => `<div class="cmp-l"><b class="${x > y ? 'plus' : ''}">${String(x).replace('.', ',')}</b><span>${l}<i><em style="width:${x * 10}%"></em></i><i><em style="width:${y * 10}%"></em></i></span><b class="${y > x ? 'plus' : ''}">${String(y).replace('.', ',')}</b></div>`).join('')}</div>
+        <p class="sub cmp-n">Comparaison statistique par statistique. Aucun indice global n’est calculé.</p>` : '<p class="sub cmp-n">Statistiques du jeu non disponibles pour les deux véhicules.</p>';
+      corps = px + st + `<div class="sec">Mon garage</div><div class="act2">${[va, vb].map((v) => `<button class="${possede(v.s) ? 'btn-s' : 'btn-p'}" data-cgar="${v.s}" aria-pressed="${possede(v.s)}">${possede(v.s) ? ic('check') + 'Dans mon garage' : ic('plus') + esc(v.m || v.n)}</button>`).join('')}</div>`;
+    }
+    const pick = CMP.pick ? (() => { const q = norm(CMP.q).split(' ').filter(Boolean), autre = CMP.pick === 'a' ? CMP.b : CMP.a;
+      const L = D.vehicules.filter((v) => v.s !== autre && (!q.length || q.every((w) => norm([v.n, v.c, v.ins].join(' ')).includes(w)))).sort((x, y) => tierV(x) - tierV(y)).slice(0, 40);
+      return `<div class="sec">Choisir le véhicule ${CMP.pick === 'a' ? '1' : '2'}</div><label class="srch">${ic('search')}<input type="search" data-cq placeholder="Marque ou modèle" value="${esc(CMP.q)}" autocomplete="off" aria-label="Chercher un véhicule à comparer"></label>
+        <div class="lst">${L.map((v) => `<a class="card prg" href="${CMP.pick === 'a' ? u(v.s, CMP.b) : u(CMP.a, v.s)}"><span class="pi">${mini(v) ? `<img src="${mini(v)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:10px">` : ic('car')}</span><span class="prg-t"><b>${esc(v.n)}</b><small>${esc(v.c)}${v.px ? ' · ' + fr(v.px) + ' $' : ''}</small></span>${ic('chev')}</a>`).join('')}</div>`; })() : '';
+    return `${tete('Comparateur', 'Deux véhicules, données du jeu', '#/vehicules')}<div class="cmp">${slot(va, 'a')}${slot(vb, 'b')}</div>${pick || corps}`;
+  }
+  function brancherComparer() {
+    const z = $('[data-cmp]'); if (!z) return; const maj = (f) => { z.innerHTML = comparerHtml(); brancherComparer(); if (f) { const i = $('[data-cq]', z); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } };
+    $$('[data-cpick]', z).forEach((b) => b.addEventListener('click', () => { CMP.pick = b.dataset.cpick; CMP.q = ''; maj(true); }));
+    const i = $('[data-cq]', z); let t; i && i.addEventListener('input', () => { CMP.q = i.value; clearTimeout(t); t = setTimeout(() => maj(true), 150); });
+    $$('[data-cgar]', z).forEach((b) => b.addEventListener('click', () => { const on = basculerGarage(b.dataset.cgar); toast(on ? 'Ajouté à ton garage' : 'Retiré de ton garage'); maj(); }));
+  }
+  // arsenal : armes obtenues et versions uniques trouvées (même liste synchronisée que la carte : possede:arme:…)
+  const AR = { f: '' };
+  function arsenalHtml() {
+    const t = trouves(), conf = D.armes.filter((w) => w.ok), obt = conf.filter((w) => t.has('possede:arme:' + w.id));
+    const V2 = D.armes.flatMap((w) => (w.un || []).filter((x) => x.id).map((x) => ({ ...x, w }))), vt = V2.filter((x) => t.has('possede:arme:' + x.id));
+    const L = (AR.f === 'obt' ? obt : AR.f === 'non' ? conf.filter((w) => !t.has('possede:arme:' + w.id)) : conf).slice().sort((a, b) => !a.ph - !b.ph);
+    const reste = V2.filter((x) => !t.has('possede:arme:' + x.id)), sp = sansSpoil();
+    return `${tete('Mon arsenal', 'Armes obtenues et versions uniques', '#/armes')}
+      <div class="gstat"><div class="card"><small>Armes obtenues</small><b>${obt.length} / ${conf.length}</b></div><div class="card"><small>Versions uniques trouvées</small><b>${vt.length} / ${V2.length}</b></div></div>
+      <div class="chips" role="group" aria-label="Filtrer">${[['', 'Toutes'], ['obt', 'Obtenues'], ['non', 'À obtenir']].map(([k, l]) => `<button class="chip" data-arf="${k}" aria-pressed="${AR.f === k}">${l}</button>`).join('')}</div>
+      <div class="sec">Mes armes · ${L.length}<a href="#/armes">Catalogue</a></div>
+      ${L.length ? `<div class="grid">${L.map((w) => carteArme(w)).join('')}</div>` : '<p class="vide-msg">Aucune arme dans cette liste.</p>'}
+      <div class="sec">Versions uniques à trouver · ${reste.length}</div>
+      <div class="lst">${reste.slice(0, 60).map((x) => `<div class="card li ars-v">${x.ph ? `<img class="pi" src="${esc(x.ph)}" alt="" loading="lazy" style="object-fit:contain;background:#0b0e13">` : `<span class="pi">${ic('star')}</span>`}<span><b${sp && ['histoire', 'annexe'].includes(x.t) ? ' class="flou" tabindex="0"' : ''}>${esc(x.n)}</b><small class="mu">${esc(x.w.n)}</small></span>${x.c ? `<a class="ib sm" href="carte/index.html?focus=${encodeURIComponent(x.c)}" aria-label="${esc(x.n)} sur la carte">${ic('pin')}</a>` : ''}<button class="ib sm" data-arv="${esc(x.id)}" aria-label="Marquer ${esc(x.n)} comme trouvée">${ic('check')}</button></div>`).join('')}</div>
+      ${vt.length ? `<div class="sec">Trouvées · ${vt.length}</div><div class="lst">${vt.map((x) => `<div class="card li ars-v"><span class="pi">${ic('check')}</span><span><b>${esc(x.n)}</b><small class="mu">${esc(x.w.n)}</small></span><button class="ib sm on" data-arv="${esc(x.id)}" aria-label="Remettre ${esc(x.n)} à trouver">${ic('x')}</button></div>`).join('')}</div>` : ''}`;
+  }
+  function brancherArsenal() {
+    const z = $('[data-ars]'); if (!z) return; const maj = () => { const p = window.scrollY; z.innerHTML = arsenalHtml(); brancherArsenal(); window.scrollTo(0, p); };
+    $$('[data-arf]', z).forEach((b) => b.addEventListener('click', () => { AR.f = b.dataset.arf; maj(); }));
+    $$('[data-arv]', z).forEach((b) => b.addEventListener('click', () => { const k = 'possede:arme:' + b.dataset.arv, s2 = trouves(); s2.has(k) ? s2.delete(k) : s2.add(k); ecrire('carte-trouves', [...s2]); toast(s2.has(k) ? 'Version trouvée' : 'Version à trouver'); maj(); }));
+    $$('.flou', z).forEach((e) => e.addEventListener('click', () => e.classList.remove('flou')));
+  }
+
   // ---------- routeur ----------
   let ZC = null; // secteurs de la collection affichée
   let dernier = '', dernierE = '', dernierH = '', navNeuve = false; const POS = {};
@@ -717,6 +780,8 @@
     navNeuve = false; try { sessionStorage.setItem('gf:tab:' + ongletDe(ecran), location.hash || '#/'); } catch (e) { /* */ }
     noterActivite(ecran, arg);
     if (ecran === 'personnaliser') brancherPerso();
+    if (ecran === 'comparer') brancherComparer();
+    if (ecran === 'arsenal') brancherArsenal();
     if (ecran === 'guides') brancherGuides();
     if (ecran === 'vehicules' || (ecran === 'v' && large())) brancherGalerie(ecran === 'v' ? $('.md') : $('[data-gal]'), arg);
     if (ecran === 'v' && V(arg)) {

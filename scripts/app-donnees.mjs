@@ -39,7 +39,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     const nm = im && !fs.existsSync(path.join(docs, 'catalogue-mini', v.img)) ? 1 : undefined;
     return Object.fromEntries(Object.entries({
       s: v.slug, n: v.nom, f: v.fabricant, m: v.modele, c: v.classe, g: v.groupe, t: v.type,
-      im, nm, cr: im ? v.credit : undefined,
+      im, nm, cr: im ? v.credit : undefined, vr: im && v.visuel ? 1 : undefined, // vr : visuel représentatif (ancien GTA), affiché comme tel
       st: st ? [st.vitesse, st.acceleration, st.maniabilite, st.tout_terrain, ...(num(st.solidite) != null ? [st.solidite] : [])].map((x) => num(x) ?? null) : undefined, // mêmes statistiques que le site (sources recoupées) : plus de repli NiaDB/GTABase propre à l'appli
       px: num(o.immatriculation_affichee) ?? ni.px ?? gb.px, pxs: !num(o.immatriculation_affichee) && ni.px ? 1 : undefined,
       sg: (num(o.immatriculation_affichee) == null && ni.px == null && gb.px) ? 1 : undefined, trk: o.traceur, outil: o.outil_acces_signale,
