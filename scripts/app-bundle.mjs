@@ -131,6 +131,10 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   fs.renameSync(path.join(OUT, 'index.html'), path.join(OUT, 'guide.html'));
   fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
   for (const f of ['ui.css', 'ui.js', 'appli.css']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  // illustrations thématiques HD fournies par le propriétaire (app/ui/illu/<nom>.webp) ; la liste indique à l'interface quels emplacements sont remplis
+  { const dI = path.join(ROOT, 'app', 'ui', 'illu'), L = fs.existsSync(dI) ? fs.readdirSync(dI).filter((f) => /^[a-z0-9-]+\.webp$/.test(f)) : [];
+    fs.mkdirSync(path.join(OUT, 'assets', 'illu'), { recursive: true }); L.forEach((f) => fs.copyFileSync(path.join(dI, f), path.join(OUT, 'assets', 'illu', f)));
+    fs.writeFileSync(path.join(OUT, 'assets', 'illu.json'), JSON.stringify(L.map((f) => f.slice(0, -5)))); }
   // carte de l'appli : la copie embarquée de carte.js expose son état à appli-carte.js (le fichier du site reste intact)
   for (const f of ['appli-carte.css', 'appli-carte.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
   const fc = path.join(OUT, 'assets', 'carte.js'); let cj = fs.readFileSync(fc, 'utf8');

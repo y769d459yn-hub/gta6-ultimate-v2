@@ -10,6 +10,9 @@
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const fr = (n) => Number(n).toLocaleString('fr-FR');
   const I = {
+    ext: '<path d="M7 17L17 7"/><path d="M8 7h9v9"/>',
+    pad: '<path d="M6 8h12a4 4 0 0 1 4 4l-1 5a2 2 0 0 1-3.5 1L15 16H9l-2.5 2A2 2 0 0 1 3 17l-1-5a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/>',
+    eyeoff: '<path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4.4-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
     o_putter: '<path d="M15 3l-6 15"/><path d="M9 18h-4.5a1.5 1.5 0 0 0 0 3H11l-2-3"/>',
     o_bat: '<path d="M19.5 3.5c1 1 1 2.6 0 3.6l-9.4 9.4-2.6-2.6 9.4-9.4c1-1 2.6-1 2.6-1z"/><path d="M7.5 13.9l-3 3a1.4 1.4 0 0 0 2 2l3-3"/>',
     o_knife: '<path d="M20 4L9 15l-2-2L18 3c1 0 2 0 2 1z"/><path d="M8.5 13.5L4 18a1.4 1.4 0 0 0 2 2l4.5-4.5"/>',
@@ -78,8 +81,8 @@
 
   // ---------- données ----------
   let D = null, IDX = null;
-  let VG = new Set();
-  const charger = () => D ? Promise.resolve(D) : Promise.all([fetch('data/ui-donnees.json').then((r) => r.json()), fetch('assets/vg.json').then((r) => r.json()).catch(() => [])]).then(([d, vg]) => { VG = new Set(vg); return (D = d); });
+  let VG = new Set(), ILL = new Set();
+  const charger = () => D ? Promise.resolve(D) : Promise.all([fetch('data/ui-donnees.json').then((r) => r.json()), fetch('assets/vg.json').then((r) => r.json()).catch(() => []), fetch('assets/illu.json').then((r) => r.json()).catch(() => [])]).then(([d, vg, il]) => { VG = new Set(vg); ILL = new Set(il); return (D = d); });
   const index = () => IDX ? Promise.resolve(IDX) : fetch('data/index.json').then((r) => r.json()).then((d) => (IDX = d.items || [])).catch(() => (IDX = []));
   const V = (s) => D.vehicules.find((v) => v.s === s);
   const mini = (v) => (VG.has(v.s) && (v.pg || v.ip || v.im) ? `assets/vg/${v.s}.webp` : v.ip || (v.im ? `${v.nm ? 'catalogue' : 'catalogue-mini'}/${v.im}` : null)); // vignette légère (bundle) sinon image du site
@@ -279,17 +282,9 @@
   const ZB = `<span class="zb" aria-hidden="true">${'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>'}</span>`;
   const OIC = {'mini-golf-club': 'o_putter', 'flasher': 'o_taser', 'shocker': 'o_taser', 'flashbangs': 'o_flash', 'jerry-can': 'o_can', 'crowbar': 'o_crowbar', 'aluminum-bat': 'o_bat', 'cleaver': 'o_cleaver', 'club-hammer': 'o_hammer', 'sledgehammer': 'o_sledge', 'shovel': 'o_shovel', 'spade': 'o_spade', 'pipe': 'o_pipe', 'wrench': 'o_wrench', 'torque-wrench': 'o_torque', 'chefs-knife': 'o_knife', 'fillet-knife': 'o_knife', 'vegetable-knife': 'o_knife', 'mallet': 'o_mallet', 'tennis-racket': 'o_racket', 'basketball': 'o_ball', 'football': 'o_oval', 'mini-football': 'o_oval', 'volleyball': 'o_volley', 'wheee-disc': 'o_disc', 'easter-egg': 'o_egg'};
   const oIc = (w, n) => OIC[w.id] || n;
-  const scene = (cle, k = '#12EBD0') => {
-    let h = 7; for (const ch of String(cle)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-    const r = (n) => { h = (h * 1103515245 + 12345) >>> 0; return h % n; }, id = 'sc' + h.toString(36), sx = 40 + r(80), pal = r(2);
-    let ville = 'M0 66'; for (let x = 0; x < 160; x += 6 + r(8)) { const y = 44 + r(18); ville += `V${y}H${x + 4 + r(6)}`; } ville += 'V66Z';
-    const palmier = (x, s2, f) => `<g transform="translate(${x} 100) scale(${f ? -s2 : s2} ${s2})"><path d="M0 0C2-18 6-36 14-52" stroke="#07090D" stroke-width="3.4" fill="none"/><path d="M14-52c-10-4-20-2-26 6 8-3 16-3 22-1-9 2-16 8-18 16 7-7 14-10 21-12-4 6-5 13-3 20 3-8 6-14 10-18 3 7 8 12 15 14-3-7-7-13-12-17 8-1 16 2 21 8-3-8-10-13-18-15 6-4 14-5 22-2-7-6-17-6-24-1z" fill="#07090D"/></g>`;
-    return `<svg class="scn" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140d2e"/><stop offset=".55" stop-color="${k}" stop-opacity=".75"/><stop offset=".8" stop-color="#ff8a3d"/></linearGradient>
-      <linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient><linearGradient id="${id}m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${k}" stop-opacity=".55"/><stop offset="1" stop-color="#07090D"/></linearGradient></defs>
-      <rect width="160" height="100" fill="url(#${id}c)"/><circle cx="${sx}" cy="56" r="${20 + r(8)}" fill="url(#${id}s)"/>${[48, 53, 58, 62].map((y, i) => `<rect x="0" y="${y}" width="160" height="${1 + i * .7}" fill="#ff8a3d" opacity=".55"/>`).join('')}
-      <path d="${ville}" fill="#0c0a1c" opacity=".92"/><rect y="66" width="160" height="34" fill="url(#${id}m)"/>${[72, 79, 88].map((y) => `<path d="M${r(60)} ${y}h${30 + r(50)}" stroke="#ffffff" stroke-opacity=".18" stroke-width="1"/>`).join('')}
-      ${palmier(pal ? 14 + r(14) : 130 + r(14), .9 + r(4) / 10, !pal)}${r(2) ? palmier(pal ? 132 : 20, .7, pal) : ''}</svg>`;
-  };
+  // illustration : visuel HD fourni (assets/illu/<nom>.webp), sinon photo réelle du site donnée en secours, sinon emplacement neutre
+  const illu = (nom, secours, n = 'star') => ILL.has(nom) ? `<img class="ill" src="assets/illu/${nom}.webp" alt="" loading="lazy" decoding="async">`
+    : secours ? `<img class="ill" src="${esc(secours)}" alt="" loading="lazy" decoding="async">` : `<span class="ill ill-v" data-illu="${nom}" aria-hidden="true">${ic(n)}</span>`;
   const vIc = (v) => ({ bateaux: 'boat', motos: 'moto', avions: 'plane' })[v.t] || 'car';
   const picto = (n, l = 'Visuel à venir') => `<span class="pic" role="img" aria-label="${l}">${ic(n)}<small>${l}</small></span>`;
   // signalement par e-mail : aucune donnée personnelle ajoutée, l'écran concerné seulement
@@ -421,7 +416,7 @@
       ${(() => { const r = pref('reprendre', null), rc = r && /^#\/c\//.test(r.h || '') && D.collections.find((c) => '#/c/' + c.s === r.h), c = rc || D.collections.map((x) => [x, x.ids.filter((y) => aT(t, y)).length]).filter(([x, k]) => k && k < x.ids.length).sort((a, b) => b[1] / b[0].ids.length - a[1] / a[0].ids.length).map((x) => x[0])[0];
         if (!c || courant) return ''; const k = c.ids.filter((x) => aT(t, x)).length; return `<div class="sec">À reprendre</div><a class="card prg" href="#/c/${c.s}" style="margin:0 var(--g)"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(k)} / ${fr(c.ids.length)} trouvés</small>${barreP(k, c.ids.length)}</span>${ic('chev')}</a>`; })()}
       <div class="chips" role="group" aria-label="Filtrer les collections">${[['', 'Toutes'], ['en', 'En cours'], ['fin', 'Terminées']].map(([v, l]) => `<button class="chip" data-colf="${v}" aria-pressed="${COLF.f === v}">${l}</button>`).join('')}</div>
-      <div class="lst">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-sc">${scene(c.s, c.c)}${ic('box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+      <div class="lst">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-il">${illu('collection-' + c.s, '', 'box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
   }
   const CG = { f: '', v: '', z: -2 }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
   async function collectionDetail(c) {
@@ -523,7 +518,7 @@
       <label class="srch">${ic('search')}<input type="search" data-tq placeholder="Argent, voiture, débuter…" value="${esc(TG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chips">${ACAT.map(([v, l, i]) => `<button class="chip" data-tc="${v}" aria-pressed="${TG.cat === v}">${i ? ic(i) : ''}${l}</button>`).join('')}</div>
       <div class="sec">${L.length} astuce${L.length > 1 ? 's' : ''}</div>
-      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi pi-sc">${scene(a.cat + a.s.length % 3, a.k || '#19e3e3')}${ic(aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
+      <div class="lst">${L.map((a) => `<div class="card li ast${a.s === courant ? ' cur' : ''}${L0.has(a.s) ? ' fait' : ''}" style="--k:${esc(a.k || '#19e3e3')}"><a href="#/t/${a.s}"><span class="pi pi-il">${illu('astuce-' + a.cat, '', aIc(a.cat))}</span><span><b>${esc(a.c)}</b><small>${a.du ? a.du + ' min · ' : ''}${esc(a.ni || '')}${a.st === 'confirme' ? ' · ✓ confirmé' : ''}</small></span></a><button class="ck" data-tl="${a.s}" aria-pressed="${L0.has(a.s)}" aria-label="Astuce lue">${ic('check')}</button></div>`).join('') || '<p class="vide-msg">Aucune astuce ne correspond.</p>'}</div>`;
   }
   function brancherAstuces(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
@@ -592,7 +587,7 @@
       <div class="card resume">${esc(S.r)}</div>
       <label class="srch">${ic('search')}<input type="search" data-sq placeholder="OVNI, Bigfoot, tenue…" value="${esc(SG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chaps">${S.sec.map((z) => { if (z.w) return q.length ? '' : `<p class="warnl">${ic('warn')}<span><b>${esc(z.t)} :</b> ${esc(z.w)}</span></p>`; zc = z; const L = (z.it || []).filter(ok); if (!L.length) return '';
-        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-sc">${scene(z.t, '#C77DFF')}${ic('eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
+        return `<details class="card chap"${q.length ? ' open' : ''}><summary><span class="ci pi-il">${illu('secret-' + norm(z.t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40), '', 'eye')}</span><span class="ct"><b>${esc(z.t)}</b>${z.i ? `<small class="sub ell">${esc(z.i)}</small>` : ''}</span><small>${L.length}</small></summary><div class="ml">${L.map((x) => `<details class="sx${T.has(sid(z, x)) ? ' fait' : ''}"><summary>${T.has(sid(z, x)) ? `<i class="sx-ok" aria-label="Découvert">${ic('check')}</i>` : ''}<span class="${sp && !T.has(sid(z, x)) ? 'flou' : ''}">${esc(x.t)}</span>${ic('chev')}</summary><div class="sxc"><button class="btn-s sx-b" data-sec-t="${sid(z, x)}" aria-pressed="${T.has(sid(z, x))}">${ic('check')}${T.has(sid(z, x)) ? 'Découvert' : 'Marquer comme découvert'}</button>${decoupe(x.d)}${x.c ? `<a class="btn" href="${carteU(x.c)}">${ic('pin')}Voir sur la carte</a>` : ''}</div></details>`).join('')}</div></details>`; }).join('')}</div>
       ${!q.length && S.faq.length ? `<div class="sec">Questions fréquentes</div><div class="chaps">${S.faq.map(([qq, r]) => `<details class="card acc"><summary>${esc(qq)}</summary><div class="acc-c">${esc(r)}</div></details>`).join('')}</div>` : ''}`;
   }
   function brancherSecrets(r) {
@@ -794,23 +789,26 @@
     const racc = (Array.isArray(c.racc) ? c.racc : []).filter((k) => RACC[k]).slice(0, 4);
     return { mode: c.mode === 'manuel' ? 'manuel' : 'auto', ordre, off: (Array.isArray(c.off) ? c.off : []).filter((k) => BLOCS[k]), racc: racc.length === 4 ? racc : DEF.racc.slice() };
   }
-  const titreSec = (t, u, l = 'Tout voir') => `<div class="sec">${t}${u ? `<a href="${u}">${l}</a>` : ''}</div>`;
+  const titreSec = (t, u, l = 'Tout voir') => `<div class="x2"><h2>${t}</h2>${u ? `<a href="${u}">${l}${ic('chev')}</a>` : ''}</div>`;
   const ligneFav = (f) => `<a class="card res" href="${f.type === 'vehicule' ? '#/v/' + esc(f.id) : f.type === 'astuce' && D.astuces.some((a) => a.s === f.id) ? '#/t/' + esc(f.id) : f.type === 'code' ? '#/codes' : f.type === 'arme' && A(f.id) ? '#/a/' + esc(f.id) : page(esc(f.u || ''))}"><span class="pi" style="--k:${esc(f.c || '#12EBD0')}">${ic(f.type === 'vehicule' ? 'car' : f.type === 'astuce' ? 'bulb' : f.type === 'code' ? 'key' : f.type === 'arme' ? 'gun' : 'star')}</span><span><b>${esc(f.t)}</b></span>${ic('chev')}</a>`;
   async function blocAccueil(k) {
     const t = trouves();
     if (k === 'reprendre') {
-      const r = pref('reprendre', null); if (!r || !r.h) return '';
-      return `${titreSec('Reprendre')}<a class="card rep" href="${esc(r.h)}">${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy">` : `<span class="pi">${ic(r.i)}</span>`}<span class="rep-t"><small>${esc(r.s)} · ${ilya(r.ts)}</small><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b></span><span class="btn-p">Reprendre</span></a>`;
+      const r0 = pref('reprendre', null), r = r0 && r0.h ? r0 : { h: '#/missions', t: 'Missions principales', s: 'Voir la prochaine mission', i: 'flag' };
+      const nomI = r.h.startsWith('#/m') ? 'reprendre-missions' : r.h.startsWith('#/c/') ? 'collection-' + r.h.slice(4) : r.h.startsWith('#/t/') ? 'astuce-' + ((D.astuces.find((a) => '#/t/' + a.s === r.h) || {}).cat || '') : 'reprendre-' + (r.i || 'guide');
+      return `<div class="xk">${ic('hist')}Reprendre</div><a class="xrep" href="${esc(r.h)}"><span class="xrep-i">${illu(nomI, r.img, r.i || 'flag')}</span><span class="xrep-t"><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b><small>${esc(r.s)}${r.ts ? ' · ' + ilya(r.ts) : ''}</small></span>${ic('chev')}</a>`;
     }
     if (k === 'astuces') {
-      const L = lues(), A2 = D.astuces.filter((a) => !L.has(a.s)).slice(0, 6); if (!A2.length) return '';
-      return `${titreSec(BLOCS.astuces, '#/astuces')}<div class="strip">${A2.map((a) => `<a class="card ast-t" href="#/t/${esc(a.s)}" style="--k:${esc(a.k)}"><span class="pi pi-sc">${scene(a.s, a.k)}${ic('bulb')}</span><b>${esc(a.c)}</b><small>${esc(a.ni || '')}${a.du ? ` · ${a.du} min` : ''}</small></a>`).join('')}</div>`;
+      const L = lues(), nl = D.astuces.filter((a) => !L.has(a.s)), A2 = [nl.find((a) => a.cat === 'argent'), nl.find((a) => a.cat === 'vehicules')].filter(Boolean);
+      nl.forEach((a) => { if (A2.length < 2 && !A2.includes(a)) A2.push(a); }); if (!A2.length) return '';
+      const photoV = (D.vehicules.find((v) => v.s === 'grotti-cheetah-95' && mini(v)) || {}); // photo réelle du jeu publiée par le site
+      return `${titreSec('Astuces populaires', '#/astuces')}<div class="xpop">${A2.map((a) => `<a class="xpc" href="#/t/${esc(a.s)}">${illu('astuce-' + a.cat, a.cat === 'vehicules' && photoV.s ? grande(photoV) || mini(photoV) : '', aIc(a.cat))}<b>${esc(a.c)}</b></a>`).join('')}</div>`;
     }
     if (k === 'progression') {
       const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
       const conf = D.armes.filter((w) => w.ok), arm = conf.filter((w) => t.has('possede:arme:' + w.id)).length;
       const P = [['flag', 'Histoire', fH, H.length, '#/missions'], ['box', 'Collections', obj, tot, '#/collections'], ['gun', 'Armes', arm, conf.length, '#/armes'], ['bulb', 'Astuces lues', lues().size, D.astuces.length, '#/astuces']];
-      return `${titreSec(BLOCS.progression, '#/profil', 'Profil')}<div class="lst">${P.map(([n, l, a, b, u]) => `<a class="card prg" href="${u}"><span class="pi">${ic(n)}</span><span class="prg-t"><b>${l}</b><small>${fr(a)} / ${fr(b)}</small>${barreP(a, b)}</span><b class="prg-p">${pct(a, b)} %</b></a>`).join('')}</div>`;
+      return `${titreSec(BLOCS.progression, '#/profil')}<div class="xlist">${P.slice(0, 2).map(([n, l, a, b, u]) => `<a href="${u}">${ic(n)}<b>${l}</b><span class="xn">${fr(a)} / ${fr(b)}</span>${ic('chev')}</a>`).join('')}</div>`;
     }
     if (k === 'garage') {
       const G = D.vehicules.filter((v) => t.has('possede:veh:' + v.s)); if (!G.length) return '';
@@ -835,12 +833,12 @@
     let ordre = c.mode === 'manuel' ? c.ordre : DEF.ordre.slice();
     ordre = ordre.filter((k) => !c.off.includes(k));
     const blocs = (await Promise.all(ordre.map(blocAccueil))).join('');
-    return `<header class="ut acc-h"><div class="marque"><img src="assets/logo-gf.webp" alt="" width="40" height="40"><h1 class="h1">GTA 6 Facile</h1></div><div style="display:flex;gap:8px"><a class="ib" href="#/favoris" aria-label="Mes favoris">${ic('heart')}</a><a class="ib" href="#/personnaliser" aria-label="Personnaliser l’accueil">${ic('sort')}</a></div></header>
-      <a class="srch srch-b" href="#/recherche">${ic('search')}<span>Véhicule, arme, mission, lieu, code…</span></a>
-      <a class="card carte-c" href="carte/index.html"><img src="assets/carte-apercu.webp" alt="" loading="eager"><span class="carte-t"><b>Carte interactive</b><small>${fr(T.reperes)} repères · Leonida</small></span><span class="btn-p">Explorer</span></a>
-      <nav class="racc" aria-label="Raccourcis">${c.racc.map((k) => { const [n, l, u] = RACC[k]; return `<a href="${u}"><span>${ic(n)}</span>${l}</a>`; }).join('')}</nav>
+    return `<div class="xv"><header class="xh"><h1 class="xw">GTA <i>6</i> Facile</h1><a class="xib" href="#/favoris" aria-label="Mes favoris">${ic('heart')}</a></header>
+      <a class="xs" href="#/recherche">${ic('search')}<span>Rechercher dans le guide</span></a>
+      <a class="xmap" href="carte/index.html">${illu('accueil-carte', 'assets/carte-apercu.webp', 'map')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic('ext')}</span></span></a>
+      <nav class="xr" aria-label="Raccourcis">${c.racc.map((k) => { const [n, l, u] = RACC[k]; return `<a href="${u}">${ic(n)}<span>${l}</span></a>`; }).join('')}</nav>
       ${blocs}
-      <p class="sub perso"><a href="#/personnaliser">${ic('sort')} Personnaliser l’accueil</a></p>`;
+      <p class="xperso"><a href="#/personnaliser">${ic('sort')}Personnaliser l’accueil</a></p></div>`;
   }
   // écran 22 : personnalisation de l'accueil (l'ordre manuel n'est jamais écrasé par le mode automatique)
   let PERSO = null;
@@ -878,12 +876,18 @@
       ['news', 'Actualités', 'Mises à jour du jeu', 'actualites/index.html'], ['gar', 'Mon garage', `${[...t].filter((x) => x.startsWith('possede:veh:')).length} véhicules`, '#/garage'], ['star', 'Tout le guide', 'Dossiers et pages du site', 'guide.html']];
     const hl = navigator.onLine === false;
     const ligne = ([n, l, s, u]) => `<a class="card li" href="${u}" data-gq="${esc(norm(l + ' ' + s))}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b><small class="mu">${s}</small></span>${ic('chev')}</a>`;
-    return `<div class="ut"><div style="flex:1"><h1 class="h1">Guides</h1><div class="sub">Toutes les rubriques</div></div><span class="bdg ${hl ? 'av' : 'tqb'}" title="Le contenu est intégré à l’appli">${ic('check')}${hl ? 'Hors ligne · tout est disponible' : 'Disponible hors ligne'}</span></div>
-      <label class="srch">${ic('search')}<input type="search" data-gs placeholder="Filtrer les rubriques" enterkeyhint="search" autocomplete="off" aria-label="Filtrer les rubriques"></label>
-      <div class="gtil">${T1.map(([l, s, u, im, n]) => `<a class="card gti${im ? '' : ' illu'}" href="${u}" data-gq="${esc(norm(l))}">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : scene(l, n === 'flag' ? '#FF5C8A' : '#C77DFF')}<span class="pi">${ic(n)}</span><b>${l}</b><small>${s}</small></a>`).join('')}</div>
-      <div class="sec" data-gh>Aide de jeu</div><div class="lst">${L1.map(ligne).join('')}</div>
-      <div class="sec" data-gh>Explorer</div><div class="lst">${L2.map(ligne).join('')}</div>
-      <p class="vide-msg" data-gv hidden>Aucune rubrique. Essaie la recherche globale.</p>`;
+    const nb2 = { '#/codes': D.codes.length, '#/astuces': D.astuces.length, '#/secrets': nSec };
+    const ligne2 = ([n, l, s, u]) => `<a href="${u}" data-gq="${esc(norm(l + ' ' + s))}">${ic(n)}<b>${l}</b>${nb2[u] != null ? `<span class="xn">${fr(nb2[u])}</span>` : ''}${ic('chev')}</a>`;
+    const ILX = { 'carte/index.html': ['explorer-carte', 'assets/carte-apercu.webp'], 'lieux/index.html': ['explorer-lieux'], 'encyclopedie/index.html': ['explorer-encyclopedie'], 'actualites/index.html': ['explorer-actualites'], '#/garage': ['explorer-garage', vImg ? mini(vImg) : ''], 'guide.html': ['explorer-guide'] };
+    const ligneI = ([n, l, s, u]) => `<a href="${u}" data-gq="${esc(norm(l + ' ' + s))}"><span class="xth">${illu(ILX[u][0], ILX[u][1], n)}</span><b>${l}</b>${ic('chev')}</a>`;
+    const T2 = [['Véhicules', `${fr(D.vehicules.length)} fiches`, '#/vehicules', vImg ? grande(vImg) || mini(vImg) : '', 'car', 'guides-vehicules'], ['Armes', `${D.armes.length} modèles`, '#/armes', wImg ? imgA(wImg) : '', 'gun', 'guides-armes'],
+      ['Missions', `${D.missions.length} missions`, '#/missions', '', 'flag', 'guides-missions'], ['Collections', `${fr(nb)} objets`, '#/collections', '', 'box', 'guides-collections']];
+    return `<div class="xv"><header class="xh"><h1 class="xt">Guides</h1><span class="xoff" title="Le contenu est intégré à l’appli">${ic('check')}${hl ? 'Hors ligne' : 'Hors ligne'}</span></header>
+      <label class="xs">${ic('search')}<input type="search" data-gs placeholder="Rechercher un guide" enterkeyhint="search" autocomplete="off" aria-label="Rechercher un guide"></label>
+      <div class="xg4">${T2.map(([l, s, u, im, n, il]) => `<a class="xtile" href="${u}" data-gq="${esc(norm(l))}">${illu(il, im, n)}<b>${l}</b><small>${s}</small></a>`).join('')}</div>
+      <div class="x2" data-gh><h2>Aide de jeu</h2></div><div class="xlist">${L1.map(ligne2).join('')}</div>
+      <div class="x2" data-gh><h2>Explorer</h2></div><div class="xlist xlist-i">${L2.map(ligneI).join('')}</div>
+      <p class="vide-msg" data-gv hidden>Aucune rubrique. Essaie la recherche globale.</p></div>`;
   }
   function brancherGuides() {
     const i = $('[data-gs]'); if (!i) return;
@@ -973,17 +977,18 @@
     if (existant) { localStorage.setItem('gf:bienvenue', 'existant'); return; } // utilisateur existant : ses préférences restent intactes
     const st = { pf: 'ps5', sp: true }, d = document.createElement('div');
     d.className = 'bv'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'bv-t');
-    const rendu = () => { d.innerHTML = `<div class="bv-in"><img src="assets/logo-gf.webp" alt="GTA 6 Facile" width="88" height="88"><h1 class="h1" id="bv-t">Bienvenue à Leonida</h1>
-      <p class="sub">Le guide complet de GTA 6, utilisable hors ligne. Deux réglages, et c’est parti.</p>
-      <div class="sec">Ta console</div><div class="segc" role="radiogroup" aria-label="Ta console">${[['ps5', 'PS5'], ['xbox', 'Xbox Series']].map(([v, l]) => `<button role="radio" aria-checked="${st.pf === v}" data-bpf="${v}">${l}</button>`).join('')}</div>
-      <button class="card li bv-sp" role="switch" aria-checked="${st.sp}" data-bsp><span class="pi">${ic(st.sp ? 'lock' : 'eye')}</span><span style="flex:1;text-align:left"><b>Mode sans spoiler</b><small class="mu">Floute les missions que tu n’as pas encore faites</small></span><span class="sw${st.sp ? ' on' : ''}"><i></i></span></button>
-      <button class="btn-p bv-go" data-bgo>Commencer</button><p class="sub" style="text-align:center">Aucun compte requis. <a href="compte/index.html" data-bco>Se connecter</a> pour synchroniser plus tard.</p></div>`;
+    const rendu = () => { d.innerHTML = `<div class="xbv"><div class="xbv-h">${illu('bienvenue-hero', '', 'city')}<div class="xbv-top"><span class="xw xw-s">GTA <i>6</i> Facile</span><button class="xbv-p" data-bskip>Passer</button></div></div>
+      <div class="xbv-c"><h1 class="xt" id="bv-t">Bienvenue à Leonida</h1><p class="xbv-s">Ton guide de fan non officiel pour GTA 6.</p>
+      <h2 class="xt2">Sur quelle console joues-tu ?</h2>
+      <div class="xpf" role="radiogroup" aria-label="Ta console">${[['ps5', 'PS5', 'manette-ps5'], ['xbox', 'Xbox', 'manette-xbox']].map(([v, l, il]) => `<button role="radio" aria-checked="${st.pf === v}" data-bpf="${v}">${illu(il, '', 'pad')}<b>${l}</b>${st.pf === v ? `<i class="xok">${ic('check')}</i>` : ''}</button>`).join('')}</div>
+      <button class="xsp" role="switch" aria-checked="${st.sp}" data-bsp><span class="xsp-i">${ic('eyeoff')}</span><span class="xsp-t"><b>Mode anti-spoiler</b><small>Masque les missions à venir et les secrets à découvrir.</small></span><span class="xsw"><i></i></span></button>
+      <button class="xgo" data-bgo>Commencer${ic('next')}</button><p class="xbv-n">Aucun compte requis</p><a class="xbv-l" href="compte/index.html" data-bco>Se connecter</a></div></div>`;
       $$('[data-bpf]', d).forEach((b) => b.addEventListener('click', () => { st.pf = b.dataset.bpf; rendu(); $(`[data-bpf="${st.pf}"]`, d).focus(); }));
       $('[data-bsp]', d).addEventListener('click', () => { st.sp = !st.sp; rendu(); $('[data-bsp]', d).focus(); });
       const fin = () => { const P = lire('prefs', {}) || {}; P.pf = st.pf; if (st.sp) P.spoil = 'off'; ecrire('prefs', P); localStorage.setItem('gf:bienvenue', new Date().toISOString().slice(0, 10)); d.remove(); aller(); };
-      $('[data-bgo]', d).addEventListener('click', fin); $('[data-bco]', d).addEventListener('click', fin);
+      $('[data-bgo]', d).addEventListener('click', fin); $('[data-bco]', d).addEventListener('click', fin); $('[data-bskip]', d).addEventListener('click', fin);
     };
-    rendu(); document.body.append(d); setTimeout(() => $('[data-bgo]', d)?.focus(), 50);
+    rendu(); document.body.append(d); setTimeout(() => { const t = $('#bv-t', d); if (t) { t.tabIndex = -1; t.focus(); } }, 50);
   }
   function ouverture() {
     try { if (sessionStorage.getItem('gf:ouv')) return; sessionStorage.setItem('gf:ouv', '1'); } catch (e) { return; }

@@ -5,6 +5,15 @@
 (() => {
   'use strict';
   const C = window.__CARTE; if (!C) return;
+  // carte épurée (maquettes 11-13) : commandes secondaires regroupées derrière le bouton « Calques »
+  setTimeout(() => {
+    const ctl = $('.atp-ctrl'); if (!ctl) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'hm-btn ac-plus-b'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Plus de commandes : zoom, régions, progression, légende, mon repère');
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>';
+    b.addEventListener('click', () => { const on = document.body.classList.toggle('ac-plus'); b.setAttribute('aria-expanded', String(on)); });
+    ctl.prepend(b);
+    const q = $('.atp-search input'); if (q) q.placeholder = 'Rechercher sur la carte';
+  }, 0);
   const $ = (s, r = document) => r.querySelector(s);
   const panel = $('[data-panel]'); if (!panel) return;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -35,7 +44,8 @@
   }
   function bloc() {
     const f = cur, z = $('.pn-c', panel); if (!f || !z) return;
-    let b = $('.ac-b', z); if (!b) { b = document.createElement('section'); b.className = 'ac-b'; b.setAttribute('aria-label', 'Autour de ce repère'); z.prepend(b); }
+    let b = $('.ac-b', z); if (!b) { b = document.createElement('section'); b.className = 'ac-b'; b.setAttribute('aria-label', 'Autour de ce repère'); }
+    const ref = $('.pn-hero', z) || $('.pn-vmini', z) || $('.pn-h', z); if (ref) { if (ref.nextElementSibling !== b) ref.after(b); } else if (z.firstElementChild !== b) z.prepend(b); // photo et nom d'abord, proximité ensuite
     const nomCat = (C.cats[f.cat] || {}).nom || 'Catégorie', L = mode === 'seul' ? [] : voisins(f, mode).sort((p, q) => d2(p, f) - d2(q, f)).slice(0, 8);
     b.innerHTML = `<div class="ac-h"><b>Autour de ce repère</b><small>zone affichée</small></div>
       <div class="ac-seg" role="radiogroup" aria-label="Repères affichés">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>
