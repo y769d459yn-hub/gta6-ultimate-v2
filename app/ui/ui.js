@@ -352,7 +352,7 @@
     const t = trouves(), tot = D.collections.reduce((n, c) => n + c.ids.length, 0), ok = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
     return `${tete('Collections', `${D.collections.length} types · ${fr(tot)} emplacements`, '', `<a class="ib" href="carte/index.html?cat=collection" aria-label="Collections sur la carte">${ic('map')}</a>`)}
       <div class="card prog"><div><b>${fr(ok)}</b> / ${fr(tot)} objets trouvés · ${pct(ok, tot)} %</div>${barreP(ok, tot)}</div>
-      <div class="act2"><a class="btn-p" href="carte/index.html?cat=collection">${ic('map')}Voir les objets sur la carte</a></div>
+      <div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Voir les objets manquants</a></div>
       ${(() => { const r = pref('reprendre', null), rc = r && /^#\/c\//.test(r.h || '') && D.collections.find((c) => '#/c/' + c.s === r.h), c = rc || D.collections.map((x) => [x, x.ids.filter((y) => aT(t, y)).length]).filter(([x, k]) => k && k < x.ids.length).sort((a, b) => b[1] / b[0].ids.length - a[1] / a[0].ids.length).map((x) => x[0])[0];
         if (!c || courant) return ''; const k = c.ids.filter((x) => aT(t, x)).length; return `<div class="sec">À reprendre</div><a class="card prg" href="#/c/${c.s}" style="margin:0 var(--g)"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(k)} / ${fr(c.ids.length)} trouvés</small>${barreP(k, c.ids.length)}</span>${ic('chev')}</a>`; })()}
       <div class="chips" role="group" aria-label="Filtrer les collections">${[['', 'Toutes'], ['en', 'En cours'], ['fin', 'Terminées']].map(([v, l]) => `<button class="chip" data-colf="${v}" aria-pressed="${COLF.f === v}">${l}</button>`).join('')}</div>
@@ -376,7 +376,7 @@
     return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0].split('|')[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
       <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
       <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}<button class="chip" data-cvue aria-pressed="${CG.v === 'album'}">${ic('box')}Album</button></div>
-      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p><div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : ''}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
+      ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : ''}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
         return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
       <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
   }
@@ -398,7 +398,7 @@
       <div class="chips"><button class="chip" data-kc="" aria-pressed="${!KG.cat}">Tous</button>${D.codesCat.map((k) => `<button class="chip" data-kc="${k.id}" aria-pressed="${KG.cat === k.id}">${esc(k.n)}</button>`).join('')}</div>
       <div class="sec">${C.length} code${C.length > 1 ? 's' : ''}</div>
       <div class="lst">${C.map((c) => { const k = K(c.cat); return `<article class="card code2" id="${c.id}" style="--k:${k.c}"><div class="cth"><span class="pi">${ic(k.i === 'gun' ? 'gun' : k.i === 'car' ? 'car' : k.i === 'sun' ? 'bulb' : k.i === 'eye' ? 'eye' : 'user')}</span><span style="flex:1;min-width:0"><b>${esc(c.n)}</b><small>${esc(c.e)}</small></span>${favBtn({ id: c.id, type: 'code', t: c.fn || c.n, u: `codes/#${c.id}`, i: k.i, c: k.c })}</div>
-        ${c.va ? c.va.map((v, i) => `<div class="sub" style="margin:8px 0 4px">Version ${'AB'[i]}, selon ${esc(v.s)} (non vérifiée)</div>${seqHtml(v.sq)}`).join('') : c.sq ? seqHtml(c.sq) : '<p class="sub" style="margin-top:8px">Combinaison pas encore découverte</p>'}
+        ${c.va ? c.va.map((v, i) => `<div class="sub" style="margin:8px 0 4px">Version ${'AB'[i]}, selon ${esc(v.s)} (non vérifiée)</div>${seqHtml(v.sq)}<button class="btn-s kfs-b" data-kfs="${c.id}|${i}">${ic('next')}Plein écran · version ${'AB'[i]}</button>`).join('') : c.sq ? `${seqHtml(c.sq)}<button class="btn-s kfs-b" data-kfs="${c.id}|-1">${ic('next')}Plein écran et lecture guidée</button>` : '<p class="sub" style="margin-top:8px">Combinaison pas encore découverte</p>'}
         <div class="cond">${ic('lock')}<span><b>Avant de saisir ce code :</b> ${esc(c.d)} <i>Condition rapportée, non vérifiée en jeu.</i></span></div>
         <div class="bdgs" style="margin-top:8px"><span class="bdg ${c.fi === 'Sources contradictoires' ? 'av' : 'tqb'}">${esc(c.fi || 'Code à vérifier')}</span></div></article>`; }).join('') || '<p class="vide-msg">Aucun code ne correspond.</p>'}</div>
       <p class="sub" style="padding:12px var(--g)">Les codes signalés ne constituent pas une garantie de fonctionnement.</p>`;
@@ -408,7 +408,34 @@
     const g = () => { try { sessionStorage.setItem('ui:codes', JSON.stringify(KG)); } catch (e) { /* */ } };
     let t; $('[data-kq]', r).addEventListener('input', (e) => { KG.q = e.target.value; g(); clearTimeout(t); t = setTimeout(() => maj(true), 180); });
     $$('[data-kc]', r).forEach((b) => b.addEventListener('click', () => { KG.cat = b.dataset.kc; g(); maj(); }));
+    $$('[data-kfs]', r).forEach((b) => b.addEventListener('click', () => { const [id, i] = b.dataset.kfs.split('|'), c = D.codes.find((x) => x.id === id); if (c) pleinEcranCode(c, Number(i)); }));
     brancherFavs(r);
+  }
+  // plein écran d'un code : séquence agrandie (portrait et paysage) et lecture guidée facultative, réglable (vitesse, voix), arrêtée par défaut
+  function pleinEcranCode(c, vi) {
+    const sq = vi >= 0 ? c.va[vi].sq : c.sq, pf = (lire('prefs', {}) || {}).pf === 'xbox' ? ['LB', 'RB'] : ['L1', 'R1'];
+    const R = Object.assign({ v: 'normal', voix: false }, pref('lecture', {}) || {}), VIT = { lent: 1400, normal: 900, rapide: 550 };
+    const o = document.createElement('div'); o.className = 'kfs'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Code ' + c.n);
+    let tm = null, k = -1; const ret = document.activeElement;
+    const voix = (t) => { if (!R.voix || !window.speechSynthesis) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'fr-FR'; u.rate = R.v === 'rapide' ? 1.3 : R.v === 'lent' ? .85 : 1; speechSynthesis.speak(u); } catch (e) { /* voix indisponible */ } };
+    const dessiner = () => {
+      o.innerHTML = `<div class="kfs-h"><div style="flex:1;min-width:0"><small>${vi >= 0 ? `Version ${'AB'[vi]} (non vérifiée)` : 'Code de triche'}</small><b>${esc(c.n)}</b></div><button class="ib" data-kx aria-label="Fermer">${ic('x')}</button></div>
+        <p class="kfs-p">Maintiens <kbd>${pf[0]}</kbd> + <kbd>${pf[1]}</kbd> puis saisis :</p>
+        <div class="kfs-s" aria-live="polite">${sq.map((d, i) => `<span class="${i === k ? 'on' : i < k ? 'ok' : ''}" style="--r:${DIR[d]}deg" aria-label="${i + 1}. ${DIRT[d]}">${ic('next')}<i>${i + 1}</i></span>`).join('')}</div>
+        <p class="kfs-e">${k >= 0 && k < sq.length ? `Touche ${k + 1} sur ${sq.length} : <b>${DIRT[sq[k]]}</b>` : k >= sq.length ? 'Séquence terminée.' : `${sq.length} touches · ${sq.map((d) => DIRT[d]).join(', ')}`}</p>
+        <div class="kfs-c"><button class="btn-p" data-kgo>${tm ? 'Pause' : k >= sq.length ? 'Recommencer' : 'Lecture guidée'}</button>
+          <div class="segc" role="radiogroup" aria-label="Vitesse">${[['lent', 'Lent'], ['normal', 'Normal'], ['rapide', 'Rapide']].map(([v, l]) => `<button role="radio" aria-checked="${R.v === v}" data-kv="${v}">${l}</button>`).join('')}</div>
+          <button class="btn-s" role="switch" aria-checked="${R.voix}" data-kvo>${R.voix ? 'Voix activée' : 'Voix désactivée'}</button></div>`;
+      $('[data-kx]', o).addEventListener('click', fermer);
+      $('[data-kgo]', o).addEventListener('click', () => { if (tm) { clearInterval(tm); tm = null; dessiner(); return; } if (k >= sq.length) k = -1; tm = setInterval(pas, VIT[R.v]); pas(); });
+      $$('[data-kv]', o).forEach((b) => b.addEventListener('click', () => { R.v = b.dataset.kv; prefW('lecture', R); if (tm) { clearInterval(tm); tm = setInterval(pas, VIT[R.v]); } dessiner(); }));
+      $('[data-kvo]', o).addEventListener('click', () => { R.voix = !R.voix; prefW('lecture', R); if (!R.voix && window.speechSynthesis) speechSynthesis.cancel(); dessiner(); });
+    };
+    const pas = () => { k++; if (k >= sq.length) { clearInterval(tm); tm = null; } else voix(DIRT[sq[k]]); dessiner(); };
+    const fermer = () => { clearInterval(tm); if (window.speechSynthesis) speechSynthesis.cancel(); if (o.parentNode) o.parentNode.removeChild(o); document.removeEventListener('keydown', esc2); document.body.classList.remove('kfs-on'); if (ret && ret.focus) ret.focus(); };
+    const esc2 = (e) => { if (e.key === 'Escape') fermer(); };
+    document.addEventListener('keydown', esc2); addEventListener('hashchange', fermer, { once: true });
+    dessiner(); document.body.append(o); document.body.classList.add('kfs-on'); $('[data-kgo]', o).focus();
   }
 
   // astuces : liste par catégorie, « lue » = lg:done (même clé que le bouton de la page du site)
@@ -422,6 +449,8 @@
     const L = D.astuces.filter((a) => (!TG.cat || a.cat === TG.cat) && (!q.length || q.every((w) => norm([a.t, a.c, a.r].join(' ')).includes(w))));
     return `${tete('Astuces', `${D.astuces.length} astuces · réponse en 1 minute`)}
       <div class="card prog"><div><b>${n}</b> / ${D.astuces.length} astuces lues</div>${barreP(n, D.astuces.length)}</div>
+      ${(() => { const E = pref('etapes', {}) || {}, a = !courant && D.astuces.find((x) => E[x.s] != null && x.et && x.et.length > 1); if (!a) return ''; const i = Math.min(E[a.s], a.et.length - 1);
+        return `<a class="card ast-r" href="#/t/${a.s}"><small>${ic('bolt')}À reprendre</small><b>${esc(a.c || a.t)}</b><span>Étape ${i + 1} sur ${a.et.length}</span>${barreP(i + 1, a.et.length)}<span class="btn-p">Continuer${ic('next')}</span></a>`; })()}
       <label class="srch">${ic('search')}<input type="search" data-tq placeholder="Argent, voiture, débuter…" value="${esc(TG.q)}" enterkeyhint="search" autocomplete="off"></label>
       <div class="chips">${ACAT.map(([v, l, i]) => `<button class="chip" data-tc="${v}" aria-pressed="${TG.cat === v}">${i ? ic(i) : ''}${l}</button>`).join('')}</div>
       <div class="sec">${L.length} astuce${L.length > 1 ? 's' : ''}</div>

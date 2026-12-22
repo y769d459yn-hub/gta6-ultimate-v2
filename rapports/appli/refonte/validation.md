@@ -11,9 +11,9 @@ Branche `claude/app-refonte-mobile` (base `edad553`, `claude/app-finalisation`).
 | 07, 08, 28 | Armes, arsenal | fait : photos d’abord, possédées / versions par identifiant, carte ↔ arsenal |
 | 09–10 | Missions | fait : histoire / facultatives, objectifs cochables, anti-spoiler |
 | 11–13 | Carte | fait : repère seul, Lui seul / catégorie / Tout, voisins de la zone affichée, restauration à la fermeture |
-| 14–15 | Collections, album | fait : à reprendre, filtres, album numéroté, synchro carte |
-| 16 | Codes | fait : console mémorisée ; plein écran et lecture guidée non faits |
-| 17–18 | Astuces, tutoriel | fait : pas à pas, reprise à la même étape |
+| 14–15 | Collections, album | fait : à reprendre, filtres, album numéroté, synchro carte, « Localiser les manquantes » (carte, trouvés masqués) |
+| 16 | Codes | fait : console mémorisée, plein écran portrait / paysage, lecture guidée (vitesse, voix facultative, arrêtée par défaut) |
+| 17–18 | Astuces, tutoriel | fait : « À reprendre » dans la liste, pas à pas, reprise à la même étape |
 | 19–20 | Secrets, glitchs | pages existantes ; glitchs « à vérifier / corrigés » interdits en public (règle du 13/12) |
 | 21, 24, 26, 27 | Profil, paramètres, connexion, favoris | fait (connexion : page Compte existante) |
 | 22, 23, 25, 33 | Personnalisation, recherche, bienvenue, ouverture | fait |
@@ -49,3 +49,10 @@ Partage du garage (lien ou image : nécessite un hébergement des partages), not
 4. Données des utilisateurs : clés `lg:*` inchangées ; nouvelles clés locales `gf:*` (accueil, historique, étapes, objectifs, épingles, préférences de mise à jour) ignorées par l’ancienne version, donc retour sans perte.
 
 Captures : `captures-validation.jpg`.
+
+## Avant TestFlight (22/12/2026)
+- **Conformité visuelle** : les 33 écrans comparés aux maquettes (planches côte à côte). Corrigés : pages du guide intégrées (carte, filtres, glitchs, compte, actualités, encyclopédie) passées du rose au turquoise dans la copie de l'appli, en-tête sans réseaux sociaux ni cloche, titres condensés italiques ; « À reprendre » des astuces ; bouton des manquantes dans l'album. Données des maquettes jamais reprises. Connexion Apple toujours masquée (fonction `apple` à redéployer côté Supabase).
+- **Photos** (avant → après, aucune nouvelle image : nouvelle capture d'origine Rockstar interdite avant l'accord écrit de Take-Two) : véhicules 362 = 359 sans distinction → 330 exactes + 29 « Visuel représentatif » + 3 sans photo (Endurex Race Bike, Fishing Boat, Kellison J4) ; armes 72 / 99 (27 sans photo, surtout objets de mêlée et de sport) ; versions uniques 130 / 133 ; 0 lien cassé.
+- **Tri par défaut** (contrôle sur tout le catalogue rendu, sans pagination) : véhicules P330 → R29 → S3, armes P72 → S27 ; recherche exacte en tête même sans photo (« Kellison J4 »).
+- **Séparation des comptes** (copie embarquée de `compte.js` patchée à la compilation, site intact) : déconnexion = envoi des modifications en attente, sinon mise de côté pour ce compte, puis appareil vidé ; connexion d'un autre compte = données restantes mises de côté pour leur propriétaire, jamais fusionnées ; retour d'un compte = ses données mises de côté restaurées ; invité → compte : fusion conservée. Testé sur 7 scénarios avec un faux service (invité → A, déconnexion, B, session B expirée → A, A hors ligne, retour A, retour B) : aucun mélange, aucune perte. Les mélanges déjà survenus avant ce correctif ne peuvent pas être défaits automatiquement.
+- **Mises à jour distantes** : manifeste en ligne (19/12) plus ancien que le contenu embarqué → rien n'est téléchargé ; code différent → seules données et images pourraient l'être, jamais pages, code, `index.html` ni l'interface. Limite : `assets/ui-donnees.json` (fiches de l'interface) n'est pas mis à jour à distance ; il l'est à chaque nouvelle version de l'appli.

@@ -37,3 +37,8 @@ body{padding-left:88px}
 
 /* refonte : onglet actif en turquoise (icône comprise) sur les pages du guide intégrées */
 .tabbar--appli .tab[aria-current]:not(.tab--fab),.tabbar--appli .tab[aria-current]:not(.tab--fab) .ic{color:#12EBD0!important;filter:none!important}
+/* en-tête des pages du guide dans l'appli : pas de réseaux sociaux ni de cloche (maquettes 20, 26, 30, 31) */
+.top .ibtn--instagram,.top .ibtn--facebook,.top .ibtn--bell{display:none!important}
+/* titres des pages du guide dans l'appli : même style sportif condensé, légèrement italique, que l'interface (maquettes 20, 26, 30, 31) */
+@font-face{font-family:A;src:url(anton-latin.woff2) format('woff2');font-display:swap}
+h1.h1{font-family:A,Impact,sans-serif!important;font-weight:400!important;font-style:italic;transform:skewX(-6deg);transform-origin:left;text-transform:uppercase;letter-spacing:.3px!important;line-height:1.05!important}

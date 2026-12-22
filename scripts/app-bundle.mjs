@@ -135,6 +135,46 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   cj = cj.replace(A1, 'visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },');
   cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel };\n})();\n";
   fs.writeFileSync(fc, cj);
+  // charte de l'appli (#12EBD0) : les copies embarquées des feuilles du site passent du rose au turquoise ; les fonds deviennent
+  // un turquoise foncé pour garder un texte blanc lisible. Le site et ses fichiers ne changent pas.
+  for (const f of fs.readdirSync(path.join(OUT, 'assets')).filter((x) => x.endsWith('.css') && !/^(ui|appli|appli-carte)\.css$/.test(x))) {
+    const fp = path.join(OUT, 'assets', f); let c = fs.readFileSync(fp, 'utf8');
+    c = c.replace(/(background(?:-color|-image)?\s*:[^;{}]*)/gi, (decl) => decl.replace(/#ff2bd6|#ff2d87/gi, '#0B8F80').replace(/#8a3ffc|#9b5cff/gi, '#0A6F66').replace(/rgba?\(\s*255\s*,\s*4[35]\s*,\s*(?:214|135)/g, 'rgba(11, 143, 128'));
+    c = c.replace(/#ff2bd6|#ff2d87/gi, '#12EBD0').replace(/#8a3ffc|#9b5cff/gi, '#0FB8A3').replace(/rgba?\(\s*255\s*,\s*4[35]\s*,\s*(?:214|135)/g, 'rgba(18, 235, 208');
+    fs.writeFileSync(fp, c);
+  }
+  // comptes dans l'appli : jamais de mélange entre deux comptes sur un même appareil (copie embarquée de compte.js ; le site reste intact)
+  {
+    const fp = path.join(OUT, 'assets', 'compte.js'); let cs = fs.readFileSync(fp, 'utf8');
+    const S1 = "    if (ls.get(UID) !== user.id) { // première connexion sur cet appareil : on garde tout\n      ecrireLocal(fusion(local(), distant));";
+    const S2 = "$('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;";
+    const S3 = "      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');";
+    const S4 = '  async function synchroniser() {';
+    if (![S1, S2, S3, S4].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
+    cs = cs.replace(S4, `  // appli : données personnelles propres à l'appareil (clés gf:) suivies avec le compte
+  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre'];
+  const perso = () => Object.fromEntries(PERSO.map((k) => [k, ls.get(k)]).filter(([, v]) => v != null));
+  const viderPerso = () => PERSO.forEach((k) => ls.del(k));
+  const mettreDeCote = (id) => ls.set('gf:sauve:' + id, JSON.stringify({ d: local(), gf: perso(), ts: Date.now() }));
+  async function quitterCompte(envoi) {
+    const id = user && user.id;
+    if (envoi && ls.get(ATTENTE)) await envoyer().catch(() => {});
+    if (envoi && id && (ls.get(ATTENTE) || Object.keys(perso()).length)) mettreDeCote(id); // non envoyé ou propre à l'appareil : gardé pour ce compte, rien n'est perdu
+    await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;
+    ecrireLocal({}); viderPerso(); // l'appareil repart vide : le compte suivant ne reçoit rien du précédent
+  }
+` + S4);
+    cs = cs.replace(S1, `    const ancien = ls.get(UID);
+    if (ancien !== user.id) { // première connexion de ce compte sur cet appareil
+      let base = local();
+      if (ancien) { mettreDeCote(ancien); base = {}; viderPerso(); } // données d'un autre compte : mises de côté pour lui, jamais versées ici
+      const sv = lire('gf:sauve:' + user.id, null);
+      if (sv) { base = fusion(base, sv.d || {}); Object.entries(sv.gf || {}).forEach(([k, v]) => { if (ls.get(k) == null) ls.set(k, v); }); ls.del('gf:sauve:' + user.id); }
+      ecrireLocal(fusion(base, distant));`);
+    cs = cs.replace(S2, "$('[data-auth-out]', page).addEventListener('click', async () => { await quitterCompte(true);");
+    cs = cs.replace(S3, "      await quitterCompte(false); afficher(); vue('connexion'); toast('Compte supprimé');");
+    fs.writeFileSync(fp, cs);
+  }
   const d = donneesAppli(SRC); fs.writeFileSync(path.join(OUT, 'assets', 'ui-donnees.json'), JSON.stringify(d));
   console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.pg || v.im || v.ip).length} dont GTABase ${d.vehicules.filter((v) => v.pg).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (photo ${d.armes.filter((w) => w.ph).length}, statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
 }
