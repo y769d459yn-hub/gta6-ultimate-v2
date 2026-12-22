@@ -413,7 +413,7 @@ body.kfs-on{overflow:hidden}
 /* illustrations décoratives originales (scènes SVG) */
 .scn{position:absolute;inset:0;width:100%;height:100%;display:block}
 /* ===== Direction graphique v2 (écrans 01, 02, 25) ===== */
-.xv{padding:0 0 calc(var(--sbm,0px) + 112px)}
+.xv{padding:0 0 calc(var(--sbm,0px) + 128px)}
 .xh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 18px 10px;min-height:52px}
 .xw{font-family:A,IT,system-ui;font-weight:400;font-size:33px;line-height:1;letter-spacing:.2px;text-transform:uppercase;transform:skewX(-9deg);margin:0;color:#fff;white-space:nowrap}
 .xw i{font-style:normal;color:var(--tq)}
@@ -423,16 +423,16 @@ body.kfs-on{overflow:hidden}
 .xib{width:44px;height:44px;display:grid;place-items:center;color:#fff}.xib .ic{width:28px;height:28px}
 .xs{margin:0 16px;height:46px;border-radius:14px;background:#11151B;border:1px solid #2C333D;display:flex;align-items:center;gap:12px;padding:0 16px;color:#C9D0D8;font-size:16px}
 .xs .ic{width:22px;height:22px;color:#fff;flex:none}.xs input{flex:1;background:none;border:0;color:#fff;font:inherit;outline:0;min-width:0}.xs input::placeholder{color:#C9D0D8}
-.x2{display:flex;align-items:baseline;justify-content:space-between;padding:22px 18px 10px}
+.x2{display:flex;align-items:baseline;justify-content:space-between;padding:18px 18px 8px}
 .x2 h2{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:23px;letter-spacing:-.4px;margin:0;color:#fff}
 .x2 a{display:flex;align-items:center;gap:2px;color:var(--tq);font-weight:700;font-size:15px}.x2 a .ic{width:16px;height:16px}
-.xk{display:flex;align-items:center;gap:8px;padding:22px 18px 10px;color:var(--tq);font-weight:800;font-size:14px;letter-spacing:2px;text-transform:uppercase}.xk .ic{width:20px;height:20px}
+.xk{display:flex;align-items:center;gap:8px;padding:18px 18px 8px;color:var(--tq);font-weight:800;font-size:14px;letter-spacing:2px;text-transform:uppercase}.xk .ic{width:20px;height:20px}
 /* emplacement d'illustration */
 .ill{display:block;width:100%;height:100%;object-fit:cover}
 .ill-v{display:grid;place-items:center;background:radial-gradient(120% 90% at 70% 20%,rgba(18,235,208,.16),transparent 60%),linear-gradient(160deg,#1A2230,#0C1016);color:rgba(18,235,208,.55)}
 .ill-v .ic{width:34%;height:34%;max-width:46px;max-height:46px;stroke-width:1.5}
 /* carte */
-.xmap{position:relative;display:block;margin:14px 14px 0;height:150px;border-radius:18px;overflow:hidden;border:1px solid #2C333D;background:#0C1016}
+.xmap{position:relative;display:block;margin:12px 14px 0;height:150px;border-radius:18px;overflow:hidden;border:1px solid #2C333D;background:#0C1016}
 .xmap>.ill{position:absolute;inset:0;width:100%;height:100%}
 .xmap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,12,.92) 0%,rgba(5,8,12,.55) 48%,transparent 75%)}
 .xmap-t{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:0 18px;gap:2px}
@@ -440,7 +440,7 @@ body.kfs-on{overflow:hidden}
 .xmap-t small{font-size:15px;color:#fff;margin:4px 0 10px}
 .xbtn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 18px;border-radius:99px;background:var(--tq);color:#03110F;font-weight:800;font-size:16px}.xbtn .ic{width:17px;height:17px;stroke-width:2.6}
 /* raccourcis */
-.xr{display:grid;grid-template-columns:repeat(4,1fr);padding:18px 8px 0}
+.xr{display:grid;grid-template-columns:repeat(4,1fr);padding:12px 8px 0}
 .xr a{display:grid;justify-items:center;gap:6px;color:#fff;font-size:15px;font-weight:600;padding:4px 0}.xr .ic{width:30px;height:30px;stroke-width:1.7}
 /* reprendre */
 .xrep{display:flex;align-items:center;gap:14px;margin:0 14px;padding:8px 14px 8px 8px;border-radius:16px;background:#11151B;border:1px solid #2C333D}
@@ -502,3 +502,80 @@ body.kfs-on{overflow:hidden}
 .pi-il{width:56px!important;height:56px!important;border-radius:12px;overflow:hidden;padding:0;background:none}
 .xgo:focus{outline:none}.xgo:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #bv-t:focus{outline:none}
+.xmap>img.ill{object-fit:cover;object-position:72% 58%;transform:scale(1.9);transform-origin:72% 58%;filter:saturate(1.35) contrast(1.08) brightness(.9) hue-rotate(-8deg)}
+.xmap{background:#0A2430}
+/* ===== v3 : système graphique commun (33 écrans) ===== */
+.h1{font-family:IT,I,system-ui!important;font-weight:900!important;font-style:italic!important;text-transform:none!important;transform:none!important;font-size:28px!important;letter-spacing:-.5px!important;line-height:1.1!important}
+.ut{padding:6px 16px 8px;gap:6px;align-items:center}
+.ut>a.ib:first-child,.fh .nav .ib:first-child{border:0;background:none;box-shadow:none;width:36px;margin-left:-8px;color:#fff}
+.ut>a.ib:first-child .ic{width:26px;height:26px;stroke-width:2.4}
+.ut .ib:not(:first-child){border:0;background:none;color:#fff}
+.sub{font-size:14px;color:#C9D0D8}
+.sec{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:21px;letter-spacing:-.3px;text-transform:none;color:#fff;padding:18px 16px 8px}
+.sec a{font-family:I,system-ui;font-style:normal;font-weight:700;font-size:15px;letter-spacing:0;color:var(--tq)}
+.bar i{background:#12EBD0!important}
+.pi{--k:#12EBD0!important}
+.lst{gap:0!important;margin:0 14px;padding:0!important;border:1px solid #2C333D;border-radius:14px;overflow:hidden;background:#0E1217}
+.lst>*{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+.lst>*+*{border-top:1px solid #232A33!important}
+.lst:empty{display:none}
+.chip{border-radius:99px;border:1.5px solid #3A424D;background:none;color:#fff;font-weight:600}
+.chip[aria-pressed=true]{background:var(--tq);border-color:var(--tq);color:#03110F;font-style:italic;font-weight:800}
+.btn-p{font-style:italic;font-weight:900}
+/* cartes véhicules et armes : photo pleine, nom en surimpression */
+.vc{position:relative;overflow:hidden;border-radius:14px;padding:0}
+.vc .ph{height:150px;aspect-ratio:auto;border-radius:0}
+.vc .ph img{width:100%;height:100%;object-fit:cover}
+.vc .bd{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 10px 8px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.9));pointer-events:none}
+.vc .mk{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#fff;font-weight:700;opacity:.9}
+.vc .nm{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:20px;line-height:1.08;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:none}
+.vc .mt,.vc .bdg.cl{display:none!important}
+.vc .own{background:var(--tq);color:#03110F}
+/* fiche véhicule : essentiel en haut */
+.ft-l{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.ft-px{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:22px;white-space:nowrap}
+.fh .ph{border-radius:0}
+.mk{letter-spacing:2.5px;text-transform:uppercase;font-size:12px;font-weight:700}
+/* héros illustrés (collections, missions) */
+.xhero{position:relative;margin:8px 14px 0;height:150px;border-radius:16px;overflow:hidden;border:1px solid #2C333D;background:#0C1016}
+.xhero>.ill{position:absolute;inset:0}
+.xhero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,12,.9),rgba(5,8,12,.35) 65%,transparent)}
+.xhero-t{position:absolute;z-index:1;left:16px;right:40%;bottom:16px;display:grid;gap:6px}
+.xhero-t small{font-family:IT,I,system-ui;font-weight:800;font-style:italic;font-size:18px;color:#fff}
+.xhero-t b{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:30px;line-height:1;color:#fff}
+.xhero-m+.mh{margin-top:10px}
+.mh .ring{display:none}
+/* collections : tuiles illustrées */
+.xcg{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
+.xcg .col{position:relative;display:block;height:150px;padding:0;border-radius:14px;overflow:hidden;border:1px solid #2C333D;background:#0C1016}
+.xcg .col .pi-il{position:absolute!important;inset:0;width:auto!important;height:auto!important;border-radius:0}
+.xcg .col::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88));pointer-events:none}
+.xcg .col>span:nth-child(2){position:absolute;z-index:2;left:10px;right:10px;bottom:10px;display:grid;gap:6px}
+.xcg .col b{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:16px;line-height:1.15;color:#fff}
+.xcg .cnt{position:absolute;z-index:2;top:8px;right:8px;padding:3px 9px;border-radius:99px;background:#0B0E13d9;color:#fff;font-size:12px;font-weight:700}
+.xcg .cnt.fin{background:var(--tq);color:#03110F}
+/* album : cartes sombres, trouvées = liseré turquoise et coche (jamais d'aplat criard) */
+.alb-c{background:radial-gradient(90% 70% at 50% 0%,rgba(18,235,208,.08),transparent 70%),#0E1217!important;border:1.5px solid #3A424D!important;--k:#C9D0D8}
+.alb-c.fait{background:radial-gradient(100% 80% at 50% 10%,rgba(18,235,208,.28),transparent 75%),#0B1A1A!important;border:2px solid var(--tq)!important;--k:#12EBD0;color:#fff!important}
+.alb-c.fait *{color:#fff}
+.alb-m{color:#8A929C!important}
+/* astuces : vignettes larges */
+.ast .pi-il{width:112px!important;height:64px!important;border-radius:10px}
+.ast b{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:17px}
+/* profil : bannière immersive */
+.prf2{min-height:150px;align-items:flex-end;padding:60px 16px 16px;border-radius:18px}
+.prf2 .avt{width:88px!important;height:88px!important;border:3px solid var(--tq);border-radius:50%}
+.prf2-t b{font-family:IT,I,system-ui!important;font-weight:900;font-style:italic;font-size:26px!important;text-transform:none!important}
+.ban-2 .ban-v{background:linear-gradient(120deg,#12EBD066,#0E2A3A 55%,#0B0E13)}
+.ban-4 .ban-v{background:linear-gradient(180deg,#FFD24A66,#12EBD055 45%,#0B0E13)}
+/* listes de missions */
+.chap summary b{font-family:IT,I,system-ui;font-weight:900;font-style:italic;font-size:19px}
+.chap .ci{background:#12EBD01f;color:var(--tq)}
+.tile b,.prog b,.pg b,.carte-t b,.gti b,.top-r b,.cmp-s b,.alb-c b,.pas-h b,.niv>span:first-child b,.prg-p,.bdg2 b,.kfs-h b,.ast-r b,.ved-t b,.ved-t span,.prf2-t b,.jg b,.chap .ci{font-family:IT,I,system-ui!important;font-weight:900!important;font-style:italic!important;text-transform:none!important;letter-spacing:-.3px!important}
+.cmp-s b{font-size:19px!important;line-height:1.1}
+.vc .nm{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:18px}
+.prf2-t b{white-space:normal!important;line-height:1.1}
+select[data-cz]{max-width:100%;min-width:0;width:100%;box-sizing:border-box}
+*:has(>select[data-cz]){min-width:0;max-width:100%;box-sizing:border-box}
+.alb-c.fait b,.alb-c.fait .alb-m{color:#fff!important;opacity:1!important;-webkit-text-stroke:0!important;text-shadow:0 1px 6px #000}
+.alb-c::before{border-color:rgba(255,255,255,.12)!important}.alb-c.fait::before{border-color:rgba(18,235,208,.35)!important}

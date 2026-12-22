@@ -217,7 +217,7 @@
   };
   const statut = (v) => v.ok ? '<span class="bdg ok">✓ Repère confirmé</span>' : v.rep ? '<span class="bdg av">● Repère à vérifier</span>' : '';
   function ficheHtml(v) {
-    const F = [v.px && ['Prix d’immat.', fr(v.px) + ' $'], v.pl && ['Places', v.pl], v.po && ['Poids', v.po], v.ra && ['Rapports', v.ra], v.tr && ['Transmission', v.tr]].filter(Boolean);
+    const F = [v.pl && ['Places', v.pl], v.po && ['Poids', v.po], v.ra && ['Rapports', v.ra], v.tr && ['Transmission', v.tr]].filter(Boolean);
     const carteU = v.focus ? `carte/index.html?focus=${encodeURIComponent(v.focus)}` : null;
     const sv = D.sourceVeh, credit = (v.sts || v.pxs) && sv ? `<div class="src">${v.sts ? esc(sv.credit) : 'Prix : NiaDB'} · <a href="${esc(sv.url)}" rel="noopener" target="_blank">meowdb.com</a></div>` : '';
     const stats = v.st ? `<div class="card stats"><h3><span>Statistiques du jeu</span><span class="sub">sur 10</span></h3>${['Vitesse', 'Accélération', 'Tenue de route', 'Tout-terrain', 'Solidité'].map((l, i) => v.st[i] != null ? stat(l, v.st[i]) : '').join('')}${credit}</div>` : '';
@@ -225,12 +225,12 @@
       <div class="nav"><a class="ib" href="#/vehicules" aria-label="Retour">${ic('back')}</a><button class="ib" data-fav aria-label="Favori">${ic('heart')}</button></div>
       </div>
       <div class="ft"><div class="bdgs"><span class="bdg vio">${esc(v.c)}</span>${statut(v)}${v.rep ? `<span class="bdg tqb">${v.rep} repère${v.rep > 1 ? 's' : ''}</span>` : ''}${v.va ? `<span class="bdg tqb">${v.va} variante${v.va > 1 ? 's' : ''}</span>` : ''}</div>
-      <div class="mk">${esc(v.f || '')}</div><h1 class="h1">${esc(v.m || v.n)}</h1>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && creditV(v) ? `<div class="veh-credit">${v.vr ? 'Visuel représentatif · ' : ''}${v.pg ? '' : 'Image : '}${esc(creditV(v))}</div>` : ''}</div>
+      <div class="mk">${esc(v.f || '')}</div><div class="ft-l"><h1 class="h1">${esc(v.m || v.n)}</h1>${v.px ? `<b class="ft-px">${fr(v.px)} $</b>` : ''}</div>${v.ins ? `<div class="sub" style="margin-top:4px">Inspiré de : ${esc(v.ins)}</div>` : ''}${grande(v) && creditV(v) ? `<div class="veh-credit">${v.vr ? 'Visuel représentatif · ' : ''}${v.pg ? '' : 'Image : '}${esc(creditV(v))}</div>` : ''}</div>
       ${F.length ? `<div class="facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>` : ''}
-      <div class="duo">${stats}</div>
       <div class="acts">${carteU ? `<a class="btn p" href="${carteU}">${ic('pin')}Voir sur la carte</a>` : `<a class="btn p" href="vehicules/${v.s}/index.html">${ic('book')}Fiche complète</a>`}<button class="btn" data-garage aria-pressed="${possede(v.s)}">${ic('gar')}<span>${possede(v.s) ? 'Dans mon garage' : 'Mon garage'}</span></button></div>
       ${photoJeu(v) ? `<figure class="card jeu"><img src="${photoJeu(v)}" alt="${esc(v.n)} dans le jeu" loading="lazy" decoding="async"><figcaption><b>Dans le jeu</b><span>Image : ${esc(v.cr || '')}</span></figcaption></figure>` : ''}
       <div class="act2"><a class="btn-s" href="#/comparer/${v.s}">${ic('sort')}Comparer</a></div>
+      <div class="duo">${stats}</div>
       <div data-sections><p class="lien-fiche">Chargement des détails…</p></div>
       <a class="lien-fiche" href="vehicules/${v.s}/index.html">Ouvrir la fiche complète ›</a>`;
   }
@@ -360,7 +360,8 @@
     const ch = D.chapitres.map((c) => { const M = L.filter((m) => m.ch === c.id); if (!M.length) return ''; const d = M.filter((m) => f.has(m.id)).length; const futur = sp && M.every(cacher);
       return `<details class="card chap"${(nx && nx.ch === c.id) || courant && M.some((m) => m.id === courant) ? ' open' : ''}><summary><span class="ci">${c.id === 'prologue' ? 'P' : c.id}</span><span class="ct"><b class="${futur ? 'flou' : ''}">${esc(c.n)}</b><span class="bar"><i style="width:${d / M.length * 100}%"></i></span></span><small>${d}/${M.length}</small></summary><div class="ml">${M.map(ligne).join('')}</div></details>`; }).join('');
     return `<div class="ut"><div><h1 class="h1">Missions</h1><div class="sub">${H.length} étapes de l’histoire · ${D.missions.length - H.length} facultatives</div></div><button class="ib" data-spoil aria-pressed="${sp}" aria-label="${sp ? 'Afficher les spoilers' : 'Masquer les spoilers'}">${ic(sp ? 'lock' : 'eye')}</button></div>
-      <div class="card hero mh"><div class="ring" style="--p:${p}"><div><b>${p} %</b></div></div><div style="min-width:0"><div class="sub">${fH} / ${H.length} étapes de l’histoire</div>${nx ? `<div class="sub" style="margin-top:6px">Prochaine</div><a href="#/m/${nx.id}" class="nx"><b>${nx.k}. ${esc(nx.n)}</b>${ic('next')}</a>` : '<b>Histoire terminée</b>'}</div></div>
+      <div class="xhero xhero-m">${illu('missions-hero', '', 'flag')}<div class="xhero-t"><small>Ma progression</small><b>${fH} / ${H.length} étapes</b>${barreP(fH, H.length)}</div></div>
+      <div class="card hero mh"><div style="min-width:0">${nx ? `<div class="sub" style="margin-top:6px">Prochaine</div><a href="#/m/${nx.id}" class="nx"><b>${nx.k}. ${esc(nx.n)}</b>${ic('next')}</a>` : '<b>Histoire terminée</b>'}</div></div>
       <div class="chips">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}<button class="chip" data-spoil aria-pressed="${sp}">${ic(sp ? 'lock' : 'eye')}${sp ? 'Sans spoiler' : 'Spoilers visibles'}</button></div>
       <div class="chaps">${ch}</div>`;
   }
@@ -411,12 +412,12 @@
   function collectionsHtml(courant) {
     const t = trouves(), tot = D.collections.reduce((n, c) => n + c.ids.length, 0), ok = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
     return `${tete('Collections', `${D.collections.length} types · ${fr(tot)} emplacements`, '', `<a class="ib" href="carte/index.html?cat=collection" aria-label="Collections sur la carte">${ic('map')}</a>`)}
-      <div class="card prog"><div><b>${fr(ok)}</b> / ${fr(tot)} objets trouvés · ${pct(ok, tot)} %</div>${barreP(ok, tot)}</div>
+      <div class="xhero">${illu('collections-hero', '', 'box')}<div class="xhero-t"><small>Ma progression</small><b>${fr(ok)} / ${fr(tot)}</b>${barreP(ok, tot)}</div></div>
       <div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Voir les objets manquants</a></div>
       ${(() => { const r = pref('reprendre', null), rc = r && /^#\/c\//.test(r.h || '') && D.collections.find((c) => '#/c/' + c.s === r.h), c = rc || D.collections.map((x) => [x, x.ids.filter((y) => aT(t, y)).length]).filter(([x, k]) => k && k < x.ids.length).sort((a, b) => b[1] / b[0].ids.length - a[1] / a[0].ids.length).map((x) => x[0])[0];
         if (!c || courant) return ''; const k = c.ids.filter((x) => aT(t, x)).length; return `<div class="sec">À reprendre</div><a class="card prg" href="#/c/${c.s}" style="margin:0 var(--g)"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(k)} / ${fr(c.ids.length)} trouvés</small>${barreP(k, c.ids.length)}</span>${ic('chev')}</a>`; })()}
       <div class="chips" role="group" aria-label="Filtrer les collections">${[['', 'Toutes'], ['en', 'En cours'], ['fin', 'Terminées']].map(([v, l]) => `<button class="chip" data-colf="${v}" aria-pressed="${COLF.f === v}">${l}</button>`).join('')}</div>
-      <div class="lst">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-il">${illu('collection-' + c.s, '', 'box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+      <div class="sec">Autres collections</div><div class="xcg">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-il">${illu('collection-' + c.s, '', 'box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
   }
   const CG = { f: '', v: '', z: -2 }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
   async function collectionDetail(c) {
@@ -657,7 +658,7 @@
     return { xp, niv: niv + 1, bas: NIVEAUX[niv], haut: NIVEAUX[niv + 1] ?? null, B, mis, obj, arm, ast, veh };
   }
   // médailles : dessins SVG originaux (forme et teinte propres à chaque badge), grisées tant que le badge n'est pas obtenu
-  const MED = { explorateur: ['hex', '#12EBD0', '#0A6F66'], 'as-des-cartes': ['losange', '#FF5C8A', '#8E1A43'], collectionneur: ['etoile', '#FFD24A', '#A86B00'], pilote: ['ecu', '#5EA8FF', '#1D4FA8'],
+  const MED = { explorateur: ['hex', '#12EBD0', '#0A6F66'], 'as-des-cartes': ['losange', '#7FE7FF', '#1A6A86'], collectionneur: ['etoile', '#FFD24A', '#A86B00'], pilote: ['ecu', '#5EA8FF', '#1D4FA8'],
     armurier: ['oct', '#FF8A3D', '#9C3A00'], chasseur: ['hex', '#C77DFF', '#5B2A99'], lecteur: ['ecu', '#3DDC84', '#11743E'] };
   const FORMES = { hex: 'M40 6l28 16v32L40 70 12 54V22z', losange: 'M40 4l34 34-34 34L6 38z', etoile: 'M40 4l9 20 22 3-16 15 4 22-19-11-19 11 4-22L9 27l22-3z', ecu: 'M40 6l28 8v22c0 18-12 30-28 36C24 66 12 54 12 36V14z', oct: 'M27 6h26l19 19v26L53 70H27L8 51V25z' };
   const medaille = (x) => { const [f, a, b] = MED[x.id] || ['hex', '#12EBD0', '#0A6F66'], g = 'md-' + x.id;
@@ -802,7 +803,7 @@
       const L = lues(), nl = D.astuces.filter((a) => !L.has(a.s)), A2 = [nl.find((a) => a.cat === 'argent'), nl.find((a) => a.cat === 'vehicules')].filter(Boolean);
       nl.forEach((a) => { if (A2.length < 2 && !A2.includes(a)) A2.push(a); }); if (!A2.length) return '';
       const photoV = (D.vehicules.find((v) => v.s === 'grotti-cheetah-95' && mini(v)) || {}); // photo réelle du jeu publiée par le site
-      return `${titreSec('Astuces populaires', '#/astuces')}<div class="xpop">${A2.map((a) => `<a class="xpc" href="#/t/${esc(a.s)}">${illu('astuce-' + a.cat, a.cat === 'vehicules' && photoV.s ? grande(photoV) || mini(photoV) : '', aIc(a.cat))}<b>${esc(a.c)}</b></a>`).join('')}</div>`;
+      return `${titreSec('Astuces à découvrir', '#/astuces')}<div class="xpop">${A2.map((a) => `<a class="xpc" href="#/t/${esc(a.s)}">${illu('astuce-' + a.cat, a.cat === 'vehicules' && photoV.s ? grande(photoV) || mini(photoV) : '', aIc(a.cat))}<b>${esc(a.c)}</b></a>`).join('')}</div>`;
     }
     if (k === 'progression') {
       const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);

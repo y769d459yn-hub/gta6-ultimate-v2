@@ -40,9 +40,9 @@
       const L = voisins(f, mode), ids = new Set(L.map((x) => x.id)); C.state.solo = ''; const b = $('[data-solo]'); if (b) b.hidden = true;
       C.atlas.setFilter((x) => x.id === f.id || ids.has(x.id)); compter(L.length + 1);
     }
-    bloc();
+    rendu();
   }
-  function bloc() {
+  function blocAncien() {
     const f = cur, z = $('.pn-c', panel); if (!f || !z) return;
     let b = $('.ac-b', z); if (!b) { b = document.createElement('section'); b.className = 'ac-b'; b.setAttribute('aria-label', 'Autour de ce repère'); }
     const ref = $('.pn-hero', z) || $('.pn-vmini', z) || $('.pn-h', z); if (ref) { if (ref.nextElementSibling !== b) ref.after(b); } else if (z.firstElementChild !== b) z.prepend(b); // photo et nom d'abord, proximité ensuite
@@ -58,8 +58,74 @@
   window.__CARTE_SEL = (f) => {
     if (!f || f.commu || f.label) return;
     if (!avant) avant = photo(); // vue d'avant le premier repère choisi : rendue à la fermeture
-    cur = f; mode = 'seul'; zone = null; appliquer();
+    cur = f; mode = 'seul'; zone = null; vue = 'rep'; grand = false; document.body.classList.remove('acs-full'); montrer(true); appliquer();
   };
+
+  // ===== bandeau compact extensible (maquettes 11 à 13) : remplace à l'écran le panneau du site, qui reste accessible en « Détails » / « Voir la liste »
+  const ROOT = '../', SV = (d, w = 20) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const IC = { pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', chev: '<path d="M9 6l6 6-6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', heart: '<path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/>', list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>', sl: '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>' };
+  const sh = document.createElement('section'); sh.className = 'acs'; sh.hidden = true; sh.setAttribute('aria-label', 'Repères affichés'); document.body.append(sh);
+  let vue = '', grand = false;
+  const urlP = (u) => ROOT + String(u || '').replace(/\/$/, '/index.html');
+  const regNom = (f) => { const r = C.atlas.feats().find((x) => x.label && x.id === f.region); return r ? r.nom : ''; };
+  const vign = (f, cls) => f.img ? `<img class="${cls}" src="${ROOT}${esc(f.img)}" alt="" loading="lazy" decoding="async">` : `<span class="${cls} acs-pi">${SV(IC.pin, 22)}</span>`;
+  const sousT = (f) => [((C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || ''), regNom(f)].filter(Boolean).join(' · ');
+  function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; sh.classList.remove('acs-g'); } }
+  function picks(n) { const vu = new Set(), F = C.atlas.feats(); return [...panel.querySelectorAll('[data-pick]')].map((e) => e.dataset.pick).filter((id) => !vu.has(id) && vu.add(id)).slice(0, n).map((id) => F.find((x) => x.id === id)).filter(Boolean); }
+  function rendu() {
+    sh.classList.toggle('acs-g', grand);
+    const poignee = `<button type="button" class="acs-p" data-acs-p aria-expanded="${grand}" aria-label="${grand ? 'Réduire' : 'Agrandir'} le panneau"><i></i></button>`;
+    if (vue === 'rep' && cur) {
+      const f = cur, nomCat = (C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || 'Catégorie', fv = $('.pn-fav', panel), L = grand && mode !== 'seul' ? voisins(f, mode).sort((p, q) => d2(p, f) - d2(q, f)).slice(0, 12) : [];
+      sh.innerHTML = `${poignee}<div class="acs-f">${vign(f, 'acs-ph')}<div class="acs-t"><h2>${esc(f.nom)}</h2><p>${esc(sousT(f))}</p>${f.lieuNom ? `<small>${SV(IC.pin, 14)}${esc(f.lieuNom)}</small>` : ''}</div>
+        <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer">${SV(IC.x, 20)}</button></div></div>
+        <div class="acs-h"><b>Autour de ce repère</b><small>zone visible</small></div>
+        <div class="ac-seg" role="radiogroup" aria-label="Repères affichés">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>
+        ${L.length ? `<ul class="acs-l">${L.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : grand && mode !== 'seul' ? '<p class="ac-0">Aucun autre repère dans la zone visible. Dézoome puis choisis à nouveau.</p>' : ''}
+        <button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>
+        ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button></div>` : ''}`;
+    } else if (vue === 'cat' && C.sel.size) {
+      const k = [...C.sel], cat = C.cats[k[0]] || {}, P = picks(grand ? 25 : 1);
+      sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
+        ${P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère avec ces filtres.</p>'}`;
+    } else { montrer(false); }
+  }
+  const pleine = (ouvrir) => { montrer(false); document.body.classList.add('acs-full'); if (ouvrir) { const t = $('[data-tg]', panel); if (t && panel.dataset.taille !== 'grand') t.click(); } };
+  sh.addEventListener('click', (e) => {
+    const t = e.target.closest('button,a'); if (!t) return;
+    if (t.hasAttribute('data-acs-p')) { grand = !grand; rendu(); }
+    else if (t.hasAttribute('data-acs-x')) C.closePanel();
+    else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
+    else if (t.dataset.acm) { if (mode === 'seul') figer(); mode = t.dataset.acm; appliquer(); }
+    else if (t.dataset.acsGo) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsGo); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }
+    else if (t.hasAttribute('data-acf')) { const fb = $('[data-filtres]'); montrer(false); if (cur) { rendre(); C.closePanel(); } if (fb) fb.click(); }
+    else if (t.hasAttribute('data-acs-liste') || t.hasAttribute('data-acs-det')) pleine(true);
+  });
+  // glisser vers le haut : agrandir ; vers le bas : réduire, puis fermer
+  let y0 = null;
+  sh.addEventListener('pointerdown', (e) => { y0 = (grand && sh.scrollTop > 0) ? null : e.clientY; });
+  sh.addEventListener('pointerup', (e) => { if (y0 == null) return; const dy = e.clientY - y0; y0 = null; if (dy < -36 && !grand) { grand = true; rendu(); } else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); } });
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('.atp-cats [data-cat]')) setTimeout(() => { if (cur) return; if (C.sel.size) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 350);
+    else if (e.target.closest('[data-filtres],[data-list],[data-explore]')) { montrer(false); document.body.classList.add('acs-full'); }
+  }, true);
+  const q0 = $('.atp-search input'); if (q0) q0.addEventListener('focus', () => { montrer(false); document.body.classList.add('acs-full'); });
+  // libellés courts sans troncature dans les filtres ; bouton principal « Appliquer les filtres »
+  new MutationObserver(() => {
+    panel.querySelectorAll('.pn-fcb[data-fc]').forEach((b) => { const c = C.cats[b.dataset.fc], n = b.querySelector('b'); if (c && n && c.court && n.textContent !== c.court) { n.title = n.textContent; n.textContent = c.court; } });
+    const rz = $('[data-reset-in]', panel), hd = $('.pn-h', panel); if (rz && hd && $('.pn-fcats', panel) && rz.parentElement !== hd) hd.insertBefore(rz, $('[data-x]', hd));
+    const v = $('[data-voir] span', panel); if (v && v.textContent !== 'Appliquer les filtres') v.textContent = 'Appliquer les filtres';
+  }).observe(panel, { childList: true, subtree: true });
+
+  // première ouverture : Leonida entière ; ensuite, dernier zoom et dernière position (sauf lien vers un repère, une recherche ou un filtre précis)
+  (() => {
+    const P = new URLSearchParams(location.search), special = ['cat', 'f', 'focus', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => P.has(k));
+    let k = '';
+    setTimeout(() => {
+      if (!special) { try { const c = JSON.parse(localStorage.getItem('gf:carte-cam') || 'null'); if (c && [c.x, c.y, c.s].every(Number.isFinite)) C.atlas.flyTo(c.x, c.y, c.s, 0.01); } catch (e) {} }
+      setInterval(() => { if (avant || !C.atlas.cam) return; const c = C.atlas.cam, v = [Math.round(c.x), Math.round(c.y), c.s.toFixed(4)].join(); if (v !== k) { k = v; try { localStorage.setItem('gf:carte-cam', JSON.stringify({ x: c.x, y: c.y, s: c.s })); } catch (e) {} } }, 1500);
+    }, 450);
+  })();
 
   // repères personnels (gf:reperes, sur cet appareil) : « Mon repère », puis toucher la carte ; toucher un repère pour le renommer ou le supprimer
   (() => {
@@ -100,5 +166,10 @@
     if (q === 'nouveau') mode(true);
     else if (q) { const r = lire().find((x) => x.id === q); if (r) setTimeout(() => C.atlas.flyTo(r.x, r.y, Math.max(C.atlas.cam.s, 0.6), 0.6), 300); }
   })();
-  new MutationObserver(() => { if (panel.hidden) rendre(); }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+  new MutationObserver(() => {
+    if (!panel.hidden) return;
+    const avaitRep = !!cur; rendre(); document.body.classList.remove('acs-full');
+    if (C.sel.size && !C.state.lq) { vue = 'cat'; grand = false; montrer(true); rendu(); } else montrer(false);
+    if (avaitRep && !C.sel.size) montrer(false);
+  }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
 })();

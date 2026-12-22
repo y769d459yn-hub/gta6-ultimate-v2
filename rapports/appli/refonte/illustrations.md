@@ -4,7 +4,7 @@ Dépôt : `app/ui/illu/<nom>.webp` (WebP, qualité 80, ≤ 300 Ko, sRGB). Les di
 
 Règles : création originale ou visuel dont tu détiens les droits ; ni image IA, ni capture d'origine Rockstar sans l'accord écrit de Take-Two (CLAUDE.md) ; texte jamais intégré à l'image (l'appli l'affiche) ; zone sombre là où le texte se superpose (bas des tuiles, gauche de la carte d'accueil).
 
-58 visuels, dont 21 collections et 12 chapitres de secrets. Priorité : les visuels des écrans 25, 01 et 02, en tête de liste.
+66 visuels, dont 21 collections et 12 chapitres de secrets. Priorité : les visuels des écrans 25, 01 et 02, en tête de liste.
 
 | Fichier | Taille (px) | Ratio | Emplacement | Sujet / remarque |
 |---|---|---|---|---|
@@ -66,3 +66,11 @@ Règles : création originale ou visuel dont tu détiens les droits ; ni image I
 | `secret-clins-d-il-a-rockstar-et-aux-anciens-gta.webp` | 168 × 168 | 1:1 | 19 Secrets, chapitre | Clins d’œil à Rockstar et aux anciens GTA |
 | `secret-ce-qui-varie-selon-les-sources.webp` | 168 × 168 | 1:1 | 19 Secrets, chapitre | Ce qui varie selon les sources |
 | `secret-tresors-et-messages.webp` | 168 × 168 | 1:1 | 19 Secrets, chapitre | Trésors et messages |
+| `collections-hero.webp` | 1080 × 450 | 12:5 | 14 Collections, carte « Ma progression » | albums, cartes, objets de collection |
+| `missions-hero.webp` | 1080 × 450 | 12:5 | 09 Missions, carte « Ma progression » | paysage de Leonida |
+| `encyclopedie-personnages.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Personnages » | |
+| `encyclopedie-lieux.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Lieux » | |
+| `encyclopedie-vehicules.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Véhicules » | |
+| `encyclopedie-gameplay.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Gameplay » | |
+| `encyclopedie-histoire.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Histoire » | |
+| `encyclopedie-le-jeu.webp` | 540 × 360 | 3:2 | 31 Encyclopédie, tuile « Le jeu » | |

@@ -14,6 +14,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var lireL = function (k) { try { return JSON.parse(localStorage.getItem('gf:' + k) || '[]'); } catch (e) { return []; } };
   var ecrireL = function (k, v) { try { localStorage.setItem('gf:' + k, JSON.stringify(v)); } catch (e) {} if (k === 'plustard') { try { var m = JSON.parse(localStorage.getItem('gf:ea-maj') || '{}'); m[k] = Date.now(); localStorage.setItem('gf:ea-maj', JSON.stringify(m)); } catch (e) {} } };
   var h = location.pathname.replace(/\/$/, '/index.html'), seg = h.split('/')[1] || '';
+  // en-tête façon appli : « ‹ Titre de la rubrique » (le logo, le menu et le fil d'Ariane du site sont masqués par appli.css)
+  (function () { var T = {"actualites": "Actualités", "encyclopedie": "Encyclopédie", "glitchs": "Glitchs", "compte": "Mon compte", "vehicules": "Véhicules", "armes": "Armes", "missions": "Missions", "lieux": "Lieux", "astuces": "Astuces", "secrets": "Secrets", "collections": "Collections", "codes": "Codes de triche", "guides": "Guides", "dossiers": "Dossiers", "personnages": "Personnages", "carte": "Carte"}, hd = document.querySelector('header.top'), r = hd && hd.querySelector('.appli-retour'); if (!r || hd.querySelector('.appli-titre')) return; var t = document.createElement('span'); t.className = 'appli-titre'; t.textContent = T[seg] || (h1.textContent || '').trim().slice(0, 40); r.after(t); })();
   var rub = { actualites: 'Actualité', encyclopedie: 'Encyclopédie', dossiers: 'Dossier', astuces: 'Astuce', guides: 'Guide', lieux: 'Lieu', glitchs: 'Glitch', missions: 'Mission' }[seg] || 'Page du guide';
   var o = { h: h, t: h1.textContent.trim().slice(0, 90), s: rub, i: seg === 'actualites' ? 'book' : 'book' };
   if (!/^(compte|mentions-legales|a-propos|confidentialite|404\.html)$/.test(seg)) { var vus = lireL('vus').filter(function (x) { return x.h !== h; }); vus.unshift(Object.assign({ ts: Date.now() }, o)); ecrireL('vus', vus.slice(0, 40)); }
@@ -62,6 +64,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var h1 = document.querySelector('h1'); if (!h1) return;
   var lireJ = function (k, d) { try { return JSON.parse(localStorage.getItem(k) || d); } catch (e) { return JSON.parse(d); } };
   var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  fetch('../assets/illu.json').then(function (r) { return r.json(); }).then(function (L) { document.querySelectorAll('.doors--6 .door[data-value]').forEach(function (d) { var n = 'encyclopedie-' + d.dataset.value; if (L.indexOf(n) >= 0) d.style.setProperty('background-image', 'linear-gradient(180deg,transparent 35%,rgba(0,0,0,.85)),url(../assets/illu/' + n + '.webp)', 'important'); }); }).catch(function () {});
   var B = document.createElement('div'); B.className = 'appli-ency';
   var vus = lireJ('gf:vus', '[]').filter(function (x) { return /^\/encyclopedie\/[^/]+\//.test(x.h); }).slice(0, 4);
   var prefs = function () { return lireJ('lg:prefs', '{}'); };
