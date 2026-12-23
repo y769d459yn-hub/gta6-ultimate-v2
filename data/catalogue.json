@@ -10255,7 +10255,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/peppermint-stanier"
+          "url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2"
         }
       ],
       "img": "vapid-stanier-g2.webp",
@@ -10291,7 +10291,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/revolutionary-azure"
+          "url": "https://www.gtabase.com/gta-6/vehicles/azure"
         }
       ],
       "img": "seashark-azure.webp",
@@ -10399,7 +10399,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/glacier-erode"
+          "url": "https://www.gtabase.com/gta-6/vehicles/erode"
         }
       ],
       "img": "del-perro-erode.webp",
@@ -10564,6 +10564,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Aphid"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/aphid"
         }
       ],
       "img": "bravado-aphid.webp",
@@ -10596,6 +10600,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Schutzen"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/schutzen"
         }
       ],
       "img": "benefactor-schutzen.webp",
@@ -10627,6 +10635,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/MB2-10"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/mb2-10"
         }
       ],
       "img": "jobuilt-mb2-10.webp",
@@ -10722,6 +10734,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/015A"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/015a"
         }
       ],
       "img": "bottcher-015a.webp",
@@ -10882,6 +10898,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Hemming"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/hemming"
         }
       ],
       "img": "rugger-hemming.webp",
@@ -10977,6 +10997,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Bobcat_500"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/bobcat-500-55"
         }
       ],
       "img": "declasse-bobcat-500-55.webp",
@@ -11037,6 +11061,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Taco_Van"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/taco-van"
         }
       ],
       "img": "brute-taco-van.webp",
