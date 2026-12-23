@@ -220,6 +220,19 @@
         "description"
       ],
       "decision_23_12": "Report décidé par le propriétaire le 23/12 : méta-descriptions conservées en ligne jusqu'à la fin du gel (figées dans data/seo-gel-vehicules.json) ; corrections prêtes dans rapports/seo-suivi/registre/descriptions-en-attente-23-12.json. Comet '88 : branche claude/correction-comet-88."
+    },
+    {
+      "pr": "claude/correction-comet-88",
+      "date_accord": "EN ATTENTE",
+      "note": "Erreur avérée sur une fiche du test SEO (data/seo-test.json), signalée : la méta-description affiche un poids non vérifié pour GTA 6 (1 200 kg) et l'inspiration « Rauh-Welt Porsche 911 930 » au lieu de la Porsche 911 Turbo (930) (GTA Wiki, GTA VI). Seule la description change ; titre, H1, URL et canonical inchangés ; aucune autre fiche du test touchée.",
+      "pages": [
+        "vehicules/pfister-comet-88/"
+      ],
+      "champs": [
+        "description"
+      ],
+      "avant": "Pfister Comet '88 dans GTA 6 (Pfister) : sportives, inspiré de Rauh-Welt Porsche 911 930, 2 places, propulsion, 1 200 kg. Repéré à 3 endroits sur la…",
+      "apres": "Pfister Comet '88 dans GTA 6 (Pfister) : sportives, inspiré de Porsche 911 Turbo (930), 2 places, propulsion. Repéré à 3 endroits sur la carte. Photo et…"
     }
   ]
 }
