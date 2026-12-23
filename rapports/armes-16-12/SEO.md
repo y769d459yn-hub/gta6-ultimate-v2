@@ -61,3 +61,13 @@ gtabase.com/fr, gameblog.fr, gamingdeputy.com/france (une page par arme), dexert
 - armes/ en ligne : titre, H1, canonical inchangés ; description de #262 (92 armes, 132 variantes) conforme à la page ; robots max-image-preview:large.
 - Indexation : aucun export GSC fourni, pas d'inspection possible. Recherche web « armes GTA 6 liste complète prix boutiques » : gta6facile.fr absent des premiers résultats (GTABase, Gameblog, GamingDeputy, Dexerto) — indicatif seulement, Google Images non mesurable sans outil.
 - Aucune modification SEO.
+
+## 23/12/2026 : suivi J+7
+- **Sitemap** : 811 URL, dont 82 pour les armes (armes/ et 81 fiches), sans changement depuis J+3.
+- **Pages** :
+  - les 82 répondent en 200, temps moyen 0,20 s (maximum 0,85 s), aucune 404 ni 5xx ;
+  - canonical correct sur les 82, aucun noindex ;
+  - 40 photos `photos/armes/` testées, toutes en 200.
+- **armes/** : titre, H1, canonical, description (#262) et `max-image-preview:large` identiques à J+3.
+- **Non mesuré** : indexation des 81 fiches, impressions, clics, Google Images. Aucun export Search Console n'est encore fourni ; les exports sont annoncés pour le 24/12.
+- **Aucune modification SEO.**
