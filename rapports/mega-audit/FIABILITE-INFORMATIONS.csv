@@ -1,0 +1,15 @@
+rubrique;elements;confirmes;incorrects;contradictoires;non_verifiables;a_confirmer_en_jeu;methode;fichier_detail
+véhicules : existence;330;290;0;0;40;—;registre interne verification.json (GTA Wiki, GTABase, 11/12);FIABILITE-VEHICULES.csv
+véhicules : prix affiché;95;93;0;0;2;—;GTABase prix histoire (23/12);FIABILITE-VEHICULES.csv
+véhicules : poids;330;22;128;0;180;—;"GTABase (23/12) ; 124 absents chez nous";FIABILITE-VEHICULES.csv
+véhicules : rapports;330;53;66;0;211;—;GTABase (23/12);FIABILITE-VEHICULES.csv
+véhicules : places;330;170;0;36;124;—;GTABase (23/12);FIABILITE-VEHICULES.csv
+véhicules : constructeur;330;215;0;6;109;—;GTABase (23/12);FIABILITE-VEHICULES.csv
+véhicules : transmission;330;132;0;14;184;—;GTABase (23/12);FIABILITE-VEHICULES.csv
+armes : modèles (existence);99;69 directs + 14 indirects;0;0;16;—;GTABase (203 pages, 23/12);FIABILITE-ARMES.csv
+armes : variantes;132;130;0;0;2;—;GTABase (23/12);FIABILITE-ARMES.csv
+missions (existence, type, chapitre, donneur);137;129;0;5;3;—;"GTABase (135 pages, 23/12) ; 1 mission GTABase absente du site";FIABILITE-MISSIONS.csv
+codes : séquences PS5/Xbox;61;61;0;0;0;effets et conditions : non testés en jeu;GTABase PS5 + Xbox (23/12);donnees/b6-codes.json
+cartes à collectionner : total;1;1;0;0;0;—;Red Bull, The Droid Guy, MeowDB (480 / 18 séries);RAPPORT-LOT1.md
+repères de carte : position;8172;0;0;0;8172;8172;"aucune vérification de position possible sans le jeu ; 1 238 repères « exacte » selon la source communautaire";AUDIT-CARTE.csv
+glitchs publics;1;1;0;0;0;—;registre interne (version 01.003.001);data/glitchs.json

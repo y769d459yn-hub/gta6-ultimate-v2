@@ -1,0 +1,97 @@
+{
+ "images_empreintes": 459,
+ "quasi_doublons_entre_elements_differents": [
+  8,
+  [
+   [
+    "catalogue/bravado-rumpo-custom.webp",
+    "catalogue/vapid-rumpo.webp",
+    0
+   ],
+   [
+    "catalogue/buckingham-windsor-drop.webp",
+    "catalogue/buckingham-windsor.webp",
+    0
+   ],
+   [
+    "catalogue/dinka-double-t.webp",
+    "catalogue/principe-esskey.webp",
+    2
+   ],
+   [
+    "catalogue/dinka-double-t.webp",
+    "catalogue/principe-lectro.webp",
+    3
+   ],
+   [
+    "catalogue/nagasaki-carbon-rs.webp",
+    "catalogue/principe-lectro.webp",
+    3
+   ],
+   [
+    "catalogue/principe-lectro.webp",
+    "catalogue/western-nightblade.webp",
+    3
+   ],
+   [
+    "vignettes/boone-speedway.webp",
+    "vignettes/v-bravado-gauntlet-hellfire.webp",
+    0
+   ],
+   [
+    "vignettes/cache-jason.webp",
+    "vignettes/planque-jason.webp",
+    3
+   ]
+  ]
+ ],
+ "photos_catalogue_<640px": [
+  8,
+  [
+   [
+    299,
+    168,
+    "hvy-mixer.webp"
+   ],
+   [
+    348,
+    187,
+    "freight-train.webp"
+   ],
+   [
+    416,
+    255,
+    "vapid-police-ghost-stanier-le.webp"
+   ],
+   [
+    500,
+    281,
+    "canis-terminus.webp"
+   ],
+   [
+    557,
+    270,
+    "vapid-montagne-pickup-lifeguard.webp"
+   ],
+   [
+    588,
+    330,
+    "brute-utility-truck.webp"
+   ],
+   [
+    624,
+    468,
+    "jobuilt-flatbed.webp"
+   ],
+   [
+    625,
+    283,
+    "blimp.webp"
+   ]
+  ]
+ ],
+ "sans_photo_exacte_declares": 89,
+ "illustrations_ia_appli": 166,
+ "illustrations_ia_presentes_dans_le_site": [],
+ "illustrations_marquees_decoratives_dans_ui": 5
+}

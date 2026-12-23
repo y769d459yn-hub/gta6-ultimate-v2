@@ -1,0 +1,9267 @@
+{
+ "bilan": {
+  "astuce": {
+   "aucune autre source relevée": 1,
+   "retrouvé dans une autre source relevée": 16,
+   "partiellement retrouvé ailleurs": 12,
+   "rien à recouper": 6,
+   "noms seulement (pas de chiffre)": 17,
+   "à relire (chiffre hors contexte ou absent)": 8,
+   "chiffres en contexte": 5
+  },
+  "encyclopedie": {
+   "rien à recouper": 10,
+   "partiellement retrouvé ailleurs": 2,
+   "retrouvé dans une autre source relevée": 8,
+   "noms seulement (pas de chiffre)": 9,
+   "aucune autre source relevée": 1,
+   "à relire (chiffre hors contexte ou absent)": 1
+  },
+  "lieu": {
+   "retrouvé dans une autre source relevée": 45,
+   "noms seulement (pas de chiffre)": 8,
+   "rien à recouper": 16,
+   "partiellement retrouvé ailleurs": 2,
+   "aucune autre source relevée": 1
+  },
+  "dossier": {
+   "noms seulement (pas de chiffre)": 328,
+   "chiffres en contexte": 107,
+   "à relire (chiffre hors contexte ou absent)": 93,
+   "retrouvé dans une autre source relevée": 46,
+   "partiellement retrouvé ailleurs": 13,
+   "aucune autre source relevée": 6,
+   "rien à recouper": 139
+  }
+ },
+ "detail": {
+  "astuce:preparer-installation": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [],
+   "faits": 0,
+   "b25": "aucune autre source relevée"
+  },
+  "astuce:sauvegarder": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:sauvegarde-par-chapitre": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "extra:srcs/fd0c3eed86f5.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:rejouer-mission": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "astuce:garder-son-argent": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:changer-de-personnage": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gtabase.com",
+     2
+    ],
+    [
+     "powerpyx.com",
+     2
+    ],
+    [
+     "extra:srcs/adeb1c8062ea.txt",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:telephone-apps": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:semer-la-police": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "astuce:etoiles-clignotantes": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "astuce:ce-que-sait-la-police": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "astuce:eviter-arrestation": {
+   "b24": "recoupé",
+   "statut": "provisoire",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:pay-n-spray": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:voiture-tracee": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:acheter-silencieux": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:armes-perdues": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     3
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     3
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:meilleures-armes-debut": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     11
+    ],
+    [
+     "extra:srcs/79bbc5acc62d.txt",
+     11
+    ],
+    [
+     "meowdb.com",
+     10
+    ]
+   ],
+   "faits": 13,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:armes-gratuites": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     4
+    ],
+    [
+     "extra:srcs/cebc3a3d650c.txt",
+     4
+    ],
+    [
+     "extra:coffres/www_dexerto_com_wikis_gta_6_safe_codes_and_locations_.html",
+     4
+    ]
+   ],
+   "faits": 9,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:entrer-un-code": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:code-argent": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "250000 ~ Haut"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:code-focus-infini": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:argent-debut": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ]
+   ],
+   "faits": 9,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:plongees-kenton": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "extra:gtabase-missions/island-dreams.html",
+     4
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ]
+   ],
+   "faits": 7,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:vendre-voitures-moses": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:braquer-bijouteries": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:voiture-rare": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "251 ~ GTABase",
+    "25 ~ GTABase",
+    "11 ~ GTABase"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:stocker-vehicules": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 6,
+   "hors_contexte": [
+    "20 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:livrer-vehicule": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [
+    "12500 ~ Premium"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:liste-randy": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 2,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "22 ~ GTABase"
+   ],
+   "absents": [
+    "20000 ~ Randy"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:voyage-rapide": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/83231e97587b.txt",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:activites-eau": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:chasse": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     5
+    ],
+    [
+     "beebom.com",
+     5
+    ],
+    [
+     "meowdb.com",
+     5
+    ]
+   ],
+   "faits": 8,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:stands-de-tir": {
+   "b24": "recoupé",
+   "statut": "provisoire",
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:defis-cascades": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 4,
+   "sans_ancre": 9,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "astuce:collection": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "extra:gtabase/b6573362d697e6eb855ed61c23906f7e.html",
+     3
+    ],
+    [
+     "extra:wiki20/Magazines__Books__26_Comics.html",
+     2
+    ],
+    [
+     "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:ouvrir-compte-bancaire": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:planque-perdue": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "extra:srcs/fd0c3eed86f5.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:codes-connus": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:mode-focus": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 4,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:batiments-accessibles": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "astuce:courir-plus-vite": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:commandes-cachees": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     3
+    ],
+    [
+     "extra:srcs/55beecd72b7e.txt",
+     3
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:augmenter-stats": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:se-soigner": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:reparer-voiture-gratuit": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:personnaliser-voiture": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "astuce:vitello-cyberlines": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gtabase.com",
+     4
+    ],
+    [
+     "extra:srcs/eda385189626.txt",
+     4
+    ],
+    [
+     "gta.wiki",
+     3
+    ]
+   ],
+   "faits": 10,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:braquer-magasin": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "astuce:codes-coffres": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     4
+    ],
+    [
+     "game8.co",
+     4
+    ],
+    [
+     "game8.co",
+     4
+    ]
+   ],
+   "faits": 8,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:operations-gangs": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "39 ~ Ultimate",
+    "40 ~ Ultimate"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:planques": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "astuce:trouver-helicoptere": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:premier-avion": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:bonus-ultimate": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     8
+    ],
+    [
+     "extra:srcs/68084ce0d018.txt",
+     8
+    ],
+    [
+     "extra:coffres/www_dexerto_com_wikis_gta_6_safe_codes_and_locations_.html",
+     7
+    ]
+   ],
+   "faits": 10,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:peche": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "gtaside.com",
+     3
+    ],
+    [
+     "extra:srcs/6127273f801f.txt",
+     3
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:changer-de-look": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "astuce:voler-voiture": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "astuce:garder-voiture-volee": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [
+    "100000 ~ Truffade Thrax"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:essence": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:voitures-gratuites": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     5
+    ],
+    [
+     "extra:srcs/7f245c65fb1b.txt",
+     5
+    ],
+    [
+     "extra:wikimis/Missions_in_GTA_VI.html",
+     5
+    ]
+   ],
+   "faits": 8,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:caches-argent": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     4
+    ],
+    [
+     "gta.wiki",
+     4
+    ],
+    [
+     "gtaside.com",
+     4
+    ]
+   ],
+   "faits": 9,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:billets-marques": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ]
+   ],
+   "faits": 6,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "astuce:distributeurs": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "astuce:fourgons-blindes": {
+   "b24": "partiel",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "10000 ~ Yasmani"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "astuce:preteurs-sur-gages": {
+   "b24": "non retrouvé",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "meowdb.com",
+     3
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "astuce:ou-vendre-butin": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:jason-duval": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:lucia-caminos": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:cal-hampton": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:boobie-ike": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:dre-quan-priest": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "encyclopedie:real-dimez": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:raul-bautista": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:brian-heder": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "extra:srcs/a4463b10d771.txt",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:leonida": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:vice-city": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:leonida-keys": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:grassrivers": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [],
+   "faits": 1,
+   "b25": "aucune autre source relevée"
+  },
+  "encyclopedie:port-gellhorn": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:ambrosia": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:mount-kalaga": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:vehicules-remarquables": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "251 ~ GTABase",
+    "25 ~ GTABase",
+    "11 ~ GTABase"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "encyclopedie:garages": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:niveau-de-recherche": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:telephone": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:liste-des-codes": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:sauvegarde": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:deplacements": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/83231e97587b.txt",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:le-pitch": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:chapitres": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:gta-vi": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     3
+    ],
+    [
+     "meowdb.com",
+     3
+    ],
+    [
+     "meowdb.com",
+     3
+    ]
+   ],
+   "faits": 6,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "encyclopedie:plateformes": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:mode-focus-ency": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "encyclopedie:statistiques": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "encyclopedie:gangs": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/d6d6ee654b21.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:edition-ultimate": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/76186833aae2.txt",
+     2
+    ],
+    [
+     "games.gg",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "encyclopedie:planques-ency": {
+   "b24": "recoupé",
+   "statut": "a-verifier",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:vice-city": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "extra:srcs/c5f6ef00e9da.txt",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:leonida-keys": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:grassrivers": {
+   "b24": "non retrouvé",
+   "statut": "confirme",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:port-gellhorn": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:ambrosia": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "lieu:mount-kalaga": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:lac-leonida": {
+   "b24": "recoupé",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:raffinerie-allied-crystal": {
+   "b24": "partiel",
+   "statut": "confirme",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:downtown": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:ocean-beach": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:little-cuba": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:la-perle": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gtabase.com",
+     3
+    ],
+    [
+     "extra:srcs/fdf978dfbead.txt",
+     3
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:stockyard": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:tequesta": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:aeroport-vci": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:port-vice-city": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:commissariat-crosstown": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:hamlet": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "videogameschronicle.com",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:pelican-valley": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "gtabase.com",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:permit-keys": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "extra:coffres/www_dexerto_com_wikis_gta_6_safe_codes_and_locations_.html",
+     2
+    ],
+    [
+     "extra:gtabase-armes/assassin-nipper-38.html",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:vespucci-island": {
+   "b24": "recoupé",
+   "statut": "provisoire",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:casanova-island": {
+   "b24": "recoupé",
+   "statut": "provisoire",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:watson-bay": {
+   "b24": "rien à recouper",
+   "statut": "provisoire",
+   "b25": "rien à recouper"
+  },
+  "lieu:salton": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:crimson-palms": {
+   "b24": "recoupé",
+   "statut": "provisoire",
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "lieu:act-airboat": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:act-kayak": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:act-peche": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:act-plongee": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:act-jetski": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:act-basket": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:act-chasse": {
+   "b24": "rien à recouper",
+   "statut": "provisoire",
+   "b25": "rien à recouper"
+  },
+  "lieu:planque-jason": {
+   "b24": "rien à recouper",
+   "statut": "confirme",
+   "b25": "rien à recouper"
+  },
+  "lieu:planque-starlet": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "timesaver.gg",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:planque-lucia": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:planque-y": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:mile-zero": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:southwind": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "pcgamer.com",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "lieu:gellhorn-raceway": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:boone-speedway": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:manifest-canyon": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:visitor-center": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "extra:srcs/61d725be874e.txt",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:vice-beach-marina": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:brian-marina": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:panos-plaza": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "extra:srcs/8534a0725406.txt",
+     2
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:prison-hamlet": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:kalaga-reservoir": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:wonder-whale": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "extra:srcs/61d725be874e.txt",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:rideout-customs": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "extra:gtabase/cf33ecad3b6e969aab22fe083485fe6d.html",
+     2
+    ],
+    [
+     "extra:gtabase/ca8131f2cfdb953ee67bd52b53aa349a.html",
+     2
+    ],
+    [
+     "extra:gtabase/8d85e50c726eaad951a10320b1a6864d.html",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:euroform": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "extra:gtabase/8f4e8d747655b0ac0ab45edec6b10e56.html",
+     3
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "meowdb.com",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:wasteland-offroad": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "games.gg",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:ajax-gym": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "timesaver.gg",
+     3
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:grand-majestic": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "lieu:stock-305": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "games.gg",
+     3
+    ],
+    [
+     "games.gg",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:electric-fang": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "meowdb.com",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:sara-salon": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:ammu-phil": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:pawn-gun": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:hopital-vc": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:capri": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:washington-beach": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:moses-watkins": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:key-lento": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "gta.wiki",
+     3
+    ],
+    [
+     "gtaside.com",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:vice-city-pawn": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:pawn-salton": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "games.gg",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:lombank-ocean": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:lombank-tequesta": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:little-gems": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [],
+   "faits": 4,
+   "b25": "aucune autre source relevée"
+  },
+  "lieu:adelphila-jewelry": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "jeuxvideo.com",
+     2
+    ],
+    [
+     "extra:srcs/288cdbe3e2d6.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:entrepot-vice-dale": {
+   "b24": "sources illisibles",
+   "statut": "provisoire",
+   "autres_sources": [
+    [
+     "gtabase.com",
+     2
+    ],
+    [
+     "extra:srcs/eda385189626.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "lieu:cache-jason": {
+   "b24": "rien à recouper",
+   "statut": "a-verifier",
+   "b25": "rien à recouper"
+  },
+  "lieu:kenton": {
+   "b24": "sources illisibles",
+   "statut": "a-verifier",
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:codes-coffres/0/12": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/13": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/14": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "115 ~ Chambre 115"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:codes-coffres/0/15": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/16": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "extra:srcs/61d725be874e.txt",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/0/17": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/18": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/19": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/20": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/21": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "extra:srcs/9375c11fb513.txt",
+     3
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/0/22": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/23": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/24": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 4,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/0/25": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "1886 ~ Dexerto",
+    "1887 ~ Dexerto",
+    "23 ~ Dexerto",
+    "12 ~ Dexerto"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:codes-coffres/1/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "meowdb.com",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/1/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/2/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [
+    "9828 ~ Game"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:codes-coffres/2/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:codes-coffres/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "1000 ~ Bijoux"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:codes-coffres/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/2/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/2/6": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/2/7": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/2/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:codes-coffres/2/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/3/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     3
+    ],
+    [
+     "extra:srcs/a4463b10d771.txt",
+     3
+    ],
+    [
+     "beebom.com",
+     2
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/3/4": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/76186833aae2.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/3/5": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/4/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "extra:srcs/61d725be874e.txt",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/4/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:codes-coffres/4/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:codes-coffres/4/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-rapide/0/0": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     3
+    ],
+    [
+     "extra:srcs/d6d6ee654b21.txt",
+     3
+    ],
+    [
+     "game8.co",
+     2
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/0/1": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ],
+    [
+     "game8.co",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/0/2": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "beebom.com",
+     3
+    ],
+    [
+     "games.gg",
+     3
+    ]
+   ],
+   "faits": 7,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:argent-rapide/0/3": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/0/4": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "jeuxvideo.com",
+     1
+    ],
+    [
+     "extra:srcs/288cdbe3e2d6.txt",
+     1
+    ],
+    [
+     "extra:gtabase/384e7b8797b2c68665e5c9d9eef2eaa0.html",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/0/5": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/1/0": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 4,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:argent-rapide/1/1": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "gtabase.com",
+     2
+    ],
+    [
+     "powerpyx.com",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-rapide/1/2": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 4,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:argent-rapide/1/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-rapide/1/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-rapide/2/0": {
+   "b24": "sources illisibles",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 0,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:secrets/0/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:srcs/3f324ab28eea.txt",
+     3
+    ],
+    [
+     "extra:coffres/www_dexerto_com_wikis_gta_6_safe_codes_and_locations_.html",
+     3
+    ],
+    [
+     "extra:gtabase-missions/starting-from-zero.html",
+     3
+    ]
+   ],
+   "faits": 8,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:secrets/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 8,
+   "sans_ancre": 3,
+   "hors_contexte": [
+    "12 ~ Vice City de 2002",
+    "24 ~ Tout"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/0/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/0/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/1/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/1/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [
+    "101 ~ Skunk Apeology 101"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/1/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/1/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/1/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/1/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/2/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/2/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "19 ~ Debout"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/3/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:wikimis/p_WAiNK_Scans.html",
+     1
+    ],
+    [
+     "extra:wiki20/WAiNK_Scans.html",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:secrets/3/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/3/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "22 ~ GTAside",
+    "30 ~ Plonge"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/4/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/4/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/4/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/4/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:secrets/4/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/7": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1200 ~ Portefeuille"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/4/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/10": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/11": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/4/12": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/5/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/5/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "250 ~ Accepte"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/5/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1000 ~ Endurance"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/5/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "2000 ~ Environ 2 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/6/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "25000 ~ Beebom"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/6/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/6/11": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:gtabase/68c7df153f095f3c60668efee4f64dc6.html",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:secrets/7/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/7/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/7/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/7/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "090607 ~ Reviens"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/7/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1300 ~ Environ 1 300",
+    "2000 ~ Environ 1 300"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/7/5": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/7/6": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/7/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [
+    "7522 ~ Nancy"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/7/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "650 ~ Environ 650",
+    "1200 ~ Environ 650"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/7/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/7/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/7/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "0300 ~ GTABase"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/7/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/8/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/11": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/8/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/9/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/9/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/9/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "31 ~ Vice City"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/9/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/9/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/11": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/13": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:secrets/9/14": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:secrets/11/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "41 ~ Kenton"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:secrets/11/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/0/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:100-pour-cent/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100 ~ Terminer 100"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/0/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/0/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/0/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:100-pour-cent/0/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "200000 ~ Revendre 200 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/0/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100000 ~ Revendre 100 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/0/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100000 ~ Revendre 100 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/0/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "250000 ~ Revendre 250 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/1/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "74 ~ Notre"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/1/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/7": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "30 ~ Gagner 30 de",
+    "40 ~ Gagner 30 de"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/1/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/12": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:100-pour-cent/1/13": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:100-pour-cent/1/14": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:100-pour-cent/1/15": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "90 ~ Marquer",
+    "100 ~ Marquer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/1/16": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/1/17": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 4,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/1/18": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:100-pour-cent/1/19": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:100-pour-cent/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "200 ~ Scanner 200 de",
+    "277 ~ Scanner 200 de"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "50 ~ Trouver 50 de",
+    "66 ~ Trouver 50 de"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:100-pour-cent/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "50 ~ Savoir"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/0/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/0/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "30 ~ Inconnus"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/1/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/1/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "100 ~ Atteins 100"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "40 ~ Cascades"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "40 ~ Argent"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "20 ~ Gagne 20"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/2/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/2/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "30 ~ Touche"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "30 ~ Argent"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/3/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/3/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/3/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "40 ~ Retrait"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/4/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/4/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "250000 ~ Gagne 250 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:trophees/5/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/5/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:trophees/5/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:trophees/5/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/0/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/0/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/0/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "extra:srcs/a4463b10d771.txt",
+     2
+    ],
+    [
+     "extra:gtabase/cae90c58dda23337bcd86d3ded06ceee.html",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/0/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/0/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/0/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/0/6": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "extra:srcs/957e3f7f7be0.txt",
+     1
+    ]
+   ],
+   "faits": 4,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:commandes/0/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/0/8": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:wiki/Manana__77.html",
+     3
+    ],
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gta.wiki",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/1/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/1/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/8": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/9": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     2
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     2
+    ],
+    [
+     "extra:gtabase/632d136537c6920358647f49412abaed.html",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/1/10": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/1/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/2/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/2/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/2/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/2/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/2/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/3/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/3/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/3/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/3/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/3/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/4/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/6": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/8": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/10": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/4/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/5/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/5/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/5/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/5/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/5/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/5/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/6/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/6/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "extra:srcs/a4463b10d771.txt",
+     2
+    ],
+    [
+     "meowdb.com",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/6/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/6/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "pcgamer.com",
+     3
+    ],
+    [
+     "extra:srcs/f9f5b9bb1c9b.txt",
+     3
+    ],
+    [
+     "extra:wiki19/https___gta_wiki_w_Volatus.html",
+     3
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/7/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/5": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     2
+    ],
+    [
+     "gtabase.com",
+     2
+    ],
+    [
+     "gtabase.com",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/7/6": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/7/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/8/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/6": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     3
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     3
+    ],
+    [
+     "extra:gtabase/0eaeaeea42cc92b1abc78b129e98b663.html",
+     3
+    ]
+   ],
+   "faits": 5,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/8/7": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/8/8": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/10": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/11": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/8/12": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/9/4": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta6guide.fr",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/9/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/6": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:commandes/9/7": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "videogameschronicle.com",
+     3
+    ],
+    [
+     "extra:srcs/cc50249bf1ea.txt",
+     3
+    ],
+    [
+     "extra:gtabase/fb078822afb934a90884a4384a81a9f9.html",
+     3
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/9/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/9/9": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/9/10": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/9/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/9/12": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/9/13": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:wiki19/https___gta_wiki_w_Volatus.html",
+     2
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/10/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     2
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     2
+    ],
+    [
+     "extra:wiki/Speedo.html",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/10/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/10/6": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/10/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/8": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:gtabase/c2f2ab44802616428c58e739abf0499b.html",
+     2
+    ],
+    [
+     "extra:gtabase/68abab35426f7a63f65d99b027c8ab75.html",
+     2
+    ],
+    [
+     "extra:gtabase/384e7b8797b2c68665e5c9d9eef2eaa0.html",
+     2
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:commandes/10/9": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ],
+    [
+     "games.gg",
+     2
+    ]
+   ],
+   "faits": 6,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:commandes/10/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/10/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/10/12": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:commandes/10/13": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     2
+    ],
+    [
+     "jeuxvideo.com",
+     2
+    ],
+    [
+     "extra:srcs/288cdbe3e2d6.txt",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:commandes/10/14": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "10 ~ Vibration"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:commandes/10/15": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/11/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/11/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "120 ~ Conteneur 120 Hz",
+    "120 ~ Conteneur 120 Hz"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:commandes/11/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:commandes/11/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "30 ~ Souvent",
+    "20 ~ Souvent",
+    "20 ~ Souvent"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:commandes/11/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 4,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 4,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/1/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/1/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/1/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/1/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "5000 ~ Aucune"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/2/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/2/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "15 ~ Vole"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "64 ~ Livre la Declasse Mamba GT"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/3/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/3/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/4/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/4/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/4/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/5/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "30000 ~ Environ 30 000",
+    "40000 ~ Environ 30 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/5/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "12000 ~ Environ 12 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/5/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/5/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100000 ~ Billets"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/6/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "101 ~ Terminer Skunk Apeology 101"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/6/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/7/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/7/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/7/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/8/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "3000 ~ Jusqu'"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/8/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/8/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/9/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/9/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/9/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/10/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/10/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "15 ~ Parfait",
+    "12 ~ Contrats 1",
+    "13 ~ Contrats 13",
+    "15 ~ Contrats 13",
+    "1100 ~ Paiement",
+    "18250 ~ Paiement"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/11/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/11/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/12/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/12/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/13/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/13/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/14/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "41 ~ Argent de la"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/14/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/15/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/16/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/17/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "24 ~ Station-service 24"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/18/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/19/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 4,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/19/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1922 ~ Arme Brainwasher 1922"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/19/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "22 ~ Aller"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/19/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "22 ~ Trouver de"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/19/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/19/5": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "15000 ~ Environ 15 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/19/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/19/7": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "21 ~ Miramar Drive"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:missions-secondaires/19/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:missions-secondaires/20/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "jeuxvideo.com",
+     3
+    ],
+    [
+     "extra:srcs/288cdbe3e2d6.txt",
+     3
+    ],
+    [
+     "beebom.com",
+     2
+    ]
+   ],
+   "faits": 7,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:missions-secondaires/20/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:missions-secondaires/20/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 5,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:fins-et-choix/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/1/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     2
+    ],
+    [
+     "extra:srcs/76186833aae2.txt",
+     2
+    ],
+    [
+     "extra:srcs/809ff48d59aa.txt",
+     2
+    ]
+   ],
+   "faits": 4,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/1/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "meowdb.com",
+     1
+    ]
+   ],
+   "faits": 4,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:fins-et-choix/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/1/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 4,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:fins-et-choix/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/2/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/2/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/2/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/3/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "jeuxvideo.com",
+     2
+    ],
+    [
+     "extra:srcs/288cdbe3e2d6.txt",
+     2
+    ],
+    [
+     "extra:wiki19/https___gta_wiki_w_Sentinel_XS.html",
+     2
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/4/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "extra:srcs/34066f121513.txt",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/4/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ],
+    [
+     "gta.wiki",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:fins-et-choix/4/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/4/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100 ~ Deux"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/5/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/5/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/5/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/5/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1980 ~ Impaler de 1980"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/5/10": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/5/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/5/13": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/6/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/6/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "gtabase.com",
+     1
+    ],
+    [
+     "jeuxvideo.com",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/6/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/6": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/7": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/8": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/10": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/6/11": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 1,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:fins-et-choix/6/12": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html",
+     1
+    ],
+    [
+     "extra:gtabase/b0ef3101c8c83f05c2133c8c76a5b4ee.html",
+     1
+    ],
+    [
+     "extra:gtabase/9d69433b4840b61cab8f42d9a36d107b.html",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/7/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:fins-et-choix/7/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/7/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:fins-et-choix/7/10": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/7/11": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "321 ~ Professionnel",
+    "461 ~ Professionnel"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/8/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "23 ~ Gamer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/8/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "500000 ~ Gamer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/8/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/8/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/8/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "7500 ~ Kirk 7 500",
+    "10000 ~ Kirk 7 500"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:fins-et-choix/8/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:fins-et-choix/8/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/8/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/8/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:fins-et-choix/8/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100 ~ Facultatifs",
+    "100 ~ Elles"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/0/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/0/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:evenements-aleatoires/0/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:evenements-aleatoires/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [
+    "10000 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/1/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/1/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:evenements-aleatoires/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1200 ~ Beebom"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "100 ~ Beebom"
+   ],
+   "absents": [
+    "250 ~ Beebom"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/2/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/2/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/4/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:evenements-aleatoires/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:evenements-aleatoires/4/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [
+    "10000 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "100 ~ Beebom",
+    "200 ~ Beebom"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:evenements-aleatoires/4/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/0/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:radios/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "19 ~ Gamer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:radios/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:radios/1/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:radios/1/9": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/10": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/11": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/12": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/13": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/14": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/15": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:radios/1/16": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "80 ~ The Ballad of Gay Tony"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:radios/1/17": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:radios/1/18": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/1/19": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:radios/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "24 ~ Playlist"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:radios/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:radios/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "20 ~ Gamer",
+    "20 ~ Gamer",
+    "24 ~ Gamer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:radios/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/0/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 7,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "255 ~ Progression"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:animaux-et-chasse/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/0/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "meowdb.com",
+     1
+    ],
+    [
+     "extra:srcs/809ff48d59aa.txt",
+     1
+    ],
+    [
+     "extra:wiki19/https___gta_wiki_w_Moonbeam.html",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:animaux-et-chasse/0/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:animaux-et-chasse/0/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:animaux-et-chasse/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:animaux-et-chasse/3/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:animaux-et-chasse/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:animaux-et-chasse/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 14,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:animaux-et-chasse/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:animaux-et-chasse/5/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/5/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "6800 ~ Gamer",
+    "12000 ~ Gamer",
+    "14250 ~ NiaDB",
+    "25000 ~ NiaDB",
+    "20250 ~ Beebom",
+    "7900 ~ NiaDB",
+    "13750 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:animaux-et-chasse/5/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/6/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:animaux-et-chasse/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/6/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/6/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:animaux-et-chasse/6/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/7/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/7/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [
+    "170 ~ Game Informer",
+    "62 ~ Game Informer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:animaux-et-chasse/7/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/7/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:animaux-et-chasse/7/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1850 ~ Beebom",
+    "1350 ~ NiaDB",
+    "2300 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:animaux-et-chasse/7/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/1/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/1/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 0,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:cambriolages-et-police/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/2/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [
+    "11000 ~ Yasmani"
+   ],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:cambriolages-et-police/2/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "dexerto.fr",
+     2
+    ],
+    [
+     "dexerto.fr",
+     2
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:cambriolages-et-police/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:cambriolages-et-police/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "50 ~ Payday Loans 5 000",
+    "3000 ~ Payday Loans 5 000",
+    "1000 ~ Payday Loans 5 000",
+    "12000 ~ Payday Loans 5 000",
+    "1000 ~ Payday Loans 5 000",
+    "25000 ~ Payday Loans 5 000",
+    "5000 ~ Payday Loans 5 000",
+    "25000 ~ Payday Loans 5 000",
+    "3000 ~ Payday Loans 5 000",
+    "45000 ~ Payday Loans 5 000",
+    "65000 ~ Payday Loans 5 000",
+    "205000 ~ Payday Loans 5 000"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:cambriolages-et-police/3/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/3/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/4/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/4/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/4/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/5/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/5/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/5/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/5/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/5/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/6/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/6/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:cambriolages-et-police/7/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/7/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/7/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "15000 ~ NiaDB",
+    "25000 ~ NiaDB",
+    "6000 ~ NiaDB",
+    "10000 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:cambriolages-et-police/7/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/7/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:cambriolages-et-police/7/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/0/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 4,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "10 ~ RydeMe"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:argent-et-proprietes/2/0": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "beebom.com",
+     1
+    ],
+    [
+     "game8.co",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-et-proprietes/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/3/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/3/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/3/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/3/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/3/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/3/6": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/3/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/4/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/4/1": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "dexerto.fr",
+     1
+    ]
+   ],
+   "faits": 2,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-et-proprietes/4/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/4/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 9,
+   "sans_ancre": 4,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/5/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/5/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/5/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     1
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:argent-et-proprietes/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/5/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/5/5": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "extra:gtabase/cae90c58dda23337bcd86d3ded06ceee.html",
+     1
+    ],
+    [
+     "extra:gtabase/141966b784283c58dd46437717fda5d5.html",
+     1
+    ],
+    [
+     "extra:gtabase/b4aea98f5be500ff23ca868cca1e358a.html",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "partiellement retrouvé ailleurs"
+  },
+  "dossier:argent-et-proprietes/5/6": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:argent-et-proprietes/5/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/5/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/5/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:argent-et-proprietes/6/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/6/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/6/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [
+    "5000 ~ NiaDB",
+    "50000 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:argent-et-proprietes/6/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:argent-et-proprietes/6/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "281 ~ NiaDB",
+    "753 ~ NiaDB",
+    "550 ~ NiaDB",
+    "700 ~ NiaDB",
+    "700 ~ NiaDB",
+    "900 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:argent-et-proprietes/6/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 4,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gta6guide.fr",
+     1
+    ],
+    [
+     "extra:srcs/aca397f8c09c.txt",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:personnage-et-loisirs/0/4": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/6": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/0/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/0/8": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "750 ~ Grand Majestic 250",
+    "1200 ~ Grand Majestic 250"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:personnage-et-loisirs/0/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/1/2": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/1/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/1/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "390 ~ NiaDB",
+    "350 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:personnage-et-loisirs/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/2/2": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "dexerto.fr",
+     1
+    ],
+    [
+     "extra:srcs/3f324ab28eea.txt",
+     1
+    ]
+   ],
+   "faits": 1,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:personnage-et-loisirs/2/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/2/4": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/2/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 5,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/0": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/3/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/3/6": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [],
+   "faits": 0,
+   "b25": "aucune autre source relevée"
+  },
+  "dossier:personnage-et-loisirs/3/7": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/8": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/3/9": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/4/0": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/4/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/4/3": {
+   "b24": "non retrouvé",
+   "statut": null,
+   "autres_sources": [
+    [
+     "gtabase.com",
+     2
+    ],
+    [
+     "extra:srcs/c6094ef35d13.txt",
+     2
+    ],
+    [
+     "beebom.com",
+     1
+    ]
+   ],
+   "faits": 3,
+   "b25": "retrouvé dans une autre source relevée"
+  },
+  "dossier:personnage-et-loisirs/4/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 2,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/4/5": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/5/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 5,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/5/1": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/5/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/5/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/5/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:personnage-et-loisirs/5/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 3,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/5/6": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/6/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/6/1": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/6/2": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/6/3": {
+   "b24": "rien à recouper",
+   "statut": null,
+   "b25": "rien à recouper"
+  },
+  "dossier:personnage-et-loisirs/7/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/7/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/7/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "1800 ~ Venus 600"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:personnage-et-loisirs/7/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/7/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:personnage-et-loisirs/7/5": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/0/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "67 ~ Beebom"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:vetements-et-personnalisation/0/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/0/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/0/3": {
+   "b24": "partiel",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/0/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/1/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/1/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 2,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "250 ~ Retirer"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:vetements-et-personnalisation/1/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 1,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/1/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/2/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/2/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/2/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/2/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "100 ~ NiaDB",
+    "400 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:vetements-et-personnalisation/2/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/3/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 3,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/3/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/3/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/3/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/3/4": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 1,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "chiffres en contexte"
+  },
+  "dossier:vetements-et-personnalisation/4/0": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 1,
+   "hors_contexte": [
+    "100 ~ NiaDB",
+    "400 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:vetements-et-personnalisation/4/1": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [
+    "50 ~ NiaDB",
+    "53 ~ NiaDB",
+    "54 ~ NiaDB"
+   ],
+   "absents": [],
+   "b25": "à relire (chiffre hors contexte ou absent)"
+  },
+  "dossier:vetements-et-personnalisation/4/2": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  },
+  "dossier:vetements-et-personnalisation/4/3": {
+   "b24": "recoupé",
+   "statut": null,
+   "en_contexte": 0,
+   "sans_ancre": 0,
+   "hors_contexte": [],
+   "absents": [],
+   "b25": "noms seulement (pas de chiffre)"
+  }
+ }
+}

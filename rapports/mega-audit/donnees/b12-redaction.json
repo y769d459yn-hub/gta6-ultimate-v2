@@ -1,0 +1,48 @@
+{
+ "compte": {
+  "mot_double": 721,
+  "espace_avant_virgule": 131,
+  "majuscule_apres_point": 33,
+  "anglais_non_traduit": 373,
+  "ponctuation_double": 23,
+  "espace_manquante_avant_deux_points": 71
+ },
+ "exemples": {
+  "mot_double": [
+   "index.html :  tu gagnes. Guides populaires Tout voir Codes Codes de triche GTA 6 (PS5 et Xbox)",
+   "index.html : S5 et Xbox) 61 codes avec leurs flèches Secrets Secrets et Easter eggs de Leonida Big",
+   "index.html : es les plus belles Armes Où trouver les armes Armes au sol et armes uniques Carte",
+   "partenaires/index.html :  id=\"main\" class=\"page\"> Accueil Partenaires Partenaires Nos partenaires Découvrez les"
+  ],
+  "espace_avant_virgule": [
+   "index.html : jets à collectionner classés par secteur , avec leur position sur la car",
+   "a-propos/index.html :  Ces données sont hébergées par Supabase , sur des serveurs situés en Ir",
+   "carte/index.html : Annuler Sources Fond : Yanis v18 · GTADB , CC BY 4.0 , recoloré. Reconst",
+   "carte/index.html : ces Fond : Yanis v18 · GTADB , CC BY 4.0 , recoloré. Reconstruction comm"
+  ],
+  "majuscule_apres_point": [
+   "partenaires/index.html :  pour discuter d’un éventuel partenariat. contact@gta6facile.fr ",
+   "collection/carte-a-collectionner/index.html : Burning Desire » et « Red White & Boom ». n° 1 · Flamer Rouge Draper Isla",
+   "collection/carte-a-collectionner/index.html : que ou carte absente de la liste des 480. card & cash in yellow container",
+   "dossiers/codes-coffres/index.html : hent pas, cherche la note près du coffre. variable Avery Pawn (Port Gellh"
+  ],
+  "anglais_non_traduit": [
+   "armes/index.html : our éviter les révélations. Boutique 25 The Silver 1922 1922 · Big Shots ",
+   "armes/index.html :  Bag 1922 1922 Swamp Bait Akulus Akulus The Patriarch DRX DRX Stoner K17 ",
+   "armes/index.html : hers Akulus Akulus Quarter Mile ES9 ES9 The Guardian ES18 ES18 PTT Youngi",
+   "armes/es18/index.html : ariantes uniques (1) Opération illégale The Guardian ES18 Performances : "
+  ],
+  "ponctuation_double": [
+   "armes/laird-350/index.html : 1 /10 Vendu uniquement chez Guns Aplenty!. Trouver sur la carte Autre em",
+   "collection/carte-a-collectionner/index.html :  de jardin, sous le mur peint « What is... Out There? ». Relevé d’un jou",
+   "collection/caisse-jaune/index.html : ire (une carte, de l'argent, des bijoux...). Un membre y a trouvé la car",
+   "collection/caisse-jaune/index.html : ire (une carte, de l'argent, des bijoux...). Au sommet de la tour. Carte"
+  ],
+  "espace_manquante_avant_deux_points": [
+   "armes/kz-59/index.html :  la mission de Pilot Pete « The Last Mile: Passing the Torch ». Trouver ",
+   "collection/magazine-ou-bd/index.html : résentoir à magazines du 24/7. Carte Book: Passion B.C. Dans la salle de",
+   "collection/magazine-ou-bd/index.html : 4/7. Carte Drive Shaft 3 Carte DriveShaft: The Deviant Sur le présentoir",
+   "collection/magazine-ou-bd/index.html : e High Rollerz 3 Carte Legends of Ratface: Vermin Vigilante Carte Legend"
+  ]
+ }
+}

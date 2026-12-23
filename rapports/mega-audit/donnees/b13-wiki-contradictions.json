@@ -1,0 +1,620 @@
+{
+ "whiffler-airport-bus": {
+  "contradictions": {
+   "places": "Contradictoire : nous 16 / GTABase 3",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Airport Bus",
+  "wiki_vi": true,
+  "capacite": "16",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 100 / 62.14 4 N/A AWD (50% rear, 50% front) 9000 / 19841.6 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_truck rig_1 Off None Bus Bus None Language [ edit | edit source ] English French German It"
+ },
+ "declasse-akane": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Akane",
+  "wiki_vi": true,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "interstate-ambulance": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Ambulance",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 140 / 86.99 5 N/A AWD (50% rear, 50% front) 2500 / 5511.56 GTA Chinatown Wars N/A GTA V and Online 140 / 86.99 5 N/A AWD (50% rear, 50% front) 2500 / 5511.56 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV ambulance_horn v8_wag"
+ },
+ "karin-asterope-gz": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous propulsion / GTABase FWD"
+  },
+  "wiki_page": "Asterope GZ",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 145 / 90.1 5 N/A RWD 1500 / 3306.93 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_sports asterope2 Pop Karin Asterope Sedan None Language [ edit | edit source ] English French German Italian Spanish Japanese"
+ },
+ "lcc-avarus": {
+  "contradictions": {
+   "places": "Contradictoire : nous 1 / GTABase 2"
+  },
+  "wiki_page": "Avarus",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": "Liberty City Cycles",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 135 / 83.89 5 N/A RWD 230 / 507.06 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online dlc_biker_horn_list_motorbikes avarus Modern rock None Motorbike Motorbike None Language [ edit | edit source ] English French German It"
+ },
+ "gallivanter-baller-ii": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous Range Rover Evoque/Range Rover Sport / GTABase Range Rover (L405)"
+  },
+  "wiki_page": null,
+  "wiki_vi": false,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "cartwright-biff": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous Cartwright / GTABase Cartright"
+  },
+  "wiki_page": "Biff",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 110 / 68.35 5 N/A RWD 9000 / 19841.6 GTA V and Online 110 / 68.35 5 N/A RWD 9000 / 19841.6 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC biff_horn rig_3 Latin HVY Biff Truck N/A GTA V and Online horn_list_tr"
+ },
+ "bravado-bison": {
+  "contradictions": {
+   "places": "Contradictoire : nous 6 / GTABase 4"
+  },
+  "wiki_page": "Bison",
+  "wiki_vi": true,
+  "capacite": "6",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 130 / 80.78 5 N/A AWD (80% rear, 20% front) 2100 / 4629.71 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_suv_pickup suv_2_us_v8 Dance Bravado Bison Pickup None Language [ edit | edit source ] Eng"
+ },
+ "bravado-bison-900-95": {
+  "contradictions": {
+   "places": "Contradictoire : nous 6 / GTABase 2"
+  },
+  "wiki_page": "Bison 900 '95",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "nagasaki-blazer": {
+  "contradictions": {
+   "places": "Contradictoire : nous 1 / GTABase 2",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Blazer",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": "Nagasaki",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 120 / 74.56 5 N/A AWD (80% rear, 20% front) 600 / 1322.77 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_motorbikes sanchez Nagasaki Blazer ATV None Language [ edit | edit source ] English French "
+ },
+ "declasse-bobcat-xl-84": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous propulsion / GTABase 4x4",
+   "inspiration": "Contradictoire : nous Fourth generation Chevrolet C/K / GTABase Third generation Chevrolet C/K"
+  },
+  "wiki_page": "Bobcat XL '84",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 130 / 80.78 5 N/A RWD 2600 / 5732.02 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_suv_pickup suv_2_us_v8 Vapid Bobcat XL Pickup None Language [ edit | edit source ] English French German Italian"
+ },
+ "bravado-bogan": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Bogan",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "hvy-bulldozer": {
+  "contradictions": {
+   "places": "Contradictoire : nous 1 / GTABase 3",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Bulldozer",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "declasse-burrito-98": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2"
+  },
+  "wiki_page": "Burrito '98",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 130 / 80.78 5 N/A RWD 2500 / 5511.56 GTA Chinatown Wars N/A GTA V and Online 130 / 80.78 5 N/A RWD 2500 / 5511.56 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV N/A GTA Chinatown Wars This game does not feature a police scanne"
+ },
+ "whiffler-bus": {
+  "contradictions": {
+   "places": "Contradictoire : nous 16 / GTABase 3",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Bus",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 130 / 80.78 6 N/A RWD 7500 / 16534.67 GTA Chinatown Wars N/A GTA V and Online 100 / 62.14 4 N/A AWD (50% rear, 50% front) 9000 / 19841.6 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV N/A GTA Chinatown Wars This game does not "
+ },
+ "pfister-comet-88": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous Rauh-Welt Porsche 911 930 / GTABase Porsche 911 Turbo (930)"
+  },
+  "wiki_page": "Comet '88",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 152 / 94.45 5 N/A RWD 1200 / 2645.55 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_sports comet3 Pfister Comet Sports car None Traffic Default Colors [ edit | edit source ] GTA Online Primary Secondary Pearl"
+ },
+ "dingus-como": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Como",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 60 / 37.28 N/A 2000 / 4409.25 GTA Chinatown Wars ? N/A ? GTA V and Online 125 / 77.67 N/A 2000 / 4409.25 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV streamed_vehicles_dinghy_dinghy_engine_loop N/A GTA Chinatown Wars This ga"
+ },
+ "whiffler-dashound": {
+  "contradictions": {
+   "places": "Contradictoire : nous 10 / GTABase 4",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Dashound",
+  "wiki_vi": true,
+  "capacite": "10",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 100 / 62.14 4 N/A AWD (80% rear, 20% front) 8500 / 18739.29 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_truck rig_1 Off None Coach Bus None Language [ edit | edit source ] English French German"
+ },
+ "albany-devanity-59": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4",
+   "inspiration": "Contradictoire : nous Cadillac Eldorado (1959) / GTABase 1959 Cadillac Coupe de Ville"
+  },
+  "wiki_page": null,
+  "wiki_vi": false,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "vapid-dominator-65": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Dominator '65",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "western-company-duster": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous Western Company / GTABase Bottcher"
+  },
+  "wiki_page": "Duster",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 249.8 / 155.22 N/A 2000 / 4409.25 Language [ edit | edit source ] English French German Italian Spanish Japanese Russian Polish Korean Chinese (Simplified) Chinese (Traditional) Portuguese (Brazil) Spanish (Mexico) GTA V and Online Duster Duster Duster Duster Avioneta fumigadora ダス"
+ },
+ "declasse-granger": {
+  "contradictions": {
+   "places": "Contradictoire : nous 8 / GTABase 4"
+  },
+  "wiki_page": "Granger",
+  "wiki_vi": true,
+  "capacite": "8",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 140 / 86.99 5 N/A AWD (40% rear, 60% front) 2400 / 5291.09 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_suv_pickup suv_2_us_v8 Pop Declasse Granger SUV None Language [ edit | edit source ] Engli"
+ },
+ "declasse-granger-3600lx": {
+  "contradictions": {
+   "places": "Contradictoire : nous 8 / GTABase 4"
+  },
+  "wiki_page": "Granger 3600LX",
+  "wiki_vi": true,
+  "capacite": "8",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 142 / 88.23 4 N/A AWD (60% rear, 40% front) 2100 / 4629.71 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_suv_pickup granger2 Modern hip-hop Declasse Granger SUV None Language [ edit | edit source ] English F"
+ },
+ "karin-intruder": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous Infiniti Q45/I30 / GTABase Infiniti Q45 (2005–2006)"
+  },
+  "wiki_page": "Intruder",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 135 / 83.89 5 N/A RWD 1700 / 3747.86 GTA V and Online 145 / 90.1 5 N/A RWD 1600 / 3527.4 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC intruder_multi_horn fast_2 Classic rock Karin Intruder 4-door N/A GTA V "
+ },
+ "hvy-lifta": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous propulsion / GTABase 4x4"
+  },
+  "wiki_page": "Lifta",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 50 / 31.07 1 N/A FWD 500 / 1102.31 GTA V and Online 30 / 18.64 1 N/A RWD 6000 / 13227.74 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_hatchback HVY Forklift Forklift None Language [ edit | edit source ] E"
+ },
+ "lapwing-mammatus": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2"
+  },
+  "wiki_page": "Mammatus",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 250 / 155.34 N/A 2000 / 4409.25 Language [ edit | edit source ] English French German Italian Spanish Japanese Russian Polish Korean Chinese (Simplified) Chinese (Traditional) Portuguese (Brazil) Spanish (Mexico) GTA V and Online Mammatus Mammatus Mammatus Mammatus Mammatus ママタス Ma"
+ },
+ "albany-manana-77": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Manana '77",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 130 / 80.78 5 N/A RWD 2100 / 4629.71 GTA V and Online 130 / 80.78 4 N/A RWD 2100 / 4629.71 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC manara_horn v_style_4 Reggae Albany Manana Sedan N/A GTA V and Online "
+ },
+ "dinka-marquis": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous Dinka / GTABase Calder"
+  },
+  "wiki_page": "Marquis",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 30.0 / 18.64 1 N/A FWD 12200 / 26896.4 GTA V and Online 30.0 / 18.64 1 N/A RWD 12200 / 26896.4 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC speedboat_airhorn marquis_sailboat Ambient None Marquis Yacht N/A "
+ },
+ "willard-moocher-83": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 3"
+  },
+  "wiki_page": "Moocher '83",
+  "wiki_vi": true,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "maibatsu-mule": {
+  "contradictions": {
+   "places": "Contradictoire : nous 6 / GTABase 2"
+  },
+  "wiki_page": "Mule",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": "Maibatsu",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 100 / 62.14 6 N/A RWD 5500 / 12125.42 GTA V and Online 100 / 62.14 5 N/A RWD 5500 / 12125.42 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC mule_horn box_van_1 Russian Maibatsu Mule Truck N/A GTA V and Online"
+ },
+ "lapwing-nimbus": {
+  "contradictions": {
+   "places": "Contradictoire : nous 8 / GTABase 2"
+  },
+  "wiki_page": "Nimbus",
+  "wiki_vi": true,
+  "capacite": "8",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 328.2 / 203.93 N/A 6500 / 14330.05 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online N/A luxor Off N/A N/A N/A N/A Traffic Default Colors [ edit | edit source ] GTA Online Primary Secondary Pearlescent Wheels Trim Accent "
+ },
+ "mtl-packer": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous propulsion / GTABase 4x4"
+  },
+  "wiki_page": "Packer",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": "MTL",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 105 / 65.24 7 N/A RWD 12000 / 26455.47 GTA V and Online 120 / 74.56 5 N/A RWD 12000 / 26455.47 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV packer_horn rig_2 MTL Packer Truck N/A GTA V and Online horn_list_truck rig_3 Right-"
+ },
+ "jobuilt-phantom-custom-81": {
+  "contradictions": {
+   "places": "Contradictoire : nous 5 / GTABase 4"
+  },
+  "wiki_page": "Phantom Custom '81",
+  "wiki_vi": true,
+  "capacite": "5",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 130 / 80.78 5 N/A RWD 12000 / 26455.47 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_truck truck_large_3_eur_v8 Off JoBuilt Phantom Rig Semi truck Truck None Language [ edit | edit source ] English French Ge"
+ },
+ "brute-police-riot": {
+  "contradictions": {
+   "places": "Contradictoire : nous 8 / GTABase 4"
+  },
+  "wiki_page": "Police Riot",
+  "wiki_vi": true,
+  "capacite": "8",
+  "constructeur": "Brute",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 120 / 74.56 5 N/A RWD 6500 / 14330.05 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_truck box_van_1 Emergency Services Brute Riot Truck Blocked Language [ edit | edit source ] English French Germ"
+ },
+ "albany-primo": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous propulsion / GTABase FWD"
+  },
+  "wiki_page": "Primo",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 140 / 86.99 5 N/A RWD 1700 / 3747.86 GTA V and Online 140 / 86.99 5 N/A RWD 1800 / 3968.32 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV and EFLC primo_multi_horn luxury_car_1 Electronic Albany Primo 4-door N/A GTA V"
+ },
+ "mtl-pumper": {
+  "contradictions": {
+   "places": "Contradictoire : nous 8 / GTABase 4"
+  },
+  "wiki_page": "Pumper",
+  "wiki_vi": true,
+  "capacite": null,
+  "constructeur": "MTL",
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "rb-s": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous RB-S / GTABase RB-S and RB-S II"
+  },
+  "wiki_page": null,
+  "wiki_vi": false,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "declasse-rancher-86": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2",
+   "inspiration": "Contradictoire : nous Chevy Suburban / GTABase Chevrolet K5 Blazer (1973–1991)"
+  },
+  "wiki_page": "Rancher '86",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 130 / 80.78 5 N/A AWD (50% rear, 50% front) 2500 / 5511.56 Traffic Default Colors [ edit | edit source ] GTA IV Primary Secondary Pearlescent Tertiary 0 Black 0 Black 2 Concord Blue Poly 0 Black 0 Black 4 Silver Stone Poly 8 Silver Stone Poly 0 Black 0 Black 3 Pewter Gray Poly 3 Pewter Gray "
+ },
+ "hauners-rhino-tank": {
+  "contradictions": {
+   "places": "Contradictoire : nous 1 / GTABase 2",
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Rhino Tank",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 55 / 34.18 1 N/A AWD (50% rear, 50% front) 60000 / 132277.36 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_truck rig_2 Off None Rhino Tank Blocked Language [ edit | edit source ] English French G"
+ },
+ "vapid-rumpo": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2",
+   "inspiration": "Contradictoire : nous Ford E-Series / GTABase Chevrolet Express / GMC Savana (2003 facelift)"
+  },
+  "wiki_page": "Rumpo",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V 130 / 80.78 5 N/A RWD 2500 / 5511.56 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_suv_pickup van_1_eur_4cyl Bravado Rumpo Van None Language [ edit | edit source ] English French German Italian Spanish Japa"
+ },
+ "ped-scorcher": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous PED / GTABase Del Perro"
+  },
+  "wiki_page": "Scorcher",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 55 / 34.18 1 N/A RWD 115 / 253.53 Language [ edit | edit source ] English French German Italian Spanish Japanese Russian Polish Korean Chinese (Simplified) Chinese (Traditional) Portuguese (Brazil) Spanish (Mexico) GTA V and Online Scorcher Scorcher Scorcher Scorcher Scorcher スコーチャ"
+ },
+ "ubermacht-sentinel-85": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous BMW E30 M3 / GTABase BMW 3 Series (E30) Cabriolet"
+  },
+  "wiki_page": "Sentinel '85",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 140 / 86.99 5 N/A RWD 1100 / 2425.08 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_sports sentinel3 Pop Ubermacht Sentinel Sports car None Language [ edit | edit source ] English French German Italian Spanis"
+ },
+ "buckingham-shamal": {
+  "contradictions": {
+   "places": "Contradictoire : nous 10 / GTABase 2"
+  },
+  "wiki_page": "Shamal",
+  "wiki_vi": true,
+  "capacite": "10",
+  "constructeur": "Buckingham",
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 140 / 86.99 N/A 6400 / 14109.58 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online shamal_jet_engine_mt None None None None Language [ edit | edit source ] English French German Italian Spanish Japanese Russian"
+ },
+ "vapid-shuttle": {
+  "contradictions": {
+   "places": "Contradictoire : nous 10 / GTABase 6"
+  },
+  "wiki_page": "Shuttle",
+  "wiki_vi": true,
+  "capacite": null,
+  "constructeur": "Vapid",
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "western-sovereign-107": {
+  "contradictions": {
+   "places": "Contradictoire : nous 1 / GTABase 2"
+  },
+  "wiki_page": "Sovereign 107",
+  "wiki_vi": true,
+  "capacite": "1",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA V and Online 135.00 / 83.89 4 N/A RWD 250 / 551.16 Traffic Default Colors [ edit | edit source ] GTA V and Online Primary Secondary Pearlescent Wheels Trim Accent 111 Metallic White (Metallic) 111 Metallic White (Metallic) 111 Metallic White (Metallic) 156 Default Alloy Color (Classic) 0 Metall"
+ },
+ "vapid-speedo": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2",
+   "inspiration": "Contradictoire : nous 2003-present Chevrolet Express van / GTABase Ford E-Series (2008–2014)"
+  },
+  "wiki_page": "Speedo",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV and EFLC 125 / 77.67 5 N/A RWD 2500 / 5511.56 GTA V and Online 130 / 80.78 5 N/A RWD 2500 / 5511.56 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA V and Online horn_list_suv_pickup van_1_eur_4cyl Modern hip-hop Vapid Speedo Van N"
+ },
+ "benefactor-spritz": {
+  "contradictions": {
+   "places": "Contradictoire : nous 10 / GTABase 2"
+  },
+  "wiki_page": "Spritz",
+  "wiki_vi": true,
+  "capacite": null,
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "mammoth-streamer216": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous Mammoth / GTABase Lapwing"
+  },
+  "wiki_page": "Streamer216",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 276.5 / 171.81 1 N/A RWD 3400 / 7495.72 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online N/A twin_prop Off N/A N/A N/A N/A Language [ edit | edit source ] English French German Italian Spanish Japanese Russian Polish Kor"
+ },
+ "sirius-sungrazer-61": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Sungrazer '61",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": null
+ },
+ "emperor-vectre": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Vectre",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 148.5 / 92.27 8 N/A AWD (70% rear, 30% front) 1765 / 3891.16 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_sports vectre Dance Emperor Sports car Sports car None Language [ edit | edit source ] English Frenc"
+ },
+ "declasse-walton-81": {
+  "contradictions": {
+   "transmission": "Contradictoire : nous quatre roues motrices / GTABase propulsion arrière"
+  },
+  "wiki_page": "Walton '81",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 132.0 / 82.02 5 N/A AWD (65% rear, 35% front) 1600 / 3527.4 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_suv_pickup l35 Modern hip-hop Declasse Off-road vehicle Off-road vehicle None Language [ edit | edit "
+ },
+ "mtl-wastelander": {
+  "contradictions": {
+   "fabricant": "Contradictoire : nous MTL / GTABase HVY",
+   "places": "Contradictoire : nous 6 / GTABase 2"
+  },
+  "wiki_page": "Wastelander",
+  "wiki_vi": true,
+  "capacite": "6",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 125 / 77.67 5 N/A AWD (65% rear, 35% front) 7000 / 15432.36 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_truck wastelander Right-wing talk MTL Truck Truck None Language [ edit | edit source ] English French"
+ },
+ "declasse-yosemite-1500": {
+  "contradictions": {
+   "places": "Contradictoire : nous 2 / GTABase 4"
+  },
+  "wiki_page": "Yosemite 1500",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 133.5 / 82.95 4 N/A AWD (50% rear, 50% front) 1830 / 4034.46 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_suv_pickup suv_2_us_v8 Country Declasse Pickup Pickup None Language [ edit | edit source ] English F"
+ },
+ "bravado-youga-74": {
+  "contradictions": {
+   "places": "Contradictoire : nous 4 / GTABase 2",
+   "inspiration": "Contradictoire : nous Ford Ecoline (2nd gen) / GTABase Ford Econoline (2nd gen)"
+  },
+  "wiki_page": "Youga '74",
+  "wiki_vi": true,
+  "capacite": "4",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA Online 120 / 74.56 5 N/A RWD 2500 / 5511.56 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA Online horn_list_suv_pickup youga2 Motown Bravado Youga Van None Language [ edit | edit source ] English French German Italian Spanish Japane"
+ },
+ "western-zombie-chopper": {
+  "contradictions": {
+   "inspiration": "Contradictoire : nous Harley Davidson Fat Bob Custom, Iron 883 / GTABase Bobber variant of Harley Davidson Fat Bob Custom, Iron 883"
+  },
+  "wiki_page": "Zombie Chopper",
+  "wiki_vi": true,
+  "capacite": "2",
+  "constructeur": null,
+  "based_on": null,
+  "maniabilite_par_jeu": " GTA IV 125 / 77.67 5 N/A RWD 300 / 661.39 GTA Online 137 / 85.13 5 N/A RWD 225 / 496.04 Audio [ edit | edit source ] Horns Engine Radio Police scanner Manufacturer Model Category Color override GTA IV zombie_horn_mt chopper_1 Classic rock Steel Horse Zombie Motorcycle N/A GTA Online dlc_biker_horn_"
+ }
+}

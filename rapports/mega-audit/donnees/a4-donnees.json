@@ -1,0 +1,129 @@
+{
+ "vehicules": {
+  "fiches": 330,
+  "statut_presence": [
+   [
+    "confirme",
+    290
+   ],
+   [
+    "non-confirme",
+    36
+   ],
+   [
+    "a-confirmer",
+    4
+   ]
+  ],
+  "sans_source": [],
+  "champs_remplis": {
+   "prix": 0,
+   "poids": 206,
+   "places": 278,
+   "transmission": 186,
+   "rapports": 168,
+   "obtenir": 3,
+   "inspiration": 304,
+   "immat": 0,
+   "emplacements": 0,
+   "photo": 0
+  },
+  "obtention_inconnue": 327
+ },
+ "armes": {
+  "modeles": 99,
+  "statut": [
+   [
+    "confirme",
+    92
+   ],
+   [
+    "a-confirmer",
+    7
+   ]
+  ],
+  "variantes": 132,
+  "sans_source_existence": [],
+  "sources_inconnues": []
+ },
+ "missions": {
+  "total": 137,
+  "principales": 107,
+  "facultatives": 30,
+  "manquables": 6,
+  "sans_nom_fr": [],
+  "sans_etapes": [],
+  "sans_recompense": 47,
+  "numeros_dupliques": [],
+  "numeros_manquants": [],
+  "sans_source": 0,
+  "chapitres": 6
+ },
+ "codes": {
+  "total": 61,
+  "confirmes": 1,
+  "non_confirmes": 60,
+  "sans_source": [],
+  "sequences_dupliquees": [],
+  "sans_xbox": 61,
+  "deblocage_incertain": 4
+ },
+ "glitchs": {
+  "registre": 16,
+  "publies": [
+   "g15"
+  ],
+  "statut": [
+   [
+    "non-confirme",
+    11
+   ],
+   [
+    "corrige",
+    3
+   ],
+   [
+    "a-reverifier",
+    1
+   ],
+   [
+    "fonctionnel",
+    1
+   ]
+  ],
+  "derniere_version_jeu": {
+   "id": "01.003.001",
+   "date": "2026-12-08",
+   "notes": "Mise à jour du 8 décembre : correctifs de progression de missions et « Fixed a known money glitch » dans les notes de Rockstar. La duplication du sac de butin (poser puis ramasser) ne fonctionne plus. Numéro interne non établi : certains sites citent 930.087.001, déjà attribué à la mise à jour du 30 novembre.",
+   "source": "GamesRadar+, d'après les notes de Rockstar",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
+  }
+ },
+ "collections": {
+  "collections": 18,
+  "cartes": 480,
+  "reperes_relies": 122,
+  "cartes_sans_repere": 0
+ },
+ "astuces": {
+  "total": 65,
+  "statut": [
+   [
+    "a-verifier",
+    49
+   ],
+   [
+    "confirme",
+    12
+   ],
+   [
+    "provisoire",
+    4
+   ]
+  ],
+  "sans_source": [
+   "vitello-cyberlines"
+  ]
+ },
+ "sources_url_distinctes": 1110
+}

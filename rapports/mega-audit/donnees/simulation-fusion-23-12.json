@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-23",
+ "base": "origin/main 8cf08373",
+ "ordre": [
+  "retrait-sources-publiques",
+  "glitch-retrait-precaution",
+  "corrections-vehicules",
+  "corrections-missions",
+  "corrections-collections",
+  "carte-import-communautaire 8aa75393",
+  "app-refonte-mobile",
+  "app-retrait-vignettes",
+  "mega-audit"
+ ],
+ "conflits": {
+  "corrections-missions": "registre des autorisations (union des entrées)",
+  "corrections-collections": "registre des autorisations (union des entrées)",
+  "carte-import-communautaire": "scripts/build.mjs, guideBilletsV199 : les deux corrections gardées (FAQ « sources faq » de retrait-sources-publiques + libellé de mission sans répétition)"
+ },
+ "site": {
+  "pages": 827,
+  "reperes_carte": 9205,
+  "verifier": "0 erreur, 0 alerte",
+  "registre_seo": "aucun changement hors autorisations ; écarts connus en attente : 67 méta-descriptions véhicules, description Comet '88 (erreur avérée signalée), glitch duplication-sacs-butin (noindex)"
+ },
+ "appli": {
+  "taille_mo": 128.4,
+  "paquet_distant": "3 039 fichiers, 832 pages, 49,0 Mo",
+  "app_verifier": "0 erreur, 0 alerte",
+  "synchro": "données identiques site/appli (carte.json et autres JSON) ; 0 repère masqué dans l'appli"
+ },
+ "bancs": {
+  "carte": "OK",
+  "carte-camera": "OK",
+  "coherence": "22/22",
+  "progression": "OK",
+  "collections-migration": "OK",
+  "sauvegarde-missions": "OK (108/109 principale, 29/29 facultatives)",
+  "missions-138": "14/14 (banc 137 obsolète : nombres figés avant Blood Sweat and Gear)",
+  "mises-a-jour": "13/13",
+  "mises-a-jour-complet": "23/23",
+  "scenarios": "50/50",
+  "parcours": "OK",
+  "paysage": "248/248",
+  "contraste": "OK",
+  "codes": "OK",
+  "hors-ligne": "11 écrans",
+  "deplacements-tardifs": "aucun",
+  "longue-session": "300 navigations, tas 2,9 → 4,9 Mo, 0 erreur",
+  "progression-reperes-masques": "trouvés et favoris conservés"
+ },
+ "simulation_2": {
+  "base": "origin/main 8cf08373",
+  "conflits": "autorisations.json ×2 (union des entrées), scripts/build.mjs ×1 (lignes voisines au contenu identique : version de la branche fusionnée, outil imp/theirs_hunks.py)",
+  "site": "827 pages (+ missions/blood-sweat-and-gear/), 0 erreur ; titres, descriptions, Open Graph, H1, canonical et robots identiques à main sur toutes les pages existantes sauf glitchs/double-transfert-sac/ (noindex, décision en attente)",
+  "appli": "128,4 Mo, 0 erreur ; données identiques site/appli ; 0 repère masqué",
+  "bancs": "carte, caméra, cohérence 22/22, progression, compte, hors ligne, 50 scénarios, paysage 248, contraste, missions-138 14/14, sauvegarde-missions 0 KO, collections-migration 0 KO, mises à jour 13/13 et 23/23",
+  "banc_missions": "banc 137 : ouvrait #/mission/<id> (adresse inexistante) ; banc 138 corrigé (#/m/<id>, titre comparé aux données, lg:missions vérifié) ; 4 régressions volontaires toutes détectées",
+  "retour_arriere": {
+   "git": "les 9 fusions annulées une à une (git revert -m 1, ordre inverse) sans conflit : arbre identique à main",
+   "contenu_appli": "un paquet n'est remplacé que par une version plus récente : un retour arrière se publie comme une nouvelle version (horodatage du build depuis main), jamais en remettant l'ancien numéro",
+   "sauvegardes": "sauvegarde de la nouvelle appli ouverte dans l'ancienne : 0 validation perdue, compteurs 107/107 et 30/30, aucune erreur ; blood-sweat-and-gear inconnue de l'ancienne version (attendu), conservée dans la sauvegarde"
+  }
+ }
+}

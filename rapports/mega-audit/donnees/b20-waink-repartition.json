@@ -1,0 +1,686 @@
+{
+ "tables_wiki": {
+  "Landmarks": 31,
+  "Curiosities": 35,
+  "Sculptures": 23
+ },
+ "repartition": {
+  "Curiosities": 35,
+  "Landmarks": 31,
+  "Sculptures": 21,
+  "sans correspondance": 6,
+  "autre": 39
+ },
+ "detail": {
+  "Curiosities": [
+   [
+    "o-waink-curiosity-001",
+    "Épave du Meerwunder",
+    "Wreck of the Meerwunder"
+   ],
+   [
+    "o-waink-curiosity-002",
+    "C0-B8 Fairing",
+    "C0-B8 Fairing"
+   ],
+   [
+    "o-waink-curiosity-003",
+    "C0-B8 Engine",
+    "C0-B8 Engine"
+   ],
+   [
+    "o-waink-curiosity-004",
+    "C0-B8 Debris",
+    "C0-B8 Debris"
+   ],
+   [
+    "o-waink-curiosity-005",
+    "Empreintes fossilisées",
+    "Fossilized Prints"
+   ],
+   [
+    "o-waink-curiosity-006",
+    "Substance intrigante",
+    "Intriguing Substance"
+   ],
+   [
+    "o-waink-curiosity-008",
+    "Cimetière des animaux",
+    "Pet Cemetery"
+   ],
+   [
+    "o-waink-curiosity-009",
+    "L'allée des fées",
+    "Fairy Lane"
+   ],
+   [
+    "o-waink-curiosity-010",
+    "Ruines espagnoles impériales",
+    "Imperial Spanish Ruins"
+   ],
+   [
+    "o-waink-curiosity-011",
+    "Belvédère des amoureux",
+    "Lovers Lookout"
+   ],
+   [
+    "o-waink-curiosity-012",
+    "La maison vaisseau spatial",
+    "Spaceship House"
+   ],
+   [
+    "o-waink-curiosity-013",
+    "Dino Golf",
+    "Dino Golf"
+   ],
+   [
+    "o-waink-curiosity-014",
+    "Anti Sugar Residence",
+    "Anti Sugar Residence"
+   ],
+   [
+    "o-waink-curiosity-015",
+    "Selkie Hole",
+    "Selkie Hole"
+   ],
+   [
+    "o-waink-curiosity-016",
+    "Belville Topiary",
+    "Belville Topiary"
+   ],
+   [
+    "o-waink-curiosity-017",
+    "Deserted Home",
+    "Deserted Home"
+   ],
+   [
+    "o-waink-curiosity-018",
+    "Camp Moonflower",
+    "Camp Moonflower"
+   ],
+   [
+    "o-waink-curiosity-019",
+    "Aéroglisseur accidenté",
+    "Hovercraft Crash"
+   ],
+   [
+    "o-waink-curiosity-020",
+    "Promotional Sand Vehicles",
+    "Promotional Sand Vehicles"
+   ],
+   [
+    "o-waink-curiosity-021",
+    "La maison d'Halloween",
+    "Halloween House"
+   ],
+   [
+    "o-waink-curiosity-022",
+    "Big Entrance",
+    "Big Entrance"
+   ],
+   [
+    "o-waink-curiosity-023",
+    "Mermaid Display",
+    "Mermaid Display"
+   ],
+   [
+    "o-waink-curiosity-024",
+    "Unidentified Animal Pen (UAP)",
+    "Unidentified Animal Pen (UAP)"
+   ],
+   [
+    "o-waink-curiosity-025",
+    "NoFlusher Homestead",
+    "NoFlusher Homestead"
+   ],
+   [
+    "o-waink-curiosity-026",
+    "Wetman Bay Carcass",
+    "Wetman Bay Carcass"
+   ],
+   [
+    "o-waink-curiosity-027",
+    "Dead Sharks",
+    "Dead Sharks"
+   ],
+   [
+    "o-waink-curiosity-028",
+    "Vibrant Pond",
+    "Vibrant Pond"
+   ],
+   [
+    "o-waink-curiosity-029",
+    "Le piano de l'île déserte",
+    "Desert Island Piano"
+   ],
+   [
+    "o-waink-curiosity-030",
+    "Goose Key Carcass",
+    "Goose Key Carcass"
+   ],
+   [
+    "o-waink-curiosity-031",
+    "La maison de Noël",
+    "Christmas House"
+   ],
+   [
+    "o-waink-curiosity-032",
+    "Lieu de la fête sur la plage",
+    "Beach Party Site"
+   ],
+   [
+    "o-waink-curiosity-033",
+    "Fingerpost",
+    "Fingerpost"
+   ],
+   [
+    "o-waink-curiosity-034",
+    "Plunge Masters Deep Sea Chalet",
+    "Plunge Masters Deep Sea Chalet"
+   ],
+   [
+    "o-waink-curiosity-035",
+    "Abismo Key Carcass",
+    "Abismo Key Carcass"
+   ],
+   [
+    "o-waink-landmark-029",
+    "Derelict Spy Vessel",
+    "Derelict Spy Vessel"
+   ]
+  ],
+  "Landmarks": [
+   [
+    "o-waink-curiosity-007",
+    "Assemblée de Grayson",
+    "Grayson Assembly"
+   ],
+   [
+    "o-waink-landmark-001",
+    "Outlaw's Cabin",
+    "Outlaw's Cabin"
+   ],
+   [
+    "o-waink-landmark-002",
+    "Bonanza Giant",
+    "Bonanza Giant"
+   ],
+   [
+    "o-waink-landmark-003",
+    "Lawton Co. Paper Mill",
+    "Lawton Co. Paper Mill"
+   ],
+   [
+    "o-waink-landmark-004",
+    "Tallaloko Amphitheater",
+    "Tallaloko Amphitheater"
+   ],
+   [
+    "o-waink-landmark-005",
+    "Belvédère de Kalaga",
+    "Kalaga Lookout"
+   ],
+   [
+    "o-waink-landmark-006",
+    "Grayson Cairns",
+    "Grayson Cairns"
+   ],
+   [
+    "o-waink-landmark-007",
+    "St. Lucia Lighthouse",
+    "St. Lucia Lighthouse"
+   ],
+   [
+    "o-waink-landmark-008",
+    "Hoffman Observatory",
+    "Hoffman Observatory"
+   ],
+   [
+    "o-waink-landmark-009",
+    "Bâtiment non identifié",
+    "Unidentified Building"
+   ],
+   [
+    "o-waink-landmark-010",
+    "Farmer Scrumpy's Apple Orchard",
+    "Farmer Scrumpy's Apple Orchard"
+   ],
+   [
+    "o-waink-landmark-011",
+    "Old Goliath",
+    "Old Goliath"
+   ],
+   [
+    "o-waink-landmark-012",
+    "Howe Dairy Farm's Big Udder",
+    "Howe Dairy Farm's Big Udder"
+   ],
+   [
+    "o-waink-landmark-013",
+    "Wild Hog Point Radar Base",
+    "Wild Hog Point Radar Base"
+   ],
+   [
+    "o-waink-landmark-014",
+    "Gellhorn Fun Fair",
+    "Gellhorn Fun Fair"
+   ],
+   [
+    "o-waink-landmark-015",
+    "Château d'eau de Tucker's Citrus Farms",
+    "Tucker's Citrus Farms Water Tower"
+   ],
+   [
+    "o-waink-landmark-016",
+    "Le télésiège",
+    "Sky Ride"
+   ],
+   [
+    "o-waink-landmark-017",
+    "Fleeca Field",
+    "Fleeca Field"
+   ],
+   [
+    "o-waink-landmark-018",
+    "Sahara Arena",
+    "Sahara Arena"
+   ],
+   [
+    "o-waink-landmark-019",
+    "Dock Ring",
+    "Dock Ring"
+   ],
+   [
+    "o-waink-landmark-020",
+    "Les « Amis de la liberté » de l'IAA",
+    "IAA's Friends of Freedom"
+   ],
+   [
+    "o-waink-landmark-021",
+    "Downtown Periscope",
+    "Downtown Periscope"
+   ],
+   [
+    "o-waink-landmark-022",
+    "Panneau Vice City",
+    "Vice City Sign"
+   ],
+   [
+    "o-waink-landmark-023",
+    "Belpoint Lighthouse",
+    "Belpoint Lighthouse"
+   ],
+   [
+    "o-waink-landmark-024",
+    "Aqua Stadium",
+    "Aqua Stadium"
+   ],
+   [
+    "o-waink-landmark-025",
+    "Stade de Courtland Park",
+    "Courtland Park Stadium"
+   ],
+   [
+    "o-waink-landmark-026",
+    "Bobcat Key Experimental Home",
+    "Bobcat Key Experimental Home"
+   ],
+   [
+    "o-waink-landmark-027",
+    "Tour d'observation de Pelican Valley",
+    "Pelican valley Observation Tower"
+   ],
+   [
+    "o-waink-landmark-028",
+    "Tour Badger R&D",
+    "Badger R&D Tower"
+   ],
+   [
+    "o-waink-landmark-030",
+    "Riquezas Keys Radome",
+    "Riquezas Keys Radome"
+   ],
+   [
+    "o-waink-landmark-031",
+    "Thicc Herbie",
+    "Thicc Herbie"
+   ]
+  ],
+  "Sculptures": [
+   [
+    "o-waink-sculpture-001",
+    "Junkyard T-Rex",
+    "Junkyard T-Rex"
+   ],
+   [
+    "o-waink-sculpture-002",
+    "Chariot to Valhalla",
+    "Chariot to Valhalla"
+   ],
+   [
+    "o-waink-sculpture-003",
+    "Mother Rushwood",
+    "Mother Rushwood"
+   ],
+   [
+    "o-waink-sculpture-004",
+    "Monument de la suprématie léonidienne",
+    "Monument of Leonidan Supremacy"
+   ],
+   [
+    "o-waink-sculpture-005",
+    "Thrillbilly Mascot",
+    "Thrillbilly Mascot"
+   ],
+   [
+    "o-waink-sculpture-006",
+    "Monument de Leonida",
+    "Monument of Leonida"
+   ],
+   [
+    "o-waink-sculpture-007",
+    "Neptune Rises",
+    "Neptune Rises"
+   ],
+   [
+    "o-waink-sculpture-008",
+    "Gimme All Your Oil",
+    "Gimme All Your Oil"
+   ],
+   [
+    "o-waink-sculpture-009",
+    "Princess Robot Bubblegum Statue",
+    "Princess Robot Bubblegum Statue"
+   ],
+   [
+    "o-waink-sculpture-011",
+    "Sculpture du Vice Museum of Art",
+    "Vice Museum of Art Sculpture"
+   ],
+   [
+    "o-waink-sculpture-012",
+    "Buckskin Swamp Totem",
+    "Buckskin Swamp Totem"
+   ],
+   [
+    "o-waink-sculpture-013",
+    "Blanco Memorial",
+    "Blanco Memorial"
+   ],
+   [
+    "o-waink-sculpture-014",
+    "Flam Gummies",
+    "Flam Gummies"
+   ],
+   [
+    "o-waink-sculpture-015",
+    "La grande dinde de Capri",
+    "The Grand Turkey of Capri"
+   ],
+   [
+    "o-waink-sculpture-016",
+    "Large Lure",
+    "Large Lure"
+   ],
+   [
+    "o-waink-sculpture-017",
+    "Leonida Snow",
+    "Leonida Snow"
+   ],
+   [
+    "o-waink-sculpture-018",
+    "Pixel Fountain",
+    "Pixel Fountain"
+   ],
+   [
+    "o-waink-sculpture-019",
+    "Colossus",
+    "Colossus"
+   ],
+   [
+    "o-waink-sculpture-020",
+    "Triangler Sculpture",
+    "Triangler Sculpture"
+   ],
+   [
+    "o-waink-sculpture-022",
+    "Le Wonder Whale",
+    "The Wonder Whale"
+   ],
+   [
+    "o-waink-sculpture-023",
+    "Fatal Incursion Plaque",
+    "Fatal Incursion Plaque"
+   ]
+  ],
+  "sans correspondance": [
+   [
+    "o-waink-sculpture-010",
+    "Catalan Blvd Garden",
+    null
+   ],
+   [
+    "o-waink-landmark-032",
+    "Thicc Herbie",
+    null
+   ],
+   [
+    "o-waink-noflusher-001",
+    "No Flusher Tag 6: Mariposa Avenue",
+    null
+   ],
+   [
+    "o-waink-noflusher-002",
+    "Tag No Flusher 12 : Tootsie Katz",
+    null
+   ],
+   [
+    "o-waink-noflusher-003",
+    "Tag No Flusher : Downtown Pawn",
+    null
+   ],
+   [
+    "o-waink-noflusher-004",
+    "Tag No Flusher : Peewee's (Rockridge)",
+    null
+   ]
+  ],
+  "autre": [
+   [
+    "o-waink-sculpture-021",
+    "Statue du centre d'accueil des Grassrivers",
+    "Grassrivers Visitor Center Status"
+   ],
+   [
+    "o-waink-curiosity-037",
+    "\"Help me, help you, help me\"",
+    "\"Help me, help you, help me\""
+   ],
+   [
+    "o-waink-curiosity-038",
+    "QR code",
+    "QR Code"
+   ],
+   [
+    "o-waink-curiosity-039",
+    "Dolores le serpent",
+    "Dolores the Snake"
+   ],
+   [
+    "o-waink-curiosity-040",
+    "QR code (The Thirsty Wolf)",
+    "QR Code (The Thirsty Wolf)"
+   ],
+   [
+    "o-waink-curiosity-041",
+    "QR code (« Stop ! Ne tirez pas la chasse »)",
+    "QR Code (Stop! Don't Flush)"
+   ],
+   [
+    "o-waink-curiosity-042",
+    "Pout Magazine",
+    "Pout Magazine"
+   ],
+   [
+    "o-waink-curiosity-043",
+    "QR Code: Truth Seeker",
+    "QR Code: Truth Seeker"
+   ],
+   [
+    "o-waink-curiosity-044",
+    "#NoFlushers QR Code",
+    "#NoFlushers QR Code"
+   ],
+   [
+    "o-waink-curiosity-045",
+    "QR code : Stop! Don't Flush",
+    "QR Code: Stop! Don't Flush"
+   ],
+   [
+    "o-waink-curiosity-046",
+    "Tag #NoFlushers : marquages de réseaux",
+    "#NoFlushers Tag: Utility Markings"
+   ],
+   [
+    "o-waink-curiosity-047",
+    "Tatouage cerf zombie (WAiNK)",
+    "Zombie Deer Tattoo (WAiNK)"
+   ],
+   [
+    "o-waink-curiosity-048",
+    "#NoFlushers Poster (église)",
+    "#NoFlushers Poster (church)"
+   ],
+   [
+    "o-waink-curiosity-050",
+    "Manhole Tag 2/10",
+    "Manhole Tag 2/10"
+   ],
+   [
+    "o-waink-curiosity-051",
+    "Manhole Tag 3/10",
+    "Manhole Tag 3/10"
+   ],
+   [
+    "o-waink-curiosity-052",
+    "Manhole Tag 4/10",
+    "Manhole Tag 4/10"
+   ],
+   [
+    "o-waink-curiosity-053",
+    "Manhole Tag 5/10",
+    "Manhole Tag 5/10"
+   ],
+   [
+    "o-waink-curiosity-054",
+    "Tag de plaque d'égout 6/10",
+    "Manhole Tag 6/10"
+   ],
+   [
+    "o-waink-curiosity-055",
+    "Manhole Tag 7/10",
+    "Manhole Tag 7/10"
+   ],
+   [
+    "o-waink-curiosity-056",
+    "Manhole Tag 8/10",
+    "Manhole Tag 8/10"
+   ],
+   [
+    "o-waink-curiosity-057",
+    "Tag de plaque d'égout 9/10",
+    "Manhole Tag 9/10"
+   ],
+   [
+    "o-waink-curiosity-058",
+    "Tag de plaque d'égout 10/10",
+    "Manhole Tag 10/10"
+   ],
+   [
+    "o-waink-curiosity-049",
+    "Manhole Tag 1/10",
+    "Manhole Tag 1/10"
+   ],
+   [
+    "o-waink-curiosity-059",
+    "Manhole Tags: HQ",
+    "Manhole Tags: HQ"
+   ],
+   [
+    "o-waink-curiosity-060",
+    "Tag #NoFlushers : marquages de réseaux",
+    "#NoFlushers Tag: Utility Markings"
+   ],
+   [
+    "o-waink-curiosity-061",
+    "Frank's Waffies",
+    "Frank's Waffies"
+   ],
+   [
+    "o-waink-curiosity-062",
+    "Pee Wee's Billboard (Vice-Dale)",
+    "Pee Wee's Billboard (Vice-Dale)"
+   ],
+   [
+    "o-waink-curiosity-063",
+    "Pee Wee's Billboard (Mariana County)",
+    "Pee Wee's Billboard (Mariana County)"
+   ],
+   [
+    "o-waink-curiosity-064",
+    "Pee Wee's Billboard (Lummox County)",
+    "Pee Wee's Billboard (Lummox County)"
+   ],
+   [
+    "o-waink-curiosity-065",
+    "Pee Wee's Billboard (Leonard County)",
+    "Pee Wee's Billboard (Leonard County)"
+   ],
+   [
+    "o-waink-curiosity-066",
+    "Tag #NoFlushers : marquages de réseaux",
+    "#NoFlushers Tag: Utility Markings"
+   ],
+   [
+    "o-waink-curiosity-067",
+    "Chat peint",
+    "Painted Cat"
+   ],
+   [
+    "o-waink-curiosity-068",
+    "Ferris Wheel",
+    "Ferris Wheel"
+   ],
+   [
+    "o-waink-curiosity-069",
+    "#NoFlushers QR Code",
+    "#NoFlushers QR Code"
+   ],
+   [
+    "o-waink-curiosity-070",
+    "Labrador de dessin animé",
+    "Cartoon Labrador"
+   ],
+   [
+    "o-waink-curiosity-072",
+    "Prospectus #NoFlushers (toilettes)",
+    "#NoFlushers Flyer (toilet)"
+   ],
+   [
+    "o-waink-curiosity-071",
+    "#NoFlushers",
+    "#NoFlushers"
+   ],
+   [
+    "o-waink-curiosity-073",
+    "Affiche The Vault",
+    "The Vault Poster"
+   ],
+   [
+    "o-waink-curiosity-074",
+    "Prospectus #NoFlushers (panneau de l'église)",
+    "#NoFlushers Poster (church)"
+   ]
+  ]
+ }
+}

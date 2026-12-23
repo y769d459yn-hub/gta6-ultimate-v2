@@ -1,0 +1,6523 @@
+{
+ "bilan": {
+  "astuce": {
+   "non retrouvé": 8,
+   "sources illisibles": 21,
+   "rien à recouper": 6,
+   "recoupé": 18,
+   "partiel": 12
+  },
+  "encyclopedie": {
+   "rien à recouper": 10,
+   "non retrouvé": 7,
+   "partiel": 3,
+   "recoupé": 7,
+   "sources illisibles": 4
+  },
+  "lieu": {
+   "non retrouvé": 2,
+   "partiel": 3,
+   "rien à recouper": 16,
+   "recoupé": 5,
+   "sources illisibles": 46
+  },
+  "dossier": {
+   "recoupé": 421,
+   "partiel": 107,
+   "non retrouvé": 55,
+   "sources illisibles": 10,
+   "rien à recouper": 139
+  }
+ },
+ "detail": {
+  "astuce:preparer-installation": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "210"
+   ],
+   "sources_lisibles": 2
+  },
+  "astuce:sauvegarder": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "15",
+    "Pause",
+    "Sauvegarder"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:sauvegarde-par-chapitre": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Douce",
+    "Douce maison"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:rejouer-mission": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "astuce:garder-son-argent": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "astuce:changer-de-personnage": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Droite",
+    "Se retrouver"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:telephone-apps": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "astuce:semer-la-police": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:etoiles-clignotantes": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:ce-que-sait-la-police": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:eviter-arrestation": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:pay-n-spray": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:voiture-tracee": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "astuce:acheter-silencieux": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Ammu-Nation",
+    "Nation"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:armes-perdues": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Ammu-Nation"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:meilleures-armes-debut": {
+   "verdict": "sources illisibles",
+   "faits": 10,
+   "non_retrouves": [
+    "350",
+    "556",
+    "850",
+    "950",
+    "Buck Me",
+    "Buck Me",
+    "Duke 556",
+    "Hobo"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:armes-gratuites": {
+   "verdict": "sources illisibles",
+   "faits": 7,
+   "non_retrouves": [
+    "69",
+    "Akulus Swamp Bait",
+    "Assassin Nipper",
+    "Carte",
+    "Cruel Huntsman",
+    "Pelican Valley",
+    "Permit Keys"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:entrer-un-code": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "astuce:code-argent": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Droite",
+    "Gauche"
+   ],
+   "sources_lisibles": 3
+  },
+  "astuce:code-focus-infini": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Droite",
+    "GTA 6 Facile",
+    "PC Gamer"
+   ],
+   "sources_lisibles": 3
+  },
+  "astuce:argent-debut": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Brian",
+    "Donnie",
+    "Dunk"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:plongees-kenton": {
+   "verdict": "sources illisibles",
+   "faits": 5,
+   "non_retrouves": [
+    "400",
+    "Island Dreams",
+    "Island Dreams",
+    "Kenton",
+    "Keys"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:vendre-voitures-moses": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [
+    "1000"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:braquer-bijouteries": {
+   "verdict": "sources illisibles",
+   "faits": 5,
+   "non_retrouves": [
+    "10000",
+    "100000",
+    "205000",
+    "25000",
+    "Yasmani"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:voiture-rare": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Carte"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:stocker-vehicules": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [
+    "GTA Wiki"
+   ],
+   "sources_lisibles": 3
+  },
+  "astuce:livrer-vehicule": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "100",
+    "12500",
+    "NiaDB",
+    "Premium"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:liste-randy": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "20000",
+    "VGC 22",
+    "Voler la Zorrusso"
+   ],
+   "sources_lisibles": 4
+  },
+  "astuce:voyage-rapide": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "100",
+    "RydeMe"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:activites-eau": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Activit",
+    "Keys"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:chasse": {
+   "verdict": "non retrouvé",
+   "faits": 12,
+   "non_retrouves": [
+    "325",
+    "480",
+    "570",
+    "840",
+    "Beebom",
+    "Grassrivers",
+    "NiaDB",
+    "intacte"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:stands-de-tir": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "astuce:defis-cascades": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Progression"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:collection": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Pause",
+    "Progression",
+    "Statistiques"
+   ],
+   "sources_lisibles": 2
+  },
+  "astuce:ouvrir-compte-bancaire": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Fleeca de Key Lento"
+   ],
+   "sources_lisibles": 2
+  },
+  "astuce:planque-perdue": {
+   "verdict": "non retrouvé",
+   "faits": 5,
+   "non_retrouves": [
+    "Douce",
+    "Douce maison",
+    "Heure de",
+    "Partie de"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:codes-connus": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "astuce:mode-focus": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Focus"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:batiments-accessibles": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "astuce:courir-plus-vite": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Cardio"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:commandes-cachees": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Carr",
+    "Rond"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:augmenter-stats": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "astuce:se-soigner": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:reparer-voiture-gratuit": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [
+    "Ganado de Jason"
+   ],
+   "sources_lisibles": 3
+  },
+  "astuce:personnaliser-voiture": {
+   "verdict": "partiel",
+   "faits": 16,
+   "non_retrouves": [
+    "Crosstown",
+    "Just",
+    "Just a Scratch",
+    "Little Cuba",
+    "Points",
+    "Scratch"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:vitello-cyberlines": {
+   "verdict": "sources illisibles",
+   "faits": 16,
+   "non_retrouves": [
+    "2600",
+    "43750",
+    "Cyberlines",
+    "Cyberlines",
+    "Dante's",
+    "Euroform Automotive",
+    "Gellhorn Raceway",
+    "Lipgloss"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:braquer-magasin": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "astuce:codes-coffres": {
+   "verdict": "sources illisibles",
+   "faits": 5,
+   "non_retrouves": [
+    "Ammu-Nation",
+    "Credit Check",
+    "Credit Check",
+    "Focus",
+    "Snap Gun"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:operations-gangs": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Pest Control",
+    "Pest Control",
+    "autres criminels"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:planques": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Bienvenue",
+    "Heure de",
+    "Partie de"
+   ],
+   "sources_lisibles": 3
+  },
+  "astuce:trouver-helicoptere": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:premier-avion": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Goose Key"
+   ],
+   "sources_lisibles": 2
+  },
+  "astuce:bonus-ultimate": {
+   "verdict": "sources illisibles",
+   "faits": 14,
+   "non_retrouves": [
+    "55",
+    "95",
+    "Bonita Court",
+    "Boutique",
+    "Cheetah",
+    "Crest",
+    "Dinka Enduro",
+    "Dominator Buggy"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:peche": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Corsair Key",
+    "Gambit Bay",
+    "Key Lento"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:changer-de-look": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Points",
+    "Sara's Unisex Salon",
+    "T-shirt"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:voler-voiture": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "astuce:garder-voiture-volee": {
+   "verdict": "partiel",
+   "faits": 5,
+   "non_retrouves": [
+    "100000",
+    "Truffade Thrax"
+   ],
+   "sources_lisibles": 2
+  },
+  "astuce:essence": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Points"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:voitures-gratuites": {
+   "verdict": "sources illisibles",
+   "faits": 13,
+   "non_retrouves": [
+    "Capri",
+    "Cove Condominiums",
+    "Get Shirley's Rum",
+    "Get Shirley's Rum",
+    "Imponte Turbo Ruiner",
+    "Key Lento",
+    "Lento",
+    "Penumbra"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:caches-argent": {
+   "verdict": "sources illisibles",
+   "faits": 6,
+   "non_retrouves": [
+    "1000",
+    "1300",
+    "6000",
+    "Focus",
+    "Key Lento",
+    "Vice-Dale"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:billets-marques": {
+   "verdict": "sources illisibles",
+   "faits": 6,
+   "non_retrouves": [
+    "Brian",
+    "GTA 6 Facile",
+    "Key Lento",
+    "L'heure de Boobie",
+    "Lockup de Brian",
+    "Yasmani"
+   ],
+   "sources_lisibles": 0
+  },
+  "astuce:distributeurs": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [
+    "Carrosserie",
+    "Remorquage",
+    "Treuil"
+   ],
+   "sources_lisibles": 4
+  },
+  "astuce:fourgons-blindes": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Yasmani"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:preteurs-sur-gages": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "12000",
+    "4500",
+    "Vice City Pawn"
+   ],
+   "sources_lisibles": 1
+  },
+  "astuce:ou-vendre-butin": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Points",
+    "Receleur",
+    "Receleur"
+   ],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:jason-duval": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:lucia-caminos": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:cal-hampton": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:boobie-ike": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:dre-quan-priest": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Real Dimez"
+   ],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:real-dimez": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Bae-Luxe",
+    "Roxy"
+   ],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:raul-bautista": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:brian-heder": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Keys"
+   ],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:leonida": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Floride",
+    "Grassrivers",
+    "Leonida Keys"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:vice-city": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Miami"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:leonida-keys": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Florida Keys"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:grassrivers": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Everglades"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:port-gellhorn": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Golfe"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:ambrosia": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Allied Crystal"
+   ],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:mount-kalaga": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:vehicules-remarquables": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:garages": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:niveau-de-recherche": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:telephone": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:liste-des-codes": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "encyclopedie:sauvegarde": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "15"
+   ],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:deplacements": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "100"
+   ],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:le-pitch": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:chapitres": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:gta-vi": {
+   "verdict": "non retrouvé",
+   "faits": 6,
+   "non_retrouves": [
+    "19",
+    "Forbes",
+    "Take-Two",
+    "Take-Two Interactive"
+   ],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:plateformes": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "encyclopedie:mode-focus-ency": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:statistiques": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "encyclopedie:gangs": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "39",
+    "Ultimate",
+    "autres criminels"
+   ],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:edition-ultimate": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Boutique",
+    "Pause"
+   ],
+   "sources_lisibles": 0
+  },
+  "encyclopedie:planques-ency": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "lieu:vice-city": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Miami"
+   ],
+   "sources_lisibles": 2
+  },
+  "lieu:leonida-keys": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Florida Keys"
+   ],
+   "sources_lisibles": 2
+  },
+  "lieu:grassrivers": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Everglades"
+   ],
+   "sources_lisibles": 2
+  },
+  "lieu:port-gellhorn": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Golfe"
+   ],
+   "sources_lisibles": 2
+  },
+  "lieu:ambrosia": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "lieu:mount-kalaga": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "lieu:lac-leonida": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "lieu:raffinerie-allied-crystal": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Allied Crystal"
+   ],
+   "sources_lisibles": 1
+  },
+  "lieu:downtown": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:ocean-beach": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Beach",
+    "Vice Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:little-cuba": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Cuba"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:la-perle": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Perle"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:stockyard": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:tequesta": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:aeroport-vci": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:port-vice-city": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:commissariat-crosstown": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Crosstown",
+    "NW 9th St",
+    "Pegassi Infernus"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:hamlet": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Big Shots",
+    "Boone Speedway"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:pelican-valley": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Valley"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:permit-keys": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Assassin Nipper",
+    "Keys"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:vespucci-island": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "lieu:casanova-island": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "lieu:watson-bay": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "lieu:salton": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Slator Towing"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:crimson-palms": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "lieu:act-airboat": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:act-kayak": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:act-peche": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Keys"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:act-plongee": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:act-jetski": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:act-basket": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:act-chasse": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:planque-jason": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:planque-starlet": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "628",
+    "Motel",
+    "Route 628"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:planque-lucia": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Bayside",
+    "Boobie"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:planque-y": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Washington Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:mile-zero": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Mile Zero"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:southwind": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Mammoth Dodo",
+    "Southwind"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:gellhorn-raceway": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Gellhorn",
+    "Port Gellhorn"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:boone-speedway": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Gauntlet Hellfire",
+    "Hamlet",
+    "Speedway"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:manifest-canyon": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Canyon"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:visitor-center": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Grassrivers"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:vice-beach-marina": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Ocean Beach",
+    "Vice Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:brian-marina": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Brian",
+    "Key Lento"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:panos-plaza": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Bayside",
+    "La Perle",
+    "Plaza"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:prison-hamlet": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Hamlet"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:kalaga-reservoir": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Kalaga",
+    "Mount Kalaga"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:wonder-whale": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Key Lento",
+    "Whale"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:rideout-customs": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Customs",
+    "donk"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:euroform": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Automotive",
+    "Little Cuba"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:wasteland-offroad": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Off-Road"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:ajax-gym": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Cardio",
+    "Force",
+    "Vice Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:grand-majestic": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "250",
+    "Majestic"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:stock-305": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "305",
+    "Ultimate"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:electric-fang": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "50",
+    "Fang Tattoo",
+    "Ultimate"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:sara-salon": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Hamlet",
+    "Ultimate",
+    "Unisex Salon"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:ammu-phil": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Ammu-Nation"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:pawn-gun": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Port Gellhorn"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:hopital-vc": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Rockridge"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:capri": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:washington-beach": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Beach",
+    "Vice Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:moses-watkins": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Watkins Auto Parts"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:key-lento": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Kenton",
+    "Lento",
+    "Shirley"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:vice-city-pawn": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "City Pawn"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:pawn-salton": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Salton"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:lombank-ocean": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Ocean Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:lombank-tequesta": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Tequesta"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:little-gems": {
+   "verdict": "sources illisibles",
+   "faits": 4,
+   "non_retrouves": [
+    "10000",
+    "25000",
+    "Gems Jewellery",
+    "Rockridge"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:adelphila-jewelry": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Ocean Beach"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:entrepot-vice-dale": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "6000",
+    "Vice-Dale"
+   ],
+   "sources_lisibles": 0
+  },
+  "lieu:cache-jason": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "lieu:kenton": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "Island Dreams",
+    "Island Dreams"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:codes-coffres/0/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/4": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/5": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/6": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/7": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/8": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/9": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/10": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/11": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/12": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "La Polilla Negra"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/13": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/14": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Los Santos Panic",
+    "Los Santos Panic"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/15": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "6291"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/16": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Dunks Exclusive",
+    "Dunks Exclusive"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/17": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Black Eagle Import"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/18": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/19": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Open GTA 6 Map",
+    "Pelican Valley"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/20": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/21": {
+   "verdict": "non retrouvé",
+   "faits": 5,
+   "non_retrouves": [
+    "Breakfast",
+    "Breakfast",
+    "Crowex Ambassador",
+    "Hotel"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/22": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/23": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/24": {
+   "verdict": "partiel",
+   "faits": 11,
+   "non_retrouves": [
+    "Associates",
+    "Dexerto",
+    "GTA Wiki",
+    "Kolt"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/0/25": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Beebom",
+    "Dexerto"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/1/0": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "6815",
+    "Diamonds"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/1/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/1/2": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "1680",
+    "Empe"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/0": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "2276",
+    "5107",
+    "9828"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/1": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "3476",
+    "4330"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/5": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/6": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "1686",
+    "5594",
+    "8440",
+    "9842"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/7": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "1747",
+    "Bank de Key Lento"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/8": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "1641"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/2/9": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/2": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/3": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "2341",
+    "Open GTA 6 Map"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/4": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "0420",
+    "Moonstone Boutique"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/3/5": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "92665"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/4/0": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "6961",
+    "Liberty City Wrath",
+    "Liberty City Wrath"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/4/1": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Pilot Pete",
+    "Sundown"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/4/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 1
+  },
+  "dossier:codes-coffres/4/3": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Laundry"
+   ],
+   "sources_lisibles": 1
+  },
+  "dossier:argent-rapide/0/0": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "39",
+    "40",
+    "Ultimate"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/0/1": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "Brian",
+    "Donnie",
+    "Dunk"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/0/2": {
+   "verdict": "sources illisibles",
+   "faits": 4,
+   "non_retrouves": [
+    "1000",
+    "Moses",
+    "Port Gellhorn",
+    "Watkins Auto Parts"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/0/3": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Kenton"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/0/4": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "6000"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/0/5": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "Bret"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/1/0": {
+   "verdict": "sources illisibles",
+   "faits": 4,
+   "non_retrouves": [
+    "10000",
+    "100000",
+    "205000",
+    "25000"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/1/1": {
+   "verdict": "sources illisibles",
+   "faits": 3,
+   "non_retrouves": [
+    "10000",
+    "Payday Loan",
+    "Yasmani"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/1/2": {
+   "verdict": "sources illisibles",
+   "faits": 2,
+   "non_retrouves": [
+    "12000",
+    "4500"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/1/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/1/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 0
+  },
+  "dossier:argent-rapide/2/0": {
+   "verdict": "sources illisibles",
+   "faits": 1,
+   "non_retrouves": [
+    "250000"
+   ],
+   "sources_lisibles": 0
+  },
+  "dossier:secrets/0/0": {
+   "verdict": "non retrouvé",
+   "faits": 10,
+   "non_retrouves": [
+    "Big House Storage",
+    "Casa de Papel",
+    "House Storage",
+    "SCARED SHIT",
+    "SCARED SHIT",
+    "Scared Shit Coveralls",
+    "Scared Shit Coveralls",
+    "Smile, you're on camera"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/0/1": {
+   "verdict": "recoupé",
+   "faits": 65,
+   "non_retrouves": [
+    "Angel de Vice City",
+    "Hamlet de"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/0/2": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Variante"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/0/3": {
+   "verdict": "recoupé",
+   "faits": 16,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/0/4": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/3": {
+   "verdict": "recoupé",
+   "faits": 22,
+   "non_retrouves": [
+    "101",
+    "Apeology 101"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/6": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/1/7": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Le Skunk Ape"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/2/0": {
+   "verdict": "recoupé",
+   "faits": 21,
+   "non_retrouves": [
+    "3142",
+    "3412",
+    "Southpoint"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/2/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/2/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/2/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/2/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/3/0": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "Roule de"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/3/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rockledge Road"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/3/2": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Assomme",
+    "Jette-le",
+    "Redescends"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/3/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/3/4": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/1": {
+   "verdict": "recoupé",
+   "faits": 17,
+   "non_retrouves": [
+    "Conduis",
+    "Globe Oil de Hamlet"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/3": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Inspecte",
+    "Passe la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/6": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/7": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Cool Glasses",
+    "Sur Dog Island"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/8": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Assieds-toi"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/9": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/10": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "NARGUER"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/11": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Filme de"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/4/12": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Caresse-la",
+    "Poursuis la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/5/0": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [
+    "Rapporte la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/5/1": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Accepte",
+    "Ramasse"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/5/2": {
+   "verdict": "recoupé",
+   "faits": 16,
+   "non_retrouves": [
+    "Manger",
+    "Manger"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/5/3": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Laisse-toi"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/5/4": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Force de Lucia"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/0": {
+   "verdict": "recoupé",
+   "faits": 19,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/1": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [
+    "Selon GTAside"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/2": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [
+    "Repousse-les"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/3": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/4": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/5": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Charge-la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/6": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/7": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [
+    "Maison de Karen"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/8": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Rejoins"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/9": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Mount Kalaga de"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/10": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/6/11": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Navigue"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/0": {
+   "verdict": "partiel",
+   "faits": 23,
+   "non_retrouves": [
+    "Beast Chino",
+    "Big Entrance de Dalton Island",
+    "E-mail 1",
+    "E-mail 2",
+    "Poppers de Watson Bay"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/1": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [
+    "Rejoins"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/2": {
+   "verdict": "recoupé",
+   "faits": 20,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/3": {
+   "verdict": "recoupé",
+   "faits": 19,
+   "non_retrouves": [
+    "Assieds-toi"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/4": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "Interroge"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/5": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Fouille",
+    "Frappe"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/6": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Prevent Your Own Death",
+    "STOP, Prevent Your Own Death"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/7": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "7522"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/8": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/9": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [
+    "Parkland de"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/10": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/11": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "GTABase",
+    "Roman de GTA IV"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/7/12": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/1": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/2": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [
+    "Sandy Muscles Gym",
+    "Selon GTAside"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/3": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [
+    "Approche de",
+    "Scanne la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/4": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/5": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/6": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/7": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/8": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/9": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/10": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/11": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Chez Game Horde",
+    "Game Horde de Port Gellhorn"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/8/12": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/1": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/3": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/4": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/5": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/6": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/7": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/8": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Dans R",
+    "Sonnerie"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/9": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/10": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/11": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Piggsy de Cal"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/12": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/13": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/9/14": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Inspecte",
+    "Mont Chiliad",
+    "Scanne la",
+    "Viens",
+    "WAiNK de la"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/11/0": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Island Dreams",
+    "Island Dreams"
+   ],
+   "sources_lisibles": 42
+  },
+  "dossier:secrets/11/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 42
+  },
+  "dossier:100-pour-cent/0/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/5": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/6": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/8": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/9": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/10": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/0/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/6": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/7": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Open GTA 6 Map"
+   ],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/8": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/9": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/10": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/12": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/13": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/14": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/15": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/16": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/17": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/18": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/1/19": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/2/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/2/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:100-pour-cent/2/2": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 3
+  },
+  "dossier:trophees/0/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/1": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/4": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/6": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/7": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/8": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/9": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/10": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/11": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/0/12": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/1": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/1/5": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/1": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/4": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/5": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/6": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/7": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/8": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/9": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/2/10": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/3/6": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/2": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Focus de"
+   ],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/4": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/6": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/4/7": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/1": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/4": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/6": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/7": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/8": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:trophees/5/9": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 2
+  },
+  "dossier:commandes/0/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/2": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Classique",
+    "Croix"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/3": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Croix"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/6": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Provoquer",
+    "Saluer"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/0/8": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/3": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rond"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/6": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/8": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/9": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Armes",
+    "Objets"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/10": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/1/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/2/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/3/0": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Affichage"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/3/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/3/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/3/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/3/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/6": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/8": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/10": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/4/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/5/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/6/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/6/1": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Classique",
+    "Gaucher"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/6/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/6/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/2": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rond"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/5": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rond"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/6": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/7/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/6": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Gare-toi",
+    "Rejoindre"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/7": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Croix",
+    "Rond"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/8": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/10": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/11": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/8/12": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/4": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Caresser"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/6": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Croix",
+    "Gare-toi"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/7": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Rejoindre",
+    "Rejoindre"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/8": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Prendre de"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/9": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Siffler",
+    "Siffler"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/10": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/12": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Nerdzap"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/9/13": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/0": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Restreint"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Objets"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/5": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/6": {
+   "verdict": "partiel",
+   "faits": 5,
+   "non_retrouves": [
+    "Focus de",
+    "Gfinity"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/8": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Bascule",
+    "Classique",
+    "Gaucher",
+    "Maintenir"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/9": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Bascule",
+    "Maintenir"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/10": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/11": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/12": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/13": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Commandes",
+    "Manette"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/14": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/10/15": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Informations"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/11/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/11/1": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/11/2": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "VRR 120 Hz"
+   ],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/11/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:commandes/11/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 10
+  },
+  "dossier:missions-secondaires/0/0": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Allume la",
+    "SMS de"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/0/1": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Atteins",
+    "Retrouve"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/0/2": {
+   "verdict": "partiel",
+   "faits": 17,
+   "non_retrouves": [
+    "Conduis Papa",
+    "Courtland Park Tennis Complex",
+    "Filme",
+    "Leaf Olen",
+    "Retrouve Papa Audacity"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/0/3": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/0/4": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Saute",
+    "Survole",
+    "gros poisson"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/0/5": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Fuis la",
+    "Saute"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/1/0": {
+   "verdict": "recoupé",
+   "faits": 16,
+   "non_retrouves": [
+    "Atterris",
+    "Dernier Kilom",
+    "Survole"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/1/1": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Atterris",
+    "Dernier Kilom",
+    "Livre",
+    "SMS de Pete"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/1/2": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Atterris",
+    "Largue"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/1/3": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Largue",
+    "Pars de la"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/1/4": {
+   "verdict": "partiel",
+   "faits": 11,
+   "non_retrouves": [
+    "Atterris",
+    "Dernier Kilom",
+    "Largue",
+    "SMS de Pete"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/2/0": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [
+    "Livraison 1",
+    "Livraison 2",
+    "Livraison 3"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/2/1": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [
+    "Envoie"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/2/2": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Change-toi",
+    "Retrouve Andy",
+    "Truth Exchange",
+    "Truth Exchange",
+    "Visite",
+    "Whisper",
+    "Whisper"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/2/3": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Livre-la",
+    "Retrouve la"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/2/4": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [
+    "Affronte Cecilia",
+    "Conclus",
+    "Suis Felix"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/3/0": {
+   "verdict": "recoupé",
+   "faits": 21,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/3/1": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [
+    "Livre la Declasse Mamba GT"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/3/2": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Fuis",
+    "Livre la Thrax"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/3/3": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [
+    "Atteins",
+    "Retrouve Randy"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/3/4": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/4/0": {
+   "verdict": "partiel",
+   "faits": 10,
+   "non_retrouves": [
+    "Conduis",
+    "Dodos Rising de",
+    "Infiltre",
+    "Oceanarium de Vice City",
+    "Rejoins",
+    "Rejoins Rosebud"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/4/1": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Bats",
+    "Photographie",
+    "Rejoins-le"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/4/2": {
+   "verdict": "partiel",
+   "faits": 11,
+   "non_retrouves": [
+    "Fuis",
+    "Manipule la",
+    "Remonte",
+    "Retrouve Tyler"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/4/3": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [
+    "Atteins la"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/5/0": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Arrache",
+    "Fuis",
+    "Procure-toi"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/5/1": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Braque",
+    "Revends"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/5/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [
+    "Revends-le"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/5/3": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "File-le",
+    "Fuis",
+    "Pille la"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/6/0": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Fouille la",
+    "Kirk de",
+    "Poursuis Mr",
+    "Rejoins Kirk de"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/6/1": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "SMS de Kirk"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/6/2": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Hallucination",
+    "Rejoins Kirk",
+    "SMS de Kirk"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/7/0": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "Atterris"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/7/1": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Accepte la",
+    "Final Chapter MC",
+    "Paie",
+    "SMS de Kyle"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/7/2": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Choix 1",
+    "Choix 2",
+    "Tootsie"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/8/0": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "Choisis",
+    "SMS de Manuel"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/8/1": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Rejoins",
+    "Retrouve Yago"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/8/2": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Conduis",
+    "Poursuis Yago",
+    "Ramasse",
+    "Suis Yago",
+    "Tente de"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/9/0": {
+   "verdict": "partiel",
+   "faits": 11,
+   "non_retrouves": [
+    "Braque la",
+    "Retrouve Billy de",
+    "Traverse"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/9/1": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Livre",
+    "SMS de Wyman"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/9/2": {
+   "verdict": "partiel",
+   "faits": 15,
+   "non_retrouves": [
+    "Fuis",
+    "Pille",
+    "Rejoins la",
+    "Retrouve",
+    "SMS de Billy",
+    "Suis Billy"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/10/0": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Abats",
+    "Rejoins",
+    "Retrouve Bret"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/10/1": {
+   "verdict": "recoupé",
+   "faits": 23,
+   "non_retrouves": [
+    "Contrats 1",
+    "Contrats 13",
+    "Parfait",
+    "SMS de Bret"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/11/0": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [
+    "Retrouve"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/11/1": {
+   "verdict": "partiel",
+   "faits": 10,
+   "non_retrouves": [
+    "Rencontre",
+    "SEUL",
+    "Traque"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/12/0": {
+   "verdict": "recoupé",
+   "faits": 16,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/12/1": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [
+    "Sultan de Moses"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/13/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/13/1": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Revends"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/14/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [
+    "Revends"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/14/1": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [
+    "Remonte"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/15/0": {
+   "verdict": "partiel",
+   "faits": 10,
+   "non_retrouves": [
+    "Choisis de",
+    "SMS de Freddie",
+    "Suis Freddie",
+    "ouragan"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/16/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/17/0": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Revends",
+    "Station-service 24"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/18/0": {
+   "verdict": "partiel",
+   "faits": 18,
+   "non_retrouves": [
+    "Deviant Born Free",
+    "Dominator Buggy de Wyman",
+    "Mamba GT Endurance",
+    "Rapporte",
+    "Riata Survivor"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/0": {
+   "verdict": "recoupé",
+   "faits": 20,
+   "non_retrouves": [
+    "1917",
+    "Fouille"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/1": {
+   "verdict": "partiel",
+   "faits": 12,
+   "non_retrouves": [
+    "Boucle 1",
+    "Boucle 5",
+    "Boucles 2"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/2": {
+   "verdict": "partiel",
+   "faits": 17,
+   "non_retrouves": [
+    "Affronte",
+    "Discute",
+    "Participe",
+    "Traverse"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/3": {
+   "verdict": "partiel",
+   "faits": 13,
+   "non_retrouves": [
+    "Beebom",
+    "GTA Wiki",
+    "Salle de",
+    "bugue"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/4": {
+   "verdict": "recoupé",
+   "faits": 23,
+   "non_retrouves": [
+    "Atteins la",
+    "Frank's Waffles de Tequesta",
+    "Rejoins de"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/5": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Abats",
+    "Chasseur",
+    "Fais-toi",
+    "Fuis"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/6": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [
+    "Grimpe",
+    "Traverse"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/7": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Chase de",
+    "Choisis",
+    "Propose",
+    "Raccompagne"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/19/8": {
+   "verdict": "partiel",
+   "faits": 10,
+   "non_retrouves": [
+    "Casse la",
+    "Laisse",
+    "Neutralise"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/20/0": {
+   "verdict": "non retrouvé",
+   "faits": 5,
+   "non_retrouves": [
+    "Rends-la",
+    "Retrouve-la",
+    "Tootsie",
+    "save me"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/20/1": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Paleo Bro"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:missions-secondaires/20/2": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Dumpster Lawyer",
+    "Lawyer",
+    "avocat"
+   ],
+   "sources_lisibles": 64
+  },
+  "dossier:fins-et-choix/0/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/0/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/0/2": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/1/0": {
+   "verdict": "non retrouvé",
+   "faits": 6,
+   "non_retrouves": [
+    "Continuer",
+    "Continuer",
+    "Reporter",
+    "Reporter"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/1/1": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Accepter",
+    "Tirer",
+    "Tirer"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/1/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/1/3": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Professionnel",
+    "Professionnel",
+    "Professionnels"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/2/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/2/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/2/2": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/2/3": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Sortir",
+    "Sortir"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/2/4": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Professionnel",
+    "Sortir",
+    "Sortir"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/3/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/3/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rester"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/3/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/4/0": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/4/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Repartir de"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/4/2": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Continuer",
+    "Continuer / Reporter",
+    "Reporter"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/4/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/4/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/0": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/2": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/5": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/6": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/7": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/8": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/9": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "Impaler de 1980"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/10": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Donatello 0",
+    "KD 5 000"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/11": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/12": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/5/13": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/0": {
+   "verdict": "partiel",
+   "faits": 11,
+   "non_retrouves": [
+    "Complices",
+    "Complices",
+    "Fous",
+    "Fous amoureux"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/3": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Sortir",
+    "Sortir"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/6": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/7": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/8": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/10": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/11": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Repartir de"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/6/12": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Statistiques"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/1": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Endurci"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/2": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Interface"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/3": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "professionnelles"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/5": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/6": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/7": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/8": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/10": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Professionnel"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/7/11": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Professionnel"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/0": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Insider Gaming"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/1": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Accepter",
+    "Wiki la"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/2": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Sortir",
+    "Sortir"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/3": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "relation forte"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/4": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Kirk 7 500"
+   ],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/5": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/6": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/7": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/8": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:fins-et-choix/8/9": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 16
+  },
+  "dossier:evenements-aleatoires/0/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/0/1": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "EVENEMENTS"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/0/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/0/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/3": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/1/5": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/0": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/1": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/3": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "250"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/5": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/2/6": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/3/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/3/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/3/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/3/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/4/0": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "OVNI"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/4/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/4/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/4/3": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "250"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:evenements-aleatoires/4/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:radios/0/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/0/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/0/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/0": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/1": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [
+    "Mud Dog Mike de"
+   ],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/2": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/3": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/4": {
+   "verdict": "recoupé",
+   "faits": 17,
+   "non_retrouves": [
+    "Unis"
+   ],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/5": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/6": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/7": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/8": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/9": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/10": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/11": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/12": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/13": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/14": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/15": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [
+    "106"
+   ],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/16": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/17": {
+   "verdict": "recoupé",
+   "faits": 17,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/18": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/1/19": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/2/0": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/2/1": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [
+    "GTA IV"
+   ],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/2/2": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/3/0": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [
+    "WAiNK 4"
+   ],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/3/1": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/3/2": {
+   "verdict": "recoupé",
+   "faits": 10,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/4/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:radios/4/1": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 4
+  },
+  "dossier:animaux-et-chasse/0/0": {
+   "verdict": "partiel",
+   "faits": 14,
+   "non_retrouves": [
+    "Animaux",
+    "Autres 23",
+    "Mammif",
+    "Oiseaux 60",
+    "Progression"
+   ],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/0/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/0/2": {
+   "verdict": "non retrouvé",
+   "faits": 4,
+   "non_retrouves": [
+    "Cerf",
+    "Cerf",
+    "Oiseau",
+    "Oiseau"
+   ],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/0/3": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Rongeur",
+    "Rongeur"
+   ],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/0/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/1/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/1/1": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/1/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/2/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/2/1": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/2/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/3/0": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/3/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/3/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/3/3": {
+   "verdict": "recoupé",
+   "faits": 15,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/4/0": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [
+    "Virginie"
+   ],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/4/1": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/5/0": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/5/1": {
+   "verdict": "recoupé",
+   "faits": 17,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/5/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/5/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/6/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/6/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/6/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/6/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/6/4": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/3": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "Legendary Hunter",
+    "Legendary Hunter"
+   ],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/4": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:animaux-et-chasse/7/5": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 20
+  },
+  "dossier:cambriolages-et-police/0/0": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/0/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/1/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/1/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "receler"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/1/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/2/0": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "11000"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/2/1": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Entrer",
+    "Poser"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/2/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/2/3": {
+   "verdict": "recoupé",
+   "faits": 11,
+   "non_retrouves": [
+    "Lombank Downtown la",
+    "Payday Loans 5 000"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/3/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/3/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/4/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/4/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/4/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/4/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/4/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/5/5": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/6/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/6/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/6/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/1": {
+   "verdict": "partiel",
+   "faits": 5,
+   "non_retrouves": [
+    "Fences de GTA Wiki",
+    "GTA Wiki Bank Jobs",
+    "chapitre 5"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [
+    "Loans de Little Cuba"
+   ],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/3": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:cambriolages-et-police/7/5": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 14
+  },
+  "dossier:argent-et-proprietes/0/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/0/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/0/2": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/0/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/0/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/0/5": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/1/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/1/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/1/2": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/1/3": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/2/0": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Payer",
+    "Payer quelqu'un"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/2/1": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/2/2": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/0": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/6": {
+   "verdict": "partiel",
+   "faits": 9,
+   "non_retrouves": [
+    "Ganado de Jason",
+    "relooker"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/3/7": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/4/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/4/1": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Ajouter"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/4/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/4/3": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [
+    "Growler de Vanessa"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/4/4": {
+   "verdict": "partiel",
+   "faits": 23,
+   "non_retrouves": [
+    "Atlantic Court 50 000",
+    "Avenue 15 000",
+    "Bonita Court 42 500",
+    "Persistence Road 9 500",
+    "Vela Rota Drive 30 000"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/0": {
+   "verdict": "partiel",
+   "faits": 3,
+   "non_retrouves": [
+    "Faire"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/2": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Recharger"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/3": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/5": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "Remorquage",
+    "Treuil"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/6": {
+   "verdict": "recoupé",
+   "faits": 9,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/7": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/8": {
+   "verdict": "partiel",
+   "faits": 6,
+   "non_retrouves": [
+    "Manchez",
+    "Rooster's Rentals"
+   ],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/5/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/0": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/2": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/4": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:argent-et-proprietes/6/5": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 25
+  },
+  "dossier:personnage-et-loisirs/0/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/2": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/3": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Croix"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/4": {
+   "verdict": "partiel",
+   "faits": 2,
+   "non_retrouves": [
+    "Croix"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/5": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/6": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/7": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/8": {
+   "verdict": "partiel",
+   "faits": 15,
+   "non_retrouves": [
+    "Dynamix 600",
+    "Hotel 1 200",
+    "Majestic 250",
+    "Vice Seven Condominiums 450",
+    "Zenith 750"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/0/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/1/0": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/1/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/1/2": {
+   "verdict": "partiel",
+   "faits": 7,
+   "non_retrouves": [
+    "Force de Lucia",
+    "Kyle McKittrick"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/1/3": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "En surpoids"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/1/4": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [
+    "Professionnel"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/1": {
+   "verdict": "recoupé",
+   "faits": 12,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/2": {
+   "verdict": "non retrouvé",
+   "faits": 2,
+   "non_retrouves": [
+    "tenue",
+    "visage"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/4": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/2/5": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/0": {
+   "verdict": "partiel",
+   "faits": 12,
+   "non_retrouves": [
+    "Appareil",
+    "Galerie",
+    "Rappels"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/1": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "j'aime"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/3": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/4": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/6": {
+   "verdict": "non retrouvé",
+   "faits": 1,
+   "non_retrouves": [
+    "Rappels"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/7": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/8": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/3/9": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/0": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/1": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/3": {
+   "verdict": "non retrouvé",
+   "faits": 3,
+   "non_retrouves": [
+    "Alerte",
+    "Alerte ouragan en vigueur"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/4/5": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/0": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [
+    "Gellhorn Basic Loop"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/1": {
+   "verdict": "partiel",
+   "faits": 4,
+   "non_retrouves": [
+    "JoySystem de la"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/3": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/5": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/5/6": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/6/0": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/6/1": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/6/2": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/6/3": {
+   "verdict": "rien à recouper",
+   "faits": 0,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/0": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/2": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [
+    "Ajax 1 800"
+   ],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/4": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:personnage-et-loisirs/7/5": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 23
+  },
+  "dossier:vetements-et-personnalisation/0/0": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/0/1": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/0/2": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/0/3": {
+   "verdict": "partiel",
+   "faits": 8,
+   "non_retrouves": [
+    "How Do I Look",
+    "How Do I Look?"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/0/4": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/1/0": {
+   "verdict": "recoupé",
+   "faits": 13,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/1/1": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/1/2": {
+   "verdict": "recoupé",
+   "faits": 14,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/1/3": {
+   "verdict": "recoupé",
+   "faits": 3,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/2/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/2/1": {
+   "verdict": "recoupé",
+   "faits": 8,
+   "non_retrouves": [
+    "Ganado de Jason"
+   ],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/2/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/2/3": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/2/4": {
+   "verdict": "recoupé",
+   "faits": 1,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/3/0": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/3/1": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/3/2": {
+   "verdict": "recoupé",
+   "faits": 5,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/3/3": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/3/4": {
+   "verdict": "recoupé",
+   "faits": 7,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/4/0": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/4/1": {
+   "verdict": "recoupé",
+   "faits": 6,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/4/2": {
+   "verdict": "recoupé",
+   "faits": 4,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  },
+  "dossier:vetements-et-personnalisation/4/3": {
+   "verdict": "recoupé",
+   "faits": 2,
+   "non_retrouves": [],
+   "sources_lisibles": 17
+  }
+ }
+}
