@@ -137,11 +137,11 @@ let SERVI = 'paquet', SERVEUR = P1, coupe = null, faux = null; const vus = [];
   await p.close(); p = await demarrer(); await verifier(p); e = await etat(p);
   R.push(['Reprise après coupure et reconnexion', coupeOk && pasTropTot && e.actif === P1.m.version + 5, `actif ${e.actif}`]); await p.close();
   // 7. redémarrage hors ligne : dernière version téléchargée affichée, sans erreur
-  p = await demarrer(); await p.close(); // confirmation de la version
+  p = await demarrer(); await p.waitForTimeout(5000); await p.close(); // démarrage confirmé (plus de 4 s sans erreur)
   HL = true; p = await demarrer(page); await p.evaluate(() => localStorage.setItem('mock:hl', '1')); await p.close();
   p = await demarrer(page); const h = await p.$eval('h1', (x) => x.textContent);
   R.push(['Redémarrage hors ligne', /REPRISE APRÈS COUPURE/.test(h) && !p.errs.length, h.slice(0, 40) + (p.errs.length ? ' · ' + p.errs[0] : '')]);
-  await verifier(p); e = await etat(p); R.push(['Hors ligne : aucune tentative, contenu gardé', e.actif === P1.m.version + 5, '']); await p.close();
+  await verifier(p); e = await etat(p); R.push(['Hors ligne : aucune tentative, contenu gardé', e.actif === P1.m.version + 5, `actif ${e.actif}, retenu ${ST.retenu}`]); await p.close();
   HL = false; p = await demarrer(); await p.evaluate(() => localStorage.removeItem('mock:hl')); await p.close();
   // 8. favoris et progression intacts après toutes les mises à jour
   p = await demarrer(); const APRES = await cles(p); await p.close();
