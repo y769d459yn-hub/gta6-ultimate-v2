@@ -1,0 +1,330 @@
+{
+ "bf-bandito-77": {
+  "nom": "BF ’77 Bandito",
+  "page": "https://www.gtabase.com/gta-6/vehicles/bandito-77",
+  "titre": "BF Bandito '77",
+  "nous": {
+   "places": null,
+   "constructeur": null,
+   "transmission": null,
+   "poids": null,
+   "rapports": null,
+   "inspiration": null
+  },
+  "gtabase": {
+   "places": "1",
+   "constructeur": "BF",
+   "transmission": "propulsion",
+   "poids": "960",
+   "rapports": "4",
+   "inspiration": null
+  },
+  "comparaison": {
+   "places": "non comparable",
+   "constructeur": "non comparable",
+   "transmission": "non comparable",
+   "poids": "non comparable",
+   "rapports": "non comparable",
+   "inspiration": "non comparable"
+  }
+ },
+ "bombora-s23": {
+  "nom": "Bombora S23 CCS",
+  "page": null
+ },
+ "bravado-gauntlet-hellfire": {
+  "nom": "Bravado Gauntlet Hellfire",
+  "page": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire",
+  "titre": "Bravado Gauntlet Hellfire",
+  "nous": {
+   "places": "2",
+   "constructeur": "Bravado",
+   "transmission": "propulsion",
+   "poids": "1 940 kg",
+   "rapports": null,
+   "inspiration": "2018 Dodge Challenger Demon, 5th Gen Chevrolet Camaro, 6th Gen Ford Mustang"
+  },
+  "gtabase": {
+   "places": "2",
+   "constructeur": "Bravado",
+   "transmission": "propulsion",
+   "poids": "1,945",
+   "rapports": "8",
+   "inspiration": null
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Confirmée",
+   "poids": "Contradictoire : nous 1 940 kg / GTABase 1,945",
+   "rapports": "non comparable",
+   "inspiration": "non comparable"
+  }
+ },
+ "declasse-vamos-74": {
+  "nom": "Declasse ’74 Vamos",
+  "page": null
+ },
+ "dinka-enduro": {
+  "nom": "Dinka Enduro",
+  "page": null
+ },
+ "granforma-zorrusso": {
+  "nom": "Granforma Zorrusso",
+  "page": "https://www.gtabase.com/gta-6/vehicles/zorrusso",
+  "titre": "Granforma Zorrusso",
+  "nous": {
+   "places": "2",
+   "constructeur": "Granforma",
+   "transmission": "propulsion",
+   "poids": "1 300 kg",
+   "rapports": null,
+   "inspiration": "Italdesign Zerouno"
+  },
+  "gtabase": {
+   "places": "2",
+   "constructeur": "Granforma",
+   "transmission": "quatre roues motrices",
+   "poids": "1,600",
+   "rapports": "7",
+   "inspiration": "Italdesign Zerouno"
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Contradictoire : nous propulsion / GTABase quatre roues motrices",
+   "poids": "Contradictoire : nous 1 300 kg / GTABase 1,600",
+   "rapports": "non comparable",
+   "inspiration": "Confirmée"
+  }
+ },
+ "grotti-cheetah-95": {
+  "nom": "Grotti Cheetah ’95",
+  "page": null
+ },
+ "hauners-ridgway": {
+  "nom": "Hauners Ridgway",
+  "page": "https://www.gtabase.com/gta-6/vehicles/ridgway",
+  "titre": "Hauners Ridgway",
+  "nous": {
+   "places": null,
+   "constructeur": null,
+   "transmission": null,
+   "poids": null,
+   "rapports": null,
+   "inspiration": null
+  },
+  "gtabase": {
+   "places": "3",
+   "constructeur": "Hauners",
+   "transmission": "quatre roues motrices",
+   "poids": "14,000",
+   "rapports": "4",
+   "inspiration": null
+  },
+  "comparaison": {
+   "places": "non comparable",
+   "constructeur": "non comparable",
+   "transmission": "non comparable",
+   "poids": "non comparable",
+   "rapports": "non comparable",
+   "inspiration": "non comparable"
+  }
+ },
+ "helicoptere-toits": {
+  "nom": "Hélicoptères des toits",
+  "page": null
+ },
+ "hydroglisseur": {
+  "nom": "Hydroglisseur (airboat)",
+  "page": null
+ },
+ "imponte-phoenix-bloodbath": {
+  "nom": "Imponte Phoenix « Bloodbath »",
+  "page": null
+ },
+ "imponte-ruiner": {
+  "nom": "Imponte Ruiner",
+  "page": "https://www.gtabase.com/gta-6/vehicles/ruiner",
+  "titre": "Imponte Ruiner '82",
+  "nous": {
+   "places": "2",
+   "constructeur": "Imponte",
+   "transmission": "propulsion",
+   "poids": "1 300 kg",
+   "rapports": null,
+   "inspiration": "Pontiac Trans Am/Chevrolet Camaro"
+  },
+  "gtabase": {
+   "places": "2",
+   "constructeur": "Imponte",
+   "transmission": "propulsion",
+   "poids": "1,415",
+   "rapports": "4",
+   "inspiration": "Pontiac Trans Am/Chevrolet Camaro"
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Confirmée",
+   "poids": "Contradictoire : nous 1 300 kg / GTABase 1,415",
+   "rapports": "non comparable",
+   "inspiration": "Confirmée"
+  }
+ },
+ "jet-ski": {
+  "nom": "Jet-ski",
+  "page": null
+ },
+ "jets-militaires": {
+  "nom": "Jets militaires",
+  "page": null
+ },
+ "jobuilt-hauler": {
+  "nom": "JoBuilt Hauler",
+  "page": null
+ },
+ "kayak-crest": {
+  "nom": "Kayak Crest",
+  "page": null
+ },
+ "lapwing-stolen-valor": {
+  "nom": "Lapwing « Stolen Valor » 300-H",
+  "page": null
+ },
+ "maibatsu-penumbra-ff": {
+  "nom": "Maibatsu ’97 Penumbra FF",
+  "page": null
+ },
+ "maibatsu-penumbra-shirley": {
+  "nom": "Penumbra de Shirley",
+  "page": null
+ },
+ "mallard-flammes": {
+  "nom": "Mallard à flammes",
+  "page": null
+ },
+ "mammoth-dodo": {
+  "nom": "Mammoth Dodo",
+  "page": "https://www.gtabase.com/gta-6/vehicles/dodo",
+  "titre": "Mammoth Dodo",
+  "nous": {
+   "places": "4",
+   "constructeur": "Mammoth",
+   "transmission": "propulsion",
+   "poids": "2 000 kg",
+   "rapports": null,
+   "inspiration": "De Havilland Canada DHC-2 Beaver"
+  },
+  "gtabase": {
+   "places": "4",
+   "constructeur": "Mammoth",
+   "transmission": "propulsion",
+   "poids": "1,233",
+   "rapports": null,
+   "inspiration": "De Havilland Canada DHC-2 Beaver"
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Confirmée",
+   "poids": "Contradictoire : nous 2 000 kg / GTABase 1,233",
+   "rapports": "non comparable",
+   "inspiration": "Confirmée"
+  }
+ },
+ "moto-sportive": {
+  "nom": "Moto sportive",
+  "page": null
+ },
+ "obey-tailgater-s": {
+  "nom": "Obey Tailgater S",
+  "page": null
+ },
+ "pegassi-infernus": {
+  "nom": "Pegassi Infernus",
+  "page": null
+ },
+ "pegassi-tempesta": {
+  "nom": "Pegassi Tempesta",
+  "page": null
+ },
+ "pfister-comet-s2": {
+  "nom": "Pfister Comet S2 Cabrio",
+  "page": "https://www.gtabase.com/gta-6/vehicles/comet-s2-cabrio",
+  "titre": "Pfister Comet S2",
+  "nous": {
+   "places": "2",
+   "constructeur": "Pfister",
+   "transmission": "propulsion",
+   "poids": "1 650 kg",
+   "rapports": null,
+   "inspiration": "Porsche 911 Turbo S Cabriolet"
+  },
+  "gtabase": {
+   "places": "2",
+   "constructeur": "Pfister",
+   "transmission": "propulsion",
+   "poids": "1,700",
+   "rapports": "8",
+   "inspiration": "Porsche 911 Turbo S Cabriolet"
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Confirmée",
+   "poids": "Contradictoire : nous 1 650 kg / GTABase 1,700",
+   "rapports": "non comparable",
+   "inspiration": "Confirmée"
+  }
+ },
+ "progen-emerus-royal-ruby": {
+  "nom": "Progen Emerus « Royal Ruby »",
+  "page": null
+ },
+ "shitzu-squalo": {
+  "nom": "Shitzu Squalo",
+  "page": null
+ },
+ "vapid-dominator-buggy": {
+  "nom": "Vapid Dominator Buggy ’67",
+  "page": null
+ },
+ "vapid-ganado": {
+  "nom": "Vapid Ganado",
+  "page": null
+ },
+ "vapid-stanier-55": {
+  "nom": "Vapid Stanier ’55",
+  "page": "https://www.gtabase.com/gta-6/vehicles/vapid-stanier-55",
+  "titre": "Vapid Stanier '55",
+  "nous": {
+   "places": "2",
+   "constructeur": "Vapid",
+   "transmission": "propulsion",
+   "poids": "1 530 kg",
+   "rapports": "3",
+   "inspiration": "1956 Ford Fairlane Club Sedan; The yellow-on-white Stanier is inspired by the 1955 Oldsmobile 88 parked on Ocean Drive, Miami Beach."
+  },
+  "gtabase": {
+   "places": "2",
+   "constructeur": "Vapid",
+   "transmission": "propulsion",
+   "poids": "1,530",
+   "rapports": "3",
+   "inspiration": null
+  },
+  "comparaison": {
+   "places": "Confirmée",
+   "constructeur": "Confirmée",
+   "transmission": "Confirmée",
+   "poids": "Confirmée",
+   "rapports": "Confirmée",
+   "inspiration": "non comparable"
+  }
+ },
+ "vedette": {
+  "nom": "Vedette rapide",
+  "page": null
+ }
+}
