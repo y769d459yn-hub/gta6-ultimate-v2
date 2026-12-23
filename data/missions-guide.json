@@ -2219,10 +2219,6 @@
         {
           "p": "Nate ne fait pas attention à Lucia.",
           "s": "Parle-lui plusieurs fois, près des bancs de musculation."
-        },
-        {
-          "p": "Tu ne sais plus quoi faire à la fin.",
-          "s": "Sur le Trauma Floor, change-toi au casier de droite, parle à Nate, puis entraîne-toi près de Raina, puis près de Nate et Francisco, puis au soulevé de terre sur la scène."
         }
       ],
       "plus": [
@@ -2235,6 +2231,21 @@
         "Nate Bozer",
         "Raina Koleva",
         "Raul Bautista"
+      ]
+    },
+    "blood-sweat-and-gear": {
+      "objectif": "Avec Lucia, s'entraîner avec Nate et les culturistes de l'équipe de Kordell au Trauma Floor de l'Ajax Gym.",
+      "avant": "Après « Prise de masse » : Nate a obtenu un casier pour Lucia au Trauma Floor.",
+      "apres": "making-gainz",
+      "erreurs": [
+        {
+          "p": "Tu ne sais plus quoi faire à la fin.",
+          "s": "Sur le Trauma Floor, change-toi au casier de droite, parle à Nate, puis entraîne-toi près de Raina, puis près de Nate et Francisco, puis au soulevé de terre sur la scène."
+        }
+      ],
+      "presents": [
+        "Nate Bozer",
+        "Kordell Grant"
       ]
     },
     "too-much-baggage": {
@@ -2299,7 +2310,7 @@
     "amateur-hour": {
       "objectif": "Avec Lucia, aider Cisco à récupérer l'argent qu'un réalisateur lui doit.",
       "avant": "Après le premier entraînement avec l'équipe : parle à Francisco sur la scène du Trauma Floor.",
-      "apres": "making-gainz",
+      "apres": "blood-sweat-and-gear",
       "erreurs": [
         {
           "p": "Le camping-car ne s'arrête pas.",

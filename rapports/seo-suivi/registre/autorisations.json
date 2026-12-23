@@ -102,6 +102,17 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": null,
+      "date_accord": "2026-12-23",
+      "note": "Instruction du propriétaire du 23/12 (corrections des missions préparées sur branche dédiée) : la méta-description de missions/ reprend automatiquement le nombre de missions principales et facultatives (90/30 → 91/30 avec Blood Sweat and Gear, puis 92/29 avec Tyrone principale). Titre, H1, URL inchangés. Branche claude/corrections-missions, à valider avant fusion.",
+      "pages": [
+        "missions/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }
