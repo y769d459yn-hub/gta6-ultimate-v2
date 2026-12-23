@@ -159,6 +159,11 @@
           "date": "2026-12-13",
           "statut": "corrige",
           "note": "Retiré du site public (politique du 13/12 : seuls les glitchs fonctionnels sur la dernière version sont publiés). Ancienne adresse redirigée vers glitchs/double-transfert-sac/ (méthode équivalente)."
+        },
+        {
+          "date": "2026-12-23",
+          "statut": "corrige",
+          "note": "Redirection vers double-transfert-sac supprimée : la cible n'est plus une méthode publique (décision du propriétaire du 23/12) ; adresse en 404, hors plan du site."
         }
       ],
       "patch": {
@@ -1653,10 +1658,15 @@
           "date": "2026-12-23",
           "statut": "a-reverifier",
           "note": "Adresse conservée : page d'information non indexée (hors plan du site), sans les étapes, avec liens vers la rubrique Glitchs et le dossier argent ; l'ancienne adresse duplication-sacs-butin y reste redirigée. À republier avec les étapes après une preuve récente."
+        },
+        {
+          "date": "2026-12-23",
+          "statut": "a-reverifier",
+          "note": "Décision du propriétaire (23/12) : page d'information retirée, adresse en véritable 404 et hors plan du site ; l'ancienne adresse duplication-sacs-butin n'est plus redirigée (404). À republier avec les étapes seulement après une preuve récente sur la dernière version du jeu."
         }
       ],
       "preuve": "Test publié par GamesRadar+ après la mise à jour du 8 décembre 2026 (01.003.001) : l'auteur a réussi la méthode (« I've tried it »), avec un timing plus difficile ; méthode détaillée par GAMES.GG, fonctionnelle au 9 décembre 2026.",
-      "pageAttente": true,
+      "pageAttente": false,
       "dernierFonctionnement": "2026-12-10"
     },
     {

@@ -102,6 +102,20 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": "claude/glitch-retrait-precaution",
+      "date_accord": "2026-12-23",
+      "note": "Décision du propriétaire du 23/12 : glitchs/double-transfert-sac/ (méthode non revérifiée sur la dernière version) et glitchs/duplication-sacs-butin/ (ancienne adresse, plus de méthode équivalente publique) en véritable 404, retirées du plan du site, liens internes supprimés. Exception au gel prévue pour les glitchs (CLAUDE.md, 13/12).",
+      "pages": [
+        "glitchs/double-transfert-sac/",
+        "glitchs/duplication-sacs-butin/"
+      ],
+      "champs": [
+        "page retirée",
+        "redirection",
+        "plan"
+      ]
     }
   ]
 }
