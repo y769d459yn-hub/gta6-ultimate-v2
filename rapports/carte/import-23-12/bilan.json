@@ -163,7 +163,17 @@
    "o-unique-weapon-077 → o-weapon-spawn-066",
    "o-gym-010 → grand-majestic"
   ],
-  "reperes_publics_avant": 8197,
-  "reperes_publics_apres": 9205
+  "reperes_fichier_avant": 8197,
+  "reperes_fichier_apres": 9205,
+  "reperes_affiches_avant": 8005,
+  "reperes_affiches_apres": 9018,
+  "masques_detail": {
+   "masques": 46,
+   "dont_equivalent_deja_sur_la_carte": 34,
+   "dont_sans_equivalent_ni_source_fiable": 11,
+   "dont_deja_absent_avant_import": 1,
+   "reperes_reellement_retires_de_la_carte": 45,
+   "reactives": 22
+  }
  }
 }

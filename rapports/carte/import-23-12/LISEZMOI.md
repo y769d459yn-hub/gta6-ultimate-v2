@@ -21,7 +21,17 @@ Méthode (outil `tools/carte_import_analyse.py`, résultat `bilan.json`) : chaqu
 
 Hors total (ce sont nos repères, absents de la source) : 68 repères retirés par la source → 46 masqués (`data/carte-masques.json`, données et identifiants conservés, progression et favoris intacts), 22 réactivés car le même objet est toujours à la source sous un autre identifiant (14 tenues reclassées en « Tenue à récupérer » comme à la source).
 
-Repères publics de la carte : 8197 avant l'import → 9205 après (masquage et 50 cas proches inclus).
+Repères de la carte (data/carte.json), avant → après :
+
+| | Avant | Après | Détail |
+|---|---|---|---|
+| Total du fichier | 8 197 | 9 205 | + 1 053 importés (1 003 + 50 cas proches) − 45 masqués présents avant l'import |
+| Affichés par défaut | 8 005 | 9 018 | + 1 053 − 39 masqués affichés − 2 nouveaux doublons cachés (Deadringer 1922, salle du Grand Majestic) + 1 doublon réaffiché (Banshee standout-vehicle-284, son double 103 étant masqué) |
+| Cachés par défaut (option « tous les véhicules ») | 157 | 156 | − 1 masqué |
+| Doublons cachés | 29 | 25 | − 5 masqués + 2 nouveaux − 1 réaffiché |
+| Noms de régions | 6 | 6 | — |
+
+Masqués : 46 = 34 avec équivalent déjà sur la carte + 11 sans équivalent ni source fiable + 1 déjà absent avant l'import (yellow-loot-box-179) ; 45 repères réellement retirés de la carte.
 
 Statut affiché : tous les nouveaux repères sont « à vérifier » ; véhicules avec capture = « apparition observée », pas emplacement garanti ; autres = position communautaire.
 Gel SEO : titre/description de carte/ (« plus de 8 000 lieux ») et de collection/montre-de-luxe/ (44) figés dans `data/seo-gel-collections.json` ; registre SEO identique à l'avant-import.

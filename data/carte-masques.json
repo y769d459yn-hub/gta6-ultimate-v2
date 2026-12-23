@@ -367,7 +367,7 @@
    "depuis": "2026-12-23",
    "statut": "masqué, à vérifier",
    "raison_source": "Duplicate of yellow-loot-box-144, the same box by the trash and the microwave, 0.75 map units away",
-   "verification": "doublon de yellow-loot-box-144, déjà sur notre carte (même caisse, 24 unités)"
+   "verification": "équivalent déjà sur notre carte : yellow-loot-box-144 (même caisse, 24 u ; la source l'indique comme doublon)"
   }
  },
  "reactives": {
@@ -633,5 +633,13 @@
    "i": "user",
    "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
   }
+ },
+ "comptes": {
+  "masques": 46,
+  "dont_equivalent_deja_sur_la_carte": 34,
+  "dont_sans_equivalent_ni_source_fiable": 11,
+  "dont_deja_absent_avant_import": 1,
+  "reperes_reellement_retires_de_la_carte": 45,
+  "reactives": 22
  }
 }
