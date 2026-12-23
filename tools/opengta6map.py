@@ -162,9 +162,12 @@ def fr(desc):
         elif p: out.append(p); en = True
     return ' · '.join(out), en
 
-EXCLUS = {'Bus stop', 'Bus Stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad', 'Cocaine Flamingo'}
+# Target deck (jeux de cartes de Bret : tools/cartes.py) et Animal Spawn (zones d'animaux génériques) : hors carte
+EXCLUS = {'Target deck', 'Animal Spawn', 'Bus stop', 'Bus Stop', 'ATM', 'EV charger', 'City / Town', 'helipad', 'Helipad', 'Cocaine Flamingo'}
 AJOUT = '--ajout' in sys.argv
 DOUBLONS = json.load(open(os.path.join(ROOT, 'tools', 'carte-doublons.json')))['doublons'] if AJOUT else {}
+# 23/12 : doublons probables, cas proches et entrées sans capture écartés par l'analyse avant import (jamais additionnés automatiquement)
+ATTENTE = json.load(open(os.path.join(ROOT, 'tools', 'carte-import-attente.json')))['ecartes'] if AJOUT and os.path.exists(os.path.join(ROOT, 'tools', 'carte-import-attente.json')) else {}
 FIXES = set()  # plus utilisé : depuis le 08/12, les emplacements sans capture sont importés comme « position indicative »
 OUT = os.path.join(ROOT, 'data', 'carte-ogm.json')
 FLAM_IDS = {a['id'] for a in json.load(open(os.path.join(ROOT, 'data', 'flamants.json')))['ajouts']}
@@ -183,6 +186,7 @@ for l in L:
         if T[t][1] == 'Carte à collectionner': ecartes['carte (tools/cartes.py)'] += 1; continue
         if l['id'] in FLAM_IDS: ecartes['flamant (data/flamants.json)'] += 1; continue
         if l['id'] in DOUBLONS: ecartes['doublon probable (tools/carte-doublons.json)'] += 1; continue
+        if l['id'] in ATTENTE: ecartes['analyse avant import (tools/carte-import-attente.json)'] += 1; continue
     cat, lab, ic = T[t]
     d, en = fr(l.get('description', ''))
     if en:

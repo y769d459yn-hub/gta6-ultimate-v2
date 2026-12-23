@@ -3230,7 +3230,7 @@ const STATUTS_CARTE = [
   const GUIDES = [['dossiers/argent-rapide/', "Gagner de l'argent rapidement", 'money', '#39ff88'], ['dossiers/codes-coffres/', 'Codes des coffres-forts', 'code', '#39ff88'], ['astuces/voiture-rare/', 'Emplacement des voitures rares', 'car', '#ff9a1f'], ['astuces/trouver-helicoptere/', 'Où trouver un hélicoptère', 'heli', '#ff9a1f'], ['astuces/armes-gratuites/', 'Armes gratuites', 'gun', '#ff3048'], ['dossiers/secrets/', 'Secrets et Easter Eggs', 'secret', '#ff2d87'], ['collection/tresor/', 'Emplacement des trésors', 'chest', '#b36bff'], ['collection/', 'Objets à collectionner', 'chest', '#b36bff'], ['dossiers/100-pour-cent/', 'Guide 100 %', 'trophy', '#19d3e3']]
     .filter(([u]) => pages.some((x) => x.p === u));
   // SEO carte (10/12) : nombre de lieux arrondi au millier inférieur, pour que titre et description ne changent pas à chaque import
-  const nbArrondi = (Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
+  const nbArrondi = (GEL_COLL._carte_arrondi ?? Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
   // carte par thème : pages de collection existantes, avec leur titre (aucune nouvelle page)
   const THEMES = pages.filter((x) => /^collection\/[^/]+\/$/.test(x.p) && !/<meta name="robots" content="noindex/.test(x.html)).map((x) => { const m = x.html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/); return [x.p, m ? m[1].replace(/<[^>]+>/g, '').trim() : x.p]; })
     .filter(([, t]) => t).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
