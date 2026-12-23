@@ -1,5 +1,5 @@
 {
-  "info": "Base éditoriale mise à jour le 29/11/2026 : 137 fiches (missions et tâches). Titres issus de guides et relevés rapportés ; conformité exacte en jeu non garantie. Les anciens intitulés et variantes restent recherchables. Ordre et classement provisoires selon les sources.",
+  "info": "Base éditoriale mise à jour le 29/11/2026 : 138 fiches (missions et tâches). Titres issus de guides et relevés rapportés ; conformité exacte en jeu non garantie. Les anciens intitulés et variantes restent recherchables. Ordre et classement provisoires selon les sources.",
   "chapitres": [
     {
       "id": "prologue",
@@ -2365,7 +2365,7 @@
       "chapitre": "3",
       "nom": "Tyrone",
       "nomEn": "Tyrone",
-      "facultative": true,
+      "facultative": false,
       "manquable": false,
       "perso": [
         "jason"
@@ -2382,6 +2382,8 @@
         "Selon GTA Guide, la mission suivante nécessite aussi d’avoir terminé la première partie d’« Origine douteuse »."
       ],
       "sources": [
+        "GTABase",
+        "GTA Wiki",
         "GTA Guide",
         "GamesRadar"
       ],
@@ -3728,8 +3730,7 @@
         "Trouve Nate à l'Ajax Gym.",
         "Fais les exercices avec lui (développé couché, squat, soulevé de terre).",
         "Continue l'entraînement pendant le montage.",
-        "Rejoins Jason et Raul.",
-        "Entraîne-toi sur le Trauma Floor."
+        "Rejoins Jason et Raul."
       ],
       "bloque": [],
       "sources": [
@@ -3740,6 +3741,38 @@
         "Faire du muscle",
         "Prise de masse",
         "Making Gainz"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "blood-sweat-and-gear",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Blood Sweat and Gear",
+      "nomEn": "Blood Sweat and Gear",
+      "facultative": false,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Nate Bozer",
+      "recompense": "",
+      "resume": "Lucia retrouve Nate à l'Ajax Gym et s'entraîne pour la première fois avec les culturistes de l'équipe de Kordell.",
+      "etapes": [
+        "Va au Trauma Floor de l'Ajax Gym.",
+        "Change-toi à ton casier.",
+        "Parle à Nate.",
+        "Entraîne-toi avec les culturistes.",
+        "Quitte la salle quand tu es prête."
+      ],
+      "bloque": [],
+      "sources": [
+        "GTABase",
+        "GTA Wiki"
+      ],
+      "aliasRecherche": [
+        "Blood Sweat and Gear",
+        "Blood, Sweat and Gear"
       ],
       "titreFrancaisConfirme": false
     },

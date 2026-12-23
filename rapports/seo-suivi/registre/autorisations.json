@@ -234,6 +234,17 @@
         "description"
       ],
       "decision_23_12": "Report décidé par le propriétaire le 23/12 : méta-descriptions conservées en ligne jusqu'à la fin du gel (figées dans data/seo-gel-vehicules.json) ; corrections prêtes dans rapports/seo-suivi/registre/descriptions-en-attente-23-12.json. Comet '88 : branche claude/correction-comet-88."
+    },
+    {
+      "pr": null,
+      "date_accord": "EN ATTENTE",
+      "note": "Proposition non validée par le propriétaire. Instruction du propriétaire du 23/12 (corrections des missions préparées sur branche dédiée) : la méta-description de missions/ reprend automatiquement le nombre de missions principales et facultatives (90/30 → 91/30 avec Blood Sweat and Gear, puis 92/29 avec Tyrone principale). Titre, H1, URL inchangés. Branche claude/corrections-missions, à valider avant fusion.",
+      "pages": [
+        "missions/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }

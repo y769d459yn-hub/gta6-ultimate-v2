@@ -1008,7 +1008,35 @@ const SEO_CIBLE = {
 };
 // Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
 const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
+// Titres de missions traduits par le site (titreFrancaisConfirme: false) : à la première mention « Titre » du corps de chaque page,
+// le titre anglais original est ajouté et la traduction signalée comme non officielle. Titres, descriptions, H1 et URL inchangés.
+const VO_MISSIONS = (() => {
+  const t = new Map();
+  for (const m of MISSIONS.missions) {
+    if (m.titreFrancaisConfirme !== false || !m.nomEn) continue;
+    const fr = (x) => /[À-ÿ]/.test(x) || x.split(/\s+/).some((w) => /^[a-z]/.test(w) && !/^(the|of|and|a|an|to|in|on|for|at|with|me|it|this|is|up|out|off|down)$/.test(w)); // alias français, pas une variante anglaise
+    for (const x of [m.nom, ...(Array.isArray(m.aliasRecherche) ? m.aliasRecherche : [])]) if (x && x !== m.nomEn && (x === m.nom || fr(x))) t.set(x, m.nomEn);
+  }
+  return [...t].sort((x, y) => y[0].length - x[0].length);
+})();
+function voMissions(body) {
+  for (const [fr, en] of VO_MISSIONS) {
+    const re = new RegExp(`«(\\s| | )?(<a [^>]*>)?${fr.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "(?:'|&#39;|’)")}(</a>)?(\\s| | )?»`, 'g');
+    let m;
+    while ((m = re.exec(body))) {
+      const avant = body.slice(0, m.index);
+      if (avant.lastIndexOf('<') > avant.lastIndexOf('>')) continue; // dans une balise
+      if (avant.includes(esc(en)) || avant.includes(en)) break; // titre anglais déjà donné plus haut
+      const suite = body.slice(m.index + m[0].length, m.index + m[0].length + 120);
+      if (suite.includes(en) || suite.includes(esc(en))) break;
+      body = body.slice(0, m.index + m[0].length) + ` <span class="vo">(titre original : « ${esc(en)} », traduction non officielle)</span>` + body.slice(m.index + m[0].length);
+      break;
+    }
+  }
+  return body;
+}
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
+  body = voMissions(body);
   if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
   const vehSlug = /^vehicules\/([^/]+)\/$/.exec(p)?.[1];
@@ -1644,7 +1672,7 @@ function palms() {
 function guideBilletsV199(R) {
   const receleurs = [["Yasmani", "Little Cuba, Vice City", "3 et après", "Élevé", "Boobie Time", "o-fence-013"], ["Tyrone", "La Perle, Vice City", "3 et après", "Moyen", "Here, Kitty Kitty", "o-fence-012"], ["Dunk", "Port Gellhorn", "2 et après", "Très faible", "Slam Dunk", "o-fence-008"], ["Donnie", "Key Lento", "1 seulement (jusqu’à Bourbier), avant le brouilleur", "Très faible", "Gone Fishing", "o-fence-006"], ["Brian", "Key Lento", "1 seulement, avant le brouilleur", "Très faible", "Lab Fees", "o-fence-005"]];
   const faq = [["Peut-on dépenser directement les billets marqués ?", "Non. Ils doivent être revendus à un receleur, qui te paie ensuite (virement sur BuckMe)."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani, à Little Cuba (tarif élevé), disponible après Boobie Time au chapitre 3. Tyrone, à La Perle, paie moyennement ; Dunk, à Port Gellhorn, très peu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Obtiens d’abord le brouilleur de packs d’encre (Credit Check, chapitre 3), puis dépose les billets chez un receleur ou dans ton garage."], ["À quoi sert le brouilleur de packs d’encre ?", "Sans lui, aucun receleur n’accepte les billets marqués. Il est remis pendant Credit Check, au chapitre 3, qui débloque aussi les braquages des prêts sur salaire."], ["Peut-on revendre avant le chapitre 3 ?", "Non en pratique : le brouilleur n’arrive qu’au chapitre 3, et Brian et Donnie, qui affichent un tarif pour les billets marqués, ne sont plus disponibles après le chapitre 1."]];
-  const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)} (${esc(nom)})</a>` : esc(nom); };
+  const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)}${m.nom === nom ? '' : ` (${esc(nom)})`}</a>` : esc(nom); };
   return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources faq"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
@@ -2522,7 +2550,7 @@ const COLL = (() => {
   </section>
   <p class="note veh-sources">${icon('info')}<span>${sansLiens(`Liste et ordre des missions : <a href="https://www.gtabase.com/gta-6/missions" target="_blank" rel="noopener">GTABase</a>, recoupés avec <a href="https://gta6guide.fr/gta-6/missions" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> (relevé du 22/11/2026). Les résumés et les étapes sont écrits par GTA 6 Facile.`)}</span></p>
 </section>`;
-  emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${vraies} missions principales, ${fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
+  emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${GEL_COLL._missions_principales ?? vraies} missions principales, ${GEL_COLL._missions_facultatives ?? fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
 }
 
 // ---------- PAGES DES MISSIONS (une URL par mission) ----------
@@ -2565,7 +2593,7 @@ const COLL = (() => {
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}missions/#ch-${m.chapitre}">${icon('flag')}${chNom(m.chapitre)}${ch.titre && m.chapitre !== 'prologue' ? ` · ${esc(ch.titre)}` : ''}</a>${tags.map((t) => `<span class="pill">${esc(t)}</span>`).join('')}${m.num ? `<span class="pill">Mission ${m.num}${ordreAVerifier(m) ? ' · ordre à vérifier' : ''}</span>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(m.nom)} : solution de la mission</h1>
     <p class="muted">Intitulé et solution issus de guides ; la correspondance exacte en jeu peut rester à confirmer.</p>
-    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">Nom anglais : ${esc(m.nomEn)}</p>` : ''}
+    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">${m.titreFrancaisConfirme === false ? `Titre original : ${esc(m.nomEn)}${/[!?.]$/.test(m.nomEn) ? '' : '.'} Le titre français affiché est une traduction non officielle.` : `Nom anglais : ${esc(m.nomEn)}`}</p>` : ''}
   </header>
   <section class="answer"><span class="answer-k">${icon(G ? 'flag' : 'bolt')}${G ? 'Objectif' : 'En bref'}<button class="lnk spoil-tg" type="button" data-spoil-tg aria-pressed="false">Masquer les spoilers</button></span><p class="spoil">${esc(G ? G.objectif : m.resume)}</p></section>
   <div class="actions">
