@@ -24,3 +24,51 @@ Contrôles automatiques sur tous les lots :
 - **Lieux, activités, propriétés, guides et dossiers :** pas de recoupement factuel individuel (environ 660 entrées). Les conditions de déclenchement, horaires, récompenses et prérequis n'ont pas été relus contre un pas-à-pas.
 - **Astuces :** 53 entrées « à vérifier » ou « provisoires ».
 - **Secrets :** 30 entrées sans corroboration solide.
+
+## Lot 24 : recoupement individuel avec les sources citées (23/12, nuit)
+
+**Méthode.** 437 URL citées dans `data/sources.json` et dans les dossiers ont été relevées. 303 sont lisibles. Les 134 autres sont refusées par le proxy, rendues en JavaScript ou en erreur, dont gta.fandom 14, gamesradar 8 et keengamer 8.
+
+Pour chaque entrée, l'outil `outils/b24_recoupement_contenus.py` extrait :
+- les nombres (prix, quantités, codes) ;
+- les noms propres anglais du jeu ;
+- les noms cités entre guillemets.
+
+Il les cherche ensuite dans le texte des sources que l'entrée cite **elle-même**. Détail par entrée : `donnees/b24-recoupement-contenus.json`.
+
+| Lot | Entrées | Recoupé | Partiel | Non retrouvé | Sources illisibles | Rien à recouper |
+|---|---|---|---|---|---|---|
+| Astuces | 65 | 18 | 12 | 8 | 21 | 6 |
+| Encyclopédie | 31 | 7 | 3 | 7 | 4 | 10 |
+| Lieux | 72 | 5 | 3 | 2 | 46 | 16 |
+| Dossiers (éléments) | 732 | 421 | 107 | 55 | 10 | 139 |
+
+### Relecture manuelle des écarts
+- **Astuces « confirmées »**, 4 écarts examinés : aucune erreur.
+  - Buck Me à l'agence Fleeca de Key Lento : retrouvé sur GTA Wiki.
+  - Droite et Gauche (code-argent) : touches traduites.
+  - Pause et Statistiques (collection) : libellés de menus en français.
+  - « Douce maison » (planque-perdue) : traduction maison de « Home Sweet Home ».
+- **Titres de missions traduits.** Le site affiche 87 titres de missions traduits, marqués `titreFrancaisConfirme: false` dans `data/missions.json`. Les astuces les reprennent : Douce maison, Départ, Heure de sortie, L'heure de Boobie, Vérification de crédit, Buck Me. La convention est cohérente avec la page missions, mais le lecteur peut les prendre pour les titres officiels (anomalie S21).
+- **Encyclopédie « confirmée »**, 10 écarts :
+  - les rapprochements réels (Miami, Florida Keys, Everglades, Floride, golfe du Mexique) sont des comparaisons éditoriales, pas des faits du jeu ;
+  - les personnages (Real Dimez, Bae-Luxe et Roxy ; Dre'Quan Priest ; Brian Heder ; Take-Two) s'appuient sur rockstargames.com/VI, page rendue en JavaScript et donc illisible ici, et sur PC Gamer, refusé par le proxy. Non recoupés ce soir, mais conformes aux fiches officielles publiées par Rockstar en 2025 (connaissance antérieure, non relue aujourd'hui) ;
+  - « 3,79 milliards (Forbes) » est déjà affiché « non vérifié par nos soins ».
+- **Astuces « à vérifier »** : 6 non retrouvées.
+  - 210 Go : chiffre déjà présenté comme « non officiel ».
+  - Bret et les prix de la chasse : sources metaforge et gamesradar refusées, GTA Wiki ne donne pas les prix.
+  - Prêteur sur gages, 4 500 à 12 000 $ : absent de PC Gamer.
+  - Leur statut « à vérifier » est donc justifié. Aucune ne doit passer en « confirmé ».
+- **Dossiers** : les 55 éléments non retrouvés sont surtout des libellés d'interface traduits (commandes, fins et choix, animaux). Ce ne sont pas des faits à recouper.
+- **Dossier des codes de coffre.** Sur 22 éléments partiels ou non retrouvés, les codes ont été cherchés dans **toutes** les pages relevées (GTABase, Dexerto, GTA Wiki, MeowDB, games.gg, timesaver, notebookcheck, dexerto.fr, gtaside) :
+  - 14 codes sont retrouvés sur au moins une source reconnue, souvent GTABase ;
+  - 6815 (Richardson) et 1680 (Casa de Empeño) ne sont dans aucune page lisible. Les résultats de recherche les donnent chez plusieurs guides (techwiser, mobalytics, finalboss citant PowerPyx, GamesHorizon), mais ces pages sont refusées par le proxy. La mention « non recoupé » de 6815 est conservée par prudence ;
+  - 0420 (Moonstone) est déjà affiché « à vérifier ».
+- **Coffre absent de la carte** : Belville Laundry, code 62412, sous la carte à collectionner (Dexerto et GTABase). Il figure dans le dossier mais n'a pas de repère dédié. Pas de coordonnée fiable, donc pas d'ajout.
+
+### Relecture rédactionnelle page par page
+- **Faite par lots automatiques** sur l'ensemble des pages :
+  - fragments anglais : 33 corrigés (S17) ;
+  - mentions « sources » : retrait préparé (S18) ;
+  - compteurs : relevés sur la copie d'intégration.
+- **Lecture humaine complète** : non faite sur les 827 pages. Elle reste à planifier, à raison de 25 pages par lot, en commençant par les pages les plus visitées.

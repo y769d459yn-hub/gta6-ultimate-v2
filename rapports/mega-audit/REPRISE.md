@@ -1,4 +1,4 @@
-# Méga-audit — fichier de reprise (mis à jour le 23/12, nuit)
+# Méga-audit — fichier de reprise (mis à jour le 23/12, fin de nuit)
 Branche : `claude/mega-audit`. Audit en lecture seule, sauf corrections appli autorisées (lot 2, sur `claude/app-refonte-mobile`).
 Outils : `outils/` (lancer depuis la racine du dépôt après `node scripts/build.mjs`, puis restaurer `docs/` et `data/lastmod.json`).
 Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si besoin (les scripts le reconstruisent à 1 requête / 1,5–2 s).
@@ -51,15 +51,25 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
   - correctifs véhicules appliqués à l'appli (wt ea361dd1, S16).
 - **Rédaction :** 33 fragments anglais traduits (cc 14aca5f9, S17). Concurrence : CONCURRENCE-REDACTION.md. S18 (bloc Sources public) à décider.
 
+## Fait (23/12, nuit : priorités 1 à 5)
+- **P1, incohérences expliquées** (INCOHERENCES-23-12.md) :
+  - magazines : 28 dans le jeu, 26 sur la carte, 2 sans position ;
+  - flamants : 123 situés sur 125, les « 7 » sont des doublons écartés ;
+  - coffres : 57 codes chiffrés, détaillés par catégorie ;
+  - repères : 8 172, 8 178 et 8 197 expliqués ;
+  - Faggio : GTABase l'identifie au Ragno ;
+  - glitch : non démontré après le 10/12.
+- **Retrait des blocs Sources** : claude/retrait-sources-publiques (73be38a9). 175 pages modifiées, aucun changement SEO, licences CC BY conservées. Restent avec des liens de sources : a-propos, page des codes, garage.
+- **Coffres** : Kingpin 0300 et Palmer 1886 tranchés ; les sources publiques citées se limitent à celles lues (cc 57bde52a et 69fa1c32).
+- **P2** : recoupement individuel de 900 entrées avec leurs sources (lot 24 d'AUDIT-CONTENUS.md). Aucune erreur prouvée dans les entrées confirmées.
+- **P3** : WAiNK comparé à PowerPyx (58 régions concordantes), coffres comparés à Dexerto, liste des contrôles à faire en jeu (CARTE-CONFIANCE.md).
+- **P4** : intégration locale de toutes les branches, tous les contrôles au vert (INTEGRATION-23-12.md). Nouveau banc de migration des collections (wt b44fef08).
+- **P5** : plan d'enrichissement (PLAN-ENRICHISSEMENT.md).
+
 ## Restant
-1. Recoupement individuel :
-   - 53 astuces « à vérifier » ou provisoires ;
-   - 30 secrets ;
-   - 72 lieux ;
-   - environ 586 entrées de dossiers ;
-   - 23 entrées de l'encyclopédie.
-2. Relecture humaine page par page (seulement des échantillons et un contrôle automatique).
-3. Carte : aucun repère ne passe en N1 sans preuve visuelle ou seconde source indépendante (captures suspendues jusqu'à l'accord de Take-Two).
-4. Collections : 3 magazines de style sans position ; 5 flamants contradictoires ; 2 montres ; fauteuil Ahol 11.
+1. Lecture humaine complète des 827 pages, par lots de 25.
+2. Sources illisibles (134, proxy) : recoupement impossible ici ; ne pas confirmer ce qui en dépend.
+3. Carte : aucun repère ne passe en « emplacement précis confirmé » sans capture en jeu. Liste des contrôles en jeu dans CARTE-CONFIANCE.md.
+4. Collections : 2 magazines, 2 flamants, coffre de la Belville Laundry sans position.
 5. Hors environnement : WebKit, iPhone réel.
-6. Toutes les autorisations du registre restent EN ATTENTE de ton accord.
+6. Toutes les autorisations du registre restent EN ATTENTE de ton accord. Garde du vérificateur vidée sur cc : à valider.

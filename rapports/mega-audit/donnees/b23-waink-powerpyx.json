@@ -1,0 +1,806 @@
+{
+ "bilan": {
+  "Curiosities / nom retrouvé chez PowerPyx": 35,
+  "Landmarks / nom retrouvé chez PowerPyx": 31,
+  "Sculptures / absent de PowerPyx": 1,
+  "Sculptures / nom retrouvé chez PowerPyx": 20,
+  "autre / absent de PowerPyx": 31,
+  "autre / nom retrouvé chez PowerPyx": 8,
+  "sans correspondance / absent de PowerPyx": 3,
+  "sans correspondance / nom retrouvé chez PowerPyx": 3
+ },
+ "detail": {
+  "o-waink-curiosity-001": {
+   "groupe_b20": "Curiosities",
+   "nom": "Épave du Meerwunder",
+   "en": "Wreck of the Meerwunder",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-002": {
+   "groupe_b20": "Curiosities",
+   "nom": "C0-B8 Fairing",
+   "en": "C0-B8 Fairing",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-003": {
+   "groupe_b20": "Curiosities",
+   "nom": "C0-B8 Engine",
+   "en": "C0-B8 Engine",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-004": {
+   "groupe_b20": "Curiosities",
+   "nom": "C0-B8 Debris",
+   "en": "C0-B8 Debris",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-005": {
+   "groupe_b20": "Curiosities",
+   "nom": "Empreintes fossilisées",
+   "en": "Fossilized Prints",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-006": {
+   "groupe_b20": "Curiosities",
+   "nom": "Substance intrigante",
+   "en": "Intriguing Substance",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-008": {
+   "groupe_b20": "Curiosities",
+   "nom": "Cimetière des animaux",
+   "en": "Pet Cemetery",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-009": {
+   "groupe_b20": "Curiosities",
+   "nom": "L'allée des fées",
+   "en": "Fairy Lane",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-010": {
+   "groupe_b20": "Curiosities",
+   "nom": "Ruines espagnoles impériales",
+   "en": "Imperial Spanish Ruins",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-011": {
+   "groupe_b20": "Curiosities",
+   "nom": "Belvédère des amoureux",
+   "en": "Lovers Lookout",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-012": {
+   "groupe_b20": "Curiosities",
+   "nom": "La maison vaisseau spatial",
+   "en": "Spaceship House",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-013": {
+   "groupe_b20": "Curiosities",
+   "nom": "Dino Golf",
+   "en": "Dino Golf",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-014": {
+   "groupe_b20": "Curiosities",
+   "nom": "Anti Sugar Residence",
+   "en": "Anti Sugar Residence",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-015": {
+   "groupe_b20": "Curiosities",
+   "nom": "Selkie Hole",
+   "en": "Selkie Hole",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-016": {
+   "groupe_b20": "Curiosities",
+   "nom": "Belville Topiary",
+   "en": "Belville Topiary",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-017": {
+   "groupe_b20": "Curiosities",
+   "nom": "Deserted Home",
+   "en": "Deserted Home",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-018": {
+   "groupe_b20": "Curiosities",
+   "nom": "Camp Moonflower",
+   "en": "Camp Moonflower",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-019": {
+   "groupe_b20": "Curiosities",
+   "nom": "Aéroglisseur accidenté",
+   "en": "Hovercraft Crash",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-020": {
+   "groupe_b20": "Curiosities",
+   "nom": "Promotional Sand Vehicles",
+   "en": "Promotional Sand Vehicles",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-021": {
+   "groupe_b20": "Curiosities",
+   "nom": "La maison d'Halloween",
+   "en": "Halloween House",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-022": {
+   "groupe_b20": "Curiosities",
+   "nom": "Big Entrance",
+   "en": "Big Entrance",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-023": {
+   "groupe_b20": "Curiosities",
+   "nom": "Mermaid Display",
+   "en": "Mermaid Display",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-024": {
+   "groupe_b20": "Curiosities",
+   "nom": "Unidentified Animal Pen (UAP)",
+   "en": "Unidentified Animal Pen (UAP)",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-025": {
+   "groupe_b20": "Curiosities",
+   "nom": "NoFlusher Homestead",
+   "en": "NoFlusher Homestead",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-026": {
+   "groupe_b20": "Curiosities",
+   "nom": "Wetman Bay Carcass",
+   "en": "Wetman Bay Carcass",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-027": {
+   "groupe_b20": "Curiosities",
+   "nom": "Dead Sharks",
+   "en": "Dead Sharks",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-028": {
+   "groupe_b20": "Curiosities",
+   "nom": "Vibrant Pond",
+   "en": "Vibrant Pond",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-029": {
+   "groupe_b20": "Curiosities",
+   "nom": "Le piano de l'île déserte",
+   "en": "Desert Island Piano",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-030": {
+   "groupe_b20": "Curiosities",
+   "nom": "Goose Key Carcass",
+   "en": "Goose Key Carcass",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-031": {
+   "groupe_b20": "Curiosities",
+   "nom": "La maison de Noël",
+   "en": "Christmas House",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-032": {
+   "groupe_b20": "Curiosities",
+   "nom": "Lieu de la fête sur la plage",
+   "en": "Beach Party Site",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-033": {
+   "groupe_b20": "Curiosities",
+   "nom": "Fingerpost",
+   "en": "Fingerpost",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-034": {
+   "groupe_b20": "Curiosities",
+   "nom": "Plunge Masters Deep Sea Chalet",
+   "en": "Plunge Masters Deep Sea Chalet",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-035": {
+   "groupe_b20": "Curiosities",
+   "nom": "Abismo Key Carcass",
+   "en": "Abismo Key Carcass",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-029": {
+   "groupe_b20": "Curiosities",
+   "nom": "Derelict Spy Vessel",
+   "en": "Derelict Spy Vessel",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-007": {
+   "groupe_b20": "Landmarks",
+   "nom": "Assemblée de Grayson",
+   "en": "Grayson Assembly",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-001": {
+   "groupe_b20": "Landmarks",
+   "nom": "Outlaw's Cabin",
+   "en": "Outlaw's Cabin",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-002": {
+   "groupe_b20": "Landmarks",
+   "nom": "Bonanza Giant",
+   "en": "Bonanza Giant",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-003": {
+   "groupe_b20": "Landmarks",
+   "nom": "Lawton Co. Paper Mill",
+   "en": "Lawton Co. Paper Mill",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-004": {
+   "groupe_b20": "Landmarks",
+   "nom": "Tallaloko Amphitheater",
+   "en": "Tallaloko Amphitheater",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-005": {
+   "groupe_b20": "Landmarks",
+   "nom": "Belvédère de Kalaga",
+   "en": "Kalaga Lookout",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-006": {
+   "groupe_b20": "Landmarks",
+   "nom": "Grayson Cairns",
+   "en": "Grayson Cairns",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-007": {
+   "groupe_b20": "Landmarks",
+   "nom": "St. Lucia Lighthouse",
+   "en": "St. Lucia Lighthouse",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-008": {
+   "groupe_b20": "Landmarks",
+   "nom": "Hoffman Observatory",
+   "en": "Hoffman Observatory",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-009": {
+   "groupe_b20": "Landmarks",
+   "nom": "Bâtiment non identifié",
+   "en": "Unidentified Building",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-010": {
+   "groupe_b20": "Landmarks",
+   "nom": "Farmer Scrumpy's Apple Orchard",
+   "en": "Farmer Scrumpy's Apple Orchard",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-011": {
+   "groupe_b20": "Landmarks",
+   "nom": "Old Goliath",
+   "en": "Old Goliath",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-012": {
+   "groupe_b20": "Landmarks",
+   "nom": "Howe Dairy Farm's Big Udder",
+   "en": "Howe Dairy Farm's Big Udder",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-013": {
+   "groupe_b20": "Landmarks",
+   "nom": "Wild Hog Point Radar Base",
+   "en": "Wild Hog Point Radar Base",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-014": {
+   "groupe_b20": "Landmarks",
+   "nom": "Gellhorn Fun Fair",
+   "en": "Gellhorn Fun Fair",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-015": {
+   "groupe_b20": "Landmarks",
+   "nom": "Château d'eau de Tucker's Citrus Farms",
+   "en": "Tucker's Citrus Farms Water Tower",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-016": {
+   "groupe_b20": "Landmarks",
+   "nom": "Le télésiège",
+   "en": "Sky Ride",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-017": {
+   "groupe_b20": "Landmarks",
+   "nom": "Fleeca Field",
+   "en": "Fleeca Field",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-018": {
+   "groupe_b20": "Landmarks",
+   "nom": "Sahara Arena",
+   "en": "Sahara Arena",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-019": {
+   "groupe_b20": "Landmarks",
+   "nom": "Dock Ring",
+   "en": "Dock Ring",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-020": {
+   "groupe_b20": "Landmarks",
+   "nom": "Les « Amis de la liberté » de l'IAA",
+   "en": "IAA's Friends of Freedom",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-021": {
+   "groupe_b20": "Landmarks",
+   "nom": "Downtown Periscope",
+   "en": "Downtown Periscope",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-022": {
+   "groupe_b20": "Landmarks",
+   "nom": "Panneau Vice City",
+   "en": "Vice City Sign",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-023": {
+   "groupe_b20": "Landmarks",
+   "nom": "Belpoint Lighthouse",
+   "en": "Belpoint Lighthouse",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-024": {
+   "groupe_b20": "Landmarks",
+   "nom": "Aqua Stadium",
+   "en": "Aqua Stadium",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-025": {
+   "groupe_b20": "Landmarks",
+   "nom": "Stade de Courtland Park",
+   "en": "Courtland Park Stadium",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-026": {
+   "groupe_b20": "Landmarks",
+   "nom": "Bobcat Key Experimental Home",
+   "en": "Bobcat Key Experimental Home",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-027": {
+   "groupe_b20": "Landmarks",
+   "nom": "Tour d'observation de Pelican Valley",
+   "en": "Pelican valley Observation Tower",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-028": {
+   "groupe_b20": "Landmarks",
+   "nom": "Tour Badger R&D",
+   "en": "Badger R&D Tower",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-030": {
+   "groupe_b20": "Landmarks",
+   "nom": "Riquezas Keys Radome",
+   "en": "Riquezas Keys Radome",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-031": {
+   "groupe_b20": "Landmarks",
+   "nom": "Thicc Herbie",
+   "en": "Thicc Herbie",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-001": {
+   "groupe_b20": "Sculptures",
+   "nom": "Junkyard T-Rex",
+   "en": "Junkyard T-Rex",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-002": {
+   "groupe_b20": "Sculptures",
+   "nom": "Chariot to Valhalla",
+   "en": "Chariot to Valhalla",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-003": {
+   "groupe_b20": "Sculptures",
+   "nom": "Mother Rushwood",
+   "en": "Mother Rushwood",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-004": {
+   "groupe_b20": "Sculptures",
+   "nom": "Monument de la suprématie léonidienne",
+   "en": "Monument of Leonidan Supremacy",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-005": {
+   "groupe_b20": "Sculptures",
+   "nom": "Thrillbilly Mascot",
+   "en": "Thrillbilly Mascot",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-006": {
+   "groupe_b20": "Sculptures",
+   "nom": "Monument de Leonida",
+   "en": "Monument of Leonida",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-007": {
+   "groupe_b20": "Sculptures",
+   "nom": "Neptune Rises",
+   "en": "Neptune Rises",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-008": {
+   "groupe_b20": "Sculptures",
+   "nom": "Gimme All Your Oil",
+   "en": "Gimme All Your Oil",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-009": {
+   "groupe_b20": "Sculptures",
+   "nom": "Princess Robot Bubblegum Statue",
+   "en": "Princess Robot Bubblegum Statue",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-sculpture-011": {
+   "groupe_b20": "Sculptures",
+   "nom": "Sculpture du Vice Museum of Art",
+   "en": "Vice Museum of Art Sculpture",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-012": {
+   "groupe_b20": "Sculptures",
+   "nom": "Buckskin Swamp Totem",
+   "en": "Buckskin Swamp Totem",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-013": {
+   "groupe_b20": "Sculptures",
+   "nom": "Blanco Memorial",
+   "en": "Blanco Memorial",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-014": {
+   "groupe_b20": "Sculptures",
+   "nom": "Flam Gummies",
+   "en": "Flam Gummies",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-015": {
+   "groupe_b20": "Sculptures",
+   "nom": "La grande dinde de Capri",
+   "en": "The Grand Turkey of Capri",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-016": {
+   "groupe_b20": "Sculptures",
+   "nom": "Large Lure",
+   "en": "Large Lure",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-017": {
+   "groupe_b20": "Sculptures",
+   "nom": "Leonida Snow",
+   "en": "Leonida Snow",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-018": {
+   "groupe_b20": "Sculptures",
+   "nom": "Pixel Fountain",
+   "en": "Pixel Fountain",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-019": {
+   "groupe_b20": "Sculptures",
+   "nom": "Colossus",
+   "en": "Colossus",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-020": {
+   "groupe_b20": "Sculptures",
+   "nom": "Triangler Sculpture",
+   "en": "Triangler Sculpture",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-022": {
+   "groupe_b20": "Sculptures",
+   "nom": "Le Wonder Whale",
+   "en": "The Wonder Whale",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-023": {
+   "groupe_b20": "Sculptures",
+   "nom": "Fatal Incursion Plaque",
+   "en": "Fatal Incursion Plaque",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-010": {
+   "groupe_b20": "sans correspondance",
+   "nom": "Catalan Blvd Garden",
+   "en": null,
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-landmark-032": {
+   "groupe_b20": "sans correspondance",
+   "nom": "Thicc Herbie",
+   "en": null,
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-noflusher-001": {
+   "groupe_b20": "sans correspondance",
+   "nom": "No Flusher Tag 6: Mariposa Avenue",
+   "en": null,
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-noflusher-002": {
+   "groupe_b20": "sans correspondance",
+   "nom": "Tag No Flusher 12 : Tootsie Katz",
+   "en": null,
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-noflusher-003": {
+   "groupe_b20": "sans correspondance",
+   "nom": "Tag No Flusher : Downtown Pawn",
+   "en": null,
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-noflusher-004": {
+   "groupe_b20": "sans correspondance",
+   "nom": "Tag No Flusher : Peewee's (Rockridge)",
+   "en": null,
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-sculpture-021": {
+   "groupe_b20": "autre",
+   "nom": "Statue du centre d'accueil des Grassrivers",
+   "en": "Grassrivers Visitor Center Status",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-037": {
+   "groupe_b20": "autre",
+   "nom": "\"Help me, help you, help me\"",
+   "en": "\"Help me, help you, help me\"",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-038": {
+   "groupe_b20": "autre",
+   "nom": "QR code",
+   "en": "QR Code",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-039": {
+   "groupe_b20": "autre",
+   "nom": "Dolores le serpent",
+   "en": "Dolores the Snake",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-040": {
+   "groupe_b20": "autre",
+   "nom": "QR code (The Thirsty Wolf)",
+   "en": "QR Code (The Thirsty Wolf)",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-041": {
+   "groupe_b20": "autre",
+   "nom": "QR code (« Stop ! Ne tirez pas la chasse »)",
+   "en": "QR Code (Stop! Don't Flush)",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-042": {
+   "groupe_b20": "autre",
+   "nom": "Pout Magazine",
+   "en": "Pout Magazine",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-043": {
+   "groupe_b20": "autre",
+   "nom": "QR Code: Truth Seeker",
+   "en": "QR Code: Truth Seeker",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-044": {
+   "groupe_b20": "autre",
+   "nom": "#NoFlushers QR Code",
+   "en": "#NoFlushers QR Code",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-045": {
+   "groupe_b20": "autre",
+   "nom": "QR code : Stop! Don't Flush",
+   "en": "QR Code: Stop! Don't Flush",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-046": {
+   "groupe_b20": "autre",
+   "nom": "Tag #NoFlushers : marquages de réseaux",
+   "en": "#NoFlushers Tag: Utility Markings",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-047": {
+   "groupe_b20": "autre",
+   "nom": "Tatouage cerf zombie (WAiNK)",
+   "en": "Zombie Deer Tattoo (WAiNK)",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-048": {
+   "groupe_b20": "autre",
+   "nom": "#NoFlushers Poster (église)",
+   "en": "#NoFlushers Poster (church)",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-050": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 2/10",
+   "en": "Manhole Tag 2/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-051": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 3/10",
+   "en": "Manhole Tag 3/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-052": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 4/10",
+   "en": "Manhole Tag 4/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-053": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 5/10",
+   "en": "Manhole Tag 5/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-054": {
+   "groupe_b20": "autre",
+   "nom": "Tag de plaque d'égout 6/10",
+   "en": "Manhole Tag 6/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-055": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 7/10",
+   "en": "Manhole Tag 7/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-056": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 8/10",
+   "en": "Manhole Tag 8/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-057": {
+   "groupe_b20": "autre",
+   "nom": "Tag de plaque d'égout 9/10",
+   "en": "Manhole Tag 9/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-058": {
+   "groupe_b20": "autre",
+   "nom": "Tag de plaque d'égout 10/10",
+   "en": "Manhole Tag 10/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-049": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tag 1/10",
+   "en": "Manhole Tag 1/10",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-059": {
+   "groupe_b20": "autre",
+   "nom": "Manhole Tags: HQ",
+   "en": "Manhole Tags: HQ",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-060": {
+   "groupe_b20": "autre",
+   "nom": "Tag #NoFlushers : marquages de réseaux",
+   "en": "#NoFlushers Tag: Utility Markings",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-061": {
+   "groupe_b20": "autre",
+   "nom": "Frank's Waffies",
+   "en": "Frank's Waffies",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-062": {
+   "groupe_b20": "autre",
+   "nom": "Pee Wee's Billboard (Vice-Dale)",
+   "en": "Pee Wee's Billboard (Vice-Dale)",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-063": {
+   "groupe_b20": "autre",
+   "nom": "Pee Wee's Billboard (Mariana County)",
+   "en": "Pee Wee's Billboard (Mariana County)",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-064": {
+   "groupe_b20": "autre",
+   "nom": "Pee Wee's Billboard (Lummox County)",
+   "en": "Pee Wee's Billboard (Lummox County)",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-065": {
+   "groupe_b20": "autre",
+   "nom": "Pee Wee's Billboard (Leonard County)",
+   "en": "Pee Wee's Billboard (Leonard County)",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-066": {
+   "groupe_b20": "autre",
+   "nom": "Tag #NoFlushers : marquages de réseaux",
+   "en": "#NoFlushers Tag: Utility Markings",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-067": {
+   "groupe_b20": "autre",
+   "nom": "Chat peint",
+   "en": "Painted Cat",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-068": {
+   "groupe_b20": "autre",
+   "nom": "Ferris Wheel",
+   "en": "Ferris Wheel",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-069": {
+   "groupe_b20": "autre",
+   "nom": "#NoFlushers QR Code",
+   "en": "#NoFlushers QR Code",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-070": {
+   "groupe_b20": "autre",
+   "nom": "Labrador de dessin animé",
+   "en": "Cartoon Labrador",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-072": {
+   "groupe_b20": "autre",
+   "nom": "Prospectus #NoFlushers (toilettes)",
+   "en": "#NoFlushers Flyer (toilet)",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-071": {
+   "groupe_b20": "autre",
+   "nom": "#NoFlushers",
+   "en": "#NoFlushers",
+   "verdict": "nom retrouvé chez PowerPyx"
+  },
+  "o-waink-curiosity-073": {
+   "groupe_b20": "autre",
+   "nom": "Affiche The Vault",
+   "en": "The Vault Poster",
+   "verdict": "absent de PowerPyx"
+  },
+  "o-waink-curiosity-074": {
+   "groupe_b20": "autre",
+   "nom": "Prospectus #NoFlushers (panneau de l'église)",
+   "en": "#NoFlushers Poster (church)",
+   "verdict": "absent de PowerPyx"
+  }
+ }
+}
