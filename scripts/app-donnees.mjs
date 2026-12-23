@@ -12,6 +12,10 @@ const existe = (...p) => fs.existsSync(path.join(ROOT, ...p));
 
 export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const cat = lire('data', 'catalogue.json');
+  // corrections sourcées (data/catalogue-correctifs.json) appliquées comme sur le site : constructeur GTA VI, places, transmission masquée…
+  if (existe('data', 'catalogue-correctifs.json')) for (const [slug, champs] of Object.entries(lire('data', 'catalogue-correctifs.json').vehicules || {})) {
+    for (const cible of [cat.vehicules.find((x) => x.slug === slug), (cat.fiches || {})[slug]]) if (cible) Object.assign(cible, champs);
+  }
   const stats = existe('data', 'vehicules-stats-jeu.json') ? lire('data', 'vehicules-stats-jeu.json').vehicules || {} : {};
   const comp = existe('data', 'vehicules-complements.json') ? lire('data', 'vehicules-complements.json') : {};
   // mêmes règles que le site : poids et rapports affichés seulement s'ils sont vérifiés (data/catalogue-correctifs.json, accord du 11/12), transmission corrigée ou masquée (null)

@@ -1,0 +1,58 @@
+// 50 scénarios utilisateurs (méga-audit, lot 15) : recherche, fiches, progression, navigation, carte, robustesse.
+// Chaque scénario part d'un contexte neuf (sauf mention) et vérifie un résultat visible. Usage : node banc-scenarios.cjs [url]
+const { chromium } = require('playwright'); const B = (process.argv[2] || 'http://localhost:8765/').replace(/\/?$/, '/'); const I = B + 'index.html';
+const res = []; let br;
+const ctx = async (o = {}) => { const c = await br.newContext({ viewport: { width: 440, height: 956 }, ...o }); await c.addInitScript(() => localStorage.setItem('gf:bienvenue', '1')); const p = await c.newPage(); p._err = []; p.on('pageerror', (e) => p._err.push(e.message)); return [c, p]; };
+const go = async (p, h, t = 900) => { await p.goto(I + h); await p.waitForTimeout(t); };
+const txt = (p) => p.evaluate(() => document.querySelector('#app').innerText);
+const clic = (p, s) => p.evaluate((s) => { const e = document.querySelector(s); if (e) e.click(); return !!e; }, s);
+const cherche = async (p, q) => { await go(p, '#/recherche'); await p.fill('[data-rq]', q); await p.waitForTimeout(700); return txt(p); };
+const S = [];
+const sc = (nom, f) => S.push([nom, f]);
+// Recherche (10)
+for (const [q, att] of [['cheetah', /Cheetah/], ['infernus', /Infernus/], ['pistolet', /Pistolet/i], ['prologue', /Prologue/i], ['zorrusso', /Zorrusso/], ['blood sweat', /Blood Sweat and Gear/], ['marquis', /Marquis/], ['tequila', /Tequila|Résultat|résultat/], ['vice beach', /Vice Beach/], ['xyzzyq', /Aucun résultat/]])
+  sc(`recherche « ${q} »`, async (p) => { const t = await cherche(p, q); return [att.test(t), t.slice(0, 80).replace(/\n/g, ' ')]; });
+// Fiches (10)
+sc('fiche Cheetah \'95 : nom et photo', async (p) => { await go(p, '#/v/grotti-cheetah-95'); const t = await txt(p); const img = await p.evaluate(() => [...document.querySelectorAll('#app img')].some((i) => i.complete && i.naturalWidth > 50)); return [/Cheetah/.test(t) && img, img ? 'photo chargée' : 'pas de photo']; });
+sc('fiche Comet \'88 : aucun poids affiché', async (p) => { await go(p, '#/v/pfister-comet-88'); const t = await txt(p); return [/Comet/.test(t) && !/\d\s?kg\b/.test(t), (t.match(/[\d\s]+kg/) || ['ok'])[0]]; });
+sc('fiche Marquis : constructeur GTA VI (Calder)', async (p) => { await go(p, '#/v/dinka-marquis'); const t = await txt(p); return [/calder/i.test(t) && !/\bdinka\b/i.test(t), /calder/i.test(t) ? 'Calder' : 'Dinka']; });
+sc('fiche Squalo : catégorie corrigée, pas d\'ancienne inspiration', async (p) => { await go(p, '#/v/shitzu-squalo'); const t = await txt(p); return [/Squalo/.test(t) && /croisière/i.test(t) && !/Chris-Craft/.test(t), '']; });
+sc('fiche arme 38', async (p) => { await go(p, '#/a/38'); const t = await txt(p); return [t.length > 100 && !/introuvable/i.test(t), t.split('\n')[0]]; });
+sc('fiche mission Blood Sweat and Gear', async (p) => { await go(p, '#/m/blood-sweat-and-gear'); const t = await txt(p); return [/Blood Sweat and Gear/.test(t) && /Nate/.test(t), '']; });
+sc('Tyrone : mission principale (pas « facultative »)', async (p) => { await go(p, '#/m/tyrone'); const t = await txt(p); return [/Tyrone/.test(t) && !/Facultative/i.test(t), (t.match(/[^\n]*(Facultative|Histoire|Chapitre)[^\n]*/i) || [''])[0]]; });
+sc('fiche inconnue : écran de repli, pas d\'erreur', async (p) => { await go(p, '#/v/zz-inexistant'); const t = await txt(p); return [t.trim().length > 20 && !p._err.length, t.slice(0, 60).replace(/\n/g, ' ')]; });
+sc('lien carte d\'une fiche (focus)', async (p) => { await go(p, '#/v/grotti-cheetah-95'); const h = await p.evaluate(() => document.querySelector('a[href*="focus="]')?.getAttribute('href')); return [/focus=v-grotti-cheetah-95/.test(h || ''), h]; });
+sc('favori conservé après rechargement', async (p) => { await go(p, '#/v/grotti-cheetah-95'); await clic(p, '[data-fav]'); await p.waitForTimeout(300); await p.reload(); await p.waitForTimeout(1000); const v = await p.evaluate(() => document.querySelector('[data-fav]')?.getAttribute('aria-pressed')); return [v === 'true', v]; });
+// Progression (10)
+const profil = async (p, re) => { await go(p, '#/profil', 1200); const t = await txt(p); const m = t.match(re); return m ? [+m[1], +m[2]] : null; };
+sc('mission cochée → profil Histoire 1', async (p) => { await go(p, '#/missions'); await clic(p, '[data-mv="histoire"]'); await p.waitForTimeout(300); await clic(p, '.ck[data-mf][aria-pressed="false"]'); await p.waitForTimeout(300); const r = await profil(p, /Histoire\s*(\d+)\s*\/\s*(\d+)/); return [r && r[0] === 1, JSON.stringify(r)]; });
+sc('astuce lue → profil Astuces 1', async (p) => { await go(p, '#/astuces'); await clic(p, '[data-tl][aria-pressed="false"]'); await p.waitForTimeout(300); const r = await profil(p, /Astuces lues\s*(\d+)\s*\/\s*(\d+)/); return [r && r[0] === 1, JSON.stringify(r)]; });
+sc('arme obtenue → profil Armes 1', async (p) => { await go(p, '#/a/38'); await clic(p, '[data-obt][aria-pressed="false"]'); await p.waitForTimeout(300); const r = await profil(p, /Armes\s*(\d+)\s*\/\s*(\d+)/); return [r && r[0] === 1, JSON.stringify(r)]; });
+sc('véhicule au garage → Mon garage 1', async (p) => { await go(p, '#/v/grotti-cheetah-95'); const ok = await clic(p, '[data-garage][aria-pressed="false"]'); await p.waitForTimeout(300); await go(p, '#/profil', 1200); const t = await txt(p); return [ok && /Mon garage\s*1 véhicule/.test(t), ok ? (t.match(/Mon garage\s*[^\n]*\n?[^\n]*/) || [''])[0].replace(/\n/g, ' ') : 'bouton garage absent']; });
+sc('objet de collection trouvé → profil Collections 1', async (p) => { await go(p, '#/c/carte-a-collectionner', 1200); const ok = await clic(p, '.ck[data-tr][aria-pressed="false"]'); await p.waitForTimeout(300); const r = await profil(p, /Collections\s*([\d\s ]+)\s*\/\s*([\d\s ]+)/); return [ok && r && r[0] === 1, JSON.stringify(r)]; });
+sc('décocher une mission → 0', async (p) => { await go(p, '#/missions'); await clic(p, '[data-mv="histoire"]'); await clic(p, '.ck[data-mf][aria-pressed="false"]'); await p.waitForTimeout(200); await clic(p, '.ck[data-mf][aria-pressed="true"]'); await p.waitForTimeout(200); const r = await profil(p, /Histoire\s*(\d+)\s*\/\s*(\d+)/); return [r && r[0] === 0, JSON.stringify(r)]; });
+sc('progression conservée après fermeture de l\'onglet', async (p, c) => { await go(p, '#/missions'); await clic(p, '[data-mv="histoire"]'); await clic(p, '.ck[data-mf][aria-pressed="false"]'); await p.waitForTimeout(300); await p.close(); const q = await c.newPage(); const r = await profil(q, /Histoire\s*(\d+)\s*\/\s*(\d+)/); return [r && r[0] === 1, JSON.stringify(r)]; });
+sc('favoris listés au profil', async (p) => { await go(p, '#/v/grotti-cheetah-95'); await clic(p, '[data-fav]'); await p.waitForTimeout(300); await go(p, '#/profil', 1200); const t = await txt(p); return [/Mes favoris\s*1 favori/.test(t), (t.match(/Mes favoris\s*\n?[^\n]*/) || [''])[0].replace(/\n/g, ' ')]; });
+sc('nouvelle mission jamais cochée d\'office (profil neuf)', async (p) => { await go(p, '#/m/blood-sweat-and-gear'); const v = await p.evaluate(() => document.querySelector('[data-mfait]')?.getAttribute('aria-pressed')); return [v === 'false', v]; });
+sc('compteur Histoire = missions principales des données', async (p) => { const n = await (async () => { await go(p, '#/'); return p.evaluate(async () => (await (await fetch('data/ui-donnees.json')).json()).missions.filter((m) => !m.fac).length); })(); const r = await profil(p, /Histoire\s*(\d+)\s*\/\s*(\d+)/); return [r && r[1] === n, `${JSON.stringify(r)} / données ${n}`]; });
+// Navigation (10)
+for (const [h, re] of [['#/codes', /code/i], ['#/astuces', /astuce/i], ['#/collections', /collection/i], ['#/secrets', /secret/i], ['#/guides', /guide/i], ['#/reperes', /rep/i], ['#/garage', /garage/i], ['#/c/carte-a-collectionner', /carte/i]])
+  sc(`écran ${h}`, async (p) => { await go(p, h, 1100); const t = await txt(p); return [re.test(t) && t.length > 80 && !p._err.length, t.split('\n')[0]]; });
+sc('filtre des codes « argent »', async (p) => { await go(p, '#/codes'); await p.fill('[data-kq]', 'argent'); await p.waitForTimeout(600); const t = await txt(p); return [/250 000|argent/i.test(t), '']; });
+sc('retour arrière du navigateur', async (p) => { await go(p, '#/vehicules'); await go(p, '#/v/grotti-cheetah-95'); await p.goBack(); await p.waitForTimeout(800); return [/#\/vehicules$/.test(p.url()), p.url().split('#')[1]]; });
+// Carte (5)
+const carte = async (p, q) => { await p.goto(B + 'carte/index.html' + q); await p.waitForTimeout(2500); };
+sc('carte : chargement', async (p) => { await carte(p, ''); const n = await p.evaluate(() => document.querySelectorAll('.leaflet-marker-icon, .maplibregl-marker, canvas').length); return [n > 0 && !p._err.length, `${n} éléments`]; });
+sc('carte : focus sur la Cheetah \'95', async (p) => { await carte(p, '?focus=v-grotti-cheetah-95'); const t = await p.evaluate(() => document.body.innerText); return [/Cheetah/.test(t) && !p._err.length, '']; });
+sc('carte : filtre collections', async (p) => { await carte(p, '?cat=collection'); return [!p._err.length, p._err[0] || '']; });
+sc('carte : nouvelle découverte (Station Burg n° 1) dans les données', async (p) => { await p.goto(B + 'index.html'); const ok = await p.evaluate(async () => (await (await fetch('data/carte.json')).json()).features.some((f) => f.properties.id === 'o-wiki-burg-facility-1' && f.properties.precision === 'zone')); return [ok, '']; });
+sc('carte : focus d\'un repère ajouté', async (p) => { await carte(p, '?focus=o-wiki-burg-facility-1'); const t = await p.evaluate(() => document.body.innerText); return [/Burg/.test(t), '']; });
+// Robustesse (5)
+sc('hors ligne : navigation interne', async (p, c) => { await go(p, '#/'); await c.setOffline(true); await go(p, '#/v/grotti-cheetah-95'); const t = await txt(p); await c.setOffline(false); return [/Cheetah/.test(t), 'hors ligne']; });
+sc('écran 320 px : pas de défilement horizontal', async (p) => { await p.setViewportSize({ width: 320, height: 640 }); await go(p, '#/v/grotti-cheetah-95'); const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); return [o <= 1, `${o} px`]; });
+sc('paysage 956×440 : fiche lisible', async (p) => { await p.setViewportSize({ width: 956, height: 440 }); await go(p, '#/v/grotti-cheetah-95'); const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); return [o <= 1 && /Cheetah/.test(await txt(p)), `${o} px`]; });
+sc('20 navigations rapides sans erreur', async (p) => { for (const h of ['#/', '#/vehicules', '#/armes', '#/missions', '#/codes', '#/astuces', '#/collections', '#/profil', '#/recherche', '#/v/grotti-cheetah-95', '#/a/38', '#/m/prologue', '#/garage', '#/lieux', '#/encyclopedie', '#/secrets', '#/guides', '#/c/carte-a-collectionner', '#/v/pegassi-infernus', '#/']) { await p.goto(I + h); await p.waitForTimeout(150); } await p.waitForTimeout(600); return [!p._err.length && (await txt(p)).length > 50, p._err[0] || '']; });
+sc('rechargement sur une route profonde', async (p) => { await go(p, '#/m/blood-sweat-and-gear'); await p.reload(); await p.waitForTimeout(1000); return [/Blood Sweat/.test(await txt(p)), '']; });
+(async () => { br = await chromium.launch();
+  for (const [nom, f] of S) { const [c, p] = await ctx(); let r; try { r = await f(p, c); } catch (e) { r = [false, 'exception : ' + e.message.split('\n')[0]]; } res.push([r[0], nom, r[1]]); await c.close(); }
+  console.log(res.map(([o, n, d]) => `${o ? 'OK' : 'KO'}  ${n}${d ? ' — ' + d : ''}`).join('\n')); console.log(`${S.length} scénarios, ${res.filter((r) => !r[0]).length} anomalie(s)`); await br.close(); process.exit(res.some((r) => !r[0]) ? 1 : 0); })();
