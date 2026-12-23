@@ -583,6 +583,12 @@ for (const g of GTADB) {
 }
 // Open GTA 6 Map (CC BY 4.0) : objets à collectionner, armes au sol, véhicules, braquages, commerces, activités
 const OGM = fs.existsSync(path.join(ROOT, 'data', 'carte-ogm.json')) ? read('carte-ogm.json') : { lieux: [] };
+// 23/12 : objets de collection documentés par GTA Wiki mais absents d'Open GTA 6 Map (data/carte-ajouts-wiki.json, précision « zone »)
+if (fs.existsSync(path.join(ROOT, 'data', 'carte-ajouts-wiki.json'))) {
+  const AW = read('carte-ajouts-wiki.json');
+  OGM.lieux.push(...AW.lieux);
+  for (const o of OGM.lieux) if (AW.reclasser && AW.reclasser[o.id]) o.s = AW.reclasser[o.id];
+}
 // retouches (noms, descriptions traduites ou complétées) gardées à part : une nouvelle importation ne les efface pas
 if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const RT = read('carte-ogm-retouches.json').retouches;

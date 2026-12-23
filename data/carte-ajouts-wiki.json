@@ -1,0 +1,196 @@
+{
+ "info": "Objets de collection absents d'Open GTA 6 Map, ajoutés le 23/12/2026 depuis les tableaux et cartes intégrées de GTA Wiki (pages « Underwater Discoveries », « Jason's Magazine Styles », « Lucia's Magazine Styles », consultées le 23/12 ; coordonnées gtadb.org, même repère que la carte). Précision : zone (non vérifiée en jeu). Méga-audit b20.",
+ "source": {
+  "nom": "GTA Wiki",
+  "date": "23/12/2026",
+  "licence": "CC BY-SA"
+ },
+ "lieux": [
+  {
+   "id": "wiki-aquatic-bones",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Ossements aquatiques",
+   "x": -7463,
+   "y": -2823,
+   "d": "Squelette d'une immense créature marine : sa cage thoracique repose sur le fond, à environ 20 m. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Aquatic Bones. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-burg-facility-1",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Station Burg n° 1",
+   "x": -8773,
+   "y": -6754,
+   "d": "Module de recherche Burg jaune sur le fond, à environ 45 m : le plus profond des cinq. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Burg Facility 1. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-burg-facility-2",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Station Burg n° 2",
+   "x": 840,
+   "y": 5490,
+   "d": "Module de recherche Burg jaune sur le fond, à environ 30 m, à côté d'une caisse verte. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Burg Facility 2. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-burg-facility-3",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Station Burg n° 3",
+   "x": -9680,
+   "y": 3353,
+   "d": "Module de recherche Burg jaune à environ 30 m, couvert d'algues, dans une eau trouble. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Burg Facility 3. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-burg-facility-4",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Station Burg n° 4",
+   "x": -7625,
+   "y": -4806,
+   "d": "Module de recherche Burg jaune sur du sable clair, à environ 26 m. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Burg Facility 4. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-burg-facility-5",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Station Burg n° 5",
+   "x": -1444,
+   "y": -6873,
+   "d": "Module de recherche Burg jaune à environ 39 m, sur du sable blanc. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Burg Facility 5. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-freighter-wreck",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Épave du cargo",
+   "x": -1293,
+   "y": -6192,
+   "d": "Grand cargo couché sur le flanc à environ 63 m : la plus profonde des découvertes. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Freighter Wreck. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-wrecked-submarine",
+   "c": "collection",
+   "s": "Découverte sous-marine",
+   "i": "anchor",
+   "n": "Sous-marin naufragé",
+   "x": -1523,
+   "y": -7081,
+   "d": "Sous-marin posé sur le fond, à environ 43 m. Découverte sous-marine : plonge jusqu'au site pour la valider (elle compte pour le 100 %). Nom en anglais : Wrecked Submarine. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-square-goatee",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Square Goatee",
+   "x": -2170,
+   "y": -5286,
+   "d": "À Key Lento, dans la caravane, sur le lit. Scanne-le avec WAiNK pour débloquer le style (Jason). Nom en anglais : Styling Magazine: Square Goatee. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-cowboy-horseshoe-mustache",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Cowboy Horseshoe Mustache",
+   "x": -4930,
+   "y": -2990,
+   "d": "À Watson Bay, sur la chaise de la chambre. Scanne-le avec WAiNK pour débloquer le style (Jason). Nom en anglais : Styling Magazine: Cowboy Horseshoe Mustache. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-light-blonde-wavy-spikes",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Light Blonde Wavy Spikes",
+   "x": -338,
+   "y": -2588,
+   "d": "Sur un lit à côté de la piscine. Scanne-le avec WAiNK pour débloquer le style (Jason). Nom en anglais : Styling Magazine: Light Blonde Wavy Spikes. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-van-dyke",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Van Dyke",
+   "x": -245,
+   "y": 2183,
+   "d": "À Vice City, au milieu du centre commercial, près de la grande structure ronde avec escaliers. Scanne-le avec WAiNK pour débloquer le style (Jason). Nom en anglais : Styling Magazine: Van Dyke. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-lucia-make-up-porte",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : maquillage de Lucia (porte du personnel)",
+   "x": -5213,
+   "y": -7306,
+   "d": "Devant la porte réservée au personnel, à côté d'une chaise. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Lucia Make-up. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-lucia-make-up-key-lento",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : maquillage de Lucia (Key Lento)",
+   "x": -2746,
+   "y": -6078,
+   "d": "À Key Lento, sur le lit. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Lucia Make-up. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-lucia-make-up-3",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : maquillage de Lucia",
+   "x": -1568,
+   "y": 2950,
+   "d": "Magazine qui débloque un nouveau maquillage. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Lucia's make-up. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-lucia-buzz-cut",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Buzz Cut (Lucia)",
+   "x": -2804,
+   "y": -3322,
+   "d": "À Hamlet, sur la table basse. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Lucia Buzz Cut. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-gothic-garnet",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Gothic Garnet",
+   "x": -2628,
+   "y": -3469,
+   "d": "À Hamlet : l'entrée est juste en face du commissariat. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Gothic Garnet. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "wiki-style-floral-bun",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Floral Bun with Wavy Framing",
+   "x": -235,
+   "y": 2029,
+   "d": "À Vice City. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Floral Bun with Wavy Framing. Position indicative (carte de GTA Wiki)."
+  }
+ ],
+ "reclasser": {
+  "_note": "Magazines de tatouage rangés par erreur avec les magazines de style (GTA Wiki : « Magazine Tattoos ») ; rangés avec les 9 autres magazines de tatouage. Identifiants inchangés : une case cochée le reste.",
+  "style-magazine-010": "Magazine ou BD",
+  "style-magazine-015": "Magazine ou BD",
+  "style-magazine-018": "Magazine ou BD"
+ }
+}

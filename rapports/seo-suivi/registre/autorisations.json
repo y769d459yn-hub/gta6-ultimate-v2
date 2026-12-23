@@ -102,6 +102,19 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": "claude/corrections-collections",
+      "date_accord": "EN ATTENTE",
+      "note": "Proposition du 23/12 (non validée) : le nombre d'emplacements du titre et de la description suit l'ajout de 8 découvertes sous-marines (25 → 33, total annoncé : 33) et de 10 magazines de style moins 3 magazines de tatouage reclassés (18 → 25, total annoncé : 28). Sans accord, figer l'ancien titre ou ne pas fusionner.",
+      "pages": [
+        "collection/decouverte-sous-marine/",
+        "collection/magazine-de-style/"
+      ],
+      "champs": [
+        "titre",
+        "description"
+      ]
     }
   ]
 }
