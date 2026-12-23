@@ -111,3 +111,7 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 4. Collections : 2 magazines, 2 flamants, coffre de la Belville Laundry sans position.
 5. Hors environnement : WebKit, iPhone réel.
 6. Toutes les autorisations du registre restent EN ATTENTE de ton accord. Garde du vérificateur vidée sur cc : à valider.
+
+## Fait (23/12, finalisation de l'appli)
+- REGISTRE-LACUNES.md (+ donnees/registre-lacunes.json), FINALISATION-FIABILITE.md (tableau, bloquants, distant ou recompilation), REGISTRE-TERMINES.md.
+- Corrections : cv d471220b (Moto sportive), cc a6a37323 (3 noms de repères).

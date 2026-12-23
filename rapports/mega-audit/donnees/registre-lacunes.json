@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-23",
+ "note": "Registre unique de ce qui reste réellement à vérifier ou compléter. Aucune entrée n'est validée sans l'accord du propriétaire.",
+ "lacunes": [
+  {
+   "id": "L01",
+   "rubrique": "Carte",
+   "information": "Position des 8 197 repères",
+   "verifications_realisees": "contrôles automatiques (mer, bornes, doublons, inversion x/y) ; 1 238 « exacte » selon la source communautaire",
+   "preuves": "AUDIT-CARTE.csv, CARTE-CONFIANCE.md",
+   "travail_restant": "vérification en jeu, par priorité (véhicules rares, armes uniques, argent, coffres, collections, secrets)",
+   "confiance": "moyen : source communautaire CC BY, 0 repère vérifié en jeu"
+  },
+  {
+   "id": "L02",
+   "rubrique": "Carte · véhicules",
+   "information": "22 repères véhicules approximatifs (19 zone, 3 région)",
+   "verifications_realisees": "comparaison des guides indépendants (P3)",
+   "preuves": "CARTE-CONFIANCE.md",
+   "travail_restant": "position à relever en jeu ; aucune coordonnée inventée",
+   "confiance": "faible sur la position"
+  },
+  {
+   "id": "L03",
+   "rubrique": "Carte · armes",
+   "information": "385 repères armes en précision « zone » ; 103 sans photo",
+   "verifications_realisees": "association image ↔ arme contrôlée (98 photos partagées entre noms : variantes d'écriture du même objet)",
+   "preuves": "donnees/registre-lacunes.json",
+   "travail_restant": "relevé en jeu ; photos manquantes après la réponse de Take-Two",
+   "confiance": "moyen"
+  },
+  {
+   "id": "L04",
+   "rubrique": "Collections",
+   "information": "2 flamants, 2 magazines, coffre de la Belville Laundry sans position",
+   "verifications_realisees": "recherche dans les sources lisibles (lots 2 et 29)",
+   "preuves": "AUDIT-COLLECTIONS.md",
+   "travail_restant": "relevé en jeu",
+   "confiance": "non trouvé"
+  },
+  {
+   "id": "L05",
+   "rubrique": "Images · repères",
+   "information": "124 repères véhicules et 103 repères armes sans photo",
+   "verifications_realisees": "liste interne images-manquantes-17-12.json (cause par repère)",
+   "preuves": "rapports/carte/images-manquantes-17-12.json",
+   "travail_restant": "traiter après la réponse de Take-Two ; aucune capture nouvelle avant",
+   "confiance": "—"
+  },
+  {
+   "id": "L06",
+   "rubrique": "Véhicules",
+   "information": "40 existences non vérifiables, 31 fiches « non confirmée » (absentes des bases depuis la sortie)",
+   "verifications_realisees": "registre verification.json, GTABase et GTA Wiki (11/12 et 23/12)",
+   "preuves": "FIABILITE-VEHICULES.csv",
+   "travail_restant": "seconde source ou retrait proposé fiche par fiche (gel SEO : pas de retrait en série)",
+   "confiance": "incertain, signalé sur la fiche"
+  },
+  {
+   "id": "L07",
+   "rubrique": "Véhicules · données",
+   "information": "sans statistiques 164, sans prix 231, sans places 108 (sur 362 entrées appli)",
+   "verifications_realisees": "GTABase 23/12 ; 128 poids et 66 rapports corrigés sur la branche véhicules",
+   "preuves": "FIABILITE-VEHICULES.csv",
+   "travail_restant": "compléter seulement avec une source fiable par modèle ; champ masqué si absent",
+   "confiance": "—"
+  },
+  {
+   "id": "L08",
+   "rubrique": "Véhicules · photos",
+   "information": "3 sans photo (Endurex Race Bike, Fishing Boat, Kellison J4) ; 32 visuels représentatifs signalés",
+   "verifications_realisees": "contrôle visuel 17/12 + contrôle 23/12 ; Moto sportive corrigée (d471220b)",
+   "preuves": "photos-vehicules-17-12, data/photos-variantes.json",
+   "travail_restant": "photo exacte quand une source autorisée existe",
+   "confiance": "—"
+  },
+  {
+   "id": "L09",
+   "rubrique": "Armes",
+   "information": "16 modèles sans page GTABase ; 27 armes sans photo (objets du quotidien, ballons, outils) ; 55 sans description",
+   "verifications_realisees": "GTABase 203 pages (23/12) ; contrôle visuel des 202 photos (23/12) : 0 anomalie",
+   "preuves": "FIABILITE-ARMES.csv, img/armes-1…8.jpg",
+   "travail_restant": "photos après Take-Two ; descriptions sourcées",
+   "confiance": "confirmé pour 83/99 modèles"
+  },
+  {
+   "id": "L10",
+   "rubrique": "Missions",
+   "information": "5 contradictions, 3 non vérifiables, ordre « à vérifier »",
+   "verifications_realisees": "GTABase 135 pages, GTA Wiki ; +1 mission sur la branche missions",
+   "preuves": "FIABILITE-MISSIONS.csv",
+   "travail_restant": "trancher en jeu ou par une source qui documente l'ordre",
+   "confiance": "bon sur l'existence"
+  },
+  {
+   "id": "L11",
+   "rubrique": "Codes",
+   "information": "61 séquences confirmées ; effets non testés ; code 250 000 $ : condition non confirmée",
+   "verifications_realisees": "GTABase PS5 + Xbox (23/12)",
+   "preuves": "donnees/b6-codes.json",
+   "travail_restant": "essai en jeu",
+   "confiance": "séquences : confirmé"
+  },
+  {
+   "id": "L12",
+   "rubrique": "Commandes",
+   "information": "vélo (pédaler, freiner, bunny hop), études animales : « à confirmer en jeu »",
+   "verifications_realisees": "cohérence PS5/Xbox vérifiée (24/12)",
+   "preuves": "branche collections 228180f9, 344c77f7",
+   "travail_restant": "essai en jeu",
+   "confiance": "incertain, signalé"
+  },
+  {
+   "id": "L13",
+   "rubrique": "Glitchs",
+   "information": "double transfert du sac : page d'attente (dernier fonctionnement 10/12) ; 0 glitch public confirmé sur la version actuelle après fusion",
+   "verifications_realisees": "registre data/glitchs.json",
+   "preuves": "branche glitch b25f4630",
+   "travail_restant": "revérification au contrôle de 19 h 51",
+   "confiance": "—"
+  },
+  {
+   "id": "L14",
+   "rubrique": "Carte · noms",
+   "information": "« Enus Jubilee » (carte GTABase) contre « Buckingham Jubilee » (GTA Wiki, catalogue)",
+   "verifications_realisees": "sources contradictoires",
+   "preuves": "data/carte-gtabase.json, data/catalogue.json",
+   "travail_restant": "approfondir avant de valider (règle des sources contradictoires)",
+   "confiance": "contradictoire"
+  },
+  {
+   "id": "L15",
+   "rubrique": "Images orphelines",
+   "information": "4 vignettes d'accueil hx-* jamais affichées, dont hx-progen-emerus-royal-ruby d'une autre livrée (orange) ; accueil-carte.webp non affiché",
+   "verifications_realisees": "recherche de toutes les références (docs, appli)",
+   "preuves": "scripts/vignettes-accueil.py",
+   "travail_restant": "retrait proposé du paquet (aucune suppression automatique)",
+   "confiance": "sans effet visible"
+  },
+  {
+   "id": "L16",
+   "rubrique": "Contenus éditoriaux",
+   "information": "astuces, secrets, encyclopédie, actualités : non vérifiés un par un hors lots 26 à 31",
+   "verifications_realisees": "relecture des 146 entrées (lot 26)",
+   "preuves": "AUDIT-CONTENUS.md",
+   "travail_restant": "lecture humaine des 827 pages par lots de 25",
+   "confiance": "—"
+  },
+  {
+   "id": "L17",
+   "rubrique": "Sources",
+   "information": "134 sources illisibles (proxy)",
+   "verifications_realisees": "aucun contournement",
+   "preuves": "AUDIT-SOURCES.csv",
+   "travail_restant": "ne rien confirmer qui en dépend seul",
+   "confiance": "—"
+  },
+  {
+   "id": "L18",
+   "rubrique": "Appli · mises à jour",
+   "information": "mécanisme distant : contenu seulement, version horodatée, jamais plus ancienne que l'embarquée, retour arrière automatique",
+   "verifications_realisees": "simulation locale 23/12 : paquet 3 039 fichiers, 832 pages, 48,6 Mo, 0 page refusée",
+   "preuves": "app/PROTOCOLE-TESTS-MISES-A-JOUR.md, app/www/assets/natif.js",
+   "travail_restant": "protocole sur iPhone et Android réels non exécuté",
+   "confiance": "non validé sur appareil"
+  },
+  {
+   "id": "L19",
+   "rubrique": "Droits",
+   "information": "toutes les captures sont © Rockstar ; mode de remplacement prêt (claude/app-remplacement-images), inactif",
+   "verifications_realisees": "inventaire 17/12",
+   "preuves": "rapports/images/inventaire-droits-17-12.md",
+   "travail_restant": "réponse écrite de Take-Two",
+   "confiance": "bloquant stores"
+  },
+  {
+   "id": "L20",
+   "rubrique": "SEO",
+   "information": "autorisations du registre en attente ; Comet '88 en exception documentée",
+   "verifications_realisees": "registre, simulation de fusion en 6 étapes",
+   "preuves": "FUSION-PREPARATION.md, PREPARATION-TEST-SEO.md",
+   "travail_restant": "accord du propriétaire",
+   "confiance": "—"
+  }
+ ]
+}
