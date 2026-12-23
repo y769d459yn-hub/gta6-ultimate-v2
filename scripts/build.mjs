@@ -155,7 +155,7 @@ const GLITCHS = GLX.glitchs.filter((g) => !process.env.GLITCHS_VIDE && g.publie 
 // anciennes adresses de glitchs retirés : redirection seulement vers une méthode réellement équivalente encore publique (champ « redirige »), sinon page absente (404) et hors plan du site
 // liens vers des glitchs retirés (contenu de l'administration compris) : ignorés plutôt que cassés
 const lienGlitchVivant = (u) => !/^glitchs\/[^/]+\/$/.test(u) || GLITCHS.some((g) => `glitchs/${g.slug}/` === u);
-const GL_REDIR = GLX.glitchs.filter((g) => g.redirige && !GLITCHS.includes(g) && GLITCHS.some((x) => x.slug === g.redirige));
+const GL_REDIR = GLX.glitchs.filter((g) => g.redirige && !GLITCHS.includes(g) && GLX.glitchs.some((x) => x.slug === g.redirige && (GLITCHS.includes(x) || (x.pageAttente && !x.publie))));
 const GL_RECO = GLITCHS.filter((g) => ['fonctionnel', 'documente', 'a-reverifier'].includes(gStatut(g).id));
 const VEHICULES = read('vehicules.json');
 // Correctif véhicules : complément éditorial optionnel, sans modification des données de carte.
@@ -3155,6 +3155,21 @@ function garagesBloc(R) {
   <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec deux sources indépendantes ou une source officielle Rockstar ; les autres sont marquées « à confirmer ».</p>
 </section>`;
 }
+// Glitch retiré par précaution (champ « pageAttente », décision du 23/12) : même adresse, page d'information non indexée et hors
+// plan du site tant que la méthode n'est pas revérifiée ; titre et H1 inchangés, étapes non publiées. Redirige aussi les
+// anciennes adresses qui pointaient vers cette méthode (champ « redirige »).
+const GL_ATTENTE = GLX.glitchs.filter((g) => g.pageAttente && !GLITCHS.includes(g));
+for (const g of GL_ATTENTE) {
+  const p = `glitchs/${g.slug}/`, R = R_(p);
+  const dern = (g.historique || []).filter((h) => h.statut === 'fonctionnel').map((h) => h.date).sort().pop() || g.etabliLe;
+  const body = `<article class="wrap fiche gl-fiche" style="--c:${GCATS[g.cat].c}">
+  ${ongletsAstuces(R, 'glitchs')}
+  <header class="gl-fh"><p class="gl-cat">${icon(GCATS[g.cat].ic)}${esc(GCATS[g.cat].n)} · Glitch</p><h1 class="h1">${esc(g.titre)}</h1></header>
+  <section class="answer"><span class="answer-k">${icon('info')}Méthode retirée en attente de vérification</span><p>Les tests publiés décrivaient cette méthode comme fonctionnelle jusqu'au ${fmtDate(g.dernierFonctionnement || '2026-12-10')} (version ${esc(g.version || '')}). Depuis, aucune preuve récente ne confirme qu'elle marche encore : nous ne publions plus ses étapes tant qu'elle n'a pas été revérifiée. Cette page sera mise à jour après le contrôle.</p></section>
+  <div class="actions"><a class="btn btn--primary" href="${R}glitchs/">${icon('bolt')}Voir les glitchs vérifiés</a><a class="btn" href="${R}dossiers/argent-rapide/">${icon('money')}Gagner de l'argent sans glitch</a></div>
+</article>`;
+  emit(p, layout({ p, title: titreSEO('', g.titre.includes('GTA 6') ? g.titre : `${g.titre} : glitch GTA 6`, `Glitch GTA 6 : ${g.court || g.titre}`), desc: descSEO(`Glitch GTA 6 : ${g.court || g.titre}.`, 'Méthode retirée en attente de vérification.', ''), body, noindex: true, cls: 'p-fiche p-glitch' }));
+}
 // ---------- FICHE GLITCH ----------
 for (const g of GLITCHS) {
   const p = `glitchs/${g.slug}/`, R = R_(p);
@@ -4359,7 +4374,7 @@ if (!site.url.includes('github.io')) write('CNAME', new URL(site.url).hostname +
 
 console.log(`✓ ${pages.length} pages · ${index.length} entrées de recherche · ${features.length} repères carte → docs/`);
 for (const g of GL_REDIR) {
-  const c = GLITCHS.find((x) => x.slug === g.redirige), rel = `../${c.slug}/`, abs = `${site.url}/glitchs/${c.slug}/`;
+  const c = GLX.glitchs.find((x) => x.slug === g.redirige), rel = `../${c.slug}/`, abs = `${site.url}/glitchs/${c.slug}/`;
   write(`glitchs/${g.slug}/index.html`, `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>${esc(g.court || g.titre)} : méthode remplacée | ${M}</title><link rel="canonical" href="${abs}"><meta http-equiv="refresh" content="0; url=${rel}"><meta name="viewport" content="width=device-width, initial-scale=1"><script>location.replace(${JSON.stringify(rel)} + location.hash)</script></head>\n<body><p>Cette méthode ne fonctionne plus. Nouvelle méthode : <a href="${rel}">${esc(c.titre)}</a>.</p></body></html>\n`);
 }
 for (const e of ENC_FUSIONNEES) {

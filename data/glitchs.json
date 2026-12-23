@@ -1648,9 +1648,16 @@
           "date": "2026-12-23",
           "statut": "a-reverifier",
           "note": "Retrait par précaution (décision du propriétaire du 23/12) : dernier fonctionnement confirmé le 10/12 (GAMES.GG 09/12, ComicBook, libertycity.net, games.gg) ; aucune source postérieure ne confirme qu'il fonctionne encore sur 01.003.001, et l'absence de nouveau patch n'est pas une preuve. Fiche, étapes et sources conservées en interne ; republication après une preuve récente (test en jeu ou source fiable datée)."
+        },
+        {
+          "date": "2026-12-23",
+          "statut": "a-reverifier",
+          "note": "Adresse conservée : page d'information non indexée (hors plan du site), sans les étapes, avec liens vers la rubrique Glitchs et le dossier argent ; l'ancienne adresse duplication-sacs-butin y reste redirigée. À republier avec les étapes après une preuve récente."
         }
       ],
-      "preuve": "Test publié par GamesRadar+ après la mise à jour du 8 décembre 2026 (01.003.001) : l'auteur a réussi la méthode (« I've tried it »), avec un timing plus difficile ; méthode détaillée par GAMES.GG, fonctionnelle au 9 décembre 2026."
+      "preuve": "Test publié par GamesRadar+ après la mise à jour du 8 décembre 2026 (01.003.001) : l'auteur a réussi la méthode (« I've tried it »), avec un timing plus difficile ; méthode détaillée par GAMES.GG, fonctionnelle au 9 décembre 2026.",
+      "pageAttente": true,
+      "dernierFonctionnement": "2026-12-10"
     },
     {
       "id": "g16",
