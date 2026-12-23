@@ -2569,7 +2569,7 @@ const COLL = (() => {
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}missions/#ch-${m.chapitre}">${icon('flag')}${chNom(m.chapitre)}${ch.titre && m.chapitre !== 'prologue' ? ` · ${esc(ch.titre)}` : ''}</a>${tags.map((t) => `<span class="pill">${esc(t)}</span>`).join('')}${m.num ? `<span class="pill">Mission ${m.num}${ordreAVerifier(m) ? ' · ordre à vérifier' : ''}</span>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(m.nom)} : solution de la mission</h1>
     <p class="muted">Intitulé et solution issus de guides ; la correspondance exacte en jeu peut rester à confirmer.</p>
-    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">${m.titreFrancaisConfirme === false ? `Titre original : ${esc(m.nomEn)}. Le titre français affiché est une traduction non officielle.` : `Nom anglais : ${esc(m.nomEn)}`}</p>` : ''}
+    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">${m.titreFrancaisConfirme === false ? `Titre original : ${esc(m.nomEn)}${/[!?.]$/.test(m.nomEn) ? '' : '.'} Le titre français affiché est une traduction non officielle.` : `Nom anglais : ${esc(m.nomEn)}`}</p>` : ''}
   </header>
   <section class="answer"><span class="answer-k">${icon(G ? 'flag' : 'bolt')}${G ? 'Objectif' : 'En bref'}<button class="lnk spoil-tg" type="button" data-spoil-tg aria-pressed="false">Masquer les spoilers</button></span><p class="spoil">${esc(G ? G.objectif : m.resume)}</p></section>
   <div class="actions">
