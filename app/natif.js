@@ -3,69 +3,93 @@
    Phase 1 : liens de dossier, bouton retour Android, barre d'état, écran de démarrage.
    Phase 2 : partage natif, hors connexion, connexion Google (Apple prête), liens profonds.
    Phase 3 : détail du 100 % dans le Profil, choix des notifications.
-   Mises à jour à distance : pages, données et images du site (jamais de code), vérifiées, avec retour arrière. */
+   Mises à jour à distance : pages, données et images du site (jamais de code), vérifiées, avec retour arrière.
+   Elles passent par le module natif « Contenu » (android/…/ContenuPlugin.java, ios/App/App/ContenuPlugin.swift). */
 (() => {
   'use strict';
   const C = window.Capacitor;
   const SITE = 'https://gta6facile.fr';
   const SCHEMA = 'fr.gta6facile.app';
   const RETOUR_AUTH = SCHEMA + '://auth';
-  const APPLE_ACTIF = false; // à passer à true quand « Se connecter avec Apple » sera configuré (compte Apple Developer + Supabase)
   const ROOT = location.origin + '/';
   const html = document.documentElement;
   html.classList.add('est-appli');
 
-  // ---------- contenu mis à jour : table « chemin → version » (lecture immédiate, sans attendre) ----------
-  // Une page mise à jour est servie depuis la mémoire du téléphone (…/_capacitor_file_/…/contenu/vN/chemin).
-  const lireTable = () => { try { return JSON.parse(localStorage.getItem('natif.contenu') || 'null') || { f: {} }; } catch (e) { return { f: {} }; } };
-  let TABLE = lireTable();
-  // chemin « logique » de la page (le même qu'elle vienne de l'appli ou d'une mise à jour)
-  const logique = (p) => { const m = p.match(/\/contenu\/v\d+(\/.*)$/); const q = p.startsWith('/_capacitor_file_') && m ? m[1] : p; return q === '/' ? '/index.html' : q; };
-  const CHEMIN = logique(location.pathname);
-  const adresse = (chemin) => (TABLE.base && TABLE.f[chemin] ? `${TABLE.base}/v${TABLE.f[chemin]}${chemin}` : chemin);
-  // page retirée du site depuis la sortie de l'appli (ex. glitch corrigé) : on renvoie vers sa rubrique
-  const RETIREE = (c) => Array.isArray(TABLE.r) && TABLE.r.includes(c);
+  // chemin de la page (une version téléchargée est servie à la même adresse que le contenu livré)
+  const CHEMIN = location.pathname === '/' ? '/index.html' : location.pathname;
+  // pages retirées du site depuis la sortie de l'appli (ex. glitch corrigé), relevées à la dernière mise à jour : renvoi vers la rubrique
+  const RETIREES = (() => { try { return new Set(JSON.parse(localStorage.getItem('natif.retires') || '[]')); } catch (e) { return new Set(); } })();
   const rubrique = (c) => c.replace(/[^/]+\/index\.html$/, '') + 'index.html';
-  if (RETIREE(CHEMIN)) { const c = rubrique(CHEMIN); location.replace(adresse(c === CHEMIN ? '/index.html' : c)); return; }
-  // page livrée avec l'appli alors qu'une version plus récente est téléchargée : on y va tout de suite
-  if (!location.pathname.startsWith('/_capacitor_file_') && TABLE.base && TABLE.f[CHEMIN]) {
-    location.replace(adresse(CHEMIN) + location.search + location.hash);
-    return;
-  }
+  if (RETIREES.has(CHEMIN)) { const c = rubrique(CHEMIN); location.replace(c === CHEMIN ? '/index.html' : c); return; }
 
   // ---------- styles propres à l'appli ----------
   const st = document.createElement('style');
   st.textContent = '[data-install-zone],[data-install-ios]{display:none!important}'
     + '.natif-reseau{position:fixed;left:0;right:0;top:0;z-index:9999;padding:calc(env(safe-area-inset-top) + 6px) 14px 6px;'
     + 'background:#2a1240;color:#ffd23f;font:600 13px/1.35 system-ui,sans-serif;text-align:center;box-shadow:0 2px 10px #0008}'
-    + '.natif-reseau[hidden]{display:none}';
+    + '.natif-reseau[hidden]{display:none}'
+    // bord à bord (iPhone, Android 15+) : l'en-tête et ce qui se place dessous descendent sous la barre d'état.
+    // Android avec une WebView ancienne : Capacitor décale déjà la vue, et --sat vaut 0.
+    + 'html.est-appli{--sat:env(safe-area-inset-top,0px);scroll-padding-top:calc(var(--top-h) + var(--sat) + 12px)}'
+    + 'html.est-appli .top{height:calc(var(--top-h) + var(--sat));padding-top:var(--sat)}'
+    + 'html.est-appli .map-page{top:calc(var(--top-h) + var(--sat))}'
+    + 'html.est-appli .atp{top:calc(var(--top-h,60px) + var(--sat))}'
+    + 'html.est-appli .atp-snack{top:calc(var(--top-h,60px) + 10px + var(--sat))}'
+    + 'html.est-appli .v2 .h-hero{margin-top:calc((var(--top-h) + var(--sat)) * -1);padding-top:calc(var(--top-h) + var(--sat) + 14px)}'
+    + 'html.est-appli .hx-banner:not(.hx-banner--img){padding-top:calc(var(--top-h,64px) + 6px + var(--sat))}'
+    + 'html.est-appli .drawer-in{padding-top:calc(16px + var(--sat))}'
+    + 'html.est-appli .skip{top:calc(8px + var(--sat))}'
+    // batterie : les animations décoratives sans fin s'arrêtent après deux tours (les repères de la carte restent animés)
+    + 'html.est-appli .ic[data-anim],html.est-appli .tile-ico .ic,html.est-appli .palm,html.est-appli .fiche-ico .ic,html.est-appli .veh-hero .ic,'
+    + 'html.est-appli .empty .ic,html.est-appli .h-dot,html.est-appli .h-floor-grid,html.est-appli .h-caret,html.est-appli .hm-dot::after,'
+    + 'html.est-appli .veh-svg,html.est-appli .map-banner i,html.est-appli .ht::before{animation-iteration-count:2!important}'
+    // fluidité : pas de flou en temps réel sous les éléments fixes ni sur chaque carte (fonds presque opaques à la place)
+    + 'html.est-appli .tabbar{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(12,9,20,.96)}'
+    + 'html.est-appli .top:not(.v2 .top),html.est-appli .v2 .top.is-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,6,14,.95)}'
+    + 'html.est-appli .v2 .card--v .veh-type{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,7,14,.78)}'
+    // longues listes : les rubriques hors de l'écran ne sont pas dessinées (chargement et défilement plus légers)
+    + 'html.est-appli .vgrp,html.est-appli .mis-list{content-visibility:auto;contain-intrinsic-size:auto 900px}';
   document.head.appendChild(st);
 
-  // ---------- liens internes : « dossier/ » → « dossier/index.html », et version téléchargée si elle existe ----------
+  // ---------- illustrations originales (appli fabriquée sans images Rockstar) ----------
+  // aucune image ne vient du site : une page mise à jour qui viserait une image HD du site est bloquée,
+  // puis remplacée par la version locale (déjà remplacée) grâce au secours ci-dessous
+  if (window.NATIF_IMAGES === 'originales') {
+    const csp = document.createElement('meta');
+    csp.httpEquiv = 'Content-Security-Policy';
+    csp.content = "img-src 'self' data: blob: https://*.googleusercontent.com https://*.supabase.co";
+    document.head.prepend(csp);
+    // page mise à jour depuis le site : on retire aussi la mention de l'image d'origine
+    document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.veh-credit').forEach((c) => { if (/Rockstar/i.test(c.textContent)) c.textContent = 'Illustration : GTA 6 Facile'; }));
+  }
+
+  // ---------- batterie : la boucle de secours de ScrollTrigger (60 fois par seconde, même au repos) passe à 1 fois par seconde ----------
+  {
+    const raf = window.requestAnimationFrame.bind(window);
+    window.requestAnimationFrame = (f) => (f && f.name === '_rafBugFix' ? setTimeout(() => raf(f), 1000) : raf(f));
+  }
+
+  // ---------- liens internes : « dossier/ » → « dossier/index.html » ----------
   const versPage = (p) => (/\.[a-z0-9]+$/i.test(p) ? p : p.replace(/\/?$/, '/index.html'));
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('a[href]');
     if (!a || a.target === '_blank' || e.defaultPrevented) return;
     const u = new URL(a.href, location.href);
     if (u.origin !== location.origin) return;
-    let chemin = versPage(logique(u.pathname));
-    if (RETIREE(chemin)) chemin = rubrique(chemin);
-    const cible = adresse(chemin);
-    if (cible + u.search !== u.pathname + u.search) { e.preventDefault(); location.href = cible + u.search + u.hash; }
+    let cible = versPage(u.pathname);
+    if (RETIREES.has(cible)) cible = rubrique(cible);
+    if (cible !== u.pathname) { e.preventDefault(); location.href = cible + u.search + u.hash; }
   }, true);
 
-  // ---------- images : HD absente (hors connexion) → version locale ; image nouvelle → version téléchargée ----------
+  // ---------- images HD absentes (hors connexion) → version locale ----------
   document.addEventListener('error', (e) => {
     const img = e.target;
     if (!img || img.tagName !== 'IMG' || img.dataset.natifSecours) return;
-    const s = img.currentSrc || img.src || '';
-    const m = s.match(/^https:\/\/gta6facile\.fr\/(catalogue|photos)-hd\/([a-z0-9-]+\.webp)/i);
-    let vers = m ? `${ROOT}${m[1]}/${m[2]}` : null;
-    if (!vers && s.startsWith(location.origin)) { const c = logique(new URL(s).pathname); if (TABLE.base && TABLE.f[c]) vers = adresse(c); }
-    if (!vers) return;
+    const m = (img.currentSrc || img.src || '').match(/^https:\/\/gta6facile\.fr\/(catalogue|photos)-hd\/([a-z0-9-]+\.webp)/i);
+    if (!m) return;
     img.dataset.natifSecours = '1';
     img.removeAttribute('srcset');
-    img.src = vers;
+    img.src = `${ROOT}${m[1]}/${m[2]}`;
   }, true);
 
   // ---------- adresse publique d'une page (pour partager / copier) ----------
@@ -73,7 +97,7 @@
     try {
       const u = new URL(v || location.href, location.href);
       if (u.origin !== location.origin) return u.href;
-      return SITE + logique(u.pathname).replace(/index\.html$/, '') + u.search + u.hash;
+      return SITE + u.pathname.replace(/index\.html$/, '') + u.search + u.hash;
     } catch (e) { return v; }
   };
   if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -96,91 +120,78 @@
 
   // ---------- mises à jour à distance : CONTENU SEULEMENT ----------
   // Paquet publié avec le site (https://gta6facile.fr/appli/contenu/manifeste.json) : pages, données, images.
+  // Chaque version est un dossier complet préparé par le module natif « Contenu » (copie du contenu livré,
+  // ou de la version précédente sans place en plus), où seuls les fichiers changés sont remplacés.
+  // L'appli est ensuite servie depuis ce dossier, au démarrage suivant (mécanisme officiel de Capacitor).
   // Contrôles : HTTPS, types de fichiers autorisés, taille, empreinte sha256, JSON lisible, et pour chaque page
-  // aucun code nouveau (natifVerif). Si le code du site a changé depuis cette version de l'appli, seules les
-  // données et les images sont prises. La version précédente est gardée ; retour automatique en cas de problème.
+  // aucun code nouveau (natifVerif). Le code de l'appli (scripts, styles) n'est jamais téléchargé : si celui du
+  // site a changé, seules les données et les images sont prises. Retour automatique à la version précédente.
   const DISTANT = SITE + '/';
-  const FORMAT = 2, MAX_FICHIER = 8e6, MAX_TOTAL = 120e6, MAX_SANS_WIFI = 5e6, INTERVALLE = 3600e3;
+  const FORMAT = 2, MAX_FICHIER = 8e6, MAX_TOTAL = 120e6, MAX_SANS_WIFI = 5e6, INTERVALLE = 3600e3, ABSENCE = 15 * 60e3;
   const EST_PAGE = /^(?:[a-z0-9-]+\/)*[a-z0-9-]+\.html$/, EST_DONNEE = /^data\/[a-z0-9-]+\.json$/;
   const EST_IMAGE = /^(?!assets\/)(?:[a-z0-9-]+\/)+[a-z0-9._-]+\.(?:webp|png|jpe?g|avif)$/;
-  const fetchOrig = window.fetch.bind(window);
-  const FS = P.Filesystem, PREF = P.Preferences, DIR = 'DATA';
+  const CT = P.Contenu, PREF = P.Preferences;
+  let ESSAI = false; try { ESSAI = localStorage.getItem('natif.essai') === '1'; } catch (e) {} // essais automatiques (CI)
   const prefLire = async (k) => { try { const { value } = await PREF.get({ key: k }); return value ? JSON.parse(value) : null; } catch (e) { return null; } };
   const prefEcrire = (k, v) => PREF.set({ key: k, value: JSON.stringify(v) }).catch(() => {});
   const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
   const shaTexte = async (t) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
+  const nomV = (v) => 'v' + v;
   let etat = { actif: null, precedent: null, essai: null, verif: 0 };
   let embarque = { version: 0, fichiers: {} };
-  let baseFichiers = null;
+  let natif = { servi: 'paquet', retenu: 'paquet', versions: [] };
 
-  // table synchrone lue en tête de chaque page : uniquement pages et images (les données passent par fetch)
-  function publierTable() {
-    const f = {};
-    if (etat.actif && baseFichiers) for (const [rel, x] of Object.entries(etat.actif.fichiers)) if (!EST_DONNEE.test(rel)) f['/' + rel] = x.v;
-    TABLE = { base: baseFichiers, f, r: (etat.actif && etat.actif.retires) || [] };
-    try { localStorage.setItem('natif.contenu', JSON.stringify(TABLE)); } catch (e) {}
-  }
-  // efface les dossiers de version qui ne servent plus ni à la version active ni à la précédente
+  const lireNatif = async () => { try { natif = await CT.etat(); } catch (e) {} };
+  // efface les dossiers qui ne servent ni à la version active, ni à la précédente, ni à l'affichage en cours
   async function nettoyer() {
-    const garder = new Set();
-    for (const v of [etat.actif, etat.precedent]) if (v) Object.values(v.fichiers).forEach((x) => garder.add('v' + x.v));
-    try {
-      const { files } = await FS.readdir({ path: 'contenu', directory: DIR });
-      for (const d of files) { const n = typeof d === 'string' ? d : d.name; if (!garder.has(n)) await FS.rmdir({ path: 'contenu/' + n, directory: DIR, recursive: true }).catch(() => {}); }
-    } catch (e) {}
+    await lireNatif();
+    const garder = new Set([natif.servi, natif.retenu]);
+    for (const v of [etat.actif, etat.precedent]) if (v) garder.add(nomV(v.version));
+    for (const n of natif.versions || []) if (!garder.has(n)) await CT.supprimer({ version: n }).catch(() => {});
   }
   async function retourArriere(raison) {
     const mauvais = etat.actif;
-    etat.actif = etat.precedent; etat.precedent = null; etat.essai = null;
+    const cible = etat.precedent && (natif.versions || []).includes(nomV(etat.precedent.version)) ? etat.precedent : null;
+    etat.actif = cible; etat.precedent = null; etat.essai = null;
     etat.dernierEchec = { version: mauvais && mauvais.version, raison, le: Date.now() };
-    await prefEcrire('contenu.etat', etat); publierTable(); nettoyer();
+    await prefEcrire('contenu.etat', etat);
+    await CT.activer({ version: cible ? nomV(cible.version) : 'paquet', maintenant: true }).catch(() => {});
   }
 
-  const pret = (FS && PREF) ? (async () => {
-    try { embarque = await (await fetchOrig(ROOT + 'assets/contenu-manifeste.json')).json(); } catch (e) {}
-    try { const { uri } = await FS.getUri({ path: 'contenu', directory: DIR }); baseFichiers = C.convertFileSrc(uri).replace(/\/$/, ''); if (baseFichiers.startsWith('/')) baseFichiers = location.origin + baseFichiers; baseFichiers = new URL(baseFichiers, location.href).pathname; } catch (e) {}
+  const pret = (CT && PREF) ? (async () => {
+    try { embarque = await (await fetch(ROOT + 'assets/contenu-manifeste.json')).json(); } catch (e) {}
+    if (ESSAI) { // essai CI : l'appli se croit ancienne, et 3 fichiers sont considérés comme changés en ligne
+      embarque.version = 0;
+      const pris = Object.keys(embarque.fichiers || {});
+      for (const t of [/^a-propos\/index\.html$/, /^data\/carte-accueil\.json$/, /^catalogue\/.+\.webp$/]) { const k = pris.find((r) => t.test(r)); if (k) delete embarque.fichiers[k]; }
+    }
     etat = Object.assign(etat, await prefLire('contenu.etat'));
-    if (etat.actif && (etat.actif.format !== FORMAT || etat.actif.version <= embarque.version)) {
+    await lireNatif();
+    const vide = () => { etat.actif = null; etat.precedent = null; etat.essai = null; try { localStorage.removeItem('natif.retires'); } catch (e) {} };
+    if (etat.actif && (etat.actif.mode !== 'dossier' || etat.actif.format !== FORMAT || etat.actif.version <= embarque.version)) {
       // nouvelle version de l'appli (store) au contenu plus récent, ou ancien format : on repart du contenu livré
-      etat.actif = null; etat.precedent = null; etat.essai = null; await prefEcrire('contenu.etat', etat); nettoyer();
+      vide(); await CT.activer({ version: 'paquet' }).catch(() => {}); await prefEcrire('contenu.etat', etat); nettoyer();
+    } else if (etat.actif && natif.retenu !== nomV(etat.actif.version)) {
+      vide(); await prefEcrire('contenu.etat', etat); nettoyer(); // choix effacé par le système (nouvelle version de l'appli)
     }
     let nouveauDemarrage = false;
     try { nouveauDemarrage = !sessionStorage.getItem('natif.demarre'); sessionStorage.setItem('natif.demarre', '1'); } catch (e) {}
-    if (nouveauDemarrage && etat.actif && etat.essai && etat.essai.version === etat.actif.version) {
+    if (nouveauDemarrage && etat.essai && natif.servi === nomV(etat.essai.version)) {
       etat.essai.demarrages = (etat.essai.demarrages || 0) + 1;
       if (etat.essai.demarrages > 2) await retourArriere('non confirmée'); else await prefEcrire('contenu.etat', etat);
     }
-    publierTable();
   })() : Promise.resolve();
-
-  // données (data/*.json) : version téléchargée si elle existe
-  window.fetch = async function (entree, init) {
-    try {
-      const u = new URL(typeof entree === 'string' ? entree : entree.url, location.href);
-      const m = u.origin === location.origin && u.pathname.match(/\/(data\/[a-z0-9-]+\.json)$/);
-      if (m) {
-        await pret;
-        const x = etat.actif && etat.actif.fichiers[m[1]];
-        if (x && baseFichiers) {
-          const r = await fetchOrig(`${baseFichiers}/v${x.v}/${m[1]}`).catch(() => null);
-          if (r && r.ok) return r;
-          await retourArriere('lecture');
-        }
-      }
-    } catch (e) {}
-    return fetchOrig(entree, init);
-  };
 
   // la page s'est affichée sans erreur avec la nouvelle version : elle devient « dernière version fonctionnelle »
   let erreurs = 0;
   window.addEventListener('error', (e) => { if (!(e.target && e.target !== window)) erreurs++; });
   window.addEventListener('load', () => setTimeout(async () => {
     await pret;
-    if (etat.essai && etat.actif && etat.essai.version === etat.actif.version && !erreurs) { etat.essai = null; await prefEcrire('contenu.etat', etat); }
+    if (etat.essai && natif.servi === nomV(etat.essai.version) && !erreurs) { etat.essai = null; await prefEcrire('contenu.etat', etat); nettoyer(); }
   }, 4000));
 
   function valider(m) {
-    if (!m || m.format !== FORMAT || !Number.isInteger(m.version) || !(m.appMin <= FORMAT) || typeof m.code !== 'string' || !m.fichiers || typeof m.fichiers !== 'object') return false;
+    if (!m || m.format !== FORMAT || !Number.isInteger(m.version) || !/^\d{14}$/.test(String(m.version)) || !(m.appMin <= FORMAT) || typeof m.code !== 'string' || !m.fichiers || typeof m.fichiers !== 'object') return false;
     for (const [rel, f] of Object.entries(m.fichiers)) {
       if (!(EST_PAGE.test(rel) || EST_DONNEE.test(rel) || EST_IMAGE.test(rel))) return false;
       if (!f || !/^[0-9a-f]{64}$/.test(f.sha256) || !Number.isInteger(f.taille) || f.taille < 0 || f.taille > MAX_FICHIER) return false;
@@ -189,82 +200,99 @@
     }
     return true;
   }
-  const courant = (rel) => (etat.actif && etat.actif.fichiers[rel] ? etat.actif.fichiers[rel].sha256 : (embarque.fichiers[rel] || {}).sha256);
-  async function telecharger(rel, f, regles) {
+  // empreinte du fichier actuellement en place (version téléchargée, sinon contenu livré)
+  const courant = (rel) => (etat.actif && etat.actif.fichiers[rel]) || (embarque.fichiers[rel] || {}).sha256;
+  // pages et données : vérifiées ici puis écrites par le module natif ; images : téléchargées et vérifiées par le module natif
+  async function prendre(version, rel, f, regles) {
+    if (EST_IMAGE.test(rel)) return CT.telecharger({ version, chemin: rel, sha256: f.sha256, taille: f.taille });
     for (const cache of ['default', 'no-store']) { // un fichier encore en cache peut être l'ancien : second essai sans cache
-      const rep = await fetchOrig(DISTANT + (f.src || rel), { cache });
+      const rep = await fetch(DISTANT + (f.src || rel), { cache });
       if (!rep.ok) throw new Error('téléchargement ' + rel);
       const octets = await rep.arrayBuffer();
       if (octets.byteLength !== f.taille || hex(await crypto.subtle.digest('SHA-256', octets)) !== f.sha256) continue;
-      if (EST_IMAGE.test(rel)) return { base64: btoa(Array.from(new Uint8Array(octets), (b) => String.fromCharCode(b)).join('')) };
       const texte = new TextDecoder().decode(octets);
       if (EST_DONNEE.test(rel)) JSON.parse(texte);
       if (EST_PAGE.test(rel)) {
         const pb = await window.natifVerif.verifierPage(texte, '/' + rel, regles, shaTexte);
         if (pb.length) throw new Error('page refusée ' + rel + ' : ' + pb[0]);
       }
-      return { texte };
+      return CT.ecrire({ version, chemin: rel, texte });
     }
     throw new Error('empreinte ' + rel);
   }
   let enCours = false;
   async function chercherMiseAJour(force) {
-    if (enCours || !FS || !PREF || !window.natifVerif || !crypto.subtle) return; enCours = true;
+    if (enCours || !CT || !PREF || !window.natifVerif || !crypto.subtle) return; enCours = true;
     try {
       await pret;
-      if (!baseFichiers || (!force && Date.now() - (etat.verif || 0) < INTERVALLE)) return;
+      if (!force && (Date.now() - (etat.verif || 0) < INTERVALLE || localStorage.getItem('gf:majauto') === '0')) return; // mises à jour automatiques désactivables (Paramètres)
       const reseau = P.Network ? await P.Network.getStatus() : { connected: true, connectionType: 'unknown' };
       if (!reseau.connected) return;
-      const r = await fetchOrig(DISTANT + 'appli/contenu/manifeste.json', { cache: 'no-store' });
+      const r = await fetch(DISTANT + 'appli/contenu/manifeste.json', { cache: 'no-store' });
       if (!r.ok) return;
       const m = await r.json();
       if (!valider(m) || m.version <= Math.max(embarque.version || 0, etat.actif ? etat.actif.version : 0)) { etat.verif = Date.now(); await prefEcrire('contenu.etat', etat); return; }
       if (etat.dernierEchec && etat.dernierEchec.version === m.version) return;
       const memeCode = m.code === embarque.code;
-      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => (memeCode || !EST_PAGE.test(rel)) && f.sha256 !== courant(rel));
+      // appli fabriquée avec des illustrations originales : les images d'origine Rockstar ne sont jamais téléchargées
+      const exclus = embarque.exclus ? new RegExp(embarque.exclus) : null;
+      const aPrendre = Object.entries(m.fichiers).filter(([rel, f]) => rel !== 'index.html' && (memeCode || !EST_PAGE.test(rel)) && !(exclus && exclus.test(rel)) && f.sha256 !== courant(rel));
       const total = aPrendre.reduce((s, [, f]) => s + f.taille, 0);
       if (total > MAX_TOTAL) return;
-      if (total > MAX_SANS_WIFI && reseau.connectionType !== 'wifi') return; // grosse mise à jour : en Wi-Fi seulement
+      if ((total > MAX_SANS_WIFI || localStorage.getItem('gf:wifi') === '1') && reseau.connectionType !== 'wifi' && !ESSAI) return; // grosse mise à jour, ou préférence « Wi-Fi uniquement » : en Wi-Fi seulement
       etat.verif = Date.now(); await prefEcrire('contenu.etat', etat);
-      const dejaRetires = new Set(etat.actif && etat.actif.retires ? etat.actif.retires : []);
-      const aRetirer = Object.keys(Object.assign({}, embarque.fichiers, etat.actif ? etat.actif.fichiers : {})).some((rel) => EST_PAGE.test(rel) && !m.fichiers[rel] && !dejaRetires.has('/' + rel));
-      if (!aPrendre.length && !aRetirer) return;
-      const regles = await (await fetchOrig(ROOT + 'assets/contenu-regles.json')).json();
-      const nouveaux = {};
+      // pages livrées avec l'appli mais absentes du nouveau paquet : retirées du site (ex. glitch corrigé)
+      try { localStorage.setItem('natif.retires', JSON.stringify(Object.keys(embarque.fichiers || {}).filter((rel) => EST_PAGE.test(rel) && !m.fichiers[rel]).map((rel) => '/' + rel))); } catch (e) {}
+      if (!aPrendre.length) return;
+      const regles = await (await fetch(ROOT + 'assets/contenu-regles.json')).json();
+      await lireNatif();
+      const version = nomV(m.version);
+      const base = etat.actif && natif.versions.includes(nomV(etat.actif.version)) ? nomV(etat.actif.version) : 'paquet';
+      await CT.preparer({ version, depuis: base });
       const file = aPrendre.slice();
       let arret = false;
       const ouvrier = async () => {
-        while (file.length && !arret) {
-          const [rel, f] = file.shift();
-          const d = await telecharger(rel, f, regles);
-          await FS.writeFile({ path: `contenu/v${m.version}/${rel}`, directory: DIR, data: d.texte !== undefined ? d.texte : d.base64, encoding: d.texte !== undefined ? 'utf8' : undefined, recursive: true });
-          nouveaux[rel] = { sha256: f.sha256, v: m.version };
-        }
+        while (file.length && !arret) { const [rel, f] = file.shift(); await prendre(version, rel, f, regles); }
       };
       const fins = await Promise.allSettled([1, 2, 3, 4].map(() => ouvrier().catch((err) => { arret = true; throw err; })));
       const rate = fins.find((x) => x.status === 'rejected');
       if (rate) {
         const err = rate.reason;
-        etat.dernierEchec = { version: m.version, raison: String(err.message || err).slice(0, 160), le: Date.now() };
+        etat.dernierEchec = { version: m.version, raison: String((err && err.message) || err).slice(0, 160), le: Date.now() };
         await prefEcrire('contenu.etat', etat);
-        await FS.rmdir({ path: `contenu/v${m.version}`, directory: DIR, recursive: true }).catch(() => {});
+        await CT.supprimer({ version }).catch(() => {});
         return;
       }
-      // nouvelle table complète : fichiers déjà téléchargés + nouveaux ; ceux revenus à l'identique de l'appli sont retirés
-      const fichiers = Object.assign({}, etat.actif ? etat.actif.fichiers : {}, nouveaux);
-      for (const [rel, f] of Object.entries(m.fichiers)) if (fichiers[rel] && embarque.fichiers[rel] && embarque.fichiers[rel].sha256 === f.sha256) delete fichiers[rel];
-      // pages livrées avec l'appli ou téléchargées mais absentes du nouveau paquet : retirées du site (ex. glitch corrigé)
-      const retires = Object.keys(Object.assign({}, embarque.fichiers, fichiers)).filter((rel) => EST_PAGE.test(rel) && !m.fichiers[rel]);
-      for (const rel of retires) delete fichiers[rel];
+      // empreintes des fichiers qui diffèrent du contenu livré
+      const fichiers = Object.assign({}, etat.actif ? etat.actif.fichiers : {});
+      for (const [rel, f] of aPrendre) fichiers[rel] = f.sha256;
+      for (const rel of Object.keys(fichiers)) if (embarque.fichiers[rel] && embarque.fichiers[rel].sha256 === fichiers[rel]) delete fichiers[rel];
       etat.precedent = etat.actif;
-      etat.actif = { format: FORMAT, version: m.version, fichiers, retires: retires.map((rel) => '/' + rel) };
+      etat.actif = { mode: 'dossier', format: FORMAT, version: m.version, fichiers };
       etat.essai = { version: m.version, demarrages: 0 };
       await prefEcrire('contenu.etat', etat);
-      publierTable(); // visible à partir de la page suivante
-      nettoyer();
+      await CT.activer({ version }); // servie au prochain démarrage de l'appli
+      await lireNatif();
     } catch (e) {
       /* réseau coupé ou paquet illisible : on garde le contenu actuel */
     } finally { enCours = false; }
+  }
+  // état du contenu pour l'écran « Contenu hors ligne » de l'interface (lecture seule + vérification manuelle)
+  window.natifContenu = { etat: async () => { await pret; return { embarque: embarque.version || 0, actif: etat.actif ? etat.actif.version : null, precedent: etat.precedent ? etat.precedent.version : null, verif: etat.verif || 0, echec: etat.dernierEchec ? etat.dernierEchec.version : null }; },
+    verifier: async () => { await chercherMiseAJour(true); return window.natifContenu.etat(); } };
+  if (ESSAI) window.natifEssaiMaj = async () => { await chercherMiseAJour(true); return { etat, natif }; };
+
+  // retour dans l'appli après une longue absence : la version téléchargée est appliquée tout de suite
+  let quitte = 0;
+  document.addEventListener('visibilitychange', () => { if (document.hidden) quitte = Date.now(); });
+  async function auRetour() {
+    const absence = quitte ? Date.now() - quitte : 0;
+    await pret; await lireNatif();
+    if (absence > ABSENCE && etat.actif && natif.retenu === nomV(etat.actif.version) && natif.servi !== natif.retenu) {
+      await CT.activer({ version: natif.retenu, maintenant: true }).catch(() => {});
+      return;
+    }
+    chercherMiseAJour();
   }
 
   window.addEventListener('load', () => setTimeout(chercherMiseAJour, 3000));
@@ -287,7 +315,8 @@
     };
     const attente = sessionStorage.getItem('natif.code');
     if (attente) { sessionStorage.removeItem('natif.code'); setTimeout(() => echangerCode(attente), 0); }
-    if (APPLE_ACTIF) ajouterApple(c);
+    if (plateforme === 'ios' && P.AppleConnexion) ajouterApple(c); // obligatoire sur l'App Store (règle 4.8)
+    proteger(c);
   }
   function envelopper(lib) {
     if (!lib || typeof lib.createClient !== 'function' || lib.__natif) return lib;
@@ -303,17 +332,82 @@
   }
   let libSb = window.supabase ? envelopper(window.supabase) : undefined;
   try { Object.defineProperty(window, 'supabase', { configurable: true, get: () => libSb, set: (v) => { libSb = envelopper(v); } }); } catch (e) {}
+  // « Se connecter avec Apple » (iPhone) : fenêtre native d'Apple, puis session Supabase à partir du jeton Apple
+  const FONCTION_APPLE = 'https://shpzxvdubrqkastpvcgz.supabase.co/functions/v1/apple'; // révocation à la suppression du compte
+  const CLE_PUBLIQUE_APPLE = 'sb_publishable_F8BtniSVSlVktxL32CzckQ_Lz4j7GcW'; // clé publique du projet (déjà présente dans le site), attendue par la passerelle Supabase
+  const aleatoire = () => hex(crypto.getRandomValues(new Uint8Array(32)));
+  // réponse de la fonction Apple ; ok vaut true seulement si la fonction le confirme explicitement
+  async function appelApple(c, action, extra) {
+    try {
+      const { data } = await c.auth.getSession(); const s = data && data.session;
+      if (!s) return { ok: false, etape: 'session', erreur: 'non connecté' };
+      const r = await fetch(FONCTION_APPLE, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + s.access_token, apikey: CLE_PUBLIQUE_APPLE }, body: JSON.stringify(Object.assign({ action }, extra)) });
+      const corps = await r.json().catch(() => ({}));
+      return Object.assign({}, corps, { ok: r.ok && corps.ok === true, statut: r.status });
+    } catch (e) { return { ok: false, etape: 'reseau', erreur: String((e && e.message) || e).slice(0, 80) }; }
+  }
+  // révocation : avec le jeton enregistré à la connexion ; s'il manque, nouvelle autorisation Apple (fenêtre d'Apple)
+  async function revoquerApple(c) {
+    let r = await appelApple(c, 'revoquer');
+    if (!r.ok && r.motif === 'aucun_jeton') {
+      let code = '';
+      try { const a = await P.AppleConnexion.connecter({ nonce: await shaTexte(aleatoire()) }); code = (a && a.code) || ''; }
+      catch (e) { return { ok: false, etape: 'autorisation', erreur: /annul/i.test((e && e.message) || '') ? 'autorisation Apple annulée' : 'autorisation Apple impossible', definitif: true }; }
+      if (!code) return { ok: false, etape: 'autorisation', erreur: 'aucun code Apple reçu', definitif: true };
+      r = await appelApple(c, 'revoquer', { code });
+      if (!r.ok) r.definitif = true; // le code Apple ne sert qu'une fois : pas de nouvel essai automatique
+    }
+    return Object.assign(r, { ok: r.ok && r.revoque === true });
+  }
+  async function connexionApple(c, bouton) {
+    const nonce = aleatoire();
+    let rep;
+    try { rep = await P.AppleConnexion.connecter({ nonce: await shaTexte(nonce) }); }
+    catch (e) { if (!/annul/i.test(e.message || '')) alert('Connexion Apple impossible : ' + (e.message || 'réessaie dans un instant.')); return; }
+    const { error } = await c.auth.signInWithIdToken({ provider: 'apple', token: rep.jeton, nonce });
+    if (error) { alert('Connexion Apple impossible : ' + (error.message || 'réessaie dans un instant.')); return; }
+    // Apple ne donne le nom qu'à la première connexion : on le garde dans le profil
+    const nom = [rep.prenom, rep.nom].filter(Boolean).join(' ');
+    if (nom) c.auth.updateUser({ data: { full_name: nom } }).catch(() => {});
+    if (rep.code) appelApple(c, 'enregistrer', { code: rep.code }).then((r) => { if (!r.ok) console.warn('GTA6Facile : jeton Apple non enregistré', r.statut || '', r.etape || '', r.erreur || ''); });
+    if (bouton) bouton.disabled = false;
+  }
   function ajouterApple(c) {
     const poser = () => {
       const g = [...document.querySelectorAll('button')].find((b) => /Google/.test(b.textContent) && !b.dataset.natifApple);
       if (!g) return false;
       g.dataset.natifApple = '1';
-      const a = document.createElement('button'); a.type = 'button'; a.className = g.className; a.textContent = 'Continuer avec Apple';
-      a.style.cssText = 'background:#000;color:#fff';
-      a.addEventListener('click', async () => { a.disabled = true; const { error } = await c.auth.signInWithOAuth({ provider: 'apple' }); if (error) a.disabled = false; });
-      g.after(a); return true;
+      const a = document.createElement('button'); a.type = 'button'; a.className = g.className;
+      // présentation conforme aux règles d'Apple : logo Apple, fond noir, même taille que Google
+      a.innerHTML = '<svg viewBox="0 0 17 20" width="16" height="19" aria-hidden="true" style="margin-right:8px;vertical-align:-3px"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-3-4.4zM11.5 2.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>Continuer avec Apple';
+      a.style.cssText = 'background:#000;color:#fff;border-color:#000';
+      a.addEventListener('click', async () => { a.disabled = true; try { await connexionApple(c, a); } finally { a.disabled = false; } });
+      g.before(a); return true; // Apple au-dessus de Google, au moins aussi visible
     };
     if (!poser()) { const mo = new MutationObserver(() => { if (poser()) mo.disconnect(); }); mo.observe(document.documentElement, { childList: true, subtree: true }); }
+  }
+  // suppression du compte : l'accès donné par Apple est d'abord révoqué (exigence d'Apple).
+  // Si la révocation échoue, le compte (et donc le jeton Apple, nécessaire pour réessayer) est conservé :
+  // un second essai est fait, puis la suppression n'a lieu qu'avec l'accord explicite de l'utilisateur.
+  const ATTENTE_APPLE = 2000;
+  const MSG_APPLE = 'L’accès « Se connecter avec Apple » n’a pas pu être retiré (réseau ou service Apple indisponible).\n\n'
+    + 'OK : supprimer quand même le compte. Il faudra alors retirer l’accès toi-même : Réglages de l’iPhone > [ton nom] > Connexion et sécurité > Se connecter avec Apple > GTA 6 Facile.\n\n'
+    + 'Annuler : garder le compte pour réessayer plus tard.';
+  function proteger(c) {
+    const rpc = c.rpc.bind(c);
+    c.rpc = async (nom, ...args) => {
+      if (nom === 'supprimer_mon_compte') {
+        let apple = false;
+        try { const { data } = await c.auth.getUser(); apple = ((data && data.user && data.user.identities) || []).some((i) => i.provider === 'apple'); } catch (e) {}
+        if (apple) {
+          let r = await revoquerApple(c);
+          if (!r.ok && !r.definitif) { await new Promise((t) => setTimeout(t, ATTENTE_APPLE)); r = await revoquerApple(c); }
+          if (!r.ok) console.warn('GTA6Facile : révocation Apple impossible', r.statut || '', r.etape || '', r.erreur || '', r.detail || '');
+          if (!r.ok && !confirm(MSG_APPLE + '\n\n(Détail : ' + [r.etape, r.statut, r.erreur, r.detail].filter(Boolean).join(' · ').slice(0, 160) + ')')) return { data: null, error: { message: 'Compte conservé : l’accès Apple n’a pas pu être retiré. Réessaie dans un instant.' } };
+        }
+      }
+      return rpc(nom, ...args);
+    };
   }
   // fenêtre de connexion fermée sans aller au bout : on réactive les boutons
   try { P.Browser && P.Browser.addListener('browserFinished', () => setTimeout(() => document.querySelectorAll('.compte button[disabled], [data-form] button[disabled], button[disabled]').forEach((b) => { b.disabled = false; }), 800)); } catch (e) {}
@@ -330,7 +424,7 @@
       }
       const chemin = u.protocol === SCHEMA + ':' ? '/' + u.host + u.pathname : (u.protocol === 'https:' && u.host === 'gta6facile.fr' ? u.pathname : null);
       if (!chemin || !/^[a-z0-9/._-]*$/i.test(chemin) || chemin.includes('..')) return;
-      location.href = adresse(versPage(chemin.replace(/\/{2,}/g, '/'))) + u.search.replace(/[<>"']/g, '') + u.hash;
+      location.href = versPage(chemin.replace(/\/{2,}/g, '/')) + u.search.replace(/[<>"']/g, '') + u.hash;
     });
   } catch (e) {}
 
@@ -356,7 +450,7 @@
     if (!grille) return;
     const [carte, noms] = await Promise.all([
       window.fetch(ROOT + 'data/carte.json').then((r) => r.json()).catch(() => null),
-      fetchOrig(ROOT + 'assets/appli-collections.json').then((r) => r.json()).catch(() => ({})),
+      fetch(ROOT + 'assets/appli-collections.json').then((r) => r.json()).catch(() => ({})),
     ]);
     const types = {};
     for (const f of (carte && carte.features) || []) {
@@ -395,14 +489,15 @@
     window.addEventListener('pageshow', rendre);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) rendre(); });
 
-    // notifications : choix enregistrés sur l'appareil ; l'envoi sera branché quand les comptes des stores existeront
+    // notifications : affichées seulement quand l'envoi fonctionne (Firebase + APNs), pour ne montrer aucune fonction inactive
+    if (!PUSH_ACTIF) return;
     const notif = document.createElement('details');
     notif.className = 'acc-card acc-card--prefs natif-notif'; notif.style.setProperty('--c', '#2de2e6');
     const choix = Object.assign({ actus: false, vehicules: false, guides: false }, (PREF && await prefLire('notif.choix')) || {});
     notif.innerHTML = `<summary>Notifications</summary>
       <p class="muted small">Choisis ce que tu veux recevoir. Rien n'est envoyé sans ton accord, et tu peux tout couper ici à tout moment.</p>
       ${SUJETS.map(([k, t]) => `<p class="sheet-l">${t}</p><div class="chips" data-notif="${k}"><button class="chip" type="button" data-v="1" aria-pressed="${choix[k]}">Oui</button><button class="chip" type="button" data-v="0" aria-pressed="${!choix[k]}">Non</button></div>`).join('')}
-      <p class="muted small" data-notif-etat>${PUSH_ACTIF ? '' : 'Tes choix sont enregistrés. Les notifications arriveront avec la version de l’appli publiée sur l’App Store et Google Play.'}</p>`;
+      <p class="muted small" data-notif-etat></p>`;
     bloc.after(notif);
     notif.addEventListener('click', async (e) => {
       const b = e.target.closest('[data-notif] .chip'); if (!b) return;
@@ -432,17 +527,21 @@
   // ---------- démarrage, barre d'état, bouton retour ----------
   const auDemarrage = () => {
     try { P.SplashScreen && P.SplashScreen.hide(); } catch (e) {}
-    try { P.StatusBar && P.StatusBar.setStyle({ style: 'DARK' }); P.StatusBar && plateforme === 'android' && P.StatusBar.setBackgroundColor({ color: '#140a22' }); } catch (e) {}
+    try { P.StatusBar && P.StatusBar.setStyle({ style: 'DARK' }); P.StatusBar && plateforme === 'android' && P.StatusBar.setBackgroundColor({ color: '#07090D' }); } catch (e) {}
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
+  // batterie : les animations GSAP qui tournent sans fin (texte qui s'écrit tout seul…) s'arrêtent après un tour de plus
+  addEventListener('load', () => setTimeout(() => {
+    try { window.gsap && window.gsap.globalTimeline.getChildren(true, true, true).forEach((x) => { if (x.repeat && x.repeat() === -1) x.repeat(1); }); } catch (e) {}
+  }, 3000));
   try {
     P.App && P.App.addListener('backButton', ({ canGoBack }) => {
-      const ouvert = document.querySelector('[data-install-ios]:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
+      const ouvert = document.querySelector('[data-install-ios]:not([hidden]), #menu:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
       if (ouvert) { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); return; }
-      const accueil = CHEMIN === '/index.html';
+      const accueil = CHEMIN === '/index.html' && (!location.hash || location.hash === '#/'); // nouvelle interface : les écrans internes (#/…) reviennent en arrière
       if (canGoBack && !accueil) history.back();
       else P.App.exitApp();
     });
-    P.App && P.App.addListener('resume', () => chercherMiseAJour());
+    P.App && P.App.addListener('resume', () => auRetour());
   } catch (e) {}
 })();

@@ -67,3 +67,13 @@ Astuce : sur iPhone, les artifacts se téléchargent en .zip ; l'app **Fichiers*
 - **Profil → Mon 100 %** : pourcentage global (missions, objets, astuces) et détail par type d'objet, hors connexion, synchronisé avec le compte.
 - **Profil → Notifications** : choix enregistrés ; envoi à activer plus tard (voir `app/DROITS-ET-STORES.md`).
 - **Droits, nom de l'appli, AdMob** : inventaire et recommandations dans `app/DROITS-ET-STORES.md`.
+
+## Mises à jour automatiques du contenu (en service depuis le 03/12/2026)
+- À chaque mise en ligne du site (« Publier le site »), le paquet `https://gta6facile.fr/appli/contenu/` est refait.
+- L'appli prépare un dossier de version complet avec son module natif `ContenuPlugin` (Android et iOS), n'y remplace que les fichiers changés, et l'affiche au prochain démarrage (mécanisme officiel de Capacitor, « serverBasePath »). Environ 100 Mo de place en plus. Voir `AUDIT-FINAL.md` § 5.
+- **Si le code du site change** (nouvelle fonction, nouveau design) : l'appli prend les données et les images, mais pas les pages, jusqu'à la version suivante sur les stores.
+- L'appli consulte le paquet au démarrage, au retour dans l'appli et au plus toutes les heures. Elle télécharge seulement ce qui a changé.
+- Plus de 5 Mo à télécharger : attente du **Wi-Fi**.
+- **Jamais de code** : toute page qui ajoute un script, un événement, une iframe ou un lien `javascript:` est refusée. Les fichiers `.js`, `.css` et `.svg` ne sont jamais pris.
+- **Retour arrière** : l'appli garde la version précédente. Une version qui ne s'affiche pas sans erreur après 3 démarrages, ou une donnée illisible, est abandonnée.
+- Côté site : `/appli/` est exclu des moteurs (`robots.txt`, pages en noindex avec leur canonique). Si l'étape échoue, le site est publié quand même, sans paquet.

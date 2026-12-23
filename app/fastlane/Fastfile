@@ -1,0 +1,184 @@
+# GTA 6 Facile : envoi sur TestFlight depuis GitHub Actions (aucun Mac nécessaire).
+# Lancé par le travail « TestFlight » de .github/workflows/app.yml (Run workflow, tâche « testflight »).
+#
+# Signature : directement en distribution App Store (certificat « Apple Distribution » + profil App Store),
+# sans appareil enregistré. Le certificat est créé UNE seule fois puis réutilisé :
+#   - DIST_CERT_P12_B64 + DIST_CERT_PASSWORD présents → certificat importé, aucun nouveau certificat ;
+#   - sinon, et seulement si GH_SECRETS_TOKEN est présent → clé privée générée sur la machine de compilation,
+#     certificat créé via l'API App Store Connect, puis enregistré chiffré dans ces deux secrets GitHub
+#     (jamais affiché, jamais publié en artefact, jamais écrit dans le dépôt).
+# Secrets GitHub (jamais dans le dépôt) : ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (clé App Store Connect, rôle Admin),
+# APPLE_TEAM_ID, et DIST_CERT_P12_B64 + DIST_CERT_PASSWORD (ou, la première fois, GH_SECRETS_TOKEN).
+# Fuites : aucune valeur secrète n'est affichée. Toute valeur sensible créée pendant la compilation (mot de passe,
+# certificat, jeton de session Apple) est masquée par masquer(), qui écrit « ::add-mask:: » directement sur la
+# sortie standard, en début de ligne (le journal de fastlane ajoute l'heure devant ses lignes : GitHub ne reconnaît
+# alors plus la commande, cause de la fuite du 18/12). La voie « essai_masquage » vérifie tout le parcours avec
+# des valeurs fictives (tâche « masquage » du workflow), sans aucun vrai secret.
+require "securerandom"
+require "base64"
+require "tmpdir"
+require "shellwords"
+require "json"
+
+default_platform(:ios)
+
+APPLI = "fr.gta6facile.app"
+
+# masque une valeur dans les journaux GitHub (chaque ligne de 4 caractères ou plus, hors en-têtes PEM).
+# prefixes: true masque aussi chaque début de 12 caractères ou plus : les tableaux récapitulatifs de fastlane
+# tronquent les textes, et GitHub ne masque que les valeurs complètes.
+def masquer(valeur, prefixes: false)
+  valeur.to_s.each_line do |l|
+    l = l.strip
+    next if l.length < 4 || l.start_with?("-----")
+    STDOUT.write("\n::add-mask::#{l}\n")
+    (12...l.length).each { |n| STDOUT.write("::add-mask::#{l[0, n]}\n") } if prefixes
+  end
+  STDOUT.flush
+end
+
+# clé privée générée ici, certificat obtenu par le bloc (Apple, ou auto-signé pour l'essai), p12 chiffré.
+# Renvoie [p12 en base64, mot de passe], masqués dès leur création.
+def creer_p12(dossier, prefixe_mdp = "")
+  mdp = prefixe_mdp + SecureRandom.hex(24)
+  masquer(mdp, prefixes: true)
+  cle_privee = File.join(dossier, "cle.pem"); csr = File.join(dossier, "demande.csr"); cer = File.join(dossier, "cert.cer"); pem = File.join(dossier, "cert.pem"); p12 = File.join(dossier, "distribution.p12")
+  File.write(cle_privee, ""); File.chmod(0o600, cle_privee)
+  sh("/usr/bin/openssl genrsa -out #{cle_privee.shellescape} 2048 2>/dev/null", log: false)
+  masquer(File.read(cle_privee))
+  sh("/usr/bin/openssl req -new -key #{cle_privee.shellescape} -subj '/CN=GTA 6 Facile CI/C=FR' -out #{csr.shellescape} 2>/dev/null", log: false)
+  File.binwrite(cer, yield(File.read(csr), cle_privee))
+  sh("/usr/bin/openssl x509 -inform DER -in #{cer.shellescape} -out #{pem.shellescape} 2>/dev/null", log: false)
+  ENV["P12_MDP"] = mdp
+  sh("/usr/bin/openssl pkcs12 -export -inkey #{cle_privee.shellescape} -in #{pem.shellescape} -out #{p12.shellescape} -passout env:P12_MDP 2>/dev/null", log: false)
+  ENV.delete("P12_MDP")
+  File.delete(cle_privee)
+  b64 = Base64.strict_encode64(File.binread(p12))
+  masquer(b64)
+  File.delete(p12)
+  [b64, mdp]
+end
+
+# enregistre les valeurs dans les secrets GitHub, par l'entrée standard (jamais en argument de commande)
+def enregistrer_secrets(dossier, valeurs, gh = "gh")
+  valeurs.each do |nom, valeur|
+    f = File.join(dossier, nom); File.write(f, valeur); File.chmod(0o600, f)
+    begin
+      sh("#{gh} secret set #{nom} --repo \"$GITHUB_REPOSITORY\" < #{f.shellescape} >/dev/null 2>&1", log: false)
+    rescue
+      UI.user_error!("Enregistrement du secret #{nom} refusé par GitHub (jeton GH_SECRETS_TOKEN : permission Secrets en écriture ?)")
+    ensure
+      File.delete(f) if File.exist?(f)
+    end
+  end
+end
+
+platform :ios do
+  desc "Compile, signe en distribution App Store et envoie la version de test sur TestFlight"
+  lane :testflight_ci do
+    setup_ci # trousseau temporaire, détruit avec la machine
+    dossier = Dir.mktmpdir("signature")
+    cle = File.join(dossier, "AuthKey.p8")
+    File.write(cle, ENV.fetch("ASC_KEY_P8"))
+    api_key = app_store_connect_api_key(key_id: ENV.fetch("ASC_KEY_ID"), issuer_id: ENV.fetch("ASC_ISSUER_ID"), key_filepath: cle)
+    Spaceship::ConnectAPI.token = Spaceship::ConnectAPI::Token.from(hash: api_key)
+    masquer(Spaceship::ConnectAPI.token.text) # jeton de session App Store Connect (20 minutes)
+    masquer(ENV["ASC_KEY_P8"]); masquer(ENV["DIST_CERT_P12_B64"]); masquer(ENV["DIST_CERT_PASSWORD"], prefixes: true) # déjà masqués par GitHub : double sécurité
+    equipe = ENV.fetch("APPLE_TEAM_ID")
+    trousseau = ENV.fetch("MATCH_KEYCHAIN_NAME")
+    p12 = File.join(dossier, "distribution.p12")
+
+    if ENV["DIST_CERT_P12_B64"].to_s.strip != "" && ENV["DIST_CERT_PASSWORD"].to_s != ""
+      UI.message("Certificat de distribution réutilisé (secret DIST_CERT_P12_B64) : aucun nouveau certificat")
+      File.binwrite(p12, Base64.decode64(ENV["DIST_CERT_P12_B64"]))
+      mdp = ENV["DIST_CERT_PASSWORD"]
+    else
+      UI.user_error!("Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat créé (voir app/INSTALLER-SUR-IPHONE.md)") if ENV["GH_SECRETS_TOKEN"].to_s == ""
+      b64, mdp = creer_p12(dossier) do |csr, _cle|
+        begin
+          nouveau = Spaceship::ConnectAPI::Certificate.create(certificate_type: Spaceship::ConnectAPI::Certificate::CertificateType::DISTRIBUTION, csr_content: csr)
+        rescue => e
+          UI.user_error!("Création du certificat Apple Distribution refusée par Apple : #{e.message.to_s[0, 300]}")
+        end
+        UI.success("Certificat Apple Distribution créé : #{nouveau.id} (expire le #{nouveau.expiration_date})")
+        Base64.decode64(nouveau.certificate_content)
+      end
+      # enregistrement immédiat (avant la compilation) : même si la suite échoue, le certificat reste réutilisable
+      enregistrer_secrets(dossier, { "DIST_CERT_P12_B64" => b64, "DIST_CERT_PASSWORD" => mdp })
+      File.binwrite(p12, Base64.decode64(b64))
+      UI.success("Certificat enregistré dans les secrets GitHub DIST_CERT_P12_B64 et DIST_CERT_PASSWORD")
+    end
+
+    import_certificate(certificate_path: p12, certificate_password: mdp, keychain_name: trousseau, keychain_password: "", log_output: false)
+    File.delete(p12)
+
+    # profil App Store (aucun appareil requis), lié au certificat installé dans le trousseau
+    get_provisioning_profile(api_key: api_key, app_identifier: APPLI, team_id: equipe, output_path: dossier)
+    profil = lane_context[SharedValues::SIGH_NAME]
+    UI.user_error!("Profil App Store introuvable") if profil.to_s == ""
+
+    # signature manuelle de la seule cible « App » (les paquets Swift ne sont pas signés séparément)
+    update_code_signing_settings(
+      path: "ios/App/App.xcodeproj", use_automatic_signing: false, targets: ["App"], build_configurations: ["Release"],
+      team_id: equipe, code_sign_identity: "Apple Distribution", profile_name: profil
+    )
+    build_app(
+      project: "ios/App/App.xcodeproj", scheme: "App", configuration: "Release",
+      export_method: "app-store", output_directory: "build-ios", clean: true,
+      xcargs: "CURRENT_PROJECT_VERSION=#{ENV['GITHUB_RUN_NUMBER'] || 1}",
+      export_team_id: equipe,
+      export_options: { signingStyle: "manual", provisioningProfiles: { APPLI => profil } }
+    )
+
+    # contrôle de la signature avant l'envoi : distribution App Store + droit « Se connecter avec Apple »
+    ipa = lane_context[SharedValues::IPA_OUTPUT_PATH]
+    controle = File.join(dossier, "ipa")
+    sh("unzip", "-q", ipa, "-d", controle, log: false)
+    app = Dir[File.join(controle, "Payload", "*.app")].first
+    infos = sh("codesign -dvv #{app.shellescape} 2>&1", log: false)
+    droits = sh("codesign -d --entitlements - --xml #{app.shellescape} 2>/dev/null", log: false)
+    profil_inclus = sh("security cms -D -i #{File.join(app, 'embedded.mobileprovision').shellescape}", log: false)
+    UI.user_error!("Signature : pas un certificat Apple Distribution") unless infos.include?("Authority=Apple Distribution")
+    UI.user_error!("Droit « Se connecter avec Apple » absent") unless droits.include?("com.apple.developer.applesignin")
+    UI.user_error!("Identifiant d'appli inattendu") unless droits.include?("#{equipe}.#{APPLI}")
+    UI.user_error!("Profil de développement ou ad hoc inclus") if profil_inclus.include?("<key>ProvisionedDevices</key>") || profil_inclus.include?("<key>ProvisionsAllDevices</key>")
+    UI.success("Signature vérifiée : Apple Distribution, profil App Store, #{APPLI}, Se connecter avec Apple")
+
+    upload_to_testflight(api_key: api_key, skip_waiting_for_build_processing: true)
+  ensure
+    FileUtils.rm_rf(dossier) if dossier
+  end
+
+  desc "Essai du masquage avec des valeurs FICTIVES : même parcours que testflight_ci, puis tentatives de fuite volontaires"
+  lane :essai_masquage do
+    setup_ci
+    dossier = Dir.mktmpdir("essai")
+    # « gh » simulé qui RECOPIE son entrée standard dans le journal (pire cas)
+    gh = File.join(dossier, "gh-simule"); File.write(gh, "#!/bin/sh\necho \"gh simulé : $*\"\ncat\necho\ncat >&2 </dev/null\n"); File.chmod(0o700, gh)
+    b64, mdp = creer_p12(dossier, "FAUXMDP") do |csr, cle|
+      f = File.join(dossier, "auto.cer"); c = File.join(dossier, "csr.pem"); File.write(c, csr)
+      sh("/usr/bin/openssl x509 -req -days 2 -in #{c.shellescape} -signkey #{cle.shellescape} -outform DER -out #{f.shellescape} 2>/dev/null", log: false)
+      File.binread(f)
+    end
+    File.write(File.join(ENV.fetch("ESSAI_SORTIE"), "valeurs.json"), JSON.generate({ "mdp" => mdp, "b64" => b64 }))
+    enregistrer_secrets(dossier, { "DIST_CERT_P12_B64" => b64, "DIST_CERT_PASSWORD" => mdp }, gh)
+    p12 = File.join(dossier, "essai.p12"); File.binwrite(p12, Base64.decode64(b64))
+    import_certificate(certificate_path: p12, certificate_password: mdp, keychain_name: ENV.fetch("MATCH_KEYCHAIN_NAME"), keychain_password: "", log_output: false)
+    # tentatives de fuite volontaires : toutes doivent apparaître masquées (***) dans le journal
+    UI.message("SONDE-1 #{mdp}")
+    UI.error("SONDE-2 #{b64}")
+    puts("SONDE-3 #{mdp}")
+    $stderr.puts("SONDE-4 #{mdp}")
+    sh("echo SONDE-5 #{mdp}")
+    begin
+      sh("false SONDE-6 #{mdp}")
+    rescue => e
+      UI.error("SONDE-7 #{e.message}")
+    end
+    sh("#{gh} secret set ESSAI --repo x < #{p12.shellescape} >/dev/null 2>&1 || true", log: false)
+    sh("printf '%s' #{mdp.shellescape} | #{gh} secret set ESSAI --repo x", log: true)
+    UI.success("Essai de masquage terminé")
+  ensure
+    FileUtils.rm_rf(dossier) if dossier
+  end
+end

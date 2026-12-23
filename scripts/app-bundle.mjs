@@ -4,7 +4,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { manifeste, versionMaintenant } from './app-contenu.mjs';
+import { donneesAppli } from './app-donnees.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'docs');
@@ -18,7 +20,20 @@ const EXCLUS = new Set([...DISTANTS, 'admin', 'sw.js', 'ads.txt', 'CNAME', '.noj
 if (!fs.existsSync(path.join(SRC, 'index.html'))) { console.error('docs/ est vide : lance d\'abord node scripts/build.mjs'); process.exit(1); }
 fs.rmSync(OUT, { recursive: true, force: true });
 
+// Images : « site » (par défaut) = celles du site ; « originales » = toute image issue de Rockstar Games est remplacée
+// par app/illustrations/<même chemin> si elle existe, sinon par une illustration neutre. Choix : variable APP_IMAGES
+// ou fichier app/illustrations/MODE (une ligne : site ou originales). Voir app/ILLUSTRATIONS.md.
+const IMAGES = (process.env.APP_IMAGES || (() => { try { return fs.readFileSync(path.join(ROOT, 'app', 'illustrations', 'MODE'), 'utf8').trim(); } catch { return 'site'; } })());
+if (!['site', 'originales'].includes(IMAGES)) { console.error(`APP_IMAGES inconnu : ${IMAGES} (site ou originales)`); process.exit(1); }
+// images d'origine Rockstar (crédits des données : « Rockstar Games, via … ») ; la carte (licence libre) et les icônes restent
+const ROCKSTAR = /^(?:catalogue|catalogue-mini|photos|photos-lieux|vignettes)\/.+\.(?:webp|jpe?g|png|avif)$|^assets\/(?:glitch-|hx-|m-(?!carte)|og\.)[^/]*\.(?:webp|jpe?g|png|avif)$/;
 const distants = new RegExp(`(?:\\.\\.?/)*(${[...DISTANTS, 'admin'].join('|')})/`, 'g');
+// HD : sur le site (chargées à la demande) ; en mode « originales », la version locale remplacée (rien chez Rockstar)
+const versDistant = (m, d) => (IMAGES === 'originales' && d !== 'admin' ? m.replace(`${d}/`, `${d.replace(/-hd$/, '')}/`) : `${SITE}${d}/`);
+// mode « originales » : la mention « Image : Rockstar Games… » ne doit plus accompagner une illustration remplacée
+const sansCreditRockstar = (h) => h
+  .replace(/(<(p|figcaption) class="veh-credit"[^>]*>)[\s\S]*?(<\/\2>)/g, '$1Illustration : GTA 6 Facile$3')
+  .replace(/Photos : Rockstar Games[^<.]*\./g, 'Illustrations : GTA 6 Facile.');
 // lien relatif vers un dossier (« ../missions/ », « carte/?cat=x », « ./ ») : le serveur local de Capacitor
 // renvoie l'accueil pour tout chemin sans extension, il faut donc viser index.html explicitement
 const versIndex = (v) => {
@@ -32,32 +47,43 @@ const versIndex = (v) => {
 // bloc ajouté dans l'accueil : si une navigation faite par un script tombe sur un dossier, on rejoint sa page
 const FILET = `<script>(function(){var p=location.pathname;if(p!=='/'&&p!=='/index.html'&&!/\\.html$/.test(p))location.replace(p.replace(/\\/?$/,'/index.html')+location.search+location.hash)})()</script>`;
 
-// barre du bas de l'appli : Accueil, Carte, Guides, Favoris, Profil (la recherche reste dans l'en-tête)
+// barre du bas de l'appli, identique à la nouvelle interface : Accueil, Carte, Recherche (bouton central), Guides, Profil
 const SVG = (d) => `<svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const ONGLETS = [
-  ['', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html'],
+  ['index.html#/', 'Accueil', '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>', (p) => p === 'index.html' || p === 'guide.html'],
   ['carte/', 'Carte', '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>', (p) => /^(carte|lieux)\//.test(p)],
-  ['astuces/', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|encyclopedie|actualites)\//.test(p)],
-  ['favoris/', 'Favoris', '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>', (p) => p.startsWith('favoris/')],
-  ['compte/', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => p.startsWith('compte/')],
+  ['index.html#/recherche', 'Chercher', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', () => false, 'tab--fab'],
+  ['index.html#/guides', 'Guides', '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7M8 11h5"/>', (p) => /^(astuces|glitchs|dossiers|missions|codes|collection|vehicules|armes|encyclopedie|actualites)\//.test(p)],
+  ['index.html#/profil', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', (p) => /^(compte|favoris)\//.test(p)],
 ];
-const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif]) =>
-  `<a class="tab" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
+const barre = (rel, R) => `<nav class="tabbar tabbar--appli" aria-label="Navigation principale">${ONGLETS.map(([u, t, d, actif, cl]) =>
+  `<a class="tab${cl ? ' ' + cl : ''}" href="${R}${u}"${actif(rel) ? ' aria-current="page"' : ''}${cl ? ` aria-label="${t}"` : ''}>${SVG(d)}<span>${t}</span></a>`).join('')}</nav>`;
 
 let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
+// encyclopédie : fiches dont le contenu révèle l'histoire (catégories des données du site)
+const SPOIL_ENC = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'encyclopedie.json'), 'utf8')).filter((e) => ['personnages', 'histoire'].includes(e.cat)).map((e) => e.slug));
 function traiterHtml(t, rel) {
   const prof = rel.split('/').length - 1, R = prof ? '../'.repeat(prof) : './';
-  t = t.replace(distants, `${SITE}$1/`);
+  t = t.replace(distants, versDistant);
+  if (IMAGES === 'originales') t = sansCreditRockstar(t);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
   t = t.replace(/<script[^>]*(?:adsbygoogle|pagead2)[^>]*>(?:<\/script>)?\n?/g, ''); // pas d'AdSense dans l'appli
   t = t.replace(/<button class="foot-cmp"[^>]*>[^<]*<\/button>/g, ''); // ni le bouton de consentement AdSense (l'appli a son propre consentement AdMob)
   t = t.replace(/<meta name="google-adsense-account"[^>]*>\n?/g, '');
   t = t.replace(/(http-equiv="refresh" content="0; url=|location\.replace\(")([^"]*\/)"/g, '$1$2index.html"'); // redirections des fiches regroupées : vers le fichier, pas le dossier
-  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, ''); // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
+  t = t.replace(/<meta http-equiv="refresh"[^>]*>/g, '');
+  // encyclopédie : fiches « personnages » et « histoire » floutables en mode sans spoiler (appli.js)
+  { const m = rel.match(/^encyclopedie\/([a-z0-9-]+)\/index\.html$/); if (m && SPOIL_ENC.has(m[1])) t = t.replace('<article class="wrap fiche"', '<article data-spoil-zone class="wrap fiche"'); } // l'appli refuse les meta refresh (contrôle de sécurité) : la redirection passe par le script et le lien
   t = t.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, () => { n.barres++; return barre(rel, R); });
   t = t.replace(/\b(href)="([^"]*)"/g, (all, a, v) => { const w = versIndex(v); if (w !== v) n.liens++; return `${a}="${w}"`; });
   // natif.js en tête, avant les scripts du site : il doit précéder leurs fetch() et le chargement de Supabase
   t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
+  if (t.includes('tabbar--appli')) {
+    t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+    // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
+    t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
+  }
+  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"').replace('</head>', `<link rel="stylesheet" href="${R}assets/appli-carte.css"></head>`).replace('</body>', `<script src="${R}assets/appli-carte.js" defer></script></body>`); // repère seul, voisins, vue rendue (appli seulement)
   return t;
 }
 function copier(dir) {
@@ -68,15 +94,129 @@ function copier(dir) {
     const de = path.join(SRC, rel), vers = path.join(OUT, rel);
     if (e.isDirectory()) { fs.mkdirSync(vers, { recursive: true }); copier(rel); continue; }
     if (rel.endsWith('.html')) { fs.writeFileSync(vers, traiterHtml(fs.readFileSync(de, 'utf8'), rel)); n.html++; }
-    else if (/\.(css|js)$/.test(rel)) { fs.writeFileSync(vers, fs.readFileSync(de, 'utf8').replace(distants, `${SITE}$1/`)); n.autres++; }
+    else if (/\.(css|js)$/.test(rel)) { fs.writeFileSync(vers, fs.readFileSync(de, 'utf8').replace(distants, versDistant)); n.autres++; }
     else { fs.copyFileSync(de, vers); n.autres++; }
     n.octets += fs.statSync(vers).size;
   }
 }
 fs.mkdirSync(OUT, { recursive: true });
 copier('');
+if (IMAGES === 'originales') {
+  const ILL = path.join(ROOT, 'app', 'illustrations');
+  const c = { propres: 0, neutres: 0 };
+  const tout = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? tout(path.join(d, e.name)) : [path.join(d, e.name)]));
+  for (const f of tout(OUT)) {
+    const rel = path.relative(OUT, f).split(path.sep).join('/');
+    if (!ROCKSTAR.test(rel)) continue;
+    const propre = path.join(ILL, rel), ext = path.extname(rel).slice(1).replace('jpeg', 'jpg');
+    if (fs.existsSync(propre)) { fs.copyFileSync(propre, f); c.propres++; }
+    else { fs.copyFileSync(path.join(ILL, `_neutre.${ext === 'avif' ? 'webp' : ext}`), f); c.neutres++; }
+  }
+  console.log(`images Rockstar remplacées : ${c.propres} illustrations originales, ${c.neutres} illustrations neutres`);
+}
 // contrôle des pages reçues + couche appli, dans un seul fichier chargé en tête de page
-fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), fs.readFileSync(path.join(ROOT, 'app', 'verif-page.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'app', 'natif.js'), 'utf8'));
+const lire = (...f) => fs.readFileSync(path.join(ROOT, 'app', ...f), 'utf8');
+// Mon garage : dans l'appli, le lien de partage doit viser le site (l'adresse locale de l'appli ne s'ouvre pas ailleurs)
+{ const g = path.join(OUT, 'assets', 'garage.js'); if (fs.existsSync(g)) { const t = fs.readFileSync(g, 'utf8'), v = "location.origin + location.pathname + '#v='";
+  if (!t.includes(v)) { console.error('garage.js : lien de partage introuvable'); process.exit(1); }
+  fs.writeFileSync(g, t.replace(v, `'${SITE}mon-garage/#v='`)); } }
+// version 1.0.0 des stores : sans publicité ni achat (sans-commerce.js : version affichée + statistiques anonymes).
+// commerce.js et vendor/admob.js restent dans le dépôt pour une réintégration ultérieure (app/MONETISATION.md), mais ne sont pas livrés.
+// mesure du site neutralisée dans l'appli : aucune requête vers le compteur du site, même après une mise à jour distante
+fs.writeFileSync(path.join(OUT, 'assets', 'mesure.js'), lire('mesure-appli.js'));
+fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '${IMAGES}';`, lire('verif-page.js'), lire('natif.js'), lire('sans-commerce.js'), lire('ui', 'appli.js')].join('\n'));
+// nouvelle interface de l'appli (app/ui, refonte) : l'accueil du site devient guide.html (rien n'est perdu),
+// index.html devient l'interface de l'appli ; ses données viennent des mêmes sources que le site (scripts/app-donnees.mjs)
+{
+  fs.renameSync(path.join(OUT, 'index.html'), path.join(OUT, 'guide.html'));
+  fs.writeFileSync(path.join(OUT, 'index.html'), lire('ui', 'index.html').replace('<head>', `<head>${FILET}<script src="assets/natif.js"></script>`));
+  for (const f of ['ui.css', 'ui.js', 'appli.css']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  // illustrations thématiques HD fournies par le propriétaire (app/ui/illu/<nom>.webp) ; la liste indique à l'interface quels emplacements sont remplis
+  { const dI = path.join(ROOT, 'app', 'ui', 'illu'), L = fs.existsSync(dI) ? fs.readdirSync(dI).filter((f) => /^[a-z0-9-]+\.webp$/.test(f)) : [];
+    fs.mkdirSync(path.join(OUT, 'assets', 'illu'), { recursive: true }); L.forEach((f) => fs.copyFileSync(path.join(dI, f), path.join(OUT, 'assets', 'illu', f)));
+    fs.writeFileSync(path.join(OUT, 'assets', 'illu.json'), JSON.stringify(L.map((f) => f.slice(0, -5)))); }
+  // carte de l'appli : la copie embarquée de carte.js expose son état à appli-carte.js (le fichier du site reste intact)
+  for (const f of ['appli-carte.css', 'appli-carte.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  const fc = path.join(OUT, 'assets', 'carte.js'); let cj = fs.readFileSync(fc, 'utf8');
+  const A1 = 'visible(f, o2.fly ? 1050 : 380); return r; },', A2 = '\n})();';
+  if (!cj.includes(A1) || !cj.trimEnd().endsWith('})();')) { console.error('carte.js : points d\'accroche de l\'appli introuvables (repère seul)'); process.exit(1); }
+  cj = cj.replace(A1, 'visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },');
+  // vue initiale de l'appli (dernière position volontaire validée, sinon Leonida entière) appliquée dès la création de la carte, sans saut visible
+  const A3 = 'onView: countView, onCluster: openCluster\n    });\n';
+  if (!cj.includes(A3)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (vue initiale)'); process.exit(1); }
+  cj = cj.replace(A3, A3 + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
+  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults };\n})();\n";
+  fs.writeFileSync(fc, cj);
+  // charte de l'appli (#12EBD0) : les copies embarquées des feuilles du site passent du rose au turquoise ; les fonds deviennent
+  // un turquoise foncé pour garder un texte blanc lisible. Le site et ses fichiers ne changent pas.
+  for (const f of fs.readdirSync(path.join(OUT, 'assets')).filter((x) => x.endsWith('.css') && !/^(ui|appli|appli-carte)\.css$/.test(x))) {
+    const fp = path.join(OUT, 'assets', f); let c = fs.readFileSync(fp, 'utf8');
+    c = c.replace(/(background(?:-color|-image)?\s*:[^;{}]*)/gi, (decl) => decl.replace(/#ff2bd6|#ff2d87/gi, '#0B8F80').replace(/#8a3ffc|#9b5cff/gi, '#0A6F66').replace(/rgba?\(\s*255\s*,\s*4[35]\s*,\s*(?:214|135)/g, 'rgba(11, 143, 128'));
+    c = c.replace(/#ff2bd6|#ff2d87/gi, '#12EBD0').replace(/#8a3ffc|#9b5cff/gi, '#0FB8A3').replace(/rgba?\(\s*255\s*,\s*4[35]\s*,\s*(?:214|135)/g, 'rgba(18, 235, 208');
+    fs.writeFileSync(fp, c);
+  }
+  // comptes dans l'appli : jamais de mélange entre deux comptes sur un même appareil (copie embarquée de compte.js ; le site reste intact)
+  {
+    const fp = path.join(OUT, 'assets', 'compte.js'); let cs = fs.readFileSync(fp, 'utf8');
+    const S1 = "    if (ls.get(UID) !== user.id) { // première connexion sur cet appareil : on garde tout\n      ecrireLocal(fusion(local(), distant));";
+    const S2 = "$('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;";
+    const S3 = "      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');";
+    const S4 = '  async function synchroniser() {';
+    const S5 = "    sessionStorage.removeItem('lg:rechargé');\n  }";
+    if (![S1, S2, S3, S4, S5].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
+    cs = cs.replace(S4, `  // appli : données personnelles propres à l'appareil (clés gf:) suivies avec le compte
+  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette', 'gf:ea-maj'];
+  const perso = () => Object.fromEntries(PERSO.map((k) => [k, ls.get(k)]).filter(([, v]) => v != null));
+  const viderPerso = () => PERSO.forEach((k) => ls.del(k));
+  const mettreDeCote = (id) => ls.set('gf:sauve:' + id, JSON.stringify({ d: local(), gf: perso(), ts: Date.now() }));
+  async function quitterCompte(envoi) {
+    const id = user && user.id;
+    if (envoi && ls.get(ATTENTE)) await envoyer().catch(() => {});
+    if (envoi && id && (ls.get(ATTENTE) || Object.keys(perso()).length)) mettreDeCote(id); // non envoyé ou propre à l'appareil : gardé pour ce compte, rien n'est perdu
+    await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;
+    ecrireLocal({}); viderPerso(); // l'appareil repart vide : le compte suivant ne reçoit rien du précédent
+  }
+` + S4);
+    cs = cs.replace(S1, `    const ancien = ls.get(UID);
+    if (ancien !== user.id) { // première connexion de ce compte sur cet appareil
+      let base = local();
+      if (ancien) { mettreDeCote(ancien); base = {}; viderPerso(); } // données d'un autre compte : mises de côté pour lui, jamais versées ici
+      const sv = lire('gf:sauve:' + user.id, null);
+      if (sv) { base = fusion(base, sv.d || {}); Object.entries(sv.gf || {}).forEach(([k, v]) => { if (ls.get(k) == null) ls.set(k, v); }); ls.del('gf:sauve:' + user.id); }
+      ecrireLocal(fusion(base, distant));`);
+    // profil de l'appli (pseudo, avatar, bannière), repères, historique et lectures différées : table public.espace_appli
+    // (migration app/supabase/espace-appli.sql). Tant que la table n'existe pas, rien n'est tenté pendant 24 h.
+    // Profil, repères et « plus tard » : la version modifiée en dernier l'emporte (dates gf:ea-maj) ; historique : réunion, 40 plus récents.
+    cs = cs.replace(S5, `    await syncAppli();
+` + S5);
+    cs = cs.replace(S4, `  const EA = { profil: 'gf:profil', reperes: 'gf:reperes', vus: 'gf:vus', plustard: 'gf:plustard' };
+  async function syncAppli() {
+    if (!user || Date.now() - Number(ls.get('gf:ea-absent') || 0) < 864e5) return;
+    const { data, error } = await sb.from('espace_appli').select('profil,reperes,vus,plustard').eq('user_id', user.id).maybeSingle();
+    if (error) { if (/42P01|PGRST20[45]|does not exist|schema cache/i.test((error.code || '') + ' ' + (error.message || ''))) ls.set('gf:ea-absent', String(Date.now())); return; }
+    const majL = lire('gf:ea-maj', {}), majD = (data && data.profil && data.profil._maj) || {}, sortie = {}, maj = {};
+    for (const [k, cle] of Object.entries(EA)) {
+      const l = lire(cle, k === 'profil' ? null : []), d = data ? data[k] : null;
+      if (k === 'vus') { const m = new Map(); [...(d || []), ...(l || [])].forEach((x) => { if (x && x.h && (!m.has(x.h) || m.get(x.h).ts < x.ts)) m.set(x.h, x); }); sortie.vus = [...m.values()].sort((a, b) => b.ts - a.ts).slice(0, 40); continue; }
+      const prendDistant = d != null && (l == null || (majD[k] || 0) > (majL[k] || 0));
+      sortie[k] = prendDistant ? d : (l != null ? l : (k === 'profil' ? {} : [])); maj[k] = Math.max(majD[k] || 0, majL[k] || 0);
+    }
+    const prof = Object.assign({}, sortie.profil); delete prof._maj; sortie.profil = Object.assign({}, prof, { _maj: maj });
+    if (Object.keys(prof).length) ls.set(EA.profil, JSON.stringify(prof));
+    for (const k of ['reperes', 'vus', 'plustard']) ls.set(EA[k], JSON.stringify(sortie[k]));
+    ls.set('gf:ea-maj', JSON.stringify(maj));
+    await sb.from('espace_appli').upsert({ user_id: user.id, ...sortie, maj: new Date().toISOString() });
+  }
+` + S4);
+    cs = cs.replace(S2, "$('[data-auth-out]', page).addEventListener('click', async () => { await quitterCompte(true);");
+    cs = cs.replace(S3, "      await quitterCompte(false); afficher(); vue('connexion'); toast('Compte supprimé');");
+    fs.writeFileSync(fp, cs);
+  }
+  const d = donneesAppli(SRC); fs.mkdirSync(path.join(OUT, 'data'), { recursive: true }); fs.writeFileSync(path.join(OUT, 'data', 'ui-donnees.json'), JSON.stringify(d)); // donnée : mise à jour à distance sans nouvelle version
+  console.log(`interface appli : ${d.vehicules.length} véhicules (photo ${d.vehicules.filter((v) => v.pg || v.im || v.ip).length} dont GTABase ${d.vehicules.filter((v) => v.pg).length}, statistiques ${d.vehicules.filter((v) => v.st).length}, prix ${d.vehicules.filter((v) => v.px).length}) · ${d.armes.length} armes (photo ${d.armes.filter((w) => w.ph).length}, statistiques ${d.armes.filter((w) => w.st).length}) · ${d.missions.length} missions`);
+}
+// outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
+fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
 // collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page
@@ -87,11 +227,53 @@ for (const d of fs.readdirSync(path.join(OUT, 'collection'), { withFileTypes: tr
   COLLECTIONS[d.name] = h.replace(/\s*GTA 6.*$/, '').trim();
 }
 fs.writeFileSync(path.join(OUT, 'assets', 'appli-collections.json'), JSON.stringify(COLLECTIONS));
+// images embarquées réduites à 1280 px (option --images-1280) : la HD reste sur le site, docs/ n'est jamais modifié
+const REDUITES = {};
+if (process.argv.includes('--images-1280')) {
+  const avant = n.octets;
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '1280', 'catalogue', 'photos'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
+  // miniatures des listes (catalogue-mini, 960 px sur le site) : 720 px suffisent aux cartes de l'appli (2 colonnes sur téléphone,
+  // 3 sur iPad) ; la photo plein écran de la fiche reste en 1280 px
+  Object.assign(REDUITES, JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'reduire-images.py'), OUT, '720', 'catalogue-mini'], { maxBuffer: 64e6, env: { ...process.env, QUALITE_WEBP: '78' } }).toString()));
+  const gain = Object.keys(REDUITES).reduce((s, rel) => s + fs.statSync(path.join(SRC, rel)).size - REDUITES[rel].taille, 0);
+  n.octets = avant - gain;
+  console.log(`images réduites (1280 px, miniatures 720 px) : ${Object.keys(REDUITES).length}, ${(gain / 1048576).toFixed(1)} Mo gagnés`);
+}
+fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringify(REDUITES));
+// photos GTABase de l'appli (app/photos-gtabase : véhicules v/, armes a/) : embarquées, disponibles hors connexion
+{
+  const src = path.join(ROOT, 'app', 'photos-gtabase');
+  if (fs.existsSync(src)) {
+    // armes : quand la rubrique Armes du site fournit ses photos (data/photos-armes.json, photos/armes/ déjà embarqué), pas de copie en double
+    // véhicules : idem quand le site a retenu les meilleures photos GTABase (data/photos-gtabase-vehicules.json)
+    const types = [['v', 'photos-gtabase-vehicules.json'], ['a', 'photos-armes.json']].filter(([, f]) => !fs.existsSync(path.join(ROOT, 'data', f))).map(([t]) => t);
+    let o = 0, k = 0; for (const t of types) { fs.cpSync(path.join(src, t), path.join(OUT, 'assets', 'pg', t), { recursive: true }); for (const x of fs.readdirSync(path.join(src, t))) { o += fs.statSync(path.join(src, t, x)).size; k++; } }
+    n.octets += o; console.log(`photos GTABase : ${k}, ${(o / 1048576).toFixed(1)} Mo`);
+  }
+}
+// vignettes légères des galeries (mémoire et fluidité) : générées après la réduction, à partir des mêmes images
+{
+  const r = JSON.parse(execFileSync('python3', [path.join(ROOT, 'app', 'vignettes-ui.py'), OUT]).toString());
+  // liste des vignettes présentes dans CE paquet (code) : une fiche reçue plus tard à distance, sans vignette, prend l'image du site
+  fs.writeFileSync(path.join(OUT, 'assets', 'vg.json'), JSON.stringify(fs.readdirSync(path.join(OUT, 'assets', 'vg')).filter((x) => x.endsWith('.webp')).map((x) => x.slice(0, -5)).sort()));
+  n.octets += r.octets; console.log(`vignettes des galeries : ${r.vignettes}, ${(r.octets / 1048576).toFixed(1)} Mo`);
+}
 // contenu de référence embarqué : point de départ des mises à jour de données et du retour arrière
 {
-  const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant());
+  // empreintes des images = celles du site : la mise à jour différentielle ne retélécharge pas les images réduites
+  const { manifeste: m, regles: r } = manifeste(OUT, versionMaintenant(), SRC);
   for (const f of Object.values(m.fichiers)) delete f.src;
+  // mode « originales » : les mises à jour à distance ne reprennent jamais ces images depuis le site
+  m.images = IMAGES; if (IMAGES === 'originales') { m.exclus = ROCKSTAR.source; for (const rel of Object.keys(m.fichiers)) if (ROCKSTAR.test(rel)) delete m.fichiers[rel]; }
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-manifeste.json'), JSON.stringify(m));
   fs.writeFileSync(path.join(OUT, 'assets', 'contenu-regles.json'), JSON.stringify(r));
+}
+// volumes réellement livrés, par catégorie, pour l'écran « Contenu hors ligne » (mesurés sur app/www, pas sur le site)
+{
+  const T = { pages: 0, donnees: 0, photos: 0, appli: 0 };
+  const tout = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? tout(path.join(d, e.name)) : [path.join(d, e.name)]));
+  for (const f of tout(OUT)) { const rel = path.relative(OUT, f).split(path.sep).join('/'), o = fs.statSync(f).size;
+    T[/\.html$/.test(rel) ? 'pages' : /^data\/|\.json$/.test(rel) ? 'donnees' : /\.(webp|jpe?g|png|avif|gif|svg)$/i.test(rel) && !/^assets\/(icones?|logo)/.test(rel) ? 'photos' : 'appli'] += o; }
+  fs.writeFileSync(path.join(OUT, 'assets', 'app-tailles.json'), JSON.stringify(T));
 }
 console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);

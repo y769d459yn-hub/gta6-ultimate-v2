@@ -6,13 +6,27 @@ name: Application mobile
 on:
   push:
     branches: [app-mobile]
+  # Tâches spéciales (TestFlight, clé Android, paquet Google Play) : SEULEMENT par « Run workflow » dans l'onglet
+  # Actions, en choisissant la tâche. Un envoi de code (push) ne les lance jamais, quel que soit son message.
   workflow_dispatch:
+    inputs:
+      tache:
+        description: "Tâche en plus des essais habituels"
+        type: choice
+        default: aucune
+        options: [aucune, testflight, play, masquage]
+      mac:
+        description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
+        type: choice
+        default: macos-15-intel
+        options: [macos-15-intel, macos-15, macos-26]
 
 permissions:
   contents: read
 
 concurrency:
-  group: appli-${{ github.ref }}
+  # un envoi de code n'annule jamais une tâche lancée à la main (TestFlight, Google Play)
+  group: appli-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
@@ -30,9 +44,20 @@ jobs:
         run: |
           git fetch -q origin main
           base=$(git merge-base HEAD origin/main)
-          hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
+          hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|rapports/appli/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
           if [ -n "$hors" ]; then echo "::error::Fichiers du site modifiés par la branche de l'appli :"; echo "$hors"; exit 1; fi
           echo "OK : aucun fichier du site, des URL ni du déploiement n'est modifié."
+      - name: L'appli contient toutes les mises à jour du site (main)
+        # ajouté le 12/12/2026 : app-mobile avait pris 81 mises à jour de retard sans que rien ne le signale
+        env:
+          TACHE: ${{ inputs.tache }}
+        run: |
+          n=$(git rev-list --count HEAD..origin/main)
+          if [ "$n" -eq 0 ]; then echo "OK : l'appli contient toutes les mises à jour du site."; exit 0; fi
+          git log --oneline HEAD..origin/main | head -30
+          msg="L'appli a $n mise(s) à jour du site en retard : fusionner main dans cette branche avant de fabriquer un paquet pour les stores."
+          if [ "$TACHE" = testflight ] || [ "$TACHE" = play ]; then echo "::error::$msg"; exit 1; fi
+          echo "::warning::$msg"
       - name: Le site se construit et passe ses contrôles
         run: node scripts/build.mjs && node scripts/verifier.mjs
 
@@ -44,8 +69,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Fabriquer app/www depuis docs/
-        run: node scripts/app-bundle.mjs
+      - name: Construire le site comme en ligne (avec le contenu de l'administration)
+        run: |
+          node scripts/contenu.mjs || echo "::warning::contenu de l'administration indisponible : appli construite sans lui"
+          node scripts/build.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fabriquer app/www depuis docs/ (images embarquées réduites à 1280 px)
+        run: pip install --quiet pillow && node scripts/app-bundle.mjs --images-1280
       - name: Vérifier chaque lien et chaque fichier
         run: node scripts/app-verifier.mjs
       - uses: actions/upload-artifact@v4
@@ -62,13 +94,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: app/package-lock.json
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
       - uses: actions/download-artifact@v4
         with:
           name: www
@@ -78,7 +111,20 @@ jobs:
         run: npm ci && npx cap sync android
       - name: Compiler l'APK de test
         working-directory: app/android
-        run: ./gradlew --no-daemon assembleDebug
+        # le dépôt Maven refuse parfois trop de requêtes à la suite (erreur 429) : jusqu'à 3 essais espacés
+        run: for i in 1 2 3; do ./gradlew --no-daemon assembleDebug && exit 0; echo "essai $i raté, nouvel essai dans 60 s"; sleep 60; done; exit 1
+      - name: Paquet Google Play sans signature (taille réelle) et compatibilité 16 Ko
+        working-directory: app/android
+        run: |
+          for i in 1 2 3; do ./gradlew --no-daemon bundleRelease && break; sleep 60; done
+          python3 ../scripts-ci/controle-paquet.py app/build/outputs/bundle/release/app-release.aab app/build/outputs/apk/debug/app-debug.apk
+      - name: Taille réelle du téléchargement Google Play (bundletool, aucun envoi)
+        working-directory: app/android
+        run: |
+          curl -sSfL -o /tmp/bundletool.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          java -jar /tmp/bundletool.jar build-apks --bundle=app/build/outputs/bundle/release/app-release.aab --output=/tmp/app.apks
+          echo "Téléchargement initial (octets, min/max selon l'appareil) :"
+          java -jar /tmp/bundletool.jar get-size total --apks=/tmp/app.apks
       - uses: actions/upload-artifact@v4
         with:
           name: android-apk-test
@@ -88,10 +134,26 @@ jobs:
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      # l'émulateur reste parfois bloqué au démarrage sur les machines GitHub (constaté 2 fois le 10/12, plus de 50 min) :
+      # 20 min maximum par essai, puis un second essai complet ; la tâche échoue si le second essai échoue aussi
       - name: Essai sur un téléphone Android virtuel
+        id: emu1
+        timeout-minutes: 20
+        continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: bash app/scripts-ci/essai-android.sh
+      - name: Essai sur un téléphone Android virtuel (second essai)
+        if: steps.emu1.outcome != 'success'
+        timeout-minutes: 20
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
           arch: x86_64
           target: google_apis
           profile: pixel_6
@@ -107,13 +169,22 @@ jobs:
   ios:
     name: iOS (compilation sans signature + simulateur)
     needs: contenu
-    runs-on: macos-15-intel
+    # macOS 15 Intel (image macos-15-intel : Xcode 16.x et 26.x installés ; macos-15 arm64 non attribué 3 fois le 10/12) ; Capacitor 8 exige Xcode 26, cible iOS 15.0
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 60
     steps:
+      - name: Choisir le Xcode le plus récent (26 exigé par Apple pour TestFlight et l'App Store)
+        run: |
+          ls -d /Applications/Xcode*.app
+          x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$x" ]; then echo "::error::Xcode 26 absent de cette machine (exigé par Capacitor 8)"; exit 1; fi
+          sudo xcode-select -s "$x/Contents/Developer"
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i iphone
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - uses: actions/download-artifact@v4
         with:
           name: www
@@ -126,11 +197,214 @@ jobs:
         run: |
           xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 30
+      - name: Manifeste de confidentialité présent dans l'appli compilée
+        working-directory: app/ios/App/build/Build/Products/Debug-iphonesimulator
+        run: |
+          f=App.app/PrivacyInfo.xcprivacy
+          test -f "$f" || { echo "::error::PrivacyInfo.xcprivacy absent de App.app"; exit 1; }
+          plutil -lint "$f"
+          cmp "$f" "$GITHUB_WORKSPACE/app/ios/App/App/PrivacyInfo.xcprivacy" && echo "identique à la source"
+          python3 - "$f" <<'PY'
+          import plistlib, sys
+          d = plistlib.load(open(sys.argv[1], 'rb'))
+          t = {x['NSPrivacyCollectedDataType']: (x['NSPrivacyCollectedDataTypeLinked'], x['NSPrivacyCollectedDataTypeTracking'], x['NSPrivacyCollectedDataTypePurposes']) for x in d['NSPrivacyCollectedDataTypes']}
+          for k, v in t.items(): print(k, v)
+          attendu = {'NSPrivacyCollectedDataTypeEmailAddress': True, 'NSPrivacyCollectedDataTypeName': True, 'NSPrivacyCollectedDataTypeUserID': True,
+                     'NSPrivacyCollectedDataTypeOtherUserContent': True, 'NSPrivacyCollectedDataTypeProductInteraction': True}
+          assert d['NSPrivacyTracking'] is False and not d['NSPrivacyTrackingDomains'], 'pistage déclaré'
+          assert {k: v[0] for k, v in t.items()} == attendu, 'données déclarées différentes'
+          assert not any(v[1] for v in t.values()), 'donnée utilisée pour le pistage'
+          print('manifeste conforme : 5 données, aucun pistage')
+          PY
+          find App.app -name '*.xcprivacy' -print
+          if find App.app -iname '*GoogleMobileAds*' -o -iname '*UserMessagingPlatform*' | grep -q .; then echo "::error::SDK publicitaire présent"; exit 1; fi
+          echo "aucun SDK publicitaire dans App.app"
+          if grep -rlE 'gta6facile\.goatcounter\.com/count|[$][{]code[}]\.goatcounter' App.app/public; then echo "::error::l'appli peut appeler le compteur du site"; exit 1; fi
+          grep -rl 'gta6facile-appli.goatcounter.com/count' App.app/public | grep -q . && echo "statistiques : compteur de l'appli seulement"
       - name: Essai sur un iPhone virtuel
         run: bash app/scripts-ci/essai-ios.sh
+      - name: Appli pour simulateur en .zip (à envoyer sur Appetize pour l'essayer dans Safari)
+        run: cd app/ios/App/build/Build/Products/Debug-iphonesimulator && ditto -c -k --sequesterRsrc --keepParent App.app "$GITHUB_WORKSPACE/GTA6Facile-simulateur.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulateur
+          path: GTA6Facile-simulateur.zip
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ios-captures
           path: app/captures-ios
+          retention-days: 14
+
+  # Version de test sur l'iPhone via TestFlight : seulement par « Run workflow », tâche « testflight »,
+  # et que les secrets Apple existent (Settings → Secrets and variables → Actions). Ne publie rien sur l'App Store.
+  testflight:
+    name: TestFlight (sur demande)
+    needs: [site-intact, contenu, ios]
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'testflight'
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
+    timeout-minutes: 60
+    # secrets transmis UNIQUEMENT aux deux étapes qui en ont besoin (jamais à npm, gem ni aux actions tierces)
+    steps:
+      - name: Secrets Apple présents ?
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/INSTALLER-SUR-IPHONE.md"; exit 1; fi
+          done
+          if [ -n "$DIST_CERT_P12_B64" ] && [ -n "$DIST_CERT_PASSWORD" ]; then echo "certificat de distribution : réutilisé (aucun nouveau certificat)"
+          elif [ -n "$GH_SECRETS_TOKEN" ]; then echo "certificat de distribution : sera créé une seule fois puis enregistré dans les secrets"
+          else echo "::error::Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat ne sera créé (voir app/INSTALLER-SUR-IPHONE.md)"; exit 1; fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Images embarquées réduites à 1280 px (obligatoire pour les stores)
+        run: |
+          test -s app/www/assets/images-reduites.json
+          node -e "const n=Object.keys(require('./app/www/assets/images-reduites.json')).length; if(!n){console.error('paquet construit sans --images-1280');process.exit(1)} console.log(n+' images reduites a 1280 px')"
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync ios
+      - name: Xcode 26 obligatoire pour TestFlight
+        run: |
+          x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$x" ]; then echo "::error::Xcode 26 introuvable sur la machine : Apple refuserait l'envoi"; exit 1; fi
+          sudo xcode-select -s "$x/Contents/Developer"; xcodebuild -version
+      - name: Installer fastlane
+        run: gem install fastlane --no-document
+      - name: Compiler, signer et envoyer sur TestFlight
+        working-directory: app
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          # certificat de distribution réutilisé ; GH_SECRETS_TOKEN (jeton limité aux secrets de ce dépôt) sert une seule fois à l'enregistrer
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: fastlane ios testflight_ci
+
+  # Essai du masquage avec des valeurs FICTIVES (aucun secret transmis) : même code que la signature réelle,
+  # tentatives de fuite volontaires, puis contrôle automatique du journal par le travail suivant.
+  masquage:
+    name: Essai du masquage (valeurs fictives)
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'masquage'
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer fastlane
+        run: gem install fastlane --no-document
+      - name: Parcours complet avec valeurs fictives et tentatives de fuite
+        working-directory: app
+        env:
+          ESSAI_SORTIE: ${{ runner.temp }}
+        run: fastlane ios essai_masquage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: essai-masquage-valeurs-fictives
+          path: ${{ runner.temp }}/valeurs.json
+          retention-days: 1
+  masquage-controle:
+    name: Contrôle du journal de l'essai de masquage
+    needs: masquage
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: essai-masquage-valeurs-fictives
+      - name: Aucune valeur fictive en clair dans le journal
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" --jq '.jobs[]|select(.name|startswith("Essai du masquage"))|.id')
+          curl -sSfL -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/jobs/$id/logs" -o journal.txt
+          test -s journal.txt
+          python3 - <<'P'
+          import json, sys
+          v = json.load(open('valeurs.json')); j = open('journal.txt', encoding='utf-8', errors='replace').read()
+          mdp, b64 = v['mdp'], v['b64']
+          assert mdp.startswith('FAUXMDP') and len(b64) > 1000, 'valeurs fictives inattendues'
+          fuites = []
+          if mdp in j or mdp[7:] in j: fuites.append('mot de passe')
+          if any(b64[i:i + 40] in j for i in range(0, len(b64) - 40, 40)): fuites.append('certificat (p12)')
+          if 'FAUXMDP' in j: fuites.append('préfixe du mot de passe')
+          if 'PRIVATE KEY' in j: fuites.append('clé privée')
+          sondes = [n for n in range(1, 8) if f'SONDE-{n}' in j]
+          print('sondes vues dans le journal :', sondes, '— masques *** :', j.count('***'))
+          if len(sondes) < 6 or j.count('***') < 6: sys.exit('::error::tentatives de fuite non exécutées : essai non probant')
+          if fuites: sys.exit('::error::FUITE dans le journal : ' + ', '.join(fuites))
+          print('aucune valeur fictive en clair : masquage validé')
+          P
+
+  # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
+  # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
+
+  # Paquet Google Play (.aab signé) : « Run workflow », tâche « play ». Ne publie rien : le fichier est à déposer
+  # dans la Play Console (test interne ou fermé). Voir app/PUBLIER-DEPUIS-IPHONE.md.
+  play:
+    name: Paquet Google Play (sur demande)
+    needs: [site-intact, contenu]
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'play'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+    steps:
+      - name: Secrets Android présents ?
+        run: |
+          for v in ANDROID_KEYSTORE_B64 ANDROID_KEYSTORE_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v absent : voir app/PUBLIER-DEPUIS-IPHONE.md"; exit 1; fi
+          done
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Images embarquées réduites à 1280 px (obligatoire pour les stores)
+        run: |
+          test -s app/www/assets/images-reduites.json
+          node -e "const n=Object.keys(require('./app/www/assets/images-reduites.json')).length; if(!n){console.error('paquet construit sans --images-1280');process.exit(1)} console.log(n+' images reduites a 1280 px')"
+      - name: Installer Capacitor et synchroniser
+        working-directory: app
+        run: npm ci && npx cap sync android
+      - name: Compiler et signer le paquet
+        working-directory: app/android
+        run: |
+          echo "$ANDROID_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/envoi.p12"
+          export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/envoi.p12" VERSION_CODE=$((GITHUB_RUN_NUMBER + 100))
+          for i in 1 2 3; do ./gradlew --no-daemon bundleRelease && break; sleep 60; done
+          rm -f "$RUNNER_TEMP/envoi.p12"
+          ls -la app/build/outputs/bundle/release/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: google-play-aab
+          path: app/android/app/build/outputs/bundle/release/app-release.aab
           retention-days: 14

@@ -1,0 +1,110 @@
+/* GTA 6 Facile — ajustements des pages du guide dans l'appli uniquement (jamais sur le site).
+   Barre du bas identique à la nouvelle interface ; carte en plein écran, plus lisible sur téléphone. */
+.tabbar--appli .tab--fab{display:flex;flex-direction:column;align-items:center;justify-self:center;background:none;box-shadow:none;color:inherit} /* refonte 2026 : loupe dans un cercle turquoise, libellé « Chercher » */
+.tabbar--appli .tab--fab .ic{box-sizing:content-box;width:26px;height:26px;padding:16px;margin-top:-30px;border-radius:50%;background:#12EBD0;color:#07090D;stroke-width:2.6;box-shadow:0 0 0 5px #07090D,0 8px 24px #12ebd055}
+.tabbar--appli .tab[aria-current]{color:#12EBD0}
+/* carte : l'en-tête du site disparaît (la barre du bas mène partout), la carte prend tout l'écran
+   (téléphone seulement : sur tablette, l'en-tête du site porte la navigation) */
+@media (max-width:899px){
+html[data-appli=carte]{--top-h:0px!important}
+html[data-appli=carte] body>.top{display:none}
+html[data-appli=carte] .atp{inset:0 0 0 0}
+html[data-appli=carte] .atp .atp-top{top:8px} /* la carte est déjà décalée sous la barre d'état par natif.js */
+html[data-appli=carte] .atp-search{box-shadow:0 6px 20px #0008}
+html[data-appli=carte] .atp-chip,html[data-appli=carte] .atp-fbtn{background:rgba(12,10,22,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html[data-appli=carte] .atp-vide{font-size:.78rem;padding:6px 10px;margin-right:56px;width:fit-content;max-width:100%}
+html[data-appli=carte] .hm-btn{width:44px;height:44px}
+}
+/* bouton Retour de l'en-tête (toutes tailles) */
+.appli-retour{display:grid;place-items:center;flex:none;width:40px;height:40px;margin-left:-4px;border-radius:13px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:inherit}
+.appli-retour .ic{width:20px;height:20px}
+@media (max-width:899px){.top .brand-txt{display:none}} /* place pour le bouton Retour sur téléphone */
+/* tablettes (iPad, ≥ 900 px) : navigation de l'appli en barre latérale, comme la nouvelle interface ;
+   l'en-tête du site garde la recherche, les favoris, les notifications et le menu, sans les liens du site ni les réseaux sociaux */
+@media (min-width:900px){
+.tabbar.tabbar--appli{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:14px;left:0;right:auto;top:0;bottom:0;width:88px;height:auto;padding-top:calc(env(safe-area-inset-top,0px) + 28px);border-radius:0;border-width:0 1px 0 0;box-shadow:none;background:rgba(22,18,42,.97)}
+.tabbar--appli .tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;min-width:56px;padding:6px 0}
+.tabbar--appli .tab--fab{margin:6px 0}.tabbar--appli .tab--fab .ic{margin-top:0}
+body{padding-left:88px}
+.nav-desktop,.top-actions .ibtn--instagram,.top-actions .ibtn--facebook{display:none!important}
+.top .search-trigger{flex:1 1 auto;max-width:520px}
+.atp,.map-page{left:88px!important}
+}
+/* transitions animées entre pages du site : désactivées dans l'appli (l'interface ne les prend pas en charge ; évite une transition interrompue) */
+@view-transition{navigation:none}
+/* refonte 2026 : surfaces et textes des pages embarquées alignés sur l'interface de l'appli (thème nuit seulement ; les accents du site restent) */
+:root:not([data-theme="day"]),:root[data-theme="night"]{--bg:#07090D;--bg2:#0E1117;--card:#14181F;--card2:#1B2028;--tx:#FAFAF6;--tx2:#D9DEE3;--muted:#B9C1CA}
+
+/* refonte : onglet actif en turquoise (icône comprise) sur les pages du guide intégrées */
+.tabbar--appli .tab[aria-current]:not(.tab--fab),.tabbar--appli .tab[aria-current]:not(.tab--fab) .ic{color:#12EBD0!important;filter:none!important}
+/* en-tête des pages du guide dans l'appli : pas de réseaux sociaux ni de cloche (maquettes 20, 26, 30, 31) */
+.top .ibtn--instagram,.top .ibtn--facebook,.top .ibtn--bell{display:none!important}
+/* titres des pages du guide dans l'appli : même style sportif condensé, légèrement italique, que l'interface (maquettes 20, 26, 30, 31) */
+@font-face{font-family:A;src:url(anton-latin.woff2) format('woff2');font-display:swap}
+h1.h1{font-family:A,Impact,sans-serif!important;font-weight:400!important;font-style:italic;transform:skewX(-6deg);transform-origin:left;text-transform:uppercase;letter-spacing:.3px!important;line-height:1.05!important}
+/* outils des pages du guide dans l'appli */
+.appli-outils{opacity:1!important;transform:none!important;visibility:visible!important;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.appli-outils button{display:inline-flex;gap:6px;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff0d;color:inherit;font:600 13px system-ui,sans-serif}
+.appli-outils button[aria-pressed=true]{background:#12EBD0;color:#07090D;border-color:#12EBD0}
+.appli-puces,.appli-ency{opacity:1!important;transform:none!important;visibility:visible!important}
+.appli-puces{display:flex;gap:8px;overflow-x:auto;margin:10px 0 12px;scrollbar-width:none}
+.appli-puces button{flex:0 0 auto;min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff0d;color:inherit;font:600 13px system-ui,sans-serif}
+.appli-puces button small{opacity:.7;margin-left:4px}.appli-puces button[aria-pressed=true]{background:#12EBD0;border-color:#12EBD0;color:#07090D}
+.appli-ency{margin:10px 0 14px;display:grid;gap:10px}
+.appli-sp{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 14px;border-radius:14px;border:1px solid #ffffff1f;background:#ffffff0a;color:inherit;font:600 14px system-ui,sans-serif}
+.appli-sp i{width:44px;height:26px;border-radius:13px;background:#ffffff2e;position:relative;transition:background .2s}.appli-sp i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.appli-sp[aria-checked=true] i{background:#12EBD0}.appli-sp[aria-checked=true] i::after{transform:translateX(18px)}
+.appli-h{font:italic 800 20px A,sans-serif;text-transform:uppercase;margin:6px 0 0}
+.appli-vus{display:grid;gap:8px}.appli-vus a{display:grid;padding:12px 14px;border-radius:14px;border:1px solid #ffffff1f;background:#ffffff0a;color:inherit;text-decoration:none}.appli-vus small{opacity:.65;font-size:12px}
+/* encyclopédie : tuiles de catégories illustrées (scène originale : silhouette de ville et palmier, ciel teinté par catégorie) */
+.doors--6 .door{position:relative;overflow:hidden;min-height:120px!important;justify-content:flex-end;align-items:flex-start!important;text-align:left;background:radial-gradient(120% 90% at 70% 20%,rgba(18,235,208,.16),transparent 60%),linear-gradient(160deg,#1A2230,#0C1016)!important;background-size:cover!important;background-position:center!important;border:1px solid #2C333D!important;--c:#12EBD0!important} /* emplacement d'illustration : assets/illu/encyclopedie-<catégorie>.webp */
+.doors--6 .door>*{position:relative;z-index:1;text-shadow:0 1px 4px #000}.doors--6 .door>span:not(.door-ico){font:italic 900 19px IT,Inter,system-ui,sans-serif!important;color:#fff!important}.doors--6 .door .door-ico{color:#12EBD0!important;background:none!important;border:0!important}.doors--6 .door[aria-pressed=true]{border-color:#12EBD0!important;box-shadow:0 0 0 2px #12EBD0 inset}
+/* ===== v3 : pages du site intégrées présentées comme l'appli (aucun changement du site) ===== */
+@font-face{font-family:IT;src:url(inter-tight-latin-var.woff2) format('woff2');font-weight:100 900;font-display:swap}
+html.est-appli{--sunset:linear-gradient(#12EBD0,#12EBD0);--sunset-h:linear-gradient(#12EBD0,#12EBD0)}
+html.est-appli body{background:#07090D}
+html.est-appli header.top{background:#07090Df2!important;border:0!important;box-shadow:none!important;backdrop-filter:blur(8px)}
+html.est-appli header.top .brand,html.est-appli header.top .ibtn,html.est-appli header.top [data-menu],html.est-appli nav.crumbs,html.est-appli .crumbs{display:none!important}
+html.est-appli .appli-titre{font:italic 900 24px/1 IT,'Inter Tight',Inter,system-ui,sans-serif;letter-spacing:-.4px;color:#fff;margin-left:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+html.est-appli header.top{display:flex;align-items:center}
+html.est-appli main h1,html.est-appli main h2{font-family:IT,'Inter Tight',Inter,system-ui,sans-serif!important;font-weight:900!important;font-style:italic;text-transform:none!important;letter-spacing:-.4px!important}
+html.est-appli main h1{font-size:28px!important;line-height:1.12!important}
+html.est-appli main h2{font-size:21px!important}
+html.est-appli .kicker,html.est-appli .eyebrow{display:none!important}
+html.est-appli body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 120px)!important}
+/* 31 : compteurs à l'intérieur des tuiles, lisibles */
+.doors--6 .door{padding:12px!important}
+.doors--6 .door>small{position:absolute!important;top:10px;right:10px;left:auto!important;bottom:auto!important;margin:0!important;min-width:26px;padding:3px 9px;border-radius:99px;background:#07090Dd9!important;border:1px solid #12EBD066;color:#fff!important;font:700 13px/1.2 Inter,system-ui,sans-serif!important;text-align:center;text-shadow:none}
+.gl-vis--ill{position:relative;overflow:hidden;padding:0!important;background:#0C1016!important;min-height:170px}
+.gl-vis--ill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gl-vis--ill::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#06080Bcc)}
+.appli-sans{margin:4px 0 16px;text-align:center}
+.appli-sans-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:99px;border:1.5px solid #12EBD0;color:#12EBD0!important;font:italic 800 17px IT,Inter,system-ui;text-decoration:none!important}
+.appli-sans p{margin:8px 0 0;font-size:13.5px;color:#C9D1D9}
+/* maquette 30 : actualités */
+.appli-actu [data-filter="cat"],.appli-actu .filterbar,.appli-actu .appli-puces small{display:none!important}
+.appli-actu .card--news{display:grid;grid-template-columns:104px 1fr;column-gap:12px;align-items:start;padding:12px!important}
+.appli-actu .card--news>*:not(.appli-th){grid-column:2;min-width:0}
+.appli-actu .appli-th{grid-column:1;grid-row:1 / span 4;width:104px;height:78px;border-radius:12px;overflow:hidden;background:#0C1016}
+.appli-actu .appli-th img{width:100%;height:100%;object-fit:cover;display:block}
+.appli-actu .card--news.appli-une{grid-template-columns:1fr;padding:0!important;overflow:hidden}
+.appli-actu .appli-une>*:not(.appli-th){grid-column:1;padding:0 14px}
+.appli-actu .appli-une .appli-th{grid-row:auto;width:100%;height:auto;aspect-ratio:16/9;border-radius:0;margin-bottom:10px}
+.appli-actu .appli-une .card-title{font-size:22px}
+.appli-actu .appli-une>*:last-child{padding-bottom:14px}
+.appli-actu .pill{white-space:normal!important;max-width:100%;overflow-wrap:anywhere;line-height:1.3}.appli-actu .news-top{flex-wrap:wrap;row-gap:6px}
+/* v6 : pied de page du site masqué dans l'appli (logo, menu, réseaux) ; la mention d'indépendance reste */
+footer.foot{border:0!important;background:none!important;padding:8px 0 0!important;margin:0!important}
+footer.foot .foot-in>a,footer.foot nav,footer.foot .foot-social{display:none!important}
+footer.foot .disclaimer{font-size:12px;color:#8B95A1;text-align:center;margin:0 16px!important}
+/* paysage : marges sûres latérales (encoche à gauche ou à droite). 0 en portrait. */
+:root{--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+body{padding-left:var(--sal);padding-right:var(--sar)}
+@media (orientation:landscape){.tabbar.tabbar--appli{left:calc(12px + var(--sal));right:calc(12px + var(--sar))}}
+.atp,.map-page{left:var(--sal)!important;right:var(--sar)!important}
+@media (min-width:900px){
+  body{padding-left:calc(88px + var(--sal))}
+  .tabbar.tabbar--appli{left:0;right:auto;width:calc(88px + var(--sal));padding-left:var(--sal);box-sizing:border-box}
+  .atp,.map-page{left:calc(88px + var(--sal))!important}
+}
+.skip{left:calc(8px + var(--sal))}
