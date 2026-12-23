@@ -2837,10 +2837,110 @@
   },
   "safe-315": {
    "d": "Code 2025 : il est sur un autocollant sur la table. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "scoop-container-007": {
+   "d": "Sur le quai. Ouvre-le avec le Cut-Off Tool. · un joueur y a trouvé des bombes collantes."
+  },
+  "scoop-container-008": {
+   "d": "Sur le bateau. Ouvre-le avec le Cut-Off Tool. · un joueur y a trouvé de la cocaïne."
+  },
+  "hidden-package-097": {
+   "d": "Une maison décorée pour Halloween. · elle débloque une livrée de voiture Halloween."
+  },
+  "hidden-package-098": {
+   "d": "Quelques sachets de cocaïne sous l'eau. · des débris flottant à la surface signalent l'endroit."
+  },
+  "scoop-container-009": {
+   "d": "Ouvre-le avec la disqueuse. · un joueur y a trouvé des cocktails Molotov."
+  },
+  "random-event-200": {
+   "d": "Surprends Vicki se plaindre à sa mère du comportement inquiétant de son patron Frankie envers elle. · Lucia en parle avec elle."
+  },
+  "yellow-loot-box-125": {
+   "d": "Près de la ferme Walker : un cercle de cartons et de bric-à-brac. · elle est sur une table, au sud du tas de bric-à-brac."
+  },
+  "unique-weapon-041": {
+   "d": "Un chasseur blessé par balle par son partenaire demande qu'on le conduise à l'hôpital. · le conduire rapporte un fusil de précision unique."
+  },
+  "safe-077": {
+   "d": "Au lac Tallaloko. Aucun code nécessaire. · un joueur y a trouvé de l'argent et un sac à main."
+  },
+  "safe-078": {
+   "d": "Pas besoin de code. · un joueur y a trouvé de l'argent et un objet de soin."
+  },
+  "safe-085": {
+   "d": "Des boîtes de cigares au rez-de-chaussée. · l'argent est dans le bureau à l'étage. Une alarme se déclenche, mais tu as un peu de temps."
+  },
+  "landmark-044": {
+   "d": "L'île de la décharge. · des feux brûlent en haut de la colline."
+  },
+  "yellow-loot-box-166": {
+   "d": "Sur le toit du bâtiment. · monte par les échelles à l'arrière."
+  },
+  "easter-egg-005": {
+   "d": "À minuit, bois avec les bikers. · une camionnette arrive ; regarde le feu de camp, entre dans le portail et tue Satan."
+  },
+  "yellow-loot-box-218": {
+   "d": "Sur le toit du bâtiment. · l'escalier est sur le côté gauche."
+  },
+  "waink-curiosity-048": {
+   "d": "Sur le panneau d'affichage de l'église, dehors : un code WAiNK à scanner. · les No Flushers t'envoient un message."
+  },
+  "yellow-loot-box-231": {
+   "d": "Dans la remise verrouillée. · le code est en haut de la tour."
+  },
+  "random-event-271": {
+   "d": "Un homme remplit une baignoire d'essence à la station-service. · elle explose quand une voiture la percute."
+  },
+  "yellow-loot-box-265": {
+   "d": "De l'argent dans une petite maison. · des armes gratuites dans une voiture."
+  },
+  "hidden-package-167": {
+   "d": "Saute la clôture à côté du silo pour atterrir sur les palettes. · la caisse est au milieu de la cour."
+  },
+  "safe-097": {
+   "d": "Trois appartements du deuxième étage sont accessibles. · le coffre est dans le deuxième."
+  },
+  "safe-100": {
+   "d": "À l'étage. · le code est affiché là où tu détruis les preuves vidéo, au rez-de-chaussée. Il y a aussi des caisses de stupéfiants et un lance-grenades."
+  },
+  "meteorite-085": {
+   "d": "Juste au nord du numéro 2. · se trouve avec l'équipement de plongée et le détecteur de métaux."
+  },
+  "random-event-298": {
+   "d": "Une voiture s'écrase en prenant la fuite. · les dealers s'enfuient en laissant un sac de marchandise (et des armes)."
+  },
+  "random-event-300": {
+   "d": "Deux flics tabassent un homme. · si tu sors ton téléphone pour les filmer, ils te plaquent au sol et t'arrêtent."
+  },
+  "random-event-301": {
+   "d": "Une femme en état d'arrestation brise la vitre de la voiture de police et s'enfuit. · le jeune policier, paniqué, tire sur son propre coéquipier en voulant l'arrêter."
+  },
+  "scoop-container-069": {
+   "d": "Utilise la nacelle ciseaux pour l'atteindre. · il est de l'autre côté. Un joueur y a trouvé une arme, un gilet pare-balles et des explosifs."
+  },
+  "safe-110": {
+   "d": "Dans la maison, avec un peu d'argent. · le code est aussi dans la maison."
+  },
+  "hidden-package-195": {
+   "d": "De l'herbe sur le bureau de l'arrière-salle, où les M7 retiennent le gérant du magasin. · une pile de billets sur la table, juste à côté, dehors."
+  },
+  "easter-egg-039": {
+   "d": "La scène du film Scarface commence ici : trois hommes s'enfuient avec la voiture. · une chaise dans la chambre d'hôtel."
+  },
+  "easter-egg-046": {
+   "d": "Gare ta voiture parallèlement à la porte d'entrée, le plus près possible, grimpe dessus et laisse-toi tomber dans l'espace entre la voiture et la porte. · accroupis-toi et sors ton téléphone pour traverser le mur et entrer dans la maison. Prends l'ascenseur jusqu'au sous-sol."
+  },
+  "side-mission-040": {
+   "d": "Le flyer Skunk Ape de Kirk, dans le bar de Skeeter à Hamlet. Lis-le et appelle Kirk depuis tes contacts pour lancer la mission · tu le retrouves la nuit près de son pick-up, au bord de la Pelican River. D'autres flyers sont affichés dans les bars, les stations-service et près des distributeurs de Leonida. · Débloqué : chapitre 1"
+  },
+  "hidden-package-337": {
+   "n": "Réserve de cachets (près de la voie ferrée)"
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
  "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
  "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression).",
- "coffres_23_12": "Méga-audit du 23/12 : 21 codes fixes recoupés avec Dexerto (liste des coffres) ; 11 codes donnés comme certains sans seconde source retrouvée marqués « non recoupé » (Delights 2008 : confirmé par le guide de mission de GTABase)."
+ "coffres_23_12": "Méga-audit du 23/12 : 21 codes fixes recoupés avec Dexerto (liste des coffres) ; 11 codes donnés comme certains sans seconde source retrouvée marqués « non recoupé » (Delights 2008 : confirmé par le guide de mission de GTABase).",
+ "traduction_23_12": "Méga-audit du 23/12 : 33 fragments restés en anglais (descriptions de la communauté) traduits fidèlement, sans ajout d'information."
 }
