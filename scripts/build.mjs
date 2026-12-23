@@ -1002,7 +1002,35 @@ const SEO_CIBLE = {
 };
 // Test SEO du 10/12 : les 20 fiches test et témoins (data/seo-test.json) restent identiques pendant le test → pas d'entrée « Mon garage » ni de bouton garage sur ces fiches
 const GEL_SEO = new Set((() => { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-test.json'), 'utf8')); return [...(t.test || []), ...(t.temoins || [])].map((x) => `vehicules/${x}/`); } catch (e) { return []; } })());
+// Titres de missions traduits par le site (titreFrancaisConfirme: false) : à la première mention « Titre » du corps de chaque page,
+// le titre anglais original est ajouté et la traduction signalée comme non officielle. Titres, descriptions, H1 et URL inchangés.
+const VO_MISSIONS = (() => {
+  const t = new Map();
+  for (const m of MISSIONS.missions) {
+    if (m.titreFrancaisConfirme !== false || !m.nomEn) continue;
+    const fr = (x) => /[À-ÿ]/.test(x) || x.split(/\s+/).some((w) => /^[a-z]/.test(w) && !/^(the|of|and|a|an|to|in|on|for|at|with|me|it|this|is|up|out|off|down)$/.test(w)); // alias français, pas une variante anglaise
+    for (const x of [m.nom, ...(Array.isArray(m.aliasRecherche) ? m.aliasRecherche : [])]) if (x && x !== m.nomEn && (x === m.nom || fr(x))) t.set(x, m.nomEn);
+  }
+  return [...t].sort((x, y) => y[0].length - x[0].length);
+})();
+function voMissions(body) {
+  for (const [fr, en] of VO_MISSIONS) {
+    const re = new RegExp(`«(\\s| | )?(<a [^>]*>)?${fr.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "(?:'|&#39;|’)")}(</a>)?(\\s| | )?»`, 'g');
+    let m;
+    while ((m = re.exec(body))) {
+      const avant = body.slice(0, m.index);
+      if (avant.lastIndexOf('<') > avant.lastIndexOf('>')) continue; // dans une balise
+      if (avant.includes(esc(en)) || avant.includes(en)) break; // titre anglais déjà donné plus haut
+      const suite = body.slice(m.index + m[0].length, m.index + m[0].length + 120);
+      if (suite.includes(en) || suite.includes(esc(en))) break;
+      body = body.slice(0, m.index + m[0].length) + ` <span class="vo">(titre original : « ${esc(en)} », traduction non officielle)</span>` + body.slice(m.index + m[0].length);
+      break;
+    }
+  }
+  return body;
+}
 function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', scripts = [], crumbs = null, ogType = 'website', v2 = true, styles = [], image = '' }) {
+  body = voMissions(body);
   if (Object.hasOwn(SEO_EXCL, p)) noindex = true;
   // Limité aux fiches individuelles : conserve les autres pages et leurs références.
   const vehSlug = /^vehicules\/([^/]+)\/$/.exec(p)?.[1];
@@ -2541,7 +2569,7 @@ const COLL = (() => {
     <div class="fiche-tags"><a class="pill pill--cat" href="${R}missions/#ch-${m.chapitre}">${icon('flag')}${chNom(m.chapitre)}${ch.titre && m.chapitre !== 'prologue' ? ` · ${esc(ch.titre)}` : ''}</a>${tags.map((t) => `<span class="pill">${esc(t)}</span>`).join('')}${m.num ? `<span class="pill">Mission ${m.num}${ordreAVerifier(m) ? ' · ordre à vérifier' : ''}</span>` : ''}</div>
     <h1 class="h1 h1--fiche">${esc(m.nom)} : solution de la mission</h1>
     <p class="muted">Intitulé et solution issus de guides ; la correspondance exacte en jeu peut rester à confirmer.</p>
-    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">Nom anglais : ${esc(m.nomEn)}</p>` : ''}
+    ${m.nomEn && m.nomEn !== m.nom ? `<p class="muted">${m.titreFrancaisConfirme === false ? `Titre original : ${esc(m.nomEn)}. Le titre français affiché est une traduction non officielle.` : `Nom anglais : ${esc(m.nomEn)}`}</p>` : ''}
   </header>
   <section class="answer"><span class="answer-k">${icon(G ? 'flag' : 'bolt')}${G ? 'Objectif' : 'En bref'}<button class="lnk spoil-tg" type="button" data-spoil-tg aria-pressed="false">Masquer les spoilers</button></span><p class="spoil">${esc(G ? G.objectif : m.resume)}</p></section>
   <div class="actions">
