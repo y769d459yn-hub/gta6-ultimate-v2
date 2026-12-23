@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -435,6 +435,22 @@
    "app-mobile": 46,
    "appli-images-1280": 46,
    "app-refonte-mobile": "68eeef8c, TestFlight build 92 envoyé (accord du propriétaire, 22/12)"
+  }
+ },
+ "controle_23_12": {
+  "main": "c6bfb3e6 (fusion des 9 branches puis paquet appli Pillow, accord du propriétaire du 23/12), publication réussie",
+  "site": "sitemap 811/811 en 200 ; titres, descriptions, H1, canonical, robots identiques avant/après ; glitchs double-transfert-sac et duplication-sacs-butin en 404 (décision du 23/12) : plus aucun glitch public",
+  "paquet_appli": "20261223162434, 3 039 fichiers intègres ; compatible builds 89-93 (simulé)",
+  "testflight": "build 94 envoyé depuis main (accord du propriétaire)",
+  "reseaux": "6 liens Instagram/Facebook présents sur ordinateur, iPhone 15, Pixel 7 (4 visibles sans ouvrir le menu)",
+  "version_jeu": "aucune version après 01.003.001 (recherche 23/12)",
+  "avertissements_publication": "aucun (coffres, administration)",
+  "appli": {
+   "app-finalisation": 127,
+   "app-publication": 248,
+   "app-mobile": 247,
+   "appli-images-1280": 293,
+   "note": "non synchronisées : #260 à ne pas toucher (consigne du propriétaire) ; la refonte de l'appli est désormais dans main"
   }
  }
 }

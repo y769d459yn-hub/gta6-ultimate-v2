@@ -321,6 +321,15 @@
    ],
    "resultat": "aucune version 1.004 ou ultérieure trouvée",
    "refaire": "chaque jour (point 6 bis a)"
+  },
+  {
+   "date": "2026-12-23",
+   "sujet": "nouvelle version de GTA 6 après 01.003.001",
+   "sources": [
+    "recherche web (Insider Gaming, Shacknews, Gfinity, playday.one, op.gg)"
+   ],
+   "resultat": "aucune version 1.004 ou ultérieure",
+   "refaire_si": "contrôle quotidien suivant"
   }
  ],
  "a_faire": [
