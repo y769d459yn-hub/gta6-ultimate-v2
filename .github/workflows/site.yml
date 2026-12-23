@@ -70,6 +70,8 @@ jobs:
         if: steps.deja.outputs.rien != '1'
         continue-on-error: true
         run: |
+          # vignettes des galeries (app/vignettes-ui.py) : Pillow requis depuis la refonte de l'appli
+          python3 -m pip install --quiet pillow || true
           if ! (node scripts/app-bundle.mjs && node scripts/app-contenu.mjs); then
             echo "::warning::Paquet de l'appli non fabriqué : le site est publié sans lui."
             rm -rf docs/appli
