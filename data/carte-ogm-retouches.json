@@ -2966,6 +2966,15 @@
   },
   "unique-weapon-053": {
    "d": "Arme unique, vendue uniquement chez Guns Aplenty!"
+  },
+  "weapon-spawn-047": {
+   "n": "La maison du fou d'armes : SMS-01"
+  },
+  "vehicle-spawn-177": {
+   "n": "Nagasaki Sea Sparrow"
+  },
+  "vehicle-spawn-322": {
+   "n": "Seashark Sedna"
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
