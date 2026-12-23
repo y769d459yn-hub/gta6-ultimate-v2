@@ -65,17 +65,17 @@ jobs:
         run: node scripts/verifier.mjs
 
       # Appli mobile : paquet de mise à jour à distance (pages, données, images ; jamais de code), publié dans /appli/contenu/.
-      # Ne bloque jamais la publication du site : en cas d'échec, le site part sans paquet et l'appli garde son contenu.
+      # Les fichiers du paquet (données, images) sont ceux du site : un site publié sans paquet valide rendrait le paquet
+      # précédent inutilisable. En cas d'échec, RIEN n'est publié : le site et le paquet en ligne restent ceux de la
+      # dernière publication réussie, et la publication est signalée en échec (décision du propriétaire du 23/12).
       - name: Paquet de mise à jour de l'appli
         if: steps.deja.outputs.rien != '1'
-        continue-on-error: true
         run: |
-          # vignettes des galeries (app/vignettes-ui.py) : Pillow requis depuis la refonte de l'appli
-          python3 -m pip install --quiet pillow || true
-          if ! (node scripts/app-bundle.mjs && node scripts/app-contenu.mjs); then
-            echo "::warning::Paquet de l'appli non fabriqué : le site est publié sans lui."
-            rm -rf docs/appli
-          fi
+          # vignettes des galeries (app/vignettes-ui.py) : Pillow, version épinglée
+          python3 -m pip install --quiet pillow==13.0.0
+          node scripts/app-bundle.mjs
+          node scripts/app-contenu.mjs
+          node -e "const m=require('./docs/appli/contenu/manifeste.json');const n=Object.keys(m.fichiers||{}).length;if(!/^\d{14}$/.test(String(m.version))||n<1000||typeof m.code!=='string'){console.error('paquet de l\'appli incomplet ('+n+' fichiers)');process.exit(1)}console.log('paquet '+m.version+' : '+n+' fichiers')"
 
       - uses: actions/configure-pages@v5
         if: steps.deja.outputs.rien != '1'
