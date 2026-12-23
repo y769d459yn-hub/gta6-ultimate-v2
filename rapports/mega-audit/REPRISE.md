@@ -23,13 +23,28 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
   - banc-longue-session.cjs (branche appli, non commité sur main).
 - Lot 23 : copie piégée de app/www (supprimée après usage).
 
-## Restant
-0. Lot 8 : tests de calcul de progression (0, 1, milieu, avant-dernier, 100 %, décocher, recharger) non faits ; comptes des collections : voir S07.
-1. Lot 10 : vérifier un par un secrets, encyclopédie et actualités (non fait).
-2. Lot 15 : porter les scénarios utilisateur de 20 à 50 ou plus (non fait ; banc-parcours = 20).
-3. Lot 21 : concurrence. Fait de façon sommaire (recherche web : guides Gamingdeputy, Gameblog, VGTimes ; carte communautaire LibertyCity de plus de 1 000 lieux ; GTABase) ; aucune comparaison détaillée.
-4. Lot 14 : relecture humaine (contrôles automatiques non concluants, voir donnees/b12-redaction.json).
-5. Lot 16 : 320×568, 393×852 et 430×932 : aucune anomalie (donnees/appli-l16-audit.log).
-6. Hors environnement : WebKit, iPhone réel, Firefox, pages Play Console (support.google.com non autorisé ici).
+## Fait (23/12, suite : corrections autorisées sur branches dédiées)
+- claude/corrections-vehicules :
+  - 885dbf32 : poids non vérifiés retirés de 67 méta-descriptions ;
+  - b40a57b3 : contrôle bloquant ;
+  - 3ef05761 : 68 contradictions tranchées avec GTA Wiki ;
+  - npm test : 0 erreur ; registre SEO : 0 changement non autorisé (entrées d'autorisation datées du 23/12, à valider).
+- claude/corrections-missions :
+  - 5dff6d05 : ajout de Blood Sweat and Gear ;
+  - d4f4f838 : Tyrone classée principale ;
+  - npm test : 0 erreur.
+- claude/app-refonte-mobile :
+  - 35dddb69 : banc-coherence (4 angles morts) ;
+  - 16a5530e : banc-parcours signale au lieu de planter ;
+  - validés sur 6 copies piégées.
+- Audit : rectificatif S01 (erreur de l'outil b2), RECONCILIATION-VOLUMES.md, analyse Apple 4.1/4.2/5.2, liens GTABase (b16), GTA Wiki (b13, b17).
 
-Reprise : sur la branche claude/mega-audit, lire ce fichier puis ANOMALIES.csv ; les caches externes (scratchpad ext/) ne sont pas commités : les outils b*.py les reconstruisent.
+## Restant
+1. Comparer à GTABase et GTA Wiki les 32 fiches spéciales de véhicules (liste dans RECONCILIATION-VOLUMES.md).
+2. Lot 8 : tests de progression dans l'appli (0, 1, milieu, avant-dernier, 100 %, décocher, recharger) ; repères de collections manquants (S15).
+3. Lot 10 : vérifier une par une les 65 astuces, 96 secrets, l'encyclopédie, les actualités, les coffres, le glitch public, les guides et dossiers (non fait).
+4. Lot 15 : 50 scénarios utilisateurs (banc-parcours : 31 contrôles sur un seul parcours ; non fait).
+5. Lot 21 : comparaison concurrentielle détaillée (non faite).
+6. Lot 6 (carte) : vérification documentaire des positions par objet (aucune seconde base de coordonnées exploitable trouvée ; GTA Wiki ne donne que des cartes intégrées).
+7. Lot 14 : relecture rédactionnelle contextuelle (non faite).
+8. Hors environnement : WebKit, iPhone réel, aide Play Console (support.google.com non autorisé).
