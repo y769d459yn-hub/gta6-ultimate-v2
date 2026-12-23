@@ -139,3 +139,11 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - Gel SEO : doublon (80), météorite (327), street art Ahol (114), trésor (67) figés ; registre identique.
 - Carte mobile : compteurs et filtres en un passage (panneau des filtres 34 → 2 ms, résultat identique, banc-micro-filtres.cjs).
 - Simulation complète (9 branches, donnees/simulation-fusion-23-12.json) : 3 conflits résolus (2 registre, 1 build.mjs) ; site 827 pages, 0 erreur ; appli 128,4 Mo, 0 erreur ; tous les bancs OK. outils/banc-missions-138.cjs remplace le banc 137 (nombres figés).
+
+## Fait (23/12, avant fusion : 7 vérifications demandées)
+- Comptes carte : 46 masqués = 34 avec équivalent + 11 sans source + 1 déjà absent (45 retirés réellement) ; 9 205 = total du fichier, 9 018 affichés par défaut (8 005 avant).
+- Missions 138 : Blood Sweat and Gear et Tyrone prouvées (GTABase + GTA Wiki, traçabilité de Tyrone complétée) ; banc 138 corrigé et contrôlé par 4 régressions volontaires.
+- Gel : 73 méta-descriptions véhicules figées à leur valeur en ligne (corrections prêtes : rapports/seo-suivi/registre/descriptions-en-attente-23-12.json), compteurs de Véhicules, missions/, découvertes sous-marines et magazines de style figés.
+- Comet '88 : correction seule sur claude/correction-comet-88 (EN ATTENTE).
+- Licences : aucune page ne perd sa mention CC BY ni un crédit d'image ; seules les listes de sources disparaissent.
+- Simulation 2 et retour arrière : donnees/simulation-fusion-23-12.json (« simulation_2 »).

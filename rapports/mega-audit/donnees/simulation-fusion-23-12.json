@@ -48,5 +48,18 @@
   "deplacements-tardifs": "aucun",
   "longue-session": "300 navigations, tas 2,9 → 4,9 Mo, 0 erreur",
   "progression-reperes-masques": "trouvés et favoris conservés"
+ },
+ "simulation_2": {
+  "base": "origin/main 8cf08373",
+  "conflits": "autorisations.json ×2 (union des entrées), scripts/build.mjs ×1 (lignes voisines au contenu identique : version de la branche fusionnée, outil imp/theirs_hunks.py)",
+  "site": "827 pages (+ missions/blood-sweat-and-gear/), 0 erreur ; titres, descriptions, Open Graph, H1, canonical et robots identiques à main sur toutes les pages existantes sauf glitchs/double-transfert-sac/ (noindex, décision en attente)",
+  "appli": "128,4 Mo, 0 erreur ; données identiques site/appli ; 0 repère masqué",
+  "bancs": "carte, caméra, cohérence 22/22, progression, compte, hors ligne, 50 scénarios, paysage 248, contraste, missions-138 14/14, sauvegarde-missions 0 KO, collections-migration 0 KO, mises à jour 13/13 et 23/23",
+  "banc_missions": "banc 137 : ouvrait #/mission/<id> (adresse inexistante) ; banc 138 corrigé (#/m/<id>, titre comparé aux données, lg:missions vérifié) ; 4 régressions volontaires toutes détectées",
+  "retour_arriere": {
+   "git": "les 9 fusions annulées une à une (git revert -m 1, ordre inverse) sans conflit : arbre identique à main",
+   "contenu_appli": "un paquet n'est remplacé que par une version plus récente : un retour arrière se publie comme une nouvelle version (horodatage du build depuis main), jamais en remettant l'ancien numéro",
+   "sauvegardes": "sauvegarde de la nouvelle appli ouverte dans l'ancienne : 0 validation perdue, compteurs 107/107 et 30/30, aucune erreur ; blood-sweat-and-gear inconnue de l'ancienne version (attendu), conservée dans la sauvegarde"
+  }
  }
 }
