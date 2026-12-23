@@ -535,7 +535,7 @@
   },
   "safe-111": {
    "n": "Coffre-fort · Richardson Jewelry",
-   "d": "Coffre de la bijouterie Richardson Jewelry & Diamonds. Code donné par les guides pour la mission de Yasmani : 6815."
+   "d": "Coffre de la bijouterie Richardson Jewelry & Diamonds. Code donné par les guides pour la mission de Yasmani : 6815. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
   },
   "safe-119": {
    "n": "Coffre-fort · station-service",
@@ -802,12 +802,11 @@
    "d": "Code donné par les guides : 0072. Le mot de passe de l'ordinateur est CLEAVES."
   },
   "safe-303": {
-   "n": "Coffre-fort · Delights (Port Gellhorn)",
-   "d": "Code donné par les guides : 2008."
+   "n": "Coffre-fort · Delights (Port Gellhorn)"
   },
   "safe-307": {
    "n": "Coffre-fort · hangar de Pilot Pete",
-   "d": "Code donné par les guides : 3718."
+   "d": "Code donné par les guides : 3718. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
   },
   "treasure-001": {
    "n": "Trésor : Nuestra Señora de la Noche",
@@ -2356,7 +2355,7 @@
    "d": "Monte sur la maison abandonnée et passe par le trou du toit. Le code est affiché sur le toit des toilettes extérieures. Code : 23554."
   },
   "safe-087": {
-   "d": "Dans le bureau à l'étage de l'entrepôt. Code : 5721."
+   "d": "Dans le bureau à l'étage de l'entrepôt. Code : 5721. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
   },
   "safe-108": {
    "n": "Coffre-fort · Avery Pawn",
@@ -2814,9 +2813,34 @@
   "vehicle-spawn-005": {
    "n": "Annis Elegy '90 (façon Skyline R33)",
    "d": "Caché derrière un garage et des buissons. Modèle inspiré de la Nissan Skyline GT-R ; couleur non précisée."
+  },
+  "safe-053": {
+   "d": "Code du coffre : 7869. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-066": {
+   "d": "Le code est à côté de la montre de luxe. Code : 3502. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-118": {
+   "d": "Code : 9665. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-115": {
+   "d": "Dans le bureau à l'étage de l'entrepôt. Code : 0135. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-169": {
+   "d": "Deux coffres-forts ici, dans différentes pièces ou à différents étages. Code : 1739. L'un nécessite un code défini dans le jeu : cherche-le à proximité, sur une note, un ordinateur ou une personne. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-173": {
+   "d": "Code : 5454. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-306": {
+   "d": "Code : 2975. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
+  },
+  "safe-315": {
+   "d": "Code 2025 : il est sur un autocollant sur la table. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
  "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
- "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression)."
+ "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression).",
+ "coffres_23_12": "Méga-audit du 23/12 : 21 codes fixes recoupés avec Dexerto (liste des coffres) ; 11 codes donnés comme certains sans seconde source retrouvée marqués « non recoupé » (Delights 2008 : confirmé par le guide de mission de GTABase)."
 }

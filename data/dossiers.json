@@ -95,7 +95,7 @@
        "t": "Coffre de Stormy",
        "code": "7869",
        "carte": "o-safe-053",
-       "d": "Coffre du magasin d'alcool."
+       "d": "Coffre du magasin d'alcool. Non recoupé par une seconde source (contrôle du 23/12)."
       },
       {
        "t": "Chambre 115",
@@ -124,7 +124,8 @@
       {
        "t": "Entrepôt de Balsero (bureau à l'étage)",
        "code": "5721",
-       "carte": "o-safe-087"
+       "carte": "o-safe-087",
+       "d": "Non recoupé par une seconde source (contrôle du 23/12)."
       },
       {
        "t": "Avant-poste de Pelican Valley",
