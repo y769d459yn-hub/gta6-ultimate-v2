@@ -39,12 +39,27 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
   - validés sur 6 copies piégées.
 - Audit : rectificatif S01 (erreur de l'outil b2), RECONCILIATION-VOLUMES.md, analyse Apple 4.1/4.2/5.2, liens GTABase (b16), GTA Wiki (b13, b17).
 
+## Fait (23/12, finalisation)
+- **Contenus** (AUDIT-CONTENUS.md) :
+  - coffres : 55 codes comparés à Dexerto, 11 marqués « non recoupé » (cc 0a7b7f6c) ;
+  - secrets : 96 rapprochés de GTA Wiki, 66 corroborés ;
+  - astuces confirmées, glitch public, personnages relus.
+- **SEO :** origine des 20 alertes de main (SEO-20-ALERTES-MAIN.md). Ce sont des changements du corps fusionnés après la référence du 11/12 ; aucun titre, description, H1 ni URL touché. Référence non modifiée.
+- **Carte :** niveaux de confiance par catégorie (CARTE-CONFIANCE.md). 10 repères confirmés sur 8 178 ; positions du wiki non indépendantes.
+- **Appli :**
+  - 50 scénarios (banc-scenarios.cjs) : 50/50 sur la copie d'intégration, 9 écarts attendus sur l'appli actuelle ;
+  - correctifs véhicules appliqués à l'appli (wt ea361dd1, S16).
+- **Rédaction :** 33 fragments anglais traduits (cc 14aca5f9, S17). Concurrence : CONCURRENCE-REDACTION.md. S18 (bloc Sources public) à décider.
+
 ## Restant
-1. 32 fiches spéciales : 8 pages GTABase trouvées (b18) ; Zorrusso : transmission masquée (cv) ; 24 sans page au même nom : ce sont surtout des variantes uniques (ex. 1010 Cheetah, Wyman Dominator Buggy), à rapprocher une par une après contrôle de la variante.
-2. Lot 8 : banc-progression fait (missions principales, facultatives, armes : 24 contrôles OK, piège détecté) ; reste véhicules, collections ; repères de collections manquants (S15).
-3. Lot 10 : actualités faites (AUDIT-ACTUALITES.md) ; reste les 65 astuces, 96 secrets, l'encyclopédie, les actualités, les coffres, le glitch public, les guides et dossiers (non fait).
-4. Lot 15 : 50 scénarios utilisateurs (banc-parcours : 31 contrôles sur un seul parcours ; non fait).
-5. Lot 21 : comparaison concurrentielle détaillée (non faite).
-6. Lot 6 (carte) : vérification documentaire des positions par objet (aucune seconde base de coordonnées exploitable trouvée ; GTA Wiki ne donne que des cartes intégrées).
-7. Lot 14 : relecture rédactionnelle contextuelle (non faite).
-8. Hors environnement : WebKit, iPhone réel, aide Play Console (support.google.com non autorisé).
+1. Recoupement individuel :
+   - 53 astuces « à vérifier » ou provisoires ;
+   - 30 secrets ;
+   - 72 lieux ;
+   - environ 586 entrées de dossiers ;
+   - 23 entrées de l'encyclopédie.
+2. Relecture humaine page par page (seulement des échantillons et un contrôle automatique).
+3. Carte : aucun repère ne passe en N1 sans preuve visuelle ou seconde source indépendante (captures suspendues jusqu'à l'accord de Take-Two).
+4. Collections : 3 magazines de style sans position ; 5 flamants contradictoires ; 2 montres ; fauteuil Ahol 11.
+5. Hors environnement : WebKit, iPhone réel.
+6. Toutes les autorisations du registre restent EN ATTENTE de ton accord.
