@@ -190,6 +190,19 @@
   },
   "granforma-zorrusso": {
    "transmission": null
+  },
+  "jobuilt-hauler": {
+   "fabricant": "Cartright"
+  },
+  "maibatsu-penumbra-shirley": {
+   "transmission": null
+  },
+  "mallard-flammes": {
+   "transmission": null
+  },
+  "shitzu-squalo": {
+   "inspiration": "Riviera M290 Sports Cruiser",
+   "places": null
   }
  },
  "source": "GTABase (fiches véhicules GTA 6, données du jeu)",
@@ -368,6 +381,19 @@
    },
    "granforma-zorrusso": {
     "transmission": "masquée : notre valeur (propulsion) contredite par la fiche GTABase GTA 6 (AWD) ; aucune seconde source GTA 6"
+   },
+   "jobuilt-hauler": {
+    "fabricant": "Cartwright → Cartright : GTA Wiki (Hauler, Manufacturer « Cartright ( GTA VI ) »)"
+   },
+   "maibatsu-penumbra-shirley": {
+    "transmission": "masquée : propulsion = GTA V (GTA Wiki) ; GTABase GTA 6 (Penumbra, Party Girl Penumbra) : FWD ; variante de Shirley non documentée"
+   },
+   "mallard-flammes": {
+    "transmission": "masquée : FWD = GTA V (GTA Wiki) ; GTABase GTA 6 (Black Dragon / Silver Bullet Mallard) : RWD"
+   },
+   "shitzu-squalo": {
+    "inspiration": "Chris-Craft Stinger 390x → Riviera M290 Sports Cruiser : GTA Wiki (GTA VI) et GTABase (Shining Sea Squalo) concordants",
+    "places": "masquées : 2 = GTA V ; GTABase GTA 6 (Shining Sea Squalo) : 3 ; GTA Wiki sans valeur GTA VI"
    }
   }
  }
