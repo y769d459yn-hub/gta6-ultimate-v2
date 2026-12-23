@@ -1,0 +1,6475 @@
+{
+ "bilan": {
+  "non confirmé, présenté avec réserve": 20,
+  "confirmé par une autre source relevée": 27,
+  "non confirmé, présenté comme certain": 94,
+  "confirmé après approfondissement": 5
+ },
+ "par_lot": {
+  "astuce / confirmé par une autre source relevée": 7,
+  "astuce / non confirmé, présenté avec réserve": 12,
+  "astuce / non confirmé, présenté comme certain": 3,
+  "dossier / confirmé après approfondissement": 4,
+  "dossier / confirmé par une autre source relevée": 15,
+  "dossier / non confirmé, présenté avec réserve": 6,
+  "dossier / non confirmé, présenté comme certain": 87,
+  "encyclopedie / confirmé par une autre source relevée": 2,
+  "encyclopedie / non confirmé, présenté comme certain": 4,
+  "lieu / confirmé après approfondissement": 1,
+  "lieu / confirmé par une autre source relevée": 3,
+  "lieu / non confirmé, présenté avec réserve": 2
+ },
+ "detail": {
+  "astuce:preparer-installation": {
+   "avant": "n",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "210",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Libère environ 210 Go (taille relevée sur PS5, non officielle) et mets ta console à jour avant de lancer le téléchargement.",
+     "reserve": true
+    },
+    {
+     "fait": "210",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Libère environ 210 Go, plus de la marge pour les mises à jour.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "astuce:sauvegarde-par-chapitre": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Douce",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "la maison de Jason après « Douce maison », le Starlet Motel après « Départ ».",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Parce",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase-missions/this-is-a-free-call-from.html",
+      "extra:gtabase/28fd6222dfebf13ba57fb6f698b428a7.html"
+     ],
+     "phrase": "Parce qu'un chapitre terminé et la planque qui va avec ne reviennent plus.",
+     "reserve": false
+    },
+    {
+     "fait": "Certaines",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/fb078822afb934a90884a4384a81a9f9.html"
+     ],
+     "phrase": "Certaines missions retirent une planque pour toujours :",
+     "reserve": false
+    },
+    {
+     "fait": "Sauvegarde",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Sauvegarde juste avant.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:armes-gratuites": {
+   "avant": "p",
+   "statut": "provisoire",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "69",
+     "ancre": [
+      "Cruel Huntsman"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le SM-69 Cruel Huntsman et l'Akulus Swamp Bait sont signalés à Pelican Valley.",
+     "reserve": true
+    },
+    {
+     "fait": "Cruel Huntsman",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le SM-69 Cruel Huntsman et l'Akulus Swamp Bait sont signalés à Pelican Valley.",
+     "reserve": true
+    },
+    {
+     "fait": "Akulus Swamp Bait",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase-armes/akulus.html"
+     ],
+     "phrase": "Le SM-69 Cruel Huntsman et l'Akulus Swamp Bait sont signalés à Pelican Valley.",
+     "reserve": true
+    },
+    {
+     "fait": "Pelican Valley",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le SM-69 Cruel Huntsman et l'Akulus Swamp Bait sont signalés à Pelican Valley.",
+     "reserve": true
+    }
+   ]
+  },
+  "astuce:code-argent": {
+   "avant": "r",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "250000",
+     "ancre": [
+      "Haut"
+     ],
+     "ailleurs": [],
+     "phrase": "Haut, Droite, Bas, Gauche, Haut, Gauche, Bas, Droite donne 250 000 $.",
+     "reserve": false
+    },
+    {
+     "fait": "250000",
+     "ancre": [
+      "GTABase"
+     ],
+     "ailleurs": [],
+     "phrase": "finir l'histoire selon GTABase et gta6guide.fr, revendre 250 000 $ de marchandises selon GTA Wiki.",
+     "reserve": true
+    },
+    {
+     "fait": "250000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "la condition exacte n'est pas confirmée (fin de l'histoire, ou 250 000 $ de marchandises revendues selon GTA Wiki).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Combinaison",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Combinaison et montant concordants chez GTABase, GTA Wiki et gta6guide.fr ;",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:code-focus-infini": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Gamer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Séquence donnée par GTABase, GTA Wiki, gta6guide.fr et PC Gamer, mais des divergences ont été signalées et elle n'a pas été testée par GTA 6 Facile.",
+     "reserve": true
+    }
+   ]
+  },
+  "astuce:argent-debut": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Revends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Revends à Brian ou Donnie (ch.",
+     "reserve": false
+    },
+    {
+     "fait": "1000",
+     "ancre": [
+      "Environ 1 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 1 000 à 2 000 $ par site, selon les guides.",
+     "reserve": true
+    },
+    {
+     "fait": "2000",
+     "ancre": [
+      "Environ 1 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 1 000 à 2 000 $ par site, selon les guides.",
+     "reserve": true
+    },
+    {
+     "fait": "Environ 1 000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Environ 1 000 à 2 000 $ par site, selon les guides.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Pille",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/55beecd72b7e.txt"
+     ],
+     "phrase": "Pille les opérations illégales et revends la drogue à Brian ou Donnie (chapitre 1), puis à Dunk (chapitre 2).",
+     "reserve": false
+    },
+    {
+     "fait": "Brian",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Pille les opérations illégales et revends la drogue à Brian ou Donnie (chapitre 1), puis à Dunk (chapitre 2).",
+     "reserve": false
+    },
+    {
+     "fait": "Donnie",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Pille les opérations illégales et revends la drogue à Brian ou Donnie (chapitre 1), puis à Dunk (chapitre 2).",
+     "reserve": false
+    },
+    {
+     "fait": "Dunk",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Pille les opérations illégales et revends la drogue à Brian ou Donnie (chapitre 1), puis à Dunk (chapitre 2).",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:braquer-bijouteries": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "10000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "une bijouterie rapporte environ 10 000 à 25 000 $, une fois les bijoux revendus.",
+     "reserve": true
+    },
+    {
+     "fait": "25000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "une bijouterie rapporte environ 10 000 à 25 000 $, une fois les bijoux revendus.",
+     "reserve": true
+    },
+    {
+     "fait": "100000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
+     "reserve": true
+    },
+    {
+     "fait": "205000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
+     "reserve": true
+    },
+    {
+     "fait": "Atteins",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Atteins le chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Revends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Revends les bijoux (Yasmani paie bien), puis mets l'argent à la banque.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Yasmani",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Revends les bijoux (Yasmani paie bien), puis mets l'argent à la banque.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:livrer-vehicule": {
+   "avant": "r",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "12500",
+     "ancre": [
+      "Premium"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chaque livraison est payante, sauf avec l'abonnement Premium (12 500 $ une fois, 3 livraisons gratuites par jour).",
+     "reserve": false
+    },
+    {
+     "fait": "Premium",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chaque livraison est payante, sauf avec l'abonnement Premium (12 500 $ une fois, 3 livraisons gratuites par jour).",
+     "reserve": false
+    },
+    {
+     "fait": "Choisis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/a64c0e29a536.txt"
+     ],
+     "phrase": "Choisis un véhicule de ton garage.",
+     "reserve": false
+    },
+    {
+     "fait": "Paie",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/5a4a10ae1c61cb7afbaccd9c8b30256b.html",
+      "extra:gtabase/68abab35426f7a63f65d99b027c8ab75.html",
+      "extra:gtabase/a549586a0500ab6f3f90bc02449647a7.html"
+     ],
+     "phrase": "Paie, puis attends la livraison.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:liste-randy": {
+   "avant": "r",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Voler la Zorrusso",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Elle se débloque au chapitre 3, après la mission « Voler la Zorrusso pour Randy », qui donne le cloneur de clés.",
+     "reserve": false
+    },
+    {
+     "fait": "20000",
+     "ancre": [
+      "Randy"
+     ],
+     "ailleurs": [],
+     "phrase": "Randy paie de quelques milliers à environ 20 000 $ par voiture selon le modèle, avec un bonus si elle est intacte.",
+     "reserve": true
+    },
+    {
+     "fait": "Voler la Zorrusso",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Termine « Voler la Zorrusso pour Randy » au chapitre 3 :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "22",
+     "ancre": [
+      "GTABase"
+     ],
+     "ailleurs": [
+      "extra:gtabase-armes/mossy-mediator.html",
+      "extra:gtabase-armes/gun-nut-sms-01.html",
+      "extra:gtabase-armes/killtelligence-sm-69.html"
+     ],
+     "phrase": "GTABase et GamesRadar+ en listent 15, VGC 22, en ajoutant la Zorrusso, la Coquette D10, les missions qui suivent la liste et des modèles absents de la liste du ",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:ouvrir-compte-bancaire": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Fleeca de Key Lento",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "La mission se passe à l'agence Fleeca de Key Lento :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Suis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Suis l'histoire du chapitre 1.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:planque-perdue": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Douce",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "La maison de Jason (débloquée par la mission « Partie de pêche ») n'est plus accessible après « Douce maison », et le Starlet Motel (débloqué par « Heure de sor",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Certaines",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/fb078822afb934a90884a4384a81a9f9.html"
+     ],
+     "phrase": "Certaines missions retirent une planque pour toujours.",
+     "reserve": false
+    },
+    {
+     "fait": "Partie de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "La maison de Jason (débloquée par la mission « Partie de pêche ») n'est plus accessible après « Douce maison », et le Starlet Motel (débloqué par « Heure de sor",
+     "reserve": false
+    },
+    {
+     "fait": "Heure de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "La maison de Jason (débloquée par la mission « Partie de pêche ») n'est plus accessible après « Douce maison », et le Starlet Motel (débloqué par « Heure de sor",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:mode-focus": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Enfonce",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Enfonce les deux sticks en même temps.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Focus",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le Focus révèle les rencontres cachées autour de toi, les ennemis derrière les murs, les notes avec des codes de coffre et les traces d'animaux.",
+     "reserve": false
+    },
+    {
+     "fait": "Cherche",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Cherche les éléments surlignés :",
+     "reserve": false
+    },
+    {
+     "fait": "Focus",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "En combat, le Focus ralentit aussi le temps.",
+     "reserve": false
+    },
+    {
+     "fait": "Focus",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Sa durée augmente avec la statistique Focus.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:courir-plus-vite": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Clique de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Clique dessus une fois :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Clique",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki19/https___gta_wiki_w_Youga.html",
+      "extra:wiki19/https___gta_wiki_w_Emerus.html",
+      "extra:wiki19/https___gta_wiki_w_Moonbeam.html"
+     ],
+     "phrase": "Clique une fois sur le stick gauche pour accélérer, une deuxième fois pour la vitesse maximale.",
+     "reserve": false
+    },
+    {
+     "fait": "Pousse",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Pousse le stick gauche pour avancer.",
+     "reserve": false
+    },
+    {
+     "fait": "Clique",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki19/https___gta_wiki_w_Youga.html",
+      "extra:wiki19/https___gta_wiki_w_Emerus.html",
+      "extra:wiki19/https___gta_wiki_w_Moonbeam.html"
+     ],
+     "phrase": "Clique une deuxième fois :",
+     "reserve": false
+    },
+    {
+     "fait": "Sprinter",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki/Shuttle.html",
+      "extra:wiki/Spritz.html",
+      "extra:gtabase/6a6ec9bd5fe3c23eb080d77f0f196784.html"
+     ],
+     "phrase": "Sprinter vide l'endurance.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:vitello-cyberlines": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Waning Sands de la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "le nord du Gellhorn Raceway en journée, et la villa de Waning Sands de la liste de Randy.",
+     "reserve": false
+    },
+    {
+     "fait": "43750",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Sème la police si besoin, puis fais immatriculer la voiture (43 750 $ relevés) pour la garder et la modifier.",
+     "reserve": false
+    },
+    {
+     "fait": "Conduis-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Conduis-la chez Euroform Automotive (Vice City), ouvre « Livrées personnalisables » et choisis « Cyberlines » (environ 2 600 $).",
+     "reserve": true
+    },
+    {
+     "fait": "Admire-la de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Admire-la de nuit :",
+     "reserve": false
+    },
+    {
+     "fait": "Vitello de la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Si tu prends la Vitello de la villa de Waning Sands pendant la demande de Randy, tu dois la lui livrer :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "2600",
+     "ancre": [
+      "Pegassi Vitello"
+     ],
+     "ailleurs": [
+      "extra:wiki20/Collectible_Card_Sets.html"
+     ],
+     "phrase": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City :",
+     "reserve": true
+    },
+    {
+     "fait": "Pegassi Vitello",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City :",
+     "reserve": true
+    },
+    {
+     "fait": "Cyberlines",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/dd0c1222bce6ab14689aafeeb5e76568.html"
+     ],
+     "phrase": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City :",
+     "reserve": true
+    },
+    {
+     "fait": "Euroform Automotive",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Récupère une Pegassi Vitello, fais-la immatriculer, puis applique la livrée Cyberlines (environ 2 600 $) chez Euroform Automotive, à Vice City :",
+     "reserve": true
+    }
+   ]
+  },
+  "astuce:codes-coffres": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "L'argent de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "L'argent des banques et des prêteurs sur gages peut être en billets marqués.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Ceux de",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/422696110c8d8aa04dde6569bb399e8f.html"
+     ],
+     "phrase": "Ceux des braquages (magasins, prêteurs sur gages, banques, bijouteries) changent de code à chaque partie :",
+     "reserve": false
+    },
+    {
+     "fait": "Ceux de",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/422696110c8d8aa04dde6569bb399e8f.html"
+     ],
+     "phrase": "Ceux des repaires de gangs, des planques et des lieux secrets gardent le même code :",
+     "reserve": false
+    },
+    {
+     "fait": "Codes de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "ils sont dans notre dossier « Codes de coffres ».",
+     "reserve": false
+    },
+    {
+     "fait": "Active",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Active le mode Focus (les deux sticks) près du coffre :",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:operations-gangs": {
+   "avant": "r",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "39",
+     "ancre": [
+      "Ultimate"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/d6d6ee654b21.txt"
+     ],
+     "phrase": "39 opérations (40 avec l'édition Ultimate), tenues par 8 gangs et des « autres criminels ».",
+     "reserve": false
+    },
+    {
+     "fait": "40",
+     "ancre": [
+      "Ultimate"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "39 opérations (40 avec l'édition Ultimate), tenues par 8 gangs et des « autres criminels ».",
+     "reserve": false
+    },
+    {
+     "fait": "Neutralise",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fd0c3eed86f5.txt"
+     ],
+     "phrase": "Neutralise les membres, prends l'argent du coffre et la drogue à revendre.",
+     "reserve": false
+    },
+    {
+     "fait": "Certaines",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/fb078822afb934a90884a4384a81a9f9.html"
+     ],
+     "phrase": "Certaines cachent une arme ou un véhicule unique.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:premier-avion": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Goose Key",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "La base aérienne de Mile Zero (Goose Key) a des jets militaires et des hélicoptères d'attaque, mais elle est très surveillée.",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:garder-voiture-volee": {
+   "avant": "r",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Fais-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Fais-la immatriculer dans un Pay ’n’ Spray (c’est payant) :",
+     "reserve": false
+    },
+    {
+     "fait": "Range-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Range-la dans un garage pour ne pas la perdre.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "100000",
+     "ancre": [
+      "Truffade Thrax"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "100 000 $ pour une Truffade Thrax).",
+     "reserve": false
+    },
+    {
+     "fait": "Truffade Thrax",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "100 000 $ pour une Truffade Thrax).",
+     "reserve": false
+    },
+    {
+     "fait": "Traceur",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/ba85534b9a70fbd56e788a3c28e43a98.html"
+     ],
+     "phrase": "Traceur standard :",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:essence": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Surveille la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Surveille la jauge et l'alerte de réservoir bas.",
+     "reserve": false
+    },
+    {
+     "fait": "Maintiens la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Maintiens la gâchette à la pompe pour faire le plein.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Points",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Va dans une station-service (catégorie Points utiles de la carte).",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:caches-argent": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Plusieurs",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Plusieurs cachettes sont connues :",
+     "reserve": false
+    },
+    {
+     "fait": "1000",
+     "ancre": [
+      "Key Lento"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "un conduit d'aération dans l'arrière-boutique d'un magasin d'alcool (~1 000 $), un autre près du générateur de l'animalerie de Key Lento (~1 300 $), un entrepôt",
+     "reserve": false
+    },
+    {
+     "fait": "1300",
+     "ancre": [
+      "Key Lento"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/6127273f801f.txt"
+     ],
+     "phrase": "un conduit d'aération dans l'arrière-boutique d'un magasin d'alcool (~1 000 $), un autre près du générateur de l'animalerie de Key Lento (~1 300 $), un entrepôt",
+     "reserve": false
+    },
+    {
+     "fait": "6000",
+     "ancre": [
+      "Key Lento"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/2a329d43ad64.txt",
+      "extra:wiki/Bison.html"
+     ],
+     "phrase": "un conduit d'aération dans l'arrière-boutique d'un magasin d'alcool (~1 000 $), un autre près du générateur de l'animalerie de Key Lento (~1 300 $), un entrepôt",
+     "reserve": false
+    }
+   ]
+  },
+  "astuce:billets-marques": {
+   "avant": "p",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Revends-les",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Revends-les à un receleur, comme le Lockup de Brian (Key Lento).",
+     "reserve": false
+    },
+    {
+     "fait": "Lockup de Brian",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Revends-les à un receleur, comme le Lockup de Brian (Key Lento).",
+     "reserve": false
+    },
+    {
+     "fait": "Lockup de Brian",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Dépose-les au Lockup de Brian, à Key Lento.",
+     "reserve": false
+    },
+    {
+     "fait": "L'heure de Boobie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Après la mission « L'heure de Boobie » (chapitre 3), Yasmani les rachète aussi, et mieux, selon les guides de mission.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Key Lento",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Revends-les à un receleur, comme le Lockup de Brian (Key Lento).",
+     "reserve": false
+    },
+    {
+     "fait": "Key Lento",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Dépose-les au Lockup de Brian, à Key Lento.",
+     "reserve": false
+    },
+    {
+     "fait": "Yasmani",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Après la mission « L'heure de Boobie » (chapitre 3), Yasmani les rachète aussi, et mieux, selon les guides de mission.",
+     "reserve": true
+    },
+    {
+     "fait": "Brian",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Selon une carte de joueurs, Brian paie très peu les billets marqués :",
+     "reserve": true
+    }
+   ]
+  },
+  "astuce:fourgons-blindes": {
+   "avant": "r",
+   "statut": "a-verifier",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "10000",
+     "ancre": [
+      "Yasmani"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Yasmani vend des tuyaux sur les fourgons (10 000 $) après deux braquages de « Payday Loan » pour lui.",
+     "reserve": false
+    },
+    {
+     "fait": "Yasmani",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Yasmani vend des tuyaux sur les fourgons (10 000 $) après deux braquages de « Payday Loan » pour lui.",
+     "reserve": false
+    },
+    {
+     "fait": "Bloque",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Bloque le fourgon, pose une bombe collante sur les portes arrière, prends l'argent et sors de la zone rouge.",
+     "reserve": false
+    },
+    {
+     "fait": "Yasmani",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Fais les deux braquages de Payday Loan pour Yasmani.",
+     "reserve": false
+    }
+   ]
+  },
+  "encyclopedie:dre-quan-priest": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Producteur",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Producteur musical, il gère les rappeuses Real Dimez.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Real Dimez",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Producteur musical, il gère les rappeuses Real Dimez.",
+     "reserve": false
+    },
+    {
+     "fait": "Personnage",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Personnage présenté officiellement.",
+     "reserve": false
+    }
+   ]
+  },
+  "encyclopedie:leonida": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Floride",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "L'État fictif du jeu, inspiré de la Floride.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Grassrivers",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga.",
+     "reserve": false
+    }
+   ]
+  },
+  "encyclopedie:vice-city": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Miami",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "La métropole de Leonida, inspirée de Miami.",
+     "reserve": false
+    },
+    {
+     "fait": "Ville",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Ville principale du jeu.",
+     "reserve": false
+    },
+    {
+     "fait": "Situ",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Située sur la côte sud-est de Leonida, selon PC Gamer.",
+     "reserve": true
+    }
+   ]
+  },
+  "encyclopedie:grassrivers": {
+   "avant": "n",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Everglades",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Les marais de Leonida, inspirés des Everglades.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "encyclopedie:port-gellhorn": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Golfe",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Une ville portuaire en déclin, sur la côte du Golfe.",
+     "reserve": false
+    },
+    {
+     "fait": "Situ",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Située au nord-ouest de l'État, selon PC Gamer.",
+     "reserve": true
+    }
+   ]
+  },
+  "encyclopedie:gta-vi": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "19",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Le jeu de Rockstar Games, sorti le 19 novembre 2026 sur PS5 et Xbox Series X",
+     "reserve": false
+    },
+    {
+     "fait": "Plateformes de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Plateformes de sortie :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Take-Two Interactive",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Développé par Rockstar Games et édité par Take-Two Interactive.",
+     "reserve": false
+    },
+    {
+     "fait": "Forbes",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3,79 milliards de dollars de ventes le premier jour, selon Forbes qui cite Take-Two.",
+     "reserve": true
+    },
+    {
+     "fait": "Take-Two",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3,79 milliards de dollars de ventes le premier jour, selon Forbes qui cite Take-Two.",
+     "reserve": true
+    },
+    {
+     "fait": "Chiffre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chiffre non vérifié par nos soins dans le communiqué de Take-Two.",
+     "reserve": true
+    }
+   ]
+  },
+  "lieu:leonida-keys": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Florida Keys",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/9375c11fb513.txt"
+     ],
+     "phrase": "Un chapelet d'îles au sud, inspiré des Florida Keys.",
+     "reserve": false
+    },
+    {
+     "fait": "L'histoire",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "L'histoire y commencerait.",
+     "reserve": false
+    },
+    {
+     "fait": "Depuis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Depuis le sud de Vice City, suis les ponts vers l'ouest.",
+     "reserve": false
+    }
+   ]
+  },
+  "lieu:port-gellhorn": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Golfe",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Une ville portuaire délabrée sur la côte du Golfe, au nord-ouest.",
+     "reserve": false
+    }
+   ]
+  },
+  "lieu:raffinerie-allied-crystal": {
+   "avant": "p",
+   "statut": "confirme",
+   "verdict": "confirmé après approfondissement",
+   "introuvables": [],
+   "retrouves_ailleurs": []
+  },
+  "lieu:southwind": {
+   "avant": "p",
+   "statut": "provisoire",
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Petite",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/11555570818b.txt",
+      "extra:gtabase-missions/recalibration.html"
+     ],
+     "phrase": "Petite piste avec un hangar d'hydravions Mammoth Dodo.",
+     "reserve": false
+    },
+    {
+     "fait": "Mammoth Dodo",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/a7de048de009.txt"
+     ],
+     "phrase": "Petite piste avec un hangar d'hydravions Mammoth Dodo.",
+     "reserve": false
+    }
+   ]
+  },
+  "lieu:grand-majestic": {
+   "avant": "p",
+   "statut": "provisoire",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "250",
+     "ancre": [
+      "Salle de"
+     ],
+     "ailleurs": [],
+     "phrase": "Salle de sport citée par les guides (abonnement autour de 250 $).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Salle de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Salle de sport citée par les guides (abonnement autour de 250 $).",
+     "reserve": true
+    }
+   ]
+  },
+  "lieu:little-gems": {
+   "avant": "n",
+   "statut": "a-verifier",
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "10000",
+     "ancre": [
+      "Bijouterie de Rockridge"
+     ],
+     "ailleurs": [],
+     "phrase": "Bijouterie de Rockridge (environ 10 000 à 25 000 $ à partir du chapitre 3).",
+     "reserve": true
+    },
+    {
+     "fait": "25000",
+     "ancre": [
+      "Bijouterie de Rockridge"
+     ],
+     "ailleurs": [],
+     "phrase": "Bijouterie de Rockridge (environ 10 000 à 25 000 $ à partir du chapitre 3).",
+     "reserve": true
+    },
+    {
+     "fait": "Bijouterie de Rockridge",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Bijouterie de Rockridge (environ 10 000 à 25 000 $ à partir du chapitre 3).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:codes-coffres/0/12": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Planque de Watson Bay",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Planque de Watson Bay (La Polilla Negra) 1819",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "1819",
+     "ancre": [
+      "Planque de Watson Bay"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/c21bc21f4d34.txt"
+     ],
+     "phrase": "Planque de Watson Bay (La Polilla Negra) 1819",
+     "reserve": false
+    },
+    {
+     "fait": "Polilla Negra",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Planque de Watson Bay (La Polilla Negra) 1819",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:codes-coffres/0/14": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "115",
+     "ancre": [
+      "Chambre 115 4242"
+     ],
+     "ailleurs": [],
+     "phrase": "Chambre 115 4242",
+     "reserve": false
+    },
+    {
+     "fait": "4242",
+     "ancre": [
+      "Chambre 115 4242"
+     ],
+     "ailleurs": [],
+     "phrase": "Chambre 115 4242",
+     "reserve": false
+    },
+    {
+     "fait": "Chambre 115 4242",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Chambre 115 4242",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Los Santos Panic",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le même code est donné par l'homme dans la salle de bain du motel (carte « Los Santos Panic »).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:codes-coffres/0/15": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "9790",
+     "ancre": [
+      "Taudis 9790"
+     ],
+     "ailleurs": [],
+     "phrase": "Taudis 9790",
+     "reserve": false
+    },
+    {
+     "fait": "Taudis 9790",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Taudis 9790",
+     "reserve": false
+    },
+    {
+     "fait": "6291",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Un joueur a eu 6291 :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:codes-coffres/0/17": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "789987",
+     "ancre": [
+      "Kalinga"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/61d725be874e.txt"
+     ],
+     "phrase": "Kalinga .50 (Black Eagle Import) 789987 puis 031462",
+     "reserve": false
+    },
+    {
+     "fait": "031462",
+     "ancre": [
+      "Kalinga"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/61d725be874e.txt"
+     ],
+     "phrase": "Kalinga .50 (Black Eagle Import) 789987 puis 031462",
+     "reserve": false
+    },
+    {
+     "fait": "Kalinga",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Kalinga .50 (Black Eagle Import) 789987 puis 031462",
+     "reserve": false
+    },
+    {
+     "fait": "Black Eagle Import",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Kalinga .50 (Black Eagle Import) 789987 puis 031462",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:codes-coffres/0/19": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "0072",
+     "ancre": [
+      "Avant-poste de Pelican Valley 0072"
+     ],
+     "ailleurs": [],
+     "phrase": "Avant-poste de Pelican Valley 0072",
+     "reserve": false
+    },
+    {
+     "fait": "Avant-poste de Pelican Valley 0072",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Avant-poste de Pelican Valley 0072",
+     "reserve": false
+    },
+    {
+     "fait": "Open GTA 6 Map",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Aussi indiqué sur Open GTA 6 Map (carte de joueurs).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:codes-coffres/0/24": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "0330",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "le 0330 de GTA Wiki n'est repris par aucune autre source (contrôle du 23/12).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Kolt",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates).",
+     "reserve": false
+    },
+    {
+     "fait": "Associates",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates).",
+     "reserve": false
+    },
+    {
+     "fait": "Dexerto",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Code donné par GTABase, Dexerto et plusieurs guides ;",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:codes-coffres/0/25": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "1887",
+     "ancre": [
+      "Dexerto"
+     ],
+     "ailleurs": [],
+     "phrase": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "1886",
+     "ancre": [
+      "Dexerto"
+     ],
+     "ailleurs": [
+      "extra:coffres/beebom-palmer.html"
+     ],
+     "phrase": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12).",
+     "reserve": false
+    },
+    {
+     "fait": "23",
+     "ancre": [
+      "Dexerto"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12).",
+     "reserve": false
+    },
+    {
+     "fait": "12",
+     "ancre": [
+      "Dexerto"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/677325a38725.txt"
+     ],
+     "phrase": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12).",
+     "reserve": false
+    },
+    {
+     "fait": "Dexerto",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:codes-coffres/2/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "9828",
+     "ancre": [
+      "Game"
+     ],
+     "ailleurs": [],
+     "phrase": "Game8 indique 9828 :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:codes-coffres/2/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "3476",
+     "ancre": [
+      "GTABase"
+     ],
+     "ailleurs": [],
+     "phrase": "GTABase indique 3476, un joueur a eu 4330.",
+     "reserve": false
+    },
+    {
+     "fait": "4330",
+     "ancre": [
+      "GTABase"
+     ],
+     "ailleurs": [],
+     "phrase": "GTABase indique 3476, un joueur a eu 4330.",
+     "reserve": false
+    },
+    {
+     "fait": "Cherche la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Cherche la note sur place.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Fast Cash",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Fast Cash (prêteur sur gages) variable",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:codes-coffres/2/6": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "9842",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+     "reserve": true
+    },
+    {
+     "fait": "8440",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+     "reserve": true
+    },
+    {
+     "fait": "1686",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Les joueurs rapportent des combinaisons différentes (0278, 5594, 9842, 8440, 1686), ce qui confirme qu'il n'y a pas de code unique.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:codes-coffres/3/5": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Garage de Vanessa",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Garage de Vanessa (La Perle) 92665",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "92665",
+     "ancre": [
+      "Garage de Vanessa"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Garage de Vanessa (La Perle) 92665",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:codes-coffres/4/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "62412",
+     "ancre": [
+      "Belville Laundry 62412"
+     ],
+     "ailleurs": [],
+     "phrase": "Belville Laundry 62412",
+     "reserve": false
+    },
+    {
+     "fait": "Belville Laundry 62412",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Belville Laundry 62412",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Donn",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Donné par Game8 (lieu d'exploration).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:argent-rapide/0/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Souvent 1 000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Souvent 1 000 à 2 000 $ par voiture sans traceur, chez Watkins Auto Parts (Port Gellhorn).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Vendre de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/f88c4f2f4e053d1bbd103a89877226df.html"
+     ],
+     "phrase": "Vendre des voitures volées à Moses ",
+     "reserve": false
+    },
+    {
+     "fait": "Moses",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Vendre des voitures volées à Moses ",
+     "reserve": false
+    },
+    {
+     "fait": "1000",
+     "ancre": [
+      "Souvent 1 000"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Souvent 1 000 à 2 000 $ par voiture sans traceur, chez Watkins Auto Parts (Port Gellhorn).",
+     "reserve": false
+    },
+    {
+     "fait": "2000",
+     "ancre": [
+      "Souvent 1 000"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/1d69c6283035.txt"
+     ],
+     "phrase": "Souvent 1 000 à 2 000 $ par voiture sans traceur, chez Watkins Auto Parts (Port Gellhorn).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:argent-rapide/1/0": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Braquer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Braquer une bijouterie ",
+     "reserve": false
+    },
+    {
+     "fait": "10000",
+     "ancre": [
+      "Environ 10 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 10 000 à 25 000 $.",
+     "reserve": true
+    },
+    {
+     "fait": "25000",
+     "ancre": [
+      "Environ 10 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 10 000 à 25 000 $.",
+     "reserve": true
+    },
+    {
+     "fait": "Environ 10 000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Environ 10 000 à 25 000 $.",
+     "reserve": true
+    },
+    {
+     "fait": "100000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
+     "reserve": true
+    },
+    {
+     "fait": "205000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:argent-rapide/1/2": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Braquer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Braquer un prêteur sur gages ",
+     "reserve": false
+    },
+    {
+     "fait": "4500",
+     "ancre": [
+      "Environ 4 500"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 4 500 à 12 000 $, mais souvent des billets marqués.",
+     "reserve": true
+    },
+    {
+     "fait": "12000",
+     "ancre": [
+      "Environ 4 500"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 4 500 à 12 000 $, mais souvent des billets marqués.",
+     "reserve": true
+    },
+    {
+     "fait": "Environ 4 500",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Environ 4 500 à 12 000 $, mais souvent des billets marqués.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:argent-rapide/2/0": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "250000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "250 000 $ ",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/0/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Casa de Papel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "La combinaison rouge « Casa de Papel » (gobelet violet de Big House Storage) ",
+     "reserve": false
+    },
+    {
+     "fait": "Rideau",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Rideau bleu avec un petit autocollant rouge « SCARED SHIT » au-dessus du digicode.",
+     "reserve": false
+    },
+    {
+     "fait": "Scared Shit Coveralls",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Combinaison rouge « Scared Shit Coveralls », le nom de l'émission de caméra cachée imprimé dans le dos.",
+     "reserve": false
+    },
+    {
+     "fait": "Casa de Papel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "« Casa de Papel » est un surnom de joueurs dû à la couleur ;",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Big House Storage",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki/Mule.html",
+      "extra:gtabase-missions/starting-from-zero.html",
+      "extra:gtabase-missions/caught-slipping.html"
+     ],
+     "phrase": "La combinaison rouge « Casa de Papel » (gobelet violet de Big House Storage) ",
+     "reserve": false
+    },
+    {
+     "fait": "Big House Storage",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki/Mule.html",
+      "extra:gtabase-missions/starting-from-zero.html",
+      "extra:gtabase-missions/caught-slipping.html"
+     ],
+     "phrase": "Big House Storage, centre de box de stockage.",
+     "reserve": false
+    },
+    {
+     "fait": "Big House Storage",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki/Mule.html",
+      "extra:gtabase-missions/starting-from-zero.html",
+      "extra:gtabase-missions/caught-slipping.html"
+     ],
+     "phrase": "1) Va à Big House Storage, dans le sud de Crosstown, sans ton partenaire.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/0/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Variante",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/9d69433b4840b61cab8f42d9a36d107b.html"
+     ],
+     "phrase": "2) Variante rapportée :",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:secrets/3/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Assomme",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Assomme un passant dehors et porte-le dans la salle du rituel.",
+     "reserve": false
+    },
+    {
+     "fait": "Jette-le",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Jette-le sur le contour au centre du pentagramme :",
+     "reserve": false
+    },
+    {
+     "fait": "Suis la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Suis la voix de ton partenaire à l'étage, à la lampe :",
+     "reserve": false
+    },
+    {
+     "fait": "Redescends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Redescends :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/4/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Passe la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Passe la clôture du mât et grimpe toutes les échelles jusqu'au sommet.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Inspecte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/1019a8876228.txt"
+     ],
+     "phrase": "2) Inspecte le nid :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/4/7": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "1200",
+     "ancre": [
+      "Portefeuille"
+     ],
+     "ailleurs": [],
+     "phrase": "Portefeuille d'environ 1 200 $ et lunettes de soleil (Cool Glasses).",
+     "reserve": true
+    },
+    {
+     "fait": "Portefeuille",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Portefeuille d'environ 1 200 $ et lunettes de soleil (Cool Glasses).",
+     "reserve": true
+    },
+    {
+     "fait": "Cool Glasses",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Portefeuille d'environ 1 200 $ et lunettes de soleil (Cool Glasses).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/4/8": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Assieds-toi",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Assieds-toi à la table de la médium pour qu'elle contacte ton ange gardien.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Station-service",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html"
+     ],
+     "phrase": "Station-service à l'est de Tallaloko.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/4/10": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "L'influenceur",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "L'influenceur du haut de l'antenne ",
+     "reserve": false
+    },
+    {
+     "fait": "Grimper la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Grimper la tour.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/4/11": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Filmer la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Filmer la police :",
+     "reserve": false
+    },
+    {
+     "fait": "Filme de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "23",
+     "ancre": [
+      "Signal"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/6415ef593b20.txt"
+     ],
+     "phrase": "Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:secrets/4/12": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Poursuis la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Poursuis la vache échappée de l'éleveur et calme-la.",
+     "reserve": false
+    },
+    {
+     "fait": "Caresse-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Caresse-la :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/5/1": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "250",
+     "ancre": [
+      "Accepte"
+     ],
+     "ailleurs": [],
+     "phrase": "3) Accepte le pari de 250 $ et abats plus d'iguanes qu'eux quand ils sont lâchés de la cage.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Ramasse",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase/384e7b8797b2c68665e5c9d9eef2eaa0.html"
+     ],
+     "phrase": "1) Ramasse le fusil (Duke 556) posé près du groupe.",
+     "reserve": false
+    },
+    {
+     "fait": "Accepte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:stores/apple.html",
+      "extra:srcs/c464e217e667.txt"
+     ],
+     "phrase": "3) Accepte le pari de 250 $ et abats plus d'iguanes qu'eux quand ils sont lâchés de la cage.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/5/4": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "L'injection de Lucia",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "L'injection de Lucia (choix du chapitre 4) ",
+     "reserve": false
+    },
+    {
+     "fait": "Force de Lucia",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "La Force de Lucia peut monter à 5/5 au lieu de 4.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Pendant la",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/e9fce8e06c95807d01b24417e8dad6c5.html"
+     ],
+     "phrase": "Pendant la mission, quand on propose l'injection à Lucia, accepte.",
+     "reserve": false
+    },
+    {
+     "fait": "Refuser",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/76186833aae2.txt"
+     ],
+     "phrase": "Refuser ne change rien d'autre.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/7/5": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Ouest de Hamlet",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Ouest de Hamlet, ring derrière des maisons juste à l'est du Boone Speedway, caravane à côté.",
+     "reserve": false
+    },
+    {
+     "fait": "Mange de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Mange des barres protéinées avant (conseil VGC).",
+     "reserve": false
+    },
+    {
+     "fait": "Fouille",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Fouille sa caravane.",
+     "reserve": false
+    },
+    {
+     "fait": "Masque de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Masque de luchador (cache ton visage pendant les braquages de magasins), de la drogue, et une carte à collectionner sur les gradins.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Frappe",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase-missions/this-is-a-free-call-from.html"
+     ],
+     "phrase": "1) Frappe à la porte de la caravane ;",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/7/6": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Prevent Your Own Death",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Plonge, prends l'ouverture nord (passe le panneau « STOP, Prevent Your Own Death ») et suis la corde jaune.",
+     "reserve": false
+    },
+    {
+     "fait": "Couteau de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Couteau de l'explorateur (unique, non personnalisable) et une météorite.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Lampe",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Lampe et équipement de plongée (gratuits à la cabane de plongée).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:secrets/8/11": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Boutique Game Horde de Port Gellhorn",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Boutique Game Horde de Port Gellhorn ;",
+     "reserve": false
+    },
+    {
+     "fait": "Chez Game Horde",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Chez Game Horde, regarde les rayons :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/9/8": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Sonnerie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Dans Réglages > Sonnerie, choisis « Wind Chimes ».",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/9/11": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Piggsy de Cal",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Le tatouage Piggsy de Cal et la borne CAMHEDZ ",
+     "reserve": false
+    },
+    {
+     "fait": "Jambe",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Jambe droite de Cal ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:secrets/11/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "41",
+     "ancre": [
+      "Kenton"
+     ],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/513a31e61ba3.txt"
+     ],
+     "phrase": "7 séries de trésors à remonter pour Kenton (41 objets en tout), débloquées au fil de ses demandes après « Island Dreams ».",
+     "reserve": false
+    },
+    {
+     "fait": "Island Dreams",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "7 séries de trésors à remonter pour Kenton (41 objets en tout), débloquées au fil de ses demandes après « Island Dreams ».",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:100-pour-cent/1/7": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Open GTA 6 Map",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Notre carte montre 7 emplacements relevés par les joueurs (Open GTA 6 Map) :",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Notre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Notre carte montre 7 emplacements relevés par les joueurs (Open GTA 6 Map) :",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:commandes/0/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Sauter",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Sauter / escalader PS5 :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/0/6": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Saluer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…).",
+     "reserve": false
+    },
+    {
+     "fait": "Provoquer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Interagir",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/957e3f7f7be0.txt"
+     ],
+     "phrase": "Interagir avec une personne (menu de dialogue) PS5 :",
+     "reserve": false
+    },
+    {
+     "fait": "Puis la",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/1c03c4f1fe6a.txt"
+     ],
+     "phrase": "Puis la touche affichée à côté de l'option (Saluer, Provoquer…).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/8/7": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Rond PS5",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "bas, Options pour le mode cinéma, puis maintenir Rond PS5 :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Pilote",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki19/https___gta_wiki_w_Volatus.html",
+      "extra:wiki19/https___gta_wiki_w_020.html",
+      "extra:gtabase-missions/the-cartel-heist.html"
+     ],
+     "phrase": "Pilote automatique :",
+     "reserve": false
+    },
+    {
+     "fait": "Combinaison",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Combinaison.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/9/6": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Gare-toi",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Accélère, Gare-toi.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Faire",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Faire conduire son partenaire ",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/9/8": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Prendre de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Téléphone > message au partenaire > « Prendre des nouvelles ».",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:commandes/9/12": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Nerdzap",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Contre une voiture retournée, maintiens Carré/X (Nerdzap mentionne un clic L3 avant).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Remettre",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/015662458e815f56d365327e71a7d9d9.html"
+     ],
+     "phrase": "Remettre une voiture sur ses roues ",
+     "reserve": false
+    },
+    {
+     "fait": "Contre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Contre une voiture retournée, maintiens Carré/X (Nerdzap mentionne un clic L3 avant).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/10/6": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Gfinity",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Débloqué au chapitre 1 (mission « Down to Earth » selon Gfinity).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Focus de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/895fec1d482e.txt"
+     ],
+     "phrase": "En Focus de combat, les zones rouges tuent, les jaunes neutralisent.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/10/8": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Gaucher",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Par défaut, Classique, Gaucher.",
+     "reserve": false
+    },
+    {
+     "fait": "Bascule",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Pas de remappage complet, mais course/sprint en Maintenir ou Bascule.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Trois",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Trois schémas :",
+     "reserve": false
+    },
+    {
+     "fait": "Classique",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Par défaut, Classique, Gaucher.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/10/9": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Aides",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Aides d'appui (accessibilité) ",
+     "reserve": false
+    },
+    {
+     "fait": "Bascule",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Aide aux appuis courts/longs, délai de maintien, choix Maintenir/Bascule pour le Focus, la visée, l'interaction, la roue et la croix directionnelle.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Utile",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Utile si une action se lance par erreur.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:commandes/10/15": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Informations",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "vignette GTA VI > Options > Informations > Version.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/0/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Allume la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Allume la mèche (la cascade finit en explosion).",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "un SMS de l'ingénieur ouvre la suite.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Lire",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Lire l'affiche du spectacle de cascades dans le hall du Bayside Apartment, puis aller au parc au sud d'Ocean Beach.",
+     "reserve": false
+    },
+    {
+     "fait": "Trouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Trouve l'événement du cascadeur.",
+     "reserve": false
+    },
+    {
+     "fait": "Parle",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "4) Parle à l'ingénieur d'AudaCity.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/0/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer The Unknown Stuntman",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe.",
+     "reserve": false
+    },
+    {
+     "fait": "Atteins",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Atteins le multiplicateur x50.",
+     "reserve": false
+    },
+    {
+     "fait": "Reviens",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Reviens à la nage vers l'ingénieur.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Retrouve l'ingénieur d'AudaCity.",
+     "reserve": false
+    },
+    {
+     "fait": "Aucune",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aucune indiquée.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/0/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Trial",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Trial by Tire, attendre le contact de Papa Audacity, puis aller aux Peacock Bay Condominiums avec Jason ET Lucia.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve Papa Audacity",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve Papa Audacity sur le toit.",
+     "reserve": false
+    },
+    {
+     "fait": "Courtland Park Tennis Complex",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Saut en parachute dans le stade (Courtland Park Tennis Complex) pendant l'interview de Leaf Olen.",
+     "reserve": false
+    },
+    {
+     "fait": "Leaf Olen",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Saut en parachute dans le stade (Courtland Park Tennis Complex) pendant l'interview de Leaf Olen.",
+     "reserve": false
+    },
+    {
+     "fait": "Conduis Papa",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Conduis Papa, jambe cassée, au centre médical.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Quitte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Quitte ton job, vends ta maison (Quit Your Job, Sell Your House) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Vole",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Vole l'hélicoptère (Jason).",
+     "reserve": false
+    },
+    {
+     "fait": "Vole",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) Vole jusqu'au point de saut.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/0/4": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Survole",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Survole dans l'ordre :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Terminer les 7 AudaCity Stunts puis aller à Sundown Airfield (Waning Sands) quand Papa appelle.",
+     "reserve": false
+    },
+    {
+     "fait": "Saute",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "4) Saute en parachute sur le yacht du « gros poisson ».",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/1/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Dernier Kilom",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Le Dernier Kilomètre :",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer Passing the Torch",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Passing the Torch et attendre environ une demi-journée le SMS de Pete.",
+     "reserve": true
+    },
+    {
+     "fait": "SMS de Pete",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Passing the Torch et attendre environ une demi-journée le SMS de Pete.",
+     "reserve": true
+    },
+    {
+     "fait": "Atterris",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Atterris près du fournisseur.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 4",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 4.",
+     "reserve": false
+    },
+    {
+     "fait": "Livre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html"
+     ],
+     "phrase": "3) Livre les colis dans le temps imparti.",
+     "reserve": false
+    },
+    {
+     "fait": "Rends",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "4) Rends l'avion.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/1/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Livraisons de Pete",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Livraisons de Pete :",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer Backseat Pilot",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Backseat Pilot et attendre le contact de Pete ;",
+     "reserve": false
+    },
+    {
+     "fait": "Atterris",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Atterris dans le champ du fournisseur.",
+     "reserve": false
+    },
+    {
+     "fait": "Largue",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Largue les sept colis avant la limite de temps.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 4",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 4.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/1/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Livraisons de Pete",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Livraisons de Pete :",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer Backseat Pilot",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Backseat Pilot ;",
+     "reserve": false
+    },
+    {
+     "fait": "Piste de Kelly County",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Piste de Kelly County (départ en hydravion).",
+     "reserve": false
+    },
+    {
+     "fait": "Pars de la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Pars de la piste de Kelly County.",
+     "reserve": false
+    },
+    {
+     "fait": "Largue",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Largue les sept colis dans le temps imparti.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 4",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 4.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/1/4": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Dernier Kilom",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Le Dernier Kilomètre :",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de Pete",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "quelques jours plus tard, SMS de Pete.",
+     "reserve": false
+    },
+    {
+     "fait": "Atterris",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Atterris près du fournisseur.",
+     "reserve": false
+    },
+    {
+     "fait": "Largue",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Largue les sept colis avant 8 h (environ deux heures de jeu).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 4",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 4.",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Terminer les deux missions « Pete's Deliveries » ;",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/2/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Pay the Cellerica Fee",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Pay the Cellerica Fee et attendre le SMS d'Andy (Lucia).",
+     "reserve": false
+    },
+    {
+     "fait": "Campus Cellerica",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Campus Cellerica, Belville.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve Andy",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve Andy au campus.",
+     "reserve": false
+    },
+    {
+     "fait": "Change-toi",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Visite",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Visite le complexe.",
+     "reserve": false
+    },
+    {
+     "fait": "Whisper",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »).",
+     "reserve": false
+    },
+    {
+     "fait": "Truth Exchange",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/0781a34eba6f.txt"
+     ],
+     "phrase": "3) Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/2/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Peach",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Peach!",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve la camionnette Cellerica volée.",
+     "reserve": false
+    },
+    {
+     "fait": "Livre-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Livre-la à l'entrepôt de Cellerica.",
+     "reserve": false
+    },
+    {
+     "fait": "1800",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1 800 $.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/3/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Fuis jusqu'au ferry.",
+     "reserve": false
+    },
+    {
+     "fait": "Livre la Thrax",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Livre la Thrax.",
+     "reserve": false
+    },
+    {
+     "fait": "31510",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "31 510 $.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Livrer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt"
+     ],
+     "phrase": "Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy.",
+     "reserve": true
+    },
+    {
+     "fait": "Trouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Trouve et vole la Truffade Thrax.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/4/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Dodos Rising de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud.",
+     "reserve": false
+    },
+    {
+     "fait": "Oceanarium de Vice City",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud.",
+     "reserve": false
+    },
+    {
+     "fait": "Oceanarium de Vice City",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Oceanarium de Vice City, Catalan Key.",
+     "reserve": false
+    },
+    {
+     "fait": "Trouve la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Trouve la manifestation à l'Oceanarium.",
+     "reserve": false
+    },
+    {
+     "fait": "Rejoins Rosebud",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Rejoins Rosebud.",
+     "reserve": false
+    },
+    {
+     "fait": "Infiltre",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Infiltre l'Oceanarium.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Rencontrer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/1c03c4f1fe6a.txt"
+     ],
+     "phrase": "Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud.",
+     "reserve": false
+    },
+    {
+     "fait": "Conduis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/1507ddbd1b23d878dc783edf18ba94fc.html"
+     ],
+     "phrase": "6) Conduis l'orque jusqu'à la mer.",
+     "reserve": false
+    },
+    {
+     "fait": "Aucune",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aucune.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/4/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Rejoins-le",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Rejoins-le au bateau, départ de nuit vers le labo.",
+     "reserve": false
+    },
+    {
+     "fait": "Photographie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Photographie les sept cages de singes (étrangle les gardes).",
+     "reserve": false
+    },
+    {
+     "fait": "Photographie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Photographie les chimpanzés.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Parler",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/55beecd72b7e.txt",
+      "extra:gtabase/8a4225a4f99a0119ca1e004a3e0db521.html"
+     ],
+     "phrase": "Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah.",
+     "reserve": false
+    },
+    {
+     "fait": "Parle",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Parle à Noah (mégaphone).",
+     "reserve": false
+    },
+    {
+     "fait": "Bats",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "5) Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/4/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Flammes",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Flammes jumelles (Twin Flames) ",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer Sisters of the Sea",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve Tyler",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve Tyler à Watson Bay.",
+     "reserve": false
+    },
+    {
+     "fait": "Manipule la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Manipule la tête de puits (« Christmas tree »).",
+     "reserve": false
+    },
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Fuis le site.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Remonte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "5) Remonte le foret.",
+     "reserve": false
+    },
+    {
+     "fait": "Aucune",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aucune indiquée.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/5/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Yasmani's Jewelry Jobs",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Yasmani's Jewelry Jobs et la mission Credit Check, puis attendre le contact de Yasmani.",
+     "reserve": false
+    },
+    {
+     "fait": "Procure-toi",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Procure-toi une dépanneuse ou un treuil.",
+     "reserve": false
+    },
+    {
+     "fait": "Arrache",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Arrache chaque distributeur.",
+     "reserve": false
+    },
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Fuis et revends les billets marqués.",
+     "reserve": false
+    },
+    {
+     "fait": "30000",
+     "ancre": [
+      "Environ 30 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 30 000 à 40 000 $ en billets marqués pour les trois.",
+     "reserve": true
+    },
+    {
+     "fait": "40000",
+     "ancre": [
+      "Environ 30 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 30 000 à 40 000 $ en billets marqués pour les trois.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/5/1": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Yasmani's Jewelry Jobs",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Yasmani's Jewelry Jobs et Credit Check, puis acheter le tuyau à 1 000 $ dans la boutique de Yasmani (Little Cuba).",
+     "reserve": false
+    },
+    {
+     "fait": "Revends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Revends les billets marqués.",
+     "reserve": false
+    },
+    {
+     "fait": "12000",
+     "ancre": [
+      "Environ 12 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 12 000 $ en billets marqués par coffre.",
+     "reserve": true
+    },
+    {
+     "fait": "Environ 12 000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Environ 12 000 $ en billets marqués par coffre.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Braque",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "2) Braque le comptoir.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/5/3": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer That's Where the Money Is",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau.",
+     "reserve": false
+    },
+    {
+     "fait": "Pille la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Pille la salle forte.",
+     "reserve": false
+    },
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Fuis et revends l'argent.",
+     "reserve": false
+    },
+    {
+     "fait": "100000",
+     "ancre": [
+      "Billets"
+     ],
+     "ailleurs": [],
+     "phrase": "Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Filer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Filer le fourgon blindé (Tail the Security Van) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Trouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Trouve le fourgon.",
+     "reserve": false
+    },
+    {
+     "fait": "File-le",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) File-le jusqu'à la banque.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/7/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Check Out McKittrick Farm",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle.",
+     "reserve": true
+    },
+    {
+     "fait": "SMS de Kyle",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle.",
+     "reserve": true
+    },
+    {
+     "fait": "5000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "ils veulent 5 000 $ (négociables à 3 000 $).",
+     "reserve": false
+    },
+    {
+     "fait": "3000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "ils veulent 5 000 $ (négociables à 3 000 $).",
+     "reserve": false
+    },
+    {
+     "fait": "Accepte la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Accepte la fraise :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "Entrep",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Entrepôt du Final Chapter MC, Leonard County.",
+     "reserve": false
+    },
+    {
+     "fait": "Final Chapter MC",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Entrepôt du Final Chapter MC, Leonard County.",
+     "reserve": false
+    },
+    {
+     "fait": "Parle",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Parle à la femme au portail pour entrer dans le complexe.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/7/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Collect Chemicals",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Collect Chemicals for Kyle et attendre un SMS étrange de Kyle (délai long, parfois jusqu'au milieu du chapitre 3).",
+     "reserve": false
+    },
+    {
+     "fait": "Ferme McKittrick",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Ferme McKittrick (bouclée par la police).",
+     "reserve": false
+    },
+    {
+     "fait": "Choix 1",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Choix 1 :",
+     "reserve": false
+    },
+    {
+     "fait": "Choix 2",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Choix 2 :",
+     "reserve": false
+    },
+    {
+     "fait": "5000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5 000 $ si tu aides la police ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2 (déclenchement souvent au chapitre 3).",
+     "reserve": false
+    },
+    {
+     "fait": "Retourne",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Retourne à la ferme, encerclée par la police et un agent de Mutandis.",
+     "reserve": false
+    },
+    {
+     "fait": "Tootsie",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "rien si tu laisses Kyle partir (mais il vide plus tard l'entrepôt des bikers, butin facile, et peut réapparaître avec la vache Tootsie).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/8/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Participer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Participer à une course de rue (Join a Street Race) ",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer Dealer's Choice",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Dealer's Choice et attendre quelques minutes le SMS de Manuel.",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de Manuel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Dealer's Choice et attendre quelques minutes le SMS de Manuel.",
+     "reserve": false
+    },
+    {
+     "fait": "3000",
+     "ancre": [
+      "Jusqu'"
+     ],
+     "ailleurs": [],
+     "phrase": "Jusqu'à 3 000 $ selon ta place.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Choisis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/a64c0e29a536.txt"
+     ],
+     "phrase": "2) Choisis un véhicule.",
+     "reserve": false
+    },
+    {
+     "fait": "Jusqu'",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Jusqu'à 3 000 $ selon ta place.",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:missions-secondaires/8/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Join",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Join a Street Race et attendre quelques jours (icône à cadenas :",
+     "reserve": false
+    },
+    {
+     "fait": "Restaurant de Yago",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Restaurant de Yago, Little Cuba.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve Yago",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve Yago dans son restaurant.",
+     "reserve": false
+    },
+    {
+     "fait": "Rejoins",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Rejoins le rassemblement et suis Yago.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Pare-chocs",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/4091d58df661fa09fa2864248eec1270.html",
+      "extra:gtabase/12a65424f80b3088b07d8ae37d232919.html"
+     ],
+     "phrase": "Pare-chocs contre pare-chocs (Bumper to Bumper) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/8/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Bumper",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Bumper to Bumper et Race Against Yago, puis attendre quelques jours le message de Yago.",
+     "reserve": false
+    },
+    {
+     "fait": "Suis Yago",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Suis Yago et Manuel :",
+     "reserve": false
+    },
+    {
+     "fait": "Poursuis Yago",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Poursuis Yago jusqu'à son accident :",
+     "reserve": false
+    },
+    {
+     "fait": "Voiture Yago's Elegy",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Voiture Yago's Elegy ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Porte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Porte arrière du restaurant El Rincon Notorio, Little Cuba.",
+     "reserve": false
+    },
+    {
+     "fait": "Conduis",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/1507ddbd1b23d878dc783edf18ba94fc.html"
+     ],
+     "phrase": "1) Conduis jusqu'au deal dans l'ouest de Vice City.",
+     "reserve": false
+    },
+    {
+     "fait": "Ramasse",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase/384e7b8797b2c68665e5c9d9eef2eaa0.html"
+     ],
+     "phrase": "3) Ramasse le sac et regagne la voiture en protégeant Yago.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/9/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Twist Wrist",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Twist Wrist, Smash, Grab et attendre l'appel de Billy au chapitre 3 (souvent vers Credit Check).",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve Billy de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Retrouve Billy derrière le Malibu.",
+     "reserve": false
+    },
+    {
+     "fait": "Braque la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Braque la bijouterie.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Traverse",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Traverse le centre commercial à moto.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/9/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Mall Rats",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Mall Rats, attendre l'appel de Billy et le SMS de Wyman, puis répondre à Wyman.",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de Wyman",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Mall Rats, attendre l'appel de Billy et le SMS de Wyman, puis répondre à Wyman.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "L'Impaler",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/ab1f3bdb0a769c8b24fc4eaabf6df83e.html"
+     ],
+     "phrase": "L'Impaler (The Impaler) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Fourri",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/6127273f801f.txt"
+     ],
+     "phrase": "Fourrière de la police d'Ambrosia.",
+     "reserve": false
+    },
+    {
+     "fait": "Vole",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Vole l'Impaler de police.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/9/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer The Impaler",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer The Impaler et attendre quelques jours le SMS de Billy.",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de Billy",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer The Impaler et attendre quelques jours le SMS de Billy.",
+     "reserve": false
+    },
+    {
+     "fait": "Suis Billy",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Suis Billy jusqu'au circuit.",
+     "reserve": false
+    },
+    {
+     "fait": "Rejoins la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Rejoins la sucrerie.",
+     "reserve": false
+    },
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Fuis et partagez l'argent.",
+     "reserve": false
+    },
+    {
+     "fait": "10000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "10 000 $ ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Retrouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Retrouve l'équipe au Mud Club.",
+     "reserve": false
+    },
+    {
+     "fait": "Pille",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/55beecd72b7e.txt"
+     ],
+     "phrase": "3) Pille le coffre du circuit.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/11/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Terminer Gellhorn's Missing Tourists",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer Gellhorn's Missing Tourists, puis retourner SEUL à la salle des trophées de l'entrepôt.",
+     "reserve": false
+    },
+    {
+     "fait": "Relation Jason-Lucia",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Relation Jason-Lucia renforcée (seulement si tu y vas seul).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Personnes",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt"
+     ],
+     "phrase": "Personnes disparues (Missing Persons) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "Entrep",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Entrepôt en face de chez Moses (Port Gellhorn), puis mine abandonnée de Kalaga.",
+     "reserve": false
+    },
+    {
+     "fait": "Retourne",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Retourne seul à la salle des trophées (à deux, la mission s'arrête).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/13/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Vole la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Vole la cocaïne.",
+     "reserve": false
+    },
+    {
+     "fait": "Revends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Revends le tout à un receleur.",
+     "reserve": false
+    },
+    {
+     "fait": "Valeur de la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Valeur de la drogue revendue.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Terminer les missions de Tyrone et Collect Tyrone's Gift.",
+     "reserve": false
+    },
+    {
+     "fait": "Vole",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Vole l'acide.",
+     "reserve": false
+    },
+    {
+     "fait": "Vole",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) Vole l'ecstasy.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/15/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Retester",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Retester les défenses de Freddie (Retest Freddie's Defenses) ",
+     "reserve": false
+    },
+    {
+     "fait": "Attends",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Attends le SMS de Freddie.",
+     "reserve": false
+    },
+    {
+     "fait": "SMS de Freddie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Attends le SMS de Freddie.",
+     "reserve": false
+    },
+    {
+     "fait": "Suis Freddie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Suis Freddie.",
+     "reserve": false
+    },
+    {
+     "fait": "Choisis de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5) Choisis de rester ou de partir.",
+     "reserve": false
+    },
+    {
+     "fait": "5000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "5 000 $ ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 1",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 1.",
+     "reserve": false
+    },
+    {
+     "fait": "Trouve",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) Trouve un nouveau moyen d'entrer dans le bunker.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/18/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Dominator Buggy de Wyman",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Posséder l'édition Ultimate, terminer Thrillbillies et récupérer le Dominator Buggy de Wyman.",
+     "reserve": false
+    },
+    {
+     "fait": "Transgressor Axanthic",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+     "reserve": false
+    },
+    {
+     "fait": "Riata Survivor",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+     "reserve": false
+    },
+    {
+     "fait": "Mamba GT Endurance",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+     "reserve": false
+    },
+    {
+     "fait": "Deviant Born Free",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "Rapporte",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "2) Rapporte les voitures/pièces à Wyman pour les restaurer.",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:missions-secondaires/19/1": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Projet Rumba",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Projet Rumba (lavage de cerveau) (Project Rumba (Brainwashing)) ",
+     "reserve": false
+    },
+    {
+     "fait": "Terminer President Russo's Bunkers",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Terminer President Russo's Bunkers, puis appuyer sur le nouveau bouton de la salle de contrôle du bunker de Big Pine.",
+     "reserve": false
+    },
+    {
+     "fait": "Boucle 1",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Boucle 1 :",
+     "reserve": false
+    },
+    {
+     "fait": "Boucles 2",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "3) Boucles 2 à 4 :",
+     "reserve": false
+    },
+    {
+     "fait": "Boucle 5",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Boucle 5 :",
+     "reserve": false
+    },
+    {
+     "fait": "1922",
+     "ancre": [
+      "Arme Brainwasher 1922"
+     ],
+     "ailleurs": [],
+     "phrase": "Arme Brainwasher 1922 ;",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/19/2": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Trouve la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Trouve la maison quand le garage est ouvert (sinon reviens plus tard, déplace ta voiture).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Vaincre Satan",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/a64c0e29a536.txt"
+     ],
+     "phrase": "Vaincre Satan (Defeat Satan) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "22",
+     "ancre": [
+      "Aller"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aller tard le soir (environ 22 h à 1 h) à la maison « Circles of Hell » au nord de Port Gellhorn, quand le garage est ouvert (lumière rouge).",
+     "reserve": true
+    },
+    {
+     "fait": "Nord de Port Gellhorn",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/957e3f7f7be0.txt"
+     ],
+     "phrase": "Nord de Port Gellhorn, un pâté de maisons au sud du château d'eau (maison brun-jaune « Welcome to the Hellhole!",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/19/3": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Trouver de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ;",
+     "reserve": true
+    },
+    {
+     "fait": "Trouve la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Trouve la voiture abandonnée (vérifie avec le Focus).",
+     "reserve": true
+    },
+    {
+     "fait": "Suis la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Suis la piste de vêtements jusqu'à une femme à aider.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "22",
+     "ancre": [
+      "Trouver de"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ;",
+     "reserve": true
+    },
+    {
+     "fait": "Beebom",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ;",
+     "reserve": true
+    },
+    {
+     "fait": "Retourne",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "3) Retourne à la voiture.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/19/5": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Fais-toi",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1) Fais-toi endormir et emmener sur l'île (collier explosif, sans équipement).",
+     "reserve": false
+    },
+    {
+     "fait": "Abats",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Abats le chien Caesar.",
+     "reserve": false
+    },
+    {
+     "fait": "Fuis",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "6) Fuis par le hangar à bateaux.",
+     "reserve": false
+    },
+    {
+     "fait": "15000",
+     "ancre": [
+      "Environ 15 000"
+     ],
+     "ailleurs": [],
+     "phrase": "Environ 15 000 $ dans le sac du hangar ;",
+     "reserve": true
+    },
+    {
+     "fait": "Environ 15 000",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Environ 15 000 $ dans le sac du hangar ;",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chasse",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chasse à l'homme (Hyde Island) (Manhunt (Hyde Island)) ",
+     "reserve": false
+    },
+    {
+     "fait": "Chapitre 2",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chapitre 2.",
+     "reserve": false
+    },
+    {
+     "fait": "Chasseur",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/a876d5e0e8882ecbe82794691e51c8a1.html",
+      "extra:gtabase/e569445c3349812c135a77c977104f82.html"
+     ],
+     "phrase": "Le Chasseur (anonyme).",
+     "reserve": false
+    },
+    {
+     "fait": "Chasseur",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/a876d5e0e8882ecbe82794691e51c8a1.html",
+      "extra:gtabase/e569445c3349812c135a77c977104f82.html"
+     ],
+     "phrase": "5) Tue le Chasseur, sniper en armure.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/19/7": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Raccompagne",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "4) Raccompagne les furries chez eux.",
+     "reserve": false
+    },
+    {
+     "fait": "Mitraillette Furry DW-9",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Chapitre 3",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Chapitre 3.",
+     "reserve": false
+    },
+    {
+     "fait": "21",
+     "ancre": [
+      "Miramar Drive"
+     ],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/e451e5624e33.txt"
+     ],
+     "phrase": "La nuit (21 h à 4 h), à partir du chapitre 3, trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter.",
+     "reserve": false
+    },
+    {
+     "fait": "Propose",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "1) Propose vite à Chase de monter (sinon la police l'abat).",
+     "reserve": false
+    },
+    {
+     "fait": "Chase de",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki19/https___gta_wiki_w_Locust.html",
+      "extra:wiki/Scorcher.html",
+      "extra:wiki/Nimbus.html"
+     ],
+     "phrase": "1) Propose vite à Chase de monter (sinon la police l'abat).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/20/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Retrouve-la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "2) Retrouve-la :",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Tootsie",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Tootsie, la vache de concours (Tootsie (runaway pageant cow)) ",
+     "reserve": false
+    },
+    {
+     "fait": "Tootsie",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Tootsie, la vache de concours (Tootsie (runaway pageant cow)) ",
+     "reserve": false
+    },
+    {
+     "fait": "Rencontre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Rencontre aléatoire.",
+     "reserve": false
+    },
+    {
+     "fait": "Campagne",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase/3bddd8ee74f6abbfba5ab6ed599e1a26.html"
+     ],
+     "phrase": "Campagne (repère carte).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/20/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Sud-ouest de Lummox County",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Sud-ouest de Lummox County.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Paleo Bro",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le fan du paléo (Paleo Bro) ",
+     "reserve": false
+    },
+    {
+     "fait": "Paleo Bro",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Paleo Bro.",
+     "reserve": false
+    },
+    {
+     "fait": "Rencontre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Rencontre aléatoire.",
+     "reserve": false
+    },
+    {
+     "fait": "Aucune",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aucune indiquée.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:missions-secondaires/20/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "L'avocat de la",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "L'avocat de la benne (Dumpster Lawyer) ",
+     "reserve": false
+    },
+    {
+     "fait": "Ruelles de Vice City",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Ruelles de Vice City (nombreux emplacements).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Dumpster Lawyer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "L'avocat de la benne (Dumpster Lawyer) ",
+     "reserve": false
+    },
+    {
+     "fait": "Dumpster Lawyer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Dumpster Lawyer.",
+     "reserve": false
+    },
+    {
+     "fait": "Rencontre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Rencontre aléatoire, parfois pendant une poursuite policière.",
+     "reserve": false
+    },
+    {
+     "fait": "Variable",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/1a1412b4dbf4.txt"
+     ],
+     "phrase": "Variable (conseils, cachette, parfois une arme selon les repères de la carte).",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:fins-et-choix/1/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "Accepter",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "en attendant environ une minute, une seconde option « Accepter le marché » (Take Deal) apparaît.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Pendant",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Pendant « Garde préventive », face à Méndez, un premier choix « Tirer » s'affiche ;",
+     "reserve": false
+    },
+    {
+     "fait": "Tirer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/8ad8c6a7f4fc.txt",
+      "extra:wiki19/https___gta_wiki_w_Minivan.html"
+     ],
+     "phrase": "Pendant « Garde préventive », face à Méndez, un premier choix « Tirer » s'affiche ;",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/1/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Profil Professionnel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Profil Professionnel :",
+     "reserve": false
+    },
+    {
+     "fait": "Professionnel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Avec un profil criminel « Professionnel », Jason peut abattre Méndez de lui-même au lieu de laisser accepter le marché :",
+     "reserve": false
+    },
+    {
+     "fait": "Professionnels",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "PC Gamer n'a pas pu obtenir la fin du marais avec deux profils Professionnels.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:fins-et-choix/2/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Sortir",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "PC Gamer décrit la même issue quand on laisse expirer l'invite « Sortir » (Exit) de Lucia.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/4/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Rejouer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Rejouer le final ",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Continuer",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Après le générique, le jeu revient juste avant le choix « Continuer / Reporter » :",
+     "reserve": false
+    },
+    {
+     "fait": "Reporter",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Après le générique, le jeu revient juste avant le choix « Continuer / Reporter » :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/6/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Complices",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1/4 Running on Empty (« À sec »), 2/4 Partners in Crime (« Complices »), 3/4 Crazy in Love (« Fous amoureux »), 4/4 Hot Together.",
+     "reserve": false
+    },
+    {
+     "fait": "Fous",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "1/4 Running on Empty (« À sec »), 2/4 Partners in Crime (« Complices »), 3/4 Crazy in Love (« Fous amoureux »), 4/4 Hot Together.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Quatre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Quatre niveaux :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/6/11": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Repartir de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Repartir de zéro :",
+     "reserve": false
+    },
+    {
+     "fait": "Repartir de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Dans « Repartir de zéro » (chapitre 4), aux niveaux bas, on peut choisir de rester ensemble ou de se séparer ;",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:fins-et-choix/7/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Professionnel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Professionnel (icône diable jaune), Hardened / Endurci (orange), Violent (violet), Psycho, puis Irrécupérable (icône grise fissurée).",
+     "reserve": false
+    },
+    {
+     "fait": "Endurci",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Professionnel (icône diable jaune), Hardened / Endurci (orange), Violent (violet), Psycho, puis Irrécupérable (icône grise fissurée).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Cinq",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Cinq niveaux, du meilleur au pire :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/7/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Interface",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Les notifications se coupent dans Réglages > Interface, sans arrêter le calcul.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/7/10": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Professionnel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "profils Professionnel ou Hardened nécessaires pour que le couple survive sur le pont.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Dialogues",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Dialogues et fins ",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/7/11": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Exemple de PC Gamer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Exemple de PC Gamer :",
+     "reserve": true
+    },
+    {
+     "fait": "321",
+     "ancre": [
+      "Professionnel"
+     ],
+     "ailleurs": [],
+     "phrase": "profil Professionnel en fin d'histoire malgré 321 ennemis tués, grâce à 461 ennemis neutralisés sans les tuer.",
+     "reserve": false
+    },
+    {
+     "fait": "461",
+     "ancre": [
+      "Professionnel"
+     ],
+     "ailleurs": [],
+     "phrase": "profil Professionnel en fin d'histoire malgré 321 ennemis tués, grâce à 461 ennemis neutralisés sans les tuer.",
+     "reserve": false
+    },
+    {
+     "fait": "Professionnel",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "profil Professionnel en fin d'histoire malgré 321 ennemis tués, grâce à 461 ennemis neutralisés sans les tuer.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Neutraliser",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fd0c3eed86f5.txt"
+     ],
+     "phrase": "Neutraliser plutôt que tuer ",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/8/1": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté avec réserve",
+   "introuvables": [
+    {
+     "fait": "500000",
+     "ancre": [
+      "Gamer"
+     ],
+     "ailleurs": [],
+     "phrase": "PC Gamer (d'après un youtubeur) cite au moins 500 000 $ d'épargne, une rupture au début de « Garde préventive », ne pas tirer sur Méndez et choisir « Accepter l",
+     "reserve": true
+    },
+    {
+     "fait": "Accepter",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "PC Gamer (d'après un youtubeur) cite au moins 500 000 $ d'épargne, une rupture au début de « Garde préventive », ne pas tirer sur Méndez et choisir « Accepter l",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:fins-et-choix/8/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Sortir",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "le profil criminel violent selon GTA Wiki, le fait de laisser expirer l'invite « Sortir » selon PC Gamer.",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:fins-et-choix/8/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Niveau de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Niveau de relation pour le pont ",
+     "reserve": false
+    },
+    {
+     "fait": "Niveau de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Niveau de relation pour le pont :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:fins-et-choix/8/4": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Gains de",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Gains de certains choix ",
+     "reserve": false
+    },
+    {
+     "fait": "7500",
+     "ancre": [
+      "Kirk 7 500"
+     ],
+     "ailleurs": [],
+     "phrase": "Les gains liés à certains choix (Kirk 7 500 $ ou 10 000 $ selon les parties) varient d'une sauvegarde à l'autre selon NiaDB.",
+     "reserve": true
+    },
+    {
+     "fait": "10000",
+     "ancre": [
+      "Kirk 7 500"
+     ],
+     "ailleurs": [],
+     "phrase": "Les gains liés à certains choix (Kirk 7 500 $ ou 10 000 $ selon les parties) varient d'une sauvegarde à l'autre selon NiaDB.",
+     "reserve": true
+    },
+    {
+     "fait": "Kirk 7 500",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Les gains liés à certains choix (Kirk 7 500 $ ou 10 000 $ selon les parties) varient d'une sauvegarde à l'autre selon NiaDB.",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:evenements-aleatoires/0/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Combien",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Combien y en a-t-il ?",
+     "reserve": false
+    },
+    {
+     "fait": "Aucun",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Aucun total officiel n'est publié.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:evenements-aleatoires/4/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Personnage de",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/038f5df852183e8673cd3abebc4c9a66.html",
+      "extra:gtabase/15a78c269371e931c09d09b20006053b.html",
+      "extra:gtabase/332369d16f5332b3429ba67c9d87ed51.html"
+     ],
+     "phrase": "Personnage de l'OVNI ",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:animaux-et-chasse/0/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "255",
+     "ancre": [
+      "Progression"
+     ],
+     "ailleurs": [],
+     "phrase": "Le journal des animaux (menu Progression) compte 255 espèces en 8 onglets :",
+     "reserve": false
+    },
+    {
+     "fait": "Chasse 61",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Chasse 61, Pêche 35, Mammifères 18, Chats et chiens 34, Reptiles et amphibiens 6, Oiseaux 60, Animaux aquatiques 18, Autres 23.",
+     "reserve": false
+    },
+    {
+     "fait": "Mammif",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Chasse 61, Pêche 35, Mammifères 18, Chats et chiens 34, Reptiles et amphibiens 6, Oiseaux 60, Animaux aquatiques 18, Autres 23.",
+     "reserve": false
+    },
+    {
+     "fait": "Oiseaux 60",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Chasse 61, Pêche 35, Mammifères 18, Chats et chiens 34, Reptiles et amphibiens 6, Oiseaux 60, Animaux aquatiques 18, Autres 23.",
+     "reserve": false
+    },
+    {
+     "fait": "Autres 23",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Chasse 61, Pêche 35, Mammifères 18, Chats et chiens 34, Reptiles et amphibiens 6, Oiseaux 60, Animaux aquatiques 18, Autres 23.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Progression",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Le journal des animaux (menu Progression) compte 255 espèces en 8 onglets :",
+     "reserve": false
+    },
+    {
+     "fait": "Animaux",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Chasse 61, Pêche 35, Mammifères 18, Chats et chiens 34, Reptiles et amphibiens 6, Oiseaux 60, Animaux aquatiques 18, Autres 23.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:animaux-et-chasse/7/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Nombre",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Nombre d'animaux uniques ",
+     "reserve": false
+    },
+    {
+     "fait": "Legendary Hunter",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "extra:srcs/a791d6d8bf44.txt"
+     ],
+     "phrase": "8 selon le défi « Legendary Hunter » de GTA Wiki et la collection de NiaDB ;",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:cambriolages-et-police/1/1": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "confirmé après approfondissement",
+   "introuvables": [],
+   "retrouves_ailleurs": []
+  },
+  "dossier:cambriolages-et-police/2/0": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Arracher",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Arracher un distributeur ",
+     "reserve": false
+    },
+    {
+     "fait": "11000",
+     "ancre": [
+      "Yasmani"
+     ],
+     "ailleurs": [],
+     "phrase": "Yasmani donne 3 distributeurs bien remplis après ses 3 vols de bijoux, à frapper dans les 24 heures (environ 11 000 $ chacun pour PC Gamer).",
+     "reserve": true
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:cambriolages-et-police/7/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Fences de GTA Wiki",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "mission facultative « C'est là qu'est l'argent… » à la fin du chapitre 4 (GTA Wiki Bank Jobs, NiaDB) contre « chapitre 5 » (page Fences de GTA Wiki).",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": []
+  },
+  "dossier:argent-et-proprietes/5/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Faire",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "À la pompe, le menu « Services » propose « Faire le plein » (prix affiché, maintenir la touche pour remplir) et « Réparer » (prix selon les dégâts) :",
+     "reserve": true
+    }
+   ]
+  },
+  "dossier:argent-et-proprietes/5/5": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Carrosserie",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Carrosserie, puis Remorquage, puis Treuil.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Remorquage",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/141966b784283c58dd46437717fda5d5.html",
+      "extra:gtabase/b4aea98f5be500ff23ca868cca1e358a.html",
+      "extra:gtabase/299b180316742285460a7d73e6bce346.html"
+     ],
+     "phrase": "Carrosserie, puis Remorquage, puis Treuil.",
+     "reserve": false
+    },
+    {
+     "fait": "Treuil",
+     "ancre": [],
+     "ailleurs": [
+      "extra:gtabase/cae90c58dda23337bcd86d3ded06ceee.html"
+     ],
+     "phrase": "Carrosserie, puis Remorquage, puis Treuil.",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:argent-et-proprietes/5/8": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Louer",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Louer un véhicule ",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Manchez",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "Les motos tout-terrain Sanchez et Manchez se louent chez Rooster's Rentals, utilisé dans les missions de Billy (GTA Wiki, NiaDB).",
+     "reserve": false
+    },
+    {
+     "fait": "Rooster's Rentals",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/ffa0f50545bb.txt"
+     ],
+     "phrase": "Les motos tout-terrain Sanchez et Manchez se louent chez Rooster's Rentals, utilisé dans les missions de Billy (GTA Wiki, NiaDB).",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:personnage-et-loisirs/0/4": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé après approfondissement",
+   "introuvables": [],
+   "retrouves_ailleurs": []
+  },
+  "dossier:personnage-et-loisirs/0/8": {
+   "avant": "r",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Abonnements",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Abonnements relevés :",
+     "reserve": false
+    },
+    {
+     "fait": "750",
+     "ancre": [
+      "Grand Majestic 250"
+     ],
+     "ailleurs": [],
+     "phrase": "Grand Majestic 250 $, Vice Seven Condominiums 450 $, Venus 600 $, Dynamix 600 $, Zenith 750 $, Y Hotel 1 200 $, Ajax Gym 1 800 $.",
+     "reserve": false
+    },
+    {
+     "fait": "1200",
+     "ancre": [
+      "Grand Majestic 250"
+     ],
+     "ailleurs": [],
+     "phrase": "Grand Majestic 250 $, Vice Seven Condominiums 450 $, Venus 600 $, Dynamix 600 $, Zenith 750 $, Y Hotel 1 200 $, Ajax Gym 1 800 $.",
+     "reserve": false
+    },
+    {
+     "fait": "Grand Majestic 250",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Grand Majestic 250 $, Vice Seven Condominiums 450 $, Venus 600 $, Dynamix 600 $, Zenith 750 $, Y Hotel 1 200 $, Ajax Gym 1 800 $.",
+     "reserve": false
+    },
+    {
+     "fait": "Vice Seven Condominiums 450",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Grand Majestic 250 $, Vice Seven Condominiums 450 $, Venus 600 $, Dynamix 600 $, Zenith 750 $, Y Hotel 1 200 $, Ajax Gym 1 800 $.",
+     "reserve": false
+    },
+    {
+     "fait": "Dynamix 600",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "Grand Majestic 250 $, Vice Seven Condominiums 450 $, Venus 600 $, Dynamix 600 $, Zenith 750 $, Y Hotel 1 200 $, Ajax Gym 1 800 $.",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Prix de",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt"
+     ],
+     "phrase": "Prix des abonnements ",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:personnage-et-loisirs/1/2": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "non confirmé, présenté comme certain",
+   "introuvables": [
+    {
+     "fait": "Force de Lucia",
+     "ancre": [],
+     "ailleurs": [],
+     "phrase": "sauvetage lié aux extraterrestres (santé, endurance et Focus), drogue expérimentale de la base radar de Mill Station (santé), fraise mutante d'un job de Kyle Mc",
+     "reserve": false
+    }
+   ],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Kyle McKittrick",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "\\2",
+      "\\2"
+     ],
+     "phrase": "sauvetage lié aux extraterrestres (santé, endurance et Focus), drogue expérimentale de la base radar de Mill Station (santé), fraise mutante d'un job de Kyle Mc",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:personnage-et-loisirs/1/3": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Poids",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html"
+     ],
+     "phrase": "Poids et silhouette ",
+     "reserve": false
+    },
+    {
+     "fait": "Poids",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/288cdbe3e2d6.txt",
+      "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html"
+     ],
+     "phrase": "Poids :",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:personnage-et-loisirs/3/0": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé par une autre source relevée",
+   "introuvables": [],
+   "retrouves_ailleurs": [
+    {
+     "fait": "Appareil",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fd0c3eed86f5.txt",
+      "extra:gtabase/1cde39806be3614873451d33dd2ec490.html"
+     ],
+     "phrase": "(messagerie), Appareil photo, Galerie, Snapmatic, Réglages, Contacts, Weazel News, RydeMe, Scooter Bros, BuckMe, Fitness, Météo, WAiNK et Vice City Real Estate,",
+     "reserve": false
+    },
+    {
+     "fait": "Galerie",
+     "ancre": [],
+     "ailleurs": [
+      "\\2",
+      "extra:srcs/fdf978dfbead.txt",
+      "extra:gtabase/ffe840cd9abb3600f8e742829bd91d78.html"
+     ],
+     "phrase": "(messagerie), Appareil photo, Galerie, Snapmatic, Réglages, Contacts, Weazel News, RydeMe, Scooter Bros, BuckMe, Fitness, Météo, WAiNK et Vice City Real Estate,",
+     "reserve": false
+    },
+    {
+     "fait": "Rappels",
+     "ancre": [],
+     "ailleurs": [
+      "extra:wiki/Ambulance.html"
+     ],
+     "phrase": "(messagerie), Appareil photo, Galerie, Snapmatic, Réglages, Contacts, Weazel News, RydeMe, Scooter Bros, BuckMe, Fitness, Météo, WAiNK et Vice City Real Estate,",
+     "reserve": false
+    }
+   ]
+  },
+  "dossier:personnage-et-loisirs/3/1": {
+   "avant": "p",
+   "statut": null,
+   "verdict": "confirmé après approfondissement",
+   "introuvables": [],
+   "retrouves_ailleurs": []
+  },
+  "dossier:personnage-et-loisirs/3/6": {
+   "avant": "n",
+   "statut": null,
+   "verdict": "confirmé après approfondissement",
+   "introuvables": [],
+   "retrouves_ailleurs": []
+  }
+ }
+}

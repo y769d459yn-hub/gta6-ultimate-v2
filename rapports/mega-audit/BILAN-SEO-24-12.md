@@ -4,7 +4,7 @@
 - **Aucune nouvelle donnée Search Console** dans le dépôt depuis le relevé du 10/12 (dernier fichier : `rapports/seo-suivi/gsc/2026-12-10*.json`). Le bilan des performances (impressions, positions, indexation au 24/12) demande un nouvel export de ta part. Sans lui, aucune conclusion sur l'effet du gel n'est possible.
 - **Test des 20 fiches** (`data/seo-test.json`, champ `debut` vide) :
   - test validé le 10/12 ;
-  - **déploiement réel le 11/12/2026** : PR #231 fusionnée à 18 h 42 (Paris), action GitHub « Publier le site » réussie sur le commit 0771ac46 le 11/12 à 17 h 42 UTC ;
+  - **déploiement réel le 11/12/2026 à 18 h 42 (Paris)** : PR #231 fusionnée, action GitHub « Publier le site » réussie sur le commit 0771ac46 le 11/12 à 17 h 42 UTC ;
   - **calendrier réel** : J+7 le 18/12, J+14 le 25/12, J+28 le 08/01. Le calendrier indicatif du 10/12 (17/12, 24/12, 07/01) a un jour d'avance ;
   - **réexploration par Google** : inconnue. Aucune date de dernière exploration n'est dans le dépôt. Il faut l'inspection d'URL ou l'export Search Console, fiche par fiche, pour les 20 fiches ;
   - limite : les 20 fiches (témoins compris) ont reçu des changements de corps après le 11/12 (images, repères, autorisés depuis le 11/12), ce qui fragilise la comparaison.

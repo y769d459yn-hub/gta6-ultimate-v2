@@ -87,6 +87,18 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - **Bilan des 449 entrées** : lot 24 d'AUDIT-CONTENUS.md, 146 restent à vérifier.
 - **Intégration complète** avec toutes les têtes de branche : tout au vert (FUSION-PREPARATION.md).
 
+## Fait (24/12, soir)
+- **Fiabilité, 146 entrées** (lot 26 d'AUDIT-CONTENUS.md) :
+  - corrections sur cc (e12bb247, 228180f9) : code 250 000 $ « non confirmé » partout, bijouteries, Kyle, commandes du vélo et du jet-ski ;
+  - les 171 « rien à vérifier » sont reclassés : les 69 commandes ont été vérifiées.
+- **Relecture** (`donnees/b30-relecture-contexte.json`) :
+  - points doubles sur 5 fiches véhicules (cv d09b6dd0) ;
+  - inspiration anglaise du Phantom Custom traduite ;
+  - « ! . » sur Guns Aplenty! et 2 trophées (cc cda800d4) ;
+  - têtes SEO inchangées.
+- **Fusion** : contrôle automatisé `outils/controle_fusion.sh` et `outils/comparer_builds.py`, testés. Intégration rafraîchie, tout au vert.
+- **Test SEO** : PREPARATION-TEST-SEO.md (déploiement le 11/12 à 18 h 42, changements depuis, méthode). Alerte : la description du témoin Comet '88 change dans cv.
+
 ## Restant
 1. Lecture humaine complète des 827 pages, par lots de 25.
 2. Sources illisibles (134, proxy) : recoupement impossible ici ; ne pas confirmer ce qui en dépend.

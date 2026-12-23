@@ -1,4 +1,4 @@
-# Préparation de la future fusion (24/12/2026) — rien n'est fusionné
+# Préparation de la future fusion (24/12/2026, mise à jour du soir) — rien n'est fusionné
 
 **Intégration complète du 24/12**
 - Toutes les têtes de branche sont incluses : appli 7b11cd9e, sources cb8e5bb4, glitch b25f4630, véhicules c7fc614e, missions 17ed4ebe, collections 68746b37.
@@ -18,3 +18,27 @@
 **Conflit attendu** : `rapports/seo-suivi/registre/autorisations.json` aux étapes 4 et 5. Il se résout en réunissant les entrées des deux côtés (12 entrées, aucune contradiction).
 
 **Non touché** : Supabase, PR #253 et #260, `claude/sauvegarde-monetisation-12-12`, secrets, signature Android.
+
+## Contrôle automatisé avant/après chaque fusion
+`outils/controle_fusion.sh <base> <branche> <dossier>` fait, sans rien fusionner sur GitHub :
+- deux copies de travail : la base, et la base avec la branche fusionnée localement (le conflit sur le registre des autorisations se résout seul, par union des entrées) ;
+- les deux builds ;
+- `outils/comparer_builds.py` : pages ajoutées ou retirées (et celles retirées sans redirection), repères (total et utilisables), plan du site, titres, H1, descriptions, canonicals, robots, redirections (cassées ou en chaîne), liens internes cassés ;
+- le vérificateur et le registre SEO (changements à rapprocher des autorisations) ;
+- si la branche touche l'appli ou les données de progression : app-bundle et app-verifier, puis les bancs (sauvegarde des missions, migration des collections, cohérence, progression, scénarios) ;
+- la procédure de retour arrière : `git revert -m 1 <fusion>`, puis l'action « Publier le site ». La « Sauvegarde avant mise en ligne » est automatique à chaque publication.
+- Code de sortie non nul en cas de lien cassé, de redirection cassée ou en chaîne, d'erreur du vérificateur ou de conflit non prévu.
+
+**Essais** :
+- étape 1 (main + retrait des sources) : 831 pages, aucun titre, H1 ou description modifié, 0 lien cassé, vérificateur 0 erreur, résultat OK ;
+- main contre intégration complète : 2 titres, 78 descriptions, 1 robots et 1 canonical (page d'attente du glitch, comme les autres pages non indexées), 0 lien cassé, 0 redirection cassée.
+
+## Intégration rafraîchie (24/12, soir)
+- **Têtes de branche** : véhicules d09b6dd0, collections cda800d4 ; les autres sont inchangées.
+- **Site** : 827 pages, vérificateur 0 erreur.
+- **Appli** : app-verifier 0 erreur ; cohérence 22/22 ; progression OK ; 0 validation de mission perdue ; collections 3/3.
+
+## Risque supplémentaire à valider
+- **Témoin du test SEO Pfister Comet '88** : sa méta-description change avec `corrections-vehicules` (inspiration corrigée, poids retiré).
+- Proposition : figer cette description jusqu'au 08/01 (J+28) dans `data/seo-gel-vehicules.json`, puis l'appliquer. Le corps de la fiche serait corrigé dès la fusion.
+- Rien n'est fait sans ton accord.

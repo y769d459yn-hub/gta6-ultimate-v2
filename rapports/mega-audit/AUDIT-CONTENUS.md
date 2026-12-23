@@ -123,3 +123,38 @@ Il les cherche ensuite dans le texte des sources que l'entrée cite **elle-même
   - Les 21 éléments de dossiers sont probablement des faux positifs (nombre faisant partie du nom de l'objet), mais ils n'ont pas tous été relus un à un.
 - **Sans fait à vérifier** : libellés d'interface, commandes, intitulés.
 - **Restent donc à vérifier : 110 partiels, 27 à relire et 9 non confirmés, soit 146 entrées.**
+
+## Lot 26 : vérification des 146 entrées restantes (24/12)
+- **Méthode** : chaque chiffre et chaque nom non retrouvé dans les sources citées a été cherché dans tout le corpus lu (437 pages), puis contrôlé à la main quand l'outil ne le trouvait pas.
+  - Outil : `outils/b29_restants.py` ; détail : `donnees/b29-restants.json`.
+  - Pages de mission GTABase pour les récompenses ; écran des commandes de GTABase (relevé sur les écrans du jeu, mis à jour le 10/12) pour les commandes.
+- **Résultat sur les 146** : 32 confirmées par l'outil. Les autres ont été revues à la main.
+  - **Chiffres** (31 entrées concernées) : presque tous retrouvés à la main.
+    - Récompenses de 9 missions secondaires : ATM 30 000 à 40 000 $, prêts sur salaire 12 000 $, fourgon environ 100 000 $, Buddy? 5 000 $, course jusqu'à 3 000 $, Hometown Heroes 10 000 $, Freddie 5 000 $, Read the Label 1 800 $, Manhunt environ 15 000 $.
+    - Kirk 7 500 ou 10 000 $, 255 espèces, profil Professionnel (321 et 461), Brainwasher 1922, pari de 250 $, sortie le 19 novembre 2026.
+    - Codes de coffres 4242, 9790, 3476, 4330, 62412, 1819, 92665 et 0072 ; tarifs des salles de sport (déjà « à confirmer »).
+  - **Noms** : 63 entrées. Ce sont surtout des traductions françaises de noms anglais présents dans les sources (Oceanarium, Backseat Pilot, Last Mile, livraisons de Pete…) ou des verbes pris pour des noms. Aucun fait inventé trouvé.
+  - **Corrigé** (`corrections-collections`) :
+    - condition du code 250 000 $ : encore présentée comme certaine sur 3 pages (dossier argent rapide, codes connus, encyclopédie économie), désormais « non confirmée » partout ;
+    - « Braquer une bijouterie : environ 10 000 à 25 000 $ » devient « de 1 000 à 25 000 $ selon la bijouterie (9 000 à 25 000 $ pour la plupart) » (19 bijouteries relevées sur GTA Wiki) ;
+    - mission « Les produits chimiques de Kyle » : la demande de 5 000 $ négociables à 3 000 $ est introuvable dans les sources et devient « selon des joueurs, montants non recoupés » ;
+    - commandes, comparées à l'écran des commandes du jeu (schéma Par défaut) :
+      - vélo : pédaler R2, freiner L2, bunny hop Rond (au lieu de Croix, Carré et R1) ;
+      - jet-ski : R1 maintenu (au lieu de L1) ;
+      - plonger : R1 en appui simple ;
+      - toutes ces commandes sont marquées « à confirmer en jeu », de même que le sifflet (L2 maintenu) et la lampe torche (la même touche zoome avec une lunette).
+  - **Restent non confirmés, présentés avec réserve** : code Game8 9828 (Avery Pawn, attribué et variable) ; environ 11 000 $ par distributeur (attribué à PC Gamer, absent du texte lu) ; 4 chiffres d'astuces (Premium 12 500 $, Thrax 100 000 $, tuyaux de Yasmani 10 000 $, 40 opérations Ultimate) ; Repartir de zéro (« à confirmer »).
+  - **Sources bloquées par le réseau, non contournées** : la combinaison « Casa de Papel » repose sur 4 pages lues seulement en extrait de recherche (xboxplay, holdtoreset, gta6.house, leonidahub). Elle était déjà retrouvée par recherche lors du contrôle des 30 secrets, mais n'est pas relue en entier.
+- **Les 6 astuces relues** :
+  - code-argent : condition non confirmée sur toutes les pages ;
+  - randy-liste : cohérente ;
+  - les 4 chiffres ci-dessus : « à vérifier » maintenu.
+- **Les 21 éléments de dossiers « à relire »**, examinés un par un : 17 confirmés à la main (codes de coffres, récompenses), 4 présentés avec réserve (codes variables, « selon les parties »). Aucun présenté à tort comme certain.
+- **Les 9 non confirmés** :
+  - 3 corrigés : bijouterie, code 250 000 $, et prêteur sur gages (confirmé à 4 500 à 12 000 $ par la fiche Timeless Peculiars) ;
+  - 2 confirmés à la main ;
+  - 3 déjà présentés avec réserve ;
+  - Grassrivers « inspirés des Everglades » : inspiration descriptive, sans enjeu.
+- **Les 171 « Rien à vérifier »** : classement **corrigé**. Ce ne sont pas tous des entrées sans fait.
+  - 69 sont des commandes : vérifiées ci-dessus contre l'écran des commandes ; 6 corrigées ou marquées « à confirmer ».
+  - 102 sont des libellés, des conseils généraux, des activités ou des descriptions sans chiffre (lieux : Ambrosia, Downtown… ; encyclopédie : personnages, chapitres), sans fait chiffré à recouper.
