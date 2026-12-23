@@ -3045,7 +3045,7 @@
    "controle_12_12": "contrôle du 12/12 : règle « une source fiable suffit »"
   },
   "pegassi-faggio": {
-   "statut": "confirme",
+   "statut": "a-confirmer",
    "preuves": [
     "GTA Wiki"
    ],
@@ -3053,7 +3053,9 @@
    "note": "Identifié par GTA Wiki et GTA6 Intel sur les images de la vidéo officielle « An Extended Look ».",
    "controle_11_12": "nouveau modèle (analyse des écarts du 11/12)",
    "ancien_statut": "a-confirmer",
-   "controle_12_12": "contrôle du 12/12 : règle « une source fiable suffit »"
+   "controle_12_12": "contrôle du 12/12 : règle « une source fiable suffit »",
+   "controle_23_12": "contre-vérification : la page GTA Wiki « Faggio » ne liste pas GTA VI dans « Appears in » ; elle cite le Ragno et le Nimbe comme scooters de GTA VI (fiches distinctes, confirmées). Seule source restante : GTA6 Intel. Statut ramené à « à confirmer ».",
+   "statut_avant_23_12": "confirme"
   },
   "bravado-aphid": {
    "statut": "confirme",

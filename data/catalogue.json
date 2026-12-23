@@ -3258,6 +3258,7 @@
           "url": "https://gta6guide.fr/gta-6/vehicules/faction-custom-donk"
         }
       ],
+      "visuel": "illustration officielle de Rockstar, pas une capture du jeu",
       "img": "willard-faction-custom-donk.webp",
       "credit": "Rockstar Games, via GTABase",
       "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/faction-custom-donk",
@@ -5961,14 +5962,14 @@
       "groupe": "utilitaires",
       "classe": "Utilitaires",
       "type": "autres",
-      "inspiration": "1984 GMC General with an Aerodynamic Sleeper Cab",
+      "inspiration": "GMC General (1984) à cabine couchette aérodynamique",
       "places": "5",
       "poids": "12 000 kg",
       "transmission": "propulsion",
       "rapports": "5",
       "aussi": "GTA Online",
       "obtenir": null,
-      "resume": "JoBuilt Phantom Custom '81 — un utilitaire recensé dans le catalogue GTA 6. Consultez les indications disponibles sur la fiche ; les conditions d’apparition et de récupération restent à confirmer en jeu. Inspiration réelle : 1984 GMC General with an Aerodynamic Sleeper Cab. 5 places, propulsion, 5 rapports, 12 000 kg. Déjà présent dans GTA Online.",
+      "resume": "JoBuilt Phantom Custom '81 — un utilitaire recensé dans le catalogue GTA 6. Consultez les indications disponibles sur la fiche ; les conditions d’apparition et de récupération restent à confirmer en jeu. Inspiration réelle : GMC General (1984) à cabine couchette aérodynamique. 5 places, propulsion, 5 rapports, 12 000 kg. Déjà présent dans GTA Online.",
       "sources": [
         {
           "nom": "GTABase",
@@ -8200,6 +8201,7 @@
           "url": "https://gta6guide.fr/gta-6/vehicules/surfer"
         }
       ],
+      "visuel": "illustration officielle de Rockstar, pas une capture du jeu",
       "img": "bf-surfer.webp",
       "credit": "Rockstar Games, via GTABase",
       "creditUrl": "https://www.gtabase.com/fr/vehicules/gta-6/surfeur",
@@ -9444,6 +9446,7 @@
           "url": "https://gta6guide.fr/gta-6/vehicules/youga"
         }
       ],
+      "visuel": "Youga Classic de GTA 6",
       "img": "bravado-youga.webp",
       "credit": "Rockstar Games, via GTA Wiki",
       "creditUrl": "https://gta.wiki/w/File:YougaClassic-GTAVI-AnExtendedLook.png",
@@ -10255,7 +10258,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/peppermint-stanier"
+          "url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2"
         }
       ],
       "img": "vapid-stanier-g2.webp",
@@ -10291,7 +10294,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/revolutionary-azure"
+          "url": "https://www.gtabase.com/gta-6/vehicles/azure"
         }
       ],
       "img": "seashark-azure.webp",
@@ -10399,7 +10402,7 @@
         },
         {
           "nom": "GTABase",
-          "url": "https://www.gtabase.com/gta-6/vehicles/standouts/glacier-erode"
+          "url": "https://www.gtabase.com/gta-6/vehicles/erode"
         }
       ],
       "img": "del-perro-erode.webp",
@@ -10564,6 +10567,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Aphid"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/aphid"
         }
       ],
       "img": "bravado-aphid.webp",
@@ -10596,6 +10603,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Schutzen"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/schutzen"
         }
       ],
       "img": "benefactor-schutzen.webp",
@@ -10627,6 +10638,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/MB2-10"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/mb2-10"
         }
       ],
       "img": "jobuilt-mb2-10.webp",
@@ -10722,6 +10737,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/015A"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/015a"
         }
       ],
       "img": "bottcher-015a.webp",
@@ -10882,6 +10901,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Hemming"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/hemming"
         }
       ],
       "img": "rugger-hemming.webp",
@@ -10977,6 +11000,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Bobcat_500"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/bobcat-500-55"
         }
       ],
       "img": "declasse-bobcat-500-55.webp",
@@ -11037,6 +11064,10 @@
         {
           "nom": "GTA Wiki",
           "url": "https://gta.wiki/w/Taco_Van"
+        },
+        {
+          "nom": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/vehicles/taco-van"
         }
       ],
       "img": "brute-taco-van.webp",

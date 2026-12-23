@@ -36,13 +36,173 @@
    "transmission": "propulsion"
   },
   "lapwing-nimbus": {
-   "transmission": null
+   "transmission": null,
+   "places": null
   },
   "buckingham-shamal": {
-   "transmission": null
+   "transmission": null,
+   "places": null
   },
   "hvy-airtug": {
    "transmission": null
+  },
+  "whiffler-airport-bus": {
+   "places": null,
+   "transmission": null
+  },
+  "declasse-akane": {
+   "places": null
+  },
+  "bravado-bison": {
+   "places": null
+  },
+  "bravado-bison-900-95": {
+   "places": "2"
+  },
+  "bravado-bogan": {
+   "places": "4"
+  },
+  "declasse-burrito-98": {
+   "places": null
+  },
+  "whiffler-bus": {
+   "places": null,
+   "transmission": null
+  },
+  "dingus-como": {
+   "places": "4"
+  },
+  "whiffler-dashound": {
+   "places": null,
+   "transmission": null
+  },
+  "albany-devanity-59": {
+   "places": null
+  },
+  "declasse-granger": {
+   "places": null
+  },
+  "declasse-granger-3600lx": {
+   "places": null
+  },
+  "lapwing-mammatus": {
+   "places": null
+  },
+  "willard-moocher-83": {
+   "places": null
+  },
+  "maibatsu-mule": {
+   "places": null
+  },
+  "jobuilt-phantom-custom-81": {
+   "places": null
+  },
+  "brute-police-riot": {
+   "places": null
+  },
+  "mtl-pumper": {
+   "places": null
+  },
+  "declasse-rancher-86": {
+   "places": null
+  },
+  "hauners-rhino-tank": {
+   "places": null,
+   "transmission": null
+  },
+  "vapid-shuttle": {
+   "places": null
+  },
+  "western-sovereign-107": {
+   "places": "2"
+  },
+  "vapid-speedo": {
+   "places": null,
+   "inspiration": "Ford E-Series (2008–2014)"
+  },
+  "benefactor-spritz": {
+   "places": null
+  },
+  "sirius-sungrazer-61": {
+   "places": "4"
+  },
+  "mtl-wastelander": {
+   "places": null,
+   "fabricant": "HVY"
+  },
+  "bravado-youga-74": {
+   "places": null,
+   "inspiration": "Ford Econoline (2nd gen)"
+  },
+  "interstate-ambulance": {
+   "transmission": null
+  },
+  "karin-asterope-gz": {
+   "transmission": null
+  },
+  "nagasaki-blazer": {
+   "transmission": null
+  },
+  "declasse-bobcat-xl-84": {
+   "transmission": null
+  },
+  "hvy-bulldozer": {
+   "transmission": null
+  },
+  "hvy-lifta": {
+   "transmission": null
+  },
+  "mtl-packer": {
+   "transmission": null
+  },
+  "albany-primo": {
+   "transmission": null
+  },
+  "emperor-vectre": {
+   "transmission": null
+  },
+  "declasse-walton-81": {
+   "transmission": null
+  },
+  "western-company-duster": {
+   "fabricant": "Bottcher"
+  },
+  "dinka-marquis": {
+   "fabricant": "Calder"
+  },
+  "ped-scorcher": {
+   "fabricant": "Del Perro"
+  },
+  "mammoth-streamer216": {
+   "fabricant": "Lapwing"
+  },
+  "cartwright-biff": {
+   "fabricant": "Cartright"
+  },
+  "pfister-comet-88": {
+   "inspiration": "Porsche 911 Turbo (930)"
+  },
+  "karin-intruder": {
+   "inspiration": "Infiniti Q45 (2005–2006)"
+  },
+  "ubermacht-sentinel-85": {
+   "inspiration": "BMW 3 Series (E30) Cabriolet"
+  },
+  "granforma-zorrusso": {
+   "transmission": null
+  },
+  "jobuilt-hauler": {
+   "fabricant": "Cartright"
+  },
+  "maibatsu-penumbra-shirley": {
+   "transmission": null
+  },
+  "mallard-flammes": {
+   "transmission": null
+  },
+  "shitzu-squalo": {
+   "inspiration": "Riviera M290 Sports Cruiser",
+   "places": null
   }
  },
  "source": "GTABase (fiches véhicules GTA 6, données du jeu)",
@@ -50,5 +210,191 @@
  "_masquage": "Accord du propriétaire (11/12) : poids et rapports masqués tant qu'ils ne sont pas vérifiés pour GTA 6. Seuls les champs présents ici sont affichés ; les valeurs du relevé du 22/11 restent dans data/catalogue.json (champ tech_non_verifie ajouté au build). Pour réafficher : ajouter le véhicule ici avec sa source.",
  "comparaison_11_12": "Places : 7/7 identiques à GTABase ; transmission : 6/7 (Furia corrigée, 4x4 du relevé = GTA Online).",
  "correction_16_12": "Interstate Benson '97 : relevé du 22/11 (7 000 kg, 4x4, 5 rapports = fiche GTA V) remplacé par la fiche GTABase FR actuelle (6 250 kg, propulsion arrière, 6 rapports), vérifiée le 16/12/2026.",
- "masquage_16_12": "Lapwing Nimbus, Buckingham Shamal, HVY Airtug : transmission masquée (accord du 16/12). Le relevé du 22/11 indiquait « FWD », la fiche GTABase actuelle « propulsion arrière » ; aucune des deux n'est vérifiée pour GTA 6."
+ "masquage_16_12": "Lapwing Nimbus, Buckingham Shamal, HVY Airtug : transmission masquée (accord du 16/12). Le relevé du 22/11 indiquait « FWD », la fiche GTABase actuelle « propulsion arrière » ; aucune des deux n'est vérifiée pour GTA 6.",
+ "correction_23_12": {
+  "note": "Contradictions nous / GTABase approfondies avec GTA Wiki (gta.wiki, consulté le 23/12/2026, données par jeu). Corrigé seulement si deux sources concordent pour GTA 6 ; masqué si notre valeur ne reprend que des données d’anciens GTA ; conservé si GTA Wiki confirme notre valeur. Valeurs d’origine conservées dans data/catalogue.json. Détail : rapports/mega-audit/donnees/b13-wiki-contradictions.json (branche claude/mega-audit).",
+  "detail": {
+   "whiffler-airport-bus": {
+    "places": "masqué : nous 16 (données d’anciens GTA), GTABase GTA 6 3, aucune seconde source GTA 6",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "declasse-akane": {
+    "places": "masqué : nous 2 (données sans source), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "lcc-avarus": {
+    "places": "conservé : GTA Wiki (1, valeur commune) = notre valeur ; GTABase GTA 6 : 2"
+   },
+   "bravado-bison": {
+    "places": "masqué : nous 6 (données d’anciens GTA), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "bravado-bison-900-95": {
+    "places": "corrigé en 2 : GTA Wiki (2, valeur commune à tous les jeux) = GTABase GTA 6"
+   },
+   "nagasaki-blazer": {
+    "places": "conservé : GTA Wiki (1, valeur commune) = notre valeur ; GTABase GTA 6 : 2",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "bravado-bogan": {
+    "places": "corrigé en 4 : GTA Wiki (4, valeur commune à tous les jeux) = GTABase GTA 6"
+   },
+   "hvy-bulldozer": {
+    "places": "conservé : GTA Wiki (1, valeur commune) = notre valeur ; GTABase GTA 6 : 3",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "declasse-burrito-98": {
+    "places": "masqué : nous 4 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "whiffler-bus": {
+    "places": "masqué : nous 16 (données d’anciens GTA), GTABase GTA 6 3, aucune seconde source GTA 6",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "dingus-como": {
+    "places": "corrigé en 4 : GTA Wiki (4, valeur commune à tous les jeux) = GTABase GTA 6"
+   },
+   "whiffler-dashound": {
+    "places": "masqué : nous 10 (données d’anciens GTA), GTABase GTA 6 4, aucune seconde source GTA 6",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "albany-devanity-59": {
+    "places": "masqué : nous 2 (données sans source), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "vapid-dominator-65": {
+    "places": "conservé : GTA Wiki (2, valeur commune) = notre valeur ; GTABase GTA 6 : 4"
+   },
+   "declasse-granger": {
+    "places": "masqué : nous 8 (données d’anciens GTA), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "declasse-granger-3600lx": {
+    "places": "masqué : nous 8 (données d’anciens GTA), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "lapwing-mammatus": {
+    "places": "masqué : nous 4 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "albany-manana-77": {
+    "places": "conservé : GTA Wiki : 2 places (GTA VI)"
+   },
+   "willard-moocher-83": {
+    "places": "masqué : nous 4 (données sans source), GTABase GTA 6 3, aucune seconde source GTA 6"
+   },
+   "maibatsu-mule": {
+    "places": "masqué : nous 6 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "lapwing-nimbus": {
+    "places": "masqué : nous 8 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "jobuilt-phantom-custom-81": {
+    "places": "masqué : GTA Wiki 2 (GTA VI), GTABase 4, nous 5 (GTA Online)"
+   },
+   "brute-police-riot": {
+    "places": "masqué : GTA Wiki 14 (GTA VI), GTABase 4, nous 8 (GTA V/Online)"
+   },
+   "mtl-pumper": {
+    "places": "masqué : nous 8 (données sans source), GTABase GTA 6 4, aucune seconde source GTA 6"
+   },
+   "declasse-rancher-86": {
+    "places": "masqué : nous 4 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "hauners-rhino-tank": {
+    "places": "masqué : nous 1 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6",
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "vapid-rumpo": {
+    "places": "conservé : GTA Wiki (4, valeur commune) = notre valeur ; GTABase GTA 6 : 2"
+   },
+   "buckingham-shamal": {
+    "places": "masqué : nous 10 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "vapid-shuttle": {
+    "places": "masqué : nous 10 (données sans source), GTABase GTA 6 6, aucune seconde source GTA 6"
+   },
+   "western-sovereign-107": {
+    "places": "corrigé en 2 : GTA Wiki : 2 (GTA VI) = GTABase"
+   },
+   "vapid-speedo": {
+    "places": "masqué : nous 4 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6",
+    "inspiration": "corrigé en « Ford E-Series (2008–2014) » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "benefactor-spritz": {
+    "places": "masqué : nous 10 (données sans source), GTABase GTA 6 2, aucune seconde source GTA 6"
+   },
+   "sirius-sungrazer-61": {
+    "places": "corrigé en 4 : GTA Wiki (4, valeur commune à tous les jeux) = GTABase GTA 6"
+   },
+   "mtl-wastelander": {
+    "places": "masqué : nous 6 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6",
+    "fabricant": "corrigé en HVY : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "declasse-yosemite-1500": {
+    "places": "conservé : GTA Wiki (2, valeur commune) = notre valeur ; GTABase GTA 6 : 4"
+   },
+   "bravado-youga-74": {
+    "places": "masqué : nous 4 (données d’anciens GTA), GTABase GTA 6 2, aucune seconde source GTA 6",
+    "inspiration": "corrigé en « Ford Econoline (2nd gen) » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "interstate-ambulance": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "karin-asterope-gz": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "declasse-bobcat-xl-84": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "hvy-lifta": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "mtl-packer": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "albany-primo": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "emperor-vectre": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "declasse-walton-81": {
+    "transmission": "masquée : notre valeur reprend la maniabilité de GTA V/Online (GTA Wiki), contredite par la fiche GTABase GTA 6 ; aucune seconde source GTA 6"
+   },
+   "western-company-duster": {
+    "fabricant": "corrigé en Bottcher : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "dinka-marquis": {
+    "fabricant": "corrigé en Calder : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "ped-scorcher": {
+    "fabricant": "corrigé en Del Perro : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "mammoth-streamer216": {
+    "fabricant": "corrigé en Lapwing : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "cartwright-biff": {
+    "fabricant": "corrigé en Cartright : constructeur dans GTA VI selon GTA Wiki (infobox par jeu) et GTABase GTA 6 ; nom, titre, H1 et URL inchangés (gel SEO)"
+   },
+   "pfister-comet-88": {
+    "inspiration": "corrigé en « Porsche 911 Turbo (930) » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "karin-intruder": {
+    "inspiration": "corrigé en « Infiniti Q45 (2005–2006) » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "ubermacht-sentinel-85": {
+    "inspiration": "corrigé en « BMW 3 Series (E30) Cabriolet » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "granforma-zorrusso": {
+    "transmission": "masquée : notre valeur (propulsion) contredite par la fiche GTABase GTA 6 (AWD) ; aucune seconde source GTA 6"
+   },
+   "jobuilt-hauler": {
+    "fabricant": "Cartwright → Cartright : GTA Wiki (Hauler, Manufacturer « Cartright ( GTA VI ) »)"
+   },
+   "maibatsu-penumbra-shirley": {
+    "transmission": "masquée : propulsion = GTA V (GTA Wiki) ; GTABase GTA 6 (Penumbra, Party Girl Penumbra) : FWD ; variante de Shirley non documentée"
+   },
+   "mallard-flammes": {
+    "transmission": "masquée : FWD = GTA V (GTA Wiki) ; GTABase GTA 6 (Black Dragon / Silver Bullet Mallard) : RWD"
+   },
+   "shitzu-squalo": {
+    "inspiration": "Chris-Craft Stinger 390x → Riviera M290 Sports Cruiser : GTA Wiki (GTA VI) et GTABase (Shining Sea Squalo) concordants",
+    "places": "masquées : 2 = GTA V ; GTABase GTA 6 (Shining Sea Squalo) : 3 ; GTA Wiki sans valeur GTA VI"
+   }
+  }
+ }
 }
