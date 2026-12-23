@@ -129,3 +129,13 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - Ordre de fusion : carte-import-communautaire après corrections-collections (même base).
 - Relecture lot 1 (25 astuces) : FAQ « billets marqués » vide en production → corrigée (claude/retrait-sources-publiques 4356f5af) ; 128 textes de repères francisés (claude/carte-import-communautaire).
 - Visuels véhicules à signaler : donnees/vehicules-visuels-a-signaler.json (33 représentatifs, 2 illustrations officielles, 2 retouchées identifiées « Illustration retouchée fournie pour GTA6Facile », 11 faibles, 3 sans photo).
+
+## Fait (23/12, masquage et simulation complète)
+- claude/carte-import-communautaire (a613ef47, 8aa75393) : 68 repères retirés par la source vérifiés un par un (raison publiée par la source) → 46 masqués sur le site et l'appli (data/carte-masques.json, données et identifiants conservés, trouvés et favoris intacts), 22 réactivés (même objet toujours à la source sous un autre identifiant ; 14 tenues reclassées « Tenue à récupérer »). Liens internes vers des repères masqués retirés (codes de coffres) ou redirigés (Scarlet Sun).
+- 65 cas proches : 50 importés après comparaison (capture, description précise et différente du voisin), 15 en attente ; 44 sans capture en attente.
+- 3 doublons potentiels : Deadringer 1922 regroupé avec Money Bag ; salle du Grand Majestic (repère guide gardé) ; « Boobie Time (Boobie Time) » corrigé.
+- Traductions : relecture intégrale des 1 557 textes (73 corrections) ; étages selon la convention déjà en place.
+- Rapport d'import : ligne « 8 doublons déjà écartés » ajoutée, total 10 101 vérifié.
+- Gel SEO : doublon (80), météorite (327), street art Ahol (114), trésor (67) figés ; registre identique.
+- Carte mobile : compteurs et filtres en un passage (panneau des filtres 34 → 2 ms, résultat identique, banc-micro-filtres.cjs).
+- Simulation complète (9 branches, donnees/simulation-fusion-23-12.json) : 3 conflits résolus (2 registre, 1 build.mjs) ; site 827 pages, 0 erreur ; appli 128,4 Mo, 0 erreur ; tous les bancs OK. outils/banc-missions-138.cjs remplace le banc 137 (nombres figés).

@@ -188,7 +188,7 @@
    "information": "Open GTA 6 Map 5e217a2 : 10 101 lieux contre 3 827 importés (caisses jaunes 1 140, paquets cachés 418, tenues 108, doublons 90, SCOOP 412)",
    "verifications_realisees": "comparaison par type et par distance (23/12)",
    "preuves": "$S/ext/ogm, $S/fin/ogm-nouveaux-collections.json",
-   "travail_restant": "importé sur claude/carte-import-communautaire (1 003 repères avec capture, traduits) ; restent en attente 65 cas proches, 44 sans capture, 209 doublons écartés ; 68 repères retirés à la source conservés (décision du propriétaire)",
+   "travail_restant": "importé sur claude/carte-import-communautaire : 1 053 repères avec capture (dont 50 cas proches comparés un par un) ; 46 repères retirés à la source masqués (données et identifiants conservés), 22 réactivés avec preuve ; restent en attente 15 cas proches et 44 sans capture ; 209 doublons écartés",
    "confiance": "communautaire (apparition observée)"
   }
  ]
