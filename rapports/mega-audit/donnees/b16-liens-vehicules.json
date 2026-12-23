@@ -1,0 +1,437 @@
+{
+ "albany-alpha": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/alpha",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "ubermacht-apoc-cabrio": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/zion-cabrio",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "pegassi-bati-801": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/bati-801",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "grotti-bestia-gts": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/bestia-gts",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "albany-buccaneer-custom": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/buccaneer-custom",
+  "statut_presence": "a-confirmer",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/buccaneer",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Albany Buccaneer '65"
+ },
+ "brute-camper": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/camper",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-caracara": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/caracara",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "imponte-df8-90": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/df8-90",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-dominator-gtx": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/dominator-gtx",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "willard-faction-custom-donk": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/faction-custom-donk",
+  "statut_presence": "a-confirmer",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "jobuilt-flatbed": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/flatbed",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vulcar-ingot": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/ingot",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "grotti-itali-gto": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/itali-gto",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-liberator": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/liberator",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "ocelot-locust": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/locust",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "buckingham-luxor": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/luxor",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-minivan": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/minivan",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "hvy-mixer": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/mixer",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "declasse-moonbeam": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/moonbeam",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vysser-neo": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/neo",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "lampadati-novak": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/novak",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "obey-omnis-e-gt": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/omnis-e-gt",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "jobuilt-phantom": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/phantom",
+  "statut_presence": "a-confirmer",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/phantom",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Phantom 1776"
+ },
+ "rb-s-ii": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/rb-s-ii",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "dundreary-regina": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/regina",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "bravado-rumpo-custom": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/rumpo-custom",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/rumpo",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Vapid Rumpo"
+ },
+ "declasse-sabre-turbo": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/sabre-turbo",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-sadler": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/sadler",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "canis-seminole-frontier": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/seminole-frontier",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "ubermacht-sentinel-xs": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/sentinel-xs",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "pegassi-speeder": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/speeder",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "zirconium-stratum": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/stratum",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "bf-surfer": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/surfeur",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "obey-tailgater": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/tailgater",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "canis-terminus": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/terminus",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "brute-tipper-6-wheels": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/tipper-6-wheels",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "declasse-tornado": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/tornado",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "shitzu-tropic": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/tropic",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "brute-utility-truck": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/utility-truck-van",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "buckingham-windsor": {
+  "ancienne_url": "https://www.gtabase.com/fr/vehicules/gta-6/windsor",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "bravado-youga": {
+  "ancienne_url": "https://www.gtabase.com/fr/gta-6/vehicules/youga",
+  "statut_presence": "non-confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "progen-emerus": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/honeycomb-emerus",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "nagasaki-sfb-1000": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/kds-sfb-1000",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "lapwing-mallard": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/black-dragon-mallard",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "imponte-phoenix-77": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/blazin-phoenix",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "western-zombie-bobber": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/dirt-rocket-zombie-bobber",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "buckingham-volatus": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/atlantic-volatus",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "vapid-stanier-g2": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/peppermint-stanier",
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Vapid Stanier G2"
+ },
+ "seashark-azure": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/revolutionary-azure",
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/azure",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Seashark Azure"
+ },
+ "calder-dibnah": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/dot-matrix-dibnah",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "calder-torlan": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/ambergris-torlan",
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "del-perro-erode": {
+  "ancienne_url": "https://www.gtabase.com/gta-6/vehicles/standouts/glacier-erode",
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/erode",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Del Perro Erode"
+ },
+ "speeder-700-gt": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "reynolds-kit-car": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "shift-e-fan-e": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "pegassi-faggio": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "bravado-aphid": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/aphid",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Bravado Aphid"
+ },
+ "benefactor-schutzen": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/schutzen",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Benefactor Schutzen"
+ },
+ "jobuilt-mb2-10": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/mb2-10",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "JoBuilt MB2-10"
+ },
+ "hvy-ripley": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/ripley",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Brute Ripley"
+ },
+ "pegassi-valiant-tempesta": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/valiant-tempesta",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Valiant Tempesta (Police)"
+ },
+ "bottcher-015a": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/015a",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Bottcher 015A"
+ },
+ "bottcher-020": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "dingus-nepa": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "hulls-seacab": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "hulls-sea-enchantress": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "rugger-hemming": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/hemming",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Rugger Hemming"
+ },
+ "declasse-bobcat-500-55": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/bobcat-500-55",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Declasse Bobcat 500 '55"
+ },
+ "zirconium-journey-ii": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": null,
+  "confiance": "aucune adresse trouvée"
+ },
+ "brute-taco-van": {
+  "ancienne_url": null,
+  "statut_presence": "confirme",
+  "nouvelle_url": "https://www.gtabase.com/gta-6/vehicles/taco-van",
+  "confiance": "confirmée (page 200, titre = modèle)",
+  "titre_page": "Brute Taco Van"
+ }
+}

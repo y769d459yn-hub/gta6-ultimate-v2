@@ -8,7 +8,7 @@
   - 80 sont utiles mais minces ;
   - 72 sont à enrichir : 33 astuces, 10 fiches d’encyclopédie, 9 armes, 9 actualités, 6 lieux, 3 collections, partenaires, 1 glitch.
 - Cannibalisation possible : 5 lieux ont le même H1 dans l’encyclopédie et dans Lieux.
-- Fiabilité et SEO : 126 fiches véhicules ont dans leur corps des caractéristiques fausses pour GTA 6 (anomalie S01). Corriger le corps est permis par le gel et améliore la qualité perçue.
+- Fiabilité et SEO : 67 méta-descriptions de véhicules contenaient un poids non vérifié pour GTA 6 (S01 rectifié), corrigées sur la branche claude/corrections-vehicules avec autorisation inscrite au registre.
 
 ## Plan priorisé (propositions, sans garantie de classement)
 1. Fiabilité du corps des fiches (S01, S02, S03), sans toucher aux titres, descriptions, H1 ni URL. Impact : confiance des lecteurs et qualité perçue.

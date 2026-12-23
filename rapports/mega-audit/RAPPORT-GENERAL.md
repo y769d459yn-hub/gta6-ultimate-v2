@@ -25,7 +25,7 @@ Périmètre : site (main 8cf08373 = production + 8 contenus admin), appli iOS/An
   - armes : 130 variantes sur 132 confirmées ;
   - missions : 129 sur 134 confirmées ;
   - codes : 61 sur 61 identiques ;
-  - en revanche, 126 fiches véhicules affichent des caractéristiques techniques fausses pour GTA 6 dans leur résumé (S01).
+  - RECTIFICATIF (23/12) : le constat « 126 résumés faux » venait d’une erreur de mon outil (données brutes lues au lieu des pages) ; l’exposition réelle était de 67 méta-descriptions avec un poids non vérifié (S01), corrigées sur branche.
 - iOS : 2 défauts d’affichage corrigés sur la branche, non publiés. Aucun test sur un appareil réel ni sous WebKit. Risque de refus par Apple au titre des règles 4.2 et 5.2.1.
 - Android : même code que l’appli iOS. Signature en attente ; il faudra 12 testeurs pendant 14 jours si le compte est personnel.
 
