@@ -187,6 +187,9 @@
   },
   "ubermacht-sentinel-85": {
    "inspiration": "BMW 3 Series (E30) Cabriolet"
+  },
+  "granforma-zorrusso": {
+   "transmission": null
   }
  },
  "source": "GTABase (fiches véhicules GTA 6, données du jeu)",
@@ -362,6 +365,9 @@
    },
    "ubermacht-sentinel-85": {
     "inspiration": "corrigé en « BMW 3 Series (E30) Cabriolet » : section GTA VI de GTA Wiki concordante avec GTABase GTA 6"
+   },
+   "granforma-zorrusso": {
+    "transmission": "masquée : notre valeur (propulsion) contredite par la fiche GTABase GTA 6 (AWD) ; aucune seconde source GTA 6"
    }
   }
  }
