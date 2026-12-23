@@ -1281,9 +1281,12 @@ function licencesBloc(ids) { return licencesListe((ids || []).map((id) => SRC[id
 // même attribution pour les listes de sources données en clair ([nom, url] ou {nom, url})
 function licencesListe(items) {
   // données sous CC BY 4.0 : GTADB et Open GTA 6 Map (reconnues par l'adresse ou par la mention dans le nom)
-  const nomCC = (n, u) => (/gtadb\.org/.test(u || '') ? 'GTADB' : /fbritoferreira\/gta6/.test(u || '') ? 'Open GTA 6 Map' : /CC BY/.test(n || '') ? n.replace(/\s*[(:].*$/, '') : '');
-  const noms = [...new Set((items || []).map((x) => (Array.isArray(x) ? nomCC(x[0], x[1]) : nomCC(x.nom || x.n, x.url || x.u))).filter(Boolean))];
-  return noms.length ? `<p class="muted small licences">Données utilisées sous licence : ${noms.map((n) => `${esc(n)}, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>`).join(' · ')}.</p>` : '';
+  // GTA Wiki (gta.wiki, textes sous CC BY-NC-SA 3.0) : crédit conservé sur chaque page qui le citait (décision du 23/12)
+  const CC4 = 'https://creativecommons.org/licenses/by/4.0/', NCSA = 'https://creativecommons.org/licenses/by-nc-sa/3.0/';
+  const nomCC = (n, u) => (/gtadb\.org/.test(u || '') ? ['GTADB', 'CC BY 4.0', CC4] : /fbritoferreira\/gta6/.test(u || '') ? ['Open GTA 6 Map', 'CC BY 4.0', CC4] : /(^|\/\/)(www\.)?gta\.wiki\/|gta\.fandom\.com/.test(u || '') || /^GTA Wiki\b/.test(n || '') ? ['GTA Wiki', 'CC BY-NC-SA 3.0', NCSA] : /CC BY/.test(n || '') ? [n.replace(/\s*[(:].*$/, ''), 'CC BY 4.0', CC4] : null);
+  const vus = new Map();
+  for (const x of items || []) { const c = Array.isArray(x) ? nomCC(x[0], x[1]) : nomCC(x.nom || x.n, x.url || x.u); if (c && !vus.has(c[0])) vus.set(c[0], c); }
+  return vus.size ? `<p class="muted small licences">Données utilisées sous licence : ${[...vus.values()].map(([n, l, u]) => `${esc(n)}, <a href="${u}" target="_blank" rel="noopener">${l}</a>`).join(' · ')}.</p>` : '';
 }
 function sourcesBlock(ids) {
   if (!SOURCES_PUBLIQUES) return licencesBloc(ids);
@@ -2764,6 +2767,7 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
     <details><summary>Et sur PC ?</summary><p>GTA 6 n'est sorti que sur PS5 et Xbox Series. Les combinaisons utilisent seulement la croix directionnelle : elles sont identiques sur les deux consoles.</p></details>
   </section>
   <p class="note veh-sources">${icon('info')}<span>${SOURCES_PUBLIQUES ? `Sources : <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener">PC Gamer</a>, <a href="https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes" target="_blank" rel="noopener">GTABase</a>, <a href="https://gta.wiki/w/Cheats_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> et <a href="https://gta6guide.fr/gta-6/codes-triche" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener">GamesRadar</a>. ` : 'Combinaisons recoupées entre plusieurs guides spécialisés. '}Contrôle documentaire partiel du 1er décembre 2026. Aucun code testé sur console par GTA6Facile.</span></p>
+  ${SOURCES_PUBLIQUES ? '' : licencesListe([['GTA Wiki', 'https://gta.wiki/w/Cheats_in_GTA_VI']])}
 </section>`;
   emit(p, layout({ p, title: `Codes de triche GTA 6 : PS5 et Xbox`, desc: `Codes GTA 6 sur PS5 et Xbox : argent, armes, tank et voitures. Combinaisons disponibles, défis de déblocage, activation et fiabilité.`, body, cls: 'p-list', scripts: ['codes.js'], crumbs: [['Accueil', ''], ['Codes', 'codes/']] }));
 }
