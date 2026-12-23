@@ -72,3 +72,33 @@ Il les cherche ensuite dans le texte des sources que l'entrée cite **elle-même
   - mentions « sources » : retrait préparé (S18) ;
   - compteurs : relevés sur la copie d'intégration.
 - **Lecture humaine complète** : non faite sur les 827 pages. Elle reste à planifier, à raison de 25 pages par lot, en commençant par les pages les plus visitées.
+
+## Lot 25 : approfondissement (sens et contexte) et sources de remplacement (23/12, fin de nuit)
+
+**Méthode.** Script `outils/b25_contexte.py`, résultats dans `donnees/b25-contexte.json`.
+- Un chiffre n'est retenu que s'il apparaît **à moins de 250 caractères d'un nom propre de la même phrase** (lieu, objet, personnage) dans la source.
+- Les entrées dont les sources sont illisibles sont cherchées dans **toutes** les pages relevées : 303 sources, ainsi que les relevés GTA Wiki, GTABase, PowerPyx et Dexerto.
+
+| Lot | Chiffres en contexte | Noms seulement | À relire | Retrouvé ailleurs | Partiellement ailleurs | Aucune autre source | Rien à recouper |
+|---|---|---|---|---|---|---|---|
+| Astuces (65) | 5 | 17 | 8 | 16 | 12 | 1 | 6 |
+| Encyclopédie (31) | 0 | 9 | 1 | 8 | 2 | 1 | 10 |
+| Lieux (72) | 0 | 8 | 0 | 45 (nom seulement) | 2 | 1 | 16 |
+| Dossiers (732) | 107 | 328 | 93 | 46 | 13 | 6 | 139 |
+
+**Relecture manuelle des « à relire ».** Les cas sont surtout des faux positifs : ancre prise sur un verbe français, ou nombre faisant partie d'un nom (Skunk Apeology 101, Chambre 115). Vérifications de fond :
+- **Code argent 250 000 $ (astuce confirmée).**
+  - Combinaison et montant concordent chez GTABase, GTA Wiki et gta6guide.fr.
+  - **Condition de déblocage contradictoire.** GTABase, gta6guide.fr et la plupart des guides disent « finir l'histoire » ; GTA Wiki (et MeowDB, selon les résultats de recherche) dit « revendre 250 000 $ de marchandises ». Notre texte suit la majorité ; la contradiction est notée ici. À trancher en jeu.
+  - **Restriction non mentionnée** (GTA Wiki, une seule source) : le code crédite jusqu'à 20 000 $ au personnage actif, le reste sur BuckMe. Proposition : l'ajouter avec « selon GTA Wiki ».
+- **Nancy.** Code 6156 recoupé par deux pages relevées. Le second code 7522 existe sans usage connu, ce que confirment les résultats de recherche (EZG, xboxplay). Notre texte est exact.
+- **Astuces « à vérifier » non retrouvées** :
+  - Premium BuckMe 12 500 $ ;
+  - Thrax 100 000 $ ;
+  - tuyaux de Yasmani 10 000 $ ;
+  - « 40 opérations avec l'édition Ultimate » (39 confirmé par GTA Wiki).
+  Leur statut « à vérifier » est justifié. Aucune promotion.
+- **Encyclopédie « confirmée » non recoupée (Grassrivers)** : le seul écart est la comparaison « Everglades », qui est éditoriale.
+- **30 secrets incertains** :
+  - 27 sont retrouvés dans au moins une source reconnue relevée (GTA Wiki, GTABase, Beebom, gtaside, PowerPyx, VGC, games.gg) ;
+  - 3 sont introuvables : tigres dans les garages, messages dans une bouteille, filmer la police. Ils sont désormais marqués « non recoupés » (cc c688c9cb).

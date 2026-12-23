@@ -1,0 +1,200 @@
+[
+{
+"id": "v-maibatsu-penumbra-ff",
+"nom": "Maibatsu '97 Penumbra FF",
+"precision": "zone",
+"xy": [
+404,
+1297
+]
+},
+{
+"id": "v-progen-emerus-royal-ruby",
+"nom": "Progen Emerus « Royal Ruby »",
+"precision": "zone",
+"xy": [
+507,
+1078
+]
+},
+{
+"id": "v-imponte-phoenix-bloodbath",
+"nom": "Imponte Phoenix « Bloodbath »",
+"precision": "zone",
+"xy": [
+-1509,
+-473
+]
+},
+{
+"id": "v-mallard-flammes",
+"nom": "Mallard à flammes",
+"precision": "zone",
+"xy": [
+-5119,
+-3244
+]
+},
+{
+"id": "v-lapwing-stolen-valor",
+"nom": "Lapwing « Stolen Valor » 300-H",
+"precision": "zone",
+"xy": [
+-5016,
+-3463
+]
+},
+{
+"id": "v-hauners-ridgway",
+"nom": "Hauners Ridgway",
+"precision": "zone",
+"xy": [
+-4937,
+-3208
+]
+},
+{
+"id": "v-hydroglisseur",
+"nom": "Hydroglisseur (airboat)",
+"precision": "region",
+"xy": [
+-3052,
+-3847
+]
+},
+{
+"id": "v-jet-ski",
+"nom": "Jet-ski",
+"precision": "region",
+"xy": [
+498,
+1153
+]
+},
+{
+"id": "v-vedette",
+"nom": "Vedette rapide",
+"precision": "zone",
+"xy": [
+506,
+-411
+]
+},
+{
+"id": "v-dinka-enduro",
+"nom": "Dinka Enduro",
+"precision": "zone",
+"xy": [
+-2445,
+-5449
+]
+},
+{
+"id": "v-kayak-crest",
+"nom": "Kayak Crest",
+"precision": "zone",
+"xy": [
+-2342,
+-5668
+]
+},
+{
+"id": "v-mammoth-dodo",
+"nom": "Mammoth Dodo",
+"precision": "zone",
+"xy": [
+-6464,
+-6298
+]
+},
+{
+"id": "v-jets-militaires",
+"nom": "Jets militaires",
+"precision": "zone",
+"xy": [
+-7047,
+-6320
+]
+},
+{
+"id": "v-helicoptere-toits",
+"nom": "Hélicoptères des toits",
+"precision": "region",
+"xy": [
+-462,
+592
+]
+},
+{
+"id": "v-shitzu-squalo",
+"nom": "Shitzu Squalo",
+"precision": "zone",
+"xy": [
+1688,
+2269
+]
+},
+{
+"id": "v-bombora-s23",
+"nom": "Bombora S23 CCS",
+"precision": "zone",
+"xy": [
+-6964,
+356
+]
+},
+{
+"id": "v-vapid-stanier-55",
+"nom": "Vapid Stanier '55",
+"precision": "zone",
+"xy": [
+1960,
+639
+]
+},
+{
+"id": "v-grotti-cheetah-95",
+"nom": "Grotti Cheetah '95",
+"precision": "zone",
+"xy": [
+2,
+-1001
+]
+},
+{
+"id": "v-imponte-ruiner",
+"nom": "Imponte Ruiner",
+"precision": "zone",
+"xy": [
+-2540,
+-5787
+]
+},
+{
+"id": "v-maibatsu-penumbra-shirley",
+"nom": "Penumbra de Shirley",
+"precision": "zone",
+"xy": [
+-2437,
+-6006
+]
+},
+{
+"id": "v-pegassi-tempesta",
+"nom": "Pegassi Tempesta",
+"precision": "zone",
+"xy": [
+1980,
+1083
+]
+},
+{
+"id": "v-granforma-zorrusso",
+"nom": "Granforma Zorrusso",
+"precision": "zone",
+"xy": [
+-6861,
+137
+]
+}
+]

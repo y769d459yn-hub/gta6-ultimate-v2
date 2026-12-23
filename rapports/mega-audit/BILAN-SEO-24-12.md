@@ -1,0 +1,28 @@
+# Bilan SEO de fin de gel (préparé le 23/12, à présenter le 24/12) — aucune modification appliquée
+
+**Faits disponibles.**
+- **Aucune nouvelle donnée Search Console** dans le dépôt depuis le relevé du 10/12 (dernier fichier : `rapports/seo-suivi/gsc/2026-12-10*.json`). Le bilan des performances (impressions, positions, indexation au 24/12) demande un nouvel export de ta part. Sans lui, aucune conclusion sur l'effet du gel n'est possible.
+- **Test des 20 fiches** (`data/seo-test.json`) : le champ `debut` est **vide**. Les bilans à J+7, J+14 et J+28 ne peuvent pas être datés tant que la date de mise en ligne et de réexploration n'est pas renseignée. À fixer avec toi.
+- **Registre** (référence du 11/12, non modifiée) : 246 changements sur la copie intégrée (85 pages ajoutées, 79 descriptions, 3 titres, 2 H1, 10 pages retirées), dont :
+  - pré-existants sur main (déjà en ligne) : 86 pages armes ajoutées, 9 glitchs retirés, H1 de astuces/codes-coffres, renommage de brute-rental-bus (autorisé dans le registre), texte des 20 fiches test ;
+  - apportés par les branches, tous EN ATTENTE :
+    - titres et descriptions des 2 collections (compteurs 33 et 26) ;
+    - descriptions de véhicules sans poids non vérifié ;
+    - retrait de glitchs/double-transfert-sac et de la redirection duplication-sacs-butin.
+- **Fiches à étudier** (25 peu reliées et 21 aux contenus proches, relevé du 10/12) : liens entrants remesurés sur main et sur l'intégration.
+  - Médiane : 6 liens.
+  - Seul changement : `vehicules/mammoth-patriot-92/` passe de 7 à 6 liens. La Streamer216 est désormais classée Lapwing (correction sourcée), donc le bloc « Autres véhicules Mammoth » ne la relie plus. Effet attendu, sans erreur.
+- **URL `carte/?focus=…`** : étude seulement. Rien n'a été touché (fonctionnement, canonicals, robots.txt).
+
+**Propositions pour le 24/12, une par une, chacune à ton accord.**
+1. Me transmettre un export Search Console (Performances et Pages) au 24/12, pour comparer avec le 07/12 et le 10/12.
+2. Renseigner la date de début du test SEO.
+3. Décider des autorisations EN ATTENTE par branche, dans l'ordre du tableau consolidé :
+   - titres des 2 collections ;
+   - méta-descriptions des 67 véhicules ;
+   - retrait du glitch (404) ;
+   - corps des pages (Sources, titres originaux).
+4. Missions « détectées, non indexées » (diagnostic du 10/12, propositions A1 à A3) : demandes d'indexation **manuelles**, 5 à 10 au plus, faites par toi. Rien d'automatisé.
+5. Fiches proches (Stanier LE, Lorena, Impaler, Montagne) : différencier par des faits sourcés, fiche par fiche, ou laisser en l'état. Pas de fusion.
+
+**Hypothèses (non prouvées).** File d'attente d'exploration ; volume de pages semblables. Aucune cause de baisse n'est établie.

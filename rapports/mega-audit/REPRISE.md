@@ -1,4 +1,4 @@
-# Méga-audit — fichier de reprise (mis à jour le 23/12, fin de nuit)
+# Méga-audit — fichier de reprise (mis à jour le 23/12, après les décisions 1 à 8)
 Branche : `claude/mega-audit`. Audit en lecture seule, sauf corrections appli autorisées (lot 2, sur `claude/app-refonte-mobile`).
 Outils : `outils/` (lancer depuis la racine du dépôt après `node scripts/build.mjs`, puis restaurer `docs/` et `data/lastmod.json`).
 Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si besoin (les scripts le reconstruisent à 1 requête / 1,5–2 s).
@@ -65,6 +65,19 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - **P3** : WAiNK comparé à PowerPyx (58 régions concordantes), coffres comparés à Dexerto, liste des contrôles à faire en jeu (CARTE-CONFIANCE.md).
 - **P4** : intégration locale de toutes les branches, tous les contrôles au vert (INTEGRATION-23-12.md). Nouveau banc de migration des collections (wt b44fef08).
 - **P5** : plan d'enrichissement (PLAN-ENRICHISSEMENT.md).
+
+## Fait (23/12, fin de nuit : décisions 1 à 8)
+- **1. Vérificateur** (cc a46ee7ca) : garde-fou conservé (liste des paires ouvertes vide), auto-test à chaque exécution, non-régression Kingpin 0300 et Palmer 1886 avec preuves internes (`codes_tranches`). Régression injectée bien détectée. Les autres branches ne sont pas touchées.
+- **2. Glitch** : `claude/glitch-retrait-precaution` (7464de1d). Non publié, historique et sources conservés.
+- **3. Missions** (cm 8c68db25, 17ed4ebe ; appli wt 7b11cd9e) : titre original à la première mention dans 82 pages, avec la mention « traduction non officielle » sur les fiches et dans l'appli. Titres, H1, URL et identifiants inchangés.
+- **4. Compteurs et pages** : expliqués et corrigés (INCOHERENCES-23-12.md).
+- **5. Fiabilité** : lots 24 et 25 d'AUDIT-CONTENUS.md (contexte des chiffres, sources de remplacement) ; contradiction sur le code argent signalée (S25).
+- **6. Carte et collections** : WAiNK 108/108 noms, 68 régions ; sculpture recoupée ; 27 secrets sur 30 retrouvés, 3 marqués « non recoupés » (CARTE-CONFIANCE.md).
+- **7. Sources publiques** : rs cb8e5bb4 (À propos, Codes, Garages, receleurs, BuckMe, notes de méthode). Restent volontairement : crédits photo, attributions CC BY (dont « Source : GTA Wiki (CC BY-SA) » sur les lieux), « Données : NiaDB » sur les armes, et les liens des actualités vers leurs sources de presse (à décider).
+- **8. Contrôle final** :
+  - relecture automatique des 829 pages en 34 lots (`donnees/b27-relecture.json`) : 6 fragments anglais traduits (cc 5936ee56), ponctuation des titres corrigée ;
+  - CORRECTIONS-CONSOLIDEES.md ;
+  - BILAN-SEO-24-12.md.
 
 ## Restant
 1. Lecture humaine complète des 827 pages, par lots de 25.

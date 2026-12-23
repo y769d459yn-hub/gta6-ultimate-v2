@@ -64,3 +64,29 @@ Limite : la carte de GTA Wiki et Open GTA 6 Map partagent les mêmes données (g
 5. Coffre de l'épave de Belpoint : code (731997 selon les résultats de recherche, non lu).
 6. Les 22 WAiNK à région « à revoir ».
 7. Le glitch public (double transfert) : fonctionnement en 01.003.001 après le 10/12.
+
+## Suite du 23/12 (fin de nuit)
+
+**WAiNK, cohérence 108 / 132.**
+- PowerPyx compte 108 scans : 31 sites remarquables, 35 curiosités, 23 sculptures, 4 panneaux Peewees et 15 tags No Flusher.
+- Nos 132 repères comprennent ces 108 et environ 24 objets scannables secondaires.
+- La sculpture « non recoupée » est en fait chez PowerPyx sous la faute « Princes Robot Bubblegum Statue », à Washington Beach : **nom et région confirmés**.
+- Avec le quartier précis donné par PowerPyx, **68 des 81 repères concordent**, contre 58 avec la méthode précédente.
+- 13 repères ne sont pas vérifiables avec nos données : Lake Tallaloko, Sandbars, Emerald River, Three Toe Lake… n'ont pas d'étiquette de quartier chez nous. Aucune erreur n'est démontrée.
+- Détail : `donnees/b26-waink-regions.json`.
+
+**Niveaux.**
+- **Nom confirmé** : 108 sur 108 scans principaux.
+- **Région confirmée** : 68.
+- **Emplacement exact confirmé** : 0, faute de capture en jeu.
+
+**Flamants manquants (2).** Les zones de PowerPyx (Belpoint, Corsair, Abismo…) sont plus fines que nos étiquettes. On ne peut pas désigner les 2 manquants sans relevé en jeu ; la comparaison par comté les place dans le comté de Mariana.
+
+**Magazines manquants (2).** Aucune source nouvelle avec position : High Bun & MyMy Clip à Coconut Cove Court (Capri) ; Red Braided Cornrows dans le comté de Mariana, sur un toit. Ils ne sont pas ajoutés.
+
+**Véhicules et armes à position approximative.**
+- 22 véhicules : 19 en « zone » et 3 en « région ». Ce sont des véhicules d'activité ou des types génériques (jet-ski, hydroglisseur, hélicoptères des toits).
+- 385 repères d'armes en « zone » : coordonnées de la carte communautaire, affichées prudemment.
+- Aucun n'est présenté comme exact. Liste des 22 véhicules : `donnees/b26-vehicules-approximatifs.json`.
+
+**Coffres non confirmés** : inchangés (17 marqués « non recoupé » ou « non vérifié »). Le coffre de l'épave de Belpoint (731997 selon les résultats de recherche) n'a pas été lu sur une source accessible.

@@ -63,3 +63,14 @@
 - **Aucune source postérieure au 10/12 ne confirme qu'il fonctionne encore**, et une absence de correctif ne le prouve pas.
 - Statut réel : fonctionnel le 10/12, non démontré depuis. Seule une vérification en jeu peut le confirmer.
 - Décision au propriétaire : le maintenir jusqu'au contrôle de 19 h 51, ou le retirer par précaution.
+
+## Compteurs et pages (contrôle du 23/12, fin de nuit)
+- **8 197 repères** = 8 191 repères utilisables + **6 étiquettes de région** : Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga, toutes avec `label: true`.
+  - Correct : la page carte, l'accueil et les compteurs par catégorie affichent déjà **8 191**.
+  - Erroné : le bloc « Nos sources en chiffres » (encyclopedie/methode-verification), la recherche interne et le total de l'appli affichaient 8 197. Corrigé sur cc (e1a0fc8b) et dans l'appli (wt b1e91376) : 8 191 partout.
+- **832 contre 827 pages.**
+  - 827 = pages générées par le build sur l'intégration d'avant le retrait du glitch.
+  - 833 = fichiers HTML : les 827 pages et 6 pages de redirection (5 anciennes adresses de l'encyclopédie et duplication-sacs-butin).
+  - 832 = compte du registre SEO, qui inclut les redirections et exclut admin/.
+  - Comparaison des fichiers entre main et l'intégration : **aucune page disparue**, une ajoutée (missions/blood-sweat-and-gear).
+  - Avec le retrait du glitch : 826 pages, car double-transfert-sac est retirée volontairement et duplication-sacs-butin n'est plus redirigée.
