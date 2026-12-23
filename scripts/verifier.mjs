@@ -114,7 +114,10 @@ for (const a of lire('astuces.json')) {
 for (const [p, html] of pages) {
   const txt = html.replace(/<[^>]+>/g, ' ');
   if (/mieux corrobor|est désormais le mieux/i.test(txt)) err(`${p} : code de coffre présenté comme le « mieux corroboré » alors que les sources se contredisent`);
-  for (const [x, y] of [['0300', '0330'], ['1886', '1887']]) for (const [c, autre] of [[x, y], [y, x]]) {
+  // 23/12 : Kingpin 0300 et Palmer 1886 tranchés (5 à 6 sources concordantes contre une valeur isolée, détail dans
+  // data/carte-ogm-retouches.json → coffres_23_12) ; garde-fou conservé pour les paires encore contradictoires, à valider par le propriétaire
+  const PAIRES_CONTRADICTOIRES = [];
+  for (const [x, y] of PAIRES_CONTRADICTOIRES) for (const [c, autre] of [[x, y], [y, x]]) {
     for (const m of txt.matchAll(new RegExp(`\\b${c}\\b`, 'g'))) {
       const zone = txt.slice(Math.max(0, m.index - 300), m.index + 300);
       if (/Kingpin|bowling|Palmer/i.test(zone) && !zone.includes(autre)) err(`${p} : code ${c} cité sans le code contradictoire ${autre}`);

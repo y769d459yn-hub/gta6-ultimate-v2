@@ -156,28 +156,21 @@
        "code": "5800",
        "d": "Code relevé par un joueur et confirmé par Game8.",
        "carte": "o-safe-028"
-      }
-     ],
-     "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
-    },
-    {
-     "titre": "Codes à confirmer (sources contradictoires)",
-     "icon": "alert",
-     "warn": true,
-     "items": [
+      },
       {
        "t": "Kingpin Bowling (Port Gellhorn)",
-       "code": "0300 / 0330",
-       "d": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates). GTABase donne 0300, GTA Wiki 0330 : aucun des deux n'a été vérifié en jeu.",
+       "code": "0300",
+       "d": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates). Code donné par GTABase, Dexerto, MeowDB et plusieurs guides ; le 0330 de GTA Wiki n'est repris par aucune autre source (contrôle du 23/12). Tape bien les quatre chiffres, zéro compris.",
        "carte": "o-safe-015"
       },
       {
        "t": "Palmer Fishing Warehouse (Bobcat Key)",
-       "code": "1886 / 1887",
-       "d": "Les sources ne donnent pas le même chiffre final. Le code est affiché sur un écran d'ordinateur dans l'entrepôt : lis-le sur place.",
+       "code": "1886",
+       "d": "Code donné par Dexerto, MeowDB et plusieurs guides (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12). Il est aussi affiché sur un écran d'ordinateur au rez-de-chaussée de l'entrepôt.",
        "carte": "o-safe-035"
       }
-     ]
+     ],
+     "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
     },
     {
      "titre": "Coffres des bijouteries de Yasmani (missions)",
@@ -352,7 +345,7 @@
    "faq": [
     [
      "Quel est le code du coffre du bowling (Kingpin Bowling) ?",
-     "Les sources ne concordent pas : GTABase donne 0300, GTA Wiki 0330. Aucun des deux n'a été vérifié en jeu : essaie-les sur place, ou cherche la note près du coffre."
+     "0300 : c'est le code donné par GTABase, Dexerto et plusieurs guides. Tape les quatre chiffres, zéro compris. GTA Wiki indique 0330, une valeur reprise par aucune autre source."
     ],
     [
      "Quel est le code du coffre des Kingfishers ?",
@@ -904,7 +897,7 @@
       },
       {
        "t": "La Gutter Ball et le trophée du bowling",
-       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre à confirmer : 0300 selon Dexerto et GTABase, 0330 selon GTA Wiki (il serait indiqué sur une carte chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (GTABase, Dexerto et plusieurs guides ; indiqué sur une carte murale chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
        "carte": "o-gang-operation-004"
       },
       {

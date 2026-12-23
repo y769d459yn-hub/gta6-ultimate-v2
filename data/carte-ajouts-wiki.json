@@ -185,6 +185,16 @@
    "x": -235,
    "y": 2029,
    "d": "À Vice City. Scanne-le avec WAiNK pour débloquer le style (Lucia). Nom en anglais : Styling Magazine: Floral Bun with Wavy Framing. Position indicative (carte de GTA Wiki)."
+  },
+  {
+   "id": "guide-style-lilac-brown",
+   "c": "collection",
+   "s": "Magazine de style",
+   "i": "book",
+   "n": "Magazine de style : Lilac-Brown 90s Beachy Waves",
+   "x": -5355,
+   "y": 3462,
+   "d": "Port Gellhorn, Starlet Motel : par terre, au sud-est de la piscine devant le motel, à côté de deux chaises pliantes bleues. Scanne-le avec WAiNK pour débloquer la coiffure (Lucia). Position indicative : celle du motel."
   }
  ],
  "reclasser": {
@@ -192,5 +202,8 @@
   "style-magazine-010": "Magazine ou BD",
   "style-magazine-015": "Magazine ou BD",
   "style-magazine-018": "Magazine ou BD"
+ },
+ "preuves": {
+  "guide-style-lilac-brown": "Beebom (description précise, capture vidéo HarryNinetyFour) ; PowerPyx le classe dans le comté de Kelly (Port Gellhorn). Position du Starlet Motel reprise de la planque du site. Consulté le 23/12/2026."
  }
 }
