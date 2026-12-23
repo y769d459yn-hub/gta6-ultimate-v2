@@ -1938,11 +1938,13 @@
       },
       {
        "t": "Lampe torche de l'arme (allumer/éteindre)",
-       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)"
+       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)",
+       "d": "À confirmer : en visant avec une lunette, la même touche sert à zoomer."
       },
       {
        "t": "Siffler pour attirer un garde (si l'option s'affiche)",
-       "code": "PS5 : L2 sur la cible + Triangle · Xbox : LT sur la cible + Y"
+       "code": "PS5 : L2 (maintenir, en regardant l'ennemi) · Xbox : LT (maintenir)",
+       "d": "Certains guides ajoutent Triangle/Y quand l'option s'affiche. À confirmer en jeu."
       },
       {
        "t": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
@@ -2085,16 +2087,18 @@
      "items": [
       {
        "t": "Pédaler",
-       "code": "PS5 : Croix (maintenir) · Xbox : A (maintenir)",
-       "d": "Une autre source donne R2 : à vérifier."
+       "code": "PS5 : R2 · Xbox : RT",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes ; Croix/A sert à sprinter. Un autre guide donnait Croix maintenu : à confirmer en jeu."
       },
       {
        "t": "Freiner",
-       "code": "PS5 : Carré · Xbox : X"
+       "code": "PS5 : L2 · Xbox : LT",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes (Carré/X sert à donner un coup de pied). À confirmer en jeu."
       },
       {
        "t": "Bunny hop",
-       "code": "PS5 : R1 · Xbox : RB"
+       "code": "PS5 : Rond · Xbox : B",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes. À confirmer en jeu."
       },
       {
        "t": "Sonnette",
@@ -2106,7 +2110,8 @@
       },
       {
        "t": "Pousser à l'eau un bateau ou jet-ski échoué",
-       "code": "PS5 : L1 (maintenir) · Xbox : LB (maintenir)"
+       "code": "PS5 : R1 (maintenir, par l'arrière) · Xbox : RB (maintenir)",
+       "d": "Pour un jet-ski. Un autre guide décrit la même manœuvre que pour remettre une voiture sur ses roues (L3, puis Carré maintenu). À confirmer en jeu."
       }
      ]
     },
@@ -2120,7 +2125,7 @@
       },
       {
        "t": "Plonger",
-       "code": "PS5 : R1 (maintenir) · Xbox : RB (maintenir)",
+       "code": "PS5 : R1 · Xbox : RB",
        "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
       },
       {
