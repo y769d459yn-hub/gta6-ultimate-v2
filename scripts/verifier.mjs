@@ -232,6 +232,26 @@ if (!fs.existsSync(path.join(OUT, 'llms.txt'))) err('llms.txt absent');
   }
 }
 
+// fiches véhicules : aucun poids ni nombre de rapports affiché (corps, méta-description, Open Graph, données structurées) s'il n'est pas
+// vérifié dans data/catalogue-correctifs.json (valeurs du relevé du 22/11 = GTA V/Online, masquées depuis le 11/12 ; fuite par la description SEO corrigée le 23/12)
+{
+  const fK = path.join(ROOT, 'data', 'catalogue-correctifs.json');
+  const OKV = fs.existsSync(fK) ? JSON.parse(fs.readFileSync(fK, 'utf8')).vehicules || {} : {};
+  const nb = (s) => String(s || '').replace(/[^\d]/g, '');
+  const dV = path.join(OUT, 'vehicules');
+  if (fs.existsSync(dV)) for (const slug of fs.readdirSync(dV)) {
+    const f = path.join(dV, slug, 'index.html'); if (!fs.existsSync(f)) continue;
+    const ok = OKV[slug] || {};
+    const t = fs.readFileSync(f, 'utf8').replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/&#?\w+;/g, ' ');
+    const html = fs.readFileSync(f, 'utf8');
+    const meta = [...html.matchAll(/<meta[^>]+content="([^"]*)"/g)].map((m) => m[1]).join(' ');
+    for (const src of [t, meta]) {
+      for (const m of src.matchAll(/(\d{1,2}(?:[\s\u00a0\u202f]\d{3})+|\d{3,5})\s?kg\b/g)) if (!ok.poids || nb(ok.poids) !== nb(m[1])) err(`poids non vérifié affiché sur vehicules/${slug}/ : ${m[0]}`);
+      for (const m of src.matchAll(/\b(\d{1,2}) rapports\b/g)) if (!ok.rapports || nb(ok.rapports) !== m[1]) err(`nombre de rapports non vérifié affiché sur vehicules/${slug}/ : ${m[0]}`);
+    }
+  }
+}
+
 console.log(`${pages.size} pages · ${urls.length} dans le plan du site · ${erreurs.length} erreur(s) · ${alertes.length} alerte(s)`);
 for (const a of alertes.slice(0, 20)) console.log('  alerte :', a);
 for (const e of erreurs.slice(0, 50)) console.log('  ERREUR :', e);
