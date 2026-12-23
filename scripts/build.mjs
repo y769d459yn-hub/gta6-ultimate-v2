@@ -2526,7 +2526,7 @@ const COLL = (() => {
   </section>
   <p class="note veh-sources">${icon('info')}<span>Liste et ordre des missions : <a href="https://www.gtabase.com/gta-6/missions" target="_blank" rel="noopener">GTABase</a>, recoupés avec <a href="https://gta6guide.fr/gta-6/missions" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> (relevé du 22/11/2026). Les résumés et les étapes sont écrits par GTA 6 Facile.</span></p>
 </section>`;
-  emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${vraies} missions principales, ${fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
+  emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${GEL_COLL._missions_principales ?? vraies} missions principales, ${GEL_COLL._missions_facultatives ?? fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
 }
 
 // ---------- PAGES DES MISSIONS (une URL par mission) ----------
