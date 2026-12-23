@@ -2,11 +2,15 @@
 // pas de texte parasite, pas d'erreur JS, titre présent, données conservées. Usage : node parcours.cjs [WxH]
 const { chromium } = require('playwright'); const B = 'http://localhost:8765/';
 const [w, h] = (process.argv[2] || '440x956').split('x').map(Number); const ok = [], ko = []; const T = (n, v, d = '') => (v ? ok : ko).push(n + (d ? ' — ' + d : ''));
-(async () => { const br = await chromium.launch(); const c = await br.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: w < 700 });
+(async () => { let br; try { br = await chromium.launch(); const c = await br.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: w < 700 });
   await c.addInitScript(() => { localStorage.setItem('gf:bienvenue', 't'); sessionStorage.setItem('gf:ouv', '1'); });
   const p = await c.newPage(); const err = []; p.on('pageerror', (e) => err.push(e.message));
   const sain = async (n) => { const r = await p.evaluate(() => [document.body.innerText, !!document.querySelector('h1,h2')]); T(n + ' : affichage sain', r[1] && !/\bundefined\b|\bnull\b|NaN|\[object/.test(r[0]), r[1] ? (r[0].match(/.{0,30}(undefined|null|NaN|\[object).{0,20}/) || [''])[0] : 'sans titre'); };
-  const tab = async (nom) => { await p.click(`:is(a[data-tab],.tabbar a):has-text("${nom}")`); await p.waitForTimeout(900); };
+  // 23/12 : un onglet hors écran ou inaccessible est signalé (KO) au lieu d'interrompre le banc ; navigation de secours pour continuer
+  const tab = async (nom) => { const sel = `:is(a[data-tab],.tabbar a):has-text("${nom}")`; const e = await p.$(sel); const bx = e && await e.boundingBox();
+    const vis = !!bx && bx.y >= 0 && bx.y + bx.height <= h && bx.x >= 0 && bx.x + bx.width <= w; T(`onglet « ${nom} » visible dans l'écran`, vis, bx ? `${Math.round(bx.x)},${Math.round(bx.y)}` : 'absent');
+    try { await p.click(sel, { timeout: 4000 }); } catch (x) { T(`onglet « ${nom} » cliquable`, false, x.message.split('\n')[0]); const href = e && await e.getAttribute('href'); if (href) await p.goto(new URL(href, p.url()).href); }
+    await p.waitForTimeout(900); };
   await p.goto(B + 'index.html#/'); await p.waitForTimeout(1500); await sain('Accueil');
   // 1. véhicules : raccourci, filtre, défilement, fiche, favori, retour
   await p.click('a[href="#/vehicules"]'); await p.waitForTimeout(900); await sain('Véhicules');
@@ -37,4 +41,5 @@ const [w, h] = (process.argv[2] || '440x956').split('x').map(Number); const ok =
   const rb = await p.$('.atp-fbtn'); const bx = await rb.boundingBox(); T('Filtres visible et dans l’écran', bx && bx.x + bx.width <= w && bx.x > w / 2);
   await rb.click(); await p.waitForTimeout(700); await sain('Filtres ouverts');
   T('aucune erreur JS', !err.length, [...new Set(err)].slice(0, 3).join(' | '));
-  console.log(ok.map((x) => 'OK  ' + x).concat(ko.map((x) => 'KO  ' + x)).join('\n')); await br.close(); process.exit(ko.length ? 1 : 0); })();
+  } catch (x) { T('banc interrompu (étape impossible)', false, x.message.split('\n')[0]); }
+  console.log(ok.map((x) => 'OK  ' + x).concat(ko.map((x) => 'KO  ' + x)).join('\n')); if (br) await br.close(); process.exit(ko.length ? 1 : 0); })();
