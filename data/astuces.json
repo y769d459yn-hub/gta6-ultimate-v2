@@ -649,13 +649,13 @@
   "icon": "money",
   "titre": "Quel est le code pour l'argent ?",
   "court": "Code 250 000 $",
-  "reponse": "Haut, Droite, Bas, Gauche, Haut, Gauche, Bas, Droite donne 250 000 $, une fois l'histoire terminée.",
+  "reponse": "Haut, Droite, Bas, Gauche, Haut, Gauche, Bas, Droite donne 250 000 $. La condition de déblocage n'est pas confirmée : finir l'histoire selon GTABase et gta6guide.fr, revendre 250 000 $ de marchandises selon GTA Wiki.",
   "etapes": [
-   "Termine l'histoire principale.",
+   "Débloque le code : la condition exacte n'est pas confirmée (fin de l'histoire, ou 250 000 $ de marchandises revendues selon GTA Wiki).",
    "Sauvegarde ta partie.",
    "Saisis : ↑ → ↓ ← ↑ ← ↓ →"
   ],
-  "asavoir": "Combinaison confirmée par GTABase, GTA Wiki et gta6guide.fr. Les trophées et la sauvegarde sont bloqués jusqu'à ce que tu quittes le jeu.",
+  "asavoir": "Combinaison et montant concordants chez GTABase, GTA Wiki et gta6guide.fr ; seule la condition de déblocage diverge, à vérifier en jeu. Selon GTA Wiki (non recoupé), 20 000 $ au plus vont au personnage actif et le reste sur le compte BuckMe. Les trophées et la sauvegarde sont bloqués jusqu'à ce que tu quittes le jeu.",
   "duree": 1,
   "niveau": "facile",
   "statut": "confirme",
