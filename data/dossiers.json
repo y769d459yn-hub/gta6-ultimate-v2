@@ -95,7 +95,7 @@
        "t": "Coffre de Stormy",
        "code": "7869",
        "carte": "o-safe-053",
-       "d": "Coffre du magasin d'alcool."
+       "d": "Coffre du magasin d'alcool. Non recoupé par une seconde source (contrôle du 23/12)."
       },
       {
        "t": "Chambre 115",
@@ -124,7 +124,8 @@
       {
        "t": "Entrepôt de Balsero (bureau à l'étage)",
        "code": "5721",
-       "carte": "o-safe-087"
+       "carte": "o-safe-087",
+       "d": "Non recoupé par une seconde source (contrôle du 23/12)."
       },
       {
        "t": "Avant-poste de Pelican Valley",
@@ -155,28 +156,21 @@
        "code": "5800",
        "d": "Code relevé par un joueur et confirmé par Game8.",
        "carte": "o-safe-028"
-      }
-     ],
-     "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
-    },
-    {
-     "titre": "Codes à confirmer (sources contradictoires)",
-     "icon": "alert",
-     "warn": true,
-     "items": [
+      },
       {
        "t": "Kingpin Bowling (Port Gellhorn)",
-       "code": "0300 / 0330",
-       "d": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates). GTABase donne 0300, GTA Wiki 0330 : aucun des deux n'a été vérifié en jeu.",
+       "code": "0300",
+       "d": "Coffre du petit bureau, au coin nord-est (opération des Kolt & Associates). Code donné par GTABase, Dexerto et plusieurs guides ; le 0330 de GTA Wiki n'est repris par aucune autre source (contrôle du 23/12). Tape bien les quatre chiffres, zéro compris.",
        "carte": "o-safe-015"
       },
       {
        "t": "Palmer Fishing Warehouse (Bobcat Key)",
-       "code": "1886 / 1887",
-       "d": "Les sources ne donnent pas le même chiffre final. Le code est affiché sur un écran d'ordinateur dans l'entrepôt : lis-le sur place.",
+       "code": "1886",
+       "d": "Code donné par Dexerto et Beebom, qui montre l'écran affichant 1886 (le 1887 n'apparaît que dans une liste isolée, contrôle du 23/12). Il est aussi affiché sur un écran d'ordinateur au rez-de-chaussée de l'entrepôt.",
        "carte": "o-safe-035"
       }
-     ]
+     ],
+     "intro": "Ces coffres gardent le même code dans toutes les parties, d'après GTABase et d'autres guides concordants. Non vérifiés en jeu par GTA 6 Facile."
     },
     {
      "titre": "Coffres des bijouteries de Yasmani (missions)",
@@ -351,7 +345,7 @@
    "faq": [
     [
      "Quel est le code du coffre du bowling (Kingpin Bowling) ?",
-     "Les sources ne concordent pas : GTABase donne 0300, GTA Wiki 0330. Aucun des deux n'a été vérifié en jeu : essaie-les sur place, ou cherche la note près du coffre."
+     "0300 : c'est le code donné par GTABase, Dexerto et plusieurs guides. Tape les quatre chiffres, zéro compris. GTA Wiki indique 0330, une valeur reprise par aucune autre source."
     ],
     [
      "Quel est le code du coffre des Kingfishers ?",
@@ -458,7 +452,7 @@
      "items": [
       {
        "t": "Braquer une bijouterie",
-       "d": "Environ 10 000 à 25 000 $. Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
+       "d": "De 1 000 à 25 000 $ selon la bijouterie (9 000 à 25 000 $ pour la plupart). Plus tard, les chambres fortes des banques rapportent bien plus (un guide parle de 100 000 à 205 000 $).",
        "lien": "astuces/braquer-bijouteries/"
       },
       {
@@ -489,7 +483,7 @@
      "items": [
       {
        "t": "Code argent : 250 000 $",
-       "d": "↑ → ↓ ← ↑ ← ↓ →, une fois l'histoire terminée. Il bloque la sauvegarde tant qu'il est actif.",
+       "d": "↑ → ↓ ← ↑ ← ↓ →. Condition de déblocage non confirmée (fin de l'histoire selon la plupart des guides, 250 000 $ de marchandises revendues selon GTA Wiki). Il bloque la sauvegarde tant qu'il est actif.",
        "lien": "astuces/code-argent/"
       }
      ]
@@ -710,7 +704,7 @@
       },
       {
        "t": "Des tigres dans les garages",
-       "d": "Un tigre dans chacun des garages de cette maison.",
+       "d": "Un tigre dans chacun des garages de cette maison. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-random-event-179"
       },
       {
@@ -738,7 +732,7 @@
       },
       {
        "t": "Filmer la police : attention à l'étoile",
-       "d": "Où : N'importe quelle arrestation. 1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo. 2) Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile. Récompense : Le suspect est libéré.",
+       "d": "Où : N'importe quelle arrestation. 1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo. 2) Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile. Récompense : Le suspect est libéré. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-random-event-535"
       },
       {
@@ -903,7 +897,7 @@
       },
       {
        "t": "La Gutter Ball et le trophée du bowling",
-       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre à confirmer : 0300 selon Dexerto et GTABase, 0330 selon GTA Wiki (il serait indiqué sur une carte chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
+       "d": "Où : Bowling abandonné Kingpin, Port Gellhorn (Kolt & Associates). Attaque le bowling, prends les objets de valeur et fuis. Code du coffre : 0300 (GTABase, Dexerto et plusieurs guides ; indiqué sur une carte murale chez Brooks Boatworks). Récompense : Trophée « Let's Go Bowling » (clin d'œil à Roman de GTA IV) et fusil à pompe Gutterball.",
        "carte": "o-gang-operation-004"
       },
       {
@@ -1064,7 +1058,7 @@
       },
       {
        "t": "Les messages dans une bouteille",
-       "d": "6 bouteilles autour de Key Lento.",
+       "d": "6 bouteilles autour de Key Lento. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-message-bottle-002"
       }
      ]
@@ -1539,7 +1533,7 @@
      "items": [
       {
        "t": "C’est le prix de Vice City ! (Platine)",
-       "d": "Nom anglais : Vice Got a Price!. Obtiens tous les autres trophées."
+       "d": "Nom anglais : Vice Got a Price! Obtiens tous les autres trophées."
       },
       {
        "t": "Un goût de paradis (Bronze, 5 G)",
@@ -1558,7 +1552,7 @@
       },
       {
        "t": "Vice City, baby ! (Bronze, 20 G)",
-       "d": "Nom anglais : Vice City, Baby!. Termine le chapitre 3.",
+       "d": "Nom anglais : Vice City, Baby! Termine le chapitre 3.",
        "lien": "missions/"
       },
       {
@@ -1944,11 +1938,13 @@
       },
       {
        "t": "Lampe torche de l'arme (allumer/éteindre)",
-       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)"
+       "code": "PS5 : Croix directionnelle haut (en visant) · Xbox : Croix directionnelle haut (en visant)",
+       "d": "À confirmer : en visant avec une lunette, la même touche sert à zoomer."
       },
       {
        "t": "Siffler pour attirer un garde (si l'option s'affiche)",
-       "code": "PS5 : L2 sur la cible + Triangle · Xbox : LT sur la cible + Y"
+       "code": "PS5 : L2 (maintenir, en regardant l'ennemi) · Xbox : LT (maintenir)",
+       "d": "Certains guides ajoutent Triangle/Y quand l'option s'affiche. À confirmer en jeu."
       },
       {
        "t": "Ouvrir la roue (maintenir) / sortir ou ranger l'arme (appui bref)",
@@ -2091,16 +2087,18 @@
      "items": [
       {
        "t": "Pédaler",
-       "code": "PS5 : Croix (maintenir) · Xbox : A (maintenir)",
-       "d": "Une autre source donne R2 : à vérifier."
+       "code": "PS5 : R2 · Xbox : RT",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes ; Croix/A sert à sprinter. Un autre guide donnait Croix maintenu : à confirmer en jeu."
       },
       {
        "t": "Freiner",
-       "code": "PS5 : Carré · Xbox : X"
+       "code": "PS5 : L2 · Xbox : LT",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes (Carré/X sert à donner un coup de pied). À confirmer en jeu."
       },
       {
        "t": "Bunny hop",
-       "code": "PS5 : R1 · Xbox : RB"
+       "code": "PS5 : Rond · Xbox : B",
+       "d": "Schéma Par défaut tel qu'affiché dans l'écran des commandes. À confirmer en jeu."
       },
       {
        "t": "Sonnette",
@@ -2112,7 +2110,8 @@
       },
       {
        "t": "Pousser à l'eau un bateau ou jet-ski échoué",
-       "code": "PS5 : L1 (maintenir) · Xbox : LB (maintenir)"
+       "code": "PS5 : R1 (maintenir, par l'arrière) · Xbox : RB (maintenir)",
+       "d": "Pour un jet-ski. Un autre guide décrit la même manœuvre que pour remettre une voiture sur ses roues (L3, puis Carré maintenu). À confirmer en jeu."
       }
      ]
     },
@@ -2126,7 +2125,7 @@
       },
       {
        "t": "Plonger",
-       "code": "PS5 : R1 (maintenir) · Xbox : RB (maintenir)",
+       "code": "PS5 : R1 · Xbox : RB",
        "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
       },
       {
@@ -2761,7 +2760,7 @@
       },
       {
        "t": "Les produits chimiques de Kyle (Collect Chemicals for Kyle)",
-       "d": "Chapitre 2. Déblocage : Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle. Départ : Entrepôt du Final Chapter MC, Leonard County. Déroulé : 1) Parle à la femme au portail pour entrer dans le complexe. 2) Au fond, parle aux membres du Final Chapter près de la camionnette blanche : ils veulent 5 000 $ (négociables à 3 000 $). 3) Paie, ou refuse et vole la camionnette (fusillade, poursuite et 2 étoiles). 4) Ramène la camionnette dans la grange de Kyle : il révèle ses fraises mutantes (produit Mutandis). 5) Accepte la fraise : hausse permanente de l'endurance maximale. Récompense : 1 000 $ ; endurance maximale augmentée en mangeant la fraise."
+       "d": "Chapitre 2. Déblocage : Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle. Départ : Entrepôt du Final Chapter MC, Leonard County. Déroulé : 1) Parle à la femme au portail pour entrer dans le complexe. 2) Au fond, parle aux membres du Final Chapter près de la camionnette blanche : ils demandent de l'argent (5 000 $, négociables à 3 000 $, selon des joueurs ; montants non recoupés). 3) Paie, ou refuse et vole la camionnette (fusillade, poursuite et 2 étoiles). 4) Ramène la camionnette dans la grange de Kyle : il révèle ses fraises mutantes (produit Mutandis). 5) Accepte la fraise : hausse permanente de l'endurance maximale. Récompense : 1 000 $ ; endurance maximale augmentée en mangeant la fraise."
       },
       {
        "t": "Mon pote ? (Buddy?)",
@@ -4429,7 +4428,7 @@
      "items": [
       {
        "t": "Touche pour étudier",
-       "d": "Commandes pour étudier : R1/RB selon NiaDB, L2 pour regarder puis R1 selon un guide GamesRadar cité par les moteurs de recherche, L2/LB puis R1/RT selon un autre guide : à vérifier en jeu."
+       "d": "Commandes pour étudier, non confirmées : R1/RB selon un guide, ou L2/LT pour regarder puis R1/RB selon d'autres : à vérifier en jeu."
       },
       {
        "t": "Nombre d’espèces",

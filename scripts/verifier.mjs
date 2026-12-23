@@ -111,15 +111,49 @@ for (const a of lire('astuces.json')) {
 }
 // codes contradictoires (coffres, triche) : jamais de conseil qui laisse croire qu'un des codes marche à coup sûr
 // codes contradictoires (coffres) : jamais un seul des deux codes sans l'autre à proximité, ni « mieux corroboré » (anciennes erreurs de l'admin du 28/11)
+// Codes de coffre contradictoires : une valeur citée près du lieu doit toujours être accompagnée de l'autre.
+// Paires encore ouvertes (aucune au 23/12) : ajouter [code, autre, /lieu/i] dès qu'une nouvelle contradiction est relevée.
+const PAIRES_CONTRADICTOIRES = [];
+function contradictionsNonSignalees(txt, paires) {
+  const out = [];
+  for (const [x, y, lieu] of paires) for (const [c, autre] of [[x, y], [y, x]]) for (const m of txt.matchAll(new RegExp(`\\b${c}\\b`, 'g'))) {
+    const zone = txt.slice(Math.max(0, m.index - 300), m.index + 300);
+    if (lieu.test(zone) && !zone.includes(autre)) out.push(`code ${c} cité sans le code contradictoire ${autre}`);
+  }
+  return out;
+}
+// Contradictions tranchées (data/carte-ogm-retouches.json → codes_tranches) : non-régression.
+const TRANCHES = lire('carte-ogm-retouches.json').codes_tranches.liste;
+const QUALIF_ECARTE = /isol|n'apparaît que|n&#39;apparaît que|reprise? par aucune|indique \d{4}, une valeur|GTA Wiki indique/i;
+function tranchesNonRespectes(txt, tranches) {
+  const out = [];
+  for (const t of tranches) for (const m of txt.matchAll(new RegExp(`\\b${t.ecarte}\\b`, 'g'))) {
+    const zone = txt.slice(Math.max(0, m.index - 300), m.index + 300);
+    if (new RegExp(t.lieu, 'i').test(zone) && !(zone.includes(t.retenu) && QUALIF_ECARTE.test(zone))) out.push(`${t.lieu} : la valeur écartée ${t.ecarte} est citée sans la valeur retenue ${t.retenu} ni la mention qu'elle est isolée`);
+  }
+  return out;
+}
+// Auto-test du garde-fou : une contradiction nouvelle doit toujours être détectée, une contradiction signalée jamais.
+{
+  const P = [['1234', '1243', /Coffre test/i]];
+  if (contradictionsNonSignalees('Coffre test : code 1234.', P).length !== 1) err('garde-fou des contradictions inopérant : une contradiction non signalée n\'est pas détectée');
+  if (contradictionsNonSignalees('Coffre test : 1234 ou 1243 selon les sources.', P).length !== 0) err('garde-fou des contradictions : faux positif sur une contradiction signalée');
+  const T = [{ lieu: 'Coffre test', retenu: '1234', ecarte: '1243' }];
+  if (tranchesNonRespectes('Coffre test : code 1243.', T).length !== 1) err('non-régression des codes tranchés inopérante');
+  if (tranchesNonRespectes('Coffre test : 1234 ; le 1243 est isolé.', T).length !== 0) err('non-régression des codes tranchés : faux positif');
+}
+for (const t of TRANCHES) {
+  if (!(t.preuves || []).some((x) => x.lu && /^https:/.test(x.url))) err(`code tranché ${t.lieu} : aucune preuve lue avec URL`);
+  const items = lire('dossiers.json').dossiers.flatMap((d) => d.sections.flatMap((s) => s.items || [])).filter((i) => new RegExp(t.lieu, 'i').test(i.t || '') && i.code);
+  if (!items.length || items.some((i) => i.code !== t.retenu)) err(`code tranché ${t.lieu} : le dossier ne donne pas ${t.retenu}`);
+  const rt = lire('carte-ogm-retouches.json').retouches[t.repere];
+  if (!rt || !String(rt.d).includes(t.retenu) || String(rt.d).includes(t.ecarte)) err(`code tranché ${t.lieu} : le repère ${t.repere} ne donne pas ${t.retenu} seul`);
+}
 for (const [p, html] of pages) {
   const txt = html.replace(/<[^>]+>/g, ' ');
   if (/mieux corrobor|est désormais le mieux/i.test(txt)) err(`${p} : code de coffre présenté comme le « mieux corroboré » alors que les sources se contredisent`);
-  for (const [x, y] of [['0300', '0330'], ['1886', '1887']]) for (const [c, autre] of [[x, y], [y, x]]) {
-    for (const m of txt.matchAll(new RegExp(`\\b${c}\\b`, 'g'))) {
-      const zone = txt.slice(Math.max(0, m.index - 300), m.index + 300);
-      if (/Kingpin|bowling|Palmer/i.test(zone) && !zone.includes(autre)) err(`${p} : code ${c} cité sans le code contradictoire ${autre}`);
-    }
-  }
+  for (const m of contradictionsNonSignalees(txt, PAIRES_CONTRADICTOIRES)) err(`${p} : ${m}`);
+  for (const m of tranchesNonRespectes(txt, TRANCHES)) err(`${p} : ${m}`);
 }
 for (const f of ['dossiers.json', 'codes.json', 'astuces.json']) if (/essaie les deux|essaie-le si|confirm[ée]s par plusieurs guides/i.test(JSON.stringify(lire(f)))) err(`${f} : code contradictoire présenté comme sûr (« essaie les deux » ou « confirmés par plusieurs guides »)`);
 // encyclopédie : chaque affirmation « Ce qu'on sait » a au moins une référence ; une citation pour chaque source relue
