@@ -704,7 +704,7 @@
       },
       {
        "t": "Des tigres dans les garages",
-       "d": "Un tigre dans chacun des garages de cette maison.",
+       "d": "Un tigre dans chacun des garages de cette maison. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-random-event-179"
       },
       {
@@ -732,7 +732,7 @@
       },
       {
        "t": "Filmer la police : attention à l'étoile",
-       "d": "Où : N'importe quelle arrestation. 1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo. 2) Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile. Récompense : Le suspect est libéré.",
+       "d": "Où : N'importe quelle arrestation. 1) Filme de loin avec la caméra du téléphone une arrestation où des policiers glissent de la drogue : le suspect est relâché et Lucia menace de poster la vidéo. 2) Trop près, les policiers deviennent hostiles ; filmer une arrestation peut te valoir une étoile. Récompense : Le suspect est libéré. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-random-event-535"
       },
       {
@@ -1058,7 +1058,7 @@
       },
       {
        "t": "Les messages dans une bouteille",
-       "d": "6 bouteilles autour de Key Lento.",
+       "d": "6 bouteilles autour de Key Lento. Signalé par des joueurs, non recoupé par une source reconnue (contrôle du 23/12).",
        "carte": "o-message-bottle-002"
       }
      ]
