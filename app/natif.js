@@ -285,7 +285,6 @@
   window.natifContenu = { etat: async () => { await pret; return { embarque: embarque.version || 0, actif: etat.actif ? etat.actif.version : null, precedent: etat.precedent ? etat.precedent.version : null, verif: etat.verif || 0, echec: etat.dernierEchec ? etat.dernierEchec.version : null }; },
     verifier: async () => { await chercherMiseAJour(true); return window.natifContenu.etat(); } };
   if (ESSAI) window.natifEssaiMaj = async () => { await chercherMiseAJour(true); return { etat, natif }; };
-  if (ESSAI) window.natifEssaiAuto = async () => { etat.verif = 0; await chercherMiseAJour(false); }; // banc : vérification automatique (intervalle de vérification ignoré)
 
   // retour dans l'appli après une longue absence : la version téléchargée est appliquée tout de suite
   let quitte = 0;
