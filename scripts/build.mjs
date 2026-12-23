@@ -1271,7 +1271,25 @@ function relCard(slug, R) {
   if (V[slug] && r.u.startsWith('vehicules/')) return vehRelatedCard(V[slug], R);
   return `<a class="mini" href="${R}${r.u}" style="--c:${r.c}"><span class="mini-ico">${icon(r.i)}</span><span><small>${esc(r.k)}</small><b>${esc(r.t)}</b></span>${icon('arrow-right')}</a>`;
 }
+// règle du 11/12 (accord du propriétaire le 23/12) : aucune liste de liens vers les sources sur les pages publiques ;
+// la traçabilité (source, URL, date, preuve) reste dans data/*.json. Remettre à true pour réafficher les blocs.
+const SOURCES_PUBLIQUES = false;
+// notes de méthode : noms des sources conservés en texte, sans lien
+const sansLiens = (h) => (SOURCES_PUBLIQUES ? h : h.replace(/<a href="https?:[^"]*"[^>]*>([\s\S]*?)<\/a>/g, '$1'));
+// attribution obligatoire des données sous licence (CC BY) : conservée même sans liste de sources
+function licencesBloc(ids) { return licencesListe((ids || []).map((id) => SRC[id]).filter(Boolean)); }
+// même attribution pour les listes de sources données en clair ([nom, url] ou {nom, url})
+function licencesListe(items) {
+  // données sous CC BY 4.0 : GTADB et Open GTA 6 Map (reconnues par l'adresse ou par la mention dans le nom)
+  // GTA Wiki (gta.wiki, textes sous CC BY-NC-SA 3.0) : crédit conservé sur chaque page qui le citait (décision du 23/12)
+  const CC4 = 'https://creativecommons.org/licenses/by/4.0/', NCSA = 'https://creativecommons.org/licenses/by-nc-sa/3.0/';
+  const nomCC = (n, u) => (/gtadb\.org/.test(u || '') ? ['GTADB', 'CC BY 4.0', CC4] : /fbritoferreira\/gta6/.test(u || '') ? ['Open GTA 6 Map', 'CC BY 4.0', CC4] : /(^|\/\/)(www\.)?gta\.wiki\/|gta\.fandom\.com/.test(u || '') || /^GTA Wiki\b/.test(n || '') ? ['GTA Wiki', 'CC BY-NC-SA 3.0', NCSA] : /CC BY/.test(n || '') ? [n.replace(/\s*[(:].*$/, ''), 'CC BY 4.0', CC4] : null);
+  const vus = new Map();
+  for (const x of items || []) { const c = Array.isArray(x) ? nomCC(x[0], x[1]) : nomCC(x.nom || x.n, x.url || x.u); if (c && !vus.has(c[0])) vus.set(c[0], c); }
+  return vus.size ? `<p class="muted small licences">Données utilisées sous licence : ${[...vus.values()].map(([n, l, u]) => `${esc(n)}, <a href="${u}" target="_blank" rel="noopener">${l}</a>`).join(' · ')}.</p>` : '';
+}
 function sourcesBlock(ids) {
+  if (!SOURCES_PUBLIQUES) return licencesBloc(ids);
   const list = ids.map((id) => SRC[id]).filter(Boolean);
   if (!list.length) return '';
   return `<details class="sources"><summary>${icon('shield')}Sources (${list.length})</summary><ul>${list.map((s) => `<li><a href="${s.u}" rel="nofollow noopener" target="_blank">${esc(s.n)}</a>${s.official ? ' <span class="pill pill--ok">officiel</span>' : s.fiabilite === 'faible' ? ' <span class="pill">source faible</span>' : s.fiabilite === 'agregateur' ? ' <span class="pill">reprend d\u2019autres guides</span>' : ''}</li>`).join('')}</ul><p class="muted">Une source marquée « faible » ou « reprend d’autres guides » ne compte pas pour confirmer une information.</p></details>`;
@@ -1302,7 +1320,7 @@ function encyRefs(e) {
       return `<a class="ref${nv ? ' ref--nv' : ''}" href="#src-${e.slug}-${num(id)}" aria-label="Source ${num(id)}${nv ? ', non revérifiée' : ''}">${num(id)}</a>`;
     }).join('');
     const sure = r.some((x) => x.v === 'oui' && !(SRC[x.s].fiabilite));
-    return `${sup ? `<sup class="refs">${sup}</sup>` : ''}${sure ? '' : ' <span class="ref-av">(à revérifier)</span>'}`;
+    return `${SOURCES_PUBLIQUES && sup ? `<sup class="refs">${sup}</sup>` : ''}${sure ? '' : ' <span class="ref-av">(à revérifier)</span>'}`;
   };
   const pill = (s) => (s.official ? ' <span class="pill pill--ok">officiel</span>' : s.fiabilite === 'faible' ? ' <span class="pill">source faible</span>' : s.fiabilite === 'agregateur' ? ' <span class="pill">reprend d’autres guides</span>' : '');
   const item = (id) => {
@@ -1311,11 +1329,11 @@ function encyRefs(e) {
     (e.refs || []).forEach((r, i) => r.filter((x) => x.s === id).forEach((x) => lignes.push(`<li><b>Affirmation ${i + 1}</b> · ${x.v === 'oui' ? `relue le ${REFS_DATE}` : x.v === 'partiel' ? `confirme seulement une partie (relue le ${REFS_DATE})` : `page inaccessible lors de notre vérification du ${REFS_DATE} : non revérifiée`}${x.q ? ` : <q lang="en">${esc(x.q)}</q>` : ''}${x.n ? `<br><small>${esc(x.n)}</small>` : ''}</li>`)));
     return `<li id="src-${e.slug}-${num(id)}"><a href="${s.u}" rel="nofollow noopener" target="_blank">${esc(s.n)}</a>${pill(s)}${lignes.length ? `<ul class="refs-l">${lignes.join('')}</ul>` : ''}</li>`;
   };
-  const bloc = ordre.length + autres.length ? `<details class="sources" id="sources-${e.slug}"><summary>${icon('shield')}Sources détaillées (${ordre.length + autres.length})</summary>
+  const bloc = SOURCES_PUBLIQUES && ordre.length + autres.length ? `<details class="sources" id="sources-${e.slug}"><summary>${icon('shield')}Sources détaillées (${ordre.length + autres.length})</summary>
   <p class="muted">Les numéros après chaque affirmation renvoient à cette liste. Une affirmation suivie de « à revérifier » n'a pas pu être relue dans une source indépendante.</p>
   <ol class="refs-src">${ordre.map(item).join('')}</ol>${autres.length ? `<p class="muted">Autres sources consultées pour cette fiche :</p><ul>${autres.map((id) => `<li><a href="${SRC[id].u}" rel="nofollow noopener" target="_blank">${esc(SRC[id].n)}</a>${pill(SRC[id])}</li>`).join('')}</ul>` : ''}
   <p class="muted">Une source marquée « faible » ou « reprend d’autres guides » ne compte pas pour confirmer une information. Citations en anglais, telles que publiées.</p></details>` : '';
-  return { marque, bloc };
+  return { marque, bloc: SOURCES_PUBLIQUES ? bloc : licencesBloc([...ordre, ...autres]) };
 }
 // Véhicules : nature de chaque emplacement, d'après le type de repère de la source (rien n'est déduit au-delà)
 const NATURE_V = { 'Véhicule remarquable': 'Garé à cet endroit', 'Véhicule qui apparaît ici': 'Apparaît à cet endroit', 'Véhicule à commander': 'Lié à une demande (Moses ou Randy)', 'Location de véhicules': 'À louer' };
@@ -1621,7 +1639,7 @@ function guideBilletsV199(R) {
   const receleurs = [["Yasmani", "Little Cuba, Vice City", "3 et après", "Élevé", "Boobie Time", "o-fence-013"], ["Tyrone", "La Perle, Vice City", "3 et après", "Moyen", "Here, Kitty Kitty", "o-fence-012"], ["Dunk", "Port Gellhorn", "2 et après", "Très faible", "Slam Dunk", "o-fence-008"], ["Donnie", "Key Lento", "1 seulement (jusqu’à Bourbier), avant le brouilleur", "Très faible", "Gone Fishing", "o-fence-006"], ["Brian", "Key Lento", "1 seulement, avant le brouilleur", "Très faible", "Lab Fees", "o-fence-005"]];
   const faq = [["Peut-on dépenser directement les billets marqués ?", "Non. Ils doivent être revendus à un receleur, qui te paie ensuite (virement sur BuckMe)."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani, à Little Cuba (tarif élevé), disponible après Boobie Time au chapitre 3. Tyrone, à La Perle, paie moyennement ; Dunk, à Port Gellhorn, très peu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Obtiens d’abord le brouilleur de packs d’encre (Credit Check, chapitre 3), puis dépose les billets chez un receleur ou dans ton garage."], ["À quoi sert le brouilleur de packs d’encre ?", "Sans lui, aucun receleur n’accepte les billets marqués. Il est remis pendant Credit Check, au chapitre 3, qui débloque aussi les braquages des prêts sur salaire."], ["Peut-on revendre avant le chapitre 3 ?", "Non en pratique : le brouilleur n’arrive qu’au chapitre 3, et Brian et Donnie, qui affichent un tarif pour les billets marqués, ne sont plus disponibles après le chapitre 1."]];
   const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)} (${esc(nom)})</a>` : esc(nom); };
-  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources faq"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
@@ -1647,7 +1665,7 @@ function guideReceleurs(R) {
   <ul class="rc-regles">${D.regles.map((x) => `<li>${esc(x.t)}</li>`).join('')}</ul>
   <h3 class="rc-h">${icon('car')}Et pour les véhicules volés ?</h3>
   <ul class="rc-regles">${D.vehicules.map((v) => `<li><a href="${R}${v.lien}"><b>${esc(v.nom)}</b></a> : ${esc(v.t)}</li>`).join('')}</ul>
-  <p class="rc-src">Pas de calculateur de prix : les sommes payées varient d’une partie à l’autre, et aucun prix fixe n’est vérifié. Niveaux de rachat relevés en jeu, vérifiés le ${D.verifie.split('-').reverse().join('/')}. Sources : ${srcs(D.receleurs.flatMap((r) => r.sources))}.</p>
+  <p class="rc-src">Pas de calculateur de prix : les sommes payées varient d’une partie à l’autre, et aucun prix fixe n’est vérifié. Niveaux de rachat relevés en jeu, vérifiés le ${D.verifie.split('-').reverse().join('/')}.${SOURCES_PUBLIQUES ? ` Sources : ${srcs(D.receleurs.flatMap((r) => r.sources))}.` : ''}</p>
 </section>
 <script src="${R}assets/receleurs.js" defer></script>`;
 }
@@ -1731,7 +1749,7 @@ function guideBuckme(R) {
     <ul class="bk-res" data-bk-res aria-live="polite"></ul>
     <p class="bk-note">Le simulateur applique les règles ci-dessus. Il ne remplace pas ce que l’appli BuckMe affiche dans ta partie.</p>
   </div>
-  <p class="bk-src">Vérifié le ${B.verifie.split('-').reverse().join('/')}. Sources : ${srcs}.</p>
+  <p class="bk-src">Vérifié le ${B.verifie.split('-').reverse().join('/')}.${SOURCES_PUBLIQUES ? ` Sources : ${srcs}.` : ''}</p>
 </section>
 <script src="${R}assets/buckme.js" defer></script>`;
 }
@@ -1989,7 +2007,7 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
       return `<details class="vvar-f" data-fam="${f.id}"><summary><b>${esc(f.nom)}</b><small>${xs.length} versions</small></summary><ul>${xs.map((x) => `<li><a href="${R}vehicules/${x.s}/">${x.im ? `<img src="${R}${x.im}" alt="" loading="lazy" decoding="async" width="160" height="90">` : `<span class="vvar-nophoto">${icon('car')}</span>`}<span>${esc(x.nom)}${attTxt(x.s) ? `<small>${esc(attTxt(x.s))}</small>` : ''}</span></a></li>`).join('')}</ul></details>`; }).join('')}</div>
   </section>` : ''}
   <p class="empty" data-vempty hidden>${icon('search')}Aucun véhicule ne correspond. <button class="lnk" type="button" data-vclear>Effacer les filtres</button></p>
-  <p class="note veh-sources">${icon('info')}<span>Liste et caractéristiques : <a href="https://www.gtabase.com/fr/gta-6/vehicules/" target="_blank" rel="noopener">GTABase</a> et <a href="https://gta6guide.fr/gta-6/vehicules" target="_blank" rel="noopener">gta6guide.fr</a>, recoupées avec GTA Wiki. Emplacements : repères de la carte (Open GTA 6 Map et GTA Wiki, relevés par la communauté). Photos : Rockstar Games (via GTABase, GTA Wiki) et gta6guide.fr, choisies parmi les plus nettes.</span></p>
+  <p class="note veh-sources">${icon('info')}<span>${sansLiens(`Liste et caractéristiques : <a href="https://www.gtabase.com/fr/gta-6/vehicules/" target="_blank" rel="noopener">GTABase</a> et <a href="https://gta6guide.fr/gta-6/vehicules" target="_blank" rel="noopener">gta6guide.fr</a>, recoupées avec GTA Wiki. Emplacements : repères de la carte (Open GTA 6 Map et GTA Wiki, relevés par la communauté). Photos : Rockstar Games (via GTABase, GTA Wiki) et gta6guide.fr, choisies parmi les plus nettes.`)}</span></p>
   <a class="btn btn--wide" href="${R}carte/?cat=vehicules">${icon('map')}Voir tous les véhicules sur la carte</a>
 </section>`;
   const aConfirmer = [...VEHICULES, ...CATALOGUE.vehicules].filter((y) => (VERIF[y.slug] || {}).statut !== 'confirme').length;
@@ -2268,7 +2286,7 @@ for (const x of CATALOGUE.vehicules) {
   ${(() => { const al = ASTUCES.filter((a) => (a.voir || []).includes(x.slug)); return al.length ? `<section class="related"><h2 class="h3">${icon('sparkle')}Guides pour ce véhicule</h2><div class="minis">${al.map((a) => relCard(a.slug, R)).join('')}</div></section>` : ''; })()}
   ${memeGroupe.length ? `<section class="related"><h2 class="h3">${icon(c.icon)}Véhicules similaires</h2><div class="minis">${memeGroupe.map(mini).join('')}</div></section>` : ''}
   ${memeMarque.length ? `<section class="related"><h2 class="h3">${icon('badge')}Autres véhicules ${esc(x.fabricant)}</h2><div class="minis">${memeMarque.map(mini).join('')}</div></section>` : ''}
-  ${x.sources && x.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.nom)}</a></li>`).join('')}</ul></details>` : ''}
+  ${SOURCES_PUBLIQUES && x.sources && x.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${x.sources.length})</summary><ul>${x.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.nom)}</a></li>`).join('')}</ul></details>` : ''}${SOURCES_PUBLIQUES ? '' : licencesListe(x.sources)}
 </article>`;
   const argsC = {
     p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
@@ -2367,12 +2385,12 @@ const COLL = (() => {
       ['inconnu', 'Repères à identifier', 'Nom générique ou carte absente de la liste des 480.'],
     ].map(([cl, h, t]) => { const l = autres.filter((f) => f.properties.rc.classe === cl); return l.length ? `<h3 class="h4">${h} (${l.length})</h3><p class="muted small">${t}</p><ul class="col-l">${l.map((f) => `<li class="col-it" id="${f.properties.id}" data-id="${f.properties.id}" data-hors data-text="${esc(norm(f.properties.nom + ' ' + (f.properties.zone || '')))}"><button class="col-ok" type="button" data-trouve="${f.properties.id}" aria-pressed="false" aria-label="Marquer ce repère comme vu">${icon('check')}</button><span class="col-t"><b>${esc(f.properties.nom)}</b>${f.properties.zone ? `<small class="col-lieu">${icon('pin')}${esc(f.properties.zone)}</small>` : ''}${cl === 'alternatif' || cl === 'doublon' ? `<small><a href="#${f.properties.rc.carte}">Voir la carte dans la liste</a></small>` : ''}</span><a class="col-map" href="${R}carte/?focus=${f.properties.id}" aria-label="Voir ce repère sur la carte">${icon('map')}<span>Carte</span></a></li>`).join('')}</ul>` : ''; }).join('')}</details>
   <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
-  <details class="sources"><summary>${icon('shield')}Sources et méthode</summary><ul>
+  ${SOURCES_PUBLIQUES ? `<details class="sources"><summary>${icon('shield')}Sources et méthode</summary><ul>
     <li><a href="https://gta.wiki/w/Collectible_Card_Sets" rel="nofollow noopener" target="_blank">GTA Wiki : liste des 18 collections et des 480 cartes</a></li>
     <li><a href="https://www.gtabase.com/gta-6/map/" rel="nofollow noopener" target="_blank">GTABase : attribution de chaque carte à un repère, captures et descriptions des joueurs</a></li>
     <li><a href="https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/" rel="nofollow noopener" target="_blank">Beebom : cartes Vice City Flamingos</a> et <a href="https://beebom.com/gta-6-vice-city-narcos-basketball-collectible-card-locations/" rel="nofollow noopener" target="_blank">Vice City Narcos</a></li>
     <li>${OGM_SRC} : positions, descriptions et photos des joueurs</li>
-  </ul><p class="muted">Relevé du ${CARTES.date.split('-').reverse().join('/')}. La liste vient de GTA Wiki. GTABase rattache chaque carte à un repère d’Open GTA 6 Map : ces deux sites utilisent la même base de positions. Ils ne comptent donc que pour une source. ${nFi('recoupe')} emplacements sont recoupés par une seconde source indépendante (guides Beebom des collections Flamingos et Narcos, signalement d’un lecteur), ${nFi('photo')} ont une photo de joueur, ${nFi('approx')} restent approximatifs. Descriptions rédigées ou traduites par GTA 6 Facile (celles qui viennent de GTABase sont signalées). Images des cartes non reproduites (droits de Rockstar Games).</p></details>
+  </ul>` : '<section class="methode">'}<p class="muted">Relevé du ${CARTES.date.split('-').reverse().join('/')}. La liste vient de GTA Wiki. GTABase rattache chaque carte à un repère d’Open GTA 6 Map : ces deux sites utilisent la même base de positions. Ils ne comptent donc que pour une source. ${nFi('recoupe')} emplacements sont recoupés par une seconde source indépendante (guides Beebom des collections Flamingos et Narcos, signalement d’un lecteur), ${nFi('photo')} ont une photo de joueur, ${nFi('approx')} restent approximatifs. Descriptions rédigées ou traduites par GTA 6 Facile (celles qui viennent de GTABase sont signalées). Images des cartes non reproduites (droits de Rockstar Games).</p>${SOURCES_PUBLIQUES ? '</details>' : `${licencesListe([['Open GTA 6 Map', 'https://github.com/fbritoferreira/gta6']])}</section>`}
   <p class="note">${icon('info')}<span>Une carte mal placée, une couleur erronée ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a> avec une capture si possible.</span></p>
   <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
@@ -2418,7 +2436,7 @@ const COLL = (() => {
   <p class="empty" data-col-vide hidden>${icon('search')}Aucun objet ne correspond.</p>
   ${G ? `<section class="dos-sec" aria-labelledby="tips-t"><h2 class="h3" id="tips-t">${icon('sparkle')}Astuces</h2><ul class="dos-list">${G.astuces.map(dosIt).join('')}</ul></section>
   <details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${G.faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.r)}</p>`).join('')}</details>
-  <details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}
+  ${SOURCES_PUBLIQUES ? `<details class="sources"><summary>${icon('shield')}Sources (${G.sources.length})</summary><ul>${G.sources.map((x) => `<li><a href="${x.url}" rel="nofollow noopener" target="_blank">${esc(x.nom)}</a></li>`).join('')}</ul><p class="muted">Relevé du 06/12/2026. Textes rédigés par GTA 6 Facile. Chaque information est donnée par au moins deux sources concordantes.</p></details>` : ''}${SOURCES_PUBLIQUES ? '' : licencesListe(G.sources)}` : ''}
   <p class="note">${icon('info')}<span>Emplacements relevés par la communauté : ${OGM_SRC}${G ? `, révision du ${FLAM.source.date}, dont les données sont aussi reprises sur la carte des paquets cachés de GTA Wiki. ${Object.keys(FLAM.ecartes).length} entrées en double ont été écartées` : ''}. Ils ne sont pas encore tous vérifiés en jeu. Une erreur ? Écris à <a href="mailto:${site.editeur.email}">${site.editeur.email}</a>.</span></p>
   <section class="related"><h2 class="h3">${icon('badge')}Autres objets à collectionner</h2><div class="minis">${autresColl(T).map((x) => `<a class="mini" href="${R}collection/${x.slug}/" style="--c:#ff2bd6"><span class="mini-ico">${icon(x.icon)}</span><span><small>${x.items.length} emplacements</small><b>${esc(x.pluriel)}</b></span>${icon('arrow-right')}</a>`).join('')}</div><p><a href="${R}collection/">Toutes les collections (${COLL.length}) ${icon('arrow-right')}</a></p></section>
 </section>`;
@@ -2496,7 +2514,7 @@ const COLL = (() => {
     <details><summary>J'ai raté une mission facultative</summary><p>Les missions marquées « peut être manquée » disparaissent au bout d'un moment. Ce n'est pas grave : elles ne comptent ni pour les trophées ni pour les 100 %.</p></details>
     <details><summary>Comment changer de personnage ?</summary><p>À partir de la mission « Pause café » (chapitre 2), maintiens droite sur la croix directionnelle pour passer de Jason à Lucia et donner des ordres à ton partenaire.</p></details>
   </section>
-  <p class="note veh-sources">${icon('info')}<span>Liste et ordre des missions : <a href="https://www.gtabase.com/gta-6/missions" target="_blank" rel="noopener">GTABase</a>, recoupés avec <a href="https://gta6guide.fr/gta-6/missions" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> (relevé du 22/11/2026). Les résumés et les étapes sont écrits par GTA 6 Facile.</span></p>
+  <p class="note veh-sources">${icon('info')}<span>${sansLiens(`Liste et ordre des missions : <a href="https://www.gtabase.com/gta-6/missions" target="_blank" rel="noopener">GTABase</a>, recoupés avec <a href="https://gta6guide.fr/gta-6/missions" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> (relevé du 22/11/2026). Les résumés et les étapes sont écrits par GTA 6 Facile.`)}</span></p>
 </section>`;
   emit(p, layout({ p, title: 'Missions GTA 6 : liste, ordre et solutions', desc: `Liste des missions GTA 6 par chapitre : ${vraies} missions principales, ${fac} facultatives, solutions et suivi de progression. Ordre à confirmer selon les missions.`, body, cls: 'p-list', scripts: ['missions.js'], crumbs: [['Accueil', ''], ['Missions', 'missions/']] }));
 }
@@ -2636,7 +2654,7 @@ const COLL = (() => {
   ${encartPartenaire(p)}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(lienGlitchVivant).filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
-  ${D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}
+  ${SOURCES_PUBLIQUES && D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}${SOURCES_PUBLIQUES ? '' : licencesListe(D.sources)}
 </article>`;
     emit(p, layout({
       p, title: titreSEO(D.seo, `${D.titre}`), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
@@ -2748,7 +2766,8 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
     <details><summary>Les codes GTA 5 fonctionnent-ils dans GTA 6 ?</summary><p>Ne confonds pas les deux jeux : une combinaison publiée pour GTA 5 ne constitue pas une preuve de fonctionnement dans GTA 6. Consulte les indications de fiabilité sous chaque code.</p></details>
     <details><summary>Et sur PC ?</summary><p>GTA 6 n'est sorti que sur PS5 et Xbox Series. Les combinaisons utilisent seulement la croix directionnelle : elles sont identiques sur les deux consoles.</p></details>
   </section>
-  <p class="note veh-sources">${icon('info')}<span>Sources : <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener">PC Gamer</a>, <a href="https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes" target="_blank" rel="noopener">GTABase</a>, <a href="https://gta.wiki/w/Cheats_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> et <a href="https://gta6guide.fr/gta-6/codes-triche" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener">GamesRadar</a>. Contrôle documentaire partiel du 1er décembre 2026. Aucun code testé sur console par GTA6Facile.</span></p>
+  <p class="note veh-sources">${icon('info')}<span>${SOURCES_PUBLIQUES ? `Sources : <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener">PC Gamer</a>, <a href="https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes" target="_blank" rel="noopener">GTABase</a>, <a href="https://gta.wiki/w/Cheats_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki</a> et <a href="https://gta6guide.fr/gta-6/codes-triche" target="_blank" rel="noopener">gta6guide.fr</a> et <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener">GamesRadar</a>. ` : 'Combinaisons recoupées entre plusieurs guides spécialisés. '}Contrôle documentaire partiel du 1er décembre 2026. Aucun code testé sur console par GTA6Facile.</span></p>
+  ${SOURCES_PUBLIQUES ? '' : licencesListe([['GTA Wiki', 'https://gta.wiki/w/Cheats_in_GTA_VI']])}
 </section>`;
   emit(p, layout({ p, title: `Codes de triche GTA 6 : PS5 et Xbox`, desc: `Codes GTA 6 sur PS5 et Xbox : argent, armes, tank et voitures. Combinaisons disponibles, défis de déblocage, activation et fiabilité.`, body, cls: 'p-list', scripts: ['codes.js'], crumbs: [['Accueil', ''], ['Codes', 'codes/']] }));
 }
@@ -3117,7 +3136,7 @@ function garagesBloc(R) {
     ${x.note ? `<p class="gar-note">${icon('alert')}${esc(x.note)}</p>` : ''}
     <p class="gar-vu" data-gar-vu hidden>${icon('eye')}Visité sur la carte</p>
     <div class="gar-act">${f ? `<a class="btn btn--ghost" href="${R}carte/?focus=${esc(x.carte)}">${icon('map')}Voir le repère</a>` : ''}${t === 'nc' ? '' : `<button type="button" class="btn btn--ghost gar-own" data-gar-own aria-pressed="false">${icon('check')}<span>Je le possède</span></button>`}</div>
-    ${x.sources ? `<p class="gar-src">Sources : ${srcs(x.sources)}</p>` : '<p class="gar-src">Une seule source (carte des joueurs) : à confirmer.</p>'}
+    ${x.sources ? (SOURCES_PUBLIQUES ? `<p class="gar-src">Sources : ${srcs(x.sources)}</p>` : '') : '<p class="gar-src">Une seule source (carte des joueurs) : à confirmer.</p>'}
   </li>`;
   };
   const sects = [...new Set(liste.map((x) => x.secteur).filter(Boolean))];
@@ -3146,11 +3165,11 @@ function garagesBloc(R) {
   <ul class="gar-grid" data-gar-list>${liste.map(carte).join('')}</ul>
   <section class="gar-sec" aria-labelledby="gar-gold"><h2 class="h3" id="gar-gold">${icon('wallet')}Réduction BuckMe Gold : comment l’obtenir</h2>
     ${G.buckme_gold ? G.buckme_gold.etapes.map((t) => `<p>${esc(t)}</p>`).join('') : `<p>${esc(G.achat.reduction.condition)}</p>`}
-    <p class="gar-src">Sources : ${srcs(G.buckme_gold ? G.buckme_gold.sources : G.achat.reduction.sources)}</p></section>
+    ${SOURCES_PUBLIQUES ? `<p class="gar-src">Sources : ${srcs(G.buckme_gold ? G.buckme_gold.sources : G.achat.reduction.sources)}</p>` : ''}</section>
   <section class="gar-sec" aria-labelledby="gar-planques"><h2 class="h3" id="gar-planques">${icon('home')}Planques de l’histoire</h2>
     <p>${esc(G.planques_note)}</p>
     <ul class="gar-pl">${G.planques.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} · chapitre ${x.chapitre}<br><small>De ${mis(x.debut) || '?'}${x.fin ? ` à ${mis(x.fin)}` : ' jusqu’à la fin'}</small>${x.carte && mapIndex[x.carte] ? ` <a href="${R}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>
-    <p class="gar-src">Sources : ${srcs(G.planques_sources)}</p></section>
+    ${SOURCES_PUBLIQUES ? `<p class="gar-src">Sources : ${srcs(G.planques_sources)}</p>` : ''}</section>
   <p class="gar-pas">${icon('info')}${esc(G.pas_des_garages)}</p>
   <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec deux sources indépendantes ou une source officielle Rockstar ; les autres sont marquées « à confirmer ».</p>
 </section>`;
@@ -3512,7 +3531,7 @@ for (const D of ENC_DOS) if (ENC_TOUTES.some((e) => e.slug === D.slug)) throw ne
   </section>`).join('')}
   <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...autres])].filter(lienGlitchVivant).filter((u) => u !== p).map((u) => rel(u, R)).join('')}</div></section>
   ${faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
-  ${sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${sources.length})</summary><ul>${sources.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Sources des fiches citées dans ce dossier. Textes rédigés par GTA 6 Facile ; chiffres calculés à partir des données du site le ${fmtDate(D.maj || '2026-12-06')}.</p></details>` : ''}
+  ${SOURCES_PUBLIQUES && sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${sources.length})</summary><ul>${sources.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Sources des fiches citées dans ce dossier. Textes rédigés par GTA 6 Facile ; chiffres calculés à partir des données du site le ${fmtDate(D.maj || '2026-12-06')}.</p></details>` : ''}${SOURCES_PUBLIQUES ? '' : licencesListe(sources)}
 </article>`;
     emit(p, layout({
       p, title: titreSEO(D.seo, D.titre), desc: descSEO(D.desc), body, cls: 'p-fiche', ogType: 'article',
@@ -3823,16 +3842,16 @@ function emitActuArticle(a, p, R, src, similar) {
   const allSrc = Object.values(SRC);
   const body = `<section class="wrap section fiche">
   <h1 class="h1">Comment fonctionne ce site ?</h1>
-  <p class="answer"><span class="answer-k">${icon('shield')}Notre promesse</span>Des réponses courtes, des sources visibles.</p>
+  <p class="answer"><span class="answer-k">${icon('shield')}Notre promesse</span>Des réponses courtes, des sources ${SOURCES_PUBLIQUES ? 'visibles' : 'vérifiées'}.</p>
   <div class="actions"><a class="btn btn--primary" href="#sources">${icon('book')}Nos sources</a><a class="btn" href="#statuts">${icon('badge')}Nos statuts</a><a class="btn btn--ghost" href="#contact">${icon('mail')}Nous contacter</a></div>
   <section id="statuts" class="statuts">
     ${['teste', 'confirme', 'a-verifier', 'provisoire', 'obsolete'].map((k) => `<div class="st st--${k === 'confirme' || k === 'teste' ? 'ok' : k === 'a-verifier' ? 'wait' : 'part'}">${badge(k)}<p>${esc(site.statuts[k].desc)}</p></div>`).join('')}
     <p class="muted small">Règle du site : une information ne passe « confirmée » que si elle est officielle, ou si au moins deux sources indépendantes concordent sans contradiction. Un site qui reprend d'autres guides (agrégateur) ou une source de faible qualité ne compte pas. « Testé en jeu » exige une preuve : date, plateforme et lien vers une capture ou une vidéo. Le contrôle automatique du site refuse une astuce, un code ou un emplacement de véhicule « confirmé » sans deux sources indépendantes, ou un code contradictoire noté « confirmé ». Une date « Dernière vérification » n'apparaît que lorsque l'information a réellement été revérifiée.</p>
   </section>
-  <section id="sources" class="related"><h2 class="h3">${icon('book')}Nos sources</h2><p>Les annonces officielles de Rockstar Games d'abord. Ensuite, les guides de sites spécialisés, recoupés quand c'est possible. Chaque fiche liste ses sources.</p>
+  <section id="sources" class="related"><h2 class="h3">${icon('book')}Nos sources</h2><p>Les annonces officielles de Rockstar Games d'abord. Ensuite, les guides de sites spécialisés, recoupés quand c'est possible. ${SOURCES_PUBLIQUES ? 'Chaque fiche liste ses sources.' : 'Chaque fiche indique la date de vérification ; les références détaillées restent dans nos données internes.'}</p>
   <p>La carte interactive utilise la carte communautaire <a href="https://map.gtadb.org" target="_blank" rel="noopener">« Yanis v18 — GTA VI Community Map »</a> et le catalogue de lieux de GTADB et de ses contributeurs, sous licence <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Nous l'avons recolorée, retiré sa légende et redécoupée. C'est une reconstruction de fans, approximative, et non la carte officielle de Rockstar Games.</p>
   <p>Les objets à collectionner, armes au sol, véhicules remarquables, braquages, commerces et activités viennent d'<a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira et contributeurs), sous licence <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Nous avons sélectionné les emplacements utiles, converti leurs positions sur notre carte et traduit en français les types, les noms et les indications des joueurs.</p>
-  <details class="sources"><summary>${icon('shield')}Toutes les sources (${allSrc.length})</summary><ul>${allSrc.map((s) => `<li><a href="${s.u}" rel="nofollow noopener" target="_blank">${esc(s.n)}</a></li>`).join('')}</ul></details></section>
+  ${SOURCES_PUBLIQUES ? `<details class="sources"><summary>${icon('shield')}Toutes les sources (${allSrc.length})</summary><ul>${allSrc.map((s) => `<li><a href="${s.u}" rel="nofollow noopener" target="_blank">${esc(s.n)}</a></li>`).join('')}</ul></details>` : `<p class="muted small">${allSrc.length} sources référencées, dont ${allSrc.filter((x) => x.official).length} officielles (Rockstar). Pour chaque information, la source, sa date et la preuve sont conservées dans nos données internes.</p>`}</section>
   <section id="donnees" class="related"><h2 class="h3">${icon('user')}Données personnelles</h2>
     <p>Le site s'utilise sans compte : tes favoris et ta progression restent alors dans ton navigateur, rien n'est envoyé.</p>
     <p>Si tu crées un compte, on enregistre uniquement ton adresse e-mail, ton mot de passe (chiffré, illisible même pour nous), tes favoris et ta progression, pour te les rendre sur tous tes appareils. Ces données sont hébergées par <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a>, sur des serveurs situés en Irlande (Union européenne). Elles ne sont ni vendues, ni partagées, ni utilisées pour de la publicité.</p>

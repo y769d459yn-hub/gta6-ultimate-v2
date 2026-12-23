@@ -2232,7 +2232,7 @@
   "reponse": "Équipe un pick-up 4x4 d’un treuil dans un atelier de modification, ou prends une dépanneuse : recule jusqu’à un distributeur extérieur, accroche-le, arrache-le du mur puis ouvre-le pour récupérer les billets.",
   "etapes": [
    "Procure-toi un véhicule à treuil : une dépanneuse (il y en a une près de Nifty Threads Island Wear, dans les Keys) ou ton propre pick-up 4x4 équipé d’un treuil dans un atelier de modification (Carrosserie, puis Remorquage, puis Treuil, payé avec BuckMe). Une voiture ordinaire ne convient pas.",
-   "Dans l’appli BuckMe, ouvre la recherche de distributeurs (ATM Finder) : les distributeurs arrachables apparaissent dans la partie Robberies. Ceux en intérieur ne s’arrachent jamais, et tous ceux d’extérieur ne le peuvent pas.",
+   "Dans l’appli BuckMe, ouvre la recherche de distributeurs (ATM Finder) : les distributeurs arrachables apparaissent dans la partie Robberies. Ceux en intérieur ne s’arrachent jamais, et ceux d’extérieur ne le peuvent pas tous.",
    "Recule lentement jusqu’au distributeur, attends l’invite d’accrochage en bas à droite, puis avance : la police est alertée dès que le distributeur quitte le mur.",
    "Ouvre-le en le traînant jusqu’à ce que le boîtier cède, ou avec une bombe collante, puis tire sur les cassettes et ramasse les billets."
   ],
