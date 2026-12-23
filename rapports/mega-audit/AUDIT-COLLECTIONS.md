@@ -33,4 +33,4 @@ Méthode (b20) : GTA Wiki intègre sur chaque page de collection une carte (exte
 ## Bilan du lot
 | Total | Vérifiés individuellement | Confirmés | Incorrects | Incertains | Restant | Corrections préparées |
 |---|---|---|---|---|---|---|
-| 2 047 repères de collection rapprochés | 2 047 (rapprochement de position et de nom) | 1 991 rapprochés | 18 absents + 3 mal classés | 5 flamants, 6 WAiNK, 2 montres, 1 Ahol, 13 magazines/BD, 15 cartes | positions non vérifiées en jeu (impossible ici) | 18 ajouts, 3 reclassements |
+| 1 643 repères de collection (dont 1 376 sur des collections ayant une carte sur le wiki) | 1 376 rapprochés un par un (position + nom) ; 267 contrôlés par le total | 1 693 objets du wiki retrouvés chez nous | 18 absents prouvés + 3 mal classés | 41 absents ou décalés non tranchés (5 flamants, 6 WAiNK, 2 montres, 1 Ahol, 2 sauts, 13 magazines/BD, 15 cartes) | vérification en jeu des positions (impossible ici) | 18 ajouts, 3 reclassements |
