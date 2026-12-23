@@ -754,7 +754,7 @@
   function brancherHorsLigne() {
     const sw = (sel, k, inv) => { const b = $(sel); b && b.addEventListener('click', () => { const on = localStorage.getItem(k) === (inv ? '0' : '1'); localStorage.setItem(k, on ? (inv ? '1' : '0') : (inv ? '0' : '1')); aller(); }); };
     sw('[data-hmaj]', 'gf:majauto', true); sw('[data-hwifi]', 'gf:wifi', false);
-    const b = $('[data-hverif]'); b && b.addEventListener('click', async () => { b.disabled = true; b.textContent = 'Vérification…'; try { await window.natifContenu.verifier(); toast('Vérification terminée'); } catch (e) { toast('Vérification impossible'); } aller(); });
+    const b = $('[data-hverif]'); b && b.addEventListener('click', async () => { b.disabled = true; b.textContent = 'Vérification…'; try { const r = await window.natifContenu.verifier(); toast(r && r.echec && r.echec !== r.actif ? 'Téléchargement interrompu : nouvel essai possible plus tard' : 'Vérification terminée'); } catch (e) { toast('Vérification impossible'); } aller(); });
   }
   function parametresHtml() {
     const t = trouves(), f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, tot = D.collections.reduce((n, c) => n + c.ids.length, 0), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0);
