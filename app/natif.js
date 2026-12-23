@@ -235,7 +235,8 @@
       // échec de téléchargement (coupure, fichier altéré) : nouvel essai de la même version après INTERVALLE, 3 essais au plus ;
       // version défectueuse au démarrage (retour arrière) : jamais retentée
       const ech = etat.dernierEchec;
-      if (ech && ech.version === m.version && (ech.definitif || (ech.essais || 1) >= 3 || Date.now() - (ech.le || 0) < INTERVALLE)) return;
+      // vérification manuelle (Paramètres) : nouvel essai immédiat, même après 3 échecs ; la version défectueuse reste écartée
+      if (ech && ech.version === m.version && (ech.definitif || (!force && ((ech.essais || 1) >= 3 || Date.now() - (ech.le || 0) < INTERVALLE)))) return;
       const memeCode = m.code === embarque.code;
       // appli fabriquée avec des illustrations originales : les images d'origine Rockstar ne sont jamais téléchargées
       const exclus = embarque.exclus ? new RegExp(embarque.exclus) : null;
@@ -284,6 +285,7 @@
   window.natifContenu = { etat: async () => { await pret; return { embarque: embarque.version || 0, actif: etat.actif ? etat.actif.version : null, precedent: etat.precedent ? etat.precedent.version : null, verif: etat.verif || 0, echec: etat.dernierEchec ? etat.dernierEchec.version : null }; },
     verifier: async () => { await chercherMiseAJour(true); return window.natifContenu.etat(); } };
   if (ESSAI) window.natifEssaiMaj = async () => { await chercherMiseAJour(true); return { etat, natif }; };
+  if (ESSAI) window.natifEssaiAuto = async () => { etat.verif = 0; await chercherMiseAJour(false); }; // banc : vérification automatique (intervalle de vérification ignoré)
 
   // retour dans l'appli après une longue absence : la version téléchargée est appliquée tout de suite
   let quitte = 0;

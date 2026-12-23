@@ -77,7 +77,8 @@ let SERVI = 'paquet', SERVEUR = P1, coupe = null, faux = null; const vus = [];
   });
   const etat = (p) => p.evaluate(async () => { const e = await window.natifContenu.etat(); return { actif: e.actif, precedent: e.precedent, echec: JSON.parse(localStorage.getItem('pref:contenu.etat') || '{}').dernierEchec }; });
   const demarrer = async (h = 'index.html#/accueil') => { SERVI = ST.retenu; const p = await ctx.newPage(); const errs = []; p.on('pageerror', (e) => errs.push(e.message)); await p.goto('http://localhost:8765/' + h); await p.waitForTimeout(1500); p.errs = errs; return p; };
-  const verifier = (p) => p.evaluate(() => window.natifContenu.verifier());
+  const verifier = (p) => p.evaluate(() => window.natifContenu.verifier()); // vérification manuelle (bouton des Paramètres)
+  const auto = (p) => p.evaluate(() => window.natifEssaiAuto()); // vérification automatique (démarrage, retour du réseau)
   const R = [];
   let EMB = null; // manifeste embarqué d'une version du store plus récente
   await ctx.route('http://localhost:8765/assets/contenu-manifeste.json', (r) => EMB ? r.fulfill({ body: JSON.stringify(EMB), contentType: 'application/json' }) : r.continue());
@@ -132,16 +133,26 @@ let SERVI = 'paquet', SERVEUR = P1, coupe = null, faux = null; const vus = [];
   SERVEUR = paquet(P1.m.version + 5, { fichiers: Object.assign({}, P1.srv, { [page]: Buffer.from(lireDocs(page).toString().replace(/<h1([^>]*)>([^<]*)/, '<h1$1>REPRISE APRÈS COUPURE')) }), retires: [ret] });
   coupe = /^actualites\/bande-annonce-1\/index\.html$/;
   p = await demarrer(); await verifier(p); e = await etat(p); const coupeOk = e.actif === P1.m.version + 2 && !!e.echec;
-  coupe = null; await verifier(p); e = await etat(p); const pasTropTot = e.actif === P1.m.version + 2; // retenté trop tôt : non
+  coupe = null; await auto(p); e = await etat(p); const pasTropTot = e.actif === P1.m.version + 2; // retenté trop tôt : non
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('pref:contenu.etat')); s.dernierEchec.le -= 2 * 3600e3; localStorage.setItem('pref:contenu.etat', JSON.stringify(s)); });
-  await p.close(); p = await demarrer(); await verifier(p); e = await etat(p);
+  await p.close(); p = await demarrer(); await auto(p); e = await etat(p);
   R.push(['Reprise après coupure et reconnexion', coupeOk && pasTropTot && e.actif === P1.m.version + 5, `actif ${e.actif}`]); await p.close();
+  await p.waitForTimeout(5000); await p.close();
+  // 6 bis. trois essais interrompus : plus de nouvel essai automatique, mais la vérification manuelle relance le téléchargement
+  SERVEUR = paquet(P1.m.version + 6, { fichiers: SERVEUR.srv, retires: [ret] });
+  coupe = /^actualites\/bande-annonce-1\/index\.html$/;
+  p = await demarrer(); for (let i = 0; i < 3; i++) await verifier(p); e = await etat(p); const trois = e.echec && e.echec.essais === 3 && e.actif === P1.m.version + 5;
+  coupe = null; await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('pref:contenu.etat')); s.dernierEchec.le -= 2 * 3600e3; localStorage.setItem('pref:contenu.etat', JSON.stringify(s)); });
+  await auto(p); e = await etat(p); const autoBloque = e.actif === P1.m.version + 5;
+  R.push(['Après 3 échecs : plus de nouvel essai automatique', trois && autoBloque, `essais ${e.echec && e.echec.essais}, actif ${e.actif}`]);
+  await verifier(p); e = await etat(p);
+  R.push(['Après 3 échecs : relance manuelle réussie', e.actif === P1.m.version + 6, `actif ${e.actif}`]); await p.close();
+  p = await demarrer(); await p.waitForTimeout(5000); await p.close();
   // 7. redémarrage hors ligne : dernière version téléchargée affichée, sans erreur
-  p = await demarrer(); await p.waitForTimeout(5000); await p.close(); // démarrage confirmé (plus de 4 s sans erreur)
   HL = true; p = await demarrer(page); await p.evaluate(() => localStorage.setItem('mock:hl', '1')); await p.close();
   p = await demarrer(page); const h = await p.$eval('h1', (x) => x.textContent);
   R.push(['Redémarrage hors ligne', /REPRISE APRÈS COUPURE/.test(h) && !p.errs.length, h.slice(0, 40) + (p.errs.length ? ' · ' + p.errs[0] : '')]);
-  await verifier(p); e = await etat(p); R.push(['Hors ligne : aucune tentative, contenu gardé', e.actif === P1.m.version + 5, `actif ${e.actif}, retenu ${ST.retenu}`]); await p.close();
+  await verifier(p); e = await etat(p); R.push(['Hors ligne : aucune tentative, contenu gardé', e.actif === P1.m.version + 6, `actif ${e.actif}, retenu ${ST.retenu}`]); await p.close();
   HL = false; p = await demarrer(); await p.evaluate(() => localStorage.removeItem('mock:hl')); await p.close();
   // 8. favoris et progression intacts après toutes les mises à jour
   p = await demarrer(); const APRES = await cles(p); await p.close();
