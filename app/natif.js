@@ -153,7 +153,7 @@
     const mauvais = etat.actif;
     const cible = etat.precedent && (natif.versions || []).includes(nomV(etat.precedent.version)) ? etat.precedent : null;
     etat.actif = cible; etat.precedent = null; etat.essai = null;
-    etat.dernierEchec = { version: mauvais && mauvais.version, raison, le: Date.now() };
+    etat.dernierEchec = { version: mauvais && mauvais.version, raison, le: Date.now(), definitif: true }; // version défectueuse : jamais retentée
     await prefEcrire('contenu.etat', etat);
     await CT.activer({ version: cible ? nomV(cible.version) : 'paquet', maintenant: true }).catch(() => {});
   }
@@ -232,7 +232,10 @@
       if (!r.ok) return;
       const m = await r.json();
       if (!valider(m) || m.version <= Math.max(embarque.version || 0, etat.actif ? etat.actif.version : 0)) { etat.verif = Date.now(); await prefEcrire('contenu.etat', etat); return; }
-      if (etat.dernierEchec && etat.dernierEchec.version === m.version) return;
+      // échec de téléchargement (coupure, fichier altéré) : nouvel essai de la même version après INTERVALLE, 3 essais au plus ;
+      // version défectueuse au démarrage (retour arrière) : jamais retentée
+      const ech = etat.dernierEchec;
+      if (ech && ech.version === m.version && (ech.definitif || (ech.essais || 1) >= 3 || Date.now() - (ech.le || 0) < INTERVALLE)) return;
       const memeCode = m.code === embarque.code;
       // appli fabriquée avec des illustrations originales : les images d'origine Rockstar ne sont jamais téléchargées
       const exclus = embarque.exclus ? new RegExp(embarque.exclus) : null;
@@ -258,7 +261,7 @@
       const rate = fins.find((x) => x.status === 'rejected');
       if (rate) {
         const err = rate.reason;
-        etat.dernierEchec = { version: m.version, raison: String((err && err.message) || err).slice(0, 160), le: Date.now() };
+        etat.dernierEchec = { version: m.version, raison: String((err && err.message) || err).slice(0, 160), le: Date.now(), essais: ech && ech.version === m.version && !ech.definitif ? (ech.essais || 1) + 1 : 1 };
         await prefEcrire('contenu.etat', etat);
         await CT.supprimer({ version }).catch(() => {});
         return;
