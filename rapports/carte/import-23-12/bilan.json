@@ -1,0 +1,179 @@
+{
+ "revision": "5e217a2caa4d279928a0aaaa5a9962caae59b63e",
+ "tableau": [
+  {
+   "categorie": "activites",
+   "initial": 821,
+   "nouveaux": 80,
+   "doublons_ecartes": 4,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 0,
+   "retires_a_la_source_conserves": 0,
+   "final": 901
+  },
+  {
+   "categorie": "argent",
+   "initial": 675,
+   "nouveaux": 8,
+   "doublons_ecartes": 5,
+   "positions_ameliorees": 1,
+   "contradictions": 0,
+   "en_attente": 1,
+   "retires_a_la_source_conserves": 4,
+   "final": 683
+  },
+  {
+   "categorie": "armes",
+   "initial": 385,
+   "nouveaux": 33,
+   "doublons_ecartes": 1,
+   "positions_ameliorees": 1,
+   "contradictions": 0,
+   "en_attente": 0,
+   "retires_a_la_source_conserves": 5,
+   "final": 418
+  },
+  {
+   "categorie": "collection",
+   "initial": 3376,
+   "nouveaux": 317,
+   "doublons_ecartes": 78,
+   "positions_ameliorees": 2,
+   "contradictions": 0,
+   "en_attente": 56,
+   "retires_a_la_source_conserves": 32,
+   "final": 3693
+  },
+  {
+   "categorie": "commerces",
+   "initial": 613,
+   "nouveaux": 2,
+   "doublons_ecartes": 20,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 2,
+   "retires_a_la_source_conserves": 14,
+   "final": 615
+  },
+  {
+   "categorie": "missions",
+   "initial": 882,
+   "nouveaux": 246,
+   "doublons_ecartes": 63,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 5,
+   "retires_a_la_source_conserves": 3,
+   "final": 1128
+  },
+  {
+   "categorie": "proprietes",
+   "initial": 27,
+   "nouveaux": 0,
+   "doublons_ecartes": 0,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 0,
+   "retires_a_la_source_conserves": 0,
+   "final": 27
+  },
+  {
+   "categorie": "secrets",
+   "initial": 281,
+   "nouveaux": 83,
+   "doublons_ecartes": 2,
+   "positions_ameliorees": 1,
+   "contradictions": 0,
+   "en_attente": 1,
+   "retires_a_la_source_conserves": 0,
+   "final": 364
+  },
+  {
+   "categorie": "services",
+   "initial": 359,
+   "nouveaux": 19,
+   "doublons_ecartes": 0,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 0,
+   "retires_a_la_source_conserves": 1,
+   "final": 378
+  },
+  {
+   "categorie": "vehicules",
+   "initial": 772,
+   "nouveaux": 215,
+   "doublons_ecartes": 29,
+   "positions_ameliorees": 0,
+   "contradictions": 0,
+   "en_attente": 0,
+   "retires_a_la_source_conserves": 9,
+   "final": 987
+  }
+ ],
+ "total": {
+  "initial": 8191,
+  "nouveaux": 1003,
+  "doublons_ecartes": 202,
+  "positions_ameliorees": 5,
+  "contradictions": 0,
+  "en_attente": 65,
+  "retires_a_la_source_conserves": 68,
+  "final": 9194
+ },
+ "classes": {
+  "identique": 7215,
+  "outil dédié (cartes)": 596,
+  "hors périmètre (type exclu)": 829,
+  "position modifiée par la source": 5,
+  "identique (nom différent à la source)": 100,
+  "identique (reclassé ou renommé à la source)": 23,
+  "doublon déjà écarté (carte-doublons.json)": 8,
+  "nouveau": 1007,
+  "doublon probable": 62,
+  "doublon probable (même nom)": 69,
+  "proche à vérifier": 65,
+  "identique (autre source)": 48,
+  "type non pris en charge": 23,
+  "insuffisamment documenté (sans capture)": 44,
+  "doublon interne à la source": 7,
+  "obsolète (retiré de la source)": 68
+ },
+ "comptabilite_source": {
+  "identiques": 7215,
+  "identiques_nom_different": 100,
+  "nouveaux_avec_capture": 1007,
+  "doublons": 209,
+  "proches_a_verifier": 65,
+  "sans_capture": 44,
+  "positions_corrigees": 5,
+  "doublons_deja_ecartes": 8,
+  "cartes": 596,
+  "types_exclus_ou_non_pris_en_charge": 852,
+  "total": 10101
+ },
+ "mise_a_jour_23_12_soir": {
+  "proches_importes": 50,
+  "proches_en_attente": 15,
+  "sans_capture_en_attente": 44,
+  "retires_masques": 46,
+  "retires_reactives": 22,
+  "doublons_resolus": [
+   "o-unique-weapon-077 → o-weapon-spawn-066",
+   "o-gym-010 → grand-majestic"
+  ],
+  "reperes_fichier_avant": 8197,
+  "reperes_fichier_apres": 9205,
+  "reperes_affiches_avant": 8005,
+  "reperes_affiches_apres": 9018,
+  "masques_detail": {
+   "masques": 46,
+   "dont_equivalent_deja_sur_la_carte": 34,
+   "dont_sans_equivalent_ni_source_fiable": 11,
+   "dont_deja_absent_avant_import": 1,
+   "reperes_reellement_retires_de_la_carte": 45,
+   "reactives": 22
+  }
+ }
+}

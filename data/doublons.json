@@ -92,6 +92,14 @@
   "o-weapon-spawn-125": {
    "garde": "o-unique-weapon-003",
    "raison": "Quarter Mile ES9 unique, butin de l'opération Chatfield Storage & Logistics (Waxman Island) : PowerPyx, GameTrek, KeenGamer ; ce repère, à 1,2 km, est mal placé. (17/12/2026)"
+  },
+  "o-unique-weapon-077": {
+   "garde": "o-weapon-spawn-066",
+   "raison": "Même Deadringer 1922, dans la même caravane (13 unités) ; le repère gardé couvre les deux pistolets 1922 (Money Bag et Deadringer) et reprend la description précise. Vérifié le 23/12/2026."
+  },
+  "o-gym-010": {
+   "garde": "grand-majestic",
+   "raison": "Même salle de sport du Grand Majestic (70 unités) ; le repère gardé mène à la fiche du lieu. Vérifié le 23/12/2026."
   }
  },
  "noms": {

@@ -2047,7 +2047,7 @@
   },
   "random-event-287": {
    "n": "Défi d’étranglement (Lucia)",
-   "d": "Un homme demande à être étranglé. · you get $500. (Nom anglais sur la carte des joueurs : Choke Challenge (Lucia).)"
+   "d": "Un homme demande à être étranglé. Tu gagnes 500 $. (Nom anglais sur la carte des joueurs : Choke Challenge (Lucia).)"
   },
   "random-event-288": {
    "n": "Caissier endormi",
@@ -2063,7 +2063,7 @@
   },
   "random-event-311": {
    "n": "Un streameur retourne son jet-ski",
-   "d": "Un streamer retourne son jet-ski. · help him steal a boat. (Nom anglais sur la carte des joueurs : Streamer Flips His Jet Ski.)"
+   "d": "Un streamer retourne son jet-ski. Help him steal a boat. (Nom anglais sur la carte des joueurs : Streamer Flips His Jet Ski.)"
   },
   "random-event-312": {
    "n": "Le voyage d’une vie",
@@ -2155,7 +2155,7 @@
   },
   "random-event-401": {
    "n": "« Je te laisse rocker »",
-   "d": "Un homme demande 50 $. · depending on your answer he leaves peacefully. (Nom anglais sur la carte des joueurs : I'mma Let You Rock.)"
+   "d": "Un homme demande 50 $. Selon ta réponse, il repart sans faire d'histoire. (Nom anglais sur la carte des joueurs : I'mma Let You Rock.)"
   },
   "random-event-396": {
    "n": "Influenceur tombé de son jet-ski",
@@ -2839,97 +2839,98 @@
    "d": "Code 2025 : il est sur un autocollant sur la table. Code non recoupé par une seconde source (contrôle du 23/12), non vérifié en jeu."
   },
   "scoop-container-007": {
-   "d": "Sur le quai. Ouvre-le avec le Cut-Off Tool. · un joueur y a trouvé des bombes collantes."
+   "d": "Sur le quai. Ouvre-le avec la disqueuse. Un joueur y a trouvé des bombes collantes."
   },
   "scoop-container-008": {
-   "d": "Sur le bateau. Ouvre-le avec le Cut-Off Tool. · un joueur y a trouvé de la cocaïne."
+   "d": "Sur le bateau. Ouvre-le avec la disqueuse. Un joueur y a trouvé de la cocaïne."
   },
   "hidden-package-097": {
-   "d": "Une maison décorée pour Halloween. · elle débloque une livrée de voiture Halloween."
+   "d": "Une maison décorée pour Halloween. Elle débloque une livrée de voiture Halloween."
   },
   "hidden-package-098": {
-   "d": "Quelques sachets de cocaïne sous l'eau. · des débris flottant à la surface signalent l'endroit."
+   "d": "Quelques sachets de cocaïne sous l'eau. Des débris flottant à la surface signalent l'endroit."
   },
   "scoop-container-009": {
-   "d": "Ouvre-le avec la disqueuse. · un joueur y a trouvé des cocktails Molotov."
+   "d": "Ouvre-le avec la disqueuse. Un joueur y a trouvé des cocktails Molotov."
   },
   "random-event-200": {
    "d": "Surprends Vicki se plaindre à sa mère du comportement inquiétant de son patron Frankie envers elle. · Lucia en parle avec elle."
   },
   "yellow-loot-box-125": {
-   "d": "Près de la ferme Walker : un cercle de cartons et de bric-à-brac. · elle est sur une table, au sud du tas de bric-à-brac."
+   "d": "Près de la ferme Walker : un cercle de cartons et de bric-à-brac. Elle est sur une table, au sud du tas de bric-à-brac."
   },
   "unique-weapon-041": {
-   "d": "Un chasseur blessé par balle par son partenaire demande qu'on le conduise à l'hôpital. · le conduire rapporte un fusil de précision unique."
+   "d": "Un chasseur blessé par balle par son partenaire demande qu'on le conduise à l'hôpital. Le conduire rapporte un fusil de précision unique.",
+   "n": "Fusil de précision du chasseur (récompense)"
   },
   "safe-077": {
-   "d": "Au lac Tallaloko. Aucun code nécessaire. · un joueur y a trouvé de l'argent et un sac à main."
+   "d": "Au lac Tallaloko. Aucun code nécessaire. Un joueur y a trouvé de l'argent et un sac à main."
   },
   "safe-078": {
-   "d": "Pas besoin de code. · un joueur y a trouvé de l'argent et un objet de soin."
+   "d": "Pas besoin de code. Un joueur y a trouvé de l'argent et un objet de soin."
   },
   "safe-085": {
-   "d": "Des boîtes de cigares au rez-de-chaussée. · l'argent est dans le bureau à l'étage. Une alarme se déclenche, mais tu as un peu de temps."
+   "d": "Des boîtes de cigares au rez-de-chaussée. L'argent est dans le bureau à l'étage. Une alarme se déclenche, mais tu as un peu de temps."
   },
   "landmark-044": {
-   "d": "L'île de la décharge. · des feux brûlent en haut de la colline."
+   "d": "L'île de la décharge. Des feux brûlent en haut de la colline."
   },
   "yellow-loot-box-166": {
-   "d": "Sur le toit du bâtiment. · monte par les échelles à l'arrière."
+   "d": "Sur le toit du bâtiment. Monte par les échelles à l'arrière."
   },
   "easter-egg-005": {
-   "d": "À minuit, bois avec les bikers. · une camionnette arrive ; regarde le feu de camp, entre dans le portail et tue Satan."
+   "d": "À minuit, bois avec les bikers. Une camionnette arrive ; regarde le feu de camp, entre dans le portail et tue Satan."
   },
   "yellow-loot-box-218": {
-   "d": "Sur le toit du bâtiment. · l'escalier est sur le côté gauche."
+   "d": "Sur le toit du bâtiment. L'escalier est sur le côté gauche."
   },
   "waink-curiosity-048": {
-   "d": "Sur le panneau d'affichage de l'église, dehors : un code WAiNK à scanner. · les No Flushers t'envoient un message."
+   "d": "Sur le panneau d'affichage de l'église, dehors : un code WAiNK à scanner. Les No Flushers t'envoient un message."
   },
   "yellow-loot-box-231": {
-   "d": "Dans la remise verrouillée. · le code est en haut de la tour."
+   "d": "Dans la remise verrouillée. Le code est en haut de la tour."
   },
   "random-event-271": {
-   "d": "Un homme remplit une baignoire d'essence à la station-service. · elle explose quand une voiture la percute."
+   "d": "Un homme remplit une baignoire d'essence à la station-service. Elle explose quand une voiture la percute."
   },
   "yellow-loot-box-265": {
-   "d": "De l'argent dans une petite maison. · des armes gratuites dans une voiture."
+   "d": "De l'argent dans une petite maison. Des armes gratuites dans une voiture."
   },
   "hidden-package-167": {
-   "d": "Saute la clôture à côté du silo pour atterrir sur les palettes. · la caisse est au milieu de la cour."
+   "d": "Saute la clôture à côté du silo pour atterrir sur les palettes. La caisse est au milieu de la cour."
   },
   "safe-097": {
-   "d": "Trois appartements du deuxième étage sont accessibles. · le coffre est dans le deuxième."
+   "d": "Trois appartements du deuxième étage sont accessibles. Le coffre est dans le deuxième."
   },
   "safe-100": {
-   "d": "À l'étage. · le code est affiché là où tu détruis les preuves vidéo, au rez-de-chaussée. Il y a aussi des caisses de stupéfiants et un lance-grenades."
+   "d": "À l'étage. Le code est affiché là où tu détruis les preuves vidéo, au rez-de-chaussée. Il y a aussi des caisses de stupéfiants et un lance-grenades."
   },
   "meteorite-085": {
-   "d": "Juste au nord du numéro 2. · se trouve avec l'équipement de plongée et le détecteur de métaux."
+   "d": "Juste au nord du numéro 2. Se trouve avec l'équipement de plongée et le détecteur de métaux."
   },
   "random-event-298": {
-   "d": "Une voiture s'écrase en prenant la fuite. · les dealers s'enfuient en laissant un sac de marchandise (et des armes)."
+   "d": "Une voiture s'écrase en prenant la fuite. Les dealers s'enfuient en laissant un sac de marchandise (et des armes)."
   },
   "random-event-300": {
-   "d": "Deux flics tabassent un homme. · si tu sors ton téléphone pour les filmer, ils te plaquent au sol et t'arrêtent."
+   "d": "Deux flics tabassent un homme. Si tu sors ton téléphone pour les filmer, ils te plaquent au sol et t'arrêtent."
   },
   "random-event-301": {
-   "d": "Une femme en état d'arrestation brise la vitre de la voiture de police et s'enfuit. · le jeune policier, paniqué, tire sur son propre coéquipier en voulant l'arrêter."
+   "d": "Une femme en état d'arrestation brise la vitre de la voiture de police et s'enfuit. Le jeune policier, paniqué, tire sur son propre coéquipier en voulant l'arrêter."
   },
   "scoop-container-069": {
-   "d": "Utilise la nacelle ciseaux pour l'atteindre. · il est de l'autre côté. Un joueur y a trouvé une arme, un gilet pare-balles et des explosifs."
+   "d": "Utilise la nacelle ciseaux pour l'atteindre. Il est de l'autre côté. Un joueur y a trouvé une arme, un gilet pare-balles et des explosifs."
   },
   "safe-110": {
-   "d": "Dans la maison, avec un peu d'argent. · le code est aussi dans la maison."
+   "d": "Dans la maison, avec un peu d'argent. Le code est aussi dans la maison."
   },
   "hidden-package-195": {
-   "d": "De l'herbe sur le bureau de l'arrière-salle, où les M7 retiennent le gérant du magasin. · une pile de billets sur la table, juste à côté, dehors."
+   "d": "De l'herbe sur le bureau de l'arrière-salle, où les M7 retiennent le gérant du magasin. Une pile de billets sur la table, juste à côté, dehors."
   },
   "easter-egg-039": {
-   "d": "La scène du film Scarface commence ici : trois hommes s'enfuient avec la voiture. · une chaise dans la chambre d'hôtel."
+   "d": "La scène du film Scarface commence ici : trois hommes s'enfuient avec la voiture. Une chaise dans la chambre d'hôtel."
   },
   "easter-egg-046": {
-   "d": "Gare ta voiture parallèlement à la porte d'entrée, le plus près possible, grimpe dessus et laisse-toi tomber dans l'espace entre la voiture et la porte. · accroupis-toi et sors ton téléphone pour traverser le mur et entrer dans la maison. Prends l'ascenseur jusqu'au sous-sol."
+   "d": "Gare ta voiture parallèlement à la porte d'entrée, le plus près possible, grimpe dessus et laisse-toi tomber dans l'espace entre la voiture et la porte. Accroupis-toi et sors ton téléphone pour traverser le mur et entrer dans la maison. Prends l'ascenseur jusqu'au sous-sol."
   },
   "side-mission-040": {
    "d": "Le flyer Skunk Ape de Kirk, dans le bar de Skeeter à Hamlet. Lis-le et appelle Kirk depuis tes contacts pour lancer la mission · tu le retrouves la nuit près de son pick-up, au bord de la Pelican River. D'autres flyers sont affichés dans les bars, les stations-service et près des distributeurs de Leonida. · Débloqué : chapitre 1"
@@ -2978,6 +2979,285 @@
   },
   "vehicle-spawn-107": {
    "n": "Buckingham Jubilee"
+  },
+  "ammu-nation-006": {
+   "d": "Ammu-Nation : armes, accessoires, munitions et équipement. · Stock : limité"
+  },
+  "ammu-nation-007": {
+   "d": "Ammu-Nation : armes, accessoires, munitions et équipement. · Stock : chasse"
+  },
+  "ammu-nation-025": {
+   "d": "Ammu-Nation : armes, accessoires, munitions et équipement. · Stock : chasse"
+  },
+  "bank-006": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 20 000 $"
+  },
+  "bank-007": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 20 000 $"
+  },
+  "bank-009": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 20 000 $"
+  },
+  "bank-011": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "bank-012": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 20 000 $"
+  },
+  "bank-014": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : élevée · Butin : 15 000 à 45 000 $"
+  },
+  "bank-015": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "bank-016": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : faible · Butin : 5 000 à 15 000 $"
+  },
+  "bank-018": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : au guichet · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "bank-020": {
+   "d": "Petite banque avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Braquage : chambre forte · Sécurité : élevée · Butin : 65 000 à 110 000 $"
+  },
+  "liquor-store-001": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-003": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-004": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 500 à 2 000 $"
+  },
+  "liquor-store-005": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-006": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-007": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-008": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 500 à 2 000 $"
+  },
+  "liquor-store-009": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 100 à 1 000 $"
+  },
+  "liquor-store-010": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 1 000 à 3 000 $"
+  },
+  "liquor-store-011": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 1 000 à 3 000 $"
+  },
+  "liquor-store-012": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 1 000 à 3 000 $"
+  },
+  "liquor-store-013": {
+   "d": "Magasin d’alcool : bière, snacks et cigarettes. · Sécurité : faible · Butin : 1 000 à 3 000 $"
+  },
+  "payday-loan-001": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "payday-loan-002": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "payday-loan-003": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "payday-loan-004": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : élevée · Butin : 15 000 à 25 000 $"
+  },
+  "payday-loan-005": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "payday-loan-006": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 5 000 à 15 000 $"
+  },
+  "payday-loan-007": {
+   "d": "Boutique de prêts avec billets marqués : braquable une fois que tu as le brouilleur de sachets d’encre. · Sécurité : moyenne · Butin : 2 000 à 10 000 $"
+  },
+  "smash-n-grab-002": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : moyenne · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-003": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 9 000 à 20 000 $"
+  },
+  "smash-n-grab-004": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-005": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-006": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-007": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 14 000 à 25 000 $"
+  },
+  "smash-n-grab-008": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 9 000 à 20 000 $"
+  },
+  "smash-n-grab-009": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 1 000 à 10 000 $"
+  },
+  "smash-n-grab-014": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 1 000 à 10 000 $"
+  },
+  "smash-n-grab-017": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-018": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : moyenne · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-019": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 1 000 à 10 000 $"
+  },
+  "smash-n-grab-020": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-021": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-022": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 14 000 à 25 000 $"
+  },
+  "smash-n-grab-024": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 14 000 à 25 000 $"
+  },
+  "smash-n-grab-026": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 9 000 à 20 000 $"
+  },
+  "smash-n-grab-027": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : moyenne · Butin : 4 500 à 12 000 $"
+  },
+  "smash-n-grab-029": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 14 000 à 25 000 $"
+  },
+  "smash-n-grab-030": {
+   "d": "Petite bijouterie de luxe. · Sécurité : moyenne · Butin : 9 000 à 20 000 $"
+  },
+  "smash-n-grab-033": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 1 000 à 10 000 $"
+  },
+  "smash-n-grab-034": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : faible · Butin : 1 000 à 10 000 $"
+  },
+  "smash-n-grab-035": {
+   "d": "Prêteur sur gages : rachète les objets de collection (cartes, doublons, météorites). · Sécurité : moyenne · Butin : 4 500 à 12 000 $"
+  },
+  "weapon-spawn-064": {
+   "d": "Dans le garage du lieu de l'opportunité de braquage."
+  },
+  "scoop-container-014": {
+   "d": "Dans le terrain juste à côté de la planque. Ouvre-le avec la disqueuse."
+  },
+  "scoop-container-016": {
+   "d": "Dans la cour derrière les tracteurs, à côté de la remise rouge. Ouvre-le avec la disqueuse."
+  },
+  "meteorite-071": {
+   "d": "Derrière un rocher. It glows red."
+  },
+  "random-event-308": {
+   "d": "Un randonneur se fait attaquer par un ours. Help him or not."
+  },
+  "random-event-349": {
+   "d": "Un avocat surgit d'une benne à la recherche de cachets et te donne des conseils juridiques. Il laisse entendre que tu pourrais le revoir près d'une autre benne."
+  },
+  "random-event-362": {
+   "d": "Un camion te défie à la course. It unlocks more races."
+  },
+  "towable-atm-105": {
+   "n": "Distributeur à arracher : Waning Sands"
+  },
+  "towable-atm-106": {
+   "n": "Distributeur à arracher : Capri"
+  },
+  "towable-atm-107": {
+   "n": "Distributeur à arracher : Watson Bay"
+  },
+  "towable-atm-108": {
+   "n": "Distributeur à arracher : Belville #3"
+  },
+  "towable-atm-109": {
+   "n": "Distributeur à arracher : Ambrosia"
+  },
+  "towable-atm-110": {
+   "n": "Distributeur à arracher : Waning Sands #2"
+  },
+  "towable-atm-111": {
+   "n": "Distributeur à arracher : Watson Bay #2"
+  },
+  "towable-atm-112": {
+   "n": "Distributeur à arracher : Waning Sands #3"
+  },
+  "towable-atm-114": {
+   "n": "Distributeur à arracher : Waning Sands #4"
+  },
+  "towable-atm-115": {
+   "n": "Distributeur à arracher : Ambrosia #2"
+  },
+  "towable-atm-116": {
+   "n": "Distributeur à arracher : Watson Bay #3"
+  },
+  "towable-atm-117": {
+   "n": "Distributeur à arracher : Waning Sands #5"
+  },
+  "towable-atm-118": {
+   "n": "Distributeur à arracher : Capri #2"
+  },
+  "towable-atm-120": {
+   "n": "Distributeur à arracher : Waning Sands #6"
+  },
+  "towable-atm-121": {
+   "n": "Distributeur à arracher : Capri #3"
+  },
+  "towable-atm-123": {
+   "n": "Distributeur à arracher : Capri #4"
+  },
+  "towable-atm-124": {
+   "n": "Distributeur à arracher : Capri #5"
+  },
+  "towable-atm-125": {
+   "n": "Distributeur à arracher : Watson Bay #4"
+  },
+  "towable-atm-127": {
+   "n": "Distributeur à arracher : Watson Bay #5"
+  },
+  "yellow-loot-box-681": {
+   "d": "Percute-le doucement avec une voiture pour l'ouvrir. It holds cash."
+  },
+  "random-event-895": {
+   "d": "Deux ours se battent. One of them runs away."
+  },
+  "random-event-1039": {
+   "d": "Un camion te défie à la course. It unlocks more races."
+  },
+  "vehicle-spawn-363": {
+   "d": "Voiture de police sur le parking de l'hôpital. Il te faut un cloneur de clés. Il n'a qu'un traceur GPS standard."
+  },
+  "random-event-907": {
+   "d": "Une personne demande de l'aide avec un canapé. Une fois le canapé livré, tu es enlevé pour une aventure façon Saw."
+  },
+  "random-event-919": {
+   "d": "Un habitant te demande une cigarette. En échange, il te parle d'une opportunité de braquage des San4San dans un studio d'enregistrement voisin."
+  },
+  "vehicle-spawn-512": {
+   "d": "Apparition aléatoire du rare véhicule Mamba GT (1964). L'apparition est aléatoire. Tu ne le trouveras pas forcément."
+  },
+  "hidden-package-459": {
+   "d": "Passe par la porte arrière de City Hall, va tout droit puis à droite dans la réserve. La caisse à billets est dans le bureau."
+  },
+  "easter-egg-276": {
+   "d": "Le bateau retourné où vit Cool Dog. Tu peux y ramasser une paire de lunettes."
+  },
+  "easter-egg-296": {
+   "d": "Le bateau retourné où vit Cool Dog. Tu peux y ramasser une paire de lunettes."
+  },
+  "hidden-package-477": {
+   "d": "Un peu de cash à l'intérieur du mausolée. La porte est ouverte."
+  },
+  "weapon-spawn-066": {
+   "d": "Deux pistolets uniques de 1922, le Money Bag et le Deadringer, sur le sol d'un mobil-home sur la rive sud de la Moreau River, dans l'East Lummox County."
   }
  },
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",

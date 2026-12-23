@@ -1,0 +1,1258 @@
+{
+ "info": "Emplacements de la révision 5e217a2 d'Open GTA 6 Map non importés (analyse du 23/12/2026, rapports/carte/import-23-12/). Rien n'est supprimé ni fusionné : chaque entrée garde la raison et le repère existant le plus proche. tools/opengta6map.py --ajout les ignore. 23/12 : 50 des 65 cas proches importés après comparaison (capture en jeu, description précise et différente du repère voisin) ; 15 restent ici.",
+ "revision": "5e217a2caa4d279928a0aaaa5a9962caae59b63e",
+ "ecartes": {
+  "yellow-loot-box-913": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-204",
+   "distance": 30
+  },
+  "clothing-pickups-054": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-clothing-pickups-041",
+   "distance": 11
+  },
+  "standout-vehicle-319": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-vehicle-spawn-193",
+   "distance": 17
+  },
+  "safe-327": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-safe-108",
+   "distance": 11
+  },
+  "safe-328": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-safe-083",
+   "distance": 19
+  },
+  "yellow-loot-box-929": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-854",
+   "distance": 34
+  },
+  "yellow-loot-box-930": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-363",
+   "distance": 38
+  },
+  "scoop-container-388": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-206",
+   "distance": 33
+  },
+  "yellow-loot-box-939": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-301",
+   "distance": 16
+  },
+  "yellow-loot-box-940": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-003",
+   "distance": 31
+  },
+  "yellow-loot-box-942": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-392",
+   "distance": 27
+  },
+  "yellow-loot-box-944": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-478",
+   "distance": 39
+  },
+  "scoop-container-390": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-047",
+   "distance": 23
+  },
+  "yellow-loot-box-951": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-885",
+   "distance": 17
+  },
+  "magazine-165": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-magazine-072",
+   "distance": 35
+  },
+  "random-event-973": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-random-event-264",
+   "distance": 24
+  },
+  "random-event-986": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-random-event-797",
+   "distance": 17
+  },
+  "yellow-loot-box-982": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-133",
+   "distance": 33
+  },
+  "scoop-container-219": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-162",
+   "distance": 28
+  },
+  "scoop-container-270": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-235",
+   "distance": 12
+  },
+  "scoop-container-301": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-251",
+   "distance": 12
+  },
+  "vehicle-spawn-513": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-vehicle-spawn-036",
+   "distance": 13
+  },
+  "yellow-loot-box-987": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-800",
+   "distance": 25
+  },
+  "yellow-loot-box-991": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-686",
+   "distance": 29
+  },
+  "yellow-loot-box-996": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-572",
+   "distance": 21
+  },
+  "yellow-loot-box-998": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-600",
+   "distance": 20
+  },
+  "scoop-container-400": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-355",
+   "distance": 33
+  },
+  "yellow-loot-box-1015": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-615",
+   "distance": 35
+  },
+  "yellow-loot-box-1020": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-027",
+   "distance": 27
+  },
+  "yellow-loot-box-1030": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-592",
+   "distance": 23
+  },
+  "yellow-loot-box-1031": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-050",
+   "distance": 27
+  },
+  "yellow-loot-box-1003": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-276",
+   "distance": 19
+  },
+  "random-event-1059": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-random-event-481",
+   "distance": 38
+  },
+  "yellow-loot-box-1042": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-105",
+   "distance": 29
+  },
+  "yellow-loot-box-1048": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-263",
+   "distance": 35
+  },
+  "yellow-loot-box-1050": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-101",
+   "distance": 29
+  },
+  "yellow-loot-box-1052": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-086",
+   "distance": 32
+  },
+  "yellow-loot-box-1055": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-343",
+   "distance": 40
+  },
+  "yellow-loot-box-1065": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-743",
+   "distance": 31
+  },
+  "yellow-loot-box-1079": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-553",
+   "distance": 33
+  },
+  "scoop-container-401": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-162",
+   "distance": 21
+  },
+  "scoop-container-416": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-097",
+   "distance": 26
+  },
+  "scoop-container-417": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-312",
+   "distance": 29
+  },
+  "scoop-container-409": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-253",
+   "distance": 16
+  },
+  "scoop-container-411": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-scoop-container-239",
+   "distance": 22
+  },
+  "yellow-loot-box-1083": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-719",
+   "distance": 20
+  },
+  "yellow-loot-box-1085": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-895",
+   "distance": 38
+  },
+  "yellow-loot-box-1089": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-289",
+   "distance": 37
+  },
+  "yellow-loot-box-1090": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-564",
+   "distance": 11
+  },
+  "yellow-loot-box-1094": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-284",
+   "distance": 11
+  },
+  "yellow-loot-box-1098": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-310",
+   "distance": 11
+  },
+  "yellow-loot-box-1100": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-507",
+   "distance": 27
+  },
+  "yellow-loot-box-1102": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-569",
+   "distance": 24
+  },
+  "yellow-loot-box-1103": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-559",
+   "distance": 24
+  },
+  "vehicle-spawn-603": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-vehicle-spawn-068",
+   "distance": 37
+  },
+  "safe-338": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-safe-290",
+   "distance": 11
+  },
+  "yellow-loot-box-1109": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-875",
+   "distance": 33
+  },
+  "yellow-loot-box-1116": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-150",
+   "distance": 38
+  },
+  "yellow-loot-box-1117": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-862",
+   "distance": 11
+  },
+  "safe-341": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-safe-122",
+   "distance": 15
+  },
+  "safe-340": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-safe-188",
+   "distance": 10
+  },
+  "yellow-loot-box-1143": {
+   "raison": "doublon probable d'un repère voisin (même sous-catégorie, ≤ 40 unités)",
+   "repere": "o-yellow-loot-box-292",
+   "distance": 34
+  },
+  "random-event-890": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-470",
+   "distance": 204
+  },
+  "hidden-package-400": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-hidden-package-289",
+   "distance": 139
+  },
+  "random-event-902": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-835",
+   "distance": 163
+  },
+  "random-event-887": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-867",
+   "distance": 189
+  },
+  "vehicle-spawn-444": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-standout-vehicle-072",
+   "distance": 103
+  },
+  "random-event-912": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-466",
+   "distance": 145
+  },
+  "random-event-914": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-618",
+   "distance": 179
+  },
+  "random-event-915": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-807",
+   "distance": 189
+  },
+  "random-event-917": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-721",
+   "distance": 100
+  },
+  "parachuting-036": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-parachuting-010",
+   "distance": 121
+  },
+  "vehicle-spawn-449": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-359",
+   "distance": 227
+  },
+  "random-event-930": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-663",
+   "distance": 139
+  },
+  "scoop-container-386": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-scoop-container-166",
+   "distance": 241
+  },
+  "random-event-943": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-663",
+   "distance": 84
+  },
+  "random-event-961": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-136",
+   "distance": 118
+  },
+  "random-event-969": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-880",
+   "distance": 125
+  },
+  "random-event-979": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-305",
+   "distance": 143
+  },
+  "random-event-984": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-802",
+   "distance": 123
+  },
+  "random-event-987": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-294",
+   "distance": 147
+  },
+  "random-event-988": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-780",
+   "distance": 149
+  },
+  "hidden-package-434": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-hidden-package-315",
+   "distance": 63
+  },
+  "random-event-998": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-695",
+   "distance": 216
+  },
+  "random-event-999": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-693",
+   "distance": 209
+  },
+  "random-event-1000": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-693",
+   "distance": 202
+  },
+  "random-event-1005": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-590",
+   "distance": 186
+  },
+  "vehicle-spawn-500": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-398",
+   "distance": 204
+  },
+  "vehicle-spawn-501": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-404",
+   "distance": 225
+  },
+  "clothing-pickups-068": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-hidden-package-281",
+   "distance": 157
+  },
+  "random-event-1025": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-697",
+   "distance": 188
+  },
+  "clothing-pickups-069": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-clothing-pickups-036",
+   "distance": 148
+  },
+  "street-food-192": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-food-and-drink-024",
+   "distance": 169
+  },
+  "hidden-package-447": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-yellow-loot-box-801",
+   "distance": 214
+  },
+  "random-event-1045": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-721",
+   "distance": 139
+  },
+  "random-event-1051": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-197",
+   "distance": 207
+  },
+  "random-event-1061": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-404",
+   "distance": 126
+  },
+  "random-event-1066": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-663",
+   "distance": 222
+  },
+  "random-event-1069": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-759",
+   "distance": 213
+  },
+  "random-event-1070": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-525",
+   "distance": 162
+  },
+  "random-event-1079": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-648",
+   "distance": 216
+  },
+  "random-event-1082": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-495",
+   "distance": 90
+  },
+  "random-event-1094": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-690",
+   "distance": 155
+  },
+  "random-event-1100": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-525",
+   "distance": 184
+  },
+  "random-event-1108": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-452",
+   "distance": 111
+  },
+  "random-event-1109": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-697",
+   "distance": 210
+  },
+  "random-event-1116": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-514",
+   "distance": 118
+  },
+  "random-event-1117": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-867",
+   "distance": 99
+  },
+  "scoop-container-408": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-scoop-container-369",
+   "distance": 119
+  },
+  "hidden-package-481": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-hidden-package-333",
+   "distance": 193
+  },
+  "vehicle-spawn-547": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-standout-vehicle-072",
+   "distance": 67
+  },
+  "vehicle-spawn-556": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-060",
+   "distance": 150
+  },
+  "parachuting-042": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-parachuting-006",
+   "distance": 245
+  },
+  "vehicle-spawn-561": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-256",
+   "distance": 145
+  },
+  "vehicle-spawn-564": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-236",
+   "distance": 99
+  },
+  "vehicle-spawn-571": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-293",
+   "distance": 204
+  },
+  "vehicle-spawn-574": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-standout-vehicle-099",
+   "distance": 119
+  },
+  "weapon-spawn-284": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-weapon-spawn-099",
+   "distance": 243
+  },
+  "parachuting-048": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-parachuting-010",
+   "distance": 128
+  },
+  "parachuting-049": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-parachuting-006",
+   "distance": 238
+  },
+  "random-event-1127": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-721",
+   "distance": 206
+  },
+  "vehicle-spawn-620": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-397",
+   "distance": 236
+  },
+  "vehicle-spawn-621": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-vehicle-spawn-120",
+   "distance": 155
+  },
+  "random-event-1134": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-778",
+   "distance": 240
+  },
+  "random-event-1140": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-305",
+   "distance": 108
+  },
+  "random-event-1180": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-330",
+   "distance": 152
+  },
+  "random-event-1141": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-497",
+   "distance": 94
+  },
+  "random-event-1142": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-351",
+   "distance": 204
+  },
+  "random-event-1137": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-435",
+   "distance": 141
+  },
+  "random-event-1138": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-663",
+   "distance": 94
+  },
+  "random-event-1139": {
+   "raison": "même nom qu'un repère à moins de 250 unités",
+   "repere": "o-random-event-778",
+   "distance": 127
+  },
+  "yellow-loot-box-916": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-452",
+   "distance": 79
+  },
+  "scoop-container-382": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-scoop-container-023",
+   "distance": 80
+  },
+  "yellow-loot-box-952": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-763",
+   "distance": 52
+  },
+  "random-event-951": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-random-event-101",
+   "distance": 79
+  },
+  "yellow-loot-box-986": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-550",
+   "distance": 51
+  },
+  "bar-144": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-bar-051",
+   "distance": 67
+  },
+  "bar-145": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-bar-059",
+   "distance": 61
+  },
+  "yellow-loot-box-1006": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-097",
+   "distance": 45
+  },
+  "yellow-loot-box-1051": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-567",
+   "distance": 44
+  },
+  "yellow-loot-box-1069": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-881",
+   "distance": 42
+  },
+  "yellow-loot-box-1076": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-825",
+   "distance": 79
+  },
+  "yellow-loot-box-1082": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-468",
+   "distance": 47
+  },
+  "yellow-loot-box-1099": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-771",
+   "distance": 43
+  },
+  "yellow-loot-box-1101": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-552",
+   "distance": 53
+  },
+  "yellow-loot-box-1105": {
+   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
+   "repere": "o-yellow-loot-box-578",
+   "distance": 45
+  },
+  "vehicle-spawn-439": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-254",
+   "distance": 7
+  },
+  "random-event-909": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-509",
+   "distance": 8
+  },
+  "random-event-923": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-422",
+   "distance": 9
+  },
+  "clothing-pickups-058": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-clothing-pickups-044",
+   "distance": 8
+  },
+  "yellow-loot-box-932": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-307",
+   "distance": 9
+  },
+  "easter-egg-244": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-easter-egg-032",
+   "distance": 6
+  },
+  "random-event-929": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-701",
+   "distance": 6
+  },
+  "scoop-container-389": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-scoop-container-047",
+   "distance": 6
+  },
+  "vehicle-spawn-466": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-standout-vehicle-154",
+   "distance": 8
+  },
+  "hidden-package-414": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-178",
+   "distance": 7
+  },
+  "random-event-957": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-658",
+   "distance": 6
+  },
+  "vehicle-spawn-474": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-standout-vehicle-064",
+   "distance": 8
+  },
+  "vehicle-spawn-475": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-standout-vehicle-064",
+   "distance": 6
+  },
+  "random-event-972": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-727",
+   "distance": 9
+  },
+  "hidden-package-423": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-030",
+   "distance": 7
+  },
+  "hidden-package-428": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-311",
+   "distance": 6
+  },
+  "hidden-package-429": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-298",
+   "distance": 6
+  },
+  "vehicle-spawn-488": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-375",
+   "distance": 6
+  },
+  "random-event-1006": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-499",
+   "distance": 6
+  },
+  "hidden-package-442": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-191",
+   "distance": 6
+  },
+  "meteorite-332": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-meteorite-127",
+   "distance": 10
+  },
+  "vehicle-spawn-519": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-296",
+   "distance": 6
+  },
+  "magazine-166": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-magazine-063",
+   "distance": 8
+  },
+  "magazine-167": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-magazine-103",
+   "distance": 6
+  },
+  "street-food-173": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-clothing-032",
+   "distance": 8
+  },
+  "street-food-186": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-street-food-162",
+   "distance": 4
+  },
+  "street-food-189": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-street-food-151",
+   "distance": 3
+  },
+  "yellow-loot-box-1022": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-303",
+   "distance": 9
+  },
+  "random-event-1054": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-376",
+   "distance": 9
+  },
+  "random-event-1057": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-365",
+   "distance": 8
+  },
+  "random-event-1073": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-321",
+   "distance": 10
+  },
+  "yellow-loot-box-1004": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-yellow-loot-box-140",
+   "distance": 9
+  },
+  "random-event-1086": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-116",
+   "distance": 4
+  },
+  "random-event-1105": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-175",
+   "distance": 9
+  },
+  "hidden-package-480": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-hidden-package-174",
+   "distance": 4
+  },
+  "standout-vehicle-324": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-standout-vehicle-170",
+   "distance": 10
+  },
+  "vehicle-spawn-637": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-178",
+   "distance": 9
+  },
+  "easter-egg-310": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-easter-egg-168",
+   "distance": 4
+  },
+  "magazine-178": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-magazine-132",
+   "distance": 6
+  },
+  "vehicle-spawn-625": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-standout-vehicle-315",
+   "distance": 10
+  },
+  "vehicle-spawn-652": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-296",
+   "distance": 6
+  },
+  "vehicle-spawn-653": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-vehicle-spawn-375",
+   "distance": 9
+  },
+  "random-event-1150": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-245",
+   "distance": 7
+  },
+  "random-event-1155": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-072",
+   "distance": 6
+  },
+  "random-event-1196": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-255",
+   "distance": 10
+  },
+  "random-event-1147": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-590",
+   "distance": 8
+  },
+  "random-event-1136": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-200",
+   "distance": 6
+  },
+  "random-event-1201": {
+   "raison": "même objet qu'un repère existant (≤ 10 unités)",
+   "repere": "o-random-event-559",
+   "distance": 6
+  },
+  "clothing-pickups-9071": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-071",
+   "distance": 0
+  },
+  "clothing-pickups-9072": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-072",
+   "distance": 0
+  },
+  "clothing-pickups-9073": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-073",
+   "distance": 0
+  },
+  "clothing-pickups-9074": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-074",
+   "distance": 0
+  },
+  "clothing-pickups-9075": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-075",
+   "distance": 0
+  },
+  "clothing-pickups-9076": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-076",
+   "distance": 0
+  },
+  "clothing-pickups-9077": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-077",
+   "distance": 0
+  },
+  "clothing-pickups-9079": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-079",
+   "distance": 0
+  },
+  "clothing-pickups-9080": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-080",
+   "distance": 0
+  },
+  "clothing-pickups-9078": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-078",
+   "distance": 0
+  },
+  "clothing-pickups-9081": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-081",
+   "distance": 0
+  },
+  "clothing-pickups-9082": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-082",
+   "distance": 0
+  },
+  "clothing-pickups-9083": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-083",
+   "distance": 0
+  },
+  "clothing-pickups-9084": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-084",
+   "distance": 0
+  },
+  "vehicle-request-025": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-vehicle-spawn-165",
+   "distance": 0
+  },
+  "vehicle-request-027": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-vehicle-spawn-082",
+   "distance": 1
+  },
+  "vehicle-request-028": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-vehicle-spawn-091",
+   "distance": 1
+  },
+  "magazine-172": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-playlist-004",
+   "distance": 2
+  },
+  "gym-014": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-magazine-045",
+   "distance": 1
+  },
+  "street-food-185": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-street-food-159",
+   "distance": 1
+  },
+  "street-food-190": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-clothing-081",
+   "distance": 2
+  },
+  "gym-017": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-card-liberty-city-penetrators-010",
+   "distance": 3
+  },
+  "easter-egg-322": {
+   "raison": "repère existant reclassé ou renommé à la source (≤ 3 unités)",
+   "repere": "o-yellow-loot-box-843",
+   "distance": 1
+  },
+  "yellow-loot-box-984": {
+   "raison": "sans capture en jeu"
+  },
+  "vehicle-spawn-514": {
+   "raison": "sans capture en jeu"
+  },
+  "random-event-9002": {
+   "raison": "sans capture en jeu"
+  },
+  "standout-vehicle-323": {
+   "raison": "sans capture en jeu"
+  },
+  "vehicle-spawn-528": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-169": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-170": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-171": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-173": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-174": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-175": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-176": {
+   "raison": "sans capture en jeu"
+  },
+  "magazine-177": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-191": {
+   "raison": "sans capture en jeu"
+  },
+  "gym-015": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-167": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-168": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-169": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-170": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-171": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-172": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-174": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-175": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-176": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-177": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-178": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-179": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-180": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-181": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-182": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-184": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-187": {
+   "raison": "sans capture en jeu"
+  },
+  "street-food-188": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-123": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-122": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-116": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-117": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-118": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-119": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-120": {
+   "raison": "sans capture en jeu"
+  },
+  "cafe-takeout-121": {
+   "raison": "sans capture en jeu"
+  },
+  "side-mission-049": {
+   "raison": "sans capture en jeu"
+  },
+  "random-event-1179": {
+   "raison": "sans capture en jeu"
+  },
+  "random-event-1164": {
+   "raison": "sans capture en jeu"
+  },
+  "random-event-926": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "random-event-892",
+   "distance": null
+  },
+  "vehicle-spawn-448": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "vehicle-spawn-432",
+   "distance": null
+  },
+  "yellow-loot-box-927": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "yellow-loot-box-928",
+   "distance": null
+  },
+  "vehicle-spawn-510": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "vehicle-spawn-423",
+   "distance": null
+  },
+  "unique-weapon-102": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "unique-weapon-101",
+   "distance": null
+  },
+  "random-event-1110": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "random-event-1175",
+   "distance": null
+  },
+  "weapon-spawn-262": {
+   "raison": "doublon interne à la source (même type, ≤ 10 unités)",
+   "repere": "weapon-spawn-263",
+   "distance": null
+  }
+ }
+}

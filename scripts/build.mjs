@@ -595,6 +595,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ajouts-wiki.json'))) {
   OGM.lieux.push(...AW.lieux);
   for (const o of OGM.lieux) if (AW.reclasser && AW.reclasser[o.id]) o.s = AW.reclasser[o.id];
 }
+// 23/12 : repères reclassés comme à la source (data/carte-masques.json « reclasser »), identifiants inchangés
+if (fs.existsSync(path.join(ROOT, 'data', 'carte-masques.json'))) { const RC = read('carte-masques.json').reclasser || {}; for (const o of OGM.lieux) { const r = RC[o.id]; if (r) { o.c = r.c; o.s = r.s; o.i = r.i; } } }
 // retouches (noms, descriptions traduites ou complétées) gardées à part : une nouvelle importation ne les efface pas
 if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const RT = read('carte-ogm-retouches.json').retouches;
@@ -737,6 +739,9 @@ const communaute = GTADB.filter((g) => g.adr && !g.adr.startsWith('?') && !g.tag
   const n0 = parts[0].replace(/\?$/, '');
   return { i: g.id, n: TR_COMMU[n0] || n0, z: parts.slice(1).join(', '), x: Math.round(g.x), y: Math.round(g.y), c, d: g.adr.includes('?') || g.tags.includes('unconfirmed') ? 1 : 0 };
 });
+// 23/12 : repères retirés à la source communautaire, masqués (site et appli) sans supprimer leurs données (data/carte-masques.json)
+const MASQUES = fs.existsSync(path.join(ROOT, 'data', 'carte-masques.json')) ? new Set(Object.keys(read('carte-masques.json').masques).map((id) => 'o-' + id)) : new Set();
+for (let i = features.length - 1; i >= 0; i--) if (MASQUES.has(features[i].properties.id)) features.splice(i, 1);
 const mapIndex = Object.fromEntries(features.map((f) => [f.properties.id, f]));
 for (const [slug,ids] of Object.entries(MOSES_REPERES_V2012)) { for (const id of ids) { if (mapIndex[id]) continue; const o=OGM.lieux.find(x=>'o-'+x.id===id); if (!o) continue; const f=features.find(f=>f.properties.cat==='vehicules' && f.properties.nom===o.n && f.geometry.coordinates[0]===o.x && f.geometry.coordinates[1]===o.y); if(f) CAT_CARTE[slug]=[...new Set([...CAT_CARTE[slug],f.properties.id])]; } }
 
@@ -3298,7 +3303,7 @@ const STATUTS_CARTE = [
   const GUIDES = [['dossiers/argent-rapide/', "Gagner de l'argent rapidement", 'money', '#39ff88'], ['dossiers/codes-coffres/', 'Codes des coffres-forts', 'code', '#39ff88'], ['astuces/voiture-rare/', 'Emplacement des voitures rares', 'car', '#ff9a1f'], ['astuces/trouver-helicoptere/', 'Où trouver un hélicoptère', 'heli', '#ff9a1f'], ['astuces/armes-gratuites/', 'Armes gratuites', 'gun', '#ff3048'], ['dossiers/secrets/', 'Secrets et Easter Eggs', 'secret', '#ff2d87'], ['collection/tresor/', 'Emplacement des trésors', 'chest', '#b36bff'], ['collection/', 'Objets à collectionner', 'chest', '#b36bff'], ['dossiers/100-pour-cent/', 'Guide 100 %', 'trophy', '#19d3e3']]
     .filter(([u]) => pages.some((x) => x.p === u));
   // SEO carte (10/12) : nombre de lieux arrondi au millier inférieur, pour que titre et description ne changent pas à chaque import
-  const nbArrondi = (Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
+  const nbArrondi = (GEL_COLL._carte_arrondi ?? Math.floor(nbRep / 1000) * 1000).toLocaleString('fr-FR').replace(/\u202f| /g, ' ');
   // carte par thème : pages de collection existantes, avec leur titre (aucune nouvelle page)
   const THEMES = pages.filter((x) => /^collection\/[^/]+\/$/.test(x.p) && !/<meta name="robots" content="noindex/.test(x.html)).map((x) => { const m = x.html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/); return [x.p, m ? m[1].replace(/<[^>]+>/g, '').trim() : x.p]; })
     .filter(([, t]) => t).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
@@ -4261,7 +4266,7 @@ const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json'))
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
 const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
-  const db = DOUBLONS.doublons[p.id]; if (db) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
+  const db = DOUBLONS.doublons[p.id]; if (db && !MASQUES.has('o-' + db.garde) && !MASQUES.has(db.garde)) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];

@@ -1,0 +1,21 @@
+const F0 = require(process.argv[2] || '../../../docs/data/carte.json').features.map((f) => f.properties).filter((f) => !f.label);
+const clone = () => F0.map((f) => ({ ...f }));
+const cats = [...new Set(F0.flatMap((f) => [f.cat, ...(f.tg || [])]))];
+const subsDe = {}; F0.forEach((f) => (f.sc || []).forEach((s) => { const [c, x] = s.includes(':') ? s.split(':') : [f.cat, s]; (subsDe[c] = subsDe[c] || new Set()).add(x); }));
+const dans = (f, c) => f.cat === c || (f.tg || []).includes(c);
+const scOld = (f, c) => (f.sc || []).filter((s) => (f.cat === c ? !s.includes(':') : s.startsWith(c + ':'))).map((s) => s.replace(/^.*:/, ''));
+const scNew = (f, c) => { const m = f._scd || (f._scd = {}); return m[c] || (m[c] = scOld(f, c)); };
+const sel = new Set(cats), subs = {};
+const pcOld = (f) => { for (const c of sel) { if (!dans(f, c)) continue; const s = subs[c]; if (!s || !s.size) return true; if (scOld(f, c).some((x) => s.has(x))) return true; } return false; };
+const pcNew = (f) => { for (const c of f._cs || (f._cs = f.tg && f.tg.length ? [...new Set([f.cat, ...f.tg])] : [f.cat])) { if (!sel.has(c)) continue; const s = subs[c]; if (!s || !s.size) return true; if (scNew(f, c).some((x) => s.has(x))) return true; } return false; };
+const compter = (L) => { const C = {}, S = {}; for (const f of L) { for (const c of f._cs || (f._cs = f.tg && f.tg.length ? [...new Set([f.cat, ...f.tg])] : [f.cat])) { C[c] = (C[c] || 0) + 1; const l = scNew(f, c); for (const x of (l.length > 1 ? new Set(l) : l)) { const k = c + ':' + x; S[k] = (S[k] || 0) + 1; } } } return { c: (k) => C[k] || 0, s: (k, x) => S[k + ':' + x] || 0 }; };
+const filtresOld = (L) => { const r = []; for (const c of cats) { r.push(L.filter((f) => dans(f, c)).length); for (const x of subsDe[c] || []) r.push(L.filter((f) => dans(f, c) && scOld(f, c).includes(x)).length); } return r; };
+const filtresNew = (L) => { const n = compter(L), r = []; for (const c of cats) { r.push(n.c(c)); for (const x of subsDe[c] || []) r.push(n.s(c, x)); } return r; };
+const t = (fn, k = 5) => { const v = []; for (let i = 0; i < k; i++) { const a = process.hrtime.bigint(); fn(); v.push(Number(process.hrtime.bigint() - a) / 1e6); } return v.sort((a, b) => a - b)[2].toFixed(1); };
+let A = clone(), B = clone();
+// cas réel : une sous-catégorie choisie dans chaque catégorie qui en a
+Object.keys(subsDe).forEach((c, i) => { if (i % 2) subs[c] = new Set([[...subsDe[c]][0]]); });
+console.log('équivalence filtre', A.every((f, i) => pcOld(f) === pcNew(B[i])), 'équivalence compteurs', JSON.stringify(filtresOld(A)) === JSON.stringify(filtresNew(B)));
+console.log('sous-catégories', Object.values(subsDe).reduce((t, s) => t + s.size, 0), 'repères', A.length);
+console.log('filtre de tous les repères (ms) : avant', t(() => A.filter(pcOld)), 'après', t(() => B.filter(pcNew)));
+console.log('panneau des filtres (ms) : avant', t(() => filtresOld(A)), 'après', t(() => filtresNew(B)));

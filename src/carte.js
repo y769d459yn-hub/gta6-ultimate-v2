@@ -61,8 +61,13 @@
   const secteur = (f) => (f.zone ? f.zone.split(',').pop().trim() : '') || (regions[f.region] || {}).nom || '';
   const sousLigne = (f) => { const z = f.zone || f.lieuNom || (regions[f.region] || {}).nom || ''; return z && !f.nom.includes(z.split(',')[0]) ? z : (f.service || (f.tip ? f.tip.titre : '') || z); };
   // sous-catégories d'un repère dans une catégorie donnée
-  const scDe = (f, c) => (f.sc || []).filter((s) => (f.cat === c ? !s.includes(':') : s.startsWith(c + ':'))).map((s) => s.replace(/^.*:/, ''));
+  // (mémorisé par repère : les sous-catégories d'un repère ne changent pas pendant la visite ; liste en lecture seule)
+  const scDe = (f, c) => { const m = f._scd || (f._scd = {}); return m[c] || (m[c] = (f.sc || []).filter((s) => (f.cat === c ? !s.includes(':') : s.startsWith(c + ':'))).map((s) => s.replace(/^.*:/, ''))); };
   const dans = (f, c) => f.cat === c || (f.tg || []).includes(c);
+  // compteurs par catégorie et sous-catégorie en un seul passage (même résultat que dans() et scDe() repère par repère,
+  // sans parcourir tous les repères pour chaque bouton : le panneau des filtres s'ouvre plus vite sur mobile)
+  const compter = (L, fS) => { const C = {}, S = {}; for (const f of L) { const cs = f._cs || (f._cs = f.tg && f.tg.length ? [...new Set([f.cat, ...f.tg])] : [f.cat]);
+    for (const c of cs) { if (fS && !fS(f, c)) continue; C[c] = (C[c] || 0) + 1; const L = scDe(f, c); for (const x of (L.length > 1 ? new Set(L) : L)) { const k = c + ':' + x; S[k] = (S[k] || 0) + 1; } } } return { c: (k) => C[k] || 0, s: (k, x) => S[k + ':' + x] || 0 }; };
   const sousNom = (f) => { const s = scDe(f, f.cat)[0]; return (s && subNoms[f.cat + ':' + s]) || f.service || sousNoms[f.sous] || (cats[f.cat] || {}).nom || ''; };
   const rarete = (f) => (f.rar === '#' ? `Rare : ${atlas.feats().filter((x) => x.service === f.service).length} sur la carte` : f.rar || '');
   // description courte : première phrase, sans répéter le nom
@@ -133,8 +138,9 @@
   // ---------- filtre unique, appliqué aux repères ET aux listes ----------
   function passeCat(f) {
     if (state.vide) return false;
-    for (const c of sel) {
-      if (!dans(f, c)) continue;
+    // catégories du repère (mémorisées) testées contre la sélection : même résultat que de parcourir toute la sélection
+    for (const c of f._cs || (f._cs = f.tg && f.tg.length ? [...new Set([f.cat, ...f.tg])] : [f.cat])) {
+      if (!sel.has(c)) continue;
       const s = subs[c]; if (!s || !s.size) return true;
       if (scDe(f, c).some((x) => s.has(x))) return true;
     }
@@ -184,7 +190,8 @@
     const base = atlas.feats().filter((f) => !f.label && !f.dbl), all = base.filter(passeOpt);
     const sc = (f, k) => !(subs[k] && subs[k].size) || scDe(f, k).some((x) => subs[k].has(x));
     const ecr = (el, a, n, nom) => { el.textContent = `${a}\u202f/\u202f${n}`; el.title = `${nom} : ${a} affiché${a > 1 ? 's' : ''} sur ${n}`; };
-    $$('[data-n]').forEach((el) => { const k = el.dataset.n; if (cats[k]) ecr(el, all.filter((f) => dans(f, k) && sc(f, k)).length, base.filter((f) => dans(f, k)).length, cats[k].nom || k); });
+    const nA = compter(all, sc), nB = compter(base);
+    $$('[data-n]').forEach((el) => { const k = el.dataset.n; if (cats[k]) ecr(el, nA.c(k), nB.c(k), cats[k].nom || k); });
     const t = $('[data-n="tout"]'); if (t) ecr(t, all.length, base.length, 'Tous les repères');
   }
   function sync() {
@@ -483,8 +490,8 @@
     const c = cats[seule] || { icon: 'filter', color: '#19d3e3', sous: [] };
     const pop = (OPT.populaires || []).find((p) => p.id === state.pop);
     const nf = list.filter((f) => trouves.has(f.id)).length;
-    const base = atlas.feats().filter((f) => !f.label && passeOpt(f));
-    const chips = seule ? [`<button type="button" class="pn-chip" data-sub="" aria-pressed="${!(subs[seule] && subs[seule].size)}">Tous</button>`, ...c.sous.map((s) => { const n = base.filter((f) => dans(f, seule) && scDe(f, seule).includes(s.id)).length; return n ? `<button type="button" class="pn-chip" data-sub="${s.id}" aria-pressed="${!!(subs[seule] && subs[seule].has(s.id))}">${escH(s.nom)} <small>${n}</small></button>` : ''; })]
+    const base = atlas.feats().filter((f) => !f.label && passeOpt(f)), nbS = seule ? compter(base).s : null;
+    const chips = seule ? [`<button type="button" class="pn-chip" data-sub="" aria-pressed="${!(subs[seule] && subs[seule].size)}">Tous</button>`, ...c.sous.map((s) => { const n = nbS(seule, s.id); return n ? `<button type="button" class="pn-chip" data-sub="${s.id}" aria-pressed="${!!(subs[seule] && subs[seule].has(s.id))}">${escH(s.nom)} <small>${n}</small></button>` : ''; })]
       : [...sel].map((k) => `<button type="button" class="pn-chip" data-only="${k}" style="--c:${cats[k].color}">${ic(cats[k].icon)}${escH(cats[k].court || cats[k].nom)}</button>`);
     const t = panel.dataset.taille, c0 = $('.pn-c', panel), y = garderTaille && c0 ? c0.scrollTop : 0;
     showPanel(`${head(pop ? pop.icon : c.icon, c.color, pop ? 'Raccourci' : seule ? 'Catégorie' : 'Résultats', pop ? pop.nom : seule && !(subs[seule] && subs[seule].size) ? c.nom : resume() || 'Tous les repères', `<span class="pn-count"><b>${list.length}</b><small>${nf ? `${nf} trouvé${nf > 1 ? 's' : ''}` : `résultat${list.length > 1 ? 's' : ''}`}</small></span>`)}
@@ -511,8 +518,7 @@
   // ---------- tous les filtres, par sections ----------
   function openFiltres() {
     const base = atlas.feats().filter((f) => !f.label && passeOpt(f));
-    const nC = (c) => base.filter((f) => dans(f, c)).length;
-    const nS = (c, s) => base.filter((f) => dans(f, c) && scDe(f, c).includes(s)).length;
+    const nb = compter(base), nC = nb.c, nS = nb.s;
     const all = atlas.feats().filter((f) => !f.label);
     const nO = (fn) => all.filter(fn).length;
     const secteurs = {}; all.forEach((f) => { const s = secteur(f); if (s) secteurs[s] = (secteurs[s] || 0) + 1; });
@@ -564,8 +570,9 @@
   function openExplorer() {
     const base = atlas.feats().filter((f) => !f.label && passeOpt(f));
     const L = (OPT.explorer || []).map((id) => cats[id]).filter(Boolean);
-    const ligne = (c) => { const n = base.filter((f) => dans(f, c.id)).length; if (!n) return '';
-      const sous = (c.sous || []).map((s) => ({ s, n: base.filter((f) => dans(f, c.id) && scDe(f, c.id).includes(s.id)).length })).filter((x) => x.n).slice(0, 6);
+    const nb = compter(base);
+    const ligne = (c) => { const n = nb.c(c.id); if (!n) return '';
+      const sous = (c.sous || []).map((s) => ({ s, n: nb.s(c.id, s.id) })).filter((x) => x.n).slice(0, 6);
       return `<li style="--c:${c.color}"><button type="button" class="pn-ex-c" data-ex="${c.id}"><span class="pn-fci">${ic(c.icon)}</span><span><b>${escH(c.nom)}</b><small>${escH(c.sens || '')}</small></span><em>${n}</em></button>
         ${sous.length ? `<div class="pn-ex-s">${sous.map((x) => `<button type="button" class="pn-chip" data-ex="${c.id}" data-ex-s="${x.s.id}">${escH(x.s.nom)} <small>${x.n}</small></button>`).join('')}</div>` : ''}</li>`; };
     showPanel(`${head('compass', '#f4f1ff', 'Explorer', 'Activités, lieux et services')}

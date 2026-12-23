@@ -1,5 +1,5 @@
 {
- "_note": "Gel SEO (jusqu'au bilan du 24/12) : nombres d'emplacements figés dans le titre et la description des pages de collection, valeurs en ligne au 11/12/2026. Le corps de page affiche les nombres réels. _vehicules_ou : nombre de véhicules avec emplacement dans la description de vehicules/.",
+ "_note": "Gel SEO (jusqu'au bilan du 24/12) : nombres d'emplacements figés dans le titre et la description des pages de collection, valeurs en ligne au 11/12/2026. Le corps de page affiche les nombres réels. _vehicules_ou : nombre de véhicules avec emplacement dans la description de vehicules/. 23/12 (import de la carte communautaire) : montre-de-luxe 44 et _carte_arrondi 8000 (« plus de 8 000 lieux », titre et H1 de carte/) figés à leur valeur en ligne. 23/12 (masquage des repères retirés à la source) : doublon, meteorite, street-art-ahol, tresor figés à leur valeur en ligne.",
  "nombres": {
   "_total": 3202,
   "decouverte-sous-marine": 25,
@@ -13,6 +13,12 @@
   "_missions_facultatives": 30,
   "magazine-ou-bd": 160,
   "scan-waink": 131,
-  "tenue-a-recuperer": 41
+  "tenue-a-recuperer": 41,
+  "montre-de-luxe": 44,
+  "_carte_arrondi": 8000,
+  "doublon": 80,
+  "meteorite": 327,
+  "street-art-ahol": 114,
+  "tresor": 67
  }
 }

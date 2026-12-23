@@ -1,0 +1,645 @@
+{
+ "info": "Repères masqués sur le site et l'appli (23/12/2026, décision du propriétaire) : retirés de la révision 5e217a2 d'Open GTA 6 Map (signalements de joueurs ou doublons). Données et identifiants conservés (data/carte-ogm.json, data/cartes.json, data/flamants.json) ; les cases cochées et favoris des joueurs restent enregistrés et réapparaissent si un repère est réactivé. Réactivation : retirer l'entrée, uniquement avec une source fiable (champ « preuve »).",
+ "masques": {
+  "gang-compound-001": {
+   "nom": "PTT Youngin$ Compound",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : gang-operation-039 (PTT Youngin$: Illegal Goods Store, 16 u), standout-vehicle-064 (Maibatsu Tropical Manchez, 19 u)",
+   "raison_source": "Duplicate of gang-operation-039, the PTT Youngin$ Illegal Goods Store, 0.5 map units away (#252)"
+  },
+  "gang-compound-002": {
+   "nom": "Drumboyz",
+   "retire_a_la_source": "8de56e351d fix(data): address location reports #280-#291 (#293)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown and no source (Drumboyz), reported in #280"
+  },
+  "hidden-package-016": {
+   "nom": "Scan de tatouage du magazine tamponné",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : hidden-package-020 (Cocaine Flamingo (beach party), 10 u), collectible-card-086 (Jack of Hearts card: Pricilla Pace (Silver), 16 u), magazine-050 (Tattoo Magazine: The Freedom Raft, 19 u)",
+   "raison_source": "Duplicate of magazine-050 (Tattoo Magazine: The Freedom Raft), 0.62 map units away, reported in #208"
+  },
+  "book-swap-008": {
+   "nom": "Book: An Alien Love Saga",
+   "retire_a_la_source": "0ca313cea7 fix(data): drop two duplicate pins reported in #187 and #188 (#189)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : yellow-loot-box-070 (Yellow Loot Box, 10 u), easter-egg-175 (\"I Knew You Would Do This\" Note, 19 u), magazine-090 (Book: Dicked Down in Deep Space, 20 u)",
+   "raison_source": "Duplicate of magazine-090, the same Dicked Down in Deep Space book (#188)"
+  },
+  "hidden-package-021": {
+   "nom": "Demi-brique de cocaïne",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown, reported in #207"
+  },
+  "magazine-031": {
+   "nom": "Magazine de tatouage : Home Street Home",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown, reported in #197"
+  },
+  "hidden-package-024": {
+   "nom": "Flamant à cocaïne",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : easter-egg-264 (Mystery Dead Deer, 26 u)",
+   "raison_source": "Not in the game where shown, reported in #206"
+  },
+  "treasure-003": {
+   "nom": "Trésor : Urca de Santa Sierra",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : treasure-035 (Santa Sierra Bell (Urca de Santa Sierra), 13 u), treasure-036 (Dividing Compass (Urca de Santa Sierra), 18 u), treasure-034 (Ornate Pocket Watch (Urca de Santa Sierra), 23 u)",
+   "raison_source": "Site marker for Urca de Santa Sierra, on top of its six treasures (0.4 to 1.1 map units)"
+  },
+  "treasure-004": {
+   "nom": "Trésor : Urca de Cinco Torres",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : treasure-023 (Jade-Eye Cup (Urca de Cinco Torres), 15 u), underwater-002 (Urca de Cinco Torres, 17 u), shipwreck-004 (Urca de Cinco Torres, 25 u)",
+   "raison_source": "Site marker for Urca de Cinco Torres, on top of its six treasures (0.5 to 1.3 map units)"
+  },
+  "treasure-005": {
+   "nom": "Trésor : Nuestra Señora Lujuriosa",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : shipwreck-005 (Nuestra Señora Lujuriosa, 14 u), underwater-015 (Nuestra Señora Lujuriosa, 27 u)",
+   "raison_source": "Site marker for Nuestra Señora Lujuriosa, on top of its six treasures (1.0 to 1.5 map units)"
+  },
+  "random-event-043": {
+   "nom": "Personne disparue : la voiture coulée",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : easter-egg-261 (Serial Killer Victim #3, 16 u), random-event-916 (Missing Person: Submerged Car, 21 u)",
+   "raison_source": "Duplicate of random-event-916, the same submerged missing person car (#249)"
+  },
+  "collectible-card-115": {
+   "nom": "Carte à collectionner",
+   "retire_a_la_source": "e90e54eee7 fix(data): address location reports #136-#149 (#152)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : yellow-loot-box-9115 (Yellow Loot Box (gas station roof), 0 u), convenience-store-064 (Alpha Convenience Store - Gellhorn, 20 u), random-event-184 (Jumbo the Gator, 20 u)",
+   "raison_source": "A yellow loot box, not a card (#137); now yellow-loot-box-9115"
+  },
+  "magazine-052": {
+   "nom": "Magazine de style : barbe",
+   "retire_a_la_source": "0ca313cea7 fix(data): drop two duplicate pins reported in #187 and #188 (#189)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : vehicle-spawn-521 (Albany Buccaneer '65, 28 u)",
+   "raison_source": "Duplicate of magazine-034, the same beard styling magazine on the trailer bed, pinned off the trailer (#187)"
+  },
+  "scoop-container-001": {
+   "nom": "Conteneur SCOOP (billboard)",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : card-delights-016 (Delights card: Mario, 6 u)",
+   "raison_source": "A yellow loot box, not a SCOOP container (#167); the yellow loot box there is card-delights-016"
+  },
+  "magazine-062": {
+   "nom": "Magazine de tatouage (sous le pont)",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : hunting-019 (Northern Albino Raccoon, 24 u), magazine-078 (Tattoo Magazine: The Bridge to Enlightenment, 29 u)",
+   "raison_source": "Duplicate of magazine-078, the same Tattoo Magazine by the tents under the bridge (#251)"
+  },
+  "collectible-card-123": {
+   "nom": "Carte à collectionner (château d'eau)",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : card-vice-city-flamingos-030 (Vice City Flamingos card: Mateo Caballero (Gold), 2 u), easter-egg-222 (Extra BASE Jump (Watson Bay water tower), 7 u)",
+   "raison_source": "Duplicate of card-vice-city-flamingos-030, the same card in the water tower nest (#240)"
+  },
+  "luxury-watch-005": {
+   "nom": "Montre de luxe",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : luxury-watch-041 (Luxury Watch: B&G Ark Royal Ashore, 7 u), safe-026 (Safe - Saber Shipping Facility, 10 u), weapon-spawn-060 (Guardia Brothers VF5, 11 u)",
+   "raison_source": "Duplicate of luxury-watch-041 (#164)"
+  },
+  "safe-058": {
+   "nom": "Coffre-fort (taudis)",
+   "retire_a_la_source": "51486d4862 fix(data): address location reports #211-#219 (#220)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : kitty-litter-lab-001 (Kitty Litter Lab: East La Perle Trailer, 13 u), vehicle-spawn-196 (Dundreary Chino '65, 26 u), safe-080 (Safe, 26 u)",
+   "raison_source": "Not in the game where shown, reported in #214"
+  },
+  "weapon-spawn-074": {
+   "nom": "Fusil à pompe du clochard (en vente)",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : ammu-nation-019 (Zenon’s Pawn Shop, 11 u), weapon-spawn-219 (Baseball Bat, 23 u), unique-weapon-058 (Backdoor Hobo, 24 u)",
+   "raison_source": "Duplicate of unique-weapon-058, the Backdoor Hobo shotgun sold at Zenon's Pawn Shop (#254)"
+  },
+  "weapon-spawn-081": {
+   "nom": "Fusil à pompe (Kingpin Bowling)",
+   "retire_a_la_source": "5a32ca45d8 fix(data): drop three duplicate pins, record checked pairs (#230)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : unique-weapon-002 (Gutterball Moreland 850, 0 u), weapon-spawn-190 (Jerry Can, 7 u), weapon-spawn-189 (Molotov, 7 u)",
+   "raison_source": "Duplicate of unique-weapon-002 (Gutterball Moreland 850), the Kingpin Bowling shotgun at the same spot"
+  },
+  "vehicle-spawn-003": {
+   "nom": "Voiture de sport Pfister",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : card-vice-city-flamingos-007 (Vice City Flamingos card: Elias Delgado (Silver), 3 u), vehicle-spawn-428 (Pfister Growler, 7 u)",
+   "raison_source": "Duplicate of vehicle-spawn-428, the same Pfister Growler in the Watson Bay barn (#238)"
+  },
+  "standout-vehicle-103": {
+   "nom": "Bravado Driveshaft Banshee",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : scoop-container-028 (SCOOP Container, 26 u), vehicle-spawn-060 (Truffade Thrax, 29 u), vehicle-spawn-361 (Albany Hermes '50, 29 u)",
+   "raison_source": "Duplicate of standout-vehicle-284, the same DriveShaft Banshee in the Hamlet junkyard (#236)"
+  },
+  "standout-vehicle-142": {
+   "nom": "Vapid Slamvan '56",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : standout-vehicle-316 (Vapid Grady's Slamvan, 13 u), vehicle-request-006 (Pegassi Vitello (Randy's request), 18 u)",
+   "raison_source": "Duplicate of standout-vehicle-316, the same Grady's Store Slamvan, 0.4 map units away (#256)"
+  },
+  "standout-vehicle-238": {
+   "nom": "Brute Cherry Popper Boxville",
+   "retire_a_la_source": "51486d4862 fix(data): address location reports #211-#219 (#220)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown, reported in #219"
+  },
+  "standout-vehicle-254": {
+   "nom": "Maibatsu Speedy Boomazoom",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : street-food-067 (Street Food Vendor, 19 u)",
+   "raison_source": "Not in the game where shown, reported in #232; standout-vehicle-058 is the same Speedy Boomazoom in Little Cuba"
+  },
+  "luxury-watch-015": {
+   "nom": "B&G Ark Royal Ashore",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : safe-045 (Safe - Belpoint Shipwreck, 16 u), hidden-package-050 (Cocaine Flamingo, 25 u)",
+   "raison_source": "Duplicate of luxury-watch-036 (B&G Ark Royal Ashore in the sunken yacht safe), 1.3 map units away, reported in #242"
+  },
+  "weapon-spawn-096": {
+   "nom": "Twin Laird 350 Sniper Rifle",
+   "retire_a_la_source": "8de56e351d fix(data): address location reports #280-#291 (#293)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : unique-weapon-013 (Twin's Laird 350, 7 u), easter-egg-103 (Telefon call, 15 u), magazine-002 (11:59 1, 23 u)",
+   "raison_source": "Duplicate of unique-weapon-013 (Twin's Laird 350 below the tree stand), 0.23 map units away, reported in #285"
+  },
+  "yellow-loot-box-179": {
+   "nom": "Caisse jaune",
+   "retire_a_la_source": "c9ffed2a6e fix(data): drop duplicate yellow loot box reported in #193 (#194)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "déjà absent de la carte publique avant l'import",
+   "raison_source": "Duplicate of yellow-loot-box-170, the same box on the workbench outside the shack (#193)"
+  },
+  "luxury-watch-018": {
+   "nom": "Montre de luxe (coffre-fort)",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : vehicle-spawn-375 (Albany DeVanity '59, 6 u), random-event-322 (Snake Attack, 7 u)",
+   "raison_source": "Duplicate of luxury-watch-020 (Luxury Watch: Novak), 0.5 map units away, reported in #200"
+  },
+  "random-event-315": {
+   "nom": "Scarlet Sun",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : random-event-632 (Scarlet Sun (Sunshine Aura Reader), 10 u)",
+   "raison_source": "Duplicate of random-event-632, the same Scarlet Sun stand (#233)"
+  },
+  "gang-compound-003": {
+   "nom": "Repaire de gang",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : safe-034 (Safe - Watson Bay Safe House, 2 u), gang-operation-042 (La Polilla Negra: Watson Bay Safehouse, 5 u), luxury-watch-023 (Luxury Watch: B&G Ark Royal Quantum, 9 u)",
+   "raison_source": "Duplicate of gang-operation-042, the La Polilla Negra Watson Bay Safehouse, 0.17 map units away"
+  },
+  "ahol-street-art-073": {
+   "nom": "Street art Ahol : Jante",
+   "retire_a_la_source": "5719b49451 fix(data): address location reports #197-#208, and the new loot box (#209)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : ahol-street-art-027 (Ahol Street Art: Wheel 498, 0 u)",
+   "raison_source": "Duplicate of ahol-street-art-027 (Wheel 498), which moved to this spot in #199"
+  },
+  "hidden-package-185": {
+   "nom": "Shrooms",
+   "retire_a_la_source": "e90e54eee7 fix(data): address location reports #136-#149 (#152)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown (#148)"
+  },
+  "unique-weapon-081": {
+   "nom": "Pete's KZ-59 Assault Rifle",
+   "retire_a_la_source": "e90e54eee7 fix(data): address location reports #136-#149 (#152)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Not in the game where shown (#141)"
+  },
+  "waink-landmark-032": {
+   "nom": "Thicc Herbie",
+   "retire_a_la_source": "ba217ce300 fix(data): drop eight duplicate pins (#198)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Duplicate of waink-landmark-031, the same Thicc Herbie landmark"
+  },
+  "ahol-street-art-079": {
+   "nom": "Street art Ahol : Palette 353",
+   "retire_a_la_source": "ba217ce300 fix(data): drop eight duplicate pins (#198)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : random-event-517 (Sobriety Test, 28 u)",
+   "raison_source": "Duplicate of ahol-street-art-003, the same Pallet 353 piece"
+  },
+  "weapon-spawn-130": {
+   "nom": "Fusil d'assaut KZ-59 des San4San",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : standout-vehicle-045 (Declasse Pink Gin Tulip, 8 u), gang-operation-018 (JanJak’s Garage, 11 u), safe-022 (Safe -Janjak's Garage, 13 u)",
+   "raison_source": "Duplicate of unique-weapon-034, the San4San KZ-59 from Janjak's Garage (#253)"
+  },
+  "scoop-container-163": {
+   "nom": "Conteneurs SCOOP",
+   "retire_a_la_source": "51486d4862 fix(data): address location reports #211-#219 (#220)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : scoop-container-156 (SCOOP Container (cocaine), 6 u)",
+   "raison_source": "Duplicate of scoop-container-156 (SCOOP Container (cocaine)), 0.2 map units away, reported in #211"
+  },
+  "landmark-055": {
+   "nom": "IAA'S FRIENDS OF FREEDOM",
+   "retire_a_la_source": "e90e54eee7 fix(data): address location reports #136-#149 (#152)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Misplaced copy of landmark-062, IAA's Friends of Freedom (#149)"
+  },
+  "scoop-container-191": {
+   "nom": "Conteneur SCOOP (au-dessus du bunker)",
+   "retire_a_la_source": "51486d4862 fix(data): address location reports #211-#219 (#220)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Duplicate of scoop-container-176, the same SCOOP Container above the bunker, reported in #212"
+  },
+  "vehicle-spawn-234": {
+   "nom": "Pegassi Interceptor (événement de recrutement de la police)",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : standout-vehicle-042 (Pegassi Valiant Tempesta, 10 u)",
+   "raison_source": "Duplicate of standout-vehicle-042, the same police recruitment drive (#245)"
+  },
+  "treasure-061": {
+   "nom": "Doublon d'or",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : doubloon-083 (Gold Doubloon, 26 u)",
+   "raison_source": "Duplicate of doubloon-083 (Gold Doubloon west of the sunken fishing vessel), 0.8 map units away"
+  },
+  "meteorite-311": {
+   "nom": "Météorite",
+   "retire_a_la_source": "8de56e351d fix(data): address location reports #280-#291 (#293)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Duplicate of meteorite-116 (on the kitchen table inside the underwater facility), 2.5 map units away, reported in #281"
+  },
+  "doubloon-037": {
+   "nom": "Doublon d'or",
+   "retire_a_la_source": "96c7146d7a fix(data): map Kenton sets and Bret's decks for the 100% filter (#261)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "équivalent déjà sur notre carte : waink-landmark-026 (Bobcat Key Experimental Home, 2 u), treasure-006 (Gold Doubloon, 13 u)",
+   "raison_source": "Duplicate of treasure-006 (Gold Doubloon below the three huts), 0.4 map units away"
+  },
+  "treasure-062": {
+   "nom": "Kenton's Treasure (Burg Facility)",
+   "retire_a_la_source": "8de56e351d fix(data): address location reports #280-#291 (#293)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "verification": "aucun équivalent à la source : retiré après signalement, aucune source fiable trouvée",
+   "raison_source": "Duplicate of treasure-009 (treasure on the seabed under the Burg sea base), 2.8 map units away, reported in #282"
+  },
+  "yellow-loot-box-140": {
+   "nom": "Caisse jaune",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "masqué, à vérifier",
+   "raison_source": "Duplicate of yellow-loot-box-144, the same box by the trash and the microwave, 0.75 map units away",
+   "verification": "équivalent déjà sur notre carte : yellow-loot-box-144 (même caisse, 24 u ; la source l'indique comme doublon)"
+  }
+ },
+ "reactives": {
+  "card-americas-next-top-hooker-011": {
+   "nom": "Chastity",
+   "retire_a_la_source": "51486d4862 fix(data): address location reports #211-#219 (#220)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant card-americas-next-top-hooker-036 (America's Next Top Hooker card: Chastity (Standard)), à 5 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of card-americas-next-top-hooker-036 (Chastity), 0.16 map units away, reported in #217"
+  },
+  "clothing-071": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9071 (Scuba Gear), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9071"
+  },
+  "clothing-072": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9072 (Scuba Gear), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9072"
+  },
+  "clothing-073": {
+   "nom": "Coastal Auto Care (vêtements)",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9073 (Coastal Auto Care (clothing)), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9073"
+  },
+  "clothing-074": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9074 (Scuba Gear), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9074"
+  },
+  "clothing-075": {
+   "nom": "Équipement de plongée (jetée)",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9075 (Scuba Gear (jetty)), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9075"
+  },
+  "clothing-076": {
+   "nom": "Scuba Gear (shipwreck)",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9076 (Scuba Gear (shipwreck)), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9076"
+  },
+  "clothing-077": {
+   "nom": "Donnie's Aviators",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9077 (Donnie's Aviators), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9077"
+  },
+  "clothing-078": {
+   "nom": "Scuba Gear (last dock)",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9078 (Scuba Gear (last dock)), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9078"
+  },
+  "clothing-079": {
+   "nom": "Snakeskin Bucket Hat",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9079 (Snakeskin Bucket Hat), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9079"
+  },
+  "clothing-080": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9080 (Scuba Gear), à 0 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9080"
+  },
+  "clothing-081": {
+   "nom": "Boutique de produits Thrillbilly",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9081 (Thrillbilly Merch Store), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9081"
+  },
+  "clothing-082": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9082 (Scuba Gear), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9082"
+  },
+  "clothing-083": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9083 (Scuba Gear), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9083"
+  },
+  "clothing-084": {
+   "nom": "Équipement de plongée",
+   "retire_a_la_source": "ccb2651f5a fix(data): address location reports #155-#171 (#173)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant clothing-pickups-9084 (Scuba Gear), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "A clothing pickup, not a clothes shop (#157); now clothing-pickups-9084"
+  },
+  "random-event-181": {
+   "nom": "Camionnette embourbée",
+   "retire_a_la_source": "a4073495dd fix(data): file easter eggs and clothing out of hidden packages, drop 3 duplicates (#183)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant random-event-182 (Van Stuck in the Mud), à 2 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of random-event-182 (Van Stuck in the Mud), the same spot"
+  },
+  "vehicle-spawn-082": {
+   "nom": "Ocelot Jugular",
+   "retire_a_la_source": "ba217ce300 fix(data): drop eight duplicate pins (#198)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant vehicle-request-027 (Ocelot Jugular (Randy's request)), à 1 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of vehicle-request-027, the same Ocelot Jugular at the same spot"
+  },
+  "vehicle-spawn-091": {
+   "nom": "Gallivanter Baller ST-D",
+   "retire_a_la_source": "ba217ce300 fix(data): drop eight duplicate pins (#198)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant vehicle-request-028 (Gallivanter Baller ST-D (Randy's request)), à 1 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of vehicle-request-028, the same Gallivanter Baller ST-D at the same spot"
+  },
+  "vehicle-spawn-165": {
+   "nom": "Buckingham Jubilee (concession)",
+   "retire_a_la_source": "ba217ce300 fix(data): drop eight duplicate pins (#198)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant vehicle-request-025 (Buckingham Jubilee (Randy's request)), à 0 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of vehicle-request-025, the same Buckingham Jubilee at the same spot"
+  },
+  "yellow-loot-box-146": {
+   "nom": "Caisse jaune",
+   "retire_a_la_source": "25c4517744 feat(data): sync 74 new locations, drop duplicate pins (#257)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant yellow-loot-box-153 (Yellow Loot Box), à 6 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of yellow-loot-box-153, the same phone box on the factory wall, 0.2 map units away"
+  },
+  "yellow-loot-box-166": {
+   "nom": "Caisse jaune",
+   "retire_a_la_source": "a4073495dd fix(data): file easter eggs and clothing out of hidden packages, drop 3 duplicates (#183)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant yellow-loot-box-191 (Yellow Loot Box), à 3 unités, avec capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of yellow-loot-box-191, the same rooftop box"
+  },
+  "yellow-loot-box-168": {
+   "nom": "Caisse jaune",
+   "retire_a_la_source": "a4073495dd fix(data): file easter eggs and clothing out of hidden packages, drop 3 duplicates (#183)",
+   "depuis": "2026-12-23",
+   "statut": "réactivé le 23/12",
+   "preuve": "même objet toujours présent à la source sous l'identifiant yellow-loot-box-173 (Yellow Loot Box), à 3 unités, sans capture en jeu ; absent de notre carte sous ce nouvel identifiant (pas de doublon)",
+   "raison_source": "Duplicate of yellow-loot-box-173, the same rooftop box"
+  }
+ },
+ "reclasser": {
+  "clothing-071": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-072": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-073": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-074": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-075": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-076": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-077": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-078": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-079": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-080": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-081": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-082": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-083": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  },
+  "clothing-084": {
+   "c": "collection",
+   "s": "Tenue à récupérer",
+   "i": "user",
+   "motif": "tenue à ramasser, pas une boutique (source, signalement #157)"
+  }
+ },
+ "comptes": {
+  "masques": 46,
+  "dont_equivalent_deja_sur_la_carte": 34,
+  "dont_sans_equivalent_ni_source_fiable": 11,
+  "dont_deja_absent_avant_import": 1,
+  "reperes_reellement_retires_de_la_carte": 45,
+  "reactives": 22
+ }
+}

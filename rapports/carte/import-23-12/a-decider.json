@@ -1,0 +1,1084 @@
+{
+ "revision": "5e217a2caa4d279928a0aaaa5a9962caae59b63e",
+ "obsoletes": [
+  {
+   "id": "gang-compound-001",
+   "nom": "PTT Youngin$ Compound",
+   "c": "argent"
+  },
+  {
+   "id": "gang-compound-002",
+   "nom": "Drumboyz",
+   "c": "argent"
+  },
+  {
+   "id": "hidden-package-016",
+   "nom": "Scan de tatouage du magazine tamponné",
+   "c": "collection"
+  },
+  {
+   "id": "book-swap-008",
+   "nom": "Book: An Alien Love Saga",
+   "c": "collection"
+  },
+  {
+   "id": "hidden-package-021",
+   "nom": "Demi-brique de cocaïne",
+   "c": "collection"
+  },
+  {
+   "id": "magazine-031",
+   "nom": "Magazine de tatouage : Home Street Home",
+   "c": "collection"
+  },
+  {
+   "id": "hidden-package-024",
+   "nom": "Flamant à cocaïne",
+   "c": "collection"
+  },
+  {
+   "id": "treasure-003",
+   "nom": "Trésor : Urca de Santa Sierra",
+   "c": "collection"
+  },
+  {
+   "id": "treasure-004",
+   "nom": "Trésor : Urca de Cinco Torres",
+   "c": "collection"
+  },
+  {
+   "id": "treasure-005",
+   "nom": "Trésor : Nuestra Señora Lujuriosa",
+   "c": "collection"
+  },
+  {
+   "id": "random-event-043",
+   "nom": "Personne disparue : la voiture coulée",
+   "c": "activites"
+  },
+  {
+   "id": "collectible-card-115",
+   "nom": "Carte à collectionner",
+   "c": "collection"
+  },
+  {
+   "id": "card-americas-next-top-hooker-011",
+   "nom": "Chastity",
+   "c": "collection"
+  },
+  {
+   "id": "clothing-071",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "magazine-052",
+   "nom": "Magazine de style : barbe",
+   "c": "collection"
+  },
+  {
+   "id": "scoop-container-001",
+   "nom": "Conteneur SCOOP (billboard)",
+   "c": "collection"
+  },
+  {
+   "id": "magazine-062",
+   "nom": "Magazine de tatouage (sous le pont)",
+   "c": "collection"
+  },
+  {
+   "id": "collectible-card-123",
+   "nom": "Carte à collectionner (château d'eau)",
+   "c": "collection"
+  },
+  {
+   "id": "luxury-watch-005",
+   "nom": "Montre de luxe",
+   "c": "collection"
+  },
+  {
+   "id": "safe-058",
+   "nom": "Coffre-fort (taudis)",
+   "c": "argent"
+  },
+  {
+   "id": "clothing-072",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "weapon-spawn-074",
+   "nom": "Fusil à pompe du clochard (en vente)",
+   "c": "armes"
+  },
+  {
+   "id": "random-event-181",
+   "nom": "Camionnette embourbée",
+   "c": "activites"
+  },
+  {
+   "id": "weapon-spawn-081",
+   "nom": "Fusil à pompe (Kingpin Bowling)",
+   "c": "armes"
+  },
+  {
+   "id": "vehicle-spawn-003",
+   "nom": "Voiture de sport Pfister",
+   "c": "vehicules"
+  },
+  {
+   "id": "standout-vehicle-103",
+   "nom": "Bravado Driveshaft Banshee",
+   "c": "vehicules"
+  },
+  {
+   "id": "standout-vehicle-142",
+   "nom": "Vapid Slamvan '56",
+   "c": "vehicules"
+  },
+  {
+   "id": "standout-vehicle-238",
+   "nom": "Brute Cherry Popper Boxville",
+   "c": "vehicules"
+  },
+  {
+   "id": "standout-vehicle-254",
+   "nom": "Maibatsu Speedy Boomazoom",
+   "c": "vehicules"
+  },
+  {
+   "id": "vehicle-spawn-082",
+   "nom": "Ocelot Jugular",
+   "c": "vehicules"
+  },
+  {
+   "id": "vehicle-spawn-091",
+   "nom": "Gallivanter Baller ST-D",
+   "c": "vehicules"
+  },
+  {
+   "id": "luxury-watch-015",
+   "nom": "B&G Ark Royal Ashore",
+   "c": "collection"
+  },
+  {
+   "id": "yellow-loot-box-140",
+   "nom": "Caisse jaune",
+   "c": "collection"
+  },
+  {
+   "id": "yellow-loot-box-146",
+   "nom": "Caisse jaune",
+   "c": "collection"
+  },
+  {
+   "id": "yellow-loot-box-166",
+   "nom": "Caisse jaune",
+   "c": "collection"
+  },
+  {
+   "id": "weapon-spawn-096",
+   "nom": "Twin Laird 350 Sniper Rifle",
+   "c": "armes"
+  },
+  {
+   "id": "yellow-loot-box-168",
+   "nom": "Caisse jaune",
+   "c": "collection"
+  },
+  {
+   "id": "yellow-loot-box-179",
+   "nom": "Caisse jaune",
+   "c": "collection"
+  },
+  {
+   "id": "luxury-watch-018",
+   "nom": "Montre de luxe (coffre-fort)",
+   "c": "collection"
+  },
+  {
+   "id": "random-event-315",
+   "nom": "Scarlet Sun",
+   "c": "activites"
+  },
+  {
+   "id": "gang-compound-003",
+   "nom": "Repaire de gang",
+   "c": "argent"
+  },
+  {
+   "id": "clothing-073",
+   "nom": "Coastal Auto Care (vêtements)",
+   "c": "commerces"
+  },
+  {
+   "id": "clothing-074",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "ahol-street-art-073",
+   "nom": "Street art Ahol : Jante",
+   "c": "collection"
+  },
+  {
+   "id": "clothing-075",
+   "nom": "Équipement de plongée (jetée)",
+   "c": "commerces"
+  },
+  {
+   "id": "hidden-package-185",
+   "nom": "Shrooms",
+   "c": "collection"
+  },
+  {
+   "id": "clothing-076",
+   "nom": "Scuba Gear (shipwreck)",
+   "c": "commerces"
+  },
+  {
+   "id": "clothing-077",
+   "nom": "Donnie's Aviators",
+   "c": "commerces"
+  },
+  {
+   "id": "clothing-079",
+   "nom": "Snakeskin Bucket Hat",
+   "c": "commerces"
+  },
+  {
+   "id": "unique-weapon-081",
+   "nom": "Pete's KZ-59 Assault Rifle",
+   "c": "armes"
+  },
+  {
+   "id": "waink-landmark-032",
+   "nom": "Thicc Herbie",
+   "c": "collection"
+  },
+  {
+   "id": "clothing-080",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "clothing-078",
+   "nom": "Scuba Gear (last dock)",
+   "c": "commerces"
+  },
+  {
+   "id": "ahol-street-art-079",
+   "nom": "Street art Ahol : Palette 353",
+   "c": "collection"
+  },
+  {
+   "id": "weapon-spawn-130",
+   "nom": "Fusil d'assaut KZ-59 des San4San",
+   "c": "armes"
+  },
+  {
+   "id": "vehicle-spawn-165",
+   "nom": "Buckingham Jubilee (concession)",
+   "c": "vehicules"
+  },
+  {
+   "id": "scoop-container-163",
+   "nom": "Conteneurs SCOOP",
+   "c": "collection"
+  },
+  {
+   "id": "landmark-055",
+   "nom": "IAA'S FRIENDS OF FREEDOM",
+   "c": "lieux"
+  },
+  {
+   "id": "clothing-081",
+   "nom": "Boutique de produits Thrillbilly",
+   "c": "commerces"
+  },
+  {
+   "id": "scoop-container-191",
+   "nom": "Conteneur SCOOP (au-dessus du bunker)",
+   "c": "collection"
+  },
+  {
+   "id": "vehicle-spawn-234",
+   "nom": "Pegassi Interceptor (événement de recrutement de la police)",
+   "c": "vehicules"
+  },
+  {
+   "id": "clothing-082",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "treasure-061",
+   "nom": "Doublon d'or",
+   "c": "collection"
+  },
+  {
+   "id": "meteorite-311",
+   "nom": "Météorite",
+   "c": "collection"
+  },
+  {
+   "id": "doubloon-037",
+   "nom": "Doublon d'or",
+   "c": "collection"
+  },
+  {
+   "id": "clothing-083",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "clothing-084",
+   "nom": "Équipement de plongée",
+   "c": "commerces"
+  },
+  {
+   "id": "treasure-062",
+   "nom": "Kenton's Treasure (Burg Facility)",
+   "c": "collection"
+  }
+ ],
+ "positions": [
+  {
+   "id": "waink-sculpture-010",
+   "type": "WAiNK sculpture",
+   "nom": "Catalan Blvd Garden",
+   "dist": 186,
+   "capture": true
+  },
+  {
+   "id": "ahol-street-art-027",
+   "type": "Ahol Street Art",
+   "nom": "Ahol Street Art: Wheel 498",
+   "dist": 72,
+   "capture": true
+  },
+  {
+   "id": "unique-weapon-033",
+   "type": "Unique Weapon",
+   "nom": "Marabunta Grande KZ-59",
+   "dist": 50,
+   "capture": true
+  },
+  {
+   "id": "kitty-litter-lab-019",
+   "type": "Kitty Litter Lab",
+   "nom": "Kitty Litter Lab: North Crosstown Condo",
+   "dist": 16,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-114",
+   "type": "Easter Egg",
+   "nom": "Wrecked Muscle Car (Sid Thompson's house)",
+   "dist": 260,
+   "capture": true
+  }
+ ],
+ "noms_differents": [
+  {
+   "id": "random-event-036",
+   "type": "Random event",
+   "nom": "Fortune Teller",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "random-event-039",
+   "type": "Random event",
+   "nom": "Cigarette Trick",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "random-event-113",
+   "type": "Random event",
+   "nom": "Botched Robbery",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "hidden-package-075",
+   "type": "Hidden package",
+   "nom": "Macizo Cigars",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "random-event-156",
+   "type": "Random event",
+   "nom": "Paleo Bro",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "random-event-161",
+   "type": "Random event",
+   "nom": "Couch Trap",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "luxury-watch-008",
+   "type": "Luxury Watch",
+   "nom": "Luxury Watch (safe)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-076",
+   "type": "Safe",
+   "nom": "Safe (no keypad)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-092",
+   "type": "Safe",
+   "nom": "Safe (gas station)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-095",
+   "type": "Safe",
+   "nom": "Safe (bedroom closet)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "luxury-watch-023",
+   "type": "Luxury Watch",
+   "nom": "Luxury Watch: B&G Ark Royal Quantum",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-098",
+   "type": "Safe",
+   "nom": "Strongbox (pills)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-099",
+   "type": "Safe",
+   "nom": "Deposit Box (Tucker's stand)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "random-event-292",
+   "type": "Random event",
+   "nom": "Caleb, the Drunk Tractor Driver",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-015",
+   "type": "Underwater discovery",
+   "nom": "Burg Facility 2",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-021",
+   "type": "Underwater discovery",
+   "nom": "Burg Facility 5",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-022",
+   "type": "Underwater discovery",
+   "nom": "Burg Facility 1",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-023",
+   "type": "Underwater discovery",
+   "nom": "Burg Facility 4",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-024",
+   "type": "Underwater discovery",
+   "nom": "Burg Facility 3",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-010",
+   "type": "Treasure",
+   "nom": "Lover's Grail (Belpoint Strait)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-012",
+   "type": "Treasure",
+   "nom": "Avian Plate (Belpoint Strait)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-013",
+   "type": "Treasure",
+   "nom": "Ancient Ingot (Belpoint Strait)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-014",
+   "type": "Treasure",
+   "nom": "Golden Fish (Belpoint Strait)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-015",
+   "type": "Treasure",
+   "nom": "Ceramic Pirate (Bobcat Dive Site)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-017",
+   "type": "Treasure",
+   "nom": "Captain's Whistle (Bobcat Dive Site)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-018",
+   "type": "Treasure",
+   "nom": "Naval Hourglass (Bobcat Dive Site)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-019",
+   "type": "Treasure",
+   "nom": "Ivory Sundial (Bobcat Dive Site)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-020",
+   "type": "Treasure",
+   "nom": "Pirate's Buckle (Bobcat Dive Site)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-022",
+   "type": "Treasure",
+   "nom": "Golden Glove (Urca de Cinco Torres)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-023",
+   "type": "Treasure",
+   "nom": "Jade-Eye Cup (Urca de Cinco Torres)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-024",
+   "type": "Treasure",
+   "nom": "Rusty Doubloon (Urca de Cinco Torres)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-025",
+   "type": "Treasure",
+   "nom": "Sacred Necklace (Urca de Cinco Torres)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-028",
+   "type": "Treasure",
+   "nom": "Shiny Doubloon (Nuestra Señora Lujuriosa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-030",
+   "type": "Treasure",
+   "nom": "Jade-Lobe Tankard (Nuestra Señora Lujuriosa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-031",
+   "type": "Treasure",
+   "nom": "Golden Llama (Nuestra Señora Lujuriosa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-034",
+   "type": "Treasure",
+   "nom": "Ornate Pocket Watch (Urca de Santa Sierra)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-036",
+   "type": "Treasure",
+   "nom": "Dividing Compass (Urca de Santa Sierra)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-037",
+   "type": "Treasure",
+   "nom": "Silver Hip Flask (Urca de Santa Sierra)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-038",
+   "type": "Treasure",
+   "nom": "Brass Spyglass (Urca de Santa Sierra)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-039",
+   "type": "Treasure",
+   "nom": "Pewter Gauntlet (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-040",
+   "type": "Treasure",
+   "nom": "Ivory Saint (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-041",
+   "type": "Treasure",
+   "nom": "Stained Doubloon (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-042",
+   "type": "Treasure",
+   "nom": "Serpentine Statue (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-043",
+   "type": "Treasure",
+   "nom": "Purple Gemstone (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-044",
+   "type": "Treasure",
+   "nom": "Dragon Pipe (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-045",
+   "type": "Treasure",
+   "nom": "Antique Candlestick (Nuestra Señora de la Noche)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-046",
+   "type": "Treasure",
+   "nom": "Ancient Snuff Box (Nuestra Señora de la Ética Laxa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-047",
+   "type": "Treasure",
+   "nom": "Golden Chalice (Nuestra Señora de la Ética Laxa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-048",
+   "type": "Treasure",
+   "nom": "Golden Pendant (Nuestra Señora de la Ética Laxa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-049",
+   "type": "Treasure",
+   "nom": "Ceremonial Spoon (Nuestra Señora de la Ética Laxa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-050",
+   "type": "Treasure",
+   "nom": "Battered Doubloon (Nuestra Señora de la Ética Laxa)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "luxury-watch-032",
+   "type": "Luxury Watch",
+   "nom": "Luxury Watch (PTT community centre)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-111",
+   "type": "Safe",
+   "nom": "Safe (Richardson Jewelry)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "vehicle-rental-005",
+   "type": "Vehicle rental",
+   "nom": "LomBike Rental",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-119",
+   "type": "Safe",
+   "nom": "Safe (gas station)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-120",
+   "type": "Safe",
+   "nom": "Safe (Pawn City)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-123",
+   "type": "Safe",
+   "nom": "Safe (Pawn & Gun - Port Gellhorn)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-126",
+   "type": "Safe",
+   "nom": "Safe (first floor)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-058",
+   "type": "Underwater discovery",
+   "nom": "Wrecked Submarine",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "luxury-watch-038",
+   "type": "Luxury Watch",
+   "nom": "Luxury Watch (party house)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-053",
+   "type": "Underwater discovery",
+   "nom": "Freighter Wreck",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-122",
+   "type": "Safe",
+   "nom": "Safe (second floor)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "easter-egg-051",
+   "type": "Underwater discovery",
+   "nom": "Aquatic Bones",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-128",
+   "type": "Safe",
+   "nom": "Safe (gas station office)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-129",
+   "type": "Safe",
+   "nom": "Safe (Payline Loans)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-130",
+   "type": "Safe",
+   "nom": "Safe (second safe in the building)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-132",
+   "type": "Safe",
+   "nom": "Safe (pawn shop back room)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-134",
+   "type": "Safe",
+   "nom": "Safe (man tied to the bed)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-135",
+   "type": "Safe",
+   "nom": "Safe (studio garage secret room)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-001",
+   "type": "Underwater discovery",
+   "nom": "Sailboat Wreck",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-003",
+   "type": "Underwater discovery",
+   "nom": "Wrecked Galleon",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-005",
+   "type": "Underwater discovery",
+   "nom": "Submerged Fishing Boat",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-010",
+   "type": "Underwater discovery",
+   "nom": "Underwater Hotel",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-013",
+   "type": "Underwater discovery",
+   "nom": "Trolley Car Reefs",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-014",
+   "type": "Underwater discovery",
+   "nom": "Wrecked Sailing Ship",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-018",
+   "type": "Underwater discovery",
+   "nom": "Sunken Fishing Vessel",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-019",
+   "type": "Underwater discovery",
+   "nom": "Selfie Circle",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-020",
+   "type": "Underwater discovery",
+   "nom": "Sunken Fighter Plane",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-021",
+   "type": "Underwater discovery",
+   "nom": "Old Shipwreck",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-022",
+   "type": "Underwater discovery",
+   "nom": "Coral Farm",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-024",
+   "type": "Underwater discovery",
+   "nom": "Sunken Yacht",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "underwater-025",
+   "type": "Underwater discovery",
+   "nom": "Sunken Passenger Jet",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "treasure-051",
+   "type": "Doubloon",
+   "nom": "Gold Doubloons (Nuestra Señora del Ocio)",
+   "dist": 0,
+   "capture": false
+  },
+  {
+   "id": "safe-136",
+   "type": "Safe",
+   "nom": "Safe (Vice City Narcos office)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-137",
+   "type": "Safe",
+   "nom": "Safe (White Sand Jewelry Pawn)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-138",
+   "type": "Safe",
+   "nom": "Safe (ship, top deck)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-139",
+   "type": "Safe",
+   "nom": "Safe (Quick Buck Loan)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-140",
+   "type": "Safe",
+   "nom": "Safe (Decor Plaza)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-141",
+   "type": "Safe",
+   "nom": "Safe (Ramon's Groceries)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-142",
+   "type": "Safe",
+   "nom": "Safe (Globe Oil Food Center, Hamlet)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-143",
+   "type": "Safe",
+   "nom": "Safe (Righto Cash & Carry, Hamlet)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-144",
+   "type": "Safe",
+   "nom": "Safe (apartment across from the Kitty Litter apartment)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-303",
+   "type": "Safe",
+   "nom": "Safe: Kelly County #8",
+   "dist": 0,
+   "capture": false
+  },
+  {
+   "id": "safe-307",
+   "type": "Safe",
+   "nom": "Safe: Leonard County #4",
+   "dist": 0,
+   "capture": false
+  },
+  {
+   "id": "hidden-package-254",
+   "type": "Hidden package",
+   "nom": "Crystal (car next to a gnome)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-308",
+   "type": "Safe",
+   "nom": "Cash Box (behind a locked door)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-310",
+   "type": "Safe",
+   "nom": "Safe (underground bunker)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-312",
+   "type": "Safe",
+   "nom": "Safe (security room)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-313",
+   "type": "Safe",
+   "nom": "Safe (Ambrosia Liquors)",
+   "dist": 0,
+   "capture": true
+  },
+  {
+   "id": "safe-314",
+   "type": "Safe",
+   "nom": "Safe (first-floor office)",
+   "dist": 0,
+   "capture": true
+  }
+ ]
+}
