@@ -179,6 +179,29 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": null,
+      "date_accord": "2026-12-23",
+      "note": "Instruction du propriétaire du 23/12 (approfondir les 68 contradictions ; retirer les informations insuffisamment justifiées) : constructeur GTA VI (6), inspiration GTA VI (5), places corrigées (5) ou masquées (24) et transmissions masquées (14) reprises dans la méta-description. Titre, H1, URL et canonical inchangés. Branche claude/corrections-vehicules, à valider avant fusion.",
+      "pages": [
+        "vehicules/brute-police-riot/",
+        "vehicules/cartwright-biff/",
+        "vehicules/dingus-como/",
+        "vehicules/dinka-marquis/",
+        "vehicules/interstate-ambulance/",
+        "vehicules/mammoth-streamer216/",
+        "vehicules/mtl-pumper/",
+        "vehicules/pfister-comet-88/",
+        "vehicules/vapid-shuttle/",
+        "vehicules/western-company-duster/",
+        "vehicules/whiffler-airport-bus/",
+        "vehicules/whiffler-bus/",
+        "vehicules/whiffler-dashound/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }
