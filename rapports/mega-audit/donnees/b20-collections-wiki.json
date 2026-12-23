@@ -1,0 +1,1311 @@
+{
+ "Cocaine_Flamingos": {
+  "sous_categories": [
+   "Flamant à cocaïne"
+  ],
+  "objets_wiki": 130,
+  "presents_chez_nous": 125,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -5333,
+     8087
+    ],
+    "nom": "Cocaine Flamingo (beach) · Location: LeonidaOn the beach near the container.",
+    "repere_le_plus_proche": "o-hidden-package-143",
+    "distance": 62
+   },
+   {
+    "pos": [
+     -5318,
+     8103
+    ],
+    "nom": "Cocaine Flamingo (between containers) · Location: LeonidaHalf-submerged, between two shipping containers.",
+    "repere_le_plus_proche": "o-hidden-package-143",
+    "distance": 40
+   },
+   {
+    "pos": [
+     -6534,
+     4001
+    ],
+    "nom": "Cocaine Flamingo (golf range) · Location: Port GellhornAt the golf driving range.",
+    "repere_le_plus_proche": "o-hidden-package-108",
+    "distance": 123
+   },
+   {
+    "pos": [
+     -5354,
+     8101
+    ],
+    "nom": "Cocaine Flamingo (sandbar by the shipwreck) · Location: LeonidaStanding on the small sandbar in front of the shipwreck.",
+    "repere_le_plus_proche": "o-hidden-package-143",
+    "distance": 74
+   },
+   {
+    "pos": [
+     -45,
+     5768
+    ],
+    "nom": "Cocaine Flamingo (outside the shipwreck) · Location: LeonidaOn the ground outside the ruins of the ship. Use Focus to find the right one.",
+    "repere_le_plus_proche": "o-hidden-package-142",
+    "distance": 59
+   }
+  ],
+  "nos_reperes": 118,
+  "nos_reperes_sans_objet_wiki": [
+   "o-hidden-package-024 · Flamant à cocaïne",
+   "o-cocaine-flamingo-015 · Flamant à cocaïne (caravane)"
+  ]
+ },
+ "Underwater_Discoveries": {
+  "sous_categories": [
+   "Découverte sous-marine"
+  ],
+  "objets_wiki": 33,
+  "presents_chez_nous": 24,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -7463,
+     -2823
+    ],
+    "nom": "Aquatic Bones · Leonida",
+    "repere_le_plus_proche": "o-underwater-007",
+    "distance": 1729
+   },
+   {
+    "pos": [
+     -8773,
+     -6754
+    ],
+    "nom": "Burg Facility 1 · Leonida",
+    "repere_le_plus_proche": "o-underwater-009",
+    "distance": 4169
+   },
+   {
+    "pos": [
+     840,
+     5490
+    ],
+    "nom": "Burg Facility 2 · Leonida",
+    "repere_le_plus_proche": "o-underwater-012",
+    "distance": 7414
+   },
+   {
+    "pos": [
+     -9680,
+     3353
+    ],
+    "nom": "Burg Facility 3 · Leonida",
+    "repere_le_plus_proche": "o-underwater-019",
+    "distance": 2189
+   },
+   {
+    "pos": [
+     -7625,
+     -4806
+    ],
+    "nom": "Burg Facility 4 · Leonida",
+    "repere_le_plus_proche": "o-underwater-009",
+    "distance": 2040
+   },
+   {
+    "pos": [
+     -1444,
+     -6873
+    ],
+    "nom": "Burg Facility 5 · Leonida",
+    "repere_le_plus_proche": "o-underwater-008",
+    "distance": 463
+   },
+   {
+    "pos": [
+     -1293,
+     -6192
+    ],
+    "nom": "Freighter Wreck · Leonida",
+    "repere_le_plus_proche": "o-underwater-017",
+    "distance": 268
+   },
+   {
+    "pos": [
+     -946,
+     -6248
+    ],
+    "nom": "Submerged Fishing Boat · Leonida",
+    "repere_le_plus_proche": "o-underwater-005",
+    "distance": 47
+   },
+   {
+    "pos": [
+     -1523,
+     -7081
+    ],
+    "nom": "Wrecked Submarine · Leonida",
+    "repere_le_plus_proche": "o-underwater-008",
+    "distance": 353
+   }
+  ],
+  "nos_reperes": 25,
+  "nos_reperes_sans_objet_wiki": [
+   "o-underwater-005 · Bateau de pêche immergé"
+  ]
+ },
+ "WAiNK_Scans": {
+  "sous_categories": [
+   "Scan WAiNK"
+  ],
+  "objets_wiki": 180,
+  "presents_chez_nous": 177,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -211,
+     1643
+    ],
+    "nom": "Catalan Blvd Garden · Location: Vice CityLocated near the shore.",
+    "repere_le_plus_proche": "o-waink-sculpture-010",
+    "distance": 185
+   },
+   {
+    "pos": [
+     -1475,
+     1017
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-waink-landmark-017",
+    "distance": 132
+   },
+   {
+    "pos": [
+     -4869,
+     -7131
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-waink-landmark-031",
+    "distance": 61
+   }
+  ],
+  "nos_reperes": 132,
+  "nos_reperes_sans_objet_wiki": [
+   "o-waink-sculpture-010 · Catalan Blvd Garden",
+   "o-waink-landmark-032 · Thicc Herbie",
+   "o-waink-noflusher-001 · No Flusher Tag 6: Mariposa Avenue",
+   "o-waink-noflusher-002 · Tag No Flusher 12 : Tootsie Katz",
+   "o-waink-noflusher-003 · Tag No Flusher : Downtown Pawn",
+   "o-waink-noflusher-004 · Tag No Flusher : Peewee's (Rockridge)"
+  ]
+ },
+ "Jason%27s_Magazine_Styles": {
+  "sous_categories": [
+   "Magazine de style"
+  ],
+  "objets_wiki": 12,
+  "presents_chez_nous": 8,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -2170,
+     -5286
+    ],
+    "nom": "Styling Magazine Square Goatee (Jason) · Key Lento",
+    "repere_le_plus_proche": "o-style-magazine-017",
+    "distance": 2862
+   },
+   {
+    "pos": [
+     -4930,
+     -2990
+    ],
+    "nom": "Styling Magazine Cowboy Horseshoe Mustache · Watson Bay",
+    "repere_le_plus_proche": "o-style-magazine-001",
+    "distance": 259
+   },
+   {
+    "pos": [
+     -338,
+     -2588
+    ],
+    "nom": "Styling Magazine Light Blonde Wavy Spikes · Leonida",
+    "repere_le_plus_proche": "o-style-magazine-016",
+    "distance": 1448
+   },
+   {
+    "pos": [
+     -245,
+     2183
+    ],
+    "nom": "Styling Magazine Van Dyke · Vice City",
+    "repere_le_plus_proche": "o-style-magazine-013",
+    "distance": 991
+   }
+  ],
+  "nos_reperes": 18,
+  "nos_reperes_sans_objet_wiki": "partagé entre plusieurs pages"
+ },
+ "Lucia%27s_Magazine_Styles": {
+  "sous_categories": [
+   "Magazine de style"
+  ],
+  "objets_wiki": 13,
+  "presents_chez_nous": 7,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -5213,
+     -7306
+    ],
+    "nom": "Styling Magazine Lucia Make-up · Leonida",
+    "repere_le_plus_proche": "o-style-magazine-007",
+    "distance": 42
+   },
+   {
+    "pos": [
+     -2746,
+     -6078
+    ],
+    "nom": "Styling Magazine Lucia Make-up · Key Lento",
+    "repere_le_plus_proche": "o-style-magazine-007",
+    "distance": 2762
+   },
+   {
+    "pos": [
+     -1568,
+     2950
+    ],
+    "nom": "Styling Magazine (Lucia's make-up) · Leonida",
+    "repere_le_plus_proche": "o-style-magazine-013",
+    "distance": 1560
+   },
+   {
+    "pos": [
+     -2804,
+     -3322
+    ],
+    "nom": "Styling Magazine Lucia Buzz Cut · Hamlet",
+    "repere_le_plus_proche": "o-style-magazine-017",
+    "distance": 1312
+   },
+   {
+    "pos": [
+     -2628,
+     -3469
+    ],
+    "nom": "Styling Magazine Gothic Garnet · Hamlet",
+    "repere_le_plus_proche": "o-style-magazine-017",
+    "distance": 1300
+   },
+   {
+    "pos": [
+     -235,
+     2029
+    ],
+    "nom": "Styling Magazine Floral Bun with Wavy Framing · Vice City",
+    "repere_le_plus_proche": "o-style-magazine-013",
+    "distance": 901
+   }
+  ],
+  "nos_reperes": 18,
+  "nos_reperes_sans_objet_wiki": "partagé entre plusieurs pages"
+ },
+ "Magazine_Tattoos": {
+  "sous_categories": [
+   "Magazine de style",
+   "Magazine ou BD"
+  ],
+  "objets_wiki": 16,
+  "presents_chez_nous": 16,
+  "absents_chez_nous": [],
+  "nos_reperes": 180,
+  "nos_reperes_sans_objet_wiki": [
+   "o-magazine-001 · Trigger Happy 1",
+   "o-magazine-002 · 11:59 1",
+   "o-magazine-003 · Manly Gaze",
+   "o-magazine-004 · Drive Shaft 1",
+   "o-magazine-005 · Magazine Off the Hook n° 3",
+   "o-magazine-006 · Trigger Happy 3",
+   "o-magazine-007 · Endowed 2",
+   "o-magazine-008 · Foiled 2",
+   "o-magazine-009 · Endowed 3",
+   "o-magazine-010 · Body Copy 3",
+   "o-magazine-011 · ¡Bombazo! 3",
+   "o-magazine-012 · Endowed 1",
+   "o-magazine-013 · Drive Shaft 2",
+   "o-magazine-014 · High Rollerz 3",
+   "o-magazine-015 · Drive Shaft 3",
+   "o-magazine-016 · Pêche 3",
+   "o-magazine-017 · ¡Bombazo! 1",
+   "o-magazine-018 · High Rollerz 1",
+   "o-magazine-019 · Body Copy 2",
+   "o-magazine-020 · High Rollerz 2",
+   "o-magazine-021 · 11:59 2",
+   "o-magazine-022 · Pêche 1",
+   "o-magazine-023 · ¡Bombazo! 2",
+   "o-magazine-024 · Foiled 1",
+   "o-magazine-025 · Pêche 2",
+   "o-magazine-026 · Body Copy 1",
+   "o-magazine-027 · Magazine Off the Hook n° 1",
+   "o-magazine-028 · Magazine Off the Hook n° 2",
+   "o-magazine-029 · Trigger Happy 2",
+   "o-book-swap-008 · Book: An Alien Love Saga",
+   "o-book-swap-009 · Livre : Children of Wizard Wang",
+   "o-magazine-030 · The Cowboy's Prayer",
+   "o-magazine-031 · Magazine de tatouage : Home Street Home",
+   "o-magazine-032 · Remote Strike (livre)",
+   "o-magazine-033 · Magazine de style : maquillage de Lucia",
+   "o-magazine-034 · Magazine de style : bouc carré (Jason)",
+   "o-magazine-036 · Magazine de style (scan WAiNK)",
+   "o-magazine-037 · 11:59",
+   "o-magazine-038 · Foiled",
+   "o-magazine-035 · Orca: A Whole Different Animal",
+   "o-comics-002 · Un Extraño Rescate",
+   "o-magazine-039 · Dicked Down in Deep Space",
+   "o-magazine-040 · Ashes of Glory",
+   "o-magazine-041 · Lethal by Design",
+   "o-magazine-043 · RX Men",
+   "o-magazine-045 · Orca: A Whole Different Animal",
+   "o-magazine-046 · Remote Strike (livre)",
+   "o-magazine-047 · Tee'd Off Dino",
+   "o-magazine-048 · Foiled",
+   "o-magazine-049 · Magazine de style : maquillage de Lucia",
+   "o-magazine-052 · Magazine de style : barbe",
+   "o-magazine-062 · Magazine de tatouage (sous le pont)",
+   "o-magazine-053 · Dazzle",
+   "o-magazine-054 · The Cowboy's Prayer",
+   "o-magazine-059 · Magazine de style : moustache en fer à cheval",
+   "o-magazine-056 · Book: Passion B.C.",
+   "o-magazine-057 · Livre : Two Pricks in the Bush",
+   "o-magazine-060 · Pout: Tiger Eyes Makeup",
+   "o-magazine-061 · Lights, Camera, Affirmative Action",
+   "o-magazine-058 · Livre : Passion B.C. (maison de Jason)",
+   "o-magazine-063 · Présentoir à magazines : 247 - Hamlet",
+   "o-magazine-065 · Law & Litigation in Leonida",
+   "o-magazine-067 · Livre : The Cowboy's Prayer (réception du motel)",
+   "o-magazine-068 · Off The Hook, le magazine de pêche n° 1 en Amérique",
+   "o-magazine-069 · Livre : The Cowboy's Prayer (bar)",
+   "o-magazine-070 · DriveShaft: The Deviant",
+   "o-magazine-071 · Magazine de style (maquillage de Lucia)",
+   "o-magazine-072 · Help Me Help You: The Pyramid of Success",
+   "o-magazine-074 · Magazine de style : Lucia Buzz Cut",
+   "o-magazine-075 · Ashes of Glory",
+   "o-magazine-076 · Remote Strike (livre)",
+   "o-magazine-077 · Foiled #329",
+   "o-magazine-079 · Lights, Camera, Affirmative Action",
+   "o-magazine-080 · Magazine de style : Light Blonde Wavy Spikes",
+   "o-magazine-081 · Ashes of Glory",
+   "o-magazine-082 · Magazine de style : Gothic Garnet",
+   "o-magazine-083 · Dazzle",
+   "o-magazine-084 · Pêche #69",
+   "o-magazine-085 · Magazine de style : Floral Bun with Wavy Framing",
+   "o-magazine-087 · Magazine : 11:59: Survivalist Culture",
+   "o-magazine-088 · Law & Litigation in Leonida",
+   "o-magazine-089 · Magazine de style : Van Dyke",
+   "o-magazine-090 · Livre : Dicked Down in Deep Space",
+   "o-magazine-092 · Livre : Passion B.C.",
+   "o-magazine-093 · Drive Shaft",
+   "o-magazine-094 · Bombazo!",
+   "o-magazine-095 · Livre : Two Pricks in the Bush",
+   "o-style-magazine-001 · Magazine de style : Mutton Chops",
+   "o-style-magazine-002 · Magazine de style : Cat Eyes (Orange Neon & Purple)",
+   "o-magazine-097 · Livre : Passion B.C.",
+   "o-style-magazine-003 · Magazine de style : Smokey Blue Make-up",
+   "o-magazine-098 · Pêche",
+   "o-magazine-099 · Two Pricks in the Bush",
+   "o-magazine-100 · Livre : Dicked Down in Deep Space",
+   "o-magazine-103 · Magazines (Emerald Springs 24/7)",
+   "o-style-magazine-004 · Magazine de style : Pixie Cut",
+   "o-style-magazine-005 · Magazine de style : Lumberjack",
+   "o-magazine-105 · Legends of Ratface: Vermin Vigilante",
+   "o-magazine-104 · Livre : Dicked Down in Deep Space",
+   "o-magazine-102 · DriveShaft",
+   "o-magazine-106 · Ashes of Glory",
+   "o-style-magazine-007 · Magazine de style : Pop Star Make-up",
+   "o-magazine-109 · Lethal By Design",
+   "o-magazine-108 · Lights, Camera, Affirmative Action",
+   "o-magazine-107 · Livre : The Cowboy's Prayer",
+   "o-style-magazine-006 · Magazine de style : Jason Hair Style",
+   "o-magazine-112 · Ashes of Glory",
+   "o-magazine-113 · High Rollerz Magazine",
+   "o-magazine-114 · Livre : Ashes of Glory",
+   "o-magazine-110 · Livre : Martha and Lyle's Scrapbook",
+   "o-magazine-111 · Magazine (derrière Neptune Rises)",
+   "o-magazine-116 · Livre : Orca: A Whole Different Animal",
+   "o-magazine-117 · Trigger Happy: Bad Bitch Edition",
+   "o-magazine-118 · Trigger Happy #99",
+   "o-magazine-115 · Livre : Dicked Down in Deep Space",
+   "o-style-magazine-009 · Magazine de style : Rainbow Leopard Buzz Cut",
+   "o-magazine-119 · Livre : Orca: A Whole Different Animal",
+   "o-magazine-120 · Body Copy",
+   "o-magazine-121 · High Rollerz",
+   "o-magazine-122 · Livre : Help Me, Help You, Help Me",
+   "o-style-magazine-012 · Magazine de style : Spiky Bun & Framing",
+   "o-style-magazine-013 · Magazine de style : Rose High Twin Buns",
+   "o-style-magazine-014 · Magazine de style : Platinum Undercut Mullet",
+   "o-style-magazine-016 · Magazine de style : Hipster Mustache",
+   "o-style-magazine-017 · Magazine de style : Green & Red Shards Buzz Cut",
+   "o-style-magazine-019 · Magazine de style : Blonde-Brown Side Part Curtains",
+   "o-style-magazine-020 · Magazine de style : 80s Pop Shimmer",
+   "o-magazine-123 · Are You Manifesting?",
+   "o-magazine-124 · Registre du poste de guet",
+   "o-magazine-125 · ¡Bombazo!",
+   "o-magazine-126 · Lethal By Design",
+   "o-magazine-127 · Registre du poste de guet",
+   "o-magazine-128 · Remote Strike: A Modern Military Memoir",
+   "o-magazine-129 · Lethal by Design",
+   "o-magazine-130 · Remote Strike: A Modern Military Memoir",
+   "o-magazine-131 · Trigger Happy",
+   "o-magazine-132 · DriveShaft",
+   "o-magazine-133 · High Rollerz",
+   "o-magazine-134 · Two Pricks in the Bush",
+   "o-magazine-135 · Children of Wizard Zang",
+   "o-magazine-136 · Registre de guet d'incendie (Switchback)",
+   "o-magazine-137 · Livre : Dicked Down in Deep Space",
+   "o-magazine-138 · Off the Hook (bateau)",
+   "o-magazine-139 · Livre : The Cowboy's Prayer",
+   "o-magazine-140 · Lights, Camera, Affirmative Action",
+   "o-magazine-142 · Help Me, Help You, Help Me",
+   "o-magazine-145 · Pêche Number 69",
+   "o-magazine-144 · Body Copy",
+   "o-magazine-148 · Livre : The Cowboy's Prayer",
+   "o-magazine-149 · Livre : Two Pricks in the Bush",
+   "o-magazine-146 · Lethal By Design",
+   "o-magazine-150 · Off the Hook",
+   "o-magazine-151 · Livre : Children of Wizard Wang",
+   "o-magazine-152 · Off the Hook",
+   "o-magazine-153 · Livre : Help Me, Help You, Help Me",
+   "o-magazine-154 · Lovers Logbook",
+   "o-magazine-155 · Rodgers Ranch & Shooting Range Brochure",
+   "o-magazine-156 · King Gator Adventure Golf Brochure",
+   "o-magazine-157 · Gellhorn International Raceway Brochure",
+   "o-magazine-158 · Livre : The Cowboy's Prayer",
+   "o-magazine-159 · Body Copy",
+   "o-magazine-160 · Legends of Ratface: Vermin Vigilante",
+   "o-magazine-161 · ¡Bombazo!",
+   "o-magazine-162 · Pêche"
+  ]
+ },
+ "Luxury_Watches": {
+  "sous_categories": [
+   "Montre de luxe"
+  ],
+  "objets_wiki": 43,
+  "presents_chez_nous": 41,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -2634,
+     4359
+    ],
+    "nom": "Luxury Watch B&G Ark Royal Quantum (VR gamer's safe) · Ambrosia",
+    "repere_le_plus_proche": "o-luxury-watch-028",
+    "distance": 262
+   },
+   {
+    "pos": [
+     1477,
+     2799
+    ],
+    "nom": "Luxury Watch B&G Ark Royal Ashore 'Charlie' (dog on the beach) · Vice Beach",
+    "repere_le_plus_proche": "o-luxury-watch-024",
+    "distance": 715
+   }
+  ],
+  "nos_reperes": 44,
+  "nos_reperes_sans_objet_wiki": [
+   "o-luxury-watch-005 · Montre de luxe",
+   "o-luxury-watch-015 · B&G Ark Royal Ashore",
+   "o-luxury-watch-018 · Montre de luxe (coffre-fort)"
+  ]
+ },
+ "Ahol_Street_Art": {
+  "sous_categories": [
+   "Street art Ahol"
+  ],
+  "objets_wiki": 112,
+  "presents_chez_nous": 111,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     1779.3,
+     256.9
+    ],
+    "nom": "Armchair 11 · Ocean Beach",
+    "repere_le_plus_proche": "o-ahol-street-art-051",
+    "distance": 76
+   }
+  ],
+  "nos_reperes": 114,
+  "nos_reperes_sans_objet_wiki": [
+   "o-ahol-street-art-027 · Street art Ahol : Roue 498",
+   "o-ahol-street-art-051 · Street art Ahol : Fauteuil 11",
+   "o-ahol-street-art-079 · Street art Ahol : Palette 353"
+  ]
+ },
+ "Book_Swaps": {
+  "sous_categories": [
+   "Boîte à livres"
+  ],
+  "objets_wiki": 8,
+  "presents_chez_nous": 8,
+  "absents_chez_nous": [],
+  "nos_reperes": 8,
+  "nos_reperes_sans_objet_wiki": []
+ },
+ "Meditation_Spots": {
+  "sous_categories": [
+   "Méditation"
+  ],
+  "objets_wiki": 11,
+  "presents_chez_nous": 11,
+  "absents_chez_nous": [],
+  "nos_reperes": 11,
+  "nos_reperes_sans_objet_wiki": []
+ },
+ "Unique_Playlists": {
+  "sous_categories": [
+   "Playlist unique"
+  ],
+  "objets_wiki": 5,
+  "presents_chez_nous": 5,
+  "absents_chez_nous": [],
+  "nos_reperes": 7,
+  "nos_reperes_sans_objet_wiki": [
+   "o-playlist-005 · Radio du Vault n° 2",
+   "o-playlist-006 · Radio du Vault n° 3"
+  ]
+ },
+ "1010_Murals": {
+  "sous_categories": [
+   "Fresque 1010"
+  ],
+  "objets_wiki": 10,
+  "presents_chez_nous": 10,
+  "absents_chez_nous": [],
+  "nos_reperes": 5,
+  "nos_reperes_sans_objet_wiki": []
+ },
+ "Base_Jumps": {
+  "sous_categories": [
+   "Saut BASE"
+  ],
+  "objets_wiki": 0,
+  "presents_chez_nous": 0,
+  "absents_chez_nous": [],
+  "nos_reperes": 25,
+  "nos_reperes_sans_objet_wiki": [
+   "o-base-jump-001 · Saut BASE : Kalaga Outcrop",
+   "o-base-jump-002 · Saut BASE : Mount Kalaga",
+   "o-base-jump-003 · Saut BASE : Providence Canyon Antenna Mast",
+   "o-base-jump-004 · Saut BASE : Crimson Palms",
+   "o-base-jump-005 · Saut BASE : La Villette",
+   "o-base-jump-006 · Saut BASE : Archipelago Apartments North",
+   "o-base-jump-007 · Saut BASE : One Stracathro Tower",
+   "o-base-jump-008 · Saut BASE : The Sumerian",
+   "o-base-jump-009 · Saut BASE : Maven Residences",
+   "o-base-jump-010 · Saut BASE : Arcadia Towers East",
+   "o-base-jump-011 · Saut BASE : Arcadia Towers South",
+   "o-base-jump-012 · Saut BASE : Vice Civic Center",
+   "o-base-jump-013 · Saut BASE : Valdemar on the River",
+   "o-base-jump-014 · Saut BASE : High Life Hotel",
+   "o-base-jump-015 · Saut BASE : Heath Bank",
+   "o-base-jump-016 · Saut BASE : Pike Financial Center",
+   "o-base-jump-017 · Saut BASE : Rico Huxley Hotels",
+   "o-base-jump-018 · Saut BASE : Tequesta Tides Hotel & Spa North",
+   "o-base-jump-019 · Saut BASE : Tequesta Tides Hotel & Spa West",
+   "o-base-jump-020 · Saut BASE : Tequesta Tides Hotel & Spa South",
+   "o-base-jump-021 · Saut BASE : Fenestra Plaza",
+   "o-base-jump-022 · Saut BASE : Sahara Tower",
+   "o-base-jump-023 · Saut BASE : Eternity Apartments",
+   "o-base-jump-024 · Saut BASE : The Borough Condominiums",
+   "o-base-jump-025 · Saut BASE : Bluegrass Antenna Mast"
+  ]
+ },
+ "Stunt_Jumps_in_GTA_VI": {
+  "sous_categories": [
+   "Saut de cascade"
+  ],
+  "objets_wiki": 130,
+  "presents_chez_nous": 128,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -5590,
+     2985
+    ],
+    "nom": "46. Gellhorn Campsite Stunt Jump · Leonida",
+    "repere_le_plus_proche": "o-stunt-jump-052",
+    "distance": 43
+   },
+   {
+    "pos": [
+     -1903,
+     -4049
+    ],
+    "nom": "87. Peregrine Bay Coastal Stunt Jump · Leonida",
+    "repere_le_plus_proche": "o-stunt-jump-121",
+    "distance": 48
+   }
+  ],
+  "nos_reperes": 130,
+  "nos_reperes_sans_objet_wiki": [
+   "o-stunt-jump-007 · Pont Saut de cascade : Moreau Broken",
+   "o-stunt-jump-052 · Saut de cascade : Gellhorn Campsite",
+   "o-stunt-jump-121 · Saut de cascade : Peregrine Bay Coastal"
+  ]
+ },
+ "Knife_Flights": {
+  "sous_categories": [
+   "Vol en rase-mottes"
+  ],
+  "objets_wiki": 0,
+  "presents_chez_nous": 0,
+  "absents_chez_nous": [],
+  "nos_reperes": 40,
+  "nos_reperes_sans_objet_wiki": [
+   "o-knife-flight-001 · Vol en rase-mottes : Brandy Carmine",
+   "o-knife-flight-002 · Vol en rase-mottes : Maison Estaque",
+   "o-knife-flight-003 · Vol en rase-mottes : The Wash Haus",
+   "o-knife-flight-004 · Vol en rase-mottes : Jia Luxury Condos",
+   "o-knife-flight-005 · Vol en rase-mottes : The Zaffre",
+   "o-knife-flight-006 · Vol en rase-mottes : Lampedusa",
+   "o-knife-flight-007 · Vol en rase-mottes : Tidemark",
+   "o-knife-flight-008 · Vol en rase-mottes : Archipelago Apartments",
+   "o-knife-flight-009 · Vol en rase-mottes : The Amalfi",
+   "o-knife-flight-010 · Vol en rase-mottes : Aida Towers",
+   "o-knife-flight-011 · Vol en rase-mottes : Flora Hotel",
+   "o-knife-flight-012 · Vol en rase-mottes : Derwent Towers",
+   "o-knife-flight-013 · Vol en rase-mottes : Nauticus Condominiums",
+   "o-knife-flight-014 · Vol en rase-mottes : Harrison Harbor",
+   "o-knife-flight-015 · Vol en rase-mottes : Arcadia Towers Apartments",
+   "o-knife-flight-016 · Vol en rase-mottes : Leonida Point Apartments",
+   "o-knife-flight-017 · Vol en rase-mottes : Positano Towers",
+   "o-knife-flight-018 · Vol en rase-mottes : LNB HQ",
+   "o-knife-flight-019 · Vol en rase-mottes : PJ Butlin Baron",
+   "o-knife-flight-020 · Vol en rase-mottes : Moon",
+   "o-knife-flight-021 · Vol en rase-mottes : Shorefront HQ",
+   "o-knife-flight-022 · Vol en rase-mottes : The Clarissa Hotel North",
+   "o-knife-flight-023 · Vol en rase-mottes : Rico Huxley Hotels",
+   "o-knife-flight-024 · Vol en rase-mottes : The Clarissa Hotel East",
+   "o-knife-flight-025 · Vol en rase-mottes : The Clarissa Hotel South",
+   "o-knife-flight-026 · Vol en rase-mottes : BAM1 Condominiums",
+   "o-knife-flight-027 · Vol en rase-mottes : Tequesta on the Water Apartments",
+   "o-knife-flight-028 · Vol en rase-mottes : Tequesta Tides Hotel & Spa North",
+   "o-knife-flight-029 · Vol en rase-mottes : Neo Paloma Apartments",
+   "o-knife-flight-030 · Vol en rase-mottes : Aurum Condominiums",
+   "o-knife-flight-031 · Vol en rase-mottes : Tequesta Tides Hotel & Spa South",
+   "o-knife-flight-032 · Vol en rase-mottes : One Stracathro Tower",
+   "o-knife-flight-033 · Vol en rase-mottes : Dock of the Bay Condominiums",
+   "o-knife-flight-034 · Vol en rase-mottes : Grand Majestic Aparthotel",
+   "o-knife-flight-035 · Vol en rase-mottes : The Fitz-Gerald North",
+   "o-knife-flight-036 · Vol en rase-mottes : Peacock Bay Luxury Condominiums East",
+   "o-knife-flight-037 · Vol en rase-mottes : The Fitz-Gerald",
+   "o-knife-flight-038 · Vol en rase-mottes : Peacock Bay Luxury Condominiums North",
+   "o-knife-flight-039 · Vol en rase-mottes : The Fitz-Gerald South",
+   "o-knife-flight-040 · Vol en rase-mottes : Peacock Bay Luxury Condominiums South"
+  ]
+ },
+ "Under_the_Bridge": {
+  "sous_categories": [
+   "Passage sous un pont"
+  ],
+  "objets_wiki": 0,
+  "presents_chez_nous": 0,
+  "absents_chez_nous": [],
+  "nos_reperes": 202,
+  "nos_reperes_sans_objet_wiki": [
+   "o-under-the-bridge-001 · Sous le pont : Macalister River North",
+   "o-under-the-bridge-002 · Sous le pont : Interstate 297 Overpass",
+   "o-under-the-bridge-003 · Sous le pont : West Moreau Overpass",
+   "o-under-the-bridge-004 · Sous le pont : Macalister River Central",
+   "o-under-the-bridge-005 · Sous le pont : West Moreau Railroad North",
+   "o-under-the-bridge-006 · Sous le pont : Macalister Gold Mine",
+   "o-under-the-bridge-007 · Pont North Kalaga",
+   "o-under-the-bridge-008 · Sous le pont : East Lummox County Overpass",
+   "o-under-the-bridge-009 · Sous le pont : West Moreau Railroad South",
+   "o-under-the-bridge-010 · Sous le pont : West Kalaga Overpass North",
+   "o-under-the-bridge-011 · Sous le pont : West Kalaga Overpass South",
+   "o-under-the-bridge-012 · Sous le pont : Kalaga River South",
+   "o-under-the-bridge-013 · Sous le pont : Tallaloko River",
+   "o-under-the-bridge-014 · Sous le pont : Kalaga Reservoir",
+   "o-under-the-bridge-015 · Sous le pont : Millport Overpass",
+   "o-under-the-bridge-016 · Sous le pont : South Kalaga Overpass",
+   "o-under-the-bridge-017 · Sous le pont : North Leonard County Overpass",
+   "o-under-the-bridge-018 · Sous le pont : North Leonard County Railway",
+   "o-under-the-bridge-019 · Sous le pont : West Kalaga Overpass West",
+   "o-under-the-bridge-020 · Sous le pont : North Kelly County Overpass West",
+   "o-under-the-bridge-021 · Sous le pont : Richard Barebone Overpass East",
+   "o-under-the-bridge-022 · Sous le pont : Richard Barebone Overpass West",
+   "o-under-the-bridge-023 · Sous le pont : North Leonard County Overpass North",
+   "o-under-the-bridge-024 · Sous le pont : Kalaga River",
+   "o-under-the-bridge-025 · Sous le pont : Draper Island East",
+   "o-under-the-bridge-026 · Sous le pont : Kalaga River Railroad",
+   "o-under-the-bridge-027 · Sous le pont : Kalaga River Mouth",
+   "o-under-the-bridge-028 · Sous le pont : North Kelly County Overpass East",
+   "o-under-the-bridge-029 · Sous le pont : Saputka River Railroad East",
+   "o-under-the-bridge-030 · Sous le pont : Waning Sands Railroad",
+   "o-under-the-bridge-031 · Sous le pont : Providence Canyon Railroad",
+   "o-under-the-bridge-032 · Sous le pont : Waning Sands Overpass",
+   "o-under-the-bridge-033 · Sous le pont : Leith River North",
+   "o-under-the-bridge-034 · Sous le pont : Saputka River Railroad North",
+   "o-under-the-bridge-035 · Pont Draper Island",
+   "o-under-the-bridge-036 · Sous le pont : North Frogswater Railroad",
+   "o-under-the-bridge-037 · Sous le pont : Saputka River West",
+   "o-under-the-bridge-038 · Sous le pont : Saputka River",
+   "o-under-the-bridge-039 · Sous le pont : Saputka River Railroad West",
+   "o-under-the-bridge-040 · Sous le pont : Saputka River Mouth",
+   "o-under-the-bridge-041 · Sous le pont : Tybee Channel North",
+   "o-under-the-bridge-042 · Sous le pont : Tybee Channel Railroad North",
+   "o-under-the-bridge-043 · Sous le pont : Draper Island South",
+   "o-under-the-bridge-044 · Sous le pont : Saputka River Railroad",
+   "o-under-the-bridge-045 · Sous le pont : Saputka River East",
+   "o-under-the-bridge-046 · Pont Gowing Railroad",
+   "o-under-the-bridge-047 · Sous le pont : Kelly River North",
+   "o-under-the-bridge-048 · Sous le pont : Leith River Central",
+   "o-under-the-bridge-049 · Sous le pont : Leith River South",
+   "o-under-the-bridge-050 · Sous le pont : Tybee Channel Central",
+   "o-under-the-bridge-051 · Sous le pont : Waning Sands Central",
+   "o-under-the-bridge-052 · Pont Graffiti",
+   "o-under-the-bridge-053 · Sous le pont : Allied Crystal Pipeline",
+   "o-under-the-bridge-054 · Sous le pont : Belville Canal North",
+   "o-under-the-bridge-055 · Sous le pont : West Mall Drive",
+   "o-under-the-bridge-056 · Sous le pont : Belville Canal Railroad",
+   "o-under-the-bridge-057 · Sous le pont : Ambrosia East Railroad North",
+   "o-under-the-bridge-058 · Sous le pont : Kelly River South",
+   "o-under-the-bridge-059 · Sous le pont : Tybee Channel Railroad South",
+   "o-under-the-bridge-060 · Pont Evergreen Mall",
+   "o-under-the-bridge-061 · Sous le pont : North Gellhorn Overpass",
+   "o-under-the-bridge-062 · Sous le pont : Flamingo Parkway North",
+   "o-under-the-bridge-063 · Sous le pont : Belville North Railroad",
+   "o-under-the-bridge-064 · Sous le pont : Tybee Channel South",
+   "o-under-the-bridge-065 · Sous le pont : Tybee Channel Mouth East",
+   "o-under-the-bridge-066 · Sous le pont : Atlantic Causeway",
+   "o-under-the-bridge-067 · Sous le pont : Kelly River Railroad West",
+   "o-under-the-bridge-068 · Sous le pont : Leonida Canal North",
+   "o-under-the-bridge-069 · Sous le pont : Kelly River Railroad East",
+   "o-under-the-bridge-070 · Sous le pont : Belville Canal South",
+   "o-under-the-bridge-071 · Pont Delamore",
+   "o-under-the-bridge-072 · Sous le pont : Belville East Railroad",
+   "o-under-the-bridge-073 · Sous le pont : Tidal Avenue",
+   "o-under-the-bridge-074 · Sous le pont : Flamingo Parkway South",
+   "o-under-the-bridge-075 · Sous le pont : Leonida Canal",
+   "o-under-the-bridge-076 · Sous le pont : Belville East Overpass",
+   "o-under-the-bridge-077 · Sous le pont : Ambrosia East Railroad South",
+   "o-under-the-bridge-078 · Sous le pont : County Route 62",
+   "o-under-the-bridge-079 · Sous le pont : Raceway Overpass East",
+   "o-under-the-bridge-080 · Sous le pont : Atlantic Avenue",
+   "o-under-the-bridge-081 · Sous le pont : Gellhorn International Raceway",
+   "o-under-the-bridge-082 · Pont Raceway Paddock",
+   "o-under-the-bridge-083 · Pont Oleander",
+   "o-under-the-bridge-084 · Sous le pont : Catalan Boulevard",
+   "o-under-the-bridge-085 · Sous le pont : Mariposa Avenue",
+   "o-under-the-bridge-086 · Sous le pont : Belville Town Overpass",
+   "o-under-the-bridge-087 · Sous le pont : Del Rio Boulevard",
+   "o-under-the-bridge-088 · Sous le pont : Caledonia Boulevard",
+   "o-under-the-bridge-089 · Sous le pont : South Leonard County Railroad North",
+   "o-under-the-bridge-090 · Sous le pont : Leonida Canal South",
+   "o-under-the-bridge-091 · Pont-levis S-17 Canal North",
+   "o-under-the-bridge-092 · Sous le pont : Vineyard Drive East",
+   "o-under-the-bridge-093 · Sous le pont : Belville Canal East",
+   "o-under-the-bridge-094 · Sous le pont : Raceway Overpass North",
+   "o-under-the-bridge-095 · Sous le pont : Raceway Parking",
+   "o-under-the-bridge-096 · Sous le pont : Vineyard Drive West",
+   "o-under-the-bridge-097 · Passerelle Bonita Court",
+   "o-under-the-bridge-098 · Sous le pont : Washington Beach West",
+   "o-under-the-bridge-099 · Sous le pont : South Leonard County Railroad South",
+   "o-under-the-bridge-100 · Sous le pont : Oleander Boulevard",
+   "o-under-the-bridge-101 · Sous le pont : Gellhorn Rally X",
+   "o-under-the-bridge-102 · Sous le pont : Ajax Gym / Lawton Theater",
+   "o-under-the-bridge-103 · S-17 Canal Drawbridge Central",
+   "o-under-the-bridge-104 · Sous le pont : Buckskin Swamp Channels",
+   "o-under-the-bridge-105 · Sous le pont : Leonida Canal Railroad",
+   "o-under-the-bridge-106 · Passerelle Washington Beach",
+   "o-under-the-bridge-107 · Sous le pont : Raceway Stands",
+   "o-under-the-bridge-108 · Pont-levis S-17 Canal South",
+   "o-under-the-bridge-109 · Sous le pont : Xero Billboard",
+   "o-under-the-bridge-110 · Sous le pont : Raceway Overpass Central",
+   "o-under-the-bridge-111 · Sous le pont : Chepalle Billboard",
+   "o-under-the-bridge-112 · Sous le pont : Leonida Canal Southwest",
+   "o-under-the-bridge-113 · Pont Casanova Island",
+   "o-under-the-bridge-114 · Sous le pont : Leonida Canal Southeast",
+   "o-under-the-bridge-115 · Sous le pont : Balsero Overpass East",
+   "o-under-the-bridge-116 · Sous le pont : Raceway Overpass South",
+   "o-under-the-bridge-117 · Sous le pont : Leonida Power and Light",
+   "o-under-the-bridge-118 · Sous le pont : RON Gas - Balsero",
+   "o-under-the-bridge-119 · Pont Rivo",
+   "o-under-the-bridge-120 · Sous le pont : Fleeca Field Stadium",
+   "o-under-the-bridge-121 · Sous le pont : Balsero Overpass North",
+   "o-under-the-bridge-122 · Pont S-17 Canal Swing",
+   "o-under-the-bridge-123 · Sous le pont : Buckskin Swamp Southeast",
+   "o-under-the-bridge-124 · Sous le pont : Buckskin Swamp Southwest",
+   "o-under-the-bridge-125 · Sous le pont : Omega Parkway",
+   "o-under-the-bridge-126 · Sous le pont : Tisha-Wocka Flea Market East",
+   "o-under-the-bridge-127 · Sous le pont : Tisha-Wocka Flea Market Central",
+   "o-under-the-bridge-128 · Sous le pont : Tish-Wocka Flea Market West",
+   "o-under-the-bridge-129 · Sous le pont : Balsero Overpass Central",
+   "o-under-the-bridge-130 · Sous le pont : Balsero Overpass West",
+   "o-under-the-bridge-131 · Sous le pont : Capri Bay Railroad",
+   "o-under-the-bridge-132 · Sous le pont : Leonida Auto World",
+   "o-under-the-bridge-133 · Sous le pont : South Kelly County Overpass",
+   "o-under-the-bridge-134 · Sous le pont : Capri Island",
+   "o-under-the-bridge-135 · Sous le pont : Macalister Causeway",
+   "o-under-the-bridge-136 · Sous le pont : Vice River North",
+   "o-under-the-bridge-137 · Pont Tisha-Wocka Flea Market",
+   "o-under-the-bridge-138 · Sous le pont : Muspachee River East",
+   "o-under-the-bridge-139 · Pont Emerald",
+   "o-under-the-bridge-140 · Sous le pont : Muspachee River West",
+   "o-under-the-bridge-141 · Sous le pont : Cargo Road",
+   "o-under-the-bridge-142 · Sous le pont : Salton Overpass",
+   "o-under-the-bridge-143 · Sous le pont : West Vice-Dale County North",
+   "o-under-the-bridge-144 · Sous le pont : West Vice-Dale County Northeast",
+   "o-under-the-bridge-145 · Sous le pont : Starfish Island",
+   "o-under-the-bridge-146 · Sous le pont : West Vice-Dale County South",
+   "o-under-the-bridge-147 · Sous le pont : Waxman Island East",
+   "o-under-the-bridge-148 · Sous le pont : Vice River South",
+   "o-under-the-bridge-149 · Sous le pont : Terrapin Road",
+   "o-under-the-bridge-150 · Sous le pont : West Royale Street",
+   "o-under-the-bridge-151 · Sous le pont : Nehrling River Railroad",
+   "o-under-the-bridge-152 · Sous le pont : Nehrling River West",
+   "o-under-the-bridge-153 · Pont Port VC",
+   "o-under-the-bridge-154 · Sous le pont : Nehrling River East",
+   "o-under-the-bridge-155 · Sous le pont : Caprice City Canal",
+   "o-under-the-bridge-156 · Sous le pont : Downtown Southeast",
+   "o-under-the-bridge-157 · Sous le pont : Downtown Southwest",
+   "o-under-the-bridge-158 · Sous le pont : Bobcat Key North",
+   "o-under-the-bridge-159 · Sous le pont : Gloriana Key North",
+   "o-under-the-bridge-160 · Sous le pont : Breakwater Quarry",
+   "o-under-the-bridge-161 · Pont Tequesta",
+   "o-under-the-bridge-162 · Sous le pont : Seabell Avenue",
+   "o-under-the-bridge-163 · Sous le pont : North Mariana County Railroad West",
+   "o-under-the-bridge-164 · Sous le pont : Catalan Key East",
+   "o-under-the-bridge-165 · Sous le pont : Goliath Global Quarry",
+   "o-under-the-bridge-166 · Sous le pont : Catalan Key West",
+   "o-under-the-bridge-167 · Sous le pont : Fuzzard Drain Canal Railroad East",
+   "o-under-the-bridge-168 · Sous le pont : Bluegrass North",
+   "o-under-the-bridge-169 · Passerelle SND Station",
+   "o-under-the-bridge-170 · Sous le pont : Southside West",
+   "o-under-the-bridge-171 · Pont Bluegrass Railroad",
+   "o-under-the-bridge-172 · Sous le pont : Gloriana Key West",
+   "o-under-the-bridge-173 · Sous le pont : Fuzzard Drain Canal",
+   "o-under-the-bridge-174 · Sous le pont : Fuzzard Drain Canal Railroad West",
+   "o-under-the-bridge-175 · Sous le pont : North Mariana County Railroad Southeast",
+   "o-under-the-bridge-176 · Sous le pont : North Mariana County Railroad Southwest",
+   "o-under-the-bridge-177 · Sous le pont : Bobcat Key Central",
+   "o-under-the-bridge-178 · Sous le pont : North Mariana County Overpass",
+   "o-under-the-bridge-179 · Sous le pont : Bluegrass South",
+   "o-under-the-bridge-180 · Sous le pont : South Vice-Dale County Overpass",
+   "o-under-the-bridge-181 · Sous le pont : North Watson Bay",
+   "o-under-the-bridge-182 · Sous le pont : East Big Pine",
+   "o-under-the-bridge-183 · Sous le pont : Pelican River",
+   "o-under-the-bridge-184 · Sous le pont : Catalan Key South",
+   "o-under-the-bridge-185 · Sous le pont : Gavin's Creek West",
+   "o-under-the-bridge-186 · Sous le pont : Bobcat Key South",
+   "o-under-the-bridge-187 · Sous le pont : Atlee River",
+   "o-under-the-bridge-188 · Sous le pont : Emory Avenue",
+   "o-under-the-bridge-189 · Sous le pont : Gavin's Creek East",
+   "o-under-the-bridge-190 · Sous le pont : East Watson Bay",
+   "o-under-the-bridge-191 · Sous le pont : North Isla Maldia",
+   "o-under-the-bridge-192 · Sous le pont : Watson Bay",
+   "o-under-the-bridge-193 · Sous le pont : Hamlet Overpass",
+   "o-under-the-bridge-194 · Sous le pont : Bright Maw Pass",
+   "o-under-the-bridge-195 · Sous le pont : Isla Maldia",
+   "o-under-the-bridge-196 · Sous le pont : South Isla Maldia",
+   "o-under-the-bridge-197 · Sous le pont : Lento Causeway",
+   "o-under-the-bridge-198 · Pont Old Fort Road",
+   "o-under-the-bridge-199 · Sous le pont : North Key Lento",
+   "o-under-the-bridge-200 · Sous le pont : Permit Causeway",
+   "o-under-the-bridge-201 · Sous le pont : Keylime Causeway",
+   "o-under-the-bridge-202 · Pont Saltrock"
+  ]
+ },
+ "Collectible_Card_Sets": {
+  "sous_categories": [
+   "Carte à collectionner"
+  ],
+  "objets_wiki": 897,
+  "presents_chez_nous": 882,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -136,
+     -3307
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-vice-city-manatees-003",
+    "distance": 45
+   },
+   {
+    "pos": [
+     1436,
+     1068
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-los-santos-corkers-030",
+    "distance": 57
+   },
+   {
+    "pos": [
+     1893,
+     573
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-liberty-city-swingers-025",
+    "distance": 181
+   },
+   {
+    "pos": [
+     -534,
+     -698
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-vice-city-club-de-futbol-019",
+    "distance": 61
+   },
+   {
+    "pos": [
+     -1101,
+     305
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-liberty-city-penetrators-019",
+    "distance": 96
+   },
+   {
+    "pos": [
+     610,
+     3781
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-los-santos-pounders-011",
+    "distance": 70
+   },
+   {
+    "pos": [
+     1762,
+     27
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-americas-next-top-hooker-024",
+    "distance": 66
+   },
+   {
+    "pos": [
+     -1173,
+     -697
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-collectible-card-066",
+    "distance": 72
+   },
+   {
+    "pos": [
+     1353,
+     598
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-vice-city-flamingos-026",
+    "distance": 113
+   },
+   {
+    "pos": [
+     -994,
+     -4035
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-legends-of-ratface-001",
+    "distance": 49
+   },
+   {
+    "pos": [
+     -1064,
+     1477
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-legends-of-ratface-009",
+    "distance": 74
+   },
+   {
+    "pos": [
+     -5935,
+     1443
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-right-wing-001",
+    "distance": 71
+   },
+   {
+    "pos": [
+     -6233,
+     3329
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-right-wing-023",
+    "distance": 47
+   },
+   {
+    "pos": [
+     -1844,
+     7627
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-card-right-wing-024",
+    "distance": 75
+   },
+   {
+    "pos": [
+     -4358,
+     -6894
+    ],
+    "nom": null,
+    "repere_le_plus_proche": "o-collectible-card-100",
+    "distance": 47
+   }
+  ],
+  "nos_reperes": 602,
+  "nos_reperes_sans_objet_wiki": [
+   "o-card-americas-next-top-hooker-039 · Kalvyn · America's Next Top Hooker card (boîte jaune)",
+   "o-card-backyard-wrestling-004 · Carte « Backyard Wrestling » : Danny McLean (boîte jaune)",
+   "o-card-delights-004 · Carte « Delights » : Thelma (boîte jaune)",
+   "o-card-delights-010 · Carte « Delights » : Perla (boîte jaune)",
+   "o-card-liberty-city-swingers-001 · Carte « Liberty City Swingers » : Ricardo Zamudio (boîte jaune)",
+   "o-card-liberty-city-swingers-019 · Autre emplacement : Garth Buxton (standard), Liberty City Swingers n° 2",
+   "o-card-nine1nine-001 · Nine1Nine card: Julia (Premium) (variante à identifier)",
+   "o-card-vice-city-flamingos-012 · Carte « Vice City Flamingos » : Julian Hall (boîte jaune)",
+   "o-card-vice-city-manatees-017 · Vice City Manatees card: Jacob Snowman (repère à identifier)",
+   "o-collectible-card-114 · Carte « Lob Dunks » : Angelou Miles (repère à identifier)",
+   "o-collectible-card-115 · Carte à collectionner (repère à identifier)",
+   "o-collectible-card-116 · Carte à collectionner (repère à identifier)",
+   "o-collectible-card-123 · Carte à collectionner (château d'eau) (repère à identifier)",
+   "o-card-vice-city-narcos-014 · Autre emplacement : Christoph Schulz (standard), Vice City Narcos n° 6 (emplacement douteux)"
+  ]
+ },
+ "Magazines,_Books_%26_Comics": {
+  "sous_categories": [
+   "Magazine ou BD"
+  ],
+  "objets_wiki": 153,
+  "presents_chez_nous": 140,
+  "absents_chez_nous": [
+   {
+    "pos": [
+     -714,
+     1145
+    ],
+    "nom": "Special Friends Force · Location: Vice CityInside the gas station, on the rack on the right back wall.",
+    "repere_le_plus_proche": "o-magazine-014",
+    "distance": 70
+   },
+   {
+    "pos": [
+     -723,
+     1145
+    ],
+    "nom": "The Johnsons · Location: Vice CityOn the magazine rack next to Special Friends Force, inside the gas station.",
+    "repere_le_plus_proche": "o-magazine-014",
+    "distance": 73
+   },
+   {
+    "pos": [
+     -631,
+     1932
+    ],
+    "nom": "Ed Comics Universe comics (magazine racks) · Location: Vice CityTwo Ed Comics Universe comics (Ratface and Special Friends Force) on the magazine racks in the gas station shop.",
+    "repere_le_plus_proche": "o-magazine-060",
+    "distance": 199
+   },
+   {
+    "pos": [
+     -795,
+     2937
+    ],
+    "nom": "¡Bombazo! · Location: LeonidaOn the magazine rack of the Alpha Convenience Store in Belville. DriveShaft is on the same rack.",
+    "repere_le_plus_proche": "o-magazine-072",
+    "distance": 655
+   },
+   {
+    "pos": [
+     -887,
+     887
+    ],
+    "nom": "The Johnsons · Location: Vice CityOn the magazine stand in front of the counter.",
+    "repere_le_plus_proche": "o-magazine-015",
+    "distance": 118
+   },
+   {
+    "pos": [
+     -631,
+     1926
+    ],
+    "nom": "Legends of Ratface: Vermin Vigilante · Location: Vice CityOn the magazine racks in the gas station shop.",
+    "repere_le_plus_proche": "o-magazine-060",
+    "distance": 196
+   },
+   {
+    "pos": [
+     -893,
+     314
+    ],
+    "nom": "Lethal by Design · Location: Vice City",
+    "repere_le_plus_proche": "o-magazine-160",
+    "distance": 174
+   },
+   {
+    "pos": [
+     -888,
+     -134
+    ],
+    "nom": "Orca: A Whole Different Animal · Location: Vice City",
+    "repere_le_plus_proche": "o-magazine-017",
+    "distance": 277
+   },
+   {
+    "pos": [
+     1840,
+     1878
+    ],
+    "nom": "Law & Litigation in Leonida · Location: Vice Beach",
+    "repere_le_plus_proche": "o-magazine-125",
+    "distance": 240
+   },
+   {
+    "pos": [
+     1669,
+     1864
+    ],
+    "nom": "Help Me, Help You, Help Me · Location: Vice Beach",
+    "repere_le_plus_proche": "o-magazine-125",
+    "distance": 133
+   },
+   {
+    "pos": [
+     -1300,
+     -767
+    ],
+    "nom": "Children of Wizard Wang · Location: Vice City",
+    "repere_le_plus_proche": "o-magazine-100",
+    "distance": 250
+   },
+   {
+    "pos": [
+     -1394,
+     2793
+    ],
+    "nom": "Help Me, Help You, Help Me · Location: Leonida",
+    "repere_le_plus_proche": "o-magazine-072",
+    "distance": 207
+   },
+   {
+    "pos": [
+     -5126,
+     -3075
+    ],
+    "nom": "Help Me, Help You, Help Me · Location: Watson Bay",
+    "repere_le_plus_proche": "o-magazine-059",
+    "distance": 213
+   }
+  ],
+  "nos_reperes": 162,
+  "nos_reperes_sans_objet_wiki": [
+   "o-book-swap-008 · Book: An Alien Love Saga",
+   "o-magazine-031 · Magazine de tatouage : Home Street Home",
+   "o-magazine-033 · Magazine de style : maquillage de Lucia",
+   "o-magazine-034 · Magazine de style : bouc carré (Jason)",
+   "o-magazine-042 · Magazine de tatouage : crâne Circles of Hell",
+   "o-magazine-044 · Tattoo Magazine: Hovercraft",
+   "o-magazine-049 · Magazine de style : maquillage de Lucia",
+   "o-magazine-050 · Magazine de tatouage : The Freedom Raft",
+   "o-magazine-051 · Tattoo Magazine: Backyard Wrestling Belt & Luchadora",
+   "o-magazine-052 · Magazine de style : barbe",
+   "o-magazine-062 · Magazine de tatouage (sous le pont)",
+   "o-magazine-055 · Style de tatouage WAiNK (tour)",
+   "o-magazine-059 · Magazine de style : moustache en fer à cheval",
+   "o-magazine-064 · Mermaid Tattoo Book",
+   "o-magazine-066 · Magazine de tatouage (camp des amoureux)",
+   "o-magazine-071 · Magazine de style (maquillage de Lucia)",
+   "o-magazine-073 · Tattoo Magazine: Beached Cargo",
+   "o-magazine-074 · Magazine de style : Lucia Buzz Cut",
+   "o-magazine-078 · Magazine de tatouage : The Bridge to Enlightenment",
+   "o-magazine-080 · Magazine de style : Light Blonde Wavy Spikes",
+   "o-magazine-082 · Magazine de style : Gothic Garnet",
+   "o-magazine-085 · Magazine de style : Floral Bun with Wavy Framing",
+   "o-magazine-086 · Carte « Tattoos · Tarot »",
+   "o-magazine-087 · Magazine : 11:59: Survivalist Culture",
+   "o-magazine-089 · Magazine de style : Van Dyke",
+   "o-magazine-096 · Tattoo Magazine: Wandering Cowboy & Cowgirl",
+   "o-magazine-102 · DriveShaft",
+   "o-magazine-117 · Trigger Happy: Bad Bitch Edition",
+   "o-magazine-143 · Magazine de tatouage : Stranded Merchandise"
+  ]
+ },
+ "Animals_in_GTA_VI": {
+  "sous_categories": [
+   "Chasse"
+  ],
+  "objets_wiki": 0,
+  "presents_chez_nous": 0,
+  "absents_chez_nous": [],
+  "nos_reperes": 60,
+  "nos_reperes_sans_objet_wiki": [
+   "o-hunting-001 · Coin de chasse : Pelican Valley",
+   "o-hunting-002 · Coin de chasse : Grassrivers",
+   "o-hunting-003 · Coin de chasse : Big Pine",
+   "o-hunting-004 · Coin de chasse : Bobcat Key",
+   "o-hunting-005 · Coin de chasse : Gellhorn",
+   "o-hunting-006 · Coin de chasse : Grayson",
+   "o-hunting-007 · Coin de chasse : Moreau",
+   "o-hunting-008 · Legendary Deer",
+   "o-hunting-009 · Unique Rabbit (soot-spotted cottontail)",
+   "o-hunting-010 · Alligator albinos",
+   "o-hunting-011 · Crocodile américain mutant",
+   "o-hunting-012 · Ours unique (tranquillisé)",
+   "o-hunting-014 · Albino Gators",
+   "o-hunting-016 · Alligator albinos",
+   "o-hunting-015 · Tigre en cage",
+   "o-hunting-013 · Unique Crocodile",
+   "o-hunting-017 · Crocodiles américains mutants",
+   "o-hunting-019 · Raton laveur albinos du Nord",
+   "o-hunting-020 · Mutated American Herring Gull",
+   "o-hunting-018 · Karkinos (crabe géant)",
+   "o-hunting-021 · Mutated American Crocodile",
+   "o-hunting-022 · Sanglier unique",
+   "o-hunting-023 · Alligator d'Amérique albinos",
+   "o-hunting-024 · Raton laveur albinos du Nord (intact)",
+   "o-hunting-025 · Cerf de Virginie pie",
+   "o-hunting-026 · Loutre blanche de rivière",
+   "o-hunting-027 · Alligator albinos",
+   "o-hunting-028 · Baleine à bosse",
+   "o-hunting-029 · Panthère noire de Leonida",
+   "o-hunting-030 · Paons bleus",
+   "o-hunting-031 · Alligator des marais unique",
+   "o-hunting-032 · Pélican mutant",
+   "o-hunting-034 · Raton laveur albinos du Nord",
+   "o-hunting-033 · Python birman (coffre de voiture)",
+   "o-hunting-035 · Cerf de Virginie",
+   "o-hunting-036 · Cerf de Virginie pie",
+   "o-hunting-037 · Biche de Virginie",
+   "o-hunting-039 · Iguane bleu axanthique",
+   "o-hunting-040 · Alligator d'Amérique albinos",
+   "o-hunting-038 · Sanglier tacheté",
+   "o-hunting-041 · Lynx roux de Leonida",
+   "o-hunting-042 · Panthère légendaire du gang",
+   "o-hunting-043 · Panthère noire de Leonida (tanière)",
+   "o-hunting-044 · Iguane bleu axanthique",
+   "o-hunting-046 · Alligator d'Amérique albinos",
+   "o-hunting-045 · Canard marbré mosaïque",
+   "o-hunting-048 · Alligator d'Amérique albinos",
+   "o-hunting-047 · Grand-duc d'Amérique",
+   "o-hunting-049 · Iguane bleu axanthique",
+   "o-hunting-050 · Canard marbré mosaïque",
+   "o-hunting-051 · Alligator albinos (Leaf Links)",
+   "o-hunting-052 · Northern Silver Coyote",
+   "o-hunting-053 · Mutated Eastern Brown Pelican",
+   "o-hunting-054 · Sanglier tacheté",
+   "o-hunting-055 · Leonida Black Bobcat",
+   "o-hunting-056 · Canard marbré mosaïque",
+   "o-hunting-057 · Cerf de Virginie pie",
+   "o-hunting-058 · Gomez (chat unique)",
+   "o-hunting-059 · Raton laveur albinos du Nord",
+   "o-hunting-060 · Alligator d'Amérique albinos"
+  ]
+ }
+}
