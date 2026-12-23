@@ -166,7 +166,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
   return {
     creditPG: PG ? PG.credit : undefined,
-    totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.length },
+    totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.filter((f) => !f.properties.label).length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
     collections, zones, codes, codesCat, astuces, secrets,
   };
