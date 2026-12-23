@@ -1,5 +1,5 @@
 {
- "info": "Emplacements de la révision 5e217a2 d'Open GTA 6 Map non importés (analyse du 23/12/2026, rapports/carte/import-23-12/). Rien n'est supprimé ni fusionné : chaque entrée garde la raison et le repère existant le plus proche. tools/opengta6map.py --ajout les ignore.",
+ "info": "Emplacements de la révision 5e217a2 d'Open GTA 6 Map non importés (analyse du 23/12/2026, rapports/carte/import-23-12/). Rien n'est supprimé ni fusionné : chaque entrée garde la raison et le repère existant le plus proche. tools/opengta6map.py --ajout les ignore. 23/12 : 50 des 65 cas proches importés après comparaison (capture en jeu, description précise et différente du repère voisin) ; 15 restent ici.",
  "revision": "5e217a2caa4d279928a0aaaa5a9962caae59b63e",
  "ecartes": {
   "yellow-loot-box-913": {
@@ -657,11 +657,6 @@
    "repere": "o-random-event-778",
    "distance": 127
   },
-  "yellow-loot-box-915": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-668",
-   "distance": 64
-  },
   "yellow-loot-box-916": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-yellow-loot-box-452",
@@ -671,31 +666,6 @@
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-scoop-container-023",
    "distance": 80
-  },
-  "easter-egg-237": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-easter-egg-003",
-   "distance": 55
-  },
-  "yellow-loot-box-925": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-205",
-   "distance": 54
-  },
-  "yellow-loot-box-935": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-729",
-   "distance": 50
-  },
-  "yellow-loot-box-937": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-255",
-   "distance": 41
-  },
-  "scoop-container-387": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-scoop-container-049",
-   "distance": 52
   },
   "yellow-loot-box-952": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
@@ -707,75 +677,10 @@
    "repere": "o-random-event-101",
    "distance": 79
   },
-  "yellow-loot-box-959": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-405",
-   "distance": 74
-  },
-  "random-event-993": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-random-event-514",
-   "distance": 77
-  },
-  "yellow-loot-box-970": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-419",
-   "distance": 49
-  },
-  "random-event-1011": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-random-event-616",
-   "distance": 45
-  },
-  "yellow-loot-box-974": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-504",
-   "distance": 62
-  },
-  "scoop-container-396": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-scoop-container-337",
-   "distance": 70
-  },
-  "yellow-loot-box-983": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-594",
-   "distance": 80
-  },
   "yellow-loot-box-986": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-yellow-loot-box-550",
    "distance": 51
-  },
-  "yellow-loot-box-993": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-502",
-   "distance": 48
-  },
-  "yellow-loot-box-990": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-101",
-   "distance": 43
-  },
-  "yellow-loot-box-994": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-072",
-   "distance": 62
-  },
-  "scoop-container-398": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-scoop-container-241",
-   "distance": 51
-  },
-  "scoop-container-399": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-scoop-container-361",
-   "distance": 58
-  },
-  "yellow-loot-box-997": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-748",
-   "distance": 46
   },
   "bar-144": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
@@ -792,90 +697,10 @@
    "repere": "o-yellow-loot-box-097",
    "distance": 45
   },
-  "yellow-loot-box-1009": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-540",
-   "distance": 53
-  },
-  "yellow-loot-box-1012": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-800",
-   "distance": 41
-  },
-  "yellow-loot-box-1014": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-216",
-   "distance": 54
-  },
-  "yellow-loot-box-1016": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-421",
-   "distance": 48
-  },
-  "yellow-loot-box-1018": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-448",
-   "distance": 64
-  },
-  "yellow-loot-box-1021": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-298",
-   "distance": 57
-  },
-  "yellow-loot-box-1024": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-133",
-   "distance": 79
-  },
-  "yellow-loot-box-1032": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-647",
-   "distance": 47
-  },
-  "yellow-loot-box-1036": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-240",
-   "distance": 70
-  },
-  "yellow-loot-box-1039": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-504",
-   "distance": 66
-  },
-  "yellow-loot-box-1044": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-572",
-   "distance": 72
-  },
   "yellow-loot-box-1051": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-yellow-loot-box-567",
    "distance": 44
-  },
-  "yellow-loot-box-1005": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-054",
-   "distance": 60
-  },
-  "yellow-loot-box-1054": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-284",
-   "distance": 78
-  },
-  "yellow-loot-box-1057": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-517",
-   "distance": 77
-  },
-  "yellow-loot-box-1067": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-026",
-   "distance": 49
-  },
-  "yellow-loot-box-1068": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-539",
-   "distance": 67
   },
   "yellow-loot-box-1069": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
@@ -887,35 +712,10 @@
    "repere": "o-yellow-loot-box-825",
    "distance": 79
   },
-  "yellow-loot-box-1077": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-658",
-   "distance": 63
-  },
   "yellow-loot-box-1082": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-yellow-loot-box-468",
    "distance": 47
-  },
-  "hidden-package-482": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-hidden-package-333",
-   "distance": 75
-  },
-  "yellow-loot-box-1084": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-457",
-   "distance": 59
-  },
-  "yellow-loot-box-1093": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-431",
-   "distance": 52
-  },
-  "yellow-loot-box-1097": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-514",
-   "distance": 78
   },
   "yellow-loot-box-1099": {
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
@@ -931,56 +731,6 @@
    "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
    "repere": "o-yellow-loot-box-578",
    "distance": 45
-  },
-  "yellow-loot-box-1107": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-370",
-   "distance": 64
-  },
-  "yellow-loot-box-1108": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-581",
-   "distance": 40
-  },
-  "safe-337": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-safe-309",
-   "distance": 61
-  },
-  "yellow-loot-box-1118": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-401",
-   "distance": 80
-  },
-  "yellow-loot-box-1128": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-885",
-   "distance": 41
-  },
-  "random-event-1151": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-random-event-330",
-   "distance": 47
-  },
-  "random-event-1144": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-random-event-656",
-   "distance": 70
-  },
-  "yellow-loot-box-1139": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-105",
-   "distance": 52
-  },
-  "yellow-loot-box-1140": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-827",
-   "distance": 54
-  },
-  "yellow-loot-box-1141": {
-   "raison": "repère de même type à moins de 80 unités : à vérifier avant ajout",
-   "repere": "o-yellow-loot-box-776",
-   "distance": 60
   },
   "vehicle-spawn-439": {
    "raison": "même objet qu'un repère existant (≤ 10 unités)",

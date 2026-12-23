@@ -589,6 +589,8 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ajouts-wiki.json'))) {
   OGM.lieux.push(...AW.lieux);
   for (const o of OGM.lieux) if (AW.reclasser && AW.reclasser[o.id]) o.s = AW.reclasser[o.id];
 }
+// 23/12 : repères reclassés comme à la source (data/carte-masques.json « reclasser »), identifiants inchangés
+if (fs.existsSync(path.join(ROOT, 'data', 'carte-masques.json'))) { const RC = read('carte-masques.json').reclasser || {}; for (const o of OGM.lieux) { const r = RC[o.id]; if (r) { o.c = r.c; o.s = r.s; o.i = r.i; } } }
 // retouches (noms, descriptions traduites ou complétées) gardées à part : une nouvelle importation ne les efface pas
 if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const RT = read('carte-ogm-retouches.json').retouches;
@@ -731,6 +733,9 @@ const communaute = GTADB.filter((g) => g.adr && !g.adr.startsWith('?') && !g.tag
   const n0 = parts[0].replace(/\?$/, '');
   return { i: g.id, n: TR_COMMU[n0] || n0, z: parts.slice(1).join(', '), x: Math.round(g.x), y: Math.round(g.y), c, d: g.adr.includes('?') || g.tags.includes('unconfirmed') ? 1 : 0 };
 });
+// 23/12 : repères retirés à la source communautaire, masqués (site et appli) sans supprimer leurs données (data/carte-masques.json)
+const MASQUES = fs.existsSync(path.join(ROOT, 'data', 'carte-masques.json')) ? new Set(Object.keys(read('carte-masques.json').masques).map((id) => 'o-' + id)) : new Set();
+for (let i = features.length - 1; i >= 0; i--) if (MASQUES.has(features[i].properties.id)) features.splice(i, 1);
 const mapIndex = Object.fromEntries(features.map((f) => [f.properties.id, f]));
 for (const [slug,ids] of Object.entries(MOSES_REPERES_V2012)) { for (const id of ids) { if (mapIndex[id]) continue; const o=OGM.lieux.find(x=>'o-'+x.id===id); if (!o) continue; const f=features.find(f=>f.properties.cat==='vehicules' && f.properties.nom===o.n && f.geometry.coordinates[0]===o.x && f.geometry.coordinates[1]===o.y); if(f) CAT_CARTE[slug]=[...new Set([...CAT_CARTE[slug],f.properties.id])]; } }
 
@@ -1626,7 +1631,7 @@ function palms() {
 function guideBilletsV199(R) {
   const receleurs = [["Yasmani", "Little Cuba, Vice City", "3 et après", "Élevé", "Boobie Time", "o-fence-013"], ["Tyrone", "La Perle, Vice City", "3 et après", "Moyen", "Here, Kitty Kitty", "o-fence-012"], ["Dunk", "Port Gellhorn", "2 et après", "Très faible", "Slam Dunk", "o-fence-008"], ["Donnie", "Key Lento", "1 seulement (jusqu’à Bourbier), avant le brouilleur", "Très faible", "Gone Fishing", "o-fence-006"], ["Brian", "Key Lento", "1 seulement, avant le brouilleur", "Très faible", "Lab Fees", "o-fence-005"]];
   const faq = [["Peut-on dépenser directement les billets marqués ?", "Non. Ils doivent être revendus à un receleur, qui te paie ensuite (virement sur BuckMe)."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani, à Little Cuba (tarif élevé), disponible après Boobie Time au chapitre 3. Tyrone, à La Perle, paie moyennement ; Dunk, à Port Gellhorn, très peu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Obtiens d’abord le brouilleur de packs d’encre (Credit Check, chapitre 3), puis dépose les billets chez un receleur ou dans ton garage."], ["À quoi sert le brouilleur de packs d’encre ?", "Sans lui, aucun receleur n’accepte les billets marqués. Il est remis pendant Credit Check, au chapitre 3, qui débloque aussi les braquages des prêts sur salaire."], ["Peut-on revendre avant le chapitre 3 ?", "Non en pratique : le brouilleur n’arrive qu’au chapitre 3, et Brian et Donnie, qui affichent un tarif pour les billets marqués, ne sont plus disponibles après le chapitre 1."]];
-  const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)} (${esc(nom)})</a>` : esc(nom); };
+  const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)}${m.nom === nom ? '' : ` (${esc(nom)})`}</a>` : esc(nom); };
   return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
@@ -4193,7 +4198,7 @@ const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json'))
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
 const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
-  const db = DOUBLONS.doublons[p.id]; if (db) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
+  const db = DOUBLONS.doublons[p.id]; if (db && !MASQUES.has('o-' + db.garde) && !MASQUES.has(db.garde)) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];

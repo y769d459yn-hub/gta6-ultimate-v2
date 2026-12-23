@@ -139,5 +139,31 @@
   "insuffisamment documenté (sans capture)": 44,
   "doublon interne à la source": 7,
   "obsolète (retiré de la source)": 68
+ },
+ "comptabilite_source": {
+  "identiques": 7215,
+  "identiques_nom_different": 100,
+  "nouveaux_avec_capture": 1007,
+  "doublons": 209,
+  "proches_a_verifier": 65,
+  "sans_capture": 44,
+  "positions_corrigees": 5,
+  "doublons_deja_ecartes": 8,
+  "cartes": 596,
+  "types_exclus_ou_non_pris_en_charge": 852,
+  "total": 10101
+ },
+ "mise_a_jour_23_12_soir": {
+  "proches_importes": 50,
+  "proches_en_attente": 15,
+  "sans_capture_en_attente": 44,
+  "retires_masques": 46,
+  "retires_reactives": 22,
+  "doublons_resolus": [
+   "o-unique-weapon-077 → o-weapon-spawn-066",
+   "o-gym-010 → grand-majestic"
+  ],
+  "reperes_publics_avant": 8197,
+  "reperes_publics_apres": 9205
  }
 }

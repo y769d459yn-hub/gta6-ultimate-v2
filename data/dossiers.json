@@ -106,8 +106,7 @@
       {
        "t": "Taudis",
        "code": "9790",
-       "carte": "o-safe-058",
-       "d": "Un joueur a eu 6291 : si 9790 ne marche pas, lis la note près de la porte de derrière."
+              "d": "Un joueur a eu 6291 : si 9790 ne marche pas, lis la note près de la porte de derrière."
       },
       {
        "t": "Maison abandonnée (carte « Dunks Exclusive »)",
@@ -2904,7 +2903,7 @@
       {
        "t": "Scarlet Sun (lecture d'aura) (Scarlet Sun (Aura Reading))",
        "d": "Chapitre 2. Déblocage : Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS. Départ : Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop). Déroulé : 1) Trouve le stand (enseigne violette, parasol arc-en-ciel). 2) Fais ta première lecture d'aura. 3) Attends son SMS. 4) Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit. Récompense : Aucune récompense indiquée.",
-       "carte": "o-random-event-315"
+       "carte": "o-random-event-632"
       }
      ]
     },
