@@ -2365,7 +2365,7 @@
       "chapitre": "3",
       "nom": "Tyrone",
       "nomEn": "Tyrone",
-      "facultative": true,
+      "facultative": false,
       "manquable": false,
       "perso": [
         "jason"
