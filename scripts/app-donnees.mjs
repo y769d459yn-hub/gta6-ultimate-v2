@@ -111,7 +111,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // missions : data/missions.json (ordre, chapitres, étapes) ; la fiche complète reste la page du site
   const M = existe('data', 'missions.json') ? lire('data', 'missions.json') : { chapitres: [], missions: [] };
   const missions = M.missions.filter((m) => fs.existsSync(path.join(docs, 'missions', m.id, 'index.html'))).map((m) => Object.fromEntries(Object.entries({
-    id: m.id, k: m.num, ch: m.chapitre, n: m.nom, en: m.nomEn !== m.nom ? m.nomEn : undefined,
+    id: m.id, k: m.num, ch: m.chapitre, n: m.nom, en: m.nomEn !== m.nom ? m.nomEn : undefined, nof: m.nomEn !== m.nom && m.titreFrancaisConfirme === false ? 1 : undefined,
     fac: m.facultative ? 1 : undefined, man: m.manquable ? 1 : undefined, tache: m.tache ? 1 : undefined,
     pe: (m.perso || []).join(','), dn: m.donneur, rc: m.recompense, rs: m.resume, et: m.etapes, bl: m.bloque,
   }).filter(([, x]) => x !== undefined && x !== null && x !== '' && !(Array.isArray(x) && !x.length))));
