@@ -41,8 +41,8 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 
 ## Restant
 1. 32 fiches spéciales : 8 pages GTABase trouvées (b18) ; Zorrusso : transmission masquée (cv) ; 24 sans page au même nom : ce sont surtout des variantes uniques (ex. 1010 Cheetah, Wyman Dominator Buggy), à rapprocher une par une après contrôle de la variante.
-2. Lot 8 : tests de progression dans l'appli (0, 1, milieu, avant-dernier, 100 %, décocher, recharger) ; repères de collections manquants (S15).
-3. Lot 10 : vérifier une par une les 65 astuces, 96 secrets, l'encyclopédie, les actualités, les coffres, le glitch public, les guides et dossiers (non fait).
+2. Lot 8 : banc-progression fait (missions principales, facultatives, armes : 24 contrôles OK, piège détecté) ; reste véhicules, collections ; repères de collections manquants (S15).
+3. Lot 10 : actualités faites (AUDIT-ACTUALITES.md) ; reste les 65 astuces, 96 secrets, l'encyclopédie, les actualités, les coffres, le glitch public, les guides et dossiers (non fait).
 4. Lot 15 : 50 scénarios utilisateurs (banc-parcours : 31 contrôles sur un seul parcours ; non fait).
 5. Lot 21 : comparaison concurrentielle détaillée (non faite).
 6. Lot 6 (carte) : vérification documentaire des positions par objet (aucune seconde base de coordonnées exploitable trouvée ; GTA Wiki ne donne que des cartes intégrées).
