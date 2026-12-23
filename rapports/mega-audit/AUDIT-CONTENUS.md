@@ -102,3 +102,24 @@ Il les cherche ensuite dans le texte des sources que l'entrée cite **elle-même
 - **30 secrets incertains** :
   - 27 sont retrouvés dans au moins une source reconnue relevée (GTA Wiki, GTABase, Beebom, gtaside, PowerPyx, VGC, games.gg) ;
   - 3 sont introuvables : tigres dans les garages, messages dans une bouteille, filmer la police. Ils sont désormais marqués « non recoupés » (cc c688c9cb).
+
+## Bilan des 449 entrées restantes après le lot 24 (au 24/12)
+- **Périmètre** : 47 astuces, 24 entrées d'encyclopédie, 67 lieux, 311 éléments de dossiers.
+- **Sens de « confirmé »** : faits retrouvés dans une source reconnue, avec leur contexte. Ce n'est **pas** une vérification en jeu.
+
+| Lot | Confirmé | Partiel | À relire | Non confirmé | Sans fait à vérifier |
+|---|---|---|---|---|---|
+| Astuces (47) | 19 | 15 | 6 | 1 | 6 |
+| Encyclopédie (24) | 8 | 5 | 0 | 1 | 10 |
+| Lieux (67) | 45 (existence et nom seulement) | 5 | 0 | 1 | 16 |
+| Dossiers (311) | 60 | 85 | 21 | 6 | 139 |
+| **Total (449)** | **132** | **110** | **27** | **9** | **171** |
+
+- **Partiel** : une partie des noms ou des chiffres est retrouvée.
+- **À relire** : un chiffre trouvé dans la source mais hors contexte. Les 6 astuces ont été relues à la main :
+  - code 250 000 $ : condition de déblocage contradictoire, désormais affichée « non confirmée » (cc 68746b37) ;
+  - liste de Randy : environ 20 000 $, cohérent avec les 20 200 $ de GTABase ;
+  - 4 chiffres absents des sources (Premium 12 500 $, Thrax 100 000 $, tuyaux de Yasmani 10 000 $, 40 opérations avec l'édition Ultimate) : statut « à vérifier » maintenu.
+  - Les 21 éléments de dossiers sont probablement des faux positifs (nombre faisant partie du nom de l'objet), mais ils n'ont pas tous été relus un à un.
+- **Sans fait à vérifier** : libellés d'interface, commandes, intitulés.
+- **Restent donc à vérifier : 110 partiels, 27 à relire et 9 non confirmés, soit 146 entrées.**

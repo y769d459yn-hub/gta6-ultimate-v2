@@ -79,6 +79,14 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
   - CORRECTIONS-CONSOLIDEES.md ;
   - BILAN-SEO-24-12.md.
 
+## Fait (24/12)
+- **Test SEO** : déployé le 11/12 (PR #231, Publier le site sur 0771ac46) ; J+7 le 18/12, J+14 le 25/12, J+28 le 08/01 ; date de réexploration à lire dans la Search Console.
+- **Glitch** (gl b25f4630) : plus de 404. double-transfert-sac devient une page d'information `noindex`, et duplication-sacs-butin reste redirigée vers elle.
+- **Code 250 000 $** : condition non confirmée (cc 68746b37).
+- **Titres de missions** : 88 marqués non officiels, dont 8 dont le titre affiché est déjà l'anglais. Les 80 traduits ont leur titre original sur leur fiche. Le chiffre de 82 compte les pages annotées en ligne.
+- **Bilan des 449 entrées** : lot 24 d'AUDIT-CONTENUS.md, 146 restent à vérifier.
+- **Intégration complète** avec toutes les têtes de branche : tout au vert (FUSION-PREPARATION.md).
+
 ## Restant
 1. Lecture humaine complète des 827 pages, par lots de 25.
 2. Sources illisibles (134, proxy) : recoupement impossible ici ; ne pas confirmer ce qui en dépend.
