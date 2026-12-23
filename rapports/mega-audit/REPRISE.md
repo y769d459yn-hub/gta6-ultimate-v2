@@ -115,3 +115,8 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 ## Fait (23/12, finalisation de l'appli)
 - REGISTRE-LACUNES.md (+ donnees/registre-lacunes.json), FINALISATION-FIABILITE.md (tableau, bloquants, distant ou recompilation), REGISTRE-TERMINES.md.
 - Corrections : cv d471220b (Moto sportive), cc a6a37323 (3 noms de repères).
+
+## Fait (23/12, soir)
+- Branche claude/app-retrait-vignettes (depuis l'appli) : 4 vignettes retirées du paquet ; reprise d'une mise à jour interrompue ; banc-mises-a-jour-complet.cjs (22/22).
+- cv b9291e80 (3 visuels représentatifs), cc 5b147e4a (Buckingham Jubilee). Intégration locale : build 0 erreur, app-verifier 0 erreur, cohérence 22/22, progression OK, missions 0 perdue, collections 3/3.
+- Ordre de fusion : la branche claude/app-retrait-vignettes se fusionne après l'appli (étape 7).

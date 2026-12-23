@@ -35,7 +35,7 @@
    "information": "2 flamants, 2 magazines, coffre de la Belville Laundry sans position",
    "verifications_realisees": "recherche dans les sources lisibles (lots 2 et 29)",
    "preuves": "AUDIT-COLLECTIONS.md",
-   "travail_restant": "relevé en jeu",
+   "travail_restant": "nouvelle révision Open GTA 6 Map (5e217a2, 119 commits) contrôlée : aucun des 5 éléments n'y figure",
    "confiance": "non trouvé"
   },
   {
@@ -71,8 +71,8 @@
    "information": "3 sans photo (Endurex Race Bike, Fishing Boat, Kellison J4) ; 32 visuels représentatifs signalés",
    "verifications_realisees": "contrôle visuel 17/12 + contrôle 23/12 ; Moto sportive corrigée (d471220b)",
    "preuves": "photos-vehicules-17-12, data/photos-variantes.json",
-   "travail_restant": "photo exacte quand une source autorisée existe",
-   "confiance": "—"
+   "travail_restant": "3 sans photo ; 35 représentatives signalées (26 d'un autre GTA, 7 d'un autre modèle GTA 6 ou exemple, 2 illustrations officielles) ; 362/362 examinées visuellement (208 le 23/12)",
+   "confiance": "résolu pour l'identification ; 11 images faibles (floues ou partielles)"
   },
   {
    "id": "L09",
@@ -125,8 +125,8 @@
    "information": "« Enus Jubilee » (carte GTABase) contre « Buckingham Jubilee » (GTA Wiki, catalogue)",
    "verifications_realisees": "sources contradictoires",
    "preuves": "data/carte-gtabase.json, data/catalogue.json",
-   "travail_restant": "approfondir avant de valider (règle des sources contradictoires)",
-   "confiance": "contradictoire"
+   "travail_restant": "résolu : Buckingham Jubilee (GTA Wiki, badges de la vidéo officielle « An Extended Look » ; fiche GTABase) ; Enus = GTA Online. Repère corrigé (cc 5b147e4a)",
+   "confiance": "confirmé"
   },
   {
    "id": "L15",
@@ -134,8 +134,8 @@
    "information": "4 vignettes d'accueil hx-* jamais affichées, dont hx-progen-emerus-royal-ruby d'une autre livrée (orange) ; accueil-carte.webp non affiché",
    "verifications_realisees": "recherche de toutes les références (docs, appli)",
    "preuves": "scripts/vignettes-accueil.py",
-   "travail_restant": "retrait proposé du paquet (aucune suppression automatique)",
-   "confiance": "sans effet visible"
+   "travail_restant": "résolu sur claude/app-retrait-vignettes : 4 vignettes retirées du paquet, originaux dans src/img, build bloqué si référencées",
+   "confiance": "—"
   },
   {
    "id": "L16",
@@ -161,7 +161,7 @@
    "information": "mécanisme distant : contenu seulement, version horodatée, jamais plus ancienne que l'embarquée, retour arrière automatique",
    "verifications_realisees": "simulation locale 23/12 : paquet 3 039 fichiers, 832 pages, 48,6 Mo, 0 page refusée",
    "preuves": "app/PROTOCOLE-TESTS-MISES-A-JOUR.md, app/www/assets/natif.js",
-   "travail_restant": "protocole sur iPhone et Android réels non exécuté",
+   "travail_restant": "simulation complète 22/22 OK (banc-mises-a-jour-complet.cjs) ; défaut corrigé : une version interrompue n'était jamais retentée ; reste le protocole sur appareils réels",
    "confiance": "non validé sur appareil"
   },
   {
@@ -181,6 +181,15 @@
    "preuves": "FUSION-PREPARATION.md, PREPARATION-TEST-SEO.md",
    "travail_restant": "accord du propriétaire",
    "confiance": "—"
+  },
+  {
+   "id": "L21",
+   "rubrique": "Carte · nouvelle source",
+   "information": "Open GTA 6 Map 5e217a2 : 10 101 lieux contre 3 827 importés (caisses jaunes 1 140, paquets cachés 418, tenues 108, doublons 90, SCOOP 412)",
+   "verifications_realisees": "comparaison par type et par distance (23/12)",
+   "preuves": "$S/ext/ogm, $S/fin/ogm-nouveaux-collections.json",
+   "travail_restant": "réimportation sur branche dédiée avec contrôle des doublons ; captures de la source exclues (Take-Two)",
+   "confiance": "communautaire"
   }
  ]
 }
