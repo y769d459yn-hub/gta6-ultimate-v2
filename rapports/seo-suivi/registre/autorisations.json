@@ -178,7 +178,8 @@
       ],
       "champs": [
         "description"
-      ]
+      ],
+      "decision_23_12": "Report décidé par le propriétaire le 23/12 : méta-descriptions conservées en ligne jusqu'à la fin du gel (figées dans data/seo-gel-vehicules.json) ; corrections prêtes dans rapports/seo-suivi/registre/descriptions-en-attente-23-12.json. Comet '88 : branche claude/correction-comet-88."
     },
     {
       "pr": null,
@@ -201,7 +202,8 @@
       ],
       "champs": [
         "description"
-      ]
+      ],
+      "decision_23_12": "Report décidé par le propriétaire le 23/12 : méta-descriptions conservées en ligne jusqu'à la fin du gel (figées dans data/seo-gel-vehicules.json) ; corrections prêtes dans rapports/seo-suivi/registre/descriptions-en-attente-23-12.json. Comet '88 : branche claude/correction-comet-88."
     },
     {
       "pr": "claude/corrections-vehicules",
@@ -216,7 +218,8 @@
       ],
       "champs": [
         "description"
-      ]
+      ],
+      "decision_23_12": "Report décidé par le propriétaire le 23/12 : méta-descriptions conservées en ligne jusqu'à la fin du gel (figées dans data/seo-gel-vehicules.json) ; corrections prêtes dans rapports/seo-suivi/registre/descriptions-en-attente-23-12.json. Comet '88 : branche claude/correction-comet-88."
     }
   ]
 }

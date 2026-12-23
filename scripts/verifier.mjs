@@ -238,6 +238,7 @@ if (!fs.existsSync(path.join(OUT, 'llms.txt'))) err('llms.txt absent');
   const fK = path.join(ROOT, 'data', 'catalogue-correctifs.json');
   const OKV = fs.existsSync(fK) ? JSON.parse(fs.readFileSync(fK, 'utf8')).vehicules || {} : {};
   const nb = (s) => String(s || '').replace(/[^\d]/g, '');
+  const GEL_VEH_V = fs.existsSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'seo-gel-vehicules.json'), 'utf8')).fiches : {};
   const dV = path.join(OUT, 'vehicules');
   if (fs.existsSync(dV)) for (const slug of fs.readdirSync(dV)) {
     const f = path.join(dV, slug, 'index.html'); if (!fs.existsSync(f)) continue;
@@ -245,7 +246,9 @@ if (!fs.existsSync(path.join(OUT, 'llms.txt'))) err('llms.txt absent');
     const t = fs.readFileSync(f, 'utf8').replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/&#?\w+;/g, ' ');
     const html = fs.readFileSync(f, 'utf8');
     const meta = [...html.matchAll(/<meta[^>]+content="([^"]*)"/g)].map((m) => m[1]).join(' ');
-    for (const src of [t, meta]) {
+    // 23/12 : méta-descriptions figées par le gel SEO (data/seo-gel-vehicules.json) tolérées jusqu'à la fin du gel ; le corps de page reste contrôlé
+    const gelDesc = (GEL_VEH_V[slug] || {}).desc || '';
+    for (const src of [t, meta.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').split(gelDesc).join(' ')]) {
       for (const m of src.matchAll(/(\d{1,2}(?:[\s\u00a0\u202f]\d{3})+|\d{3,5})\s?kg\b/g)) if (!ok.poids || nb(ok.poids) !== nb(m[1])) err(`poids non vérifié affiché sur vehicules/${slug}/ : ${m[0]}`);
       for (const m of src.matchAll(/\b(\d{1,2}) rapports\b/g)) if (!ok.rapports || nb(ok.rapports) !== m[1]) err(`nombre de rapports non vérifié affiché sur vehicules/${slug}/ : ${m[0]}`);
     }

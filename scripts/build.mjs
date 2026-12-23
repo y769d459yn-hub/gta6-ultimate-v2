@@ -987,7 +987,7 @@ const SEO_CIBLE = {
   },
   "vehicules/ubermacht-sentinel-85/": {
     "title": "Übermacht Sentinel '85 GTA 6 : photo et fiche",
-    "desc": "Découvrez la Sentinel 85 dans GTA 6, inspirée de la BMW Série 3 (E30) cabriolet : photo et caractéristiques. Aucun emplacement fiable recensé."
+    "desc": "Découvrez la Sentinel 85 dans GTA 6, inspirée de la BMW E30 M3 : photo et caractéristiques. Aucun emplacement fiable recensé." // 23/12 : correction (Série 3 E30 cabriolet) en attente jusqu'à la fin du gel, voir rapports/seo-suivi/registre/descriptions-en-attente-23-12.json
   },
   "vehicules/bravado-dorado/": {
     "title": "Bravado Dorado GTA 6 : emplacement et photo",
