@@ -42,3 +42,19 @@ Détail : `donnees/b31-test-seo-evolution.json`.
    - conclure seulement sur un écart net et durable ;
    - séparer les faits (chiffres) des hypothèses (cause).
 5. **Aucune action automatique** : propositions seulement, et ton accord avant toute modification.
+
+## Exception validée le 24/12 : témoin Pfister Comet '88
+- **Décision du propriétaire** : la fiabilité prime. La correction de la méta-description est **conservée** sur `claude/corrections-vehicules`.
+  - Inspiration corrigée : Porsche 911 Turbo (930) au lieu de Rauh-Welt Porsche 911 930.
+  - Poids non vérifié retiré.
+- **Prise d'effet** : à la publication de la branche, pas avant. Ni le registre ni l'autorisation ne sont validés pour le moment.
+- **Conséquence pour le test** : à partir de cette publication, la Comet '88 n'est plus un témoin inchangé.
+
+## Bilan J+28 (08/01) : deux comparaisons prévues
+1. **10 fiches modifiées contre 10 témoins** : comparaison complète, comme prévu au départ.
+2. **10 fiches modifiées contre 9 témoins**, sans la Comet '88.
+   - Retirer `pfister-comet-88` de la liste des témoins dans une copie de travail de `data/seo-test.json`, jamais dans le fichier publié.
+   - Relancer `tools/seo_test_bilan.py` avec le même export.
+   - Recalculer aussi la référence de départ des témoins sans elle (`reference-2026-12-10.json`).
+- **Indiquer pour chacune** : médiane des variations par fiche, calcul sans Dubsta, Manchez et Tailgater S, et date de publication de la correction de la Comet si elle tombe avant le 08/01.
+- **Lecture** : si les deux comparaisons divergent, conclure sur la seconde (témoins réellement inchangés) et le signaler.

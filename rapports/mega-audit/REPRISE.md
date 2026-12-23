@@ -99,6 +99,11 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - **Fusion** : contrôle automatisé `outils/controle_fusion.sh` et `outils/comparer_builds.py`, testés. Intégration rafraîchie, tout au vert.
 - **Test SEO** : PREPARATION-TEST-SEO.md (déploiement le 11/12 à 18 h 42, changements depuis, méthode). Alerte : la description du témoin Comet '88 change dans cv.
 
+## Fait (24/12, nuit)
+- **Exception Comet '88** : correction conservée ; documentée dans le bilan SEO et la préparation du test, avec les deux comparaisons J+28 (10 contre 10, puis 10 contre 9).
+- **Commandes PS5 et Xbox** : 74 commandes à double correspondance et 41 paires dans le texte contrôlées. Une seule incohérence (étude des animaux, « L2/LB puis R1/RT »), corrigée sur cc (344c77f7).
+- **Simulation des 6 fusions dans l'ordre** : aucun blocage (FUSION-PREPARATION.md, « Bilan définitif »).
+
 ## Restant
 1. Lecture humaine complète des 827 pages, par lots de 25.
 2. Sources illisibles (134, proxy) : recoupement impossible ici ; ne pas confirmer ce qui en dépend.

@@ -42,3 +42,28 @@
 - **Témoin du test SEO Pfister Comet '88** : sa méta-description change avec `corrections-vehicules` (inspiration corrigée, poids retiré).
 - Proposition : figer cette description jusqu'au 08/01 (J+28) dans `data/seo-gel-vehicules.json`, puis l'appliquer. Le corps de la fiche serait corrigé dès la fusion.
 - Rien n'est fait sans ton accord.
+
+## Bilan définitif : simulation locale des 6 fusions dans l'ordre prévu (24/12, soir)
+`outils/simul_fusions.sh` : chaque étape part du résultat local de la précédente. Rien n'est poussé ; les refs locales de simulation ont été supprimées ensuite.
+
+| Étape | Branche (tête) | Pages | Changements SEO | Liens cassés / redirections | Vérificateur | Verdict |
+|---|---|---|---|---|---|---|
+| 1 | retrait-sources-publiques (cb8e5bb4) | 831 → 831 | aucun | 0 / 0 cassée | 0 erreur | **Prête** |
+| 2 | glitch-retrait-precaution (b25f4630) | 831 → 831 | 1 description, 1 robots (noindex), 1 canonical retiré, sortie du plan du site | 0 / 0 | 0 erreur | **Prête, après autorisation** |
+| 3 | corrections-vehicules (d09b6dd0) | 831 → 831 | 74 descriptions (dont le témoin Comet '88, exception documentée) | 0 / 0 | 0 erreur | **Prête, après autorisation** |
+| 4 | corrections-missions (17ed4ebe) | 831 → 832 | 1 page ajoutée, 1 description (missions/) | 0 / 0 | 0 erreur | **Prête, après autorisation** (voir la note sur l'appli) |
+| 5 | corrections-collections (344c77f7) | 832 → 832 | 2 titres, 2 descriptions (collections) | 0 / 0 | 0 erreur | **Prête, après autorisation** |
+| 6 | app-refonte-mobile (7b11cd9e) | 832 → 832 | aucun | 0 / 0 | 0 erreur ; appli 0 erreur, 127,4 Mo | **Prête, après accord** |
+
+- **Conflits** : seulement sur le registre des autorisations aux étapes 4 et 5, résolus par union des entrées. Aucun autre conflit.
+- **Note sur l'appli à l'étape 4** : à cet endroit de la chaîne, l'ancienne appli de main reconstruite pèse 157,2 Mo, au-delà de la limite Google Play de 150 Mo. Ce n'est pas une erreur de l'appli : son outil de vérification ne relève aucune erreur. Ce n'est pas un blocage du site, et la refonte (étape 6) la ramène à 127,4 Mo. **Ne compiler aucune appli entre les étapes 4 et 6.**
+- **Sauvegardes et cohérence**, sur l'état final, identique à l'intégration testée à une ligne de texte près :
+  - 0 validation de mission perdue ;
+  - migration des collections 3/3 ;
+  - cohérence 22/22, progression OK, scénarios 50/50 (passe précédente).
+- **Bloquant technique : aucun.**
+- **Autorisations nécessaires** (toutes EN ATTENTE) :
+  - accord de fusion pour chaque étape ;
+  - registre SEO : le robots et la sortie du plan du site du glitch, les 74 descriptions de véhicules, la page Blood Sweat and Gear et la description de missions/, les 2 titres et 2 descriptions des collections ;
+  - publication ;
+  - compilation TestFlight séparée, après l'étape 6.

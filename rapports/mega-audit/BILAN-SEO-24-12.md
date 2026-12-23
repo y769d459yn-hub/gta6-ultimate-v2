@@ -31,3 +31,8 @@
 5. Fiches proches (Stanier LE, Lorena, Impaler, Montagne) : différencier par des faits sourcés, fiche par fiche, ou laisser en l'état. Pas de fusion.
 
 **Hypothèses (non prouvées).** File d'attente d'exploration ; volume de pages semblables. Aucune cause de baisse n'est établie.
+
+## Exception documentée (24/12) : méta-description de la Pfister Comet '88 (témoin du test)
+- Correction conservée sur `corrections-vehicules` par décision du propriétaire : la fiabilité des informations prime.
+- Changement signalé conformément au gel : 1 page protégée. Registre non validé, rien de publié.
+- Bilan J+28 prévu en deux comparaisons (10 contre 10, puis 10 contre 9 sans la Comet) : voir PREPARATION-TEST-SEO.md.
