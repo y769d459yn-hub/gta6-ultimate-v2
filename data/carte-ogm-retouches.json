@@ -906,7 +906,7 @@
   },
   "luxury-watch-021": {
    "n": "Crowex Octane 'Elite'",
-   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre : 1886 (Dexerto, MeowDB et plusieurs guides)."
+   "d": "Palmer Fishing Warehouse, à l'ouest de Watson Bay (opération illégale) : dans le salon de l'étage, près du coffre-fort. Code du coffre : 1886 (Dexerto, et Beebom avec une capture de l'écran)."
   },
   "luxury-watch-023": {
    "n": "Montre de luxe · repaire de La Polilla Negra",
@@ -973,7 +973,7 @@
    "d": "Code donné par plusieurs guides : 1819. Il est aussi écrit à la fin d'un e-mail, sur un ordinateur près des écrans de surveillance."
   },
   "safe-035": {
-   "d": "Code : 1886 (Dexerto, MeowDB et plusieurs guides). Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt : vérifie-le sur place."
+   "d": "Code : 1886 (Dexerto, et Beebom avec une capture de l'écran). Il est aussi affiché sur un écran d'ordinateur dans l'entrepôt : vérifie-le sur place."
   },
   "safe-102": {
    "n": "Coffre-fort · Marbelle Hotel",
@@ -2956,6 +2956,6 @@
  "coffres_11_12": "Codes de coffres alignés sur GTABase (carte « Safe », liste « Known fixed safe codes » et fiches, relevé du 11/12/2026). Codes de prêteurs sur gages et de maisons signalés comme variables. Contradictions conservées à confirmer : Kingpin Bowling (0300/0330), Palmer Fishing Warehouse (1886/1887).",
  "coffres_game8_11_12": "Game8 (liste de 44 coffres, relue le 11/12/2026) : banques à code aléatoire (Fleeca Key Lento, Peacock Bay, Washington Beach : 1641 pendant Credit Check), Lombank Peacock Bay sans code, Keyline variable, Carter Mining variable, Saber 8046, Chatfield 5800, Quick Buck Hamlet 23554, Belville Laundry 62412, Avery 9828 (contredit par des joueurs).",
  "vehicules_remarquables_12_12": "Mojito Tempesta et Lagoon Schafter : description, emplacement et barres de la fiche du jeu d'après le wiki GTA 6 de Dexerto (extraits de recherche, page inaccessible depuis la session, 12/12/2026) ; disqueuse obligatoire pour les conteneurs SCOOP confirmée par GTA Wiki (SCOOP Containers). Prix : Mojito 38 750 $ immatriculation / 16 300 $ revente selon XboxPlay seul, Tempesta de base 7 650 $ revente selon une autre base : contradictoire, non publié. Traceur et verrouillage : non trouvés. Hôtel Akio : repère (capture en jeu) à ~50 unités du bar de l'Akio Hotel (GTADB) ; GTA Wiki (Akio Hotel) le place sur la rive sud-ouest de Tequesta Retreat. Pistes du propriétaire (12/12) non confirmées : Mojito 38 750 $ / 16 300 $, traceur avancé, cloneur ; Lagoon 12 150 $ (= immatriculation de la Schafter S selon Dexerto) / 3 300 $, traceur standard, déverrouillée, nitro. · Blue Drake Penumbra (12/12, accord du propriétaire) : fiche reliée à vehicle-spawn-124 (Port Gellhorn) au lieu de standout-vehicle-172 (Ambrosia Raceway, simple reprise de la description du jeu, sans preuve de lieu). Preuves : capture en jeu sur place (Open GTA 6 Map, gta6-vehicle-spawn-124.webp), Mobalytics (container behind fence doors at Gellhorn Raceway), guides citant des ramassages à Gellhorn ; livrée rose vérifiée (GTA Wiki File:Blue_Drake_Penumbra.png, menu de progression).",
- "coffres_23_12": "Méga-audit du 23/12 : 21 codes fixes recoupés avec Dexerto (liste des coffres) ; 11 codes donnés comme certains sans seconde source retrouvée marqués « non recoupé » (Delights 2008 : confirmé par le guide de mission de GTABase). Second passage : 57 repères affichent un code chiffré (20 confirmés par Dexerto, 2 contradictions affichées, 9 codes variables, 1 confirmé par GTABase (Delights), 25 sans seconde source dont 17 marqués « non recoupé » ou « non vérifié »). Contradictions tranchées : Kingpin 0300 (GTABase, Dexerto, MeowDB, allthings.how, games.gg, followchain ; 0330 isolé sur GTA Wiki), Palmer 1886 (Dexerto, MeowDB, Beebom, games.gg, followchain ; 1887 isolé).",
+ "coffres_23_12": "Méga-audit du 23/12 : 21 codes fixes recoupés avec Dexerto (liste des coffres) ; 11 codes donnés comme certains sans seconde source retrouvée marqués « non recoupé » (Delights 2008 : confirmé par le guide de mission de GTABase). Second passage : 57 repères affichent un code chiffré (20 confirmés par Dexerto, 2 contradictions affichées, 9 codes variables, 1 confirmé par GTABase (Delights), 25 sans seconde source dont 17 marqués « non recoupé » ou « non vérifié »). Contradictions tranchées : Kingpin 0300 (GTABase et Dexerto lus ; MeowDB, allthings.how, games.gg et followchain vus en résultats de recherche ; 0330 isolé sur GTA Wiki), Palmer 1886 (Dexerto, Beebom avec capture de l'écran du jeu ; 1887 isolé).",
  "traduction_23_12": "Méga-audit du 23/12 : 33 fragments restés en anglais (descriptions de la communauté) traduits fidèlement, sans ajout d'information."
 }
