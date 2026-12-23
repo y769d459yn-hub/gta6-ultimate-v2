@@ -985,7 +985,7 @@ const SEO_CIBLE = {
   },
   "vehicules/ubermacht-sentinel-85/": {
     "title": "Übermacht Sentinel '85 GTA 6 : photo et fiche",
-    "desc": "Découvrez la Sentinel 85 dans GTA 6, inspirée de la BMW E30 M3 : photo et caractéristiques. Aucun emplacement fiable recensé."
+    "desc": "Découvrez la Sentinel 85 dans GTA 6, inspirée de la BMW Série 3 (E30) cabriolet : photo et caractéristiques. Aucun emplacement fiable recensé."
   },
   "vehicules/bravado-dorado/": {
     "title": "Bravado Dorado GTA 6 : emplacement et photo",
@@ -2276,7 +2276,7 @@ for (const x of CATALOGUE.vehicules) {
 </article>`;
   const argsC = {
     p, title: x.slug === 'benefactor-dubsta' ? 'Benefactor Dubsta GTA 6 : 6 emplacements et carte' : lo.length || (x.obtenir && !x.obtenirMedias) ? titreSEO(`${x.nom} GTA 6 : où le trouver et caractéristiques`, `${x.nom} GTA 6 : où le trouver`, `${x.nom} dans GTA 6`) : titreSEO(`${x.nom} GTA 6 : fiche, photo et caractéristiques`, `${x.nom} GTA 6 : fiche et photo`, `${x.nom} dans GTA 6`),
-    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img && !x.visuel && !IMG_AJOUTEE_GEL.has(x.slug) ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
+    desc: x.slug === 'benefactor-dubsta' ? 'Où trouver le Dubsta dans GTA 6 ? Six signalements sur la carte, dont la demande de Randy et quatre variantes spéciales. Emplacements à vérifier.' : descSEO(`${x.nom} dans GTA 6${x.fabricant && !x.fabricant_autres_jeux ? ` (${x.fabricant})` : ''} : ${x.classe.toLowerCase()}${x.inspiration && x.inspiration !== x.nom && x.inspiration !== x.modele ? `, inspiré de ${x.inspiration}` : ''}${x.places ? `, ${x.places} places` : ''}${x.transmission ? `, ${x.transmission}` : ''}${x.poids ? `, ${x.poids}` : ''}.`, lo.length ? `Repéré à ${lo.length} endroit${lo.length > 1 ? 's' : ''} sur la carte.` : x.obtenir && !x.obtenirMedias ? 'Comment l’obtenir.' : '', x.img && !x.visuel && !IMG_AJOUTEE_GEL.has(x.slug) ? 'Photo et caractéristiques.' : 'Caractéristiques du véhicule.'),
     body, cls: 'p-fiche', ogType: 'article', noindex: false, image: x.img ? `catalogue/${x.img}` : '',
     // la page décrit un véhicule du jeu : WebPage + image principale avec son crédit (pas de « Product », ce n'est pas un objet à vendre)
     schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: `${x.nom} dans GTA 6`, url: `${site.url}/${p}`, inLanguage: 'fr', about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' }, ...(x.img ? { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: `${site.url}/catalogue/${x.img}`, ...(x.credit ? { creditText: x.credit } : {}) } } : {}) }],

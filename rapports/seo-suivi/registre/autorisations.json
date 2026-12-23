@@ -105,8 +105,8 @@
     },
     {
       "pr": null,
-      "date_accord": "2026-12-23",
-      "note": "Instruction du propriétaire du 23/12 (« Retirer les informations insuffisamment justifiées de tous les affichages concernés. Vérifier également les descriptions, métadonnées… ») : poids non vérifié pour GTA 6 retiré des méta-descriptions et Open Graph (ancien _poidsGelSEO et 8 descriptions figées de data/seo-gel-vehicules.json). Titre, H1, URL et canonical inchangés. Branche claude/corrections-vehicules, à valider avant fusion.",
+      "date_accord": "EN ATTENTE",
+      "note": "Proposition non validée par le propriétaire. Instruction du propriétaire du 23/12 (« Retirer les informations insuffisamment justifiées de tous les affichages concernés. Vérifier également les descriptions, métadonnées… ») : poids non vérifié pour GTA 6 retiré des méta-descriptions et Open Graph (ancien _poidsGelSEO et 8 descriptions figées de data/seo-gel-vehicules.json). Titre, H1, URL et canonical inchangés. Branche claude/corrections-vehicules, à valider avant fusion.",
       "pages": [
         "vehicules/albany-alpha/",
         "vehicules/albany-buccaneer-custom/",
@@ -182,8 +182,8 @@
     },
     {
       "pr": null,
-      "date_accord": "2026-12-23",
-      "note": "Instruction du propriétaire du 23/12 (approfondir les 68 contradictions ; retirer les informations insuffisamment justifiées) : constructeur GTA VI (6), inspiration GTA VI (5), places corrigées (5) ou masquées (24) et transmissions masquées (14) reprises dans la méta-description. Titre, H1, URL et canonical inchangés. Branche claude/corrections-vehicules, à valider avant fusion.",
+      "date_accord": "EN ATTENTE",
+      "note": "Proposition non validée par le propriétaire. Instruction du propriétaire du 23/12 (approfondir les 68 contradictions ; retirer les informations insuffisamment justifiées) : constructeur GTA VI (6), inspiration GTA VI (5), places corrigées (5) ou masquées (24) et transmissions masquées (14) reprises dans la méta-description. Titre, H1, URL et canonical inchangés. Branche claude/corrections-vehicules, à valider avant fusion.",
       "pages": [
         "vehicules/brute-police-riot/",
         "vehicules/cartwright-biff/",
@@ -198,6 +198,21 @@
         "vehicules/whiffler-airport-bus/",
         "vehicules/whiffler-bus/",
         "vehicules/whiffler-dashound/"
+      ],
+      "champs": [
+        "description"
+      ]
+    },
+    {
+      "pr": "claude/corrections-vehicules",
+      "date_accord": "EN ATTENTE",
+      "note": "Proposition du 23/12 (non validée) : descriptions figées qui contredisaient les corrections (places masquées ou corrigées selon GTA Wiki GTA VI ; Sentinel : E30 M3 = GTA Online, GTA VI = Série 3 E30 cabriolet). Constructeur entre parenthèses retiré quand il diffère du nom figé.",
+      "pages": [
+        "vehicules/benefactor-spritz/",
+        "vehicules/sirius-sungrazer-61/",
+        "vehicules/ubermacht-sentinel-85/",
+        "vehicules/mtl-wastelander/",
+        "vehicules/albany-primo/"
       ],
       "champs": [
         "description"
