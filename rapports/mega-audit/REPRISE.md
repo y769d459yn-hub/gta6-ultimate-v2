@@ -120,3 +120,12 @@ Cache des pages externes : hors dépôt (scratchpad `ext/`), à recréer si beso
 - Branche claude/app-retrait-vignettes (depuis l'appli) : 4 vignettes retirées du paquet ; reprise d'une mise à jour interrompue ; banc-mises-a-jour-complet.cjs (22/22).
 - cv b9291e80 (3 visuels représentatifs), cc 5b147e4a (Buckingham Jubilee). Intégration locale : build 0 erreur, app-verifier 0 erreur, cohérence 22/22, progression OK, missions 0 perdue, collections 3/3.
 - Ordre de fusion : la branche claude/app-retrait-vignettes se fusionne après l'appli (étape 7).
+
+## Fait (23/12, import de la carte communautaire)
+- Branche claude/carte-import-communautaire (depuis cc 5b147e4a) : révision 5e217a2 d'Open GTA 6 Map ; 1 003 repères ajoutés (avec capture, traduits), 318 mis en attente (tools/carte-import-attente.json), 5 positions corrigées par la source, 0 repère supprimé, identifiants inchangés. Rapport : rapports/carte/import-23-12/ (bilan.json, a-decider.json).
+- Gel SEO : carte/ « plus de 8 000 lieux » et montres de luxe « 44 » figés (data/seo-gel-collections.json) ; registre SEO identique à l'avant-import.
+- Performances (donnees/perf-carte-import.json) ; captures : captures-carte-avant-apres.jpg.
+- claude/app-retrait-vignettes : relance manuelle après 3 échecs ; banc complet 23/23 sur l'intégration.
+- Ordre de fusion : carte-import-communautaire après corrections-collections (même base).
+- Relecture lot 1 (25 astuces) : FAQ « billets marqués » vide en production → corrigée (claude/retrait-sources-publiques 4356f5af) ; 128 textes de repères francisés (claude/carte-import-communautaire).
+- Visuels véhicules à signaler : donnees/vehicules-visuels-a-signaler.json (33 représentatifs, 2 illustrations officielles, 2 retouchées identifiées « Illustration retouchée fournie pour GTA6Facile », 11 faibles, 3 sans photo).

@@ -1,0 +1,86 @@
+[
+ {
+  "page": "astuces/billets-marques/index.html",
+  "type": "phrase-cassee",
+  "extrait": "Questions fréquentes sur les billets marqués",
+  "correction": null,
+  "note": "Rubrique vide : aucune question/réponse entre ce titre H2 et « À savoir » (section #faq-v199 vide aussi dans le HTML généré). Ajouter la FAQ ou retirer le titre."
+ },
+ {
+  "page": "astuces/distributeurs/index.html",
+  "type": "orthographe",
+  "extrait": "Ceux en intérieur ne s’arrachent jamais, et tous ceux d’extérieur ne le peuvent pas.",
+  "correction": "Ceux en intérieur ne s’arrachent jamais, et ceux d’extérieur ne le peuvent pas tous.",
+  "note": "Négation mal construite : « tous ... ne ... pas » peut se lire « aucun »."
+ },
+ {
+  "page": "astuces/distributeurs/index.html",
+  "type": "anglais",
+  "extrait": "Towable ATM: Waning Sands",
+  "correction": "Distributeur à arracher : Waning Sands",
+  "note": "Libellés anglais, à traduire pour toute la série « Towable ATM: … » (Waning Sands, Capri, Watson Bay, Belville, Ambrosia)."
+ },
+ {
+  "page": "astuces/armes-gratuites/index.html",
+  "type": "anglais",
+  "extrait": "Hunter's Sniper Rifle (reward)",
+  "correction": "Fusil de précision du chasseur (récompense)",
+  "note": "Nom de repère descriptif resté en anglais."
+ },
+ {
+  "page": "astuces/armes-gratuites/index.html",
+  "type": "phrase-cassee",
+  "extrait": "qu'on le conduise à l'hôpital. · le conduire rapporte un fusil de précision unique.",
+  "correction": "qu'on le conduise à l'hôpital. Le conduire rapporte un fusil de précision unique.",
+  "note": "Point suivi d'un « · » et d'une minuscule."
+ },
+ {
+  "page": "astuces/armes-gratuites/index.html",
+  "type": "phrase-cassee",
+  "extrait": "Dans le garage du coup à faire.",
+  "correction": null,
+  "note": "Zodiac Nipper .38 : « garage du coup à faire » est incompréhensible (traduction probable de « heist/score ») ; préciser le lieu."
+ },
+ {
+  "page": "astuces/armes-gratuites/index.html",
+  "type": "doublon",
+  "extrait": "Deux pistolets uniques de 1922 dans la caravane.",
+  "correction": null,
+  "note": "Le repère « Pistolets 1922 Money Bag et Deadringer » recoupe la fiche séparée « Deadringer 1922 », qui situe le Money Bag dans la même caravane : doublon probable, qui peut fausser le total (115)."
+ },
+ {
+  "page": "astuces/acheter-silencieux/index.html",
+  "type": "anglais",
+  "extrait": "Stock : Limited",
+  "correction": "Stock : limité",
+  "note": "Valeur restée en anglais (Chuck’s Tackle & Shot)."
+ },
+ {
+  "page": "astuces/acheter-silencieux/index.html",
+  "type": "anglais",
+  "extrait": "Stock : Hunting",
+  "correction": "Stock : chasse",
+  "note": "Valeur restée en anglais (Rusty Willis Jr. et Guns Aplenty!, 2 occurrences)."
+ },
+ {
+  "page": "astuces/billets-marques/index.html",
+  "type": "doublon",
+  "extrait": "Boobie Time (Boobie Time)",
+  "correction": "Boobie Time",
+  "note": "Nom de mission répété entre parenthèses."
+ },
+ {
+  "page": "astuces/braquer-magasin/index.html",
+  "type": "orthographe",
+  "extrait": "Butin : $100 - $1 000",
+  "correction": "Butin : 100 à 1 000 $",
+  "note": "Format monétaire anglais ; vaut aussi pour « $500 - $2 000 » et « $1 000 - $3 000 » (le format français est déjà utilisé pour Three Sheets Liquor)."
+ },
+ {
+  "page": "astuces/augmenter-stats/index.html",
+  "type": "doublon",
+  "extrait": "Salle de sport · Grand Majestic",
+  "correction": null,
+  "note": "« Grand Majestic » est aussi listé juste avant dans le même secteur : doublon possible parmi les 19 salles (à vérifier sur la carte)."
+ }
+]

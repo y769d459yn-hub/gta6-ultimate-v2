@@ -1,0 +1,58 @@
+[
+ {
+  "profil": "ordinateur",
+  "version": "avant",
+  "charge": 249,
+  "tbt": 53,
+  "tout": 303,
+  "tbtTout": 17,
+  "zoom": 57,
+  "pan": 60,
+  "rech": 220,
+  "filt": 640,
+  "tas": 21,
+  "noeuds": 17958
+ },
+ {
+  "profil": "ordinateur",
+  "version": "après",
+  "charge": 265,
+  "tbt": 66,
+  "tout": 307,
+  "tbtTout": 33,
+  "zoom": 57,
+  "pan": 60,
+  "rech": 237,
+  "filt": 701,
+  "tas": 24,
+  "noeuds": 18161
+ },
+ {
+  "profil": "téléphone modeste",
+  "version": "avant",
+  "charge": 1431,
+  "tbt": 747,
+  "tout": 310,
+  "tbtTout": 1315,
+  "zoom": 31,
+  "pan": 59,
+  "rech": 823,
+  "filt": 3395,
+  "tas": 19,
+  "noeuds": 14365
+ },
+ {
+  "profil": "téléphone modeste",
+  "version": "après",
+  "charge": 1873,
+  "tbt": 989,
+  "tout": 312,
+  "tbtTout": 1505,
+  "zoom": 28,
+  "pan": 58,
+  "rech": 977,
+  "filt": 3701,
+  "tas": 28,
+  "noeuds": 13395
+ }
+]

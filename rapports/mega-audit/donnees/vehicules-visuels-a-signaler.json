@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-23",
+ "info": "Photos des 362 véhicules de l'appli à signaler ou à remplacer (aucune nouvelle capture avant l'accord de Take-Two).",
+ "representatifs_autre_gta": [
+  {
+   "slug": "albany-alpha",
+   "nom": "Albany Alpha",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "pegassi-bati-801",
+   "nom": "Pegassi Bati 801",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "grotti-bestia-gts",
+   "nom": "Grotti Bestia GTS",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "brute-camper",
+   "nom": "Brute Camper",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "western-cliffhanger",
+   "nom": "Western Cliffhanger",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "imponte-df8-90",
+   "nom": "Imponte DF8-90",
+   "visuel": "version de GTA IV",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "vapid-dominator-gtx",
+   "nom": "Vapid Dominator GTX",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "vulcar-ingot",
+   "nom": "Vulcar Ingot",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "grotti-itali-gto",
+   "nom": "Grotti Itali GTO",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "vapid-liberator",
+   "nom": "Vapid Liberator",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "ocelot-locust",
+   "nom": "Ocelot Locust",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "vapid-minivan",
+   "nom": "Vapid Minivan",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "declasse-moonbeam",
+   "nom": "Declasse Moonbeam",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "vysser-neo",
+   "nom": "Vysser Neo",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "lampadati-novak",
+   "nom": "Lampadati Novak",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "obey-omnis-e-gt",
+   "nom": "Obey Omnis e-GT",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "dundreary-regina",
+   "nom": "Dundreary Regina",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "declasse-sabre-turbo",
+   "nom": "Declasse Sabre Turbo",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "canis-seminole-frontier",
+   "nom": "Canis Seminole Frontier",
+   "visuel": "version de GTA Online",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "ubermacht-sentinel-xs",
+   "nom": "Übermacht Sentinel XS",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "pegassi-speeder",
+   "nom": "Pegassi Speeder",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "zirconium-stratum",
+   "nom": "Zirconium Stratum",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "brute-tipper-6-wheels",
+   "nom": "Brute Tipper (6 wheels)",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "declasse-tornado",
+   "nom": "Declasse Tornado",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "pegassi-faggio",
+   "nom": "Pegassi Faggio",
+   "visuel": "version de GTA V",
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  },
+  {
+   "slug": "moto-sportive",
+   "nom": "moto-sportive",
+   "visuel": null,
+   "motif": "rendu ou capture d'un ancien GTA, mention « Visuel représentatif »"
+  }
+ ],
+ "representatifs_gta6": [
+  {
+   "slug": "vapid-caracara",
+   "nom": "Vapid Caracara",
+   "visuel": "Caracara 4x4 de GTA 6",
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "bravado-rumpo-custom",
+   "nom": "Bravado Rumpo Custom",
+   "visuel": "Rumpo de série dans GTA 6",
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "obey-tailgater",
+   "nom": "Obey Tailgater",
+   "visuel": "Tailgater S de GTA 6",
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "buckingham-windsor",
+   "nom": "Buckingham Windsor",
+   "visuel": "Windsor Drop de GTA 6",
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "helicoptere-toits",
+   "nom": "helicoptere-toits",
+   "visuel": null,
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "vedette",
+   "nom": "vedette",
+   "visuel": null,
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  },
+  {
+   "slug": "bravado-youga",
+   "nom": "Bravado Youga",
+   "visuel": "Youga Classic de GTA 6",
+   "motif": "autre version ou exemple du même véhicule dans GTA 6"
+  }
+ ],
+ "illustrations_officielles": [
+  {
+   "slug": "bf-surfer",
+   "nom": "BF Surfer",
+   "visuel": "illustration officielle de Rockstar, pas une capture du jeu",
+   "motif": "illustration officielle de Rockstar, pas une capture"
+  },
+  {
+   "slug": "willard-faction-custom-donk",
+   "nom": "Willard Faction Custom Donk",
+   "visuel": "illustration officielle de Rockstar, pas une capture du jeu",
+   "motif": "illustration officielle de Rockstar, pas une capture"
+  }
+ ],
+ "illustrations_retouchees": [
+  {
+   "slug": "bf-bandito-77",
+   "nom": "bf-bandito-77",
+   "visuel": null,
+   "motif": "illustration retouchée fournie par le propriétaire",
+   "credit_affiche": "Image : Illustration retouchée fournie pour GTA6Facile"
+  },
+  {
+   "slug": "declasse-vamos-74",
+   "nom": "declasse-vamos-74",
+   "visuel": null,
+   "motif": "illustration retouchée fournie par le propriétaire",
+   "credit_affiche": "Image : Illustration retouchée fournie pour GTA6Facile"
+  }
+ ],
+ "qualite_insuffisante": [
+  {
+   "nom": "Blimp",
+   "slug": "blimp"
+  },
+  {
+   "nom": "Ferry",
+   "slug": "ferry"
+  },
+  {
+   "nom": "Freight Train",
+   "slug": "freight-train"
+  },
+  {
+   "nom": "JoBuilt Flatbed",
+   "slug": "jobuilt-flatbed"
+  },
+  {
+   "nom": "Buckingham Luxor",
+   "slug": "buckingham-luxor"
+  },
+  {
+   "nom": "Montagne Pickup Lifeguard",
+   "slug": "vapid-montagne-pickup-lifeguard"
+  },
+  {
+   "nom": "RB-S",
+   "slug": "rb-s"
+  },
+  {
+   "nom": "Police Ghost Stanier LE",
+   "slug": "vapid-police-ghost-stanier-le"
+  },
+  {
+   "nom": "Bravado Youga",
+   "slug": "bravado-youga"
+  },
+  {
+   "nom": "Canis Terminus",
+   "slug": "canis-terminus"
+  },
+  {
+   "nom": "Vapid Tow Truck",
+   "slug": "vapid-tow-truck"
+  }
+ ],
+ "sans_photo": [
+  {
+   "slug": "endurex-race-bike",
+   "nom": "Endurex Race Bike",
+   "visuel": null,
+   "motif": "aucune photo fiable de ce modèle dans GTA 6 sur le site ; pictogramme",
+   "classe": "Vélos",
+   "inspiration": "Pinarello Dogma",
+   "aussi": "GTA V"
+  },
+  {
+   "slug": "fishing-boat",
+   "nom": "Fishing Boat",
+   "visuel": null,
+   "motif": "aucune photo fiable de ce modèle dans GTA 6 sur le site ; pictogramme",
+   "classe": "Bateaux",
+   "inspiration": "Steiger Craft 31 Miami",
+   "aussi": null
+  },
+  {
+   "slug": "kellison-j4",
+   "nom": "Kellison J4",
+   "visuel": null,
+   "motif": "aucune photo fiable de ce modèle dans GTA 6 sur le site ; pictogramme",
+   "classe": "Sportives classiques",
+   "inspiration": "Kellison J4",
+   "aussi": null
+  }
+ ]
+}

@@ -70,7 +70,7 @@
    "rubrique": "Véhicules · photos",
    "information": "3 sans photo (Endurex Race Bike, Fishing Boat, Kellison J4) ; 32 visuels représentatifs signalés",
    "verifications_realisees": "contrôle visuel 17/12 + contrôle 23/12 ; Moto sportive corrigée (d471220b)",
-   "preuves": "photos-vehicules-17-12, data/photos-variantes.json",
+   "preuves": "photos-vehicules-17-12, data/photos-variantes.json ; donnees/vehicules-visuels-a-signaler.json",
    "travail_restant": "3 sans photo ; 35 représentatives signalées (26 d'un autre GTA, 7 d'un autre modèle GTA 6 ou exemple, 2 illustrations officielles) ; 362/362 examinées visuellement (208 le 23/12)",
    "confiance": "résolu pour l'identification ; 11 images faibles (floues ou partielles)"
   },
@@ -141,9 +141,9 @@
    "id": "L16",
    "rubrique": "Contenus éditoriaux",
    "information": "astuces, secrets, encyclopédie, actualités : non vérifiés un par un hors lots 26 à 31",
-   "verifications_realisees": "relecture des 146 entrées (lot 26)",
-   "preuves": "AUDIT-CONTENUS.md",
-   "travail_restant": "lecture humaine des 827 pages par lots de 25",
+   "verifications_realisees": "relecture des 146 entrées (lot 26) ; lot 1 de 25 astuces relu le 23/12 (12 constats : FAQ vide en production corrigée, 128 textes de carte francisés)",
+   "preuves": "AUDIT-CONTENUS.md ; donnees/relecture-lot-astuces-1.json",
+   "travail_restant": "lots suivants de 25 pages (802 restantes) ; 3 doublons probables à vérifier sur la carte (Deadringer 1922, Grand Majestic, Boobie Time)",
    "confiance": "—"
   },
   {
@@ -161,7 +161,7 @@
    "information": "mécanisme distant : contenu seulement, version horodatée, jamais plus ancienne que l'embarquée, retour arrière automatique",
    "verifications_realisees": "simulation locale 23/12 : paquet 3 039 fichiers, 832 pages, 48,6 Mo, 0 page refusée",
    "preuves": "app/PROTOCOLE-TESTS-MISES-A-JOUR.md, app/www/assets/natif.js",
-   "travail_restant": "simulation complète 22/22 OK (banc-mises-a-jour-complet.cjs) ; défaut corrigé : une version interrompue n'était jamais retentée ; reste le protocole sur appareils réels",
+   "travail_restant": "simulation 23/23 sur l'intégration (dont 3 échecs puis relance manuelle, corrigée le 23/12) ; reste le protocole sur appareils réels",
    "confiance": "non validé sur appareil"
   },
   {
@@ -188,8 +188,8 @@
    "information": "Open GTA 6 Map 5e217a2 : 10 101 lieux contre 3 827 importés (caisses jaunes 1 140, paquets cachés 418, tenues 108, doublons 90, SCOOP 412)",
    "verifications_realisees": "comparaison par type et par distance (23/12)",
    "preuves": "$S/ext/ogm, $S/fin/ogm-nouveaux-collections.json",
-   "travail_restant": "réimportation sur branche dédiée avec contrôle des doublons ; captures de la source exclues (Take-Two)",
-   "confiance": "communautaire"
+   "travail_restant": "importé sur claude/carte-import-communautaire (1 003 repères avec capture, traduits) ; restent en attente 65 cas proches, 44 sans capture, 209 doublons écartés ; 68 repères retirés à la source conservés (décision du propriétaire)",
+   "confiance": "communautaire (apparition observée)"
   }
  ]
 }
