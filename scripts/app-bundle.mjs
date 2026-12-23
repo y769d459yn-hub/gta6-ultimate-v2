@@ -217,6 +217,15 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
 }
 // outil d'administration du site : jamais utilisé par l'appli (sa page est exclue), donc pas livré
 fs.rmSync(path.join(OUT, 'assets', 'admin.js'), { force: true });
+// vignettes d'accueil hx-<photo> (scripts/vignettes-accueil.py) jamais affichées : le carrousel utilise ses propres visuels,
+// et ph() du build ne les choisit que pour une photo de fond, aujourd'hui aucune. Originaux gardés en réserve dans src/img/.
+// Si une carte d'accueil en réutilise une, le build échoue plutôt que d'afficher une image absente.
+{
+  const HX = ['jets-militaires', 'kayak-crest', 'progen-emerus-royal-ruby', 'vapid-stanier-55'].map((n) => `hx-${n}.webp`);
+  const texte = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? texte(path.join(d, e.name)) : /\.(?:html|css|js|json)$/.test(e.name) ? [path.join(d, e.name)] : []);
+  for (const q of texte(OUT)) { const s = fs.readFileSync(q, 'utf8'); for (const f of HX) if (s.includes(f)) throw new Error(`${f} est utilisée par ${path.relative(OUT, q)} : ne pas la retirer`); }
+  for (const f of HX) fs.rmSync(path.join(OUT, 'assets', f), { force: true });
+}
 const pub = (() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'assets', 'publication.json'), 'utf8')); } catch { return {}; } })();
 fs.writeFileSync(path.join(OUT, 'assets', 'app-version.json'), JSON.stringify({ contenu: pub.sha || null, commit: pub.commit || null, genere: new Date().toISOString() }));
 // collections existantes (pour le détail 100 % du Profil) : slug → titre court de la page
