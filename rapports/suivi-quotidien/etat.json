@@ -459,7 +459,7 @@
     "supabase_production": {
       "migration": "appliquée par le propriétaire le 24/12 (sauvegarde 238/238, RLS et 4 politiques conformes, perso présente)",
       "diagnostic": "1 rapprochement suspect, aucune suppression",
-      "droits": "TRUNCATE/TRIGGER/REFERENCES à retirer : app/supabase/durcissement-droits-24-12.sql (branche claude/durcissement-droits-24-12), en attente d’exécution"
+      "droits": "durcissement exécuté par le propriétaire le 24/12 (plus de TRUNCATE/TRIGGER/REFERENCES ; 238/238 lignes ; 4 politiques espace_appli)"
     },
     "corrige_en_branche": [
       "site : mélange de comptes après déconnexion/expiration (reproduit en production)",
@@ -491,10 +491,8 @@
       "banc deux comptes sur production après #290"
     ],
     "en_attente_proprietaire": [
-      "exécuter durcissement-droits-24-12.sql et transmettre le tableau final",
-      "décider du rapprochement suspect (cas par cas)",
-      "2 comptes de test réels",
-      "TestFlight après le durcissement",
+      "examen-comptes-suspects.sql (lecture seule) puis décision",
+      "test à deux comptes (rapports/appli/comptes/TEST-DEUX-COMPTES.md)",
       "cle-android (jeton temporaire)"
     ],
     "restauration": "branche claude/restauration-avant-finalisation-24-12 (c6bfb3e6) ; sauvegarde automatique avant mise en ligne OK",
@@ -505,6 +503,9 @@
     },
     "compatibilite_migration": "build 94 et plus anciens : upsert sans perso conserve perso (vérifié sur PostgreSQL), mélange ancien/nouveau build OK en simulation",
     "branche_reference": "main pour le site et l’appli (CI appli sur main ; testflight/play/cle-android refusés hors main)",
-    "android_securite": "GH_SECRETS_TOKEN : jeton temporaire, Secrets lecture/écriture sur ce seul dépôt, 1 jour, supprimé après usage ; clé conservée dans les secrets + réinitialisation possible via la signature Google Play"
+    "android_securite": "GH_SECRETS_TOKEN : jeton temporaire, Secrets lecture/écriture sur ce seul dépôt, 1 jour, supprimé après usage ; clé conservée dans les secrets + réinitialisation possible via la signature Google Play",
+    "fusion_291": "a3617b18 : durcissement dans les scripts, examen-comptes-suspects.sql, TEST-DEUX-COMPTES.md ; site publié, paquet 20261224120129 code 2e168a29 3039 fichiers, CI appli main OK",
+    "branches_appli": "aucune branche app-* ne contient de travail absent de main (git cherry) ; tâche quotidienne 19 h 51 alignée sur main",
+    "testflight": "run 97 lancé depuis main a3617b18"
   }
 }
