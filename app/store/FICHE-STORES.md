@@ -2,18 +2,22 @@
 
 État au 03/12/2026 (nom des stores décidé, monétisation en mode test). Les éléments graphiques sont dans ce dossier (`app/store/`).
 
-## 1. Nom de l'appli (décidé le 03/12/2026)
-- **Nom sur les stores** : `Guide Facile : Carte & Astuces` (30 caractères, le maximum d'Apple). Aucune marque dans le nom : c'est le choix le plus sûr pour les règles 4.1(c) et 2.3.7 d'Apple et pour la règle « usurpation d'identité » de Google.
-- **Nom sous l'icône** : `GTA 6 Facile`, conservé sous réserve des droits. S'il est refusé, il se change en une ligne : `appName` dans `capacitor.config.json`, `app_name` dans `strings.xml`, `CFBundleDisplayName` dans `Info.plist`.
-- « GTA 6 » n'apparaît que dans la description, comme référence, avec la mention de non-affiliation.
+## 1. Nom de l'appli (décision du propriétaire, 24/12/2026, remplace celle du 03/12)
+- **Nom sur les stores et sous l'icône** : `GTA 6 Facile` (App Store, Google Play, iOS et Android). C'est le nom du build 97 : aucun nouveau build n'est nécessaire.
+- **Risque accepté par le propriétaire** : règle 4.1(c) d'Apple (nom d'un autre éditeur dans le nom de l'appli) et règle « usurpation d'identité » de Google. En cas de refus, les corrections seront décidées d'après le motif précis.
+- **Réduction de la confusion, sans changer le nom** :
+  - sous-titre App Store : `Guide de fan non officiel` ;
+  - début de la description courte Google Play : « Guide de fan non officiel » ;
+  - mention de non-affiliation en tête et en fin de description ;
+  - logo GF original, sans élément Rockstar.
 
 ## 2. Textes (français)
-**Sous-titre App Store** (30 car.) : `Carte, missions et astuces`
+**Sous-titre App Store** (30 car.) : `Guide de fan non officiel` (24/12 ; ancien : `Carte, missions et astuces`)
 
 **Texte promotionnel App Store** (170 car., modifiable sans nouvelle version) :
 > La carte interactive, toutes les missions pas à pas, les codes et les astuces : ton guide de poche, qui fonctionne même sans réseau.
 
-**Description courte Google Play** (80 car.) : `Carte interactive, missions, codes et astuces. Guide de fan, même hors ligne.`
+**Description courte Google Play** (80 car.) : `Guide de fan non officiel : carte, missions, codes et astuces, même hors ligne.`
 
 **Description complète** (App Store et Google Play) :
 ```
@@ -45,7 +49,7 @@ RESPECT DE TA VIE PRIVÉE
 
 Le contenu est mis à jour régulièrement, sans attendre une nouvelle version de l'appli.
 
-Guide Facile (GTA 6 Facile) est un guide de fan indépendant. Il n'est ni affilié, ni approuvé par Rockstar Games ou Take-Two Interactive. Grand Theft Auto et GTA sont des marques de Take-Two Interactive.
+GTA 6 Facile est un guide de fan indépendant et non officiel. Il n'est ni affilié, ni approuvé par Rockstar Games ou Take-Two Interactive. Grand Theft Auto et GTA sont des marques de Take-Two Interactive.
 ```
 
 **Mots-clés App Store** (100 car., sans marque, règle 2.3.7) :
@@ -128,12 +132,14 @@ Le contenu est un guide en texte. Il parle d'un jeu pour adultes (missions crimi
 - **Chiffrement (export)** : HTTPS standard seulement. Déjà déclaré dans l'appli (`ITSAppUsesNonExemptEncryption = NO`), donc aucune question à la publication.
 - **Publicité** : **Non** (la version 1.0.0 ne contient ni publicité ni SDK publicitaire). Passe à **Oui** seulement avec un futur mode commercial (voir `MONETISATION.md` § 6), après mise à jour de la description et des déclarations.
 - **Achats intégrés** : Premium `fr.gta6facile.app.premium` (Apple) / `premium` (Google), 2,99 €, non consommable. À déclarer seulement au passage en mode commercial.
-- **Accès aux fonctions** (Google Play, « Accès aux applications ») : tout est accessible sans compte. Le compte sert seulement à synchroniser.
+- **Accès aux fonctions** (Google Play, « Accès aux applications ») : « Certaines fonctionnalités sont restreintes » → la synchronisation demande un compte gratuit et facultatif ; fournir le compte de démonstration (section 9). Tout le reste est accessible sans compte.
 - **Public cible** (Google Play) : 13 ans et plus, ou 16 ans et plus. **Ne pas** cocher « enfants ».
 
 ## 9. Note pour l'équipe de vérification d'Apple (App Review Information)
 ```
-Guide Facile (GTA 6 Facile) est un guide de fan non officiel. Toutes les fonctions sont utilisables sans compte.
+GTA 6 Facile est un guide de fan gratuit et non officiel, sans publicité ni achat. Il n'est pas affilié à Rockstar Games
+ni à Take-Two Interactive. Les images du jeu sont créditées ; nous les retirons sous 24 h sur demande des ayants droit.
+Toutes les fonctions sont utilisables sans compte.
 Le compte (facultatif : e-mail, Google ou « Se connecter avec Apple ») synchronise les favoris et la
 progression avec le site gta6facile.fr. Suppression du compte : Profil > Mon espace > Supprimer mon compte.
 Mises à jour du contenu : l'appli télécharge depuis gta6facile.fr uniquement des pages HTML, des données
@@ -146,3 +152,15 @@ Compte de démonstration : [à créer avant l'envoi : adresse et mot de passe]
 Note du 18/12 : la version 1.0.0 est toujours construite sans publicité ni achat (`app/sans-commerce.js` livré à la place de `commerce.js` par `scripts/app-bundle.mjs`) ; aucun réglage à choisir.
 
 Crée le compte de démonstration sur le site avec une adresse dédiée, puis indique-le ici. Il n'est pas obligatoire, puisque tout marche sans compte, mais il évite un aller-retour avec Apple.
+
+## 10. Déclarations obligatoires (préparées le 24/12/2026)
+- **Compte de démonstration** (Apple et Google) : à créer par le propriétaire sur gta6facile.fr/compte avec une adresse dédiée (alias iCloud), en confirmant l'e-mail. Mot de passe unique, saisi seulement dans App Store Connect et la Play Console, jamais dans le dépôt. Ajouter quelques favoris pour que l'examinateur voie la synchronisation.
+- **Droits sur le contenu** (App Store Connect → Informations sur l'app → Droits sur le contenu) :
+  - « Contient, affiche ou accède à du contenu de tiers » : **Oui** (images et noms du jeu).
+  - « Vous avez tous les droits nécessaires » : réponse à donner **honnêtement** par le propriétaire. L'autorisation de Take-Two n'est pas obtenue (demande du 17/12, relance du 04/01) ; l'usage repose sur la tolérance de Rockstar pour les contenus de fans non commerciaux, qui n'est pas une licence.
+- **Statut de commerçant (UE, DSA)** : App Store Connect → Entreprise → « Statut de commerçant ». Appli gratuite sans revenus d'un particulier : « non-commerçant » est l'option à vérifier. Si « commerçant » : adresse, téléphone et e-mail publics sur la fiche.
+- **Confidentialité** : section 6 (App Store « Données collectées », Google « Sécurité des données ») ; URL https://gta6facile.fr/mentions-legales/#appli.
+- **Âge** : section 7 (Apple 13+ attendu ; IARC PEGI 12 ou 16, public cible aligné sur le résultat).
+- **Chiffrement** : déjà déclaré dans le build (exempté).
+- **Prix** : gratuit, tous pays ; aucun achat intégré, aucune publicité, aucun identifiant publicitaire.
+- **Coordonnées** : URL d'assistance et adresse de contact (section 4).
