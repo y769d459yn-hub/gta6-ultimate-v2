@@ -13,4 +13,6 @@ timeout 300 npm i --no-save --no-audit --no-fund --prefix /tmp/pw playwright@1.4
 NODE_PATH=/tmp/pw/node_modules timeout 720 node app/scripts-ci/essai-android.cjs "$OUT"; r=$?
 timeout 60 adb logcat -d | grep -E "Capacitor/Console|chromium.*(Uncaught|ERROR)|AndroidRuntime" > "$OUT/journal.txt" || true
 grep -E "AndroidRuntime.*FATAL" "$OUT/journal.txt" && { echo "::error::L'appli s'est arrêtée (plantage)"; exit 1; }
+# captures des stores (tâche « captures » uniquement) : vraie appli, rendu de l'émulateur
+if [ "${CAPTURES_STORE:-}" = 1 ]; then NODE_PATH=/tmp/pw/node_modules timeout 900 node app/scripts-ci/captures-android.cjs app/captures-store/android || r=1; fi
 exit $r

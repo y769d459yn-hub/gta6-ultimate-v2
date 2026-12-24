@@ -16,7 +16,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, play, masquage, cle-android]
+        options: [aucune, testflight, play, masquage, cle-android, captures]
       mac:
         description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
         type: choice
@@ -156,7 +156,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
-          script: bash app/scripts-ci/essai-android.sh
+          script: CAPTURES_STORE=${{ inputs.tache == 'captures' && '1' || '' }} bash app/scripts-ci/essai-android.sh
       - name: Essai sur un téléphone Android virtuel (second essai)
         if: steps.emu1.outcome != 'success'
         timeout-minutes: 20
@@ -167,7 +167,13 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
-          script: bash app/scripts-ci/essai-android.sh
+          script: CAPTURES_STORE=${{ inputs.tache == 'captures' && '1' || '' }} bash app/scripts-ci/essai-android.sh
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.tache == 'captures'
+        with:
+          name: captures-store-android
+          path: app/captures-store
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -232,6 +238,16 @@ jobs:
           grep -rl 'gta6facile-appli.goatcounter.com/count' App.app/public | grep -q . && echo "statistiques : compteur de l'appli seulement"
       - name: Essai sur un iPhone virtuel
         run: bash app/scripts-ci/essai-ios.sh
+      - name: Captures des stores sur simulateurs iPhone et iPad (tâche « captures »)
+        if: inputs.tache == 'captures'
+        timeout-minutes: 30
+        run: bash app/scripts-ci/captures-ios.sh
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.tache == 'captures'
+        with:
+          name: captures-store-ios
+          path: app/captures-store
+          retention-days: 14
       - name: Appli pour simulateur en .zip (à envoyer sur Appetize pour l'essayer dans Safari)
         run: cd app/ios/App/build/Build/Products/Debug-iphonesimulator && ditto -c -k --sequesterRsrc --keepParent App.app "$GITHUB_WORKSPACE/GTA6Facile-simulateur.zip"
       - uses: actions/upload-artifact@v4
@@ -364,6 +380,28 @@ jobs:
           if fuites: sys.exit('::error::FUITE dans le journal : ' + ', '.join(fuites))
           print('aucune valeur fictive en clair : masquage validé')
           P
+
+  # Captures des stores (tâche « captures ») : déposées sur une branche à part, captures-stores-<numéro>, pour les relire
+  # avant tout import. Images seulement ; ne touche ni main, ni l'appli, ni le site, ni les stores.
+  captures-depot:
+    name: Dépôt des captures des stores
+    needs: [android, ios]
+    if: always() && github.event_name == 'workflow_dispatch' && inputs.tache == 'captures'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: captures-store-*
+          path: captures
+          merge-multiple: true
+      - name: Pousser les captures sur une branche dédiée
+        run: |
+          cd captures && find . -name '*.png' | sort && git init -q -b "captures-stores-$GITHUB_RUN_NUMBER"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Captures des stores (exécution $GITHUB_RUN_NUMBER, commit $GITHUB_SHA)"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/captures-stores-$GITHUB_RUN_NUMBER"
 
   # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
   # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
