@@ -507,5 +507,18 @@
     "fusion_291": "a3617b18 : durcissement dans les scripts, examen-comptes-suspects.sql, TEST-DEUX-COMPTES.md ; site publié, paquet 20261224120129 code 2e168a29 3039 fichiers, CI appli main OK",
     "branches_appli": "aucune branche app-* ne contient de travail absent de main (git cherry) ; tâche quotidienne 19 h 51 alignée sur main",
     "testflight": "build 97 envoyé sur App Store Connect depuis main a3617b18 (run 51583735809, tous les jobs OK)"
+  },
+  "decisions_24_12_soir": {
+    "build_97": "validé sur iPhone (13 tests natifs OK), conservé",
+    "option_D": "refusée : aucun contournement de la validation Apple",
+    "take_two": "attendre la réponse ; relance du 04/01 maintenue",
+    "prs": "toutes en brouillon",
+    "google_play": "procédure étape par étape transmise, rien lancé",
+    "interdits": "aucun build, publication, dépense ni modification sans accord",
+    "suivi": "mode économie de tokens",
+    "en_attente": [
+      "résultat examen-comptes-suspects.sql (propriétaire)",
+      "réponse Take-Two"
+    ]
   }
 }
