@@ -17,8 +17,11 @@ for spec in "iphone-6.9|1320x2868|iPhone 16 Pro Max;iPhone 17 Pro Max" "iphone-6
   xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b >/dev/null
   xcrun simctl status_bar "$U" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
   xcrun simctl install "$U" "$APP"; mkdir -p "$OUT/$nom"
-  TEST_RUNNER_DOSSIER="$OUT/$nom" xcodebuild test -quiet -project app/scripts-ci/captures-ios/Captures.xcodeproj -scheme Hote \
-    -destination "id=$U" CODE_SIGNING_ALLOWED=YES 2>&1 | grep -E "capture |bienvenue|error|failed|passed" | head -20
+  # durée bornée par appareil (perl alarm : pas de « timeout » sur macOS) ; capture de diagnostic toutes les 90 s
+  ( i=0; while sleep 90; do i=$((i+1)); xcrun simctl io "$U" screenshot "$OUT/diag-$nom-$i.png" >/dev/null 2>&1; done ) & SURV=$!
+  TEST_RUNNER_DOSSIER="$OUT/$nom" perl -e 'alarm shift; exec @ARGV' 720 xcodebuild test -project app/scripts-ci/captures-ios/Captures.xcodeproj -scheme Hote \
+    -destination "id=$U" > "$OUT/xcodebuild-$nom.log" 2>&1; echo "xcodebuild $nom : code $?"; kill $SURV 2>/dev/null
+  grep -E "capture |bienvenue|error:|Test Case|failed|passed|XCTAssert|Testing started|Build succeeded" "$OUT/xcodebuild-$nom.log" | head -30; tail -5 "$OUT/xcodebuild-$nom.log"
   for f in "$OUT/$nom"/[1-6]-*.png; do w=$(sips -g pixelWidth "$f" | awk '/pixelWidth/{print $2}'); h=$(sips -g pixelHeight "$f" | awk '/pixelHeight/{print $2}'); s=$(wc -c < "$f")
     if [ "${w}x${h}" = "$dim" ] && [ "$s" -gt 60000 ]; then echo "✓ $f ${w}x${h} ($s octets)"; else echo "✗ $f ${w}x${h} ($s octets)"; ko=1; fi; done
   xcrun simctl shutdown "$U"; xcrun simctl delete "$U"
