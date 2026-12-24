@@ -517,8 +517,9 @@
     "interdits": "aucun build, publication, dépense ni modification sans accord",
     "suivi": "mode économie de tokens",
     "en_attente": [
-      "résultat examen-comptes-suspects.sql (propriétaire)",
-      "réponse Take-Two"
-    ]
+      "réponse Take-Two (relance 04/01)"
+    ],
+    "comptes_suspects": "examinés (lecture seule) : 5 objets trouvés communs seulement, aucune preuve de mélange ; conservés sans modification (décision du propriétaire)",
+    "google_play_declarations": "publicité Non, AD_ID Non (aucun SDK publicitaire, permission absente) : cohérent ; accès : déclarer la synchronisation réservée à un compte gratuit facultatif ; public cible aligné sur le résultat IARC"
   }
 }
