@@ -240,7 +240,7 @@ jobs:
         run: bash app/scripts-ci/essai-ios.sh
       - name: Captures des stores sur simulateurs iPhone et iPad (tâche « captures »)
         if: inputs.tache == 'captures'
-        timeout-minutes: 30
+        timeout-minutes: 45
         run: bash app/scripts-ci/captures-ios.sh
       - uses: actions/upload-artifact@v4
         if: always() && inputs.tache == 'captures'

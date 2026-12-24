@@ -13,7 +13,7 @@ const taille = (f) => { const b = fs.readFileSync(f); return [b.readUInt32BE(16)
     'am broadcast -a com.android.systemui.demo -e command notifications -e visible false'].forEach(sh);
   const page = async () => { const wv = await dev.webView({ pkg: 'fr.gta6facile.app' }, { timeout: 60000 }); return wv.page(); };
   let p = await page(); let base = new URL(p.url()).origin + '/';
-  await p.goto(base + 'index.html'); await p.evaluate(() => { localStorage.setItem('gf:bienvenue', '1'); sessionStorage.setItem('gf:ouv', '1'); });
+  await p.goto(base + 'index.html'); await p.evaluate(() => { localStorage.setItem('gf:bienvenue', '1'); sessionStorage.setItem('gf:ouv', '1'); }); await p.reload(); await p.waitForTimeout(3000);
   let ko = 0;
   for (const [nom, dim, dpi] of FORMATS) {
     fs.mkdirSync(`${OUT}/${nom}`, { recursive: true }); sh(`wm size ${dim}`); sh(`wm density ${dpi}`);
