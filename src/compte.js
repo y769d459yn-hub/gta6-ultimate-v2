@@ -13,6 +13,8 @@
   const CLES = { favs: 'lg:favs', done: 'lg:done', missions: 'lg:missions', trouves: 'lg:carte-trouves' };
   const ATTENTE = 'lg:sync-attente'; // modification locale pas encore arrivée sur le compte (hors connexion)
   const UID = 'lg:sb-uid';
+  const ANCIEN = 'lg:sb-ancien'; // dernier compte déconnecté sur ce navigateur : ses données ne vont jamais dans un autre compte
+  const BASE = 'lg:sync-base'; // dernier état commun navigateur / compte : sert à reconnaître une suppression lors d'une fusion
   const page = document.querySelector('[data-auth]');
   const ls = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* */ } }, del: (k) => { try { localStorage.removeItem(k); } catch (e) { /* */ } } };
   // Invitation facultative : les sauvegardes restent locales sans compte.
@@ -112,11 +114,34 @@
   const lire = (k, d) => { try { const v = ls.get(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
   const local = () => Object.fromEntries(Object.entries(CLES).map(([n, k]) => [n, lire(k, [])]));
   const cleFav = (x) => x.type + ':' + x.id;
-  function fusion(a, b) {
-    const favs = [...(a.favs || [])]; const vus = new Set(favs.map(cleFav));
-    (b.favs || []).forEach((x) => { if (!vus.has(cleFav(x))) { favs.push(x); vus.add(cleFav(x)); } });
-    const u = (k) => [...new Set([...(a[k] || []), ...(b[k] || [])])];
-    return { favs: favs.sort((x, y) => (y.ts || 0) - (x.ts || 0)), done: u('done'), missions: u('missions'), trouves: u('trouves') };
+  // réunion des deux côtés ; avec un état commun (base), un élément présent dans la base mais retiré d'un côté
+  // reste retiré (une suppression faite sur un appareil ne réapparaît pas après une fusion)
+  function fusion(a, b, base) {
+    const out = {};
+    for (const n of Object.keys(CLES)) {
+      const k = n === 'favs' ? cleFav : (x) => String(x);
+      const A = a[n] || [], B = b[n] || [], Z = base ? new Set((base[n] || []).map(k)) : null;
+      const dansA = new Set(A.map(k)), dansB = new Set(B.map(k)), vus = new Set(), r = [];
+      for (const x of [...A, ...B]) { const c = k(x); if (vus.has(c)) continue; vus.add(c); if (Z && Z.has(c) && !(dansA.has(c) && dansB.has(c))) continue; r.push(x); }
+      out[n] = r;
+    }
+    out.favs.sort((x, y) => (y.ts || 0) - (x.ts || 0));
+    return out;
+  }
+  // première connexion d'un compte sur ce navigateur : les données d'un autre compte sont mises de côté pour lui
+  // (jamais versées dans ce compte) ; celles d'un invité sont reprises ; celles mises de côté pour ce compte reviennent
+  function baseCompte() {
+    const ancien = ls.get(UID) || ls.get(ANCIEN);
+    let d = local();
+    if (ancien && ancien !== user.id) { ls.set('lg:sauve:' + ancien, JSON.stringify(d)); d = {}; }
+    // progression sans propriétaire connu (invité, ou compte déconnecté avant ce correctif, qui ne laissait aucune trace) :
+    // jamais versée d'office dans un compte ; refusée, elle reste de côté sur ce navigateur, rien n'est effacé
+    else if (!ancien && Object.values(d).some((l) => l && l.length) && !window.confirm('Ce navigateur contient une progression qui n’est rattachée à aucun compte (favoris, missions, collections…).\n\nOK : l’ajouter à ton compte.\nAnnuler : la laisser de côté sur ce navigateur, sans l’ajouter.')) {
+      ls.set('lg:sauve:sans-compte', JSON.stringify(fusion(d, lire('lg:sauve:sans-compte', null) || {}))); d = {};
+    }
+    const sv = lire('lg:sauve:' + user.id, null); if (sv) { d = fusion(d, sv); ls.del('lg:sauve:' + user.id); }
+    ls.del(ANCIEN); ls.del(BASE);
+    return d;
   }
   function ecrireLocal(d) {
     applique = true;
@@ -134,7 +159,7 @@
   async function envoyer() {
     if (!sb || !user) return;
     const { error } = await sb.from('espace').upsert({ user_id: user.id, donnees: local(), maj: new Date().toISOString() });
-    if (!error) ls.del(ATTENTE); // tout est bien arrivé sur le compte
+    if (!error) { ls.del(ATTENTE); ls.set(BASE, JSON.stringify(local())); } // tout est bien arrivé sur le compte
     etat(error ? 'erreur' : 'ok');
   }
   const plusTard = () => { clearTimeout(pousse); pousse = setTimeout(envoyer, 800); };
@@ -146,12 +171,12 @@
     const { data, error } = await sb.from('espace').select('donnees').eq('user_id', user.id).maybeSingle();
     if (error) { etat('erreur'); return; }
     const distant = (data && data.donnees) || {};
-    if (ls.get(UID) !== user.id) { // première connexion sur cet appareil : on garde tout
-      ecrireLocal(fusion(local(), distant)); ls.set(UID, user.id); await envoyer();
+    if (ls.get(UID) !== user.id) { // première connexion de ce compte sur cet appareil
+      ecrireLocal(fusion(baseCompte(), distant)); ls.set(UID, user.id); await envoyer();
       const n = (local().favs || []).length; if (n) toast(`${n} favori${n > 1 ? 's' : ''} sur ton compte`);
     } else if (data && ls.get(ATTENTE)) { // modifications faites ici sans réseau, pas encore envoyées : on fusionne au lieu d'écraser
-      ecrireLocal(fusion(local(), distant)); await envoyer();
-    } else if (data) { ecrireLocal({ ...local(), ...distant }); etat('ok'); } else await envoyer();
+      ecrireLocal(fusion(local(), distant, lire(BASE, null))); await envoyer();
+    } else if (data) { ecrireLocal({ ...local(), ...distant }); ls.set(BASE, JSON.stringify(local())); etat('ok'); } else await envoyer();
     sessionStorage.removeItem('lg:rechargé');
   }
 
@@ -298,12 +323,12 @@
       occupe(f, true); const { error } = await sb.auth.updateUser({ password: f.mdp.value }); occupe(f, false);
       if (error) msg(FR(error)); else { f.reset(); toast('Mot de passe modifié'); afficher(); }
     });
-    $('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Tu es déconnecté'); });
+    $('[data-auth-out]', page).addEventListener('click', async () => { if (ls.get(ATTENTE)) await envoyer().catch(() => {}); await sb.auth.signOut(); ls.set(ANCIEN, ls.get(UID) || ''); ls.del(UID); ls.del(ATTENTE); ls.del(BASE); user = null; afficher(); vue('connexion'); toast('Tu es déconnecté'); });
     $('[data-auth-del]', page).addEventListener('click', async () => {
       if (!confirm('Supprimer ton compte ? Tes favoris restent sur cet appareil, mais ne seront plus sauvegardés en ligne. Cette action est définitive.')) return;
       const { error } = await sb.rpc('supprimer_mon_compte');
       if (error) return msg(FR(error));
-      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');
+      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); ls.del(BASE); ls.del(ANCIEN); user = null; afficher(); vue('connexion'); toast('Compte supprimé');
     });
     vue('connexion');
   }

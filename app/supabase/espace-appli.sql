@@ -9,8 +9,12 @@ create table if not exists public.espace_appli (
   reperes  jsonb not null default '[]'::jsonb,  -- [{"id","n","x","y","ts"}] repères posés sur la carte
   vus      jsonb not null default '[]'::jsonb,  -- 40 dernières fiches consultées [{"h","t","s","i","ts"}]
   plustard jsonb not null default '[]'::jsonb,  -- lectures différées [{"h","t","s","i","ts"}]
+  perso    jsonb not null default '{}'::jsonb,  -- {"etapes": {astuce: [étapes]}, "obj": {mission: [objectifs]}, "epingles": [...], "vedette": véhicule du garage}
   maj      timestamptz not null default now()
 );
+
+-- version du 24/12 : colonne « perso » ajoutée (sans effet si elle existe déjà ; aucune donnée existante modifiée)
+alter table public.espace_appli add column if not exists perso jsonb not null default '{}'::jsonb;
 
 alter table public.espace_appli enable row level security;
 drop policy if exists "lire mon espace appli" on public.espace_appli;
@@ -27,11 +31,11 @@ grant select, insert, update, delete on public.espace_appli to authenticated;
 -- Garde-fous (taille et forme)
 alter table public.espace_appli drop constraint if exists espace_appli_forme;
 alter table public.espace_appli add constraint espace_appli_forme check (
-  jsonb_typeof(profil) = 'object' and jsonb_typeof(reperes) = 'array' and jsonb_typeof(vus) = 'array' and jsonb_typeof(plustard) = 'array'
+  jsonb_typeof(profil) = 'object' and jsonb_typeof(reperes) = 'array' and jsonb_typeof(vus) = 'array' and jsonb_typeof(plustard) = 'array' and jsonb_typeof(perso) = 'object'
   and coalesce(length(profil->>'p'), 0) <= 20
   and coalesce((profil->>'av')::int, 0) between 0 and 7 and coalesce((profil->>'ban')::int, 0) between 0 and 5
   and jsonb_array_length(reperes) <= 300 and jsonb_array_length(vus) <= 40 and jsonb_array_length(plustard) <= 300
-  and pg_column_size(profil) + pg_column_size(reperes) + pg_column_size(vus) + pg_column_size(plustard) < 200000
+  and pg_column_size(profil) + pg_column_size(reperes) + pg_column_size(vus) + pg_column_size(plustard) + pg_column_size(perso) < 200000
 );
 
--- Retour arrière : drop table if exists public.espace_appli;
+-- Retour arrière : app/supabase/espace-appli-retour.sql (l'appli garde tout sur l'appareil et cesse d'essayer pendant 24 h)

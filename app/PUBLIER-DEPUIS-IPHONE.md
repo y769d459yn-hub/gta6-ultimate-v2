@@ -14,7 +14,7 @@ Les étapes marquées 💶 coûtent de l'argent. Elles ne sont à faire que lors
 ---
 
 ## Étape 0 : avant de payer (gratuit, déjà fait ou faisable aujourd'hui)
-- [x] Appli compilée pour Android et iOS à chaque envoi sur `app-mobile` (onglet **Actions** de GitHub).
+- [x] Appli compilée pour Android et iOS à chaque envoi sur `main` qui touche l'appli (onglet **Actions** de GitHub).
 - [x] Fiche des stores, icônes, captures, textes : `app/store/FICHE-STORES.md`.
 - [x] Politique de confidentialité en ligne : https://gta6facile.fr/mentions-legales/#appli
 - [ ] Essayer l'APK Android de test sur un téléphone Android prêté. GitHub → Actions → dernière exécution → **android-apk-test**.
@@ -54,8 +54,10 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 4. Crée l'appli : **Créer une application**.
    - Nom **`Guide Facile : Carte & Astuces`** ; langue Français ; type **Application** ; **Gratuite**.
 
-## Étape 6 : clé d'envoi Android (une fois, 10 minutes, **sur un ordinateur**)
-Changement du 12/12/2026 : la tâche « cle-android » est supprimée. Le dépôt est public : la clé ne doit jamais passer par un artefact GitHub.
+## Étape 6 : clé d'envoi Android (une fois)
+**Depuis l'iPhone (proposé le 24/12, après accord et fusion)** : voir `app/ANDROID-CLE-IPHONE.md`. La clé est créée dans la machine de GitHub et va directement dans les secrets, sans artefact ni journal (la raison de la suppression du 12/12).
+
+**Méthode de secours, sur un ordinateur** :
 1. Sur un ordinateur (Mac, PC ou Linux) avec Java installé, ouvre un terminal et tape :
    `keytool -genkeypair -v -storetype PKCS12 -keystore envoi.p12 -alias envoi -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=GTA 6 Facile, C=FR"`
    Choisis un mot de passe d'au moins 16 caractères et garde-le dans ton gestionnaire de mots de passe.
@@ -68,7 +70,7 @@ Changement du 12/12/2026 : la tâche « cle-android » est supprimée. Le dépô
 Google Play garde ensuite sa propre clé de signature (« signature par Google Play », activée par défaut). Si la clé d'envoi est perdue, elle se remplace dans la Play Console.
 
 ## Étape 7 : premier paquet Google Play et test fermé (14 jours)
-1. Actions → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **play** → Run workflow. Tu peux aussi me dire « **fais le paquet Play** ».
+1. Actions → **Application mobile** → **Run workflow** → branche `main`, tâche **play** → Run workflow. Tu peux aussi me dire « **fais le paquet Play** ».
 2. GitHub → Actions → artefact **google-play-aab** → télécharge-le, puis ouvre le zip dans Fichiers. Il contient `app-release.aab`.
 3. Play Console → ton appli → **Tests → Test fermé** → Créer une version → **Importer** → choisis `app-release.aab`.
 4. **Testeurs** : ajoute **au moins 12 personnes** (leurs adresses Gmail), par une liste d'e-mails ou un groupe Google.

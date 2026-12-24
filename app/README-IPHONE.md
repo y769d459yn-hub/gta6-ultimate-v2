@@ -6,7 +6,7 @@ L'appli (iOS + Android) est construite **à partir du site** : aucune page n'est
 ## Où se trouve quoi
 | Élément | Emplacement |
 |---|---|
-| Branche de travail de l'appli | `app-mobile` (jamais fusionnée dans `main` sans ton accord) |
+| Branche de référence de l'appli | `main`, commune au site et à l'appli depuis le 24/12/2026 (les anciennes branches `app-*` ne servent plus) |
 | Projet Capacitor (Android, iOS, icônes, réglages) | dossier `app/` |
 | Fabrication du contenu de l'appli | `scripts/app-bundle.mjs` |
 | Contrôle des liens et fichiers de l'appli | `scripts/app-verifier.mjs` |
@@ -14,7 +14,7 @@ L'appli (iOS + Android) est construite **à partir du site** : aucune page n'est
 
 ## Lancer une compilation
 1. Appli **GitHub** → dépôt `gta6-ultimate-v2` → onglet **Actions**.
-2. Choisis **Application mobile** : chaque envoi sur la branche `app-mobile` lance automatiquement le travail.
+2. Choisis **Application mobile** : chaque envoi sur `main` qui touche l'appli lance automatiquement le travail.
    Pour la relancer : ouvre la dernière exécution → **Re-run all jobs**.
 3. Lien direct : https://github.com/y769d459yn-hub/gta6-ultimate-v2/actions/workflows/app.yml
 

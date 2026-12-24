@@ -158,14 +158,14 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   // comptes dans l'appli : jamais de mélange entre deux comptes sur un même appareil (copie embarquée de compte.js ; le site reste intact)
   {
     const fp = path.join(OUT, 'assets', 'compte.js'); let cs = fs.readFileSync(fp, 'utf8');
-    const S1 = "    if (ls.get(UID) !== user.id) { // première connexion sur cet appareil : on garde tout\n      ecrireLocal(fusion(local(), distant));";
-    const S2 = "$('[data-auth-out]', page).addEventListener('click', async () => { await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;";
-    const S3 = "      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null; afficher(); vue('connexion'); toast('Compte supprimé');";
+    const S1 = "    if (ls.get(UID) !== user.id) { // première connexion de ce compte sur cet appareil\n      ecrireLocal(fusion(baseCompte(), distant));";
+    const S2 = "$('[data-auth-out]', page).addEventListener('click', async () => { if (ls.get(ATTENTE)) await envoyer().catch(() => {}); await sb.auth.signOut(); ls.set(ANCIEN, ls.get(UID) || ''); ls.del(UID); ls.del(ATTENTE); ls.del(BASE); user = null;";
+    const S3 = "      await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); ls.del(BASE); ls.del(ANCIEN); user = null; afficher(); vue('connexion'); toast('Compte supprimé');";
     const S4 = '  async function synchroniser() {';
     const S5 = "    sessionStorage.removeItem('lg:rechargé');\n  }";
     if (![S1, S2, S3, S4, S5].every((x) => cs.split(x).length === 2)) { console.error("compte.js : points d'accroche de l'appli introuvables (séparation des comptes)"); process.exit(1); }
     cs = cs.replace(S4, `  // appli : données personnelles propres à l'appareil (clés gf:) suivies avec le compte
-  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette', 'gf:ea-maj'];
+  const PERSO = ['gf:obj', 'gf:etapes', 'gf:epingles', 'gf:hist', 'gf:reprendre', 'gf:profil', 'gf:vus', 'gf:plustard', 'gf:reperes', 'gf:vedette', 'gf:ea-maj', 'gf:ea-base'];
   const perso = () => Object.fromEntries(PERSO.map((k) => [k, ls.get(k)]).filter(([, v]) => v != null));
   const viderPerso = () => PERSO.forEach((k) => ls.del(k));
   const mettreDeCote = (id) => ls.set('gf:sauve:' + id, JSON.stringify({ d: local(), gf: perso(), ts: Date.now() }));
@@ -173,7 +173,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     const id = user && user.id;
     if (envoi && ls.get(ATTENTE)) await envoyer().catch(() => {});
     if (envoi && id && (ls.get(ATTENTE) || Object.keys(perso()).length)) mettreDeCote(id); // non envoyé ou propre à l'appareil : gardé pour ce compte, rien n'est perdu
-    await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); user = null;
+    await sb.auth.signOut(); ls.del(UID); ls.del(ATTENTE); ls.del(BASE); ls.del(ANCIEN); user = null;
     ecrireLocal({}); viderPerso(); // l'appareil repart vide : le compte suivant ne reçoit rien du précédent
   }
 ` + S4);
@@ -190,22 +190,40 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     cs = cs.replace(S5, `    await syncAppli();
 ` + S5);
     cs = cs.replace(S4, `  const EA = { profil: 'gf:profil', reperes: 'gf:reperes', vus: 'gf:vus', plustard: 'gf:plustard' };
+  // fusion élément par élément : réunion des deux côtés, l'élément le plus récent l'emporte ; avec l'état commun
+  // de la dernière synchronisation (gf:ea-base), un élément retiré d'un côté reste retiré (pas de résurrection)
+  const m3 = (A, B, Z, cle, ts) => { const zs = Z ? new Set(Z.map(String)) : null, a = new Map(), b = new Map(), r = new Map();
+    (A || []).forEach((x) => a.set(String(cle(x)), x)); (B || []).forEach((x) => b.set(String(cle(x)), x));
+    for (const [c, x] of [...a, ...b]) { if (zs && zs.has(c) && !(a.has(c) && b.has(c))) continue; const y = r.get(c); if (!y || (ts && (ts(x) || 0) > (ts(y) || 0))) r.set(c, x); }
+    return [...r.values()]; };
+  const mObj = (A, B, Z) => { const r = {}; for (const k of new Set([...Object.keys(A || {}), ...Object.keys(B || {})])) { const v = m3((A || {})[k], (B || {})[k], Z && Z[k], (x) => x); if (v.length) r[k] = v; } return r; };
   async function syncAppli() {
     if (!user || Date.now() - Number(ls.get('gf:ea-absent') || 0) < 864e5) return;
-    const { data, error } = await sb.from('espace_appli').select('profil,reperes,vus,plustard').eq('user_id', user.id).maybeSingle();
+    let { data, error } = await sb.from('espace_appli').select('profil,reperes,vus,plustard,perso').eq('user_id', user.id).maybeSingle();
+    let sansPerso = false;
+    if (error && /perso/.test(error.message || '')) { sansPerso = true; ({ data, error } = await sb.from('espace_appli').select('profil,reperes,vus,plustard').eq('user_id', user.id).maybeSingle()); }
     if (error) { if (/42P01|PGRST20[45]|does not exist|schema cache/i.test((error.code || '') + ' ' + (error.message || ''))) ls.set('gf:ea-absent', String(Date.now())); return; }
-    const majL = lire('gf:ea-maj', {}), majD = (data && data.profil && data.profil._maj) || {}, sortie = {}, maj = {};
-    for (const [k, cle] of Object.entries(EA)) {
-      const l = lire(cle, k === 'profil' ? null : []), d = data ? data[k] : null;
-      if (k === 'vus') { const m = new Map(); [...(d || []), ...(l || [])].forEach((x) => { if (x && x.h && (!m.has(x.h) || m.get(x.h).ts < x.ts)) m.set(x.h, x); }); sortie.vus = [...m.values()].sort((a, b) => b.ts - a.ts).slice(0, 40); continue; }
-      const prendDistant = d != null && (l == null || (majD[k] || 0) > (majL[k] || 0));
-      sortie[k] = prendDistant ? d : (l != null ? l : (k === 'profil' ? {} : [])); maj[k] = Math.max(majD[k] || 0, majL[k] || 0);
-    }
-    const prof = Object.assign({}, sortie.profil); delete prof._maj; sortie.profil = Object.assign({}, prof, { _maj: maj });
+    const Z = lire('gf:ea-base', null), majL = lire('gf:ea-maj', {}), majD = (data && data.profil && data.profil._maj) || {}, d = data || {};
+    // profil : la modification la plus récente l'emporte (dates gf:ea-maj)
+    const pL = lire(EA.profil, null), pD = d.profil || null, prof = Object.assign({}, (pD && (pL == null || (majD.profil || 0) > (majL.profil || 0))) ? pD : (pL || {})); delete prof._maj;
+    const maj = { profil: Math.max(majD.profil || 0, majL.profil || 0) };
+    const reperes = m3(lire(EA.reperes, []), d.reperes, Z && Z.reperes, (x) => x.id, (x) => x.ts);
+    const plustard = m3(lire(EA.plustard, []), d.plustard, Z && Z.plustard, (x) => x.h, (x) => x.ts);
+    const vm = new Map(); [...(d.vus || []), ...lire(EA.vus, [])].forEach((x) => { if (x && x.h && (!vm.has(x.h) || vm.get(x.h).ts < x.ts)) vm.set(x.h, x); });
+    const vus = [...vm.values()].sort((a, b) => b.ts - a.ts).slice(0, 40);
+    // étapes des astuces, objectifs des missions, épingles, véhicule en vedette du garage
+    const P = d.perso || {}, vedL = lire('gf:vedette', null), vedZ = Z ? Z.vedette : undefined;
+    const perso = { etapes: mObj(lire('gf:etapes', {}), P.etapes, Z && Z.etapes), obj: mObj(lire('gf:obj', {}), P.obj, Z && Z.obj),
+      epingles: m3(lire('gf:epingles', []), P.epingles, Z && Z.epingles, (x) => x).map(String),
+      vedette: (vedL != null && vedL !== vedZ) ? vedL : (P.vedette != null ? P.vedette : vedL) };
     if (Object.keys(prof).length) ls.set(EA.profil, JSON.stringify(prof));
-    for (const k of ['reperes', 'vus', 'plustard']) ls.set(EA[k], JSON.stringify(sortie[k]));
+    ls.set(EA.reperes, JSON.stringify(reperes)); ls.set(EA.plustard, JSON.stringify(plustard)); ls.set(EA.vus, JSON.stringify(vus));
+    ls.set('gf:etapes', JSON.stringify(perso.etapes)); ls.set('gf:obj', JSON.stringify(perso.obj)); ls.set('gf:epingles', JSON.stringify(perso.epingles)); if (perso.vedette != null) ls.set('gf:vedette', JSON.stringify(perso.vedette));
     ls.set('gf:ea-maj', JSON.stringify(maj));
-    await sb.from('espace_appli').upsert({ user_id: user.id, ...sortie, maj: new Date().toISOString() });
+    const ligne = { user_id: user.id, profil: Object.assign({}, prof, { _maj: maj }), reperes, vus, plustard, maj: new Date().toISOString() };
+    if (!sansPerso) ligne.perso = perso;
+    const { error: e2 } = await sb.from('espace_appli').upsert(ligne);
+    if (!e2) ls.set('gf:ea-base', JSON.stringify({ reperes: reperes.map((x) => x.id), plustard: plustard.map((x) => x.h), epingles: perso.epingles, etapes: perso.etapes, obj: perso.obj, vedette: perso.vedette }));
   }
 ` + S4);
     cs = cs.replace(S2, "$('[data-auth-out]', page).addEventListener('click', async () => { await quitterCompte(true);");
