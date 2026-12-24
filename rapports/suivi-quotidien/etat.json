@@ -1,456 +1,501 @@
 {
- "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-23",
- "open_gta6_map_revision": "ba217ce3",
- "carte_reperes": 8175,
- "flamants": {
-  "annonces": 125,
-  "reperes": 118,
-  "revision": "0ff21776"
- },
- "cartes_a_collectionner": {
-  "collections": 18,
-  "cartes": 480,
-  "a_rattacher": 2
- },
- "statuts": {
-  "glitchs_publies": {
-   "vert": 0,
-   "orange": 10,
-   "rouge": 0,
-   "faux": 0
+  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
+  "date": "2026-12-23",
+  "open_gta6_map_revision": "ba217ce3",
+  "carte_reperes": 8175,
+  "flamants": {
+    "annonces": 125,
+    "reperes": 118,
+    "revision": "0ff21776"
   },
-  "detail": {
-   "documente": 1,
-   "a-reverifier": 1,
-   "non-confirme": 8
+  "cartes_a_collectionner": {
+    "collections": 18,
+    "cartes": 480,
+    "a_rattacher": 2
   },
-  "derniere_version_jeu": "01.003.001"
- },
- "base_en_attente": 801,
- "pages_courtes": 113,
- "suivi_seo": {
-  "anomalies": 0,
-  "alertes": 0,
-  "plan_du_site": 739,
-  "references_gsc": {
-   "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
-   "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
-   "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
-   "derniere_exploration_inspection": {
-    "vehicules/benefactor-dubsta/": "2026-12-04",
-    "vehicules/maibatsu-manchez/": "2026-12-08",
-    "carte/": "2026-12-05"
-   },
-   "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
-   "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+  "statuts": {
+    "glitchs_publies": {
+      "vert": 0,
+      "orange": 10,
+      "rouge": 0,
+      "faux": 0
+    },
+    "detail": {
+      "documente": 1,
+      "a-reverifier": 1,
+      "non-confirme": 8
+    },
+    "derniere_version_jeu": "01.003.001"
   },
-  "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
-  "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
-  "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
- },
- "a_faire": [
-  "pages courtes (7c)",
-  "véhicules GTA Wiki (2)",
-  "astuces à vérifier (3)"
- ],
- "report_24_12": {
-  "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
-  "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
-  "revision_amont_en_attente": "4ac970d2"
- },
- "fusions_10_12": {
-  "prs": [
-   199,
-   200,
-   201,
-   202,
-   203,
-   204,
-   205,
-   207,
-   208,
-   209
+  "base_en_attente": 801,
+  "pages_courtes": 113,
+  "suivi_seo": {
+    "anomalies": 0,
+    "alertes": 0,
+    "plan_du_site": 739,
+    "references_gsc": {
+      "rapport_complet": "Toutes les pages connues (10/12) : 793 connues, 453 indexées, 191 détectées non indexées (liste : rapports/seo-suivi/gsc/2026-12-10-detectees-non-indexees.json), 13 explorées non indexées",
+      "vue_sitemap": "filtrée par sitemap (10/12) : 687 découvertes, 428 indexées, 193 non indexées (191 détectées, 2 explorées : missions/island-dreams/, a-propos/)",
+      "regle": "ne jamais mélanger le rapport complet et la vue filtrée ; une URL sortie de « détectée » n'est comptée indexée que sur relevé ou inspection",
+      "derniere_exploration_inspection": {
+        "vehicules/benefactor-dubsta/": "2026-12-04",
+        "vehicules/maibatsu-manchez/": "2026-12-08",
+        "carte/": "2026-12-05"
+      },
+      "www": "redirection vers le domaine sans www confirmée manuellement le 10/12 ; état de l'hôte sain sur les deux domaines",
+      "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 réponses 200 ensuite) ; 404 = 1 % de l'exploration, URL non connues"
+    },
+    "priorite_missions": "104 missions principales jamais explorées (référence 10/12) : suivre chaque relevé (entrées, sorties confirmées, sorties non confirmées, passage en « explorée, non indexée ») ; 10 missions prioritaires dans rapports/seo-suivi/diagnostic-24-12/recommandations.md (F)",
+    "erreurs_a_suivre": "503 passagère sur vehicules/mammoth-patriot-92/ le 10/12 pendant la mise en ligne de #190 (10/10 en 200 ensuite) ; 404 connues de l'exploration (favicon.ico, apple-app-site-association, assets/glitch-g7.webp, /*) toujours en 404 le 10/12 : explications et propositions dans recommandations.md (G) ; ne pas les déclarer présentes sans nouvelle vérification",
+    "concurrence_14_12": "mesurer la concurrence française sur les 10 missions de la sélection F (relevé du lundi)"
+  },
+  "a_faire": [
+    "pages courtes (7c)",
+    "véhicules GTA Wiki (2)",
+    "astuces à vérifier (3)"
   ],
-  "sauvegardes": "production-avant-199 à -209 ; sauvegarde complète sauvegarde-2026-12-10-1813 (restauration testée)",
-  "plan_du_site": {
-   "depot": 688,
-   "en_ligne": 690,
-   "ecart": "2 dossiers issus du contenu de l'administration (caches-argent, operations-gangs)"
+  "report_24_12": {
+    "decision": "option C du 10/12 : 221 repères Open GTA 6 Map (révision 4ac970d2, dont le flamant 067) non publiés, à vérifier avant le bilan du 24/12",
+    "fichier": "rapports/carte/report-24-12/reperes-en-attente.json",
+    "revision_amont_en_attente": "4ac970d2"
   },
-  "evenements": {
-   "emplacements": 868,
-   "noms": 680,
-   "avec_capture": 597,
-   "sans_capture": 271,
-   "confirmes": 0
+  "fusions_10_12": {
+    "prs": [
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      207,
+      208,
+      209
+    ],
+    "sauvegardes": "production-avant-199 à -209 ; sauvegarde complète sauvegarde-2026-12-10-1813 (restauration testée)",
+    "plan_du_site": {
+      "depot": 688,
+      "en_ligne": 690,
+      "ecart": "2 dossiers issus du contenu de l'administration (caches-argent, operations-gangs)"
+    },
+    "evenements": {
+      "emplacements": 868,
+      "noms": 680,
+      "avec_capture": 597,
+      "sans_capture": 271,
+      "confirmes": 0
+    },
+    "narcos_014": "emplacement douteux, retiré par OGM le 09/12, aucune seconde source",
+    "images_retirees": 5,
+    "appli_206": "non fusionnée : compilation iOS en attente (aucun exécuteur macOS disponible), Android OK"
   },
-  "narcos_014": "emplacement douteux, retiré par OGM le 09/12, aucune seconde source",
-  "images_retirees": 5,
-  "appli_206": "non fusionnée : compilation iOS en attente (aucun exécuteur macOS disponible), Android OK"
- },
- "vehicules": {
-  "mise_en_ligne": "#224 fusionnée le 11/12 (80833a7)",
-  "fiches": 362,
-  "image_exacte": 326,
-  "visuel_representatif": 31,
-  "sans_image": [
-   "blade-500",
-   "declasse-bobcat-500-55",
-   "fishing-boat",
-   "rugger-fortune",
-   "rugger-hemming"
-  ],
-  "rattachements_carte_depuis_12bd80b": 265,
-  "seo_gel_fiches": 25,
-  "sauvegarde": "branche claude/sauvegarde-avant-224 + release brouillon « Sauvegarde complète du 2026-12-11-1438 »"
- },
- "mises_en_ligne_11_12": [
-  "#224 (80833a7)",
-  "#217 (7bef335)",
-  "#225 Facebook (45362d7)",
-  "#226 e0668ec",
-  "#227 a522b9d",
-  "#228 9987786",
-  "#229 930a715",
-  "#230 9c1e071",
-  "#231 0771ac4",
-  {
-   "pr": 232,
-   "objet": "dossier codes-coffres : sections/FAQ du dépôt (priorité par empreinte, admin sauvegardé)"
+  "vehicules": {
+    "mise_en_ligne": "#224 fusionnée le 11/12 (80833a7)",
+    "fiches": 362,
+    "image_exacte": 326,
+    "visuel_representatif": 31,
+    "sans_image": [
+      "blade-500",
+      "declasse-bobcat-500-55",
+      "fishing-boat",
+      "rugger-fortune",
+      "rugger-hemming"
+    ],
+    "rattachements_carte_depuis_12bd80b": 265,
+    "seo_gel_fiches": 25,
+    "sauvegarde": "branche claude/sauvegarde-avant-224 + release brouillon « Sauvegarde complète du 2026-12-11-1438 »"
   },
-  {
-   "pr": 233,
-   "objet": "H1 astuce codes-coffres « …dans GTA 6 ? » (exception autorisée)"
+  "mises_en_ligne_11_12": [
+    "#224 (80833a7)",
+    "#217 (7bef335)",
+    "#225 Facebook (45362d7)",
+    "#226 e0668ec",
+    "#227 a522b9d",
+    "#228 9987786",
+    "#229 930a715",
+    "#230 9c1e071",
+    "#231 0771ac4",
+    {
+      "pr": 232,
+      "objet": "dossier codes-coffres : sections/FAQ du dépôt (priorité par empreinte, admin sauvegardé)"
+    },
+    {
+      "pr": 233,
+      "objet": "H1 astuce codes-coffres « …dans GTA 6 ? » (exception autorisée)"
+    },
+    {
+      "pr": 234,
+      "objet": "poids/rapports de 7 véhicules (GTABase, données du jeu)",
+      "fusion": "41d45c7"
+    },
+    {
+      "pr": 235,
+      "objet": "masquage poids/rapports non vérifiés (217 fiches)",
+      "fusion": "0c4398d"
+    }
+  ],
+  "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
+  "metadonnees_admin": [
+    "astuces/caches-argent",
+    "astuces/operations-gangs",
+    "dossiers/codes-coffres",
+    "glitchs/argent-infini-grange-rouge"
+  ],
+  "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)",
+  "doublons_a_examiner": {
+    "info": "même marque et même inspiration réelle, hors variantes police/taxi évidentes (contrôle du 11/12) ; vérifier avec GTA Wiki/GTABase avant toute fusion",
+    "paires": [
+      [
+        "vapid-liberator",
+        "vapid-marshall",
+        "vapid-sandking-xt"
+      ],
+      [
+        "brute-camper",
+        "brute-rental-bus"
+      ],
+      [
+        "buckingham-luxor",
+        "buckingham-shamal"
+      ],
+      [
+        "jobuilt-phantom",
+        "jobuilt-rubble"
+      ],
+      [
+        "vapid-stanier-98",
+        "vapid-stanier-g2"
+      ],
+      [
+        "annis-elegy-90",
+        "annis-venturas-blvd-elegy-90"
+      ],
+      [
+        "albany-buccaneer-65",
+        "albany-buccaneer-custom"
+      ]
+    ]
   },
-  {
-   "pr": 234,
-   "objet": "poids/rapports de 7 véhicules (GTABase, données du jeu)",
-   "fusion": "41d45c7"
+  "prs_en_attente": [],
+  "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles",
+  "indexation_11_12": "rapports/seo-suivi/indexation-11-12.json",
+  "coffres_11_12": "rapports/coffres/coffres-11-12.json",
+  "vehicules_prioritaires_11_12": "rapports/vehicules-prioritaires-11-12.json",
+  "gtabase_403": "2026-12-11 : ne pas interroger en rafale",
+  "registre_reference": "relevée le 11/12 nuit AVEC data-admin/contenu.json (les alertes antérieures sur les 4 pages admin étaient de fausses alertes)",
+  "admin_priorite_depot": "data/admin-priorite-depot.json : dossiers/codes-coffres sections+faq ; vérifier au build l'absence d'avertissement « administration : … modifié depuis la sauvegarde »",
+  "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
+  "applis": "81a1dac (121.4 Mo, 0 erreur)",
+  "mises_en_ligne_11_12_nuit": [],
+  "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy).",
+  "mises_en_ligne_11_12_soir": {
+    "#236": "astuce Vitello Cyberlines",
+    "#237": "cohérence codes coffres + règle du vérificateur",
+    "#238": "recoupement Game8 (49 codes : 24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique)",
+    "#239": "barres de la fiche du jeu pour 98 véhicules",
+    "#240": "image officielle du Blade Powerboats 500",
+    "controle": "757/757 pages 200 ; réseaux OK ordinateur/iPhone/Android ; registre : 16 fiches test (texte seulement) + 1 page ajoutée, relevé enregistré"
   },
-  {
-   "pr": 235,
-   "objet": "masquage poids/rapports non vérifiés (217 fiches)",
-   "fusion": "0c4398d"
-  }
- ],
- "facebook": "https://www.facebook.com/61597327085122/ (URL canonique du lien de partage)",
- "metadonnees_admin": [
-  "astuces/caches-argent",
-  "astuces/operations-gangs",
-  "dossiers/codes-coffres",
-  "glitchs/argent-infini-grange-rouge"
- ],
- "controle_ligne_11_12": "754 pages : 750 identiques au build, 4 différentes à cause de l'administration ; 0 erreur 503 (une 503 passagère sur missions/the-end-of-the-road pendant le déploiement de #224)",
- "doublons_a_examiner": {
-  "info": "même marque et même inspiration réelle, hors variantes police/taxi évidentes (contrôle du 11/12) ; vérifier avec GTA Wiki/GTABase avant toute fusion",
-  "paires": [
-   [
-    "vapid-liberator",
-    "vapid-marshall",
-    "vapid-sandking-xt"
-   ],
-   [
-    "brute-camper",
-    "brute-rental-bus"
-   ],
-   [
-    "buckingham-luxor",
-    "buckingham-shamal"
-   ],
-   [
-    "jobuilt-phantom",
-    "jobuilt-rubble"
-   ],
-   [
-    "vapid-stanier-98",
-    "vapid-stanier-g2"
-   ],
-   [
-    "annis-elegy-90",
-    "annis-venturas-blvd-elegy-90"
-   ],
-   [
-    "albany-buccaneer-65",
-    "albany-buccaneer-custom"
-   ]
-  ]
- },
- "prs_en_attente": [],
- "gangs": "39 opérations : 8 gangs nommés + « Other criminals » (13) = 9 groupes (GTA Wiki, page Gang Operations) ; code et administration compatibles",
- "indexation_11_12": "rapports/seo-suivi/indexation-11-12.json",
- "coffres_11_12": "rapports/coffres/coffres-11-12.json",
- "vehicules_prioritaires_11_12": "rapports/vehicules-prioritaires-11-12.json",
- "gtabase_403": "2026-12-11 : ne pas interroger en rafale",
- "registre_reference": "relevée le 11/12 nuit AVEC data-admin/contenu.json (les alertes antérieures sur les 4 pages admin étaient de fausses alertes)",
- "admin_priorite_depot": "data/admin-priorite-depot.json : dossiers/codes-coffres sections+faq ; vérifier au build l'absence d'avertissement « administration : … modifié depuis la sauvegarde »",
- "vehicules_poids_22_11": "Masqués depuis #235 ; réafficher via data/catalogue-correctifs.json (source GTA 6). 7 vérifiés.",
- "applis": "81a1dac (121.4 Mo, 0 erreur)",
- "mises_en_ligne_11_12_nuit": [],
- "reseaux_11_12": "6 liens (en-tête, menu, pied) visibles et suivis (LG_EVT) sur ordinateur, iPhone 15, Pixel 7 ; applis : mêmes liens. Instagram non joignable depuis la session (proxy).",
- "mises_en_ligne_11_12_soir": {
-  "#236": "astuce Vitello Cyberlines",
-  "#237": "cohérence codes coffres + règle du vérificateur",
-  "#238": "recoupement Game8 (49 codes : 24 fixes, 2 à confirmer, 3 Yasmani, 10 variables, 6 portes, 4 source unique)",
-  "#239": "barres de la fiche du jeu pour 98 véhicules",
-  "#240": "image officielle du Blade Powerboats 500",
-  "controle": "757/757 pages 200 ; réseaux OK ordinateur/iPhone/Android ; registre : 16 fiches test (texte seulement) + 1 page ajoutée, relevé enregistré"
- },
- "vehicules_sans_image": [
-  "fishing-boat",
-  "rugger-hemming",
-  "rugger-fortune",
-  "declasse-bobcat-500-55"
- ],
- "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord",
- "mises_en_ligne_12_12": {
-  "#241": "11 repères Open GTA 6 Map 89fd9f2 + Monster Futo (SCOOP 042) ; nombres figés dans 4 titres de collection",
-  "#242": "Mojito Tempesta / Lagoon Schafter ; barres du jeu 107 véhicules",
-  "#243": "montres : Gone Fishing, Jason/Lucia",
-  "controle": "757/757 pages 200, réseaux OK, registre relevé",
-  "#244": "billets marqués corrigés (brouilleur, Credit Check ch.3, Brian/Donnie)",
-  "#245": "Mojito Tempesta : hôtel Akio ; prix/traceur/cloneur à confirmer",
-  "#246": "7 images véhicules HD (rendus GTA VI, GTA Wiki)"
- },
- "ogm_revision": "89fd9f2",
- "images_dernier_controle_gtawiki": "2026-12-12",
- "a_valider_proprietaire": [
-  "billets-marques (page administrée) : GTA Wiki indique qu’aucun receleur ne rachète les billets marqués avant le brouilleur (Credit Check, ch. 3) ; la page dit « pas clairement établi »",
-  "Benefactor Schafter : nom officiel « Schafter S » (GTA Wiki) — changement de titre/H1 au bilan du 24/12"
- ],
- "blocages_12_12": [
-  "5e barre « solidité » : aucune source accessible",
-  "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
- ],
- "glitchs": {
-  "politique": "13/12 : public = fonctionnel sur la dernière version uniquement",
-  "publics": [
-   "double-transfert-sac"
+  "vehicules_sans_image": [
+    "fishing-boat",
+    "rugger-hemming",
+    "rugger-fortune",
+    "declasse-bobcat-500-55"
   ],
-  "redirige": {
-   "duplication-sacs-butin": "double-transfert-sac"
+  "autonomie_mise_en_ligne": "autorisée le 11/12 pour corrections et enrichissements fiables (conditions dans la tâche 19h51) ; métadonnées SEO toujours soumises à accord",
+  "mises_en_ligne_12_12": {
+    "#241": "11 repères Open GTA 6 Map 89fd9f2 + Monster Futo (SCOOP 042) ; nombres figés dans 4 titres de collection",
+    "#242": "Mojito Tempesta / Lagoon Schafter ; barres du jeu 107 véhicules",
+    "#243": "montres : Gone Fishing, Jason/Lucia",
+    "controle": "757/757 pages 200, réseaux OK, registre relevé",
+    "#244": "billets marqués corrigés (brouilleur, Credit Check ch.3, Brian/Donnie)",
+    "#245": "Mojito Tempesta : hôtel Akio ; prix/traceur/cloneur à confirmer",
+    "#246": "7 images véhicules HD (rendus GTA VI, GTA Wiki)"
   },
-  "registre_interne": 15,
-  "version_jeu": "01.003.001 (8/12)",
-  "redirections": [
-   "duplication-sacs-butin"
+  "ogm_revision": "89fd9f2",
+  "images_dernier_controle_gtawiki": "2026-12-12",
+  "a_valider_proprietaire": [
+    "billets-marques (page administrée) : GTA Wiki indique qu’aucun receleur ne rachète les billets marqués avant le brouilleur (Credit Check, ch. 3) ; la page dit « pas clairement établi »",
+    "Benefactor Schafter : nom officiel « Schafter S » (GTA Wiki) — changement de titre/H1 au bilan du 24/12"
   ],
-  "etat_vide": "« Méthodes en cours de revérification » (#250)",
-  "mecanique_normale_probable": [
-   "focus-rapidement",
-   "police-bison",
-   "randy-sans-traceur"
-  ]
- },
- "derniere_pr": 250,
- "armes": {
-  "date": "2026-12-16",
-  "armes": 99,
-  "variantes": 132,
-  "photos": 202,
-  "fiches_sitemap": 81,
-  "reperes_photo": 264,
-  "noindex": [
-   "glr40",
-   "wheee-disc"
+  "blocages_12_12": [
+    "5e barre « solidité » : aucune source accessible",
+    "Mojito/Lagoon : prix, revente, traceur, cloneur, nitro sans source fiable"
   ],
-  "liste_items": 231,
-  "comparateur": "ok 16/12"
- },
- "carte_reperes_16_12": 8178,
- "carte_miniatures": {
-  "date": "2026-12-16",
-  "total": 598,
-  "armes": 264,
-  "vehicules": 334,
-  "fichiers_carte_mini": 302,
-  "poids_ko": 807,
-  "reperes": 8178,
-  "note": "champ th de data/carte.json ; fichiers src/carte-mini/ (tools/carte_mini.py)"
- },
- "appli_260": {
-  "date": "2026-12-16",
-  "poids_mo": 136.8,
-  "plafond_mo": 140,
-  "seuls_ajouts_hors_site": "241 photos GTABase de véhicules (app/photos-gtabase, droits à confirmer pour le site)",
-  "taille_mo": 134.3
- },
- "photos_vehicules_gtabase": {
-  "pr": 265,
-  "remplacees": 22,
-  "conservees": 219,
-  "a_confirmer_gtabase": 27,
-  "appli": "photos identiques au site, copie GTABase véhicules retirée (#260 : 134,3 Mo)",
-  "vehicules": 362,
-  "photo_gta6_exacte": 325,
-  "visuel_representatif": 36,
-  "sans_photo": 1,
-  "sans_photo_liste": [
-   "fishing-boat"
-  ],
-  "date": "2026-12-16"
- },
- "photos_vehicules_17_12": {
-  "pr": 266,
-  "reperes": 772,
-  "reperes_photo_exacte": 354,
-  "reperes_modele_standard_meme_vehicule": 270,
-  "reperes_statut_recherche": 76,
-  "reperes_sans_image": 48,
-  "uniques": 312,
-  "uniques_exactes": 287,
-  "fiches_exactes": 326,
-  "fiches_representatives": 33,
-  "fiches_sans_photo": 3,
-  "miniatures_vehicules": 645,
-  "fichiers_variantes": 284,
-  "appli_mo": 138.5,
-  "note": "remplacé par photos_vehicules_17_12_v3 ; miniatures 645 (le rapport du 17/12 indiquait 646, erreur de saisie)"
- },
- "photos_vehicules_17_12_v3": {
-  "pr": [
-   267,
-   268
-  ],
-  "merge": "cdf6c6d",
-  "reperes": 772,
-  "exactes": 367,
-  "modele_standard": 269,
-  "recherche_en_cours": 64,
-  "sans_image": 48,
-  "guide": 24,
-  "uniques_exacts": "292/312",
-  "fiches": {
-   "exactes": 327,
-   "representatives": 32,
-   "sans_photo": 3
+  "glitchs": {
+    "politique": "13/12 : public = fonctionnel sur la dernière version uniquement",
+    "publics": [
+      "double-transfert-sac"
+    ],
+    "redirige": {
+      "duplication-sacs-butin": "double-transfert-sac"
+    },
+    "registre_interne": 15,
+    "version_jeu": "01.003.001 (8/12)",
+    "redirections": [
+      "duplication-sacs-butin"
+    ],
+    "etat_vide": "« Méthodes en cours de revérification » (#250)",
+    "mecanique_normale_probable": [
+      "focus-rapidement",
+      "police-bison",
+      "randy-sans-traceur"
+    ]
   },
-  "appli_mo": 127.2,
-  "controle": "tools/controle_photos.py + verifier.mjs (0 doublon non autorisé)",
-  "partages_autorises": [
-   "hauners-p-996-lazer/jets-militaires"
-  ],
-  "note": "avant #268 : 366 exactes réelles (Stolen Valor faussement exacte)",
-  "miniatures_vehicules": 658
- },
- "controle_19h51_17_12": {
-  "prod": "e173fdc (#280)",
-  "sitemap": "811/811 en 200",
+  "derniere_pr": 250,
   "armes": {
-   "urls_sitemap": 82,
-   "photos_200": 202,
-   "fiches_avec_performances": 51,
-   "elements_avec_barres": "148/231 (64,1 %)",
-   "chargeur": 133
+    "date": "2026-12-16",
+    "armes": 99,
+    "variantes": 132,
+    "photos": 202,
+    "fiches_sitemap": 81,
+    "reperes_photo": 264,
+    "noindex": [
+      "glr40",
+      "wheee-disc"
+    ],
+    "liste_items": 231,
+    "comparateur": "ok 16/12"
   },
-  "vehicules_performances": {
-   "fiches": 184,
-   "solidite": 158
+  "carte_reperes_16_12": 8178,
+  "carte_miniatures": {
+    "date": "2026-12-16",
+    "total": 598,
+    "armes": 264,
+    "vehicules": 334,
+    "fichiers_carte_mini": 302,
+    "poids_ko": 807,
+    "reperes": 8178,
+    "note": "champ th de data/carte.json ; fichiers src/carte-mini/ (tools/carte_mini.py)"
   },
-  "reseaux": "6 liens, data-evt reseau/*, LG_EVT ok (ordi, iPhone 15, Pixel 7), 0 erreur JS",
-  "version_jeu": "01.003.001 (aucune version plus récente au 17/12)",
-  "glitch_public": "g15 fonctionnel ; aucun signalement de correctif propre à la méthode ; gamesradar/dualshockers non joignables (réseau de la session)",
-  "images": "aucun nouveau fichier image depuis 1e092cc ; images-retirees.json vide",
-  "deploiement": "0 erreur, 0 alerte (aucun avertissement coffres ni administration)",
-  "appli": {
-   "app-finalisation": "0 commit de retard, paquet 127,6 Mo, CI run 50132388544",
-   "retards": {
-    "app-mobile": 38,
-    "claude/app-publication": 38,
-    "claude/appli-images-1280": 38,
-    "claude/app-candidate-1.0.0-rc1": 12
-   },
-   "candidate_rc1": "commits ajoutés sur app-finalisation après 86255e9 (performances véhicules et armes) : hors candidate"
+  "appli_260": {
+    "date": "2026-12-16",
+    "poids_mo": 136.8,
+    "plafond_mo": 140,
+    "seuls_ajouts_hors_site": "241 photos GTABase de véhicules (app/photos-gtabase, droits à confirmer pour le site)",
+    "taille_mo": 134.3
+  },
+  "photos_vehicules_gtabase": {
+    "pr": 265,
+    "remplacees": 22,
+    "conservees": 219,
+    "a_confirmer_gtabase": 27,
+    "appli": "photos identiques au site, copie GTABase véhicules retirée (#260 : 134,3 Mo)",
+    "vehicules": 362,
+    "photo_gta6_exacte": 325,
+    "visuel_representatif": 36,
+    "sans_photo": 1,
+    "sans_photo_liste": [
+      "fishing-boat"
+    ],
+    "date": "2026-12-16"
+  },
+  "photos_vehicules_17_12": {
+    "pr": 266,
+    "reperes": 772,
+    "reperes_photo_exacte": 354,
+    "reperes_modele_standard_meme_vehicule": 270,
+    "reperes_statut_recherche": 76,
+    "reperes_sans_image": 48,
+    "uniques": 312,
+    "uniques_exactes": 287,
+    "fiches_exactes": 326,
+    "fiches_representatives": 33,
+    "fiches_sans_photo": 3,
+    "miniatures_vehicules": 645,
+    "fichiers_variantes": 284,
+    "appli_mo": 138.5,
+    "note": "remplacé par photos_vehicules_17_12_v3 ; miniatures 645 (le rapport du 17/12 indiquait 646, erreur de saisie)"
+  },
+  "photos_vehicules_17_12_v3": {
+    "pr": [
+      267,
+      268
+    ],
+    "merge": "cdf6c6d",
+    "reperes": 772,
+    "exactes": 367,
+    "modele_standard": 269,
+    "recherche_en_cours": 64,
+    "sans_image": 48,
+    "guide": 24,
+    "uniques_exacts": "292/312",
+    "fiches": {
+      "exactes": 327,
+      "representatives": 32,
+      "sans_photo": 3
+    },
+    "appli_mo": 127.2,
+    "controle": "tools/controle_photos.py + verifier.mjs (0 doublon non autorisé)",
+    "partages_autorises": [
+      "hauners-p-996-lazer/jets-militaires"
+    ],
+    "note": "avant #268 : 366 exactes réelles (Stolen Valor faussement exacte)",
+    "miniatures_vehicules": 658
+  },
+  "controle_19h51_17_12": {
+    "prod": "e173fdc (#280)",
+    "sitemap": "811/811 en 200",
+    "armes": {
+      "urls_sitemap": 82,
+      "photos_200": 202,
+      "fiches_avec_performances": 51,
+      "elements_avec_barres": "148/231 (64,1 %)",
+      "chargeur": 133
+    },
+    "vehicules_performances": {
+      "fiches": 184,
+      "solidite": 158
+    },
+    "reseaux": "6 liens, data-evt reseau/*, LG_EVT ok (ordi, iPhone 15, Pixel 7), 0 erreur JS",
+    "version_jeu": "01.003.001 (aucune version plus récente au 17/12)",
+    "glitch_public": "g15 fonctionnel ; aucun signalement de correctif propre à la méthode ; gamesradar/dualshockers non joignables (réseau de la session)",
+    "images": "aucun nouveau fichier image depuis 1e092cc ; images-retirees.json vide",
+    "deploiement": "0 erreur, 0 alerte (aucun avertissement coffres ni administration)",
+    "appli": {
+      "app-finalisation": "0 commit de retard, paquet 127,6 Mo, CI run 50132388544",
+      "retards": {
+        "app-mobile": 38,
+        "claude/app-publication": 38,
+        "claude/appli-images-1280": 38,
+        "claude/app-candidate-1.0.0-rc1": 12
+      },
+      "candidate_rc1": "commits ajoutés sur app-finalisation après 86255e9 (performances véhicules et armes) : hors candidate"
+    }
+  },
+  "controle_18_12": {
+    "site": "/ carte vehicules glitchs armes mentions-legales manifeste appli en 200 ; sitemap 811 URL",
+    "fusions_depuis_17_12": [
+      285,
+      286,
+      287,
+      288
+    ],
+    "version_jeu": "aucune version après 01.003.001 (08/12)",
+    "appli": {
+      "app-finalisation": "0 commit de retard sur main",
+      "app-publication": 45,
+      "app-mobile": 45,
+      "appli-images-1280": 45,
+      "testflight": "RC2 b7ce63b build 83 envoyé le 18/12, certificat de distribution réutilisé"
+    },
+    "pr_260": "brouillon, non fusionnée"
+  },
+  "controle_19_12": {
+    "site": "sitemap 811/811 en 200 ; logo GF, favicon.ico, manifeste en 200",
+    "fusions_depuis_18_12": [
+      289
+    ],
+    "reseaux": "6 liens data-evt reseau/*, LG_EVT ok, 2 logos GF chargés, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+    "version_jeu": "aucune version après 01.003.001 (08/12)",
+    "glitchs": "g15 double-transfert-sac : aucun signalement de correctif (dernières sources ~09/12)",
+    "appli": {
+      "app-finalisation": "0 commit de retard (edad553, captures GF)",
+      "app-publication": 46,
+      "app-mobile": 46,
+      "appli-images-1280": 46,
+      "testflight": "RC2 edad553 build 87 envoyé le 19/12 (demande du propriétaire), certificat réutilisé, journaux sans fuite"
+    },
+    "pr_260": "brouillon, non fusionnée"
+  },
+  "controle_20_12": {
+    "site": "sitemap 811/811 en 200",
+    "fusions_depuis_19_12": [],
+    "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+    "version_jeu": "aucune version après 01.003.001 (08/12) ; 1.004 attendue sans date (GamePro, spéculatif)",
+    "appli": {
+      "app-finalisation": 0,
+      "app-publication": 46,
+      "app-mobile": 46,
+      "appli-images-1280": 46
+    },
+    "pr_260": "brouillon"
+  },
+  "controle_21_12": {
+    "site": "sitemap 811/811 en 200",
+    "fusions_depuis_20_12": [],
+    "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+    "version_jeu": "aucune version après 01.003.001 (08/12)",
+    "appli": {
+      "app-finalisation": 0,
+      "app-publication": 46,
+      "app-mobile": 46,
+      "appli-images-1280": 46
+    },
+    "bilan_seo_21_12": "rapports/seo-suivi/bilan-2026-12-21.md (2 503 passagères, aucun export GSC)"
+  },
+  "controle_22_12": {
+    "site": "sitemap 811/811 en 200",
+    "fusions_depuis_21_12": [],
+    "main": "8cf08373 (#289, 19/12) inchangé : contrôles réseaux, SEO et carte non refaits (aucun changement en ligne)",
+    "version_jeu": "aucune version après 01.003.001 (recherche 22/12)",
+    "appli": {
+      "app-finalisation": 0,
+      "app-publication": 46,
+      "app-mobile": 46,
+      "appli-images-1280": 46,
+      "app-refonte-mobile": "68eeef8c, TestFlight build 92 envoyé (accord du propriétaire, 22/12)"
+    }
+  },
+  "controle_23_12": {
+    "main": "c6bfb3e6 (fusion des 9 branches puis paquet appli Pillow, accord du propriétaire du 23/12), publication réussie",
+    "site": "sitemap 811/811 en 200 ; titres, descriptions, H1, canonical, robots identiques avant/après ; glitchs double-transfert-sac et duplication-sacs-butin en 404 (décision du 23/12) : plus aucun glitch public",
+    "paquet_appli": "20261223162434, 3 039 fichiers intègres ; compatible builds 89-93 (simulé)",
+    "testflight": "build 94 envoyé depuis main (accord du propriétaire)",
+    "reseaux": "6 liens Instagram/Facebook présents sur ordinateur, iPhone 15, Pixel 7 (4 visibles sans ouvrir le menu)",
+    "version_jeu": "aucune version après 01.003.001 (recherche 23/12)",
+    "avertissements_publication": "aucun (coffres, administration)",
+    "appli": {
+      "app-finalisation": 127,
+      "app-publication": 248,
+      "app-mobile": 247,
+      "appli-images-1280": 293,
+      "note": "non synchronisées : #260 à ne pas toucher (consigne du propriétaire) ; la refonte de l'appli est désormais dans main"
+    }
+  },
+  "finalisation_24_12": {
+    "branche": "claude/finalisation-24-12 (dc074b49, non fusionnée)",
+    "rapport": "rapports/appli/comptes/SYNCHRO-24-12.md",
+    "supabase_production": {
+      "espace": "en place",
+      "espace_appli": "ABSENTE (migration non appliquée)",
+      "apple_jetons": "en place",
+      "fonction_apple": "401 sans session (normal)"
+    },
+    "corrige_en_branche": [
+      "site : mélange de comptes après déconnexion/expiration (reproduit en production)",
+      "résurrection des suppressions (fusion 3 sources)",
+      "appli : ajouts perdus entre appareils (fusion par élément)",
+      "rubrique perso (vedette, étapes, objectifs, épingles)",
+      "mentions légales : rubriques synchronisées"
+    ],
+    "tests_simules": {
+      "rls_postgres16": "8/8 + 8 refus attendus",
+      "banc_synchro_site": "10/10",
+      "banc_synchro_appli": "14/14",
+      "production_actuelle": "4 KO (mélange de comptes)",
+      "npm_test": "0 erreur",
+      "app_verifier": "0 erreur, 133,8 Mo"
+    },
+    "non_teste_natif": [
+      "Apple/Google/e-mail réels",
+      "révocation Apple réelle",
+      "expiration réelle des jetons"
+    ],
+    "android": "tâche cle-android préparée (app/ANDROID-CLE-IPHONE.md), jamais lancée ; liste des secrets non vérifiable (proxy)",
+    "jeu": "aucune 1.004 au 24/12 (dernière : 01.003.001 du 08/12) : glitchs inchangés",
+    "ne_pas_refaire": [
+      "sondage Supabase lecture seule du 24/12",
+      "tests RLS locaux",
+      "recherche de version du jeu du 24/12"
+    ],
+    "en_attente_proprietaire": [
+      "fusion branche",
+      "application espace-appli.sql",
+      "publication site",
+      "build TestFlight",
+      "lancer cle-android",
+      "compte Play Console (25 $)"
+    ]
   }
- },
- "controle_18_12": {
-  "site": "/ carte vehicules glitchs armes mentions-legales manifeste appli en 200 ; sitemap 811 URL",
-  "fusions_depuis_17_12": [
-   285,
-   286,
-   287,
-   288
-  ],
-  "version_jeu": "aucune version après 01.003.001 (08/12)",
-  "appli": {
-   "app-finalisation": "0 commit de retard sur main",
-   "app-publication": 45,
-   "app-mobile": 45,
-   "appli-images-1280": 45,
-   "testflight": "RC2 b7ce63b build 83 envoyé le 18/12, certificat de distribution réutilisé"
-  },
-  "pr_260": "brouillon, non fusionnée"
- },
- "controle_19_12": {
-  "site": "sitemap 811/811 en 200 ; logo GF, favicon.ico, manifeste en 200",
-  "fusions_depuis_18_12": [
-   289
-  ],
-  "reseaux": "6 liens data-evt reseau/*, LG_EVT ok, 2 logos GF chargés, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
-  "version_jeu": "aucune version après 01.003.001 (08/12)",
-  "glitchs": "g15 double-transfert-sac : aucun signalement de correctif (dernières sources ~09/12)",
-  "appli": {
-   "app-finalisation": "0 commit de retard (edad553, captures GF)",
-   "app-publication": 46,
-   "app-mobile": 46,
-   "appli-images-1280": 46,
-   "testflight": "RC2 edad553 build 87 envoyé le 19/12 (demande du propriétaire), certificat réutilisé, journaux sans fuite"
-  },
-  "pr_260": "brouillon, non fusionnée"
- },
- "controle_20_12": {
-  "site": "sitemap 811/811 en 200",
-  "fusions_depuis_19_12": [],
-  "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
-  "version_jeu": "aucune version après 01.003.001 (08/12) ; 1.004 attendue sans date (GamePro, spéculatif)",
-  "appli": {
-   "app-finalisation": 0,
-   "app-publication": 46,
-   "app-mobile": 46,
-   "appli-images-1280": 46
-  },
-  "pr_260": "brouillon"
- },
- "controle_21_12": {
-  "site": "sitemap 811/811 en 200",
-  "fusions_depuis_20_12": [],
-  "reseaux": "6 liens + 2 logos GF, LG_EVT ok, 0 erreur JS (ordi, iPhone 15, Pixel 7)",
-  "version_jeu": "aucune version après 01.003.001 (08/12)",
-  "appli": {
-   "app-finalisation": 0,
-   "app-publication": 46,
-   "app-mobile": 46,
-   "appli-images-1280": 46
-  },
-  "bilan_seo_21_12": "rapports/seo-suivi/bilan-2026-12-21.md (2 503 passagères, aucun export GSC)"
- },
- "controle_22_12": {
-  "site": "sitemap 811/811 en 200",
-  "fusions_depuis_21_12": [],
-  "main": "8cf08373 (#289, 19/12) inchangé : contrôles réseaux, SEO et carte non refaits (aucun changement en ligne)",
-  "version_jeu": "aucune version après 01.003.001 (recherche 22/12)",
-  "appli": {
-   "app-finalisation": 0,
-   "app-publication": 46,
-   "app-mobile": 46,
-   "appli-images-1280": 46,
-   "app-refonte-mobile": "68eeef8c, TestFlight build 92 envoyé (accord du propriétaire, 22/12)"
-  }
- },
- "controle_23_12": {
-  "main": "c6bfb3e6 (fusion des 9 branches puis paquet appli Pillow, accord du propriétaire du 23/12), publication réussie",
-  "site": "sitemap 811/811 en 200 ; titres, descriptions, H1, canonical, robots identiques avant/après ; glitchs double-transfert-sac et duplication-sacs-butin en 404 (décision du 23/12) : plus aucun glitch public",
-  "paquet_appli": "20261223162434, 3 039 fichiers intègres ; compatible builds 89-93 (simulé)",
-  "testflight": "build 94 envoyé depuis main (accord du propriétaire)",
-  "reseaux": "6 liens Instagram/Facebook présents sur ordinateur, iPhone 15, Pixel 7 (4 visibles sans ouvrir le menu)",
-  "version_jeu": "aucune version après 01.003.001 (recherche 23/12)",
-  "avertissements_publication": "aucun (coffres, administration)",
-  "appli": {
-   "app-finalisation": 127,
-   "app-publication": 248,
-   "app-mobile": 247,
-   "appli-images-1280": 293,
-   "note": "non synchronisées : #260 à ne pas toucher (consigne du propriétaire) ; la refonte de l'appli est désormais dans main"
-  }
- }
 }
