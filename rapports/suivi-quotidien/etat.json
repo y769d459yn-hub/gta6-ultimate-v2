@@ -523,17 +523,14 @@
     "google_play_declarations": "publicité Non, AD_ID Non (aucun SDK publicitaire, permission absente) : cohérent ; accès : déclarer la synchronisation réservée à un compte gratuit facultatif ; public cible aligné sur le résultat IARC"
   },
   "publication_sans_attendre_take_two": {
-    "decision": "24/12 : publication préparée sans attendre Take-Two ; relance 04/01 maintenue",
-    "indispensable": [
-      "nom sous l’icône « GTA 6 Facile » → « Guide Facile » (Apple 4.1(c)) : 3 lignes, nouveau build sur accord",
-      "captures store à refaire (glitch retiré visible, 137 missions, bouton Apple absent)"
-    ],
-    "sans_build": [
-      "nom store « Guide Facile : Carte & Astuces », sous-titre, mots-clés sans marque (déjà dans FICHE-STORES)",
-      "note App Review sans « (GTA 6 Facile) » + non-affiliation",
-      "compte de démonstration dédié",
-      "statut commerçant DSA (UE)"
-    ],
-    "risque_residuel": "images du jeu dans l’appli (5.2.1) : conservées, réponse préparée en cas de demande d’Apple"
+    "decision": "24/12 : nom « GTA 6 Facile » conservé (risque 4.1(c) et images accepté), build 97 conservé, aucun nouveau build ; relance Take-Two 04/01 maintenue",
+    "prepare": "branche claude/fiche-stores-24-12 (non fusionnée) : FICHE-STORES (nom, sous-titre « Guide de fan non officiel », note d’examen, section 10 déclarations), 6 captures Astuces/Profil iPhone, iPad, Android",
+    "reste_proprietaire": [
+      "compte de démonstration",
+      "App Store Connect : fiche, captures, déclarations, choix du build 97, soumission",
+      "droits sur le contenu : réponse honnête",
+      "statut DSA",
+      "Google Play : compte 25 $, cle-android, play, test fermé 14 j"
+    ]
   }
 }
