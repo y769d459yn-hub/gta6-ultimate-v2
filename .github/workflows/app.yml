@@ -1,11 +1,13 @@
 # Application mobile GTA6Facile (Capacitor) : contrôle, compilation Android et iOS, essais sur émulateur.
 # Totalement indépendant de la publication du site (« Publier le site ») : ne publie rien, ne touche pas GitHub Pages.
-# Se lance à chaque envoi sur la branche app-mobile, ou depuis l'onglet Actions (« Run workflow »).
+# Depuis le 24/12/2026, main est la branche de référence commune du site et de l'appli (décision du propriétaire) :
+# se lance à chaque envoi sur main qui touche l'appli ou le code partagé, ou depuis l'onglet Actions (« Run workflow »).
 name: Application mobile
 
 on:
   push:
-    branches: [app-mobile]
+    branches: [main]
+    paths: ['app/**', 'src/**/*.js', 'src/**/*.css', 'scripts/app-*.mjs', 'scripts/build.mjs', '.github/workflows/app.yml']
   # Tâches spéciales (TestFlight, clé Android, paquet Google Play) : SEULEMENT par « Run workflow » dans l'onglet
   # Actions, en choisissant la tâche. Un envoi de code (push) ne les lance jamais, quel que soit son message.
   workflow_dispatch:
@@ -47,6 +49,13 @@ jobs:
           hors=$(git diff --name-only "$base" HEAD | grep -vE '^(app/|rapports/appli/|scripts/app-[a-z-]+\.mjs$|\.github/workflows/app\.yml$)' || true)
           if [ -n "$hors" ]; then echo "::error::Fichiers du site modifiés par la branche de l'appli :"; echo "$hors"; exit 1; fi
           echo "OK : aucun fichier du site, des URL ni du déploiement n'est modifié."
+      - name: Paquets des stores fabriqués uniquement depuis main
+        env:
+          TACHE: ${{ inputs.tache }}
+        run: |
+          case "$TACHE" in testflight|play|cle-android)
+            if [ "$GITHUB_REF_NAME" != main ]; then echo "::error::La tâche $TACHE se lance depuis main (branche de référence depuis le 24/12/2026), pas depuis $GITHUB_REF_NAME"; exit 1; fi;;
+          esac; echo "OK : branche $GITHUB_REF_NAME"
       - name: L'appli contient toutes les mises à jour du site (main)
         # ajouté le 12/12/2026 : app-mobile avait pris 81 mises à jour de retard sans que rien ne le signale
         env:
@@ -363,7 +372,7 @@ jobs:
   # journal, aucun fichier du dépôt. Refus si la clé existe déjà (jamais d'écrasement). Voir app/ANDROID-CLE-IPHONE.md.
   cle-android:
     name: Clé d'envoi Google Play (sur demande, une seule fois)
-    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'cle-android'
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'cle-android' && github.ref_name == 'main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

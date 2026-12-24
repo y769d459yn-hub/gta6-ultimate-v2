@@ -11,5 +11,5 @@
     async rpc(n) { if (n === 'supprimer_mon_compte') { if (hl()) return { error: net }; await window.__db('supprimer', { id: sess.user.id }); } return { data: null, error: null }; },
     from(t) { const q = { _id: null, select() { return q; }, eq(k, v) { q._id = v; return q; },
       async maybeSingle() { if (hl()) return { data: null, error: net }; const d = await window.__db('lire', { t, id: q._id }); return { data: d ? (t === 'espace' ? { donnees: d } : d) : null, error: null }; },
-      async upsert(r) { if (hl()) return { error: net }; if (!sess || r.user_id !== sess.user.id) return { error: { message: 'RLS' } }; await window.__db('ecrire', { t, id: r.user_id, v: t === 'espace' ? r.donnees : r }); return { error: null }; } }; return q; } }) };
+      async upsert(r) { if (hl()) return { error: net }; if (!sess || r.user_id !== sess.user.id) return { error: { message: 'RLS' } }; const av = t === 'espace' ? null : await window.__db('lire', { t, id: r.user_id }); await window.__db('ecrire', { t, id: r.user_id, v: t === 'espace' ? r.donnees : Object.assign({ perso: {} }, av || {}, r) }); return { error: null }; } }; return q; } }) };
 })();

@@ -1,16 +1,16 @@
 // Banc de synchronisation des comptes (SIMULÉ : Supabase imité, navigateur Chromium) — site (docs) ou appli (app/www)
 // node banc-synchro.cjs <url de la page compte> <site|appli>
 const { chromium } = require('playwright'); const fs = require('fs');
-const [URL, MODE] = process.argv.slice(2); const APP = MODE === 'appli';
+const [URL, MODE, URL2] = process.argv.slice(2); let REP = true; const APP = MODE === 'appli';
 const DB = { espace: {}, espace_appli: {} }; const R = []; const ok = (n, c, d = '') => R.push([n, !!c, d]); const errs = [];
 (async () => {
   const br = await chromium.launch();
-  const appareil = async () => { const ctx = await br.newContext({ viewport: { width: 393, height: 852 } });
+  const appareil = async (u = URL) => { const ctx = await br.newContext({ viewport: { width: 393, height: 852 } });
     await ctx.exposeBinding('__db', (_, op, a) => { if (op === 'lire') return JSON.parse(JSON.stringify(DB[a.t][a.id] || null)); if (op === 'ecrire') { DB[a.t][a.id] = JSON.parse(JSON.stringify(a.v)); return 1; } if (op === 'supprimer') { delete DB.espace[a.id]; delete DB.espace_appli[a.id]; return 1; } });
     await ctx.route('**/assets/supabase.min.js', (r) => r.fulfill({ contentType: 'application/javascript', body: fs.readFileSync(__dirname + '/mock-sb-partage.js', 'utf8') }));
     await ctx.addInitScript(() => { localStorage.setItem('gf:bienvenue', 't'); sessionStorage.setItem('gf:ouv', '1'); });
-    const p = await ctx.newPage(); p.on('pageerror', (e) => errs.push(e.message)); p.on('dialog', (d) => d.accept());
-    await p.goto(URL); await p.waitForFunction(() => window.__mock, null, { timeout: 15000 }); return p; };
+    const p = await ctx.newPage(); p.on('pageerror', (e) => errs.push(e.message)); p.on('dialog', (d) => (REP ? d.accept() : d.dismiss()));
+    await p.goto(u); await p.waitForFunction(() => window.__mock, null, { timeout: 15000 }); return p; };
   const L = (p, k) => p.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), k);
   const S = (p, k, v) => p.evaluate(([k, v]) => localStorage.setItem(k, JSON.stringify(v)), [k, v]);
   const att = (p, t = 1400) => p.waitForTimeout(t);
@@ -53,6 +53,18 @@ const DB = { espace: {}, espace_appli: {} }; const R = []; const ok = (n, c, d =
   // 6. suppression du compte C : données du serveur effacées, A et B intacts
   await d2.evaluate(() => document.querySelector('[data-auth-del]').click()); await att(d2, 1500);
   ok('Suppression du compte C : données serveur effacées, autres comptes intacts', !DB.espace.C && !!DB.espace.A && !!DB.espace.B);
+  if (!APP) { // 7. navigateur où un compte s'est déconnecté AVANT le correctif (progression sans propriétaire connu)
+    const d3 = await appareil(); await S(d3, 'lg:favs', [{ type: 'vehicule', id: 'ancien-compte', ts: 1 }]); await recharger(d3);
+    REP = false; await d3.evaluate(() => window.__mock.login('D')); await att(d3, 2200); REP = true;
+    ok('Progression sans propriétaire refusée : pas versée dans le compte D, gardée de côté', !(DB.espace.D.favs || []).length && (await L(d3, 'lg:sauve:sans-compte')).favs[0].id === 'ancien-compte');
+  }
+  if (URL2) { // 8. compatibilité : un appareil avec l'ancien build (URL2) et un avec le nouveau, même compte
+    const v = await appareil(URL2); await S(v, 'gf:reperes', [{ id: 'r-ancien', n: 'Ancien build', x: 5, y: 5, ts: 20 }]); await v.evaluate(() => window.__mock.login('A')); await att(v, 2500);
+    ok('Ancien build : envoie sans effacer la rubrique perso du nouveau', DB.espace_appli.A.perso && DB.espace_appli.A.perso.vedette === 'obey-8f-drafter' && DB.espace_appli.A.reperes.some((x) => x.id === 'r-ancien'), JSON.stringify(DB.espace_appli.A.perso));
+    const n = await appareil(); await n.evaluate(() => window.__mock.login('A')); await att(n, 2500);
+    ok('Nouveau build : reçoit le repère de l\'ancien build', (await L(n, 'gf:reperes')).some((x) => x.id === 'r-ancien'));
+    ok('Ancien build : reçoit les données du nouveau', (await L(v, 'gf:reperes')).length >= 1);
+  }
   ok('Aucune erreur JavaScript', errs.length === 0, errs.slice(0, 3).join(' | '));
   console.log('== Synchronisation des comptes — ' + MODE); for (const [n, c, d] of R) console.log(`${c ? 'OK' : 'KO'}  ${n}${d ? ' — ' + d : ''}`);
   await br.close();

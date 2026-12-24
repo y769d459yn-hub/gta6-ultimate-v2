@@ -134,6 +134,11 @@
     const ancien = ls.get(UID) || ls.get(ANCIEN);
     let d = local();
     if (ancien && ancien !== user.id) { ls.set('lg:sauve:' + ancien, JSON.stringify(d)); d = {}; }
+    // progression sans propriétaire connu (invité, ou compte déconnecté avant ce correctif, qui ne laissait aucune trace) :
+    // jamais versée d'office dans un compte ; refusée, elle reste de côté sur ce navigateur, rien n'est effacé
+    else if (!ancien && Object.values(d).some((l) => l && l.length) && !window.confirm('Ce navigateur contient une progression qui n’est rattachée à aucun compte (favoris, missions, collections…).\n\nOK : l’ajouter à ton compte.\nAnnuler : la laisser de côté sur ce navigateur, sans l’ajouter.')) {
+      ls.set('lg:sauve:sans-compte', JSON.stringify(fusion(d, lire('lg:sauve:sans-compte', null) || {}))); d = {};
+    }
     const sv = lire('lg:sauve:' + user.id, null); if (sv) { d = fusion(d, sv); ls.del('lg:sauve:' + user.id); }
     ls.del(ANCIEN); ls.del(BASE);
     return d;

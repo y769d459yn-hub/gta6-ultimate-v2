@@ -14,7 +14,7 @@ Les étapes marquées 💶 coûtent de l'argent. Elles ne sont à faire que lors
 ---
 
 ## Étape 0 : avant de payer (gratuit, déjà fait ou faisable aujourd'hui)
-- [x] Appli compilée pour Android et iOS à chaque envoi sur `app-mobile` (onglet **Actions** de GitHub).
+- [x] Appli compilée pour Android et iOS à chaque envoi sur `main` qui touche l'appli (onglet **Actions** de GitHub).
 - [x] Fiche des stores, icônes, captures, textes : `app/store/FICHE-STORES.md`.
 - [x] Politique de confidentialité en ligne : https://gta6facile.fr/mentions-legales/#appli
 - [ ] Essayer l'APK Android de test sur un téléphone Android prêté. GitHub → Actions → dernière exécution → **android-apk-test**.
@@ -70,7 +70,7 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 Google Play garde ensuite sa propre clé de signature (« signature par Google Play », activée par défaut). Si la clé d'envoi est perdue, elle se remplace dans la Play Console.
 
 ## Étape 7 : premier paquet Google Play et test fermé (14 jours)
-1. Actions → **Application mobile** → **Run workflow** → branche `app-mobile`, tâche **play** → Run workflow. Tu peux aussi me dire « **fais le paquet Play** ».
+1. Actions → **Application mobile** → **Run workflow** → branche `main`, tâche **play** → Run workflow. Tu peux aussi me dire « **fais le paquet Play** ».
 2. GitHub → Actions → artefact **google-play-aab** → télécharge-le, puis ouvre le zip dans Fichiers. Il contient `app-release.aab`.
 3. Play Console → ton appli → **Tests → Test fermé** → Créer une version → **Importer** → choisis `app-release.aab`.
 4. **Testeurs** : ajoute **au moins 12 personnes** (leurs adresses Gmail), par une liste d'e-mails ou un groupe Google.
