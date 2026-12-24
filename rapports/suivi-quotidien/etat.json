@@ -454,7 +454,7 @@
     }
   },
   "finalisation_24_12": {
-    "branche": "claude/finalisation-24-12 (dc074b49, non fusionnée)",
+    "branche": "claude/finalisation-24-12 fusionnée dans main (#290, 7e4ea706), site publié",
     "rapport": "rapports/appli/comptes/SYNCHRO-24-12.md",
     "supabase_production": {
       "espace": "en place",
@@ -487,15 +487,25 @@
     "ne_pas_refaire": [
       "sondage Supabase lecture seule du 24/12",
       "tests RLS locaux",
-      "recherche de version du jeu du 24/12"
+      "recherche de version du jeu du 24/12",
+      "compatibilité build 94 avec le paquet 20261224104221",
+      "banc deux comptes sur production après #290"
     ],
     "en_attente_proprietaire": [
-      "fusion branche",
-      "application espace-appli.sql",
-      "publication site",
-      "build TestFlight",
-      "lancer cle-android",
-      "compte Play Console (25 $)"
-    ]
+      "sauvegarde-24-12.sql puis espace-appli.sql puis espace-appli-verifier.sql (SQL Editor) : aucun accès admin Supabase ici",
+      "diagnostic-melange.sql (lecture seule)",
+      "2 comptes de test réels (adresses à toi) : essais natifs",
+      "accord pour build TestFlight (conditions non toutes réunies)",
+      "cle-android (jeton temporaire)"
+    ],
+    "restauration": "branche claude/restauration-avant-finalisation-24-12 (c6bfb3e6) ; sauvegarde automatique avant mise en ligne OK",
+    "production_apres_fusion": {
+      "site": "correctif en ligne, banc deux comptes sur production 11/11",
+      "paquet": "20261224104221, code 2e168a29, 3039 fichiers",
+      "build_94": "garde ses pages (code différent), données et sauvegardes intactes ; 2 KO du banc = artefacts (données identiques, pages glitch retirées volontairement)"
+    },
+    "compatibilite_migration": "build 94 et plus anciens : upsert sans perso conserve perso (vérifié sur PostgreSQL), mélange ancien/nouveau build OK en simulation",
+    "branche_reference": "main pour le site et l’appli (CI appli sur main ; testflight/play/cle-android refusés hors main)",
+    "android_securite": "GH_SECRETS_TOKEN : jeton temporaire, Secrets lecture/écriture sur ce seul dépôt, 1 jour, supprimé après usage ; clé conservée dans les secrets + réinitialisation possible via la signature Google Play"
   }
 }
