@@ -25,7 +25,7 @@ drop policy if exists "modifier mon espace appli" on public.espace_appli;
 create policy "modifier mon espace appli" on public.espace_appli for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 drop policy if exists "vider mon espace appli" on public.espace_appli;
 create policy "vider mon espace appli" on public.espace_appli for delete to authenticated using (user_id = auth.uid());
-revoke all on public.espace_appli from anon;
+revoke all on public.espace_appli from anon, authenticated;
 grant select, insert, update, delete on public.espace_appli to authenticated;
 
 -- Garde-fous (taille et forme)

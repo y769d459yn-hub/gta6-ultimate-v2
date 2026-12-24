@@ -20,7 +20,7 @@ create policy "modifier mon espace" on public.espace for update to authenticated
 drop policy if exists "vider mon espace" on public.espace;
 create policy "vider mon espace" on public.espace for delete to authenticated using (user_id = auth.uid());
 
-revoke all on public.espace from anon;
+revoke all on public.espace from anon, authenticated;
 grant select, insert, update, delete on public.espace to authenticated;
 
 -- 3. Taille raisonnable (pas de données géantes envoyées par un visiteur)
