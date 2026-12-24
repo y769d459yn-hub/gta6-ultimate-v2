@@ -22,6 +22,7 @@
 **Description complète** (App Store et Google Play) :
 ```
 Le guide en français pour avancer dans GTA 6, sans te perdre ni te spoiler.
+Guide de fan non officiel, non affilié à Rockstar Games ni à Take-Two Interactive.
 
 CARTE INTERACTIVE
 • Les lieux, véhicules et objets à collectionner sur une carte claire
