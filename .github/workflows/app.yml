@@ -14,7 +14,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, play, masquage]
+        options: [aucune, testflight, play, masquage, cle-android]
       mac:
         description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
         type: choice
@@ -358,6 +358,34 @@ jobs:
 
   # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
   # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
+  # Création depuis l'iPhone (tâche « cle-android », lancée par le propriétaire uniquement) : la clé est fabriquée
+  # dans la machine de GitHub et va directement dans les secrets du dépôt ; elle ne passe par aucun artefact, aucun
+  # journal, aucun fichier du dépôt. Refus si la clé existe déjà (jamais d'écrasement). Voir app/ANDROID-CLE-IPHONE.md.
+  cle-android:
+    name: Clé d'envoi Google Play (sur demande, une seule fois)
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'cle-android'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DEJA: ${{ secrets.ANDROID_KEYSTORE_B64 != '' }}
+      GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+    steps:
+      - name: Contrôles avant création
+        run: |
+          if [ "$DEJA" = "true" ]; then echo "::error::ANDROID_KEYSTORE_B64 existe déjà : aucune nouvelle clé (une clé d'envoi ne se remplace pas par erreur)"; exit 1; fi
+          if [ -z "$GH_TOKEN" ]; then echo "::error::GH_SECRETS_TOKEN absent : impossible d'enregistrer la clé dans les secrets"; exit 1; fi
+      - name: Créer la clé et l'enregistrer dans les secrets
+        run: |
+          set -euo pipefail; umask 077; d="$RUNNER_TEMP/cle"; mkdir -p "$d"
+          mdp="$(openssl rand -base64 33 | tr -d '/+=\n' | cut -c1-32)"; echo "::add-mask::$mdp"
+          keytool -genkeypair -v -storetype PKCS12 -keystore "$d/envoi.p12" -alias envoi -keyalg RSA -keysize 4096 -validity 10000 \
+            -storepass "$mdp" -keypass "$mdp" -dname "CN=GTA6Facile, O=GTA6Facile, C=FR" >/dev/null 2>&1
+          base64 -w0 "$d/envoi.p12" > "$d/b64"
+          gh secret set ANDROID_KEYSTORE_B64 --repo "$GITHUB_REPOSITORY" < "$d/b64" >/dev/null
+          printf '%s' "$mdp" | gh secret set ANDROID_KEYSTORE_PASSWORD --repo "$GITHUB_REPOSITORY" >/dev/null
+          echo "empreinte SHA-256 du certificat d'envoi (publique, à comparer dans la Play Console) :"
+          keytool -list -keystore "$d/envoi.p12" -storepass "$mdp" -alias envoi | grep -i 'SHA-256' || true
+          shred -u "$d/envoi.p12" "$d/b64"; unset mdp
 
   # Paquet Google Play (.aab signé) : « Run workflow », tâche « play ». Ne publie rien : le fichier est à déposer
   # dans la Play Console (test interne ou fermé). Voir app/PUBLIER-DEPUIS-IPHONE.md.

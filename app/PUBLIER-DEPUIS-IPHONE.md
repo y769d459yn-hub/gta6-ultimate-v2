@@ -54,8 +54,10 @@ Suis `CONNEXION-APPLE.md` (5 étapes, 20 minutes).
 4. Crée l'appli : **Créer une application**.
    - Nom **`Guide Facile : Carte & Astuces`** ; langue Français ; type **Application** ; **Gratuite**.
 
-## Étape 6 : clé d'envoi Android (une fois, 10 minutes, **sur un ordinateur**)
-Changement du 12/12/2026 : la tâche « cle-android » est supprimée. Le dépôt est public : la clé ne doit jamais passer par un artefact GitHub.
+## Étape 6 : clé d'envoi Android (une fois)
+**Depuis l'iPhone (proposé le 24/12, après accord et fusion)** : voir `app/ANDROID-CLE-IPHONE.md`. La clé est créée dans la machine de GitHub et va directement dans les secrets, sans artefact ni journal (la raison de la suppression du 12/12).
+
+**Méthode de secours, sur un ordinateur** :
 1. Sur un ordinateur (Mac, PC ou Linux) avec Java installé, ouvre un terminal et tape :
    `keytool -genkeypair -v -storetype PKCS12 -keystore envoi.p12 -alias envoi -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=GTA 6 Facile, C=FR"`
    Choisis un mot de passe d'au moins 16 caractères et garde-le dans ton gestionnaire de mots de passe.
