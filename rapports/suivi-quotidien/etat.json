@@ -521,5 +521,19 @@
     ],
     "comptes_suspects": "examinés (lecture seule) : 5 objets trouvés communs seulement, aucune preuve de mélange ; conservés sans modification (décision du propriétaire)",
     "google_play_declarations": "publicité Non, AD_ID Non (aucun SDK publicitaire, permission absente) : cohérent ; accès : déclarer la synchronisation réservée à un compte gratuit facultatif ; public cible aligné sur le résultat IARC"
+  },
+  "publication_sans_attendre_take_two": {
+    "decision": "24/12 : publication préparée sans attendre Take-Two ; relance 04/01 maintenue",
+    "indispensable": [
+      "nom sous l’icône « GTA 6 Facile » → « Guide Facile » (Apple 4.1(c)) : 3 lignes, nouveau build sur accord",
+      "captures store à refaire (glitch retiré visible, 137 missions, bouton Apple absent)"
+    ],
+    "sans_build": [
+      "nom store « Guide Facile : Carte & Astuces », sous-titre, mots-clés sans marque (déjà dans FICHE-STORES)",
+      "note App Review sans « (GTA 6 Facile) » + non-affiliation",
+      "compte de démonstration dédié",
+      "statut commerçant DSA (UE)"
+    ],
+    "risque_residuel": "images du jeu dans l’appli (5.2.1) : conservées, réponse préparée en cas de demande d’Apple"
   }
 }
