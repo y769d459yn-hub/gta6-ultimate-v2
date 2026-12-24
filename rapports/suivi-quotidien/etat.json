@@ -524,13 +524,14 @@
   },
   "publication_sans_attendre_take_two": {
     "decision": "24/12 : nom « GTA 6 Facile » conservé (risque 4.1(c) et images accepté), build 97 conservé, aucun nouveau build ; relance Take-Two 04/01 maintenue",
-    "prepare": "branche claude/fiche-stores-24-12 (non fusionnée) : FICHE-STORES (nom, sous-titre « Guide de fan non officiel », note d’examen, section 10 déclarations), 6 captures Astuces/Profil iPhone, iPad, Android",
+    "prepare": "fusionné : #292 (22b67816, [skip ci], aucune exécution automatique) — fiche des stores + 6 captures",
     "reste_proprietaire": [
       "compte de démonstration",
       "App Store Connect : fiche, captures, déclarations, choix du build 97, soumission",
       "droits sur le contenu : réponse honnête",
       "statut DSA",
       "Google Play : compte 25 $, cle-android, play, test fermé 14 j"
-    ]
+    ],
+    "etape_suivante": "accompagnement App Store Connect depuis l’iPhone (étape 1 : compte de démonstration)"
   }
 }
