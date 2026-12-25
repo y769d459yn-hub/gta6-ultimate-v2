@@ -9,7 +9,6 @@ OUT=$PWD/app/captures-store/ios; mkdir -p "$OUT"; ko=0
 J="$OUT/journal.txt"; jl() { echo "$(date -u +%H:%M:%S) $*" | tee -a "$J"; }
 b() { local t=$1; shift; perl -e 'alarm shift; exec @ARGV' "$t" "$@"; local c=$?; [ $c -ne 0 ] && jl "échec ($c) : $*"; return $c; }
 xcrun simctl shutdown all >/dev/null 2>&1; jl "simulateurs précédents éteints"
-[ -n "${DIAG_WEBKIT:-}" ] && { ( cd app/www && python3 -m http.server 8765 >/dev/null 2>&1 & ); sudo safaridriver --enable >/dev/null 2>&1; ( safaridriver -p 4445 >/dev/null 2>&1 & ); sleep 3; }
 brew install xcodegen >/dev/null 2>&1 || { echo "::error::XcodeGen non installé"; exit 1; }
 (cd app/scripts-ci/captures-ios && xcodegen generate --quiet) || exit 1
 # compilation du test une seule fois, avant de démarrer les simulateurs
@@ -39,7 +38,6 @@ for spec in "iphone-6.9|1320x2868|iPhone 16 Pro Max;iPhone 17 Pro Max" "iphone-6
   for f in "$OUT/$nom"/[1-6]-*.png; do w=$(sips -g pixelWidth "$f" | awk '/pixelWidth/{print $2}'); h=$(sips -g pixelHeight "$f" | awk '/pixelHeight/{print $2}'); s=$(wc -c < "$f")
     if [ "${w}x${h}" = "$dim" ] && [ "$s" -gt 60000 ]; then echo "✓ $f ${w}x${h} ($s octets)"; else echo "✗ $f ${w}x${h} ($s octets)"; ko=1; fi; done
   # diagnostic WebKit des vignettes des collections (Safari du même simulateur, mêmes fichiers que l'appli)
-  if [ -n "${DIAG_WEBKIT:-}" ]; then b 300 python3 app/scripts-ci/diag-webkit.py "$U" "$OUT/diag-webkit-$nom.json" 2>&1 | tail -5 | tee -a "$J"; fi
   b 120 xcrun simctl shutdown "$U"; b 120 xcrun simctl delete "$U"; jl "$nom : terminé"
 done
 exit $ko
