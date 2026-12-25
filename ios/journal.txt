@@ -1,0 +1,23 @@
+07:15:36 simulateurs précédents éteints
+07:16:14 Test compilé : /tmp/dd-captures/Build/Products/Hote_iphonesimulator26.2-arm64-x86_64.xctestrun
+07:16:15 ipad-13 : création
+07:16:19 ipad-13 : démarrage
+07:17:56 ipad-13 : démarré
+07:19:39 ipad-13 : appli installée
+fr.gta6facile.app: 10649
+07:20:19 ipad-13 : contrôle du lancement fait
+07:23:09 xcodebuild ipad-13 : code 0
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+capture 1-accueil : 1720445 octets
+capture 2-carte : 4957464 octets
+capture 3-missions : 1185966 octets
+capture 4-collections : 1216005 octets
+capture 5-astuces : 1043227 octets
+capture 6-profil : 1475211 octets
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (130.954 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 07:23:06.589.
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 07:23:06.593.
+Test Suite 'All tests' passed at 2026-12-25 07:23:06.594.
+2026-12-25 07:23:08.183 xcodebuild[11940:44373] [MT] IDETestOperationsObserverDebug: 149.044 elapsed -- Testing started completed.
+Testing started
+07:23:15 ipad-13 : terminé
