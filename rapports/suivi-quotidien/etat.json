@@ -554,6 +554,11 @@
    "android_barre": "SDK 36 bord à bord : setBackgroundColor ignoré, fond clair du thème visible"
   },
   "soumission_apple": "retirée par le propriétaire pour remplacer les captures",
-  "attente": "accord du propriétaire : fusion, builds iOS/Android, soumissions"
+  "attente": "test de la build 118 sur iPhone, soumission Apple avec les nouvelles captures, clé Android et AAB : accord du propriétaire",
+  "fusion": "#293 fusionnée dans main 5d2f3bcc (accord du propriétaire du 25/12), sans conflit, tests verts (run 116)",
+  "branches_appli": "aucune branche app-* avec travail absent de main, sauf claude/app-remplacement-images (d59e78b, mode « originales » mis de côté volontairement)",
+  "testflight": "build 118 (version 1.0.0) envoyé depuis main 5d2f3bcc (run 118) ; run 117 annulé faute de Mac Apple Silicon",
+  "coherence": "appli de la build identique au commit des captures 63b6c594 (seuls des scripts CI diffèrent)",
+  "android": "cle-android puis play à lancer par le propriétaire (app/ANDROID-CLE-IPHONE.md) ; versionCode = run + 100"
  }
 }
