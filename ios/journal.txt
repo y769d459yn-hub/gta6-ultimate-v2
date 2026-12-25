@@ -1,0 +1,65 @@
+07:53:45 simulateurs précédents éteints
+07:54:22 Test compilé : /tmp/dd-captures/Build/Products/Hote_iphonesimulator26.2-arm64-x86_64.xctestrun
+07:54:22 iphone-6.9 : création
+07:54:25 iphone-6.9 : démarrage
+07:55:48 iphone-6.9 : démarré
+07:56:21 iphone-6.9 : appli installée
+fr.gta6facile.app: 14382
+07:58:44 iphone-6.9 : contrôle du lancement fait
+08:02:04 xcodebuild iphone-6.9 : code 0
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+capture 1-accueil : 1822683 octets
+capture 2-carte : 3055119 octets
+capture 3-missions : 1245320 octets
+capture 4-collections : 2145946 octets
+capture 5-astuces : 1038007 octets
+capture 6-profil : 1491743 octets
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (131.617 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 08:02:01.864.
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 08:02:01.865.
+Test Suite 'All tests' passed at 2026-12-25 08:02:01.866.
+2026-12-25 08:02:04.055 xcodebuild[15478:52303] [MT] IDETestOperationsObserverDebug: 166.519 elapsed -- Testing started completed.
+Testing started
+08:02:10 iphone-6.9 : terminé
+08:02:10 iphone-6.3 : création
+08:02:12 iphone-6.3 : démarrage
+08:03:42 iphone-6.3 : démarré
+08:05:19 iphone-6.3 : appli installée
+fr.gta6facile.app: 27254
+08:06:04 iphone-6.3 : contrôle du lancement fait
+08:09:01 xcodebuild iphone-6.3 : code 0
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+capture 1-accueil : 1670660 octets
+capture 2-carte : 2597551 octets
+capture 3-missions : 1121357 octets
+capture 4-collections : 2032280 octets
+capture 5-astuces : 879570 octets
+capture 6-profil : 1277600 octets
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (131.021 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 08:08:59.249.
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 08:08:59.250.
+Test Suite 'All tests' passed at 2026-12-25 08:08:59.250.
+2026-12-25 08:09:00.979 xcodebuild[28564:88158] [MT] IDETestOperationsObserverDebug: 156.681 elapsed -- Testing started completed.
+Testing started
+08:09:07 iphone-6.3 : terminé
+08:09:07 ipad-13 : création
+08:09:09 ipad-13 : démarrage
+08:10:29 ipad-13 : démarré
+08:11:22 ipad-13 : appli installée
+fr.gta6facile.app: 39181
+08:13:23 ipad-13 : contrôle du lancement fait
+08:16:49 xcodebuild ipad-13 : code 0
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+capture 1-accueil : 1720367 octets
+capture 2-carte : 4957464 octets
+capture 3-missions : 1185966 octets
+capture 4-collections : 1210023 octets
+capture 5-astuces : 1043227 octets
+capture 6-profil : 1475198 octets
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (137.912 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 08:16:44.968.
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 08:16:44.969.
+Test Suite 'All tests' passed at 2026-12-25 08:16:44.969.
+2026-12-25 08:16:48.534 xcodebuild[40882:122437] [MT] IDETestOperationsObserverDebug: 173.717 elapsed -- Testing started completed.
+Testing started
+08:16:56 ipad-13 : terminé

@@ -1,0 +1,242 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /tmp/dd-captures/Build/Products/Hote_iphonesimulator26.2-arm64-x86_64.xctestrun -destination id=DE3F6BC4-631D-49F2-9A83-959874EFED83
+
+2026-12-25 08:06:17.322 xcodebuild[28564:88158] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-25 08:06:17.414 xcodebuild[28564:88158] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:DE3F6BC4-631D-49F2-9A83-959874EFED83, OS:26.2, name:capt-iphone-6.3 }
+{ platform:iOS Simulator, arch:x86_64, id:DE3F6BC4-631D-49F2-9A83-959874EFED83, OS:26.2, name:capt-iphone-6.3 }
+2026-12-25 08:06:24.086 xcodebuild[28564:88158] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-25 08:06:38.719082+0000 CapturesUITests-Runner[29515:90393] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-25 08:06:48.222.
+Test Suite 'CapturesUITests.xctest' started at 2026-12-25 08:06:48.224.
+Test Suite 'CapturesTests' started at 2026-12-25 08:06:48.224.
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+    t =     0.00s Start Test at 2026-12-25 08:06:48.229
+    t =     3.32s Set Up
+    t =     3.33s Open fr.gta6facile.app
+    t =     3.33s     Launch fr.gta6facile.app
+    t =     4.11s         Setting up automation session
+    t =     5.74s         Wait for fr.gta6facile.app to idle
+    t =     8.78s Wait for fr.gta6facile.app to become Running Foreground
+    t =    20.80s Waiting 20.0s for "Passer" Button to exist
+    t =    21.87s     Checking `Expect predicate `existsNoRetry == 1` for object "Passer" Button`
+    t =    21.87s         Checking existence of `"Passer" Button`
+    t =    22.06s Tap "Passer" Button
+    t =    22.06s     Wait for fr.gta6facile.app to idle
+    t =    22.07s     Find the "Passer" Button
+    t =    22.09s     Check for interrupting elements affecting "Passer" Button
+    t =    22.20s     Synthesize event
+    t =    22.85s     Wait for fr.gta6facile.app to idle
+capture 1-accueil : 1670660 octets
+    t =    27.23s Opening default application for URL fr.gta6facile.app://carte/index.html
+    t =    27.39s     Wait for fr.gta6facile.app to idle
+    t =    27.42s Waiting 4.0s for "Open" Button to exist
+    t =    28.46s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    28.47s         Checking existence of `"Open" Button`
+    t =    29.11s         Capturing element debug description
+    t =    29.43s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    29.43s         Checking existence of `"Open" Button`
+    t =    29.48s         Capturing element debug description
+    t =    30.44s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    30.44s         Checking existence of `"Open" Button`
+    t =    30.49s         Capturing element debug description
+    t =    31.43s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    31.43s         Checking existence of `"Open" Button`
+    t =    31.49s         Capturing element debug description
+    t =    31.49s     Checking existence of `"Open" Button`
+    t =    31.52s Collecting debug information to assist test failure triage
+    t =    31.52s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    31.62s Waiting 4.0s for "Ouvrir" Button to exist
+    t =    32.66s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    32.66s         Checking existence of `"Ouvrir" Button`
+    t =    32.70s         Capturing element debug description
+    t =    33.64s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    33.64s         Checking existence of `"Ouvrir" Button`
+    t =    33.69s         Capturing element debug description
+    t =    34.63s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    34.63s         Checking existence of `"Ouvrir" Button`
+    t =    34.67s         Capturing element debug description
+    t =    35.63s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    35.63s         Checking existence of `"Ouvrir" Button`
+    t =    35.66s         Capturing element debug description
+    t =    35.66s     Checking existence of `"Ouvrir" Button`
+    t =    35.70s Collecting debug information to assist test failure triage
+    t =    35.70s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    35.79s Wait for fr.gta6facile.app to become Running Foreground
+capture 2-carte : 2597551 octets
+    t =    46.27s Opening default application for URL fr.gta6facile.app://index.html#/missions
+    t =    46.45s     Wait for fr.gta6facile.app to idle
+    t =    46.55s Waiting 4.0s for "Open" Button to exist
+    t =    47.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    47.60s         Checking existence of `"Open" Button`
+    t =    47.67s         Capturing element debug description
+    t =    48.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    48.60s         Checking existence of `"Open" Button`
+    t =    48.66s         Capturing element debug description
+    t =    49.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    49.60s         Checking existence of `"Open" Button`
+    t =    49.65s         Capturing element debug description
+    t =    50.55s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    50.55s         Checking existence of `"Open" Button`
+    t =    50.59s         Capturing element debug description
+    t =    50.59s     Checking existence of `"Open" Button`
+    t =    50.64s Collecting debug information to assist test failure triage
+    t =    50.65s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    50.75s Waiting 4.0s for "Ouvrir" Button to exist
+    t =    51.78s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    51.78s         Checking existence of `"Ouvrir" Button`
+    t =    51.82s         Capturing element debug description
+    t =    52.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    52.75s         Checking existence of `"Ouvrir" Button`
+    t =    52.80s         Capturing element debug description
+    t =    53.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    53.76s         Checking existence of `"Ouvrir" Button`
+    t =    53.81s         Capturing element debug description
+    t =    54.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    54.75s         Checking existence of `"Ouvrir" Button`
+    t =    54.79s         Capturing element debug description
+    t =    54.80s     Checking existence of `"Ouvrir" Button`
+    t =    54.85s Collecting debug information to assist test failure triage
+    t =    54.85s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    54.94s Wait for fr.gta6facile.app to become Running Foreground
+capture 3-missions : 1121357 octets
+    t =    61.25s Opening default application for URL fr.gta6facile.app://index.html#/collections
+    t =    61.47s     Wait for fr.gta6facile.app to idle
+    t =    61.53s Waiting 4.0s for "Open" Button to exist
+    t =    62.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    62.53s         Checking existence of `"Open" Button`
+    t =    62.58s         Capturing element debug description
+    t =    63.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    63.53s         Checking existence of `"Open" Button`
+    t =    63.59s         Capturing element debug description
+    t =    64.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    64.61s         Checking existence of `"Open" Button`
+    t =    64.66s         Capturing element debug description
+    t =    65.54s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =    65.54s         Checking existence of `"Open" Button`
+    t =    65.56s         Capturing element debug description
+    t =    65.56s     Checking existence of `"Open" Button`
+    t =    65.59s Collecting debug information to assist test failure triage
+    t =    65.59s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    65.68s Waiting 4.0s for "Ouvrir" Button to exist
+    t =    66.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    66.73s         Checking existence of `"Ouvrir" Button`
+    t =    66.77s         Capturing element debug description
+    t =    67.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    67.73s         Checking existence of `"Ouvrir" Button`
+    t =    67.76s         Capturing element debug description
+    t =    68.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    68.69s         Checking existence of `"Ouvrir" Button`
+    t =    68.73s         Capturing element debug description
+    t =    69.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =    69.68s         Checking existence of `"Ouvrir" Button`
+    t =    69.73s         Capturing element debug description
+    t =    69.73s     Checking existence of `"Ouvrir" Button`
+    t =    69.76s Collecting debug information to assist test failure triage
+    t =    69.76s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =    69.83s Wait for fr.gta6facile.app to become Running Foreground
+    t =    84.85s Swipe up Application 'fr.gta6facile.app'
+    t =    84.85s     Wait for fr.gta6facile.app to idle
+    t =    84.87s     Find the Application 'fr.gta6facile.app'
+    t =    86.82s     Check for interrupting elements affecting "GTA 6 Facile" Application
+    t =    86.91s     Synthesize event
+    t =    88.16s     Wait for fr.gta6facile.app to idle
+    t =    91.95s Swipe down Application 'fr.gta6facile.app'
+    t =    91.95s     Wait for fr.gta6facile.app to idle
+    t =    91.95s     Find the Application 'fr.gta6facile.app'
+    t =    92.00s     Check for interrupting elements affecting "GTA 6 Facile" Application
+    t =    92.05s     Synthesize event
+    t =    92.55s     Wait for fr.gta6facile.app to idle
+capture 4-collections : 2032280 octets
+    t =   100.93s Opening default application for URL fr.gta6facile.app://index.html#/astuces
+    t =   101.17s     Wait for fr.gta6facile.app to idle
+    t =   101.18s Waiting 4.0s for "Open" Button to exist
+    t =   102.25s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   102.25s         Checking existence of `"Open" Button`
+    t =   102.31s         Capturing element debug description
+    t =   103.27s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   103.27s         Checking existence of `"Open" Button`
+    t =   103.30s         Capturing element debug description
+    t =   104.24s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   104.24s         Checking existence of `"Open" Button`
+    t =   104.28s         Capturing element debug description
+    t =   105.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   105.19s         Checking existence of `"Open" Button`
+    t =   105.22s         Capturing element debug description
+    t =   105.22s     Checking existence of `"Open" Button`
+    t =   105.26s Collecting debug information to assist test failure triage
+    t =   105.27s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =   105.38s Waiting 4.0s for "Ouvrir" Button to exist
+    t =   106.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   106.41s         Checking existence of `"Ouvrir" Button`
+    t =   106.44s         Capturing element debug description
+    t =   107.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   107.38s         Checking existence of `"Ouvrir" Button`
+    t =   107.42s         Capturing element debug description
+    t =   108.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   108.38s         Checking existence of `"Ouvrir" Button`
+    t =   108.43s         Capturing element debug description
+    t =   109.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   109.38s         Checking existence of `"Ouvrir" Button`
+    t =   109.43s         Capturing element debug description
+    t =   109.43s     Checking existence of `"Ouvrir" Button`
+    t =   109.47s Collecting debug information to assist test failure triage
+    t =   109.47s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =   109.57s Wait for fr.gta6facile.app to become Running Foreground
+capture 5-astuces : 879570 octets
+    t =   115.84s Opening default application for URL fr.gta6facile.app://index.html#/profil
+    t =   115.93s     Wait for fr.gta6facile.app to idle
+    t =   115.96s Waiting 4.0s for "Open" Button to exist
+    t =   117.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   117.01s         Checking existence of `"Open" Button`
+    t =   117.07s         Capturing element debug description
+    t =   117.98s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   117.98s         Checking existence of `"Open" Button`
+    t =   118.02s         Capturing element debug description
+    t =   118.98s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   118.98s         Checking existence of `"Open" Button`
+    t =   119.02s         Capturing element debug description
+    t =   119.96s     Checking `Expect predicate `existsNoRetry == 1` for object "Open" Button`
+    t =   119.97s         Checking existence of `"Open" Button`
+    t =   120.00s         Capturing element debug description
+    t =   120.00s     Checking existence of `"Open" Button`
+    t =   120.04s Collecting debug information to assist test failure triage
+    t =   120.04s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =   120.12s Waiting 4.0s for "Ouvrir" Button to exist
+    t =   121.16s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   121.16s         Checking existence of `"Ouvrir" Button`
+    t =   121.21s         Capturing element debug description
+    t =   122.14s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   122.14s         Checking existence of `"Ouvrir" Button`
+    t =   122.19s         Capturing element debug description
+    t =   123.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   123.13s         Checking existence of `"Ouvrir" Button`
+    t =   123.18s         Capturing element debug description
+    t =   124.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Ouvrir" Button`
+    t =   124.13s         Checking existence of `"Ouvrir" Button`
+    t =   124.16s         Capturing element debug description
+    t =   124.16s     Checking existence of `"Ouvrir" Button`
+    t =   124.21s Collecting debug information to assist test failure triage
+    t =   124.21s     Requesting snapshot of accessibility hierarchy for app with pid 24961
+    t =   124.30s Wait for fr.gta6facile.app to become Running Foreground
+capture 6-profil : 1277600 octets
+    t =   130.60s Tear Down
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (131.021 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 08:08:59.249.
+	 Executed 1 test, with 0 failures (0 unexpected) in 131.021 (131.025) seconds
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 08:08:59.250.
+	 Executed 1 test, with 0 failures (0 unexpected) in 131.021 (131.026) seconds
+Test Suite 'All tests' passed at 2026-12-25 08:08:59.250.
+	 Executed 1 test, with 0 failures (0 unexpected) in 131.021 (131.028) seconds
+2026-12-25 08:09:00.979 xcodebuild[28564:88158] [MT] IDETestOperationsObserverDebug: 156.681 elapsed -- Testing started completed.
+2026-12-25 08:09:00.979 xcodebuild[28564:88158] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 08:09:00.979 xcodebuild[28564:88158] [MT] IDETestOperationsObserverDebug: 156.681 sec, +156.681 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/Captures-eacyzlcecsywadbjzsrlazanqqzm/Logs/Test/Test-Hote-2026.12.25_08-06-17-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
