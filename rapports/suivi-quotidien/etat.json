@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -541,5 +541,19 @@
   "jeu": "aucune mise à jour après 01.003.001 (TU 930.087.001 du 08/12) ; glitchs inchangés",
   "prs": "#253-#258 et #260 en brouillon",
   "en_cours": "branche claude/captures-natives-24-12 (scripts CI de captures uniquement, non fusionnée) : 18 captures Android réelles livrées ; captures iOS simulateur en mise au point (run 102)"
+ },
+ "captures_stores_25_12": {
+  "branches": {
+   "claude/captures-natives-24-12": "scripts CI de captures (émulateur Android, simulateurs iOS via XCUITest), non fusionnée",
+   "claude/essai-corrections-25-12": "3 corrections appli (vignettes collections iPad, crédits carte ≥900 px, fond sombre barres Android) + scripts, non fusionnée"
+  },
+  "captures": "36 conformes (Android run 115, iOS run 114), livrées au propriétaire",
+  "causes": {
+   "ipad_vignettes": "image en hauteur % dans grille centrée, non résolue par WebKit en mise en page large ; règle .pi:has(>img)>img contain → correction position absolue + object-fit cover",
+   "ipad_credits": "carte.js ouvre les crédits ≥900 px, positionnés sur Liste/Sources",
+   "android_barre": "SDK 36 bord à bord : setBackgroundColor ignoré, fond clair du thème visible"
+  },
+  "soumission_apple": "retirée par le propriétaire pour remplacer les captures",
+  "attente": "accord du propriétaire : fusion, builds iOS/Android, soumissions"
  }
 }
