@@ -330,6 +330,17 @@
    ],
    "resultat": "aucune version 1.004 ou ultérieure",
    "refaire_si": "contrôle quotidien suivant"
+  },
+  {
+   "date": "2026-12-25",
+   "sujet": "nouvelle mise à jour GTA 6 après le 08/12",
+   "sources": [
+    "shacknews.com",
+    "gameinformer.com",
+    "insider-gaming.com"
+   ],
+   "resultat": "aucune nouvelle version ; dernière = 08/12 (TU 930.087.001)",
+   "refaire": "au prochain contrôle quotidien"
   }
  ],
  "a_faire": [

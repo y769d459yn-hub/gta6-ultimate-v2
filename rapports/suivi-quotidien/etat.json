@@ -569,5 +569,14 @@
   "attente": "test de la build 120 sur iPhone par mise à jour de la 118 ; soumission Apple et Android : accord du propriétaire",
   "testflight": "build 120 (version 1.0.0) envoyé depuis main e80b60ee (run 120) ; vérifications du site #294 (418, 426) vertes",
   "captures": "36 captures toujours représentatives (seul appli-carte.js modifié ; ouverture neuve identique)"
+ },
+ "controle_19h51_25_12": {
+  "main": "e80b60ee (#293 et #294 fusionnées avec accord, appli seulement, [skip ci])",
+  "site": "publication planifiée 14 h 20 depuis 5d2f3bcc réussie ; accueil, sitemap, carte, glitchs en 200",
+  "manifeste_distant": "version 20261225142147, 3039 fichiers (inchangé en nombre)",
+  "app_main": "app-bundle --images-1280 830 pages 128,4 Mo ; app-verifier 133,8 Mo, 0 erreur ; CI Application mobile run 120 vert (build TestFlight 120)",
+  "jeu": "aucune mise à jour après 01.003.001 / TU 930.087.001 du 08/12 ; glitchs inchangés",
+  "prs": "#253-#258 et #260 en brouillon",
+  "branches_appli": "alignées sur main sauf claude/app-remplacement-images (volontaire)"
  }
 }
