@@ -1,0 +1,911 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project app/scripts-ci/captures-ios/Captures.xcodeproj -scheme Hote -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/dd-captures
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'CapturesUITests' in project 'Captures'
+        ➜ Explicit dependency on target 'Hote' in project 'Captures'
+    Target 'Hote' in project 'Captures' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 227704d5631eca3d4988dbf02327d7c5
+Build description path: /tmp/dd-captures/Build/Intermediates.noindex/XCBuildData/227704d5631eca3d4988dbf02327d7c5.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+
+CreateBuildDirectory /tmp/dd-captures/Build/Products
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Products
+
+CreateBuildDirectory /tmp/dd-captures/Build/Intermediates.noindex
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Intermediates.noindex
+
+CreateBuildDirectory /tmp/dd-captures/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Captures-2c1facf6e3ca1d4d0d21fa83f6445250-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Captures-2c1facf6e3ca1d4d0d21fa83f6445250-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /tmp/dd-captures/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Captures.xcodeproj
+    builtin-create-build-directory /tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/empty-CapturesUITests.plist (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/empty-CapturesUITests.plist
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_const_extract_protocols.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/empty-Hote.plist (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/empty-Hote.plist
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_const_extract_protocols.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftConstValuesFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.LinkFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.LinkFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-OutputFileMap.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_const_extract_protocols.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftConstValuesFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.LinkFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.LinkFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-OutputFileMap.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyStaticMetadataFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyMetadataFileList (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-non-framework-target-headers.hmap (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-x86_64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-arm64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-x86_64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-arm64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/Entitlements-Simulated.plist (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftConstValuesFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.LinkFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.LinkFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-OutputFileMap.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_const_extract_protocols.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftConstValuesFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.LinkFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.LinkFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-OutputFileMap.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/Entitlements-Simulated.plist (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyStaticMetadataFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyMetadataFileList (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-non-framework-target-headers.hmap (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    write-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-non-framework-target-headers.hmap
+
+MkDir /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /bin/mkdir -p /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app
+
+MkDir /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /bin/mkdir -p /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest
+
+ProcessProductPackaging "" /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.fr.gta6facile.captures.hote";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /usr/bin/derq query -f xml -i /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der --raw
+
+ProcessInfoPlistFile /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Info.plist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/empty-Hote.plist (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-infoPlistUtility /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/empty-Hote.plist -producttype com.apple.product-type.application -genpkginfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Info.plist
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -install_name @rpath/Hote.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -install_name @rpath/Hote.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/__preview.dylib
+
+CreateUniversalBinary /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/__preview.dylib normal arm64\ x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/__preview.dylib /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/__preview.dylib -output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/__preview.dylib
+
+SwiftDriver Hote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Hote normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/ptrauth-AN7XO921QI0LPUYNKCM6XTANR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/SwiftShims-6SEFMNQL754ZBN7BQ5AN175NN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_SwiftConcurrencyShims-8TS9CG2G7ANCYLQLB0Y1SF05K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_AvailabilityInternal-EUZ6PKVKYLLNUHWJE7GQ2RKCH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdarg-EDLHE52D85UT1TR2XI5YHZ4PH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/SwiftShims-8LDTL42N9OIWJ83ANACTQUH25.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdbool-2JZT7O2VQ0UQI4E8DQ9J9HXJP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/DeveloperToolsSupport-E3OCZR64MDUB0UIHJTD719FTU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stddef-B8W8YZY96TGS7Y4DZ5H27PADE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stddef-63FG29CTV9HK1FU0I36EQNSRL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/DeveloperToolsSupport-88ZRI0FYYAHBFPBOFM3LAABMI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/ptrcheck-2GHG2C7IGQ8GSS7GRWIVU0HOA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdbool-67O1RXRHU9DHM1BS80G3MO5SH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_AvailabilityInternal-CCOOI85RS4BUWAQYTEQJX4XX3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/ptrauth-E6NAWN6GDI1KI84452LFNP1JC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/ptrcheck-5SL70EJ4RZA4LFOZYF7XGGPPD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_float-5ZSCNY273SNN0HCHTWWBWF0C1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_SwiftConcurrencyShims-DSDAKUZOISF6P4LRZIO46TBNM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation1-9V3SEP8X0GVHUKKJ6321I33D6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation1-19V5F5YPA1GYO4PQ04DZLFYY5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_float-6QCQVZ1XYBPYS7Q9HXO4XQG3F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdarg-9XZ0TKPOPNC030C7II1P2ZUY7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation2-60SWZEPL1IRSEK03DVBDXG4CH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_limits-6QMG9WVF60JADUQNZACIGMIP7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_limits-8534BX7H1DEIP2CSQ8Y483X7C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation2-DG7ETUHYW4N23H5WWVJF9R8WI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/sys_types-63GYUFKRKDBANFEENLELQR4NF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdint-5AALT78T0IOMEYFE0MYMG33D3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_tgmath-5CSUFNP2BFV95VZRKVIBJ75MS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_tgmath-1M2AXU5S7CK78HJDZ4K2HY2V3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdint-51U7SLJAQK9XZAJMPEULMOKHB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/sys_types-AR90BKRR6AT4RNQ2GFNLJFKFB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdatomic-4G3M43JTNPZWDA685HUYSLNW6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation3-AJZ1412DWFAHBKVO1GD6696I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_DarwinFoundation3-9EHQD7UR3JFE4C45E4Y7FYCRF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_stdatomic-C2NH50N0A84A0YLQKQ5NQ1SLQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_intrinsics-D3SSWUIG1M33F9BEWJBTH2U8R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_inttypes-EIR00IIBQ2XZU1DMDTJ4R6JYB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_intrinsics-A8ALUKTT65V580F634JHR3GHU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/_Builtin_inttypes-CK5ZFQ2FBHDZLJ4UZCZNHI5JJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Darwin-62Q7A885QVFC2AWISEC34YORH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Darwin-BPFTIC3AHSYTVIAC6589Y1ZJF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/simd-ASVGJ6FZVF4W806LTCANJ1G80.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/ObjectiveC-CGAUJOZG0UTP5G6F7NHQX4A4W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/MachO-590MKP556XZJ8IQBAM2Q7QZFG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/os_object-245SNXOAWDDWTTSWEM2F0CN4D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/ObjectiveC-AC346VESXCTYHZPFG60AA8SYU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/os_workgroup-2YIXTD8UU5CJNUFJVK50TZIQ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/MachO-EG4XSPUO27GK7BEGLQUSQGH0E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Dispatch-3RN6CD7AUD4ZCBO766JIAMOH0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/os_object-404J7L85LWM3NHMN4DGIU0699.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/simd-BNO6AIR6OMNDYNIKIKTTZZX95.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/os_workgroup-5BSD6LSLBQRA69R52PMBIEWF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Dispatch-6XNFU02FRDAOPU1OVH5K4I99A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreFoundation-C3UOS7IAXZLH0R2UHY2X4Y9JM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/XPC-ARXZTBFLLDPB5T8Z73RMVLZI4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreFoundation-C6CLBDTMLL1Z7WJ2F5H5UHO9W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreGraphics-EY6AOJIMSP4ZI2SF5EFSPG8YX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/os-87CCV2U20SNKFQWZPA3QORX8H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/ImageIO-8801KP2DVQY4LC47GWLNSDFSO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CFNetwork-E478I8S8ZXK2Y8CYFFTGRNS05.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreGraphics-2GIA2JVEUX89ZWUK967U1ZWCY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Security-4L4402ZQSV7UGG64KGUZK2SG7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CFNetwork-4HEDX879ZDT9S3R3UFKWQIJLD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreText-DQ3BLMSZW8B6A6FUH28JTJ8ZT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreText-EAG5UXOFQ77DF6ZKN4UVZFN8Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Spatial-8K439K32YI5IX3ETXGLDJS7P8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Foundation-7ER446Y5F0HTRPGD87CNDP4X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Security-E31HAX7I5EW2K6E6OBT3X50CP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/XPC-52EU7CLSTG7Q2XDQ1OG7C8M4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/ImageIO-1UXUWXJBSTB5BJQX6NN140F9C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Spatial-188XFGX0EXZ15TOVBALATWVTA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Foundation-F04UPX5SIGZ4B3YNAV8VYBN8O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/os-1N6VXXTIBVZ8KWOP26R60BCPG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/UniformTypeIdentifiers-C4RXA5RROW8WO96DW9Q2OTAH3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/FileProvider-4BKK9E570EEU62FI3SHNQ494R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Symbols-5DBYIM9XM9PACR9O2ESVWV8LR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/DataDetection-3IDU6Q3YKZGLDZLTNZOSAA1X9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/OSLog-99SN9DRX1BWYRSARUC5RMDS7N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreTransferable-53TWGZZAIEOFM8PUTHVX7ALJJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/OpenGLES-1U1SUD2WAMEY1MPL8ETB9CP8U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/IOSurface-AEUXIEOZUZ9SYH7L39YKHUDTR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreData-8M3PCO3K68RZ361M48K5BTUQ8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/UIUtilities-2BNR2Y18LNQH69IPC1F8E0HH8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Metal-17GVETK48GC5S8VC8BWVUDFV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/UserNotifications-766YJPXC5UT0D8NJ7Y7OPDSFZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/Accessibility-1ME0MSDAPG7W6NXD0NCU0TJCY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreTransferable-1GQZQSESXRS2YJQXGRLJP6PQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/UniformTypeIdentifiers-EJ9Y12WHFZ0O4R2S6FJT8JQM3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/UIUtilities-7A4HNEXT225UTU9FFLXZZ2K1P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/FileProvider-CX3TKQW65PBJ4NOIAELBFCZO7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/IOSurface-D1HDT5NXDTCS9FF71E5RLN5G5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/OpenGLES-E0OGIDM9BVMX4TCSRIBPSG6P9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Accessibility-D25CCU8T6X3GU9PDTHIE9JXOJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Metal-BTX0A4YDK7WEL4T37EE60V0YD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/UserNotifications-5I25EKLEASDMH3YFSR5GBR17M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/OSLog-BJ3VX5HOIJDG5C39CSDVOYHV4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/Symbols-8D017K2PNGIAX4WGLE33VRSMP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreVideo-D1P44QTXE193XW40TY0KLYQNG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreData-6Z7BKWBJYYKWHHUIC16DQM6IG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/DataDetection-3UY5ZXK2V41H7BU4BP9G0OAV7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/QuartzCore-3DJJIV1BZ3MVXFQIZIT9DNBHI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/CoreImage-BHIIWOMFFUJLTWU8WSB7R1PYL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreVideo-1JF29WTKFHYCEWI9WTSZYI488.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/SwiftUICore-95YG2R5YPG2Z562VC9RZ5MFNG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/QuartzCore-CM0TJ9BCFA355N5IHJ2QD0LA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/CoreImage-66KXCD57CTWANEBSRPV6YFO98.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/UIKit-2AWAVJJ8XSQLAVNUPB4SUAXJ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/SwiftUICore-5B7FRFPZYKPC9ENCS5WDOAFP5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/UIKit-8WF382MNKDQNJ2Q1UX640C7BC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/ModuleCache.noindex/SwiftUI-ABJSWMIQD08UXOIV2TGBA2QVL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/ModuleCache.noindex/SwiftUI-2NCJEAYC8JSSFOXGUX8JHVF4T.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Hote (in target 'Hote' from project 'Captures')
+SwiftCompile normal x86_64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ Hote.swift /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+SwiftCompile normal x86_64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Hote (in target 'Hote' from project 'Captures')
+
+SwiftCompile normal arm64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftCompile normal arm64 Compiling\ Hote.swift /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+
+SwiftCompile normal arm64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Hote/Hote.swift (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Hote (in target 'Hote' from project 'Captures')
+
+SwiftDriver\ Compilation\ Requirements Hote normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftdoc (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftdoc /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.abi.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.abi.json /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftsourceinfo (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftsourceinfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Hote (in target 'Hote' from project 'Captures')
+
+SwiftDriver\ Compilation\ Requirements Hote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/Hote-Swift.h /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-Swift.h /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-Swift.h (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-swiftHeaderTool -arch arm64 /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-Swift.h -arch x86_64 /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-Swift.h -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/Hote-Swift.h
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftdoc (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftdoc /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.abi.json (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.abi.json /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftsourceinfo (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftsourceinfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ProcessProductPackaging "" /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.fr.gta6facile.captures.CapturesUITests.xctrunner";
+    "keychain-access-groups" =     (
+        "FAKETEAMID.fr.gta6facile.captures.CapturesUITests.xctrunner"
+    );
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent.der (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /usr/bin/derq query -f xml -i /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent.der --raw
+
+SwiftDriver CapturesUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver CapturesUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-5AV5A9R46DVKRPVMM0BB1QV4S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-CLEP5E8N6BZ0H0HQCAETHYLDO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-7Y0TVLUEZO7ADN9BQT9H4YUBG.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-7D04PI60DHPE.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-DDZ3EZ7HHXWBJPKHYTIF1PZRN.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-6QRT16CPY5G7.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-1PLAQXO6MS9R.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-3OKAWH9V0CIH2.swiftmodule
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ CapturesUITests (in target 'CapturesUITests' from project 'Captures')
+
+SwiftCompile normal x86_64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ CapturesTests.swift /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+
+SwiftCompile normal x86_64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for CapturesUITests (in target 'CapturesUITests' from project 'Captures')
+
+SwiftDriver\ Compilation\ Requirements CapturesUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ CapturesUITests (in target 'CapturesUITests' from project 'Captures')
+
+SwiftCompile normal arm64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for CapturesUITests (in target 'CapturesUITests' from project 'Captures')
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+SwiftDriver\ Compilation\ Requirements CapturesUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftdoc (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftdoc /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+SwiftMergeGeneratedHeaders /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/CapturesUITests-Swift.h /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-Swift.h /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-Swift.h (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-swiftHeaderTool -arch arm64 /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-Swift.h -arch x86_64 /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-Swift.h -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/CapturesUITests-Swift.h
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.abi.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.abi.json /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftdoc (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftdoc /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.abi.json (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.abi.json /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftsourceinfo (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftsourceinfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftsourceinfo (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftsourceinfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ CapturesTests.swift /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+
+SwiftCompile normal arm64 /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios/Tests/CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+
+SwiftDriver\ Compilation CapturesUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling CapturesTests.swift (in target 'CapturesUITests' from project 'Captures')
+
+SwiftDriver\ Compilation CapturesUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CapturesUITests -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Hote.swift (in target 'Hote' from project 'Captures')
+
+SwiftDriver\ Compilation Hote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/arm64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote.debug.dylib normal arm64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -filelist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.LinkFileList -install_name @rpath/Hote.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.swiftmodule @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote.debug.dylib
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Hote.swift (in target 'Hote' from project 'Captures')
+
+SwiftDriver\ Compilation Hote normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Hote -Onone -enforce-exclusivity\=checked @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /tmp/dd-captures/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd-captures/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd-captures/Build/Products/Debug-iphonesimulator -F /tmp/dd-captures/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd-captures/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd-captures/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd-captures/ModuleCache.noindex -sdk-module-cache-path /tmp/dd-captures/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd-captures/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-generated-files.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-own-target-headers.hmap -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-project-headers.hmap -Xcc -I/tmp/dd-captures/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources/x86_64 -Xcc -I/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-Swift.h -working-directory /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote.debug.dylib normal x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -filelist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.LinkFileList -install_name @rpath/Hote.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.swiftmodule @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote.debug.dylib
+
+CreateUniversalBinary /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote.debug.dylib normal arm64\ x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote.debug.dylib /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote.debug.dylib -output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-arm64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    construct-stub-executor-link-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Hote' from project 'Captures')
+
+ConstructStubExecutorLinkFileList /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-x86_64.txt (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    construct-stub-executor-link-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Hote' from project 'Captures')
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote normal arm64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote normal x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.app-Simulated.xcent.der /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote
+
+CreateUniversalBinary /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote normal arm64\ x86_64 (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Binary/Hote /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Binary/Hote -output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote
+
+CopySwiftLibs /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote.debug.dylib --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Frameworks --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/PlugIns --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/SystemExtensions --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ExtractAppIntentsMetadata (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --module-name Hote --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 16.4 --bundle-identifier fr.gta6facile.captures.hote --output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app --target-triple arm64-apple-ios16.4-simulator --target-triple x86_64-apple-ios16.4-simulator --binary-file /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote --dependency-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote_dependency_info.dat --dependency-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote_dependency_info.dat --stringsdata-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftFileList --source-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftFileList --metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyMetadataFileList --static-metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/arm64/Hote.SwiftConstValuesFileList --swift-const-vals-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Objects-normal/x86_64/Hote.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 10:07:45.954 appintentsmetadataprocessor[41550:109461] Starting appintentsmetadataprocessor export
+2026-12-25 10:07:45.959 appintentsmetadataprocessor[41550:109461] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Info.plist --temp-dir-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/ssu --bundle-id fr.gta6facile.captures.hote --product-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app --extracted-metadata-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Metadata.appintents --metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/Hote.build/Hote.DependencyMetadataFileList --archive-ssu-assets
+2026-12-25 10:07:46.081 appintentsnltrainingprocessor[41599:109559] Parsing options for appintentsnltrainingprocessor
+2026-12-25 10:07:46.083 appintentsnltrainingprocessor[41599:109559] No AppShortcuts found - Skipping.
+
+CodeSign /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote.debug.dylib (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/Hote.debug.dylib
+
+CodeSign /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/__preview.dylib (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app/__preview.dylib
+
+CodeSign /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app
+
+RegisterExecutionPolicyException /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-RegisterExecutionPolicyException /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app
+
+Validate /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-validationUtility /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app (in target 'Hote' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /usr/bin/touch -c /tmp/dd-captures/Build/Products/Debug-iphonesimulator/Hote.app
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/Binary/CapturesUITests normal x86_64 (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -bundle -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -filelist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.swiftmodule @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/Binary/CapturesUITests
+
+Ld /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/Binary/CapturesUITests normal arm64 (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -bundle -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/dd-captures/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/dd-captures/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/dd-captures/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -filelist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.swiftmodule @/tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/Binary/CapturesUITests
+
+ProcessInfoPlistFile /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Info.plist /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/empty-CapturesUITests.plist (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-infoPlistUtility /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/empty-CapturesUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/ProductTypeInfoPlistAdditions.plist -o /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Info.plist
+
+CreateUniversalBinary /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/CapturesUITests normal arm64\ x86_64 (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/Binary/CapturesUITests /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/Binary/CapturesUITests -output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/CapturesUITests
+
+ExtractAppIntentsMetadata (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --module-name CapturesUITests --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 16.4 --bundle-identifier fr.gta6facile.captures.CapturesUITests --output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest --target-triple arm64-apple-ios16.4-simulator --target-triple x86_64-apple-ios16.4-simulator --binary-file /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/CapturesUITests --dependency-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests_dependency_info.dat --dependency-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests_dependency_info.dat --stringsdata-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftFileList --source-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftFileList --metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyMetadataFileList --static-metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/arm64/CapturesUITests.SwiftConstValuesFileList --swift-const-vals-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/Objects-normal/x86_64/CapturesUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 10:07:48.319 appintentsmetadataprocessor[41801:110003] Starting appintentsmetadataprocessor export
+2026-12-25 10:07:48.325 appintentsmetadataprocessor[41801:110003] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/CapturesUITests --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Frameworks --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/PlugIns --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/SystemExtensions --scan-folder /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+AppIntentsSSUTraining (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Info.plist --temp-dir-path /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/ssu --bundle-id fr.gta6facile.captures.CapturesUITests --product-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest --extracted-metadata-path /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Metadata.appintents --metadata-file-list /tmp/dd-captures/Build/Intermediates.noindex/Captures.build/Debug-iphonesimulator/CapturesUITests.build/CapturesUITests.DependencyMetadataFileList --archive-ssu-assets
+2026-12-25 10:07:48.370 appintentsnltrainingprocessor[41808:110016] Parsing options for appintentsnltrainingprocessor
+2026-12-25 10:07:48.372 appintentsnltrainingprocessor[41808:110016] No AppShortcuts found - Skipping.
+
+MkDir /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /bin/mkdir -p /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app
+
+CopyPlistFile /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Info.plist /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME CapturesUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER fr.gta6facile.captures.CapturesUITests.xctrunner --macro-expansion TESTPRODUCTNAME CapturesUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER fr.gta6facile.captures.CapturesUITests --copy-value UIDeviceFamily /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest/Info.plist --outdir /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app -- /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/CapturesUITests-Runner (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/CapturesUITests-Runner -extract arm64 -extract x86_64
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PkgInfo /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+Copy /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/Frameworks
+
+CodeSign /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest
+
+RegisterExecutionPolicyException /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    builtin-RegisterExecutionPolicyException /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest
+
+Touch /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    /usr/bin/touch -c /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app/PlugIns/CapturesUITests.xctest
+
+CodeSign /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app (in target 'CapturesUITests' from project 'Captures')
+    cd /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/scripts-ci/captures-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app
+/tmp/dd-captures/Build/Products/Debug-iphonesimulator/CapturesUITests-Runner.app: replacing existing signature
+
+** TEST BUILD SUCCEEDED **
+

@@ -1,0 +1,30 @@
+09:56:52 simulateurs précédents éteints
+10:07:48 Test compilé : /tmp/dd-captures/Build/Products/Hote_iphonesimulator26.2-arm64-x86_64.xctestrun
+10:07:49 ipad-13 : création
+10:08:06 ipad-13 : démarrage
+10:13:05 ipad-13 : démarré
+10:16:17 ipad-13 : appli installée
+fr.gta6facile.app: 50126
+10:17:28 ipad-13 : contrôle du lancement fait
+10:25:02 xcodebuild ipad-13 : code 0
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' started.
+bienvenue absente
+capture 1-accueil : 95779 octets
+capture 2-carte : 4953763 octets
+capture 3-missions : 1911082 octets
+capture 4-collections : 1911082 octets
+capture 5-astuces : 1911082 octets
+capture 6-profil : 1911082 octets
+Test Case '-[CapturesUITests.CapturesTests testCaptures]' passed (216.519 seconds).
+Test Suite 'CapturesTests' passed at 2026-12-25 10:24:58.954.
+Test Suite 'CapturesUITests.xctest' passed at 2026-12-25 10:24:58.956.
+Test Suite 'All tests' passed at 2026-12-25 10:24:58.958.
+2026-12-25 10:25:00.863 xcodebuild[52710:141928] [MT] IDETestOperationsObserverDebug: 298.222 elapsed -- Testing started completed.
+Testing started
+10:25:15 échec (1) : python3 app/scripts-ci/diag-webkit.py FC66E4B1-230F-49D7-A718-C170DF6FE28F /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/captures-store/ios/diag-webkit-ipad-13.json
+    result = func(*args)
+  File "/usr/local/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+10:25:15 échec (1) : python3 app/scripts-ci/diag-webkit.py FC66E4B1-230F-49D7-A718-C170DF6FE28F /Users/runner/work/gta6-ultimate-v2/gta6-ultimate-v2/app/captures-store/ios/diag-webkit-ipad-13.json
+10:25:49 ipad-13 : terminé
