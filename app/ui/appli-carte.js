@@ -130,19 +130,52 @@
     const xs = F.map((f) => f.x).sort((u, v) => u - v), ys = F.map((f) => f.y).sort((u, v) => u - v); terre = { x0: q(xs, 0.01), x1: q(xs, 0.99), y0: q(ys, 0.01), y1: q(ys, 0.99) }; return terre; };
   const valide = (a, c) => { const t = emprise(a); return c && [c.x, c.y, c.s].every(Number.isFinite) && c.s > 0.005 && c.s <= 0.76 && (!t || (c.x >= t.x0 && c.x <= t.x1 && c.y >= t.y0 && c.y <= t.y1)); };
   const lireCam = () => { try { return JSON.parse(localStorage.getItem(KCAM) || 'null'); } catch (e) { return null; } };
-  let voulu = false, pret = false;
+  let voulu = false, pret = false, s0 = 0;
+  // 25/12 : un cadrage n'est rejoué que s'il est plus serré que Leonida entière (sinon : vue centrée par défaut, et l'enregistrement est effacé),
+  // et son centre est ramené pour que la terre remplisse l'écran (plus d'ouverture décalée sur l'océan)
+  const ZUTILE = 1.02;
+  const utile = (c) => s0 > 0 && c.s >= s0 * ZUTILE;
+  const cadrer = (a, c) => { const t = emprise(a), st = a.stage; if (!t || !st) return { x: c.x, y: c.y, s: c.s };
+    const hw = (st.clientWidth || 1) / 2 / c.s, hh = (st.clientHeight || 1) / 2 / c.s;
+    const borne = (v, lo, hi, h) => (hi - lo > 2 * h ? Math.min(Math.max(v, lo + h), hi - h) : (lo + hi) / 2);
+    return { x: borne(c.x, t.x0, t.x1, hw), y: borne(c.y, t.y0, t.y1, hh), s: c.s }; };
+  // filtres choisis (catégories, sous-catégories, options) : mémorisés sur l'appareil et rétablis à l'ouverture ;
+  // une ouverture par lien (repère, mission, catégorie…) garde ses propres filtres et ne modifie pas ceux mémorisés
+  const KFIL = 'gf:carte-filtres';
+  const DEFO = { verif: false, cacheT: false, rares: false, spoil: false, favs: false, gl: false, tousv: false, prouve: false, approx: true, nonconf: false, sect: '' };
+  let filtresPrets = false, kf = '';
+  const instantane = () => { const o = {}; Object.keys(DEFO).forEach((k) => { if (C.opt[k] !== DEFO[k]) o[k] = C.opt[k]; });
+    const sb = {}; Object.keys(C.subs).forEach((k) => { if (C.subs[k] && C.subs[k].size) sb[k] = [...C.subs[k]]; });
+    return { v: 1, cats: C.state.vide ? [] : [...C.sel], subs: sb, opt: o }; };
+  const memoriserFiltres = () => { if (!filtresPrets || special || C.state.solo || C.state.glitch || C.state.pop) return;
+    const v = instantane(), k = JSON.stringify(v); if (k === kf) return; kf = k; try { localStorage.setItem(KFIL, k); } catch (e) {} };
+  function restaurerFiltres(a) {
+    let m = null; try { m = JSON.parse(localStorage.getItem(KFIL) || 'null'); } catch (e) {}
+    const cats = C.cats || {};
+    if (m && m.v === 1) {
+      const L = (m.cats || []).filter((k) => cats[k]);
+      if (L.length) { C.sel.clear(); L.forEach((k) => C.sel.add(k)); C.state.vide = false;
+        Object.entries(m.subs || {}).forEach(([k, v]) => { if (cats[k] && Array.isArray(v) && v.length) C.subs[k] = new Set(v.map(String)); }); }
+      Object.entries(m.opt || {}).forEach(([k, v]) => { if (k in DEFO && typeof v === typeof DEFO[k]) C.opt[k] = v; });
+      C.applyFilter();
+    }
+    kf = JSON.stringify(instantane()); filtresPrets = true;
+    const sf = a.setFilter; a.setFilter = (fn) => { sf(fn); queueMicrotask(memoriserFiltres); };
+  }
   const vueInitiale = (a) => {
     if (pret) return; pret = true;
     try { localStorage.removeItem('gf:carte-cam'); } catch (e) {} // ancienne clé, enregistrée sans geste : jamais rejouée
+    s0 = a.cam.s; // zoom de la vue « Leonida entière » (calculé pour cet écran)
     const c = special ? null : lireCam();
-    if (c && valide(a, c)) a.setVue({ x: c.x, y: c.y, s: c.s });
+    if (c && valide(a, c) && utile(c)) a.setVue(cadrer(a, c)); else if (c && !special) try { localStorage.removeItem(KCAM); } catch (e) {}
+    if (!special) setTimeout(() => restaurerFiltres(a), 0); // après l'initialisation de carte.js : ni panneau ni recadrage automatiques
     // marquer les gestes volontaires ; la position n'est enregistrée qu'après eux
     const st = a.stage; const vouloir = () => { voulu = true; };
     st.addEventListener('pointerdown', vouloir, true); st.addEventListener('wheel', vouloir, { capture: true, passive: true });
     document.addEventListener('click', (e) => { if (e.target.closest('[data-z],[data-recentrer],.at-cl,.at-dot')) voulu = true; }, true);
     let k0 = ''; // enregistrement une fois la caméra immobile (après l'inertie ou le vol déclenché par le geste)
     setInterval(() => { if (!voulu || avant || document.querySelector('.atp-stage.is-drag')) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }, k = [Math.round(v.x), Math.round(v.y), v.s.toFixed(4)].join();
-      if (k !== k0) { k0 = k; return; } voulu = false; if (valide(a, v)) try { localStorage.setItem(KCAM, JSON.stringify(v)); } catch (e) {} }, 700);
+      if (k !== k0) { k0 = k; return; } voulu = false; try { if (valide(a, v) && utile(v)) localStorage.setItem(KCAM, JSON.stringify(v)); else if (v.s < s0 * ZUTILE) localStorage.removeItem(KCAM); } catch (e) {} }, 700);
   };
   window.__CARTE_INIT = (a) => { vueInitiale(a); couleurs(a); };
 
