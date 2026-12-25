@@ -17,6 +17,10 @@ on:
         type: choice
         default: aucune
         options: [aucune, testflight, play, masquage, cle-android, captures]
+      formats_ios:
+        description: "Captures iOS : formats à refaire (vide = tous ; ex. ipad-13)"
+        type: string
+        default: ""
       mac:
         description: "Machine macOS (secours si GitHub n'attribue pas la machine Intel)"
         type: choice
@@ -241,7 +245,7 @@ jobs:
       - name: Captures des stores sur simulateurs iPhone et iPad (tâche « captures »)
         if: inputs.tache == 'captures'
         timeout-minutes: 45
-        run: bash app/scripts-ci/captures-ios.sh
+        run: FORMATS_IOS="${{ inputs.formats_ios }}" bash app/scripts-ci/captures-ios.sh
       - uses: actions/upload-artifact@v4
         if: always() && inputs.tache == 'captures'
         with:

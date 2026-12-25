@@ -25,7 +25,9 @@ final class CapturesTests: XCTestCase {
     photo("1-accueil")
     ouvrir("carte/index.html", 10); photo("2-carte")
     ouvrir("index.html#/missions", 6); photo("3-missions")
-    ouvrir("index.html#/collections", 6); photo("4-collections")
+    ouvrir("index.html#/collections", 15)
+    // vignettes en chargement différé (loading="lazy") : léger défilement aller-retour, puis attente du décodage
+    app.swipeUp(velocity: .slow); sleep(2); app.swipeDown(velocity: .slow); sleep(8); photo("4-collections")
     ouvrir("index.html#/astuces", 6); photo("5-astuces")
     ouvrir("index.html#/profil", 6); photo("6-profil")
   }

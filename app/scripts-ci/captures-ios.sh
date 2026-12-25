@@ -19,6 +19,7 @@ RT=$(xcrun simctl list runtimes available | grep -E '^iOS ' | tail -1 | grep -oE
 echo "Runtime : $RT"
 type_de() { for n in "$@"; do t=$(xcrun simctl list devicetypes | grep -F "$n (com.apple" | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9.-]+'); [ -n "$t" ] && { echo "$t"; return; }; done; }
 for spec in "iphone-6.9|1320x2868|iPhone 16 Pro Max;iPhone 17 Pro Max" "iphone-6.3|1206x2622|iPhone 16 Pro;iPhone 17 Pro" "ipad-13|2064x2752|iPad Pro 13-inch (M4);iPad Pro 13-inch (M5)"; do
+  [ -n "${FORMATS_IOS:-}" ] && [[ " $FORMATS_IOS " != *" ${spec%%|*} "* ]] && continue
   IFS='|' read -r nom dim noms <<< "$spec"; IFS=';' read -ra liste <<< "$noms"
   T=$(type_de "${liste[@]}"); [ -z "$T" ] && { echo "::error::$nom : aucun modèle parmi $noms"; ko=1; continue; }
   jl "$nom : création"; U=$(xcrun simctl create "capt-$nom" "$T" "$RT"); echo "$nom : $T ($U)"
