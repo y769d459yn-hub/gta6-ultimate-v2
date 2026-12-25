@@ -668,4 +668,4 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 }
 /* 25/12 : vignettes des collections sur grand écran (iPad, WebKit) — image dimensionnée par position absolue, sans hauteur en pourcentage dans une grille centrée */
 .xcg .col .pi-il{display:block}
-.xcg .col .pi-il>.ill{position:absolute;inset:0;width:100%;height:100%}
+.xcg .col .pi-il>.ill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;background:none}
