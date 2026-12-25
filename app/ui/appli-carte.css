@@ -172,3 +172,5 @@ html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]
 /* paysage : crédits et panneau hors de la zone de l'encoche latérale */
 .at-attrib--page{left:calc(12px + var(--sal,0px))!important;max-width:calc(100vw - 24px - var(--sal,0px) - var(--sar,0px))}
 @media (min-width:900px){.at-attrib--page{left:calc(100px + var(--sal,0px))!important;max-width:calc(100vw - 112px - var(--sal,0px) - var(--sar,0px))}.acs{left:calc(100px + var(--sal,0px))}}
+/* 25/12 : grand écran (≥ 900 px, crédits ouverts d'office) — crédits remontés au-dessus des boutons Liste et Sources */
+@media (min-width:900px){.at-attrib--page{bottom:calc(env(safe-area-inset-bottom,0px) + 112px)!important}}

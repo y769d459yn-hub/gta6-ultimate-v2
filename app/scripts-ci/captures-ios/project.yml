@@ -1,0 +1,26 @@
+# Projet de test séparé (XcodeGen) : ne modifie pas le projet de l'appli. Pilote l'appli installée fr.gta6facile.app.
+name: Captures
+options:
+  bundleIdPrefix: fr.gta6facile.captures
+  deploymentTarget:
+    iOS: "16.4"
+settings:
+  CODE_SIGN_IDENTITY: "-"
+  CODE_SIGN_STYLE: Manual
+  DEVELOPMENT_TEAM: ""
+  GENERATE_INFOPLIST_FILE: YES
+targets:
+  Hote:
+    type: application
+    platform: iOS
+    sources: [Hote]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: fr.gta6facile.captures.hote
+    scheme:
+      testTargets: [CapturesUITests]
+  CapturesUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: Hote
