@@ -560,5 +560,12 @@
   "testflight": "build 118 (version 1.0.0) envoyé depuis main 5d2f3bcc (run 118) ; run 117 annulé faute de Mac Apple Silicon",
   "coherence": "appli de la build identique au commit des captures 63b6c594 (seuls des scripts CI diffèrent)",
   "android": "cle-android puis play à lancer par le propriétaire (app/ANDROID-CLE-IPHONE.md) ; versionCode = run + 100"
+ },
+ "carte_cadrage_25_12": {
+  "constat": "build 118 sur iPhone 16 Pro Max : carte ouverte décalée, vide, Liste 0",
+  "cause": "appli-carte.js valide() rejouait une position enregistrée plus large que Leonida entière ou excentrée ; filtres non mémorisés (Liste 0 = aucune catégorie)",
+  "branche": "claude/essai-carte-cadrage-25-12 (bf4500c6), non fusionnée",
+  "tests": "6 formats x 8 scénarios conformes (Chromium) ; CI run 119 vert (Android 2e tentative, panne d'émulateur) ; npm test, app-bundle, app-verifier 0 erreur",
+  "attente": "accord du propriétaire : fusion, build TestFlight"
  }
 }
