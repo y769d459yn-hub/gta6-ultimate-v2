@@ -9,7 +9,7 @@ OUT=$PWD/app/captures-store/ios; mkdir -p "$OUT"; ko=0
 J="$OUT/journal.txt"; jl() { echo "$(date -u +%H:%M:%S) $*" | tee -a "$J"; }
 b() { local t=$1; shift; perl -e 'alarm shift; exec @ARGV' "$t" "$@"; local c=$?; [ $c -ne 0 ] && jl "échec ($c) : $*"; return $c; }
 xcrun simctl shutdown all >/dev/null 2>&1; jl "simulateurs précédents éteints"
-DIAG_WEBKIT=1; ( cd app/www && python3 -m http.server 8765 >/dev/null 2>&1 & ); sudo safaridriver --enable >/dev/null 2>&1; ( safaridriver -p 4445 >/dev/null 2>&1 & ); sleep 3
+[ -n "${DIAG_WEBKIT:-}" ] && { ( cd app/www && python3 -m http.server 8765 >/dev/null 2>&1 & ); sudo safaridriver --enable >/dev/null 2>&1; ( safaridriver -p 4445 >/dev/null 2>&1 & ); sleep 3; }
 brew install xcodegen >/dev/null 2>&1 || { echo "::error::XcodeGen non installé"; exit 1; }
 (cd app/scripts-ci/captures-ios && xcodegen generate --quiet) || exit 1
 # compilation du test une seule fois, avant de démarrer les simulateurs

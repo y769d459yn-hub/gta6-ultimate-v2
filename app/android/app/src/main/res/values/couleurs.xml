@@ -2,4 +2,6 @@
 <resources>
     <!-- fond de l'écran de démarrage : même couleur que l'appli (capacitor.config.json) -->
     <color name="fond_demarrage">#140A22</color>
+    <!-- fond de l'appli derrière les barres système (capacitor.config.json : backgroundColor) -->
+    <color name="fond_appli">#07090D</color>
 </resources>

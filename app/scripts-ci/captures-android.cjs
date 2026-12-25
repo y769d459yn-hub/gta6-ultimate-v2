@@ -30,6 +30,14 @@ const taille = (f) => { const b = fs.readFileSync(f); return [b.readUInt32BE(16)
       console.log(`${ok ? '✓' : '✗'} ${nom}/${n} ${w}x${h} — ${await p.title()} ${p.url().split('/').slice(3).join('/')}`);
     }
   }
-  sh('wm size reset'); sh('wm density reset'); sh('am broadcast -a com.android.systemui.demo -e command exit');
+  sh('wm size reset'); sh('wm density reset');
+  // contrôle de la barre d'état en thème clair puis sombre du système (écran de l'émulateur à sa taille d'origine)
+  fs.mkdirSync(`${OUT}/controle`, { recursive: true });
+  for (const [m, nom] of [['no', 'clair'], ['yes', 'sombre']]) {
+    sh(`cmd uimode night ${m}`); await new Promise((r) => setTimeout(r, 6000)); p = await page(); base = new URL(p.url()).origin + '/';
+    await p.goto(base + 'index.html#/profil'); await p.waitForTimeout(3500); await fermerANR();
+    fs.writeFileSync(`${OUT}/controle/barre-${nom}.png`, await dev.screenshot()); console.log(`controle barre d'état : thème ${nom}`);
+  }
+  sh('cmd uimode night no'); sh('am broadcast -a com.android.systemui.demo -e command exit');
   await dev.close(); process.exit(ko ? 1 : 0);
 })().catch((e) => { console.log('::error::captures Android : ' + e.message); process.exit(1); });
