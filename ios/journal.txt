@@ -1,0 +1,2 @@
+12:14:50 simulateurs précédents éteints
+12:15:30 Test compilé : /tmp/dd-captures/Build/Products/Hote_iphonesimulator26.2-arm64-x86_64.xctestrun
