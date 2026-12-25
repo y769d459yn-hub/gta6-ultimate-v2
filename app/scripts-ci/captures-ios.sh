@@ -25,7 +25,7 @@ for spec in "iphone-6.9|1320x2868|iPhone 16 Pro Max;iPhone 17 Pro Max" "iphone-6
   T=$(type_de "${liste[@]}"); [ -z "$T" ] && { echo "::error::$nom : aucun modèle parmi $noms"; ko=1; continue; }
   jl "$nom : création"; U=$(xcrun simctl create "capt-$nom" "$T" "$RT"); echo "$nom : $T ($U)"
   b 120 xcrun simctl boot "$U"; jl "$nom : démarrage"; b 600 xcrun simctl bootstatus "$U" -b >/dev/null; jl "$nom : démarré"
-  b 60 xcrun simctl status_bar "$U" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
+  for t in 1 2 3; do b 180 xcrun simctl status_bar "$U" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100 && break; sleep 10; done
   b 300 xcrun simctl install "$U" "$APP"; jl "$nom : appli installée"; mkdir -p "$OUT/$nom"
   # contrôle préalable : l'appli s'ouvre-t-elle seule sur ce simulateur ?
   b 120 xcrun simctl launch "$U" fr.gta6facile.app | tee -a "$J"; sleep 30; b 60 xcrun simctl io "$U" screenshot "$OUT/diag-$nom-lancement.png" >/dev/null 2>&1; jl "$nom : contrôle du lancement fait"
