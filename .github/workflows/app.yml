@@ -420,10 +420,10 @@ jobs:
               im = Image.open(f).convert('L'); w, h = im.size; fond = ImageStat.Stat(im.crop((0, 0, w, int(h * 0.025)))).mean[0]
               print(f, 'luminosité moyenne de la barre d\'état :', round(fond)); assert fond < 60, f + ' : barre d\'état claire (icônes illisibles)'
           PY
-          cd captures && git init -q -b "captures-stores-$GITHUB_RUN_NUMBER"
+          cd captures && git init -q -b "captures-stores-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -q -m "Captures des stores (exécution $GITHUB_RUN_NUMBER, commit $GITHUB_SHA)"
-          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/captures-stores-$GITHUB_RUN_NUMBER"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/captures-stores-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT"
 
   # Clé d'envoi Google Play : supprimée le 12/12/2026 (dépôt public : la clé ne doit jamais transiter par un artefact).
   # La créer sur un ordinateur avec keytool, puis activer Play App Signing : voir app/ESSAIS-SUR-TELEPHONE.md.
