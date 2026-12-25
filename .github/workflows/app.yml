@@ -403,8 +403,18 @@ jobs:
       - name: Pousser les captures sur une branche dédiée
         run: |
           # Google Play et l'App Store refusent les PNG avec transparence : conversion en PNG 24 bits opaque (aucun changement visible)
-          find captures -name '*.png' -exec mogrify -alpha off {} + && echo "transparence retirée"
-          for f in $(find captures -name '*.png' | sort); do echo "$f $(identify -format '%wx%h %[channels]' "$f")"; done
+          python3 -m pip install --quiet pillow
+          python3 - <<'PY'
+          import glob
+          from PIL import Image
+          fs = sorted(glob.glob('captures/**/*.png', recursive=True))
+          for f in fs:
+              im = Image.open(f)
+              if im.mode != 'RGB':
+                  assert im.mode != 'RGBA' or im.getchannel('A').getextrema()[0] == 255, f + ' : transparence réelle'
+                  im.convert('RGB').save(f, optimize=True)
+              im = Image.open(f); assert im.mode == 'RGB', f; print(f, im.size, im.mode)
+          PY
           cd captures && git init -q -b "captures-stores-$GITHUB_RUN_NUMBER"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -q -m "Captures des stores (exécution $GITHUB_RUN_NUMBER, commit $GITHUB_SHA)"
