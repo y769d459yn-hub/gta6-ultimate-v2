@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -578,5 +578,14 @@
   "jeu": "aucune mise à jour après 01.003.001 / TU 930.087.001 du 08/12 ; glitchs inchangés",
   "prs": "#253-#258 et #260 en brouillon",
   "branches_appli": "alignées sur main sauf claude/app-remplacement-images (volontaire)"
+ },
+ "controle_19h51_26_12": {
+  "main": "e80b60ee inchangé",
+  "site": "5 publications planifiées réussies ; accueil, sitemap, carte, glitchs en 200",
+  "manifeste_distant": "version 20261225200056, 3039 fichiers",
+  "android": "cle-android lancée par le propriétaire (run 121, succès ; empreinte SHA-256 publique 1D:E3:DE:01:…:3D:35) ; paquet play run 122 : AAB google-play-aab 89,6 Mo (expire 09/01), versionCode 222",
+  "ci_appli_main": "run 122 : essai iOS en échec intermittent (modules natifs SceneDelegate), réussi à la relance (tentative 2) ; même commit vert aux runs 119-121",
+  "jeu": "aucune mise à jour après 01.003.001 / TU 930.087.001 du 08/12",
+  "prs": "#253-#258 et #260 en brouillon"
  }
 }
