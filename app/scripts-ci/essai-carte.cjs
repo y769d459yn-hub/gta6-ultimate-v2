@@ -180,6 +180,19 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     return { n: P.length, bons, masques, mauvais: mauvais.slice(0, 5) };
   });
   ok(sup.n > 0 && sup.bons === sup.n, `repères superposés (mêmes coordonnées) : ${sup.bons}/${sup.n} groupes affichés listent tous leurs repères (${sup.masques} groupe(s) masqué(s) par les données : retirés ou en double) ${sup.mauvais.join(' ')}`);
+  // 13 bis. précision pendant un glissement : chaque repère dessiné reste exactement à sa position calculée (écart < 1 px)
+  const prec = await page.evaluate(async () => {
+    const A = window.__CARTE.atlas, st = document.querySelector('.atp-stage'), R = st.getBoundingClientRect(); A.setVue({ x: -2500, y: 300, s: 0.3 }); await new Promise((q) => setTimeout(q, 600));
+    const E = (t, x, y) => st.dispatchEvent(new PointerEvent(t, { pointerId: 7, pointerType: 'touch', clientX: x, clientY: y, bubbles: true, isPrimary: true }));
+    const x0 = R.left + R.width / 2, y0 = R.top + R.height / 2; E('pointerdown', x0, y0);
+    for (let k = 1; k <= 12; k++) { E('pointermove', x0 - k * 9, y0 - k * 5); await new Promise((q) => requestAnimationFrame(q)); }
+    await new Promise((q) => requestAnimationFrame(q));
+    const F = new Map(A.feats().map((f) => [f.id, f])); let n = 0, max = 0;
+    document.querySelectorAll('.at-dot[data-id]').forEach((e) => { const f = F.get(e.dataset.id); if (!f) return; const r = e.getBoundingClientRect(), [sx, sy] = A.toScreen(f.x, f.y); max = Math.max(max, Math.hypot(r.left + r.width / 2 - R.left - sx, r.top + r.height / 2 - R.top - sy)); n++; });
+    E('pointerup', x0 - 108, y0 - 60); await new Promise((q) => setTimeout(q, 400));
+    return { n, max };
+  });
+  ok(prec.n > 0 && prec.max < 1, `précision pendant un glissement : ${prec.n} repères, écart maximal ${prec.max.toFixed(2)} px`);
   // 14. fluidité : déplacement continu avec toutes les catégories (repères chargés : tous)
   await vue(-2000, 0, 0.12); await att(600);
   const perf = await page.evaluate(async () => {
