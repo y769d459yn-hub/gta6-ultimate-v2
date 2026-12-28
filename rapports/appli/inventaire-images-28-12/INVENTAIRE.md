@@ -125,3 +125,71 @@ Recommandation :
 - les ~230 photos candidates ajouteraient environ 13 Mo à l'appli ;
 - ne pas réencoder les photos existantes : une double compression dégrade l'image ;
 - l'AVIF n'est pas retenu : décodage non garanti sur toutes les versions d'iOS et d'Android couvertes.
+
+
+## Complément du 29/12
+
+### Collections : association individuelle (inventaire, rien d'intégré)
+
+Les photos GTA Wiki sont associées à nos repères par leurs coordonnées : les deux cartes utilisent le même repère.
+- Seules les paires réciproques à moins de 15 unités sont retenues.
+- L'association est dite « exacte » quand aucune autre photo ne se trouve à moins de 15 unités.
+- Contrôle par échantillon : les descriptions françaises et anglaises concordent (flaque, fond marin…).
+- Détail repère par repère : `collections-apparies.json`.
+
+| Collection | Repères | Photos GTA Wiki | Associées | dont exactes | dont à vérifier (même endroit) |
+|---|---|---|---|---|---|
+| Coffres-forts | 334 | 307 (avec coordonnées) | 248 | 220 | 28 |
+| Météorites | 326 | 312 | 241 | 240 | 1 |
+| Conteneurs SCOOP | 395 | 185 | 140 | 138 | 2 |
+| Sauts de cascade | 130 | 130 | 130 (par nom exact) | 130 | 0 |
+
+Les droits sont à obtenir dans tous les cas (© Rockstar Games / Take-Two, captures hébergées par GTA Wiki). Avant intégration, chaque photo devra encore passer un contrôle visuel (règle du 17/12).
+
+### Bilan photographique de l'appli, par nature d'image
+
+| Rubrique | Captures ou rendus authentiques de GTA VI | Visuels représentatifs | Illustrations | Sans image (pictogramme) |
+|---|---|---|---|---|
+| Fiches véhicules (362) | 354 | 3 | 2 (illustrations retouchées : BF Bandito ’77, Declasse Vamos ’74) | 3 |
+| Fiches armes (99) | 72 | 0 | 0 | 27 |
+| Repères de la carte (9 205) | 5 446 | 0 | 0 | 3 759 |
+
+- **Captures ou rendus authentiques :** captures et rendus du jeu (Rockstar Games, via GTA Wiki, GTABase, le site officiel, Tracker.gg ou timesaver.gg).
+- **Visuels représentatifs :** un modèle proche est montré et la mention est affichée (Bati 801, Maverick, hors-bord).
+- **Images en attente de droits :**
+  - 25 exactes et 5 probables pour les 184 repères ;
+  - 9 rendus d'armes ;
+  - 759 photos de collections et sauts de cascade.
+
+### Stratégie de compression (budget de 140 Mo)
+
+État actuel : 133,7 Mo, soit **6,3 Mo de marge**.
+
+**Besoin estimé si toutes les images en attente sont autorisées :**
+
+| Lot | Estimation |
+|---|---|
+| ~40 photos de fiches (1 280 px et miniature 720 px) | 5 Mo |
+| ~190 images de repères (vignette et vue) | 4 Mo |
+| 759 photos de collections et sauts (vignette 192 px et vue 480 px) | 14 Mo |
+| **Total** | **≈ 23 Mo** |
+
+**Mesures, par ordre d'application :**
+1. **Qualité WebP de l'appli de 78 à 74** (`QUALITE_WEBP` dans `app-bundle.mjs`).
+   - Le réencodage part toujours de l'image du site, jamais d'une image déjà réduite.
+   - Gain mesuré sur 40 photos : environ 18 % sur 46 Mo de photos, soit −7 à −8 Mo, pour un écart moyen de 39,7 dB (sans perte visible).
+   - À valider par comparaison côte à côte sur 20 photos avant adoption.
+2. **Photos de collections et de sauts : pas de version 1 280 px.**
+   - Seules la vignette 192×108 (≈ 4 Ko) et une vue de 480 px (≈ 15 Ko) sont produites, à partir de l'original GTA Wiki.
+3. **Vues des collections dans le paquet de contenu distant plutôt que dans le binaire.**
+   - Le mécanisme est déjà éprouvé : téléchargement et vérification d'empreinte testés par la CI Android.
+   - Le binaire n'embarque que les vignettes (+3 Mo).
+   - Le stockage augmente d'environ 11 Mo après la première mise à jour.
+4. **Miniatures des listes de 720 à 640 px :** environ −2 Mo, invisible sur un écran de téléphone en 2 colonnes.
+5. **Formats écartés :**
+   - AVIF : décodage non garanti sur toutes les versions d'iOS et d'Android couvertes ;
+   - réencodage des WebP existants : double compression.
+
+**Résultat attendu avec les mesures 1 à 3 :** environ 133,7 − 7,5 + 5 + 4 + 3 ≈ 138 Mo de binaire, sous les 140 Mo. Sans la mesure 3 : environ 149 Mo, au-delà de la limite.
+
+**Contrôles à chaque ajout :** `app-verifier` (limite de 140 Mo), comparaison visuelle avant/après sur un échantillon, et taille du paquet distant.
