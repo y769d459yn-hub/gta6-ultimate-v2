@@ -871,3 +871,6 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 /* repère sans photo exacte : statut du visuel affiché sous le pictogramme */
 .atp-panel .pn-hero--vide { gap: 4px; align-content: center; }
 .atp-panel .pn-hero-st { font-size: .72rem; line-height: 1.25; color: rgba(255, 255, 255, .72); text-align: center; padding: 0 12px; }
+/* téléphone en paysage : le panneau reste à droite, là où la carte lui réserve sa marge (la règle mobile générale ci-dessus,
+   plus tardive, le collait à gauche, par-dessus des repères que la carte croyait visibles) */
+@media (max-width: 899px) and (orientation: landscape) and (max-height: 519px) { .atp-panel { left: auto; right: calc(8px + env(safe-area-inset-right)); } }
