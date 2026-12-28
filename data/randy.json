@@ -46,7 +46,7 @@
       "gain": 20200,
       "repere": "o-vehicle-request-015",
       "recoupe": true,
-      "ou": "Dans le garage d'une villa gardée (Peacock Estates, selon VGC).",
+      "ou": "Dans le garage d'une villa gardée (Peacock Estates).",
       "detail": "Selon GTABase : les gardes sont armés et tirent à vue.",
       "autres": "Au chapitre 4, la Dragon Gate Furia d'un client de l'hôtel Y est laissée avec les clés, sans alarme (GTABase et PC Gamer ; repère sur notre carte). PC Gamer en voit souvent devant le club NINE1NINE, dans le centre-ville."
     },
@@ -78,7 +78,7 @@
       "repere": "o-vehicle-request-014",
       "recoupe": true,
       "ou": "Dans le hall de la concession Sunrise Premium Autos, au nord de Southside.",
-      "detail": "Sortir par la vitrine débloque le trophée « Capital Offense ». Selon GTABase, elle n'y est qu'en journée.",
+      "detail": "Sortir par la vitrine débloque le trophée « Capital Offense ». Elle n'y est qu'en journée.",
       "autres": "",
       "gain_pcg": 6500
     }

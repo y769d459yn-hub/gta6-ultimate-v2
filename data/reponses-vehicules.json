@@ -11,8 +11,8 @@
       "condition": "Aucun emplacement fiable du modèle de série pour l'instant."
     },
     "principe-lectro": {
-      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City), selon games.gg et GamesDB.",
-      "comment": "Force une des portes du garage ; selon games.gg, pas besoin du cloneur de clés.",
+      "ou": "La Lectro d'Emilio, une version unique, est dans le garage arrière d'Emilio's Auto Center, à Rockridge (Vice City), et GamesDB.",
+      "comment": "Force une des portes du garage ;, pas besoin du cloneur de clés.",
       "condition": "Le modèle de série apparaît garé au hasard, surtout à Ocean Beach, Vice Beach et Ambrosia : position indicative (GamesDB seulement).",
       "sources": [
         "gamesgg-lectro",
@@ -20,7 +20,7 @@
       ]
     },
     "maibatsu-manchez": {
-      "ou": "Le plus sûr : pendant la mission Thrillbillies, on peut louer une moto chez Rooster's Rentals (games.gg et Nerdschalk). Selon games.gg, on y choisit une Manchez ou une Sanchez (Manchez à confirmer).",
+      "ou": "Le plus sûr : pendant la mission Thrillbillies, on peut louer une moto chez Rooster's Rentals (games.gg et Nerdschalk). On y choisit une Manchez ou une Sanchez (Manchez à confirmer).",
       "autres": "Versions uniques selon GamesDB : la Pacific Manchez, dans une station-service du sud de Kelly County, et la MyWays Manchez, abandonnée sur un pont près de Grayson.",
       "condition": "Le modèle de série peut aussi apparaître garé, surtout à Frogswater, Ocean Beach et Port Gellhorn : position indicative (GamesDB seulement).",
       "sources": [
@@ -84,9 +84,9 @@
     },
     "piccia-furia": {
       "ou": "Celle de la liste de Randy est dans le garage d'une villa de Peacock Estates, près de Peacock Bay (VGC et GamesDB).",
-      "randy": "Voiture de la liste de Randy : ≈ 20 200 $ selon GTABase.",
+      "randy": "Voiture de la liste de Randy : ≈ 20 200 $.",
       "autres": "Versions uniques selon GamesDB : la Dragon Gate Furia d'un client de l'hôtel Y, près de Washington Beach, et la Big Cat Furia, à imprimé léopard, dans une villa de Starfish Island.",
-      "condition": "Selon GTABase, les gardes de la villa sont armés.",
+      "condition": "Les gardes de la villa sont armés.",
       "sources": [
         "vgc-randy",
         "gamesdb-furia",

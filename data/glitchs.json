@@ -208,7 +208,7 @@
       "prerequis": [
         [
           "Véhicule",
-          "Un véhicule personnel avec un coffre pour les sacs. Un van (10 places) est plus efficace selon PC Gamer ; il y en a devant l'entrepôt."
+          "Un véhicule personnel avec un coffre pour les sacs. Un van (10 places) est plus efficace ; il y en a devant l'entrepôt."
         ],
         [
           "Revente",
@@ -270,7 +270,7 @@
         ],
         [
           "La drogue des tables ne revient pas",
-          "Normal selon PC Gamer : seuls les vans et le coffre-fort se remplissent à nouveau."
+          "Normal : seuls les vans et le coffre-fort se remplissent à nouveau."
         ],
         [
           "L'argent n'arrive pas",

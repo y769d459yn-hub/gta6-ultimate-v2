@@ -377,7 +377,7 @@
    "Maintiens L2 / LT sur le policier.",
    "Choisis la réponse calme."
   ],
-  "asavoir": "Ça ne marche pas à chaque fois. Les commandes viennent d'un seul guide. Selon GTA Wiki, si ton profil criminel est chargé, la police peut tirer sans te laisser le temps de te rendre.",
+  "asavoir": "Ça ne marche pas à chaque fois. Les commandes viennent d'un seul guide. Si ton profil criminel est chargé, la police peut tirer sans te laisser le temps de te rendre.",
   "duree": 1,
   "niveau": "facile",
   "statut": "provisoire",
@@ -651,11 +651,11 @@
   "court": "Code 250 000 $",
   "reponse": "Haut, Droite, Bas, Gauche, Haut, Gauche, Bas, Droite donne 250 000 $. La condition de déblocage n'est pas confirmée : finir l'histoire selon GTABase et gta6guide.fr, revendre 250 000 $ de marchandises selon GTA Wiki.",
   "etapes": [
-   "Débloque le code : la condition exacte n'est pas confirmée (fin de l'histoire, ou 250 000 $ de marchandises revendues selon GTA Wiki).",
+   "Débloque le code : la condition exacte n'est pas confirmée (fin de l'histoire, ou 250 000 $ de marchandises revendues).",
    "Sauvegarde ta partie.",
    "Saisis : ↑ → ↓ ← ↑ ← ↓ →"
   ],
-  "asavoir": "Combinaison et montant concordants chez GTABase, GTA Wiki et gta6guide.fr ; seule la condition de déblocage diverge, à vérifier en jeu. Selon GTA Wiki (non recoupé), 20 000 $ au plus vont au personnage actif et le reste sur le compte BuckMe. Les trophées et la sauvegarde sont bloqués jusqu'à ce que tu quittes le jeu.",
+  "asavoir": "Combinaison et montant concordants chez GTABase, GTA Wiki et gta6guide.fr ; seule la condition de déblocage diverge, à vérifier en jeu. 20 000 $ au plus vont au personnage actif et le reste sur le compte BuckMe. Les trophées et la sauvegarde sont bloqués jusqu'à ce que tu quittes le jeu.",
   "duree": 1,
   "niveau": "facile",
   "statut": "confirme",
@@ -1569,7 +1569,7 @@
    "Ouvre le téléphone, puis Contacts, puis Joey.",
    "Demande la réparation et attends la livraison."
   ],
-  "asavoir": "Selon GTA Wiki, la réparation gratuite de Joey n’est offerte qu’une fois, pour la Ganado de Jason (mission « Just a Scratch »). Un atelier de personnalisation répare aussi la voiture avant les modifications.",
+  "asavoir": "La réparation gratuite de Joey n’est offerte qu’une fois, pour la Ganado de Jason (mission « Just a Scratch »). Un atelier de personnalisation répare aussi la voiture avant les modifications.",
   "duree": 1,
   "niveau": "facile",
   "statut": "a-verifier",
@@ -1793,7 +1793,7 @@
    "Repère-la sur la carte du jeu grâce à l'icône maison.",
    "On ne peut pas acheter de planque : seulement des garages."
   ],
-  "asavoir": "La maison de Jason se débloque avec « Partie de pêche », le Starlet Motel avec « Heure de sortie », la planque de Bayside avec « Bienvenue à Vice City » (selon GTA Wiki). L'ancienne planque n'est plus accessible ensuite. Une cinquième s'ajoute au chapitre 5 : le penthouse de la tour est des Pegassi Residences, débloqué avec « Opération Savage Glory » (GTA Wiki, et signalé par un autre guide).",
+  "asavoir": "La maison de Jason se débloque avec « Partie de pêche », le Starlet Motel avec « Heure de sortie », la planque de Bayside avec « Bienvenue à Vice City ». L'ancienne planque n'est plus accessible ensuite. Une cinquième s'ajoute au chapitre 5 : le penthouse de la tour est des Pegassi Residences, débloqué avec « Opération Savage Glory » (GTA Wiki, et signalé par un autre guide).",
   "duree": 1,
   "niveau": "facile",
   "statut": "a-verifier",

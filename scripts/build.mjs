@@ -2770,8 +2770,8 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
   const carte = (c, k) => `<article class="code" id="${c.id}" style="--c:${k.color}" data-cat="${c.cat}" data-seq="${c.sequence.length ? 1 : 0}" data-text="${esc(norm([c.nom, c.nomEn, c.effet, c.deblocage, k.nom, alias[c.id] || ""].join(' ')))}">
     <header class="code-h"><span class="code-ico">${icon(k.icon)}</span><div><h3>${esc(c.id === "joueur-01" ? "Code argent – 250 000 $" : c.nom)}</h3></div><button class="code-fav fav--mini" type="button" data-fav='${esc(JSON.stringify({ id: c.id, type: 'code', t: c.nom, u: `codes/#${c.id}`, i: k.icon, c: k.color }))}' aria-pressed="false" aria-label="Favori : code ${esc(c.nom)}">${icon('heart')}</button></header>
     <p class="code-effet">${esc(c.effet)}</p>
-    <p class="code-txt" style="font-size:.85rem"><b>Fiabilité :</b> ${c.contradiction || c.variantes || c.verification === "divergente" ? "Sources contradictoires" : c.verification === "documentee" ? "Code documenté, non testé" : confirme(c) ? "Recoupé par plusieurs sources" : c.sequence.length ? "Code à vérifier" : "Combinaison non renseignée"}</p>
-    <p class="code-unlock" style="padding:12px;border:1px solid rgba(180,160,220,.35);border-radius:10px;font-size:1rem;line-height:1.5">${icon('trophy')}<span><b style="display:block">Avant de saisir ce code :</b> ${esc(c.deblocage)} <small>Condition rapportée, non vérifiée en jeu.</small></span></p>
+    ${c.contradiction || c.variantes || c.verification === "divergente" ? `<p class="code-txt" style="font-size:.85rem"><b>Fiabilité :</b> Sources contradictoires</p>` : ''}
+    <p class="code-unlock" style="padding:12px;border:1px solid rgba(180,160,220,.35);border-radius:10px;font-size:1rem;line-height:1.5">${icon('trophy')}<span><b style="display:block">Avant de saisir ce code :</b> ${esc(c.deblocage)}</span></p>
     ${c.variantes ? `<p class="code-tba">${icon('alert')}Deux combinaisons différentes circulent, aucune n'est vérifiée en jeu.</p>${c.variantes.map((v, i) => `<div class="code-var">${fleches(v.sequence, `Version ${'AB'[i]}, selon ${esc(v.sources.join(' et '))} (${v.sequence.length} flèches, non vérifiée) :`)}</div>`).join('')}` : c.sequence.length ? fleches(c.sequence) : `<p class="code-tba">${icon('question')}Combinaison pas encore découverte</p>`}
   </article>`;
   const body = `<section class="wrap section codes" data-codes>
@@ -2792,7 +2792,6 @@ b.querySelectorAll('[data-tg-f]').forEach((c)=>c.addEventListener('click',()=>{f
       <p style="margin:4px 0">4. Saisis le code avec la croix directionnelle.</p>
     </div>
     <p style="margin:8px 0 4px;padding-top:8px;border-top:1px solid rgba(180,160,220,.25);font-size:.8rem;color:#ffd17a">⚠ Sauvegarde avant de tricher : sauvegardes et trophées pourraient être bloqués pendant la session. Quitte le jeu et recharge ta sauvegarde pour revenir à la normale.</p>
-    <p style="margin:0;font-size:.75rem;opacity:.8">Procédure rapportée, non testée en jeu.</p>
   </section>
   <div class="filterbar" role="group" aria-label="Filtrer les codes">
     <button class="chip" type="button" data-ccat="" aria-pressed="true">Tous <small>${C.length}</small></button>

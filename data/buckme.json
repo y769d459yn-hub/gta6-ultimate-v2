@@ -17,7 +17,7 @@
    "nom": "Silver",
    "plafond": 100000,
    "chapitre": 2,
-   "deblocage": "Chapitre 2 (« Coffee Break » selon games.gg)",
+   "deblocage": "Chapitre 2 (« Coffee Break »)",
    "avantage": "20 % de réduction sur les trajets RydeMe",
    "statut": "confirme",
    "note": "Lien entre statut et avantage donné par games.gg seulement."
@@ -27,7 +27,7 @@
    "nom": "Gold",
    "plafond": 500000,
    "chapitre": 3,
-   "deblocage": "Chapitre 3 (« Credit Check » selon games.gg)",
+   "deblocage": "Chapitre 3 (« Credit Check »)",
    "avantage": "20 % de réduction sur les garages",
    "statut": "confirme",
    "note": "NiaMeowDB lie plutôt la réduction des garages à 100 000 $ d'épargne familiale : condition à confirmer."

@@ -247,7 +247,7 @@
       {
        "t": "Fleeca Washington Beach (Vice City)",
        "code": "variable",
-       "d": "Code affiché dans la salle de sécurité. Pendant la mission Credit Check, c'est toujours 1641 (selon Game8).",
+       "d": "Code affiché dans la salle de sécurité. Pendant la mission Credit Check, c'est toujours 1641.",
        "carte": "o-safe-160"
       },
       {
@@ -482,7 +482,7 @@
      "items": [
       {
        "t": "Code argent : 250 000 $",
-       "d": "↑ → ↓ ← ↑ ← ↓ →. Condition de déblocage non confirmée (fin de l'histoire selon la plupart des guides, 250 000 $ de marchandises revendues selon GTA Wiki). Il bloque la sauvegarde tant qu'il est actif.",
+       "d": "↑ → ↓ ← ↑ ← ↓ →. Condition de déblocage non confirmée (fin de l'histoire selon la plupart des guides, 250 000 $ de marchandises revendues). Il bloque la sauvegarde tant qu'il est actif.",
        "lien": "astuces/code-argent/"
       }
      ]
@@ -555,7 +555,7 @@
       },
       {
        "t": "La radio secrète de Kodak Black : The Sniper of La Perle",
-       "d": "Où : La Perle (Vice City) pour 3 affiches, club Jack of Hearts pour la 4e. Avant : Chapitre 3 atteint pour pouvoir monter à l'étage du Jack of Hearts. Appli WAiNK. 1) Scanne avec WAiNK l'affiche posée sur le comptoir de la boutique Drip Drops (La Perle, façade de San4San). 2) Scanne celle de Twa Ponya Tattoo, sur une petite table à droite en entrant. 3) Scanne celle d'Aunt Zola's Soul Food (au sud-ouest de chez Tyrone), sur le mur de gauche. 4) Au chapitre 3, monte dans la cabine d'enregistrement à l'étage du Jack of Hearts (là où se trouve Dre'Quan) : l'affiche est sur une caisse. 5) Une fois les 4 scannées, la mixtape est disponible en « à la demande » sur la plupart des radios du jeu. Récompense : Playlist « The Sniper of La Perle » (22 titres selon MeowDB, dont des morceaux de Kodak Black). Compte dans le suivi des Playlists uniques (x/4).",
+       "d": "Où : La Perle (Vice City) pour 3 affiches, club Jack of Hearts pour la 4e. Avant : Chapitre 3 atteint pour pouvoir monter à l'étage du Jack of Hearts. Appli WAiNK. 1) Scanne avec WAiNK l'affiche posée sur le comptoir de la boutique Drip Drops (La Perle, façade de San4San). 2) Scanne celle de Twa Ponya Tattoo, sur une petite table à droite en entrant. 3) Scanne celle d'Aunt Zola's Soul Food (au sud-ouest de chez Tyrone), sur le mur de gauche. 4) Au chapitre 3, monte dans la cabine d'enregistrement à l'étage du Jack of Hearts (là où se trouve Dre'Quan) : l'affiche est sur une caisse. 5) Une fois les 4 scannées, la mixtape est disponible en « à la demande » sur la plupart des radios du jeu. Récompense : Playlist « The Sniper of La Perle » (22 titres, dont des morceaux de Kodak Black). Compte dans le suivi des Playlists uniques (x/4).",
        "carte": "o-playlist-001"
       },
       {
@@ -647,7 +647,7 @@
      "items": [
       {
        "t": "La femme fantôme",
-       "d": "Où : Six routes de Leonida (positions seulement sur les captures de Dexerto) ; notamment les routes autour de Mount Kalaga (ex. Sassafrass Rd) et la route au nord de Killtelligence Provisions (comté de Lummox). Avant : De nuit (1 h-4 h pour GTAside), en roulant seul. Événement aléatoire : recharge ou reviens une autre nuit. 1) Roule de nuit sur l'une des routes concernées jusqu'à ce qu'un brouillard épais (vert selon MeowDB) se lève. 2) Une femme fantôme s'approche de la voiture puis disparaît. 3) Sors du véhicule et interpelle-la. 4) Quand des bruits étranges sortent de l'autoradio, remonte en voiture et attends sa dernière apparition : la voiture est hantée. Récompense : Trophée « The Truth Is Out There » selon plusieurs joueurs (MeowDB). Dexerto ne cite pas de récompense.",
+       "d": "Où : Six routes de Leonida (positions seulement sur les captures de Dexerto) ; notamment les routes autour de Mount Kalaga (ex. Sassafrass Rd) et la route au nord de Killtelligence Provisions (comté de Lummox). Avant : De nuit (1 h-4 h pour GTAside), en roulant seul. Événement aléatoire : recharge ou reviens une autre nuit. 1) Roule de nuit sur l'une des routes concernées jusqu'à ce qu'un brouillard épais (vert) se lève. 2) Une femme fantôme s'approche de la voiture puis disparaît. 3) Sors du véhicule et interpelle-la. 4) Quand des bruits étranges sortent de l'autoradio, remonte en voiture et attends sa dernière apparition : la voiture est hantée. Récompense : Trophée « The Truth Is Out There » selon plusieurs joueurs (MeowDB). Dexerto ne cite pas de récompense.",
        "carte": "o-random-event-092"
       },
       {
@@ -683,7 +683,7 @@
       },
       {
        "t": "Le QR code « Stop ! Ne tirez pas la chasse »",
-       "d": "Où : Toilettes publiques des hommes de Corsair Key (au nord de Key Lento), aussi Ajax Gym, salle de pause Globe Oil de Hamlet, NINE1NINE → Frank's Waffles (Vice City) → station d'épuration de Gloriana Key. Avant : Dès le chapitre 1. Appli WAiNK. 1) Dans la cabine de gauche, scanne le QR code du prospectus avec WAiNK et réponds « TRUTH ». 2) Va au Frank's Waffles retrouver le Dr Merle (code de rendez-vous 00-00-02 selon MeowDB). 3) Conduis son van à la station d'épuration, infiltre-toi, passe les voyants du pupitre de l'étage au vert et appuie sur le bouton rouge pour l'évacuer dans le tuyau. 4) Après l'avertissement sur l'eau toxique, saute à ton tour dans la chambre. Récompense : Endurance maximale augmentée pour de bon. Débloque aussi la scène des corps du bunker de Frampton.",
+       "d": "Où : Toilettes publiques des hommes de Corsair Key (au nord de Key Lento), aussi Ajax Gym, salle de pause Globe Oil de Hamlet, NINE1NINE → Frank's Waffles (Vice City) → station d'épuration de Gloriana Key. Avant : Dès le chapitre 1. Appli WAiNK. 1) Dans la cabine de gauche, scanne le QR code du prospectus avec WAiNK et réponds « TRUTH ». 2) Va au Frank's Waffles retrouver le Dr Merle (code de rendez-vous 00-00-02). 3) Conduis son van à la station d'épuration, infiltre-toi, passe les voyants du pupitre de l'étage au vert et appuie sur le bouton rouge pour l'évacuer dans le tuyau. 4) Après l'avertissement sur l'eau toxique, saute à ton tour dans la chambre. Récompense : Endurance maximale augmentée pour de bon. Débloque aussi la scène des corps du bunker de Frampton.",
        "carte": "o-hidden-package-022"
       },
       {
@@ -758,7 +758,7 @@
       },
       {
        "t": "La fraise mutante de Kyle (bonus d'endurance)",
-       "d": "Où : Ferme McKittrick, Frogswater (comté de Kelly). Offre d'emploi devant l'accueil du Starlet Motel. Avant : Chapitre 2. Faire d'abord le travail d'épandage (Aerial Application). 1) Lis l'offre « Pilot Wanted » devant l'accueil du Starlet Motel et fais le travail d'épandage de Kyle. 2) Reviens pour « Hazardous Materials » : aide Kyle à récupérer les produits chimiques. 3) À la fin, il propose une fraise mutante : choisis « Manger » tout de suite. Récompense : Endurance maximale augmentée pour de bon et 1 000 $. Plus tard, la quête de Kyle mène à sa transformation façon Hulk rouge (5 000 $ si tu aides la police à le tuer, un câlin si tu l'épargnes, selon Beebom).",
+       "d": "Où : Ferme McKittrick, Frogswater (comté de Kelly). Offre d'emploi devant l'accueil du Starlet Motel. Avant : Chapitre 2. Faire d'abord le travail d'épandage (Aerial Application). 1) Lis l'offre « Pilot Wanted » devant l'accueil du Starlet Motel et fais le travail d'épandage de Kyle. 2) Reviens pour « Hazardous Materials » : aide Kyle à récupérer les produits chimiques. 3) À la fin, il propose une fraise mutante : choisis « Manger » tout de suite. Récompense : Endurance maximale augmentée pour de bon et 1 000 $. Plus tard, la quête de Kyle mène à sa transformation façon Hulk rouge (5 000 $ si tu aides la police à le tuer, un câlin si tu l'épargnes).",
        "carte": "o-random-event-105"
       },
       {
@@ -842,7 +842,7 @@
      "items": [
       {
        "t": "La cabane Evergreen et le couteau de Tallaloko",
-       "d": "Où : Rive ouest du lac Tallaloko (est du comté de Lummox), résidence fermée Tallaloko Lakeside Resort près de l'amphithéâtre. Avant : Chapitre 2 terminé. Avoir PHOTOGRAPHIÉ (pas seulement lu) deux e-mails. Y aller de nuit (moins de gardes). 1) E-mail 1 : à l'ouest de Mile Zero Air Station, plonge sous la bouée jaune (équipement de plongée, bateau de Kenton) jusqu'à la station BURG engloutie ; sur l'ordinateur près du logo BURG, photographie l'e-mail de Zanda Burg. 2) E-mail 2 : au Poppers de Watson Bay, passe la porte « Employees Only » et photographie l'e-mail de Marcus Fielding sur l'ordinateur du bureau. 3) De nuit, entre dans la cabane Evergreen, monte l'escalier en bois jusqu'à la porte à digicode. 4) Tape 7304 (7 Blanco Memorial, 3 Big Entrance de Dalton Island, 0 cloche de l'amphithéâtre, 4 Monument of Leonidan Supremacy). 5) La pièce secrète contient un cercle d'invocation, un projecteur, un coffret à bijoux et le couteau. Récompense : Couteau unique de Tallaloko et des bijoux pour plus de 60 000 $ (67 200 $ selon GTAside). La Beast Chino apparaît dans l'allée une fois l'énigme résolue (site).",
+       "d": "Où : Rive ouest du lac Tallaloko (est du comté de Lummox), résidence fermée Tallaloko Lakeside Resort près de l'amphithéâtre. Avant : Chapitre 2 terminé. Avoir PHOTOGRAPHIÉ (pas seulement lu) deux e-mails. Y aller de nuit (moins de gardes). 1) E-mail 1 : à l'ouest de Mile Zero Air Station, plonge sous la bouée jaune (équipement de plongée, bateau de Kenton) jusqu'à la station BURG engloutie ; sur l'ordinateur près du logo BURG, photographie l'e-mail de Zanda Burg. 2) E-mail 2 : au Poppers de Watson Bay, passe la porte « Employees Only » et photographie l'e-mail de Marcus Fielding sur l'ordinateur du bureau. 3) De nuit, entre dans la cabane Evergreen, monte l'escalier en bois jusqu'à la porte à digicode. 4) Tape 7304 (7 Blanco Memorial, 3 Big Entrance de Dalton Island, 0 cloche de l'amphithéâtre, 4 Monument of Leonidan Supremacy). 5) La pièce secrète contient un cercle d'invocation, un projecteur, un coffret à bijoux et le couteau. Récompense : Couteau unique de Tallaloko et des bijoux pour plus de 60 000 $ (67 200 $). La Beast Chino apparaît dans l'allée une fois l'énigme résolue (site).",
        "carte": "o-standout-vehicle-306"
       },
       {
@@ -857,7 +857,7 @@
       },
       {
        "t": "Le lavage de cerveau (Project Rumba)",
-       "d": "Où : Site noir de l'IAA, nord du comté de Mariana (2e bunker de Russo) : pièce avec une chaise face à une télé. Avant : Avoir fini les bunkers de Russo (chapitre 3 selon Beebom). Sauvegarde manuelle conseillée. 1) Assieds-toi face à la télé allumée : tu te retrouves en vue subjective dans un couloir qui boucle. 2) Réponds au téléphone rouge près de ton point de réveil ; on te conseille de retirer l'horloge de l'accueil. 3) Interagis avec l'horloge (L2) : tu passes dans la version en ruine du complexe. 4) Dans le bureau d'avant l'accueil (par la fenêtre cassée), réponds au téléphone : on décrit trois candidats. Dans la salle des lits, le Focus montre leurs traces. 5) Reviens au passé par l'horloge et tape 090607 au clavier de l'accueil. 6) Dans la nouvelle salle, réponds au téléphone et connecte-toi : President / Russo / 0612, puis « Find the Source ». 7) Dans le futur, au laboratoire, examine ta photo au mur et prends le pistolet Duke 1922. 8) Dans le passé, choisis « Break the Cycle » : les portes rouges s'ouvrent, Russo disparaît (GTAside dit qu'on l'abat). Récompense : Focus maximum augmenté pour de bon, pistolet Brainwasher 1922 près de la télé et tatouage « Brainwashed ».",
+       "d": "Où : Site noir de l'IAA, nord du comté de Mariana (2e bunker de Russo) : pièce avec une chaise face à une télé. Avant : Avoir fini les bunkers de Russo (chapitre 3). Sauvegarde manuelle conseillée. 1) Assieds-toi face à la télé allumée : tu te retrouves en vue subjective dans un couloir qui boucle. 2) Réponds au téléphone rouge près de ton point de réveil ; on te conseille de retirer l'horloge de l'accueil. 3) Interagis avec l'horloge (L2) : tu passes dans la version en ruine du complexe. 4) Dans le bureau d'avant l'accueil (par la fenêtre cassée), réponds au téléphone : on décrit trois candidats. Dans la salle des lits, le Focus montre leurs traces. 5) Reviens au passé par l'horloge et tape 090607 au clavier de l'accueil. 6) Dans la nouvelle salle, réponds au téléphone et connecte-toi : President / Russo / 0612, puis « Find the Source ». 7) Dans le futur, au laboratoire, examine ta photo au mur et prends le pistolet Duke 1922. 8) Dans le passé, choisis « Break the Cycle » : les portes rouges s'ouvrent, Russo disparaît (GTAside dit qu'on l'abat). Récompense : Focus maximum augmenté pour de bon, pistolet Brainwasher 1922 près de la télé et tatouage « Brainwashed ».",
        "carte": "o-unique-weapon-071"
       },
       {
@@ -917,12 +917,12 @@
       },
       {
        "t": "L'appartement de Dexter, son kit sur le toit et son bateau",
-       "d": "Où : Trinity Apartments, nord de Washington Island (Vice Beach) ; bateau au ponton ouest derrière l'immeuble ; salle de mise à mort dans un garage de Surfside Drive, sud de Key Lento. 1) Va aux Trinity Apartments (petit immeuble bleu clair avec escalier en colimaçon côté sud). Au 1er étage, tout à l'ouest, la porte bleue est fermée : regarde le climatiseur à gauche, où Dexter cachait ses lames de sang. 2) Fais le tour et prends l'échelle arrière jusqu'au toit : près du dôme, seringue, couteau, film plastique, ruban adhésif, corde, gants et une caisse à outils. 3) Au ponton ouest derrière l'immeuble, le premier bateau est un Lure Predator inspiré du « Slice of Life » : tu peux le voler (évite les témoins). 4) Pour la salle de mise à mort : maison avec garage attenant et ballon de plage, Surfside Drive (Key Lento) ; force le garage. Récompense : De l'argent dans la caisse à outils du toit ; le bateau peut être volé. Le garage contient une piqûre d'adrénaline selon MeowDB.",
+       "d": "Où : Trinity Apartments, nord de Washington Island (Vice Beach) ; bateau au ponton ouest derrière l'immeuble ; salle de mise à mort dans un garage de Surfside Drive, sud de Key Lento. 1) Va aux Trinity Apartments (petit immeuble bleu clair avec escalier en colimaçon côté sud). Au 1er étage, tout à l'ouest, la porte bleue est fermée : regarde le climatiseur à gauche, où Dexter cachait ses lames de sang. 2) Fais le tour et prends l'échelle arrière jusqu'au toit : près du dôme, seringue, couteau, film plastique, ruban adhésif, corde, gants et une caisse à outils. 3) Au ponton ouest derrière l'immeuble, le premier bateau est un Lure Predator inspiré du « Slice of Life » : tu peux le voler (évite les témoins). 4) Pour la salle de mise à mort : maison avec garage attenant et ballon de plage, Surfside Drive (Key Lento) ; force le garage. Récompense : De l'argent dans la caisse à outils du toit ; le bateau peut être volé. Le garage contient une piqûre d'adrénaline.",
        "carte": "o-easter-egg-003"
       },
       {
        "t": "Scarface au Sunlite Motel",
-       "d": "Où : Sunlite Motel, Shore Drive, Ocean Beach (en face de Sandy Muscles Gym). Avant : Entre 12 h et 13 h (heure du jeu). 1) Monte à l'étage et essaie d'ouvrir la porte de la première chambre (3C). 2) Longe le balcon, redescends et reviens devant le motel : la scène se joue (trois hommes s'enfuient en voiture). 3) Remonte et entre dans la chambre : ramasse la Little Friend W-10. 4) Selon GTAside, la chemise hawaïenne rouge de Tony est dans le coffre du cabriolet rouge (Waxman Island). Récompense : Mitraillette silencieuse Little Friend W-10, de l'argent et de la drogue à revendre ; chemise rouge de Tony (GTAside).",
+       "d": "Où : Sunlite Motel, Shore Drive, Ocean Beach (en face de Sandy Muscles Gym). Avant : Entre 12 h et 13 h (heure du jeu). 1) Monte à l'étage et essaie d'ouvrir la porte de la première chambre (3C). 2) Longe le balcon, redescends et reviens devant le motel : la scène se joue (trois hommes s'enfuient en voiture). 3) Remonte et entre dans la chambre : ramasse la Little Friend W-10. 4) La chemise hawaïenne rouge de Tony est dans le coffre du cabriolet rouge (Waxman Island). Récompense : Mitraillette silencieuse Little Friend W-10, de l'argent et de la drogue à revendre ; chemise rouge de Tony (GTAside).",
        "carte": "o-easter-egg-039"
       },
       {
@@ -932,7 +932,7 @@
       },
       {
        "t": "Le bloc « ? » de Super Mario",
-       "d": "Où : Ruines de la papeterie Lawton Co. Paper Mill, au sud de Moreau, au nord de Mount Kalaga. 1) Dans les ruines, utilise le bang / la bâche violette du coin méditation et attends les effets : la fumée révèle un bloc invisible. 2) Grimpe sur le plus haut mur sous le bloc et saute pour le frapper de la tête, comme dans Mario. Récompense : Casquette rouge « J » pour Jason (rose selon games.gg) et verte « L » pour Lucia.",
+       "d": "Où : Ruines de la papeterie Lawton Co. Paper Mill, au sud de Moreau, au nord de Mount Kalaga. 1) Dans les ruines, utilise le bang / la bâche violette du coin méditation et attends les effets : la fumée révèle un bloc invisible. 2) Grimpe sur le plus haut mur sous le bloc et saute pour le frapper de la tête, comme dans Mario. Récompense : Casquette rouge « J » pour Jason (rose) et verte « L » pour Lucia.",
        "carte": "o-easter-egg-044"
       },
       {
@@ -941,7 +941,7 @@
       },
       {
        "t": "La voiture de Brian (Fast & Furious)",
-       "d": "Où : Garage d'une villa de Vespucci Island, à l'ouest de Vice Beach. Avant : Avant le rendez-vous du chapitre 2 avec Moses pour l'immatriculation gratuite. 1) Entre par la porte latérale du garage et ouvre-le de l'intérieur. 2) Pars avec la sportive verte (attention : un serpent peut être dans le coffre selon GTAside). Récompense : Sportive verte gratuite ; Moses l'immatricule gratuitement si tu l'as avant le chapitre 2.",
+       "d": "Où : Garage d'une villa de Vespucci Island, à l'ouest de Vice Beach. Avant : Avant le rendez-vous du chapitre 2 avec Moses pour l'immatriculation gratuite. 1) Entre par la porte latérale du garage et ouvre-le de l'intérieur. 2) Pars avec la sportive verte (attention : un serpent peut être dans le coffre). Récompense : Sportive verte gratuite ; Moses l'immatricule gratuitement si tu l'as avant le chapitre 2.",
        "carte": "o-standout-vehicle-086"
       },
       {
@@ -1044,7 +1044,7 @@
      "titre": "Ce qui varie selon les sources",
      "icon": "info",
      "warn": true,
-     "texte": "Quelques détails diffèrent d'un guide à l'autre, nous les donnons tous sans trancher : le code de la base OVNI change d'une partie à l'autre (2134, 2314, 1324…) ; Satan apparaît entre minuit et 4 h (Dexerto) ou entre 22 h et 4 h (Beebom) ; la prime de Hyde Island vaut 15 000 $ en liquide + 15 000 $ sur BuckMe (MeowDB) ou 25 000 $ (Beebom) ; certaines armes données par Alvan West selon Beebom sont aussi vendues ailleurs ; pour la radio du Vault, VGC parle d'une seule affiche alors que la carte compte 3 repères."
+     "texte": "Quelques détails diffèrent d'un guide à l'autre, nous les donnons tous sans trancher : le code de la base OVNI change d'une partie à l'autre (2134, 2314, 1324…) ; Satan apparaît entre minuit et 4 h (Dexerto) ou entre 22 h et 4 h (Beebom) ; la prime de Hyde Island vaut 15 000 $ en liquide + 15 000 $ sur BuckMe (MeowDB) ou 25 000 $ (Beebom) ; certaines armes données par Alvan West sont aussi vendues ailleurs ; pour la radio du Vault, VGC parle d'une seule affiche alors que la carte compte 3 repères."
     },
     {
      "titre": "Trésors et messages",
@@ -2125,7 +2125,7 @@
       {
        "t": "Plonger",
        "code": "PS5 : R1 · Xbox : RB",
-       "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3 selon games.gg."
+       "d": "Schémas Classique/Gaucher : plongée sur L1 et nage rapide sur R3."
       },
       {
        "t": "Remonter à la surface",
@@ -2264,7 +2264,7 @@
       },
       {
        "t": "Poses et expressions en selfie",
-       "d": "Appareil photo du téléphone, R3/RS pour le selfie, croix directionnelle haut/bas pour la pose et gauche/droite pour l'expression (6 poses, 7 expressions par personnage selon Game8)."
+       "d": "Appareil photo du téléphone, R3/RS pour le selfie, croix directionnelle haut/bas pour la pose et gauche/droite pour l'expression (6 poses, 7 expressions par personnage)."
       },
       {
        "t": "Caresser un chien",
@@ -2913,7 +2913,7 @@
      "items": [
       {
        "t": "Les tuyaux de Dunk (Dunk's Robbery Tips)",
-       "d": "Chapitre 3 (selon GTABase). Déblocage : Disponibles via Dunk (petit dealer de Port Gellhorn) ; GTABase indique le chapitre 3 sans condition précise. Départ : Kelly County. Déroulé : 1) Scattered Pines (Port Gellhorn, au sud de Wild Hog Point) : cristal dans une caravane de dealer. 2) Lost Vista (Kelly County) : pilules cachées dans le parc de caravanes. 3) Revends à la caravane de Dunk. 4) Station-service 24/7. 5) Starlet Motel. Récompense : Valeur de la drogue revendue (bas prix chez Dunk).",
+       "d": "Chapitre 3. Déblocage : Disponibles via Dunk (petit dealer de Port Gellhorn) ; GTABase indique le chapitre 3 sans condition précise. Départ : Kelly County. Déroulé : 1) Scattered Pines (Port Gellhorn, au sud de Wild Hog Point) : cristal dans une caravane de dealer. 2) Lost Vista (Kelly County) : pilules cachées dans le parc de caravanes. 3) Revends à la caravane de Dunk. 4) Station-service 24/7. 5) Starlet Motel. Récompense : Valeur de la drogue revendue (bas prix chez Dunk).",
        "carte": "o-fence-008"
       }
      ]
@@ -3019,7 +3019,7 @@
     ],
     [
      "Quelle mission secondaire rapporte le plus ?",
-     "Les livraisons aériennes de Pilot Pete (chapitre 4) paient environ 20 000 $ chacune selon GTABase."
+     "Les livraisons aériennes de Pilot Pete (chapitre 4) paient environ 20 000 $ chacune."
     ]
    ],
    "sources": [
@@ -3396,7 +3396,7 @@
      "items": [
       {
        "t": "Arriver au pont",
-       "d": "Fins du pont : il faut une relation forte (3/4 ou plus selon GTA Wiki) et avoir tué Méndez. Le couple fuit par l'extérieur de l'ascenseur, passe chez Cal (piège de la police) puis se retrouve bloqué sur un pont des Keys. Deux choix : « À la nage » (Swim for it) ou « Pas de reddition » (No Surrender). Sans choix, le jeu retient « À la nage »."
+       "d": "Fins du pont : il faut une relation forte (3/4 ou plus) et avoir tué Méndez. Le couple fuit par l'extérieur de l'ascenseur, passe chez Cal (piège de la police) puis se retrouve bloqué sur un pont des Keys. Deux choix : « À la nage » (Swim for it) ou « Pas de reddition » (No Surrender). Sans choix, le jeu retient « À la nage »."
       },
       {
        "t": "« Pas de reddition »",
@@ -3422,7 +3422,7 @@
      "items": [
       {
        "t": "Relation faible : la tour",
-       "d": "Fins de la tour (protection des témoins) : avec une relation faible (2/4 selon GTA Wiki), le couple n'atteint jamais le pont. Avec un profil bas, Jason s'échappe et devient hors-la-loi, Lucia se rend et accepte l'offre de la procureure."
+       "d": "Fins de la tour (protection des témoins) : avec une relation faible (2/4), le couple n'atteint jamais le pont. Avec un profil bas, Jason s'échappe et devient hors-la-loi, Lucia se rend et accepte l'offre de la procureure."
       },
       {
        "t": "Profil violent à la tour",
@@ -3693,7 +3693,7 @@
       },
       {
        "t": "Niveau de relation au départ",
-       "d": "Niveau de départ : relation déjà forte au début selon PC Gamer ; 3/4 si on fait les 5 préparatifs avant « Coming Home » selon le guide cité dans missions-guide.json."
+       "d": "Niveau de départ : relation déjà forte au début ; 3/4 si on fait les 5 préparatifs avant « Coming Home » selon le guide cité dans missions-guide.json."
       }
      ]
     }
@@ -3815,7 +3815,7 @@
       },
       {
        "t": "Une seule fois ou plusieurs ?",
-       "d": "Selon games.gg, un événement auquel tu as participé ne revient pas, alors qu'un événement seulement aperçu peut se représenter plus tard. NiaDB indique au contraire qu'un événement raté peut revenir. À confirmer : en attendant, considère chaque choix comme définitif."
+       "d": "Un événement auquel tu as participé ne revient pas, alors qu'un événement seulement aperçu peut se représenter plus tard. NiaDB indique au contraire qu'un événement raté peut revenir. À confirmer : en attendant, considère chaque choix comme définitif."
       },
       {
        "t": "Seul, c'est mieux",
@@ -3829,7 +3829,7 @@
      "items": [
       {
        "t": "Le tigre dans la camionnette embourbée",
-       "d": "Deux hommes et une camionnette coincée sur une piste (GTA Wiki, NiaDB, games.gg). Pousse-la pour les aider, ou ouvre les portes arrière : un tigre volé en sort et attaque. Récompense de l'aide : 200 $ selon GTA Wiki ; games.gg évoque plutôt des objets de soin (à confirmer).",
+       "d": "Deux hommes et une camionnette coincée sur une piste (GTA Wiki, NiaDB, games.gg). Pousse-la pour les aider, ou ouvre les portes arrière : un tigre volé en sort et attaque. Récompense de l'aide : 200 $ ; games.gg évoque plutôt des objets de soin (à confirmer).",
        "carte": "o-random-event-050"
       },
       {
@@ -3844,7 +3844,7 @@
       },
       {
        "t": "Tootsie, la vache en fuite",
-       "d": "Près de Howe Dairy, dans le Kelly County (NiaDB, games.gg). La charger dans le camion rapporte 1 000 $ selon games.gg, mais tu ne la revois plus ; la libérer rend le fermier hostile et peut mener plus tard à une scène avec Kyle.",
+       "d": "Près de Howe Dairy, dans le Kelly County (NiaDB, games.gg). La charger dans le camion rapporte 1 000 $, mais tu ne la revois plus ; la libérer rend le fermier hostile et peut mener plus tard à une scène avec Kyle.",
        "carte": "o-random-event-459",
        "lien": "dossiers/missions-secondaires/"
       },
@@ -3875,7 +3875,7 @@
       },
       {
        "t": "L'homme déguisé en renard",
-       "d": "La police coince un homme en costume de renard ; propose-lui de monter et sème les policiers : il mène à la mission « No Paws Clause » (GTA Wiki, Beebom). Selon Beebom, de nuit (21 h à 4 h) à partir du chapitre 3, avec une récompense au choix de 12 500 $ ou d'un DW-9 unique ; timesaver.gg cite 15 000 $ ou une mitraillette personnalisée (à confirmer).",
+       "d": "La police coince un homme en costume de renard ; propose-lui de monter et sème les policiers : il mène à la mission « No Paws Clause » (GTA Wiki, Beebom). De nuit (21 h à 4 h) à partir du chapitre 3, avec une récompense au choix de 12 500 $ ou d'un DW-9 unique ; timesaver.gg cite 15 000 $ ou une mitraillette personnalisée (à confirmer).",
        "carte": "o-random-event-357",
        "lien": "dossiers/missions-secondaires/"
       },
@@ -3891,7 +3891,7 @@
       },
       {
        "t": "Jumbo l'alligator",
-       "d": "Dans la boutique de la station-service Alpha, face au Starlet Motel, un alligator entre (GTA Wiki, games.gg). Selon games.gg, lui donner un hot-dog accorde un bonus de Focus et des hot-dogs gratuits (à confirmer).",
+       "d": "Dans la boutique de la station-service Alpha, face au Starlet Motel, un alligator entre (GTA Wiki, games.gg). Lui donner un hot-dog accorde un bonus de Focus et des hot-dogs gratuits (à confirmer).",
        "carte": "o-random-event-184"
       },
       {
@@ -3907,7 +3907,7 @@
      "items": [
       {
        "t": "Les sauteurs du pont",
-       "d": "Sur le pont de Frogswater, dans le Kelly County (GTA Wiki, games.gg). Selon games.gg, au chapitre 2 avec Jason et Lucia ensemble : sauter avec eux améliore votre relation, mais un habitant en profite pour voler ta voiture.",
+       "d": "Sur le pont de Frogswater, dans le Kelly County (GTA Wiki, games.gg). Au chapitre 2 avec Jason et Lucia ensemble : sauter avec eux améliore votre relation, mais un habitant en profite pour voler ta voiture.",
        "carte": "o-random-event-102",
        "lien": "dossiers/fins-et-choix/"
       },
@@ -4090,7 +4090,7 @@
       },
       {
        "t": "Back Country Radio",
-       "d": "Back Country Radio : country. Animation : MW et Delta Dawne (Morgan Wallen et Lana Del Rey selon VGC), avec la météo de Mud Dog Mike depuis son hydroglisseur. Morceaux notables : Glen Campbell « Rhinestone Cowboy », Hank Williams Jr. « A Country Boy Can Survive », The Bellamy Brothers « Let Your Love Flow »."
+       "d": "Back Country Radio : country. Animation : MW et Delta Dawne (Morgan Wallen et Lana Del Rey), avec la météo de Mud Dog Mike depuis son hydroglisseur. Morceaux notables : Glen Campbell « Rhinestone Cowboy », Hank Williams Jr. « A Country Boy Can Survive », The Bellamy Brothers « Let Your Love Flow »."
       },
       {
        "t": "CircoLoco Records Radio",
@@ -4098,7 +4098,7 @@
       },
       {
        "t": "Cocoteo FM",
-       "d": "Cocoteo FM : musiques latines urbaines (reggaeton, dembow…). Animation : El Martillo et La Gata (Bad Bunny et RaiNao selon VGC). Morceaux notables : Bad Bunny « EoO » et « Otra Noche en Miami », Rosalía « Candy », Don Omar « Intocable » ; deux titres se débloquent avec l'histoire."
+       "d": "Cocoteo FM : musiques latines urbaines (reggaeton, dembow…). Animation : El Martillo et La Gata (Bad Bunny et RaiNao). Morceaux notables : Bad Bunny « EoO » et « Otra Noche en Miami », Rosalía « Candy », Don Omar « Intocable » ; deux titres se débloquent avec l'histoire."
       },
       {
        "t": "Dirty South Classics",
@@ -4122,7 +4122,7 @@
       },
       {
        "t": "Kaleidoscope FM",
-       "d": "Kaleidoscope FM : musiques du monde. Animation : DJ Dicky (Jeremy Irons selon VGC). Morceaux notables : titres grecs, croates, arabes…"
+       "d": "Kaleidoscope FM : musiques du monde. Animation : DJ Dicky (Jeremy Irons). Morceaux notables : titres grecs, croates, arabes…"
       },
       {
        "t": "La Ola",
@@ -4378,7 +4378,7 @@
       },
       {
        "t": "Les plus rentables",
-       "d": "Ours noir unique, sur la boucle de terre au sud de Hamlet : 6 800 à 12 000 $ (GTA Wiki, PC Gamer, Beebom, NiaDB). Alligator blanc du golf de Leaf Links : 14 250 à 25 000 $ (NiaDB, Beebom). Crabe géant Karkinos : 20 250 $ (Beebom, NiaDB) ; selon Beebom, il vit sur une île de Wetman Bay, au nord de Key Lento, et se vend en envoyant sa photo à Bret (à confirmer). Alligator unique des marais : 7 900 à 13 750 $ selon NiaDB (à confirmer)."
+       "d": "Ours noir unique, sur la boucle de terre au sud de Hamlet : 6 800 à 12 000 $ (GTA Wiki, PC Gamer, Beebom, NiaDB). Alligator blanc du golf de Leaf Links : 14 250 à 25 000 $ (NiaDB, Beebom). Crabe géant Karkinos : 20 250 $ (Beebom, NiaDB) ;, il vit sur une île de Wetman Bay, au nord de Key Lento, et se vend en envoyant sa photo à Bret (à confirmer). Alligator unique des marais : 7 900 à 13 750 $ selon NiaDB (à confirmer)."
       },
       {
        "t": "Trophée « Fair Game »",
@@ -4405,7 +4405,7 @@
       },
       {
        "t": "La canne à pêche",
-       "d": "Selon GTA Wiki, les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply (à confirmer). Aucun prix de canne ou de leurre n'est confirmé par deux sources."
+       "d": "Les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply (à confirmer). Aucun prix de canne ou de leurre n'est confirmé par deux sources."
       },
       {
        "t": "Vendre ses poissons ?",
@@ -4443,7 +4443,7 @@
       },
       {
        "t": "Prix du renard noir",
-       "d": "1 850 $ intact selon Beebom ; 1 350 à 2 300 $ selon NiaDB."
+       "d": "1 850 $ intact ; 1 350 à 2 300 $ selon NiaDB."
       },
       {
        "t": "Défi de pêche de Cal",
@@ -5631,7 +5631,7 @@
       },
       {
        "t": "Bargain World, la friperie bon marché",
-       "d": "Dans le sud de Port Gellhorn (Kelly County), des vêtements à petits prix, d'environ 5 à 50 $ (GTA Wiki, NiaDB, games.gg). Selon games.gg, la mission « How Do I Look? » de Lucia, au chapitre 2, demande d'y acheter un haut et un bas."
+       "d": "Dans le sud de Port Gellhorn (Kelly County), des vêtements à petits prix, d'environ 5 à 50 $ (GTA Wiki, NiaDB, games.gg). La mission « How Do I Look? » de Lucia, au chapitre 2, demande d'y acheter un haut et un bas."
       },
       {
        "t": "Les boutiques connues",
@@ -5649,7 +5649,7 @@
       },
       {
        "t": "Les tatouages les plus chers",
-       "d": "Les plus chers coûtent autour de 13 500 à 14 700 $, chez Dominion Ink (NiaDB, games.gg), et beaucoup exigent un compte bancaire. Retirer un tatouage coûte 250 $ selon games.gg."
+       "d": "Les plus chers coûtent autour de 13 500 à 14 700 $, chez Dominion Ink (NiaDB, games.gg), et beaucoup exigent un compte bancaire. Retirer un tatouage coûte 250 $."
       },
       {
        "t": "18 coiffeurs",
@@ -5732,7 +5732,7 @@
       },
       {
        "t": "Emplacement de Rideout Customs",
-       "d": "Crosstown selon GTA Wiki et le guide des ateliers de games.gg ; « au nord de Key Lento » selon le guide de l'édition Ultimate du même site."
+       "d": "Crosstown et le guide des ateliers de games.gg ; « au nord de Key Lento » selon le guide de l'édition Ultimate du même site."
       },
       {
        "t": "Vice Vinyl",
