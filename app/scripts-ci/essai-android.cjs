@@ -100,6 +100,16 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     pub.push(`${ok ? '✓' : '✗'} sans publicité ni achat : module AdMob ${absent.admob ? 'PRÉSENT' : 'absent'}, module Achats ${absent.achats ? 'PRÉSENT' : 'absent'}, boutons Premium ${compte.prem ? 'PRÉSENTS' : 'absents'}, version affichée ${compte.ver}`);
   } catch (e) { ko++; pub.push('✗ contrôle sans publicité : ' + e.message); }
   res.push(pub.join('\n'));
+  // carte : regroupements, repères superposés, gestes, feuille, plein écran, recherche, filtres, retour de fiche (WebView native)
+  const { essaiCarte } = require('./essai-carte.cjs');
+  const carte = async (titre, png) => {
+    try { const r = await essaiCarte(page, base, () => {}, { perfInfo: true }); ko += r.ko; res.push(`${titre} :\n` + r.R.join('\n')); fs.writeFileSync(`${OUT}/${png}`, await dev.screenshot()); }
+    catch (e) { ko++; res.push(`✗ ${titre} : ${e.message}`); }
+  };
+  await carte('carte, WebView native Android, portrait, en ligne', '30-carte-portrait.png');
+  try { await dev.shell('settings put system accelerometer_rotation 0'); await dev.shell('settings put system user_rotation 1'); await page.waitForTimeout(2500);
+    await carte('carte, WebView native Android, paysage, en ligne', '31-carte-paysage.png'); }
+  finally { await dev.shell('settings put system user_rotation 0').catch(() => {}); await page.waitForTimeout(1500); }
   // hors connexion (mode avion) : l'appli doit rester utilisable avec le contenu livré
   const hl = [];
   try {
@@ -112,6 +122,7 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
       hl.push(`${ok ? '✓' : '✗'} hors connexion : ${p} — ${t}`);
     }
     fs.writeFileSync(`${OUT}/21-hors-connexion.png`, await dev.screenshot());
+    await carte('carte, WebView native Android, portrait, hors connexion (mode avion)', '32-carte-hors-connexion.png');
     if (errs.length > e0) { ko++; hl.push(`✗ hors connexion : ${errs.length - e0} erreur(s) JavaScript`); }
   } catch (e) { ko++; hl.push('✗ hors connexion : ' + e.message); }
   finally { await dev.shell('cmd connectivity airplane-mode disable').catch(() => {}); }

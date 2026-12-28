@@ -144,9 +144,28 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   // vue initiale de l'appli (dernière position volontaire validée, sinon Leonida entière) appliquée dès la création de la carte, sans saut visible
   const A3 = 'onView: countView, onCluster: openCluster\n    });\n';
   if (!cj.includes(A3)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (vue initiale)'); process.exit(1); }
-  cj = cj.replace(A3, A3 + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
+  // regroupement ouvert et vue déplacée : signalés à appli-carte.js (feuille masquée, liste périmée refermée, feuille tenue à jour)
+  // appuis rapides : un appui sur la carte juste après l'ouverture d'une liste ou d'un repère ne la referme pas aussitôt
+  const A4 = 'onBlank: () => { menuReg(false); closePanel(); },';
+  if (!cj.includes(A4)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (appui sur la carte)'); process.exit(1); }
+  cj = cj.replace(A4, 'onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); },');
+  cj = cj.replace(A3, 'onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }\n    });\n' + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
   cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults };\n})();\n";
   fs.writeFileSync(fc, cj);
+  // gestes tactiles de la copie embarquée d'atlas.js (le site reste intact) : un doigt bouge toujours un peu pendant un appui
+  // (tolérance de 10 px au toucher au lieu de 5, sinon l'appui sur un repère devient un petit glissement de la carte) ; après
+  // un pincement, la vitesse du doigt restant repart de zéro (sinon l'élan calculé depuis l'ancienne position fait sauter la carte)
+  { const fa = path.join(OUT, 'assets', 'atlas.js'); let aj = fs.readFileSync(fa, 'utf8');
+    const G = [
+      ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
+      ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
+      ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; }"],
+      // ouverture ou fermeture d'un panneau (marges de la carte modifiées) : la carte reste immobile à l'écran au lieu de sauter
+      ['setPad(p) { Object.assign(pad, p); measure(); render(true); },', 'setPad(p) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },'],
+      ['vel = { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY };', 'vel = vel.t ? { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY } : { x: 0, y: 0, t: now, px: e.clientX, py: e.clientY };'],
+    ];
+    for (const [a, b] of G) { if (!aj.includes(a)) { console.error('atlas.js : point d\'accroche des gestes introuvable : ' + a.slice(0, 50)); process.exit(1); } aj = aj.replace(a, b); }
+    fs.writeFileSync(fa, aj); }
   // charte de l'appli (#12EBD0) : les copies embarquées des feuilles du site passent du rose au turquoise ; les fonds deviennent
   // un turquoise foncé pour garder un texte blanc lisible. Le site et ses fichiers ne changent pas.
   for (const f of fs.readdirSync(path.join(OUT, 'assets')).filter((x) => x.endsWith('.css') && !/^(ui|appli|appli-carte)\.css$/.test(x))) {

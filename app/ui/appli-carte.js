@@ -59,6 +59,7 @@
     if (!f || f.commu || f.label) return;
     if (!avant) avant = photo(); // vue d'avant le premier repère choisi : rendue à la fermeture
     cur = f; mode = 'seul'; zone = null; vue = 'rep'; grand = false; document.body.classList.remove('acs-full'); montrer(true); appliquer();
+    if (window.__CARTE_OUVERT) window.__CARTE_OUVERT();
   };
 
   // ===== bandeau compact extensible (maquettes 11 à 13) : remplace à l'écran le panneau du site, qui reste accessible en « Détails » / « Voir la liste »
@@ -71,7 +72,12 @@
   const vign = (f, cls) => f.img ? `<img class="${cls}" src="${ROOT}${esc(f.img)}" alt="" loading="lazy" decoding="async">` : `<span class="${cls} acs-pi">${SV(IC.pin, 22)}</span>`;
   const sousT = (f) => [((C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || ''), regNom(f)].filter(Boolean).join(' · ');
   function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; sh.classList.remove('acs-g'); } }
-  function picks(n) { const vu = new Set(), F = C.atlas.feats(); return [...panel.querySelectorAll('[data-pick]')].map((e) => e.dataset.pick).filter((id) => !vu.has(id) && vu.add(id)).slice(0, n).map((id) => F.find((x) => x.id === id)).filter(Boolean); }
+  function proches(n) {
+    const st = $('.atp-stage').getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
+    const y1 = sh.hidden ? st.height : Math.max(y0 + 40, sh.getBoundingClientRect().top - st.top), cx = st.width / 2, cy = (y0 + y1) / 2;
+    return C.atlas.inView().filter((x) => !x.commu).map((x) => { const [sx, sy] = C.atlas.toScreen(x.x, x.y); return [x, sx, sy]; })
+      .filter(([, , sy]) => sy >= y0 && sy <= y1).sort((a, b) => Math.hypot(a[1] - cx, a[2] - cy) - Math.hypot(b[1] - cx, b[2] - cy)).slice(0, n).map((a) => a[0]);
+  }
   function rendu() {
     sh.classList.toggle('acs-g', grand);
     const poignee = `<button type="button" class="acs-p" data-acs-p aria-expanded="${grand}" aria-label="${grand ? 'Réduire' : 'Agrandir'} le panneau"><i></i></button>`;
@@ -85,7 +91,7 @@
         <button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>
         ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button></div>` : ''}`;
     } else if (vue === 'cat' && C.sel.size) {
-      const k = [...C.sel], cat = C.cats[k[0]] || {}; let P = picks(grand ? 25 : 1); if (!P.length) P = C.atlas.inView().slice(0, grand ? 25 : 1); // liste du site fermée : repères de la zone visible
+      const k = [...C.sel], cat = C.cats[k[0]] || {}; const P = proches(grand ? 25 : 1); // repères de la zone visible, du centre vers les bords (jamais l'ancien contenu du panneau)
       sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
         ${P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère de ces catégories dans la zone visible. Dézoome ou déplace la carte.</p>'}`;
     } else { montrer(false); }
@@ -108,7 +114,8 @@
   sh.addEventListener('pointerup', (e) => { if (y0 == null) return; const dy = e.clientY - y0; y0 = null; if (dy < -36 && !grand) { grand = true; rendu(); } else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); } });
   document.addEventListener('click', (e) => {
     if (e.target.closest('.atp-cats [data-cat]')) setTimeout(() => { if (cur) return; if (C.sel.size) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 350);
-    else if (e.target.closest('[data-filtres],[data-list],[data-explore]')) { montrer(false); document.body.classList.add('acs-full'); }
+    else if (e.target.closest('[data-filtres],[data-list]')) { montrer(false); document.body.classList.add('acs-full'); }
+    else if (e.target.closest('[data-explore]') && !cur) setTimeout(() => { if (panel.hidden) voirFeuille(); }, 120); // plein écran : la feuille reste cohérente à l'entrée et à la sortie
   }, true);
   const q0 = $('.atp-search input'); if (q0) q0.addEventListener('focus', () => { montrer(false); document.body.classList.add('acs-full'); });
   // libellés courts sans troncature dans les filtres ; bouton principal « Appliquer les filtres »
@@ -260,10 +267,27 @@
     if (q === 'nouveau') mode(true);
     else if (q) { const r = lire().find((x) => x.id === q); if (r) setTimeout(() => C.atlas.flyTo(r.x, r.y, Math.max(C.atlas.cam.s, 0.6), 0.6), 300); }
   })();
+  // regroupement « Au même endroit » : sa liste s'affiche au-dessus de tout (la feuille la cachait) ; elle se referme
+  // d'elle-même quand plus aucun de ses repères n'est à l'écran ; la feuille de catégorie suit la zone visible
+  let grp = null, tV = 0;
+  // appuis rapides : pendant 650 ms après une ouverture, ni la carte ni le panneau apparu sous le doigt ne réagissent à un nouvel appui
+  let tOuv = 0, tPe = 0;
+  const ouvert = () => { tOuv = Date.now(); panel.style.pointerEvents = 'none'; sh.style.pointerEvents = 'none'; clearTimeout(tPe); tPe = setTimeout(() => { panel.style.pointerEvents = ''; sh.style.pointerEvents = ''; }, 650); };
+  window.__CARTE_BLANC = () => Date.now() - tOuv > 650; window.__CARTE_OUVERT = ouvert;
+  window.__CARTE_GRP = (m) => { grp = new Set(m.map((f) => f.id)); montrer(false); document.body.classList.remove('acs-full'); ouvert();
+    // panneau ouvert par-dessus le regroupement (paysage, tablette) : la carte glisse pour le garder visible à côté de sa liste
+    requestAnimationFrame(() => { if (!grp || C.atlas.inView().some((f) => grp.has(f.id))) return; const x = m.reduce((t, f) => t + f.x, 0) / m.length, y = m.reduce((t, f) => t + f.y, 0) / m.length; C.atlas.flyTo(x, y, C.atlas.cam.s, 0.45); }); };
+  window.__CARTE_VUE = () => { clearTimeout(tV); tV = setTimeout(() => {
+    if (grp && !panel.hidden && $('[data-rl]', panel)) { const st = $('.atp-stage').getBoundingClientRect(); if (!C.atlas.feats().some((f) => { if (!grp.has(f.id)) return false; const [sx, sy] = C.atlas.toScreen(f.x, f.y); return sx >= 0 && sx <= st.width && sy >= 0 && sy <= st.height; })) C.closePanel(); }
+    else if (!cur && !sh.hidden && vue === 'cat') rendu();
+  }, 250); };
   new MutationObserver(() => {
     if (!panel.hidden) return;
+    grp = null;
     const avaitRep = !!cur; rendre(); document.body.classList.remove('acs-full');
     if (C.sel.size && !C.state.lq) { vue = 'cat'; grand = false; montrer(true); rendu(); } else montrer(false);
     if (avaitRep && !C.sel.size) montrer(false);
+    // repère refermé : il ne reste pas « actif » (sinon il passe au-dessus de son voisin aux mêmes coordonnées, qui devient impossible à choisir)
+    if (avaitRep && C.state.choisi && !C.state.solo) { const k = $('[data-keep-off]'); if (k) k.click(); else { C.state.choisi = null; C.atlas.clearActive(); } }
   }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
 })();

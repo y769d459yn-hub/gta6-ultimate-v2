@@ -1,6 +1,6 @@
 {
   "name": "gta6facile-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Application mobile GTA6Facile (Capacitor) : contenu généré depuis le site (docs/), aucune source dupliquée.",
   "type": "module",
