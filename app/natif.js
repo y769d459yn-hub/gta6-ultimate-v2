@@ -547,5 +547,7 @@
       else P.App.exitApp();
     });
     P.App && P.App.addListener('resume', () => auRetour());
+    // iOS : geste natif de retour (balayage depuis le bord gauche), sauf sur la carte ; sans effet sur une version antérieure du binaire
+    if (P.Contenu && typeof P.Contenu.gesteRetour === 'function') P.Contenu.gesteRetour({ actif: !/^\/carte(-mini)?\//.test(CHEMIN) }).catch(() => {});
   } catch (e) {}
 })();

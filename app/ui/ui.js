@@ -1085,11 +1085,58 @@
 
   // ---------- routeur ----------
   let ZC = null; // secteurs de la collection affichée
-  let dernier = '', dernierE = '', dernierH = '', navNeuve = false; const POS = {};
-  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[href^="#/"]'); if (a) navNeuve = !a.hasAttribute('data-tab'); }, true); // lien suivi : haut de page ; onglet ou retour : position gardée
+  let dernier = '', dernierE = '', dernierH = '', navNeuve = false, parOnglet = false;
+  // mémoire de navigation (session) : position de défilement et sections dépliées de chaque écran, états des filtres,
+  // conservés aussi quand on revient d'une page du site ou de la carte (rechargement de cette page)
+  const sesL = (k, d) => { try { return JSON.parse(sessionStorage.getItem(k) || 'null') || d; } catch (e) { return d; } };
+  const sesW = (k, v) => { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* */ } };
+  const POS = sesL('ui:pos', {}), OUV = sesL('ui:ouv', {});
+  const ETATS = { 'ui:missions': MG, 'ui:colf': COLF, 'ui:cg': CG, 'ui:secrets': SG, 'ui:favoris': FV, 'ui:arsenal': AR, 'ui:gtri': GTRI };
+  Object.entries(ETATS).forEach(([k, o]) => { if (k !== 'ui:missions') Object.assign(o, sesL(k, {})); });
+  const garderEtats = () => { Object.entries(ETATS).forEach(([k, o]) => sesW(k, o)); sesW('ui:pos', POS); sesW('ui:ouv', OUV); };
+  const cleDet = (d) => { const su = d.querySelector('summary'); return ((su && (su.querySelector('b') || su)) || d).textContent.trim().slice(0, 80); }; // sans les compteurs, qui changent
+  const noterOuv = () => { if (!dernierH) return; OUV[dernierH] = $$('details', app).filter((d) => d.open).map(cleDet); };
+  addEventListener('pagehide', () => { if (dernierH) { POS[dernierH] = window.scrollY; noterOuv(); } garderEtats(); });
+  // filtres en rangée : un groupe court (5 filtres au plus) tient toujours en entier sur l'écran ; un groupe long défile,
+  // avec un fondu au bord pour signaler la suite (jamais de filtre coupé net sans indication)
+  function ajusterFiltres() {
+    $$('.chips', app).forEach((c) => { c.classList.remove('ajuste', 'deb', 'debg');
+      if (c.scrollWidth <= c.clientWidth + 1) return;
+      if (c.children.length <= 5) { c.classList.add('ajuste'); if (c.scrollWidth <= c.clientWidth + 1 && [...c.children].every((x) => x.scrollWidth <= x.clientWidth + 1)) return; c.classList.remove('ajuste'); }
+      const maj = () => { c.classList.toggle('deb', c.scrollLeft + c.clientWidth < c.scrollWidth - 4); c.classList.toggle('debg', c.scrollLeft > 4); };
+      maj(); if (!c._deb) { c._deb = 1; c.addEventListener('scroll', maj, { passive: true }); } });
+  }
+  addEventListener('resize', () => { clearTimeout(ajusterFiltres.t); ajusterFiltres.t = setTimeout(ajusterFiltres, 150); });
+  new MutationObserver(() => { clearTimeout(ajusterFiltres.m); ajusterFiltres.m = setTimeout(ajusterFiltres, 60); }).observe(app, { childList: true, subtree: true }); // écrans reconstruits après coup (recherche, filtres)
+  // en-tête compact (longues listes et fiches) : flèche et titre restent accessibles une fois le grand titre défilé
+  let obsT = null;
+  function enTeteCompact() {
+    let m = $('.ut-mini'); if (obsT) { obsT.disconnect(); obsT = null; }
+    const ut = app.querySelector('.ut'), h1 = ut && (ut.querySelector('h1') || app.querySelector('h1')), ret = ut && ut.querySelector('[aria-label="Retour"]');
+    if (!ut || !h1 || !ret || (large() && $('.md'))) { if (m) m.classList.remove('on'); return; }
+    if (!m) { m = document.createElement('div'); m.className = 'ut-mini'; m.setAttribute('aria-hidden', 'true'); document.body.append(m); }
+    m.innerHTML = `<a class="ib" href="${ret.getAttribute('href')}" aria-label="Retour" tabindex="-1">${ic('back')}</a><b>${esc(h1.textContent.trim())}</b>`;
+    m.querySelector('a').addEventListener('click', (e) => { e.preventDefault(); ret.click(); });
+    m.classList.remove('on'); obsT = new IntersectionObserver(([x]) => { const on = !x.isIntersecting && x.boundingClientRect.top < 0; m.classList.toggle('on', on); m.setAttribute('aria-hidden', String(!on)); }); obsT.observe(h1);
+  }
+  // retour : la vraie provenance. Chaque entrée de l'historique créée par l'appli est numérotée (sid propre à la session) ;
+  // la flèche revient à l'écran précédent (même s'il s'agit d'une page du site ou de la carte), sinon à l'écran parent.
+  const SID = sesL('ui:sid', '') || (() => { const v = Math.random().toString(36).slice(2); sesW('ui:sid', v); return v; })();
+  let NI = sesL('ui:ni', -1); // -1 : session neuve, le premier écran ouvert est la racine de l'historique (pas de « précédent »)
+  const PARENT = { vehicules: '#/guides', armes: '#/guides', missions: '#/guides', collections: '#/guides', codes: '#/guides', astuces: '#/guides', secrets: '#/guides' };
+  const peutRevenir = () => { const st = history.state; return !!(st && st.gf === SID && st.i > 0); };
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[href^="#/"]'); if (a) { navNeuve = !a.hasAttribute('data-tab'); parOnglet = a.hasAttribute('data-tab'); } }, true); // lien suivi : haut de page ; onglet ou retour : position gardée
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('#app a[aria-label="Retour"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
+    if (peutRevenir()) { e.preventDefault(); navNeuve = false; parOnglet = false; history.back(); }
+    else navNeuve = false; // pas d'écran précédent dans cette session (lien direct, appli rouverte) : écran parent, position gardée
+  });
   async function aller() {
     await charger();
-    if (dernierH) POS[dernierH] = window.scrollY;
+    if (dernierH) { POS[dernierH] = window.scrollY; noterOuv(); }
+    const st0 = history.state, dejaVue = !!(st0 && st0.gf === SID); // entrée déjà numérotée : retour ou avance dans l'historique
+    if (dejaVue) NI = st0.i; else { NI = parOnglet ? 0 : NI + 1; try { history.replaceState({ gf: SID, i: NI }, ''); } catch (e) { /* */ } }
+    sesW('ui:ni', NI); parOnglet = false; garderEtats();
     const h = location.hash.replace(/^#\/?/, ''); const [nom, arg] = h.split('/');
     const ecran = R[nom || 'accueil'] ? (nom || 'accueil') : 'accueil';
     const html = await R[ecran](arg ? decodeURIComponent(arg) : undefined);
@@ -1097,6 +1144,10 @@
     const pos = garderListe ? $('.md .liste').scrollTop : 0;
     app.innerHTML = html + (['v', 'a', 'm', 't', 'c'].includes(ecran) ? `<a class="lien-fiche sig" href="${signaler((document.querySelector('#app h1') || {}).textContent || ecran)}">${ic('mail')}Signaler une erreur sur cette fiche</a>` : ''); barre(ecran);
     const sg = app.querySelector('.sig'); if (sg) { const h = app.querySelector('h1'); sg.href = signaler((h && h.textContent.trim()) || ecran); }
+    { const ut = app.querySelector('.ut'); if (ut && PARENT[ecran] && !ut.querySelector('[aria-label="Retour"]')) ut.insertAdjacentHTML('afterbegin', `<a class="ib" href="${PARENT[ecran]}" aria-label="Retour">${ic('back')}</a>`); }
+    enTeteCompact();
+    ajusterFiltres();
+    if (!navNeuve && OUV[location.hash]) { const o = OUV[location.hash]; $$('details', app).forEach((d) => { d.open = o.includes(cleDet(d)); }); }
     const lg = garderListe && $('.md .liste'); if (lg) lg.scrollTop = pos; else { const cible = navNeuve || location.hash === dernierH ? (location.hash === dernierH ? POS[location.hash] || 0 : 0) : POS[location.hash] || 0; window.scrollTo(0, cible);
       // retour : la liste se construit par étapes ; on réessaie jusqu'à retrouver la position (1,5 s au plus, abandon au premier geste)
       if (cible > 0 && Math.abs(scrollY - cible) > 2) { const t0 = performance.now(), h = location.hash; let stop = false; const geste = () => { stop = true; }; addEventListener('touchstart', geste, { once: true, passive: true }); addEventListener('wheel', geste, { once: true, passive: true });
