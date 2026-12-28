@@ -2,7 +2,7 @@
 // gestes tactiles, panneau inférieur, panneau périmé, barres masquées, recherche, filtres, plein écran, retour de fiche.
 // Utilisable dans Chromium (essai simulé : node app/scripts-ci/essai-carte.cjs app/www) et dans la WebView de
 // l'émulateur Android (essai natif, appelé par essai-android.cjs). Les gestes passent par des événements tactiles CDP.
-async function essaiCarte(page, base, journal = console.log) {
+async function essaiCarte(page, base, journal = console.log, opts = {}) {
   const R = []; let ko = 0;
   const ok = (v, m) => { if (!v) ko++; R.push(`${v ? '✓' : '✗'} ${m}`); journal(`${v ? '✓' : '✗'} ${m}`); return v; };
   const att = (ms) => page.waitForTimeout(ms);
@@ -56,6 +56,8 @@ async function essaiCarte(page, base, journal = console.log) {
   let p0 = await centreDe(PAIRE[0]);
   await appui(p0.x, p0.y, 0);
   let pn = await panneau();
+  await att(500); const vis = await page.evaluate((ids) => window.__CARTE.atlas.inView().some((f) => ids.includes(f.id)), PAIRE);
+  ok(vis, 'regroupement ouvert : il reste visible à côté de sa liste (hors du panneau)');
   ok(!!pn && pn.visible && PAIRE.every((i) => pn.ids.includes(i)), `appui net sur le regroupement « 2 » : liste « Au même endroit » visible (${pn ? (pn.visible ? 'visible' : 'ouverte mais masquée sous la feuille') : 'non ouverte'})`);
   ok(!(await feuille()), 'feuille de catégorie masquée tant que la liste du regroupement est ouverte');
   // 2. chaque repère superposé se choisit individuellement
@@ -72,7 +74,9 @@ async function essaiCarte(page, base, journal = console.log) {
   await appui(p0.x, p0.y, 8);
   pn = await panneau(); const p1 = await centreDe(PAIRE[0]);
   ok(!!pn && pn.visible && pn.ids.length === 2, `appui avec 8 px de glissement : regroupement ouvert (${pn ? pn.txt : 'rien'})`);
-  ok(Math.hypot(p1.x - p0.x, p1.y - p0.y) < 2, `appui sans déplacement involontaire de la carte : le regroupement reste sous le doigt (${Math.hypot(p1.x - p0.x, p1.y - p0.y).toFixed(1)} px)`);
+  const dep = Math.hypot(p1.x - p0.x, p1.y - p0.y), vis1 = await page.evaluate((ids) => window.__CARTE.atlas.inView().some((f) => ids.includes(f.id)), PAIRE);
+  // seul déplacement admis : le glissement voulu qui sort le regroupement de sous le panneau (paysage)
+  ok(dep < 2 || (vis1 && pn && pn.visible), `appui sans déplacement involontaire de la carte (${dep < 2 ? 'regroupement immobile sous le doigt' : `recentré de ${dep.toFixed(0)} px pour rester visible à côté du panneau`})`);
   // 4. panneau périmé : la liste du regroupement disparaît quand ses repères sortent de l'écran
   await vue(-1000, 2000, 0.3); await att(1200);
   pn = await panneau();
@@ -176,7 +180,7 @@ async function essaiCarte(page, base, journal = console.log) {
   });
   // seuil proportionnel à la surface de l'écran (grand écran de tablette : plus de pixels à dessiner à chaque image)
   const lim = Math.min(250, 120 * Math.max(1, await page.evaluate(() => innerWidth * innerHeight / (412 * 915))));
-  ok(perf.p95 < lim, `fluidité avec ${perf.n} repères : image médiane ${perf.med.toFixed(0)} ms, 95e centile ${perf.p95.toFixed(0)} ms (seuil ${lim.toFixed(0)} ms)`);
+  if (opts.perfInfo) R.push(`ℹ fluidité avec ${perf.n} repères (émulateur sans accélération graphique, mesure indicative) : image médiane ${perf.med.toFixed(0)} ms, 95e centile ${perf.p95.toFixed(0)} ms`); else ok(perf.p95 < lim, `fluidité avec ${perf.n} repères : image médiane ${perf.med.toFixed(0)} ms, 95e centile ${perf.p95.toFixed(0)} ms (seuil ${lim.toFixed(0)} ms)`);
   ok(!erreurs.length, `erreurs JavaScript : ${erreurs.length} ${erreurs.slice(0, 3).join(' | ')}`);
   return { ko, R };
 }

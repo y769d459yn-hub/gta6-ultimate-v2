@@ -103,7 +103,7 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   // carte : regroupements, repères superposés, gestes, feuille, plein écran, recherche, filtres, retour de fiche (WebView native)
   const { essaiCarte } = require('./essai-carte.cjs');
   const carte = async (titre, png) => {
-    try { const r = await essaiCarte(page, base, () => {}); ko += r.ko; res.push(`${titre} :\n` + r.R.join('\n')); fs.writeFileSync(`${OUT}/${png}`, await dev.screenshot()); }
+    try { const r = await essaiCarte(page, base, () => {}, { perfInfo: true }); ko += r.ko; res.push(`${titre} :\n` + r.R.join('\n')); fs.writeFileSync(`${OUT}/${png}`, await dev.screenshot()); }
     catch (e) { ko++; res.push(`✗ ${titre} : ${e.message}`); }
   };
   await carte('carte, WebView native Android, portrait, en ligne', '30-carte-portrait.png');

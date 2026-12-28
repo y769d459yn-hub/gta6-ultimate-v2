@@ -270,11 +270,13 @@
   // regroupement « Au même endroit » : sa liste s'affiche au-dessus de tout (la feuille la cachait) ; elle se referme
   // d'elle-même quand plus aucun de ses repères n'est à l'écran ; la feuille de catégorie suit la zone visible
   let grp = null, tV = 0;
-  // appuis rapides : pendant 450 ms après une ouverture, ni la carte ni le panneau apparu sous le doigt ne réagissent à un nouvel appui
+  // appuis rapides : pendant 650 ms après une ouverture, ni la carte ni le panneau apparu sous le doigt ne réagissent à un nouvel appui
   let tOuv = 0, tPe = 0;
-  const ouvert = () => { tOuv = Date.now(); panel.style.pointerEvents = 'none'; sh.style.pointerEvents = 'none'; clearTimeout(tPe); tPe = setTimeout(() => { panel.style.pointerEvents = ''; sh.style.pointerEvents = ''; }, 450); };
-  window.__CARTE_BLANC = () => Date.now() - tOuv > 450; window.__CARTE_OUVERT = ouvert;
-  window.__CARTE_GRP = (m) => { grp = new Set(m.map((f) => f.id)); montrer(false); document.body.classList.remove('acs-full'); ouvert(); };
+  const ouvert = () => { tOuv = Date.now(); panel.style.pointerEvents = 'none'; sh.style.pointerEvents = 'none'; clearTimeout(tPe); tPe = setTimeout(() => { panel.style.pointerEvents = ''; sh.style.pointerEvents = ''; }, 650); };
+  window.__CARTE_BLANC = () => Date.now() - tOuv > 650; window.__CARTE_OUVERT = ouvert;
+  window.__CARTE_GRP = (m) => { grp = new Set(m.map((f) => f.id)); montrer(false); document.body.classList.remove('acs-full'); ouvert();
+    // panneau ouvert par-dessus le regroupement (paysage, tablette) : la carte glisse pour le garder visible à côté de sa liste
+    requestAnimationFrame(() => { if (!grp || C.atlas.inView().some((f) => grp.has(f.id))) return; const x = m.reduce((t, f) => t + f.x, 0) / m.length, y = m.reduce((t, f) => t + f.y, 0) / m.length; C.atlas.flyTo(x, y, C.atlas.cam.s, 0.45); }); };
   window.__CARTE_VUE = () => { clearTimeout(tV); tV = setTimeout(() => {
     if (grp && !panel.hidden && $('[data-rl]', panel)) { const st = $('.atp-stage').getBoundingClientRect(); if (!C.atlas.feats().some((f) => { if (!grp.has(f.id)) return false; const [sx, sy] = C.atlas.toScreen(f.x, f.y); return sx >= 0 && sx <= st.width && sy >= 0 && sy <= st.height; })) C.closePanel(); }
     else if (!cur && !sh.hidden && vue === 'cat') rendu();
