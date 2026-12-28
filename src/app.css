@@ -815,3 +815,6 @@ body.p-map { padding-bottom: 0; overflow: hidden; }
 
 /* logo GF de l'en-tête et du pied de page */
 .mark--gf { width: 44px; height: 34px; display: block; object-fit: contain; }
+
+/* mention d’incertitude discrète (29/12) */
+.incert{display:inline-block;font-size:.78em;line-height:1.5;padding:0 .45em;border:1px solid currentColor;border-radius:999px;opacity:.62;font-weight:600;white-space:nowrap;vertical-align:.08em}

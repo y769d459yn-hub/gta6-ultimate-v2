@@ -350,7 +350,10 @@
   "o-vehicle-spawn-384": "catalogue/bravado-bison-900-95-lifted.webp",
   "o-vehicle-spawn-019": "wiki-akane-anime",
   "o-vehicle-spawn-023": "declasse-marthas-vamos",
-  "o-standout-vehicle-149": "declasse-battler-picador"
+  "o-standout-vehicle-149": "declasse-battler-picador",
+  "o-standout-vehicle-086": "photos/maibatsu-penumbra-ff.webp",
+  "v-maibatsu-penumbra-ff": "photos/maibatsu-penumbra-ff.webp",
+  "o-standout-vehicle-102": "photos/pegassi-infernus.webp"
  },
  "modele_identique": [
   "o-standout-vehicle-004",
@@ -377,7 +380,6 @@
   "o-standout-vehicle-092": "Karin Futo '85 (état collection)",
   "o-standout-vehicle-099": "Imponte Phoenix ('77)",
   "o-standout-vehicle-101": "Cheetah (POUNCE plate)",
-  "o-standout-vehicle-102": "Pegassi Infernus (violette)",
   "o-standout-vehicle-105": "Karin Cheshire Rebel (Barn Find)",
   "o-standout-vehicle-109": "Seashark Sedna (Graffiti)",
   "o-standout-vehicle-116": "Annis Elegy (Drift)",
@@ -460,17 +462,14 @@
   "o-vehicle-spawn-132": "Declasse Yosemite '67 aux couleurs d'une laiterie (photo : unie)",
   "o-vehicle-spawn-411": "Declasse Bobcat XL '84 à livrée spéciale (photo : unie)",
   "o-vehicle-spawn-294": "Karin Contender à livrée unique (photo : unie)",
-  "o-vehicle-spawn-314": "Vapid Rumpo à livrée drapeau américain (photo : unie)",
-  "o-standout-vehicle-086": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)",
-  "v-maibatsu-penumbra-ff": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)"
+  "o-vehicle-spawn-314": "Vapid Rumpo à livrée drapeau américain (photo : unie)"
  },
  "a_confirmer": {
   "_note": "Captures non studio : droits à confirmer auprès de GTABase, non publiées.",
   "o-standout-vehicle-042": "pegassi-valiant-tempesta-police",
   "o-vehicle-spawn-261": "vapid-stanier-g2-taxi",
   "w-lure-predator-l35p-police-boat-1": "lure-predator-l35p-police",
-  "o-vehicle-spawn-326": "bravado-bison-1800-police",
-  "o-standout-vehicle-086": "maibatsu-penumbra-paul-walker-tribute"
+  "o-vehicle-spawn-326": "bravado-bison-1800-police"
  },
  "fiches": {
   "_note": "Fiches dont la photo montrait le modèle standard : remplacée par la photo exacte de la version (data/photos.json).",
@@ -534,6 +533,21 @@
    "source": "gta.wiki File:WymanCars-GTAVI-TransgressorPart1.png",
    "verifie": "2026-12-17",
    "identite": "contrôle visuel + légende GTA Wiki"
+  },
+  "o-standout-vehicle-086": {
+   "source": "image déjà publiée (photos/maibatsu-penumbra-ff.webp)",
+   "verifie": "2026-12-28",
+   "identite": "contrôle visuel : Penumbra FF verte à livrée hommage"
+  },
+  "v-maibatsu-penumbra-ff": {
+   "source": "image déjà publiée (photos/maibatsu-penumbra-ff.webp)",
+   "verifie": "2026-12-28",
+   "identite": "contrôle visuel : Penumbra FF verte à livrée hommage"
+  },
+  "o-standout-vehicle-102": {
+   "source": "image déjà publiée (photos/pegassi-infernus.webp)",
+   "verifie": "2026-12-28",
+   "identite": "contrôle visuel : Infernus violette"
   }
  }
 }

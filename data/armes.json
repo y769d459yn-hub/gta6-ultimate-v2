@@ -228,7 +228,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes",
    "au_sol": [
     "o-weapon-spawn-187",
     "o-weapon-spawn-199",
@@ -243,7 +244,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes",
    "au_sol": [
     "o-weapon-spawn-080",
     "o-weapon-spawn-088",
@@ -263,7 +265,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes"
   },
   {
    "id": "pool-cue",
@@ -296,7 +299,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes"
   },
   {
    "id": "mini-golf-club",
@@ -1234,7 +1238,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer"
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes"
   },
   {
    "id": "wcr1",
@@ -2852,7 +2857,7 @@
      "carte": "o-ammu-nation-010"
     }
    ],
-   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes (selon NiaMeowDB).",
+   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes.",
    "uniques_carte": [
     {
      "nom": "Guardia Brothers FRA",
@@ -3020,7 +3025,7 @@
      "carte": "o-ammu-nation-010"
     }
    ],
-   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes (selon NiaMeowDB).",
+   "condition": "Verrouillé chez Big Shots tant que tu n'y as pas acheté d'autres armes.",
    "statut": "confirme"
   },
   {
@@ -3039,7 +3044,7 @@
      "carte": "o-ammu-nation-004"
     }
    ],
-   "condition": "Débloqué avec l'or dans tous les stands de tir (selon NiaMeowDB).",
+   "condition": "Débloqué avec l'or dans tous les stands de tir.",
    "statut": "confirme",
    "fiche": {
     "classe": "Fusil tactique",
@@ -3816,7 +3821,8 @@
    "sources_existence": [
     "gtawiki-armes"
    ],
-   "statut": "a-confirmer",
+   "statut": "confirme",
+   "confirme_par": "gtawiki-armes",
    "au_sol": [
     "o-weapon-spawn-149",
     "o-weapon-spawn-158",

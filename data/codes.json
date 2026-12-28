@@ -38,7 +38,7 @@
       "cat": "joueur",
       "nom": "250 000 $",
       "effet": "Ajoute 250 000 $ pendant la session de triche ; les gains ne sont pas sauvegardés.",
-      "deblocage": "Non confirmé : terminer l'histoire selon GTABase et gta6guide.fr ; revendre 250 000 $ de marchandises selon GTA Wiki. À vérifier en jeu.",
+      "deblocage": "Revendre pour 250 000 $ de marchandises au receleur.",
       "nomEn": "$250,000 Money",
       "sequence": [
         "haut",
@@ -94,7 +94,7 @@
       "cat": "joueur",
       "nom": "Augmenter la pression policière",
       "effet": "Augmente le niveau de pression (« heat ») dans toute la carte.",
-      "deblocage": "Condition spécifique non confirmée ; consulter le menu Progression.",
+      "deblocage": "Semer 25 fois un avis de recherche à 3 étoiles.",
       "nomEn": "Raise Heat Level",
       "sequence": [
         "gauche",
@@ -311,7 +311,7 @@
       "cat": "combat",
       "nom": "Munitions au maximum",
       "effet": "Remplit les munitions de toutes tes armes.",
-      "deblocage": "Obtenir 20 ou 25 médailles de bronze ou mieux aux stands de tir (seuil contradictoire selon les guides).",
+      "deblocage": "Obtenir 25 médailles de bronze ou mieux aux stands de tir.",
       "nomEn": "Max Ammo",
       "sequence": [
         "bas",

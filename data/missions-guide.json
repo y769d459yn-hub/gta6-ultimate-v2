@@ -4,7 +4,7 @@
   "missions": {
     "gone-fishing": {
       "objectif": "Récupérer en bateau les colis largués par l'avion de Donnie, puis libérer Donnie, capturé par le gang des Kingfishers, et s'enfuir en hydravion.",
-      "avant": "Première mission du chapitre 1, juste après le Prologue (selon GTABase et GTA Wiki).",
+      "avant": "Première mission du chapitre 1, juste après le Prologue.",
       "erreurs": [
         {
           "p": "Tu ne trouves pas la cabane de Donnie.",
@@ -125,7 +125,7 @@
         "Entre avec la voiture dans le garage de Moses, à Port Gellhorn, pour terminer la mission.",
         "Peu après, Moses t'offre le garage de Port Gellhorn et l'application Vice City Real Estate s'installe : elle permet d'acheter d'autres garages."
       ],
-      "recompense": "1 250 $ + 500 $ de bonus si le véhicule est livré en bon état, selon PowerPyx (montant divergent chez GTABase) · 2 déblocages",
+      "recompense": "1 250 $ + 500 $ de bonus si le véhicule est livré en bon état, (montant divergent chez GTABase) · 2 déblocages",
       "recompenseNote": "PowerPyx annonce un maximum de 1 750 $. GTABase indiquait aussi 1 375 $ lors du relevé initial : montant exact à confirmer en jeu.",
       "presents": [
         "Moses"
@@ -942,7 +942,7 @@
       "plus": [
         "Après cette mission, le chapitre 2 s'ouvre : vole d'abord une voiture et apporte-la à Moses pour avoir ton propre véhicule."
       ],
-      "recompense": "Vicki rembourse les 50 $ avancés pour les cachets via BuckMe, selon PowerPyx et GTABase.",
+      "recompense": "Vicki rembourse les 50 $ avancés pour les cachets via BuckMe.",
       "presents": [
         "Dunk",
         "Frankie Delight",
@@ -1230,7 +1230,7 @@
       "plus": [
         "Dépose ton argent sur BuckMe au fur et à mesure pour ne pas le perdre si tu meurs."
       ],
-      "avant": "Après avoir gagné au moins 15 000 $ (à garder en sécurité sur BuckMe) et terminé les autres missions du chapitre 2 encore en attente. (selon GTABase)"
+      "avant": "Après avoir gagné au moins 15 000 $ (à garder en sécurité sur BuckMe) et terminé les autres missions du chapitre 2 encore en attente."
     },
     "afternoon-delight": {
       "objectif": "Braquer avec Vicki le coffre du club Delights de son patron, puis fuir les motards.",
@@ -1346,7 +1346,7 @@
         "Les autres conteneurs SCOOP s'ouvrent aussi ; le premier contient un cigare et 600 $.",
         "Jason et Lucia gardent ensuite la disqueuse. Le nitro s'active en maintenant le stick gauche (L3)."
       ],
-      "avant": "Après « Came de choix », une fois que Cal a examiné le disque dur à l'appartement de Bayside. Brian te contacte un ou deux jours plus tard : lance la mission depuis le sac de vêtements dans la chambre. (selon GTABase)",
+      "avant": "Après « Came de choix », une fois que Cal a examiné le disque dur à l'appartement de Bayside. Brian te contacte un ou deux jours plus tard : lance la mission depuis le sac de vêtements dans la chambre.",
       "apres": "dealers-choice",
       "presents": [
         "Brian Heder",
@@ -1421,7 +1421,7 @@
         "Conduis prudemment pendant la visite des propriétés."
       ],
       "recompense": "2 000 $ de commission de Mia, versés après de nombreux jours de jeu",
-      "avant": "Après « Mami a toujours raison », quand Mia recontacte Lucia (cela peut prendre plusieurs jours en jeu). Lance-la depuis le mot sur la porte de son bureau à Hamlet. (selon GTABase)",
+      "avant": "Après « Mami a toujours raison », quand Mia recontacte Lucia (cela peut prendre plusieurs jours en jeu). Lance-la depuis le mot sur la porte de son bureau à Hamlet.",
       "apres": "mami-knows-best",
       "presents": [
         "Bones",
@@ -1446,7 +1446,7 @@
         "En haut, Charles saute par-dessus le mur : redescends par l'escalier et fouille-le.",
         "Selon GTA Guide, la rencontre « Tyrone » précède cette mission ; la première partie d’« Origine douteuse » doit également être terminée."
       ],
-      "avant": "Après la première partie d'« Origine douteuse » : retourne voir Tyrone avec Jason, à la résidence de La Perle. (selon GTABase)",
+      "avant": "Après la première partie d'« Origine douteuse » : retourne voir Tyrone avec Jason, à la résidence de La Perle.",
       "apres": "dubious-provenance",
       "presents": [
         "Tyrone"
@@ -1481,7 +1481,7 @@
         "Ne tire pas sur le chien sauf s'il t'attaque : blesser un chien pèse beaucoup sur ton profil criminel.",
         "Randy devient ensuite un point de dépôt de véhicules."
       ],
-      "avant": "Après « Rencontre avec les Heder », attends environ une journée un message de Raul depuis un numéro masqué. La mission démarre près du repère à Salton, au sud de Vice City. (selon GTABase)",
+      "avant": "Après « Rencontre avec les Heder », attends environ une journée un message de Raul depuis un numéro masqué. La mission démarre près du repère à Salton, au sud de Vice City.",
       "apres": "meet-the-heders",
       "presents": [
         "Randy",
@@ -1512,7 +1512,7 @@
           "s": "Avec Jason, ouvre le boîtier électrique vert au coin du trottoir et bascule l'interrupteur sur son côté gauche."
         }
       ],
-      "avant": "Après « Service de voiture » : Dre'Quan t'invite au Jack of Hearts pour voir le concert des Real Dimez. (selon GTABase)",
+      "avant": "Après « Service de voiture » : Dre'Quan t'invite au Jack of Hearts pour voir le concert des Real Dimez.",
       "apres": "car-service",
       "presents": [
         "Bae-Luxe",
@@ -1533,7 +1533,7 @@
         "Maintiens R3 (stick droit) pour observer ce qui se passe dans la voiture.",
         "Yasmani devient ensuite receleur : il paie mieux les bijoux et les billets marqués."
       ],
-      "avant": "Après la première partie d'« Origine douteuse » : va au Jack of Hearts avec Jason pour rencontrer Boobie. (selon GTABase)",
+      "avant": "Après la première partie d'« Origine douteuse » : va au Jack of Hearts avec Jason pour rencontrer Boobie.",
       "apres": "dubious-provenance",
       "presents": [
         "Big Mike",
@@ -1559,7 +1559,7 @@
         "Commence par Casa de Empeño (pas de porte arrière, petit magasin).",
         "Dans chaque magasin, efface les vidéos au boîtier de sécurité pour que la police n'ait pas ton signalement."
       ],
-      "avant": "Après la mission « Boobie Time » du chapitre 3 : Yasmani te contacte pour ces braquages. (selon GTABase)",
+      "avant": "Après la mission « Boobie Time » du chapitre 3 : Yasmani te contacte pour ces braquages.",
       "apres": "boobie-time",
       "presents": [
         "Yasmani"
@@ -1580,7 +1580,7 @@
       "plus": [
         "Pour garder un profil « professionnel », vise les pneus et les moteurs des voitures de police, et les jambes des policiers."
       ],
-      "avant": "Après « Service de voiture » : Raul te demande de récupérer une voiture et de le rejoindre. Va au garage de Waxman Island avec Jason et Lucia. (selon GTABase)",
+      "avant": "Après « Service de voiture » : Raul te demande de récupérer une voiture et de le rejoindre. Va au garage de Waxman Island avec Jason et Lucia.",
       "apres": "car-service",
       "presents": [
         "Raul Bautista"
@@ -1597,7 +1597,7 @@
       "plus": [
         "La mission se termine au garde-meuble Big House Storage acheté par Jason."
       ],
-      "avant": "Après « Boobie Time » et « Premières impressions ». Elle démarre automatiquement la prochaine fois que tu entres dans l'appartement de Bayside pendant le chapitre 3. (selon GTABase)",
+      "avant": "Après « Boobie Time » et « Premières impressions ». Elle démarre automatiquement la prochaine fois que tu entres dans l'appartement de Bayside pendant le chapitre 3.",
       "apres": "first-impressions"
     },
     "crosstown-traffic": {
@@ -1620,7 +1620,7 @@
         "Appuie sur le bouton d'arrêt d'urgence à l'arrière du train avant la station suivante.",
         "Dans le bateau, ouvre les sièges arrière : fusil d'assaut et gilet pare-balles, munitions illimitées."
       ],
-      "avant": "Après « Service de voiture » et l'appel de Raul. Lance-la avec Lucia au Courtyard Bar de Stockyard ou avec Jason au chantier naval de La Perle : l'un ou l'autre la démarre pour les deux. (selon GTABase)",
+      "avant": "Après « Service de voiture » et l'appel de Raul. Lance-la avec Lucia au Courtyard Bar de Stockyard ou avec Jason au chantier naval de La Perle : l'un ou l'autre la démarre pour les deux.",
       "apres": "car-service",
       "presents": [
         "Karim",
@@ -1647,7 +1647,7 @@
         "Le Dye Pack Jammer pris sur le bureau permet désormais de voler des billets marqués.",
         "Dernière banque : ne t'occupe pas du coffre, la police arrive déjà. Séparez-vous pour diviser la police."
       ],
-      "avant": "Après « Crosstown Traffic » : Raul appelle pour présenter l'équipe. Va avec Jason et Lucia au repère près de l'atelier Vice Vinyl et utilise l'interphone. (selon GTABase)",
+      "avant": "Après « Crosstown Traffic » : Raul appelle pour présenter l'équipe. Va avec Jason et Lucia au repère près de l'atelier Vice Vinyl et utilise l'interphone.",
       "apres": "crosstown-traffic",
       "presents": [
         "Andrea",
@@ -1674,7 +1674,7 @@
         "Randy présente ensuite sa liste de voitures rares (facultative, mais nécessaire pour un trophée)."
       ],
       "recompense": "21 250 $ de base, plus 10 000 $ de bonus si le véhicule est livré en bon état, soit 31 250 $ au maximum. Déblocage du cloneur de clés, de la revente de véhicules clonés et de la liste de souhaits de Randy.",
-      "avant": "Après « Crosstown Traffic » : Randy te demande de voler une voiture garée aux Hathaway Apartments, à Ocean Beach. (selon GTABase)",
+      "avant": "Après « Crosstown Traffic » : Randy te demande de voler une voiture garée aux Hathaway Apartments, à Ocean Beach.",
       "apres": "crosstown-traffic",
       "presents": [
         "Randy"
@@ -1691,7 +1691,7 @@
         }
       ],
       "recompense": "selon ta place, jusqu'à 3 800 $ pour la victoire",
-      "avant": "Après « Bumper to Bumper », attends plusieurs jours en jeu le message de Yago à Jason. Elle est signalée à Vice City par un sablier (durée limitée) : fais-la dès qu'elle apparaît. (selon GTABase)",
+      "avant": "Après « Bumper to Bumper », attends plusieurs jours en jeu le message de Yago à Jason. Elle est signalée à Vice City par un sablier (durée limitée) : fais-la dès qu'elle apparaît.",
       "presents": [
         "Yago"
       ]
@@ -2949,7 +2949,7 @@
       "plus": [
         "Titre français exact non confirmé ; le nom anglais est conservé. Les sources divergent sur le classement dans l’histoire."
       ],
-      "recompense": "10 000 $ et un trophée selon PowerPyx, rapporté par GTA6 Life."
+      "recompense": "10 000 $ et un trophée, rapporté par GTA6 Life."
     }
   },
   "source_presents": "GTABase, fiches missions (champ Featuring), relevé du 11/12/2026",

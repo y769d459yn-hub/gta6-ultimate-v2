@@ -133,17 +133,17 @@
  "vehicules": [
   {
    "nom": "Moses",
-   "t": "À partir du chapitre 2, il rachète les voitures sans traceur au prix affiché par le scanner, dans la limite d'un budget par jour. (selon NiaMeowDB)",
+   "t": "À partir du chapitre 2, il rachète les voitures sans traceur au prix affiché par le scanner, dans la limite d'un budget par jour.",
    "lien": "astuces/vendre-voitures-moses/"
   },
   {
    "nom": "Pay 'n' Spray",
-   "t": "À partir du chapitre 3, ils rachètent aussi les voitures à traceur standard, trois par jour. (selon NiaMeowDB)",
+   "t": "À partir du chapitre 3, ils rachètent aussi les voitures à traceur standard, trois par jour.",
    "lien": "astuces/pay-n-spray/"
   },
   {
    "nom": "Randy Kozlov",
-   "t": "À partir du chapitre 3, il rachète les véhicules haut de gamme de sa liste. (selon NiaMeowDB)",
+   "t": "À partir du chapitre 3, il rachète les véhicules haut de gamme de sa liste.",
    "lien": "astuces/vendre-voitures-randy/"
   }
  ],
