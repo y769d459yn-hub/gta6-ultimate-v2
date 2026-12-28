@@ -16,7 +16,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, play, masquage, cle-android, captures]
+        options: [aucune, testflight, play, verif-aab, masquage, cle-android, captures]
       formats_ios:
         description: "Captures iOS : formats à refaire (vide = tous ; ex. ipad-13)"
         type: string
@@ -26,6 +26,10 @@ on:
         type: choice
         default: macos-15-intel
         options: [macos-15-intel, macos-15, macos-26]
+      run_aab:
+        description: "Tâche verif-aab : numéro du run « play » dont le paquet est à contrôler (ex. 130)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -201,6 +205,8 @@ jobs:
           xcodebuild -version
           xcodebuild -showsdks | grep -i iphone
       - uses: actions/checkout@v4
+      - name: Suivi Apple ITMS-90725 (SDK iOS 27 exigé en avril 2027 ; informatif)
+        run: bash app/scripts-ci/suivi-xcode.sh || true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -293,6 +299,8 @@ jobs:
           elif [ -n "$GH_SECRETS_TOKEN" ]; then echo "certificat de distribution : sera créé une seule fois puis enregistré dans les secrets"
           else echo "::error::Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat ne sera créé (voir app/INSTALLER-SUR-IPHONE.md)"; exit 1; fi
       - uses: actions/checkout@v4
+      - name: Suivi Apple ITMS-90725 (SDK iOS 27 exigé en avril 2027 ; informatif)
+        run: bash app/scripts-ci/suivi-xcode.sh || true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -500,8 +508,46 @@ jobs:
           for i in 1 2 3; do ./gradlew --no-daemon bundleRelease && break; sleep 60; done
           rm -f "$RUNNER_TEMP/envoi.p12"
           ls -la app/build/outputs/bundle/release/
+      - name: Contrôle du paquet (signature, identifiant, version, compatibilité)
+        run: bash app/scripts-ci/verif-aab.sh app/android/app/build/outputs/bundle/release/app-release.aab
       - uses: actions/upload-artifact@v4
         with:
           name: google-play-aab
           path: app/android/app/build/outputs/bundle/release/app-release.aab
           retention-days: 14
+
+  # Contrôle d'un paquet Google Play déjà construit : « Run workflow », tâche « verif-aab », run_aab = numéro du run « play ».
+  # Lecture seule : ne recompile, ne signe et ne publie rien.
+  verif-aab:
+    name: Contrôle d'un paquet Google Play (sur demande)
+    if: github.event_name == 'workflow_dispatch' && inputs.tache == 'verif-aab' && inputs.run_aab != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Retrouver le run « play »
+        id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ inputs.run_aab }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/app.yml/runs?per_page=100" --jq ".workflow_runs[] | select(.run_number == $NUM) | .id")
+          test -n "$id" || { echo "::error::run n° $NUM introuvable"; exit 1; }
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: google-play-aab
+          path: aab
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+      - name: Contrôle du paquet
+        env:
+          ATTENDU_CODE: ${{ inputs.run_aab }}
+        run: bash app/scripts-ci/verif-aab.sh aab/app-release.aab "$((ATTENDU_CODE + 100))"
