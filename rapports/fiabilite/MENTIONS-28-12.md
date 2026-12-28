@@ -45,3 +45,22 @@ Ces phrases n'exprimaient aucun doute propre à l'élément. Elles ont été ret
 - Le détail de chaque mention se trouve dans `mentions-restantes-28-12.json` (page, contexte, motif).
 - 112 mentions ont un motif identifié et restent justifiées : source unique peu documentée, sources divergentes, présence non recoupée, choix d'histoire.
 - 127 mentions restent à revoir au cas par cas.
+
+## Lot 3 (29/12) : les 127 mentions non classées
+
+Chaque mention a été revue une par une, avec une recherche ciblée sur GTA Wiki (texte intégral, puis lecture des pages de référence). Le détail est dans `mentions-restantes-28-12.json` (champs `decision`, `preuve`, `revue`).
+
+**7 mentions retirées**, car l'information est établie :
+- cannes à pêche chez Barrage Gun Supply ;
+- chasse réservée à Jason ;
+- apparition du Skunk Ape dans les jumelles d'Emerald Springs ;
+- drogue expérimentale qui augmente la vie maximale ;
+- mémorial Deep Roots ;
+- code 92665 du garage de la Growler ;
+- code 6823 de Brooks Boatworks (champ `verifie` dans le dossier des codes).
+
+**120 mentions maintenues**, faute de source fiable :
+- 5 sont confirmées seulement en partie (motif noté) ;
+- 1 présente un écart avec GTA Wiki : Stock 305 « en partie » réservé à l'édition Ultimate contre « exclusif » selon GTA Wiki.
+
+**Présentation.** Les mentions entre parenthèses (« à confirmer », « à vérifier en jeu », « à revérifier ») s'affichent désormais en petite étiquette grisée (`.incert`). Le texte reste visible et lisible ; `<head>`, `<h1>` et scripts ne sont pas touchés. Contrôle SEO : 0 changement.

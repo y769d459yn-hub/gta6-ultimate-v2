@@ -789,7 +789,7 @@ for (const D of DOSSIERS.filter((d) => d.slug === 'codes-coffres')) for (const s
   const pr = f.properties;
   if (!pr.url) pr.url = 'dossiers/codes-coffres/';
   // seuls les codes chiffrés sont injectés (« variable », « à confirmer » : explication déjà dans le repère) ; source unique signalée comme telle
-  if (/^\d/.test(it.code) && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `${/une seule source/i.test(sec.titre || '') ? `Code signalé par une seule source : ${it.code} (à vérifier en jeu).` : `Code : ${it.code}, selon les guides (non vérifié en jeu).`}${pr.desc ? ' ' + pr.desc : ''}`;
+  if (/^\d/.test(it.code) && !(pr.desc || '').includes(it.code.split(' ')[0])) pr.desc = `${it.verifie ? `Code : ${it.code}.` : /une seule source/i.test(sec.titre || '') ? `Code signalé par une seule source : ${it.code} (à vérifier en jeu).` : `Code : ${it.code}, selon les guides (non vérifié en jeu).`}${pr.desc ? ' ' + pr.desc : ''}`;
 }
 const onMap = (id) => !!mapIndex[id];
 const vehOnMap = (slug) => !!mapIndex['v-' + slug];
@@ -4119,7 +4119,14 @@ for (const k of Object.keys(SEO_EXCL)) if (!pages.some((x) => x.p === k)) throw 
   };
   for (const pg of pages) pg.html = lierMissions(pg.p, pg.html);
 }
-for (const { p, html } of pages) write(p.endsWith('.html') ? p : p + 'index.html', html);
+// 29/12 : mentions d'incertitude entre parenthèses présentées en étiquette discrète (corps de page seulement : ni <head>, ni <h1>, ni scripts)
+function incertDiscret(html) {
+  const i = html.indexOf('</head>'); if (i < 0) return html;
+  const corps = html.slice(i).replace(/(<script[\s\S]*?<\/script>|<h1[\s\S]*?<\/h1>|<[^>]+>)|([^<]+)/g, (m, balise, texte) => balise ? balise
+    : texte.replace(/\s\((à confirmer|à vérifier en jeu|à revérifier)\)/g, ' <span class="incert">$1</span>'));
+  return html.slice(0, i) + corps;
+}
+for (const { p, html } of pages) write(p.endsWith('.html') ? p : p + 'index.html', incertDiscret(html));
 // pas deux résultats au même nom : on garde la page la plus complète (astuce, page, encyclopédie, véhicule, puis repère de carte)
 {
   const PRIO = { astuce: 0, page: 1, personnage: 2, ency: 2, vehicule: 3, actu: 4, activite: 5, lieu: 6 };

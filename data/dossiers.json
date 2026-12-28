@@ -24,6 +24,7 @@
       {
        "t": "Brooks Boatworks (Port Gellhorn)",
        "code": "6823",
+       "verifie": "GTA Wiki, page Brooks Boatworks (consultée le 2026-12-28)",
        "d": "Coffres de l'entrepôt et du bureau. Le code est sur la carte murale, à l'étage du bâtiment gris.",
        "carte": "o-gang-operation-007"
       },
@@ -606,7 +607,7 @@
       },
       {
        "t": "Le Skunk Ape qui surgit dans les jumelles",
-       "d": "Où : Emerald Springs (comté de Kelly), à des jumelles fixes (point exact non donné). 1) Regarde dans les jumelles fixes d'Emerald Springs. 2) Le Skunk Ape bondit vers toi dans l'image. (à confirmer)"
+       "d": "Où : Emerald Springs (comté de Kelly), à des jumelles fixes (point exact non donné). 1) Regarde dans les jumelles fixes d'Emerald Springs. 2) Le Skunk Ape bondit vers toi dans l'image."
       }
      ]
     },
@@ -763,7 +764,7 @@
       },
       {
        "t": "La drogue expérimentale de la base radar (bonus de vie)",
-       "d": "Où : Base radar de Mill Station, Grassrivers, au nord de Watson Bay. Avant : Lieu très surveillé : approche par le nord. 1) Grimpe sur le toit du poste de contrôle, puis prends l'échelle jusqu'au toit principal. 2) Laisse-toi tomber par la trappe ouverte. 3) Dans le labo, prends la drogue sur le plateau à côté du fauteuil d'examen. Récompense : Vie maximale augmentée pour de bon. (à confirmer)"
+       "d": "Où : Base radar de Mill Station, Grassrivers, au nord de Watson Bay. Avant : Lieu très surveillé : approche par le nord. 1) Grimpe sur le toit du poste de contrôle, puis prends l'échelle jusqu'au toit principal. 2) Laisse-toi tomber par la trappe ouverte. 3) Dans le labo, prends la drogue sur le plateau à côté du fauteuil d'examen. Récompense : Vie maximale augmentée pour de bon."
       },
       {
        "t": "L'injection de Lucia (choix du chapitre 4)",
@@ -1019,7 +1020,7 @@
       },
       {
        "t": "Le mémorial Deep Roots",
-       "d": "Où : Non précisé par la source. Lis les noms du mémorial : ce sont ceux de proches disparus des développeurs. (à confirmer)"
+       "d": "Où : Non précisé par la source. Lis les noms du mémorial : ce sont ceux de proches disparus des développeurs."
       },
       {
        "t": "Le tatouage Piggsy de Cal et la borne CAMHEDZ",
@@ -4405,7 +4406,7 @@
       },
       {
        "t": "La canne à pêche",
-       "d": "Les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply (à confirmer). Aucun prix de canne ou de leurre n'est confirmé par deux sources."
+       "d": "Les cannes se vendent dans les Ammu-Nation marqués d'un poisson sur la carte, comme Barrage Gun Supply. Aucun prix de canne ou de leurre n'est confirmé par deux sources."
       },
       {
        "t": "Vendre ses poissons ?",
@@ -4469,7 +4470,7 @@
     ],
     [
      "Qui peut chasser dans GTA 6 ?",
-     "Seulement Jason, selon NiaDB (à confirmer)."
+     "Seulement Jason."
     ],
     [
      "Combien rapporte la chasse dans GTA 6 ?",
