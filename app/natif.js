@@ -428,7 +428,9 @@
       }
       const chemin = u.protocol === SCHEMA + ':' ? '/' + u.host + u.pathname : (u.protocol === 'https:' && u.host === 'gta6facile.fr' ? u.pathname : null);
       if (!chemin || !/^[a-z0-9/._-]*$/i.test(chemin) || chemin.includes('..')) return;
-      location.href = versPage(chemin.replace(/\/{2,}/g, '/')) + u.search.replace(/[<>"']/g, '') + u.hash;
+      // page absente de l'appli (ex. glitch retiré) : page 404 de l'appli plutôt qu'une erreur du navigateur intégré (GET : toujours servi pour un fichier existant)
+      const page = versPage(chemin.replace(/\/{2,}/g, '/')), cible = page + u.search.replace(/[<>"']/g, '') + u.hash;
+      fetch(page, { cache: 'no-store' }).then((r) => { location.href = r.ok ? cible : '/404.html'; }).catch(() => { location.href = '/404.html'; });
     });
   } catch (e) {}
 
@@ -547,5 +549,7 @@
       else P.App.exitApp();
     });
     P.App && P.App.addListener('resume', () => auRetour());
+    // iOS : geste natif de retour (balayage depuis le bord gauche), sauf sur la carte ; sans effet sur une version antérieure du binaire
+    if (P.Contenu && typeof P.Contenu.gesteRetour === 'function') P.Contenu.gesteRetour({ actif: !/^\/carte(-mini)?\//.test(CHEMIN) }).catch(() => {});
   } catch (e) {}
 })();

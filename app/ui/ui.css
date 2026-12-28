@@ -107,7 +107,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 .src{margin-top:8px;font-size:11px;color:var(--mu)}.src a{color:var(--mu);text-decoration:underline}
 /* missions (lot 2) */
 .mh .nx{display:flex;align-items:center;gap:6px;margin-top:2px;color:var(--rose)}.mh .nx b{color:var(--tx);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mh .nx .ic{width:18px;height:18px;flex:none}
-.chaps{display:grid;gap:8px;padding:8px var(--g)}
+.chaps{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:8px var(--g)}
 .chap>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px}.chap>summary::-webkit-details-marker{display:none}
 .chap .ci{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none;font-family:A;font-size:18px;background:linear-gradient(135deg,#ff2d8733,#9b5cff33);color:#fff}
 .chap .ct{flex:1;min-width:0;display:grid;gap:6px}.chap .ct b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chap .ct .bar{height:5px}
@@ -636,8 +636,8 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .chap>summary .chv{flex:none;display:grid;place-items:center;width:28px;height:28px;margin-left:2px;color:#12EBD0;transition:transform .2s}
 .chap>summary .chv .ic{width:18px;height:18px;transform:rotate(90deg)}
 .chap[open]>summary .chv{transform:rotate(180deg)}
-.mtl{display:flex;align-items:center;gap:6px;padding:6px 16px 2px;font-size:13.5px;color:#C9D1D9}
-.mtl span{flex:1}
+.mtl{display:flex;flex-wrap:wrap;align-items:center;column-gap:6px;row-gap:0;padding:6px 16px 2px;font-size:13.5px;color:#C9D1D9}
+.mtl span{flex:1 1 auto;min-width:0}
 .mtl .lnk{background:none;border:0;color:#12EBD0;font-weight:800;font-size:14px;min-height:40px;padding:0 6px}
 .xhero-m .xhero-t{right:30%}
 .xhero-m .xhero-s{font-size:13px}
@@ -669,3 +669,19 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 /* 25/12 : vignettes des collections sur grand écran (iPad, WebKit) — image dimensionnée par position absolue, sans hauteur en pourcentage dans une grille centrée */
 .xcg .col .pi-il{display:block}
 .xcg .col .pi-il>.ill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;background:none}
+/* en-tête compact des longues listes et des fiches (apparaît quand le grand titre sort de l'écran) */
+.ut-mini{position:fixed;left:0;right:0;top:0;z-index:60;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 6px) calc(12px + env(safe-area-inset-right,0px)) 6px calc(12px + env(safe-area-inset-left,0px));background:rgba(7,9,13,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07);transform:translateY(-105%);transition:transform .22s ease;pointer-events:none}
+.ut-mini.on{transform:none;pointer-events:auto}
+.ut-mini b{flex:1;min-width:0;font-size:1rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ut-mini .ib{width:36px;height:36px}
+@media (prefers-reduced-motion:reduce){.ut-mini{transition:none}}
+/* filtres : groupe court ajusté à la largeur ; groupe long signalé par un fondu au bord */
+.chips.ajuste{gap:6px}
+.chips.ajuste .chip{flex:1 1 auto;padding-left:10px;padding-right:10px;justify-content:center;text-align:center;min-width:0}
+.chips.deb{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+.chips.debg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 36px);mask-image:linear-gradient(90deg,transparent,#000 36px)}
+.chips.deb.debg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 36px,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,transparent,#000 36px,#000 calc(100% - 36px),transparent)}
+.cit .hn{font-weight:600;font-size:.78em;color:var(--mu,#9aa4b2);white-space:nowrap}
+.sec-tri{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sec-tri .zsel-c{margin:0;padding:0;flex:0 1 auto;max-width:58%}
+.sec-tri .zsel-c select{font-size:.85rem;text-transform:none;letter-spacing:0}

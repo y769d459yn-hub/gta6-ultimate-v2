@@ -10,6 +10,8 @@ class ControleurAppli: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(ContenuPlugin())
         bridge?.registerPluginInstance(ApplePlugin())
+        // balayage depuis le bord gauche = retour (geste natif iOS) ; coupé sur la carte, où il gênerait le déplacement
+        webView?.allowsBackForwardNavigationGestures = true
         if let origine = webView?.uiDelegate as? WebViewDelegationHandler {
             let d = DialoguesFrancais(origine: origine, controleur: self)
             dialogues = d // la vue web ne garde qu'une référence faible
@@ -66,7 +68,8 @@ public class ContenuPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "ecrire", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "telecharger", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "activer", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "supprimer", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "supprimer", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "gesteRetour", returnType: CAPPluginReturnPromise)
     ]
 
     private let site = "https://gta6facile.fr/"
@@ -188,6 +191,12 @@ public class ContenuPlugin: CAPPlugin, CAPBridgedPlugin {
         KeyValueStore.standard["serverBasePath"] = d.path
         if maintenant { DispatchQueue.main.async { self.controleur?.setServerBasePath(path: d.path) } }
         call.resolve()
+    }
+
+    /// Geste de retour par balayage : activé partout, sauf sur la carte (déplacement de la carte depuis le bord).
+    @objc func gesteRetour(_ call: CAPPluginCall) {
+        let actif = call.getBool("actif") ?? true
+        DispatchQueue.main.async { self.webView?.allowsBackForwardNavigationGestures = actif; call.resolve() }
     }
 
     @objc func supprimer(_ call: CAPPluginCall) {
