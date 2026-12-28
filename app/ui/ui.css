@@ -107,7 +107,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 .src{margin-top:8px;font-size:11px;color:var(--mu)}.src a{color:var(--mu);text-decoration:underline}
 /* missions (lot 2) */
 .mh .nx{display:flex;align-items:center;gap:6px;margin-top:2px;color:var(--rose)}.mh .nx b{color:var(--tx);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mh .nx .ic{width:18px;height:18px;flex:none}
-.chaps{display:grid;gap:8px;padding:8px var(--g)}
+.chaps{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:8px var(--g)}
 .chap>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px}.chap>summary::-webkit-details-marker{display:none}
 .chap .ci{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none;font-family:A;font-size:18px;background:linear-gradient(135deg,#ff2d8733,#9b5cff33);color:#fff}
 .chap .ct{flex:1;min-width:0;display:grid;gap:6px}.chap .ct b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chap .ct .bar{height:5px}
@@ -636,8 +636,8 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .chap>summary .chv{flex:none;display:grid;place-items:center;width:28px;height:28px;margin-left:2px;color:#12EBD0;transition:transform .2s}
 .chap>summary .chv .ic{width:18px;height:18px;transform:rotate(90deg)}
 .chap[open]>summary .chv{transform:rotate(180deg)}
-.mtl{display:flex;align-items:center;gap:6px;padding:6px 16px 2px;font-size:13.5px;color:#C9D1D9}
-.mtl span{flex:1}
+.mtl{display:flex;flex-wrap:wrap;align-items:center;column-gap:6px;row-gap:0;padding:6px 16px 2px;font-size:13.5px;color:#C9D1D9}
+.mtl span{flex:1 1 auto;min-width:0}
 .mtl .lnk{background:none;border:0;color:#12EBD0;font-weight:800;font-size:14px;min-height:40px;padding:0 6px}
 .xhero-m .xhero-t{right:30%}
 .xhero-m .xhero-s{font-size:13px}

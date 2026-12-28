@@ -1,0 +1,4805 @@
+{
+ "date": "2026-12-28",
+ "regle": "inventaire seulement : aucune image intégrée sans droits établis (CLAUDE.md 17/12)",
+ "reperes_184": [
+  {
+   "n": 1,
+   "element": "Véhicule : Penumbra FF verte, hommage à Paul Walker",
+   "type": "version exacte",
+   "reperes": [
+    "v-maibatsu-penumbra-ff",
+    "o-standout-vehicle-086"
+   ],
+   "variante_demandee": "Penumbra FF verte, hommage à Paul Walker (photo : Penumbra FF bleue)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "photos/maibatsu-penumbra-ff.webp (fiche du site, verte à livrée hommage)"
+    }
+   ],
+   "correspondance": "exacte (image déjà publiée)",
+   "droits": "image déjà publiée sur le site (rapprochement autorisé)",
+   "meilleure_qualite": "non nécessaire"
+  },
+  {
+   "n": 2,
+   "element": "Véhicule : Karin Futo '85 (état collection)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-092"
+   ],
+   "variante_demandee": "Karin Futo '85 (état collection)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Futo) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 3,
+   "element": "Véhicule : Imponte Phoenix ('77)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-099"
+   ],
+   "variante_demandee": "Imponte Phoenix ('77)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Phoenix) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 4,
+   "element": "Véhicule : Pfister Neon orange",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-010"
+   ],
+   "variante_demandee": "Pfister Neon orange (photo : bleue)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "2 images GTA Wiki du modèle contrôlées (Neon) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 5,
+   "element": "Véhicule : Cheetah (POUNCE plate)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-101"
+   ],
+   "variante_demandee": "Cheetah (POUNCE plate)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "15 images GTA Wiki du modèle contrôlées (Cheetah Classic) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 6,
+   "element": "Véhicule : Pegassi Infernus (violette)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-102"
+   ],
+   "variante_demandee": "Pegassi Infernus (violette)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "photos/pegassi-infernus.webp (fiche du site, violette)"
+    }
+   ],
+   "correspondance": "exacte (image déjà publiée)",
+   "droits": "image déjà publiée sur le site (rapprochement autorisé)",
+   "meilleure_qualite": "non nécessaire"
+  },
+  {
+   "n": 7,
+   "element": "Véhicule : Karin Cheshire Rebel (Barn Find)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-105"
+   ],
+   "variante_demandee": "Karin Cheshire Rebel (Barn Find)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "5 images GTA Wiki du modèle contrôlées (Rebel) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 8,
+   "element": "Véhicule : Seashark Sedna (Graffiti)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-109"
+   ],
+   "variante_demandee": "Seashark Sedna (Graffiti)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Sedna) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 9,
+   "element": "Véhicule : Pegassi Tempesta (kit tout-terrain)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-018"
+   ],
+   "variante_demandee": "Pegassi Tempesta (kit tout-terrain)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "7 images GTA Wiki du modèle contrôlées (Tempesta) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 10,
+   "element": "Véhicule : Annis Elegy (Drift)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-116"
+   ],
+   "variante_demandee": "Annis Elegy (Drift)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Elegy Retro Custom) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "ElegyRetroCustom-GTAVI-Trailer1-1.png",
+    "ElegyRetroCustom-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 11,
+   "element": "Véhicule : Declasse '86 Rancher (drapeau américain)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-117"
+   ],
+   "variante_demandee": "Declasse '86 Rancher (drapeau américain)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Rancher) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 12,
+   "element": "Véhicule : Declasse Akane (Stripped)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-120"
+   ],
+   "variante_demandee": "Declasse Akane (Stripped)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "12 images GTA Wiki du modèle contrôlées (Akane) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 13,
+   "element": "Véhicule : '95 Bison 900",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-118"
+   ],
+   "variante_demandee": "'95 Bison 900",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "15 images GTA Wiki du modèle contrôlées (Bison 900) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "RideOutCustoms-GTAVI-Trailer1-Pickup.png",
+    "UnnamedBravadoMonsterTruck-GTAVI-OfficialScreenshot-PortGellhorn04.png",
+    "UnnamedBravadoPickup-GTAVI-OfficialScreenshot-MountKalagaNationalPark04.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Badge.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer2.png"
+   ]
+  },
+  {
+   "n": 14,
+   "element": "Véhicule : Pink Gallivanter Baller II",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-119"
+   ],
+   "variante_demandee": "Pink Gallivanter Baller II",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Kamacho) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Kamacho-GTAVI-Artwork-JasonAndLucia02.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "element": "Véhicule : Invetero Coquette D10 (Graffiti)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-125"
+   ],
+   "variante_demandee": "Invetero Coquette D10 (Graffiti)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "CoquetteD10-GTAVI-OnlyinDade.png",
+     "url": "https://gta.wiki/images/CoquetteD10-GTAVI-OnlyinDade.png?2188e",
+     "page": "https://gta.wiki/w/File:CoquetteD10-GTAVI-OnlyinDade.png",
+     "taille": "527x296",
+     "note": "motif rose-turquoise identique à la photo du site ; nom « Graffiti » non confirmé"
+    }
+   ],
+   "correspondance": "probable (à confirmer)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "capture plus nette possible en jeu (après autorisation)"
+  },
+  {
+   "n": 16,
+   "element": "Véhicule : BF '77 Bandito (drapeau américain)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-126"
+   ],
+   "variante_demandee": "BF '77 Bandito (drapeau américain)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "1 images GTA Wiki du modèle contrôlées (Bandito) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 17,
+   "element": "Véhicule : Bravado '69 Gauntlet (HWL YEAH)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-127"
+   ],
+   "variante_demandee": "Bravado '69 Gauntlet (HWL YEAH)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "1 images GTA Wiki du modèle contrôlées (Gauntlet Classic Custom) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "GauntletClassicCustom-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 18,
+   "element": "Véhicule : Pink Speedboat",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-131"
+   ],
+   "variante_demandee": "Pink Speedboat",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "18 images GTA Wiki du modèle contrôlées (Squalo) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 19,
+   "element": "Véhicule : Seashark (Leonida Man)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-134"
+   ],
+   "variante_demandee": "Seashark (Leonida Man)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "210 images GTA Wiki du modèle contrôlées (Grand Theft Auto VI/Trailers) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 20,
+   "element": "Véhicule : Maibatsu Manchez (rose et bleu)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-136"
+   ],
+   "variante_demandee": "Maibatsu Manchez (rose et bleu)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "Manchez-GTAVI-OfficialScreenshot-UltimateEdition-PTTStore.png",
+     "url": "https://gta.wiki/images/Manchez-GTAVI-OfficialScreenshot-UltimateEdition-PTTStore.png?63f6e",
+     "page": "https://gta.wiki/w/File:Manchez-GTAVI-OfficialScreenshot-UltimateEdition-PTTStore.png",
+     "taille": "1250x703",
+     "note": "Manchez rose et turquoise : « rose et bleu » probable, pilote au premier plan"
+    }
+   ],
+   "correspondance": "probable (à confirmer)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "capture plus nette possible en jeu (après autorisation)"
+  },
+  {
+   "n": 21,
+   "element": "Véhicule : Pegassi Vitello (Orange)",
+   "type": "version exacte",
+   "reperes": [
+    "o-standout-vehicle-137"
+   ],
+   "variante_demandee": "Pegassi Vitello (Orange)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "9 images GTA Wiki du modèle contrôlées (Vitello) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 22,
+   "element": "Véhicule : Vapid Guardian TX2 (Lowrider)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-032"
+   ],
+   "variante_demandee": "Vapid Guardian TX2 (Lowrider)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Guardian TX2) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 23,
+   "element": "Véhicule : Mer-Can Outlaw UTV (violette)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-040"
+   ],
+   "variante_demandee": "Mer-Can Outlaw UTV (violette)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "5 images GTA Wiki du modèle contrôlées (Outlaw) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 24,
+   "element": "Véhicule : Vapid Golfer « Infernale » (livrée non identifiée)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-043"
+   ],
+   "variante_demandee": "Vapid Golfer « Infernale » (livrée non identifiée)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "BrimstoneGolfer-GTAVI-FrontQuarter.webp",
+     "url": "https://gta.wiki/images/BrimstoneGolfer-GTAVI-FrontQuarter.webp?02c1e",
+     "page": "https://gta.wiki/w/File:BrimstoneGolfer-GTAVI-FrontQuarter.webp",
+     "taille": "1920x1080",
+     "note": "Golfer « Brimstone » bleu à flammes : nom proche de « Infernale », livrée du repère non identifiée"
+    }
+   ],
+   "correspondance": "probable (à confirmer)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 25,
+   "element": "Véhicule : Karin Contender (blacked out)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-049"
+   ],
+   "variante_demandee": "Karin Contender (blacked out)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Contender) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 26,
+   "element": "Véhicule : Sentinel '85 (personnalisée)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-089"
+   ],
+   "variante_demandee": "Sentinel '85 (personnalisée)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 27,
+   "element": "Véhicule : Canis Mesa (skull)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-116"
+   ],
+   "variante_demandee": "Canis Mesa (skull)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "1 images GTA Wiki du modèle contrôlées (Mesa) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 28,
+   "element": "Véhicule : Dundreary Chino (1965, Puerto Rican flag)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-096"
+   ],
+   "variante_demandee": "Dundreary Chino (1965, Puerto Rican flag)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Chino) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Chino-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 29,
+   "element": "Véhicule : Pfister Comet S2 (orange)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-119"
+   ],
+   "variante_demandee": "Pfister Comet S2 (orange)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Growler) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 30,
+   "element": "Véhicule : Obey Animus à mandala tie-dye",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-099"
+   ],
+   "variante_demandee": "Obey Animus à mandala tie-dye (photo : unie)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "7 images GTA Wiki du modèle contrôlées (Animus) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "UnnamedObeySaloon-GTAVI-OfficialScreenshot-RealDimez02.png"
+   ]
+  },
+  {
+   "n": 31,
+   "element": "Véhicule : Übermacht Cypher (track livery)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-100"
+   ],
+   "variante_demandee": "Übermacht Cypher (track livery)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "Cypher-GTAVI-AnExtendedLook.png",
+     "url": "https://gta.wiki/images/Cypher-GTAVI-AnExtendedLook.png?ddd93",
+     "page": "https://gta.wiki/w/File:Cypher-GTAVI-AnExtendedLook.png",
+     "taille": "1552x872",
+     "note": "Cypher blanc à livrée de course (U8/IMOFF) : livrée « track » probable"
+    }
+   ],
+   "correspondance": "probable (à confirmer)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "capture plus nette possible en jeu (après autorisation)"
+  },
+  {
+   "n": 32,
+   "element": "Véhicule : Declasse Yosemite '67 aux couleurs d'une laiterie",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-132"
+   ],
+   "variante_demandee": "Declasse Yosemite '67 aux couleurs d'une laiterie (photo : unie)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Yosemite) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 33,
+   "element": "Véhicule : Grotti Itali RSX (black & white)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-103"
+   ],
+   "variante_demandee": "Grotti Itali RSX (black & white)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Itali RSX) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 34,
+   "element": "Véhicule : Bravado Gauntlet Hellfire (modifiée)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-140"
+   ],
+   "variante_demandee": "Bravado Gauntlet Hellfire (modifiée)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "16 images GTA Wiki du modèle contrôlées (Gauntlet Hellfire) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 35,
+   "element": "Véhicule : Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-141"
+   ],
+   "variante_demandee": "Declasse Bobcat 500 (1955, livrée Jack Sheepe)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 36,
+   "element": "Véhicule : Pfister Comet S2 (plaque « SO SALTY »)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-146"
+   ],
+   "variante_demandee": "Pfister Comet S2 (plaque « SO SALTY »)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 37,
+   "element": "Véhicule : Annis Elegy '90 (épave)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-162"
+   ],
+   "variante_demandee": "Annis Elegy '90 (épave)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Elegy Retro Custom) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "ElegyRetroCustom-GTAVI-Trailer1-1.png",
+    "ElegyRetroCustom-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 38,
+   "element": "Véhicule : Albany Primo (épave)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-182"
+   ],
+   "variante_demandee": "Albany Primo (épave)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Primo) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 39,
+   "element": "Véhicule : Bravado bison 900 (1995) (épave)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-185"
+   ],
+   "variante_demandee": "Bravado bison 900 (1995) (épave)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "15 images GTA Wiki du modèle contrôlées (Bison 900) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "RideOutCustoms-GTAVI-Trailer1-Pickup.png",
+    "UnnamedBravadoMonsterTruck-GTAVI-OfficialScreenshot-PortGellhorn04.png",
+    "UnnamedBravadoPickup-GTAVI-OfficialScreenshot-MountKalagaNationalPark04.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Badge.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer2.png"
+   ]
+  },
+  {
+   "n": 40,
+   "element": "Véhicule : Dundreary Chino noire et beige cabossée",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-196"
+   ],
+   "variante_demandee": "Dundreary Chino noire et beige cabossée (photo : verte)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Chino) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Chino-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 41,
+   "element": "Véhicule : Vapid Caracara 4x4 (sans portières)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-202"
+   ],
+   "variante_demandee": "Vapid Caracara 4x4 (sans portières)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "13 images GTA Wiki du modèle contrôlées (Caracara 4x4) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 42,
+   "element": "Véhicule : Nagasaki Tao (peinture Kraken)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-205"
+   ],
+   "variante_demandee": "Nagasaki Tao (peinture Kraken)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "11 images GTA Wiki du modèle contrôlées (Tao (boat)) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 43,
+   "element": "Véhicule : Pfister Comet '88 (violette, jantes personnalisées)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-206"
+   ],
+   "variante_demandee": "Pfister Comet '88 (violette, jantes personnalisées)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 44,
+   "element": "Véhicule : Albany Devanity '59 (lowrider)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-209"
+   ],
+   "variante_demandee": "Albany Devanity '59 (lowrider)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Devanity) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 45,
+   "element": "Véhicule : Vapid Shifter (fourgon Café Caballo)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-213"
+   ],
+   "variante_demandee": "Vapid Shifter (fourgon Café Caballo)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 46,
+   "element": "Véhicule : Declasse '20 Impaler (rose)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-221"
+   ],
+   "variante_demandee": "Declasse '20 Impaler (rose)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 47,
+   "element": "Véhicule : Willard Transient (voiture de gang préparée)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-225"
+   ],
+   "variante_demandee": "Willard Transient (voiture de gang préparée)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Transient) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 48,
+   "element": "Véhicule : Declasse Bobcat 500 '55 bordeaux",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-227"
+   ],
+   "variante_demandee": "Declasse Bobcat 500 '55 bordeaux (photo : blanche)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 49,
+   "element": "Véhicule : Maibatsu Manchez (trappe du toit)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-228"
+   ],
+   "variante_demandee": "Maibatsu Manchez (trappe du toit)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Manchez) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 50,
+   "element": "Véhicule : Albany Manana (voiture de Scarface)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-231"
+   ],
+   "variante_demandee": "Albany Manana (voiture de Scarface)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "17 images GTA Wiki du modèle contrôlées (Manana) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 51,
+   "element": "Véhicule : Vapid Reclaimer '70 (à restaurer)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-236"
+   ],
+   "variante_demandee": "Vapid Reclaimer '70 (à restaurer)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 52,
+   "element": "Véhicule : Dundreary Chino lowrider noir et or",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-253"
+   ],
+   "variante_demandee": "Dundreary Chino lowrider noir et or (photo : verte)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Chino) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Chino-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 53,
+   "element": "Véhicule : Declasse Akane (covering Princess Robot Bubblegum)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-264"
+   ],
+   "variante_demandee": "Declasse Akane (covering Princess Robot Bubblegum)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "Akane-GTAVI-FrontQuarter-Anime.png",
+     "url": "https://gta.wiki/images/Akane-GTAVI-FrontQuarter-Anime.png?bb042",
+     "page": "https://gta.wiki/w/File:Akane-GTAVI-FrontQuarter-Anime.png",
+     "taille": "1920x1080",
+     "note": "livrée anime Princess Robot Bubblegum, identique au repère"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 54,
+   "element": "Véhicule : Bravado Gauntlet Hellfire (banalisée)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-265"
+   ],
+   "variante_demandee": "Bravado Gauntlet Hellfire (banalisée)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 55,
+   "element": "Véhicule : Dundreary Landstalker XL (livrée casino)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-277"
+   ],
+   "variante_demandee": "Dundreary Landstalker XL (livrée casino)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "11 images GTA Wiki du modèle contrôlées (Landstalker XL) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 56,
+   "element": "Véhicule : V-STR (livrée de course)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-279"
+   ],
+   "variante_demandee": "V-STR (livrée de course)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "7 images GTA Wiki du modèle contrôlées (V-STR) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 57,
+   "element": "Véhicule : Karin Futo '85 (épave)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-289"
+   ],
+   "variante_demandee": "Karin Futo '85 (épave)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Futo) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 58,
+   "element": "Véhicule : Karin Contender à livrée unique",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-294"
+   ],
+   "variante_demandee": "Karin Contender à livrée unique (photo : unie)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Contender) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 59,
+   "element": "Véhicule : Declasse Tulip M-100 '78 (plaques BUSSIN)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-293"
+   ],
+   "variante_demandee": "Declasse Tulip M-100 '78 (plaques BUSSIN)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Tulip M-100) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "UnnamedTulipM100DonkedOutCar-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 60,
+   "element": "Véhicule : Pegassi Toros rouge",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-297"
+   ],
+   "variante_demandee": "Pegassi Toros rouge (photo : verte)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Toros) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 61,
+   "element": "Véhicule : Pegassi Toros orange",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-299"
+   ],
+   "variante_demandee": "Pegassi Toros orange (photo : verte)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Toros) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 62,
+   "element": "Véhicule : Gauntlet Hellfire marron clair",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-303"
+   ],
+   "variante_demandee": "Gauntlet Hellfire marron clair (photo : grise)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "16 images GTA Wiki du modèle contrôlées (Gauntlet Hellfire) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 63,
+   "element": "Véhicule : Vapid Rumpo à livrée drapeau américain",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-314"
+   ],
+   "variante_demandee": "Vapid Rumpo à livrée drapeau américain (photo : unie)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "10 images GTA Wiki du modèle contrôlées (Rumpo) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 64,
+   "element": "Véhicule : Albany Emperor '85 en épave",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-318"
+   ],
+   "variante_demandee": "Albany Emperor '85 en épave (photo : en bon état)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Emperor) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 65,
+   "element": "Véhicule : Gauntlet Hellfire rouge",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-323"
+   ],
+   "variante_demandee": "Gauntlet Hellfire rouge (photo : grise)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "GauntletHellfire-GTAVI-AnExtendedLook-4.png",
+     "url": "https://gta.wiki/images/GauntletHellfire-GTAVI-AnExtendedLook-4.png?06d68",
+     "page": "https://gta.wiki/w/File:GauntletHellfire-GTAVI-AnExtendedLook-4.png",
+     "taille": "791x445",
+     "note": "Hellfire rouge (857 px, capture de bande-annonce)"
+    }
+   ],
+   "correspondance": "probable (à confirmer)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "capture plus nette possible en jeu (après autorisation)"
+  },
+  {
+   "n": 66,
+   "element": "Véhicule : Declasse Impaler '80 (Felipe's)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-335"
+   ],
+   "variante_demandee": "Declasse Impaler '80 (Felipe's)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Impaler LX) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "UnnamedImpalerLXDonkedOutCar-GTAVI-OfficialScreenshot-ViceCity09.png"
+   ]
+  },
+  {
+   "n": 67,
+   "element": "Véhicule : Vapid Stanier G2 (stripped)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-340"
+   ],
+   "variante_demandee": "Vapid Stanier G2 (stripped)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "210 images GTA Wiki du modèle contrôlées (Grand Theft Auto VI/Trailers) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 68,
+   "element": "Véhicule : Gauntlet Hellfire blanche à doubles bandes",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-351"
+   ],
+   "variante_demandee": "Gauntlet Hellfire blanche à doubles bandes (photo : grise)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "16 images GTA Wiki du modèle contrôlées (Gauntlet Hellfire) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 69,
+   "element": "Véhicule : Imponte Ruiner '82 (Kolt & Associates)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-369"
+   ],
+   "variante_demandee": "Imponte Ruiner '82 (Kolt & Associates)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Ruiner) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 70,
+   "element": "Véhicule : Kayaks rouge et bleu",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-370"
+   ],
+   "variante_demandee": "Kayaks rouge et bleu (photo : violet)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 71,
+   "element": "Véhicule : Emperor Sultan (off-road)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-378"
+   ],
+   "variante_demandee": "Emperor Sultan (off-road)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "5 images GTA Wiki du modèle contrôlées (Sultan) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 72,
+   "element": "Véhicule : Dundreary Chino '65 (Cuban flag)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-382"
+   ],
+   "variante_demandee": "Dundreary Chino '65 (Cuban flag)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Chino) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Chino-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 73,
+   "element": "Véhicule : EJ's Sanchez",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-385"
+   ],
+   "variante_demandee": "EJ's Sanchez",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "9 images GTA Wiki du modèle contrôlées (Sanchez) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 74,
+   "element": "Véhicule : Emperor Sultan (rally build)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-387"
+   ],
+   "variante_demandee": "Emperor Sultan (rally build)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "333 images GTA Wiki du modèle contrôlées (Vehicles in GTA VI) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 75,
+   "element": "Véhicule : Bravado Youga XL '79 vert et jaune",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-395"
+   ],
+   "variante_demandee": "Bravado Youga XL '79 vert et jaune (photo : bleu)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "2 images GTA Wiki du modèle contrôlées (Youga XL) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 76,
+   "element": "Véhicule : Ocelot Jugular verte",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-397"
+   ],
+   "variante_demandee": "Ocelot Jugular verte (photo : argent)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Jugular) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 77,
+   "element": "Véhicule : Ocelot Jugular bleue",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-402"
+   ],
+   "variante_demandee": "Ocelot Jugular bleue (photo : argent)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Jugular) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 78,
+   "element": "Véhicule : Ocelot Jugular noire",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-404"
+   ],
+   "variante_demandee": "Ocelot Jugular noire (photo : argent)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "8 images GTA Wiki du modèle contrôlées (Jugular) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 79,
+   "element": "Véhicule : Bravado Gauntlet Custom '69 noire",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-405"
+   ],
+   "variante_demandee": "Bravado Gauntlet Custom '69 noire (photo : bleu-violet)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "1 images GTA Wiki du modèle contrôlées (Gauntlet Classic Custom) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "GauntletClassicCustom-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 80,
+   "element": "Véhicule : Canis Crawler '82 rouge et jaune",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-406"
+   ],
+   "variante_demandee": "Canis Crawler '82 rouge et jaune (photo : bleue)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Crawler) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 81,
+   "element": "Véhicule : Declasse Bobcat XL '84 à livrée spéciale",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-411"
+   ],
+   "variante_demandee": "Declasse Bobcat XL '84 à livrée spéciale (photo : unie)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "9 images GTA Wiki du modèle contrôlées (Bobcat XL) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 82,
+   "element": "Véhicule : Pegassi Toros grise",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-412"
+   ],
+   "variante_demandee": "Pegassi Toros grise (photo : verte)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "4 images GTA Wiki du modèle contrôlées (Toros) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 83,
+   "element": "Véhicule : Emperor Sultan (tout-terrain)",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-418"
+   ],
+   "variante_demandee": "Emperor Sultan (tout-terrain)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 84,
+   "element": "Véhicule : Ocelot Jugular violet foncé",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-391"
+   ],
+   "variante_demandee": "Ocelot Jugular violet foncé (photo : anthracite)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 85,
+   "element": "Véhicule : Vapid Montagne pick-up rose",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-408"
+   ],
+   "variante_demandee": "Vapid Montagne pick-up rose (photo : SUV gris-violet)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 86,
+   "element": "Véhicule : Pfister Comet S2 cabriolet vert",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-409"
+   ],
+   "variante_demandee": "Pfister Comet S2 cabriolet vert (photo : coupé blanc)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 87,
+   "element": "Véhicule : Ocelot Jugular argent",
+   "type": "version exacte",
+   "reperes": [
+    "o-vehicle-spawn-413"
+   ],
+   "variante_demandee": "Ocelot Jugular argent (photo : anthracite)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 88,
+   "element": "Véhicule : Bison 900 noir (baignoire et autocollants MyWays)",
+   "type": "version exacte",
+   "reperes": [
+    "w-bravado-bison-900-95-1"
+   ],
+   "variante_demandee": "Bison 900 noir (baignoire et autocollants MyWays)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "15 images GTA Wiki du modèle contrôlées (Bison 900) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "RideOutCustoms-GTAVI-Trailer1-Pickup.png",
+    "UnnamedBravadoMonsterTruck-GTAVI-OfficialScreenshot-PortGellhorn04.png",
+    "UnnamedBravadoPickup-GTAVI-OfficialScreenshot-MountKalagaNationalPark04.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Badge.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Rear2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1-Side2.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer1.png",
+    "UnnamedBravadoPickup-GTAVI-Trailer2.png"
+   ]
+  },
+  {
+   "n": 89,
+   "element": "Véhicule : Voiture de sport Pfister",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-003"
+   ],
+   "variante_demandee": "Pfister non précisé (Astron, Comet, Growler, Neon… au catalogue)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 90,
+   "element": "Véhicule : Hélicoptère",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-006"
+   ],
+   "variante_demandee": "hélicoptère non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 91,
+   "element": "Véhicule : Buzzard (hélicoptère)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-015"
+   ],
+   "variante_demandee": "deux Buzzard au catalogue (attaque, police) : version non précisée",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 92,
+   "element": "Véhicule : Voiture en kit (projet)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-028"
+   ],
+   "variante_demandee": "À 5 m de la Seaspray Emerus (garage) ; « voiture en kit » non décrite par Dexerto : aucune association.",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 93,
+   "element": "Véhicule : Hélicoptère militaire",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-031",
+    "o-vehicle-spawn-058"
+   ],
+   "variante_demandee": "hélicoptère militaire absent du catalogue",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 94,
+   "element": "Véhicule : Hélicoptère des garde-côtes",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-037",
+    "o-vehicle-spawn-088"
+   ],
+   "variante_demandee": "hélicoptère des garde-côtes absent du catalogue",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 95,
+   "element": "Véhicule : Camion (garage)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-042"
+   ],
+   "variante_demandee": "camion non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "5 images GTA Wiki du modèle contrôlées (Dump) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 96,
+   "element": "Véhicule : National Park Rangers Maverick",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-047"
+   ],
+   "variante_demandee": "Maverick à livrée des gardes forestiers : livrée absente des photos publiées",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "Maverick-GTAVI-FrontQuarter-NPR.png",
+     "url": "https://gta.wiki/images/Maverick-GTAVI-FrontQuarter-NPR.png?7d1b6",
+     "page": "https://gta.wiki/w/File:Maverick-GTAVI-FrontQuarter-NPR.png",
+     "taille": "1920x1080",
+     "note": "Maverick aux couleurs des National Park Rangers"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 97,
+   "element": "Véhicule : Hélicoptère amphibie",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-051"
+   ],
+   "variante_demandee": "Sea Sparrow possible (flotteurs) mais non confirmé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 98,
+   "element": "Véhicule : Lowrider (garage)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-061"
+   ],
+   "variante_demandee": "lowrider non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "6 images GTA Wiki du modèle contrôlées (Chino) : aucune ne montre la variante demandée",
+   "fandom_a_examiner": [
+    "Chino-GTAVI-Trailer1.png"
+   ]
+  },
+  {
+   "n": 99,
+   "element": "Véhicule : Tags des plaques d'égout : voiture en récompense",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-080"
+   ],
+   "variante_demandee": "À 16 m de la Thrax d'Andrew Node (Dexerto) ; lien avec les tags d'égout non prouvé : non résolu.",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 100,
+   "element": "Véhicule : Les tigres du garage",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-083"
+   ],
+   "variante_demandee": "quatre voitures de sport non précisées",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 101,
+   "element": "Véhicule : Hydravions et hélicoptères (île)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-108"
+   ],
+   "variante_demandee": "plusieurs hydravions et hélicoptères",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 102,
+   "element": "Véhicule : Mamba GT Shell (demande de Wyman)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-request-019"
+   ],
+   "variante_demandee": "« Mamba GT shell » : carrosserie à restaurer, distincte de la photo de la Mamba GT",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 103,
+   "element": "Véhicule : Cargo (pilotable)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-115"
+   ],
+   "variante_demandee": "cargo absent du catalogue",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (P-996 LAZER) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 104,
+   "element": "Véhicule : Jet-ski (caravane)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-122"
+   ],
+   "variante_demandee": "Seashark non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 105,
+   "element": "Véhicule : Bus de location (église)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-134"
+   ],
+   "variante_demandee": "Rental Bus : livrée du repère inconnue (photo Key Lento)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 106,
+   "element": "Véhicule : Semi-remorque",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-183"
+   ],
+   "variante_demandee": "semi-remorque non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "3 images GTA Wiki du modèle contrôlées (Flatbed Trailer) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 107,
+   "element": "Véhicule : Camion nacelle",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-184"
+   ],
+   "variante_demandee": "nacelle : Jobuilt MB2-10 ou Brute Utility Truck, non tranché",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 108,
+   "element": "Véhicule : Pelleteuse HVY B3000",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-186"
+   ],
+   "variante_demandee": "marque différente (HVY / Dinka B3000)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 109,
+   "element": "Véhicule : Camion à grappin",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-190"
+   ],
+   "variante_demandee": "camion à grappin absent du catalogue",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 110,
+   "element": "Véhicule : Bravado Gauntlet (à vendre)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-195"
+   ],
+   "variante_demandee": "À 6 m de la DriveShaft Gauntlet (Sid Thompson, Grayson, Dexerto) ; prix de 3 300 $ non confirmé : aucune association.",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 111,
+   "element": "Véhicule : Vélo rare",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-207"
+   ],
+   "variante_demandee": "vélo non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 112,
+   "element": "Véhicule : Petit avion (hangar)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-220"
+   ],
+   "variante_demandee": "petit avion non précisé",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 113,
+   "element": "Véhicule : Jet-ski doré (garage)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-235"
+   ],
+   "variante_demandee": "Existence confirmée (garage du Gilded Dubsta, Starfish Island, deux jet-skis dorés) ; modèle exact et photo introuvables (Dexerto 17/12).",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 114,
+   "element": "Véhicule : Taxis (Stanier G2 et Karin Vivanite)",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-241"
+   ],
+   "variante_demandee": "deux taxis (Stanier G2, Vivanite)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "modèle non identifié ou générique",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 115,
+   "element": "Lieu : Status Auto Imports",
+   "type": "lieu",
+   "reperes": [
+    "o-car-dealership-001"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "StatusAutoImports-GTAVI-Overview.jpg",
+     "url": "https://gta.wiki/images/StatusAutoImports-GTAVI-Overview.jpg?2450c",
+     "page": "https://gta.wiki/w/File:StatusAutoImports-GTAVI-Overview.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 116,
+   "element": "Lieu : Übermacht Showroom",
+   "type": "lieu",
+   "reperes": [
+    "o-car-dealership-002"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 117,
+   "element": "Véhicule : Bravado Bison 1800 de police",
+   "type": "véhicule",
+   "reperes": [
+    "o-vehicle-spawn-326"
+   ],
+   "variante_demandee": "livrée Mariana County absente (photo publiée : Kelly County)",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Fandom (wiki anglais) : page du modèle"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "32 images GTA Wiki du modèle contrôlées (Buffalo STX Pursuit) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 118,
+   "element": "Lieu : Marlin Motors",
+   "type": "lieu",
+   "reperes": [
+    "o-car-dealership-003"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 119,
+   "element": "Lieu : Sunrise Premium Autos",
+   "type": "lieu",
+   "reperes": [
+    "o-car-dealership-004"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "SunrisePremiumAutos-GTAVI.png",
+     "url": "https://gta.wiki/images/SunrisePremiumAutos-GTAVI.png?fc7bf",
+     "page": "https://gta.wiki/w/File:SunrisePremiumAutos-GTAVI.png",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 120,
+   "element": "Lieu : Vapid Dealership (Southside)",
+   "type": "lieu",
+   "reperes": [
+    "o-car-dealership-005"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 121,
+   "element": "Lieu : Phil's Ammu-Nation",
+   "type": "lieu",
+   "reperes": [
+    "ammu-phil"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "PhilsAmmuNation-GTAVI-Exterior.png",
+     "url": "https://gta.wiki/images/PhilsAmmuNation-GTAVI-Exterior.png?6414f",
+     "page": "https://gta.wiki/w/File:PhilsAmmuNation-GTAVI-Exterior.png",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 122,
+   "element": "Lieu : Pawn & Gun",
+   "type": "lieu",
+   "reperes": [
+    "pawn-gun"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "PawnandGun-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/PawnandGun-GTAVI-Exterior.jpg?1f410",
+     "page": "https://gta.wiki/w/File:PawnandGun-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 123,
+   "element": "Lieu : Vice City Gun & Pawn",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-003"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "ViceCityGunandPawn-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/ViceCityGunandPawn-GTAVI-Exterior.jpg?6b9d7",
+     "page": "https://gta.wiki/w/File:ViceCityGunandPawn-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 124,
+   "element": "Lieu : Iron & Oak",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-004"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "2 images GTA Wiki du modèle contrôlées (WCR1) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 125,
+   "element": "Lieu : Barrage Gun Supply",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-005"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "BarrageGunSupply-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/BarrageGunSupply-GTAVI-Exterior.jpg?d9576",
+     "page": "https://gta.wiki/w/File:BarrageGunSupply-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 126,
+   "element": "Lieu : Chuck’s Tackle & Shot",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-006"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "ChucksTackleandShot-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/ChucksTackleandShot-GTAVI-Exterior.jpg?3c33a",
+     "page": "https://gta.wiki/w/File:ChucksTackleandShot-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 127,
+   "element": "Lieu : Guns Aplenty!",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-007"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "GunsAplentyGTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/GunsAplentyGTAVI-Exterior.jpg?2b57e",
+     "page": "https://gta.wiki/w/File:GunsAplentyGTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 128,
+   "element": "Lieu : Richardson Hunting Supplies",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-008"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "RichardsonHuntingSupplies-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/RichardsonHuntingSupplies-GTAVI-Exterior.jpg?0e92d",
+     "page": "https://gta.wiki/w/File:RichardsonHuntingSupplies-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 129,
+   "element": "Lieu : Woodhatch",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-009"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "Woodhatch-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/Woodhatch-GTAVI-Exterior.jpg?49860",
+     "page": "https://gta.wiki/w/File:Woodhatch-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 130,
+   "element": "Lieu : Big Shots",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-010"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "BigShots-GTAVI-Exterior.png",
+     "url": "https://gta.wiki/images/BigShots-GTAVI-Exterior.png?ea96f",
+     "page": "https://gta.wiki/w/File:BigShots-GTAVI-Exterior.png",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 131,
+   "element": "Lieu : Hamlet Traders",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-011"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "HamletTraders-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/HamletTraders-GTAVI-Exterior.jpg?d78d6",
+     "page": "https://gta.wiki/w/File:HamletTraders-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 132,
+   "element": "Lieu : Tequesta Guns & Ammo",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-012"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "TequestaGunsandAmmo-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/TequestaGunsandAmmo-GTAVI-Exterior.jpg?3a021",
+     "page": "https://gta.wiki/w/File:TequestaGunsandAmmo-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 133,
+   "element": "Lieu : Vice City Firearms",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-013"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "ViceCityFirearms-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/ViceCityFirearms-GTAVI-Exterior.jpg?e0f3d",
+     "page": "https://gta.wiki/w/File:ViceCityFirearms-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 134,
+   "element": "Lieu : Martez Empenos",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-014"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "MartezEmpenos-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/MartezEmpenos-GTAVI-Exterior.jpg?c16f5",
+     "page": "https://gta.wiki/w/File:MartezEmpenos-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 135,
+   "element": "Lieu : Jackson Firearms",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-015"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "JacksonFirearms-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/JacksonFirearms-GTAVI-Exterior.jpg?e7cc9",
+     "page": "https://gta.wiki/w/File:JacksonFirearms-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 136,
+   "element": "Lieu : Pawn & Gun · Crosstown",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-016"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "PawnandGun-GTAVI-CrosstownExterior.jpg",
+     "url": "https://gta.wiki/images/PawnandGun-GTAVI-CrosstownExterior.jpg?6136c",
+     "page": "https://gta.wiki/w/File:PawnandGun-GTAVI-CrosstownExterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 137,
+   "element": "Lieu : Quickscope",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-017"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "Quickscope-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/Quickscope-GTAVI-Exterior.jpg?60b78",
+     "page": "https://gta.wiki/w/File:Quickscope-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 138,
+   "element": "Lieu : Black Eagle",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-018"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)",
+   "note": "2 images GTA Wiki du modèle contrôlées (M306 TMR) : aucune ne montre la variante demandée"
+  },
+  {
+   "n": 139,
+   "element": "Lieu : Prêteur sur gages Zenon’s",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-019"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "ZenonsPawnShop-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/ZenonsPawnShop-GTAVI-Exterior.jpg?8a270",
+     "page": "https://gta.wiki/w/File:ZenonsPawnShop-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 140,
+   "element": "Lieu : Prestige Firearms",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-021"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "PrestigeFirearms-GTAVI-Exterior.png",
+     "url": "https://gta.wiki/images/PrestigeFirearms-GTAVI-Exterior.png?9f7bd",
+     "page": "https://gta.wiki/w/File:PrestigeFirearms-GTAVI-Exterior.png",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 141,
+   "element": "Lieu : Tactical Outlet Guns",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-022"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "TacticalOutletGuns-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/TacticalOutletGuns-GTAVI-Exterior.jpg?8061e",
+     "page": "https://gta.wiki/w/File:TacticalOutletGuns-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 142,
+   "element": "Lieu : Gellhorn Outfitters",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-023"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "GellhornOutfitters-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/GellhornOutfitters-GTAVI-Exterior.jpg?23ee2",
+     "page": "https://gta.wiki/w/File:GellhornOutfitters-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 143,
+   "element": "Lieu : Biff’s Gun Supply",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-024"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [
+    {
+     "fichier": "BiffsGunSupply-GTAVI-Exterior.jpg",
+     "url": "https://gta.wiki/images/BiffsGunSupply-GTAVI-Exterior.jpg?0d318",
+     "page": "https://gta.wiki/w/File:BiffsGunSupply-GTAVI-Exterior.jpg",
+     "taille": "3840x2160",
+     "note": "capture du jeu, enseigne lisible"
+    }
+   ],
+   "correspondance": "exacte (contrôle visuel)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 144,
+   "element": "Lieu : Rusty Willis Jr. Hunting Supplies",
+   "type": "lieu",
+   "reperes": [
+    "o-ammu-nation-025"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 145,
+   "element": "Arme à identifier : Fusil de précision",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-001"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 146,
+   "element": "Lieu : stand de tir Rodgers Ranch",
+   "type": "lieu",
+   "reperes": [
+    "o-shooting-range-001",
+    "o-shooting-range-002",
+    "o-shooting-range-003",
+    "o-shooting-range-004",
+    "o-shooting-range-005",
+    "o-shooting-range-006",
+    "o-shooting-range-007"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 147,
+   "element": "Lieu : stand de tir Griffin",
+   "type": "lieu",
+   "reperes": [
+    "o-shooting-range-008",
+    "o-shooting-range-009",
+    "o-shooting-range-010",
+    "o-shooting-range-011",
+    "o-shooting-range-012",
+    "o-shooting-range-013",
+    "o-shooting-range-014",
+    "o-shooting-range-015"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 148,
+   "element": "Arme à identifier : Fusil à pompe",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-015"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 149,
+   "element": "Arme à identifier : Lance-grenades",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-029"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 150,
+   "element": "Arme à identifier : 556 Shortcut",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-034"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 151,
+   "element": "Arme à identifier : AT-T",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-044"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 152,
+   "element": "Arme : Flasher",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-068",
+    "o-weapon-spawn-082"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Flasher-GTAVI.png?2d365",
+     "page": "https://gta.wiki/w/File:Flasher-GTAVI.png",
+     "taille": "3840x2160"
+    }
+   ],
+   "correspondance": "exacte (rendu du modèle)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 153,
+   "element": "Arme unique : Deever Tech GLR40",
+   "type": "arme unique",
+   "reperes": [
+    "o-unique-weapon-017"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "fichier": "GLR40-GTAVI.png",
+     "url": "https://gta.wiki/images/GLR40-GTAVI.png?8b61c",
+     "page": "https://gta.wiki/w/File:GLR40-GTAVI.png",
+     "taille": "3840x2160",
+     "note": "rendu du modèle standard ; la version unique peut différer"
+    }
+   ],
+   "correspondance": "modèle standard seulement",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 154,
+   "element": "Arme à identifier : Armes dans deux voitures garées",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-089"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 155,
+   "element": "Arme : Clé à molette",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-090",
+    "o-weapon-spawn-107",
+    "o-weapon-spawn-112",
+    "o-weapon-spawn-138",
+    "o-weapon-spawn-144",
+    "o-weapon-spawn-147",
+    "o-weapon-spawn-159",
+    "o-weapon-spawn-249"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 156,
+   "element": "Arme : Couperet",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-093",
+    "o-weapon-spawn-172",
+    "o-weapon-spawn-224",
+    "o-weapon-spawn-225"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 157,
+   "element": "Arme à identifier : Lance-grenades et gilet pare-balles",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-094"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 158,
+   "element": "Arme à identifier : Planque d'armes",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-098"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 159,
+   "element": "Arme à identifier : Pelles (mur du hangar)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-099"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 160,
+   "element": "Arme à identifier : Sniper Rifle (hunter stand)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-102"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 161,
+   "element": "Arme à identifier : Golf Clubs (mini golf)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-109"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 162,
+   "element": "Arme à identifier : Clé à cliquet",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-110"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 163,
+   "element": "Arme à identifier : 2 caisses (Focus)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-123"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 164,
+   "element": "Arme à identifier : Small Hunting Rifle (toit)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-126"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 165,
+   "element": "Arme à identifier : Batte en aluminium (motel, 1er étage)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-133"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 166,
+   "element": "Arme à identifier : Batte de baseball Smasher",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-135"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 167,
+   "element": "Arme : Bêche",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-148",
+    "o-weapon-spawn-152",
+    "o-weapon-spawn-153",
+    "o-weapon-spawn-155",
+    "o-weapon-spawn-211"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 168,
+   "element": "Arme : Bidon d'essence",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-149",
+    "o-weapon-spawn-158",
+    "o-weapon-spawn-162",
+    "o-weapon-spawn-190",
+    "o-weapon-spawn-196",
+    "o-weapon-spawn-200",
+    "o-weapon-spawn-238"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/JerryCan-GTAVI.png?9492b",
+     "page": "https://gta.wiki/w/File:JerryCan-GTAVI.png",
+     "taille": "3840x2160"
+    }
+   ],
+   "correspondance": "exacte (rendu du modèle)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 169,
+   "element": "Arme à identifier : Pelle coupée",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-157"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 170,
+   "element": "Arme : Pelle",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-163",
+    "o-weapon-spawn-202"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 171,
+   "element": "Arme à identifier : Batte en aluminium Smasher",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-173"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 172,
+   "element": "Arme : Masse",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-174"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Sledgehammer-GTAVI.png?c8056",
+     "page": "https://gta.wiki/w/File:Sledgehammer-GTAVI.png",
+     "taille": "3840x2160"
+    }
+   ],
+   "correspondance": "exacte (rendu du modèle)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 173,
+   "element": "Arme à identifier : Clé, pelle et essence (grange)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-175"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 174,
+   "element": "Arme à identifier : Revolver Scorpio (panneau publicitaire)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-178"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 175,
+   "element": "Lieu : Gilet pare-balles",
+   "type": "lieu",
+   "reperes": [
+    "o-armor-spawn-001"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 176,
+   "element": "Arme : Pied-de-biche",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-193"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Crowbar-GTAVI.png?ad50d",
+     "page": "https://gta.wiki/w/File:Crowbar-GTAVI.png",
+     "taille": "3840x2160"
+    }
+   ],
+   "correspondance": "exacte (rendu du modèle)",
+   "droits": "© Rockstar Games / Take-Two (capture ou rendu du jeu, hébergé par GTA Wiki au titre de l'usage loyal) : autorisation écrite de Take-Two nécessaire avant intégration",
+   "meilleure_qualite": "source déjà en haute définition"
+  },
+  {
+   "n": 177,
+   "element": "Lieu : Gilet pare-balles (lit de Dexter)",
+   "type": "lieu",
+   "reperes": [
+    "o-armor-spawn-002"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 178,
+   "element": "Arme à identifier : Fusil à pompe et fusil de précision (Mer-Can Blast)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-218"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 179,
+   "element": "Arme : Couteau à légumes",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-221"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 180,
+   "element": "Arme : Tuyau",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-222"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 181,
+   "element": "Arme : Disque Wheee",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-223"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 182,
+   "element": "Arme à identifier : Cache d'armes (armurerie)",
+   "type": "à identifier",
+   "reperes": [
+    "o-weapon-spawn-246"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "impossible tant que l'arme n'est pas identifiée",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 183,
+   "element": "Arme : Raquette de tennis",
+   "type": "arme standard",
+   "reperes": [
+    "o-weapon-spawn-251"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  },
+  {
+   "n": 184,
+   "element": "Lieu : La maison du fou d'armes",
+   "type": "lieu",
+   "reperes": [
+    "o-weapon-spawn-004"
+   ],
+   "variante_demandee": "",
+   "sources_consultees": [
+    "images déjà publiées sur le site (fiche liée)",
+    "GTA Wiki (API : page du modèle, galerie, recherche de fichiers)",
+    "GTA Wiki : Weapon Stores in GTA VI, recherche par préfixe"
+   ],
+   "candidates": [],
+   "correspondance": "aucune",
+   "droits": "—",
+   "meilleure_qualite": "capture en jeu nécessaire (après autorisation de Take-Two)"
+  }
+ ],
+ "fiches_sans_photo": {
+  "mini-golf-club": {
+   "nom": "Club de mini-golf",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/GolfClub-GTAVI-MiniPutter.png?3d379",
+     "page": "https://gta.wiki/w/File:GolfClub-GTAVI-MiniPutter.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent ; traînées de flou (artefact) : inutilisable en l'état",
+     "correspondance": "variante « Mini Putter » du club de golf",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "flasher": {
+   "nom": "Flasher",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Flasher-GTAVI.png?2d365",
+     "page": "https://gta.wiki/w/File:Flasher-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "shocker": {
+   "nom": "Shocker",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Shocker-GTAVI.png?7e034",
+     "page": "https://gta.wiki/w/File:Shocker-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "bullhead": {
+   "nom": "Bullhead",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Bullhead-GTAVI.png?07e98",
+     "page": "https://gta.wiki/w/File:Bullhead-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "flashbangs": {
+   "nom": "Grenades aveuglantes",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/flash-grenade.webp",
+     "taille": "900x450",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/FlashGrenade-GTAVI.png?ad50d",
+     "page": "https://gta.wiki/w/File:FlashGrenade-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "jerry-can": {
+   "nom": "Bidon d'essence",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/jerry-can.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/JerryCan-GTAVI.png?9492b",
+     "page": "https://gta.wiki/w/File:JerryCan-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "crowbar": {
+   "nom": "Pied-de-biche",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/crowbar.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Crowbar-GTAVI.png?ad50d",
+     "page": "https://gta.wiki/w/File:Crowbar-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "aluminum-bat": {
+   "nom": "Batte en aluminium",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/aluminum-bat.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/BaseballBat-GTAVI-Aluminum.png?1badc",
+     "page": "https://gta.wiki/w/File:BaseballBat-GTAVI-Aluminum.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent ; traînées de flou (artefact) : inutilisable en l'état",
+     "correspondance": "batte aluminium (variante de la batte)",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "cleaver": {
+   "nom": "Couperet",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/cleaver.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "club-hammer": {
+   "nom": "Massette",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/club-hammer.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/ClubHammer-GTAVI.png?d1e79",
+     "page": "https://gta.wiki/w/File:ClubHammer-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "sledgehammer": {
+   "nom": "Masse",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/sledgehammer.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Sledgehammer-GTAVI.png?c8056",
+     "page": "https://gta.wiki/w/File:Sledgehammer-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "shovel": {
+   "nom": "Pelle",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/shovel.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "spade": {
+   "nom": "Bêche",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/spade.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "pipe": {
+   "nom": "Tuyau",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/pipe.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "wrench": {
+   "nom": "Clé à molette",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/wrench.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "torque-wrench": {
+   "nom": "Clé dynamométrique",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/torque-wrench.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "chefs-knife": {
+   "nom": "Couteau de chef",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/chefs-knife.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "fillet-knife": {
+   "nom": "Couteau à filet",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/fillet-knife.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "vegetable-knife": {
+   "nom": "Couteau à légumes",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/vegetable-knife.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "mallet": {
+   "nom": "Maillet",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/mallet.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    },
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/images/Mallet-GTAVI.png?c8056",
+     "page": "https://gta.wiki/w/File:Mallet-GTAVI.png",
+     "taille": "3840x2160",
+     "qualite": "rendu 3D du jeu, fond transparent, très bonne",
+     "correspondance": "modèle exact",
+     "droits": "© Rockstar Games / Take-Two via GTA Wiki : autorisation écrite de Take-Two nécessaire"
+    }
+   ]
+  },
+  "tennis-racket": {
+   "nom": "Raquette de tennis",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/tennis-racket.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "basketball": {
+   "nom": "Ballon de basket",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/basketball.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "football": {
+   "nom": "Ballon de football américain",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/football.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "mini-football": {
+   "nom": "Mini ballon de football américain",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/mini-football.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "volleyball": {
+   "nom": "Ballon de volley",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/volleyball.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "wheee-disc": {
+   "nom": "Disque Wheee",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/wheee-disc.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "easter-egg": {
+   "nom": "Œuf de Pâques",
+   "sources_consultees": [
+    "GTA Wiki (Weapons in GTA VI + recherche de fichiers)",
+    "GTABase / GTA 6 Life (même source que les 72 photos publiées)",
+    "GTA Fandom"
+   ],
+   "candidates": [
+    {
+     "source": "GTABase (fichier servi par GTA 6 Life)",
+     "url": "https://img.gta6-life.com/wiki-photos/weapons/easter-egg.webp",
+     "taille": "1000x562",
+     "qualite": "icône dessinée de la roue d'armes (1000x562) : pictogramme, ne compte pas comme photo",
+     "correspondance": "modèle exact (icône)",
+     "droits": "GTABase : accord déclaré par le propriétaire le 16/12 (justificatif à archiver) ; image d'origine Rockstar"
+    }
+   ]
+  },
+  "fishing-boat": {
+   "nom": "Fishing Boat (fiche véhicule)",
+   "sources_consultees": [
+    "GTA Wiki (page Hemming)",
+    "GTABase"
+   ],
+   "candidates": [
+    {
+     "source": "GTA Wiki",
+     "url": "https://gta.wiki/w/File:UnnamedFishingBoat-GTAVI-OfficialScreenshot-Grassrivers02.png",
+     "qualite": "300x168, bateau lointain : insuffisant",
+     "droits": "Take-Two"
+    }
+   ]
+  }
+ },
+ "sauts_de_cascade": {
+  "nb": 130,
+  "source": "GTA Wiki, Stunt Jumps in GTA VI (une capture par saut, nom identique au repère)",
+  "appariement": {
+   "o-stunt-jump-001": [
+    "Saut de cascade : LTF Airfield",
+    "StuntJump-GTAVI-StunstJumpLTFAirfield.jpg"
+   ],
+   "o-stunt-jump-002": [
+    "Saut de cascade : Bonanza Harbor",
+    "StuntJump-GTAVI-BonanzaHarbor.jpg"
+   ],
+   "o-stunt-jump-003": [
+    "Pont Saut de cascade : North Moreau Broken",
+    "StuntJump-GTAVI-NorthMoreauBrokenBridge.jpg"
+   ],
+   "o-stunt-jump-004": [
+    "Saut de cascade : Macalister Gold Mine",
+    "StuntJump-GTAVI-MacalisterGoldMine.jpg"
+   ],
+   "o-stunt-jump-005": [
+    "Saut de cascade : US Route 628",
+    "StuntJump-GTAVI-USRoute628.jpg"
+   ],
+   "o-stunt-jump-006": [
+    "Saut de cascade : Moreau Coal Mound",
+    "StuntJump-GTAVI-MoreauCoalMound.jpg"
+   ],
+   "o-stunt-jump-007": [
+    "Pont Saut de cascade : Moreau Broken",
+    "StuntJump-GTAVI-MoreauBrokenBridge.jpg"
+   ],
+   "o-stunt-jump-008": [
+    "Saut de cascade : Dock Coal Company Freeway",
+    "StuntJump-GTAVI-DockCoalCompanyFreeway.jpg"
+   ],
+   "o-stunt-jump-009": [
+    "Saut de cascade : Grayson Rail Tunnel",
+    "StuntJump-GTAVI-GraysonRailTunnel.jpg"
+   ],
+   "o-stunt-jump-010": [
+    "Saut de cascade : Kalaga Pond",
+    "StuntJump-GTAVI-KalagaPond.jpg"
+   ],
+   "o-stunt-jump-011": [
+    "Saut de cascade : Mount Kalaga Visitor Center",
+    "StuntJump-GTAVI-MountKalagaVisitorCenter.jpg"
+   ],
+   "o-stunt-jump-012": [
+    "Saut de cascade : West Kalaga Logging",
+    "StuntJump-GTAVI-WestKalagaLogging.jpg"
+   ],
+   "o-stunt-jump-013": [
+    "Saut de cascade : Millport Harbor",
+    "StuntJump-GTAVI-MillportHarbor.jpg"
+   ],
+   "o-stunt-jump-014": [
+    "Saut de cascade : Kalaga Ramp",
+    "StuntJump-GTAVI-KalagaRamp.jpg"
+   ],
+   "o-stunt-jump-015": [
+    "Saut de cascade : Kalaga Roadside",
+    "StuntJump-GTAVI-KalagaRoadside.jpg"
+   ],
+   "o-stunt-jump-016": [
+    "Saut de cascade : Kalaga Ridge",
+    "StuntJump-GTAVI-KalagaRidge.jpg"
+   ],
+   "o-stunt-jump-017": [
+    "Saut de cascade : Mount Kalaga Lookout Point",
+    "StuntJump-GTAVI-MountKalagaLookoutPoint.jpg"
+   ],
+   "o-stunt-jump-018": [
+    "Saut de cascade : The Free State of Henry Perculay",
+    "StuntJump-GTAVI-TheFreeStateOfHenryPerculay.jpg"
+   ],
+   "o-stunt-jump-019": [
+    "Saut de cascade : Kalaga River",
+    "StuntJump-GTAVI-KalagaRiver.jpg"
+   ],
+   "o-stunt-jump-020": [
+    "Saut de cascade : Richard Barebone Overpass North",
+    "StuntJump-GTAVI-RichardBareboneOverpassNorth.jpg"
+   ],
+   "o-stunt-jump-021": [
+    "Saut de cascade : Richard Barebone Overpass South",
+    "StuntJump-GTAVI-RichardBareboneOverpassSouth.jpg"
+   ],
+   "o-stunt-jump-022": [
+    "Saut de cascade : Lake Leonida Lock Northwest",
+    "StuntJump-GTAVI-LakeLeonidaLockNorthwest.jpg"
+   ],
+   "o-stunt-jump-023": [
+    "Saut de cascade : Manifest Canyon",
+    "StuntJump-GTAVI-ManifestCanyon.jpg"
+   ],
+   "o-stunt-jump-024": [
+    "Saut de cascade : Axiom House",
+    "StuntJump-GTAVI-AxiomHouse.jpg"
+   ],
+   "o-stunt-jump-025": [
+    "Saut de cascade : Draper Island",
+    "StuntJump-GTAVI-DraperIsland.jpg"
+   ],
+   "o-stunt-jump-026": [
+    "Saut de cascade : North Kelly County Ledge",
+    "StuntJump-GTAVI-NorthKellyCountyLedge.jpg"
+   ],
+   "o-stunt-jump-027": [
+    "Saut de cascade : Manifest Canyon Trail East",
+    "StuntJump-GTAVI-ManifestCanyonTrailEast.jpg"
+   ],
+   "o-stunt-jump-028": [
+    "Saut de cascade : North Kelly County Railroad",
+    "StuntJump-GTAVI-NorthKellyCountyRailroad.jpg"
+   ],
+   "o-stunt-jump-029": [
+    "Saut de cascade : Manifest Canyon Trail West",
+    "StuntJump-GTAVI-ManifestCanyonTrailWest.jpg"
+   ],
+   "o-stunt-jump-030": [
+    "Saut de cascade : Lake Leonida Lock West",
+    "StuntJump-GTAVI-LakeLeonidaLockWest.jpg"
+   ],
+   "o-stunt-jump-031": [
+    "Saut de cascade : Mud Club Pond",
+    "StuntJump-GTAVI-MudClubPond.jpg"
+   ],
+   "o-stunt-jump-032": [
+    "Saut de cascade : Lake Leonida Lock East",
+    "StuntJump-GTAVI-LakeLeonidaLockEast.jpg"
+   ],
+   "o-stunt-jump-033": [
+    "Saut de cascade : Saputka River",
+    "StuntJump-GTAVI-SaputkaRiver.jpg"
+   ],
+   "o-stunt-jump-034": [
+    "Saut de cascade : Thundergolf",
+    "StuntJump-GTAVI-Thundergolf.jpg"
+   ],
+   "o-stunt-jump-035": [
+    "Saut de cascade : Lake Leonida Lock Southwest",
+    "StuntJump-GTAVI-LakeLeonidaLockSouthwest.jpg"
+   ],
+   "o-stunt-jump-036": [
+    "Saut de cascade : Gellhorn Drive-In Theatre",
+    "StuntJump-GTAVI-GellhornDriveInTheatre.jpg"
+   ],
+   "o-stunt-jump-037": [
+    "Saut de cascade : Port Gellhorn Center of Praise & Purpose",
+    "StuntJump-GTAVI-PortGellhornCenterOfPraisePurpose.jpg"
+   ],
+   "o-stunt-jump-038": [
+    "Saut de cascade : Lake Leonida Lock South",
+    "StuntJump-GTAVI-LakeLeonidaLockSouth.jpg"
+   ],
+   "o-stunt-jump-039": [
+    "Saut de cascade : Gellhorn Roadworks West",
+    "StuntJump-GTAVI-GellhornRoadworksWest.jpg"
+   ],
+   "o-stunt-jump-040": [
+    "Saut de cascade : South Ambrosia Water Treatment",
+    "StuntJump-GTAVI-SouthAmbrosiaWaterTreatment.jpg"
+   ],
+   "o-stunt-jump-041": [
+    "Saut de cascade : Prairie Court",
+    "StuntJump-GTAVI-PrairieCourt.jpg"
+   ],
+   "o-stunt-jump-042": [
+    "Saut de cascade : Gellhorn Roadworks East",
+    "StuntJump-GTAVI-GellhornRoadworksEast.jpg"
+   ],
+   "o-stunt-jump-043": [
+    "Saut de cascade : Starlet Motel Construction",
+    "StuntJump-GTAVI-StarletMotelConstruction.jpg"
+   ],
+   "o-stunt-jump-044": [
+    "Saut de cascade : Lake Bonner Construction West",
+    "StuntJump-GTAVI-LakeBonnerConstructionWest.jpg"
+   ],
+   "o-stunt-jump-045": [
+    "Saut de cascade : Howe Dairy",
+    "StuntJump-GTAVI-HoweDairy.jpg"
+   ],
+   "o-stunt-jump-046": [
+    "Saut de cascade : Abandoned Radio Station",
+    "StuntJump-GTAVI-AbandonedRadioStation.jpg"
+   ],
+   "o-stunt-jump-047": [
+    "Saut de cascade : Lake Bonner Construction East",
+    "StuntJump-GTAVI-LakeBonnerConstructionEast.jpg"
+   ],
+   "o-stunt-jump-048": [
+    "Saut de cascade : Kelly River",
+    "StuntJump-GTAVI-KellyRiver.jpg"
+   ],
+   "o-stunt-jump-049": [
+    "Saut de cascade : County Route 62 Roadworks",
+    "StuntJump-GTAVI-CountyRoute62Roadworks.jpg"
+   ],
+   "o-stunt-jump-050": [
+    "Saut de cascade : Gellhorn Hilltop",
+    "StuntJump-GTAVI-GellhornHilltop.jpg"
+   ],
+   "o-stunt-jump-051": [
+    "Pont Saut de cascade : South Ambrosia Broken",
+    "StuntJump-GTAVI-SouthAmbrosiaBrokenBridge.jpg"
+   ],
+   "o-stunt-jump-052": [
+    "Saut de cascade : Gellhorn Campsite",
+    "StuntJump-GTAVI-GellhornCampsite.jpg"
+   ],
+   "o-stunt-jump-053": [
+    "Saut de cascade : Waste Transfer Services Lake",
+    "StuntJump-GTAVI-WasteTransferServicesLake.jpg"
+   ],
+   "o-stunt-jump-054": [
+    "Saut de cascade : Waste Transfer Services Pond",
+    "StuntJump-GTAVI-WasteTransferServicesPond.jpg"
+   ],
+   "o-stunt-jump-055": [
+    "Saut de cascade : Opulence Construction",
+    "StuntJump-GTAVI-OpulenceConstruction.jpg"
+   ],
+   "o-stunt-jump-056": [
+    "Saut de cascade : Interstate 97 West",
+    "StuntJump-GTAVI-Interstate97West.jpg"
+   ],
+   "o-stunt-jump-057": [
+    "Saut de cascade : Waste Transfer Services North",
+    "StuntJump-GTAVI-WasteTransferServicesNorth.jpg"
+   ],
+   "o-stunt-jump-058": [
+    "Saut de cascade : Interstate 97 East",
+    "StuntJump-GTAVI-Interstate97East.jpg"
+   ],
+   "o-stunt-jump-059": [
+    "Saut de cascade : Dolly and Darrel Zimmermann Parking",
+    "StuntJump-GTAVI-DollyAndDarrelZimmermannParking.jpg"
+   ],
+   "o-stunt-jump-060": [
+    "Saut de cascade : Waste Transfer Services South",
+    "StuntJump-GTAVI-WasteTransferServicesSouth.jpg"
+   ],
+   "o-stunt-jump-061": [
+    "Saut de cascade : Hoopla Construction",
+    "StuntJump-GTAVI-HooplaConstruction.jpg"
+   ],
+   "o-stunt-jump-062": [
+    "Saut de cascade : Mastodon U.S.A",
+    "StuntJump-GTAVI-MastodonUSA.jpg"
+   ],
+   "o-stunt-jump-063": [
+    "Saut de cascade : La Perle Parking Lot",
+    "StuntJump-GTAVI-LaPerleParkingLot.jpg"
+   ],
+   "o-stunt-jump-064": [
+    "Saut de cascade : Ocean Beach MVP Park North",
+    "StuntJump-GTAVI-OceanBeachMVPParkNorth.jpg"
+   ],
+   "o-stunt-jump-065": [
+    "Saut de cascade : 7777 Ocean Beach Parking",
+    "StuntJump-GTAVI-7777OceanBeachParking.jpg"
+   ],
+   "o-stunt-jump-066": [
+    "Saut de cascade : Blackwell Sandrock",
+    "StuntJump-GTAVI-BlackwellSandrock.jpg"
+   ],
+   "o-stunt-jump-067": [
+    "Saut de cascade : Gellhorn International Raceway",
+    "StuntJump-GTAVI-GellhornInternationalRaceway.jpg"
+   ],
+   "o-stunt-jump-068": [
+    "Saut de cascade : Nolan Center Parking",
+    "StuntJump-GTAVI-NolanCenterParking.jpg"
+   ],
+   "o-stunt-jump-069": [
+    "Saut de cascade : Gellhorn Pylons",
+    "StuntJump-GTAVI-GellhornPylons.jpg"
+   ],
+   "o-stunt-jump-070": [
+    "Saut de cascade : Vice Beach Park In",
+    "StuntJump-GTAVI-ViceBeachParkIn.jpg"
+   ],
+   "o-stunt-jump-071": [
+    "Saut de cascade : The Hog House",
+    "StuntJump-GTAVI-TheHogHouse.jpg"
+   ],
+   "o-stunt-jump-072": [
+    "Saut de cascade : Leone Street",
+    "StuntJump-GTAVI-LeoneStreet.jpg"
+   ],
+   "o-stunt-jump-073": [
+    "Saut de cascade : Apollo Aggregates South",
+    "StuntJump-GTAVI-ApolloAggregatesSouth.jpg"
+   ],
+   "o-stunt-jump-074": [
+    "Saut de cascade : Vice-Dale Police Parking",
+    "StuntJump-GTAVI-ViceDalePoliceParking.jpg"
+   ],
+   "o-stunt-jump-075": [
+    "Saut de cascade : Vice City Parking Department Ocean Beach",
+    "StuntJump-GTAVI-ViceCityParkingDepartmentOceanBeach.jpg"
+   ],
+   "o-stunt-jump-076": [
+    "Saut de cascade : Cruda Y Asi",
+    "StuntJump-GTAVI-CrudaYAsi.jpg"
+   ],
+   "o-stunt-jump-077": [
+    "Saut de cascade : Schlott Construction West Vice-Dale County",
+    "StuntJump-GTAVI-SchlottConstructionWestViceDaleCounty.jpg"
+   ],
+   "o-stunt-jump-078": [
+    "Saut de cascade : Ocean Beach MVP Park South",
+    "StuntJump-GTAVI-OceanBeachMVPParkSouth.jpg"
+   ],
+   "o-stunt-jump-079": [
+    "Saut de cascade : Sixth & Harper Parking",
+    "StuntJump-GTAVI-SixthHarperParking.jpg"
+   ],
+   "o-stunt-jump-080": [
+    "Saut de cascade : Vice Beach Police Headquarters",
+    "StuntJump-GTAVI-ViceBeachPoliceHeadquarters.jpg"
+   ],
+   "o-stunt-jump-081": [
+    "Saut de cascade : Ocean Beach Plus Parking",
+    "StuntJump-GTAVI-OceanBeachPlusParking.jpg"
+   ],
+   "o-stunt-jump-082": [
+    "Saut de cascade : Harrison Harbor Parking",
+    "StuntJump-GTAVI-HarrisonHarborParking.jpg"
+   ],
+   "o-stunt-jump-083": [
+    "Saut de cascade : Interstate 404",
+    "StuntJump-GTAVI-Interstate404.jpg"
+   ],
+   "o-stunt-jump-084": [
+    "Pont Saut de cascade : West Vice-Dale County Broken",
+    "StuntJump-GTAVI-WestViceDaleCountyBrokenBridge.jpg"
+   ],
+   "o-stunt-jump-085": [
+    "Saut de cascade : West Vice-Dale County Landfill",
+    "StuntJump-GTAVI-WestViceDaleCountyLandfill.jpg"
+   ],
+   "o-stunt-jump-086": [
+    "Saut de cascade : VCIA North Central Gate",
+    "StuntJump-GTAVI-VCIANorthCentralGate.jpg"
+   ],
+   "o-stunt-jump-087": [
+    "Saut de cascade : Shoreline Park Amphitheater",
+    "StuntJump-GTAVI-ShorelineParkAmphitheater.jpg"
+   ],
+   "o-stunt-jump-088": [
+    "Saut de cascade : Valdemar on the River Parking South",
+    "StuntJump-GTAVI-ValdemarOnTheRiverParkingSouth.jpg"
+   ],
+   "o-stunt-jump-089": [
+    "Saut de cascade : Valdemar on the River Parking North",
+    "StuntJump-GTAVI-ValdemarOnTheRiverParkingNorth.jpg"
+   ],
+   "o-stunt-jump-090": [
+    "Saut de cascade : Ocean Beach Marina",
+    "StuntJump-GTAVI-OceanBeachMarina.jpg"
+   ],
+   "o-stunt-jump-091": [
+    "Saut de cascade : Nehrling River",
+    "StuntJump-GTAVI-NehrlingRiver.jpg"
+   ],
+   "o-stunt-jump-092": [
+    "Saut de cascade : Port Vice City Plus Parking",
+    "StuntJump-GTAVI-PortViceCityPlusParking.jpg"
+   ],
+   "o-stunt-jump-093": [
+    "Saut de cascade : Mariner's Highway",
+    "StuntJump-GTAVI-MarinersHighway.jpg"
+   ],
+   "o-stunt-jump-094": [
+    "Saut de cascade : Vice City Parking Department Downtown",
+    "StuntJump-GTAVI-ViceCityParkingDepartmentDowntown.jpg"
+   ],
+   "o-stunt-jump-095": [
+    "Saut de cascade : Downtown MVP Park",
+    "StuntJump-GTAVI-DowntownMVPPark.jpg"
+   ],
+   "o-stunt-jump-096": [
+    "Saut de cascade : Goliath Global Quarry Conveyor",
+    "StuntJump-GTAVI-GoliathGlobalQuarryConveyor.jpg"
+   ],
+   "o-stunt-jump-097": [
+    "Saut de cascade : Banner Hotel & Spa Parking",
+    "StuntJump-GTAVI-BannerHotelSpaParking.jpg"
+   ],
+   "o-stunt-jump-098": [
+    "Saut de cascade : SW 4th Avenue Construction",
+    "StuntJump-GTAVI-SW4thAvenueConstruction.jpg"
+   ],
+   "o-stunt-jump-099": [
+    "Saut de cascade : VCIA Gator Parking",
+    "StuntJump-GTAVI-VCIAGatorParking.jpg"
+   ],
+   "o-stunt-jump-100": [
+    "Saut de cascade : VCIA Concourse",
+    "StuntJump-GTAVI-VCIAConcourse.jpg"
+   ],
+   "o-stunt-jump-101": [
+    "Saut de cascade : Tequesta Park In",
+    "StuntJump-GTAVI-TequestaParkIn.jpg"
+   ],
+   "o-stunt-jump-102": [
+    "Saut de cascade : Goliath Global Quarry Lakeside",
+    "StuntJump-GTAVI-GoliathGlobalQuarryLakeside.jpg"
+   ],
+   "o-stunt-jump-103": [
+    "Saut de cascade : Go Postal",
+    "StuntJump-GTAVI-GoPostal.jpg"
+   ],
+   "o-stunt-jump-104": [
+    "Saut de cascade : Vice City Parking Department Salton",
+    "StuntJump-GTAVI-ViceCityParkingDepartmentSalton.jpg"
+   ],
+   "o-stunt-jump-105": [
+    "Saut de cascade : Goliath Global Quarry Storage",
+    "StuntJump-GTAVI-GoliathGlobalQuarryStorage.jpg"
+   ],
+   "o-stunt-jump-106": [
+    "Saut de cascade : Tequesta MVP Park",
+    "StuntJump-GTAVI-TequestaMVPPark.jpg"
+   ],
+   "o-stunt-jump-107": [
+    "Saut de cascade : Goliath Global Quarry Heap",
+    "StuntJump-GTAVI-GoliathGlobalQuarryHeap.jpg"
+   ],
+   "o-stunt-jump-108": [
+    "Saut de cascade : DTH Depot Parking",
+    "StuntJump-GTAVI-DTHDepotParking.jpg"
+   ],
+   "o-stunt-jump-109": [
+    "Saut de cascade : VCIA Storage Facility",
+    "StuntJump-GTAVI-VCIAStorageFacility.jpg"
+   ],
+   "o-stunt-jump-110": [
+    "Saut de cascade : Dalton Island Sculpture Park",
+    "StuntJump-GTAVI-DaltonIslandSculpturePark.jpg"
+   ],
+   "o-stunt-jump-111": [
+    "Saut de cascade : Vice City Parking Department Tequesta",
+    "StuntJump-GTAVI-ViceCityParkingDepartmentTequesta.jpg"
+   ],
+   "o-stunt-jump-112": [
+    "Saut de cascade : Cargo Road Construction",
+    "StuntJump-GTAVI-CargoRoadConstruction.jpg"
+   ],
+   "o-stunt-jump-113": [
+    "Saut de cascade : Goliath Global Quarry Railroad",
+    "StuntJump-GTAVI-GoliathGlobalQuarryRailroad.jpg"
+   ],
+   "o-stunt-jump-114": [
+    "Saut de cascade : Skorpen Brothers Recycling",
+    "StuntJump-GTAVI-SkorpenBrothersRecycling.jpg"
+   ],
+   "o-stunt-jump-115": [
+    "Saut de cascade : US Route 82 Construction",
+    "StuntJump-GTAVI-USRoute82Construction.jpg"
+   ],
+   "o-stunt-jump-116": [
+    "Saut de cascade : Gator Plaza Parking",
+    "StuntJump-GTAVI-GatorPlazaParking.jpg"
+   ],
+   "o-stunt-jump-117": [
+    "Saut de cascade : Peacock Estate",
+    "StuntJump-GTAVI-PeacockEstate.jpg"
+   ],
+   "o-stunt-jump-118": [
+    "Saut de cascade : Apollo Aggregates Quarry",
+    "StuntJump-GTAVI-ApolloAggregatesQuarry.jpg"
+   ],
+   "o-stunt-jump-119": [
+    "Saut de cascade : Anderson Murphy Construction",
+    "StuntJump-GTAVI-AndersonMurphyConstruction.jpg"
+   ],
+   "o-stunt-jump-120": [
+    "Saut de cascade : Hamlet Backyard",
+    "StuntJump-GTAVI-HamletBackyard.jpg"
+   ],
+   "o-stunt-jump-121": [
+    "Saut de cascade : Peregrine Bay Coastal",
+    "StuntJump-GTAVI-PeregrineBayCoastal.jpg"
+   ],
+   "o-stunt-jump-122": [
+    "Saut de cascade : Ocean Sound Road",
+    "StuntJump-GTAVI-OceanSoundRoad.jpg"
+   ],
+   "o-stunt-jump-123": [
+    "Saut de cascade : Longneck Trail",
+    "StuntJump-GTAVI-LongneckTrail.jpg"
+   ],
+   "o-stunt-jump-124": [
+    "Saut de cascade : Schlott Construction Key Lento",
+    "StuntJump-GTAVI-SchlottConstructionKeyLento.jpg"
+   ],
+   "o-stunt-jump-125": [
+    "Saut de cascade : Key Lento Bridge East",
+    "StuntJump-GTAVI-KeyLentoBridgeEast.jpg"
+   ],
+   "o-stunt-jump-126": [
+    "Saut de cascade : Saltrock Bridge West",
+    "StuntJump-GTAVI-SaltrockBridgeWest.jpg"
+   ],
+   "o-stunt-jump-127": [
+    "Saut de cascade : Mile Zero Air Station Southeast",
+    "StuntJump-GTAVI-MileZeroAirStationSoutheast.jpg"
+   ],
+   "o-stunt-jump-128": [
+    "Saut de cascade : Key Lento Bridge West",
+    "StuntJump-GTAVI-KeyLentoBridgeWest.jpg"
+   ],
+   "o-stunt-jump-129": [
+    "Saut de cascade : Mile Zero Air Station South",
+    "StuntJump-GTAVI-MileZeroAirStationSouth.jpg"
+   ],
+   "o-stunt-jump-130": [
+    "Saut de cascade : Saltrock Bridge East",
+    "StuntJump-GTAVI-SaltrockBridgeEast.jpg"
+   ]
+  }
+ }
+}

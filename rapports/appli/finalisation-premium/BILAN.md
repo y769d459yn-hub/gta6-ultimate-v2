@@ -28,11 +28,11 @@ Branches (rien de fusionné, rien de publié, aucune compilation TestFlight) :
 ## 2. Images
 Règle appliquée : aucune nouvelle capture externe avant l'accord écrit de Take-Two. Seuls les rapprochements avec des images déjà publiées étaient permis.
 
-Couverture photo de l'appli (identique avant et après) :
+Couverture photo de l'appli (identique avant et après ; ligne véhicules corrigée le 28/12 : le premier comptage ignorait les photos ip/pg) :
 
 | Rubrique | Avec photo | Taux |
 |---|---|---|
-| Fiches véhicules | 327 / 362 | 90 % |
+| Fiches véhicules | 359 / 362 | 99 % (sans photo : endurex-race-bike, kellison-j4 — photos retirées car elles montraient un autre véhicule — et fishing-boat) |
 | Fiches armes | 72 / 99 | 73 % |
 | Carte – véhicules | 959 / 981 | 98 % |
 | Carte – secrets | 322 / 365 | 88 % |
@@ -107,3 +107,31 @@ Captures avant/après : `captures/`.
 1. Fusion de `claude/appli-finalisation-premium`. Elle nécessite un nouveau binaire (1.0.2) pour le geste iOS et l'interface.
 2. Fusion séparée de `claude/donnees-fiabilite-mentions`. Elle touche le site : 49 pages au texte modifié, sans changement SEO.
 3. Ordre conseillé : données d'abord (paquet de contenu), puis appli.
+
+## Complément du 28/12 (soir)
+
+### Corrections
+
+- **Missions à 320 px, régression de cette PR.** La barre « Masquer les faites · Tout déplier · Tout replier » ne passait pas à la ligne. Elle passe maintenant à la ligne.
+- **Missions à 320 px, défaut antérieur (déjà présent en 1.0.1).** Les cartes de chapitre mesuraient 340 px. La page glissait de 36 px vers la gauche et la barre d'onglets était en partie masquée. La grille est maintenant contrainte (`minmax(0,1fr)`).
+
+### Essais de la simulation #299 + #300
+
+| Essai | Résultat |
+|---|---|
+| Navigation | 18/18 à 320×568, 375×667, 390×844, 820×1180 et 844×390 |
+| Débordement horizontal | aucun sur 18 écrans à 320 et 360 px |
+| Carte | 146/146 (5 configurations) |
+| Banc de compatibilité 1.0.0 → simulation | 24/25 |
+| Banc de compatibilité 1.0.1 → simulation | 24/25 |
+
+Le seul échec du banc est attendu : les 2 pages glitch retirées le 23/12 sont absentes et renvoient vers la rubrique, comme en production.
+
+### En-têtes fixes après défilement
+
+| Écrans | Hauteur à 320×568 | Hauteur à 375×667 |
+|---|---|---|
+| Écrans de l'appli | 49 px (9 %) | 49 px (7 %) |
+| Fiches | 60 px (11 %) | 60 px (9 %) |
+
+Recherche, Favoris et Garage n'ont pas d'en-tête fixe : leur contenu est trop court pour défiler.
