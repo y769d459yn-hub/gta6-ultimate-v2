@@ -103,9 +103,18 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   // 7. appuis rapides successifs sur le même regroupement : une seule liste, aucune erreur, pas de plein écran
   await vue(-4570, -3126, 0.75); await att(700); p0 = await centreDe(PAIRE[0]);
-  for (let k = 0; k < 4; k++) { await touche('touchStart', [[p0.x, p0.y]]); await att(40); await touche('touchEnd', []); await att(90); }
-  await att(900); pn = await panneau(); await page.screenshot({ path: require('os').tmpdir() + '/essai-carte-appuis.png' });
-  ok(!!pn && pn.visible && !(await page.evaluate(() => document.documentElement.classList.contains('lg-explore'))), `4 appuis rapides : liste visible, pas de mode plein écran déclenché (${pn ? pn.txt + (pn.visible ? '' : ' masqué') : 'aucun panneau'})`);
+  // 4 appuis en 0,5 s, déclenchés dans la page (rythme exact même sur un émulateur lent) ; chaque appui vise ce qui est
+  // réellement sous le doigt à cet instant (regroupement, panneau apparu, carte)
+  const trace = await page.evaluate(async ([x, y]) => {
+    const w = (ms) => new Promise((q) => setTimeout(q, ms)), t = [];
+    for (let k = 0; k < 4; k++) {
+      const el = document.elementFromPoint(x, y), o = { pointerId: 9, pointerType: 'touch', clientX: x, clientY: y, bubbles: true, cancelable: true, isPrimary: true };
+      t.push(String(el && (el.closest('.at-cl,.at-dot,[data-panel],.acs') || el).className).split(' ')[0]);
+      el.dispatchEvent(new PointerEvent('pointerdown', o)); await w(40); el.dispatchEvent(new PointerEvent('pointerup', o)); el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: x, clientY: y })); await w(85);
+    }
+    return t.join(' > ');
+  }, [p0.x, p0.y]);
+  await att(900); pn = await panneau();   ok(!!pn && pn.visible && !(await page.evaluate(() => document.documentElement.classList.contains('lg-explore'))), `4 appuis rapides : liste visible, pas de mode plein écran déclenché (${pn ? pn.txt + (pn.visible ? '' : ' masqué') : 'aucun panneau'} ; cibles : ${trace})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(600);
   ok((await vu('.atp-cats')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
   // 8. pincement puis lever des doigts l'un après l'autre : aucun saut de position (vidéo 0 à 6 s)
