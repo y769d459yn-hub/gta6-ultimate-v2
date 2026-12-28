@@ -28,3 +28,20 @@ preuve claire ; contradictions conservées (discrètement) ; rien de non vérifi
 ## Contrôles
 - Titres, descriptions, H1, canonicals, robots : 0 changement sur 826 pages (comparaison avec main).
 - 49 pages au texte modifié.
+
+## Lot 2 (28/12, soir) : phrases génériques
+
+Ces phrases n'exprimaient aucun doute propre à l'élément. Elles ont été retirées du gabarit sans toucher aux titres, descriptions, H1 ou URL (contrôle : 0 changement SEO, 197 pages au texte modifié).
+
+| Phrase | Occurrences | Preuve |
+|---|---|---|
+| Missions : « Intitulé et solution issus de guides ; la correspondance exacte en jeu peut rester à confirmer. » | 138 fiches | Les 138 missions sont sourcées par GTABase (source reconnue), dont 53 aussi par GTA Wiki. Les titres français non officiels gardent leur propre mention. |
+| Lieux : « … et de GTADB, à vérifier en jeu. » | 56 pages | Repères repris d'une carte communautaire et de GTADB ; l'incertitude propre à chaque repère reste affichée sur le repère lui-même. |
+| Véhicules : « Les apparitions et les conditions de récupération restent à confirmer en jeu. » | 115 résumés | Phrase générique ; l'état réel de chaque emplacement reste affiché dans « Où le trouver ». |
+
+## Mentions restantes : 239
+
+- 195 « à confirmer », 34 « selon les guides » et 10 « à vérifier en jeu ».
+- Le détail de chaque mention se trouve dans `mentions-restantes-28-12.json` (page, contexte, motif).
+- 112 mentions ont un motif identifié et restent justifiées : source unique peu documentée, sources divergentes, présence non recoupée, choix d'histoire.
+- 127 mentions restent à revoir au cas par cas.
