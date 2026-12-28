@@ -1,6 +1,6 @@
 {
  "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "open_gta6_map_revision": "ba217ce3",
  "carte_reperes": 8175,
  "flamants": {
@@ -595,5 +595,15 @@
   "ci_appli": "aucune exécution depuis le run 122 (vert après relance)",
   "jeu": "aucune mise à jour après 01.003.001 / TU 930.087.001 du 08/12",
   "prs": "#253-#258 et #260 en brouillon"
+ },
+ "controle_19h51_28_12": {
+  "main": "eed0e84f (#295-#298 fusionnées avec accord ; #296 carte, #297 site paysage, #298 scripts Android/ITMS [skip ci])",
+  "site": "publication 947 (96f0a6b6) et planifiées réussies ; accueil, sitemap, carte, glitchs, codes en 200",
+  "manifeste_distant": "20261228115016, code aeec9866 (1.0.1), 3039 fichiers",
+  "ci_appli_main": "run 131 (96f0a6b6) vert : TestFlight 1.0.1 build 131 ; runs 129-130 annulés (concurrence), 123-124/132/134 échecs ou annulations de branches déjà corrigés ; AAB versionCode 230 (run 135)",
+  "app_bundle": "--images-1280 133,8 Mo, app-verifier 0 erreur (mesuré sur la branche de #299, main + appli seulement)",
+  "jeu": "aucune mise à jour après 01.003.001 / TU 930.087.001 du 08/12 ; glitchs inchangés",
+  "prs": "#253-#258 et #260 en brouillon ; nouvelles #299 (finalisation premium appli) et #300 (données communes : mentions d'incertitude) en brouillon, accord du propriétaire attendu",
+  "suivi": "tâche hebdomadaire Xcode 27 (lundi 20 h 23) : dépôt à ajouter à la routine par le propriétaire"
  }
 }
