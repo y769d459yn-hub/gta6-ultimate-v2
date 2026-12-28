@@ -681,3 +681,7 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .chips.deb{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
 .chips.debg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 36px);mask-image:linear-gradient(90deg,transparent,#000 36px)}
 .chips.deb.debg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 36px,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,transparent,#000 36px,#000 calc(100% - 36px),transparent)}
+.cit .hn{font-weight:600;font-size:.78em;color:var(--mu,#9aa4b2);white-space:nowrap}
+.sec-tri{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sec-tri .zsel-c{margin:0;padding:0;flex:0 1 auto;max-width:58%}
+.sec-tri .zsel-c select{font-size:.85rem;text-transform:none;letter-spacing:0}

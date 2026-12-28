@@ -354,7 +354,7 @@
     const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0, nx = prochaine(), sp = sansSpoil();
     const iNx = nx ? D.missions.indexOf(nx) : D.missions.length;
     const q = norm(MG.q || '').split(' ').filter(Boolean), Fc = D.missions.filter((m) => m.fac), fF = Fc.filter((m) => f.has(m.id)).length;
-    const L = D.missions.filter((m) => (MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man)) && (!q.length || q.every((w) => norm([m.n, m.en, m.dn].filter(Boolean).join(' ')).includes(w))));
+    const L = D.missions.filter((m) => (!MG.cache || !f.has(m.id)) && (MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man)) && (!q.length || q.every((w) => norm([m.n, m.en, m.dn].filter(Boolean).join(' ')).includes(w))));
     const cacher = (m) => sp && !f.has(m.id) && D.missions.indexOf(m) > iNx;
     const ligne = (m) => `<div class="mr${f.has(m.id) ? ' fait' : ''}${m.id === courant ? ' cur' : ''}"><button class="ck" data-mf="${m.id}" aria-pressed="${f.has(m.id)}" aria-label="Mission faite">${ic('check')}</button>
       <a href="#/m/${m.id}"><span class="num">${m.tache ? 'T' : m.k != null ? m.k : ''}</span><span class="mn${cacher(m) ? ' flou' : ''}">${esc(m.n)}</span>${m.man ? `<span class="tg w" title="Manquable">${ic('warn')}</span>` : ''}${m.fac ? '<span class="tg">F</span>' : ''}</a></div>`;
@@ -366,13 +366,14 @@
       <button class="xsp xsp-c" role="switch" aria-checked="${sp}" data-spoil><span class="xsp-i">${ic('eyeoff')}</span><span class="xsp-t"><b>Mode anti-spoiler</b><small>Floute les missions à venir</small></span><span class="xsw"><i></i></span></button>
       <div class="chips" role="group" aria-label="Filtrer">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}</div>
       <label class="srch">${ic('search')}<input type="search" data-mq placeholder="Rechercher une mission" value="${esc(MG.q || '')}" enterkeyhint="search" autocomplete="off"></label>
-      <div class="mtl"><span>${L.length} mission${L.length > 1 ? 's' : ''}</span><button class="lnk" data-mtout="1">Tout déplier</button><button class="lnk" data-mtout="0">Tout replier</button></div>
+      <div class="mtl"><span>${L.length} mission${L.length > 1 ? 's' : ''}</span><button class="lnk" data-mcache aria-pressed="${!!MG.cache}">${MG.cache ? 'Afficher les faites' : 'Masquer les faites'}</button><button class="lnk" data-mtout="1">Tout déplier</button><button class="lnk" data-mtout="0">Tout replier</button></div>
       ${ch ? `<div class="chaps">${ch}</div>` : '<p class="vide-msg">Aucune mission ne correspond.</p>'}`;
   }
   function brancherMissions(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
     const maj = () => { const pos = r === racine ? window.scrollY : r.scrollTop; const ouverts = $$('details.chap', r).map((d) => d.open); r.innerHTML = missionsHtml(courant); $$('details.chap', r).forEach((d, i) => { if (ouverts[i] != null) d.open = ouverts[i]; }); brancherMissions(racine, courant); if (r === racine) window.scrollTo(0, pos); else r.scrollTop = pos; };
     $$('[data-mf]', r).forEach((b) => b.addEventListener('click', () => { const f = faites(), id = b.dataset.mf; f.has(id) ? f.delete(id) : f.add(id); ecrire('missions', [...f]); toast(f.has(id) ? 'Mission marquée comme faite' : 'Mission marquée à faire'); maj(); if (courant) majFicheMission(); }));
+    $$('[data-mcache]', r).forEach((b) => b.addEventListener('click', () => { MG.cache = !MG.cache; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
     $$('[data-mtout]', r).forEach((b) => b.addEventListener('click', () => { const o = b.dataset.mtout === '1'; MG.tout = o ? 1 : 0; $$('details.chap', r).forEach((d) => { d.open = o; }); }));
     let tq; const iq = $('[data-mq]', r); if (iq) iq.addEventListener('input', () => { MG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(); const i = $('[data-mq]', r); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
     $$('[data-mv]', r).forEach((b) => b.addEventListener('click', () => { MG.vue = b.dataset.mv; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
@@ -402,8 +403,9 @@
   // ---------- lot 3 : guides, collections, codes, astuces, secrets, profil ----------
   // Mêmes données et même rangement que le site : objets trouvés = lg:carte-trouves, astuces faites = lg:done, favoris = lg:favs.
   const tete = (titre, sous, retour, droite = '') => `<div class="ut">${retour ? `<a class="ib" href="${retour}" aria-label="Retour">${ic('back')}</a>` : ''}<div style="flex:1;min-width:0"><h1 class="h1">${titre}</h1>${sous ? `<div class="sub">${sous}</div>` : ''}</div>${droite}</div>`;
-  const barreP = (a, b, k) => `<div class="bar"${k ? ` style="--k:${k}"` : ''}><i style="width:${b ? Math.min(100, a / b * 100) : 0}%"></i></div>`;
-  const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
+  // une progression commencée reste visible : barre d'au moins 2 %, « < 1 % » au lieu de 0 %, 99 % tant que tout n'est pas fait
+  const barreP = (a, b, k) => `<div class="bar"${k ? ` style="--k:${k}"` : ''}><i style="width:${b ? (a > 0 ? Math.max(2, Math.min(100, a / b * 100)) : 0) : 0}%"></i></div>`;
+  const pct = (a, b) => { if (!b) return 0; const v = Math.round(a / b * 100); return a > 0 && v === 0 ? '< 1' : a < b && v === 100 ? 99 : v; };
   const favBtn = (o) => `<button class="ib fv${estFavori(o.id, o.type) ? ' on' : ''}" data-fv='${esc(JSON.stringify(o))}' aria-pressed="${estFavori(o.id, o.type)}" aria-label="Favori">${ic('heart')}</button>`;
   const brancherFavs = (r) => $$('[data-fv]', r).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const o = JSON.parse(b.dataset.fv); const on = basculerFavori(o); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? 'Ajouté aux favoris' : 'Retiré des favoris'); }));
   // emplacement groupé « id|alt » (même objet à plusieurs positions, comme sur le site) : trouvé si l'un d'eux l'est ; cocher ajoute l'identifiant principal, décocher les retire tous
@@ -423,7 +425,7 @@
       ${(() => { const r = pref('reprendre', null), rc = r && /^#\/c\//.test(r.h || '') && D.collections.find((c) => '#/c/' + c.s === r.h), c = rc || D.collections.map((x) => [x, x.ids.filter((y) => aT(t, y)).length]).filter(([x, k]) => k && k < x.ids.length).sort((a, b) => b[1] / b[0].ids.length - a[1] / a[0].ids.length).map((x) => x[0])[0];
         if (!c || courant) return ''; const k = c.ids.filter((x) => aT(t, x)).length; return `<div class="sec">À reprendre</div><a class="card prg" href="#/c/${c.s}" style="margin:0 var(--g)"><span class="pi" style="--k:${esc(c.c)}">${ic('box')}</span><span class="prg-t"><b>${esc(c.n)}</b><small>${fr(k)} / ${fr(c.ids.length)} trouvés</small>${barreP(k, c.ids.length)}</span>${ic('chev')}</a>`; })()}
       <div class="chips" role="group" aria-label="Filtrer les collections">${[['', 'Toutes'], ['en', 'En cours'], ['fin', 'Terminées']].map(([v, l]) => `<button class="chip" data-colf="${v}" aria-pressed="${COLF.f === v}">${l}</button>`).join('')}</div>
-      <div class="sec">Autres collections</div><div class="xcg">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-il">${illu('collection-' + c.s, '', 'box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
+      <div class="sec sec-tri"><span>Autres collections</span><label class="zsel zsel-c"><select data-colt aria-label="Trier les collections">${[['', 'Ordre du guide'], ['prog', 'Les plus avancées'], ['reste', 'Le moins à trouver'], ['nom', 'Nom']].map(([v, l]) => `<option value="${v}"${(COLF.t || '') === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div><div class="xcg">${D.collections.filter((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return !COLF.f || (COLF.f === 'fin' ? k === c.ids.length : k > 0 && k < c.ids.length); }).map((c) => [c, c.ids.filter((x) => aT(t, x)).length]).sort(([a, ka], [b, kb]) => (COLF.t === 'prog' ? kb / b.ids.length - ka / a.ids.length : COLF.t === 'reste' ? (a.ids.length - ka) - (b.ids.length - kb) : COLF.t === 'nom' ? a.n.localeCompare(b.n, 'fr') : 0)).map(([c]) => c).map((c) => { const k = c.ids.filter((x) => aT(t, x)).length; return `<a class="card li col${c.s === courant ? ' cur' : ''}" href="#/c/${c.s}" style="--k:${esc(c.c)}"><span class="pi pi-il">${illu('collection-' + c.s, '', 'box')}</span><span><b>${esc(c.n)}</b>${barreP(k, c.ids.length, c.c)}</span><span class="cnt${k === c.ids.length ? ' fin' : ''}">${k}/${c.ids.length}</span></a>`; }).join('')}</div>`;
   }
   const CG = { f: '', v: '', z: -2 }; // filtre du détail : '' tous, 'a' à trouver, 't' trouvés
   async function collectionDetail(c) {
@@ -442,13 +444,18 @@
     const zi = (id) => (c.z ? c.z[c.ids.indexOf(id)] : -1), zn = (i) => (D.zones && D.zones[i]) || '';
     const zs = c.z && D.zones ? [...new Set(c.z.filter((i) => i >= 0))].sort((a, b) => zn(a).localeCompare(zn(b), 'fr')) : [];
     if (CG.z >= 0 && !zs.includes(CG.z)) CG.z = -2;
-    const vis = (it) => (!CG.f || (CG.f === 't') === aT(t, it.id)) && (CG.z < 0 || zi(it.id) === CG.z);
+    const cq = norm(CG.q || '').split(' ').filter(Boolean);
+    const vis = (it) => (!CG.f || (CG.f === 't') === aT(t, it.id)) && (CG.z < 0 || zi(it.id) === CG.z) && (!cq.length || cq.every((w) => norm([it.n, it.d, zn(zi(it.id))].filter(Boolean).join(' ')).includes(w)));
     return `${tete(esc(c.n), `${k} / ${c.ids.length} trouvés`, '#/collections', `<a class="ib" href="${carteU(c.ids[0].split('|')[0])}" aria-label="Voir sur la carte">${ic('map')}</a>`)}
       <div class="card prog" style="--k:${esc(c.c)}"><div><b>${pct(k, c.ids.length)} %</b> de la collection</div>${barreP(k, c.ids.length, c.c)}</div>
       <div class="chips">${[['', 'Tous'], ['a', 'À trouver'], ['t', 'Trouvés']].map(([v, l]) => `<button class="chip" data-cf="${v}" aria-pressed="${CG.f === v}">${l}</button>`).join('')}<button class="chip" data-cvue aria-pressed="${CG.v === 'album'}">${ic('box')}Album</button></div>
+      ${c.ids.length > 20 ? `<label class="srch">${ic('search')}<input type="search" data-cq placeholder="Chercher (nom, quartier, indice)" value="${esc(CG.q || '')}" enterkeyhint="search" autocomplete="off"></label>` : ''}
       ${zs.length > 1 ? `<label class="zsel">${ic('pin')}<select data-cz aria-label="Zone"><option value="-2">Toutes les zones</option>${zs.map((i) => { const n = c.ids.filter((id) => zi(id) === i), m = n.filter((id) => !aT(t, id)).length; return `<option value="${i}"${CG.z === i ? ' selected' : ''}>${esc(zn(i))} · ${m} manquant${m > 1 ? 's' : ''}</option>`; }).join('')}</select></label>` : ''}
       ${CG.v === 'album' ? `<p class="sub" style="padding:6px var(--g) 0">Touche une case pour la marquer trouvée ; l’épingle ouvre l’emplacement sur la carte.</p>${k < c.ids.length ? `<div class="act2"><a class="btn-p" href="carte/index.html?cat=collection&f=cacheT">${ic('map')}Localiser les ${fr(c.ids.length - k)} manquantes</a></div>` : ''}<div class="alb">${c.ids.map((id, i) => ({ id, i })).filter((x) => vis(x)).map(({ id, i }) => `<div class="alb-c${aT(t, id) ? ' fait' : ''}" style="--k:${esc(c.c)}"><button data-tr="${esc(id)}" aria-pressed="${aT(t, id)}" aria-label="${esc(c.n)} n° ${i + 1}${aT(t, id) ? ', trouvé' : ', à trouver'}"><span class="alb-m">GF</span><b>${String(i + 1).padStart(3, '0')}</b>${aT(t, id) ? ic('check') : `<small>${esc(zn(zi(id)) || c.n)}</small>`}</button><a href="${carteU(id.split('|')[0])}" aria-label="Emplacement n° ${i + 1} sur la carte">${ic('pin')}</a></div>`).join('')}</div>` : `<div class="chaps">${Z.map((z) => { const L = z.it.filter(vis), d = z.it.filter((x) => aT(t, x.id)).length; if (!L.length) return '';
-        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}${zn(zi(x.id)) ? `<small class="zt">${ic('pin')}${esc(zn(zi(x.id)))}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
+        // objets au libellé identique dans le même secteur : numérotés (même ordre que la carte), pour les distinguer
+        const cle = (x) => [x.n, x.d, zi(x.id)].join('|'), nb = {}, rg = {}; z.it.forEach((x) => { const k = cle(x); nb[k] = (nb[k] || 0) + 1; rg[x.id] = nb[k]; });
+        const hom = (x) => (nb[cle(x)] > 1 ? ` <span class="hn">n° ${rg[x.id]} / ${nb[cle(x)]}</span>` : '');
+        return `<details class="card chap"${d < z.it.length || CG.f ? ' open' : ''}><summary><span class="ci" style="background:color-mix(in srgb,${esc(c.c)} 22%,transparent)">${ic('pin')}</span><span class="ct"><b>${esc(z.n.trim())}</b>${barreP(d, z.it.length, c.c)}</span><small>${d}/${z.it.length}</small></summary><div class="ml">${L.map((x) => `<div class="mr ci2${aT(t, x.id) ? ' fait' : ''}"><button class="ck" data-tr="${esc(x.id)}" aria-pressed="${aT(t, x.id)}" aria-label="Trouvé">${ic('check')}</button><span class="cit"><b>${esc(x.n)}${hom(x)}</b>${x.d ? `<small>${esc(x.d)}</small>` : ''}${zn(zi(x.id)) ? `<small class="zt">${ic('pin')}${esc(zn(zi(x.id)))}</small>` : ''}</span><a class="pinl" href="${carteU(x.id.split('|')[0])}" aria-label="Voir sur la carte">${ic('pin')}</a></div>`).join('')}</div></details>`; }).join('') || '<p class="vide-msg">Rien à afficher avec ce filtre.</p>'}</div>`}
       <a class="lien-fiche" href="collection/${c.s}/index.html">Ouvrir la page complète ›</a>`;
   }
 
@@ -1157,6 +1164,7 @@
     if (ecran === 'personnaliser') brancherPerso();
     if (ecran === 'comparer') brancherComparer();
     if (ecran === 'collections') $$('[data-colf]').forEach((b) => b.addEventListener('click', () => { COLF.f = b.dataset.colf; aller(); }));
+    if (ecran === 'collections') { const t = $('[data-colt]'); t && t.addEventListener('change', () => { COLF.t = t.value; aller(); }); }
     if (ecran === 'codes') $$('[data-kpf]').forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.pf = b.dataset.kpf; ecrire('prefs', P); aller(); }));
     if (ecran === 'arsenal') brancherArsenal();
     if (ecran === 'guides') brancherGuides();
@@ -1196,6 +1204,7 @@
         $$('[data-tr]', z).forEach((b) => b.addEventListener('click', () => { const on = basculerTrouve(b.dataset.tr); toast(on ? 'Objet trouvé' : 'Objet à trouver'); maj(); }));
         $$('[data-cf]', z).forEach((b) => b.addEventListener('click', () => { CG.f = b.dataset.cf; maj(); }));
         const cz = $('[data-cz]', z); cz && cz.addEventListener('change', () => { CG.z = Number(cz.value); maj(); });
+        let tq; const iq = $('[data-cq]', z); iq && iq.addEventListener('input', () => { CG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(); const i = $('[data-cq]', z); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
         const bv = $('[data-cvue]', z); bv && bv.addEventListener('click', () => { CG.v = CG.v === 'album' ? '' : 'album'; maj(); });
       };
       brancherC();
