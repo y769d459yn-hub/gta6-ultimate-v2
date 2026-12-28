@@ -15,7 +15,11 @@ ok=0; ko=0; v() { if [ "$1" = 1 ]; then echo "✓ $2"; ok=$((ok+1)); else echo "
 test -s "$AAB" || { echo "::error::paquet absent : $AAB"; exit 1; }
 echo "paquet : $(du -h "$AAB" | cut -f1)"
 # signature
-if jarsigner -verify -strict "$AAB" >/tmp/js.txt 2>&1; then v 1 "signature valide (jarsigner)"; else cat /tmp/js.txt; v 0 "signature invalide"; fi
+# sans -strict : JDK 21 signale « signed in JarFile but is not signed in JarInputStream » quand META-INF n'est pas en tête
+# de l'archive (disposition normale d'un .aab produit par bundletool) ; chaque fichier reste vérifié contre sa signature
+jarsigner -verify "$AAB" >/tmp/js.txt 2>&1 || true
+if grep -q '^jar verified' /tmp/js.txt && ! grep -qiE 'unsigned entries|not signed by|has been modified|digest error|SecurityException' /tmp/js.txt; then
+  v 1 "signature valide : tous les fichiers du paquet signés et intacts (jarsigner)"; else head -20 /tmp/js.txt; v 0 "signature invalide"; fi
 emp=$(keytool -printcert -jarfile "$AAB" | sed -n 's/.*SHA256: *//p; s/.*SHA-256: *//p' | head -1 | tr -d ' ')
 [ "$emp" = "$EMPREINTE" ] && v 1 "signé par la clé d'envoi enregistrée dans la Play Console" || v 0 "empreinte inattendue : $emp"
 # manifeste
