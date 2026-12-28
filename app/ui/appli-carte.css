@@ -174,3 +174,13 @@ html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]
 @media (min-width:900px){.at-attrib--page{left:calc(100px + var(--sal,0px))!important;max-width:calc(100vw - 112px - var(--sal,0px) - var(--sar,0px))}.acs{left:calc(100px + var(--sal,0px))}}
 /* 25/12 : grand écran (≥ 900 px, crédits ouverts d'office) — crédits remontés au-dessus des boutons Liste et Sources */
 @media (min-width:900px){.at-attrib--page{bottom:calc(env(safe-area-inset-bottom,0px) + 112px)!important}}
+/* téléphone en paysage (hauteur réduite) : la feuille devient une carte latérale au lieu de recouvrir presque toute la carte */
+@media (orientation:landscape) and (max-height:520px){
+  .acs{left:calc(8px + var(--sal,env(safe-area-inset-left,0px)));right:auto;width:min(340px,42vw);max-height:calc(100% - 150px);border-radius:18px;border-bottom:1px solid #2C333D;padding:2px 12px 10px}
+  .acs.acs-g{max-height:calc(100% - 140px)}
+  .acs h2{font-size:18px}
+}
+@media (orientation:landscape) and (max-height:520px) and (min-width:900px){.acs{left:calc(100px + var(--sal,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 12px);max-height:calc(100% - 96px)}}
+/* téléphone en paysage : le panneau du site se place à droite, là où la carte lui réserve sa marge (une règle plus générale
+   du site le collait à gauche, par-dessus les repères que la carte croyait visibles) */
+@media (max-width:899px) and (orientation:landscape) and (max-height:519px){.atp-panel{left:auto!important;right:calc(8px + var(--sar,env(safe-area-inset-right,0px)))!important}}
