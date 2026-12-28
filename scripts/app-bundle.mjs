@@ -160,6 +160,30 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
       ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
       ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
       ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; }"],
+      // fluidité : la position de la carte à l'écran est lue une fois par geste (la relire à chaque mouvement du doigt forçait
+      // le navigateur à recalculer toute la mise en page à chaque image)
+      ["if (e.pointerType === 'mouse' && e.button !== 0) return;", "if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null;"],
+      ["      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });\n      const r = stage.getBoundingClientRect();", "      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });\n      const r = stage._r || (stage._r = stage.getBoundingClientRect());"],
+      // fluidité : quand le niveau détaillé du fond couvre tout l'écran (images chargées, fondu terminé), les niveaux plus
+      // grossiers cachés dessous ne sont plus repeints (jusqu'à 3 couches peintes à chaque image sur tablette) ; ailleurs
+      // (bords de la carte, images en cours de chargement) rien ne change
+      ['      for (let L = Math.min(1, want); L <= want; L++) {', `      let plein = want > 0;
+      if (plein) { const span = T.tileSize / ((1024 * 2 ** want) / T.monde), tx0 = Math.floor((wx0 + T.zero) / span), tx1 = Math.floor((wx1 + T.zero) / span), ty0 = Math.floor((T.zero - wy1) / span), ty1 = Math.floor((T.zero - wy0) / span);
+        for (let ty = ty0; plein && ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) { const im = imgs.get(want + '/' + tx + '_' + ty); if (!levels[want].set.has(tx + '_' + ty) || !im || !im._ok || (FONDU && now - im._ok < FONDU)) { plein = false; break; } } }
+      for (let L = Math.min(1, want); L <= want; L++) {`],
+      ['ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);', 'if (plein && L !== want) continue; ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);'],
+      // fluidité : pendant un glissement sans changement de zoom, la couche des repères se déplace d'un seul bloc (une seule
+      // transformation par image au lieu d'une par repère) ; positions identiques au pixel près, recalculées repère par repère
+      // dès que le zoom, la taille ou les marges changent, et à l'arrêt
+      ['    function place() {', `    let base = null;
+    function glisser() {
+      const pl = pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom;
+      if (base && base.s === cam.s && base.W === W && base.H === H && base.pl === pl) { layer.style.transform = \`translate3d(\${(base.x - cam.x) * cam.s}px,\${(cam.y - base.y) * cam.s}px,0)\`; return; }
+      place();
+    }
+    function place() {
+      layer.style.transform = ''; base = { x: cam.x, y: cam.y, s: cam.s, W, H, pl: pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom };`],
+      ['lastCenter = key; build(); } else place();', 'lastCenter = key; build(); } else glisser();'],
       // ouverture ou fermeture d'un panneau (marges de la carte modifiées) : la carte reste immobile à l'écran au lieu de sauter
       ['setPad(p) { Object.assign(pad, p); measure(); render(true); },', 'setPad(p) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },'],
       ['vel = { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY };', 'vel = vel.t ? { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY } : { x: 0, y: 0, t: now, px: e.clientX, py: e.clientY };'],
