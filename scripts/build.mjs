@@ -851,6 +851,35 @@ const ASTUCE_MAP_EXTRA = { 'vitello-cyberlines': 'focus=o-landmark-004', 'billet
 const NOUVEAU = ACTUS.length && (new Date(site.majLe) - new Date(ACTUS[0].date)) / 864e5 <= 7;
 // logo GF définitif (calque transparent fourni, seules les dimensions sont adaptées)
 const BRAND_GF = (R) => `<img class="mark mark--gf" src="${R}assets/logo-gf.webp" width="44" height="34" alt="" decoding="async">`;
+// P2 du 29/12 (accord du propriétaire) : titres raccourcis (≤ 60 caractères), mot-clé principal conservé en tête ; H1, descriptions et URL inchangés
+const SEO_P2 = {
+  'dossiers/radios/': 'Radios de GTA 6 : stations, animateurs et playlists cachées',
+  'encyclopedie/vehicules-rares/': 'Véhicules rares GTA 6 : où les trouver et comment les garder',
+  'actualites/': 'Actualités GTA 6 : annonces officielles et infos vérifiées',
+  'astuces/changer-de-look/': 'Changer de tenue, coiffure et tatouages dans GTA 6 : où aller',
+  'encyclopedie/economie/': 'Économie de GTA 6 : banque, butin, receleurs et prix',
+  'astuces/planque-perdue/': 'Pourquoi j’ai perdu ma planque dans GTA 6 ?',
+  'astuces/code-focus-infini/': 'Quel est le code pour le focus infini dans GTA 6 ?',
+  'astuces/changer-de-personnage/': 'Comment changer entre Jason et Lucia dans GTA 6 ?',
+  'astuces/peche/': 'La pêche rapporte-t-elle de l’argent dans GTA 6 ?',
+  'astuces/preparer-installation/': 'Comment préparer l’installation de GTA 6 ?',
+  'astuces/codes-coffres/': 'Codes des coffres-forts GTA 6 : comment les ouvrir',
+  'astuces/billets-marques/': 'Billets marqués dans GTA 6 : où les vendre ?',
+  'astuces/vendre-voitures-moses/': 'Vendre des voitures à Moses GTA 6 : prix et emplacements',
+  'actualites/report-mai-2026/': 'GTA 6 : premier report, de 2025 au 26 mai 2026',
+  'actualites/sortie-19-novembre-2026/': 'GTA 6 disponible sur PS5 et Xbox Series X|S : l’essentiel',
+};
+// P3 du 29/12 : page source → [page cible, texte du lien]
+const LIENS_P3 = {
+  'actualites/report-novembre-2026/': [['actualites/report-mai-2026/', 'Report précédent : de 2025 au 26 mai 2026']],
+  'actualites/sortie-19-novembre-2026/': [['actualites/report-mai-2026/', 'Premier report (mai 2026)'], ['actualites/report-novembre-2026/', 'Second report (19 novembre 2026)']],
+  'codes/': [['actualites/premiers-codes-decouverts/', 'Actualité : les premiers codes identifiés']],
+  'armes/molotovs/': [['armes/jerry-can/', 'Bidon d’essence']],
+  'encyclopedie/jason-duval/': [['encyclopedie/le-pitch/', 'Le pitch de GTA 6 (sans spoiler)']],
+  'encyclopedie/lucia-caminos/': [['encyclopedie/le-pitch/', 'Le pitch de GTA 6 (sans spoiler)']],
+  'vehicules/jobuilt-phantom/': [['vehicules/jobuilt-hauler/', 'JoBuilt Hauler']],
+  'vehicules/jobuilt-flatbed/': [['vehicules/jobuilt-hauler/', 'JoBuilt Hauler']],
+};
 // V198 : métadonnées ciblées, sans modification du contenu ni de l’indexation.
 const SEO_V198 = {
   "astuces/codes-coffres/": {title: "Comment ouvrir un coffre-fort dans GTA 6 : solution pas à pas", desc: "Comment trouver les codes des coffres dans GTA 6 : indices, liste des combinaisons signalées et carte. Méthodes à vérifier en jeu."},
@@ -1133,7 +1162,7 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
     if (i >= 0) body = body.slice(0, i) + nav + body.slice(i);
   }
   // Garages (29/12) : la fiche du véhicule remis avec un garage renvoie vers la fiche de ce garage (maillage utile, texte du corps uniquement)
-  if (vehSlug && GAR_VEH_LIEN[vehSlug]) {
+  if (vehSlug && GAR_VEH_LIEN[vehSlug] && !GEL_SEO.has(p)) {
     const g = GAR_VEH_LIEN[vehSlug], Rp = R_(p);
     const bloc = `<section class="related" aria-labelledby="gv-t"><h2 class="h3" id="gv-t">${icon('garage')}Garage associé</h2><p>Remis avec <a href="${Rp}encyclopedie/garages/${g.id}/">${esc(g.nom)}</a> : ${esc(g.vehicule)}. Voir comment obtenir ce garage et où il se trouve.</p></section>`;
     const i = body.indexOf('<section class="related"'), j = body.lastIndexOf('</article>');
@@ -1141,7 +1170,7 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
   }
   // V203 (performance) : page Missions, icônes répétées remplacées par des références à un seul exemplaire (<use>).
   // Même rendu, mêmes classes et animations ; le texte des missions reste dans le HTML (indexable).
-  if (p === 'missions/') {
+  if (p === 'missions/' || p === 'collection/caisse-jaune/' || p === 'collection/carte-a-collectionner/') { // 29/12 : étendu aux deux collections les plus lourdes
     const utilisees = new Map();
     body = body.replace(/<svg class="(ic[^"]*)" data-anim="([^"]*)" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">([\s\S]*?)<\/svg>/g, (m, cls, anim, dedans) => {
       const n = ICONE_PAR_TRACE.get(dedans);
@@ -1165,6 +1194,15 @@ function layout({ p, title, desc, body, schema = [], noindex = false, cls = '', 
   }
   if (!noindex && Object.hasOwn(SEO_CIBLE, p)) {
     ({ title, desc } = SEO_CIBLE[p]);
+  }
+  // P2 (validé par le propriétaire le 29/12) : titres trop longs raccourcis seulement quand c'est plus pertinent (fin générique coupée, ou titre éloigné du sujet) ; jamais sur les 20 pages du test SEO
+  if (!noindex && Object.hasOwn(SEO_P2, p) && !GEL_SEO.has(p)) title = SEO_P2[p];
+  // P3 (29/12) : liens contextuels vers les pages qui ne recevaient qu'un lien interne ; aucune page du test SEO n'est source ni cible
+  if (Object.hasOwn(LIENS_P3, p) && !GEL_SEO.has(p)) {
+    const Rp = R_(p), l = LIENS_P3[p].filter(([u]) => !GEL_SEO.has(u));
+    const va = `<p class="voir-aussi" style="margin:18px 0">${icon('link')}<b>Voir aussi :</b> ${l.map(([u, txt]) => `<a href="${Rp}${u}">${esc(txt)}</a>`).join(' · ')}</p>`;
+    const i = body.indexOf('<section class="related"'), j = body.lastIndexOf('</article>');
+    if (l.length) body = i >= 0 ? body.slice(0, i) + va + body.slice(i) : j >= 0 ? body.slice(0, j) + va + body.slice(j) : body;
   }
   if (v2 && cls !== 'home' && !styles.includes('pages.css')) styles = [...styles, 'pages.css'];
   if (v2 && cls !== 'home' && cls !== 'p-atlas' && !scripts.includes('pages.js')) scripts = [...scripts, 'pages.js'];
@@ -3713,7 +3751,7 @@ if (GARAGES) {
   const ART = { 'Édition Ultimate': 'l’Édition Ultimate', 'Vintage Vice City Pack': 'le Vintage Vice City Pack', 'GTA+': 'l’abonnement GTA+' }, avec = (e) => ART[e] || e;
   const AUTRES = { achat: 'Autres garages à acheter', histoire: 'Autres garages offerts par l’histoire', secret: 'Autres garages à débloquer', edition: 'Autres garages exclusifs', gtaplus: 'Autres garages exclusifs' };
   const loc = (g) => { const z = ou(g), P = [['Nord ', 'au nord '], ['Sud ', 'au sud '], ['Est ', 'à l’est '], ['Ouest ', 'à l’ouest '], ['Centre ', 'au centre '], ['Près ', 'près ']]; for (const [k, v] of P) if (z.startsWith(k)) return v + z.slice(k.length); return 'à ' + z; };
-  const VERIF = ((G._note || '').match(/\d{2}\/\d{2}\/\d{4}/g) || []).pop();
+  const GVERIF = ((G._note || '').match(/\d{2}\/\d{2}\/\d{4}/g) || []).pop();
   const ou = (g) => (/\(/.test(g.zone) || !SECT[g.secteur] || g.zone.includes(SECT[g.secteur]) ? g.zone : `${g.zone} (${SECT[g.secteur]})`);
   for (const g of G.proprietes) {
     const p = `encyclopedie/garages/${g.id}/`, R = R_(p), ig = g.carte && ILLU_GAR[g.carte], pl = g.carte && PHOTOS_LIEUX[g.carte];
@@ -3746,7 +3784,7 @@ if (GARAGES) {
   <section class="related"><h2 class="h3">${icon('pin')}Garages proches</h2><ul class="garf-l">${proches.map(lienG).join('')}</ul>
     ${meme.length ? `<h3 class="h4">${AUTRES[g.type]}</h3><ul class="garf-l">${meme.map(lienG).join('')}</ul>` : ''}
     ${LIEU[g.id] ? `<p><a class="btn btn--ghost" href="${R}lieux/${LIEU[g.id]}/">${icon('pin')}Que faire à ${esc((LIEUX.find((l) => l.id === LIEU[g.id]) || {}).nom || 'proximité')}</a></p>` : ''}</section>
-  <p class="garf-maj">Informations vérifiées le ${esc(VERIF || site.majLe.split('-').reverse().join('/'))}${g.statut === 'confirme' ? ' · confirmées par des guides spécialisés reconnus' : ' · à confirmer'}.</p>
+  <p class="garf-maj">Informations vérifiées le ${esc(GVERIF || site.majLe.split('-').reverse().join('/'))}${g.statut === 'confirme' ? ' · confirmées par des guides spécialisés reconnus' : ' · à confirmer'}.</p>
 </article>`;
     const titre = `${g.nom} GTA 6 : ${achat ? 'prix, ' : ''}emplacement et obtention`;
     emit(p, layout({ p, title: titre.length > 60 ? `${g.nom} GTA 6 : ${achat ? 'prix et emplacement' : 'comment l’obtenir'}` : titre, desc: descSEO(`${g.nom} dans GTA 6 : ${achat ? `${prixF(g.prix)} (${prixF(g.prixReduit)} avec −${red} %)` : excl ? `inclus avec ${avec(g.edition)}` : 'gratuit'}, ${g.places} place${g.places > 1 ? 's' : ''}, ${SECT[g.secteur] || 'Leonida'}.`, achat ? 'Où le trouver, comment l’acheter et garages proches.' : 'Comment l’obtenir, conditions et garages proches.'), body, cls: 'p-fiche', ogType: 'article', styles: ['garages.css'],

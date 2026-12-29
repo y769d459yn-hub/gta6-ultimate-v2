@@ -258,6 +258,66 @@
         "titre",
         "description"
       ]
+    },
+    {
+      "pr": "claude/seo-audit-garages",
+      "date_accord": "2026-12-29",
+      "note": "P2 validé le 29/12 (fin du gel SEO) : 15 titres trop longs raccourcis quand c'est plus pertinent ; H1, descriptions et URL inchangés ; pages du test SEO exclues.",
+      "pages": [
+        "dossiers/radios/",
+        "encyclopedie/vehicules-rares/",
+        "actualites/",
+        "astuces/changer-de-look/",
+        "encyclopedie/economie/",
+        "astuces/planque-perdue/",
+        "astuces/code-focus-infini/",
+        "astuces/changer-de-personnage/",
+        "astuces/peche/",
+        "astuces/preparer-installation/",
+        "astuces/codes-coffres/",
+        "astuces/billets-marques/",
+        "astuces/vendre-voitures-moses/",
+        "actualites/report-mai-2026/",
+        "actualites/sortie-19-novembre-2026/"
+      ],
+      "champs": [
+        "titre"
+      ]
+    },
+    {
+      "pr": "claude/seo-audit-garages",
+      "date_accord": "2026-12-29",
+      "note": "Principe des 21 fiches garages validé le 29/12 : nouvelles pages encyclopedie/garages/<id>/ (titre, description, H1, canonical).",
+      "pages": [
+        "encyclopedie/garages/mitchel-auto-center/",
+        "encyclopedie/garages/persistence-road/",
+        "encyclopedie/garages/7th-avenue/",
+        "encyclopedie/garages/store-n-bolt/",
+        "encyclopedie/garages/wyatt-motors/",
+        "encyclopedie/garages/vela-rota-drive/",
+        "encyclopedie/garages/bonita-court/",
+        "encyclopedie/garages/atlantic-court/",
+        "encyclopedie/garages/port-gellhorn-station/",
+        "encyclopedie/garages/thompson-court/",
+        "encyclopedie/garages/ne-15th-street/",
+        "encyclopedie/garages/pegassi-residences-garage/",
+        "encyclopedie/garages/del-rio-boulevard/",
+        "encyclopedie/garages/southside-storage/",
+        "encyclopedie/garages/domestic-timbers/",
+        "encyclopedie/garages/paradise-garage/",
+        "encyclopedie/garages/shore-court/",
+        "encyclopedie/garages/caledonia-boulevard/",
+        "encyclopedie/garages/scuttlebutt-drive/",
+        "encyclopedie/garages/diablo-roofing/",
+        "encyclopedie/garages/mcclane-garage/"
+      ],
+      "champs": [
+        "page ajoutée",
+        "titre",
+        "description",
+        "h1",
+        "canonical"
+      ]
     }
   ]
 }

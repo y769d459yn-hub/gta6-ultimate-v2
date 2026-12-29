@@ -67,3 +67,39 @@ Non proposé : aucun changement d'URL, aucune fusion ou suppression de page, auc
 ## 5. Points à signaler
 - CLAUDE.md décrit encore le gel SEO et l'interdiction des images IA : à mettre à jour par vous (je ne le modifie pas).
 - La branche part de `claude/garages-premium` (illustrations nécessaires aux fiches) : elle doit être fusionnée **après** celle-ci.
+
+## 6. Deuxième passe (validée le 29/12 : P2, P3, pages lourdes, pages courtes)
+Règle : les 20 pages du test SEO (data/seo-test.json, dont vapid-stanier-55) ne sont ni modifiées ni cibles de nouveaux liens.
+
+### P2 — 15 titres raccourcis (sur 65 > 60 car.)
+Changés seulement quand la fin coupée était un remplissage générique (« : la solution », « : solution pas à pas ») ou quand le titre s'éloignait du sujet de la page (H1, descriptions et URL inchangés ; registre : autorisations.json) :
+radios, véhicules rares, actualités, changer de look, économie, planque perdue, code focus infini, changer de personnage, pêche, préparer l'installation, **codes des coffres** (le mot « codes » manquait), billets marqués, **vendre des voitures à Moses** (titre sans rapport avec le H1), premier report, sortie.
+Non changés : 40 titres de véhicules et 5 de lieux à 61–62 car. (mot-clé en tête, seule la fin générique est coupée : gain trop faible pour une modification en série), le titre de collection et celui de mission (61).
+
+### P3 — maillage des 17 pages peu reliées
+- Liens ajoutés (« Voir aussi », pages sources pertinentes) : report-mai-2026 (depuis report-novembre et sortie), premiers-codes-decouverts (depuis Codes), jerry-can (depuis Molotovs), le-pitch (depuis Jason Duval et Lucia Caminos), jobuilt-hauler (depuis Phantom et Flatbed).
+- **Non renforcés volontairement** : 10 véhicules « non confirmés » ou « à confirmer » (buckingham-windsor, sabre-turbo, tornado, regina, faggio, speeder, dominator-gtx, liberator, minivan, sadler) : le site les exclut des suggestions par règle de fiabilité ; à relier dès leur confirmation. obey-tailgater-s : page du test SEO. partenaires/ : sans intérêt de positionnement.
+- Garage associé : 6 fiches véhicules (la Stanier '55, page témoin du test, est exclue).
+
+### Pages lourdes (progressif, sans suppression)
+- Caisse jaune 1 268 → 916 Ko, Cartes à collectionner 1 244 → 840 Ko : icônes répétées remplacées par une référence unique (`<use>`, technique déjà en place sur Missions). Texte strictement identique, rendu identique (captures avant/après), 0 erreur JavaScript.
+- Missions (480 Ko) déjà optimisée ; étape suivante possible : sections repliées chargées à l'ouverture, à étudier avec les données Search Console (INP).
+
+### Pages courtes (329, analyse sans ajout de texte) — `pages-courtes.json`
+| Groupe | Nb | Médiane | Lecture |
+|---|---|---|---|
+| Véhicules confirmés | 158 | 203 mots | 100 sans barres du jeu : à enrichir seulement par des données GTA 6 sourcées (vehicules-stats-jeu.json) ; 38 fiches génériques sans marque (ex. moto-sportive, jet-ski, vedette) à examiner une par une (utilité, doublon possible) |
+| Astuces | 44 | 150 | réponses courtes à une question précise : la longueur n'est pas un défaut si la réponse est complète |
+| Encyclopédie | 33 | 90 | dont 5 redirections ; reste : définitions courtes |
+| Armes | 29 | 172 | données du jeu limitées ; enrichir avec statistiques sourcées |
+| Véhicules non confirmés / à confirmer | 25 | 216 | ne pas enrichir avant confirmation |
+| Lieux | 16 | 152 | compléter par missions et repères déjà vérifiés |
+| Actualités | 10 | 140 | normal pour des brèves |
+| Test SEO | 5 | 240 | gelées |
+Priorité suggérée après l'export Search Console : les pages courtes qui ont des impressions mais un mauvais taux de clic ou une position 4–15.
+
+### Fiches garages : contrôles
+21/21 : canonical vers elles-mêmes, indexables, dans le plan du site, aucun lien externe (sources tracées uniquement dans data/garages.json : 12 sources dont Rockstar, GTABase, GTA Wiki), statut « confirmé », JSON-LD valide (Article, FAQPage, BreadcrumbList) sans image.
+
+### Cohérence site ↔ application
+Mêmes données (data/garages.json, data/illustrations-garages.json) pour les fiches du site et de l'appli ; appli reconstruite sur cette branche : 852 pages, 136,9 Mo, 0 erreur.
