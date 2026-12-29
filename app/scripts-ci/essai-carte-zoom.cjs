@@ -31,7 +31,7 @@ async function essaiZoom(page, base, journal = console.log, relancer) {
   };
 
   // ===== 1. relance =====
-  await ouvrir(page); const c0 = await cam(page);
+  await page.goto(base + 'carte/index.html'); await page.evaluate(() => sessionStorage.clear()); await ouvrir(page); const c0 = await cam(page); // vue entière de référence
   await pince(3); await att(400); const [cx, cy] = await centre();
   await T('touchStart', [[cx, cy, 0]]); for (let k = 1; k <= 6; k++) { await T('touchMove', [[cx - k * 6, cy - k * 3, 0]]); await att(16); } await T('touchEnd', []);
   await att(2600); const c1 = await cam(page);
@@ -47,6 +47,7 @@ async function essaiZoom(page, base, journal = console.log, relancer) {
   await page.evaluate(() => { localStorage.setItem('gf:essai-trouve', '1'); });
   const fil0 = await page.evaluate(() => localStorage.getItem('gf:carte-filtres'));
   // relance : nouvelle session (sessionStorage vide), mêmes données sur l'appareil
+  await att(5000); // le navigateur enregistre le stockage de l'appareil après un court délai : arrêt forcé après l'écriture
   page = await relancer(); cdp = await page.context().newCDPSession(page); const p2 = page; await ouvrir(p2); const r1 = await cam(p2);
   ok(Math.abs(r1.s / c0.s - 1) < 0.01 && Math.hypot(r1.x - c0.x, r1.y - c0.y) < 2 / c0.s, `relance : carte entière centrée (zoom ×${(r1.s / c0.s).toFixed(2)}, écart ${Math.round(Math.hypot(r1.x - c0.x, r1.y - c0.y))})`);
   ok(await p2.evaluate((f) => localStorage.getItem('gf:essai-trouve') === '1' && localStorage.getItem('gf:carte-filtres') === f, fil0), 'relance : données de l’appareil (filtres, progression) conservées');
@@ -54,7 +55,7 @@ async function essaiZoom(page, base, journal = console.log, relancer) {
   const id = await page.evaluate(() => window.__CARTE.atlas.feats().find((f) => !f.label && !f.commu && f.cat === 'vehicules').id);
   const p3 = page; await ouvrir(p3, '?focus=' + encodeURIComponent(id)); await p3.waitForTimeout(1500);
   const foc = await p3.evaluate((id) => { const A = window.__CARTE.atlas, f = A.feats().find((x) => x.id === id), [sx, sy] = A.toScreen(f.x, f.y), r = A.stage.getBoundingClientRect(); return { act: A.active(), s: A.cam.s, dedans: sx > 0 && sy > 0 && sx < r.width && sy < r.height }; }, id);
-  ok(foc.act === id && foc.dedans && foc.s > c0.s * 1.5, 'lien direct vers un repère : repère choisi et zoomé');
+  ok(foc.act === id && foc.dedans && foc.s > c0.s * 1.5, `lien direct vers un repère : repère choisi et zoomé (${foc.act === id ? 'choisi' : 'non choisi : ' + foc.act}, ${foc.dedans ? 'à l’écran' : 'hors écran'}, zoom ×${(foc.s / c0.s).toFixed(2)})`);
 
   // ===== 2. zoom =====
   await page.evaluate(() => { sessionStorage.clear(); }); await ouvrir(page);
