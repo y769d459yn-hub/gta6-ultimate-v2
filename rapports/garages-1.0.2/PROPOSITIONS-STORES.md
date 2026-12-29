@@ -1,9 +1,11 @@
 # Stores : propositions Garages + réinitialisation (rien n'est modifié sur l'App Store ni sur Google Play)
 
+**Mise à jour du 29/12 (validation du propriétaire)** : textes finalisés dans `app/store/aso/FICHE-APP-STORE-1.0.2.md` et `app/store/NOTES-1.0.2.md` ; visuel final n° 10 dans `app/store/aso/visuels/` (`iphone-10-garages.jpg`, `ipad-10-garages.jpg`). Les éléments ci-dessous sont l'historique de la proposition.
+
 ## Visuel « Gère tes garages »
 - Fichiers prêts au format App Store, en JPEG sans transparence :
-  - `app/store/aso/garages/visuels/iphone-09-garages.jpg` (1320 × 2868, iPhone 6,9") ;
-  - `app/store/aso/garages/visuels/ipad-09-garages.jpg` (2064 × 2752, iPad 13").
+  - (remplacé par `visuels/iphone-6.9/iphone-10-garages.jpg`) (1320 × 2868, iPhone 6,9") ;
+  - (remplacé par `visuels/ipad-13/ipad-10-garages.jpg`) (2064 × 2752, iPad 13").
 - Même gabarit que les 8 visuels 1.0.2. Ils sont refaits par `captures-garages.cjs` puis `composer-garages.cjs`.
 - Contenu : écran réel de la rubrique et fragment réel du comparateur. Aucune image Rockstar. Données de démonstration.
 - Place proposée : **en 5ᵉ position**, après les armes. C'est une nouveauté forte, et elle reste visible sans faire défiler longtemps. Sinon, il remplace « 8 – hors ligne », dont l'argument est déjà dans la description.

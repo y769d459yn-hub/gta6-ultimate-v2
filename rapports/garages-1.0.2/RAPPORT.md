@@ -143,3 +143,11 @@ Captures réelles (iPhone 393 et 440, Android 412, iPad 820 et 1032, portrait et
 3. **Réinitialisation des objets à collectionner** : exclue pour respecter la consigne de protéger les collections, les XP et les badges. Ces objets se décochent un par un dans chaque collection. Une option séparée, avec avertissement sur les XP et les badges, reste possible si tu la souhaites.
 4. **Visuel App Store** : il s'agit d'une proposition (`app/store/aso/garages/visuels/`). Il faut décider de sa place parmi les 8 visuels actuels (voir `PROPOSITIONS-STORES.md`).
 5. **Site** : l'ajout de fiches individuelles des garages est une proposition qui attend ton accord (voir `PROPOSITIONS-SEO.md`).
+
+## Vérifications finales avant fusion (29/12)
+- Carte : 21/21 garages ont un repère visible dans « Garages et propriétés » et dans la bonne sous-catégorie (8 payants, 4 gratuits, 6 à débloquer, 3 exclusifs). Aucun doublon : les homonymes sont des lieux de la même rue (ponts, bars, planque). Depuis chaque repère, on ouvre la fiche du garage en un geste (testé dans l'appli, 21/21).
+- Fiabilité : `FIABILITE.md` (21 garages, 27 sources, réserves listées).
+- Réinitialisation : encadré visible « Collections protégées », qui précise que les objets à collectionner sont exclus. Aucune réinitialisation des collections n'est proposée.
+- Restauration : elle fonctionne après une fermeture complète de l'appli. Elle fonctionne aussi entre appareils (11/11 scénarios). La copie de restauration reste sur l'appareil qui a réinitialisé ; une fois restaurés, les repères se synchronisent sur les autres appareils.
+- Non-régression : essai-carte 29/29, zoom conforme, navigation 18/18, demande d'avis OK, compatibilité 1.0.0 et 1.0.1 25/25, aucun débordement, SEO inchangé.
+- App Store : visuel n° 10 « Garages ». Les captures déjà changées par le propriétaire dans App Store Connect restent intactes.

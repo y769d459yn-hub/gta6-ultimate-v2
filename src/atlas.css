@@ -938,3 +938,6 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .atp-panel .pn-pg--c li > button:first-child { grid-template-columns: minmax(0, 1fr) auto; }
 .atp-panel .pn-pg--c li > .pn-pg-near { display: inline-flex; width: auto; padding: 0 12px; border-radius: 999px; }
 @media (max-width: 420px) { .atp-panel .pn-pg--c li { flex-wrap: wrap; gap: 2px 8px; } .atp-panel .pn-pg--c li > .pn-pg-near { margin: 0 0 6px 8px; min-height: 36px; } }
+.atp-panel .pn-raz-col { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(61, 220, 132, .35); background: rgba(61, 220, 132, .08); color: #d8f7e6; font-size: .84rem; line-height: 1.45; }
+.atp-panel .pn-raz-col .ic { width: 18px; height: 18px; flex: none; color: #3ddc84; margin-top: 1px; }
+.atp-panel .pn-raz-col b { display: block; color: #b8ffd8; }

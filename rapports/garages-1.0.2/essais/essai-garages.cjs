@@ -111,6 +111,31 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   t = await pg.evaluate(() => JSON.parse(localStorage.getItem('lg:carte-trouves')));
   ok([...autres, ...veh, ...prop].every((i) => t.includes(i)) && garde.every((i) => t.includes(i)), 'restauration : tout est revenu, rien de perdu');
   ok(await pg.evaluate(() => !localStorage.getItem('lg:carte-raz')), 'copie de restauration effacée après usage');
+  // collections protégées : mention visible dans la fenêtre
+  await clk('[data-prog]'); await sleep(400); await clk('[data-raz]'); await sleep(300);
+  ok(await pg.locator('.pn-raz-col').isVisible() && /exclus/.test(await pg.locator('.pn-raz-col').innerText()), 'fenêtre : « Collections protégées… exclus » affiché sans dépliage');
+  // réinitialisation puis fermeture complète de l'appli (nouvel onglet, sessionStorage vide) : restauration toujours possible
+  await pg.locator('[data-raz-ok]').check(); await clk('[data-raz-oui]'); await sleep(500);
+  const apresRaz = await pg.evaluate(() => JSON.parse(localStorage.getItem('lg:carte-trouves')));
+  await pg.close(); const pg2 = await ctx.newPage(); pg2.on('pageerror', (e) => errs.push(e.message));
+  await pg2.evaluate(() => 0); await pg2.goto(B + 'carte/index.html'); await sleep(2500);
+  await pg2.evaluate(() => sessionStorage.clear()); await pg2.reload(); await sleep(2500);
+  ok(JSON.stringify(await pg2.evaluate(() => JSON.parse(localStorage.getItem('lg:carte-trouves')))) === JSON.stringify(apresRaz), 'après fermeture : la réinitialisation est conservée');
+  await pg2.locator('[data-prog]').first().evaluate((e) => e.click()); await sleep(500);
+  ok(await pg2.locator('[data-raz-rest]').count() === 1, 'après fermeture : « Restaurer la dernière réinitialisation » toujours proposé');
+  await pg2.locator('[data-raz-rest]').evaluate((e) => e.click()); await sleep(500);
+  const tR = await pg2.evaluate(() => JSON.parse(localStorage.getItem('lg:carte-trouves')));
+  ok([...autres, ...veh, ...prop].every((i) => tR.includes(i)) && garde.every((i) => tR.includes(i)), 'après fermeture : restauration complète, rien de perdu');
+  // les 21 garages : repère accessible et accès direct à la fiche
+  const GL = await pg2.evaluate(async () => (await (await fetch('../data/ui-donnees.json')).json()).garages.liste.map((g) => [g.id, g.c]));
+  let nOk = 0, kos = [];
+  for (const [id, c] of GL) {
+    await pg2.goto(B + 'carte/index.html?focus=' + c); try { await pg2.waitForSelector('.acs-gar-f', { timeout: 8000 }); } catch (e) { /* */ }
+    const h = await pg2.locator('.acs-gar-f').first().getAttribute('href').catch(() => null);
+    const site = await pg2.locator('.pn-gar a[href*="' + id + '"]').count();
+    if (h && h.endsWith('#/g/' + id) && site) { await pg2.goto(new URL(h, pg2.url()).href); try { await pg2.waitForSelector('.gr-fiche h1', { timeout: 6000 }); nOk++; } catch (e) { kos.push(id + ' (fiche)'); } } else kos.push(id + ' (lien)');
+  }
+  ok(nOk === 21, `21 garages : repère ouvert sur la carte et fiche atteinte en un geste (${nOk}/21)${kos.length ? ' ✗ ' + kos.join(', ') : ''}`);
   ok(!errs.length, 'aucune erreur JavaScript' + (errs.length ? ' : ' + errs.slice(0, 3).join(' | ') : ''));
   await br.close(); console.log(ko ? ko + ' échec(s)' : 'tout est bon'); process.exit(ko ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(2); });

@@ -32,3 +32,35 @@ Gel SEO respecté sur cette branche : aucun titre, aucune description, aucun H1,
    - trophée Little Boxes ;
    - BuckMe Gold réduction.
 4. **Données structurées** : `BreadcrumbList` seulement, comme sur les autres fiches. Pas de `Product` ni de `Offer` : un prix du jeu n'est pas une offre commerciale.
+
+## Annexe : les 21 fiches proposées (à valider, non appliquées)
+
+Modèle : URL nouvelle (aucune URL existante modifiée), titre ≤ 60 caractères visé, description ≤ 160, H1 = nom exact du garage. Contenu repris de la fiche de l'appli (prix, places, emplacement, condition anti-spoiler repliable, véhicule offert, liens carte / mission / comparateur). Canonical propre, BreadcrumbList, ajout au sitemap à la publication, aucune demande d'indexation automatisée. Les ancres `#gar-<id>` de la page actuelle restent valables, avec un lien « Fiche complète » depuis chaque ligne du comparateur.
+
+| URL | Titre (caractères) | Description (caractères) | H1 |
+|---|---|---|---|
+| `encyclopedie/garages/mitchel-auto-center/` | Mitchel Auto Center GTA 6 : prix, places et emplacement (55) | Mitchel Auto Center dans GTA 6 : 5 000 $ (4 000 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (131) | Mitchel Auto Center |
+| `encyclopedie/garages/persistence-road/` | Persistence Road Garage GTA 6 : prix, places et emplacement (59) | Persistence Road Garage dans GTA 6 : 9 500 $ (7 600 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (135) | Persistence Road Garage |
+| `encyclopedie/garages/7th-avenue/` | 7th Avenue Garage GTA 6 : prix, places et emplacement (53) | 7th Avenue Garage dans GTA 6 : 15 000 $ (12 000 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (131) | 7th Avenue Garage |
+| `encyclopedie/garages/store-n-bolt/` | Store n' Bolt GTA 6 : prix, places et emplacement (49) | Store n' Bolt dans GTA 6 : 21 000 $ (16 800 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (127) | Store n' Bolt |
+| `encyclopedie/garages/wyatt-motors/` | Wyatt Motors GTA 6 : prix, places et emplacement (48) | Wyatt Motors dans GTA 6 : 27 000 $ (21 600 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (126) | Wyatt Motors |
+| `encyclopedie/garages/vela-rota-drive/` | Vela Rota Drive Garage GTA 6 : prix, places et emplacement (58) | Vela Rota Drive Garage dans GTA 6 : 30 000 $ (24 000 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (136) | Vela Rota Drive Garage |
+| `encyclopedie/garages/bonita-court/` | Bonita Court Garage GTA 6 : prix, places et emplacement (55) | Bonita Court Garage dans GTA 6 : 42 500 $ (34 000 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (133) | Bonita Court Garage |
+| `encyclopedie/garages/atlantic-court/` | Atlantic Court Garage GTA 6 : prix, places et emplacement (57) | Atlantic Court Garage dans GTA 6 : 50 000 $ (40 000 $ avec BuckMe Gold), 1 place, emplacement exact et achat via Vice City Real Estate. (135) | Atlantic Court Garage |
+| `encyclopedie/garages/port-gellhorn-station/` | Port Gellhorn Station Garage GTA 6 : comment l'obtenir (54) | Port Gellhorn Station Garage dans GTA 6 : garage gratuit offert par l'histoire, 1 place, mission qui le débloque et emplacement exact. (134) | Port Gellhorn Station Garage |
+| `encyclopedie/garages/thompson-court/` | Thompson Court Garage GTA 6 : comment l'obtenir (47) | Thompson Court Garage dans GTA 6 : garage gratuit offert par l'histoire, 2 places, mission qui le débloque et emplacement exact. (128) | Thompson Court Garage |
+| `encyclopedie/garages/ne-15th-street/` | NE 15th Street Garage GTA 6 : comment l'obtenir (47) | NE 15th Street Garage dans GTA 6 : garage gratuit offert par l'histoire, 2 places, mission qui le débloque et emplacement exact. (128) | NE 15th Street Garage |
+| `encyclopedie/garages/pegassi-residences-garage/` | Pegassi Residences Garage GTA 6 : comment l'obtenir (51) | Pegassi Residences Garage dans GTA 6 : garage gratuit offert par l'histoire, 3 places, mission qui le débloque et emplacement exact. (132) | Pegassi Residences Garage |
+| `encyclopedie/garages/del-rio-boulevard/` | Del Rio Boulevard Garage GTA 6 : comment l'obtenir (50) | Del Rio Boulevard Garage dans GTA 6 : comment le débloquer gratuitement, véhicule offert, emplacement exact et conseils pour ne pas le manquer. (143) | Del Rio Boulevard Garage |
+| `encyclopedie/garages/southside-storage/` | Southside Storage GTA 6 : comment l'obtenir (43) | Southside Storage dans GTA 6 : comment le débloquer gratuitement, véhicule offert, emplacement exact et conseils pour ne pas le manquer. (136) | Southside Storage |
+| `encyclopedie/garages/domestic-timbers/` | Domestic Timbers GTA 6 : comment l'obtenir (42) | Domestic Timbers dans GTA 6 : comment le débloquer gratuitement, véhicule offert à l'intérieur et emplacement exact. (116) | Domestic Timbers |
+| `encyclopedie/garages/paradise-garage/` | Paradise Garage GTA 6 : comment l'obtenir (41) | Paradise Garage dans GTA 6 : garage exclusif (Édition Ultimate), 1 place, véhicule offert, quand le récupérer et où il se trouve. (129) | Paradise Garage |
+| `encyclopedie/garages/shore-court/` | Shore Court Garage GTA 6 : comment l'obtenir (44) | Shore Court Garage dans GTA 6 : garage exclusif (Vintage Vice City Pack), 1 place, véhicule offert, quand le récupérer et où il se trouve. (138) | Shore Court Garage |
+| `encyclopedie/garages/caledonia-boulevard/` | Caledonia Boulevard Garage GTA 6 : comment l'obtenir (52) | Caledonia Boulevard Garage dans GTA 6 : garage exclusif (GTA+), 1 place, véhicule offert, quand le récupérer et où il se trouve. (128) | Caledonia Boulevard Garage |
+| `encyclopedie/garages/scuttlebutt-drive/` | Scuttlebutt Drive Garage GTA 6 : comment l'obtenir (50) | Scuttlebutt Drive Garage dans GTA 6 : comment le débloquer gratuitement, véhicule offert à l'intérieur et emplacement exact. (124) | Scuttlebutt Drive Garage |
+| `encyclopedie/garages/diablo-roofing/` | Diablo Roofing Garage GTA 6 : comment l'obtenir (47) | Diablo Roofing Garage dans GTA 6 : comment le débloquer gratuitement, véhicule offert à l'intérieur et emplacement exact. (121) | Diablo Roofing Garage |
+| `encyclopedie/garages/mcclane-garage/` | McClane Garage GTA 6 : comment l'obtenir (40) | McClane Garage dans GTA 6 : comment le débloquer gratuitement, véhicule offert à l'intérieur et emplacement exact. (114) | McClane Garage |
+
+Titres de plus de 60 caractères (à raccourcir au cas par cas si tu valides) : aucun.
+
+Calendrier proposé : publication groupée des 21 fiches après la mise en ligne de la 1.0.2, puis suivi dans la Search Console à J+14 et J+30 (impressions des requêtes « garage GTA 6 »). Aucune fiche ne sera créée sans ton accord.

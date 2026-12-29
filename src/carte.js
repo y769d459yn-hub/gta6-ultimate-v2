@@ -647,7 +647,7 @@
   const razEfface = () => { try { localStorage.removeItem(KEY_RAZ); } catch (e) { /* */ } };
   function razBloc() {
     const n = razCibles('').length, r = razSauve();
-    return `<div class="pn-raz-b">${n ? `<button type="button" class="pn-raz-go" data-raz>${ic('refresh')}<span><b>Réinitialiser les repères trouvés</b><small>Tous, ou ceux d’une catégorie · confirmation demandée</small></span></button>` : ''}
+    return `<div class="pn-raz-b">${n ? `<button type="button" class="pn-raz-go" data-raz>${ic('refresh')}<span><b>Réinitialiser les repères trouvés</b><small>Tous, ou ceux d’une catégorie · objets à collectionner exclus</small></span></button>` : ''}
       ${r ? `<button type="button" class="pn-lnk pn-raz-rest" data-raz-rest>${ic('replay')}Restaurer la dernière réinitialisation (${r.ids.length} repère${r.ids.length > 1 ? 's' : ''}, ${new Date(r.ts).toLocaleDateString('fr-FR')})</button>` : ''}</div>`;
   }
   const razMaj = () => { saveT(); atlas.markFound(trouves); comptes(); applyFilter(); };
@@ -680,11 +680,12 @@
         <label class="pn-raz-o"><input type="radio" name="raz" value="cat"><span><b>Une seule catégorie</b><small>Choisis-la ci-dessous</small></span></label>
         <select class="pn-raz-s" data-raz-cat aria-label="Catégorie à réinitialiser" disabled>${lc.map(({ c, n }) => `<option value="${c.id}"${c.id === cat ? ' selected' : ''}${n ? '' : ' disabled'}>${escH(c.nom)} (${n})</option>`).join('')}</select>
         <p class="pn-raz-n" data-raz-n aria-live="polite"></p>
+        <p class="pn-raz-col">${ic('shield')}<span><b>Collections protégées</b> Les objets à collectionner${nCol ? ` (${nCol} trouvé${nCol > 1 ? 's' : ''})` : ''} sont exclus de cette réinitialisation : la progression des collections, tes XP et tes badges ne changent pas.</span></p>
         <details class="pn-raz-k"><summary>${ic('shield')}Ce qui est conservé</summary><ul>
-          <li>Tes objets à collectionner${nCol ? ` (${nCol} trouvé${nCol > 1 ? 's' : ''})` : ''}, la progression des collections, tes badges et tes XP</li>
+          <li>Tes objets à collectionner, la progression des collections, tes badges et tes XP</li>
           <li>Tes véhicules, armes et garages possédés, et leurs rangements</li><li>Tes missions terminées et tes secrets découverts</li>
           <li>Tes favoris, ton profil, tes préférences et tes filtres</li></ul></details>
-        <label class="pn-raz-c"><input type="checkbox" data-raz-ok><span>Je confirme vouloir retirer le statut « trouvé » de ces repères.</span></label>
+        <label class="pn-raz-c"><input type="checkbox" data-raz-ok><span>Je confirme vouloir retirer le statut « trouvé » de ces repères (hors objets à collectionner).</span></label>
       </div>
       <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-raz-no><span>Annuler</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--danger" data-raz-oui disabled><span data-raz-l>Réinitialiser</span><i>${ic('refresh')}</i></button></div>`, 'grand');
     const ok = $('[data-raz-ok]', panel), go = $('[data-raz-oui]', panel), sel = $('[data-raz-cat]', panel);

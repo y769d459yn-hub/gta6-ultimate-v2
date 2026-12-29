@@ -44,4 +44,22 @@ synchroniser(Bp); ok(none(Bp, RAZ) && has(Bp, ['o-nouveau-B', ...GARDE]), '3. B 
 // 4. sans compte : rien ne part (pas de serveur), rien d'autre ne change
 const inv = app('invité'); inv.enLigne = false; inv.L.trouves = [...RAZ, ...GARDE]; inv.L.trouves = inv.L.trouves.filter((x) => !RAZ.includes(x));
 ok(none(inv, RAZ) && has(inv, GARDE) && srv.d && !srv.d.trouves.includes('invite'), '4. invité : réinitialisation locale uniquement');
+// 5. restauration sur A (copie locale) après réinitialisation synchronisée : revient sur B en ligne
+A = app('A'); Bp = app('B'); srv.d = null;
+modifier(A, (L) => { L.trouves.push(...RAZ, ...GARDE); }); synchroniser(Bp);
+modifier(A, (L) => { L.trouves = L.trouves.filter((x) => !RAZ.includes(x)); }); synchroniser(Bp);
+modifier(A, (L) => { RAZ.forEach((x) => { if (!L.trouves.includes(x)) L.trouves.push(x); }); }); // « Restaurer » = réunion
+synchroniser(Bp); ok(has(Bp, [...RAZ, ...GARDE]), '5. restauration sur A : les repères reviennent sur B, le reste intact');
+// 6. restauration pendant que B est hors ligne avec une découverte locale : rien ne se perd, rien ne re-disparaît
+A = app('A'); Bp = app('B'); srv.d = null;
+modifier(A, (L) => { L.trouves.push(...RAZ, ...GARDE); }); synchroniser(Bp);
+modifier(A, (L) => { L.trouves = L.trouves.filter((x) => !RAZ.includes(x)); }); synchroniser(Bp);
+Bp.enLigne = false; modifier(Bp, (L) => L.trouves.push('o-nouveau-B'));
+modifier(A, (L) => { RAZ.forEach((x) => L.trouves.push(x)); });
+Bp.enLigne = true; synchroniser(Bp); synchroniser(A);
+ok(has(Bp, [...RAZ, ...GARDE, 'o-nouveau-B']) && has(A, [...RAZ, 'o-nouveau-B']), '6. B hors ligne puis reconnecté : restauration de A et découverte de B réunies sur les deux appareils');
+// 7. fermeture de l'appli entre réinitialisation et restauration : l'état local persiste (même objet = même stockage)
+A = app('A'); srv.d = null; modifier(A, (L) => { L.trouves.push(...RAZ); }); modifier(A, (L) => { L.trouves = []; });
+const persist = JSON.parse(JSON.stringify(A)); const A2 = Object.assign(app('A'), persist); synchroniser(A2);
+ok(none(A2, RAZ), '7. réouverture puis synchronisation : la réinitialisation n’est pas annulée par le compte');
 console.log(ko ? ko + ' échec(s)' : 'tout est bon'); process.exit(ko ? 1 : 0);
