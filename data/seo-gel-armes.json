@@ -5,10 +5,10 @@
  "apres_gel": {
   "_note": "À appliquer seulement après le 24/12 et sur accord explicite du propriétaire. Le build signale tout écart entre les nombres de la description et les données (armes, variantes).",
   "description_validee_16_12": "Découvrez les 99 armes de GTA 6 : prix, statistiques, boutiques, emplacements des 130 variantes uniques, carte interactive et comparateur.",
-  "description_proposee": "Découvrez les 92 armes confirmées de GTA 6 : prix, statistiques, boutiques, 132 variantes uniques et où les obtenir, carte interactive et comparateur.",
+  "description_proposee": "Découvrez les 98 armes confirmées de GTA 6 : prix, statistiques, boutiques, 132 variantes uniques et où les obtenir, carte interactive et comparateur.",
   "ecart": "Validée le 16/12 sous réserve des chiffres définitifs : 99 armes recensées dont 92 confirmées et 7 à confirmer ; les 132 variantes appartiennent toutes à des armes confirmées (125 ont un repère sur la carte, 7 n'en ont pas : 3 récompenses de mission, 4 exclusives à l'Édition Ultimate). Le build vérifie ces nombres avant application.",
   "appliquer": true,
-  "applique_le": "2026-12-16 (exception au gel accordée par le propriétaire)"
+  "applique_le": "2026-12-16 (exception au gel accordée par le propriétaire) ; chiffre corrigé le 29/12 (92 → 98 : 6 armes confirmées lors de la revue des mentions, erreur avérée)"
  },
  "fiches": {
   "_note": "Gel SEO (17/12) : titre et description des fiches dont seul le nombre d'emplacements gratuits a changé (rapprochement des images de la carte). Retirer après accord du propriétaire.",
@@ -58,11 +58,6 @@
    "desc": "FF-SR dans GTA 6 : fusil de précision, prix 2 950 $, statistiques, 2 emplacements gratuits, 1 variante unique. Carte et conditions d’obtention.",
    "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
   },
-  "glr40": {
-   "title": "GLR40 GTA 6 : emplacements et obtention",
-   "desc": "GLR40 dans GTA 6 : . Carte et conditions d’obtention.",
-   "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
-  },
   "h-at": {
    "title": "H-AT GTA 6 : emplacements et obtention",
    "desc": "H-AT dans GTA 6 : lance-projectiles, 11 emplacements gratuits. Carte et conditions d’obtention.",
@@ -87,6 +82,11 @@
    "title": "VF5C GTA 6 : prix, stats et emplacements",
    "desc": "VF5C dans GTA 6 : mitraillette, prix 2 600 $, statistiques, 1 variante unique. Carte et conditions d’obtention.",
    "_motif": "17/12 (lot 2 performances) : barres ajoutées ou masquées (data/armes-perf.json) ; titre et description figés pendant le gel SEO."
+  },
+  "glr40": {
+   "title": "GLR40 GTA 6 : emplacements et obtention",
+   "desc": "GLR40 dans GTA 6 : lance-projectiles, statistiques. Carte et conditions d’obtention.",
+   "_motif": "29/12 : titre conservé ; description corrigée (« GLR40 dans GTA 6 : . » vide en production, erreur avérée)."
   }
  }
 }

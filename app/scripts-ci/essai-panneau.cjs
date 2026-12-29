@@ -45,7 +45,11 @@ async function essaiPanneau(page, base, journal = console.log) {
   ok(!!sel, 'repère toujours sélectionné sur la carte');
   // aucune source ni attribution sur la carte
   const src = await page.evaluate(() => { const t = document.querySelector('.atp').innerHTML + document.querySelector('.acs').innerHTML; return /GTADB|Open GTA 6 Map|Sources et licences|<dt>Source<|at-credit/.test(t); });
-  ok(!src, 'aucune source ni attribution affichée sur la carte');
+  ok(!src, 'aucune source affichée sur la carte');
+  await page.click('[data-acs-x]'); await att(700);
+  const cr = await page.evaluate(() => { const a = document.querySelector('.at-cr'); if (!a) return null; const r = a.getBoundingClientRect(); return { lab: a.getAttribute('aria-label'), href: a.getAttribute('href'), h: r.height, vu: r.width > 0 && document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2) === a }; });
+  ok(cr && cr.vu && cr.h <= 24 && cr.lab === 'Crédits et licences de la carte' && /a-propos\/.*#sources$/.test(cr.href), 'attribution discrète « © » accessible, vers les crédits de la page À propos');
+  await page.goto(base + 'carte/index.html?focus=' + id); await page.waitForFunction(() => window.__CARTE && window.__CARTE.atlas, null, { timeout: 30000 }); await att(2500);
   // plein écran : commandes gardées, sortie visible, fiche conservée
   await page.click('[data-explore]'); await att(900);
   const pe = await page.evaluate(() => { const b = document.querySelector('[data-explore]'), r = b.getBoundingClientRect(); return { on: document.documentElement.classList.contains('lg-explore'), sortie: r.width > 0 && r.bottom <= innerHeight && b.getAttribute('aria-label') }; });

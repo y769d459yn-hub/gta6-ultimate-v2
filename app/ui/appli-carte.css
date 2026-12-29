@@ -233,3 +233,6 @@ html.lg-explore body.acs-on .atp .atp-ctrl,html.lg-explore body.acs-on .atp.has-
 .lg-explore .acs{bottom:calc(env(safe-area-inset-bottom,0px) + 8px);border-radius:22px;left:8px;right:8px;border-bottom:1px solid #2C333D}
 .lg-explore .ac-n{top:calc(env(safe-area-inset-top,0px) + 66px)!important}
 @media (min-width:700px) and (max-width:899px){.acs{left:calc(50% - 280px);right:calc(50% - 280px);border-radius:22px 22px 0 0}.lg-explore .acs{left:calc(50% - 280px);right:calc(50% - 280px);border-radius:22px}}
+html body.acs-on .at-cr{visibility:visible;right:auto;left:calc(10px + var(--sal,env(safe-area-inset-left,0px)));bottom:calc(env(safe-area-inset-bottom,0px) + 92px + var(--acs-h,0px))}
+html body.acs-on:has(.acs.acs-g) .at-cr,html body.acs-on:has(.acs.acs-r) .at-cr{visibility:hidden}
+html.lg-explore body.acs-on .at-cr{bottom:calc(env(safe-area-inset-bottom,0px) + 28px + var(--acs-h,0px))}

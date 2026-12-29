@@ -88,7 +88,7 @@
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
-      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-credit, .tabbar')],
+      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-cr, .tabbar')],
       onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
     });
     atlas.setCommu(commu); atlas.markFound(trouves);
@@ -96,7 +96,9 @@
     $$('[data-pop]').forEach((b) => { const p = (OPT.populaires || []).find((x) => x.id === b.dataset.pop); if (!p || !nPop(p)) b.hidden = true; });
     comptes(); sync(); applyFilter();
     // attribution minimale toujours visible (licence CC BY 4.0 du fond et des lieux) ; le détail est dans Filtres > Sources et licences
-    // 29/12 (décision du propriétaire) : aucune source ni attribution affichée sur la carte ; crédits sur la page À propos
+    // 29/12 (décision du propriétaire) : aucune source sur la carte ; attribution discrète (licence CC BY 4.0 du fond et des lieux) :
+    // un petit « © » qui mène aux crédits complets de la page À propos (titre, auteurs, licence, modifications)
+    if (!$('.at-cr')) { const cr = document.createElement('a'); cr.className = 'at-cr'; cr.textContent = '©'; cr.href = '../a-propos/' + (/\.html$/.test(location.pathname) ? 'index.html' : '') + '#sources'; cr.setAttribute('aria-label', 'Crédits et licences de la carte'); cr.title = 'Crédits de la carte'; stage.appendChild(cr); }
     const focus = params.get('focus');
     const f = focus && atlas.feats().find((x) => x.id === focus);
     // arrivée par un lien (mission, lieu…) : le point est mis en avant, le reste s'efface

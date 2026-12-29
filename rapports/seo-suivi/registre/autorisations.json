@@ -318,6 +318,18 @@
         "h1",
         "canonical"
       ]
+    },
+    {
+      "pr": "claude/carte-panneau",
+      "date_accord": "2026-12-29",
+      "note": "Erreurs avérées corrigées avant la finalisation 1.0.2 (demande du propriétaire du 29/12) : armes/ annonçait 92 armes confirmées, les données en comptent 98 ; description de la GLR40 vide (« GLR40 dans GTA 6 : . »).",
+      "pages": [
+        "armes/",
+        "armes/glr40/"
+      ],
+      "champs": [
+        "description"
+      ]
     }
   ]
 }
