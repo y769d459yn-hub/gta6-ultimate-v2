@@ -1,0 +1,897 @@
+{
+ "genere": "2026-12-29",
+ "garages": [
+  {
+   "numero": 1,
+   "id": "mitchel-auto-center",
+   "nom": "Mitchel Auto Center",
+   "fichier_attendu": "mitchel-auto-center.webp",
+   "fichier_archive_29_12": "01-mitchel-auto-center.webp",
+   "verifie": {
+    "localisation": "Port Gellhorn (Kelly County)",
+    "secteur": "kelly",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-002",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Kelly County, côte nord-ouest de Leonida ; inspiration supposée : le Panhandle de Floride (ville portuaire, bâtiments plus anciens, chênes à mousse espagnole).",
+    "piste_illustration": "Petit atelier automobile indépendant d'une ville portuaire défraîchie du nord-ouest (Port Gellhorn, Kelly County)"
+   },
+   "apercu_archive_29_12": "atelier stuc beige et turquoise, deux rideaux métalliques, emblème clé croisée",
+   "prompt": "a small independent auto repair shop in a run-down coastal Florida Panhandle port town, single-storey cinder block building with two roll-up bay doors, faded paint, oil-stained concrete apron, rusty chain-link fence, utility poles, overcast humid late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 2,
+   "id": "persistence-road",
+   "nom": "Persistence Road Garage",
+   "fichier_attendu": "persistence-road.webp",
+   "fichier_archive_29_12": "02-persistence-road.webp",
+   "verifie": {
+    "localisation": "Bellville (sud du Leonard County)",
+    "secteur": "leonard",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-005",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Leonard County, intérieur rural ; petite ville de campagne floridienne (maisons basses, terrains ouverts).",
+    "piste_illustration": "Garage d'une maison de petite ville rurale (Bellville, Leonard County)"
+   },
+   "apercu_archive_29_12": "petit garage de maison en stuc ocre, bougainvillée, grillage",
+   "prompt": "a detached wooden carport and garage beside a modest single-storey house on a quiet rural small-town road in north Florida, live oaks with spanish moss, gravel driveway, mailbox, warm golden hour light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 3,
+   "id": "7th-avenue",
+   "nom": "7th Avenue Garage",
+   "fichier_attendu": "7th-avenue.webp",
+   "fichier_archive_29_12": "03-7th-avenue.webp",
+   "verifie": {
+    "localisation": "Vice-Dale County, à l'est de l'aéroport de Vice City",
+    "secteur": "vice-city",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-003",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Box de garage dans une zone d'activités à l'est de l'aéroport (Vice-Dale County)"
+   },
+   "apercu_archive_29_12": "bâtiment brique et stuc, rideau bleu, immeuble en fond",
+   "prompt": "a row of modern stucco commercial garage units in a light industrial park near a busy Miami airport, a passenger jet in the hazy sky, palm trees, wide asphalt lot, hot midday sun, heat haze. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 4,
+   "id": "store-n-bolt",
+   "nom": "Store n' Bolt",
+   "fichier_attendu": "store-n-bolt.webp",
+   "fichier_archive_29_12": "04-store-n-bolt.webp",
+   "verifie": {
+    "localisation": "Nord d'Ambrosia",
+    "secteur": "ambrosia",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-009",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": "Moment d'apparition dans l'appli de vente au début du chapitre 2 : une seule source, à confirmer.",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Ambrosia, petite ville industrielle (sucrerie) de l'intérieur ; bâtiments utilitaires et commerces anciens.",
+    "piste_illustration": "Centre de self-stockage au nord d'Ambrosia, petite ville sucrière"
+   },
+   "apercu_archive_29_12": "rangée de box de self-stockage, rideau vert d'eau",
+   "prompt": "a self-storage facility with long rows of orange roll-up doors, metal buildings, security gate and fence, next to sugar cane fields and a distant sugar mill smokestack in rural central Florida, late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 5,
+   "id": "wyatt-motors",
+   "nom": "Wyatt Motors",
+   "fichier_attendu": "wyatt-motors.webp",
+   "fichier_archive_29_12": "05-wyatt-motors.webp",
+   "verifie": {
+    "localisation": "Centre d'Ambrosia",
+    "secteur": "ambrosia",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-006",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Ambrosia, petite ville industrielle (sucrerie) de l'intérieur ; bâtiments utilitaires et commerces anciens.",
+    "piste_illustration": "Ancienne concession automobile au centre d'Ambrosia"
+   },
+   "apercu_archive_29_12": "ancien atelier brique et tôle, deux portes vitrées",
+   "prompt": "an old-fashioned small-town car dealership with a glass showroom and a service garage behind, 1960s roadside architecture, empty forecourt, flagpoles without flags, main street of a sleepy Florida sugar town, warm evening light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 6,
+   "id": "vela-rota-drive",
+   "nom": "Vela Rota Drive Garage",
+   "fichier_attendu": "vela-rota-drive.webp",
+   "fichier_archive_29_12": "06-vela-rota-drive.webp",
+   "verifie": {
+    "localisation": "Capri",
+    "secteur": "capri",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-004",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Capri, île résidentielle huppée près de Vice City ; villas, jardins soignés, accès au front de mer.",
+    "piste_illustration": "Garage d'une villa sur l'île huppée de Capri"
+   },
+   "apercu_archive_29_12": "villa méditerranéenne, tuiles, porte crème, mer en fond",
+   "prompt": "the private garage of a luxurious mediterranean-revival waterfront villa on an exclusive island, terracotta roof, stone driveway, manicured hedges, palm trees, yachts at a private dock, soft blue hour light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 7,
+   "id": "bonita-court",
+   "nom": "Bonita Court Garage",
+   "fichier_attendu": "bonita-court.webp",
+   "fichier_archive_29_12": "07-bonita-court.webp",
+   "verifie": {
+    "localisation": "Washington Island (Vice Beach)",
+    "secteur": "vice-beach",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-007",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice Beach, front de mer de Vice City ; inspiration réelle généralement admise : Miami Beach (Art déco, tons pastel, palmiers).",
+    "piste_illustration": "Garage résidentiel sur Washington Island (Vice Beach)"
+   },
+   "apercu_archive_29_12": "maison de style hispanique, porte en bois cintrée",
+   "prompt": "a garage under a pastel mid-century apartment building on a quiet residential street of a Miami Beach style barrier island, sea grape trees, parked scooters, bright late morning sun, turquoise sky. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 8,
+   "id": "atlantic-court",
+   "nom": "Atlantic Court Garage",
+   "fichier_attendu": "atlantic-court.webp",
+   "fichier_archive_29_12": "08-atlantic-court.webp",
+   "verifie": {
+    "localisation": "Ocean Beach (Vice Beach)",
+    "secteur": "vice-beach",
+    "type": "À acheter",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": null,
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-008",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice Beach, front de mer de Vice City ; inspiration réelle généralement admise : Miami Beach (Art déco, tons pastel, palmiers).",
+    "piste_illustration": "Garage d'un immeuble Art déco d'Ocean Beach (Vice Beach)"
+   },
+   "apercu_archive_29_12": "maison moderne blanche et bleue, planche de surf, mer",
+   "prompt": "the ground-floor garage entrance of a restored art deco apartment building with pastel facade, rounded corners and porthole windows, on a Miami Beach style side street near the ocean, neon accents glowing at dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 9,
+   "id": "port-gellhorn-station",
+   "nom": "Port Gellhorn Station Garage",
+   "fichier_attendu": "port-gellhorn-station.webp",
+   "fichier_archive_29_12": "09-port-gellhorn-station.webp",
+   "verifie": {
+    "localisation": "Port Gellhorn",
+    "secteur": "kelly",
+    "type": "Offert par l'histoire",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": "Offert en terminant « Daily Driver » (missions de Moses).",
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-010",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "Beebom : All GTA 6 Garage Locations",
+      "url": "https://beebom.com/gta-6-garage-locations/"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Kelly County, côte nord-ouest de Leonida ; inspiration supposée : le Panhandle de Floride (ville portuaire, bâtiments plus anciens, chênes à mousse espagnole).",
+    "piste_illustration": "Garage attenant à une station-service de Port Gellhorn"
+   },
+   "apercu_archive_29_12": "ancienne station-service avec auvent, étoile décorative, éolienne",
+   "prompt": "a small old gas station with an attached two-bay service garage on a coastal highway in a run-down Florida Panhandle port town, flat canopy, old pumps, cracked asphalt, cargo cranes in the distance, cloudy dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 10,
+   "id": "thompson-court",
+   "nom": "Thompson Court Garage",
+   "fichier_attendu": "thompson-court.webp",
+   "fichier_archive_29_12": "10-thompson-court.webp",
+   "verifie": {
+    "localisation": "Ocean Beach (Vice Beach)",
+    "secteur": "vice-beach",
+    "type": "Offert par l'histoire",
+    "places": 2,
+    "chapitre": 4,
+    "obtention": "Pendant « Company Cars » : parle au concierge.",
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-011",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "Beebom : All GTA 6 Garage Locations",
+      "url": "https://beebom.com/gta-6-garage-locations/"
+     },
+     {
+      "nom": "GTABase : Thompson Court Garage",
+      "url": "https://www.gtabase.com/gta-6/properties/thompson-court-garage"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice Beach, front de mer de Vice City ; inspiration réelle généralement admise : Miami Beach (Art déco, tons pastel, palmiers).",
+    "piste_illustration": "Parking privé d'un immeuble avec concierge à Ocean Beach"
+   },
+   "apercu_archive_29_12": "garage en brique à rideau noir, lierre",
+   "prompt": "the gated underground parking entrance of an upscale beachfront condominium tower with a doorman canopy, Miami Beach style, glass and white concrete, palm trees, evening with warm lobby lights. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 11,
+   "id": "ne-15th-street",
+   "nom": "NE 15th Street Garage",
+   "fichier_attendu": "ne-15th-street.webp",
+   "fichier_archive_29_12": "11-ne-15th-street.webp",
+   "verifie": {
+    "localisation": "Stockyard, Vice City",
+    "secteur": "vice-city",
+    "type": "Offert par l'histoire",
+    "places": 2,
+    "chapitre": 5,
+    "obtention": "Offert en terminant « Operation Savage Glory ».",
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-012",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "Beebom : All GTA 6 Garage Locations",
+      "url": "https://beebom.com/gta-6-garage-locations/"
+     },
+     {
+      "nom": "Showgamer : tous les garages et nombre maximal de voitures",
+      "url": "https://showgamer.com/en/guides/10189-skolko-mashin-mozhno-imet-v-gta-6-vse-garazhi-i-ih-raspolozhenie"
+     },
+     {
+      "nom": "Tech4Gamers : garages de GTA 6",
+      "url": "https://gta.tech4gamers.com/gta-6/guides/garage-locations/"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Garage dans le quartier industriel de Stockyard (Vice City)"
+   },
+   "apercu_archive_29_12": "bâtiment Art déco crème, rideau noir",
+   "prompt": "a gritty brick warehouse converted into a private garage in an old industrial district of Miami, graffiti-free brick walls, steel roll-up door, railway tracks, overhead power lines, moody overcast light after rain, wet asphalt reflections. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 12,
+   "id": "pegassi-residences-garage",
+   "nom": "Pegassi Residences Garage",
+   "fichier_attendu": "pegassi-residences-garage.webp",
+   "fichier_archive_29_12": "11-pegassi-residences.webp",
+   "verifie": {
+    "localisation": "Tequesta Retreat, Vice City",
+    "secteur": "vice-city",
+    "type": "Offert par l'histoire",
+    "places": 3,
+    "chapitre": 5,
+    "obtention": "Offert en terminant « Operation Savage Glory », avec la dernière planque.",
+    "vehicule_inclus": null,
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-013",
+    "sources": [
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "Beebom : All GTA 6 Garage Locations",
+      "url": "https://beebom.com/gta-6-garage-locations/"
+     },
+     {
+      "nom": "Showgamer : tous les garages et nombre maximal de voitures",
+      "url": "https://showgamer.com/en/guides/10189-skolko-mashin-mozhno-imet-v-gta-6-vse-garazhi-i-ih-raspolozhenie"
+     },
+     {
+      "nom": "Tech4Gamers : garages de GTA 6",
+      "url": "https://gta.tech4gamers.com/gta-6/guides/garage-locations/"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Garage privé d'une tour résidentielle de luxe (Tequesta Retreat)"
+   },
+   "apercu_archive_29_12": "résidence moderne, trois portes noires, terrasse vitrée",
+   "prompt": "the sleek private garage of a luxury high-rise residence in downtown Miami, polished concrete floor, ambient LED strip lighting, glass elevator lobby, skyline visible through the entrance at night. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 13,
+   "id": "del-rio-boulevard",
+   "nom": "Del Rio Boulevard Garage",
+   "fichier_attendu": "del-rio-boulevard.webp",
+   "fichier_archive_29_12": "13-del-rio-boulevard.webp",
+   "verifie": {
+    "localisation": "La Perle, Vice City (à côté de l'ancien Auntie's Place)",
+    "secteur": "vice-city",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": 3,
+    "obtention": "Dans l'appartement de Vice City, déverrouille l'ordinateur portable (mot de passe : Muffins, Queen, 15), lis les messages, puis tape 92665 sur le clavier à droite de la porte du garage. Il devient ta propriété, avec la Pfister Growler rose de Vanessa.",
+    "vehicule_inclus": "Pfister Growler rose de Vanessa",
+    "edition": null,
+    "services": [
+     "Gestion des armes"
+    ],
+    "repere_carte": "o-garage-016",
+    "sources": [
+     {
+      "nom": "games.gg",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pfister-growler-gta-6/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     },
+     {
+      "nom": "GTABase : Del Rio Boulevard Garage",
+      "url": "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage"
+     }
+    ]
+   },
+   "points_incertains": "Le garage peut n'apparaître qu'après une nuit de sommeil en jeu (constat de joueurs).",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Garage d'un appartement à La Perle, quartier populaire de Vice City"
+   },
+   "apercu_archive_29_12": "bâtiment brique orangé, auvent, rideau sombre",
+   "prompt": "a garage behind a modest two-storey apartment building in a colorful Little Havana style neighborhood, painted walls, laundry on balconies, mango tree, narrow alley, warm late afternoon light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 14,
+   "id": "southside-storage",
+   "nom": "Southside Storage",
+   "fichier_attendu": "southside-storage.webp",
+   "fichier_archive_29_12": "14-southside-storage.webp",
+   "verifie": {
+    "localisation": "Salton, Vice City (SW 6th Street, au nord de Slator Towing)",
+    "secteur": "vice-city",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": 3,
+    "obtention": "Photographie les 5 fresques 1010, puis tape 1010 sur le clavier à côté du rideau : le garage devient à toi avec la '95 Grotti Cheetah 1010.",
+    "vehicule_inclus": "'95 Grotti Cheetah 1010",
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-017",
+    "sources": [
+     {
+      "nom": "Beebom : 1010 Mural Locations",
+      "url": "https://beebom.com/gta-6-1010-mural-locations/"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     },
+     {
+      "nom": "GTA Culture : Southside Storage",
+      "url": "https://gtaculture.com/wiki/southside-storage"
+     }
+    ]
+   },
+   "points_incertains": "Fenêtre manquable : chapitre 3, parfois encore au début du chapitre 4 selon les guides.",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Entrepôt de stockage à Salton (Vice City)"
+   },
+   "apercu_archive_29_12": "entrepôt béton, rideau vert, palettes et fût",
+   "prompt": "a weathered southside storage warehouse with a keypad-locked roll-up door in a working-class Miami neighborhood, industrial street, chain-link fence, tow trucks parked nearby, harsh afternoon sun. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 15,
+   "id": "domestic-timbers",
+   "nom": "Domestic Timbers",
+   "fichier_attendu": "domestic-timbers.webp",
+   "fichier_archive_29_12": "15-domestic-timbers.webp",
+   "verifie": {
+    "localisation": "Balsero, Vice City (Vice-Dale County)",
+    "secteur": "vice-city",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": null,
+    "obtention": "Récompense de Randy une fois toutes ses missions de véhicules terminées (liste de souhaits puis « Delivery Day »), avec la Pegassi Tempesta.",
+    "vehicule_inclus": "Pegassi Tempesta de Raul",
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-018",
+    "sources": [
+     {
+      "nom": "games.gg",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-tempesta-supercar-gta-6/"
+     },
+     {
+      "nom": "GTA Wiki : Safehouses in GTA VI",
+      "url": "https://gta.wiki/wiki/Safehouses_in_GTA_VI"
+     },
+     {
+      "nom": "GTABase : Domestic Timbers",
+      "url": "https://www.gtabase.com/gta-6/properties/domestic-timbers"
+     },
+     {
+      "nom": "The Click : la Tempesta et Domestic Timbers",
+      "url": "https://www.theclick.gg/gta-6-collect-the-tempesta/"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Garage d'un dépôt de bois à Balsero (Vice-Dale County)"
+   },
+   "apercu_archive_29_12": "hangar bois et tôle, piles de bois",
+   "prompt": "a lumber yard with stacked timber and an open-sided metal shed used as a garage, forklift, sawdust, industrial suburb of Miami, palm trees, golden hour. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 16,
+   "id": "paradise-garage",
+   "nom": "Paradise Garage",
+   "fichier_attendu": "paradise-garage.webp",
+   "fichier_archive_29_12": "16-paradise-garage.webp",
+   "verifie": {
+    "localisation": "Watson Bay (nord-est)",
+    "secteur": "grassrivers",
+    "type": "Exclusif (édition, pack ou GTA+)",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": "Contenu de l'édition Ultimate, remis par Wyman au chapitre 2, avec la '67 Vapid Dominator Buggy.",
+    "vehicule_inclus": "'67 Vapid Dominator Buggy",
+    "edition": "Édition Ultimate",
+    "services": [
+     "Casier d'armes",
+     "Dépôt sécurisé du butin à revendre"
+    ],
+    "repere_carte": "o-garage-001",
+    "sources": [
+     {
+      "nom": "Rockstar Games : éditions de GTA VI (officiel)",
+      "url": "https://www.rockstargames.com/VI/editions"
+     },
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTABase : Paradise Garage",
+      "url": "https://www.gtabase.com/properties/gta-6/paradise-garage"
+     }
+    ]
+   },
+   "points_incertains": "Moment exact de la remise par Wyman au chapitre 2 : varie selon les guides.",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Grassrivers, marais inspirés des Everglades ; végétation dense, eau, bâtiments isolés.",
+    "piste_illustration": "Garage isolé de Watson Bay, au bord des marais de Grassrivers"
+   },
+   "apercu_archive_29_12": "maison jaune, porte bleue cintrée, marais en fond",
+   "prompt": "an isolated garage and boathouse on stilts at the edge of the Everglades, airboat at the dock, sawgrass marsh, cypress trees, humid haze, dramatic sunset sky. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 17,
+   "id": "shore-court",
+   "nom": "Shore Court Garage",
+   "fichier_attendu": "shore-court.webp",
+   "fichier_archive_29_12": "17-shore-court.webp",
+   "verifie": {
+    "localisation": "Près d'Ocean Beach (Vice Beach)",
+    "secteur": "vice-beach",
+    "type": "Exclusif (édition, pack ou GTA+)",
+    "places": 1,
+    "chapitre": 3,
+    "obtention": "Contenu du Vintage Vice City Pack, disponible au chapitre 3, avec la '55 Vapid Stanier.",
+    "vehicule_inclus": "'55 Vapid Stanier bicolore",
+    "edition": "Vintage Vice City Pack",
+    "services": [
+     "Casier d'armes",
+     "Dépôt sécurisé du butin à revendre"
+    ],
+    "repere_carte": "o-garage-014",
+    "sources": [
+     {
+      "nom": "Rockstar Games : éditions de GTA VI (officiel)",
+      "url": "https://www.rockstargames.com/VI/editions"
+     },
+     {
+      "nom": "games.gg : All Garage Locations and Their Prices",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTABase : Shore Court Garage",
+      "url": "https://www.gtabase.com/properties/gta-6/shore-court-garage"
+     }
+    ]
+   },
+   "points_incertains": "Vente séparée du Vintage Vice City Pack : non confirmée par Rockstar (seul le bonus de précommande l'est).",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice Beach, front de mer de Vice City ; inspiration réelle généralement admise : Miami Beach (Art déco, tons pastel, palmiers).",
+    "piste_illustration": "Garage d'une résidence balnéaire rétro près d'Ocean Beach"
+   },
+   "apercu_archive_29_12": "résidence balnéaire Art déco blanche et menthe",
+   "prompt": "a retro 1980s beachfront motel-style residence with a covered garage, pastel pink and teal, neon sign shapes without letters, palm trees, Miami Beach at night. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 18,
+   "id": "caledonia-boulevard",
+   "nom": "Caledonia Boulevard Garage",
+   "fichier_attendu": "caledonia-boulevard.webp",
+   "fichier_archive_29_12": "18-caledonia-boulevard.webp",
+   "verifie": {
+    "localisation": "Crosstown, Vice City",
+    "secteur": "vice-city",
+    "type": "Exclusif (édition, pack ou GTA+)",
+    "places": 1,
+    "chapitre": 3,
+    "obtention": "Pour les membres GTA+ : à récupérer dès le chapitre 3, avec la '90 Annis Venturas BLVD Elegy.",
+    "vehicule_inclus": "'90 Annis Venturas BLVD Elegy",
+    "edition": "GTA+",
+    "services": [
+     "Casier d'armes",
+     "Dépôt du butin à revendre"
+    ],
+    "repere_carte": "o-garage-019",
+    "sources": [
+     {
+      "nom": "Rockstar Games : GTA+ (officiel)",
+      "url": "https://www.rockstargames.com/VI/gta-plus"
+     },
+     {
+      "nom": "NiaMeowDB : garages de GTA VI",
+      "url": "https://meowdb.com/gta6/garages"
+     },
+     {
+      "nom": "GTA Culture : Caledonia Boulevard Garage",
+      "url": "https://gtaculture.com/wiki/caledonia-boulevard-garage"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Garage d'une maison du quartier de Crosstown (Vice City)"
+   },
+   "apercu_archive_29_12": "garage contemporain béton sombre, porte bois éclairée",
+   "prompt": "the garage of a stylish modern townhouse in a trendy urban Miami neighborhood, concrete and wood facade, murals-free walls, street trees, evening city lights. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 19,
+   "id": "scuttlebutt-drive",
+   "nom": "Scuttlebutt Drive Garage",
+   "fichier_attendu": "scuttlebutt-drive.webp",
+   "fichier_archive_29_12": "19-scuttlebutt-drive.webp",
+   "verifie": {
+    "localisation": "Key Lento (Leonida Keys), derrière la boutique Canoes and Kayaks",
+    "secteur": "leonida-keys",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": 1,
+    "obtention": "Avec Jason, bats les records de Cal sur ses 5 défis de pêche (une photo de chaque poisson). Cal t'appelle pour une surprise : laisse passer un peu de temps dans le jeu, puis va voir Joey à Coastal Auto Care. La Blazin' Phoenix t'attend dans la cour et le garage devient à toi.",
+    "vehicule_inclus": "Imponte Blazin' Phoenix",
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-015",
+    "sources": [
+     {
+      "nom": "GTABase : Scuttlebutt Drive Garage",
+      "url": "https://www.gtabase.com/gta-6/properties/scuttlebutt-drive-garage"
+     },
+     {
+      "nom": "gta6.house : défis de pêche de Cal et garage de Scuttlebutt Drive",
+      "url": "https://gta6.house/guides/gta-6-cal-fishing-blazin-phoenix-scuttlebutt-garage"
+     },
+     {
+      "nom": "Leonida Motor Club : garages gratuits",
+      "url": "https://leonidamotorclub.com/gta-6/cars/how-to-get-more-garages/"
+     }
+    ]
+   },
+   "points_incertains": null,
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Leonida Keys, archipel inspiré des Florida Keys ; constructions basses sur pilotis ou en bois, mer turquoise, marinas.",
+    "piste_illustration": "Abri derrière une boutique de canoës à Key Lento (Leonida Keys)"
+   },
+   "apercu_archive_29_12": "cabane bardage clair, rideau bleu, ponton",
+   "prompt": "a weathered wooden boat shed and garage behind a small canoe and kayak rental shop in the Florida Keys, colorful kayaks on racks, mangroves, turquoise shallow water, bright tropical afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 20,
+   "id": "diablo-roofing",
+   "nom": "Diablo Roofing Garage",
+   "fichier_attendu": "diablo-roofing.webp",
+   "fichier_archive_29_12": "20-diablo-roofing.webp",
+   "verifie": {
+    "localisation": "Salton, Vice City",
+    "secteur": "vice-city",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": 2,
+    "obtention": "Scanne les 112 œuvres de street art d'Ahol avec l'appli WAiNK. En récompense : le garage, 25 000 $ et la Blista unique d'Ahol garée à l'intérieur.",
+    "vehicule_inclus": "Blista d'Ahol (unique)",
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-020",
+    "sources": [
+     {
+      "nom": "GTABase : Diablo Roofing Garage",
+      "url": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage"
+     },
+     {
+      "nom": "GTA Culture : les 112 œuvres d’Ahol",
+      "url": "https://gtaculture.com/guides/gta-6-ahol-street-art"
+     }
+    ]
+   },
+   "points_incertains": "Nombre d'œuvres de street art : 112 (GTABase et la majorité des guides) contre 120 pour deux guides ; 112 retenu.",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Hangar d'une entreprise de toiture à Salton (Vice City)"
+   },
+   "apercu_archive_29_12": "hangar bardage métallique, palettes de tuiles, rideau rouge",
+   "prompt": "the workshop garage of a small roofing contractor in a working-class Miami neighborhood, stacks of roof tiles and ladders, pickup truck, metal building with roll-up door, late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  },
+  {
+   "numero": 21,
+   "id": "mcclane-garage",
+   "nom": "McClane Garage",
+   "fichier_attendu": "mcclane-garage.webp",
+   "fichier_archive_29_12": "21-mcclane-garage.webp",
+   "verifie": {
+    "localisation": "Est de Hamlet (près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots)",
+    "secteur": "vice-city",
+    "type": "À débloquer (défi ou secret)",
+    "places": 1,
+    "chapitre": 5,
+    "obtention": "Termine la dernière mission de l'histoire, puis ouvre la porte du garage, au sud du bâtiment de Big Shots. Tu y trouves la '70 Ganado de Jason et le pistolet de Brian.",
+    "vehicule_inclus": "'70 Ganado de Jason",
+    "edition": null,
+    "services": null,
+    "repere_carte": "o-garage-021",
+    "sources": [
+     {
+      "nom": "GTABase : McClane Garage",
+      "url": "https://www.gtabase.com/gta-6/properties/mcclane-garage"
+     },
+     {
+      "nom": "Leonida Motor Club : garages gratuits",
+      "url": "https://leonidamotorclub.com/gta-6/cars/how-to-get-more-garages/"
+     }
+    ]
+   },
+   "points_incertains": "Chapitre : un guide indique le chapitre 2 ; les vidéos de jeu montrent l'ouverture après la dernière mission (retenu).",
+   "architecture_documentee": null,
+   "suppositions": {
+    "contexte_regional": "Vice City, grande ville de Leonida ; inspiration réelle généralement admise : Miami (quartiers résidentiels, zones d'activités, tours).",
+    "piste_illustration": "Vieux garage de quartier à l'est de Hamlet, près de Palmetto Avenue"
+   },
+   "apercu_archive_29_12": "vieux garage brique et bois sombre",
+   "prompt": "an old neighborhood garage with a faded green wooden door in a quiet residential area of Homestead Florida, overgrown hedge, palm trees, a gun shop storefront nearby without readable signs, warm dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark."
+  }
+ ]
+}
