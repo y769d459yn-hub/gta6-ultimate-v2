@@ -191,3 +191,12 @@ html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]
 .acs-gar-a{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .acs-gar-b,.acs-gar-f{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:12px;border:1.5px solid #3A424D;background:none;color:#fff;font:700 14.5px Inter,system-ui,sans-serif;text-decoration:none}
 .acs-gar-b.on{border-color:#3ddc84;background:#3ddc8422;color:#7dffb8}
+
+/* 29/12 : filtres sans chevauchement : en-tête collant (titre et « Réinitialiser les filtres » défilent ensemble), pied collé au bas du panneau */
+.atp-panel:has(.pn-fcats) .pn-h{position:sticky!important;top:-2px;z-index:3;background:#0B0E13;margin:0 -16px;padding:12px 16px 10px!important;box-shadow:0 8px 12px -10px rgba(0,0,0,.8)}
+.atp-panel:has(.pn-fcats) .pn-h [data-reset-in],.atp-panel:has(.pn-fcats) [data-reset-in]{position:static!important;margin-left:auto;top:auto;right:auto;white-space:nowrap}
+.atp-panel:has(.pn-fcats) .pn-h h2{line-height:1.15!important;padding-top:2px;overflow:visible}
+.atp-panel .pn-act--f{bottom:-28px!important;margin-bottom:-28px!important}
+.atp-panel .pn-src{order:8}
+.pn-fcb b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.12;overflow-wrap:normal;min-width:0;flex:1 1 auto}.pn-fcb>span:not(.pn-fci){min-width:0;flex:1 1 auto}
+.at-credit{bottom:calc(env(safe-area-inset-bottom) + 104px)!important;right:8px!important}

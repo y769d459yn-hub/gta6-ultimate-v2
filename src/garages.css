@@ -45,3 +45,4 @@
 .v2 .gar-vu[hidden], .v2 .gar-trophee[hidden], .v2 .gar-apres[hidden] { display: none; }
 .v2 .gar-vu svg, .v2 .gar-trophee svg { width: 16px; height: 16px; }
 .v2 .gar-page { margin: 24px 0; }
+.gar-inc dd{color:#ffd08a}.gar-inc dt::before{content:"⚠ "}

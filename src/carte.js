@@ -89,18 +89,21 @@
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
-      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .tabbar')],
+      obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-credit, .tabbar')],
       onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
     });
     atlas.setCommu(commu); atlas.markFound(trouves);
     // recherches populaires sans aucun repère : masquées
     $$('[data-pop]').forEach((b) => { const p = (OPT.populaires || []).find((x) => x.id === b.dataset.pop); if (!p || !nPop(p)) b.hidden = true; });
     comptes(); sync(); applyFilter();
+    // attribution minimale toujours visible (licence CC BY 4.0 du fond et des lieux) ; le détail est dans Filtres > Sources et licences
+    if (!$('.at-credit')) { const cr = document.createElement('p'); cr.className = 'at-credit'; cr.textContent = '© GTADB · Open GTA 6 Map · CC BY 4.0'; stage.appendChild(cr); }
     const focus = params.get('focus');
     const f = focus && atlas.feats().find((x) => x.id === focus);
     // arrivée par un lien (mission, lieu…) : le point est mis en avant, le reste s'efface
     if (f) setTimeout(() => { if (f.label) return openRegion(regions[f.id]); ensureShown(f); state.spot = f.id; atlas.spot(true); if (params.get('mission')) solo(f); atlas.select(f, { fly: innerWidth >= 900 || cote(), s: .45 }); }, 250);
     else if (params.get('region') && regions[params.get('region')]) setTimeout(() => openRegion(regions[params.get('region')]), 250);
+    else if (params.get('gerer')) setTimeout(() => openGerer(), 250);
     else if (!state.vide && sel.size) setTimeout(() => { openResults(); fitResults(); }, 300);
     bind();
   }).catch((e) => { stage.textContent = 'Carte indisponible pour le moment.'; if (window.console) console.warn(e); });
@@ -542,10 +545,10 @@
           ${c.sous.length ? `<div class="pn-fsub" data-fsub="${c.id}"${on && s && s.size ? '' : ' hidden'}>${c.sous.map((x) => `<button type="button" class="pn-chip" data-fs="${c.id}:${x.id}" aria-pressed="${!!(on && s && s.has(x.id))}">${escH(x.nom)} <small>${nS(c.id, x.id)}</small></button>`).join('')}</div>` : ''}</li>`;
       }).join('')}</ul>`)}
       ${sects.length ? sect('Localisation', `<label class="pn-sect"><span class="sr-only">Région ou quartier</span><select data-sect><option value="">Toutes les régions</option>${sects.map((x) => `<option value="${escH(x)}"${x === opt.sect ? ' selected' : ''}>${escH(x)} (${secteurs[x]})</option>`).join('')}</select></label><p class="pn-fs-n">Seuls les repères dont le quartier est connu sont filtrés.</p>`) : ''}
-      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${nGarM() || opt.gmanq ? tog('gmanq', 'Uniquement les garages manquants', `${nGarM()} garage${nGarM() > 1 ? 's' : ''} pas encore possédé${nGarM() > 1 ? 's' : ''}`) : ''}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
+      ${sect('Progression', `<button type="button" class="pn-gerer" data-gerer>${ic('progress')}<span><b>Gérer mes repères trouvés</b><small>${nT() ? `${nT()} marqué${nT() > 1 ? 's' : ''} · ` : ''}réinitialiser, restaurer, exporter</small></span>${ic('chevron')}</button>${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${nGarM() || opt.gmanq ? tog('gmanq', 'Uniquement les garages manquants', `${nGarM()} garage${nGarM() > 1 ? 's' : ''} pas encore possédé${nGarM() > 1 ? 's' : ''}`) : ''}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
       ${sect('Fiabilité', `${nVerif ? tog('verif', 'Confirmés uniquement', `${nVerif} repère${nVerif > 1 ? 's' : ''} confirmé${nVerif > 1 ? 's' : ''}`) : ''}${nApprox ? tog('approx', 'Afficher les emplacements approximatifs', `Zone seulement (${nApprox})`) : ''}${nNc ? tog('nonconf', 'Afficher les informations non vérifiées', `${nNc} repères masqués par défaut`) : ''}${nPr ? tog('prouve', 'Uniquement les emplacements prouvés', `${nPr} repères : capture prise en jeu sur place ou deux sources concordantes`) : ''}${nHv ? tog('tousv', 'Afficher tous les véhicules', `${nHv} masqués par défaut : véhicules ordinaires (note sous 60) et emplacements non vérifiés`) : ''}<p class="pn-fs-n">Aucun emplacement n’est encore vérifié en jeu par notre équipe : « Confirmé » s’appuie sur une source officielle et une source indépendante.</p>`)}
       ${sect('Autres options', `${nSp ? tog('spoil', 'Masquer les spoilers', 'Cache les lieux des missions de l’histoire') : ''}${nRar ? tog('rares', 'Uniquement les éléments rares', 'Véhicules et armes uniques, objets rares') : ''}${nGl ? tog('gl', 'Uniquement les lieux de glitchs', `${nGl} lieux utilisés dans un tutoriel de glitch`) : ''}${commu.length ? tog('commu', 'Lieux de la communauté (GTADB)', 'Non vérifiés, visibles en zoomant') : ''}`)}
-      <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
+      ${sourcesHtml()}<div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser les filtres</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
     if (y) $('.pn-c', panel).scrollTop = y;
     const garder = (fn) => { fn(); state.pop = ''; comptes(); applyFilter(); openFiltres(); };
     $$('[data-fc]', panel).forEach((b) => b.addEventListener('click', () => garder(() => {
@@ -569,6 +572,7 @@
     })));
     const se = $('[data-sect]', panel); if (se) se.addEventListener('change', () => garder(() => { opt.sect = se.value; }));
     $('[data-reset-in]', panel).addEventListener('click', reset);
+    $('[data-gerer]', panel).addEventListener('click', () => openGerer('filtres'));
     $('[data-voir]', panel).addEventListener('click', () => { if (state.vide) tout(); openResults(); fitResults(); });
   }
 
@@ -593,31 +597,34 @@
     const T = F.filter((f) => trouves.has(f.id)).length;
     const pc = (a, b) => (b ? Math.round(a / b * 1000) / 10 : 0);
     const bar = (n, t, c) => `<span class="pn-bar" style="--c:${c};--p:${pc(n, t)}%" role="progressbar" aria-valuemin="0" aria-valuemax="${t}" aria-valuenow="${n}"><i></i></span>`;
-    const lignes = Object.values(cats).map((c) => { const L = F.filter((f) => f.cat === c.id), n = L.filter((f) => trouves.has(f.id)).length; return `<li style="--c:${c.color}"><button type="button" data-pg="${c.id}"><span class="pn-fci">${ic(c.icon)}</span><span><b>${escH(c.nom)}</b>${bar(n, L.length, c.color)}</span><em>${n}/${L.length}<small>${String(pc(n, L.length)).replace('.', ',')} %</small></em></button></li>`; }).join('');
+    const lignes = Object.values(cats).map((c) => { if (c.id === 'collection') { const o = objetsCol(F); return `<li style="--c:${c.color}"><button type="button" data-pg="${c.id}"><span class="pn-fci">${ic(c.icon)}</span><span><b>${escH(c.nom)}</b>${bar(o.n, o.t, c.color)}<small class="pn-pg-o">${fmtN(o.t)} objets · ${fmtN(o.e)} emplacements sur la carte</small></span><em>${o.n}/${fmtN(o.t)}<small>${String(pc(o.n, o.t)).replace('.', ',')} %</small></em></button></li>`; }
+      const L = F.filter((f) => f.cat === c.id), n = L.filter((f) => trouves.has(f.id)).length; return `<li style="--c:${c.color}"><button type="button" data-pg="${c.id}"><span class="pn-fci">${ic(c.icon)}</span><span><b>${escH(c.nom)}</b>${bar(n, L.length, c.color)}</span><em>${n}/${L.length}<small>${String(pc(n, L.length)).replace('.', ',')} %</small></em></button></li>`; }).join('');
     // par collection : trouvés, restants, pourcentage, et l'objet non trouvé le plus proche du centre de la carte
     const cc = cats.collection, ctr = atlas.vue ? atlas.vue() : null;
     const colls = cc ? (cc.sous || []).map((s) => {
       const L = F.filter((f) => f.cat === 'collection' && scDe(f, 'collection').includes(s.id)); if (!L.length) return '';
-      const n = L.filter((f) => trouves.has(f.id)).length, reste = L.filter((f) => !trouves.has(f.id));
+      const o = objetsCol(L), n = o.n, reste = L.filter((f) => !trouves.has(f.id) && !o.trouvesG.has(f.cg || f.id));
       let best = null; if (ctr) for (const f of reste) { const d = Math.hypot(f.x - ctr.x, f.y - ctr.y); if (!best || d < best.d) best = { f, d }; }
-      return `<li style="--c:${cc.color}"><button type="button" data-pg-sc="${s.id}"><span><b>${escH(s.nom)}</b>${bar(n, L.length, cc.color)}</span><em>${n}/${L.length}<small>${reste.length} restant${reste.length > 1 ? 's' : ''}</small></em></button>${best ? `<button type="button" class="pn-pg-near" data-go="${escH(best.f.id)}" aria-label="Aller à l’objet non trouvé le plus proche : ${escH(best.f.nom)}">${ic('locate')}Le plus proche</button>` : ''}</li>`;
+      const rs = o.t - n; return `<li style="--c:${cc.color}"><button type="button" data-pg-sc="${s.id}"><span><b>${escH(s.nom)}</b>${bar(n, o.t, cc.color)}</span><em>${n}/${o.t}<small>${rs} restant${rs > 1 ? 's' : ''}</small></em></button>${best ? `<button type="button" class="pn-pg-near" data-go="${escH(best.f.id)}" aria-label="Aller à l’objet non trouvé le plus proche : ${escH(best.f.nom)}">${ic('locate')}Le plus proche</button>` : ''}</li>`;
     }).join('') : '';
     showPanel(`${head('progress', '#39ff88', 'Ma progression', `${String(pc(T, F.length)).replace('.', ',')} % des repères`)}
       <div class="pn-pg-g">${bar(T, F.length, '#39ff88')}<p><b>${T}</b> sur ${F.length} repères marqués comme trouvés ou visités.</p></div>
+      <button type="button" class="pn-gerer" data-gerer>${ic('refresh')}<span><b>Gérer mes repères trouvés</b><small>Réinitialiser tout ou une catégorie, restaurer${razSauve() ? ' · restauration disponible' : ''}</small></span>${ic('chevron')}</button>
       <p class="pn-hint">Calculé sur les repères de cette carte, pas sur le contenu complet du jeu (les totaux officiels ne sont pas connus). Enregistré automatiquement sur cet appareil${window.LG_SB && window.LG_SB.url ? ' et dans ton compte si tu es connecté' : ''}.</p>
       <ul class="pn-pg">${lignes}</ul>
       ${colls ? `<h3 class="pn-pg-h">${ic('badge')}Collections</h3><ul class="pn-pg pn-pg--c">${colls}</ul>` : ''}
       <div class="pn-pg-io"><button type="button" class="pn-lnk" data-pg-exp>${ic('download')}Exporter ma progression</button><label class="pn-lnk">${ic('save')}Importer<input type="file" accept="application/json,.json" data-pg-imp hidden></label></div>
-      ${razBloc()}
       <div class="pn-act pn-act--f">${dernier ? `<button type="button" class="nbtn" data-undo><span>Annuler : ${escH(dernier.f.nom)}</span><i>${ic('replay')}</i></button>` : ''}<button type="button" class="nbtn" data-pg-hide aria-pressed="${opt.cacheT}"><span>${opt.cacheT ? 'Réafficher les trouvés' : 'Masquer les trouvés'}</span><i>${ic('eye')}</i></button></div>`, 'grand');
     $$('[data-pg]', panel).forEach((b) => b.addEventListener('click', () => { state.pop = ''; choisirCats([b.dataset.pg]); openResults(); }));
     const u = $('[data-undo]', panel); if (u) u.addEventListener('click', () => { annuler(); openProgression(); });
     $('[data-pg-hide]', panel).addEventListener('click', () => { opt.cacheT = !opt.cacheT; comptes(); applyFilter(); openProgression(); });
     $$('[data-pg-sc]', panel).forEach((b) => b.addEventListener('click', () => { state.pop = ''; choisirCats(['collection'], { collection: [b.dataset.pgSc] }); openResults(); }));
     $$('.pn-pg-near', panel).forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
-    const rz = $('[data-raz]', panel); if (rz) rz.addEventListener('click', () => openRaz());
-    const rs = $('[data-raz-rest]', panel); if (rs) rs.addEventListener('click', () => { const n = razRestaurer(); openProgression(); snack(n ? `${n} repère${n > 1 ? 's' : ''} restauré${n > 1 ? 's' : ''}` : 'Rien à restaurer : ces repères sont déjà marqués'); });
-    // export / import : un fichier JSON avec les identifiants stables des repères trouvés (rien n'est effacé à l'import : les deux listes sont réunies)
+    $('[data-gerer]', panel).addEventListener('click', () => openGerer('progression'));
+    progIO(openProgression);
+  }
+  // export / import : un fichier JSON avec les identifiants stables des repères trouvés (rien n'est effacé à l'import : les deux listes sont réunies)
+  function progIO(apres) {
     $('[data-pg-exp]', panel).addEventListener('click', () => {
       const blob = new Blob([JSON.stringify({ site: 'gta6facile.fr', type: 'progression-carte', version: 1, date: new Date().toISOString(), trouves: [...trouves] })], { type: 'application/json' });
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'gta6facile-progression.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
@@ -626,7 +633,7 @@
       const fi = e.target.files && e.target.files[0]; if (!fi) return;
       fi.text().then((t) => { const d = JSON.parse(t); if (!d || !Array.isArray(d.trouves)) throw new Error('format');
         const ids = new Set(atlas.feats().map((f) => f.id)); let n = 0; d.trouves.forEach((id) => { if (typeof id === 'string' && ids.has(id) && !trouves.has(id)) { trouves.add(id); n++; } });
-        saveT(); atlas.markFound(trouves); applyFilter(); openProgression(); LG.toast && LG.toast(`${n} repère${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''} à ta progression`, 'check'); })
+        saveT(); atlas.markFound(trouves); applyFilter(); apres(); LG.toast && LG.toast(`${n} repère${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''} à ta progression`, 'check'); })
         .catch(() => { LG.toast && LG.toast('Fichier de progression illisible', 'alert'); });
     });
   }
@@ -645,11 +652,6 @@
   const razCibles = (cat) => atlas.feats().filter((f) => !f.label && trouves.has(f.id) && !razProt(f) && (!cat || f.cat === cat)).map((f) => f.id);
   const razSauve = () => { try { const r = JSON.parse(store.get(KEY_RAZ) || 'null'); return r && r.u === razQui() && Array.isArray(r.ids) && r.ids.length ? r : null; } catch (e) { return null; } };
   const razEfface = () => { try { localStorage.removeItem(KEY_RAZ); } catch (e) { /* */ } };
-  function razBloc() {
-    const n = razCibles('').length, r = razSauve();
-    return `<div class="pn-raz-b">${n ? `<button type="button" class="pn-raz-go" data-raz>${ic('refresh')}<span><b>Réinitialiser les repères trouvés</b><small>Tous, ou ceux d’une catégorie · objets à collectionner exclus</small></span></button>` : ''}
-      ${r ? `<button type="button" class="pn-lnk pn-raz-rest" data-raz-rest>${ic('replay')}Restaurer la dernière réinitialisation (${r.ids.length} repère${r.ids.length > 1 ? 's' : ''}, ${new Date(r.ts).toLocaleDateString('fr-FR')})</button>` : ''}</div>`;
-  }
   const razMaj = () => { saveT(); atlas.markFound(trouves); comptes(); applyFilter(); };
   function razAppliquer(ids, cat) {
     const ok = ids.filter((id) => trouves.has(id)); if (!ok.length) return 0;
@@ -668,13 +670,47 @@
     if (n) razMaj();
     return n;
   }
+  // objets à collectionner : un objet = un repère, ou un groupe d'emplacements possibles (cg) ; trouvé si l'un d'eux l'est
+  const fmtN = (n) => Number(n).toLocaleString('fr-FR');
+  function objetsCol(F) {
+    const g = new Set(), tg = new Set(); let e = 0;
+    F.forEach((f) => { if (!razProt(f)) return; e++; if (f.cx) return; const k = f.cg || f.id; g.add(k); if (trouves.has(f.id)) tg.add(k); });
+    return { t: g.size, n: tg.size, e, trouvesG: tg };
+  }
+  // sources et licences : déplacées du bouton flottant vers le bas du panneau des filtres (toujours accessibles, attribution CC BY conservée)
+  function sourcesHtml() {
+    const d = document.querySelector('.at-attrib--page p');
+    return d ? `<details class="pn-src"><summary>${ic('info')}Sources et licences de la carte</summary><p>${d.innerHTML}</p></details>` : '';
+  }
+  let razRetour = 'progression';
+  function openGerer(de) {
+    if (de) razRetour = de === 'progression' || de === 'filtres' ? de : 'progression';
+    const F = atlas.feats().filter((f) => !f.label), n = razCibles('').length, r = razSauve(), o = objetsCol(F);
+    const lc = Object.values(cats).filter((c) => !razProt({ cat: c.id })).map((c) => ({ c, n: razCibles(c.id).length })).filter((x) => x.n);
+    const autres = [...trouves].filter((id) => typeof id === 'string' && (id.startsWith('possede:') || id.startsWith('secret:'))).length;
+    showPanel(`${head('refresh', '#12EBD0', 'Ma progression', 'Mes repères trouvés')}
+      <div class="pn-ger">
+        <div class="pn-ger-s"><div><b>${fmtN(n)}</b><small>repère${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}<br>réinitialisable${n > 1 ? 's' : ''}</small></div><div class="pn-ger-p"><b>${fmtN(o.n)}</b><small>objet${o.n > 1 ? 's' : ''} à collectionner<br>protégé${o.n > 1 ? 's' : ''}</small></div></div>
+        ${lc.length ? `<ul class="pn-ger-l">${lc.map(({ c, n: k }) => `<li style="--c:${c.color}"><span class="pn-fci">${ic(c.icon)}</span><span>${escH(c.nom)}</span><em>${k}</em></li>`).join('')}</ul>` : ''}
+        <button type="button" class="pn-raz-go" data-raz${n ? '' : ' disabled'}>${ic('refresh')}<span><b>Réinitialiser les repères trouvés</b><small>${n ? 'Tous, ou ceux d’une catégorie, après confirmation' : 'Aucun repère trouvé à réinitialiser (les objets à collectionner sont exclus)'}</small></span></button>
+        <button type="button" class="pn-raz-go pn-raz-rest2" data-raz-rest${r ? '' : ' disabled'}>${ic('replay')}<span><b>Restaurer la dernière réinitialisation</b><small>${r ? `${r.ids.length} repère${r.ids.length > 1 ? 's' : ''}, le ${new Date(r.ts).toLocaleDateString('fr-FR')} à ${new Date(r.ts).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}` : 'Aucune réinitialisation à restaurer sur cet appareil'}</small></span></button>
+        <p class="pn-raz-col">${ic('shield')}<span><b>Toujours protégés</b> Objets à collectionner et progression des collections, favoris, missions, garages, véhicules et armes possédés${autres ? ` (${autres} élément${autres > 1 ? 's' : ''})` : ''}, secrets, XP et badges : jamais touchés par la réinitialisation.</span></p>
+        <div class="pn-pg-io"><button type="button" class="pn-lnk" data-pg-exp>${ic('download')}Exporter ma progression</button><label class="pn-lnk">${ic('save')}Importer<input type="file" accept="application/json,.json" data-pg-imp hidden></label></div>
+      </div>
+      <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-ger-ret><span>${razRetour === 'filtres' ? 'Retour aux filtres' : 'Retour à ma progression'}</span><i>${ic('arrow-right')}</i></button><button type="button" class="nbtn" data-pg-hide aria-pressed="${opt.cacheT}"><span>${opt.cacheT ? 'Réafficher les trouvés' : 'Masquer les trouvés'}</span><i>${ic('eye')}</i></button></div>`, 'grand');
+    const rz = $('[data-raz]', panel); rz.addEventListener('click', () => { if (!rz.disabled) openRaz(); });
+    const rs = $('[data-raz-rest]', panel); rs.addEventListener('click', () => { if (rs.disabled) return; const k = razRestaurer(); openGerer(); snack(k ? `${k} repère${k > 1 ? 's' : ''} restauré${k > 1 ? 's' : ''}. Tes autres données sont intactes.` : 'Rien à restaurer : ces repères sont déjà marqués'); });
+    $('[data-ger-ret]', panel).addEventListener('click', () => (razRetour === 'filtres' ? openFiltres() : openProgression()));
+    $('[data-pg-hide]', panel).addEventListener('click', () => { opt.cacheT = !opt.cacheT; comptes(); applyFilter(); openGerer(); });
+    progIO(openGerer);
+  }
   function openRaz() {
     const tous = razCibles(''), nCol = atlas.feats().filter((f) => !f.label && trouves.has(f.id) && razProt(f)).length;
     const lc = Object.values(cats).filter((c) => !razProt({ cat: c.id })).map((c) => ({ c, n: razCibles(c.id).length }));
     let mode = 'tout', cat = (lc.find((x) => x.n) || { c: {} }).c.id || '';
     const nb = () => (mode === 'tout' ? tous.length : razCibles(cat).length);
     const nomCat = () => (cats[cat] ? cats[cat].nom : '');
-    showPanel(`${head('refresh', '#ff5c8a', 'Ma progression', 'Réinitialiser les repères trouvés')}
+    showPanel(`${head('refresh', '#ff5c8a', 'Mes repères trouvés', 'Réinitialiser')}
       <div class="pn-raz" role="group" aria-label="Que réinitialiser ?">
         <label class="pn-raz-o"><input type="radio" name="raz" value="tout" checked><span><b>Tous les repères trouvés</b><small>${tous.length} repère${tous.length > 1 ? 's' : ''} de la carte</small></span></label>
         <label class="pn-raz-o"><input type="radio" name="raz" value="cat"><span><b>Une seule catégorie</b><small>Choisis-la ci-dessous</small></span></label>
@@ -697,12 +733,12 @@
     $$('input[name=raz]', panel).forEach((r) => r.addEventListener('change', () => { mode = r.value; maj(); }));
     sel.addEventListener('change', () => { cat = sel.value; maj(); });
     ok.addEventListener('change', maj);
-    $('[data-raz-no]', panel).addEventListener('click', () => openProgression());
+    $('[data-raz-no]', panel).addEventListener('click', () => openGerer());
     go.addEventListener('click', () => {
       if (go.disabled || !ok.checked) return;
       const ids = mode === 'tout' ? tous : razCibles(cat), n = razAppliquer(ids, mode === 'tout' ? '' : cat);
-      openProgression();
-      snack(n ? `${n} repère${n > 1 ? 's' : ''} réinitialisé${n > 1 ? 's' : ''}. Tes autres données sont intactes.` : 'Rien à réinitialiser', n ? () => { razRestaurer(ids); openProgression(); } : null);
+      openGerer();
+      snack(n ? `${n} repère${n > 1 ? 's' : ''} réinitialisé${n > 1 ? 's' : ''}. Tes autres données sont intactes.` : 'Rien à réinitialiser', n ? () => { razRestaurer(ids); openGerer(); } : null);
     });
     maj();
   }
@@ -777,7 +813,7 @@
     const G = f.gar, GT = G && (GTYPE[G.t] || GTYPE.payant), gOwn = G && trouves.has('possede:' + f.id), gPlus = G && trouves.has('possede:gplus:' + f.id);
     const garB = G ? `<section class="pn-gar" style="--gc:${GT[2]}" aria-label="Garage">
       <div class="pn-gar-t"><span class="pn-gar-ty">${ic(GT[1])}${GT[0]}</span>${G.ed ? `<span class="pn-gar-ed">${escH(G.ed)}</span>` : ''}<span class="pn-gar-own" data-gar-badge${gOwn ? '' : ' hidden'}>${ic('check')}Possédé</span></div>
-      <dl class="pn-gar-f"><div><dt>Prix</dt><dd>${G.px ? dolG(G.px) : 'Gratuit'}</dd>${G.px ? `<small>${dolG(G.pxr)} avec −20 %</small>` : ''}</div><div><dt>Places</dt><dd>${G.pl || '—'}</dd></div>${G.px && G.pl ? `<div><dt>Prix / place</dt><dd>${dolG(G.px / G.pl)}</dd></div>` : G.ch ? `<div><dt>Dès le</dt><dd>chapitre ${G.ch}</dd></div>` : ''}</dl>
+      <dl class="pn-gar-f"><div><dt>Prix</dt><dd>${G.px ? dolG(G.px) : G.t === 'exclusif' ? `Inclus : ${escH(G.ed || 'contenu exclusif')}` : 'Gratuit'}</dd>${G.px ? `<small>${dolG(G.pxr)} avec −20 %</small>` : ''}</div><div><dt>Places</dt><dd>${G.pl || '—'}</dd></div>${G.px && G.pl ? `<div><dt>Prix / place</dt><dd>${dolG(G.px / G.pl)}</dd></div>` : G.ch ? `<div><dt>Dès le</dt><dd>chapitre ${G.ch}</dd></div>` : ''}</dl>
       ${G.v ? `<p class="pn-gar-v">${ic('car')}<span>Véhicule offert : <b>${escH(G.v)}</b></span></p>` : ''}
       ${G.ob ? (opt.spoil && G.t !== 'payant' ? `<button type="button" class="pn-gar-sp" data-gar-sp>${ic('eye')}Afficher comment l’obtenir <small>(peut dévoiler l’histoire)</small></button><p class="pn-gar-ob" hidden>${escH(G.ob)}</p>` : `<p class="pn-gar-ob">${escH(G.ob)}</p>`) : ''}
       <div class="pn-gar-a"><button type="button" class="pn-gar-b${gOwn ? ' is-on' : ''}" data-gar-own aria-pressed="${gOwn}">${ic('check')}<span>${gOwn ? 'Possédé' : 'Je le possède'}</span></button>${G.t === 'payant' ? `<button type="button" class="pn-gar-b pn-gar-b--2${gPlus ? ' is-on' : ''}" data-gar-plus aria-pressed="${gPlus}"${gOwn ? ' hidden' : ''}>${ic('bookmark')}<span>${gPlus ? 'Sur ma liste' : 'Acheter plus tard'}</span></button>` : ''}<a class="pn-gar-l" href="${garFiche(G.id)}">${ic('guide')}<span>Fiche du garage</span></a></div></section>` : '';
@@ -1062,7 +1098,6 @@
     page.addEventListener('wheel', (e) => { if (!e.target.closest('.atp-sugg, .atp-leg, .atp-panel, .atp-regm, .atp-pop-l')) e.preventDefault(); }, { passive: false });
     const hautInfo = document.querySelector('.atp-info-top'); if (hautInfo) hautInfo.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
     $('[data-explore]').addEventListener('click', () => explorer(!expl));
-    const src = $('.at-attrib--page'); if (src && innerWidth >= 900) src.open = true;
     countView();
     addEventListener('keydown', (e) => { if (e.key !== 'Escape' || e.target.closest('input, select')) return; if (!panel.hidden) closePanel(); else if (expl) explorer(false); legende(false); menuReg(false); });
     addEventListener('storage', (e) => { if (e.key === 'lg:favs' && opt.favs) applyFilter(); });

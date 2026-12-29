@@ -756,7 +756,7 @@ if (GAR_DATA) {
   for (const g of GAR_DATA.proprietes) {
     const f = g.carte && mapIndex[g.carte]; if (!f) continue; const p = f.properties;
     p.nom = g.nom; p.service = p.sous = 'Garage perso';
-    p.desc = [TN[g.categorie], g.prix ? `${dol(g.prix)} (${dol(g.prixReduit)} avec la réduction BuckMe Gold)` : 'gratuit', g.places ? `${g.places} place${g.places > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ') + '.';
+    p.desc = [TN[g.categorie], g.prix ? `${dol(g.prix)} (${dol(g.prixReduit)} avec la réduction BuckMe Gold)` : g.categorie === 'exclusif' ? `inclus : ${g.edition || 'contenu exclusif'}${g.edition === 'GTA+' ? ' (abonnement)' : ''}` : 'gratuit', g.places ? `${g.places} place${g.places > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ') + '.';
     p.gar = Object.fromEntries(Object.entries({ id: g.id, t: g.categorie, px: g.prix || 0, pxr: g.prixReduit || 0, pl: g.places || 0, ch: g.chapitre || 0, v: g.vehicule || '', ed: g.edition || '', ob: g.categorie === 'payant' ? `À acheter dans l’appli ${GAR_DATA.achat.app}, disponible après « Daily Driver » (chapitre 2).` : g.deblocage || '' }).filter(([, v]) => v));
   }
 }
@@ -3181,13 +3181,14 @@ function garagesBloc(R) {
     const t = typeDe(x), [tn, ti, tc] = TYPES[t], f = x.carte && mapIndex[x.carte];
     const comment = x.type === 'achat' ? `Achat dans l’appli ${esc(G.achat.app)}, disponible après ${mis(G.achat.deblocage_mission) || 'Daily Driver'} (chapitre 2).` : `${esc(x.deblocage || 'Non précisé par les sources.')}${x.mission ? ` Mission : ${mis(x.mission)}.` : ''}`;
     const infos = [
-      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : 'Gratuit'}</dd></div>`,
+      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : t === 'bonus' ? `Inclus : ${esc(x.edition || 'contenu exclusif')}` : 'Gratuit'}</dd></div>`,
       `<div><dt>Places</dt><dd>${x.places || 'non précisé'}</dd></div>`,
       x.type === 'achat' ? '' : `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
       `<div class="gar-wide"><dt>${t === 'nc' ? 'Pourquoi non confirmé' : 'Comment l’obtenir'}</dt><dd>${comment}</dd></div>`,
       x.vehicule ? `<div class="gar-wide"><dt>Véhicule offert</dt><dd>${esc(x.vehicule)}</dd></div>` : '',
       x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
-      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
+      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : '',
+      x.incertain ? `<div class="gar-wide gar-inc"><dt>Point encore incertain</dt><dd>${esc(x.incertain)}</dd></div>` : ''
     ].join('');
     return `<li class="gar-it" id="gar-${esc(x.id)}" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
     <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
@@ -3334,7 +3335,7 @@ const STATUTS_CARTE = [
         ${CO2.rapides.map((id) => { const c = cc(id); return `<button type="button" class="atp-chip" data-cat="${c.id}" aria-pressed="false" style="--c:${c.color}" title="${esc(c.nom)}">${icon(c.icon)}<span>${esc(c.court)}</span><small data-n="${c.id}"></small></button>`; }).join('')}
         <button type="button" class="atp-chip atp-chip--all" data-explorer aria-haspopup="dialog" aria-pressed="false" style="--c:#f4f1ff" title="Activités, propriétés, commerces, services et lieux">${icon('compass')}<span>Explorer</span></button>
         <button type="button" data-all hidden aria-pressed="false">Tout</button><small data-n="tout" hidden></small>
-        <button type="button" class="atp-chip atp-chip--reset" data-reset hidden style="--c:#ff6b6b">${icon('x')}<span>Réinitialiser</span></button>
+        <button type="button" class="atp-chip atp-chip--reset" data-reset hidden style="--c:#ff6b6b">${icon('x')}<span>Réinitialiser les filtres</span></button>
       </div>
       <button type="button" class="atp-fbtn" data-filtres aria-haspopup="dialog">${icon('filter')}<span>Filtres</span><b class="atp-nf" data-nf hidden></b></button>
     </div>
@@ -3857,6 +3858,7 @@ function emitActuArticle(a, p, R, src, similar) {
   <section class="acc-sec" data-recents-box hidden><h2 class="h3">${icon('clock')}Consultés récemment</h2><ul class="acc-recents" data-recents></ul><button class="link-btn" type="button" data-recents-clear>Effacer cet historique</button></section>
   <details class="acc-sec acc-settings"><summary>Mes données</summary>
     <p class="muted small">Tu peux télécharger tes données locales, les importer sur un autre appareil ou les effacer. Avec un compte, tes favoris et ta progression sont synchronisés selon l’état affiché plus haut.</p>
+    <a class="btn btn--ghost acc-raz" href="${R}carte/?gerer=1">${icon('map')}Gérer mes repères trouvés (réinitialiser, restaurer)</a>
     <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div><div class="acc-reset"><button class="link-btn" type="button" data-reset-done>Remettre les astuces à zéro</button></div>
   </details>
   <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => jeton(i.f.properties.id))) })}</script>
@@ -4291,7 +4293,12 @@ for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.p
 // repères comptés dans une collection (cases de la page Collections, XP et badges de l'appli) : protégés lors d'une réinitialisation
 // des repères trouvés, même quand leur catégorie de carte n'est pas « collection » (lieux de méditation…)
 const COL_IDS = new Set([...COLL.flatMap((T) => T.items.map((it) => it.f.properties.id)), ...features.filter((f) => f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)).map((f) => f.properties.id)]);
-const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
+const COL_TOK = new Map(); for (const T of COLL) for (const it of T.items) { const tk = jeton(it.f.properties.id); for (const i of tk.split('|')) COL_TOK.set(i, tk.split('|')[0]); }
+const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte;
+  delete p.rc;
+  // progression des collections sur la carte = mêmes objets que la page Collections et l'appli (un objet aux emplacements multiples compte une fois) ;
+  // repère protégé hors des listes de collections : compté comme emplacement seulement
+  if (COL_IDS.has(p.id) || p.cat === 'collection') { const tk = COL_TOK.get(p.id); if (tk) { if (tk !== p.id) p.cg = tk; } else p.cx = 1; }
   if (COL_IDS.has(p.id) && p.cat !== 'collection') p.col = 1;
   const db = DOUBLONS.doublons[p.id]; if (db && !MASQUES.has('o-' + db.garde) && !MASQUES.has(db.garde)) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }

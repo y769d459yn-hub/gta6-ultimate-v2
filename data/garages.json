@@ -109,6 +109,7 @@
   },
   {
    "id": "store-n-bolt",
+   "incertain": "Moment d'apparition dans l'appli de vente au début du chapitre 2 : une seule source, à confirmer.",
    "nom": "Store n' Bolt",
    "type": "achat",
    "zone": "Nord d'Ambrosia",
@@ -294,6 +295,7 @@
   },
   {
    "id": "del-rio-boulevard",
+   "incertain": "Le garage peut n'apparaître qu'après une nuit de sommeil en jeu (constat de joueurs).",
    "nom": "Del Rio Boulevard Garage",
    "type": "secret",
    "zone": "La Perle, Vice City (à côté de l'ancien Auntie's Place)",
@@ -322,6 +324,7 @@
   },
   {
    "id": "southside-storage",
+   "incertain": "Fenêtre manquable : chapitre 3, parfois encore au début du chapitre 4 selon les guides.",
    "nom": "Southside Storage",
    "type": "secret",
    "zone": "Salton, Vice City (SW 6th Street, au nord de Slator Towing)",
@@ -365,6 +368,7 @@
   },
   {
    "id": "paradise-garage",
+   "incertain": "Moment exact de la remise par Wyman au chapitre 2 : varie selon les guides.",
    "nom": "Paradise Garage",
    "type": "edition",
    "edition": "Édition Ultimate",
@@ -392,6 +396,7 @@
   },
   {
    "id": "shore-court",
+   "incertain": "Vente séparée du Vintage Vice City Pack : non confirmée par Rockstar (seul le bonus de précommande l'est).",
    "nom": "Shore Court Garage",
    "type": "edition",
    "edition": "Vintage Vice City Pack",
@@ -468,6 +473,7 @@
   },
   {
    "id": "diablo-roofing",
+   "incertain": "Nombre d'œuvres de street art : 112 (GTABase et la majorité des guides) contre 120 pour deux guides ; 112 retenu.",
    "nom": "Diablo Roofing Garage",
    "type": "secret",
    "zone": "Salton, Vice City",
@@ -491,6 +497,7 @@
   },
   {
    "id": "mcclane-garage",
+   "incertain": "Chapitre : un guide indique le chapitre 2 ; les vidéos de jeu montrent l'ouverture après la dernière mission (retenu).",
    "nom": "McClane Garage",
    "type": "secret",
    "zone": "Est de Hamlet (près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots)",
