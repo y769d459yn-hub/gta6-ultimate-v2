@@ -3775,16 +3775,16 @@ if (GARAGES) {
   ${visuel}
   <section class="answer"><span class="answer-k">${icon('info')}En bref</span><p>${esc(bref)}</p></section>
   <div class="actions">${g.carte && mapIndex[g.carte] ? `<a class="btn btn--primary" href="${R}carte/?focus=${esc(g.carte)}">${icon('map')}Voir sur la carte</a>` : ''}<a class="btn" href="${R}encyclopedie/garages/#gar-${esc(g.id)}">${icon('garage')}Comparer les 21 garages</a></div>
-  <section class="garf-k"><h2 class="h3">${icon('check')}L’essentiel</h2><dl class="gar-dl">${faits}</dl></section>
+  <section class="garf-k"><h2 class="h3">${icon('check')}L’essentiel ${g.statut === 'confirme' ? '<span class="pill garf-ok">Confirmé</span>' : '<span class="pill garf-nc">À confirmer</span>'}</h2><dl class="gar-dl">${faits}</dl></section>
   <section class="known"><h2 class="h3">${icon('bolt')}Comment obtenir ${esc(g.nom)}</h2><p>${esc(obtenir)}${g.mission && MIS[g.mission] ? ` Mission : <a href="${R}missions/${g.mission}/">${esc(MIS[g.mission].nom)}</a>.` : ''}</p>
     ${g.note ? `<p class="gar-note">${icon('alert')}${esc(g.note)}</p>` : ''}${g.restriction ? `<p><b>Condition :</b> ${esc(g.restriction)}</p>` : ''}</section>
   ${g.vehicule || g.services ? `<section class="known"><h2 class="h3">${icon('car')}Ce qu’il apporte</h2><ul>${g.vehicule ? `<li>Véhicule remis : ${VEH[g.id] ? `<a href="${R}vehicules/${VEH[g.id]}/">${esc(g.vehicule)}</a>` : esc(g.vehicule)}</li>` : ''}${(g.services || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></section>` : ''}
-  ${g.incertain ? `<section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste incertain</h2><ul><li>${esc(g.incertain)}</li></ul></section>` : ''}
+  <section class="unknown"><h2 class="h3">${icon('question')}Ce qui reste incertain</h2>${g.incertain ? `<ul><li>${esc(g.incertain)}</li></ul><p class="garf-maj">Ce point n’est pas présenté comme confirmé ; le reste de la fiche l’est.</p>` : '<p>Aucun point incertain relevé sur le prix, l’emplacement, les places et l’obtention.</p>'}</section>
   <section class="known"><h2 class="h3">${icon('question')}Questions fréquentes</h2>${faq.map(([q, r]) => `<h3 class="h4">${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</section>
   <section class="related"><h2 class="h3">${icon('pin')}Garages proches</h2><ul class="garf-l">${proches.map(lienG).join('')}</ul>
     ${meme.length ? `<h3 class="h4">${AUTRES[g.type]}</h3><ul class="garf-l">${meme.map(lienG).join('')}</ul>` : ''}
     ${LIEU[g.id] ? `<p><a class="btn btn--ghost" href="${R}lieux/${LIEU[g.id]}/">${icon('pin')}Que faire à ${esc((LIEUX.find((l) => l.id === LIEU[g.id]) || {}).nom || 'proximité')}</a></p>` : ''}</section>
-  <p class="garf-maj">Informations vérifiées le ${esc(GVERIF || site.majLe.split('-').reverse().join('/'))}${g.statut === 'confirme' ? ' · confirmées par des guides spécialisés reconnus' : ' · à confirmer'}.</p>
+  <p class="garf-maj">Informations vérifiées le ${esc(GVERIF || site.majLe.split('-').reverse().join('/'))}${g.statut === 'confirme' ? ` · confirmées par ${(g.sources || []).length} source${(g.sources || []).length > 1 ? 's' : ''} reconnue${(g.sources || []).length > 1 ? 's' : ''}${(g.sources || []).some((s) => SRC[s] && SRC[s].official) ? ', dont la source officielle Rockstar' : ''}` : ' · à confirmer'}.</p>
 </article>`;
     const titre = `${g.nom} GTA 6 : ${achat ? 'prix, ' : ''}emplacement et obtention`;
     emit(p, layout({ p, title: titre.length > 60 ? `${g.nom} GTA 6 : ${achat ? 'prix et emplacement' : 'comment l’obtenir'}` : titre, desc: descSEO(`${g.nom} dans GTA 6 : ${achat ? `${prixF(g.prix)} (${prixF(g.prixReduit)} avec −${red} %)` : excl ? `inclus avec ${avec(g.edition)}` : 'gratuit'}, ${g.places} place${g.places > 1 ? 's' : ''}, ${SECT[g.secteur] || 'Leonida'}.`, achat ? 'Où le trouver, comment l’acheter et garages proches.' : 'Comment l’obtenir, conditions et garages proches.'), body, cls: 'p-fiche', ogType: 'article', styles: ['garages.css'],
