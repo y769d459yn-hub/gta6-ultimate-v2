@@ -229,6 +229,11 @@
     let k0 = ''; // enregistrement une fois la caméra immobile (après l'inertie ou le vol déclenché par le geste)
     setInterval(() => { if (!voulu || avant || document.querySelector('.atp-stage.is-drag')) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }, k = [Math.round(v.x), Math.round(v.y), v.s.toFixed(4)].join();
       if (k !== k0) { k0 = k; return; } voulu = false; try { if (valide(a, v) && utile(v)) SES.set(KCAM, JSON.stringify(v)); else if (v.s < s0 * ZUTILE) SES.del(KCAM); } catch (e) {} }, 700);
+    // 29/12 (essai émulateur Android) : un geste suivi aussitôt d'une fiche ou d'une mise en arrière-plan est aussi enregistré
+    // au moment de quitter la carte (appareil lent : la caméra n'avait pas encore été vue immobile deux fois)
+    const sortie = () => { if (!voulu || avant) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }; voulu = false; try { if (valide(a, v) && utile(v)) SES.set(KCAM, JSON.stringify(v)); else if (v.s < s0 * ZUTILE) SES.del(KCAM); } catch (e) {} };
+    addEventListener('pagehide', sortie); document.addEventListener('visibilitychange', () => { if (document.hidden) sortie(); });
+    document.addEventListener('click', (e) => { if (e.target.closest('a[href]')) sortie(); }, true);
   };
   window.__CARTE_INIT = (a) => { vueInitiale(a); couleurs(a); };
 
