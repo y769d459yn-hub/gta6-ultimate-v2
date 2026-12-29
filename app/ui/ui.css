@@ -275,7 +275,8 @@ html,body{background:var(--bg)}body{color:var(--tx);font-family:I,system-ui,sans
 .ouv{position:fixed;inset:0;z-index:80;background:#040609;display:grid;place-items:center;align-content:center;gap:14px;transition:opacity .3s}
 .ouv canvas{position:absolute;inset:0;width:100%;height:100%}.ouv img,.ouv b,.ouv i{position:relative}
 .ouv img{width:140px;height:140px;filter:drop-shadow(0 0 24px #12d9cf66);animation:ouvL .45s ease-out both}
-.ouv b{font-family:A;font-style:italic;font-weight:400;font-size:30px;letter-spacing:.6px;color:#FAFAF6;animation:ouvF .35s .18s ease-out both}
+.ouv b{font-family:A;font-style:italic;font-weight:400;font-size:30px;letter-spacing:.6px;color:#FAFAF6;padding:0 .3em;animation:ouvF .35s .18s ease-out both}
+/* Anton n'a pas de version italique : l'italique est simulé et l'encre du dernier « E » dépasse la boîte du texte d'environ 5 px à droite ; iOS (calque animé) la coupait. Marge symétrique de .3em (9 px) : boîte élargie sans déplacer le texte. */
 .ouv i{display:block;height:3px;width:86px;background:var(--ac);animation:ouvF .38s .32s ease-out both}
 .ouv.fin{opacity:0;pointer-events:none}
 @keyframes ouvL{from{opacity:0;transform:scale(.88)}}@keyframes ouvF{from{opacity:0}}
