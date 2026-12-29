@@ -159,7 +159,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     const G = [
       ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
       ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
-      ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; }"],
+      ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; if (stage.hasPointerCapture(id)) render(true); }"], // fin d'un pincement, un doigt encore posé : regroupements du zoom atteint
       // fluidité : la position de la carte à l'écran est lue une fois par geste (la relire à chaque mouvement du doigt forçait
       // le navigateur à recalculer toute la mise en page à chaque image)
       ["if (e.pointerType === 'mouse' && e.button !== 0) return;", "if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null;"],
@@ -183,7 +183,19 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     }
     function place() {
       layer.style.transform = ''; base = { x: cam.x, y: cam.y, s: cam.s, W, H, pl: pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom };`],
-      ['lastCenter = key; build(); } else place();', 'lastCenter = key; build(); } else glisser();'],
+      // zoom (pincement, boutons, double appui, molette) : les regroupements sont recalculés PENDANT le geste dès que le zoom a
+      // changé de 20 % depuis le dernier calcul (avant : seulement au lâcher, d'où des groupes de l'ancien niveau superposés ou
+      // pas encore séparés). Cadence adaptée au coût du calcul sur l'appareil (au plus 1/6 du temps), aucun calcul pendant un
+      // simple glissement. Un doigt posé sur la carte est d'abord capturé par elle : un repère remplacé sous le doigt ne coupe pas le geste.
+      ['lastCenter = key; build(); } else place();', `lastCenter = key; build(); } else if (Math.abs(Math.log(cam.s / builtS)) > .2 && performance.now() - zReb > zPas && [...pts.keys()].every((id) => stage.hasPointerCapture(id))) { const t0 = performance.now(); build(); zReb = performance.now(); zPas = Math.max(90, (zReb - t0) * 6); } else glisser();`],
+      ['    let lastCenter = \'\';', '    let lastCenter = \'\', zReb = 0, zPas = 90;'],
+      ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 }; for (const id of pts.keys()) try { stage.setPointerCapture(id); } catch (err) { /* */ }"],
+      // geste interrompu par le système (appel, centre de contrôle, passage en arrière-plan) sans « pointerup » : les doigts
+      // fantômes sont oubliés (sinon la carte se croyait toujours touchée et ne recalculait plus les regroupements)
+      ["if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null;", "if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null; if (e.isPrimary && pts.size) oublier(false);"],
+      ['    stage.addEventListener(\'pointerup\', up);', `    function oublier(redessiner) { if (!pts.size) return; pts.clear(); pinch = null; start = null; moved = false; stage.classList.remove('is-drag'); if (redessiner) render(true); }
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') oublier(true); }); addEventListener('pagehide', () => oublier(true));
+    stage.addEventListener('pointerup', up);`],
       // ouverture ou fermeture d'un panneau (marges de la carte modifiées) : la carte reste immobile à l'écran au lieu de sauter
       ['setPad(p) { Object.assign(pad, p); measure(); render(true); },', 'setPad(p) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },'],
       ['vel = { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY };', 'vel = vel.t ? { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY } : { x: 0, y: 0, t: now, px: e.clientX, py: e.clientY };'],

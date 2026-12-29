@@ -136,16 +136,15 @@
   const emprise = (a) => { if (terre) return terre; const F = a.feats().filter((f) => !f.commu && !f.label); if (F.length < 20) return null; const q = (L, p) => L[Math.floor((L.length - 1) * p)]; // 1er et 99e centiles : quelques repères isolés hors des côtes ne comptent pas
     const xs = F.map((f) => f.x).sort((u, v) => u - v), ys = F.map((f) => f.y).sort((u, v) => u - v); terre = { x0: q(xs, 0.01), x1: q(xs, 0.99), y0: q(ys, 0.01), y1: q(ys, 0.99) }; return terre; };
   const valide = (a, c) => { const t = emprise(a); return c && [c.x, c.y, c.s].every(Number.isFinite) && c.s > 0.005 && c.s <= 0.76 && (!t || (c.x >= t.x0 && c.x <= t.x1 && c.y >= t.y0 && c.y <= t.y1)); };
-  const lireCam = () => { try { return JSON.parse(localStorage.getItem(KCAM) || 'null'); } catch (e) { return null; } };
+  // 29/12 (essais iPhone 1.0.2) : la position n'est gardée que pendant la session (stockage de session, vidé à chaque lancement
+  // de l'appli) : chaque lancement ouvre Leonida entière, centrée ; une fiche ouverte puis refermée, une connexion ou un passage
+  // en arrière-plan retrouvent la carte où elle était. Filtres, favoris et progression restent mémorisés sur l'appareil.
+  const SES = { get: (k) => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} }, del: (k) => { try { sessionStorage.removeItem(k); } catch (e) {} } };
+  const lireCam = () => { try { return JSON.parse(SES.get(KCAM) || 'null'); } catch (e) { return null; } };
   let voulu = false, pret = false, s0 = 0;
   // 25/12 : un cadrage n'est rejoué que s'il est plus serré que Leonida entière (sinon : vue centrée par défaut, et l'enregistrement est effacé),
-  // et son centre est ramené pour que la terre remplisse l'écran (plus d'ouverture décalée sur l'océan)
-  const ZUTILE = 1.02;
+    const ZUTILE = 1.02;
   const utile = (c) => s0 > 0 && c.s >= s0 * ZUTILE;
-  const cadrer = (a, c) => { const t = emprise(a), st = a.stage; if (!t || !st) return { x: c.x, y: c.y, s: c.s };
-    const hw = (st.clientWidth || 1) / 2 / c.s, hh = (st.clientHeight || 1) / 2 / c.s;
-    const borne = (v, lo, hi, h) => (hi - lo > 2 * h ? Math.min(Math.max(v, lo + h), hi - h) : (lo + hi) / 2);
-    return { x: borne(c.x, t.x0, t.x1, hw), y: borne(c.y, t.y0, t.y1, hh), s: c.s }; };
   // filtres choisis (catégories, sous-catégories, options) : mémorisés sur l'appareil et rétablis à l'ouverture ;
   // une ouverture par lien (repère, mission, catégorie…) garde ses propres filtres et ne modifie pas ceux mémorisés
   const KFIL = 'gf:carte-filtres';
@@ -171,10 +170,10 @@
   }
   const vueInitiale = (a) => {
     if (pret) return; pret = true;
-    try { localStorage.removeItem('gf:carte-cam'); } catch (e) {} // ancienne clé, enregistrée sans geste : jamais rejouée
+    try { localStorage.removeItem('gf:carte-cam'); localStorage.removeItem(KCAM); } catch (e) {} // anciennes positions enregistrées sur l'appareil (1.0.0 à 1.0.2) : jamais rejouées
     s0 = a.cam.s; // zoom de la vue « Leonida entière » (calculé pour cet écran)
     const c = special ? null : lireCam();
-    if (c && valide(a, c) && utile(c)) a.setVue(cadrer(a, c)); else if (c && !special) try { localStorage.removeItem(KCAM); } catch (e) {}
+    if (c && valide(a, c) && utile(c)) a.setVue({ x: c.x, y: c.y, s: c.s }); // position exacte de la session (vérifiée : centre sur Leonida, zoom plus serré que la vue entière) else if (c && !special) SES.del(KCAM);
     if (!special) setTimeout(() => restaurerFiltres(a), 0); // après l'initialisation de carte.js : ni panneau ni recadrage automatiques
     // marquer les gestes volontaires ; la position n'est enregistrée qu'après eux
     const st = a.stage; const vouloir = () => { voulu = true; };
@@ -182,7 +181,7 @@
     document.addEventListener('click', (e) => { if (e.target.closest('[data-z],[data-recentrer],.at-cl,.at-dot')) voulu = true; }, true);
     let k0 = ''; // enregistrement une fois la caméra immobile (après l'inertie ou le vol déclenché par le geste)
     setInterval(() => { if (!voulu || avant || document.querySelector('.atp-stage.is-drag')) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }, k = [Math.round(v.x), Math.round(v.y), v.s.toFixed(4)].join();
-      if (k !== k0) { k0 = k; return; } voulu = false; try { if (valide(a, v) && utile(v)) localStorage.setItem(KCAM, JSON.stringify(v)); else if (v.s < s0 * ZUTILE) localStorage.removeItem(KCAM); } catch (e) {} }, 700);
+      if (k !== k0) { k0 = k; return; } voulu = false; try { if (valide(a, v) && utile(v)) SES.set(KCAM, JSON.stringify(v)); else if (v.s < s0 * ZUTILE) SES.del(KCAM); } catch (e) {} }, 700);
   };
   window.__CARTE_INIT = (a) => { vueInitiale(a); couleurs(a); };
 

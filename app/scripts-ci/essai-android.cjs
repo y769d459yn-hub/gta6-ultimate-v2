@@ -110,6 +110,15 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
   try { await dev.shell('settings put system accelerometer_rotation 0'); await dev.shell('settings put system user_rotation 1'); await page.waitForTimeout(2500);
     await carte('carte, WebView native Android, paysage, en ligne', '31-carte-paysage.png'); }
   finally { await dev.shell('settings put system user_rotation 0').catch(() => {}); await page.waitForTimeout(1500); }
+  // carte : vue entière à chaque lancement (vraie relance : arrêt forcé de l'appli), position gardée pendant la session,
+  // regroupements recalculés pendant et après les zooms (pincements longs, successifs, interrompus, boutons)
+  try {
+    const essaiZoom = require('./essai-carte-zoom.cjs');
+    const relancer = async () => { await dev.shell('am force-stop fr.gta6facile.app'); await page.waitForTimeout(1500).catch(() => {}); await dev.shell('monkey -p fr.gta6facile.app -c android.intent.category.LAUNCHER 1');
+      const wv = await dev.webView({ pkg: 'fr.gta6facile.app' }, { timeout: 60000 }); page = await wv.page(); page.on('pageerror', (e) => errs.push(page.url() + ' :: ' + e.message)); await page.waitForTimeout(6000); return page; };
+    const r = await essaiZoom(page, base, () => {}, relancer); page = r.page; ko += r.ko; res.push('carte, WebView native Android : relance et zoom :\n' + r.R.join('\n'));
+    fs.writeFileSync(`${OUT}/33-carte-zoom.png`, await dev.screenshot());
+  } catch (e) { ko++; res.push('✗ carte, relance et zoom : ' + e.message); }
   // hors connexion (mode avion) : l'appli doit rester utilisable avec le contenu livré
   const hl = [];
   try {
