@@ -334,7 +334,7 @@
    "id": "port-gellhorn-station",
    "nom": "Port Gellhorn Station Garage",
    "fichier_attendu": "port-gellhorn-station.webp",
-   "fichier_archive_29_12": "09-port-gellhorn-station.webp",
+   "fichier_archive_29_12": "19-port-gellhorn-station.webp",
    "verifie": {
     "localisation": "Port Gellhorn",
     "secteur": "kelly",
@@ -375,7 +375,7 @@
    "id": "thompson-court",
    "nom": "Thompson Court Garage",
    "fichier_attendu": "thompson-court.webp",
-   "fichier_archive_29_12": "10-thompson-court.webp",
+   "fichier_archive_29_12": "09-thompson-court.webp",
    "verifie": {
     "localisation": "Ocean Beach (Vice Beach)",
     "secteur": "vice-beach",
@@ -420,7 +420,7 @@
    "id": "ne-15th-street",
    "nom": "NE 15th Street Garage",
    "fichier_attendu": "ne-15th-street.webp",
-   "fichier_archive_29_12": "11-ne-15th-street.webp",
+   "fichier_archive_29_12": "10-ne-15th-street.webp",
    "verifie": {
     "localisation": "Stockyard, Vice City",
     "secteur": "vice-city",
@@ -510,7 +510,7 @@
    "id": "del-rio-boulevard",
    "nom": "Del Rio Boulevard Garage",
    "fichier_attendu": "del-rio-boulevard.webp",
-   "fichier_archive_29_12": "13-del-rio-boulevard.webp",
+   "fichier_archive_29_12": "12-del-rio-boulevard.webp",
    "verifie": {
     "localisation": "La Perle, Vice City (à côté de l'ancien Auntie's Place)",
     "secteur": "vice-city",
@@ -557,7 +557,7 @@
    "id": "southside-storage",
    "nom": "Southside Storage",
    "fichier_attendu": "southside-storage.webp",
-   "fichier_archive_29_12": "14-southside-storage.webp",
+   "fichier_archive_29_12": "13-southside-storage.webp",
    "verifie": {
     "localisation": "Salton, Vice City (SW 6th Street, au nord de Slator Towing)",
     "secteur": "vice-city",
@@ -598,7 +598,7 @@
    "id": "domestic-timbers",
    "nom": "Domestic Timbers",
    "fichier_attendu": "domestic-timbers.webp",
-   "fichier_archive_29_12": "15-domestic-timbers.webp",
+   "fichier_archive_29_12": "14-domestic-timbers.webp",
    "verifie": {
     "localisation": "Balsero, Vice City (Vice-Dale County)",
     "secteur": "vice-city",
@@ -643,7 +643,7 @@
    "id": "paradise-garage",
    "nom": "Paradise Garage",
    "fichier_attendu": "paradise-garage.webp",
-   "fichier_archive_29_12": "16-paradise-garage.webp",
+   "fichier_archive_29_12": "18-paradise-garage.webp",
    "verifie": {
     "localisation": "Watson Bay (nord-est)",
     "secteur": "grassrivers",
@@ -691,7 +691,7 @@
    "id": "shore-court",
    "nom": "Shore Court Garage",
    "fichier_attendu": "shore-court.webp",
-   "fichier_archive_29_12": "17-shore-court.webp",
+   "fichier_archive_29_12": "20-shore-court.webp",
    "verifie": {
     "localisation": "Près d'Ocean Beach (Vice Beach)",
     "secteur": "vice-beach",
@@ -739,7 +739,7 @@
    "id": "caledonia-boulevard",
    "nom": "Caledonia Boulevard Garage",
    "fichier_attendu": "caledonia-boulevard.webp",
-   "fichier_archive_29_12": "18-caledonia-boulevard.webp",
+   "fichier_archive_29_12": "21-caledonia-boulevard.webp",
    "verifie": {
     "localisation": "Crosstown, Vice City",
     "secteur": "vice-city",
@@ -783,7 +783,7 @@
    "id": "scuttlebutt-drive",
    "nom": "Scuttlebutt Drive Garage",
    "fichier_attendu": "scuttlebutt-drive.webp",
-   "fichier_archive_29_12": "19-scuttlebutt-drive.webp",
+   "fichier_archive_29_12": "15-scuttlebutt-drive.webp",
    "verifie": {
     "localisation": "Key Lento (Leonida Keys), derrière la boutique Canoes and Kayaks",
     "secteur": "leonida-keys",
@@ -824,7 +824,7 @@
    "id": "diablo-roofing",
    "nom": "Diablo Roofing Garage",
    "fichier_attendu": "diablo-roofing.webp",
-   "fichier_archive_29_12": "20-diablo-roofing.webp",
+   "fichier_archive_29_12": "16-diablo-roofing.webp",
    "verifie": {
     "localisation": "Salton, Vice City",
     "secteur": "vice-city",
@@ -861,7 +861,7 @@
    "id": "mcclane-garage",
    "nom": "McClane Garage",
    "fichier_attendu": "mcclane-garage.webp",
-   "fichier_archive_29_12": "21-mcclane-garage.webp",
+   "fichier_archive_29_12": "17-mcclane-garage.webp",
    "verifie": {
     "localisation": "Est de Hamlet (près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots)",
     "secteur": "vice-city",
