@@ -164,6 +164,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
+          emulator-options: -no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim
           script: CAPTURES_STORE=${{ inputs.tache == 'captures' && '1' || '' }} bash app/scripts-ci/essai-android.sh
       - name: Essai sur un téléphone Android virtuel (second essai)
         if: steps.emu1.outcome != 'success'
@@ -175,6 +176,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
+          emulator-options: -no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim
           script: CAPTURES_STORE=${{ inputs.tache == 'captures' && '1' || '' }} bash app/scripts-ci/essai-android.sh
       - uses: actions/upload-artifact@v4
         if: always() && inputs.tache == 'captures'
