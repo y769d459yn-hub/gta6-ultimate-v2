@@ -1,7 +1,7 @@
 {
- "decision": "Propriétaire, 29/12/2026 : illustrations photoréalistes générées par IA autorisées pour les 21 garages, en attendant des captures en jeu autorisées. Non contractuelles, jamais présentées comme des captures du jeu ; une photo réelle (data/photos-lieux.json) les remplace automatiquement.",
+ "decision": "Propriétaire, 29/12/2026 : illustrations photoréalistes générées par IA autorisées pour les 21 garages, en attendant des captures en jeu autorisées. Mention « Illustration IA – aspect du lieu non vérifié » ; jamais présentées comme des captures du jeu ; une photo réelle (data/photos-lieux.json) les remplace automatiquement.",
  "style": "Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
- "format": "16:9, 1280×720 (fiche) + 480×270 (listes, carte, garages proches, comparateur), WebP",
+ "format": "2:1, 1024×512 (fiche, carte ; fichier fourni conservé tel quel) + 480×240 (listes, garages proches, comparateur, site), WebP",
  "controle": "Contrôle visuel obligatoire avant « valide: true » : cohérence architecturale, pas de texte ou logo, pas de défauts IA (lignes tordues, objets fondus), pas de reproduction d'un décor du jeu, différente des 20 autres.",
  "garages": {
   "mitchel-auto-center": {
@@ -10,9 +10,12 @@
    "prompt": "a small independent auto repair shop in a run-down coastal Florida Panhandle port town, single-storey cinder block building with two roll-up bay doors, faded paint, oil-stained concrete apron, rusty chain-link fence, utility poles, overcast humid late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "mitchel-auto-center.webp",
    "mini": "mitchel-auto-center-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "01-mitchel-auto-center.webp",
+   "sha256": "bb6edd4c9efb5dc1",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "persistence-road": {
    "nom": "Persistence Road Garage",
@@ -20,9 +23,12 @@
    "prompt": "a detached wooden carport and garage beside a modest single-storey house on a quiet rural small-town road in north Florida, live oaks with spanish moss, gravel driveway, mailbox, warm golden hour light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "persistence-road.webp",
    "mini": "persistence-road-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "02-persistence-road.webp",
+   "sha256": "14e97fd27e7cbb61",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "7th-avenue": {
    "nom": "7th Avenue Garage",
@@ -30,9 +36,12 @@
    "prompt": "a row of modern stucco commercial garage units in a light industrial park near a busy Miami airport, a passenger jet in the hazy sky, palm trees, wide asphalt lot, hot midday sun, heat haze. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "7th-avenue.webp",
    "mini": "7th-avenue-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "03-7th-avenue.webp",
+   "sha256": "0df56e14f7d541b4",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "store-n-bolt": {
    "nom": "Store n' Bolt",
@@ -40,9 +49,12 @@
    "prompt": "a self-storage facility with long rows of orange roll-up doors, metal buildings, security gate and fence, next to sugar cane fields and a distant sugar mill smokestack in rural central Florida, late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "store-n-bolt.webp",
    "mini": "store-n-bolt-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "04-store-n-bolt.webp",
+   "sha256": "4adb1a6129537e74",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "wyatt-motors": {
    "nom": "Wyatt Motors",
@@ -50,9 +62,12 @@
    "prompt": "an old-fashioned small-town car dealership with a glass showroom and a service garage behind, 1960s roadside architecture, empty forecourt, flagpoles without flags, main street of a sleepy Florida sugar town, warm evening light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "wyatt-motors.webp",
    "mini": "wyatt-motors-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "05-wyatt-motors.webp",
+   "sha256": "518c1b7e303ba33b",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "vela-rota-drive": {
    "nom": "Vela Rota Drive Garage",
@@ -60,9 +75,12 @@
    "prompt": "the private garage of a luxurious mediterranean-revival waterfront villa on an exclusive island, terracotta roof, stone driveway, manicured hedges, palm trees, yachts at a private dock, soft blue hour light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "vela-rota-drive.webp",
    "mini": "vela-rota-drive-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "06-vela-rota-drive.webp",
+   "sha256": "9b31135bd219827e",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "bonita-court": {
    "nom": "Bonita Court Garage",
@@ -70,9 +88,12 @@
    "prompt": "a garage under a pastel mid-century apartment building on a quiet residential street of a Miami Beach style barrier island, sea grape trees, parked scooters, bright late morning sun, turquoise sky. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "bonita-court.webp",
    "mini": "bonita-court-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "07-bonita-court.webp",
+   "sha256": "1ce894041ef4e661",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "atlantic-court": {
    "nom": "Atlantic Court Garage",
@@ -80,9 +101,12 @@
    "prompt": "the ground-floor garage entrance of a restored art deco apartment building with pastel facade, rounded corners and porthole windows, on a Miami Beach style side street near the ocean, neon accents glowing at dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "atlantic-court.webp",
    "mini": "atlantic-court-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "08-atlantic-court.webp",
+   "sha256": "12c4a68c310eae35",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "port-gellhorn-station": {
    "nom": "Port Gellhorn Station Garage",
@@ -90,9 +114,12 @@
    "prompt": "a small old gas station with an attached two-bay service garage on a coastal highway in a run-down Florida Panhandle port town, flat canopy, old pumps, cracked asphalt, cargo cranes in the distance, cloudy dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "port-gellhorn-station.webp",
    "mini": "port-gellhorn-station-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "19-port-gellhorn-station.webp",
+   "sha256": "433e01721fb24837",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "thompson-court": {
    "nom": "Thompson Court Garage",
@@ -100,9 +127,12 @@
    "prompt": "the gated underground parking entrance of an upscale beachfront condominium tower with a doorman canopy, Miami Beach style, glass and white concrete, palm trees, evening with warm lobby lights. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "thompson-court.webp",
    "mini": "thompson-court-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "09-thompson-court.webp",
+   "sha256": "81fe125d2a24dd0f",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "ne-15th-street": {
    "nom": "NE 15th Street Garage",
@@ -110,9 +140,12 @@
    "prompt": "a gritty brick warehouse converted into a private garage in an old industrial district of Miami, graffiti-free brick walls, steel roll-up door, railway tracks, overhead power lines, moody overcast light after rain, wet asphalt reflections. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "ne-15th-street.webp",
    "mini": "ne-15th-street-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "10-ne-15th-street.webp",
+   "sha256": "4f069e631ca32fee",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "pegassi-residences-garage": {
    "nom": "Pegassi Residences Garage",
@@ -120,9 +153,12 @@
    "prompt": "the sleek private garage of a luxury high-rise residence in downtown Miami, polished concrete floor, ambient LED strip lighting, glass elevator lobby, skyline visible through the entrance at night. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "pegassi-residences-garage.webp",
    "mini": "pegassi-residences-garage-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "11-pegassi-residences.webp",
+   "sha256": "8e0284ea84fbb12e",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "del-rio-boulevard": {
    "nom": "Del Rio Boulevard Garage",
@@ -130,9 +166,12 @@
    "prompt": "a garage behind a modest two-storey apartment building in a colorful Little Havana style neighborhood, painted walls, laundry on balconies, mango tree, narrow alley, warm late afternoon light. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "del-rio-boulevard.webp",
    "mini": "del-rio-boulevard-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "12-del-rio-boulevard.webp",
+   "sha256": "b1404d728faffeda",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "southside-storage": {
    "nom": "Southside Storage",
@@ -140,9 +179,12 @@
    "prompt": "a weathered southside storage warehouse with a keypad-locked roll-up door in a working-class Miami neighborhood, industrial street, chain-link fence, tow trucks parked nearby, harsh afternoon sun. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "southside-storage.webp",
    "mini": "southside-storage-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "13-southside-storage.webp",
+   "sha256": "bea0932b7e406da7",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "domestic-timbers": {
    "nom": "Domestic Timbers",
@@ -150,9 +192,12 @@
    "prompt": "a lumber yard with stacked timber and an open-sided metal shed used as a garage, forklift, sawdust, industrial suburb of Miami, palm trees, golden hour. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "domestic-timbers.webp",
    "mini": "domestic-timbers-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "14-domestic-timbers.webp",
+   "sha256": "f8a760c61f36c88d",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "paradise-garage": {
    "nom": "Paradise Garage",
@@ -160,9 +205,12 @@
    "prompt": "an isolated garage and boathouse on stilts at the edge of the Everglades, airboat at the dock, sawgrass marsh, cypress trees, humid haze, dramatic sunset sky. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "paradise-garage.webp",
    "mini": "paradise-garage-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "18-paradise-garage.webp",
+   "sha256": "661611045abaa784",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "shore-court": {
    "nom": "Shore Court Garage",
@@ -170,9 +218,12 @@
    "prompt": "a retro 1980s beachfront motel-style residence with a covered garage, pastel pink and teal, neon sign shapes without letters, palm trees, Miami Beach at night. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "shore-court.webp",
    "mini": "shore-court-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "20-shore-court.webp",
+   "sha256": "3eb51277e3a0c455",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "caledonia-boulevard": {
    "nom": "Caledonia Boulevard Garage",
@@ -180,9 +231,12 @@
    "prompt": "the garage of a stylish modern townhouse in a trendy urban Miami neighborhood, concrete and wood facade, murals-free walls, street trees, evening city lights. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "caledonia-boulevard.webp",
    "mini": "caledonia-boulevard-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "21-caledonia-boulevard.webp",
+   "sha256": "54c0250a457ee5fb",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "scuttlebutt-drive": {
    "nom": "Scuttlebutt Drive Garage",
@@ -190,9 +244,12 @@
    "prompt": "a weathered wooden boat shed and garage behind a small canoe and kayak rental shop in the Florida Keys, colorful kayaks on racks, mangroves, turquoise shallow water, bright tropical afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "scuttlebutt-drive.webp",
    "mini": "scuttlebutt-drive-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "15-scuttlebutt-drive.webp",
+   "sha256": "b73b69c29a4229a2",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "diablo-roofing": {
    "nom": "Diablo Roofing Garage",
@@ -200,9 +257,12 @@
    "prompt": "the workshop garage of a small roofing contractor in a working-class Miami neighborhood, stacks of roof tiles and ladders, pickup truck, metal building with roll-up door, late afternoon. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "diablo-roofing.webp",
    "mini": "diablo-roofing-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "16-diablo-roofing.webp",
+   "sha256": "50be86d05e804b87",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   },
   "mcclane-garage": {
    "nom": "McClane Garage",
@@ -210,9 +270,13 @@
    "prompt": "an old neighborhood garage with a faded green wooden door in a quiet residential area of Homestead Florida, overgrown hedge, palm trees, a gun shop storefront nearby without readable signs, warm dusk. Photorealistic cinematic wide shot, 35mm lens, premium real estate photography, natural color grading, high detail, realistic proportions, coherent architecture. No text, no letters, no logos, no signs with writing, no license plates, no people, no watermark.",
    "fichier": "mcclane-garage.webp",
    "mini": "mcclane-garage-mini.webp",
-   "modele": null,
-   "date": null,
-   "valide": false
+   "modele": "ChatGPT (fourni par le propriétaire)",
+   "date": "2026-12-29",
+   "valide": true,
+   "fichier_fourni": "17-mcclane-garage.webp",
+   "sha256": "c761e9ae05073219",
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
   }
- }
+ },
+ "origine": "Archive GTA6Facile-Garages-21-illustrations.zip fournie par le propriétaire le 29/12/2026 (générée avec ChatGPT)"
 }

@@ -49,3 +49,12 @@ Les guides (PowerPyx, Beebom, RankedBoost, GTABase, LibertyCity) publient des ca
 Une photo autorisée s'ajoute dans data/photos-lieux.json sous l'identifiant du repère (photo principale) ou « <repère>#facade », « #entree », « #interieur » (photos supplémentaires), fichier dans src/photos-lieux/ ; elle apparaît alors automatiquement dans la fiche, la liste, la carte, les garages proches et le comparateur.
 
 Champs de l'entrée : `fichier`, `legende`, `credit`, `source`, `type: "lieu"`, et la preuve d'autorisation (date, auteur) à conserver dans ce registre. Contrôle visuel obligatoire (bon garage, bonne façade) avant publication.
+
+## Mise à jour du 29/12 — illustrations IA intégrées (décision du propriétaire)
+- 21 illustrations ChatGPT fournies par le propriétaire (WebP 1024 × 512, 2:1), associées par nom aux identifiants ; registre `data/illustrations-garages.json` (fichier fourni, empreinte, date, `valide: true`).
+- Fichier d'origine conservé tel quel (pas de recompression) + miniature 480 × 240 ; `srcset` : la version 1024 est chargée dès que l'affichage est large (téléphone en une colonne, fiches), la miniature ailleurs. 2,8 Mo pour les 42 fichiers.
+- Mention partout : « Illustration IA – aspect du lieu non vérifié » (badge « Illustration IA », légende de fiche, carte, site, ligne Fiabilité).
+- Affichage en 2:1 (fiches, garages proches, comparateur, site) : image entière, sans recadrage latéral ; 21:8 sur téléphone en paysage.
+- Contrôle : 21/21 associations exactes (site, carte du site, carte de l'appli, données de l'appli, 21 fiches ouvertes) ; 0 image cassée ; 0 requête externe (hors ligne) ; iPhone, iPad portrait/paysage, Android, site ; appli 136,7 Mo (limite 140) ; 0 changement SEO.
+- Netteté : aucune image floue à l'affichage (1024 px affichée sur ~1 070 px sur iPhone, ~1 000 px sur la fiche iPad). Une version 1536 × 768 améliorerait seulement l'iPad en plein écran.
+- Une capture authentique autorisée (data/photos-lieux.json) remplace l'illustration automatiquement.

@@ -174,7 +174,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     .sort(([a], [b]) => (a === g.carte ? -1 : b === g.carte ? 1 : a.localeCompare(b)))
     .map(([, x]) => ({ u: 'photos-lieux/' + x.fichier, l: x.legende || undefined, c: x.credit || undefined }));
     if (L.length) return L; // une vraie capture autorisée remplace automatiquement l'illustration
-    const ig = IG[g.id]; return ig ? [{ u: 'illustrations-garages/' + ig.fichier, m: ig.mini && existe('src', 'illustrations-garages', ig.mini) ? 'illustrations-garages/' + ig.mini : undefined, l: 'Illustration non contractuelle', ia: 1 }] : undefined; };
+    const ig = IG[g.id]; return ig ? [{ u: 'illustrations-garages/' + ig.fichier, m: ig.mini && existe('src', 'illustrations-garages', ig.mini) ? 'illustrations-garages/' + ig.mini : undefined, l: 'Illustration IA – aspect du lieu non vérifié', ia: 1 }] : undefined; };
   // illustrations IA non contractuelles (décision du propriétaire, 29/12/2026) : seulement celles validées au contrôle visuel
   const IG = Object.fromEntries(Object.entries(existe('data', 'illustrations-garages.json') ? (lire('data', 'illustrations-garages.json').garages || {}) : {}).filter(([, x]) => x && x.valide && x.fichier && existe('src', 'illustrations-garages', x.fichier)));
   const garages = GAR ? {

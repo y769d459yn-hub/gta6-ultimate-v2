@@ -3185,7 +3185,7 @@ function garagesBloc(R) {
   // visuel : capture autorisée (photos-lieux) sinon illustration IA non contractuelle validée
   const garIllu = (x) => { const pl = x.carte && PHOTOS_LIEUX[x.carte], ig = x.carte && ILLU_GAR[x.carte];
     if (pl) return `<figure class="gar-ph"><img src="${R}photos-lieux/${esc(pl.fichier)}" alt="${esc(x.nom)}" loading="lazy" decoding="async" width="480" height="270"></figure>`;
-    return ig ? `<figure class="gar-ph"><img src="${R}illustrations-garages/${esc(ig.mini || ig.fichier)}" alt="" loading="lazy" decoding="async" width="480" height="270"><figcaption>Illustration non contractuelle</figcaption></figure>` : ''; };
+    return ig ? `<figure class="gar-ph"><img src="${R}illustrations-garages/${esc(ig.mini || ig.fichier)}"${ig.mini ? ` srcset="${R}illustrations-garages/${esc(ig.mini)} 480w, ${R}illustrations-garages/${esc(ig.fichier)} 1024w" sizes="(max-width: 699px) 94vw, 380px"` : ''} alt="" loading="lazy" decoding="async" width="480" height="240"><figcaption>Illustration IA – aspect du lieu non vérifié</figcaption></figure>` : ''; };
   const carte = (x) => {
     const t = typeDe(x), [tn, ti, tc] = TYPES[t], f = x.carte && mapIndex[x.carte];
     const comment = x.type === 'achat' ? `Achat dans l’appli ${esc(G.achat.app)}, disponible après ${mis(G.achat.deblocage_mission) || 'Daily Driver'} (chapitre 2).` : `${esc(x.deblocage || 'Non précisé par les sources.')}${x.mission ? ` Mission : ${mis(x.mission)}.` : ''}`;
@@ -4312,7 +4312,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
-  const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration non contractuelle (IA), pas une capture du jeu'; p.imgT = 'illustration'; }
+  const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)'; p.imgT = 'illustration'; }
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
   if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si

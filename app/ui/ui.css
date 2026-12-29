@@ -859,3 +859,6 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .gc2-ph{aspect-ratio:2/1}
 .gfh-cr{font-size:10.5px;color:var(--mu);margin-top:2px}
 @media (min-width:700px){.gr-grid2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}}
+/* illustrations 2:1 (29/12) : afficher l’image entière, sans recadrage latéral */
+.gfh-img,.gpx-img,.gcm-img{aspect-ratio:2/1}
+@media (orientation:landscape) and (max-height:500px){.gfh-img{aspect-ratio:21/8}}
