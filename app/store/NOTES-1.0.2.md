@@ -4,17 +4,16 @@ Ces notes servent pour TestFlight (« Ce qu'il faut tester ») et, plus tard, po
 
 ```
 <fr-FR>
-Navigation plus simple :
-• La flèche retour ramène à l'écran d'origine, carte comprise.
-• Défilement, filtres et chapitres ouverts conservés au retour.
-• En-tête compact sur les longues listes et les fiches.
-• Missions corrigées sur les petits écrans.
-Contenus :
-• Progression jamais affichée à 0 % à tort.
-• Tri des collections, recherche des missions, « Masquer les faites ».
-• Informations revues, mentions d'incertitude plus discrètes.
+Nouveau : Garages et propriétés
+• Les 21 garages vérifiés : prix, places, emplacement, conditions.
+• Tableau de bord : places libres, argent investi, budget restant.
+• Comparateur, liste « Acheter plus tard », rangement de tes véhicules.
+• Sur la carte : garages possédés et manquants.
+Carte :
+• Réinitialiser les repères trouvés, tous ou par catégorie, avec annulation.
+Navigation : retour à l'écran d'origine, filtres et défilement conservés.
 Favoris, progression et repères sont conservés.
 </fr-FR>
 ```
 
-Longueur du texte (hors balises) : 487 caractères, sous la limite de 500 de Google Play.
+Longueur du texte (hors balises) : 492 caractères, sous la limite de 500 de Google Play.

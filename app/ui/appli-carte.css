@@ -184,3 +184,10 @@ html body .pn-fcb[data-fc=vehicules]{order:-10}html body .pn-fcb[data-fc=argent]
 /* téléphone en paysage : le panneau du site se place à droite, là où la carte lui réserve sa marge (une règle plus générale
    du site le collait à gauche, par-dessus les repères que la carte croyait visibles) */
 @media (max-width:899px) and (orientation:landscape) and (max-height:519px){.atp-panel{left:auto!important;right:calc(8px + var(--sar,env(safe-area-inset-right,0px)))!important}}
+/* bandeau compact : garage (prix, places, Je le possède, fiche) */
+.acs-gar{--gc:#3ddc84;display:grid;gap:10px;margin:12px 0 0;padding:12px;border-radius:14px;border:1px solid color-mix(in srgb,var(--gc) 45%,#232A33);background:linear-gradient(135deg,color-mix(in srgb,var(--gc) 12%,transparent),transparent 70%)}
+.acs-gar-l{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}.acs-gar-l b{font-size:18px;font-weight:800;color:#fff}.acs-gar-l span{color:#C9D0D8;font-size:14px}.acs-gar-l small{flex-basis:100%;color:#C9D0D8;font-size:12.5px}
+.acs-gar-l .acs-gar-ty{padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;color:var(--gc);background:color-mix(in srgb,var(--gc) 18%,#0c0f14);border:1px solid color-mix(in srgb,var(--gc) 45%,transparent)}
+.acs-gar-a{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.acs-gar-b,.acs-gar-f{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:12px;border:1.5px solid #3A424D;background:none;color:#fff;font:700 14.5px Inter,system-ui,sans-serif;text-decoration:none}
+.acs-gar-b.on{border-color:#3ddc84;background:#3ddc8422;color:#7dffb8}

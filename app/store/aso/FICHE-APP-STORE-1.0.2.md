@@ -9,14 +9,15 @@ Le nom, le sous-titre, les mots-clés, la description, les captures et l'aperçu
 |---|---|---|---|
 | Nom | 30 | `GTA 6 Facile` (inchangé) | 12 |
 | Sous-titre | 30 | `Carte, astuces – Non officiel` | 29 |
-| Mots-clés | 100 | `missions,véhicules,armes,codes,triche,coffres,secrets,collections,guide,soluce,argent,hors ligne` | 96 |
-| Texte promotionnel | 170 | voir ci-dessous | 158 |
+| Mots-clés | 100 | `missions,véhicules,garages,armes,codes,triche,coffres,secrets,collections,guide,soluce,argent` | 93 |
+| Texte promotionnel | 170 | voir ci-dessous | 140 |
 | Catégories | — | principale **Référence**, secondaire **Divertissement** (inchangées) | — |
 | URL d'assistance | — | `https://gta6facile.fr/a-propos/#contact` (inchangée, répond 200) | — |
 | URL marketing | — | `https://gta6facile.fr/` (inchangée, répond 200) | — |
 | Confidentialité | — | `https://gta6facile.fr/mentions-legales/#confidentialite` (inchangée) | — |
 
 Règles appliquées :
+- Mots-clés (29/12, rubrique Garages) : « garages » entre, nom de la nouvelle rubrique ; « hors ligne » sort, l'argument restant dans la description. Hypothèse à vérifier 14 jours après la mise en ligne (impressions par mot-clé dans App Store Connect) : aucun volume de recherche n'est connu.
 - Aucun mot répété entre le nom, le sous-titre et les mots-clés : Apple les indexe ensemble.
   - « carte » et « astuces » sont dans le sous-titre ; « GTA » et « 6 » dans le nom.
 - Virgules sans espace. Pas de marque d'autrui dans les mots-clés (règle 2.3.7) : ni « Rockstar », ni « Vice City », ni « Leonida », ni le nom d'une appli concurrente.
@@ -28,7 +29,7 @@ Variantes du sous-titre (29 et 27 caractères), si le propriétaire préfère :
 
 **Texte promotionnel** (modifiable sans nouvelle version) :
 ```
-Nouveau : la carte repart de la vue de tout Leonida à chaque lancement et ses regroupements se recalculent en direct pendant le zoom. Gratuit, sans publicité.
+Nouveau : les 21 garages vérifiés et ton tableau de bord, plus la réinitialisation des repères trouvés de la carte. Gratuit, sans publicité.
 ```
 
 ## 2. Description (remplace celle de la 1.0)
@@ -39,6 +40,7 @@ Guide de fan non officiel de GTA 6, entièrement en français, gratuit et sans p
 CARTE INTERACTIVE
 • Plus de 9 000 repères à Leonida : coffres, objets à collectionner, secrets, activités, missions.
 • Filtres par catégorie, recherche, objets trouvés cochés directement sur la carte.
+• Réinitialisation des repères trouvés, tous ou par catégorie, avec annulation (collections protégées).
 • Fonctionne sans connexion.
 
 MISSIONS
@@ -49,6 +51,10 @@ VÉHICULES ET ARMES
 • 362 fiches de véhicules : où les trouver, comment les obtenir, caractéristiques.
 • 99 armes recensées : statistiques, prix, boutiques et emplacements.
 • Garage, arsenal et favoris.
+
+GARAGES ET PROPRIÉTÉS
+• Les 21 garages vérifiés et leurs 25 places : prix, emplacement, conditions d'obtention, véhicule offert.
+• Tableau de bord, comparateur, liste « Acheter plus tard » et rangement de tes véhicules. Tout se coche à la main : l'appli ne lit pas ta partie.
 
 CODES, ASTUCES ET SECRETS
 • 61 codes de triche avec les commandes PS5 et Xbox.
@@ -75,27 +81,34 @@ Chiffres vérifiés le 29/12 dans le contenu de la 1.0.2 (`data/ui-donnees.json`
 - véhicules : 362 fiches ;
 - armes : 99 modèles, dont 98 confirmés ;
 - codes et astuces : 61 codes, 65 astuces ;
-- secrets et collections : 96 secrets, 3 615 emplacements sur 21 types.
+- secrets et collections : 96 secrets, 3 615 emplacements sur 21 types ;
+- garages : 21 garages vérifiés, 25 places (`data/garages.json`, sources détaillées dans `rapports/garages-1.0.2/FIABILITE.md`).
 
 « Plus de 9 000 » reste vrai si quelques repères sont retirés. Les autres chiffres sont à revoir à chaque mise à jour du contenu (voir `AUDIT-ASO-1.0.2.md`, § 4).
 
 ## 3. Notes de la version 1.0.2 (« Nouveautés »)
 
-App Store (limite 4 000 caractères ; 535 ici) :
+App Store (limite 4 000 caractères ; 999 ici) :
 ```
+Nouveau : Garages et propriétés
+• Les 21 garages vérifiés : prix, places, emplacement, conditions d'obtention.
+• Tableau de bord : capacité, places libres, argent investi, budget restant.
+• Comparateur, liste « Acheter plus tard », rangement manuel de tes véhicules.
+• Sur la carte : garages possédés et manquants, accès direct aux fiches.
+Carte :
+• Réinitialise les repères trouvés, tous ou par catégorie, avec annulation et restauration. Les collections sont protégées.
+• Vue de tout Leonida à chaque lancement, position gardée pendant l'utilisation.
+• Regroupements de repères recalculés en direct pendant le zoom.
 Navigation plus simple :
 • La flèche retour ramène à l'écran d'origine, carte comprise.
 • Défilement, filtres et chapitres ouverts conservés au retour.
 • En-tête compact sur les longues listes et les fiches.
-Carte :
-• Vue de tout Leonida à chaque lancement, position gardée pendant l'utilisation.
-• Regroupements de repères recalculés en direct pendant le zoom.
 Contenus :
 • Progression jamais affichée à 0 % à tort.
 • Tri des collections, recherche des missions, « Masquer les faites ».
 Favoris, progression et repères sont conservés.
 ```
-Google Play (limite 500) : même texte, sans la ligne « En-tête compact… » (479 caractères).
+Google Play (limite 500 ; 492 ici) : texte de `app/store/NOTES-1.0.2.md`.
 
 ## 4. Avant / après
 
@@ -122,8 +135,11 @@ Google Play (limite 500) : même texte, sans la ligne « En-tête compact… » 
 | 6 | Découvre tous les secrets | iphone-06-collections.jpg | ipad-06-collections.jpg |
 | 7 | Garde ta progression | iphone-07-profil.jpg | ipad-07-profil.jpg |
 | 8 | Ton guide partout avec toi | iphone-08-horsligne.jpg | ipad-08-horsligne.jpg |
+| 10 | Gère tes garages | iphone-10-garages.jpg | ipad-10-garages.jpg |
 
-Contrôles faits sur les 16 visuels :
+Le visuel « Garages » est numéroté 10 à la demande du propriétaire (29/12). L'App Store affiche les captures dans l'ordre d'import et non selon leur numéro : sans 9ᵉ visuel, il apparaît en 9ᵉ position. Il est refait par `app/store/aso/garages/captures-garages.cjs` puis `composer-garages.cjs`, avec le même gabarit que les autres visuels.
+
+Contrôles faits sur les 18 visuels :
 - **Format** : JPEG, RVB sans transparence, dimensions exactes d'Apple. Apple réduit seul les captures 6,9" pour les autres tailles d'iPhone.
 - **Contenu** : vrais écrans de l'appli 1.0.2, avec des données de démonstration, sans compte, sans adresse e-mail et sans donnée personnelle.
 - **Images** : aucune photo de véhicule ou d'arme d'origine Rockstar. Fiches cadrées sous la photo ; carte sans les catégories à photos. Seules les illustrations propres à l'appli apparaissent.
@@ -158,8 +174,8 @@ En-tête : le logo et le texte sont dans la zone sûre d'Apple. Les fichiers `*-
 1. Sur GitHub (Safari), ouvre chaque fichier de `app/store/aso/visuels/…`, puis **Download** → Enregistrer dans Fichiers. Les vidéos sont dans les fichiers envoyés dans la conversation : enregistre-les aussi dans Fichiers.
 2. App Store Connect dans Safari, en **version pour ordinateur** (comme dans `app/PUBLIER-DEPUIS-IPHONE.md`) → Apps → GTA 6 Facile → version **1.0.2**, encore « Préparation pour la soumission ».
 3. **Aperçus et captures d'écran** :
-   - onglet iPhone 6,9" : supprime les 6 anciennes captures, ajoute les 8 dans l'ordre 01 → 08, puis l'aperçu vidéo en premier ;
-   - fais de même pour l'onglet iPad 13".
+   - **29/12 : les captures ont déjà été changées par le propriétaire dans App Store Connect ; elles apparaîtront avec la prochaine mise à jour. Ne rien remplacer ni supprimer.**
+   - Le visuel n° 10 « Garages » (`iphone-10-garages.jpg`, `ipad-10-garages.jpg`) est seulement fourni : à ajouter par le propriétaire s'il le souhaite. Aucune image n'est envoyée sur Apple par Claude.
 4. Colle les textes du § 1 à 3 : sous-titre, mots-clés, description, nouveautés. Le texte promotionnel peut aussi être collé tout de suite sur la version en ligne.
 5. **Enregistrer**, sans « Ajouter pour vérification ». La soumission attend ton accord et le build qui contient la langue française.
 6. En-tête et résultats de recherche : onglet de la fiche « Ressources » (Asset Library), à ajouter quand tu le décides ; aucune nouvelle version n'est nécessaire.
@@ -169,6 +185,7 @@ Depuis la racine du dépôt, avec une copie construite de l'appli (`app/www`, pr
 ```
 node app/store/aso/captures-brutes.cjs app/www /tmp/brut          # écrans réels iPhone et iPad + fragments
 node app/store/aso/composer.cjs /tmp/brut app/www /tmp/visuels     # 8 visuels iPhone 6,9" et iPad 13" (PNG → JPEG sans transparence)
+node app/store/aso/garages/captures-garages.cjs app/www /tmp/brut-g && node app/store/aso/garages/composer-garages.cjs /tmp/brut-g app/www /tmp/visuels-g   # visuel 10 (Garages)
 node app/store/aso/composer-entete.cjs /tmp/brut app/www /tmp/ent  # en-tête, recherche, universel (+ contrôle des zones sûres)
 node app/store/aso/video-apercu.cjs app/www /tmp/video             # aperçus vidéo iPhone et iPad
 ```

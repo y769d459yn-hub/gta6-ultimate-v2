@@ -71,6 +71,16 @@
   const regNom = (f) => { const r = C.atlas.feats().find((x) => x.label && x.id === f.region); return r ? r.nom : ''; };
   const vign = (f, cls) => f.img ? `<img class="${cls}" src="${ROOT}${esc(f.img)}" alt="" loading="lazy" decoding="async">` : `<span class="${cls} acs-pi">${SV(IC.pin, 22)}</span>`;
   const sousT = (f) => [((C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || ''), regNom(f)].filter(Boolean).join(' · ');
+  // garage (rubrique Garages et propriétés) : l'état « possédé » est celui de la fiche du site (bouton [data-gar-own] du panneau),
+  // seule source de vérité : le bouton du bandeau le déclenche, donc carte, fiche, compteurs et compte restent synchronisés
+  const GTY = { payant: ['Payant', '#3ddc84'], gratuit: ['Gratuit', '#ff5c8a'], deblocable: ['À débloquer', '#b388ff'], exclusif: ['Exclusif', '#ffc53d'] };
+  const dolA = (n) => `${Math.round(n).toLocaleString('fr-FR')} $`;
+  function garS(f) {
+    const G = f.gar; if (!G) return '';
+    const T = GTY[G.t] || GTY.payant, bo = $('[data-gar-own]', panel), on = !!bo && bo.getAttribute('aria-pressed') === 'true';
+    return `<div class="acs-gar" style="--gc:${T[1]}"><div class="acs-gar-l"><span class="acs-gar-ty">${T[0]}</span><b>${G.px ? dolA(G.px) : 'Gratuit'}</b><span>${G.pl ? `${G.pl} place${G.pl > 1 ? 's' : ''}` : ''}</span>${G.px && G.pxr ? `<small>${dolA(G.pxr)} avec −20 %</small>` : ''}</div>
+      <div class="acs-gar-a">${bo ? `<button type="button" class="acs-gar-b${on ? ' on' : ''}" data-acs-gown aria-pressed="${on}">${SV('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 18)}${on ? 'Possédé' : 'Je le possède'}</button>` : ''}<a class="acs-gar-f" href="${ROOT}index.html#/g/${esc(G.id)}">Fiche du garage${SV(IC.chev, 16)}</a></div></div>`;
+  }
   function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; sh.classList.remove('acs-g'); } }
   function proches(n) {
     const st = $('.atp-stage').getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
@@ -85,6 +95,7 @@
       const f = cur, nomCat = (C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || 'Catégorie', fv = $('.pn-fav', panel), L = grand && mode !== 'seul' ? voisins(f, mode).sort((p, q) => d2(p, f) - d2(q, f)).slice(0, 12) : [];
       sh.innerHTML = `${poignee}<div class="acs-f">${vign(f, 'acs-ph')}<div class="acs-t"><h2>${esc(f.nom)}</h2><p>${esc(sousT(f))}</p>${f.lieuNom ? `<small>${SV(IC.pin, 14)}${esc(f.lieuNom)}</small>` : ''}</div>
         <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer">${SV(IC.x, 20)}</button></div></div>
+        ${garS(f)}
         <div class="acs-h"><b>Autour de ce repère</b><small>zone visible</small></div>
         <div class="ac-seg" role="radiogroup" aria-label="Repères affichés">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>
         ${L.length ? `<ul class="acs-l">${L.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : grand && mode !== 'seul' ? '<p class="ac-0">Aucun autre repère dans la zone visible. Dézoome puis choisis à nouveau.</p>' : ''}
@@ -101,6 +112,7 @@
     const t = e.target.closest('button,a'); if (!t) return;
     if (t.hasAttribute('data-acs-p')) { grand = !grand; rendu(); }
     else if (t.hasAttribute('data-acs-x')) C.closePanel();
+    else if (t.hasAttribute('data-acs-gown')) { const bo = $('[data-gar-own]', panel); if (bo) { bo.click(); rendu(); } }
     else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
     else if (t.dataset.acm) { if (mode === 'seul') figer(); mode = t.dataset.acm; appliquer(); }
     else if (t.dataset.acsGo) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsGo); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }

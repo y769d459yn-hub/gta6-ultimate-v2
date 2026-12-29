@@ -164,8 +164,24 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   const PGV = existe('data', 'photos-gtabase-vehicules.json');
   for (const v of vehicules) if (!PGV && pgOk('v', v.s)) v.pg = 1;
   for (const w of armes) { if (w.phs) { w.ph = w.phs; delete w.phs; } else if (pgOk('a', w.id) && !(PA && (PA.ecartes || {})[w.id])) w.ph = 1; } // photo du site (partagée) en priorité
+  // garages et propriétés (data/garages.json, mêmes données que la page Garages du site et la carte) : chiffres vérifiés seulement
+  const GAR = existe('data', 'garages.json') ? lire('data', 'garages.json') : null, SRCS = lire('data', 'sources.json');
+  const fid = new Map(carte.features.map((f) => [f.properties.id, f]));
+  const garages = GAR ? {
+    verifie: GAR.verifie, version: GAR.version_jeu, total: GAR.total, cats: GAR.categories,
+    achat: { app: GAR.achat.app, mission: GAR.achat.deblocage_mission, taux: GAR.achat.reduction.taux, reduc: GAR.achat.reduction.condition, trophee: GAR.achat.trophee, capacite: GAR.achat.capacite },
+    buckme: GAR.buckme_gold ? GAR.buckme_gold.etapes : [], pas: GAR.pas_des_garages,
+    planques: GAR.planques.map((p) => Object.fromEntries(Object.entries({ id: p.id, n: p.nom, z: p.zone, ch: p.chapitre, de: p.debut, fi: p.fin, c: p.carte && fid.has(p.carte) ? p.carte : undefined }).filter(([, y]) => y != null))),
+    parkings: carte.features.filter((f) => f.properties.service === 'Parking').length,
+    liste: GAR.proprietes.map((g) => { const f = g.carte && fid.get(g.carte); return Object.fromEntries(Object.entries({
+      id: g.id, c: f ? g.carte : undefined, n: g.nom, va: g.variantes, t: g.categorie, z: g.zone, sec: g.secteur, px: g.prix || undefined, pxr: g.prixReduit || undefined, pl: g.places, ch: g.chapitre,
+      ob: g.deblocage, mi: g.mission, v: g.vehicule, vs: g.vehicule_slug, vm: g.vehicule_modele, ed: g.edition, re: g.restriction, sv: g.services, no: g.note, man: g.manquable, co: g.code, ar: g.argent, pe: g.personnages,
+      st: g.statut, ns: (g.sources || []).length, off: (g.sources || []).some((s) => SRCS[s] && SRCS[s].official) ? 1 : undefined,
+      x: f ? Math.round(f.geometry.coordinates[0]) : undefined, y: f ? Math.round(f.geometry.coordinates[1]) : undefined,
+    }).filter(([, y]) => y !== undefined && y !== null && y !== '')); }),
+  } : undefined;
   return {
-    creditPG: PG ? PG.credit : undefined,
+    creditPG: PG ? PG.credit : undefined, garages,
     totaux: { missions: totaux[0], objets: totaux[1], astuces: nAstuces, vehicules: vehicules.length, reperes: carte.features.filter((f) => !f.properties.label).length },
     groupes, vehicules, armes, armesInfo, chapitres, missions, sourceVeh: NI.source || null,
     collections, zones, codes, codesCat, astuces, secrets,

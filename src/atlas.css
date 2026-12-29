@@ -874,3 +874,70 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 /* téléphone en paysage : le panneau reste à droite, là où la carte lui réserve sa marge (la règle mobile générale ci-dessus,
    plus tardive, le collait à gauche, par-dessus des repères que la carte croyait visibles) */
 @media (max-width: 899px) and (orientation: landscape) and (max-height: 519px) { .atp-panel { left: auto; right: calc(8px + env(safe-area-inset-right)); } }
+/* garages et propriétés : bloc de la fiche d'un repère (type, prix, places, « Je le possède », « Acheter plus tard ») et repère possédé */
+.atp-panel .pn-gar { margin-top: 12px; padding: 12px; border-radius: 16px; background: linear-gradient(160deg, color-mix(in srgb, var(--gc) 14%, #0d0b16), #0b0a12 70%); border: 1px solid color-mix(in srgb, var(--gc) 38%, transparent); }
+.atp-panel .pn-gar-t { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.atp-panel .pn-gar-t > span { display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px; font: 700 .72rem/1.2 var(--fm, monospace); letter-spacing: .04em; text-transform: uppercase; }
+.atp-panel .pn-gar-t .ic { width: 13px; height: 13px; }
+.atp-panel .pn-gar-ty { background: color-mix(in srgb, var(--gc) 22%, transparent); color: var(--gc); }
+.atp-panel .pn-gar-ed { background: rgba(255, 197, 61, .14); color: #ffd877; }
+.atp-panel .pn-gar-own { background: rgba(61, 220, 132, .18); color: #6dffb0; }
+.atp-panel .pn-gar-own[hidden] { display: none; }
+.atp-panel .pn-gar-f { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 10px 0 0; }
+.atp-panel .pn-gar-f > div { padding: 8px 9px; border-radius: 12px; background: rgba(255, 255, 255, .045); min-width: 0; }
+.atp-panel .pn-gar-f dt { font: 600 .66rem/1.2 var(--fm, monospace); letter-spacing: .06em; text-transform: uppercase; color: #a9a3c4; }
+.atp-panel .pn-gar-f dd { margin: 3px 0 0; font: 800 1rem/1.15 var(--fd, sans-serif); color: #fff; overflow-wrap: anywhere; }
+.atp-panel .pn-gar-f small { display: block; margin-top: 2px; font-size: .7rem; color: #9ee6be; }
+.atp-panel .pn-gar-v { display: flex; align-items: flex-start; gap: 7px; margin: 10px 0 0; font-size: .86rem; color: #ddd8f0; }
+.atp-panel .pn-gar-v .ic { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--gc); }
+.atp-panel .pn-gar-ob { margin: 8px 0 0; font-size: .86rem; line-height: 1.45; color: #cfcae4; }
+.atp-panel .pn-gar-sp { display: flex; align-items: center; gap: 7px; width: 100%; margin-top: 10px; padding: 9px 11px; border-radius: 12px; border: 1px dashed rgba(255, 255, 255, .22); background: transparent; color: #e9e5fa; font: 600 .84rem/1.25 var(--fb, sans-serif); text-align: left; }
+.atp-panel .pn-gar-sp small { color: #a9a3c4; font-weight: 500; }
+.atp-panel .pn-gar-sp .ic { width: 16px; height: 16px; flex: none; }
+.atp-panel .pn-gar-a { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.atp-panel .pn-gar-b, .atp-panel .pn-gar-l { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 14px; border-radius: 13px; font: 700 .86rem/1.15 var(--fd, sans-serif); flex: 1 1 auto; }
+.atp-panel .pn-gar-b { background: var(--gc); color: #07060c; border: 1px solid var(--gc); }
+.atp-panel .pn-gar-b.is-on { background: rgba(61, 220, 132, .16); border-color: #3ddc84; color: #6dffb0; }
+.atp-panel .pn-gar-b--2 { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .24); }
+.atp-panel .pn-gar-b--2.is-on { background: rgba(255, 197, 61, .14); border-color: #ffc53d; color: #ffd877; }
+.atp-panel .pn-gar-b[hidden] { display: none; }
+.atp-panel .pn-gar-l { color: #fff; border: 1px solid rgba(255, 255, 255, .16); text-decoration: none; }
+.atp-panel .pn-gar-b .ic, .atp-panel .pn-gar-l .ic { width: 17px; height: 17px; flex: none; }
+.atp-panel .pn-gar-b.is-pop .ic { animation: pn-pop .35s cubic-bezier(.2, 1.6, .4, 1); }
+.at-dot.at-dot--own::after { content: ''; display: block; position: absolute; inset: auto; right: -1px; top: -1px; border: 0; opacity: 1; animation: none; width: 12px; height: 12px; border-radius: 50%; background: #3ddc84 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307060c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/9px no-repeat; box-shadow: 0 0 0 2px #05040b; pointer-events: none; }
+@media (max-width: 380px) { .atp-panel .pn-gar-f { grid-template-columns: 1fr 1fr; } }
+
+/* réinitialiser les repères trouvés (Ma progression) : distinct du bouton « Réinitialiser » des filtres */
+.atp-panel .pn-raz-b { display: grid; gap: 6px; margin: 14px 0 6px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .08); }
+.atp-panel .pn-raz-go { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid rgba(255, 92, 138, .35); background: linear-gradient(135deg, rgba(255, 92, 138, .1), rgba(255, 255, 255, .015)); color: #ffd6e2; text-align: left; cursor: pointer; font: inherit; }
+.atp-panel .pn-raz-go > .ic { width: 20px; height: 20px; flex: none; color: #ff5c8a; }
+.atp-panel .pn-raz-go b { display: block; font-size: .92rem; color: #fff; }
+.atp-panel .pn-raz-go small { display: block; font-size: .76rem; color: #cfc9e6; margin-top: 2px; }
+.atp-panel .pn-raz-rest { color: #9fe8ff; }
+.atp-panel .pn-raz { display: grid; gap: 10px; }
+.atp-panel .pn-raz-o { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .1); background: rgba(255, 255, 255, .02); cursor: pointer; }
+.atp-panel .pn-raz-o:has(input:checked) { border-color: #ff5c8a; background: rgba(255, 92, 138, .08); }
+.atp-panel .pn-raz-o input, .atp-panel .pn-raz-c input { width: 20px; height: 20px; flex: none; accent-color: #ff5c8a; margin: 0; }
+.atp-panel .pn-raz-o b { display: block; font-size: .9rem; }
+.atp-panel .pn-raz-o small { display: block; font-size: .76rem; color: #a59cc8; margin-top: 2px; }
+.atp-panel .pn-raz-s { width: 100%; min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .14); background: #16122a; color: #f4f1ff; font: 600 .9rem/1 inherit; }
+.atp-panel .pn-raz-s:disabled { opacity: .45; }
+.atp-panel .pn-raz-n { margin: 2px 0; padding: 10px 12px; border-radius: 12px; background: rgba(255, 181, 71, .08); border: 1px solid rgba(255, 181, 71, .25); color: #ffe3b3; font-size: .86rem; line-height: 1.4; }
+.atp-panel .pn-raz-k { border-radius: 12px; border: 1px solid rgba(61, 220, 132, .25); background: rgba(61, 220, 132, .05); padding: 0 12px; }
+.atp-panel .pn-raz-k summary { display: flex; align-items: center; gap: 8px; min-height: 42px; cursor: pointer; font-weight: 600; font-size: .86rem; color: #b8ffd8; list-style: none; }
+.atp-panel .pn-raz-k summary::-webkit-details-marker { display: none; }
+.atp-panel .pn-raz-k summary .ic { width: 16px; height: 16px; }
+.atp-panel .pn-raz-k ul { margin: 0 0 10px; padding-left: 18px; font-size: .82rem; color: #d8d2f0; line-height: 1.45; }
+.atp-panel .pn-raz-c { display: flex; align-items: flex-start; gap: 10px; font-size: .86rem; color: #f4f1ff; cursor: pointer; line-height: 1.4; }
+.atp-panel .nbtn--danger { border-color: rgba(255, 92, 138, .7); color: #fff; background: linear-gradient(135deg, rgba(255, 92, 138, .28), rgba(155, 92, 255, .18)); }
+.atp-panel .nbtn--danger i { border-color: transparent; background: #ff5c8a; }
+.atp-panel .nbtn--danger i .ic { color: #000; }
+.atp-panel .nbtn--danger:disabled { opacity: .4; cursor: not-allowed; box-shadow: none; }
+/* Ma progression, lignes des collections (correctif) : la règle générale des lignes (icône 34 px + texte + total) écrasait le nom
+   des collections, qui n'ont pas d'icône, et étirait le bouton « Le plus proche » sur toute la largeur */
+.atp-panel .pn-pg--c li > button:first-child { grid-template-columns: minmax(0, 1fr) auto; }
+.atp-panel .pn-pg--c li > .pn-pg-near { display: inline-flex; width: auto; padding: 0 12px; border-radius: 999px; }
+@media (max-width: 420px) { .atp-panel .pn-pg--c li { flex-wrap: wrap; gap: 2px 8px; } .atp-panel .pn-pg--c li > .pn-pg-near { margin: 0 0 6px 8px; min-height: 36px; } }
+.atp-panel .pn-raz-col { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(61, 220, 132, .35); background: rgba(61, 220, 132, .08); color: #d8f7e6; font-size: .84rem; line-height: 1.45; }
+.atp-panel .pn-raz-col .ic { width: 18px; height: 18px; flex: none; color: #3ddc84; margin-top: 1px; }
+.atp-panel .pn-raz-col b { display: block; color: #b8ffd8; }

@@ -1,0 +1,26 @@
+== 1.0.0-garages
+OK  Interruption du téléchargement : rien activé, ancienne version conservée — Failed to fetch
+OK  Reprise après interruption : immédiate
+OK  Reprise puis téléchargement complet — 5 fichiers reçus, dont 0 pages
+OK  Code différent : anciennes pages conservées, nouvelles données reçues — code embarqué bf52cbbdccd9 ≠ paquet cc7100be6af9
+OK  Démarrage confirmé avec les nouvelles données
+OK  Sauvegardes invité conservées (missions, trouvés, favoris)
+OK  Missions : 138 dans la liste — onglets Facultatives · 138 liens · progression « 27 / 109 ; 13 / 29 »
+OK  Nouvelle mission ouverte (Blood Sweat and Gear)
+OK  Mission déjà cochée toujours cochée — prologue
+OK  Véhicules : liste et photos — 362 fiches (données : 362), 236 images vues, cassées : aucune
+OK  Fiche véhicule ouverte — obey-8f-drafter
+OK  Collections : écran et compteurs — 0 / 3 ; 0/1079 ; 0/480
+OK  Garage : véhicule possédé présent — Obey 8F Drafter
+OK  Arsenal : arme favorite présente — Batte de baseball
+OK  Favoris : écran sans erreur (dont un repère masqué)
+OK  Recherche (nouvelle mission, véhicule)
+OK  Compteurs sans « undefined » ni « NaN » (10 écrans)
+OK  Carte : données reçues, 9 017 repères par défaut (doublon Del Rio masqué) — 9205 / 9017
+OK  Page glitch retirée double-transfert-sac : absente du paquet, non liée, page 404 de l’appli utilisable — paquet absente, lien depuis la rubrique non, page 404 « Page introuvable | GTA 6 Facile »
+OK  Page glitch retirée duplication-sacs-butin : absente du paquet, non liée, page 404 de l’appli utilisable — paquet absente, lien depuis la rubrique non, page 404 « Page introuvable | GTA 6 Facile »
+OK  Hors ligne : écrans affichés depuis la version téléchargée — 7/7
+OK  Retour arrière après échec de démarrage — retenu v20261229150538
+OK  Sauvegardes intactes après retour arrière
+OK  Aucune erreur JavaScript
+OK  Aucune image ou page introuvable (404) — 0 : 

@@ -19,7 +19,7 @@
   // ---------- état des filtres ----------
   // sel : catégories choisies ; subs : sous-catégories choisies par catégorie (vide = toute la catégorie)
   const sel = new Set(), subs = {};
-  const DEF = { verif: false, cacheT: false, rares: false, spoil: false, favs: false, gl: false, tousv: false, prouve: false, approx: true, nonconf: false, sect: '' };
+  const DEF = { verif: false, cacheT: false, gmanq: false, rares: false, spoil: false, favs: false, gl: false, tousv: false, prouve: false, approx: true, nonconf: false, sect: '' };
   const opt = { ...DEF };
   const state = { commu: false, fromList: false, vide: true, solo: '', spot: '', choisi: null, pop: '', lq: '', tri: 'pert', glitch: '' };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* */ } } };
@@ -35,6 +35,11 @@
   const favs = () => { try { return (LG.store ? LG.store.get('favs', []) : JSON.parse(store.get('lg:favs') || '[]')) || []; } catch (e) { return []; } };
   // ce qu'on cherche souvent : le plus proche, depuis n'importe quel point
   const BESOINS = [[['Armurerie'], 'gun', 'Armurerie'], [['Hôpital'], 'heart', 'Hôpital'], [['Station-service'], 'bolt', 'Station-service'], [['Garage auto', "Pay 'n' Spray"], 'spray', 'Garage ou Pay \'n\' Spray'], [['Vêtements'], 'user', 'Vêtements'], [['Planque'], 'home', 'Planque']];
+  const nGarM = () => atlas.feats().filter((f) => f.gar && !trouves.has('possede:' + f.id)).length;
+  // fiche du garage : écran dédié dans l'appli, comparateur de la page Garages sur le site
+  const garFiche = (id) => (document.documentElement.dataset.appli === 'carte' ? `${ROOT}index.html#/g/${id}` : `${ROOT}encyclopedie/garages/#gar-${id}`);
+  const GTYPE = { payant: ['Payant', 'dollar', '#3ddc84'], gratuit: ['Gratuit · histoire', 'flag', '#ff5c8a'], deblocable: ['À débloquer', 'secret', '#b388ff'], exclusif: ['Exclusif', 'star', '#ffc53d'] };
+  const dolG = (n) => `${Math.round(n).toLocaleString('fr-FR').replace(/\u202f| /g, ' ')} $`;
   const foundTxt = (f, on) => (f.cat === 'collection' || f.cat === 'vehicules' ? (on ? 'Trouvé' : 'Marquer comme trouvé') : (on ? 'Visité' : 'Marquer comme visité'));
   // ---------- fiabilité de l'information (statut) et précision de l'emplacement : deux choses distinctes ----------
   const sourceTxt = (f) => (/^o-/.test(f.id) ? 'Open GTA 6 Map (joueurs)' : /^w-/.test(f.id) ? 'GTA Wiki (joueurs)' : /^s-/.test(f.id) ? 'GTADB (joueurs)' : 'Fiche du guide GTA 6 Facile');
@@ -129,7 +134,7 @@
       const sc = [...sel].flatMap((c) => [...(subs[c] || [])].map((s) => (sel.size === 1 ? s : c + ':' + s)));
       if (sc.length) u.searchParams.set('sc', sc.join(','));
     }
-    const fl = ['verif', 'cacheT', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]); if (!opt.approx) fl.push('sansapprox'); if (opt.nonconf) fl.push('avecnonverif');
+    const fl = ['verif', 'cacheT', 'gmanq', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]); if (!opt.approx) fl.push('sansapprox'); if (opt.nonconf) fl.push('avecnonverif');
     if (fl.length) u.searchParams.set('f', fl.join(','));
     if (opt.sect) u.searchParams.set('sect', opt.sect);
     history.replaceState(null, '', u);
@@ -153,6 +158,8 @@
   function passeOpt(f) {
     if (opt.verif && statutDe(f) !== 'verifie') return false;
     if (opt.cacheT && trouves.has(f.id)) return false;
+    // garages manquants : seulement les garages pas encore cochés « Je le possède » (possede:<id>, même liste que la page Garages et l'appli)
+    if (opt.gmanq && (!f.gar || trouves.has('possede:' + f.id))) return false;
     if (opt.rares && !f.rar) return false;
     if (opt.spoil && f.cat === 'missions' && f.missions) return false;
     if (opt.favs && !estFav(f)) return false;
@@ -180,7 +187,7 @@
     atlas.setFilter((f) => (state.solo ? f.id === state.solo : passe(f)));
     atlas.showCommu(state.commu && !state.solo); countView(); sync();
   }
-  const nbOpts = () => ['verif', 'cacheT', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]).length + (state.glitch ? 1 : 0) + (!opt.approx ? 1 : 0) + (opt.nonconf ? 1 : 0) + (opt.sect ? 1 : 0) + (state.commu ? 1 : 0);
+  const nbOpts = () => ['verif', 'cacheT', 'gmanq', 'rares', 'spoil', 'favs', 'gl', 'tousv', 'prouve'].filter((k) => opt[k]).length + (state.glitch ? 1 : 0) + (!opt.approx ? 1 : 0) + (opt.nonconf ? 1 : 0) + (opt.sect ? 1 : 0) + (state.commu ? 1 : 0);
   const filtresActifs = () => !state.vide || nbOpts() > 0;
   // un raccourci peut afficher aussi les emplacements non vérifiés (signalés comme tels sur chaque fiche)
   const nPop = (p) => { const av = opt.nonconf; if (p.nonverif) opt.nonconf = true; try { return atlas.feats().filter((f) => !f.label && passeOpt(f) && dans(f, p.cat) && (!(p.sc || []).length || scDe(f, p.cat).some((x) => p.sc.includes(x)))).length; } finally { opt.nonconf = av; } };
@@ -535,7 +542,7 @@
           ${c.sous.length ? `<div class="pn-fsub" data-fsub="${c.id}"${on && s && s.size ? '' : ' hidden'}>${c.sous.map((x) => `<button type="button" class="pn-chip" data-fs="${c.id}:${x.id}" aria-pressed="${!!(on && s && s.has(x.id))}">${escH(x.nom)} <small>${nS(c.id, x.id)}</small></button>`).join('')}</div>` : ''}</li>`;
       }).join('')}</ul>`)}
       ${sects.length ? sect('Localisation', `<label class="pn-sect"><span class="sr-only">Région ou quartier</span><select data-sect><option value="">Toutes les régions</option>${sects.map((x) => `<option value="${escH(x)}"${x === opt.sect ? ' selected' : ''}>${escH(x)} (${secteurs[x]})</option>`).join('')}</select></label><p class="pn-fs-n">Seuls les repères dont le quartier est connu sont filtrés.</p>`) : ''}
-      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
+      ${sect('Progression', `${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${nGarM() || opt.gmanq ? tog('gmanq', 'Uniquement les garages manquants', `${nGarM()} garage${nGarM() > 1 ? 's' : ''} pas encore possédé${nGarM() > 1 ? 's' : ''}`) : ''}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
       ${sect('Fiabilité', `${nVerif ? tog('verif', 'Confirmés uniquement', `${nVerif} repère${nVerif > 1 ? 's' : ''} confirmé${nVerif > 1 ? 's' : ''}`) : ''}${nApprox ? tog('approx', 'Afficher les emplacements approximatifs', `Zone seulement (${nApprox})`) : ''}${nNc ? tog('nonconf', 'Afficher les informations non vérifiées', `${nNc} repères masqués par défaut`) : ''}${nPr ? tog('prouve', 'Uniquement les emplacements prouvés', `${nPr} repères : capture prise en jeu sur place ou deux sources concordantes`) : ''}${nHv ? tog('tousv', 'Afficher tous les véhicules', `${nHv} masqués par défaut : véhicules ordinaires (note sous 60) et emplacements non vérifiés`) : ''}<p class="pn-fs-n">Aucun emplacement n’est encore vérifié en jeu par notre équipe : « Confirmé » s’appuie sur une source officielle et une source indépendante.</p>`)}
       ${sect('Autres options', `${nSp ? tog('spoil', 'Masquer les spoilers', 'Cache les lieux des missions de l’histoire') : ''}${nRar ? tog('rares', 'Uniquement les éléments rares', 'Véhicules et armes uniques, objets rares') : ''}${nGl ? tog('gl', 'Uniquement les lieux de glitchs', `${nGl} lieux utilisés dans un tutoriel de glitch`) : ''}${commu.length ? tog('commu', 'Lieux de la communauté (GTADB)', 'Non vérifiés, visibles en zoomant') : ''}`)}
       <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
@@ -601,12 +608,15 @@
       <ul class="pn-pg">${lignes}</ul>
       ${colls ? `<h3 class="pn-pg-h">${ic('badge')}Collections</h3><ul class="pn-pg pn-pg--c">${colls}</ul>` : ''}
       <div class="pn-pg-io"><button type="button" class="pn-lnk" data-pg-exp>${ic('download')}Exporter ma progression</button><label class="pn-lnk">${ic('save')}Importer<input type="file" accept="application/json,.json" data-pg-imp hidden></label></div>
+      ${razBloc()}
       <div class="pn-act pn-act--f">${dernier ? `<button type="button" class="nbtn" data-undo><span>Annuler : ${escH(dernier.f.nom)}</span><i>${ic('replay')}</i></button>` : ''}<button type="button" class="nbtn" data-pg-hide aria-pressed="${opt.cacheT}"><span>${opt.cacheT ? 'Réafficher les trouvés' : 'Masquer les trouvés'}</span><i>${ic('eye')}</i></button></div>`, 'grand');
     $$('[data-pg]', panel).forEach((b) => b.addEventListener('click', () => { state.pop = ''; choisirCats([b.dataset.pg]); openResults(); }));
     const u = $('[data-undo]', panel); if (u) u.addEventListener('click', () => { annuler(); openProgression(); });
     $('[data-pg-hide]', panel).addEventListener('click', () => { opt.cacheT = !opt.cacheT; comptes(); applyFilter(); openProgression(); });
     $$('[data-pg-sc]', panel).forEach((b) => b.addEventListener('click', () => { state.pop = ''; choisirCats(['collection'], { collection: [b.dataset.pgSc] }); openResults(); }));
     $$('.pn-pg-near', panel).forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
+    const rz = $('[data-raz]', panel); if (rz) rz.addEventListener('click', () => openRaz());
+    const rs = $('[data-raz-rest]', panel); if (rs) rs.addEventListener('click', () => { const n = razRestaurer(); openProgression(); snack(n ? `${n} repère${n > 1 ? 's' : ''} restauré${n > 1 ? 's' : ''}` : 'Rien à restaurer : ces repères sont déjà marqués'); });
     // export / import : un fichier JSON avec les identifiants stables des repères trouvés (rien n'est effacé à l'import : les deux listes sont réunies)
     $('[data-pg-exp]', panel).addEventListener('click', () => {
       const blob = new Blob([JSON.stringify({ site: 'gta6facile.fr', type: 'progression-carte', version: 1, date: new Date().toISOString(), trouves: [...trouves] })], { type: 'application/json' });
@@ -619,6 +629,82 @@
         saveT(); atlas.markFound(trouves); applyFilter(); openProgression(); LG.toast && LG.toast(`${n} repère${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''} à ta progression`, 'check'); })
         .catch(() => { LG.toast && LG.toast('Fichier de progression illisible', 'alert'); });
     });
+  }
+  // ---------- réinitialiser les repères trouvés (tous, ou ceux d'une catégorie) ----------
+  // Ne retire QUE l'identifiant « trouvé / visité » des repères de la carte concernés. Jamais touchés :
+  //  - les objets à collectionner : leurs cases font la progression des collections, les XP et les badges de l'appli (mêmes identifiants) ;
+  //  - tout ce qui partage la liste sans être un repère : « possede:… » (véhicules, armes, garages possédés, rangements, plus tard),
+  //    « secret:… » (secrets découverts), identifiants d'anciens repères retirés de la carte (progression conservée) ;
+  //  - les autres données (favoris, missions, astuces, profil, préférences) sont dans d'autres clés.
+  // L'écriture passe par la même clé synchronisée : avec un compte, la liste réduite part vers Supabase comme un décochage
+  // ordinaire, et la fusion avec « l'état commun » (lg:sync-base) empêche un autre appareil de faire revenir ces repères.
+  // Copie de restauration gardée sur cet appareil uniquement, rattachée au compte (ou à l'invité) qui l'a faite.
+  const KEY_RAZ = 'lg:carte-raz';
+  const razQui = () => store.get('lg:sb-uid') || '';
+  const razProt = (f) => f.cat === 'collection' || !!f.col;
+  const razCibles = (cat) => atlas.feats().filter((f) => !f.label && trouves.has(f.id) && !razProt(f) && (!cat || f.cat === cat)).map((f) => f.id);
+  const razSauve = () => { try { const r = JSON.parse(store.get(KEY_RAZ) || 'null'); return r && r.u === razQui() && Array.isArray(r.ids) && r.ids.length ? r : null; } catch (e) { return null; } };
+  const razEfface = () => { try { localStorage.removeItem(KEY_RAZ); } catch (e) { /* */ } };
+  function razBloc() {
+    const n = razCibles('').length, r = razSauve();
+    return `<div class="pn-raz-b">${n ? `<button type="button" class="pn-raz-go" data-raz>${ic('refresh')}<span><b>Réinitialiser les repères trouvés</b><small>Tous, ou ceux d’une catégorie · objets à collectionner exclus</small></span></button>` : ''}
+      ${r ? `<button type="button" class="pn-lnk pn-raz-rest" data-raz-rest>${ic('replay')}Restaurer la dernière réinitialisation (${r.ids.length} repère${r.ids.length > 1 ? 's' : ''}, ${new Date(r.ts).toLocaleDateString('fr-FR')})</button>` : ''}</div>`;
+  }
+  const razMaj = () => { saveT(); atlas.markFound(trouves); comptes(); applyFilter(); };
+  function razAppliquer(ids, cat) {
+    const ok = ids.filter((id) => trouves.has(id)); if (!ok.length) return 0;
+    const ex = razSauve(), tout = ex ? [...new Set([...ex.ids, ...ok])] : ok; // deux réinitialisations de suite : la restauration rend les deux
+    store.set(KEY_RAZ, JSON.stringify({ v: 1, u: razQui(), ts: Date.now(), cat: cat || '', ids: tout }));
+    ok.forEach((id) => trouves.delete(id)); dernier = null;
+    razMaj();
+    return ok.length;
+  }
+  // restauration : réunion seulement (rien n'est retiré), limitée aux repères encore présents sur la carte
+  function razRestaurer(ids) {
+    const r = razSauve(), L = ids || (r ? r.ids : []), exist = new Set(atlas.feats().map((f) => f.id));
+    let n = 0; L.forEach((id) => { if (typeof id === 'string' && exist.has(id) && !trouves.has(id)) { trouves.add(id); n++; } });
+    if (!ids || !r) razEfface();
+    else { const reste = r.ids.filter((id) => !L.includes(id)); if (reste.length) store.set(KEY_RAZ, JSON.stringify({ ...r, ids: reste })); else razEfface(); }
+    if (n) razMaj();
+    return n;
+  }
+  function openRaz() {
+    const tous = razCibles(''), nCol = atlas.feats().filter((f) => !f.label && trouves.has(f.id) && razProt(f)).length;
+    const lc = Object.values(cats).filter((c) => !razProt({ cat: c.id })).map((c) => ({ c, n: razCibles(c.id).length }));
+    let mode = 'tout', cat = (lc.find((x) => x.n) || { c: {} }).c.id || '';
+    const nb = () => (mode === 'tout' ? tous.length : razCibles(cat).length);
+    const nomCat = () => (cats[cat] ? cats[cat].nom : '');
+    showPanel(`${head('refresh', '#ff5c8a', 'Ma progression', 'Réinitialiser les repères trouvés')}
+      <div class="pn-raz" role="group" aria-label="Que réinitialiser ?">
+        <label class="pn-raz-o"><input type="radio" name="raz" value="tout" checked><span><b>Tous les repères trouvés</b><small>${tous.length} repère${tous.length > 1 ? 's' : ''} de la carte</small></span></label>
+        <label class="pn-raz-o"><input type="radio" name="raz" value="cat"><span><b>Une seule catégorie</b><small>Choisis-la ci-dessous</small></span></label>
+        <select class="pn-raz-s" data-raz-cat aria-label="Catégorie à réinitialiser" disabled>${lc.map(({ c, n }) => `<option value="${c.id}"${c.id === cat ? ' selected' : ''}${n ? '' : ' disabled'}>${escH(c.nom)} (${n})</option>`).join('')}</select>
+        <p class="pn-raz-n" data-raz-n aria-live="polite"></p>
+        <p class="pn-raz-col">${ic('shield')}<span><b>Collections protégées</b> Les objets à collectionner${nCol ? ` (${nCol} trouvé${nCol > 1 ? 's' : ''})` : ''} sont exclus de cette réinitialisation : la progression des collections, tes XP et tes badges ne changent pas.</span></p>
+        <details class="pn-raz-k"><summary>${ic('shield')}Ce qui est conservé</summary><ul>
+          <li>Tes objets à collectionner, la progression des collections, tes badges et tes XP</li>
+          <li>Tes véhicules, armes et garages possédés, et leurs rangements</li><li>Tes missions terminées et tes secrets découverts</li>
+          <li>Tes favoris, ton profil, tes préférences et tes filtres</li></ul></details>
+        <label class="pn-raz-c"><input type="checkbox" data-raz-ok><span>Je confirme vouloir retirer le statut « trouvé » de ces repères (hors objets à collectionner).</span></label>
+      </div>
+      <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-raz-no><span>Annuler</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--danger" data-raz-oui disabled><span data-raz-l>Réinitialiser</span><i>${ic('refresh')}</i></button></div>`, 'grand');
+    const ok = $('[data-raz-ok]', panel), go = $('[data-raz-oui]', panel), sel = $('[data-raz-cat]', panel);
+    const maj = () => {
+      const n = nb(), s = n > 1 ? 's' : '';
+      $('[data-raz-n]', panel).innerHTML = n ? `<b>${n}</b> repère${s} trouvé${s} ${mode === 'tout' ? 'sur toute la carte' : `dans « ${escH(nomCat())} »`} ${n > 1 ? 'redeviendront' : 'redeviendra'} « à trouver ».` : 'Aucun repère trouvé dans ce choix.';
+      $('[data-raz-l]', panel).textContent = n ? `Réinitialiser ${n} repère${s}` : 'Réinitialiser'; go.disabled = !n || !ok.checked; sel.disabled = mode !== 'cat';
+    };
+    $$('input[name=raz]', panel).forEach((r) => r.addEventListener('change', () => { mode = r.value; maj(); }));
+    sel.addEventListener('change', () => { cat = sel.value; maj(); });
+    ok.addEventListener('change', maj);
+    $('[data-raz-no]', panel).addEventListener('click', () => openProgression());
+    go.addEventListener('click', () => {
+      if (go.disabled || !ok.checked) return;
+      const ids = mode === 'tout' ? tous : razCibles(cat), n = razAppliquer(ids, mode === 'tout' ? '' : cat);
+      openProgression();
+      snack(n ? `${n} repère${n > 1 ? 's' : ''} réinitialisé${n > 1 ? 's' : ''}. Tes autres données sont intactes.` : 'Rien à réinitialiser', n ? () => { razRestaurer(ids); openProgression(); } : null);
+    });
+    maj();
   }
   function marquer(f, on) {
     const nouveau = on && !trouves.has(f.id);
@@ -679,7 +765,7 @@
       f.ob ? ['check', 'Comment l’obtenir', escH(f.ob)] : t ? ['bolt', 'Comment faire', `${escH(t.reponse)}${t.etapes && t.etapes.length ? `<ol class="pn-steps">${t.etapes.map((e) => `<li>${escH(e)}</li>`).join('')}</ol>` : ''}`] : null,
       rarete(f) ? ['diamond', 'Rareté', escH(rarete(f))] : null,
       veh && (f.et || f.ru) ? ['star', 'Sélection GTA 6 Facile', `${f.et ? `<b>${'★'.repeat(f.et)}</b> ` : ''}${f.ru ? 'Rare et unique' : ''}<small>Choix de la rédaction, pas une mesure de rareté en jeu.</small>`] : null,
-      reste ? ['info', veh && !/^v-/.test(f.id) ? 'Indication des joueurs' : 'Infos utiles', escH(prudent(reste))] : null
+      reste && !f.gar ? ['info', veh && !/^v-/.test(f.id) ? 'Indication des joueurs' : 'Infos utiles', escH(prudent(reste))] : null
     ].filter(Boolean);
     const dl = `<dl class="pn-key pn-more">${infos.map(([i, k, v]) => `<div><dt>${ic(i)}${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
     const mis = f.missions && !opt.spoil ? `<div class="pn-mis pn-more"><h3>${ic('flag')}Les missions ici</h3><ul>${[...f.missions].sort((a, b) => (b.id === params.get('mission')) - (a.id === params.get('mission'))).map((m) => `<li${m.id === params.get('mission') ? ' class="is-cur"' : ''}><a href="${ROOT}missions/${escH(m.id)}/">${m.id === params.get('mission') ? '<em class="pn-mis-cur">Ta mission</em>' : ''}<span class="pn-mis-n">${m.n || '+'}</span><span><b>${escH(m.t)}</b><small>${m.c === 'prologue' ? 'Prologue' : 'Chapitre ' + m.c} · ${escH(m.r)}</small></span>${ic('arrow-right')}</a></li>`).join('')}</ul></div>` : '';
@@ -687,6 +773,14 @@
     const cta = `<div class="pn-cta" style="--c:${c.color}"><button type="button" class="pn-cta-1" data-center>${ic('locate')}<span>Centrer sur le lieu</span></button><button type="button" class="pn-cta-2${isT ? ' is-on' : ''}" data-found aria-pressed="${isT}">${ic('check')}<span>${foundTxt(f, isT)}</span></button></div>`;
     const lien = f.url ? `<a class="pn-full pn-more" href="${ROOT}${f.url}">${ic('guide')}<span>${veh ? 'Fiche complète du véhicule' : /^dossiers\//.test(f.url) ? 'Voir le dossier' : /^collection\//.test(f.url) ? 'Guide, liste et progression' : 'Voir la fiche complète'}</span>${ic('arrow-right')}</a>` : t && t.lien ? `<a class="pn-full pn-more" href="${ROOT}${t.lien}">${ic('guide')}<span>${escH(t.libelle)}</span>${ic('arrow-right')}</a>` : '';
     // actions secondaires, discrètes
+    // garage : type, prix, places, véhicule offert, comment l'obtenir (masqué en mode sans spoiler), « Je le possède », « Plus tard »
+    const G = f.gar, GT = G && (GTYPE[G.t] || GTYPE.payant), gOwn = G && trouves.has('possede:' + f.id), gPlus = G && trouves.has('possede:gplus:' + f.id);
+    const garB = G ? `<section class="pn-gar" style="--gc:${GT[2]}" aria-label="Garage">
+      <div class="pn-gar-t"><span class="pn-gar-ty">${ic(GT[1])}${GT[0]}</span>${G.ed ? `<span class="pn-gar-ed">${escH(G.ed)}</span>` : ''}<span class="pn-gar-own" data-gar-badge${gOwn ? '' : ' hidden'}>${ic('check')}Possédé</span></div>
+      <dl class="pn-gar-f"><div><dt>Prix</dt><dd>${G.px ? dolG(G.px) : 'Gratuit'}</dd>${G.px ? `<small>${dolG(G.pxr)} avec −20 %</small>` : ''}</div><div><dt>Places</dt><dd>${G.pl || '—'}</dd></div>${G.px && G.pl ? `<div><dt>Prix / place</dt><dd>${dolG(G.px / G.pl)}</dd></div>` : G.ch ? `<div><dt>Dès le</dt><dd>chapitre ${G.ch}</dd></div>` : ''}</dl>
+      ${G.v ? `<p class="pn-gar-v">${ic('car')}<span>Véhicule offert : <b>${escH(G.v)}</b></span></p>` : ''}
+      ${G.ob ? (opt.spoil && G.t !== 'payant' ? `<button type="button" class="pn-gar-sp" data-gar-sp>${ic('eye')}Afficher comment l’obtenir <small>(peut dévoiler l’histoire)</small></button><p class="pn-gar-ob" hidden>${escH(G.ob)}</p>` : `<p class="pn-gar-ob">${escH(G.ob)}</p>`) : ''}
+      <div class="pn-gar-a"><button type="button" class="pn-gar-b${gOwn ? ' is-on' : ''}" data-gar-own aria-pressed="${gOwn}">${ic('check')}<span>${gOwn ? 'Possédé' : 'Je le possède'}</span></button>${G.t === 'payant' ? `<button type="button" class="pn-gar-b pn-gar-b--2${gPlus ? ' is-on' : ''}" data-gar-plus aria-pressed="${gPlus}"${gOwn ? ' hidden' : ''}>${ic('bookmark')}<span>${gPlus ? 'Sur ma liste' : 'Acheter plus tard'}</span></button>` : ''}<a class="pn-gar-l" href="${garFiche(G.id)}">${ic('guide')}<span>Fiche du garage</span></a></div></section>` : '';
     const mail = window.LG_CONTACT;
     const signal = mail ? `mailto:${mail}?subject=${encodeURIComponent('Erreur sur la carte : ' + f.nom)}&body=${encodeURIComponent(`Repère : ${f.nom} (${f.id})\nLien : ${location.origin}${location.pathname}?focus=${f.id}\n\nCe qui ne va pas :\n`)}` : '';
     const ext = f.ext ? `<a class="pn-lnk" href="${escH(f.ext)}" target="_blank" rel="noopener">${ic(f.ph ? 'eye' : 'link')}${f.ph ? 'Photo du lieu' : 'Consulter la source'}</a>` : '';
@@ -705,7 +799,11 @@
       atlas.feats().forEach((x) => { if (x.id !== f.id && !x.label && lab.includes(x.service)) { const dd = Math.hypot(x.x - f.x, x.y - f.y); if (dd < bd) { bd = dd; best = x; } } });
       return best && !lab.includes(f.service) ? `<li><button type="button" data-go="${escH(best.id)}"><span class="pn-li-i">${ic(icn)}</span><span><b>${escH(cn)}</b><small>${escH(best.nom)}</small></span><em>${km(bd)}</em></button></li>` : '';
     }).filter(Boolean).slice(0, 4).join('');
-    const proche = prox ? `<details class="pn-near pn-more"><summary>${ic('compass')}Le plus proche d'ici</summary><ul>${prox}</ul><p class="pn-near-n">Distances à vol d'oiseau, environ.</p></details>` : '';
+    // garages les plus proches de ce lieu (possédés signalés), à vol d'oiseau
+    const garP = atlas.feats().filter((x) => x.gar && x.id !== f.id).map((x) => [x, Math.hypot(x.x - f.x, x.y - f.y)]).sort((a, b) => a[1] - b[1]).slice(0, f.gar ? 2 : 3)
+      .map(([x, dd]) => `<li><button type="button" data-go="${escH(x.id)}"><span class="pn-li-i">${ic('garage')}</span><span><b>${trouves.has('possede:' + x.id) ? 'Mon garage' : 'Garage'}</b><small>${escH(x.nom)}</small></span><em>${km(dd)}</em></button></li>`).join('');
+    const proxG = prox + garP;
+    const proche = proxG ? `<details class="pn-near pn-more"><summary>${ic('compass')}Le plus proche d'ici</summary><ul>${proxG}</ul><p class="pn-near-n">Distances à vol d'oiseau, environ.</p></details>` : '';
     const favBtn = `<button type="button" class="pn-fav fav" data-fav='${escH(JSON.stringify(fav))}' aria-pressed="false" aria-label="Ajouter aux favoris">${ic('heart')}</button>`;
     const enTete = `<div class="pn-h pn-h--f">${vignette(f, 'pn-thumb')}<div class="pn-h-t"><small style="--c:${c.color}">${escH(kicker)}</small><h2>${escH(titre)}</h2><span class="pn-h-st">${stTag(f, true)}</span></div>${favBtn}<button type="button" class="pn-tg" data-tg aria-label="Agrandir le panneau">${ic('chevron')}</button><button type="button" class="pn-x" data-x aria-label="Fermer">${ic('x')}</button></div>`;
     // variante (livrée spéciale) d'un modèle : on le dit, et la fiche s'ouvre sur ce signalement précis
@@ -717,10 +815,20 @@
     const gvS = veh && f.url && (f.url.match(/^vehicules\/([^/]+)\/$/) || [])[1], gvId = gvS ? 'possede:veh:' + gvS : '';
     const gvN = () => [...trouves].filter((x) => x === gvId || x.startsWith(gvId + '~')).length, gvTxt = (n) => n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage';
     const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${gvN() ? ' is-on' : ''}" data-gv-add aria-pressed="${gvN() > 0}">${ic('car')}<span>${gvTxt(gvN())}</span></button>` : '';
-    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${glx}${lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
+    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${garB}${glx}${G ? '' : lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
     panel.classList.add('pn-fiche'); panel.classList.toggle('pn-veh', veh); if (veh) taillePanneau('compact');
     bindNav();
     const bt = $('[data-found]', panel);
+    if (G) {
+      const bO = $('[data-gar-own]', panel), bP = $('[data-gar-plus]', panel), bS = $('[data-gar-sp]', panel), kO = 'possede:' + f.id, kP = 'possede:gplus:' + f.id;
+      const majG = () => { const on = trouves.has(kO), pl = trouves.has(kP); bO.setAttribute('aria-pressed', on); bO.classList.toggle('is-on', on); $('span', bO).textContent = on ? 'Possédé' : 'Je le possède'; $('[data-gar-badge]', panel).hidden = !on;
+        if (bP) { bP.hidden = on; bP.setAttribute('aria-pressed', pl); bP.classList.toggle('is-on', pl); $('span', bP).textContent = pl ? 'Sur ma liste' : 'Acheter plus tard'; } };
+      const poser = (a) => { trouves.clear(); a.forEach((x) => trouves.add(x)); saveT(); atlas.markFound(trouves); if (opt.gmanq) applyFilter(); if (bO.isConnected) majG(); };
+      bO.addEventListener('click', () => { const t0 = [...trouves], on = !trouves.has(kO); if (on) { trouves.add(kO); trouves.delete(kP); } else trouves.delete(kO); poser([...trouves]);
+        bO.classList.remove('is-pop'); void bO.offsetWidth; bO.classList.add('is-pop'); snack(on ? 'Ajouté à mes garages' : 'Retiré de mes garages', () => poser(t0)); });
+      if (bP) bP.addEventListener('click', () => { const on = !trouves.has(kP); on ? trouves.add(kP) : trouves.delete(kP); poser([...trouves]); snack(on ? 'Ajouté à « Acheter plus tard »' : 'Retiré de « Acheter plus tard »'); });
+      if (bS) bS.addEventListener('click', () => { bS.hidden = true; bS.nextElementSibling.hidden = false; });
+    }
     const gvB = $('[data-gv-add]', panel);
     if (gvB) gvB.addEventListener('click', () => { if (gvN()) { location.href = ((window.LG && LG.ROOT) || '../') + 'mon-garage/'; return; } trouves.add(gvId); trouves.delete('possede:vsouhait:' + gvS); saveT(); gvB.setAttribute('aria-pressed', true); gvB.classList.add('is-on'); $('span', gvB).textContent = gvTxt(gvN()); LG.toast && LG.toast('Ajouté à ton garage', 'check'); });
     const majT = () => { const on = trouves.has(f.id); bt.setAttribute('aria-pressed', on); bt.classList.toggle('is-on', on); $('span', bt).textContent = foundTxt(f, on); };
