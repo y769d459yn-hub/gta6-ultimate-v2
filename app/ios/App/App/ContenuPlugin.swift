@@ -3,6 +3,7 @@ import Capacitor
 import CryptoKit
 import AuthenticationServices
 import WebKit
+import StoreKit
 
 /// Contrôleur de l'appli : identique à celui de Capacitor, avec le module « Contenu » en plus.
 class ControleurAppli: CAPBridgeViewController {
@@ -69,7 +70,8 @@ public class ContenuPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "telecharger", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "activer", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "supprimer", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "gesteRetour", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "gesteRetour", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "demanderAvis", returnType: CAPPluginReturnPromise)
     ]
 
     private let site = "https://gta6facile.fr/"
@@ -197,6 +199,16 @@ public class ContenuPlugin: CAPPlugin, CAPBridgedPlugin {
     @objc func gesteRetour(_ call: CAPPluginCall) {
         let actif = call.getBool("actif") ?? true
         DispatchQueue.main.async { self.webView?.allowsBackForwardNavigationGestures = actif; call.resolve() }
+    }
+
+    /// Fenêtre native de notation d'Apple. iOS décide seul de l'afficher (3 fois par an au plus) ; les conditions
+    /// d'usage sont vérifiées côté interface (natif.js). Aucun lien direct vers la fiche n'est ouvert ici.
+    @objc func demanderAvis(_ call: CAPPluginCall) {
+        DispatchQueue.main.async {
+            guard let scene = self.bridge?.viewController?.view.window?.windowScene, scene.activationState == .foregroundActive else { call.resolve(["demande": false]); return }
+            if #available(iOS 16.0, *) { AppStore.requestReview(in: scene) } else { SKStoreReviewController.requestReview(in: scene) }
+            call.resolve(["demande": true])
+        }
     }
 
     @objc func supprimer(_ call: CAPPluginCall) {
