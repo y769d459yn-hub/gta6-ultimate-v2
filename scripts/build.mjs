@@ -66,6 +66,10 @@ function appliquerAdmin(f, data) {
 const read = (f) => appliquerAdmin(f, lireBrut(f));
 
 const site = read('site.json');
+// Garages et propriétés (data/garages.json) : sous-catégories de la carte par mode d'acquisition (identifiants des repères inchangés)
+const GAR_DATA = fs.existsSync(path.join(ROOT, 'data', 'garages.json')) ? read('garages.json') : null;
+if (GAR_DATA) { const c = site.categories.carte.find((x) => x.id === 'proprietes'), SG = { payant: 'g-payants', gratuit: 'g-gratuits', deblocable: 'g-deblocables', exclusif: 'g-exclusifs' };
+  for (const [k, sid] of Object.entries(SG)) { const s = c && c.sous.find((x) => x.id === sid); if (s) s.r = { ids: GAR_DATA.proprietes.filter((g) => g.categorie === k && g.carte).map((g) => g.carte) }; } }
 const SRC = read('sources.json');
 const ASTUCES = read('astuces.json');
 // V200 : corrections argent ciblées, références internes.
@@ -745,6 +749,17 @@ const communaute = GTADB.filter((g) => g.adr && !g.adr.startsWith('?') && !g.tag
 const MASQUES = fs.existsSync(path.join(ROOT, 'data', 'carte-masques.json')) ? new Set(Object.keys(read('carte-masques.json').masques).map((id) => 'o-' + id)) : new Set();
 for (let i = features.length - 1; i >= 0; i--) if (MASQUES.has(features[i].properties.id)) features.splice(i, 1);
 const mapIndex = Object.fromEntries(features.map((f) => [f.properties.id, f]));
+// repères des garages : nom exact, description et fiche courte tirés de data/garages.json (vérifié) ; position et identifiant inchangés
+if (GAR_DATA) {
+  const dol = (n) => `${n.toLocaleString('fr-FR').replace(/\u202f| /g, ' ')} $`;
+  const TN = { payant: 'Garage payant', gratuit: 'Garage gratuit (histoire)', deblocable: 'Garage à débloquer', exclusif: 'Garage exclusif' };
+  for (const g of GAR_DATA.proprietes) {
+    const f = g.carte && mapIndex[g.carte]; if (!f) continue; const p = f.properties;
+    p.nom = g.nom; p.service = p.sous = 'Garage perso';
+    p.desc = [TN[g.categorie], g.prix ? `${dol(g.prix)} (${dol(g.prixReduit)} avec la réduction BuckMe Gold)` : 'gratuit', g.places ? `${g.places} place${g.places > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ') + '.';
+    p.gar = Object.fromEntries(Object.entries({ id: g.id, t: g.categorie, px: g.prix || 0, pxr: g.prixReduit || 0, pl: g.places || 0, ch: g.chapitre || 0, v: g.vehicule || '', ed: g.edition || '', ob: g.categorie === 'payant' ? `À acheter dans l’appli ${GAR_DATA.achat.app}, disponible après « Daily Driver » (chapitre 2).` : g.deblocage || '' }).filter(([, v]) => v));
+  }
+}
 for (const [slug,ids] of Object.entries(MOSES_REPERES_V2012)) { for (const id of ids) { if (mapIndex[id]) continue; const o=OGM.lieux.find(x=>'o-'+x.id===id); if (!o) continue; const f=features.find(f=>f.properties.cat==='vehicules' && f.properties.nom===o.n && f.geometry.coordinates[0]===o.x && f.geometry.coordinates[1]===o.y); if(f) CAT_CARTE[slug]=[...new Set([...CAT_CARTE[slug],f.properties.id])]; } }
 
 // Listes de repères sur une page (armes uniques, véhicules remarquables) : texte lisible par Google, rangé par secteur, comme les pages de collection
@@ -3152,7 +3167,7 @@ let GV_JSON = null; // écrit avec data/carte.json, une fois write() disponible
 function garagesBloc(R) {
   const G = GARAGES;
   const SECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers', 'leonida-keys': 'Leonida Keys' };
-  const TYPES = { achat: ['À acheter', 'dollar', '#3ddc84'], histoire: ['Gratuit (histoire)', 'flag', '#ff3d6e'], secret: ['Secret', 'secret', '#b388ff'], bonus: ['Bonus (édition, GTA+)', 'star', '#ffb300'], nc: ['Non confirmé', 'question', '#8a8f98'] };
+  const TYPES = { achat: ['Payant', 'dollar', '#3ddc84'], histoire: ['Gratuit (histoire)', 'flag', '#ff3d6e'], secret: ['À débloquer', 'secret', '#b388ff'], bonus: ['Exclusif (édition, pack, GTA+)', 'star', '#ffb300'], nc: ['Non confirmé', 'question', '#8a8f98'] };
   const typeDe = (x) => (x.type === 'edition' || x.type === 'gtaplus' ? 'bonus' : x.type);
   const prix = (n) => `${n.toLocaleString('fr-FR').replace(/ | /g, ' ')} $`;
   const srcs = (ids) => (ids || []).filter((s) => SRC[s]).map((s) => `<a href="${esc(SRC[s].u)}" rel="nofollow noopener" target="_blank">${esc(SRC[s].n)}</a>`).join(', ');
@@ -3170,10 +3185,11 @@ function garagesBloc(R) {
       `<div><dt>Places</dt><dd>${x.places || 'non précisé'}</dd></div>`,
       x.type === 'achat' ? '' : `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
       `<div class="gar-wide"><dt>${t === 'nc' ? 'Pourquoi non confirmé' : 'Comment l’obtenir'}</dt><dd>${comment}</dd></div>`,
+      x.vehicule ? `<div class="gar-wide"><dt>Véhicule offert</dt><dd>${esc(x.vehicule)}</dd></div>` : '',
       x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
       x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
     ].join('');
-    return `<li class="gar-it" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
+    return `<li class="gar-it" id="gar-${esc(x.id)}" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
     <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
     <h3 class="gar-n">${esc(x.nom)}</h3>${x.variantes ? `<p class="gar-var">Aussi écrit : ${x.variantes.map(esc).join(', ')}</p>` : ''}
     <p class="gar-lieu">${icon('pin')}${esc(x.zone)}</p>
@@ -3187,7 +3203,7 @@ function garagesBloc(R) {
   const sects = [...new Set(liste.map((x) => x.secteur).filter(Boolean))];
   return `<section class="gar-page" data-gar data-total="${achats.length}" aria-labelledby="gar-t">
   <h2 class="h3" id="gar-t">${icon('garage')}Comparateur des garages</h2>
-  <p>${G.proprietes.length} garages connus et ${nc.length} signalés mais non confirmés. Les ${achats.length} garages à vendre coûtent ${prix(total)} au total, ou ${prix(totalR)} avec la réduction de ${red} %. ${esc(G.achat.capacite)}</p>
+  <p>${G.proprietes.length} garages connus${G.total ? ` (${G.total.places} places au total)` : ''}${nc.length ? ` et ${nc.length} signalés mais non confirmés` : ''}. Les ${achats.length} garages à vendre coûtent ${prix(total)} au total, ou ${prix(totalR)} avec la réduction de ${red} %. ${esc(G.achat.capacite)}</p>
   <div class="gar-suivi" aria-live="polite">
     <div class="gar-prog"><p><b data-gar-n>0</b> / ${achats.length} garages à vendre possédés <small>Trophée « ${esc(G.achat.trophee.nom)} » : ${esc(G.achat.trophee.condition)}</small></p><div class="gar-bar"><span data-gar-bar style="width:0%"></span></div><p class="gar-trophee" data-gar-trophee hidden>${icon('trophy')}Les 8 garages sont cochés : le trophée ${esc(G.achat.trophee.nom)} devrait être débloqué.</p></div>
     <div class="gar-budget"><p>Reste à payer : <b data-gar-reste>${prix(total)}</b></p>
@@ -3216,7 +3232,7 @@ function garagesBloc(R) {
     <ul class="gar-pl">${G.planques.map((x) => `<li><b>${esc(x.nom)}</b> · ${esc(x.zone)} · chapitre ${x.chapitre}<br><small>De ${mis(x.debut) || '?'}${x.fin ? ` à ${mis(x.fin)}` : ' jusqu’à la fin'}</small>${x.carte && mapIndex[x.carte] ? ` <a href="${R}carte/?focus=${x.carte}">${icon('map')}Carte</a>` : ''}</li>`).join('')}</ul>
     ${SOURCES_PUBLIQUES ? `<p class="gar-src">Sources : ${srcs(G.planques_sources)}</p>` : ''}</section>
   <p class="gar-pas">${icon('info')}${esc(G.pas_des_garages)}</p>
-  <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec deux sources indépendantes ou une source officielle Rockstar ; les autres sont marquées « à confirmer ».</p>
+  <p class="gar-verif">Informations vérifiées le ${G.verifie.split('-').reverse().join('/')}. Version du jeu : ${esc(G.version_jeu)}. Une information n’est présentée comme sûre qu’avec une source officielle ou une source spécialisée reconnue qui la démontre clairement ; les points incertains sont signalés.</p>
 </section>`;
 }
 // Glitch retiré par précaution (champ « pageAttente », décision du 23/12) : même adresse, page d'information non indexée et hors
@@ -4272,7 +4288,11 @@ const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json'))
 // vérifications faites en jeu par l'équipe (data/verifications-en-jeu.json) : le repère devient « Confirmé », avec la date
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
+// repères comptés dans une collection (cases de la page Collections, XP et badges de l'appli) : protégés lors d'une réinitialisation
+// des repères trouvés, même quand leur catégorie de carte n'est pas « collection » (lieux de méditation…)
+const COL_IDS = new Set([...COLL.flatMap((T) => T.items.map((it) => it.f.properties.id)), ...features.filter((f) => f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)).map((f) => f.properties.id)]);
 const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
+  if (COL_IDS.has(p.id) && p.cat !== 'collection') p.col = 1;
   const db = DOUBLONS.doublons[p.id]; if (db && !MASQUES.has('o-' + db.garde) && !MASQUES.has(db.garde)) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }

@@ -814,12 +814,12 @@
    },
    {
     "id": "proprietes",
-    "nom": "Propriétés et planques",
-    "court": "Planques",
-    "q": "Une planque",
+    "nom": "Garages et propriétés",
+    "court": "Garages",
+    "q": "Un garage",
     "icon": "home",
     "color": "#3d7bff",
-    "sens": "Planques et garages",
+    "sens": "Garages payants, gratuits, à débloquer et exclusifs, planques",
     "sous": [
      {
       "id": "maisons",
@@ -831,11 +831,39 @@
      },
      {
       "id": "garages",
-      "nom": "Garages privés",
+      "nom": "Tous les garages",
       "r": {
        "s": [
         "Garage perso"
        ]
+      }
+     },
+     {
+      "id": "g-payants",
+      "nom": "Garages payants",
+      "r": {
+       "ids": []
+      }
+     },
+     {
+      "id": "g-gratuits",
+      "nom": "Garages gratuits (histoire)",
+      "r": {
+       "ids": []
+      }
+     },
+     {
+      "id": "g-deblocables",
+      "nom": "Garages à débloquer",
+      "r": {
+       "ids": []
+      }
+     },
+     {
+      "id": "g-exclusifs",
+      "nom": "Garages exclusifs",
+      "r": {
+       "ids": []
       }
      },
      {
@@ -1260,7 +1288,13 @@
   "_note": "Google AdSense, préparé mais désactivé. Ne passer actif à true qu'après l'acceptation AdSense, la publication du message de consentement (Confidentialité et messages, dans AdSense) et l'accord de l'éditeur. Aucune annonce sur la carte, le compte ni l'appli.",
   "actif": false,
   "client": "ca-pub-5400900635133774",
-  "pagesSansPub": ["carte/", "compte/", "appli/", "recherche/", "admin/"]
+  "pagesSansPub": [
+   "carte/",
+   "compte/",
+   "appli/",
+   "recherche/",
+   "admin/"
+  ]
  },
  "reponsesDirectes": [
   [

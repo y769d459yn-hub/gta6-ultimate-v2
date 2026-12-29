@@ -180,7 +180,7 @@
         if (c.m.length === 1) {
           const f = c.m[0], col = (cats[f.cat] || {}).color || '#ff2bd6';
           const th = vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
-          el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '');
+          el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '') + (f.gar && st.found && st.found.has('possede:' + f.id) ? ' at-dot--own' : '');
           const icn = window.LG && window.LG.ic ? window.LG.ic(f.icon) : '';
           el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}${th ? `<span class="at-dot-i at-dot-i--ph"><img src="${ROOT}${escH(th)}" alt="" width="60" height="34" decoding="async"></span>` : `<span class="at-dot-i">${icn}</span>`}${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
           c.el = el; c.f = f;

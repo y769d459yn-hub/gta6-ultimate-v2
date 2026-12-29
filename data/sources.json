@@ -744,5 +744,100 @@
   "lu": "2026-12-13",
   "date": "2026-11-25 (mis à jour le 2026-12-12)",
   "note": "Lu en entier : partenaire au volant (Wait In puis Follow Me), le traceur ne se déclenche pas ; méthode non expliquée par le jeu, pas de correctif dans les notes jusqu'au 8/12."
+ },
+ "gtabase-garages": {
+  "n": "GTABase : carte des 21 garages de GTA 6",
+  "u": "https://www.gtabase.com/gta-6/map/?feature=garages",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-scuttlebutt": {
+  "n": "GTABase : Scuttlebutt Drive Garage",
+  "u": "https://www.gtabase.com/gta-6/properties/scuttlebutt-drive-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-diablo": {
+  "n": "GTABase : Diablo Roofing Garage",
+  "u": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-mcclane": {
+  "n": "GTABase : McClane Garage",
+  "u": "https://www.gtabase.com/gta-6/properties/mcclane-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-delrio": {
+  "n": "GTABase : Del Rio Boulevard Garage",
+  "u": "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-paradise": {
+  "n": "GTABase : Paradise Garage",
+  "u": "https://www.gtabase.com/properties/gta-6/paradise-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-shore": {
+  "n": "GTABase : Shore Court Garage",
+  "u": "https://www.gtabase.com/properties/gta-6/shore-court-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-thompson": {
+  "n": "GTABase : Thompson Court Garage",
+  "u": "https://www.gtabase.com/gta-6/properties/thompson-court-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-domestic": {
+  "n": "GTABase : Domestic Timbers",
+  "u": "https://www.gtabase.com/gta-6/properties/domestic-timbers",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-buckme": {
+  "n": "GTABase : BuckMe et épargne familiale",
+  "u": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "showgamer-garages": {
+  "n": "Showgamer : tous les garages et nombre maximal de voitures",
+  "u": "https://showgamer.com/en/guides/10189-skolko-mashin-mozhno-imet-v-gta-6-vse-garazhi-i-ih-raspolozhenie",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "tech4gamers-garages": {
+  "n": "Tech4Gamers : garages de GTA 6",
+  "u": "https://gta.tech4gamers.com/gta-6/guides/garage-locations/",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "lmc-garages": {
+  "n": "Leonida Motor Club : garages gratuits",
+  "u": "https://leonidamotorclub.com/gta-6/cars/how-to-get-more-garages/",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtaculture-southside": {
+  "n": "GTA Culture : Southside Storage",
+  "u": "https://gtaculture.com/wiki/southside-storage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtaculture-ahol": {
+  "n": "GTA Culture : les 112 œuvres d’Ahol",
+  "u": "https://gtaculture.com/guides/gta-6-ahol-street-art",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtaculture-caledonia": {
+  "n": "GTA Culture : Caledonia Boulevard Garage",
+  "u": "https://gtaculture.com/wiki/caledonia-boulevard-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtaboom-buckme": {
+  "n": "GTA Boom : épargne familiale BuckMe",
+  "u": "https://www.gtaboom.com/gta-6-buckme-guide-how-the-family-savings-milestones-work-2990",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gta6house-scuttlebutt": {
+  "n": "gta6.house : défis de pêche de Cal et garage de Scuttlebutt Drive",
+  "u": "https://gta6.house/guides/gta-6-cal-fishing-blazin-phoenix-scuttlebutt-garage",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "theclick-tempesta": {
+  "n": "The Click : la Tempesta et Domestic Timbers",
+  "u": "https://www.theclick.gg/gta-6-collect-the-tempesta/",
+  "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
  }
 }
