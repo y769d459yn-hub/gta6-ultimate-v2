@@ -1551,7 +1551,6 @@ function astuceCard(a, R) {
 }
 
 // ---------- ACCUEIL (direction artistique v2 : néon sombre, traits fins) ----------
-const ATTRIB_HTML = (R) => `Fond : <a href="https://map.gtadb.org" target="_blank" rel="noopener">Yanis v18 · GTADB</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, recoloré. Reconstruction communautaire, non officielle.`;
 function homeSun() {
   // Soleil en traits fins : arcs concentriques + lignes d'horizon
   const arcs = [150, 128, 106, 84].map((r, i) => `<path class="sun-arc" d="M${200 - r} 200a${r} ${r} 0 0 1 ${r * 2} 0" stroke="url(#sun-g)" stroke-opacity="${1 - i * .18}"/>`).join('');
@@ -3425,7 +3424,6 @@ const STATUTS_CARTE = [
     <div class="atp-regm" data-reg-menu role="menu" hidden><button type="button" role="menuitem" data-reg="">${icon('expand')}Toutes les régions</button>${CARTE.regions.map((r) => `<button type="button" role="menuitem" data-reg="${r.id}" style="--c:${r.couleur}"><i></i>${esc(r.nom)}</button>`).join('')}</div></div>
   <div class="atp-snack" data-snack role="status" aria-live="polite" hidden><span data-snack-t></span><button type="button" data-snack-undo>Annuler</button></div>
   <div class="atp-panel" data-panel role="region" aria-label="Détails" hidden aria-live="polite"></div>
-  <details class="at-attrib at-attrib--page"><summary>${icon('info')}Sources</summary><p>${ATTRIB_HTML(R)} Lieux : GTADB, CC BY 4.0. Objets, armes, véhicules, braquages, commerces et activités : <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira et contributeurs), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, positions converties et textes traduits.</p></details>
 </section>
 <section class="atp-info" id="carte-infos" aria-labelledby="carte-infos-t">
   <h2 id="carte-infos-t">La carte interactive GTA 6 en bref</h2>

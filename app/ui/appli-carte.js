@@ -58,6 +58,7 @@
   window.__CARTE_SEL = (f) => {
     if (!f || f.commu || f.label) return;
     if (!avant) avant = photo(); // vue d'avant le premier repère choisi : rendue à la fermeture
+    reduit = !sh.hidden && vue === 'rep' && reduit; // fiche réduite par l'utilisateur : le repère suivant reste réduit tant qu'il explore la carte
     cur = f; mode = 'seul'; zone = null; vue = 'rep'; grand = false; document.body.classList.remove('acs-full'); montrer(true); appliquer();
     if (window.__CARTE_OUVERT) window.__CARTE_OUVERT();
   };
@@ -66,7 +67,7 @@
   const ROOT = '../', SV = (d, w = 20) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const IC = { pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', chev: '<path d="M9 6l6 6-6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', heart: '<path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/>', list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>', sl: '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>' };
   const sh = document.createElement('section'); sh.className = 'acs'; sh.hidden = true; sh.setAttribute('aria-label', 'Repères affichés'); document.body.append(sh);
-  let vue = '', grand = false;
+  let vue = '', grand = false, reduit = false; // trois niveaux : réduit, intermédiaire, développé (grand)
   const urlP = (u) => ROOT + String(u || '').replace(/\/$/, '/index.html');
   const regNom = (f) => { const r = C.atlas.feats().find((x) => x.label && x.id === f.region); return r ? r.nom : ''; };
   const vign = (f, cls) => f.img ? `<img class="${cls}" src="${ROOT}${esc(f.img)}" alt="" loading="lazy" decoding="async">` : `<span class="${cls} acs-pi">${SV(IC.pin, 22)}</span>`;
@@ -81,7 +82,7 @@
     return `<div class="acs-gar" style="--gc:${T[1]}"><div class="acs-gar-l"><span class="acs-gar-ty">${T[0]}</span><b>${G.px ? dolA(G.px) : G.t === 'exclusif' ? esc(G.ed || 'Contenu exclusif') : 'Gratuit'}</b><span>${G.pl ? `${G.pl} place${G.pl > 1 ? 's' : ''}` : ''}</span>${G.px && G.pxr ? `<small>${dolA(G.pxr)} avec −20 %</small>` : ''}</div>
       <div class="acs-gar-a">${bo ? `<button type="button" class="acs-gar-b${on ? ' on' : ''}" data-acs-gown aria-pressed="${on}">${SV('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 18)}${on ? 'Possédé' : 'Je le possède'}</button>` : ''}<a class="acs-gar-f" href="${ROOT}index.html#/g/${esc(G.id)}">Fiche du garage${SV(IC.chev, 16)}</a></div></div>`;
   }
-  function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; sh.classList.remove('acs-g'); } }
+  function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; reduit = false; sh.classList.remove('acs-g', 'acs-r'); } }
   function proches(n) {
     const st = $('.atp-stage').getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
     const y1 = sh.hidden ? st.height : Math.max(y0 + 40, sh.getBoundingClientRect().top - st.top), cx = st.width / 2, cy = (y0 + y1) / 2;
@@ -89,9 +90,16 @@
       .filter(([, , sy]) => sy >= y0 && sy <= y1).sort((a, b) => Math.hypot(a[1] - cx, a[2] - cy) - Math.hypot(b[1] - cx, b[2] - cy)).slice(0, n).map((a) => a[0]);
   }
   function rendu() {
-    sh.classList.toggle('acs-g', grand);
-    const poignee = `<button type="button" class="acs-p" data-acs-p aria-expanded="${grand}" aria-label="${grand ? 'Réduire' : 'Agrandir'} le panneau"><i></i></button>`;
-    if (vue === 'rep' && cur) {
+    if (reduit) grand = false;
+    sh.classList.toggle('acs-g', grand); sh.classList.toggle('acs-r', reduit);
+    const niv = reduit ? 'réduite' : grand ? 'développée' : 'intermédiaire';
+    // poignée (glisser ou toucher : niveau suivant) + commande explicite réduire / développer, accessibles au lecteur d'écran
+    const poignee = `<div class="acs-pr"><button type="button" class="acs-p" data-acs-p aria-label="Fiche ${niv} : toucher pour ${reduit ? 'l’afficher à mi-hauteur' : grand ? 'revenir à mi-hauteur' : 'la développer'}"><i></i></button><button type="button" class="acs-niv" data-acs-niv aria-expanded="${!reduit}" aria-label="${reduit ? 'Développer la fiche' : 'Réduire la fiche'}">${SV(reduit ? '<path d="M6 15l6-6 6 6"/>' : '<path d="M6 9l6 6 6-6"/>', 22)}</button></div>`;
+    if (vue === 'rep' && cur && reduit) {
+      const f = cur, fv = $('.pn-fav', panel);
+      sh.innerHTML = `${poignee}<div class="acs-f acs-fr">${vign(f, 'acs-ph')}<div class="acs-t"><h2>${esc(f.nom)}</h2><p>${esc(sousT(f))}</p></div>
+        <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer">${SV(IC.x, 20)}</button></div></div>`;
+    } else if (vue === 'rep' && cur) {
       const f = cur, nomCat = (C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || 'Catégorie', fv = $('.pn-fav', panel), L = grand && mode !== 'seul' ? voisins(f, mode).sort((p, q) => d2(p, f) - d2(q, f)).slice(0, 12) : [];
       sh.innerHTML = `${poignee}<div class="acs-f">${vign(f, 'acs-ph')}<div class="acs-t"><h2>${esc(f.nom)}</h2><p>${esc(sousT(f))}</p>${f.lieuNom ? `<small>${SV(IC.pin, 14)}${esc(f.lieuNom)}</small>` : ''}</div>
         <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer">${SV(IC.x, 20)}</button></div></div>
@@ -99,18 +107,19 @@
         <div class="acs-h"><b>Autour de ce repère</b><small>zone visible</small></div>
         <div class="ac-seg" role="radiogroup" aria-label="Repères affichés">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>
         ${L.length ? `<ul class="acs-l">${L.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : grand && mode !== 'seul' ? '<p class="ac-0">Aucun autre repère dans la zone visible. Dézoome puis choisis à nouveau.</p>' : ''}
-        <button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>
+        ${grand ? `<button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>` : ''}
         ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button></div>` : ''}`;
     } else if (vue === 'cat' && C.sel.size) {
       const k = [...C.sel], cat = C.cats[k[0]] || {}; const P = proches(grand ? 25 : 1); // repères de la zone visible, du centre vers les bords (jamais l'ancien contenu du panneau)
       sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
-        ${P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère de ces catégories dans la zone visible. Dézoome ou déplace la carte.</p>'}`;
+        ${reduit ? '' : P.length ? `<ul class="acs-l">${P.map((x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`).join('')}</ul>` : '<p class="ac-0">Aucun repère de ces catégories dans la zone visible. Dézoome ou déplace la carte.</p>'}`;
     } else { montrer(false); }
   }
   const pleine = (ouvrir) => { montrer(false); document.body.classList.add('acs-full'); if (ouvrir) { const t = $('[data-tg]', panel); if (t && panel.dataset.taille !== 'grand') t.click(); } };
   sh.addEventListener('click', (e) => {
     const t = e.target.closest('button,a'); if (!t) return;
-    if (t.hasAttribute('data-acs-p')) { grand = !grand; rendu(); }
+    if (t.hasAttribute('data-acs-p')) { if (glisse) return; if (reduit) reduit = false; else grand = !grand; rendu(); }
+    else if (t.hasAttribute('data-acs-niv')) { reduit = !reduit; grand = false; rendu(); }
     else if (t.hasAttribute('data-acs-x')) C.closePanel();
     else if (t.hasAttribute('data-acs-gown')) { const bo = $('[data-gar-own]', panel); if (bo) { bo.click(); rendu(); } }
     else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
@@ -120,10 +129,36 @@
     else if (t.hasAttribute('data-acs-liste') && panel.hidden && C.openResults) { C.openResults(); pleine(true); } // sélection multiple : la liste du site n'est pas encore ouverte
     else if (t.hasAttribute('data-acs-liste') || t.hasAttribute('data-acs-det')) pleine(true);
   });
-  // glisser vers le haut : agrandir ; vers le bas : réduire, puis fermer
-  let y0 = null;
-  sh.addEventListener('pointerdown', (e) => { y0 = (grand && sh.scrollTop > 0) ? null : e.clientY; });
-  sh.addEventListener('pointerup', (e) => { if (y0 == null) return; const dy = e.clientY - y0; y0 = null; if (dy < -36 && !grand) { grand = true; rendu(); } else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); } });
+  // glisser : la fiche suit le doigt, puis se cale sur le niveau voisin (haut : développer ; bas : réduire, puis fermer).
+  // Un seul doigt ; ignoré si le contenu défile ; les gestes de la fiche ne passent jamais à la carte (zoom et déplacement intacts).
+  let glisse = null;
+  sh.addEventListener('pointerdown', (e) => {
+    if (!e.isPrimary || e.button > 0 || (sh.scrollTop > 0 && !e.target.closest('.acs-pr')) || e.target.closest('.ac-seg, .acs-l')) { glisse = null; return; }
+    glisse = { y: e.clientY, id: e.pointerId, bouge: false };
+  });
+  sh.addEventListener('pointermove', (e) => {
+    if (!glisse || e.pointerId !== glisse.id) return; const dy = e.clientY - glisse.y;
+    if (!glisse.bouge && Math.abs(dy) < 8) return;
+    glisse.bouge = true; sh.classList.add('acs-drag'); sh.style.transform = `translateY(${dy > 0 ? dy : Math.max(-40, dy * .35)}px)`;
+  });
+  const finGlisse = (e) => {
+    if (!glisse || e.pointerId !== glisse.id) return; const g = glisse, dy = e.clientY - g.y;
+    sh.classList.remove('acs-drag'); sh.style.transform = '';
+    if (!g.bouge) { glisse = null; return; }
+    if (dy < -36) { if (reduit) reduit = false; else grand = true; rendu(); }
+    else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (!reduit) { reduit = true; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); }
+    setTimeout(() => { glisse = null; }, 0); // le clic qui suit un glissement n'agit pas
+  };
+  sh.addEventListener('pointerup', finGlisse); sh.addEventListener('pointercancel', finGlisse);
+  ['pointerdown', 'touchstart', 'wheel'].forEach((ev) => sh.addEventListener(ev, (e) => e.stopPropagation(), { passive: true }));
+  // déplacer la carte quand la fiche est à mi-hauteur : elle se réduit (le repère reste choisi et affiché) pour libérer la vue
+  { const st = $('.atp-stage'); let p0 = null;
+    if (st) { st.addEventListener('pointerdown', (e) => { p0 = e.isPrimary ? { x: e.clientX, y: e.clientY } : null; }, { passive: true });
+      st.addEventListener('pointermove', (e) => { if (!p0 || sh.hidden || reduit || grand || vue !== 'rep') return; if (Math.hypot(e.clientX - p0.x, e.clientY - p0.y) > 14) { p0 = null; reduit = true; rendu(); } }, { passive: true });
+      addEventListener('pointerup', () => { p0 = null; }, { passive: true }); } }
+  // hauteur de la fiche publiée en variable CSS : les commandes de la carte restent juste au-dessus, jamais dessous
+  new ResizeObserver(() => document.body.style.setProperty('--acs-h', (sh.hidden ? 0 : Math.round(sh.getBoundingClientRect().height)) + 'px')).observe(sh);
+  new MutationObserver(() => document.body.style.setProperty('--acs-h', (sh.hidden ? 0 : Math.round(sh.getBoundingClientRect().height)) + 'px')).observe(sh, { attributes: true, attributeFilter: ['hidden'] });
   document.addEventListener('click', (e) => {
     if (e.target.closest('.atp-cats [data-cat]')) setTimeout(() => { if (cur) return; if (C.sel.size) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 350);
     else if (e.target.closest('[data-filtres],[data-list]')) { montrer(false); document.body.classList.add('acs-full'); }

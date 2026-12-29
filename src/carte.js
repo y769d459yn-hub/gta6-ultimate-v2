@@ -42,7 +42,6 @@
   const dolG = (n) => `${Math.round(n).toLocaleString('fr-FR').replace(/\u202f| /g, ' ')} $`;
   const foundTxt = (f, on) => (f.cat === 'collection' || f.cat === 'vehicules' ? (on ? 'Trouvé' : 'Marquer comme trouvé') : (on ? 'Visité' : 'Marquer comme visité'));
   // ---------- fiabilité de l'information (statut) et précision de l'emplacement : deux choses distinctes ----------
-  const sourceTxt = (f) => (/^o-/.test(f.id) ? 'Open GTA 6 Map (joueurs)' : /^w-/.test(f.id) ? 'GTA Wiki (joueurs)' : /^s-/.test(f.id) ? 'GTADB (joueurs)' : 'Fiche du guide GTA 6 Facile');
   const approx = (f) => f.precision === 'region' || f.precision === 'inconnue' || f.statut === 'provisoire';
   // jamais « vérifié » à cause des seules coordonnées ; jamais « officiel » pour une donnée communautaire
   // véhicules : fiabilité de l'emplacement évaluée à la génération (confirmé, fortement probable, approximatif, non vérifié)
@@ -97,7 +96,7 @@
     $$('[data-pop]').forEach((b) => { const p = (OPT.populaires || []).find((x) => x.id === b.dataset.pop); if (!p || !nPop(p)) b.hidden = true; });
     comptes(); sync(); applyFilter();
     // attribution minimale toujours visible (licence CC BY 4.0 du fond et des lieux) ; le détail est dans Filtres > Sources et licences
-    if (!$('.at-credit')) { const cr = document.createElement('p'); cr.className = 'at-credit'; cr.textContent = '© GTADB · Open GTA 6 Map · CC BY 4.0'; stage.appendChild(cr); }
+    // 29/12 (décision du propriétaire) : aucune source ni attribution affichée sur la carte ; crédits sur la page À propos
     const focus = params.get('focus');
     const f = focus && atlas.feats().find((x) => x.id === focus);
     // arrivée par un lien (mission, lieu…) : le point est mis en avant, le reste s'efface
@@ -309,9 +308,10 @@
   function taillePanneau(t) {
     if (!mobile()) { panel.style.height = ''; delete panel.dataset.taille; delete page.dataset.pn; majCTA(); return; }
     panel.dataset.taille = t; page.dataset.pn = t; // copie sur la page : remplace des sélecteurs :has() coûteux
-    // fiche réduite d'un véhicule : juste la hauteur de son contenu (nom, statut, variante, lieu, bouton)
-    const vm = t === 'compact' && panel.classList.contains('pn-veh') && $('.pn-vmini', panel);
-    const h = vm ? Math.min(Math.max(hauteurs().compact, Math.ceil(vm.getBoundingClientRect().bottom - panel.getBoundingClientRect().top + 16)), Math.round(hauteurs().moyen * .9)) : hauteurs()[t];
+    // 29/12 (retour testeur) : fiche réduite = seulement son en-tête (poignée, photo, nom, favori, fermer) pour laisser la carte visible ;
+    // le reste (lieu, variante, boutons) revient au niveau intermédiaire
+    const hd = t === 'compact' && panel.classList.contains('pn-fiche') && $('.pn-h', panel);
+    const h = hd ? Math.max(88, Math.min(Math.round(hauteurs().moyen * .66), Math.ceil(($('.pn-vmini-l', panel) || hd).getBoundingClientRect().bottom - panel.getBoundingClientRect().top + 12))) : hauteurs()[t];
     panel.style.height = h + 'px';
     page.style.setProperty('--pn-h', h + 'px'); // les commandes de la carte restent au-dessus du panneau
     requestAnimationFrame(majCtrl); setTimeout(majCtrl, 300);
@@ -548,7 +548,7 @@
       ${sect('Progression', `<button type="button" class="pn-gerer" data-gerer>${ic('progress')}<span><b>Gérer mes repères trouvés</b><small>${nT() ? `${nT()} marqué${nT() > 1 ? 's' : ''} · ` : ''}réinitialiser, restaurer, exporter</small></span>${ic('chevron')}</button>${tog('cacheT', 'Masquer les éléments déjà trouvés', nT() ? `N’affiche que les non trouvés (${nT()} marqué${nT() > 1 ? 's' : ''})` : 'Rien de marqué pour l’instant')}${nGarM() || opt.gmanq ? tog('gmanq', 'Uniquement les garages manquants', `${nGarM()} garage${nGarM() > 1 ? 's' : ''} pas encore possédé${nGarM() > 1 ? 's' : ''}`) : ''}${tog('favs', 'Uniquement mes favoris', favSet.size ? '' : 'Ajoute un lieu en favori avec le cœur de sa fiche')}`)}
       ${sect('Fiabilité', `${nVerif ? tog('verif', 'Confirmés uniquement', `${nVerif} repère${nVerif > 1 ? 's' : ''} confirmé${nVerif > 1 ? 's' : ''}`) : ''}${nApprox ? tog('approx', 'Afficher les emplacements approximatifs', `Zone seulement (${nApprox})`) : ''}${nNc ? tog('nonconf', 'Afficher les informations non vérifiées', `${nNc} repères masqués par défaut`) : ''}${nPr ? tog('prouve', 'Uniquement les emplacements prouvés', `${nPr} repères : capture prise en jeu sur place ou deux sources concordantes`) : ''}${nHv ? tog('tousv', 'Afficher tous les véhicules', `${nHv} masqués par défaut : véhicules ordinaires (note sous 60) et emplacements non vérifiés`) : ''}<p class="pn-fs-n">Aucun emplacement n’est encore vérifié en jeu par notre équipe : « Confirmé » s’appuie sur une source officielle et une source indépendante.</p>`)}
       ${sect('Autres options', `${nSp ? tog('spoil', 'Masquer les spoilers', 'Cache les lieux des missions de l’histoire') : ''}${nRar ? tog('rares', 'Uniquement les éléments rares', 'Véhicules et armes uniques, objets rares') : ''}${nGl ? tog('gl', 'Uniquement les lieux de glitchs', `${nGl} lieux utilisés dans un tutoriel de glitch`) : ''}${commu.length ? tog('commu', 'Lieux de la communauté (GTADB)', 'Non vérifiés, visibles en zoomant') : ''}`)}
-      ${sourcesHtml()}<div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser les filtres</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
+      <div class="pn-act pn-act--f"><button type="button" class="nbtn" data-reset-in><span>Réinitialiser les filtres</span><i>${ic('x')}</i></button><button type="button" class="nbtn nbtn--primary" data-voir><span>${state.vide ? 'Afficher les résultats' : `Afficher ${n} résultat${n > 1 ? 's' : ''}`}</span><i>${ic('arrow-right')}</i></button></div>`, 'grand');
     if (y) $('.pn-c', panel).scrollTop = y;
     const garder = (fn) => { fn(); state.pop = ''; comptes(); applyFilter(); openFiltres(); };
     $$('[data-fc]', panel).forEach((b) => b.addEventListener('click', () => garder(() => {
@@ -678,10 +678,6 @@
     return { t: g.size, n: tg.size, e, trouvesG: tg };
   }
   // sources et licences : déplacées du bouton flottant vers le bas du panneau des filtres (toujours accessibles, attribution CC BY conservée)
-  function sourcesHtml() {
-    const d = document.querySelector('.at-attrib--page p');
-    return d ? `<details class="pn-src"><summary>${ic('info')}Sources et licences de la carte</summary><p>${d.innerHTML}</p></details>` : '';
-  }
   let razRetour = 'progression';
   function openGerer(de) {
     if (de) razRetour = de === 'progression' || de === 'filtres' ? de : 'progression';
@@ -827,7 +823,6 @@
       <div><dt>Emplacement</dt><dd>${escH(precisionTxt(f))}</dd></div>
       ${f.nat ? `<div><dt>Type d’apparition</dt><dd>${escH(f.nat)}</dd></div>` : ''}
       ${f.dv ? `<div><dt>Dernière vérification</dt><dd>${escH(f.dv)}</dd></div>` : ''}
-      <div><dt>Source</dt><dd>${f.ext ? `<a href="${escH(f.ext)}" target="_blank" rel="noopener">${escH(sourceTxt(f))}</a>` : escH(sourceTxt(f))}</dd></div>
       ${(f.tg || []).length ? `<div><dt>Aussi dans</dt><dd>${escH(f.tg.map((k) => (cats[k] || {}).nom).filter(Boolean).join(', '))}</dd></div>` : ''}
       ${f.vo ? `<div><dt>Nom d’origine</dt><dd>${escH(f.vo)}</dd></div>` : ''}</dl></details>`;
     const prox = BESOINS.map(([lab, icn, cn]) => {
