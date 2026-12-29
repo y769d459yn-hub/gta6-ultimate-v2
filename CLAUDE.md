@@ -21,16 +21,21 @@ Principe : minimum de tokens, maximum d'efficacité, aucune perte de qualité.
 - Pages publiques : pas de liens vers les sources des informations ; la traçabilité (source, date, preuve) reste dans les données internes (`data/*.json`). Les crédits d'images restent affichés.
 - Revoir les informations non vérifiées uniquement faute d'une seconde source. Ne jamais présenter une information incertaine comme confirmée.
 
-## Gel SEO (décision du 10/12/2026, assouplie par le propriétaire le 11/12 lors de la mise en ligne de #224)
-- Le gel porte principalement sur les **titres, descriptions, H1 et URL des pages existantes** : les préserver au maximum (figer via `data/seo-gel-vehicules.json` quand un changement de données les modifierait). Il ne bloque plus les améliorations utiles du contenu (nouvelles fiches, images, repères, données, textes du corps).
-- Toujours autorisés : corrections d'erreurs avérées, mises à jour liées au jeu, corrections techniques. Toujours suspendus : changements de titres/descriptions/H1 en série, changements d'URL, regroupements et suppressions non indispensables.
-- Images véhicules (priorité) : 1) image exacte GTA 6 ; 2) capture ou rendu existant ; 3) variante très proche ; 4) même véhicule d'un ancien GTA si très ressemblant ; cas 3-4 : mention « Visuel représentatif ». Jamais d'image IA.
-- Repères de carte : publication autorisée depuis la mise en ligne de #224 (11/12) ; `rapports/carte/report-24-12/` reste la liste de travail.
+## Référencement (fin du gel SEO le 29/12/2026, décision du propriétaire)
+- Objectif : TOP 3 Google France. Les optimisations SEO reprennent : titres, descriptions, H1 et maillage interne peuvent être améliorés **quand cela présente un réel intérêt** (pertinence, sujet réel de la page, données Search Console), page par page ou par petits lots justifiés ; pas de modification massive injustifiée.
+- Préserver les URL déjà positionnées : aucun changement d'URL, regroupement ou suppression sans accord explicite. Corrections d'erreurs avérées, mises à jour liées au jeu et corrections techniques toujours autorisées.
+- Toute optimisation se prépare sur une branche séparée et se présente au propriétaire avant fusion et mise en production ; aucune modification SEO automatique, y compris en réponse à une fluctuation.
+- Test SEO (data/seo-test.json) : les 10 fiches test et les 10 fiches témoins (dont vapid-stanier-55) restent **temporairement préservées** (titre, description, H1, URL, contenu, et pas de nouveaux liens vers elles) pour ne pas fausser les résultats, jusqu'à décision du propriétaire.
+- Pages courtes : n'ajouter que des faits sourcés, jamais de texte artificiel ; véhicules non confirmés : ne pas les mettre en avant avant confirmation.
 - Aucune demande d'indexation automatisée en série ; aucune activation publicitaire sur le site.
-- Fiches à peu de liens internes (25) et aux contenus proches (24) : aucune modification pendant le gel ; diagnostic et propositions individualisées pour le bilan du 24/12 (`rapports/seo-suivi/diagnostic-24-12/fiches-a-etudier.json`). URL paramétrées de la carte (`carte/?focus=…`) : étude seulement, sans toucher à leur fonctionnement, leurs canonicals ni robots.txt ; les liens profonds vers les repères restent fonctionnels.
-- Test SEO en cours (data/seo-test.json) : ne jamais modifier le titre, la description, le H1 ni l'URL des 10 fiches test et des 10 fiches témoins, sauf erreur avérée (à signaler) ; leur contenu peut évoluer (repères, images) depuis le 11/12.
-- Aucune modification SEO automatique, y compris en réponse à une fluctuation : proposer, puis attendre l'accord du propriétaire.
-- Registre : `python3 tools/seo_registre.py` après chaque build. Tout changement de titre, description, H1, canonical, robots, redirection ou page retirée absent de `rapports/seo-suivi/registre/autorisations.json` est signalé, même sur une seule page ; au-delà de 10, violation du gel. Les 20 fiches du test (data/seo-test.json) sont signalées au moindre changement.
+- Repères de carte : publication autorisée ; liens profonds `carte/?focus=…` fonctionnels, sans toucher à leurs canonicals ni à robots.txt sans étude.
+- Registre : `python3 tools/seo_registre.py` après chaque build ; chaque changement de titre, description, H1, canonical, robots, redirection ou page retirée doit figurer dans `rapports/seo-suivi/registre/autorisations.json` (accord du propriétaire). Audit technique : `python3 tools/audit_seo.py docs <sortie.json>`.
+- Cohérence site ↔ application : tout contenu ou fonctionnalité partagé (données, fiches, images, mentions) est modifié des deux côtés et vérifié dans les deux (`npm test`, `app-bundle`, `app-verifier`).
+
+## Illustrations IA (décision du propriétaire, 29/12/2026)
+- Les véritables captures en jeu autorisées restent **toujours prioritaires** et remplacent automatiquement l'illustration (`data/photos-lieux.json`).
+- À défaut, des illustrations IA **décoratives** sont autorisées si elles sont clairement identifiées (mention « Illustration IA – aspect du lieu non vérifié » ou équivalente), jamais présentées comme des captures du jeu, sans texte, logo, plaque ni personne, et sans reproduire de décor du jeu ; aucune information de jeu (prix, places, emplacement) ne se déduit d'une illustration ; jamais d'image IA dans les données structurées.
+- Registre : `data/illustrations-garages.json` (fichier fourni, date, contrôle visuel, `valide`). Images véhicules : ordre de priorité inchangé (1) image exacte GTA 6 ; 2) capture ou rendu existant ; 3) variante très proche ; 4) même véhicule d'un ancien GTA si très ressemblant ; cas 3-4 : « Visuel représentatif »).
 
 ## Analyse SEO
 - Distinguer toujours les faits constatés (chiffres, dates, contrôles) des hypothèses ; ne jamais présenter une cause de baisse comme établie sans preuve suffisante (la réévaluation algorithmique du site reste une hypothèse).
