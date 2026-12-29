@@ -47,7 +47,7 @@ MISSIONS
 
 VÉHICULES ET ARMES
 • 362 fiches de véhicules : où les trouver, comment les obtenir, caractéristiques.
-• 99 armes : statistiques, prix, boutiques et emplacements.
+• 99 armes recensées : statistiques, prix, boutiques et emplacements.
 • Garage, arsenal et favoris.
 
 CODES, ASTUCES ET SECRETS
@@ -142,10 +142,15 @@ Contrôles faits sur les 16 visuels :
 | Visuel universel 5244 × 2950 (16:9) | `entete/universel-5244x2950.png` | Non |
 
 Vidéos :
-- **Format** : 29,07 s, 30 i/s, H.264 à 11 Mb/s constant, piste AAC stéréo 48 kHz muette, dans les plages d'Apple (15 à 30 s, au plus 30 i/s).
-- **Tournage** : parcours de la vraie interface 1.0.2, filmé dans Chromium aux dimensions exactes, pas sur un iPhone.
-  - Apple demande des images de l'appli elle-même : c'est le cas, mais l'interface est filmée hors appareil.
-  - Si un refus survenait, il suffirait de remplacer la vidéo par un enregistrement d'écran fait sur ton iPhone. Le même parcours prend 25 à 30 s.
+- **Format** : 29,4 s, 30 i/s, H.264 à 11 Mb/s constant, piste AAC stéréo 48 kHz muette, dans les plages d'Apple (15 à 30 s, au plus 30 i/s).
+- **Ordre** : accueil (2,5 s), carte, véhicules, missions, codes, collections, secrets, profil, hors ligne.
+- **Règles d'Apple** (relues le 29/12) :
+  - règle 2.3.4 : « previews may only use video screen captures of the app itself » ; texte et narration ajoutés autorisés ;
+  - page App Previews : « footage captured on device » ; uniquement le contenu de l'appli ; ni mains, ni personnes filmées.
+- **Conformité** : nos vidéos montrent uniquement l'interface réelle de l'appli, mais elles sont filmées dans Chromium et non sur l'appareil. **Elles ne remplissent donc pas à la lettre « captured on device »**.
+  - Elles servent de maquette du parcours et de solution de secours.
+  - **Version finale recommandée** : enregistrement d'écran natif sur ton iPhone (Centre de contrôle → Enregistrement de l'écran), avec le build 1.0.2, en suivant le même ordre, sans notification (mode Concentration).
+  - Envoie-moi le fichier : je le recadre en 886 × 1920, 30 i/s, H.264, avec la piste audio exigée, sans retoucher l'image. Le format natif d'un iPhone 6,9" (1320 × 2868) a presque les mêmes proportions.
 
 En-tête : le logo et le texte sont dans la zone sûre d'Apple. Les fichiers `*-zone-sure.jpg` montrent cette zone en pointillés. Les écrans en décor peuvent être rognés selon l'appareil.
 
@@ -167,3 +172,24 @@ node app/store/aso/composer.cjs /tmp/brut app/www /tmp/visuels     # 8 visuels i
 node app/store/aso/composer-entete.cjs /tmp/brut app/www /tmp/ent  # en-tête, recherche, universel (+ contrôle des zones sûres)
 node app/store/aso/video-apercu.cjs app/www /tmp/video             # aperçus vidéo iPhone et iPad
 ```
+
+## 9. Langue française : binaire et métadonnées
+- **Binaire** (branche, prochain build) :
+  - `CFBundleDevelopmentRegion = fr` et `CFBundleLocalizations = [fr]` ;
+  - dossier `fr.lproj/InfoPlist.strings` (nom « GTA 6 Facile »), déclaré dans le projet Xcode.
+  - L'App Store déduit les langues affichées des dossiers `*.lproj` du binaire. Sans ce dossier, il affichait « Anglais ».
+  - La CI contrôle ces trois points dans l'appli compilée (étape « Langue française déclarée dans l'appli compilée »).
+- **Métadonnées** (à vérifier dans App Store Connect, je n'y ai pas accès) :
+  1. Apps → GTA 6 Facile → **Informations sur l'app** (App Information) → **Langue principale** = **Français (France)**.
+  2. Page de la version 1.0.2 : menu des langues en haut à droite → la fiche remplie doit être **Français (France)**. S'il existe une fiche « English (U.S.) » contenant du texte français, ne pas la garder comme seule langue.
+  3. Les textes des § 1 à 3 se collent dans la fiche **Français (France)**.
+
+## 10. Demande d'avis : comment la vérifier
+- **Ce qu'on ne peut pas voir** : la fenêtre native d'Apple ne s'affiche jamais dans une version TestFlight. La documentation StoreKit indique que l'appel est ignoré en bêta. Je n'ai pas pu relire cette page ici (elle n'est pas lisible par l'outil) ; c'est un comportement connu et constant d'Apple. En production, iOS décide seul de l'afficher (3 fois par an au plus).
+- **Ce qui est vérifié** :
+  - logique et plafonds : `app/scripts-ci/essai-avis.cjs`, 13/13 ;
+  - compilation du code natif (StoreKit) : CI iOS sur simulateur.
+- **Sur ton iPhone (TestFlight)** :
+  - Paramètres → « **Évaluer l'application** » ouvre la fiche App Store sur l'écriture d'un avis. C'est un lien manuel, autorisé par Apple. Il ne s'affiche que dans l'appli iOS.
+  - Marquer des missions comme faites ne doit provoquer **aucune** fenêtre ni aucun ralentissement.
+- **Après publication** : on suit seulement le nombre d'avis (voir `SUIVI-ASO-J7-J14-J30.md`). Apple ne dit jamais si la fenêtre s'est affichée.

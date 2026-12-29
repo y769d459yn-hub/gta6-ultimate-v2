@@ -13,9 +13,12 @@
 
 ## 3. Liens de campagne (suivi gratuit dans App Store Connect → Analytics → Acquisition → Campagnes)
 - **Modèle** : `https://apps.apple.com/app/apple-store/id6848823019?pt=JETON&ct=CAMPAGNE&mt=8`.
-- **JETON** : le « jeton du fournisseur » (pt), propre à ton compte.
-  - Il se trouve dans App Store Connect → Analytics → Acquisition → Campagnes → « Générer un lien de campagne ».
-  - Il ne peut pas être deviné ; ce générateur donne directement le lien complet.
+- **JETON (pt)** : il identifie ton compte développeur ; il est le même pour toutes tes campagnes. Il est créé la première fois que tu génères un lien de campagne. Chemin officiel (aide App Store Connect, « Manage campaigns », relue le 29/12) :
+  1. App Store Connect (Safari, version pour ordinateur) → **Apps** → **GTA 6 Facile** ;
+  2. onglet **Analytics** ;
+  3. section **Acquisition** → **Campaigns** (Campagnes) ;
+  4. bouton **+** à côté de « Campaigns », puis nom de la campagne, qui devient `ct`, par exemple `site-bouton` ;
+  5. **copie le lien** proposé : le jeton est le nombre après `pt=`. Envoie-le-moi : je prépare tous les liens et le QR code de campagne.
 - **CAMPAGNE** : 30 caractères au plus.
 - **Données** : elles apparaissent sous 24 h, et seulement pour les utilisateurs qui partagent les données d'analyse avec les développeurs.
 

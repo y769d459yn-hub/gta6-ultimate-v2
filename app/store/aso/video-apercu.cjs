@@ -12,21 +12,25 @@ const trouves = coll.filter((_, i) => i % 5 === 0 || i % 7 === 0).map((f) => pr(
 const G = { 'gf:bienvenue': '1', 'gf:demo': '1', 'lg:missions': JSON.stringify(D.missions.map((m) => m.id).slice(0, 38)), 'lg:carte-trouves': JSON.stringify(trouves), 'lg:favs': JSON.stringify(trouves.slice(0, 6).map((id) => ({ type: 'lieu', id }))) };
 const defiler = (p, dy, ms) => p.evaluate(([dy, ms]) => new Promise((ok) => { const y0 = scrollY, t0 = performance.now(); const f = (t) => { const k = Math.min(1, (t - t0) / ms), e = k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2; scrollTo(0, y0 + dy * e); k < 1 ? requestAnimationFrame(f) : ok(); }; requestAnimationFrame(f); }), [dy, ms]);
 // scènes : [adresse, durée cible (s), actions pendant l'enregistrement]
+const vers = (txt, y) => (p) => p.evaluate(([txt, y]) => { const e = [...document.querySelectorAll('h1,h2,h3,b,strong,span,div,p')].find((x) => x.children.length < 3 && x.textContent.trim().startsWith(txt) && x.offsetParent); scrollTo(0, e.getBoundingClientRect().top + scrollY - y); }, [txt, y]).then(() => p.waitForTimeout(500));
+// ordre : ouverture courte sur l'accueil (menu principal), carte, véhicules, missions, codes, puis le reste ; total < 30 s
 const SC = [
-  ['carte/index.html', 8, async (p) => {
-    await p.waitForTimeout(900);
+  ['index.html#/', 2.5, async (p) => { await p.waitForTimeout(2400); }],
+  ['carte/index.html', 6.5, async (p) => {
+    await p.waitForTimeout(500);
     await p.evaluate(() => new Promise((ok) => { const A = window.__CARTE.atlas, a = A.vue ? A.vue() : null, k = Math.min(innerWidth, 600) / 390;
-      const d = a && a.s ? a : { x: -3200, y: 700, s: 0.6 / 20 }, f0 = { x: d.x, y: d.y, s: d.s }, f1 = { x: 500, y: 300, s: 0.14 * k }, t0 = performance.now(), ms = 4200;
+      const d = a && a.s ? a : { x: -3200, y: 700, s: 0.6 / 20 }, f0 = { x: d.x, y: d.y, s: d.s }, f1 = { x: 500, y: 300, s: 0.14 * k }, t0 = performance.now(), ms = 3800;
       const st = (t) => { const q = Math.min(1, (t - t0) / ms), e = q < .5 ? 4 * q ** 3 : 1 - (-2 * q + 2) ** 3 / 2; A.setVue({ x: f0.x + (f1.x - f0.x) * e, y: f0.y + (f1.y - f0.y) * e, s: Math.exp(Math.log(f0.s) + (Math.log(f1.s) - Math.log(f0.s)) * e) }); q < 1 ? requestAnimationFrame(st) : ok(); }; requestAnimationFrame(st); }));
-    await p.waitForTimeout(2600);
+    await p.waitForTimeout(1900);
   }, async (p) => { await p.waitForFunction(() => window.__CARTE && window.__CARTE.atlas && window.__CARTE.atlas.feats().length > 1000); await p.waitForTimeout(1200);
     await p.evaluate(() => { const K = window.__CARTE; K.sel.clear(); ['argent', 'secrets', 'collection', 'missions', 'activites'].forEach((k) => K.sel.add(k)); K.state.vide = false; K.applyFilter(); if (K.closePanel) K.closePanel(); K.atlas.reset(); }); await p.waitForTimeout(2500); }],
-  ['index.html#/codes', 4.5, async (p) => { await p.waitForTimeout(1000); await p.getByText('Xbox', { exact: true }).first().click(); await p.waitForTimeout(1100); await defiler(p, 380, 1500); await p.waitForTimeout(700); }],
-  ['index.html#/missions', 4, async (p) => { await p.waitForTimeout(900); await defiler(p, 520, 2000); await p.waitForTimeout(900); }],
-  ['index.html#/collections', 3.5, async (p) => { await p.waitForTimeout(800); await defiler(p, 460, 1800); await p.waitForTimeout(700); }],
-  ['index.html#/secrets', 3, async (p) => { await p.waitForTimeout(800); await defiler(p, 360, 1500); await p.waitForTimeout(500); }],
-  ['index.html#/profil', 3, async (p) => { await p.waitForTimeout(800); await defiler(p, 420, 1600); await p.waitForTimeout(500); }],
-  ['index.html#/horsligne', 3, async (p) => { await p.waitForTimeout(2700); }],
+  ['vehicules/pegassi-infernus/index.html', 3.5, async (p) => { await p.waitForTimeout(900); await defiler(p, 240, 1700); await p.waitForTimeout(700); }, vers('Où la trouver', 96)],
+  ['index.html#/missions', 3.5, async (p) => { await p.waitForTimeout(800); await defiler(p, 480, 1900); await p.waitForTimeout(700); }],
+  ['index.html#/codes', 4.3, async (p) => { await p.waitForTimeout(900); await p.getByText('Xbox', { exact: true }).first().click(); await p.waitForTimeout(1000); await defiler(p, 360, 1500); await p.waitForTimeout(600); }],
+  ['index.html#/collections', 2.5, async (p) => { await p.waitForTimeout(600); await defiler(p, 420, 1400); await p.waitForTimeout(400); }],
+  ['index.html#/secrets', 2.2, async (p) => { await p.waitForTimeout(600); await defiler(p, 320, 1200); await p.waitForTimeout(300); }],
+  ['index.html#/profil', 2.3, async (p) => { await p.waitForTimeout(600); await defiler(p, 400, 1300); await p.waitForTimeout(300); }],
+  ['index.html#/horsligne', 2, async (p) => { await p.waitForTimeout(1900); }],
 ];
 (async () => {
   const b = await chromium.launch();
@@ -55,7 +59,7 @@ const SC = [
     const sortie = path.join(OUT, `apercu-${nom}-${w * 2}x${h * 2}.mp4`);
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=48000',
       '-vf', `scale=${w * 2}:${h * 2}:flags=lanczos,fps=30,format=yuv420p`, '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.2', '-b:v', '11M', '-minrate', '11M', '-maxrate', '11M', '-bufsize', '22M', '-x264-params', 'nal-hrd=cbr', '-r', '30',
-      '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2', '-shortest', '-movflags', '+faststart', sortie]);
+      '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2', '-shortest', '-t', '29.9', '-movflags', '+faststart', sortie]);
     console.log(nom, 'images', n, '→', sortie);
   }
   await b.close(); srv.close();
