@@ -372,7 +372,7 @@
   function brancherMissions(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
     const maj = () => { const pos = r === racine ? window.scrollY : r.scrollTop; const ouverts = $$('details.chap', r).map((d) => d.open); r.innerHTML = missionsHtml(courant); $$('details.chap', r).forEach((d, i) => { if (ouverts[i] != null) d.open = ouverts[i]; }); brancherMissions(racine, courant); if (r === racine) window.scrollTo(0, pos); else r.scrollTop = pos; };
-    $$('[data-mf]', r).forEach((b) => b.addEventListener('click', () => { const f = faites(), id = b.dataset.mf; f.has(id) ? f.delete(id) : f.add(id); ecrire('missions', [...f]); toast(f.has(id) ? 'Mission marquée comme faite' : 'Mission marquée à faire'); maj(); if (courant) majFicheMission(); }));
+    $$('[data-mf]', r).forEach((b) => b.addEventListener('click', () => { const f = faites(), id = b.dataset.mf; f.has(id) ? f.delete(id) : f.add(id); ecrire('missions', [...f]); toast(f.has(id) ? 'Mission marquée comme faite' : 'Mission marquée à faire'); if (f.has(id) && window.gfAvisSucces) window.gfAvisSucces(); maj(); if (courant) majFicheMission(); }));
     $$('[data-mcache]', r).forEach((b) => b.addEventListener('click', () => { MG.cache = !MG.cache; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
     $$('[data-mtout]', r).forEach((b) => b.addEventListener('click', () => { const o = b.dataset.mtout === '1'; MG.tout = o ? 1 : 0; $$('details.chap', r).forEach((d) => { d.open = o; }); }));
     let tq; const iq = $('[data-mq]', r); if (iq) iq.addEventListener('input', () => { MG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(); const i = $('[data-mq]', r); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
@@ -410,7 +410,7 @@
   const brancherFavs = (r) => $$('[data-fv]', r).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const o = JSON.parse(b.dataset.fv); const on = basculerFavori(o); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? 'Ajouté aux favoris' : 'Retiré des favoris'); }));
   // emplacement groupé « id|alt » (même objet à plusieurs positions, comme sur le site) : trouvé si l'un d'eux l'est ; cocher ajoute l'identifiant principal, décocher les retire tous
   const aT = (t, k) => k.split('|').some((x) => t.has(x));
-  const basculerTrouve = (k) => { const t = trouves(), L = k.split('|'); const on = !aT(t, k); if (on) t.add(L[0]); else L.forEach((x) => t.delete(x)); ecrire('carte-trouves', [...t]); return on; };
+  const basculerTrouve = (k) => { const t = trouves(), L = k.split('|'); const on = !aT(t, k); if (on) t.add(L[0]); else L.forEach((x) => t.delete(x)); ecrire('carte-trouves', [...t]); if (on && window.gfAvisSucces) window.gfAvisSucces(); return on; };
 
   // guides : toutes les rubriques en un écran
 
@@ -614,7 +614,7 @@
     $$('[data-sspoil]', r).forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Spoilers masqués : touche un élément flou pour le lire' : 'Spoilers affichés'); re(); }));
     $$('[data-rsuite]', r).forEach((b) => b.addEventListener('click', (e) => { const c = b.closest('.rs-2'); if (c.classList.contains('flou')) return; e.stopPropagation(); const o = c.classList.toggle('ouv'); b.setAttribute('aria-expanded', o); b.textContent = o ? 'Réduire' : 'Lire la suite'; }));
     $$('[data-sf]', r).forEach((b) => b.addEventListener('click', () => { SG.f = b.dataset.sf; re(); }));
-    $$('[data-sec-t]', r).forEach((b) => b.addEventListener('click', () => { const t = trouves(), k = b.dataset.secT; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); toast(t.has(k) ? 'Secret découvert' : 'Secret à découvrir'); re(); }));
+    $$('[data-sec-t]', r).forEach((b) => b.addEventListener('click', () => { const t = trouves(), k = b.dataset.secT; t.has(k) ? t.delete(k) : t.add(k); ecrire('carte-trouves', [...t]); toast(t.has(k) ? 'Secret découvert' : 'Secret à découvrir'); if (t.has(k) && window.gfAvisSucces) window.gfAvisSucces(); re(); }));
     let t; $('[data-sq]', r).addEventListener('input', (e) => { SG.q = e.target.value; clearTimeout(t); t = setTimeout(() => { r.innerHTML = secretsHtml(); brancherSecrets(r); const i = $('[data-sq]', r); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
   }
 
@@ -779,7 +779,7 @@
       <div class="lst" style="margin-top:8px"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button><button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic('star')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? 'Activées : une ouverture par jour au plus, sans identifiant' : 'Désactivées (par défaut) : rien n’est envoyé'}</small></span><span class="sw${st ? ' on' : ''}"><i></i></span></button></div>
       <div class="sec">Compte et informations</div>
       <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
-        ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}${lien('mail', 'Signaler un problème', 'Par e-mail à contact@gta6facile.fr', signaler('Paramètres'), '#12EBD0')}
+        ${lien('book', 'À propos et fiabilité', 'Comment les informations sont vérifiées', 'a-propos/index.html', '#19e3e3')}${lien('lock', 'Confidentialité et mentions légales', '', 'mentions-legales/index.html', '#a59cc8')}${lien('mail', 'Signaler un problème ou suggérer une idée', 'Par e-mail à contact@gta6facile.fr', signaler('Paramètres'), '#12EBD0')}${(() => { try { const C = window.Capacitor; return C && C.isNativePlatform && C.isNativePlatform() && C.getPlatform() === 'ios'; } catch (e) { return false; } })() ? lien('star', 'Évaluer l’application', 'Laisser une note ou un avis sur l’App Store', 'https://apps.apple.com/app/id6848823019?action=write-review', '#ffc53d', 1) : ''}
         ${lien('star', 'Instagram', '@gta6facile', 'https://www.instagram.com/gta6facile/', '#ff2d87', 1)}</div>
       <p class="sub" style="padding:16px var(--g);text-align:center">Application indépendante, non affiliée à Rockstar Games ni Take-Two.</p>`;
   }

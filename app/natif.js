@@ -553,3 +553,32 @@
     if (P.Contenu && typeof P.Contenu.gesteRetour === 'function') P.Contenu.gesteRetour({ actif: !/^\/carte(-mini)?\//.test(CHEMIN) }).catch(() => {});
   } catch (e) {}
 })();
+
+/* Demande d'avis App Store (iOS) : fenêtre native d'Apple (AppStore.requestReview), jamais au premier lancement ni sur un
+   bouton « Noter ». Proposée juste après un succès (mission marquée faite, objet de collection trouvé), seulement si
+   l'appli a déjà servi : 4 lancements, 2 jours d'utilisation distincts, 3 jours depuis la première ouverture, 3 succès.
+   Au plus une demande tous les 120 jours et 3 par an (Apple limite de toute façon à 3 affichages par an, et peut n'en
+   montrer aucun). Rien n'est envoyé ailleurs : compteurs locaux (gf:avis). Sans effet sur une version antérieure du binaire. */
+(() => {
+  try {
+    const C = window.Capacitor, P = C && C.Plugins;
+    if (!C || !C.isNativePlatform || !C.isNativePlatform() || C.getPlatform() !== 'ios' || !P.Contenu || typeof P.Contenu.demanderAvis !== 'function') return;
+    const K = 'gf:avis', J = 864e5, auj = () => new Date().toISOString().slice(0, 10);
+    const lire = () => { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } };
+    const ecrire = (a) => { try { localStorage.setItem(K, JSON.stringify(a)); } catch (e) {} };
+    const a = lire(); a.debut = a.debut || Date.now(); a.jours = a.jours || [];
+    try { if (!sessionStorage.getItem('gf:avis-ouv')) { sessionStorage.setItem('gf:avis-ouv', '1'); a.lancements = (a.lancements || 0) + 1; if (!a.jours.includes(auj())) a.jours = [...a.jours, auj()].slice(-10); } } catch (e) {}
+    ecrire(a);
+    let attente = null;
+    window.gfAvisSucces = () => {
+      const b = lire(); b.succes = (b.succes || 0) + 1; ecrire(b);
+      const maintenant = Date.now(), demandes = (b.demandes || []).filter((t) => maintenant - t < 365 * J);
+      if ((b.lancements || 0) < 4 || (b.jours || []).length < 2 || maintenant - (b.debut || maintenant) < 3 * J || b.succes < 3) return;
+      if (demandes.length >= 3 || (demandes.length && maintenant - demandes[demandes.length - 1] < 120 * J) || attente) return;
+      attente = setTimeout(() => { // laisse le message de confirmation s'afficher d'abord
+        attente = null; if (document.hidden) return;
+        P.Contenu.demanderAvis().then(() => { const c = lire(); c.demandes = [...(c.demandes || []), Date.now()].slice(-3); ecrire(c); }).catch(() => {});
+      }, 1800);
+    };
+  } catch (e) {}
+})();
