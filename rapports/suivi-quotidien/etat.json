@@ -1,6 +1,6 @@
 {
   "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "open_gta6_map_revision": "ba217ce3",
   "carte_reperes": 8175,
   "flamants": {
@@ -614,5 +614,19 @@
     "compatibilite_production": "banc 1.0.0 et 1.0.1 → production : 25/25 chacun",
     "google_play": "rien publié (versionName 1.0.2 dans le dépôt, versionCode inchangé côté Play)",
     "attente": "essais réels du propriétaire (app/store/PROTOCOLE-IPHONE-1.0.2.md)"
+  },
+  "controle_29_12": {
+    "main": "4682d87a (Fusion #303 : 1.0.2 Garages et propriétés + réinitialisation des repères)",
+    "ci_main": "Publier le site OK (15:50 et 18:30) ; Sauvegarde OK ; Application mobile OK (15:50:47) — l'exécution de 15:50:25 en échec = émulateur Android (instabilité d'infrastructure), réussie dans l'exécution de TestFlight",
+    "testflight": "1.0.2 build 150 envoyé, non soumis",
+    "paquet_distant": {
+      "version": "20261229155130",
+      "code": "3c53ee58…",
+      "fichiers": 3039
+    },
+    "en_ligne": "encyclopedie/garages/ 200 (21 garages), carte/, compte/, vehicules/, glitchs/, missions/ : 200",
+    "version_jeu": "aucune version après 930.087.001 / 01.003.001 (08/12)",
+    "glitchs_publics": 0,
+    "branche_en_cours": "claude/garages-premium (refonte garages + gestion des repères trouvés) : en attente de validation visuelle et des 21 illustrations ; ni fusion ni TestFlight"
   }
 }
