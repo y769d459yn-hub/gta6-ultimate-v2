@@ -7,11 +7,9 @@
 | QR code vers ce lien | `qr-app-store.png` (984 px) et `qr-app-store.svg` | relu par un décodeur : même lien |
 
 ## 2. Badge « Télécharger dans l'App Store »
-- **Source** : à prendre uniquement sur l'outil officiel d'Apple, Marketing Tools.
-  - Adresse : https://toolbox.marketingtools.apple.com/fr-fr/app-store/fr/app/6848823019
-  - Choisir la version noire, en français, en SVG.
-- **Pourquoi il n'est pas fourni ici** : ce site est bloqué dans l'environnement de travail. Aucun badge recopié ailleurs n'est fourni : Apple interdit de le modifier.
-- **Règles d'Apple** : ne pas changer les couleurs ni les proportions ; garder une marge autour ; même hauteur que les autres badges éventuels.
+- **Fichiers** : `badge-app-store-fr-noir.svg` et `badge-app-store-fr-blanc.svg`.
+  - Fichiers officiels, téléchargés tels quels le 29/12 depuis Apple Marketing Tools (toolbox.marketingtools.apple.com), en français.
+- **Règles d'Apple** : ne pas modifier le badge (couleurs, proportions, texte) ; garder une marge autour ; même hauteur que les autres badges éventuels.
 
 ## 3. Liens de campagne (suivi gratuit dans App Store Connect → Analytics → Acquisition → Campagnes)
 - **Modèle** : `https://apps.apple.com/app/apple-store/id6848823019?pt=JETON&ct=CAMPAGNE&mt=8`.
