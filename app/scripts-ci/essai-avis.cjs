@@ -35,5 +35,8 @@ const J = 864e5, vieux = Date.now() - 10 * J;
   const ui = fs.readFileSync('app/ui/ui.js', 'utf8');
   ok((ui.match(/window\.gfAvisSucces\(\)/g) || []).length === 3, 'déclenchée uniquement par : mission faite, objet trouvé, secret découvert');
   ok(!/demanderAvis/.test(ui), 'aucun bouton « Noter » ne déclenche la fenêtre');
+  const ev = ui.indexOf('Évaluer l’application');
+  ok(ev > 0 && /apps\.apple\.com\/app\/id6848823019\?action=write-review/.test(ui), 'Paramètres : accès permanent « Évaluer l’application » (lien officiel d’avis App Store)');
+  ok(/getPlatform\(\) === 'ios'[^\n]*Évaluer l’application/.test(ui), '« Évaluer l’application » affiché seulement dans l’appli iOS');
   console.log(ko ? ko + ' échec(s)' : 'tout est bon'); process.exit(ko ? 1 : 0);
 })();

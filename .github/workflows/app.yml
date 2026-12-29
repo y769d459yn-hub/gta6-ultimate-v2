@@ -246,6 +246,20 @@ jobs:
           echo "aucun SDK publicitaire dans App.app"
           if grep -rlE 'gta6facile\.goatcounter\.com/count|[$][{]code[}]\.goatcounter' App.app/public; then echo "::error::l'appli peut appeler le compteur du site"; exit 1; fi
           grep -rl 'gta6facile-appli.goatcounter.com/count' App.app/public | grep -q . && echo "statistiques : compteur de l'appli seulement"
+      - name: Langue française déclarée dans l'appli compilée
+        working-directory: app/ios/App/build/Build/Products/Debug-iphonesimulator
+        run: |
+          python3 - <<'PY'
+          import plistlib, os
+          d = plistlib.load(open('App.app/Info.plist', 'rb'))
+          print('CFBundleDevelopmentRegion =', d.get('CFBundleDevelopmentRegion'), '; CFBundleLocalizations =', d.get('CFBundleLocalizations'))
+          assert d.get('CFBundleDevelopmentRegion') == 'fr', 'langue de développement différente de fr'
+          assert 'fr' in (d.get('CFBundleLocalizations') or []), 'fr absent de CFBundleLocalizations'
+          assert os.path.isfile('App.app/fr.lproj/InfoPlist.strings'), 'fr.lproj/InfoPlist.strings absent'
+          print('dossiers de langue :', sorted(x for x in os.listdir('App.app') if x.endswith('.lproj')))
+          PY
+          plutil -lint App.app/fr.lproj/InfoPlist.strings && plutil -p App.app/fr.lproj/InfoPlist.strings
+          grep -c 'requestReview' App.app/App.debug.dylib App.app/App 2>/dev/null || true
       - name: Essai sur un iPhone virtuel
         run: bash app/scripts-ci/essai-ios.sh
       - name: Captures des stores sur simulateurs iPhone et iPad (tâche « captures »)
