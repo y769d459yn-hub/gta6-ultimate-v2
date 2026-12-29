@@ -1,5 +1,13 @@
 # Vérification quotidienne de 19 h 51 — instructions v2 (validées le 10/12/2026, complétées le 10/12 au soir, adaptées le 10/12 après la levée du gel SEO, mises à jour dans la nuit du 10/12 après les fusions des PR #199 à #209, puis le 11/12 : méthode « une source reconnue suffit », contrôles des images et de la présence des véhicules)
 
+## Règles permanentes du 29/12/2026 (décision du propriétaire, prioritaires sur tout texte plus ancien de ce fichier)
+- **Fin du gel SEO** : optimisation continue du référencement (objectif TOP 3 Google France) ; titres, descriptions, H1 et maillage améliorés quand cela présente un réel intérêt, par petits lots justifiés, préparés sur une branche séparée et présentés au propriétaire avant fusion ; URL déjà positionnées préservées ; registre `rapports/seo-suivi/registre/autorisations.json` toujours tenu ; les 20 pages du test SEO (data/seo-test.json) restent temporairement préservées.
+- **Illustrations IA décoratives autorisées** si clairement identifiées (« Illustration IA – aspect du lieu non vérifié » ou équivalent), jamais présentées comme des captures du jeu, jamais dans les données structurées ; aucune information de jeu déduite d'une illustration.
+- **Priorité aux captures authentiques dont l'utilisation est autorisée** : elles remplacent automatiquement l'illustration (data/photos-lieux.json) ; images véhicules : ordre de priorité de CLAUDE.md inchangé.
+- **Synchronisation systématique site ↔ application** des contenus et fonctionnalités compatibles (mêmes données, mêmes mentions ; contrôle `npm test`, `app-bundle --images-1280`, `app-verifier`).
+- **Conservation intégrale des données utilisateurs** : favoris, progression, repères trouvés, garages possédés, collections, XP, badges et restauration jamais perdus ni réinitialisés par une mise à jour.
+- Les mentions « gel SEO » et « jamais d'image IA » plus bas sont historiques et remplacées par ces règles.
+
 La section « Texte de la tâche programmée » est la copie exacte du message envoyé chaque jour par la tâche « Vérification quotidienne GTA 6 Facile ». Toute modification doit être faite aux deux endroits ; la vérification compare les deux textes.
 
 ## Panel de requêtes stratégiques
