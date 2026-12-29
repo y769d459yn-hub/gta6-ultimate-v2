@@ -848,3 +848,14 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .gr-vues button{white-space:nowrap;font-size:13.5px;padding-left:4px;padding-right:4px}.gr-vues small{font-size:11.5px}
 .gr-cats .chip[data-gt=""][aria-pressed=true]{background:#12EBD022;border-color:#12EBD0;color:#bffaf2}
 .md .gd2-r{grid-template-columns:repeat(3,minmax(0,1fr))}.md .gd2-ring{display:none}.md .gd2-k b{font-size:14.5px}
+/* illustrations IA non contractuelles des garages : badge discret, mêmes proportions que les photos des véhicules */
+.gc2-ph,.gpx-c,.gr-cmp-n a,.gfh,.gfh-gal>span{position:relative}
+.g-ia{position:absolute;left:8px;bottom:8px;z-index:2;padding:2px 7px;border-radius:999px;background:#0b0e13c7;border:1px solid #ffffff2e;color:#e6e9ee;font-size:9.5px;font-weight:700;letter-spacing:.3px;pointer-events:none}
+.gfh.a-ph .g-ia{top:auto;bottom:auto;left:auto;right:var(--g);top:calc(var(--st) + 56px)}
+.gpx-c .g-ia{top:8px;bottom:auto;left:auto;right:8px}
+.gr-cmp-n a .g-ia{top:6px;left:6px;bottom:auto}
+.gfh.a-ph{padding-bottom:14px}.gfh.a-ph .gfh-img{mask:linear-gradient(180deg,#000 70%,transparent);-webkit-mask:linear-gradient(180deg,#000 70%,transparent)}
+.gfh.a-ph .gfh-t{margin-top:-46px}
+.gc2-ph{aspect-ratio:2/1}
+.gfh-cr{font-size:10.5px;color:var(--mu);margin-top:2px}
+@media (min-width:700px){.gr-grid2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}}

@@ -264,7 +264,8 @@
   const gPxD = (g) => (g.px ? `${dol(g.px)}${g.pxr ? ` (${dol(g.pxr)} avec BuckMe Gold)` : ''}` : g.t === 'exclusif' ? (GEXCL[g.ed] || ['', g.ed || 'Contenu exclusif'])[1] : g.t === 'gratuit' ? 'Gratuit : offert par l’histoire' : 'Gratuit : à débloquer en jeu');
   // photos : uniquement des captures en jeu authentiques dont l'utilisation est autorisée (data/photos-lieux.json) ; sinon aucune image
   const gPhs = (g) => (Array.isArray(g.ph) ? g.ph : []);
-  const gImg = (x, cls = '') => `<img class="${cls}" src="${esc(x.u)}" alt="${esc(x.l || '')}" loading="lazy" decoding="async">`;
+  // illustration IA : repérée discrètement (« Illustration »), jamais présentée comme une capture du jeu ; miniature dans les listes
+  const gImg = (x, cls = '', grand) => `<img class="${cls}" src="${esc(grand || !x.m ? x.u : x.m)}" alt="${x.ia ? '' : esc(x.l || '')}" loading="lazy" decoding="async">${x.ia ? '<span class="g-ia" title="Illustration non contractuelle générée par IA, pas une capture du jeu">Illustration</span>' : ''}`;
   const gEtat = (g, t) => (gOwn(g, t) ? `<span class="gst gst-own">${ic('check')}Possédé</span>` : gPlus(g, t) ? `<span class="gst gst-plus">${ic('mark')}Acheter plus tard</span>` : '<span class="gst gst-no">Non possédé</span>');
   const gBadge = (g) => { const c = GC[g.t] || GC.payant; return `<span class="gr-ty" style="--gc:${c[3]}">${ic(c[2])}${c[1]}</span>`; };
 
@@ -373,11 +374,11 @@
       ['Zone', gZone(g) || '—', ''], g.ch ? ['Disponible', `Chapitre ${g.ch}`, ''] : null].filter(Boolean);
     const proches = GL().filter((x) => x.id !== g.id && x.x != null && g.x != null).sort((a, b) => Math.hypot(a.x - g.x, a.y - g.y) - Math.hypot(b.x - g.x, b.y - g.y)).slice(0, 4);
     const sources = g.off ? `Source officielle Rockstar${g.ns > 1 ? ` et ${g.ns - 1} guide${g.ns > 2 ? 's' : ''} spécialisé${g.ns > 2 ? 's' : ''}` : ''}` : `${g.ns} guide${g.ns > 1 ? 's' : ''} spécialisé${g.ns > 1 ? 's' : ''} reconnu${g.ns > 1 ? 's' : ''}`;
-    return `<div class="gfh${ph ? ' a-ph' : ''}" style="--gc:${c[3]}">${ph ? `${gImg(ph, 'gfh-img')}<span class="gfh-cr">${esc(ph.l || 'Capture en jeu')}${ph.c ? ` · ${esc(ph.c)}` : ''}</span>` : ''}
+    return `<div class="gfh${ph ? ' a-ph' : ''}" style="--gc:${c[3]}">${ph ? gImg(ph, 'gfh-img', 1) : ''}
         <div class="nav"><a class="ib" href="#/garages" aria-label="Retour">${ic('back')}</a><button class="ib" data-gfav aria-label="Favori">${ic('heart')}</button></div>
         <div class="gfh-t"><div class="bdgs">${gBadge(g)}${g.ed ? `<span class="gr-ed">${esc(g.ed)}</span>` : ''}${gEtat(g, t)}</div>
-          <h1 class="h1">${esc(g.n)}</h1>${g.va ? `<div class="sub">Aussi écrit : ${esc(g.va.join(', '))}</div>` : ''}<div class="gr-fz">${ic('pin')}${esc(g.z)}</div></div></div>
-      ${PH.length > 1 ? `<div class="gfh-gal">${PH.map((x) => gImg(x)).join('')}</div>` : ''}
+          <h1 class="h1">${esc(g.n)}</h1>${g.va ? `<div class="sub">Aussi écrit : ${esc(g.va.join(', '))}</div>` : ''}<div class="gr-fz">${ic('pin')}${esc(g.z)}</div>${ph ? `<span class="gfh-cr">${ph.ia ? 'Image : illustration non contractuelle (IA), pas une capture du jeu' : `${esc(ph.l || 'Capture en jeu')}${ph.c ? ` · ${esc(ph.c)}` : ''}`}</span>` : ''}</div></div>
+      ${PH.length > 1 ? `<div class="gfh-gal">${PH.map((x) => `<span>${gImg(x)}</span>`).join('')}</div>` : ''}
       <div class="gf-k">${F.map(([a, b, d]) => `<div><small>${a}</small><b>${esc(b)}</b>${d ? `<span>${esc(d)}</span>` : ''}</div>`).join('')}</div>
       <div class="gf-acts">${g.c ? `<a class="btn-p gf-loc" href="${gCarte(g)}">${ic('pin')}Localiser sur la carte</a>` : ''}<button class="btn-s gf-own${o ? ' on' : ''}" data-gfown aria-pressed="${o}">${ic('check')}<span>${o ? 'Possédé' : 'Je le possède'}</span></button></div>
       <div class="act2">${g.t === 'payant' && !o ? `<button class="${p ? 'btn-s on' : 'btn-s'}" data-gfplus aria-pressed="${p}">${ic('mark')}${p ? 'Sur ma liste « Plus tard »' : 'Acheter plus tard'}</button>` : ''}<a class="btn-s" href="#/gcomp/${g.id}">${ic('sort')}Comparer</a></div>
@@ -395,7 +396,7 @@
         : o ? '<p class="mu">Nombre de places non précisé par les sources : rangement indisponible.</p>' : '<p class="mu">Coche « Je le possède » pour y ranger tes véhicules de Mon garage.</p>'}
         <p class="gr-dash-m">Rangement noté à la main, synchronisé avec ton compte : l’appli ne lit pas ta partie.</p></section>
       ${proches.length ? `<section class="gr-s2"><h2>${ic('map')}Garages les plus proches</h2><div class="gpx">${proches.map((x) => { const q = gPhs(x)[0]; return `<a class="card gpx-c${q ? ' a-ph' : ''}" href="#/g/${x.id}" style="--gc:${GC[x.t][3]}">${q ? gImg(q, 'gpx-img') : ''}<span class="gpx-t">${gBadge(x)}<b>${esc(x.n)}</b><small>${esc(gZone(x))}</small><span class="gpx-p">${esc(gPxL(x))}${x.pl ? ` · ${x.pl} pl.` : ''}${gOwn(x, t) ? ` · ${ic('check')}` : ''}</span></span></a>`; }).join('')}</div><p class="mu">Classés à vol d’oiseau d’après les positions de la carte.</p></section>` : ''}
-      <section class="card gr-s gr-fiab"><h2>${ic('check')}Fiabilité</h2><dl><div><dt>Informations</dt><dd>${g.st === 'confirme' ? 'Confirmées' : 'À confirmer'} · ${esc(sources)}</dd></div>${g.inc ? `<div><dt>Point incertain</dt><dd>${esc(g.inc)}</dd></div>` : ''}<div><dt>Emplacement</dt><dd>Position relevée par les joueurs sur la carte (indicative)</dd></div><div><dt>Dernière vérification</dt><dd>${G.verifie.split('-').reverse().join('/')}</dd></div><div><dt>Version du jeu</dt><dd>${esc(G.version)}</dd></div><div><dt>Photos</dt><dd>${PH.length ? PH.map((x) => esc(x.c || 'Capture en jeu')).join(' · ') : 'Aucune capture en jeu dont l’utilisation est autorisée pour l’instant'}</dd></div></dl></section>`;
+      <section class="card gr-s gr-fiab"><h2>${ic('check')}Fiabilité</h2><dl><div><dt>Informations</dt><dd>${g.st === 'confirme' ? 'Confirmées' : 'À confirmer'} · ${esc(sources)}</dd></div>${g.inc ? `<div><dt>Point incertain</dt><dd>${esc(g.inc)}</dd></div>` : ''}<div><dt>Emplacement</dt><dd>Position relevée par les joueurs sur la carte (indicative)</dd></div><div><dt>Dernière vérification</dt><dd>${G.verifie.split('-').reverse().join('/')}</dd></div><div><dt>Version du jeu</dt><dd>${esc(G.version)}</dd></div><div><dt>Image</dt><dd>${PH.length && !PH[0].ia ? PH.map((x) => esc(x.c || 'Capture en jeu')).join(' · ') : PH.length ? 'Illustration non contractuelle générée par IA, inspirée du quartier : remplacée dès qu’une capture en jeu autorisée sera disponible' : 'Aucune capture en jeu dont l’utilisation est autorisée pour l’instant'}</dd></div></dl></section>`;
   }
   function brancherFicheGarage(g, racine) {
     const z = racine || app, maj = () => aller();
