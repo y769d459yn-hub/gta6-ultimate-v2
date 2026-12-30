@@ -1127,7 +1127,7 @@
   // écran 02 : guides (tuiles illustrées, recherche locale, état hors ligne réel)
   // tuile « Garages et propriétés » (accueil, guides) : visuel décoratif du lot de l'appli s'il existe, sinon les vrais chiffres (aucune image de remplacement)
   function garagesTuile(cls) {
-    const S = gStats(), N = GORD.map((k) => [k, S.L.filter((g) => g.t === k).length]), il = ILL.has('guides-garages') ? 'guides-garages' : '';
+    const S = gStats(), N = GORD.map((k) => [k, S.L.filter((g) => g.t === k).length]), il = '';
     return `<a class="${cls}" href="#/garages">${il ? illu(il, '', 'gar') : ''}<span class="xgar-t"><small>${ic('gar')}Nouveau · lieux de stockage</small><b>Garages et propriétés</b><span>${S.L.length} garages vérifiés · ${D.garages.total ? D.garages.total.places : S.capT} places · prix, conditions, carte</span></span>
       <span class="xgar-c">${N.map(([k, n]) => `<span style="--gc:${GC[k][3]}"><b>${n}</b>${GC[k][0].replace(' (histoire)', '')}</span>`).join('')}</span>
       <span class="xgar-p"><span class="gr-ring xgar-r" style="--p:${S.L.length ? Math.round(100 * S.own.length / S.L.length) : 0}"><b>${S.own.length}<small>/${S.L.length}</small></b></span><small>possédés</small></span></a>`;
