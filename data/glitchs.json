@@ -2013,7 +2013,7 @@
           "Le sac a atteint sa limite : revends son contenu, ou recharge ta sauvegarde si la valeur a chuté."
         ]
       ],
-      "preuve": "Test publié par Vice le 29 décembre 2026 (Brent Koepp, captures du jeu à chaque étape) : méthode réussie après la mise à jour du 8 décembre 2026 (01.003.001), la dernière version du jeu. progressbar.gg la classe « fonctionnelle » au 30 décembre 2026 d'après les retours des joueurs et situe le stand sur le même repère de carte (street-food-106). Variante « deux sodas » (réfrigérateur de Yasmani, toit du Pulpo Rojo) rapportée par des joueurs seulement : non publiée faute de test. Aucun visuel autorisé disponible (captures de Vice soumises à droits) : fiche sans image.",
+      "preuve": "Test publié par Vice le 29 décembre 2026 (Brent Koepp, captures du jeu à chaque étape) : méthode réussie après la mise à jour du 8 décembre 2026 (01.003.001), la dernière version du jeu. progressbar.gg la classe « fonctionnelle » au 30 décembre 2026 d'après les retours des joueurs et situe le stand sur le même repère de carte (street-food-106). Variante « deux sodas » (réfrigérateur de Yasmani, toit du Pulpo Rojo) rapportée par des joueurs seulement : non publiée faute de test. Visuels : trois illustrations IA fournies par le propriétaire le 30/12 (couverture, hot-dogs, gains), décoratives et signalées « Illustration IA – visuel non contractuel » ; ce ne sont ni des captures ni des preuves. Captures de Vice non utilisées (droits).",
       "sources": [
         {
           "id": "vice-hotdog",
@@ -2097,7 +2097,12 @@
           "note": "Méthode vérifiée sur la dernière version du jeu (01.003.001, mise à jour du 8 décembre 2026)."
         }
       ],
-      "image": ""
+      "image": "illustrations-glitchs/hot-dog-couverture.webp",
+      "imageIA": true,
+      "illus": {
+        "prerequis": "illustrations-glitchs/hot-dog-detail.webp",
+        "gains": "illustrations-glitchs/hot-dog-gains.webp"
+      }
     }
   ],
   "_politique": "Politique du propriétaire (13/12/2026) : seuls les glitchs « fonctionnel » (vérifiés sur la dernière version du jeu) sont publics. « À vérifier », « non confirmé », « patché » et « faux » restent uniquement dans ce registre interne, avec leur historique, pour éviter de les réintégrer par erreur. À chaque nouvelle version du jeu, un glitch fonctionnel établi sur une version plus ancienne est retiré automatiquement jusqu'à sa revérification. Ancienne adresse redirigée (champ « redirige ») seulement vers une méthode réellement équivalente ; sinon page absente (404) et hors plan du site."
