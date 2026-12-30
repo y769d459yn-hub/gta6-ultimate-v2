@@ -119,6 +119,11 @@ const PAGES = ['index.html', 'carte/index.html', 'missions/index.html', 'vehicul
     const r = await essaiZoom(page, base, () => {}, relancer); page = r.page; ko += r.ko; res.push('carte, WebView native Android : relance et zoom :\n' + r.R.join('\n'));
     fs.writeFileSync(`${OUT}/33-carte-zoom.png`, await dev.screenshot());
   } catch (e) { ko++; res.push('✗ carte, relance et zoom : ' + e.message); }
+  // fiche du repère : trois niveaux, gestes de la fiche sans effet sur la carte, carte déplaçable et zoomable sans perdre le repère (29/12)
+  try {
+    const R = []; const r = await require('./essai-panneau.cjs')(page, base, (m) => R.push(m)); ko += r.ko; res.push('carte, WebView native Android : fiche du repère :\n' + R.join('\n'));
+    fs.writeFileSync(`${OUT}/34-carte-fiche.png`, await dev.screenshot());
+  } catch (e) { ko++; res.push('✗ carte, fiche du repère : ' + e.message); }
   // hors connexion (mode avion) : l'appli doit rester utilisable avec le contenu livré
   const hl = [];
   try {
