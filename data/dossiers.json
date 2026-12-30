@@ -29,7 +29,7 @@
        "carte": "o-gang-operation-007"
       },
       {
-       "t": "Sunrise RV Park (Kingfishers)",
+       "t": "Sunrise RV Park (quai des Kingfishers)",
        "code": "6769",
        "d": "Coffre de l'entrepôt du quai, au repaire des Kingfishers (Shoeless Keys).",
        "carte": "o-safe-039"
@@ -107,7 +107,7 @@
       {
        "t": "Taudis",
        "code": "9790",
-              "d": "Un joueur a eu 6291 : si 9790 ne marche pas, lis la note près de la porte de derrière."
+       "d": "Un joueur a eu 6291 : si 9790 ne marche pas, lis la note près de la porte de derrière."
       },
       {
        "t": "Maison abandonnée (carte « Dunks Exclusive »)",
@@ -348,12 +348,12 @@
      "0300 : c'est le code donné par GTABase, Dexerto et plusieurs guides. Tape les quatre chiffres, zéro compris. GTA Wiki indique 0330, une valeur reprise par aucune autre source."
     ],
     [
-     "Quel est le code du coffre des Kingfishers ?",
-     "6769 : c'est le coffre de l'entrepôt du quai, à Sunrise RV Park (Shoeless Keys)."
+     "Quel est le code du coffre du quai des Kingfishers ?",
+     "6769 : c'est le coffre de l'entrepôt du quai, au repaire des Kingfishers de Sunrise RV Park (Shoeless Keys)."
     ],
     [
-     "Quel est le code du coffre de La Cascara Motel ?",
-     "6969, pour le coffre de la chambre du lieutenant. Le code est aussi sur la carte murale à l'étage de Brooks Boatworks."
+     "Quel est le code du coffre de la chambre du lieutenant ?",
+     "6969 : c'est le coffre de la chambre du lieutenant, à La Cascara Motel (Port Gellhorn). Le code est aussi sur la carte murale à l'étage de Brooks Boatworks."
     ],
     [
      "Quel est le code du coffre d'Avery Pawn ?",
@@ -854,7 +854,13 @@
       {
        "t": "Les bunkers du président Russo",
        "d": "Où : Mémorial Friends of Freedom (Catalan Boulevard, centre de Vice City) → appartement de Jose Bermudez (Little Cuba, NW 4th Avenue) → Sharktooth Island (Grassrivers) → site noir de l'IAA (forêt près de Big Pine, nord du comté de Mariana). Avant : Lampe torche. Beebom situe la suite (Project Rumba) au chapitre 3. 1) Parle à Jose Bermudez, le vieil homme assis près du mur du mémorial, et pose les questions sur Russo. 2) Dans son appartement (immeuble saumon aux drapeaux cubains), examine le plan du bunker, écoute l'enregistrement présidentiel et la photo de Sharktooth Island. 3) Sur la rive nord de Sharktooth Island, tape 010317, rétablis le courant à droite du couloir, puis explore le bunker. 4) Au bureau : téléphone, tiroir, cigares ; écoute la radio (4 chiffres) et lis le document du tiroir (protocole n° 2) pour les réordonner : coffre 2975. 5) Prends le pistolet 1922 de Russo et la photo (« OBSESS » au dos). 6) Au site noir de l'IAA, le clavier est sur un arbre : 085355 (OBSESS en afficheur 7 segments). Rétablis le courant, écoute les enregistrements, passe accroupi par l'ouverture étroite et appuie sur le gros bouton rouge du hangar. Récompense : Pistolet 1922 de Russo, fusil d'assaut Cold War 556 et tank Ridgeway (non immatriculable, réapparaît au bunker si tu le perds).",
-       "carte": "o-easter-egg-149"
+       "carte": "o-easter-egg-149",
+       "voir": [
+        [
+         "vehicules/hauners-ridgway/",
+         "Fiche du char Hauners Ridgway"
+        ]
+       ]
       },
       {
        "t": "Le lavage de cerveau (Project Rumba)",
@@ -2936,7 +2942,13 @@
       {
        "t": "Les bunkers du président Russo (President Russo's Bunkers)",
        "d": "Chapitre 3. Avec : Jose Bermudez. Déblocage : Parler à Jose Bermudez (homme ivre assis contre le mur) au mémorial Friends of Freedom, est de Downtown Vice City, et lui demander ce qui s'est vraiment passé. Départ : Mémorial Friends of Freedom, Downtown Vice City. Déroulé : 1) Parle à Jose Bermudez : il te donne l'adresse de son appartement. 2) Fouille sa chambre (immeuble saumon aux drapeaux cubains, NW 4th Avenue, Little Cuba) : plans d'abri, photo de Sharktooth Island, date de naissance de Russo (3 janvier 1917). 3) À Sharktooth Island (au nord de Waning Sands), tape 010317 sur le clavier du bunker, rétablis le courant. 4) Ouvre le coffre. 5) Trouve la trappe de Big Pine. 6) Explore le site secret de l'IAA. 7) Récupère le char et le fusil. Récompense : Pistolet Russo's 1922, carabine Cold War 556, char Ridgway.",
-       "carte": "o-easter-egg-149"
+       "carte": "o-easter-egg-149",
+       "voir": [
+        [
+         "vehicules/hauners-ridgway/",
+         "Fiche du char Hauners Ridgway"
+        ]
+       ]
       },
       {
        "t": "Projet Rumba (lavage de cerveau) (Project Rumba (Brainwashing))",

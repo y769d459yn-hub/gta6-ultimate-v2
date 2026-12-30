@@ -839,5 +839,59 @@
   "n": "The Click : la Tempesta et Domestic Timbers",
   "u": "https://www.theclick.gg/gta-6-collect-the-tempesta/",
   "note": "lu le 29/12/2026 via l'extrait du moteur de recherche (accès direct refusé par le site aux robots)"
+ },
+ "gtabase-manchez": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/vehicules/gta-6/manchez",
+  "releve": "2026-12-30",
+  "note": "GTABase : Maibatsu Manchez (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-hellion": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/gta-6/vehicules/hellion",
+  "releve": "2026-12-30",
+  "note": "GTABase : Annis Hellion '95 (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-vigero-zx": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/vehicules/gta-6/vigero-zx-convertible",
+  "releve": "2026-12-30",
+  "note": "GTABase : Vigero ZX Convertible (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-tailgater-s": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/vehicules/gta-6/tailgater-s",
+  "releve": "2026-12-30",
+  "note": "GTABase : Obey Tailgater S (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-aleutian": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/vehicules/gta-6/aleutian",
+  "releve": "2026-12-30",
+  "note": "GTABase : Vapid Aleutian (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-stanier-55": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/gta-6/vehicules/vapid-stanier-55",
+  "releve": "2026-12-30",
+  "note": "GTABase : Vapid Stanier '55 (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-royal-ruby": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/gta-6/vehicules/royal-ruby-emerus",
+  "releve": "2026-12-30",
+  "note": "GTABase : Royal Ruby Emerus (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "gtabase-ridgway": {
+  "n": "GTABase",
+  "u": "https://www.gtabase.com/fr/gta-6/vehicules/ridgway",
+  "releve": "2026-12-30",
+  "note": "GTABase : Hauners Ridgway (carte d'apparition, prix d'immatriculation et valeur de revente issus des données du jeu)"
+ },
+ "vgc-bunker-russo": {
+  "n": "VGC",
+  "u": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/",
+  "releve": "2026-12-30",
+  "note": "Récompenses : pistolet 1922 de Russo, fusil Cold War 556, char Hauners Ridgway (non immatriculable) ; code de la trappe 085355."
  }
 }

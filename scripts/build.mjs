@@ -191,10 +191,11 @@ function reponseVehicule(slug, R) {
   const plus = [m && m.autres, !m && rx && rx.detail, !m && rx && rx.autres].filter(Boolean);
   if (plus.length) lignes.push(['layers', 'À savoir', plus.join(' ')]);
   if (m && m.condition) lignes.push(['alert', 'Condition', m.condition]);
+  const lienRep = m && m.lien ? `<p class="veh-rep-l" style="margin:10px 0 0"><a href="${R}${m.lien[0]}" style="display:inline-flex;align-items:center;gap:6px">${icon('guide')}${esc(m.lien[1])}</a></p>` : '';
   const src = m && m.sources ? m.sources.map((id) => SRC[id] && SRC[id].n).filter(Boolean) : rx ? ['GTABase', 'VGC', 'PC Gamer'] : [];
   return `<section class="veh-rep" aria-labelledby="veh-rep-t"><style>.veh-rep{margin:4px 0 18px;padding:14px 16px;border:1px solid rgba(57,220,160,.35);border-radius:14px;background:rgba(57,220,160,.06)}.veh-rep h2{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1rem}.veh-rep dl{display:grid;gap:8px;margin:0}.veh-rep dl div{display:grid;grid-template-columns:22px minmax(0,1fr);gap:2px 8px}.veh-rep dt{grid-column:2;font-size:.75rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7}.veh-rep dt .ic{position:absolute;margin-left:-30px;width:18px;height:18px}.veh-rep dt{position:relative}.veh-rep dd{grid-column:2;margin:0;line-height:1.45}.veh-rep-s{margin:10px 0 0;font-size:.82rem;opacity:.75}.veh-rep-s a{font-weight:650}</style>
   <h2 id="veh-rep-t">${icon('bolt')}Réponse rapide</h2>
-  <dl>${lignes.map(([ic, k, v]) => `<div><dt>${icon(ic)}${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+  <dl>${lignes.map(([ic, k, v]) => `<div><dt>${icon(ic)}${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${lienRep}
   <p class="veh-rep-s">${m && !m.sources && rx ? 'D’après les sources de cette fiche (en bas de page) et, pour la liste de Randy, GTABase, VGC et PC Gamer ; non vérifié en jeu par notre équipe.' : src.length ? `D’après ${esc(src.length > 2 ? src.slice(0, -1).join(', ') + ' et ' + src.at(-1) : src.join(' et '))}, non vérifié en jeu par notre équipe.` : 'D’après les sources de cette fiche (en bas de page).'}${rx ? ` <a href="${R}astuces/liste-randy/">Toute la liste de Randy</a>` : ''}</p>
 </section>`;
 }
@@ -365,7 +366,7 @@ if (dossierArgentV200) Object.assign(dossierArgentV200,{"titre": "Comment gagner
 // SEO ciblé : coffres et fourgons, sans nouveaux faits non vérifiés.
 const coffreGuide = DOSSIERS.find(d => d.slug === 'codes-coffres');
 if (coffreGuide) {
-  Object.assign(coffreGuide, {seo: 'Codes des coffres-forts GTA 6 : liste et carte', desc: 'Codes de coffres-forts GTA 6 classés par lieu, repères sur la carte et combinaisons contradictoires signalées. Codes à vérifier en jeu.', reponse: 'Retrouve les combinaisons signalées par lieu. Les guides distinguent les coffres à code fixe et ceux dont le code peut varier selon le braquage. Aucun code de cette liste n’a été testé en jeu par notre équipe.'});
+  Object.assign(coffreGuide, {seo: 'Codes des coffres-forts GTA 6 : liste et carte', desc: 'Tous les codes des coffres-forts de GTA 6 classés par lieu : quai des Kingfishers (6769), chambre du lieutenant (6969), bowling (0300), planques, garages et carte.', reponse: 'Retrouve les combinaisons signalées par lieu. Les guides distinguent les coffres à code fixe et ceux dont le code peut varier selon le braquage. Aucun code de cette liste n’a été testé en jeu par notre équipe.'});
   const yasmani = coffreGuide.sections?.find(s => s?.titre === 'Coffres des bijouteries de Yasmani (missions)');
   if (yasmani) yasmani.intro = 'Codes signalés pour les missions de Yasmani ; leur caractère fixe reste à vérifier en jeu.';
   const braquage = coffreGuide.sections?.find(s => s?.titre === 'Coffre de braquage : comment trouver le code');
@@ -457,6 +458,8 @@ function ref(slug) {
   if (Mi) return { t: Mi.nom, u: `missions/${Mi.id}/`, i: 'flag', c: '#ff3d6e', k: Mi.chapitre === 'prologue' ? 'Mission · prologue' : `Mission · chapitre ${Mi.chapitre}` };
   const D = slug.startsWith('dossier:') && DOSSIERS.find((d) => d.slug === slug.slice(8));
   if (D) return { t: D.court, u: `dossiers/${D.slug}/`, i: D.icon, c: D.couleur, k: 'Dossier complet' };
+  const Gl = slug.startsWith('glitch:') && GLITCHS.find((g) => g.slug === slug.slice(7));
+  if (Gl) return { t: Gl.court || Gl.titre, u: `glitchs/${Gl.slug}/`, i: 'bolt', c: '#ff2bd6', k: 'Glitch fonctionnel' };
   return null;
 }
 
@@ -538,6 +541,8 @@ for (const l of LIEUX) {
 }
 for (const v of VEHICULES) {
   const l = v.lieu && L[v.lieu];
+  // fiche sans quartier connu mais placée sur un repère précis (« repere ») : le repère de fiche est conservé (progression des joueurs), masqué comme doublon
+  if (!l && v.repere) { features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: ancrePos(v.repere) }, properties: { id: 'v-' + v.slug, nom: v.nom, cat: 'vehicules', sous: v.type, region: null, statut: v.dispo, precision: 'exacte', icon: cat('vehicules', v.type).icon, desc: v.emplacement, url: `vehicules/${v.slug}/`, lieuNom: v.lieuPrecis || '', hv: 1, dbl: 1, dblDe: 'o-' + v.repere, tip: { type: `Véhicule · ${cat('vehicules', v.type).nom.toLowerCase()}`, titre: `Comment obtenir : ${v.nom} ?`, reponse: v.emplacement, etapes: v.obtenir.slice(0, 3), lien: `vehicules/${v.slug}/`, libelle: 'Voir la fiche du véhicule' } } }); continue; }
   if (!l) continue;
   // « ancre » : repère précis d'une carte de joueurs qui concorde avec l'emplacement décrit par les guides (même endroit)
   const pos = v.ancre ? ancrePos(v.ancre) : v.gtadb ? gtadbCentre(v.gtadb) : autour(l.id, l.type === 'region' ? 420 : 110);
@@ -627,7 +632,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'carte-ogm-retouches.json'))) {
   const vus = [];
   for (const o of OGM.lieux) {
     // un repère du guide au même endroit (même catégorie, ou même nom) : on garde le nôtre
-    if (o.s !== 'Coffre-fort' && features.some((f) => !/^[sm]-/.test(f.properties.id) && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
+    if (o.s !== 'Coffre-fort' && features.some((f) => !/^[sm]-/.test(f.properties.id) && !f.properties.dbl && ((f.properties.cat === o.c && pres(f, o.x, o.y, 60)) || (o.c === 'lieux' && L[f.properties.id] && L[f.properties.id].type === 'batiment' && pres(f, o.x, o.y, 90) && proches(f.properties.nom, o.n))))) continue;
     // doublon interne d'Open GTA 6 Map (même nom, même catégorie, au même endroit)
     if (vus.some((v) => v.c === o.c && v.s === o.s && norm(v.n) === norm(o.n) && Math.hypot(v.x - o.x, v.y - o.y) < 15)) continue;
     vus.push(o);
@@ -869,7 +874,7 @@ const SEO_P2 = {
   'astuces/changer-de-personnage/': 'Comment changer entre Jason et Lucia dans GTA 6 ?',
   'astuces/peche/': 'La pêche rapporte-t-elle de l’argent dans GTA 6 ?',
   'astuces/preparer-installation/': 'Comment préparer l’installation de GTA 6 ?',
-  'astuces/codes-coffres/': 'Codes des coffres-forts GTA 6 : comment les ouvrir',
+  'astuces/codes-coffres/': 'Comment ouvrir un coffre-fort dans GTA 6 sans le code',
   'astuces/billets-marques/': 'Billets marqués dans GTA 6 : où les vendre ?',
   'astuces/vendre-voitures-moses/': 'Vendre des voitures à Moses GTA 6 : prix et emplacements',
   'actualites/report-mai-2026/': 'GTA 6 : premier report, de 2025 au 26 mai 2026',
@@ -888,7 +893,7 @@ const LIENS_P3 = {
 };
 // V198 : métadonnées ciblées, sans modification du contenu ni de l’indexation.
 const SEO_V198 = {
-  "astuces/codes-coffres/": {title: "Comment ouvrir un coffre-fort dans GTA 6 : solution pas à pas", desc: "Comment trouver les codes des coffres dans GTA 6 : indices, liste des combinaisons signalées et carte. Méthodes à vérifier en jeu."},
+  "astuces/codes-coffres/": {title: "Comment ouvrir un coffre-fort dans GTA 6 : solution pas à pas", desc: "Coffre-fort sans code dans GTA 6 : mode Focus, note sur place, employé braqué, garde fouillé, bombe collante ou crochetage. Les codes fixes ont leur liste dédiée."},
   "astuces/fourgons-blindes/": {title: "Fourgons blindés GTA 6 : guide et déblocage", desc: "Fourgons blindés dans GTA 6 : activité de Yasmani, conditions de déblocage et méthode signalée. Prix et gains à confirmer."},
   "astuces/billets-marques/": {
     "title": "Que faire des billets marqués dans GTA 6 : solution pas à pas",
@@ -948,6 +953,14 @@ const SEO_V202 = {
 };
 // SEO ciblé : trente fiches, sans modification de l’indexation.
 const SEO_CIBLE = {
+  "vehicules/progen-emerus-royal-ruby/": {
+    "title": "Progen Emerus « Royal Ruby » GTA 6 : où le trouver",
+    "desc": "Royal Ruby Emerus dans GTA 6 : garée devant le Vespucci Mansion (Rialto Islands), objet de valeur de l’opération illégale. Gardes, traceur et prix."
+  },
+  "vehicules/hauners-ridgway/": {
+    "title": "Hauners Ridgway GTA 6 : où le trouver et comment l'obtenir",
+    "desc": "Char Hauners Ridgway dans GTA 6 : récompense de la quête secrète des bunkers du président Russo (chapitre 3). Codes 010317 et 085355, hangar de Big Pine."
+  },
   "astuces/fourgons-blindes/": {
     "title": "Fourgons blindés GTA 6 : comment les braquer",
     "desc": "Braquer un fourgon blindé dans GTA 6 : activité liée à Yasmani après les missions Payday Loan, renseignement signalé à 10 000 $. Étapes et précautions."
@@ -974,7 +987,7 @@ const SEO_CIBLE = {
   },
   "vehicules/vapid-stanier-55/": {
     "title": "Vapid Stanier '55 (1955) GTA 6 : où la trouver",
-    "desc": "Stanier 1955 dans GTA 6 : à l’Ocean View Hotel d’Ocean Beach, au chapitre 3, avec l’édition Ultimate. Étapes pour la récupérer et garage de Bonita Court."
+    "desc": "Stanier 1955 dans GTA 6 : devant l’Ocean View Hotel d’Ocean Beach, au chapitre 3, avec le Vintage Vice City Pack. Étapes pour la récupérer et garage Shore Court."
   },
   "vehicules/declasse-vigero-zx-convertible/": {
     "title": "Vigero ZX Convertible GTA 6 : photo et fiche",
@@ -1748,7 +1761,7 @@ function palms() {
   ${moreBtn}
 </section>`;
   emit(p, layout({
-    p, title: 'Astuces GTA 6 : solutions rapides et guides faciles', desc: 'Trouvez un guide GTA 6 par mission, véhicule ou activité, avec des étapes courtes et des solutions directes.', body, cls: 'p-list',
+    p, title: 'Astuces GTA 6 : solutions rapides et guides faciles', desc: 'Astuces GTA 6 en français : gagner de l’argent, vendre les billets marqués, codes des coffres, véhicules rares, glitch du hot-dog et solutions pas à pas.', body, cls: 'p-list',
     crumbs: [['Accueil', ''], ['Astuces', 'astuces/']],
     schema: [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ASTUCES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/astuces/${a.slug}/`, name: a.titre })) }]
   }));
@@ -1757,9 +1770,9 @@ function palms() {
 // V199 : bloc spécifique, rendu statique et liens uniquement vers les repères effectivement exportés.
 function guideBilletsV199(R) {
   const receleurs = [["Yasmani", "Little Cuba, Vice City", "3 et après", "Élevé", "Boobie Time", "o-fence-013"], ["Tyrone", "La Perle, Vice City", "3 et après", "Moyen", "Here, Kitty Kitty", "o-fence-012"], ["Dunk", "Port Gellhorn", "2 et après", "Très faible", "Slam Dunk", "o-fence-008"], ["Donnie", "Key Lento", "1 seulement (jusqu’à Bourbier), avant le brouilleur", "Très faible", "Gone Fishing", "o-fence-006"], ["Brian", "Key Lento", "1 seulement, avant le brouilleur", "Très faible", "Lab Fees", "o-fence-005"]];
-  const faq = [["Peut-on dépenser directement les billets marqués ?", "Non. Ils doivent être revendus à un receleur, qui te paie ensuite (virement sur BuckMe)."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani, à Little Cuba (tarif élevé), disponible après Boobie Time au chapitre 3. Tyrone, à La Perle, paie moyennement ; Dunk, à Port Gellhorn, très peu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Obtiens d’abord le brouilleur de packs d’encre (Credit Check, chapitre 3), puis dépose les billets chez un receleur ou dans ton garage."], ["À quoi sert le brouilleur de packs d’encre ?", "Sans lui, aucun receleur n’accepte les billets marqués. Il est remis pendant Credit Check, au chapitre 3, qui débloque aussi les braquages des prêts sur salaire."], ["Peut-on revendre avant le chapitre 3 ?", "Non en pratique : le brouilleur n’arrive qu’au chapitre 3, et Brian et Donnie, qui affichent un tarif pour les billets marqués, ne sont plus disponibles après le chapitre 1."]];
+  const faq = [["Peut-on dépenser directement les billets marqués ?", "Non. Ils doivent être revendus à un receleur, qui te paie ensuite (virement sur BuckMe)."], ["Quel est le meilleur receleur pour les billets marqués dans GTA 6 ?", "Yasmani, à Little Cuba (tarif élevé), disponible après Boobie Time au chapitre 3. Tyrone, à La Perle, paie moyennement ; Dunk, à Port Gellhorn, très peu."], ["Comment blanchir les billets marqués dans GTA 6 ?", "Obtiens d’abord le brouilleur de packs d’encre (Credit Check, chapitre 3), puis dépose les billets chez un receleur ou dans ton garage."], ["À quoi sert le brouilleur de packs d’encre ?", "Sans lui, aucun receleur n’accepte les billets marqués. Il est remis pendant Credit Check, au chapitre 3, qui débloque aussi les braquages des prêts sur salaire."], ["Où trouver des billets marqués dans GTA 6 ?", "Dans les banques et les prêteurs sur salaire (Payday Loans) : l’argent des caisses et des chambres fortes sort en billets marqués. Les 14 petites banques ouvrent après Credit Check, au chapitre 3."], ["Peut-on revendre avant le chapitre 3 ?", "Non en pratique : le brouilleur n’arrive qu’au chapitre 3, et Brian et Donnie, qui affichent un tarif pour les billets marqués, ne sont plus disponibles après le chapitre 1."]];
   const missionLien = nom => { const m = MISSIONS.missions.find(m => m.nomEn === nom); return m ? `<a href="${R}missions/${esc(m.id)}/">${esc(m.nom)}${m.nom === nom ? '' : ` (${esc(nom)})`}</a>` : esc(nom); };
-  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources faq"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+  return `<section class="steps-wrap" aria-labelledby="receleurs-v199"><h2 class="h3" id="receleurs-v199">Où vendre les billets marqués dans GTA 6 ?</h2><p class="muted">Tarifs relatifs affichés par le jeu (de très faible à élevé), sans montant fixe.</p><div style="display:grid;gap:12px">${receleurs.map(([nom,lieu,chap,tarif,mission,repere],i)=>`<article class="step" style="display:grid;gap:8px;min-width:0;${i===0?'border-color:#83e9b0;':''}"><div><b>${esc(nom)}</b>${i===0?' <span style="color:#83e9b0;font-weight:600">· Meilleur prix</span>':''}</div><span>${esc(lieu)} · Chapitre ${chap}</span><span>Tarif : ${esc(tarif.toLowerCase())}</span><span>Mission : ${missionLien(mission)}</span>${repere && onMap(repere) ? `<a class="btn" style="justify-self:start;white-space:normal;min-height:44px" href="${R}carte/?focus=${repere}">${icon('map')}Voir sur la carte</a>` : '<small class="muted">Repère exact non validé.</small>'}</article>`).join('')}</div></section><section class="steps-wrap" aria-labelledby="origine-billets"><h2 class="h3" id="origine-billets">D’où viennent les billets marqués ?</h2><p>Ils viennent des banques et des prêteurs sur salaire (Payday Loans) : l’argent des caisses comme celui des chambres fortes sort en billets marqués. Les 14 petites banques ouvrent après ${missionLien('Credit Check')}, la mission qui donne aussi le brouilleur.</p><p>Tant qu’aucun receleur ne les a blanchis, ils restent dans ton sac de butin sans valeur utilisable, comme la drogue et les bijoux. Sur la carte, survole un receleur pour voir ce qu’il paie avant d’y aller.</p><p class="muted small">Pour la méthode, voir <a href="${R}astuces/preteurs-sur-gages/">les prêteurs sur gages</a>, <a href="${R}astuces/braquer-bijouteries/">les bijouteries et banques</a> et <a href="${R}astuces/fourgons-blindes/">les fourgons blindés</a>.</p></section><section class="steps-wrap" aria-labelledby="brouilleur-v199"><h2 class="h3" id="brouilleur-v199">Comment obtenir le brouilleur de packs d’encre ?</h2><p>Il est remis pendant la mission ${missionLien('Credit Check')}, au chapitre 3. Sans lui, aucun receleur n’accepte les billets marqués.</p></section><section class="steps-wrap" aria-labelledby="faq-v199"><h2 class="h3" id="faq-v199">Questions fréquentes sur les billets marqués</h2>${faq.map(([q,a])=>`<details class="sources faq"><summary style="white-space:normal;min-height:44px;cursor:pointer">${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 }
 
 // V200.1 : demandes de Randy, photos du catalogue existant et liens cartographiques.
@@ -1967,7 +1980,8 @@ function guideListeRandyV203(R) {
 </section>`;
 }
 const liensArgentSEO = {
-  'billets-marques': ['dossier:argent-rapide', 'fourgons-blindes'],
+  'billets-marques': ['dossier:argent-rapide', 'fourgons-blindes', 'glitch:hot-dog-emerald-springs'],
+  'ou-vendre-butin': ['glitch:hot-dog-emerald-springs'],
   'fourgons-blindes': ['dossier:argent-rapide', 'billets-marques'],
   'codes-coffres': ['dossier:codes-coffres', 'dossier:argent-rapide'],
   'vendre-voitures-randy': ['dossier:argent-rapide', 'vendre-voitures-moses'],
@@ -2743,11 +2757,13 @@ const COLL = (() => {
   const item = (it, R) => {
     if (!lienGlitchVivant(it.lien || '')) return '';
     const href = lienItem(it, R);
-    return `<li class="dos-it">${it.code ? `<span class="dos-code" aria-label="Code ${esc(it.code)}">${esc(it.code)}</span>` : it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</span>${href ? `<a class="dos-go" href="${href}" aria-label="${esc(libItem(it))} : ${esc(it.t)}">${icon(it.carte || (it.lien || '').startsWith('carte/') ? 'map' : 'arrow-right')}<span>${esc(libItem(it))}</span></a>` : ''}</li>`;
+    return `<li class="dos-it">${it.code ? `<span class="dos-code" aria-label="Code ${esc(it.code)}">${esc(it.code)}</span>` : it.n ? `<span class="dos-n">${esc(it.n)}</span>` : ''}<span class="dos-t"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}${(it.voir || []).map(([u, l]) => `<small><a href="${R}${u}">${esc(l)}</a></small>`).join('')}</span>${href ? `<a class="dos-go" href="${href}" aria-label="${esc(libItem(it))} : ${esc(it.t)}">${icon(it.carte || (it.lien || '').startsWith('carte/') ? 'map' : 'arrow-right')}<span>${esc(libItem(it))}</span></a>` : ''}</li>`;
   };
   const relLien = (u, R) => {
     const m = u.match(/^astuces\/([^/]+)\/$/);
     if (m) return relCard(m[1], R);
+    const mg = u.match(/^glitchs\/([^/]+)\/$/);
+    if (mg) return relCard('glitch:' + mg[1], R);
     const D = DOSSIERS.find((d) => `dossiers/${d.slug}/` === u);
     const lab = D ? [D.court, D.icon, D.couleur, 'Dossier'] : u.startsWith('carte/') ? ['La carte interactive', 'map', '#2de2e6', 'Carte'] : u === 'codes/' ? ['Codes de triche', 'code', '#9b6bff', 'Codes'] : u === 'missions/' ? ['Missions et solutions', 'flag', '#ff3d6e', 'Missions'] : [u, 'arrow-right', '#ff2bd6', 'Page'];
     return `<a class="mini" href="${R}${u}" style="--c:${lab[2]}"><span class="mini-ico">${icon(lab[1])}</span><span><small>${esc(lab[3])}</small><b>${esc(lab[0])}</b></span>${icon('arrow-right')}</a>`;
@@ -2771,7 +2787,7 @@ const COLL = (() => {
     ${sec.etapes ? `<ol class="steps">${sec.etapes.map((t, j) => `<li class="step"><span class="step-n">${j + 1}</span><span class="step-t">${esc(t)}</span></li>`).join('')}</ol>` : ''}
   </section>`).join('')}
   ${encartPartenaire(p)}
-  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(lienGlitchVivant).filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
+  <section class="related" aria-labelledby="va-t"><h2 id="va-t" class="h3">${icon('sparkle')}Voir aussi</h2><div class="minis">${[...new Set([...D.liens, ...(D.slug === 'argent-rapide' ? ['astuces/billets-marques/', 'astuces/fourgons-blindes/', 'astuces/vendre-voitures-randy/', 'astuces/vendre-voitures-moses/', 'glitchs/hot-dog-emerald-springs/', 'dossiers/codes-coffres/'] : D.slug === 'codes-coffres' ? ['astuces/codes-coffres/', 'dossiers/argent-rapide/'] : []), ...autres])].filter(lienGlitchVivant).filter(u => u !== p).map((u) => relLien(u, R)).join('')}</div></section>
   ${D.faq.length ? `<details class="more" open><summary>${icon('question')}Questions fréquentes</summary>${D.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join('')}</details>` : ''}
   ${SOURCES_PUBLIQUES && D.sources.length ? `<details class="sources"><summary>${icon('shield')}Sources (${D.sources.length})</summary><ul>${D.sources.map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p class="muted">Relevé du 23/11/2026. Textes rédigés par GTA 6 Facile.</p></details>` : ''}${SOURCES_PUBLIQUES ? '' : licencesListe(D.sources)}
 </article>`;
@@ -2999,6 +3015,12 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   const aFiche = (a) => !!(a.achat || (a.variantes || []).length || (a.uniques_carte || []).length || auSol(a).length || stats(a.id) || statsAnc(a.id) || (a.fiche && a.fiche.description));
   const FICHES = D.armes.filter(aFiche);
   const url = (a) => (aFiche(a) ? `armes/${a.id}/` : null);
+  // maillage : chaque fiche mission cite les fiches armes qui la mentionnent (« nom anglais de la mission » dans data/armes.json)
+  { const parMis = {};
+    for (const a of FICHES) for (const [, q] of JSON.stringify(a).matchAll(/« ([^»]+) »/g)) { const m = MIS_EN[q]; if (m && !(parMis[m.id] ||= []).includes(a)) parMis[m.id].push(a); }
+    for (const pg of pages) { const mm = /^missions\/([^/]+)\/$/.exec(pg.p); const L = mm && parMis[mm[1]]; if (!L) continue;
+      const bloc = `<section class="related" aria-labelledby="mis-ar-t"><h2 id="mis-ar-t" class="h3">${icon('gun')}Armes liées à cette mission</h2><div class="minis">${L.map((a) => `<a class="mini" href="../../armes/${a.id}/" style="--c:#ff6b3d"><span class="mini-ico">${icon('gun')}</span><span><small>Arme</small><b>${esc(a.nom || a.id)}</b></span>${icon('arrow-right')}</a>`).join('')}</div></section>`;
+      const i = pg.html.indexOf('<section class="related"'); if (i >= 0) pg.html = pg.html.slice(0, i) + bloc + pg.html.slice(i); } }
   const TYPES_V = { boutique: ['Boutique', 'store'], defi: ['Défi de tir', 'target'], monde: ['Cachée dans le monde', 'pin'], operation: ['Opération illégale', 'money'], histoire: ['Histoire principale', 'flag'], annexe: ['Mission ou secret', 'secret'], evenement: ['Événement aléatoire', 'bolt'], edition: ['Édition Ultimate', 'star'] };
   const SPOIL = new Set(['histoire', 'annexe']);
   const lienMission = (t, R) => esc(t).replace(/« ([^»]+) »/g, (m, q) => (MIS_EN[q.replace(/&#39;/g, "'")] ? `« <a href="${R}missions/${MIS_EN[q.replace(/&#39;/g, "'")].id}/">${q}</a> »` : m));
@@ -3344,6 +3366,7 @@ for (const g of GLITCHS) {
   ${lieux.length ? `<section class="gl-s"><h2 class="h3">${icon('pin')}Où aller</h2><div class="gl-lieux">${lieux.map((e) => { const f = mapIndex[e.carte].properties, vg = gVign(e.carte, R); return `<a class="gl-lieu" href="${carteLien(e)}">${vg ? `<span class="gl-lieu-map" style="background-image:url(${vg})"><i>${e.n || icon('pin')}</i></span>` : ''}<span class="gl-lieu-t"><b>${e.n ? `${e.n}. ` : ''}${esc(e.nom)}</b><small>${esc(f.zone || (REG[f.region] || {}).nom || '')}${f.zone || f.region ? ' · ' : ''}Position relevée par les joueurs, approximative</small>${e.note ? `<small class="gl-lieu-n">${esc(e.note)}</small>` : ''}</span>${icon('arrow-right')}</a>`; }).join('')}</div></section>` : ''}
   ${(g.problemes || []).length ? `<section class="gl-s"><h2 class="h3">${icon('wrench')}Problèmes fréquents</h2><dl class="gl-pb">${g.problemes.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>` : ''}
   ${(g.videos || []).length ? `<section class="gl-s"><h2 class="h3">${icon('eye')}Vidéos</h2><p class="gl-note">Vidéos des créateurs, chargées seulement si tu appuies dessus. Nous ne les avons pas visionnées : elles ne servent pas de preuve.</p><div class="gl-vids">${g.videos.map((v) => `<div class="gl-vid" data-yt="${esc(v.id)}"><button type="button" class="gl-vid-b" data-yt-go aria-label="Lire la vidéo : ${esc(v.titre)}"><span class="gl-vid-ic">${icon('replay')}</span><span><b>${esc(v.titre)}</b><small>${esc(v.createur)} · ${esc(v.plateforme)} · ${v.langue === 'fr' ? 'Français' : 'Anglais'}${v.versionCitee ? ` · version citée : ${esc(v.versionCitee)}` : ''}</small></span></button><a class="gl-vid-l" href="${esc(v.url)}" target="_blank" rel="noopener nofollow">Ouvrir sur ${esc(v.plateforme.split(' ')[0])}</a></div>`).join('')}</div></section>` : ''}
+  ${(g.voir || []).length ? `<section class="related" aria-labelledby="gl-va-t"><h2 id="gl-va-t" class="h3">${icon('sparkle')}Pour aller plus loin</h2><div class="minis">${g.voir.map((s) => relCard(s, R)).join('')}</div></section>` : ''}
   <section class="gl-s gl-vote" data-gl-vote="${g.slug}" aria-labelledby="gl-vote-t"><h2 class="h3" id="gl-vote-t">${icon('talk')}Ce glitch fonctionne-t-il encore ?</h2>
     <p class="gl-note">Statut actuel : ${esc(GSTATUTS[st.id].n)}. ${esc(GSTATUTS[st.id].t)}${g.version ? ` Dernière version documentée : ${esc(g.version)}.` : ''}</p><p class="gl-note" data-vote-etat>Chargement des votes…</p>
     <div class="gl-vote-b" data-vote-btns hidden><button type="button" class="btn" data-vote="oui">Fonctionne 👍</button><button type="button" class="btn" data-vote="non">Ne fonctionne plus 👎</button><button type="button" class="btn" data-vote="partiel">Fonctionne partiellement</button></div>
@@ -3446,7 +3469,7 @@ const STATUTS_CARTE = [
   <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
-  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 en français : plus de ${nbArrondi} lieux sur la carte de Leonida, dont véhicules rares, flamants roses, cartes à collectionner, coffres et armes.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
+  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 interactive et gratuite en français : plus de ${nbArrondi} lieux de Leonida, véhicules rares, coffres et codes, armes, flamants roses, collections à cocher.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
 }
 
 // ---------- LIEUX ----------
