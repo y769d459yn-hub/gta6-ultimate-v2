@@ -1126,11 +1126,11 @@
   }
   // écran 02 : guides (tuiles illustrées, recherche locale, état hors ligne réel)
   // tuile « Garages et propriétés » (accueil, guides) : visuel décoratif du lot de l'appli s'il existe, sinon les vrais chiffres (aucune image de remplacement)
+  // raccourci « Garages et propriétés » (accueil, guides), 30/12 : composant de liste existant, sans illustration, dégradé ni anneau
+  // (l'ancienne tuile illustrée faisait planter le moteur graphique de l'émulateur Android) ; la rubrique Garages reste complète
   function garagesTuile(cls) {
-    const S = gStats(), N = GORD.map((k) => [k, S.L.filter((g) => g.t === k).length]), il = ILL.has('guides-garages') ? 'guides-garages' : '';
-    return `<a class="${cls}" href="#/garages">${il ? illu(il, '', 'gar') : ''}<span class="xgar-t"><small>${ic('gar')}Nouveau · lieux de stockage</small><b>Garages et propriétés</b><span>${S.L.length} garages vérifiés · ${D.garages.total ? D.garages.total.places : S.capT} places · prix, conditions, carte</span></span>
-      <span class="xgar-c">${N.map(([k, n]) => `<span style="--gc:${GC[k][3]}"><b>${n}</b>${GC[k][0].replace(' (histoire)', '')}</span>`).join('')}</span>
-      <span class="xgar-p"><span class="gr-ring xgar-r" style="--p:${S.L.length ? Math.round(100 * S.own.length / S.L.length) : 0}"><b>${S.own.length}<small>/${S.L.length}</small></b></span><small>possédés</small></span></a>`;
+    const S = gStats(), pl = D.garages.total ? D.garages.total.places : S.capT;
+    return `<div class="xlist xgar-l${/xgar-g/.test(cls) ? ' xgar-lg' : ''}"><a href="#/garages">${ic('gar')}<b>Garages et propriétés<small>${S.L.length} garages vérifiés · ${fr(pl)} places · prix et carte</small></b><span class="xn" aria-label="${S.own.length} possédés sur ${S.L.length}">${S.own.length}/${S.L.length}</span>${ic('chev')}</a></div>`;
   }
   function guidesHtml() {
     const t = trouves(), f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
