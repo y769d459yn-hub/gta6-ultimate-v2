@@ -292,7 +292,7 @@
     return `${tete('Garages et propriétés', 'Les lieux où ranger tes véhicules', '#/vehicules', `<a class="ib" href="#/gcomp" aria-label="Comparer deux garages">${ic('sort')}</a><a class="ib" href="${G_TOUS}" aria-label="Tous les garages sur la carte">${ic('map')}</a>`)}
       <section class="gd2 card" aria-label="Mon tableau de bord des garages">
         <div class="gd2-r">
-          <div class="gr-ring gd2-ring" style="--p:${pct}" role="img" aria-label="${S.own.length} garages possédés sur ${S.L.length}"><b>${S.own.length}<small>/${S.L.length}</small></b></div>
+          <div class="gr-ring gd2-ring" style="--p:${pct}" role="img" aria-label="${S.own.length} garages possédés sur ${S.L.length}">${anneau(pct)}<b>${S.own.length}<small>/${S.L.length}</small></b></div>
           <div class="gd2-k"><small>Possédés</small><b>${S.own.length} / ${S.L.length}</b><span>${S.cap} place${S.cap > 1 ? 's' : ''}</span></div>
           <div class="gd2-k"><small>Libres</small><b class="${S.cap && !S.libre ? 'warn' : ''}">${S.libre}</b><span>${S.occ} occupée${S.occ > 1 ? 's' : ''}</span></div>
           <div class="gd2-k"><small>À acheter</small><b>${S.reste ? dol(S.reste) : '0 $'}</b><span>${S.achO.length} / ${S.ach.length} achetés</span></div>
@@ -1126,11 +1126,13 @@
   }
   // écran 02 : guides (tuiles illustrées, recherche locale, état hors ligne réel)
   // tuile « Garages et propriétés » (accueil, guides) : visuel décoratif du lot de l'appli s'il existe, sinon les vrais chiffres (aucune image de remplacement)
+  // anneau de progression en SVG (30/12) : même rendu que l'ancien dégradé conique, que le moteur graphique de l'émulateur Android (swiftshader) ne supportait pas
+  function anneau(p) { p = Math.max(0, Math.min(100, Number(p) || 0)); return `<svg class="gr-svg" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#ffffff14" stroke-width="4"/>${p ? `<circle cx="18" cy="18" r="16" fill="none" stroke="#3ddc84" stroke-width="4" pathLength="100" stroke-dasharray="${p} 100" transform="rotate(-90 18 18)"/>` : ''}</svg>`; }
   function garagesTuile(cls) {
     const S = gStats(), N = GORD.map((k) => [k, S.L.filter((g) => g.t === k).length]), il = ILL.has('guides-garages') ? 'guides-garages' : '';
     return `<a class="${cls}" href="#/garages">${il ? illu(il, '', 'gar') : ''}<span class="xgar-t"><small>${ic('gar')}Nouveau · lieux de stockage</small><b>Garages et propriétés</b><span>${S.L.length} garages vérifiés · ${D.garages.total ? D.garages.total.places : S.capT} places · prix, conditions, carte</span></span>
       <span class="xgar-c">${N.map(([k, n]) => `<span style="--gc:${GC[k][3]}"><b>${n}</b>${GC[k][0].replace(' (histoire)', '')}</span>`).join('')}</span>
-      <span class="xgar-p"><span class="gr-ring xgar-r" style="--p:${S.L.length ? Math.round(100 * S.own.length / S.L.length) : 0}"><b>${S.own.length}<small>/${S.L.length}</small></b></span><small>possédés</small></span></a>`;
+      <span class="xgar-p"><span class="gr-ring xgar-r" style="--p:${S.L.length ? Math.round(100 * S.own.length / S.L.length) : 0}">${anneau(S.L.length ? Math.round(100 * S.own.length / S.L.length) : 0)}<b>${S.own.length}<small>/${S.L.length}</small></b></span><small>possédés</small></span></a>`;
   }
   function guidesHtml() {
     const t = trouves(), f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
