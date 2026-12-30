@@ -3327,6 +3327,7 @@ for (const g of GLITCHS) {
     ${lieu1 ? `<a class="btn btn--primary gl-carte-btn" href="${carteLien(lieu1)}">${icon('map')}Voir sur la carte interactive</a>` : ''}
   </header>
   <section class="gl-s"><h2 class="h3">${icon('bolt')}En bref</h2><p class="gl-bref">${esc(g.resume)}</p></section>
+  ${g.gain || (g.risques || []).length ? `<section class="gl-s gl-risques"><h2 class="h3">${icon('money')}Gains et limites</h2>${g.gain ? `<p>${esc(g.gain)}</p>` : ''}${(g.risques || []).length ? `<ul>${g.risques.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</section>` : ''}
   ${g.afficherPrerequis && (g.prerequis || []).length ? `<section class="gl-s"><h2 class="h3">${icon('list')}Prérequis</h2><dl class="gl-pre">${g.prerequis.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>` : ''}
   <section class="gl-s" aria-labelledby="gl-tuto"><h2 class="h3" id="gl-tuto">${icon('guide')}Tutoriel étape par étape</h2>
     <p class="gl-astuce">Coche les étapes au fur et à mesure : c'est gardé sur cet appareil.</p>
