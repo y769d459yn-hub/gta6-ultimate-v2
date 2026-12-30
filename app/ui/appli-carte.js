@@ -78,7 +78,7 @@
   function garS(f) {
     const G = f.gar; if (!G) return '';
     const T = GTY[G.t] || GTY.payant, bo = $('[data-gar-own]', panel), on = !!bo && bo.getAttribute('aria-pressed') === 'true';
-    return `<div class="acs-gar" style="--gc:${T[1]}"><div class="acs-gar-l"><span class="acs-gar-ty">${T[0]}</span><b>${G.px ? dolA(G.px) : 'Gratuit'}</b><span>${G.pl ? `${G.pl} place${G.pl > 1 ? 's' : ''}` : ''}</span>${G.px && G.pxr ? `<small>${dolA(G.pxr)} avec −20 %</small>` : ''}</div>
+    return `<div class="acs-gar" style="--gc:${T[1]}"><div class="acs-gar-l"><span class="acs-gar-ty">${T[0]}</span><b>${G.px ? dolA(G.px) : G.t === 'exclusif' ? esc(G.ed || 'Contenu exclusif') : 'Gratuit'}</b><span>${G.pl ? `${G.pl} place${G.pl > 1 ? 's' : ''}` : ''}</span>${G.px && G.pxr ? `<small>${dolA(G.pxr)} avec −20 %</small>` : ''}</div>
       <div class="acs-gar-a">${bo ? `<button type="button" class="acs-gar-b${on ? ' on' : ''}" data-acs-gown aria-pressed="${on}">${SV('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 18)}${on ? 'Possédé' : 'Je le possède'}</button>` : ''}<a class="acs-gar-f" href="${ROOT}index.html#/g/${esc(G.id)}">Fiche du garage${SV(IC.chev, 16)}</a></div></div>`;
   }
   function montrer(on) { sh.hidden = !on; document.body.classList.toggle('acs-on', on); if (!on) { grand = false; sh.classList.remove('acs-g'); } }
@@ -143,7 +143,7 @@
   // Maintenant : première ouverture = Leonida entière ; ensuite, la dernière position VOLONTAIRE (glisser, pincer, molette, zoom,
   // recentrage), vérifiée (centre sur Leonida, zoom valide), appliquée dès la création de la carte, sans animation.
   const KCAM = 'gf:carte-cam2';
-  const P0 = new URLSearchParams(location.search), special = ['cat', 'f', 'focus', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => P0.has(k));
+  const P0 = new URLSearchParams(location.search), special = ['cat', 'f', 'focus', 'gerer', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => P0.has(k));
   let terre = null; // emprise des repères = Leonida
   const emprise = (a) => { if (terre) return terre; const F = a.feats().filter((f) => !f.commu && !f.label); if (F.length < 20) return null; const q = (L, p) => L[Math.floor((L.length - 1) * p)]; // 1er et 99e centiles : quelques repères isolés hors des côtes ne comptent pas
     const xs = F.map((f) => f.x).sort((u, v) => u - v), ys = F.map((f) => f.y).sort((u, v) => u - v); terre = { x0: q(xs, 0.01), x1: q(xs, 0.99), y0: q(ys, 0.01), y1: q(ys, 0.99) }; return terre; };
@@ -200,7 +200,7 @@
   // ===== couleurs des catégories (identiques sur la carte, les puces, les filtres et la légende) ; le turquoise reste la couleur de l'appli =====
   const COUL = { vehicules: '#FF8A1F', argent: '#34D17A', armes: '#FF4B55', secrets: '#FF5FC1', collection: '#A47CFF', missions: '#FFD23F', activites: '#4FA3FF', proprietes: '#C9884A', commerces: '#F3EBDD', services: '#98A2B3' };
   const ORDRE = ['vehicules', 'argent', 'armes', 'secrets', 'collection', 'missions', 'activites', 'proprietes', 'commerces', 'services'];
-  const NOMS = { vehicules: 'Véhicules', argent: 'Argent', armes: 'Armes', secrets: 'Secrets', collection: 'Collections', missions: 'Missions', activites: 'Activités', proprietes: 'Propriétés', commerces: 'Commerces', services: 'Services' };
+  const NOMS = { vehicules: 'Véhicules', argent: 'Argent', armes: 'Armes', secrets: 'Secrets', collection: 'Collections', missions: 'Missions', activites: 'Activités', proprietes: 'Garages et propriétés', commerces: 'Commerces', services: 'Services' };
   function couleurs(a) {
     const ORIG = {}; Object.entries(COUL).forEach(([k, c]) => { if (!C.cats[k]) return; ORIG[String(C.cats[k].color).toLowerCase()] = c; C.cats[k].color = c; C.cats[k].court = NOMS[k]; });
     // tout élément du site coloré par catégorie (puces, filtres, légende, raccourcis, panneaux) reprend la même couleur et le même nom court

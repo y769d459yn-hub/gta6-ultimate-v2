@@ -68,6 +68,11 @@ const read = (f) => appliquerAdmin(f, lireBrut(f));
 const site = read('site.json');
 // Garages et propriétés (data/garages.json) : sous-catégories de la carte par mode d'acquisition (identifiants des repères inchangés)
 const GAR_DATA = fs.existsSync(path.join(ROOT, 'data', 'garages.json')) ? read('garages.json') : null;
+const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json')) ? read('photos-lieux.json').lieux : {};
+// illustrations des garages (décision du propriétaire, 29/12/2026) : visuels générés par IA, non contractuels, en attendant des captures autorisées ;
+// une photo réelle (data/photos-lieux.json) les remplace automatiquement
+const ILLU_GAR = (() => { const f = path.join(ROOT, 'data', 'illustrations-garages.json'); if (!fs.existsSync(f)) return {}; const I = read('illustrations-garages.json').garages || {}, o = {};
+  for (const g of (GAR_DATA ? GAR_DATA.proprietes : [])) { const x = I[g.id]; if (g.carte && x && x.fichier && x.valide && fs.existsSync(path.join(ROOT, 'src', 'illustrations-garages', x.fichier))) o[g.carte] = x; } return o; })();
 if (GAR_DATA) { const c = site.categories.carte.find((x) => x.id === 'proprietes'), SG = { payant: 'g-payants', gratuit: 'g-gratuits', deblocable: 'g-deblocables', exclusif: 'g-exclusifs' };
   for (const [k, sid] of Object.entries(SG)) { const s = c && c.sous.find((x) => x.id === sid); if (s) s.r = { ids: GAR_DATA.proprietes.filter((g) => g.categorie === k && g.carte).map((g) => g.carte) }; } }
 const SRC = read('sources.json');
@@ -756,7 +761,7 @@ if (GAR_DATA) {
   for (const g of GAR_DATA.proprietes) {
     const f = g.carte && mapIndex[g.carte]; if (!f) continue; const p = f.properties;
     p.nom = g.nom; p.service = p.sous = 'Garage perso';
-    p.desc = [TN[g.categorie], g.prix ? `${dol(g.prix)} (${dol(g.prixReduit)} avec la réduction BuckMe Gold)` : 'gratuit', g.places ? `${g.places} place${g.places > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ') + '.';
+    p.desc = [TN[g.categorie], g.prix ? `${dol(g.prix)} (${dol(g.prixReduit)} avec la réduction BuckMe Gold)` : g.categorie === 'exclusif' ? `inclus : ${g.edition || 'contenu exclusif'}${g.edition === 'GTA+' ? ' (abonnement)' : ''}` : 'gratuit', g.places ? `${g.places} place${g.places > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ') + '.';
     p.gar = Object.fromEntries(Object.entries({ id: g.id, t: g.categorie, px: g.prix || 0, pxr: g.prixReduit || 0, pl: g.places || 0, ch: g.chapitre || 0, v: g.vehicule || '', ed: g.edition || '', ob: g.categorie === 'payant' ? `À acheter dans l’appli ${GAR_DATA.achat.app}, disponible après « Daily Driver » (chapitre 2).` : g.deblocage || '' }).filter(([, v]) => v));
   }
 }
@@ -3177,20 +3182,25 @@ function garagesBloc(R) {
   const red = Math.round(G.achat.reduction.taux * 100);
   const nc = G.non_confirmes.map((x) => ({ ...x, type: 'nc', secteur: x.secteur || '', deblocage: x.signale, statut: 'a-confirmer' }));
   const liste = [...G.proprietes, ...nc];
+  // visuel : capture autorisée (photos-lieux) sinon illustration IA non contractuelle validée
+  const garIllu = (x) => { const pl = x.carte && PHOTOS_LIEUX[x.carte], ig = x.carte && ILLU_GAR[x.carte];
+    if (pl) return `<figure class="gar-ph"><img src="${R}photos-lieux/${esc(pl.fichier)}" alt="${esc(x.nom)}" loading="lazy" decoding="async" width="480" height="270"></figure>`;
+    return ig ? `<figure class="gar-ph"><img src="${R}illustrations-garages/${esc(ig.mini || ig.fichier)}"${ig.mini ? ` srcset="${R}illustrations-garages/${esc(ig.mini)} 480w, ${R}illustrations-garages/${esc(ig.fichier)} 1024w" sizes="(max-width: 699px) 94vw, 380px"` : ''} alt="" loading="lazy" decoding="async" width="480" height="240"><figcaption>Illustration IA – aspect du lieu non vérifié</figcaption></figure>` : ''; };
   const carte = (x) => {
     const t = typeDe(x), [tn, ti, tc] = TYPES[t], f = x.carte && mapIndex[x.carte];
     const comment = x.type === 'achat' ? `Achat dans l’appli ${esc(G.achat.app)}, disponible après ${mis(G.achat.deblocage_mission) || 'Daily Driver'} (chapitre 2).` : `${esc(x.deblocage || 'Non précisé par les sources.')}${x.mission ? ` Mission : ${mis(x.mission)}.` : ''}`;
     const infos = [
-      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : 'Gratuit'}</dd></div>`,
+      x.type === 'achat' ? `<div><dt>Prix normal</dt><dd><b>${prix(x.prix)}</b></dd></div><div><dt>Avec −${red} %</dt><dd>${prix(x.prixReduit)}</dd></div>` : `<div><dt>Prix</dt><dd>${t === 'nc' ? 'inconnu' : t === 'bonus' ? `Inclus : ${esc(x.edition || 'contenu exclusif')}` : 'Gratuit'}</dd></div>`,
       `<div><dt>Places</dt><dd>${x.places || 'non précisé'}</dd></div>`,
       x.type === 'achat' ? '' : `<div><dt>Disponible</dt><dd>${x.chapitre ? `chapitre ${x.chapitre}` : 'non précisé'}</dd></div>`,
       `<div class="gar-wide"><dt>${t === 'nc' ? 'Pourquoi non confirmé' : 'Comment l’obtenir'}</dt><dd>${comment}</dd></div>`,
       x.vehicule ? `<div class="gar-wide"><dt>Véhicule offert</dt><dd>${esc(x.vehicule)}</dd></div>` : '',
       x.services ? `<div class="gar-wide"><dt>Services</dt><dd>${x.services.map(esc).join(' · ')}</dd></div>` : '',
-      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : ''
+      x.restriction ? `<div class="gar-wide"><dt>Condition</dt><dd>${esc(x.restriction)}</dd></div>` : '',
+      x.incertain ? `<div class="gar-wide gar-inc"><dt>Point encore incertain</dt><dd>${esc(x.incertain)}</dd></div>` : ''
     ].join('');
     return `<li class="gar-it" id="gar-${esc(x.id)}" data-gar-item data-type="${t}" data-secteur="${esc(x.secteur || '')}" data-places="${x.places || 0}" data-prix="${x.prix || 0}" data-prixr="${x.prixReduit || 0}" data-id="${esc(x.carte || x.id)}" style="--c:${tc}">
-    <div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
+    ${garIllu(x)}<div class="gar-top"><span class="gar-type">${icon(ti)}${tn}</span><span class="gar-zone">${esc(SECT[x.secteur] || '')}</span></div>
     <h3 class="gar-n">${esc(x.nom)}</h3>${x.variantes ? `<p class="gar-var">Aussi écrit : ${x.variantes.map(esc).join(', ')}</p>` : ''}
     <p class="gar-lieu">${icon('pin')}${esc(x.zone)}</p>
     <dl class="gar-dl">${infos}</dl>
@@ -3334,7 +3344,7 @@ const STATUTS_CARTE = [
         ${CO2.rapides.map((id) => { const c = cc(id); return `<button type="button" class="atp-chip" data-cat="${c.id}" aria-pressed="false" style="--c:${c.color}" title="${esc(c.nom)}">${icon(c.icon)}<span>${esc(c.court)}</span><small data-n="${c.id}"></small></button>`; }).join('')}
         <button type="button" class="atp-chip atp-chip--all" data-explorer aria-haspopup="dialog" aria-pressed="false" style="--c:#f4f1ff" title="Activités, propriétés, commerces, services et lieux">${icon('compass')}<span>Explorer</span></button>
         <button type="button" data-all hidden aria-pressed="false">Tout</button><small data-n="tout" hidden></small>
-        <button type="button" class="atp-chip atp-chip--reset" data-reset hidden style="--c:#ff6b6b">${icon('x')}<span>Réinitialiser</span></button>
+        <button type="button" class="atp-chip atp-chip--reset" data-reset hidden style="--c:#ff6b6b">${icon('x')}<span>Réinitialiser les filtres</span></button>
       </div>
       <button type="button" class="atp-fbtn" data-filtres aria-haspopup="dialog">${icon('filter')}<span>Filtres</span><b class="atp-nf" data-nf hidden></b></button>
     </div>
@@ -3857,6 +3867,7 @@ function emitActuArticle(a, p, R, src, similar) {
   <section class="acc-sec" data-recents-box hidden><h2 class="h3">${icon('clock')}Consultés récemment</h2><ul class="acc-recents" data-recents></ul><button class="link-btn" type="button" data-recents-clear>Effacer cet historique</button></section>
   <details class="acc-sec acc-settings"><summary>Mes données</summary>
     <p class="muted small">Tu peux télécharger tes données locales, les importer sur un autre appareil ou les effacer. Avec un compte, tes favoris et ta progression sont synchronisés selon l’état affiché plus haut.</p>
+    <a class="btn btn--ghost acc-raz" href="${R}carte/?gerer=1">${icon('map')}Gérer mes repères trouvés (réinitialiser, restaurer)</a>
     <div class="actions"><button class="btn" type="button" data-export>${icon('download')}Télécharger mes données</button><label class="btn">${icon('plus')}Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn btn--ghost" type="button" data-wipe>${icon('x')}Effacer mes données</button></div><div class="acc-reset"><button class="link-btn" type="button" data-reset-done>Remettre les astuces à zéro</button></div>
   </details>
   <script type="application/json" data-acc-ids>${JSON.stringify({ mis: MISSIONS.missions.map((m) => m.id), obj: COLL.flatMap((t) => t.items.map((i) => jeton(i.f.properties.id))) })}</script>
@@ -4284,19 +4295,24 @@ const TRAD_C = (CO.traductions || []);
 const traduit = (t) => TRAD_C.reduce((a, [en, fr]) => a.split(en).join(fr), t || '');
 // repères utilisés par un glitch publié : lien vers le tutoriel (et numéro de l'étape)
 const GL_LIEUX = {}; for (const g of GLITCHS) for (const e of g.emplacements || []) (GL_LIEUX[e.carte] ||= []).push({ s: g.slug, t: g.court || g.titre, n: e.n || 0, e: etatDe(gStatut(g).id).e, ...(estPatche(gStatut(g).id) ? { p: gStatut(g).id === 'faux' ? 2 : 1 } : {}) });
-const PHOTOS_LIEUX = fs.existsSync(path.join(ROOT, 'data', 'photos-lieux.json')) ? read('photos-lieux.json').lieux : {};
 // vérifications faites en jeu par l'équipe (data/verifications-en-jeu.json) : le repère devient « Confirmé », avec la date
 const VJ = fs.existsSync(path.join(ROOT, 'data', 'verifications-en-jeu.json')) ? read('verifications-en-jeu.json').reperes : {};
 for (const id of Object.keys(VJ)) if (!mapIndex[id] && !features.some((f) => f.properties.id === id)) throw new Error(`verifications-en-jeu.json : repère inconnu « ${id} »`);
 // repères comptés dans une collection (cases de la page Collections, XP et badges de l'appli) : protégés lors d'une réinitialisation
 // des repères trouvés, même quand leur catégorie de carte n'est pas « collection » (lieux de méditation…)
 const COL_IDS = new Set([...COLL.flatMap((T) => T.items.map((it) => it.f.properties.id)), ...features.filter((f) => f.properties.rc && ['alternatif', 'doublon'].includes(f.properties.rc.classe)).map((f) => f.properties.id)]);
-const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte; delete p.rc;
+const COL_TOK = new Map(); for (const T of COLL) for (const it of T.items) { const tk = jeton(it.f.properties.id); for (const i of tk.split('|')) COL_TOK.set(i, tk.split('|')[0]); }
+const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteClasse(f.properties) }; delete p.carte;
+  delete p.rc;
+  // progression des collections sur la carte = mêmes objets que la page Collections et l'appli (un objet aux emplacements multiples compte une fois) ;
+  // repère protégé hors des listes de collections : compté comme emplacement seulement
+  if (COL_IDS.has(p.id) || p.cat === 'collection') { const tk = COL_TOK.get(p.id); if (tk) { if (tk !== p.id) p.cg = tk; } else p.cx = 1; }
   if (COL_IDS.has(p.id) && p.cat !== 'collection') p.col = 1;
   const db = DOUBLONS.doublons[p.id]; if (db && !MASQUES.has('o-' + db.garde) && !MASQUES.has(db.garde)) { p.dbl = 1; p.hv = 1; p.dblDe = db.garde; }
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
+  const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)'; p.imgT = 'illustration'; }
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
   if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
@@ -4333,7 +4349,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
   if (IMG_RETIREES.size && /\.(?:webp|jpe?g|png|avif)$/i.test(f) && IMG_RETIREES.has(cleImg(f))) { const d = path.join(OUT, f); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(IMG_NEUTRE, d); continue; }
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
-  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
+  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) || f.startsWith('illustrations-garages' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js

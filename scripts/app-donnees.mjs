@@ -167,6 +167,16 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
   // garages et propriétés (data/garages.json, mêmes données que la page Garages du site et la carte) : chiffres vérifiés seulement
   const GAR = existe('data', 'garages.json') ? lire('data', 'garages.json') : null, SRCS = lire('data', 'sources.json');
   const fid = new Map(carte.features.map((f) => [f.properties.id, f]));
+  // photos des garages : uniquement des captures en jeu authentiques dont l'utilisation est autorisée, inscrites dans data/photos-lieux.json
+  // pour le repère du garage (photo principale) ou sous « <repère>#entree », « #interieur »… (photos supplémentaires) ; aucune image de remplacement
+  const PL = existe('data', 'photos-lieux.json') ? (lire('data', 'photos-lieux.json').lieux || {}) : {};
+  const gPhotos = (g, f) => { if (!f) return undefined; const L = Object.entries(PL).filter(([k, x]) => (k === g.carte || k.startsWith(g.carte + '#')) && x && x.fichier && x.autorise !== false && existe('src', 'photos-lieux', x.fichier))
+    .sort(([a], [b]) => (a === g.carte ? -1 : b === g.carte ? 1 : a.localeCompare(b)))
+    .map(([, x]) => ({ u: 'photos-lieux/' + x.fichier, l: x.legende || undefined, c: x.credit || undefined }));
+    if (L.length) return L; // une vraie capture autorisée remplace automatiquement l'illustration
+    const ig = IG[g.id]; return ig ? [{ u: 'illustrations-garages/' + ig.fichier, m: ig.mini && existe('src', 'illustrations-garages', ig.mini) ? 'illustrations-garages/' + ig.mini : undefined, l: 'Illustration IA – aspect du lieu non vérifié', ia: 1 }] : undefined; };
+  // illustrations IA non contractuelles (décision du propriétaire, 29/12/2026) : seulement celles validées au contrôle visuel
+  const IG = Object.fromEntries(Object.entries(existe('data', 'illustrations-garages.json') ? (lire('data', 'illustrations-garages.json').garages || {}) : {}).filter(([, x]) => x && x.valide && x.fichier && existe('src', 'illustrations-garages', x.fichier)));
   const garages = GAR ? {
     verifie: GAR.verifie, version: GAR.version_jeu, total: GAR.total, cats: GAR.categories,
     achat: { app: GAR.achat.app, mission: GAR.achat.deblocage_mission, taux: GAR.achat.reduction.taux, reduc: GAR.achat.reduction.condition, trophee: GAR.achat.trophee, capacite: GAR.achat.capacite },
@@ -176,6 +186,7 @@ export function donneesAppli(docs = path.join(ROOT, 'docs')) {
     liste: GAR.proprietes.map((g) => { const f = g.carte && fid.get(g.carte); return Object.fromEntries(Object.entries({
       id: g.id, c: f ? g.carte : undefined, n: g.nom, va: g.variantes, t: g.categorie, z: g.zone, sec: g.secteur, px: g.prix || undefined, pxr: g.prixReduit || undefined, pl: g.places, ch: g.chapitre,
       ob: g.deblocage, mi: g.mission, v: g.vehicule, vs: g.vehicule_slug, vm: g.vehicule_modele, ed: g.edition, re: g.restriction, sv: g.services, no: g.note, man: g.manquable, co: g.code, ar: g.argent, pe: g.personnages,
+      inc: g.incertain, ph: gPhotos(g, f),
       st: g.statut, ns: (g.sources || []).length, off: (g.sources || []).some((s) => SRCS[s] && SRCS[s].official) ? 1 : undefined,
       x: f ? Math.round(f.geometry.coordinates[0]) : undefined, y: f ? Math.round(f.geometry.coordinates[1]) : undefined,
     }).filter(([, y]) => y !== undefined && y !== null && y !== '')); }),

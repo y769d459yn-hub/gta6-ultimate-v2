@@ -167,7 +167,7 @@
       const ved = L0.find((v) => v.s === pref('vedette', '')) || L0[L0.length - 1];
       const resume = L.length ? `<div class="gstat"><div class="card"><small>Véhicules</small><b>${L.length}</b></div><div class="card"><small>Valeur d’immatriculation</small><b>${P.length ? fr(val) + ' $' : '—'}</b>${P.length < L.length ? `<small>${P.length} prix connu${P.length > 1 ? 's' : ''} sur ${L.length}</small>` : ''}</div></div>
         <div class="act2"><a class="btn-p" href="#/vehicules">${ic('plus')}Ajouter un véhicule</a><a class="btn-s" href="#/comparer">${ic('sort')}Comparer</a></div>` : '';
-      return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">${L.length} véhicule${L.length > 1 ? 's' : ''} possédé${L.length > 1 ? 's' : ''}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
+      return `<div class="ut"><a class="ib" href="#/" aria-label="Retour">${ic('back')}</a><div style="flex:1"><h1 class="h1">Mon garage</h1><div class="sub">Mes véhicules possédés · ${L.length}</div></div><a class="ib" href="mon-garage/index.html" aria-label="Garage virtuel complet">${ic('gar')}</a></div>
       ${ved ? `<div class="card ved">${mini(ved) ? `<img src="${esc(V(ved.s).ip || mini(ved))}" alt="" decoding="async">` : `<span class="ved-0">${ic('car')}</span>`}<span class="ved-b">${ic('star')}En vedette</span>
         <div class="ved-t"><small>${esc(ved.f || '')}</small><b>${esc(ved.m || ved.n)}</b>${ved.px ? `<span>${fr(ved.px)} $</span>` : ''}</div>
         <div class="ved-a"><a class="btn-s" href="#/v/${ved.s}">Voir la fiche</a><label class="vh-sr" for="gved">Véhicule en vedette</label><select id="gved" data-gved aria-label="Véhicule en vedette">${L0.map((v) => `<option value="${v.s}"${v.s === ved.s ? ' selected' : ''}>${esc(v.m || v.n)}</option>`).join('')}</select><button class="btn-s" data-gret="${ved.s}">Retirer</button></div></div>` : ''}
@@ -226,7 +226,7 @@
   const GC = { payant: ['Payants', 'Payant', 'money', '#3ddc84'], gratuit: ['Gratuits (histoire)', 'Gratuit', 'flag', '#ff5c8a'], deblocable: ['À débloquer', 'À débloquer', 'key', '#b388ff'], exclusif: ['Exclusifs', 'Exclusif', 'star', '#ffc53d'] };
   const GORD = ['payant', 'gratuit', 'deblocable', 'exclusif'];
   const GSECT = { kelly: 'Kelly County', leonard: 'Leonard County', ambrosia: 'Ambrosia', capri: 'Capri', 'vice-beach': 'Vice Beach', 'vice-city': 'Vice City', grassrivers: 'Grassrivers', 'leonida-keys': 'Leonida Keys' };
-  const GR = { q: '', t: '', vue: '', z: '', px: '', pl: 0, tri: '', masq: false };
+  const GR = { q: '', t: '', vue: '', z: '', px: '', pl: 0, tri: '', masq: false, st: false, fo: false };
   try { Object.assign(GR, JSON.parse(sessionStorage.getItem('ui:garages') || '{}')); } catch (e) { /* */ }
   const garderGR = () => { try { sessionStorage.setItem('ui:garages', JSON.stringify(GR)); } catch (e) { /* */ } };
   const GL = () => (D.garages ? D.garages.liste : []);
@@ -257,7 +257,16 @@
   const gObtenir = (g) => (g.t === 'payant' ? `À acheter dans l’appli ${D.garages.achat.app} du téléphone, disponible après la mission « Daily Driver » (chapitre 2).` : g.ob || 'Non précisé par les sources.');
   const gZone = (g) => GSECT[g.sec] || '';
   // visuel : aucune photo en jeu dont les droits sont vérifiés pour l'instant, donc une illustration graphique (porte de garage), jamais une image inventée du lieu
-  const gArt = (g, cls = '') => { const c = GC[g.t] || GC.payant; return `<div class="gr-art ${cls}" style="--gc:${c[3]}" aria-hidden="true"><svg viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M14 66V30L60 8l46 22v36"/><path d="M28 66V38h64v28"/><path d="M28 45h64M28 52h64M28 59h64" opacity=".55"/></svg><span class="gr-art-i">${ic(c[2])}</span></div>`; };
+  // exclusifs : le contenu requis (édition, pack, abonnement) remplace le prix ; jamais « Gratuit » seul
+  const GEXCL = { 'Édition Ultimate': ['Édition Ultimate', 'Inclus dans l’Édition Ultimate, édition payante du jeu'], 'Vintage Vice City Pack': ['Vintage Vice City Pack', 'Inclus dans le Vintage Vice City Pack (bonus de précommande)'], 'GTA+': ['Abonnement GTA+', 'Réservé aux membres GTA+, abonnement payant'] };
+  const gPxL = (g) => (g.px ? dol(gPrix(g)) : g.t === 'exclusif' ? (GEXCL[g.ed] || [g.ed || 'Contenu exclusif'])[0] : 'Gratuit');
+  const gPxS = (g) => (g.px ? (g.pl ? `${dol(gPrix(g) / g.pl)} / place` : '') : g.t === 'exclusif' ? 'Contenu requis' : g.t === 'gratuit' ? 'Offert par l’histoire' : 'À débloquer en jeu');
+  const gPxD = (g) => (g.px ? `${dol(g.px)}${g.pxr ? ` (${dol(g.pxr)} avec BuckMe Gold)` : ''}` : g.t === 'exclusif' ? (GEXCL[g.ed] || ['', g.ed || 'Contenu exclusif'])[1] : g.t === 'gratuit' ? 'Gratuit : offert par l’histoire' : 'Gratuit : à débloquer en jeu');
+  // photos : uniquement des captures en jeu authentiques dont l'utilisation est autorisée (data/photos-lieux.json) ; sinon aucune image
+  const gPhs = (g) => (Array.isArray(g.ph) ? g.ph : []);
+  // illustration IA : repérée discrètement (« Illustration »), jamais présentée comme une capture du jeu ; miniature dans les listes
+  const gImg = (x, cls = '', grand, sz = '(max-width:699px) 94vw, 380px') => `<img class="${cls}" src="${esc(grand || !x.m ? x.u : x.m)}"${!grand && x.m ? ` srcset="${esc(x.m)} 480w, ${esc(x.u)} 1024w" sizes="${sz}"` : ''} alt="${x.ia ? '' : esc(x.l || '')}" loading="lazy" decoding="async">${x.ia ? '<span class="g-ia" title="Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)">Illustration IA</span>' : ''}`;
+  const gEtat = (g, t) => (gOwn(g, t) ? `<span class="gst gst-own">${ic('check')}Possédé</span>` : gPlus(g, t) ? `<span class="gst gst-plus">${ic('mark')}Acheter plus tard</span>` : '<span class="gst gst-no">Non possédé</span>');
   const gBadge = (g) => { const c = GC[g.t] || GC.payant; return `<span class="gr-ty" style="--gc:${c[3]}">${ic(c[2])}${c[1]}</span>`; };
 
   function garagesHtml(courant) {
@@ -272,40 +281,50 @@
     L = GR.tri === 'az' ? L.slice().sort((a, b) => a.n.localeCompare(b.n, 'fr')) : L.slice().sort((a, b) => (K ? K(a) - K(b) : 0) || ordre(a) - ordre(b));
     const sects = [...new Set(S.L.map((g) => g.sec).filter(Boolean))];
     const TRI = [['', 'Par type'], ['px', 'Prix croissant'], ['-px', 'Prix décroissant'], ['-pl', 'Plus de places'], ['pp', 'Prix par place'], ['az', 'Nom A → Z']];
-    const VUES = [['', 'Tous', S.L.length], ['own', 'Possédés', S.own.length], ['manq', 'Manquants', S.L.length - S.own.length], ['plus', 'Plus tard', S.plus.length]];
-    const carteG = (g) => { const o = gOwn(g, t), p = gPlus(g, t) && !o, c = GC[g.t]; return `<article class="card gr-c${o ? ' own' : ''}${g.id === courant ? ' cur' : ''}" style="--gc:${c[3]}">
-      <a class="gr-c-l" href="#/g/${g.id}" aria-label="${esc(g.n)}">${gArt(g)}<span class="gr-c-b">${gBadge(g)}${g.ed ? `<span class="gr-ed">${esc(g.ed)}</span>` : ''}${p ? `<span class="gr-pl">${ic('mark')}Plus tard</span>` : ''}</span></a>
-      <div class="gr-c-c"><a href="#/g/${g.id}" class="gr-c-n">${esc(g.n)}</a><div class="gr-c-z">${ic('pin')}${esc(gZone(g) || g.z || '')}</div>
-        <div class="gr-c-f"><b>${g.px ? dol(gPrix(g)) : 'Gratuit'}</b><span>${g.pl ? `${g.pl} place${g.pl > 1 ? 's' : ''}` : '—'}</span>${g.px && g.pl ? `<span>${dol(gPrix(g) / g.pl)} / place</span>` : g.ch ? `<span>Chap. ${g.ch}</span>` : ''}</div>
-        <button class="gr-own${o ? ' on' : ''}" data-gown="${g.id}" aria-pressed="${o}">${ic('check')}<span>${o ? 'Possédé' : 'Je le possède'}</span></button></div></article>`; };
-    return `${tete('Garages et propriétés', `${S.L.length} garages vérifiés · ${D.garages.total ? D.garages.total.places : S.capT} places au total`, '#/vehicules', `<a class="ib" href="#/gcomp" aria-label="Comparer deux garages">${ic('sort')}</a><a class="ib" href="${G_TOUS}" aria-label="Tous les garages sur la carte">${ic('map')}</a>`)}
-      <section class="gr-dash card" aria-label="Mon tableau de bord des garages">
-        <div class="gr-ring" style="--p:${pct}" role="img" aria-label="${S.own.length} garages possédés sur ${S.L.length}"><b>${S.own.length}<small>/${S.L.length}</small></b><span>possédés</span></div>
-        <div class="gr-dash-g">
-          <div><small>Capacité</small><b>${S.cap}</b><span>place${S.cap > 1 ? 's' : ''}</span></div>
-          <div><small>Occupées</small><b>${S.occ}</b><span>véhicule${S.occ > 1 ? 's' : ''} rangé${S.occ > 1 ? 's' : ''}</span></div>
-          <div><small>Libres</small><b class="${S.cap && !S.libre ? 'warn' : ''}">${S.libre}</b><span>place${S.libre > 1 ? 's' : ''}</span></div>
-          <div><small>Investi</small><b>${dol(S.inv)}</b><span>${S.achO.length} / ${S.ach.length} achetés</span></div>
-          <div class="wide"><small>Reste pour acheter les garages manquants</small><b>${S.reste ? dol(S.reste) : 'Rien, tout est acheté'}</b><span>${gReduc() ? `prix avec la réduction de ${red} %` : 'prix normaux'}</span></div>
+    const VUES = [['', 'Tous', S.L.length], ['own', 'Possédés', S.own.length], ['manq', 'À avoir', S.L.length - S.own.length], ['plus', 'Plus tard', S.plus.length]];
+    const nFil = [GR.z, GR.px, GR.pl, GR.tri, GR.masq].filter(Boolean).length;
+    const carteG = (g) => { const o = gOwn(g, t), p = gPlus(g, t) && !o, c = GC[g.t], ph = gPhs(g)[0]; return `<article class="card gc2${o ? ' own' : ''}${p ? ' plus' : ''}${ph ? ' a-ph' : ''}${g.id === courant ? ' cur' : ''}" style="--gc:${c[3]}">
+      ${ph ? `<a class="gc2-ph" href="#/g/${g.id}" tabindex="-1" aria-hidden="true">${gImg(ph)}</a>` : ''}
+      <a class="gc2-l" href="#/g/${g.id}"><span class="gc2-top">${gBadge(g)}${gEtat(g, t)}</span>
+        <b class="gc2-n">${esc(g.n)}</b><span class="gc2-z">${ic('pin')}${esc(gZone(g) || g.z || '')}</span>
+        <span class="gc2-k"><span class="gc2-px"><b>${esc(gPxL(g))}</b><small>${esc(gPxS(g))}</small></span><span class="gc2-pl"><b>${g.pl || '?'}</b><small>place${(g.pl || 0) > 1 ? 's' : ''}</small></span>${g.ch ? `<span class="gc2-ch"><b>${g.ch}</b><small>chapitre</small></span>` : ''}</span></a>
+      <div class="gc2-a"><button class="gr-own${o ? ' on' : ''}" data-gown="${g.id}" aria-pressed="${o}">${ic('check')}<span>${o ? 'Possédé' : 'Je le possède'}</span></button>${g.t === 'payant' && !o ? `<button class="ib sm gc2-plus${p ? ' on' : ''}" data-gplus="${g.id}" aria-pressed="${p}" aria-label="${p ? 'Retirer de « Acheter plus tard »' : 'Acheter plus tard'} : ${esc(g.n)}">${ic('mark')}</button>` : ''}${g.c ? `<a class="ib sm" href="${gCarte(g)}" aria-label="Localiser ${esc(g.n)} sur la carte">${ic('pin')}</a>` : ''}</div></article>`; };
+    return `${tete('Garages et propriétés', 'Les lieux où ranger tes véhicules', '#/vehicules', `<a class="ib" href="#/gcomp" aria-label="Comparer deux garages">${ic('sort')}</a><a class="ib" href="${G_TOUS}" aria-label="Tous les garages sur la carte">${ic('map')}</a>`)}
+      <section class="gd2 card" aria-label="Mon tableau de bord des garages">
+        <div class="gd2-r">
+          <div class="gr-ring gd2-ring" style="--p:${pct}" role="img" aria-label="${S.own.length} garages possédés sur ${S.L.length}"><b>${S.own.length}<small>/${S.L.length}</small></b></div>
+          <div class="gd2-k"><small>Possédés</small><b>${S.own.length} / ${S.L.length}</b><span>${S.cap} place${S.cap > 1 ? 's' : ''}</span></div>
+          <div class="gd2-k"><small>Libres</small><b class="${S.cap && !S.libre ? 'warn' : ''}">${S.libre}</b><span>${S.occ} occupée${S.occ > 1 ? 's' : ''}</span></div>
+          <div class="gd2-k"><small>À acheter</small><b>${S.reste ? dol(S.reste) : '0 $'}</b><span>${S.achO.length} / ${S.ach.length} achetés</span></div>
         </div>
-        <div class="gr-tro">${ic('star')}<span>Trophée « ${esc(D.garages.achat.trophee.nom)} » : ${S.achO.length} / ${S.ach.length} garages à vendre</span>${barreP(S.achO.length, S.ach.length)}</div>
-        <button class="gr-red" role="switch" aria-checked="${gReduc()}" data-gred><span class="sw2${gReduc() ? ' on' : ''}"><i></i></span><span><b>J’ai la réduction BuckMe Gold (−${red} %)</b><small>Les prix affichés et le budget en tiennent compte</small></span></button>
-        ${S.nVeh ? `<a class="gr-dash-n" href="#/garage">${ic('car')}${S.nonRanges ? `${S.nonRanges} véhicule${S.nonRanges > 1 ? 's' : ''} de Mon garage pas encore rangé${S.nonRanges > 1 ? 's' : ''}` : 'Tous tes véhicules sont rangés'}${ic('chev')}</a>` : ''}
-        <p class="gr-dash-m">Compteurs calculés à partir de ce que tu coches : l’appli ne lit pas ta partie.</p>
+        <details class="gd2-more" data-gst${GR.st ? ' open' : ''}><summary>${ic('star')}Statistiques et réduction BuckMe</summary>
+          <div class="gr-dash-g">
+            <div><small>Capacité</small><b>${S.cap}</b><span>place${S.cap > 1 ? 's' : ''}</span></div>
+            <div><small>Occupées</small><b>${S.occ}</b><span>véhicule${S.occ > 1 ? 's' : ''} rangé${S.occ > 1 ? 's' : ''}</span></div>
+            <div><small>Investi</small><b>${dol(S.inv)}</b><span>${S.achO.length} / ${S.ach.length} achetés</span></div>
+            <div><small>Places au total</small><b>${D.garages.total ? D.garages.total.places : S.capT}</b><span>dans les ${S.L.length} garages</span></div>
+          </div>
+          <div class="gr-tro">${ic('star')}<span>Trophée « ${esc(D.garages.achat.trophee.nom)} » : ${S.achO.length} / ${S.ach.length} garages à vendre</span>${barreP(S.achO.length, S.ach.length)}</div>
+          <button class="gr-red" role="switch" aria-checked="${gReduc()}" data-gred><span class="sw2${gReduc() ? ' on' : ''}"><i></i></span><span><b>J’ai la réduction BuckMe Gold (−${red} %)</b><small>Les prix affichés et le budget en tiennent compte</small></span></button>
+          ${S.nVeh ? `<a class="gr-dash-n" href="#/garage">${ic('car')}${S.nonRanges ? `${S.nonRanges} véhicule${S.nonRanges > 1 ? 's' : ''} de Mon garage pas encore rangé${S.nonRanges > 1 ? 's' : ''}` : 'Tous tes véhicules sont rangés'}${ic('chev')}</a>` : ''}
+          <p class="gr-dash-m">Compteurs calculés à partir de ce que tu coches : l’appli ne lit pas ta partie.</p>
+        </details>
       </section>
-      <div class="act2 gr-acts"><a class="btn-p" href="${G_MANQ}">${ic('map')}Localiser les garages manquants</a><a class="btn-s" href="#/gcomp">${ic('sort')}Comparer</a></div>
+      <div class="gr-acts2"><a class="btn-p" href="${G_MANQ}">${ic('map')}Localiser les manquants</a><a class="btn-s" href="#/gcomp">${ic('sort')}Comparer</a></div>
       <div class="segc gr-vues" role="radiogroup" aria-label="Afficher">${VUES.map(([v, l, n]) => `<button role="radio" aria-checked="${GR.vue === v}" data-gvue="${v}">${l} <small>${n}</small></button>`).join('')}</div>
       <label class="srch">${ic('search')}<input type="search" data-grq placeholder="Nom, quartier, véhicule offert…" value="${esc(GR.q)}" enterkeyhint="search" autocomplete="off" aria-label="Rechercher un garage"></label>
-      <div class="chips gr-cats"><button class="chip" data-gt="" aria-pressed="${!GR.t}">Tous</button>${GORD.map((k) => `<button class="chip" data-gt="${k}" aria-pressed="${GR.t === k}" style="--gc:${GC[k][3]}">${ic(GC[k][2])}${GC[k][0]} <small>${S.L.filter((g) => g.t === k).length}</small></button>`).join('')}</div>
-      <div class="gr-sel">
-        <label>Zone<select data-gz><option value="">Toutes</option>${sects.map((x) => `<option value="${x}"${GR.z === x ? ' selected' : ''}>${esc(GSECT[x] || x)}</option>`).join('')}</select></label>
-        <label>Prix<select data-gpx>${[['', 'Tous'], ['gratuit', 'Gratuits'], ['a', 'Jusqu’à 15 000 $'], ['b', '15 000 à 30 000 $'], ['c', 'Plus de 30 000 $']].map(([v, l]) => `<option value="${v}"${GR.px === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
-        <label>Places<select data-gpl>${[[0, 'Toutes'], [2, '2 ou plus'], [3, '3']].map(([v, l]) => `<option value="${v}"${+GR.pl === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
-        <label>Trier<select data-gtri>${TRI.map(([v, l]) => `<option value="${v}"${GR.tri === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
-      </div>
-      <button class="chip gr-masq" data-gmasq aria-pressed="${GR.masq}">${ic(GR.masq ? 'eyeoff' : 'eye')}Masquer ceux que je possède</button>
+      <div class="chips gr-cats"><button class="chip" data-gt="" aria-pressed="${!GR.t}">Tous <small>${S.L.length}</small></button>${GORD.map((k) => `<button class="chip gr-cat" data-gt="${k}" aria-pressed="${GR.t === k}" style="--gc:${GC[k][3]}"><i class="gr-dot"></i>${GC[k][0]} <small>${S.L.filter((g) => g.t === k).length}</small></button>`).join('')}</div>
+      <details class="gr-fil" data-gfo${GR.fo ? ' open' : ''}><summary>${ic('sort')}Filtres et tri${nFil ? ` <span class="gr-fil-n">${nFil}</span>` : ''}</summary>
+        <div class="gr-sel">
+          <label>Zone<select data-gz><option value="">Toutes</option>${sects.map((x) => `<option value="${x}"${GR.z === x ? ' selected' : ''}>${esc(GSECT[x] || x)}</option>`).join('')}</select></label>
+          <label>Prix<select data-gpx>${[['', 'Tous'], ['gratuit', 'Sans achat'], ['a', 'Jusqu’à 15 000 $'], ['b', '15 000 à 30 000 $'], ['c', 'Plus de 30 000 $']].map(([v, l]) => `<option value="${v}"${GR.px === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
+          <label>Places<select data-gpl>${[[0, 'Toutes'], [2, '2 ou plus'], [3, '3']].map(([v, l]) => `<option value="${v}"${+GR.pl === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
+          <label>Trier<select data-gtri>${TRI.map(([v, l]) => `<option value="${v}"${GR.tri === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
+        </div>
+        <button class="chip gr-masq" data-gmasq aria-pressed="${GR.masq}">${ic(GR.masq ? 'eyeoff' : 'eye')}Masquer ceux que je possède</button>
+      </details>
       <div class="sec">${L.length} garage${L.length > 1 ? 's' : ''}</div>
-      ${L.length ? `<div class="gr-grid">${L.map(carteG).join('')}</div>` : `<p class="vide-msg">${GR.vue === 'plus' ? 'Ta liste « Acheter plus tard » est vide. Sur la fiche d’un garage payant, touche « Acheter plus tard ».' : 'Aucun garage ne correspond. Essaie un autre filtre.'}</p>`}
+      ${L.length ? `<div class="gr-grid2">${L.map(carteG).join('')}</div>` : `<p class="vide-msg">${GR.vue === 'plus' ? 'Ta liste « Acheter plus tard » est vide. Sur un garage payant, touche le marque-page.' : GR.vue === 'own' ? 'Aucun garage possédé pour l’instant. Touche « Je le possède » sur un garage.' : 'Aucun garage ne correspond. Essaie un autre filtre.'}</p>`}
       ${courant ? '' : garagesAnnexes(S)}`;
   }
   // sous la liste : types de lieux, planques de l'histoire, réduction BuckMe, fiabilité
@@ -338,6 +357,8 @@
     [['[data-gz]', 'z'], ['[data-gpx]', 'px'], ['[data-gtri]', 'tri']].forEach(([s, k]) => { const e = $(s, zone); e && e.addEventListener('change', () => set(k, e.value)); });
     const pl = $('[data-gpl]', zone); pl && pl.addEventListener('change', () => set('pl', +pl.value));
     const m = $('[data-gmasq]', zone); m && m.addEventListener('click', () => set('masq', !GR.masq));
+    [['[data-gst]', 'st'], ['[data-gfo]', 'fo']].forEach(([sl, k]) => { const d = $(sl, zone); d && d.addEventListener('toggle', () => { GR[k] = d.open; garderGR(); }); });
+    $$('[data-gplus]', zone).forEach((b) => b.addEventListener('click', () => { const g = GG(b.dataset.gplus), on = gBasculer(g, 'possede:gplus:'); re(); toast(on ? `${g.n} ajouté à « Acheter plus tard »` : `${g.n} retiré de « Acheter plus tard »`); }));
     const rd = $('[data-gred]', zone); rd && rd.addEventListener('click', () => { try { localStorage.setItem('lg:garages-reduc', gReduc() ? '0' : '1'); } catch (e) { /* */ } maj(); });
     const re = () => (r.dataset.cur ? aller() : maj());
     $$('[data-gown]', zone).forEach((b) => b.addEventListener('click', () => { const g = GG(b.dataset.gown), t0 = lire('carte-trouves', []), on = gBasculer(g, 'possede:'); re(); toastAnnuler(on ? `${g.n} ajouté à tes garages` : `${g.n} retiré de tes garages`, () => { ecrire('carte-trouves', t0); re(); }); }));
@@ -347,19 +368,24 @@
   function ficheGarage(g) {
     const t = trouves(), o = gOwn(g, t), p = gPlus(g, t), c = GC[g.t], G = D.garages, red = Math.round(G.achat.taux * 100), sp = gSpoil(g), f = faites();
     const inf = gInfos(), ins = gInst(), occ = gOcc(gCle(g), inf, ins), autres = ins.filter((i) => !occ.includes(i));
-    const vMod = g.vs && V(g.vs), m = g.mi && D.missions.find((x) => x.id === g.mi);
-    const F = [[g.px ? 'Prix' : 'Prix', g.px ? dol(g.px) : 'Gratuit'], g.px && g.pxr ? [`Avec −${red} %`, dol(g.pxr)] : null, ['Places', g.pl ? String(g.pl) : 'Non précisé'], g.px && g.pl ? ['Prix par place', dol(gPrix(g) / g.pl)] : null,
-      g.ch ? ['Disponible', `Chapitre ${g.ch}`] : null, g.pe ? ['Personnages', g.pe] : null, g.ar ? ['Argent offert', dol(g.ar)] : null].filter(Boolean);
-    const proches = GL().filter((x) => x.id !== g.id && x.x != null && g.x != null).sort((a, b) => Math.hypot(a.x - g.x, a.y - g.y) - Math.hypot(b.x - g.x, b.y - g.y)).slice(0, 3);
+    const vMod = g.vs && V(g.vs), m = g.mi && D.missions.find((x) => x.id === g.mi), PH = gPhs(g), ph = PH[0];
+    const F = [['Prix', gPxL(g), g.px && g.pxr ? `${dol(g.pxr)} avec −${red} %` : g.t === 'exclusif' ? 'contenu requis' : g.t === 'gratuit' ? 'offert par l’histoire' : 'à débloquer'],
+      ['Places', g.pl ? String(g.pl) : '?', g.px && g.pl ? `${dol(gPrix(g) / g.pl)} / place` : g.pl ? `véhicule${g.pl > 1 ? 's' : ''}` : 'non précisé'],
+      ['Zone', gZone(g) || '—', ''], g.ch ? ['Disponible', `Chapitre ${g.ch}`, ''] : null].filter(Boolean);
+    const proches = GL().filter((x) => x.id !== g.id && x.x != null && g.x != null).sort((a, b) => Math.hypot(a.x - g.x, a.y - g.y) - Math.hypot(b.x - g.x, b.y - g.y)).slice(0, 4);
     const sources = g.off ? `Source officielle Rockstar${g.ns > 1 ? ` et ${g.ns - 1} guide${g.ns > 2 ? 's' : ''} spécialisé${g.ns > 2 ? 's' : ''}` : ''}` : `${g.ns} guide${g.ns > 1 ? 's' : ''} spécialisé${g.ns > 1 ? 's' : ''} reconnu${g.ns > 1 ? 's' : ''}`;
-    return `<div class="fh gr-fh" style="--gc:${c[3]}">${gArt(g, 'grand')}<div class="nav"><a class="ib" href="#/garages" aria-label="Retour">${ic('back')}</a><button class="ib" data-gfav aria-label="Favori">${ic('heart')}</button></div><span class="gr-fh-c">Illustration · photo en jeu à venir</span></div>
-      <div class="ft"><div class="bdgs">${gBadge(g)}${g.ed ? `<span class="gr-ed">${esc(g.ed)}</span>` : ''}${o ? `<span class="bdg ok">${ic('check')}Possédé</span>` : ''}${g.st === 'confirme' ? `<span class="bdg tqb">${ic('check')}Informations confirmées</span>` : '<span class="bdg av">À confirmer</span>'}</div>
-        <h1 class="h1">${esc(g.n)}</h1>${g.va ? `<div class="sub">Aussi écrit : ${esc(g.va.join(', '))}</div>` : ''}<div class="gr-fz">${ic('pin')}${esc(g.z)}</div></div>
-      <div class="facts gr-facts">${F.map(([a, b]) => `<div class="card"><small>${a}</small><b>${esc(b)}</b></div>`).join('')}</div>
-      <div class="acts"><button class="btn p${o ? ' on' : ''}" data-gfown aria-pressed="${o}">${ic('check')}<span>${o ? 'Possédé' : 'Je le possède'}</span></button>${g.c ? `<a class="btn" href="${gCarte(g)}">${ic('pin')}Localiser sur la carte</a>` : ''}</div>
+    return `<div class="gfh${ph ? ' a-ph' : ''}" style="--gc:${c[3]}">${ph ? gImg(ph, 'gfh-img', 1) : ''}
+        <div class="nav"><a class="ib" href="#/garages" aria-label="Retour">${ic('back')}</a><button class="ib" data-gfav aria-label="Favori">${ic('heart')}</button></div>
+        <div class="gfh-t"><div class="bdgs">${gBadge(g)}${g.ed ? `<span class="gr-ed">${esc(g.ed)}</span>` : ''}${gEtat(g, t)}</div>
+          <h1 class="h1">${esc(g.n)}</h1>${g.va ? `<div class="sub">Aussi écrit : ${esc(g.va.join(', '))}</div>` : ''}<div class="gr-fz">${ic('pin')}${esc(g.z)}</div>${ph ? `<span class="gfh-cr">${ph.ia ? 'Illustration IA – aspect du lieu non vérifié · pas une capture du jeu' : `${esc(ph.l || 'Capture en jeu')}${ph.c ? ` · ${esc(ph.c)}` : ''}`}</span>` : ''}</div></div>
+      ${PH.length > 1 ? `<div class="gfh-gal">${PH.map((x) => `<span>${gImg(x)}</span>`).join('')}</div>` : ''}
+      <div class="gf-k">${F.map(([a, b, d]) => `<div><small>${a}</small><b>${esc(b)}</b>${d ? `<span>${esc(d)}</span>` : ''}</div>`).join('')}</div>
+      <div class="gf-acts">${g.c ? `<a class="btn-p gf-loc" href="${gCarte(g)}">${ic('pin')}Localiser sur la carte</a>` : ''}<button class="btn-s gf-own${o ? ' on' : ''}" data-gfown aria-pressed="${o}">${ic('check')}<span>${o ? 'Possédé' : 'Je le possède'}</span></button></div>
       <div class="act2">${g.t === 'payant' && !o ? `<button class="${p ? 'btn-s on' : 'btn-s'}" data-gfplus aria-pressed="${p}">${ic('mark')}${p ? 'Sur ma liste « Plus tard »' : 'Acheter plus tard'}</button>` : ''}<a class="btn-s" href="#/gcomp/${g.id}">${ic('sort')}Comparer</a></div>
-      <section class="card gr-s"><h2>${ic(g.t === 'payant' ? 'money' : 'key')}Comment l’obtenir</h2>${sp ? `<button class="gr-sp" data-gsp>${ic('eye')}<span><b>Afficher</b><small>Mode sans spoiler : cette condition peut dévoiler l’histoire.</small></span></button><div class="gr-sp-t" hidden>` : '<div>'}<p>${esc(gObtenir(g))}</p>${m ? `<p><a class="lnk" href="#/m/${m.id}">${ic('flag')}Mission : ${esc(m.n)}${f.has(m.id) ? ' (faite)' : ''}</a></p>` : ''}${g.co ? `<p class="gr-code">${ic('key')}Code du clavier : <b>${esc(g.co)}</b></p>` : ''}${g.re ? `<p class="gr-re">${ic('lock')}${esc(g.re)}</p>` : ''}</div>
-        ${g.t === 'payant' ? `<p class="mu">${esc(G.achat.capacite)}</p>` : ''}</section>
+      <section class="card gr-s"><h2>${ic(g.t === 'payant' ? 'money' : 'key')}Comment l’obtenir</h2>${sp ? `<button class="gr-sp" data-gsp>${ic('eye')}<span><b>Afficher</b><small>Mode sans spoiler : cette condition peut dévoiler l’histoire.</small></span></button><div class="gr-sp-t" hidden>` : '<div>'}<p class="gf-cond"><b>${esc(gPxD(g))}</b></p><p>${esc(gObtenir(g))}</p>${m ? `<p><a class="lnk" href="#/m/${m.id}">${ic('flag')}Mission : ${esc(m.n)}${f.has(m.id) ? ' (faite)' : ''}</a></p>` : ''}${g.co ? `<p class="gr-code">${ic('key')}Code du clavier : <b>${esc(g.co)}</b></p>` : ''}${g.re ? `<p class="gr-re">${ic('lock')}${esc(g.re)}</p>` : ''}</div>
+        ${g.t === 'payant' ? `<p class="mu">${esc(G.achat.capacite)}</p>` : ''}
+        <p class="gf-src">${g.st === 'confirme' ? `<span class="bdg tqb">${ic('check')}Confirmé</span>` : '<span class="bdg av">À confirmer</span>'}<span>${esc(sources)} · vérifié le ${G.verifie.split('-').reverse().join('/')}</span></p>
+        ${g.inc ? `<div class="gf-inc">${ic('warn')}<span><b>Point encore incertain</b>${esc(g.inc)}</span></div>` : `<p class="gf-ok">${ic('check')}Aucun point incertain relevé sur le prix, l’emplacement, les places et l’obtention.</p>`}</section>
       ${g.v ? `<section class="card gr-s gr-veh"><h2>${ic('car')}Véhicule offert</h2>${vMod ? `<a class="gr-veh-l" href="#/v/${vMod.s}">${mini(vMod) ? `<img src="${esc(mini(vMod))}" alt="" loading="lazy">` : `<span class="pi">${ic('car')}</span>`}<span><b>${esc(g.v)}</b><small>${g.vm ? 'Photo et fiche du modèle de série' : 'Voir la fiche du véhicule'}</small></span>${ic('chev')}</a>` : `<p><b>${esc(g.v)}</b></p>`}</section>` : ''}
       ${g.sv && g.sv.length ? `<section class="card gr-s"><h2>${ic('star')}Avantages</h2><ul class="gr-ul">${g.sv.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
       ${g.no || g.man ? `<section class="card gr-s gr-warn"><h2>${ic('warn')}Bon à savoir</h2>${g.man ? `<p><b>Manquable :</b> ${esc(g.man)}.</p>` : ''}${g.no ? `<p>${esc(g.no)}</p>` : ''}</section>` : ''}
@@ -369,8 +395,8 @@
           ${occ.length < g.pl ? (autres.length ? `<details class="gr-ranger"><summary class="btn-s">${ic('plus')}Ranger un véhicule</summary><div class="lst">${autres.map((i) => { const v = vehInst(i), ou = inf[i] && inf[i].g && GL().find((x) => gCle(x) === inf[i].g); return `<button class="res res2 gr-pick" data-granger="${esc(i)}"><span class="pi">${v && mini(v) ? `<img src="${esc(mini(v))}" alt="" loading="lazy">` : ic('car')}</span><span><b>${esc(v ? v.m || v.n : i)}</b><small>${ou ? `Rangé : ${esc(ou.n)} (sera déplacé)` : 'Non rangé'}</small></span></button>`; }).join('')}</div></details>` : `<p class="mu">Ajoute d’abord tes véhicules à <a class="lnk" href="#/garage">Mon garage</a>.</p>`) : '<p class="mu">Ce garage est plein.</p>'}`
         : o ? '<p class="mu">Nombre de places non précisé par les sources : rangement indisponible.</p>' : '<p class="mu">Coche « Je le possède » pour y ranger tes véhicules de Mon garage.</p>'}
         <p class="gr-dash-m">Rangement noté à la main, synchronisé avec ton compte : l’appli ne lit pas ta partie.</p></section>
-      ${proches.length ? `<section class="card gr-s"><h2>${ic('map')}Garages les plus proches</h2><div class="lst">${proches.map((x) => `<a class="card li" href="#/g/${x.id}"><span class="pi" style="color:${GC[x.t][3]}">${ic(GC[x.t][2])}</span><span style="flex:1;min-width:0"><b>${esc(x.n)}</b><small class="mu">${esc(gZone(x))} · ${x.px ? dol(gPrix(x)) : 'Gratuit'}${gOwn(x, t) ? ' · possédé' : ''}</small></span>${ic('chev')}</a>`).join('')}</div><p class="mu">Classés à vol d’oiseau d’après les positions de la carte.</p></section>` : ''}
-      <section class="card gr-s gr-fiab"><h2>${ic('check')}Fiabilité</h2><dl><div><dt>Informations</dt><dd>${g.st === 'confirme' ? 'Confirmées' : 'À confirmer'} · ${esc(sources)}</dd></div><div><dt>Emplacement</dt><dd>Position relevée par les joueurs sur la carte (indicative)</dd></div><div><dt>Dernière vérification</dt><dd>${G.verifie.split('-').reverse().join('/')}</dd></div><div><dt>Version du jeu</dt><dd>${esc(G.version)}</dd></div><div><dt>Photos</dt><dd>Aucune photo en jeu dont les droits sont vérifiés pour l’instant</dd></div></dl></section>`;
+      ${proches.length ? `<section class="gr-s2"><h2>${ic('map')}Garages les plus proches</h2><div class="gpx">${proches.map((x) => { const q = gPhs(x)[0]; return `<a class="card gpx-c${q ? ' a-ph' : ''}" href="#/g/${x.id}" style="--gc:${GC[x.t][3]}">${q ? gImg(q, 'gpx-img', 0, '180px') : ''}<span class="gpx-t">${gBadge(x)}<b>${esc(x.n)}</b><small>${esc(gZone(x))}</small><span class="gpx-p">${esc(gPxL(x))}${x.pl ? ` · ${x.pl} pl.` : ''}${gOwn(x, t) ? ` · ${ic('check')}` : ''}</span></span></a>`; }).join('')}</div><p class="mu">Classés à vol d’oiseau d’après les positions de la carte.</p></section>` : ''}
+      <section class="card gr-s gr-fiab"><h2>${ic('check')}Fiabilité</h2><dl><div><dt>Informations</dt><dd>${g.st === 'confirme' ? 'Confirmées' : 'À confirmer'} · ${esc(sources)}</dd></div>${g.inc ? `<div><dt>Point incertain</dt><dd>${esc(g.inc)}</dd></div>` : ''}<div><dt>Emplacement</dt><dd>Position relevée par les joueurs sur la carte (indicative)</dd></div><div><dt>Dernière vérification</dt><dd>${G.verifie.split('-').reverse().join('/')}</dd></div><div><dt>Version du jeu</dt><dd>${esc(G.version)}</dd></div><div><dt>Image</dt><dd>${PH.length && !PH[0].ia ? PH.map((x) => esc(x.c || 'Capture en jeu')).join(' · ') : PH.length ? 'Illustration IA – aspect du lieu non vérifié : image générée par IA, pas une capture du jeu ; remplacée dès qu’une capture en jeu autorisée sera disponible' : 'Aucune capture en jeu dont l’utilisation est autorisée pour l’instant'}</dd></div></dl></section>`;
   }
   function brancherFicheGarage(g, racine) {
     const z = racine || app, maj = () => aller();
@@ -392,7 +418,7 @@
     const mieux = (va, vb, bas) => (va == null || vb == null || va === vb ? ['', ''] : (bas ? va < vb : va > vb) ? [' win', ''] : ['', ' win']);
     const lignes = a && b ? [
       ['Type', (g) => gBadge(g)],
-      ['Prix', (g) => (g.px ? dol(g.px) : 'Gratuit'), mieux(a.px || 0, b.px || 0, true)],
+      ['Prix', (g) => esc(g.px ? dol(g.px) : gPxL(g)), mieux(a.px || 0, b.px || 0, true)],
       [`Avec −${red} %`, (g) => (g.pxr ? dol(g.pxr) : '—')],
       ['Places', (g) => (g.pl ? String(g.pl) : 'Non précisé'), mieux(a.pl, b.pl, false)],
       ['Prix par place', (g) => (pp(g) != null ? dol(pp(g)) : g.px ? '—' : 'Gratuit'), mieux(pp(a), pp(b), true)],
@@ -407,7 +433,7 @@
     ] : [];
     return `${tete('Comparer deux garages', 'Prix, places, prix par place et conditions', '#/garages')}
       <div class="gr-cmp-h">${sel('a', GCMP.a)}<span class="gr-vs">VS</span>${sel('b', GCMP.b)}</div>
-      ${a && b ? `<div class="gr-cmp-n"><a href="#/g/${a.id}">${gArt(a, 'mini')}<b>${esc(a.n)}</b></a><a href="#/g/${b.id}">${gArt(b, 'mini')}<b>${esc(b.n)}</b></a></div>
+      ${a && b ? `<div class="gr-cmp-n"><a href="#/g/${a.id}">${gPhs(a)[0] ? gImg(gPhs(a)[0], 'gcm-img', 0, '(max-width:699px) 46vw, 320px') : ''}${gBadge(a)}<b>${esc(a.n)}</b></a><a href="#/g/${b.id}">${gPhs(b)[0] ? gImg(gPhs(b)[0], 'gcm-img', 0, '(max-width:699px) 46vw, 320px') : ''}${gBadge(b)}<b>${esc(b.n)}</b></a></div>
         <div class="gr-cmp">${lignes.map(([l, fn, w = ['', '']]) => `<div class="gr-cmp-r"><div class="gr-cmp-l">${l}</div><div class="gr-cmp-v${w[0]}">${fn(a)}</div><div class="gr-cmp-v${w[1]}">${fn(b)}</div></div>`).join('')}</div>
         <p class="sub" style="padding:8px var(--g)">En vert : la meilleure valeur. Prix par place calculé ${gReduc() ? 'avec' : 'sans'} la réduction BuckMe Gold.</p>`
         : '<p class="vide-msg">Choisis deux garages pour les comparer.</p>'}`;
@@ -910,7 +936,7 @@
       <div class="sec">Mes badges · ${ok.length} / ${P.B.length}<a href="#/badges">Tout voir</a></div>
       <div class="bdgs2">${(ok.length ? ok : P.B).slice(0, 3).map(badge).join('')}</div>
       <div class="gtil" style="padding-top:12px"><a class="card gti sans" href="#/garage"><span class="pi">${ic('gar')}</span><b>Mon garage</b><small>${P.veh} véhicule${P.veh > 1 ? 's' : ''}</small></a><a class="card gti sans" href="#/favoris"><span class="pi">${ic('heart')}</span><b>Mes favoris</b><small>${nF} favori${nF > 1 ? 's' : ''}</small></a></div>
-      <div class="lst" style="margin-top:10px">${[['gun', 'Mon arsenal', '#/arsenal'], ['pin', 'Mes repères', '#/reperes'], ['hist', 'Historique', '#/historique'], ['mark', 'À lire plus tard', '#/plustard'], ['sort', 'Personnaliser mon accueil', '#/personnaliser'], ['box', 'Contenu hors ligne', '#/horsligne'], ['user', 'Paramètres', '#/parametres']].map(([n, l, u]) => `<a class="card li" href="${u}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b></span>${ic('chev')}</a>`).join('')}</div>`;
+      <div class="lst" style="margin-top:10px">${[['gun', 'Mon arsenal', '#/arsenal'], ['pin', 'Mes repères', '#/reperes'], ['map', 'Gérer mes repères trouvés', 'carte/index.html?gerer=1'], ['hist', 'Historique', '#/historique'], ['mark', 'À lire plus tard', '#/plustard'], ['sort', 'Personnaliser mon accueil', '#/personnaliser'], ['box', 'Contenu hors ligne', '#/horsligne'], ['user', 'Paramètres', '#/parametres']].map(([n, l, u]) => `<a class="card li" href="${u}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b></span>${ic('chev')}</a>`).join('')}</div>`;
   }
   function badgesHtml() {
     const P = progressionXP(), ok = P.B.filter((b) => b.ok).length, pro = P.B.filter((b) => !b.ok).sort((a, b) => b.a / b.b - a.a / a.b)[0];
@@ -984,7 +1010,7 @@
       <a class="card hero acct" href="compte/index.html"><span class="pi" style="--k:${co ? '#3ddc84' : '#ff2d87'}">${ic('user')}</span><div style="flex:1;min-width:0"><b>${co ? 'Compte connecté' : 'Sauvegarde ta progression'}</b><div class="sub" style="margin-top:2px">${co ? 'Synchronisation active sur cet appareil' : 'Connecte-toi pour la retrouver partout'}</div></div>${ic('chev')}</a>
       <div class="sec">Préférences de jeu</div>
       <div class="segc" role="radiogroup" aria-label="Ta console" style="margin-bottom:8px">${[['ps5', 'PS5'], ['xbox', 'Xbox']].map(([v, l]) => `<button role="radio" aria-checked="${((lire('prefs', {}) || {}).pf || 'ps5') === v}" data-kpf="${v}">${l}</button>`).join('')}</div>
-      <div class="lst">${lien('sort', 'Personnaliser l’accueil', 'Blocs et raccourcis', '#/personnaliser', '#12EBD0')}${lien('box', 'Contenu hors ligne', 'Taille, version, mises à jour', '#/horsligne', '#12EBD0')}${lien('heart', 'Mes favoris', '', '#/favoris', '#12EBD0')}</div>
+      <div class="lst">${lien('sort', 'Personnaliser l’accueil', 'Blocs et raccourcis', '#/personnaliser', '#12EBD0')}${lien('box', 'Contenu hors ligne', 'Taille, version, mises à jour', '#/horsligne', '#12EBD0')}${lien('heart', 'Mes favoris', '', '#/favoris', '#12EBD0')}${lien('map', 'Gérer mes repères trouvés', 'Réinitialiser tout ou une catégorie, restaurer', 'carte/index.html?gerer=1', '#12EBD0')}</div>
       <div class="lst" style="margin-top:8px"><button class="card li" data-pspoil aria-pressed="${sp}" style="--k:#9b5cff;text-align:left"><span class="pi">${ic(sp ? 'lock' : 'eye')}</span><span><b>Mode sans spoiler</b><small class="mu">${sp ? 'Activé : missions à venir floutées' : 'Désactivé'}</small></span><span class="sw${sp ? ' on' : ''}"><i></i></span></button><button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic('star')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? 'Activées : une ouverture par jour au plus, sans identifiant' : 'Désactivées (par défaut) : rien n’est envoyé'}</small></span><span class="sw${st ? ' on' : ''}"><i></i></span></button></div>
       <div class="sec">Compte et informations</div>
       <div class="lst">${lien('user', 'Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte', 'compte/index.html', '#3ddc84')}${lien('news', 'Actualités', 'Mises à jour et nouveautés', 'actualites/index.html', '#ff5a3c')}
@@ -1011,9 +1037,9 @@
     if (o) { prefW('reprendre', { ...o, h: location.hash, ts: Date.now() }); noterVu({ h: location.hash, t: o.t, s: o.s, i: o.i }); }
   }
   const RACC = { vehicules: ['car', 'Véhicules', '#/vehicules'], armes: ['gun', 'Armes', '#/armes'], codes: ['key', 'Codes', '#/codes'], secrets: ['eye', 'Secrets', '#/secrets'],
-    missions: ['flag', 'Missions', '#/missions'], collections: ['box', 'Collections', '#/collections'], astuces: ['bulb', 'Astuces', '#/astuces'], garage: ['gar', 'Mon garage', '#/garage'],
+    missions: ['flag', 'Missions', '#/missions'], collections: ['box', 'Collections', '#/collections'], astuces: ['bulb', 'Astuces', '#/astuces'], garage: ['car', 'Mon garage', '#/garage'], garages: ['gar', 'Garages', '#/garages'],
     carte: ['map', 'Carte', 'carte/index.html'], favoris: ['heart', 'Favoris', '#/favoris'], glitchs: ['bolt', 'Glitchs', 'glitchs/index.html'], lieux: ['city', 'Lieux', 'lieux/index.html'] };
-  const BLOCS = { reprendre: 'Reprendre', astuces: 'Astuces à lire', progression: 'Ma progression', garage: 'Mon garage', favoris: 'Mes favoris', collections: 'Collections', actus: 'Actualités' };
+  const BLOCS = { reprendre: 'Reprendre', garages: 'Garages et propriétés', astuces: 'Astuces à lire', progression: 'Ma progression', garage: 'Mon garage', favoris: 'Mes favoris', collections: 'Collections', actus: 'Actualités' };
   const DEF = { mode: 'auto', ordre: Object.keys(BLOCS), off: [], racc: ['vehicules', 'armes', 'codes', 'secrets'] };
   function confAccueil() {
     const c = pref('accueil', {}) || {}, ordre = (Array.isArray(c.ordre) ? c.ordre : []).filter((k) => BLOCS[k]);
@@ -1031,6 +1057,7 @@
       const nomI = /^#\/m/.test(h) ? 'reprendre-missions' : /^#\/(v\/|vehicules|garage|comparer)/.test(h) ? 'reprendre-vehicules' : /^#\/(a\/|armes|arsenal)/.test(h) ? 'reprendre-armes' : /^#\/(c\/|collections)/.test(h) ? 'reprendre-collections' : ca ? (ILL.has('astuce-' + h.slice(4)) ? 'astuce-' + h.slice(4) : 'astuce-' + ca) : 'reprendre-guide';
       return `<div class="xk">${ic('hist')}Reprendre</div><a class="xrep" href="${esc(r.h)}"><span class="xrep-i">${r.img ? `<img class="ill" src="${esc(r.img)}" alt="" loading="lazy" decoding="async">` : illu(nomI, '', r.i || 'flag')}</span><span class="xrep-t"><b${r.mis && sansSpoil() && !faites().has(r.mis) ? ' class="flou"' : ''}>${esc(r.t)}</b><small>${esc(r.s)}${r.ts ? ' · ' + ilya(r.ts) : ''}</small></span>${ic('chev')}</a>`;
     }
+    if (k === 'garages') return D.garages ? garagesTuile('xgar') : '';
     if (k === 'astuces') {
       const L = lues(), nl = D.astuces.filter((a) => !L.has(a.s)), A2 = [nl.find((a) => a.cat === 'argent'), nl.find((a) => a.cat === 'vehicules')].filter(Boolean);
       nl.forEach((a) => { if (A2.length < 2 && !A2.includes(a)) A2.push(a); }); if (!A2.length) return '';
@@ -1098,6 +1125,13 @@
     $('[data-psave]', z).addEventListener('click', () => { prefW('accueil', c); PERSO = null; toast('Accueil enregistré'); location.hash = '#/'; });
   }
   // écran 02 : guides (tuiles illustrées, recherche locale, état hors ligne réel)
+  // tuile « Garages et propriétés » (accueil, guides) : visuel décoratif du lot de l'appli s'il existe, sinon les vrais chiffres (aucune image de remplacement)
+  // raccourci « Garages et propriétés » (accueil, guides), 30/12 : composant de liste existant, sans illustration, dégradé ni anneau
+  // (l'ancienne tuile illustrée faisait planter le moteur graphique de l'émulateur Android) ; la rubrique Garages reste complète
+  function garagesTuile(cls) {
+    const S = gStats(), pl = D.garages.total ? D.garages.total.places : S.capT;
+    return `<div class="xlist xgar-l${/xgar-g/.test(cls) ? ' xgar-lg' : ''}"><a href="#/garages">${ic('gar')}<b>Garages et propriétés<small>${S.L.length} garages vérifiés · ${fr(pl)} places · prix et carte</small></b><span class="xn" aria-label="${S.own.length} possédés sur ${S.L.length}">${S.own.length}/${S.L.length}</span>${ic('chev')}</a></div>`;
+  }
   function guidesHtml() {
     const t = trouves(), f = faites(), obj = D.collections.reduce((n, c) => n + c.ids.filter((x) => aT(t, x)).length, 0), nb = D.collections.reduce((n, c) => n + c.ids.length, 0);
     const vImg = D.vehicules.find((v) => v.s === 'grotti-cheetah-95' && mini(v)) || D.vehicules.find((v) => v.ok && mini(v)), wImg = D.armes.find((w) => w.ph);
@@ -1106,7 +1140,7 @@
     const nSec = D.secrets ? D.secrets.sec.reduce((n, z) => n + (z.it || []).length, 0) : 0;
     const L1 = [['key', 'Codes de triche', `${D.codes.length} codes`, '#/codes'], ['bulb', 'Astuces', `${lues().size} / ${D.astuces.length} lues`, '#/astuces'], ['eye', 'Secrets', `${nSec} secrets`, '#/secrets'], ['bolt', 'Glitchs', 'Méthodes vérifiées', 'glitchs/index.html']];
     const L2 = [['map', 'Carte interactive', `${fr(D.totaux.reperes)} repères`, 'carte/index.html'], ['city', 'Lieux', 'Régions, quartiers et adresses', 'lieux/index.html'], ['book', 'Encyclopédie', 'Personnages, marques, garages', 'encyclopedie/index.html'],
-      ['news', 'Actualités', 'Mises à jour du jeu', 'actualites/index.html'], ['gar', 'Mon garage', `${[...t].filter((x) => x.startsWith('possede:veh:')).length} véhicules`, '#/garage'], ...(D.garages ? [['home', 'Garages et propriétés', `${gStats().own.length} / ${GL().length} possédés`, '#/garages']] : []), ['star', 'Tout le guide', 'Dossiers et pages du site', 'guide.html']];
+      ['news', 'Actualités', 'Mises à jour du jeu', 'actualites/index.html'], ['car', 'Mon garage', `Mes véhicules possédés · ${[...t].filter((x) => x.startsWith('possede:veh:')).length}`, '#/garage'], ['star', 'Tout le guide', 'Dossiers et pages du site', 'guide.html']];
     const hl = navigator.onLine === false;
     const ligne = ([n, l, s, u]) => `<a class="card li" href="${u}" data-gq="${esc(norm(l + ' ' + s))}"><span class="pi">${ic(n)}</span><span style="flex:1"><b>${l}</b><small class="mu">${s}</small></span>${ic('chev')}</a>`;
     const nb2 = { '#/codes': D.codes.length, '#/astuces': D.astuces.length, '#/secrets': nSec };
@@ -1117,6 +1151,7 @@
       ['Missions', `${D.missions.length} missions`, '#/missions', '', 'flag', 'guides-missions'], ['Collections', `${fr(nb)} objets`, '#/collections', '', 'box', 'guides-collections']];
     return `<div class="xv"><header class="xh"><h1 class="xt">Guides</h1><span class="xoff" title="Le contenu est intégré à l’appli">${ic('check')}${hl ? 'Hors ligne' : 'Hors ligne'}</span></header>
       <label class="xs">${ic('search')}<input type="search" data-gs placeholder="Rechercher un guide" enterkeyhint="search" autocomplete="off" aria-label="Rechercher un guide"></label>
+      ${D.garages ? garagesTuile('xgar xgar-g') : ''}
       <div class="xg4">${T2.map(([l, s, u, im, n, il]) => `<a class="xtile" href="${u}" data-gq="${esc(norm(l))}">${illu(il, im, n)}<b>${l}</b><small>${s}</small></a>`).join('')}</div>
       <div class="x2" data-gh><h2>Aide de jeu</h2></div><div class="xlist">${L1.map(ligne2).join('')}</div>
       <div class="x2" data-gh><h2>Explorer</h2></div><div class="xlist xlist-i">${L2.map(ligneI).join('')}</div>

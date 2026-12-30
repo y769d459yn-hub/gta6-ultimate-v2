@@ -1,0 +1,218 @@
+{
+ "verifie": "2026-12-29",
+ "regle": "Uniquement des captures en jeu authentiques de GTA 6 dont l'utilisation est autorisée ; aucune image IA, aucune illustration de remplacement, aucune photo réelle, aucune image d'un autre GTA, aucune association approximative (décision du propriétaire, 29/12/2026).",
+ "pipeline": "Une photo autorisée s'ajoute dans data/photos-lieux.json sous l'identifiant du repère (photo principale) ou « <repère>#facade », « #entree », « #interieur » (photos supplémentaires), fichier dans src/photos-lieux/ ; elle apparaît alors automatiquement dans la fiche, la liste, la carte, les garages proches et le comparateur.",
+ "sources_generales": [
+  {
+   "source": "LibertyCity.net — carte et pages des garages",
+   "droits": "conditions du site : « Copying to other sites is prohibited »",
+   "statut": "interdit"
+  },
+  {
+   "source": "Open GTA 6 Map (fbritoferreira) — LICENSE",
+   "droits": "CC BY 4.0 pour les données et tuiles, mais « in-game screenshots belong to Rockstar Games and Take-Two Interactive and are not licensed here »",
+   "statut": "non couvert par la licence"
+  },
+  {
+   "source": "Rockstar Newswire — captures officielles",
+   "droits": "aucune légende de garage, aucune condition de réutilisation ; politique Rockstar : licence via Take-Two",
+   "statut": "aucun garage identifié hors Paradise"
+  },
+  {
+   "source": "PowerPyx, Beebom, RankedBoost, GTABase (guides)",
+   "droits": "captures de leurs auteurs, sans licence",
+   "statut": "autorisation de chaque auteur + Take-Two requise ; PowerPyx inaccessible le 29/12 (503)"
+  }
+ ],
+ "garages": [
+  {
+   "id": "mitchel-auto-center",
+   "nom": "Mitchel Auto Center",
+   "repere": "o-garage-002",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "persistence-road",
+   "nom": "Persistence Road Garage",
+   "repere": "o-garage-005",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "7th-avenue",
+   "nom": "7th Avenue Garage",
+   "repere": "o-garage-003",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "store-n-bolt",
+   "nom": "Store n' Bolt",
+   "repere": "o-garage-009",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "wyatt-motors",
+   "nom": "Wyatt Motors",
+   "repere": "o-garage-006",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "vela-rota-drive",
+   "nom": "Vela Rota Drive Garage",
+   "repere": "o-garage-004",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "bonita-court",
+   "nom": "Bonita Court Garage",
+   "repere": "o-garage-007",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "atlantic-court",
+   "nom": "Atlantic Court Garage",
+   "repere": "o-garage-008",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "port-gellhorn-station",
+   "nom": "Port Gellhorn Station Garage",
+   "repere": "o-garage-010",
+   "photo_publiee": null,
+   "candidats": [
+    {
+     "source": "GTA Wiki — File:PortGellhornStationGarage-GTAVI.png",
+     "nature": "capture PS5 d'un joueur",
+     "droits": "« fair use » sur le wiki, aucune licence de réutilisation ; contenu du jeu (Take-Two) + auteur de la capture",
+     "statut": "candidat — autorisation Take-Two et de l'auteur requises"
+    }
+   ],
+   "statut": "aucune capture autorisée — candidat identifié"
+  },
+  {
+   "id": "thompson-court",
+   "nom": "Thompson Court Garage",
+   "repere": "o-garage-011",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "ne-15th-street",
+   "nom": "NE 15th Street Garage",
+   "repere": "o-garage-012",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "pegassi-residences-garage",
+   "nom": "Pegassi Residences Garage",
+   "repere": "o-garage-013",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "del-rio-boulevard",
+   "nom": "Del Rio Boulevard Garage",
+   "repere": "o-garage-016",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "southside-storage",
+   "nom": "Southside Storage",
+   "repere": "o-garage-017",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "domestic-timbers",
+   "nom": "Domestic Timbers",
+   "repere": "o-garage-018",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "paradise-garage",
+   "nom": "Paradise Garage",
+   "repere": "o-garage-001",
+   "photo_publiee": null,
+   "candidats": [
+    {
+     "source": "GTA Wiki — File:OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-VapidBuggy04.jpg",
+     "nature": "capture officielle Rockstar (site promotionnel, Édition Ultimate), associée au garage par la page du wiki : contrôle visuel à faire",
+     "droits": "contenu Rockstar/Take-Two présenté en « fair use » sur le wiki ; politique Rockstar (10/01/2025) : pas de réutilisation hors vidéo non commerciale ; licence à demander à Take-Two",
+     "statut": "candidat — autorisation Take-Two requise"
+    }
+   ],
+   "statut": "aucune capture autorisée — candidat identifié"
+  },
+  {
+   "id": "shore-court",
+   "nom": "Shore Court Garage",
+   "repere": "o-garage-014",
+   "photo_publiee": null,
+   "candidats": [
+    {
+     "source": "GTA Wiki — page Shore Court Garage (captures « Exterior » et « Interior »)",
+     "nature": "captures PS5 d'un joueur (façade, intérieur)",
+     "droits": "aucune licence ; contenu du jeu (Take-Two) + auteur",
+     "statut": "candidat — autorisations requises"
+    }
+   ],
+   "statut": "aucune capture autorisée — candidat identifié"
+  },
+  {
+   "id": "caledonia-boulevard",
+   "nom": "Caledonia Boulevard Garage",
+   "repere": "o-garage-019",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "scuttlebutt-drive",
+   "nom": "Scuttlebutt Drive Garage",
+   "repere": "o-garage-015",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "diablo-roofing",
+   "nom": "Diablo Roofing Garage",
+   "repere": "o-garage-020",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  },
+  {
+   "id": "mcclane-garage",
+   "nom": "McClane Garage",
+   "repere": "o-garage-021",
+   "photo_publiee": null,
+   "candidats": [],
+   "statut": "aucune capture autorisée — aucune capture authentique trouvée dans une source exploitable"
+  }
+ ]
+}
