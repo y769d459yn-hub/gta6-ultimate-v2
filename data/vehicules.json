@@ -101,13 +101,13 @@
   "nom": "Progen Emerus « Royal Ruby »",
   "type": "voitures",
   "sous": "Hypercar",
-  "dispo": "a-verifier",
+  "dispo": "confirme",
   "lieu": "vespucci-island",
-  "emplacement": "Dans un petit garage à l'entrée du manoir Vespucci, selon les joueurs (capture prise en jeu sur place).",
+  "emplacement": "Garée devant le Vespucci Mansion, la villa d'un baron de la drogue sur Vespucci Island : c'est un objet de valeur de l'opération illégale du manoir.",
   "obtenir": [
-   "Va au manoir Vespucci.",
-   "Cherche le petit garage à l'entrée.",
-   "Sors-la sans te faire repérer."
+   "Va au Vespucci Mansion, sur Vespucci Island (Rialto Islands).",
+   "Occupe-toi des gardes de l'opération illégale.",
+   "Repars au volant : l'opération n'est terminée qu'avec tous ses objets de valeur."
   ],
   "kw": [
    "emerus",
@@ -116,9 +116,11 @@
    "manoir"
   ],
   "sources": [
+   "gtabase-royal-ruby",
    "gamesgg-luxury"
   ],
-  "color": "#ff2d87"
+  "color": "#ff2d87",
+  "lieuPrecis": "Vespucci Mansion (Rialto Islands)"
  },
  {
   "slug": "imponte-phoenix-bloodbath",
@@ -191,21 +193,28 @@
   "nom": "Hauners Ridgway",
   "type": "autres",
   "sous": "Remarquable",
-  "dispo": "a-verifier",
-  "lieu": "watson-bay",
-  "emplacement": "Signalé à Watson Bay.",
+  "dispo": "confirme",
+  "emplacement": "Dans le hangar du site secret de l'IAA à Big Pine : c'est la récompense de la quête secrète des bunkers du président Russo (chapitre 3).",
   "obtenir": [
-   "Va à Watson Bay.",
-   "Range-le dans un garage."
+   "Termine la quête secrète des bunkers du président Russo (chapitre 3).",
+   "Ouvre la trappe des bois de Big Pine avec le code 085355, puis rétablis le courant.",
+   "Écoute l'enregistrement au bureau et appuie sur le bouton de la salle de contrôle : le char t'attend dans le hangar."
   ],
   "kw": [
    "hauners",
-   "ridgway"
+   "ridgway",
+   "char",
+   "tank",
+   "bunker",
+   "russo"
   ],
   "sources": [
-   "gtabase-map"
+   "gtabase-ridgway",
+   "vgc-bunker-russo"
   ],
-  "color": "#3ddc84"
+  "color": "#3ddc84",
+  "lieuPrecis": "Site secret de l'IAA, Big Pine (nord du comté de Mariana)",
+  "repere": "standout-vehicle-063"
  },
  {
   "slug": "hydroglisseur",
@@ -485,21 +494,21 @@
   "sous": "Classique",
   "dispo": "a-verifier",
   "lieu": "ocean-beach",
-  "emplacement": "À l'Ocean View Hotel d'Ocean Beach, au chapitre 3 (édition Ultimate).",
+  "emplacement": "Devant l'Ocean View Hotel, sur Shore Drive (Ocean Beach), à partir du chapitre 3 (Vintage Vice City Pack).",
   "obtenir": [
    "Atteins le chapitre 3.",
-   "Suis la tâche « Exploration » vers l'Ocean View Hotel.",
-   "Récupère la voiture : le garage de Bonita Court se débloque aussi."
+   "Suis la tâche de la section Exploration jusqu'à l'Ocean View Hotel.",
+   "Monte dans la voiture : le garage Shore Court se débloque aussi."
   ],
   "kw": [
    "stanier",
    "classique",
-   "ultimate",
-   "vintage"
+   "vintage",
+   "precommande"
   ],
   "sources": [
-   "redbull-ultimate",
-   "mobalytics-ultimate"
+   "rockstar-editions",
+   "gtabase-stanier-55"
   ],
   "color": "#ffd23f",
   "gtadb": "Ocean View Hotel"

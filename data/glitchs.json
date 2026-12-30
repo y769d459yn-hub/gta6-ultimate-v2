@@ -2102,7 +2102,13 @@
       "illus": {
         "prerequis": "illustrations-glitchs/hot-dog-detail.webp",
         "gains": "illustrations-glitchs/hot-dog-gains.webp"
-      }
+      },
+      "voir": [
+        "ou-vendre-butin",
+        "billets-marques",
+        "dossier:argent-rapide",
+        "sauvegarder"
+      ]
     }
   ],
   "_politique": "Politique du propriétaire (13/12/2026) : seuls les glitchs « fonctionnel » (vérifiés sur la dernière version du jeu) sont publics. « À vérifier », « non confirmé », « patché » et « faux » restent uniquement dans ce registre interne, avec leur historique, pour éviter de les réintégrer par erreur. À chaque nouvelle version du jeu, un glitch fonctionnel établi sur une version plus ancienne est retiré automatiquement jusqu'à sa revérification. Ancienne adresse redirigée (champ « redirige ») seulement vers une méthode réellement équivalente ; sinon page absente (404) et hors plan du site."

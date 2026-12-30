@@ -104,6 +104,10 @@
   "o-safehouse-007": {
    "garde": "o-garage-016",
    "raison": "Même lieu (29/12/2026) : « Garage · Del Rio Boulevard » classé en planque, à 3 unités du repère du garage de Del Rio Boulevard (Vanessa). Le repère de la catégorie Garages, décrit d'après data/garages.json, est gardé."
+  },
+  "v-hauners-ridgway": {
+   "garde": "o-standout-vehicle-063",
+   "raison": "Même char : la fiche (récompense des bunkers du président Russo, hangar du site de l'IAA à Big Pine, GTABase et VGC) et le repère de la carte de joueurs au même endroit. L'ancienne zone « Watson Bay » de la fiche était erronée (30/12/2026)."
   }
  },
  "noms": {

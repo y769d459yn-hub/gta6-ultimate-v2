@@ -330,6 +330,25 @@
       "champs": [
         "description"
       ]
+    },
+    {
+      "pr": null,
+      "branche": "claude/seo-p1-p2",
+      "date_accord": "2026-12-30",
+      "note": "Priorités 1 et 2 de l'audit SEO validées par le propriétaire le 30/12 (descriptions et CTR, fin du gel SEO du 29/12). Stanier '55 (page témoin du test) : correction d'erreur avérée (Vintage Vice City Pack et garage Shore Court, pas l'édition Ultimate ni Bonita Court). Titre d'astuces/codes-coffres/ différencié du dossier (cannibalisation). Publication soumise à l'accord du propriétaire.",
+      "pages": [
+        "vehicules/vapid-stanier-55/",
+        "vehicules/progen-emerus-royal-ruby/",
+        "vehicules/hauners-ridgway/",
+        "astuces/codes-coffres/",
+        "dossiers/codes-coffres/",
+        "astuces/",
+        "carte/"
+      ],
+      "champs": [
+        "titre",
+        "description"
+      ]
     }
   ]
 }
