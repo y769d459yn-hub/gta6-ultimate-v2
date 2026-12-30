@@ -71,3 +71,10 @@ gtabase.com/fr, gameblog.fr, gamingdeputy.com/france (une page par arme), dexert
 - **armes/** : titre, H1, canonical, description (#262) et `max-image-preview:large` identiques à J+3.
 - **Non mesuré** : indexation des 81 fiches, impressions, clics, Google Images. Aucun export Search Console n'est encore fourni ; les exports sont annoncés pour le 24/12.
 - **Aucune modification SEO.**
+
+## 30/12/2026 : suivi J+14
+- **Sitemap** : 833 URL (811 à J+7 : nouvelles pages hors armes, dont garages et glitch), dont toujours 82 pour les armes.
+- **Pages** : les 82 répondent en 200, temps moyen 0,25 s (maximum 0,70 s), aucune 404 ni 5xx ; canonical correct sur les 82, aucun noindex ; 40 photos `photos/armes/` testées, toutes en 200.
+- **armes/** : titre, H1, canonical et `max-image-preview:large` identiques à J+7. Description passée de 92 à 98 armes (mise à jour 1.0.2, #304-#306, validée par le propriétaire), conforme à la page.
+- **Non mesuré** : indexation des 81 fiches, requêtes « arme(s) gta 6 », impressions, CTR, cannibalisation, Google Images. Dernier export Search Console disponible : 10/12 ; aucun export J+7/J+14 fourni, comparaison avec J+3 et J+7 impossible sur ces points.
+- **Aucune modification SEO.** Proposition : fournir un export Search Console (Performances filtrées sur `/armes/`, 28 jours, requêtes et pages ; Indexation des pages) pour le bilan J+28.
