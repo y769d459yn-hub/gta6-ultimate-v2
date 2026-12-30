@@ -822,6 +822,12 @@ const ongletsAstuces = (R, actif) => `<nav class="ast-tabs" aria-label="Rubrique
 const gVign = (id, R) => (VIGN.has(id) ? `${R}vignettes/${id}.webp` : null);
 const gPill = (g, explique = false) => { const st = gStatut(g), S = GSTATUTS[st.id], E = etatDe(st.id); return `<span class="gl-st" style="--s:${E.c}" title="${esc(S.t)}"><span aria-hidden="true">${E.e}</span>${esc(E.n)}${st.id === 'fonctionnel' ? [g.version ? ` · v${esc(g.version)}` : '', g.verifieLe ? ` · vérifié le ${g.verifieLe.split('-').reverse().join('/')}` : ''].join('') : ''}</span>${explique ? `<small class="gl-st-t">${esc(S.t)}${st.avant ? ` Dernier statut connu : ${esc(GSTATUTS[st.avant].n.toLowerCase())}, avant la mise à jour ${esc(st.depuis.id)} du ${fmtDate(st.depuis.date)}.` : ''}</small>` : ''}`; };
 const gLieux = (g) => (g.emplacements || []).filter((e) => mapIndex[e.carte]);
+const GL_IA = 'Illustration IA – visuel non contractuel';
+// illustration IA (champ imageIA) : badge discret, jamais présentée comme une capture du jeu ni utilisée comme preuve
+const gIllu = (src, R) => `<figure class="gl-ill" style="margin:12px 0 0"><img src="${R}${src}" alt="" loading="lazy" decoding="async" width="960" height="480" style="display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.08)"><figcaption class="gl-ia-cap" style="margin-top:5px;font-size:11.5px;color:#9aa4b1">${GL_IA}</figcaption></figure>`;
+const GL_IA_BADGE = `<span class="gl-ia" title="${GL_IA}" style="position:absolute;left:6px;bottom:6px;z-index:1;padding:1px 6px;border-radius:999px;background:rgba(8,7,14,.78);border:1px solid rgba(255,255,255,.18);color:#e6e9ee;font-size:10px;font-weight:700;letter-spacing:.3px;pointer-events:none">IA</span>`;
+// vignette de liste d'un glitch illustré : classe gl-vi (et non gl-vis, que l'appli remplace par une illustration de catégorie)
+const gVisImg = (g, R, grand) => `<a class="gl-vi" href="${R}glitchs/${g.slug}/" tabindex="-1" aria-hidden="true" style="position:relative;display:block;overflow:hidden;align-self:stretch;width:100%;aspect-ratio:16/9;${grand ? 'min-height:100%;border-radius:0' : 'border-radius:12px'};background:#08070e"><img src="${R}${g.image}" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">${g.imageIA ? GL_IA_BADGE : ''}</a>`;
 const gVisuel = (g, R) => { const e = gLieux(g)[0], C = GCATS[g.cat], vg = e && gVign(e.carte, R); return g.image ? `<img src="${R}${g.image}" alt="" loading="lazy" decoding="async">` : vg ? `<span class="gl-vis-map" style="background-image:url(${vg})"></span><i class="gl-vis-pin" style="--c:${C.c}">${icon(C.ic)}</i>` : `<span class="gl-vis-ico">${icon(C.ic)}</span>`; };
 const gFav = (g, mini) => `<button class="${mini ? 'card-cta fav fav--mini' : 'gl-fav fav'}" type="button" data-fav='${esc(JSON.stringify({ id: g.slug, type: 'glitch', t: g.titre, u: `glitchs/${g.slug}/`, i: GCATS[g.cat].ic, c: GCATS[g.cat].c }))}' aria-pressed="false" aria-label="Favori : ${esc(g.titre)}">${icon('heart')}</button>`;
 const gMeta = (g) => [g.plateformes && g.plateformes.length ? g.plateformes.join(' · ') : '', g.mode ? 'Mode ' + g.mode : '', g.difficulte ? 'Difficulté : ' + DIFF[g.difficulte] : '', g.duree ? g.duree.replace(/ \([^)]*\)$/, '') : ''].filter(Boolean);
@@ -829,7 +835,7 @@ function gCarte(g, R, grand = false) {
   const C = GCATS[g.cat], st = gStatut(g), e = gLieux(g)[0];
   const txt = norm([g.titre, g.court, g.resume, C.n, g.gain, (g.etapes || []).map((x) => x.t).join(' ')].join(' '));
   return `<article class="gl-card${grand ? ' gl-card--une' : ''}" style="--c:${C.c}" data-gl-item data-cat="${g.cat}" data-ok="${st.id === 'fonctionnel' ? 1 : 0}" data-text="${esc(txt)}">
-    <a class="gl-vis" href="${R}glitchs/${g.slug}/" tabindex="-1" aria-hidden="true">${gVisuel(g, R)}</a>
+    ${g.imageIA ? gVisImg(g, R, grand) : `<a class="gl-vis" href="${R}glitchs/${g.slug}/" tabindex="-1" aria-hidden="true">${gVisuel(g, R)}</a>`}
     <div class="gl-body">
       <p class="gl-cat">${icon(C.ic)}${esc(C.n)}</p>
       <h3 class="gl-t"><a href="${R}glitchs/${g.slug}/">${esc(g.titre)}</a></h3>
@@ -3319,7 +3325,7 @@ for (const g of GLITCHS) {
   const body = `<article class="wrap fiche gl-fiche" style="--c:${C.c}" data-gl-fiche="${g.slug}">
   ${ongletsAstuces(R, 'glitchs')}
   ${estPatche(st.id) ? bandeauPatch(g, R, st.id === 'faux') : ''}
-  <figure class="gl-hero">${gVisuel(g, R)}${GL_IMG_ROCKSTAR.includes(g.image) ? '<figcaption class="gl-credit">Image officielle : Rockstar Games</figcaption>' : ''}</figure>
+  <figure class="gl-hero">${gVisuel(g, R)}${GL_IMG_ROCKSTAR.includes(g.image) ? '<figcaption class="gl-credit">Image officielle : Rockstar Games</figcaption>' : ''}${g.imageIA ? `<figcaption class="gl-credit">${GL_IA}</figcaption>` : ''}</figure>
   <header class="gl-fh">
     <p class="gl-cat">${icon(C.ic)}${esc(C.n)} · Glitch</p>
     <div class="gl-fh-t"><h1 class="h1">${esc(g.titre)}</h1>${gFav(g)}</div>
@@ -3327,8 +3333,8 @@ for (const g of GLITCHS) {
     ${lieu1 ? `<a class="btn btn--primary gl-carte-btn" href="${carteLien(lieu1)}">${icon('map')}Voir sur la carte interactive</a>` : ''}
   </header>
   <section class="gl-s"><h2 class="h3">${icon('bolt')}En bref</h2><p class="gl-bref">${esc(g.resume)}</p></section>
-  ${g.gain || (g.risques || []).length ? `<section class="gl-s gl-risques"><h2 class="h3">${icon('money')}Gains et limites</h2>${g.gain ? `<p>${esc(g.gain)}</p>` : ''}${(g.risques || []).length ? `<ul>${g.risques.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</section>` : ''}
-  ${g.afficherPrerequis && (g.prerequis || []).length ? `<section class="gl-s"><h2 class="h3">${icon('list')}Prérequis</h2><dl class="gl-pre">${g.prerequis.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>` : ''}
+  ${g.gain || (g.risques || []).length ? `<section class="gl-s gl-risques"><h2 class="h3">${icon('money')}Gains et limites</h2>${g.gain ? `<p>${esc(g.gain)}</p>` : ''}${(g.risques || []).length ? `<ul>${g.risques.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${g.illus && g.illus.gains ? gIllu(g.illus.gains, R) : ''}</section>` : ''}
+  ${g.afficherPrerequis && (g.prerequis || []).length ? `<section class="gl-s"><h2 class="h3">${icon('list')}Prérequis</h2><dl class="gl-pre">${g.prerequis.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${g.illus && g.illus.prerequis ? gIllu(g.illus.prerequis, R) : ''}</section>` : ''}
   <section class="gl-s" aria-labelledby="gl-tuto"><h2 class="h3" id="gl-tuto">${icon('guide')}Tutoriel étape par étape</h2>
     <p class="gl-astuce">Coche les étapes au fur et à mesure : c'est gardé sur cet appareil.</p>
     <ol class="gl-etapes">${g.etapes.map((e, i) => { const L = e.lieu && lieux.find((x) => x.n === e.lieu); return `<li class="gl-et"><label><input type="checkbox" data-gl-et="${i}"><span class="gl-et-n">${i + 1}</span><span class="gl-et-t">${esc(e.t)}</span></label>${L ? `<a class="gl-et-map" href="${carteLien(L)}">${icon('pin')}Lieu ${L.n} sur la carte</a>` : ''}</li>`; }).join('')}</ol>
@@ -4453,7 +4459,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src'), { recursive: true })) {
   if (GL_IMG_RETIREES.includes('assets/' + f.replace(/^img[\\/]/, ''))) continue;
   if (IMG_RETIREES.size && /\.(?:webp|jpe?g|png|avif)$/i.test(f) && IMG_RETIREES.has(cleImg(f))) { const d = path.join(OUT, f); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(IMG_NEUTRE, d); continue; }
   if (!VUE_3D && (f === 'vehicule3d.js' || f === 'v3d-init.js' || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep))) continue;
-  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) || f.startsWith('illustrations-garages' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
+  write(f.startsWith('tiles' + path.sep) || f.startsWith('vignettes' + path.sep) || f.startsWith('photos' + path.sep) || f.startsWith('rendus' + path.sep) || f.startsWith('modeles' + path.sep) || f.startsWith('catalogue' + path.sep) || f.startsWith('catalogue-mini' + path.sep) || f.startsWith('carte-mini' + path.sep) || f.startsWith('variantes' + path.sep) || f.startsWith('catalogue-hd' + path.sep) || f.startsWith('photos-hd' + path.sep) || f.startsWith('photos-lieux' + path.sep) || f.startsWith('illustrations-garages' + path.sep) || f.startsWith('illustrations-glitchs' + path.sep) ? f : path.join('assets', path.basename(f)), f.endsWith('.css') ? miniCSS(fs.readFileSync(full, 'utf8')) : fs.readFileSync(full));
 }
 // (miniature de la grange retirée le 06/12/2026 : origine non vérifiable)
 // icônes pour le JS client : injectées en tête de app.js
