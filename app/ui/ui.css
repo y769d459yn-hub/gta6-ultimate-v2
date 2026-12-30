@@ -863,3 +863,5 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .gfh-img,.gpx-img,.gcm-img{aspect-ratio:2/1}
 @media (orientation:landscape) and (max-height:500px){.gfh-img{aspect-ratio:21/8}}
 .gf-ok{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;color:#9fe6bf;font-size:13px}.gf-ok .ic{width:16px;height:16px;flex:none;color:#3ddc84;margin-top:1px}
+
+.xgar-c{display:none!important}
