@@ -39,7 +39,7 @@ async function essaiPanneau(page, base, journal = console.log) {
   ok(e.vis && e.niv === 'réduit' && e.nom === nom && !memeCam(c0, e.cam), 'déplacer la carte : fiche réduite automatiquement, repère conservé, carte déplacée');
   c0 = e.cam; await pincer(195, 300, 40, 110); e = await etat();
   ok(e.vis && e.niv === 'réduit' && e.nom === nom && e.cam[2] !== c0[2], 'zoom à deux doigts avec la fiche réduite : zoom appliqué, fiche et repère conservés');
-  c0 = e.cam; await page.tap('[data-acs-p]'); await att(500); e = await etat();
+  c0 = e.cam; { const b = await page.locator('[data-acs-p]').first().boundingBox(); const x = b.x + b.width / 2, y = b.y + b.height / 2; await T('touchStart', [[x, y, 1]]); await att(60); await T('touchEnd', []); } await att(500); e = await etat(); // vrai toucher (CDP) : page.tap exige hasTouch, absent de la WebView Android pilotée
   ok(e.niv === 'intermédiaire' && memeCam(c0, e.cam), 'toucher la poignée : retour à mi-hauteur');
   const sel = await page.evaluate(() => { const s = window.__CARTE.atlas.selected && window.__CARTE.atlas.selected(); return s ? s.id : document.querySelector('.atp-panel h2') && document.querySelector('.atp-panel h2').textContent; });
   ok(!!sel, 'repère toujours sélectionné sur la carte');
