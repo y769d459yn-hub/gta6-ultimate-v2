@@ -15,7 +15,7 @@ const SITE = 'https://gta6facile.fr/';
 
 // lourds ou inutiles dans l'appli : les images HD restent sur le site (chargées à la demande)
 const DISTANTS = ['catalogue-hd', 'photos-hd'];
-const EXCLUS = new Set([...DISTANTS, 'admin', 'sw.js', 'ads.txt', 'CNAME', '.nojekyll', 'robots.txt', 'sitemap.xml', 'llms.txt', 'manifest.webmanifest']);
+const EXCLUS = new Set([...DISTANTS, 'admin', 'sw.js', 'ads.txt', 'CNAME', '.nojekyll', 'robots.txt', 'sitemap.xml', 'lastmod-etat.json', 'llms.txt', 'manifest.webmanifest']);
 
 if (!fs.existsSync(path.join(SRC, 'index.html'))) { console.error('docs/ est vide : lance d\'abord node scripts/build.mjs'); process.exit(1); }
 fs.rmSync(OUT, { recursive: true, force: true });

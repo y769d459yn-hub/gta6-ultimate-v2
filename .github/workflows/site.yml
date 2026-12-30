@@ -48,6 +48,21 @@ jobs:
           commit=$(echo "$pub" | sed -n 's/.*"commit":"\([0-9a-f]*\)".*/\1/p')
           if ! echo "$pub" | grep -q '"erreur":true' && [ -n "$sha" ] && [ "$sha" = "${{ steps.contenu.outputs.sha }}" ] && [ "$commit" = "$GITHUB_SHA" ]; then echo "rien=1" >> "$GITHUB_OUTPUT"; echo "Rien de nouveau."; fi
 
+      # Dates lastmod du plan du site (scripts/lastmod.mjs) : l'état publié avec la dernière version du site est relu pour
+      # conserver la date des pages inchangées ; seules les pages nouvelles ou modifiées prennent la date du jour.
+      # Absent (404, première publication) : référence du dépôt (data/lastmod.json). Illisible : publication reportée.
+      - name: Relire les dates de la version en ligne
+        if: steps.deja.outputs.rien != '1'
+        run: |
+          code=$(curl -sS --max-time 30 --retry 3 --retry-all-errors -o "$RUNNER_TEMP/lastmod-etat.json" -w '%{http_code}' "https://gta6facile.fr/lastmod-etat.json?t=$(date +%s)" || echo 000)
+          if [ "$code" = "200" ] && node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))" "$RUNNER_TEMP/lastmod-etat.json"; then
+            echo "LASTMOD_ETAT=$RUNNER_TEMP/lastmod-etat.json" >> "$GITHUB_ENV"
+          elif [ "$code" = "404" ]; then
+            echo "::warning::lastmod-etat.json absent en ligne : dates calculées depuis data/lastmod.json"
+          else
+            echo "::error::état des dates illisible (HTTP $code) : publication reportée pour ne pas dater artificiellement les pages"; exit 1
+          fi
+
       - name: Construire le site
         if: steps.deja.outputs.rien != '1'
         env:
@@ -58,6 +73,10 @@ jobs:
             rm -f data-admin/contenu.json
             CONTENU_ERREUR=1 node scripts/build.mjs
           fi
+
+      - name: Contrôler les dates du plan du site
+        if: steps.deja.outputs.rien != '1'
+        run: node scripts/test-lastmod.mjs
 
       - name: Contrôler le site (avertissement seulement)
         if: steps.deja.outputs.rien != '1'

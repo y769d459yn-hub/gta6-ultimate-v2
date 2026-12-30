@@ -7,6 +7,7 @@ import { icon, iconDefs } from './icons.mjs';
 const ICONE_PAR_TRACE = new Map(Object.entries(iconDefs).map(([n, d]) => [d[1], n]).reverse());
 import { validate } from './validate.mjs';
 import { silhouette } from './silhouettes.mjs';
+import { empreinte as empreinteLastmod, calculerDates, aujourdhuiParis } from './lastmod.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'docs');
@@ -4566,22 +4567,22 @@ self.addEventListener('fetch', (e) => {
 `);
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /appli/\nSitemap: ${site.url}/sitemap.xml\n`);
 const indexable = pages.filter(({ p, html }) => !p.endsWith('.html') && !html.includes('noindex'));
-// lastmod : date à laquelle le contenu principal de la page a réellement changé (empreinte du <main>, gardée dans data/lastmod.json)
+// lastmod : date de la dernière modification significative de la page (texte visible du <main>), voir scripts/lastmod.mjs.
+// Référence du dépôt (data/lastmod.json, reconstituée depuis l'historique Git) + état publié relu en ligne par la
+// publication (LASTMOD_ETAT) : une page inchangée garde sa date, une page nouvelle ou modifiée prend la date du jour,
+// une date inconnue n'est jamais inventée (lastmod omis).
 const LM_F = path.join(ROOT, 'data', 'lastmod.json');
-const LM = fs.existsSync(LM_F) ? JSON.parse(fs.readFileSync(LM_F, 'utf8')) : {};
-const today = new Date().toISOString().slice(0, 10);
-const empreinte = (html) => crypto.createHash('sha1').update(((html.match(/<main[\s\S]*<\/main>/) || [html])[0]).replace(/\s+/g, ' ')).digest('hex').slice(0, 16);
-const LM2 = {};
-for (const { p, html } of indexable) {
-  const h = empreinte(html), old = LM[p];
-  const actu = p.startsWith('actualites/') && N[p.split('/')[1]] && N[p.split('/')[1]].date;
-  const verifie = p.startsWith('astuces/') && A[p.split('/')[1]] && A[p.split('/')[1]].verifie; // première fois : la date connue (actualité, vérification), sinon la dernière mise à jour du site
-  // contenu changé : date du jour en local ; sur GitHub (modification faite dans l'administration), date de cette modification (site.majLe), stable d'une publication à l'autre
-  LM2[p] = { h, d: old && old.h === h ? old.d : old ? (process.env.CI ? site.majLe : today) : (actu || verifie || site.majLe) };
-}
-if (!process.env.CI) fs.writeFileSync(LM_F, JSON.stringify(LM2, null, 0).replace(/},"/g, '},\n"') + '\n');
+const lireEtat = (f) => { try { return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; } catch (e) { console.warn(`état lastmod illisible (${f}) : ${e.message}`); return null; } };
+const LM_BASE = lireEtat(LM_F) || {};
+const LM_PUBLIE = lireEtat(process.env.LASTMOD_ETAT);
+if (process.env.LASTMOD_ETAT && !LM_PUBLIE) console.warn('::warning::état lastmod publié absent : dates calculées depuis data/lastmod.json seulement');
+const LM_JOUR = process.env.LASTMOD_AUJOURDHUI || aujourdhuiParis();
+// empreinte du HTML tel qu'il est écrit dans docs/ (après incertDiscret)
+const { etat: LM2, stats: LMS } = calculerDates(indexable.map(({ p, html }) => ({ p, h: empreinteLastmod(incertDiscret(html)) })), [LM_PUBLIE, LM_BASE], LM_JOUR);
+console.log(`lastmod : ${LMS.conservees} dates conservées, ${LMS.modifiees.length} pages modifiées et ${LMS.nouvelles.length} nouvelles datées du ${LM_JOUR}, ${LMS.sansDate.length} sans date (lastmod omis)`);
+write('lastmod-etat.json', JSON.stringify(LM2));
 const imgDe = (p) => { const s = p.match(/^vehicules\/([^/]+)\/$/); if (!s) return ''; const x = CATALOGUE.vehicules.find((y) => y.slug === s[1]); const f = x && x.img ? `catalogue/${x.img}` : PHOTOS[s[1]] ? `photos/${PHOTOS[s[1]].fichier}` : ''; return f && !IMG_RETIREES.has(cleImg(f)) ? `<image:image><image:loc>${site.url}/${f}</image:loc></image:image>` : ''; };
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map(({ p }) => `<url><loc>${site.url}/${p}</loc><lastmod>${LM2[p].d}</lastmod>${imgDe(p)}</url>`).join('\n')}\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map(({ p }) => `<url><loc>${site.url}/${p}</loc>${LM2[p].d ? `<lastmod>${LM2[p].d}</lastmod>` : ''}${imgDe(p)}</url>`).join('\n')}\n</urlset>\n`);
 write('.nojekyll', '');
 write('llms.txt', `# ${M}
 
