@@ -28,5 +28,46 @@
  "hors_test": {
   "ocelot-jugular": "déjà conforme (réponse en tête, sans comparatif calculé) : ni test ni témoin",
   "pegassi-tempesta": "déjà conforme : ni test ni témoin"
- }
+ },
+ "journal": [
+  {
+   "date": "2026-12-30",
+   "branche": "claude/seo-p1-p2",
+   "rupture": "À partir de la mise en ligne de ce lot, comparer les périodes avant et après séparément : le traitement des fiches test a été renforcé et une fiche témoin a été corrigée.",
+   "test": {
+    "modifiees": [
+     "maibatsu-manchez",
+     "obey-tailgater-s",
+     "declasse-vigero-zx-convertible",
+     "vapid-aleutian",
+     "annis-hellion-95"
+    ],
+    "nature": "Corps seulement : réponse rapide enrichie (zones d'apparition, clé, traceur, prix d'immatriculation et revente, d'après GTABase). Titre, description, H1 et URL inchangés. Aucun lien entrant ajouté vers ces fiches.",
+    "inchangees": [
+     "benefactor-dubsta",
+     "piccia-furia",
+     "principe-lectro",
+     "canis-mesa",
+     "ubermacht-rebla-gts"
+    ]
+   },
+   "temoins": {
+    "modifiees": [
+     "vapid-stanier-55"
+    ],
+    "nature": "Correction d'erreur avérée (page officielle Rockstar des éditions) : Vintage Vice City Pack et garage Shore Court au lieu de « édition Ultimate » et « Bonita Court ». Description, réponse rapide, emplacement et étapes modifiés ; titre, H1 et URL inchangés. À exclure des comparaisons, ou à analyser à part, à partir de la mise en ligne.",
+    "inchangees": [
+     "pegassi-infernus",
+     "declasse-tulip-72",
+     "bravado-gauntlet-hellfire",
+     "bravado-banshee",
+     "bravado-sojourn",
+     "albany-manana-77",
+     "pfister-comet-88",
+     "canis-crawler-82",
+     "vapid-montagne-xl"
+    ]
+   }
+  }
+ ]
 }

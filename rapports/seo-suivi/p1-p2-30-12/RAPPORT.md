@@ -113,7 +113,17 @@ Aucun emplacement inventé : ces véhicules n'ont pas de point fixe, ce sont des
 | Dans le sitemap | 81 | 138 |
 | Mots, médiane (minimum) | 286 (80) | 383 (244) |
 | Liens entrants contextuels, médiane (minimum) | 11 (1 : wheee-disc) | 8 (4 : hidden-charges) |
-| « Détectée, non indexée » au 07/12 | — (fiches créées après) | 132 sur 138, jamais explorées |
+| « Détectée, non indexée » (relevé GSC au 07/12, dernier relevé par URL) | — (fiches créées après) | 132 sur 138, jamais explorées **à cette date** |
+| Pages avec impressions sur 3 mois (export du 30/12) | 3 pages, 9 impressions | page `missions/` (611) + **62 fiches** (607) |
+
+**Clarification de l'incohérence** :
+- Les deux chiffres sont exacts, mais ils ne portent pas sur la même période.
+- Au 07/12, 132 fiches missions n'avaient jamais été explorées.
+- Sur les trois mois jusqu'au 30/12, 62 fiches missions ont obtenu des impressions. Elles ont donc été explorées et indexées après le 07/12.
+- L'export de couverture du 25/12 ne donne plus le détail par URL : 246 pages « détectées, non indexées » sur tout le site, sans répartition.
+- L'état actuel exact de chaque mission est donc inconnu. Au moins 62 sur 138 ont été indexées ; les 76 autres ne le sont peut-être pas encore.
+- Les armes, publiées vers le 16/12, n'ont presque aucune impression (3 pages) : c'est le vrai point bloquant.
+- L'inspection des 6 URL ci-dessous, et un export par URL de « Détectée, actuellement non indexée », permettront de trancher.
 
 **Hypothèses**, non démontrées :
 - priorité d'exploration faible pour un domaine récent ;
@@ -156,3 +166,43 @@ Aucun obstacle technique n'a été trouvé (canonical, robots, sitemap et statut
 - Essais navigation : 18/18 en 390×844 et en 820×1180. Essais carte : 29/29 sur les deux formats.
 - Banc de compatibilité contre le paquet 1.0.0 et le build 175 : tous les contrôles OK sauf un, dont sauvegardes, hors ligne, retour arrière, pages glitch retirées, 0 erreur JavaScript et 0 erreur 404.
   - Un seul KO : le nombre de repères attendu, codé en dur (9 017). Il y en a 9 019, avec les 2 ajouts légitimes décrits au § 1.1.
+
+## Contrôles avant fusion (30/12, après validation du propriétaire)
+
+**Sources revérifiées** (pages relues le 30/12) :
+- **Stanier '55** : sur la page officielle Rockstar des éditions, l'objet `vvc-vapid-stanier` porte `ultimate:false` et `vintage-vice-city:true`, alors que `classic-cars` porte `ultimate:true`.
+  - GTABase : « incluse dans le pack Vintage Vice City, bonus de précommande », « garée devant l'Ocean View Hotel sur Shore Drive ».
+  - GTABase, article sur les receleurs : « The Shore Court Garage, part of the Vintage Vice City Pack ».
+- **Royal Ruby** : GTABase indique « one of the Key Valuables of Vespucci Mansion », « Standard Tracker », 29 900 $ et revente 33 000 $.
+- **Ridgway** : GTABase et VGC concordent (codes 010317 et 085355, char impossible à immatriculer, fusil Cold War 556).
+- **Fiches test** : zones de la carte thermique GTABase, clé traditionnelle ou cloneur, prix et revente. Tout est conforme, texte par texte.
+
+**Repères de la carte** :
+- Avant : 9 205 au total, 9 017 affichés par défaut. Après : 9 206 et 9 019.
+- Les deux repères en plus :
+  - Le repère exact du Ridgway au bunker, `o-standout-vehicle-063`, est maintenant affiché, la fiche étant confirmée.
+  - La Chino « drapeau cubain », `o-vehicle-spawn-095`, était masquée par l'ancienne zone erronée du Ridgway, à 53 m.
+- Aucun identifiant de repère retiré par rapport à main. `v-hauners-ridgway` est conservé, masqué comme doublon, et la progression liée reste lue.
+- Le banc de compatibilité a été actualisé : nouveaux nombres attendus, contrôle « code identique » pour la 1.0.2, nouveau libellé du garage en 1.0.2.
+
+**Compatibilité** (simulation Chromium avec les modules natifs simulés) :
+| Version | Résultat |
+|---|---|
+| 1.0.0 | 25/25 |
+| 1.0.1 | 25/25 |
+| 1.0.2 (build 175, code ab3df40f) | 25/25 |
+
+Les contrôles couvrent les sauvegardes invité, les missions cochées, le garage, les favoris, le mode hors ligne, le retour arrière, et vérifient qu'il n'y a ni erreur JavaScript ni page 404.
+
+**Test SEO** : les modifications sont consignées dans `data/seo-test.json` (champ `journal`).
+- Rupture de série à la date de mise en ligne.
+- 5 fiches test enrichies, corps seulement.
+- 1 témoin corrigé (Stanier '55), à exclure des comparaisons ou à analyser à part.
+- 9 témoins inchangés.
+
+**Non-régression** :
+- `npm test` 0 erreur ; `app-verifier` 0 erreur ; hash de code ab3df40f.
+- Navigation 18/18 et carte 29/29, sur les deux formats.
+- seo-diff : les 7 mêmes changements, sitemap et robots.txt identiques.
+
+**Sauvegarde** : workflow « Sauvegarde complète » lancé sur main eeba6913 (release brouillon), plus un bundle git local.
