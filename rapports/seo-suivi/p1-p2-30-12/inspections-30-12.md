@@ -53,3 +53,15 @@ Inspections faites par le propriétaire le 30/12, après la mise en ligne de la 
 - Les dates sont identiques à la reconstitution validée (0 écart) ; 2 pages n'ont pas de lastmod (operations-gangs, caches-argent) ; `/lastmod-etat.json` est en ligne.
 - Nouvelles dates : armes du 16/12 au 30/12 ; missions au 28/12 (129) ou au 30/12 (10, dont sunset) ; garages et glitchs au 30/12.
 - Le sitemap peut être renvoyé dans Search Console, une seule fois. Les suivis J+7, J+14 et J+28 mesurent séparément les effets de #309 et de #310.
+
+## Renvoi du sitemap (propriétaire)
+- Sitemap corrigé renvoyé avec succès dans Google Search Console le **30/12/2026 à 17 h 26**.
+- Dernière lecture par Google avant le renvoi : le 30/12/2026, sans heure relevée. Elle a donc pu avoir lieu avant la publication de la correction (vers 15 h).
+- Date de référence pour mesurer les effets de la correction du sitemap (#310) : **30/12/2026 17 h 26**.
+
+## Lecture des effets (règle de suivi)
+- **PR #309 (optimisations SEO, publiée le 30/12 vers 11 h 40)** : effets possibles sur le CTR, la position et les impressions des pages réécrites (Royal Ruby, Ridgway, Stanier '55, codes des coffres, astuces, carte, billets marqués, glitch du hot-dog, fiches du test SEO).
+- **PR #310 (correction du sitemap, publiée vers 15 h, renvoyée à 17 h 26)** : effets possibles sur la découverte, l'exploration et l'indexation, surtout pour les pages que #309 n'a pas modifiées (fiches armes, missions hors les 10 qui ont reçu « Armes liées »).
+- Les deux mises en ligne ont eu lieu le même jour. Une même page peut être concernée par les deux, par exemple /missions/sunset/ (bloc « Armes liées » et nouvelle date). Toute attribution reste une hypothèse tant qu'elle n'est pas étayée par des données par URL.
+- Pas de conclusion avant J+7. Les variations de Search Console sur quelques jours ne sont pas significatives, à cause du délai d'exploration et des fluctuations normales.
+- Aucune modification SEO supplémentaire jusqu'à nouvel ordre du propriétaire (30/12).
