@@ -1,6 +1,6 @@
 {
   "_note": "Rubrique Glitchs. Un glitch n'est publié que si au moins une source a été réellement lue (« lu »: true). Le statut est éditorial : les votes des joueurs ne le changent jamais automatiquement. Statuts : fonctionnel, documente, a-reverifier, non-confirme, corrige, faux. Quand une nouvelle version du jeu est ajoutée dans versions-jeu.json, tout glitch « fonctionnel » ou « documente » établi sur une version plus ancienne s'affiche « À revérifier » (avec son dernier statut connu) jusqu'à un nouveau contrôle.",
-  "verifieLe": "2026-12-13",
+  "verifieLe": "2026-12-30",
   "glitchs": [
     {
       "id": "g7",
@@ -1907,6 +1907,197 @@
           "note": "Non publiée (consigne du propriétaire) : recherche interne à poursuivre jusqu'à une preuve sur la dernière version."
         }
       ]
+    },
+    {
+      "id": "g18",
+      "slug": "hot-dog-emerald-springs",
+      "titre": "Glitch argent GTA 6 : le glitch du hot-dog à Emerald Springs (solo)",
+      "court": "Argent avec deux hot-dogs (Emerald Springs)",
+      "publie": true,
+      "cat": "argent",
+      "statut": "fonctionnel",
+      "version": "01.003.001",
+      "etabliLe": "2026-12-29",
+      "verifieLe": "2026-12-30",
+      "publieLe": "2026-12-30",
+      "dernierFonctionnement": "2026-12-30",
+      "utilite": 3,
+      "resume": "Le glitch du hot-dog augmente la valeur d'un sac de butin à chaque réussite : avec un hot-dog dans chaque main, pose puis ramasse le sac dans un petit recoin du ponton d'Emerald Springs. La méthode se fait seul, sans échelle ni changement de personnage, et fonctionne après la mise à jour du 8 décembre 2026.",
+      "gain": "La valeur du sac augmente à chaque réussite. Exemples rapportés après la mise à jour du 8 décembre 2026 : un sac passé de 8 400 $ à 227 800 $ en environ deux minutes et demie sur Xbox Series S, un autre de 8 960 $ à 241 160 $. Le gain dépend de ce que le sac vaut au départ.",
+      "gainCourt": "Valeur du sac augmentée à chaque réussite",
+      "difficulte": "moyenne",
+      "difficulteNote": "Trouver le bon angle dans le recoin demande souvent plusieurs essais",
+      "duree": "Quelques minutes",
+      "plateformes": [
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "mode": "Histoire",
+      "afficherPrerequis": true,
+      "prerequis": [
+        [
+          "Sac de butin",
+          "Un sac contenant déjà des objets de valeur : billets marqués ou drogue, par exemple. Le gain dépend de ce qu'il vaut déjà."
+        ],
+        [
+          "Deux hot-dogs",
+          "Achetés au stand Chihuahua Hotdogs d'Emerald Springs : 4 $ chacun, 8 $ au total. Ne les mange pas : il faut en tenir un dans chaque main pendant toute la manipulation."
+        ],
+        [
+          "Sauvegarde",
+          "Fais une sauvegarde manuelle avant d'essayer : la valeur du sac peut aussi baisser."
+        ],
+        [
+          "Revente",
+          "Un receleur qui accepte le contenu du sac (voir les emplacements ci-dessous)."
+        ]
+      ],
+      "etapes": [
+        {
+          "t": "Rends-toi à Emerald Springs, le parc au bord de l'eau au nord du comté de Kelly."
+        },
+        {
+          "t": "Entre dans le parc et suis le chemin sur la gauche jusqu'au stand Chihuahua Hotdogs, sous les parasols rouges et jaunes près de l'eau. Achète deux hot-dogs."
+        },
+        {
+          "t": "Fais demi-tour, passe devant le guichet du Sky Ride et monte la rampe en bois."
+        },
+        {
+          "t": "Enjambe la balustrade pour entrer dans la petite section triangulaire du ponton, entourée de balustrades."
+        },
+        {
+          "t": "Place-toi dos à la balustrade que tu viens d'enjamber, un hot-dog dans chaque main."
+        },
+        {
+          "t": "Ouvre la roue (maintiens L1 sur PS5 ou LB sur Xbox, puis R1 ou RB pour les objets), sélectionne le sac et pose-le (maintiens Rond ou B)."
+        },
+        {
+          "t": "Tourne la caméra avec le stick droit, sans déplacer ton personnage, jusqu'à voir l'invite de ramassage, puis ramasse le sac (Triangle ou Y)."
+        },
+        {
+          "t": "Réussite : le sac revient tout seul sur le dos de ton personnage, sans animation, et sa valeur augmente. Si ton personnage se retourne pour le ramasser normalement, c'est raté : ajuste un peu ta position dans le triangle et recommence."
+        },
+        {
+          "t": "Répète tant que la valeur monte, puis revends le contenu chez un receleur avant de recommencer."
+        }
+      ],
+      "emplacements": [
+        {
+          "n": 1,
+          "carte": "o-street-food-106",
+          "nom": "Chihuahua Hotdogs · Emerald Springs : stand des hot-dogs ; le ponton du Sky Ride, où se fait la manipulation, est juste à côté"
+        },
+        {
+          "n": 0,
+          "carte": "o-fence-013",
+          "nom": "Yasmani (Little Cuba) : meilleur prix pour les bijoux et les billets marqués, chapitre 3"
+        },
+        {
+          "n": 0,
+          "carte": "o-fence-012",
+          "nom": "Tyrone (La Perle) : meilleur prix pour la drogue, chapitre 3"
+        }
+      ],
+      "risques": [
+        "La manipulation est capricieuse : l'angle exact dans le triangle demande souvent plusieurs essais.",
+        "Au-delà d'un certain montant, la valeur du sac cesse de monter, baisse ou revient à zéro : revends son contenu régulièrement.",
+        "Méthode non reconnue par Rockstar : une prochaine mise à jour du jeu peut la corriger."
+      ],
+      "problemes": [
+        [
+          "Ton personnage se retourne pour ramasser le sac",
+          "Tu n'es pas au bon angle : décale-toi légèrement dans le triangle, dos à la balustrade, et recommence."
+        ],
+        [
+          "La valeur ne monte plus ou baisse",
+          "Le sac a atteint sa limite : revends son contenu, ou recharge ta sauvegarde si la valeur a chuté."
+        ]
+      ],
+      "preuve": "Test publié par Vice le 29 décembre 2026 (Brent Koepp, captures du jeu à chaque étape) : méthode réussie après la mise à jour du 8 décembre 2026 (01.003.001), la dernière version du jeu. progressbar.gg la classe « fonctionnelle » au 30 décembre 2026 d'après les retours des joueurs et situe le stand sur le même repère de carte (street-food-106). Variante « deux sodas » (réfrigérateur de Yasmani, toit du Pulpo Rojo) rapportée par des joueurs seulement : non publiée faute de test. Aucun visuel autorisé disponible (captures de Vice soumises à droits) : fiche sans image.",
+      "sources": [
+        {
+          "id": "vice-hotdog",
+          "nom": "Vice",
+          "titre": "GTA 6 Hot Dog Glitch – How to Do the New Money Exploit",
+          "date": "2026-12-29",
+          "url": "https://www.vice.com/en/article/gta-6-hot-dog-glitch/",
+          "langue": "en",
+          "type": "article",
+          "lu": true,
+          "dit": "Test de l'auteur avec captures : emplacement, prix des hot-dogs, étapes, signe de réussite, limite de valeur ; fonctionne après la mise à jour 1.003.001 du 8 décembre."
+        },
+        {
+          "id": "progressbar-hotdog",
+          "nom": "progressbar.gg",
+          "titre": "GTA 6 Money Glitch: What Still Works After the 8 December Update",
+          "date": "2026-12-30",
+          "url": "https://progressbar.gg/gta6/money-glitch/",
+          "langue": "en",
+          "type": "article",
+          "lu": true,
+          "dit": "Classé « Works, reported » (retours des joueurs, découvert le 27 décembre) ; deux hot-dogs à 4 $, un dans chaque main ; exemple 8 960 $ → 241 160 $ ; les sacs plafonnent."
+        },
+        {
+          "id": "gamerant-hotdog",
+          "nom": "Game Rant",
+          "titre": "New Hot Dog Stash Bag Duplication Glitch in GTA 6",
+          "date": "2026-12",
+          "url": "https://gamerant.com/gta-6-hot-dog-infinite-money-stash-bag-glitch/",
+          "langue": "en",
+          "type": "article",
+          "lu": false,
+          "dit": "Résumé lu par extraits de recherche seulement (page inaccessible) : mêmes étapes près du guichet du Sky Ride."
+        },
+        {
+          "id": "numerama",
+          "nom": "Numerama",
+          "titre": "Un bug de GTA 6 permet d’être riche rapidement",
+          "date": "2026-12-01",
+          "url": "https://www.numerama.com/pop-culture/2388475-un-bug-de-gta-6-permet-detre-riche-rapidement-et-il-na-toujours-pas-ete-corrige.html",
+          "langue": "fr",
+          "type": "article",
+          "lu": true,
+          "dit": "Commandes de la roue pour poser et ramasser un sac (L1/LB, R1/RB, Rond/B, Triangle/Y), reprises ici."
+        }
+      ],
+      "retours": {
+        "confirmations": [
+          [
+            "Méthode réussie par l'auteur après la mise à jour du 8 décembre 2026.",
+            "vice-hotdog"
+          ],
+          [
+            "Classée fonctionnelle au 30 décembre 2026 d'après les joueurs.",
+            "progressbar-hotdog"
+          ]
+        ],
+        "problemes": [
+          [
+            "Manipulation capricieuse, angle difficile à trouver.",
+            "vice-hotdog"
+          ],
+          [
+            "La valeur plafonne puis baisse ou revient à zéro.",
+            "vice-hotdog"
+          ]
+        ],
+        "solutions": [
+          [
+            "Sauvegarder avant et revendre régulièrement.",
+            "vice-hotdog"
+          ]
+        ]
+      },
+      "videos": [],
+      "variantes": [],
+      "historique": [
+        {
+          "date": "2026-12-30",
+          "statut": "fonctionnel",
+          "note": "Méthode vérifiée sur la dernière version du jeu (01.003.001, mise à jour du 8 décembre 2026)."
+        }
+      ],
+      "image": ""
     }
   ],
   "_politique": "Politique du propriétaire (13/12/2026) : seuls les glitchs « fonctionnel » (vérifiés sur la dernière version du jeu) sont publics. « À vérifier », « non confirmé », « patché » et « faux » restent uniquement dans ce registre interne, avec leur historique, pour éviter de les réintégrer par erreur. À chaque nouvelle version du jeu, un glitch fonctionnel établi sur une version plus ancienne est retiré automatiquement jusqu'à sa revérification. Ancienne adresse redirigée (champ « redirige ») seulement vers une méthode réellement équivalente ; sinon page absente (404) et hors plan du site."
