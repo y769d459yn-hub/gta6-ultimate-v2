@@ -1,0 +1,47 @@
+# Inspections Search Console du 30/12/2026, avec contrôles techniques
+
+Inspections faites par le propriétaire le 30/12, après la mise en ligne de la PR #309 (main 5d4aa962). Les contrôles techniques ont été faits le même jour sur la production.
+
+## Résultats des inspections
+| URL | État Google | Exploration | Mots | Liens entrants (HTML) | Profondeur |
+|---|---|---|---|---|---|
+| /armes/ | Indexée | — | — | — | 1 |
+| /armes/kalinga-50/ | **URL inconnue de Google** (aucun sitemap ni page d'origine détectés). Test en direct positif, indexable ; avertissements non critiques sur les métadonnées d'image. | jamais | 476 | 16 | 2 |
+| /armes/m350/ | Indexée | — | 126 | 3 | 2 |
+| /missions/ | Indexée | — | — | — | 1 |
+| /missions/sunset/ | **Détectée via sitemap.xml, non indexée** | jamais | 358 | 15 | 2 |
+| /missions/hidden-charges/ | Indexée | — | 513 | 5 | 2 |
+
+## Contrôles techniques (faits constatés)
+- **Sitemap de production** : un seul fichier, 833 URL, déclaré dans robots.txt. **Les 81 fiches armes indexables y figurent**, dont kalinga-50. Les deux fiches en noindex volontaire (wheee-disc, glr40) n'y figurent pas, ce qui est normal.
+- **Liens HTML internes** : exploration complète depuis l'accueil.
+  - Les 81 fiches armes sont atteintes par des liens `<a href>`, toutes à 2 clics de l'accueil.
+  - kalinga-50 reçoit 16 liens dans le contenu principal : page armes/, autres fiches armes, mission « Safe Word ».
+- **Balises** : canonical vers elle-même, aucune balise noindex (`max-image-preview:large`), réponse 200. C'est identique pour les fiches indexées et non indexées.
+- **Métadonnées d'image** :
+  - Le JSON-LD contient un `ImageObject` avec `contentUrl` et `creditText`, mais sans `creator`, `license`, `acquireLicensePage` ni `copyrightNotice`. Ce sont des champs facultatifs : leur absence déclenche les avertissements non critiques.
+  - La M350, indexée, a exactement la même structure : ce n'est donc **pas un obstacle à l'indexation**.
+  - Les images répondent 200 (webp, 12 à 13 Ko).
+  - Ajouter une licence supposerait de connaître les droits des images GTABase : je ne recommande rien sans base fiable.
+- **Anomalie technique** : les dates `lastmod` du sitemap sont figées.
+  - 819 URL sur 833 portent 2026-12-04, y compris les fiches armes créées le 16/12 et les pages modifiées le 30/12.
+  - Cause : en CI, une page nouvelle ou modifiée reçoit `site.majLe`, une date calculée qui plafonne au 04/12, et `data/lastmod.json` n'est jamais mis à jour dans le dépôt.
+  - Effet possible (hypothèse) : le sitemap ne signale à Google ni les nouvelles pages ni les mises à jour.
+
+## Fiches indexées contre fiches non indexées
+- **Points communs** : même gabarit, même date de création (armes le 16/12, missions le 11/12), même `lastmod` dans le sitemap, mêmes balises. Toutes accessibles à 2 clics.
+- **Le contenu et le maillage ne sont pas le facteur discriminant** : les fiches non indexées en ont même davantage (kalinga-50 : 476 mots et 16 liens, contre 126 mots et 3 liens pour la M350 indexée).
+- **Hypothèse principale, non démontrée** : un retard de découverte et d'exploration côté Google, c'est-à-dire la priorité donnée à un domaine récent.
+  - Pour kalinga-50, « aucun sitemap référent » laisse penser que Google n'a pas relu le sitemap depuis la création des fiches armes.
+  - À vérifier : la date de « Dernière lecture » du sitemap dans Search Console (rapport Sitemaps).
+- Aucun obstacle technique bloquant n'a été trouvé.
+
+## Recommandations (en attente de l'accord du propriétaire)
+1. **Corriger les dates `lastmod`** pour qu'elles reflètent la vraie date de création ou de modification. C'est une correction technique sans effet sur les titres, descriptions ou URL.
+2. Dans Search Console, **renvoyer le sitemap une seule fois** (pas de demande d'indexation en série) et noter la date de dernière lecture.
+3. Ne pas modifier les pages déjà positionnées. Ne rien faire sur les métadonnées d'image tant que les droits ne sont pas établis.
+
+## Vérification à J+7 (06/01/2027)
+- Réinspecter les deux URL non indexées : /armes/kalinga-50/ et /missions/sunset/.
+- Relever la date de dernière lecture du sitemap.
+- Mesurer le nombre de fiches armes avec impressions (3 au 30/12).
