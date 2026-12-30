@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { controlerSitemap, aujourdhuiParis } from './lastmod.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'docs');
@@ -82,6 +83,18 @@ for (const u of urls) {
 }
 const indexables = [...pages].filter(([p, h]) => p !== '404.html' && !/<meta name="robots" content="[^"]*noindex/.test(h)).length;
 if (urls.length !== indexables) err(`sitemap : ${urls.length} adresses pour ${indexables} pages indexables`);
+// dates lastmod : concordance plan du site / état / pages, aucune date figée ni artificielle (scripts/lastmod.mjs)
+{
+  const lire = (f) => { try { return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; } catch { return null; } };
+  const etat = lire(path.join(OUT, 'lastmod-etat.json'));
+  if (!etat) err('lastmod-etat.json absent du site construit');
+  else {
+    const jour = process.env.LASTMOD_AUJOURDHUI || aujourdhuiParis();
+    const E = controlerSitemap({ sitemap: sm, base: BASE, etat, etats: [lire(process.env.LASTMOD_ETAT), lire(path.join(ROOT, 'data', 'lastmod.json'))], aujourdhui: jour,
+      pagesHtml: (p) => { const f = path.join(OUT, p, 'index.html'); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null; } });
+    E.slice(0, 20).forEach(err); if (E.length > 20) err(`lastmod : ${E.length - 20} autres erreurs`);
+  }
+}
 const robots = fs.readFileSync(path.join(OUT, 'robots.txt'), 'utf8');
 if (!robots.includes(`Sitemap: ${BASE}sitemap.xml`)) err('robots.txt : ligne Sitemap absente');
 if (/Disallow: \/\s*$/m.test(robots)) err('robots.txt bloque tout le site');
