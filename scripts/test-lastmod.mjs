@@ -9,7 +9,16 @@ let n = 0; const ok = (cond, msg) => { assert.ok(cond, msg); n++; };
 // 1. empreinte : seul le texte visible du contenu principal compte
 ok(empreinte(A) === empreinte(page('<p class="nouvelle-classe">Texte <b>de</b>   la fiche.</p>')), 'balisage seul : contenu inchangé');
 ok(empreinte(A) === empreinte(A.replace('menu', 'autre menu').replace('pied', 'autre pied')), 'en-tête et pied de page ignorés');
-ok(empreinte(A) === empreinte(page('<p>Texte de la fiche.</p>', '<section class="related"><h2>Voir aussi</h2><a href="/x/">X</a></section>')), 'bloc de liens associés ignoré');
+const R1 = page('<p>Texte de la fiche.</p>', '<section class="related"><h2>Voir aussi</h2><a href="/x/">X</a></section>');
+ok(empreinte(A) !== empreinte(R1), 'bloc de liens éditoriaux ajouté : contenu changé');
+ok(empreinte(R1) !== empreinte(R1.replace('href="/x/"', 'href="/y/"')), 'cible d’un lien éditorial modifiée : contenu changé');
+ok(empreinte(R1) === empreinte(R1.replace('<a href="/x/">', '<a class="carte" href="/x/">')), 'classe d’un lien seule : contenu inchangé');
+ok(empreinte(A) === empreinte(page('<nav class="fil"><a href="/">Accueil</a></nav><p>Texte de la fiche.</p>')), 'fil d’Ariane ignoré');
+ok(empreinte(A) !== empreinte(page('<nav class="related"><a href="/z/">Z</a></nav><p>Texte de la fiche.</p>')), 'nav « related » éditoriale prise en compte');
+const LD = (o) => A.replace('</head>', `<script type="application/ld+json">${JSON.stringify(o)}</script></head>`);
+ok(empreinte(A) !== empreinte(LD({ '@type': 'WebPage', name: 'X' })), 'données structurées ajoutées : contenu changé');
+ok(empreinte(LD({ '@type': 'HowTo', dateModified: '2026-12-01' })) !== empreinte(LD({ '@type': 'HowTo', dateModified: '2026-12-20' })), 'données structurées modifiées : contenu changé');
+ok(empreinte(LD({ '@type': 'WebPage', name: 'X' })) === empreinte(LD({ '@type': 'WebPage', name: 'X' }).replace('{"@type"', '{ "@type"')), 'mise en forme du JSON-LD ignorée');
 ok(empreinte(A) === empreinte(page('<p>Texte de la fiche.</p><svg><path d="M0"/></svg>')), 'icône ignorée');
 ok(empreinte(A) !== empreinte(page('<p>Texte corrigé de la fiche.</p>')), 'texte modifié : contenu changé');
 ok(empreinte(A) !== empreinte(page('<p>Texte de la fiche.</p><img src="a.webp" alt="Photo du véhicule">')), 'nouvelle image décrite : contenu changé');

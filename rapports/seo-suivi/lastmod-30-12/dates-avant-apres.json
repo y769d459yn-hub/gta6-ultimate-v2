@@ -1,5 +1,5 @@
 {
-"_note": "Dates lastmod du plan du site : production du 30/12/2026 (avant) et reconstitution depuis l'historique Git (après). null = date non établie, lastmod omis.",
+"_note": "Dates lastmod du plan du site : production du 30/12/2026 (avant) et reconstitution depuis l'historique Git (après : texte, liens éditoriaux et données structurées). null = date non établie, lastmod omis.",
 "pages": {
 "/": {
 "avant": "2026-12-04",
@@ -11,15 +11,15 @@
 },
 "/actualites/": {
 "avant": "2026-12-08",
-"apres": "2026-12-08"
+"apres": "2026-12-30"
 },
 "/actualites/bande-annonce-1/": {
 "avant": "2023-12-05",
-"apres": "2026-11-24"
+"apres": "2026-12-04"
 },
 "/actualites/bande-annonce-2/": {
 "avant": "2025-05-06",
-"apres": "2026-11-24"
+"apres": "2026-12-04"
 },
 "/actualites/gta-6-online-nouveautes/": {
 "avant": "2026-12-04",
@@ -27,15 +27,15 @@
 },
 "/actualites/mise-a-jour-1-002-002/": {
 "avant": "2026-11-23",
-"apres": "2026-11-24"
+"apres": "2026-12-04"
 },
 "/actualites/pas-de-mode-en-ligne/": {
 "avant": "2026-12-04",
-"apres": "2026-11-24"
+"apres": "2026-12-04"
 },
 "/actualites/precharge-212-go/": {
 "avant": "2026-11-17",
-"apres": "2026-11-24"
+"apres": "2026-12-04"
 },
 "/actualites/premiers-codes-decouverts/": {
 "avant": "2026-12-08",
@@ -43,7 +43,7 @@
 },
 "/actualites/report-mai-2026/": {
 "avant": "2026-12-04",
-"apres": "2026-11-24"
+"apres": "2026-12-30"
 },
 "/actualites/report-novembre-2026/": {
 "avant": "2026-12-04",
@@ -55,7 +55,7 @@
 },
 "/actualites/ventes-premier-jour/": {
 "avant": "2026-12-04",
-"apres": "2026-11-25"
+"apres": "2026-12-04"
 },
 "/armes/": {
 "avant": "2026-12-04",
@@ -399,7 +399,7 @@
 },
 "/astuces/argent-debut/": {
 "avant": "2026-12-04",
-"apres": "2026-12-02"
+"apres": "2026-12-06"
 },
 "/astuces/armes-gratuites/": {
 "avant": "2026-12-04",
@@ -443,11 +443,11 @@
 },
 "/astuces/changer-de-look/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/changer-de-personnage/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/chasse/": {
 "avant": "2026-12-04",
@@ -459,11 +459,11 @@
 },
 "/astuces/code-focus-infini/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/codes-coffres/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-30"
 },
 "/astuces/codes-connus/": {
 "avant": "2026-12-04",
@@ -507,7 +507,7 @@
 },
 "/astuces/fourgons-blindes/": {
 "avant": "2026-12-04",
-"apres": "2026-12-01"
+"apres": "2026-12-07"
 },
 "/astuces/garder-son-argent/": {
 "avant": "2026-12-04",
@@ -519,7 +519,7 @@
 },
 "/astuces/liste-randy/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-28"
 },
 "/astuces/livrer-vehicule/": {
 "avant": "2026-12-04",
@@ -539,7 +539,7 @@
 },
 "/astuces/ou-vendre-butin/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/astuces/ouvrir-compte-bancaire/": {
 "avant": "2026-12-04",
@@ -551,7 +551,7 @@
 },
 "/astuces/peche/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/personnaliser-voiture/": {
 "avant": "2026-12-04",
@@ -559,7 +559,7 @@
 },
 "/astuces/planque-perdue/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/planques/": {
 "avant": "2026-12-04",
@@ -567,7 +567,7 @@
 },
 "/astuces/plongees-kenton/": {
 "avant": "2026-12-07",
-"apres": "2026-11-29"
+"apres": "2026-12-07"
 },
 "/astuces/premier-avion/": {
 "avant": "2026-12-04",
@@ -575,7 +575,7 @@
 },
 "/astuces/preparer-installation/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/astuces/preteurs-sur-gages/": {
 "avant": "2026-12-02",
@@ -623,11 +623,11 @@
 },
 "/astuces/vendre-voitures-moses/": {
 "avant": "2026-12-04",
-"apres": "2026-11-29"
+"apres": "2026-12-30"
 },
 "/astuces/vendre-voitures-randy/": {
 "avant": "2026-12-04",
-"apres": "2026-11-29"
+"apres": "2026-12-23"
 },
 "/astuces/vitello-cyberlines/": {
 "avant": "2026-12-04",
@@ -667,7 +667,7 @@
 },
 "/collection/boite-a-livres/": {
 "avant": "2026-12-04",
-"apres": "2026-12-08"
+"apres": "2026-12-23"
 },
 "/collection/caisse-jaune/": {
 "avant": "2026-12-04",
@@ -695,7 +695,7 @@
 },
 "/collection/fresque-1010/": {
 "avant": "2026-12-04",
-"apres": "2026-11-25"
+"apres": "2026-12-23"
 },
 "/collection/magazine-de-style/": {
 "avant": "2026-12-04",
@@ -707,11 +707,11 @@
 },
 "/collection/meditation/": {
 "avant": "2026-12-04",
-"apres": "2026-12-08"
+"apres": "2026-12-23"
 },
 "/collection/message-dans-une-bouteille/": {
 "avant": "2026-12-04",
-"apres": "2026-11-25"
+"apres": "2026-12-23"
 },
 "/collection/meteorite/": {
 "avant": "2026-12-04",
@@ -727,11 +727,11 @@
 },
 "/collection/piece-de-voiture-wyman/": {
 "avant": "2026-12-04",
-"apres": "2026-12-08"
+"apres": "2026-12-23"
 },
 "/collection/playlist-unique/": {
 "avant": "2026-12-04",
-"apres": "2026-11-25"
+"apres": "2026-12-23"
 },
 "/collection/scan-waink/": {
 "avant": "2026-12-04",
@@ -771,7 +771,7 @@
 },
 "/dossiers/argent-rapide/": {
 "avant": "2026-12-04",
-"apres": "2026-12-01"
+"apres": "2026-12-30"
 },
 "/dossiers/caches-argent/": {
 "avant": "2026-12-04",
@@ -811,7 +811,7 @@
 },
 "/dossiers/radios/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/dossiers/secrets/": {
 "avant": "2026-12-04",
@@ -827,7 +827,7 @@
 },
 "/encyclopedie/": {
 "avant": "2026-12-04",
-"apres": "2026-12-08"
+"apres": "2026-12-10"
 },
 "/encyclopedie/ambrosia/": {
 "avant": "2026-12-04",
@@ -863,7 +863,7 @@
 },
 "/encyclopedie/economie/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/encyclopedie/edition-ultimate/": {
 "avant": "2026-12-04",
@@ -1059,7 +1059,7 @@
 },
 "/lieux/": {
 "avant": "2026-12-07",
-"apres": "2026-12-06"
+"apres": "2026-12-07"
 },
 "/lieux/act-basket/": {
 "avant": "2026-12-04",
@@ -1323,7 +1323,7 @@
 },
 "/mentions-legales/": {
 "avant": "2026-12-04",
-"apres": "2026-12-04"
+"apres": "2026-12-24"
 },
 "/missions/": {
 "avant": "2026-12-04",
@@ -1455,7 +1455,7 @@
 },
 "/missions/cooties/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/credit-check/": {
 "avant": "2026-12-04",
@@ -1499,7 +1499,7 @@
 },
 "/missions/don-gone/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/donnies-lost-drugs/": {
 "avant": "2026-12-04",
@@ -1563,7 +1563,7 @@
 },
 "/missions/headliners/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/heavy-lifting/": {
 "avant": "2026-12-04",
@@ -1679,7 +1679,7 @@
 },
 "/missions/photo-shoot/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/pick-up-a-gun/": {
 "avant": "2026-12-04",
@@ -1731,7 +1731,7 @@
 },
 "/missions/safe-word/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/save-for-the-future/": {
 "avant": "2026-12-04",
@@ -1763,7 +1763,7 @@
 },
 "/missions/spin-on-this/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/starting-from-zero/": {
 "avant": "2026-12-04",
@@ -1779,7 +1779,7 @@
 },
 "/missions/sunset/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/swamped/": {
 "avant": "2026-12-04",
@@ -1815,7 +1815,7 @@
 },
 "/missions/the-missing-link/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/this-is-a-free-call-from/": {
 "avant": "2026-12-04",
@@ -1843,7 +1843,7 @@
 },
 "/missions/twist-wrist-smash-grab/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/tyrone/": {
 "avant": "2026-12-04",
@@ -1863,7 +1863,7 @@
 },
 "/missions/vcia-takedown/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/missions/watch-it/": {
 "avant": "2026-12-04",
@@ -1887,7 +1887,7 @@
 },
 "/vehicules/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/vehicules/airgator-airboat-09/": {
 "avant": "2026-12-04",
@@ -1947,7 +1947,7 @@
 },
 "/vehicules/annis-venturas-blvd-elegy-90/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-30"
 },
 "/vehicules/ascot-paragon/": {
 "avant": "2026-12-04",
@@ -2015,11 +2015,11 @@
 },
 "/vehicules/bottcher-buzzard-attack-chopper/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/bottcher-police-buzzard/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-23"
 },
 "/vehicules/bravado-aphid/": {
 "avant": "2026-12-04",
@@ -2191,7 +2191,7 @@
 },
 "/vehicules/calder-cb69/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-23"
 },
 "/vehicules/calder-dibnah/": {
 "avant": "2026-12-04",
@@ -2383,11 +2383,11 @@
 },
 "/vehicules/dinka-chavos-xs/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/dinka-double-t/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/dinka-enduro/": {
 "avant": "2026-12-04",
@@ -2403,7 +2403,7 @@
 },
 "/vehicules/dinka-verus/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/dundreary-arcturus-93/": {
 "avant": "2026-12-04",
@@ -2479,7 +2479,7 @@
 },
 "/vehicules/grotti-cheetah-95/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-30"
 },
 "/vehicules/grotti-itali-gto/": {
 "avant": "2026-12-04",
@@ -2531,7 +2531,7 @@
 },
 "/vehicules/hvy-airtug/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/hvy-bulldozer/": {
 "avant": "2026-12-04",
@@ -2543,7 +2543,7 @@
 },
 "/vehicules/hvy-mixer/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/hvy-ripley/": {
 "avant": "2026-12-04",
@@ -2715,7 +2715,7 @@
 },
 "/vehicules/lombike/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-16"
 },
 "/vehicules/lure-predator-l20s/": {
 "avant": "2026-12-04",
@@ -2767,7 +2767,7 @@
 },
 "/vehicules/mallard-flammes/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/vehicules/mammoth-dodo/": {
 "avant": "2026-12-04",
@@ -2775,7 +2775,7 @@
 },
 "/vehicules/mammoth-patriot-92/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-23"
 },
 "/vehicules/mammoth-streamer216/": {
 "avant": "2026-12-04",
@@ -2827,7 +2827,7 @@
 },
 "/vehicules/nagasaki-nimbe/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/nagasaki-sfb-1000/": {
 "avant": "2026-12-04",
@@ -2875,7 +2875,7 @@
 },
 "/vehicules/pegassi-bati-801/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-23"
 },
 "/vehicules/pegassi-faggio/": {
 "avant": "2026-12-04",
@@ -2887,15 +2887,15 @@
 },
 "/vehicules/pegassi-speeder/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-23"
 },
 "/vehicules/pegassi-tempesta/": {
 "avant": "2026-12-04",
-"apres": "2026-12-23"
+"apres": "2026-12-30"
 },
 "/vehicules/pegassi-toros/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/pegassi-valiant-tempesta/": {
 "avant": "2026-12-04",
@@ -2903,7 +2903,7 @@
 },
 "/vehicules/pegassi-vitello/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/pfister-astron/": {
 "avant": "2026-12-04",
@@ -2919,7 +2919,7 @@
 },
 "/vehicules/pfister-growler/": {
 "avant": "2026-12-04",
-"apres": "2026-12-28"
+"apres": "2026-12-30"
 },
 "/vehicules/pfister-neon/": {
 "avant": "2026-12-04",
@@ -2931,11 +2931,11 @@
 },
 "/vehicules/principe-alvino-v1/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/principe-esskey/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-23"
 },
 "/vehicules/principe-lectro/": {
 "avant": "2026-12-04",
@@ -2951,7 +2951,7 @@
 },
 "/vehicules/rb-s-ii/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-16"
 },
 "/vehicules/reynolds-kit-car/": {
 "avant": "2026-12-04",
@@ -2971,7 +2971,7 @@
 },
 "/vehicules/rugger-rhode/": {
 "avant": "2026-12-04",
-"apres": "2026-12-11"
+"apres": "2026-12-16"
 },
 "/vehicules/schyster-deviant-72/": {
 "avant": "2026-12-04",
@@ -3103,7 +3103,7 @@
 },
 "/vehicules/vapid-dominator-buggy/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-30"
 },
 "/vehicules/vapid-dominator-gt/": {
 "avant": "2026-12-04",
@@ -3119,7 +3119,7 @@
 },
 "/vehicules/vapid-ganado/": {
 "avant": "2026-12-04",
-"apres": "2026-12-17"
+"apres": "2026-12-30"
 },
 "/vehicules/vapid-golfer/": {
 "avant": "2026-12-04",

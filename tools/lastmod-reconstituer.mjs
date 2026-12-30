@@ -1,7 +1,7 @@
 // Reconstitue data/lastmod.json (date de la dernière modification significative de chaque page) depuis l'historique Git.
 //
 // 1) Rejouer : pour chaque jour de l'historique de main (dernier commit du jour, premier parent), construire le site
-//    dans un worktree temporaire et garder le <main> de chaque page indexable (instantané compressé).
+//    dans un worktree temporaire et garder le contenu significatif (scripts/lastmod.mjs) de chaque page indexable (instantané compressé).
 //      node tools/lastmod-reconstituer.mjs rejouer <dossier-instantanes>
 // 2) Dater : comparer les empreintes (scripts/lastmod.mjs) d'un jour à l'autre ; la date d'une page est le dernier jour
 //    où son texte significatif a changé (ou celui de sa première apparition).
@@ -14,7 +14,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { empreinte } from '../scripts/lastmod.mjs';
+import { contenuSignificatif, hacher } from '../scripts/lastmod.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [mode, DIR, ...args] = process.argv.slice(2);
@@ -29,7 +29,7 @@ function pagesIndexables(docs) {
     if (/^(appli|admin)\//.test(p)) continue;
     const html = fs.readFileSync(f, 'utf8');
     if (/<meta name="robots" content="[^"]*noindex/.test(html)) continue;
-    R[p] = (html.match(/<main[\s\S]*<\/main>/) || [''])[0];
+    R[p] = contenuSignificatif(html); // texte, liens éditoriaux et données structurées
   } } };
   walk(docs); return R;
 }
@@ -59,7 +59,7 @@ if (mode === 'rejouer') {
   const date = {}; let prec = {};
   for (const f of jours) {
     const d = f.slice(0, 10); const R = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(DIR, f))));
-    const H = Object.fromEntries(Object.entries(R).map(([p, m]) => [p, empreinte(m)]));
+    const H = Object.fromEntries(Object.entries(R).map(([p, c]) => [p, hacher(c)]));
     for (const [p, h] of Object.entries(H)) if (prec[p] !== h) date[p] = d;
     prec = H;
   }

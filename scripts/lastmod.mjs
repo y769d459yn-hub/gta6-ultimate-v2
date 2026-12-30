@@ -1,6 +1,10 @@
 // Dates lastmod du plan du site : date de la dernière modification SIGNIFICATIVE de chaque page.
-// Significative = le texte visible du contenu principal (<main>) a changé. Ne comptent pas : le balisage seul
-// (classes, icônes, mise en page), les blocs de liens associés (section/nav « related ») et la navigation.
+// Significative = l'un de ces éléments a changé :
+//   - le texte visible du contenu principal (<main>), texte alternatif des images compris ;
+//   - les liens éditoriaux du contenu principal (cible et texte), blocs « related » / « Pour aller plus loin » compris ;
+//   - les données structurées (JSON-LD), comparées après normalisation.
+// Ne comptent pas : le balisage seul (classes, icônes, mise en page), le menu et le fil d'Ariane (<nav> hors « related »),
+// l'en-tête et le pied de page communs.
 //
 // État des dates :
 //   - data/lastmod.json : référence du dépôt, reconstituée depuis l'historique Git (tools/lastmod-reconstituer.mjs) ;
@@ -17,17 +21,26 @@ const decoder = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z0-9]+);/gi, (m, e) => {
   return ENT[e.toLowerCase()] ?? m;
 });
 
+export function donneesStructurees(html) {
+  return [...String(html).matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => {
+    try { return JSON.stringify(JSON.parse(m[1])); } catch { return m[1].replace(/\s+/g, ' ').trim(); }
+  }).join('\n');
+}
+
 export function texteSignificatif(html) {
   let m = (String(html).match(/<main[\s\S]*<\/main>/) || [String(html)])[0];
   m = m.replace(/<(script|style|svg|template)\b[\s\S]*?<\/\1>/g, ' ')
-    .replace(/<section class="related[\s\S]*?<\/section>/g, ' ')
-    .replace(/<nav\b[\s\S]*?<\/nav>/g, ' ')
+    .replace(/<nav\b(?![^>]*class="[^"]*\brelated\b)[\s\S]*?<\/nav>/g, ' ')
     .replace(/<img\b[^>]*?\balt="([^"]*)"[^>]*>/g, ' [img $1] ')
+    .replace(/<a\b[^>]*?\bhref="([^"]*)"[^>]*>/g, ' [lien $1] ')
     .replace(/<[^>]+>/g, ' ');
   return decoder(m).replace(/\s+/g, ' ').trim();
 }
 
-export const empreinte = (html) => crypto.createHash('sha1').update(texteSignificatif(html)).digest('hex').slice(0, 16);
+export const contenuSignificatif = (html) => texteSignificatif(html) + '\n' + donneesStructurees(html);
+
+export const hacher = (contenu) => crypto.createHash('sha1').update(contenu).digest('hex').slice(0, 16);
+export const empreinte = (html) => hacher(contenuSignificatif(html));
 
 export const aujourdhuiParis = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
 
