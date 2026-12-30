@@ -45,3 +45,11 @@ Inspections faites par le propriétaire le 30/12, après la mise en ligne de la 
 - Réinspecter les deux URL non indexées : /armes/kalinga-50/ et /missions/sunset/.
 - Relever la date de dernière lecture du sitemap.
 - Mesurer le nombre de fiches armes avec impressions (3 au 30/12).
+
+## Suite : correction lastmod publiée le 30/12 (PR #310, main 37a2ccd1)
+- Sauvegarde complète faite avant la fusion : `sauvegarde-2026-12-30-1456`, sur main 5d4aa962.
+- Publication réussie. Le contrôle « Application mobile » a été annulé avant toute compilation, conformément à la consigne « aucun nouveau build ». Code de l'appli inchangé : ab3df40f.
+- Production contrôlée : 833 URL dans le sitemap, toutes en 200, indexables, avec un canonical correct.
+- Les dates sont identiques à la reconstitution validée (0 écart) ; 2 pages n'ont pas de lastmod (operations-gangs, caches-argent) ; `/lastmod-etat.json` est en ligne.
+- Nouvelles dates : armes du 16/12 au 30/12 ; missions au 28/12 (129) ou au 30/12 (10, dont sunset) ; garages et glitchs au 30/12.
+- Le sitemap peut être renvoyé dans Search Console, une seule fois. Les suivis J+7, J+14 et J+28 mesurent séparément les effets de #309 et de #310.
