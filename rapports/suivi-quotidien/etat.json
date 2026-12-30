@@ -1,6 +1,6 @@
 {
   "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "open_gta6_map_revision": "ba217ce3",
   "carte_reperes": 8175,
   "flamants": {
@@ -628,5 +628,16 @@
     "version_jeu": "aucune version après 930.087.001 / 01.003.001 (08/12)",
     "glitchs_publics": 0,
     "branche_en_cours": "claude/garages-premium (refonte garages + gestion des repères trouvés) : en attente de validation visuelle et des 21 illustrations ; ni fusion ni TestFlight"
+  },
+  "controle_30_12": {
+    "main": "37a2ccd1 (#304 à #310 fusionnées le 30/12 ; #309 SEO P1-P2, #310 dates lastmod)",
+    "suivi_seo": "2 anomalies attendues (404 glitchs/duplication-sacs-butin/ et glitchs/randy-sans-traceur/, règle du 13/12), 0 alerte, 157 pages < 150 mots",
+    "sitemap": "833 URL, toutes 200, indexables, canonical correcte ; lastmod reconstituées (17 dates, 2 omises) ; /lastmod-etat.json en ligne ; renvoyé dans GSC par le propriétaire le 30/12 17 h 26",
+    "reseaux": "6 liens data-evt reseau/* (2 en-tête, 2 menu, 2 pied), menu ouvert : 6 visibles ; LG_EVT ok ; 0 erreur JS (ordi, iPhone 15, Pixel 7)",
+    "jeu": "aucune version après 01.003.001 (08/12) : glitchs inchangés",
+    "appli": "app-bundle --images-1280 + app-verifier sur l'équivalent de main : 0 erreur, 137,4 Mo ; paquet distant 20261230145824, code ab3df40f (= build 175, 1.0.2 soumise à Apple par le propriétaire) ; CI « Application mobile » : 5d4aa962 succès (après relance iOS, simulateur), 37a2ccd1 annulée volontairement (consigne « aucun nouveau build »)",
+    "publication": "dernier « Publier le site » 37a2ccd1 succès ; 0 échec sur les 30 dernières ; avertissements : Node 20 déprécié, lastmod-etat absent (première publication, normal)",
+    "brouillons": "#253 et #260 ouverts en brouillon",
+    "suivis_programmes": "SEO J+7 06/01, J+14 13/01, J+28 27/01 (10 h 12 Paris), effets #309 / #310 distingués"
   }
 }
