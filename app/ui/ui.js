@@ -589,7 +589,7 @@
     const f = faites(), H = histoire(), fH = H.filter((m) => f.has(m.id)).length, p = H.length ? Math.round(fH / H.length * 100) : 0, nx = prochaine(), sp = sansSpoil();
     const iNx = nx ? D.missions.indexOf(nx) : D.missions.length;
     const q = norm(MG.q || '').split(' ').filter(Boolean), Fc = D.missions.filter((m) => m.fac), fF = Fc.filter((m) => f.has(m.id)).length;
-    const L = D.missions.filter((m) => (!MG.cache || !f.has(m.id)) && (MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man)) && (!q.length || q.every((w) => norm([m.n, m.en, m.dn].filter(Boolean).join(' ')).includes(w))));
+    const L = D.missions.filter((m) => (!MG.cache || !f.has(m.id)) && (q.length || MG.vue === 'toutes' || (MG.vue === 'histoire' ? !m.fac : MG.vue === 'fac' ? m.fac : m.man)) && (!q.length || q.every((w) => norm([m.n, m.en, m.dn].filter(Boolean).join(' ')).includes(w))));
     const cacher = (m) => sp && !f.has(m.id) && D.missions.indexOf(m) > iNx;
     const ligne = (m) => `<div class="mr${f.has(m.id) ? ' fait' : ''}${m.id === courant ? ' cur' : ''}"><button class="ck" data-mf="${m.id}" aria-pressed="${f.has(m.id)}" aria-label="Mission faite">${ic('check')}</button>
       <a href="#/m/${m.id}"><span class="num">${m.tache ? 'T' : m.k != null ? m.k : ''}</span><span class="mn${cacher(m) ? ' flou' : ''}">${esc(m.n)}</span>${m.man ? `<span class="tg w" title="Manquable">${ic('warn')}</span>` : ''}${m.fac ? '<span class="tg">F</span>' : ''}</a></div>`;
@@ -600,17 +600,18 @@
       <div class="card hero mh"><div style="min-width:0">${nx ? `<div class="sub" style="margin-top:6px">Prochaine</div><a href="#/m/${nx.id}" class="nx"><b>${nx.k}. ${esc(nx.n)}</b>${ic('next')}</a>` : '<b>Histoire terminée</b>'}</div></div>
       <button class="xsp xsp-c" role="switch" aria-checked="${sp}" data-spoil><span class="xsp-i">${ic('eyeoff')}</span><span class="xsp-t"><b>Mode anti-spoiler</b><small>Floute les missions à venir</small></span><span class="xsw"><i></i></span></button>
       <div class="chips" role="group" aria-label="Filtrer">${VUES.map(([k, l]) => `<button class="chip" data-mv="${k}" aria-pressed="${MG.vue === k}">${l}</button>`).join('')}</div>
-      <label class="srch">${ic('search')}<input type="search" data-mq placeholder="Rechercher une mission" value="${esc(MG.q || '')}" enterkeyhint="search" autocomplete="off"></label>
+      <label class="srch">${ic('search')}<input type="search" data-mq placeholder="Rechercher dans toutes les missions" value="${esc(MG.q || '')}" enterkeyhint="search" autocomplete="off"></label>
+      ${q.length ? '<div class="sub" role="status">Recherche dans toutes les catégories</div>' : ''}
       <div class="mtl"><span>${L.length} mission${L.length > 1 ? 's' : ''}</span><button class="lnk" data-mcache aria-pressed="${!!MG.cache}">${MG.cache ? 'Afficher les faites' : 'Masquer les faites'}</button><button class="lnk" data-mtout="1">Tout déplier</button><button class="lnk" data-mtout="0">Tout replier</button></div>
       ${ch ? `<div class="chaps">${ch}</div>` : '<p class="vide-msg">Aucune mission ne correspond.</p>'}`;
   }
   function brancherMissions(racine, courant) {
     const r = racine.querySelector('.liste') || racine;
-    const maj = () => { const pos = r === racine ? window.scrollY : r.scrollTop; const ouverts = $$('details.chap', r).map((d) => d.open); r.innerHTML = missionsHtml(courant); $$('details.chap', r).forEach((d, i) => { if (ouverts[i] != null) d.open = ouverts[i]; }); brancherMissions(racine, courant); if (r === racine) window.scrollTo(0, pos); else r.scrollTop = pos; };
+    const maj = (recherche = false) => { const pos = r === racine ? window.scrollY : r.scrollTop; const ouverts = recherche ? [] : $$('details.chap', r).map((d) => d.open); r.innerHTML = missionsHtml(courant); $$('details.chap', r).forEach((d, i) => { if (ouverts[i] != null) d.open = ouverts[i]; }); brancherMissions(racine, courant); if (r === racine) window.scrollTo(0, pos); else r.scrollTop = pos; };
     $$('[data-mf]', r).forEach((b) => b.addEventListener('click', () => { const f = faites(), id = b.dataset.mf; f.has(id) ? f.delete(id) : f.add(id); ecrire('missions', [...f]); toast(f.has(id) ? 'Mission marquée comme faite' : 'Mission marquée à faire'); if (f.has(id) && window.gfAvisSucces) window.gfAvisSucces(); maj(); if (courant) majFicheMission(); }));
     $$('[data-mcache]', r).forEach((b) => b.addEventListener('click', () => { MG.cache = !MG.cache; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
     $$('[data-mtout]', r).forEach((b) => b.addEventListener('click', () => { const o = b.dataset.mtout === '1'; MG.tout = o ? 1 : 0; $$('details.chap', r).forEach((d) => { d.open = o; }); }));
-    let tq; const iq = $('[data-mq]', r); if (iq) iq.addEventListener('input', () => { MG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(); const i = $('[data-mq]', r); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
+    let tq; const iq = $('[data-mq]', r); if (iq) iq.addEventListener('input', () => { MG.q = iq.value; clearTimeout(tq); tq = setTimeout(() => { maj(true); const i = $('[data-mq]', r); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); });
     $$('[data-mv]', r).forEach((b) => b.addEventListener('click', () => { MG.vue = b.dataset.mv; try { sessionStorage.setItem('ui:missions', JSON.stringify(MG)); } catch (e) { /* */ } maj(); }));
     $$('[data-spoil]', r).forEach((b) => b.addEventListener('click', () => { const P = lire('prefs', {}) || {}; P.spoil = P.spoil === 'off' ? '' : 'off'; ecrire('prefs', P); toast(P.spoil ? 'Spoilers masqués : touche un nom flou pour le lire' : 'Spoilers affichés'); maj(); }));
   }
