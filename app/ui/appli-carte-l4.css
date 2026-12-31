@@ -156,3 +156,46 @@ body.l4-haut .l4-pr{display:none}
   .acs-a .acs-au{min-width:96px}
   .l4-row{gap:6px}
 }
+
+/* ===== lot 5 : explorer cette zone, préparer, suivre, reprendre ===== */
+.l4-fams{list-style:none;margin:8px 0 0;padding:0}
+.l4-fams .l4-ft{width:100%}
+.l4-zs{list-style:none;margin:0 0 6px;padding:0 0 0 58px}
+.l4-zs li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;min-height:44px;padding:4px 0;border-top:1px solid #1d232b;color:#D5DBE2;font-size:15px}
+.l4-zs li span{flex:1;min-width:0}.l4-zs em{font-style:normal;color:#AEB6C0;font-size:14px}
+.l4-b2--s{min-height:44px;padding:0 12px;font-size:14px}
+.l4-b2--w{width:100%;justify-content:center;margin:10px 0 2px}
+.l4-maj{width:100%;justify-content:center;margin:8px 0 0;border-color:#12EBD0;color:#12EBD0}
+.l4-vide{display:grid;gap:10px;padding:14px 0}.l4-vide p{margin:0;color:#C9D0D8}
+.l4-seg--n{display:flex}.l4-seg--n button{flex:1}
+.l4-dep{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:10px 0;border-top:1px solid #1d232b;border-bottom:1px solid #1d232b}
+.l4-dep .l4-fi{flex:none}.l4-dep .l4-rt{flex:1;min-width:0}.l4-pn{font-style:normal;font-weight:800;color:#A47CFF;font-size:17px}
+.l4-depc{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.l4-depc[hidden]{display:none}
+.l4-note{display:grid;gap:4px;margin:12px 0;padding:12px 14px;border-radius:14px;background:#141a22;color:#C9D0D8;font-size:14.5px}.l4-note b{color:#fff;font-size:15.5px}
+.l4-et{counter-reset:none}.l4-et li{display:flex;align-items:center;gap:12px;min-height:48px}
+.l4-et .l4-r{width:100%}
+.l4-n{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#1b222b;border:1.5px solid #3A424D;color:#fff;font:800 13px/1 Inter,system-ui,sans-serif}
+.l4-n--cur{background:#12EBD0;border-color:#12EBD0;color:#03110F}.l4-n--ok{background:#0f6b5d;border-color:#0f6b5d;color:#fff}.l4-n--pas{border-style:dashed;color:#AEB6C0}
+.l4-ind2{margin:12px 0;padding:12px 14px;border-radius:14px;background:#141a22}.l4-ind2 small{display:block;color:#A47CFF;font-weight:800;font-size:12.5px;letter-spacing:.4px;text-transform:uppercase}.l4-ind2 p{margin:4px 0 0;color:#F2F4F5}
+.l4-act--3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.l4-act--3 .l4-b2{justify-content:center;padding:0 6px;font-size:14px}
+.l4-conf{margin-top:10px;padding:12px;border-radius:14px;border:1px solid #3A424D}.l4-conf p{margin:0 0 8px;color:#D5DBE2}.l4-conf[hidden]{display:none}
+.l4-chip--col{border-color:#A47CFF!important;color:#E4D8FF!important}
+/* tracé : points numérotés et pointillés discrets, au-dessus des repères sans les masquer ni capter les touchers */
+.l5-trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:6;overflow:visible}
+.l5-pl{fill:none;stroke:#F2F4F5;stroke-opacity:.75;stroke-width:2;stroke-dasharray:4 6;stroke-linecap:round}
+.l5-pt circle{fill:#0B0E13;fill-opacity:.88;stroke:#F2F4F5;stroke-width:2}
+.l5-pt text{fill:#fff;font:800 12px/1 Inter,system-ui,sans-serif;text-anchor:middle}
+.l5-pt.is-cur circle{fill:#12EBD0;fill-opacity:1;stroke:#0B0E13}.l5-pt.is-cur text{fill:#03110F;font-size:13px}
+.l5-pt.is-ok circle{fill:#0f6b5d;fill-opacity:1;stroke:#0B0E13}.l5-pt.is-ok path{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.l5-pt.is-pas circle{stroke-dasharray:3 3}
+body.l5-choix .atp-stage{cursor:crosshair}
+@media (prefers-reduced-motion:reduce){.l5-pl{stroke-dasharray:none;stroke-opacity:.5}}
+@media (max-width:360px){.l4-act--3{grid-template-columns:1fr 1fr}.l4-act--3 .l4-b2:last-child{grid-column:1/-1}.l4-zs{padding-left:14px}}
+/* lot 5 : la carte reste visible au-dessus du panneau pendant la préparation et le suivi */
+@media (max-width:899px){.l4[data-vue=zone],.l4[data-vue=prep],.l4[data-vue=col],.l4[data-vue=etapes],.l4[data-vue=fin],.l4[data-vue=rep]{max-height:min(60vh,calc(100% - 190px))}}
+/* lot 5 : familles dépliables (la sous-liste passe sous la ligne), titre lu sans cadre de focus, invitation au compte écartée du panneau */
+.l4-fams .l4-fl{flex-wrap:wrap}.l4-fams .l4-zs{flex:1 0 100%}
+.l4 #l4-t:focus{outline:none;box-shadow:none}
+.l4-sx{display:block;font-size:13.5px;color:#9AA3AE}
+body:has(.l4:not([hidden])) [data-player-invite]{bottom:auto!important;top:calc(env(safe-area-inset-top,0px) + 128px)!important}

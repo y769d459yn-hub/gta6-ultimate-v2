@@ -60,12 +60,17 @@
   };
   function fermer(annuler = true) {
     if (box.hidden) return;
+    const v0 = vue;
+    if (annuler && ses && ['col', 'etapes'].includes(v0)) { ses.actif = false; ecrireSes(); } // fermer pendant une collecte : pause (reprise plus tard)
+    if (annuler && ses && v0 === 'fin') { ses = null; ecrireSes(); } // collecte terminée : rien à reprendre
+    if (v0 === 'prep') { choixDep = false; document.body.classList.remove('l5-choix'); }
+    if (surFermer && (v0 === 'zone' || (v0 === 'prep' && annuler))) { const a = surFermer; surFermer = null; a(); }
     if (vue === 'filtres' && annuler) brouillon = null; // fermer sans appliquer : le brouillon est abandonné
     if (vue === 'rech') portee = 'partout'; // chaque nouvelle recherche porte d'abord sur toute la carte
     box.hidden = true; vue = ''; retour = null; document.body.classList.remove('l4-on', 'l4-haut'); box.removeAttribute('data-vue');
     if (d0 && d0.isConnected && d0 !== document.body) d0.focus({ preventScroll: true }); d0 = null;
     document.body.classList.remove('acs-full'); if (window.__ACS_VOIR && panel.hidden) window.__ACS_VOIR();
-    majBarre();
+    majBarre(); if (typeof relancerTrace === 'function') relancerTrace();
   }
   const tete = (t, sous, o = {}) => `<div class="l4-h">${o.retour ? `<button type="button" class="l4-i" data-l4-ret aria-label="Retour">${SV(I.back, 22)}</button>` : ''}<div class="l4-ht">${o.kick ? `<p class="l4-k" style="--c:${o.kc || '#12EBD0'}">${esc(o.kick)}</p>` : ''}<h2 id="l4-t">${esc(t)}</h2>${sous ? `<p class="l4-s">${sous}</p>` : ''}</div>${o.droite || ''}<button type="button" class="l4-i" data-l4-x aria-label="Fermer">${SV(I.x, 22)}</button></div>`;
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) { e.stopPropagation(); fermer(); } }, true);
@@ -91,6 +96,9 @@
     row.innerHTML = `<button type="button" class="l4-chip l4-chip--f" data-l4="filtres" aria-haspopup="dialog">${SV(I.sl, 18)}<span>Filtres${n ? ` (${n})` : ''}</span></button>${temp}${chips}
       <button type="button" class="l4-chip l4-chip--atr" data-l4="atr" aria-pressed="${!!C.opt.cacheT}" title="Masque les objets déjà trouvés ; les lieux sans suivi restent affichés"><i aria-hidden="true"></i><span>À trouver</span></button>
       <button type="button" class="l4-chip" data-l4="favs" aria-haspopup="dialog">${SV(I.heart, 17)}<span>Favoris</span></button>`;
+    // collecte en pause : raccourci affiché seulement tant qu'une collecte est enregistrée (jamais de bouton permanent)
+    let enP = false; try { enP = !!localStorage.getItem('gf:carte-collecte:' + (localStorage.getItem('lg:sb-uid') || 'invite')); } catch (e) { /* */ }
+    if (enP && !(typeof ses !== 'undefined' && ses && ses.actif)) row.insertAdjacentHTML('afterbegin', `<button type="button" class="l4-chip l4-chip--col" data-l5-chip aria-haspopup="dialog">${SV('<path d="M9 5v14M15 5v14"/>', 16)}<span>Collecte en pause</span></button>`);
     row.scrollLeft = 0;
   }
   row.addEventListener('click', (e) => {
@@ -99,13 +107,14 @@
     if (b.dataset.l4 === 'favs') return ouvrirReperes('favs');
     if (b.dataset.l4 === 'atr') { C.opt.cacheT = !C.opt.cacheT; C.comptes(); C.applyFilter(); majBarre(); dire(C.opt.cacheT ? 'À trouver activé : les objets déjà trouvés sont masqués' : 'À trouver désactivé : les objets trouvés sont de nouveau affichés'); return; }
     if (b.hasAttribute('data-l4-fin')) return finFavoris();
+    if (b.hasAttribute('data-l5-chip')) { if (!ouvrirReprise()) majBarre(); return; }
     if (b.dataset.l4Cx) { const k = b.dataset.l4Cx; C.unsolo(); C.state.pop = ''; C.sel.delete(k); delete C.subs[k]; C.state.vide = !C.sel.size; C.applyFilter(); majBarre(); }
   });
   // bas de carte : « Voir la liste » (zone et filtres conservés) et « Mes repères »
   const bas = document.createElement('div'); bas.className = 'l4-bas'; bas.setAttribute('role', 'group'); bas.setAttribute('aria-label', 'Liste et repères');
   bas.innerHTML = `<button type="button" class="l4-bb" data-l4b="liste">${SV(I.list, 20)}<span>Voir la liste</span><small data-l4-nv></small></button><button type="button" class="l4-bb" data-l4b="reperes" aria-haspopup="dialog">${SV(I.mark, 20)}<span>Mes repères</span></button>`;
   page.append(bas);
-  bas.addEventListener('click', (e) => { const b = e.target.closest('[data-l4b]'); if (!b) return; if (b.dataset.l4b === 'reperes') return ouvrirReperes('favs'); const l = $('[data-list]'); if (l) l.click(); });
+  bas.addEventListener('click', (e) => { const b = e.target.closest('[data-l4b]'); if (!b) return; if (b.dataset.l4b === 'reperes') return ouvrirReperes('favs'); ouvrirZoneDepuisCarte(); });
   // nombre de repères de la zone visible (celui du bouton « Liste » du site, tenu à jour par carte.js)
   const nv = $('[data-n="vue"]'); if (nv) new MutationObserver(() => { const t = $('[data-l4-nv]', bas); if (t) t.textContent = nv.textContent; }).observe(nv, { childList: true, characterData: true, subtree: true });
 
@@ -172,6 +181,8 @@
 
   // ===== 03 : recherche transversale (la recherche de carte.js, présentée avec sa portée) =====
   const input = $('#atp-q'), sugg = $('#atp-sugg');
+  // clavier : quitter une recherche vide (Tab) rend la barre du bas ou le bandeau des catégories, masqués pendant la saisie
+  if (input) input.addEventListener('blur', () => setTimeout(() => { const a = document.activeElement; if (input.value.trim() || !panel.hidden || (a && a.closest('.atp-search, .l4')) || (!box.hidden && vue !== 'rech')) return; if (!box.hidden) { fermer(false); return; } document.body.classList.remove('acs-full'); if (window.__ACS_VOIR) window.__ACS_VOIR(); }, 120));
   let portee = 'partout', tq = 0, mesure = 0;
   const admis = (f) => !f.dbl && !f.commu && !f.label && (C.opt.nonconf || C.statutDe(f) !== 'nonverif'); // jamais un repère écarté pour manque de fiabilité
   // classement : titre exact, puis début du titre, puis l'ordre de carte.js (alias, synonymes, lieux, fautes raisonnables)
@@ -288,12 +299,15 @@
       <label class="l4-sel">${SV(I.map, 20)}<span class="sr-only">Région ou secteur</span><select data-l4-pgz><option value="">Toutes les régions</option>${zones.map((z) => `<option value="${esc(z)}"${z === pgZ ? ' selected' : ''}>${esc(z)}</option>`).join('')}</select>${SV('<path d="M6 9l6 6 6-6"/>', 20)}</label></div>
       <div class="l4-pgg"><p><b>${fmt(G.n)} / ${fmt(G.t)}</b><b>${String(p).replace('.', ',')} %</b></p>${bar(G.n, G.t)}<small>${etat}${G.e !== G.t ? ` · ${pl(G.e, 'emplacement')} sur la carte (un objet à plusieurs emplacements possibles compte une fois)` : ''}</small></div>
       ${!pgZ && Z.length > 1 ? `<p class="l4-gt">Par région</p><ul class="l4-l">${Z.map(([z, g]) => `<li><button type="button" class="l4-r l4-rz" data-l4-z="${esc(z)}"><span class="l4-rt"><b>${esc(z || 'Sans secteur connu')}</b><small>${g.n} / ${g.t}${g.n === g.t ? ' · complet' : ''}</small>${bar(g.n, g.t)}</span>${SV(I.chev, 18)}</button></li>`).join('')}</ul>` : ''}
+      ${lireSes() ? `<button type="button" class="l4-b2 l4-b2--w" data-l5-reprise>${SV('<path d="M8 5v14l11-7z"/>', 18)}Reprendre ma collecte en pause</button>` : reste > 1 ? `<button type="button" class="l4-b2 l4-b2--w" data-l5-prepg>${SV(I.map, 18)}Préparer une collecte${pgZ ? ' dans ce secteur' : ' dans la zone affichée'}</button>` : ''}
       <div class="l4-pied">${reste > 0 ? `<button type="button" class="l4-p" data-l4-voir>${reste === 1 ? 'Voir l’objet restant' : `Voir les ${fmt(reste)} restants`}</button>` : ''}</div>`, { garderDefil: !!o.garder });
   }
   box.addEventListener('change', (e) => { if (vue !== 'pg') return; if (e.target.matches('[data-l4-pgs]')) { pgS = e.target.value; ouvrirProgression({ garder: true }); } if (e.target.matches('[data-l4-pgz]')) { pgZ = e.target.value; ouvrirProgression({ garder: true }); } });
   box.addEventListener('click', (e) => {
     if (vue !== 'pg') return; const t = e.target.closest('button'); if (!t) return;
     if (t.dataset.l4Z != null && t.dataset.l4Z !== '') { pgZ = t.dataset.l4Z; ouvrirProgression(); return; }
+    if (t.hasAttribute('data-l5-reprise')) { retour = null; ouvrirReprise(); return; }
+    if (t.hasAttribute('data-l5-prepg')) { const r = () => ouvrirProgression({ garder: true }); const b = pgZ ? null : cadreUtile(); retour = r; ouvrirPrep({ serie: pgS, b, sect: pgZ }); return; }
     if (t.hasAttribute('data-l4-voir')) { brouillon = { ...defaut(), sel: new Set(['collection']), subs: { collection: new Set([pgS]) }, sect: pgZ, cacheT: true }; appliquer(); }
   });
 
@@ -336,6 +350,242 @@
   // accès depuis la fiche d'un objet de collection (appli-carte.js) : « Prochain à trouver » (06) et « Ma progression » (05)
   window.__L4 = { prochain: (f) => { if (C.closePanel) C.closePanel(); setTimeout(() => ouvrirProchain(f), 30); }, progression: (f) => { if (C.closePanel) C.closePanel(); setTimeout(() => ouvrirProgression({ serie: f ? serieDe(f) : '', sect: C.opt.sect }), 30); }, fermer, ouvrirFiltres, ouvrirReperes, get vue() { return vue; }, get mesure() { return mesure; } };
 
+  // ===== lot 5 : explorer cette zone (01), préparer (02), suivre (03) et reprendre (04) une collecte =====
+  // Calculs partagés avec carte.js : filtres (passe), collections (objetsCol, planCollecte), secteurs, indices, progression (trouves, marquer).
+  // La session de collecte reste sur l'appareil (clé séparée par compte et invité) ; la progression habituelle reste la seule référence.
+  const stage = () => $('.atp-stage');
+  const dansB = (f, b) => !b || (f.x >= b[0] && f.x <= b[2] && f.y >= b[1] && f.y <= b[3]);
+  // cadre utile : la carte entre la barre du haut et les boutons du bas (ou le haut du panneau ouvert), relevé avant d'ouvrir le panneau
+  function cadreUtile() {
+    const st = stage().getBoundingClientRect(), A = C.atlas;
+    const haut = Math.max(st.top, ...['.atp-sbar', '.l4-row'].map((q) => { const e = $(q); return e && e.getClientRects().length ? e.getBoundingClientRect().bottom : 0; }));
+    const lim = [st.bottom]; const bb = $('.l4-bas'); if (bb && getComputedStyle(bb).visibility !== 'hidden') lim.push(bb.getBoundingClientRect().top);
+    if (!box.hidden) lim.push(box.getBoundingClientRect().top); const tb = $('.tabbar'); if (tb && tb.getClientRects().length) lim.push(tb.getBoundingClientRect().top);
+    const bas = Math.max(haut + 40, Math.min(...lim));
+    const [x0, y1] = A.toWorld(0, haut - st.top), [x1, y0] = A.toWorld(st.width, bas - st.top);
+    return [Math.min(x0, x1), Math.min(y0, y1), Math.max(x0, x1), Math.max(y0, y1)];
+  }
+  const camDe = () => { const c = C.atlas.cam; return { x: c.x, y: c.y, s: c.s }; };
+  const memeCam = (a, b) => a && b && Math.abs(a.s - b.s) / a.s < 0.02 && Math.hypot((a.x - b.x) * a.s, (a.y - b.y) * a.s) < 24;
+  const NOM_S = (id) => ((((cats().collection || {}).sous) || []).find((s) => s.id === id) || {}).nom || 'Collection';
+  const admisCol = (f) => admis(f) && !f.hv && !f.cx;
+  let surFermer = null; // action à la fermeture du panneau (retour exact au cadrage)
+
+  // ----- 01 : explorer cette zone -----
+  let zn = null; // { cam, b, portee, ouv:Set, choisi, bouge }
+  function ouvrirZone(o = {}) {
+    if (!zn || o.neuf) { zn = { cam: camDe(), b: cadreUtile(), portee: (zn && zn.portee) || 'zone', ouv: new Set(), choisi: C.state.choisi || null, bouge: false };
+      const cam0 = zn.cam; surFermer = () => { if (!memeCam(camDe(), cam0) && zn && zn.elargi) C.atlas.flyTo(cam0.x, cam0.y, cam0.s, 0.35); }; }
+    const b = zn.portee === 'zone' ? zn.b : null, L = reels().filter((f) => C.passe(f) && dansB(f, b)), ids = new Set(L.map((f) => f.id)), n = ids.size;
+    const famDe = (f) => FAM.find((F) => F.cats.includes(f.cat) || (f.tg || []).some((c) => F.cats.includes(c)));
+    const parF = new Map(); L.forEach((f) => { const F = famDe(f); if (F) { if (!parF.has(F.id)) parF.set(F.id, []); parF.get(F.id).push(f); } });
+    const fams = FAM.filter((F) => parF.has(F.id)); // ordre fixe des familles du lot 4 : tri stable
+    const lignes = fams.map((F) => { const A = parF.get(F.id), c0 = cats()[F.cats[0]] || {}, ouv = zn.ouv.has(F.id);
+      let sous = '';
+      if (ouv) { const P = new Map(); A.forEach((f) => { (C.scDe(f, f.cat) || []).forEach((sc) => { const k = f.cat + ':' + sc; if (!P.has(k)) P.set(k, []); P.get(k).push(f); }); });
+        const S = [...P.entries()].map(([k, B]) => { const [c, sc] = k.split(':'), so = ((cats()[c] || {}).sous || []).find((x) => x.id === sc) || { nom: sc }; const col = c === 'collection' ? C.planCollecte(B.filter(admisCol), 0, 0, 0) : null; return { c, sc, nom: so.nom, n: B.length, col }; })
+          .sort((u, v) => v.n - u.n || u.nom.localeCompare(v.nom, 'fr'));
+        sous = `<ul class="l4-zs">${S.map((s) => `<li><span>${esc(s.nom)}</span><em>${fmt(s.n)}</em>${s.col && s.col.objets ? `<button type="button" class="l4-b2 l4-b2--s" data-l5-prep="${esc(s.sc)}">${SV(I.map, 16)}Préparer une collecte</button>` : ''}</li>`).join('')}</ul>`; }
+      return `<li class="l4-fl"><button type="button" class="l4-ft" data-l5-fam="${F.id}" aria-expanded="${ouv}" style="--c:${coulC(F.cats[0])}"><span class="l4-fi">${ic(c0.icon)}</span><b>${esc(F.nom)}</b><em>${fmt(A.length)}</em>${SV(ouv ? '<path d="M6 15l6-6 6 6"/>' : I.chev, 18)}</button>${sous}</li>`; }).join('');
+    const seg = `<div class="l4-seg" role="radiogroup" aria-label="Portée"><button type="button" role="radio" aria-checked="${zn.portee === 'zone'}" data-l5-port="zone">Zone visible</button><button type="button" role="radio" aria-checked="${zn.portee === 'partout'}" data-l5-port="partout">Partout</button></div>`;
+    const maj = zn.bouge && zn.portee === 'zone' ? `<button type="button" class="l4-b2 l4-maj" data-l5-maj>${SV('<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/>', 18)}Actualiser cette zone</button>` : '';
+    const vide = `<div class="l4-vide"><p>Aucun repère ${zn.portee === 'zone' ? 'dans cette zone' : 'sur la carte'} avec tes filtres actuels.</p>${zn.portee === 'zone' ? '<button type="button" class="l4-b2" data-l5-large>Élargir la zone</button><button type="button" class="l4-b2" data-l5-port="partout">Voir partout</button>' : '<button type="button" class="l4-b2" data-l4="filtres-z">Modifier les filtres</button>'}</div>`;
+    ouvrir('zone', `${tete(pl(n, 'repère'), 'Selon tes filtres actuels', { kick: zn.portee === 'zone' ? 'Zone visible' : 'Toute la carte', kc: coulC('collection') })}${seg}${maj}
+      ${n ? `<ul class="l4-fams">${lignes}</ul>` : vide}
+      <div class="l4-pied">${n ? `<button type="button" class="l4-p" data-l5-liste>${n === 1 ? 'Voir le repère' : `Voir les ${fmt(n)} repères`}</button>` : ''}</div>`, { garderDefil: !!o.garder });
+    dire(`${zn.portee === 'zone' ? 'Zone visible' : 'Toute la carte'} : ${pl(n, 'repère')}`);
+  }
+  box.addEventListener('click', (e) => {
+    if (vue !== 'zone' || !zn) return; const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.l5Fam) { const k = t.dataset.l5Fam; zn.ouv.has(k) ? zn.ouv.delete(k) : zn.ouv.add(k); ouvrirZone({ garder: true }); return; }
+    if (t.dataset.l5Port) { zn.portee = t.dataset.l5Port; ouvrirZone({ garder: true }); return; }
+    if (t.hasAttribute('data-l5-maj')) { const p = zn.portee; zn = null; ouvrirZoneDepuisCarte(p); return; }
+    if (t.hasAttribute('data-l5-large')) { const c = zn.cam, b = zn.b, s = c.s / 2, cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2, w = (b[2] - b[0]), h = (b[3] - b[1]);
+      zn.b = [cx - w, cy - h, cx + w, cy + h]; zn.elargi = true; C.atlas.flyTo(c.x, c.y, s, 0.35); zn.bouge = false; setTimeout(() => { if (zn) { zn.cam = camDe(); zn.bouge = false; } ouvrirZone({ garder: true }); }, 420); return; }
+    if (t.dataset.l4 === 'filtres-z') { fermer(); ouvrirFiltres(); return; }
+    if (t.hasAttribute('data-l5-liste')) { const p = zn.portee; fermer(false); const a = $('[data-acs-liste]'); if (a && a.getClientRects().length) { versListe = true; a.click(); versListe = false; } else if (p === 'partout' && C.openResults) C.openResults(); else { const l = $('[data-list]'); if (l) l.click(); } return; }
+    if (t.dataset.l5Prep) { const b = zn.portee === 'zone' ? zn.b : null; retour = () => ouvrirZone({ garder: true }); ouvrirPrep({ serie: t.dataset.l5Prep, b }); }
+  });
+  // « Voir la liste » du bandeau des catégories (filtres actifs) ouvre aussi la zone visible ; la liste classique reste au bout de « Voir les N repères »
+  let versListe = false;
+  document.addEventListener('click', (e) => { if (versListe || !e.target.closest('[data-acs-liste]')) return; e.preventDefault(); e.stopImmediatePropagation(); ouvrirZoneDepuisCarte(); }, true);
+  function ouvrirZoneDepuisCarte(portee) { if (!box.hidden) fermer(false); zn = null; ouvrirZone({ neuf: true }); if (portee) { zn.portee = portee; ouvrirZone(); } }
+  // déplacement manuel pendant que la zone est affichée : proposer « Actualiser cette zone », sans déplacer la carte
+  let tz = 0; const surVue = () => { clearTimeout(tz); tz = setTimeout(() => { if (vue === 'zone' && zn && !zn.bouge && !memeCam(camDe(), zn.cam)) { zn.bouge = true; ouvrirZone({ garder: true }); } }, 260); };
+
+  // ----- tracé de la collecte (points numérotés, pointillés discrets ; les repères restent visibles) -----
+  const svgNS = 'http://www.w3.org/2000/svg'; let trace = null, traceCle = '', raf = 0;
+  function dessiner() {
+    raf = 0; const pts = traceEtapes(); if (!pts) { if (trace) trace.style.display = 'none'; return; }
+    if (!trace) { trace = document.createElementNS(svgNS, 'svg'); trace.setAttribute('class', 'l5-trace'); trace.setAttribute('aria-hidden', 'true'); stage().append(trace); }
+    const c = C.atlas.cam, cle = [c.x, c.y, c.s, pts.map((p) => p.f.id + p.etat).join()].join('|'); trace.style.display = '';
+    if (cle !== traceCle) { traceCle = cle;
+      const P = pts.map((p) => { const [x, y] = C.atlas.toScreen(p.f.x, p.f.y); return { ...p, x, y }; });
+      // points superposés : un seul badge qui porte tous les numéros (« 3·4 »)
+      const G = []; P.forEach((p) => { const g = G.find((q) => Math.hypot(q.x - p.x, q.y - p.y) < 14); if (g) g.l.push(p); else G.push({ x: p.x, y: p.y, l: [p] }); });
+      const ligne = P.length > 1 ? `<polyline points="${P.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ')}" class="l5-pl"/>` : '';
+      trace.innerHTML = ligne + G.map((g) => { const cur = g.l.some((p) => p.etat === 'cur'), ok = g.l.every((p) => p.etat === 'ok'), txt = ok ? '' : g.l.map((p) => p.i + 1).join('·'), r = cur ? 15 : 12;
+        return `<g class="l5-pt${cur ? ' is-cur' : ''}${ok ? ' is-ok' : ''}${g.l.every((p) => p.etat === 'pas') ? ' is-pas' : ''}" transform="translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})"><circle r="${txt.length > 3 ? r + 6 : r}"/>${ok ? '<path d="M-5 0l3.5 3.5L5.5-4"/>' : `<text dy="4.5">${txt}</text>`}</g>`; }).join(''); }
+    raf = requestAnimationFrame(dessiner);
+  }
+  const relancerTrace = () => { traceCle = ''; if (!raf) raf = requestAnimationFrame(dessiner); };
+
+  function cadrerEtapes(L) {
+    if (!L || !L.length) return; const st = stage().getBoundingClientRect(), h = box.hidden ? st.bottom : box.getBoundingClientRect().top;
+    const haut = Math.max(st.top, ...['.atp-sbar', '.l4-row'].map((q) => { const e = $(q); return e && e.getClientRects().length ? e.getBoundingClientRect().bottom : 0; })) + 28;
+    const gauche = innerWidth >= 900 && !box.hidden ? box.getBoundingClientRect().right + 16 : st.left + 28, droite = st.right - 28, bas = Math.min(h, st.bottom) - 28;
+    const xs = L.map((f) => f.x), ys = L.map((f) => f.y), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const dejaVu = L.every((f) => { const [sx, sy] = C.atlas.toScreen(f.x, f.y); return sx + st.left >= gauche && sx + st.left <= droite && sy + st.top >= haut && sy + st.top <= bas; });
+    if (dejaVu) return;
+    const lw = Math.max(80, droite - gauche), lh = Math.max(80, bas - haut), s = Math.max(0.08, Math.min(1.1, lw / Math.max(1, x1 - x0), lh / Math.max(1, y1 - y0)));
+    const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, cxS = (gauche + droite) / 2 - st.left, cyS = (haut + bas) / 2 - st.top;
+    C.atlas.flyTo(mx - (cxS - st.width / 2) / s, my + (cyS - st.height / 2) / s, s, 0.45);
+  }
+  // ----- 02 : préparer une collecte -----
+  let prep = null; // { serie, b, sect, dep:{x,y,src,nom}, n }
+  const KCOL = () => 'gf:carte-collecte:' + uid();
+  const positionsDe = (serie, b, sect) => SERIE(serie).filter((f) => admisCol(f) && dansB(f, b) && (!sect || C.secteur(f) === sect));
+  let choixDep = false;
+  function ouvrirPrep(o = {}) {
+    if (o.serie) { const b = 'b' in o ? o.b : null, cx = b ? (b[0] + b[2]) / 2 : C.atlas.cam.x, cy = b ? (b[1] + b[3]) / 2 : C.atlas.cam.y; prep = { serie: o.serie, b, sect: o.sect || '', dep: { x: cx, y: cy, src: 'centre' }, n: 5 }; }
+    if (!prep) return; choixDep = false;
+    if (o.serie && !surFermer) { const cam0 = camDe(); surFermer = () => { if (!memeCam(camDe(), cam0)) C.atlas.flyTo(cam0.x, cam0.y, cam0.s, 0.35); }; }
+    const F = positionsDe(prep.serie, prep.b, prep.sect), tous = C.planCollecte(F, prep.dep.x, prep.dep.y, 0), nObj = tous.objets, reperesZ = SERIE(prep.serie).filter((f) => admisCol(f) && dansB(f, prep.b) && (!prep.sect || C.secteur(f) === prep.sect)).length;
+    const choix = [5, 10, 20].filter((k) => k < nObj); if (nObj <= 20) choix.push(nObj); if (!choix.includes(prep.n)) prep.n = choix.find((k) => k >= Math.min(5, nObj)) || nObj;
+    const plan = C.planCollecte(F, prep.dep.x, prep.dep.y, prep.n); prep.plan = plan.ordre;
+    const nomS = NOM_S(prep.serie), ou = prep.b ? 'dans cette zone' : prep.sect ? `dans le secteur ${prep.sect}` : 'sur la carte';
+    const depTxt = prep.dep.src === 'centre' ? (prep.b ? 'Centre de la zone affichée' : 'Centre de la carte') : prep.dep.src === 'carte' ? 'Point touché sur la carte' : `Depuis ${titre(prep.dep.f)}`;
+    if (!nObj) { prep.plan = []; relancerTrace(); ouvrir('prep', `${tete('Rien à collecter ici', '', { kick: nomS, kc: coulC('collection'), retour: !!retour })}<div class="l4-vide"><p>Tous les objets de cette série ${esc(ou)} sont déjà trouvés, ou aucun n’y est situé.</p>${prep.b ? '<button type="button" class="l4-b2" data-l5-pz>Toute la carte</button>' : ''}</div>`); return; }
+    if (nObj === 1) { const f = plan.ordre[0].f; prep.plan = []; relancerTrace(); ouvrir('prep', `${tete('Un seul objet à trouver', `${esc(nomS)} ${esc(ou)}`, { kick: nomS, kc: coulC('collection'), retour: !!retour })}<ul class="l4-l"><li><button type="button" class="l4-r" data-l4-go="${esc(f.id)}">${picto(f)}<span class="l4-rt"><b>${esc(titre(f))}</b><small>${esc(secteurTxt(f) || 'Secteur non précisé')}</small></span>${SV(I.chev, 18)}</button></li></ul><div class="l4-pied"><button type="button" class="l4-p" data-l4-go="${esc(f.id)}">Ouvrir la fiche</button></div>`); return; }
+    ouvrir('prep', `${tete('Préparer ma collecte', `${pl(nObj, 'objet', 'objets')} à trouver ${esc(ou)}<br><span class="l4-sx">${pl(reperesZ, 'repère')} sur la carte${reperesZ > nObj ? ' : certains objets ont plusieurs emplacements possibles' : ''}</span>`, { kick: nomS, kc: coulC('collection'), retour: !!retour })}
+      <p class="l4-gt">Nombre d’étapes</p><div class="l4-seg l4-seg--n" role="radiogroup" aria-label="Nombre d’objets">${choix.map((k) => `<button type="button" role="radio" aria-checked="${k === prep.n}" data-l5-n="${k}">${k === nObj && k !== 5 && k !== 10 && k !== 20 ? `Les ${k}` : k}</button>`).join('')}</div>
+      <div class="l4-dep"><span class="l4-fi" style="--c:#12EBD0">${SV(I.target, 20)}</span><span class="l4-rt"><b>Point de départ</b><small>${esc(depTxt)}</small></span><button type="button" class="l4-b2 l4-b2--s" data-l5-dep aria-expanded="false">Modifier</button></div>
+      <div class="l4-depc" hidden><button type="button" class="l4-b2" data-l5-dept>${SV(I.pin, 16)}Toucher la carte</button>${C.state.choisi && C.state.choisi.x != null ? `<button type="button" class="l4-b2" data-l5-depr>${SV(I.target, 16)}Depuis le repère choisi</button>` : ''}<button type="button" class="l4-b2" data-l5-depc>Centre de la zone</button></div>
+      <div class="l4-note"><b>Ordre conseillé à vol d’oiseau.</b><span>Les pointillés relient les étapes en ligne droite : ils ne suivent pas les routes et n’indiquent ni temps ni distance.</span></div>
+      <ol class="l4-l l4-et">${plan.ordre.map((p, i) => `<li><span class="l4-n">${i + 1}</span><span class="l4-rt"><b>${esc(titre(p.f))}</b><small>${esc(secteurTxt(p.f) || 'Secteur non précisé')}</small></span></li>`).join('')}</ol>
+      <div class="l4-pied"><button type="button" class="l4-p" data-l5-go>Commencer la collecte</button></div>`, { garderDefil: !!o.garder });
+    relancerTrace(); if (!o.garder || o.recadrer) requestAnimationFrame(() => cadrerEtapes(plan.ordre.map((p) => p.f)));
+  }
+  box.addEventListener('click', (e) => {
+    if (vue !== 'prep' || !prep) return; const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.l5N) { prep.n = +t.dataset.l5N; ouvrirPrep({ garder: true, recadrer: true }); return; }
+    if (t.hasAttribute('data-l5-pz')) { prep.b = null; ouvrirPrep({ garder: true }); return; }
+    if (t.hasAttribute('data-l5-dep')) { const d = $('.l4-depc', box); d.hidden = !d.hidden; t.setAttribute('aria-expanded', String(!d.hidden)); return; }
+    if (t.hasAttribute('data-l5-depc')) { const b = prep.b; prep.dep = { x: b ? (b[0] + b[2]) / 2 : C.atlas.cam.x, y: b ? (b[1] + b[3]) / 2 : C.atlas.cam.y, src: 'centre' }; ouvrirPrep({ garder: true }); return; }
+    if (t.hasAttribute('data-l5-depr')) { const f = C.state.choisi; prep.dep = { x: f.x, y: f.y, src: 'repere', f }; ouvrirPrep({ garder: true }); return; }
+    if (t.hasAttribute('data-l5-dept')) { choixDep = true; document.body.classList.add('l5-choix'); dire('Touche la carte pour placer le point de départ'); return; }
+    if (t.dataset.l4Go) { const f = reels().find((x) => x.id === t.dataset.l4Go); if (f) ouvrirRepere(f); return; }
+    if (t.hasAttribute('data-l5-go')) demarrerSession();
+  });
+  // point de départ choisi en touchant la carte (aucune géolocalisation)
+  stage() && stage().addEventListener('click', (e) => { if (!choixDep || vue !== 'prep') return; e.stopPropagation(); e.preventDefault();
+    const st = stage().getBoundingClientRect(), [x, y] = C.atlas.toWorld(e.clientX - st.left, e.clientY - st.top); prep.dep = { x, y, src: 'carte' }; choixDep = false; document.body.classList.remove('l5-choix'); ouvrirPrep({ garder: true }); dire('Point de départ placé'); }, true);
+
+  // ----- 03 : suivre / 04 : reprendre (session locale) -----
+  let ses = null; // { v, serie, et:[{id,k,x,y}], cur, pas:[], ici:[], retour:{cam, sel, subs, sect, cacheT}, lieu, ts }
+  const lireSes = () => { try { const s = JSON.parse(localStorage.getItem(KCOL()) || 'null'); return s && s.v === 1 && Array.isArray(s.et) ? s : null; } catch (e) { return null; } };
+  const ecrireSes = () => { try { if (ses) localStorage.setItem(KCOL(), JSON.stringify({ ...ses, ts: Date.now() })); else localStorage.removeItem(KCOL()); } catch (e) { /* stockage plein : la session reste en mémoire */ } };
+  const featDe = (id) => C.atlas.feats().find((f) => f.id === id);
+  const trouveK = (k) => C.atlas.feats().some((f) => (f.cg || f.id) === k && C.trouves.has(f.id));
+  const etatEt = (i) => { const e = ses.et[i]; return trouveK(e.k) ? 'ok' : ses.pas.includes(e.id) ? 'pas' : i === ses.cur ? 'cur' : 'todo'; };
+  function traceEtapes() {
+    if (vue === 'prep' && prep && prep.plan && prep.plan.length > 1) return prep.plan.map((p, i) => ({ f: p.f, i, etat: 'todo' }));
+    if (ses && ses.actif && ['col', 'etapes', 'fin'].includes(vue)) return ses.et.map((e, i) => ({ f: featDe(e.id) || e, i, etat: etatEt(i) })).filter((p) => p.f && p.f.x != null);
+    return null;
+  }
+  function demarrerSession() {
+    const a = camDe(); ses = { v: 1, serie: prep.serie, et: prep.plan.map((p) => ({ id: p.f.id, k: p.k, x: p.f.x, y: p.f.y })), cur: 0, pas: [], ici: [], lieu: prep.sect || (prep.plan[0] && C.secteur(prep.plan[0].f)) || '', retour: { cam: a, sel: [...C.sel], subs: Object.fromEntries(Object.entries(C.subs).map(([k, s]) => [k, [...s]])), sect: C.opt.sect || '', cacheT: !!C.opt.cacheT }, actif: true };
+    retour = null; surFermer = null; prep = null; ecrireSes(); allerEtape(0, true);
+  }
+  const prochaine = (de) => { const n = ses.et.length; for (let j = 1; j <= n; j++) { const i = (de + j) % n; const s = etatEt(i); if (s === 'todo') return i; } return -1; };
+  function allerEtape(i, voler) {
+    ses.cur = i; ses.pas = ses.pas.filter((id) => id !== ses.et[i].id); ecrireSes(); ouvrirSuivi();
+    const f = featDe(ses.et[i].id); if (f && voler) { const b = cadreUtile(); if (!dansB(f, b)) { const s = Math.max(C.atlas.cam.s, 0.45), st = stage().getBoundingClientRect(), h = box.getBoundingClientRect(); C.atlas.flyTo(f.x, f.y - Math.max(0, (st.bottom - h.top) / 2) / s, s, 0.5); } }
+  }
+  let occupe = false;
+  function ouvrirSuivi() {
+    if (!ses) return; ses.actif = true; const n = ses.et.length, faits = ses.et.filter((e) => trouveK(e.k)).length, nomS = NOM_S(ses.serie);
+    const bar = (a, t) => `<span class="l4-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${t}" aria-valuenow="${a}" aria-label="${a} sur ${t} trouvés dans cette collecte"><i style="width:${t ? (a / t) * 100 : 0}%"></i></span>`;
+    if (faits === n) { const G = C.objetsCol(SERIE(ses.serie)), complet = G.n >= G.t;
+      ouvrir('fin', `${tete(complet ? 'Série complète' : 'Collecte terminée', '', { kick: nomS, kc: coulC('collection') })}<div class="l4-pgg"><p><b>Trouvés dans cette collecte</b><b>${faits} / ${n}</b></p>${bar(faits, n)}<small>${complet ? `Tu as trouvé les ${fmt(G.t)} objets de la série. Bravo !` : `Série : ${fmt(G.n)} / ${fmt(G.t)} · il en reste ${fmt(G.t - G.n)} ailleurs.`}</small></div>
+        <div class="l4-act">${complet ? '' : '<button type="button" class="l4-p l4-p--2" data-l5-nouv>Nouvelle collecte ici</button>'}<button type="button" class="l4-p" data-l5-stopok>Terminer</button></div><div class="l4-act l4-act--2"><button type="button" class="l4-b2" data-l5-pg>${SV(I.chart, 18)}Ma progression</button></div>`);
+      dire(complet ? 'Série complète' : 'Collecte terminée'); relancerTrace(); return; }
+    let i = ses.cur; if (etatEt(i) === 'ok' && !ses.vientDe) { const j = prochaine(i); if (j >= 0) { ses.cur = i = j; ecrireSes(); } }
+    if (etatEt(i) === 'pas' || (etatEt(i) === 'ok' && !ses.vientDe)) {
+      // toutes les étapes restantes ont été passées : les revoir ou mettre en pause (aucune boucle automatique)
+      const P = ses.et.map((e, k) => k).filter((k) => etatEt(k) === 'pas');
+      ouvrir('col', `${tete('Étapes passées', '', { kick: nomS, kc: coulC('collection') })}<div class="l4-pgg"><p><b>Trouvés dans cette collecte</b><b>${faits} / ${n}</b></p>${bar(faits, n)}<small>${pl(P.length, 'étape passée', 'étapes passées')} : elles restent à trouver.</small></div>
+        <div class="l4-act"><button type="button" class="l4-p" data-l5-revoir="${P[0]}">Revoir les étapes passées</button><button type="button" class="l4-p l4-p--2" data-l5-pause>Mettre en pause</button></div>`); relancerTrace(); return; }
+    const e = ses.et[i], f = featDe(e.id) || null, ok = trouveK(e.k), ind = f && !cache(f) && C.statutDe(f) !== 'nonverif' && C.indice ? C.indice(f) : '';
+    ouvrir('col', `${tete(f ? titre(f) : 'Objet introuvable', esc(f ? (secteurTxt(f) || 'Secteur non précisé') : ''), { kick: `Étape ${i + 1} sur ${n}`, kc: coulC('collection') })}
+      <div class="l4-pgg"><p><b>Trouvés dans cette collecte</b><b>${faits} / ${n}</b></p>${bar(faits, n)}</div>
+      ${ind ? `<div class="l4-ind2"><small>Indice</small><p>${esc(ind)}</p></div>` : ''}
+      <p class="l4-s">Ordre conseillé à vol d’oiseau</p>
+      <div class="l4-act">${ok ? `<button type="button" class="l4-p" data-l5-suiv>Suivante${SV(I.next, 18)}</button>` : `<button type="button" class="l4-p" data-l5-ok>${SV(I.ok, 20)}Marquer comme trouvé</button><button type="button" class="l4-p l4-p--2" data-l5-pas>Passer</button>`}</div>
+      <div class="l4-act l4-act--3"><button type="button" class="l4-b2" data-l5-et>${SV(I.list, 18)}Voir les étapes</button><button type="button" class="l4-b2" data-l5-fiche>${SV(I.target, 18)}Fiche</button><button type="button" class="l4-b2" data-l5-pause>${SV('<path d="M9 5v14M15 5v14"/>', 18)}Pause</button></div>`, { focus: !ses.vientDe, garderDefil: !!ses.vientDe });
+    if (ses.vientDe) { const s2 = $('[data-l5-suiv]', box); if (s2) s2.focus({ preventScroll: true }); }
+    ses.vientDe = false; occupe = false; relancerTrace();
+  }
+  function ouvrirEtapes() {
+    const n = ses.et.length, nomS = NOM_S(ses.serie), lib = { ok: 'Trouvé', cur: 'En cours', pas: 'Passée', todo: 'À trouver' };
+    ouvrir('etapes', `${tete('Étapes de la collecte', `${nomS} · ${pl(n, 'étape')}`, { retour: true })}<ol class="l4-l l4-et">${ses.et.map((e, i) => { const f = featDe(e.id), s = etatEt(i); return `<li><button type="button" class="l4-r" data-l5-va="${i}"${s === 'ok' ? ' aria-disabled="true"' : ''}><span class="l4-n l4-n--${s}">${s === 'ok' ? SV(I.ok, 14) : i + 1}</span><span class="l4-rt"><b>${esc(f ? titre(f) : 'Objet retiré des données')}</b><small>${lib[s]}${f ? ' · ' + esc(secteurTxt(f) || 'Secteur non précisé') : ''}</small></span></button></li>`; }).join('')}</ol>`);
+    retour = () => ouvrirSuivi(); relancerTrace();
+  }
+  function pause(msg = true) { if (!ses) return; ses.actif = false; ecrireSes(); fermer(false); relancerTrace(); majBarre(); if (msg) dire('Collecte en pause : tu peux la reprendre plus tard'); }
+  function arreter() { const r = ses && ses.retour; ses = null; ecrireSes(); fermer(false); relancerTrace();
+    if (r) { C.unsolo(); C.sel.clear(); r.sel.forEach((k) => C.sel.add(k)); Object.keys(C.subs).forEach((k) => delete C.subs[k]); Object.entries(r.subs || {}).forEach(([k, a]) => { C.subs[k] = new Set(a); }); C.opt.sect = r.sect || ''; C.opt.cacheT = !!r.cacheT; C.state.vide = !C.sel.size; C.comptes(); C.applyFilter(); }
+    majBarre(); dire('Collecte arrêtée : les objets trouvés restent cochés'); }
+  box.addEventListener('click', (e) => {
+    if (!ses || !['col', 'etapes', 'fin', 'rep'].includes(vue)) return; const t = e.target.closest('button'); if (!t) return;
+    const et = ses.et[ses.cur], f = et && featDe(et.id);
+    if (t.hasAttribute('data-l5-ok') && f && !occupe) { occupe = true; t.setAttribute('aria-disabled', 'true');
+      if (!trouveK(et.k)) { C.marquer(f, true); ses.ici = [...new Set([...ses.ici, f.id])]; C.comptes(); C.applyFilter(); majBarre(); ecrireSes();
+        if (C.snack) C.snack('Marqué comme trouvé', () => { C.marquer(f, false); ses && (ses.ici = ses.ici.filter((x) => x !== f.id), ses.cur = ses.et.findIndex((x) => x.id === f.id), ecrireSes()); C.comptes(); C.applyFilter(); if (ses && ['col', 'fin'].includes(vue)) ouvrirSuivi(); }); }
+      dire(`${titre(f)} marqué comme trouvé`); ses.vientDe = true; ouvrirSuivi(); return; }
+    if (t.hasAttribute('data-l5-suiv')) { const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else { ses.cur = ses.et.length - 1; ouvrirSuivi(); } return; }
+    if (t.hasAttribute('data-l5-pas') && et) { ses.pas = [...new Set([...ses.pas, et.id])]; ecrireSes(); const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else ouvrirSuivi(); dire('Étape passée : elle reste à trouver'); return; }
+    if (t.dataset.l5Revoir != null) { ses.pas = []; allerEtape(+t.dataset.l5Revoir, true); return; }
+    if (t.hasAttribute('data-l5-et')) { ouvrirEtapes(); return; }
+    if (t.dataset.l5Va != null && t.getAttribute('aria-disabled') !== 'true') { retour = null; allerEtape(+t.dataset.l5Va, true); return; }
+    if (t.hasAttribute('data-l5-fiche') && f) { ses.actif = false; ses.fiche = true; ecrireSes(); ouvrirRepere(f); return; }
+    if (t.hasAttribute('data-l5-pause')) { pause(); return; }
+    if (t.hasAttribute('data-l5-pg')) { const s = ses.serie; retour = () => ouvrirSuivi(); ouvrirProgression({ serie: s }); return; }
+    if (t.hasAttribute('data-l5-nouv')) { const s = ses.serie; ses = null; ecrireSes(); ouvrirPrep({ serie: s, b: cadreUtile() }); return; }
+    if (t.hasAttribute('data-l5-stopok')) { arreter(); return; }
+    if (t.hasAttribute('data-l5-rep')) { ses.actif = true; ecrireSes(); majBarre(); const r = ses.cur; allerEtape(etatEt(r) === 'ok' ? Math.max(0, prochaine(r)) : r, true); return; }
+    if (t.hasAttribute('data-l5-stop')) { const z = $('.l4-conf', box); if (z) z.hidden = false; t.hidden = true; return; }
+    if (t.hasAttribute('data-l5-stopnon')) { ouvrirReprise(); return; }
+  });
+  // reprise : réconciliation avec les données et la progression actuelles (objets trouvés ailleurs, retirés ou déplacés), expliquée
+  function reconcilier(s) {
+    const notes = [], F = C.atlas.feats(); let ret = 0, dep = 0, ail = 0;
+    s.et = s.et.map((e) => { let f = F.find((x) => x.id === e.id);
+      if (!f || f.hv || f.dbl) { const g = F.find((x) => (x.cg || x.id) === e.k && !x.hv && !x.dbl && !x.cx); if (g) { dep++; return { id: g.id, k: e.k, x: g.x, y: g.y }; } ret++; return null; }
+      if (Math.hypot(f.x - e.x, f.y - e.y) > 1) { dep++; return { ...e, x: f.x, y: f.y }; }
+      return e; }).filter(Boolean);
+    s.et.forEach((e) => { if (trouveK(e.k) && !(s.ici || []).some((id) => (featDe(id) || {}).cg === e.k || id === e.id)) ail++; });
+    if (ail) notes.push(`${pl(ail, 'objet déjà trouvé', 'objets déjà trouvés')} entre-temps : compté${ail > 1 ? 's' : ''} comme trouvé${ail > 1 ? 's' : ''}.`);
+    if (dep) notes.push(`${pl(dep, 'position mise à jour', 'positions mises à jour')} depuis la dernière mise à jour des données.`);
+    if (ret) notes.push(`${pl(ret, 'objet retiré', 'objets retirés')} de la carte : ${ret > 1 ? 'ils ne font' : 'il ne fait'} plus partie de la collecte.`);
+    if (s.cur >= s.et.length) s.cur = 0; return notes;
+  }
+  function ouvrirReprise() {
+    const s = lireSes(); if (!s) { majBarre(); return false; } ses = s; const notes = reconcilier(ses); ses.actif = false; ecrireSes();
+    if (!ses.et.length) { ses = null; ecrireSes(); majBarre(); dire('La collecte enregistrée ne contient plus aucun objet'); return false; }
+    const n = ses.et.length, faits = ses.et.filter((e) => trouveK(e.k)).length, nomS = NOM_S(ses.serie), pro = etatEt(ses.cur) === 'ok' ? prochaine(ses.cur) : ses.cur;
+    ouvrir('rep', `${tete('Reprendre ma collecte', `${esc(ses.lieu || 'Zone choisie')} · Sur cet appareil`, { kick: nomS, kc: coulC('collection') })}
+      <div class="l4-pgg"><p><b>Trouvés dans cette collecte</b><b>${faits} / ${n}</b></p><span class="l4-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${faits}" aria-label="${faits} sur ${n}"><i style="width:${(faits / n) * 100}%"></i></span></div>
+      ${pro >= 0 && faits < n ? `<div class="l4-dep"><span class="l4-fi" style="--c:${coulC('collection')}">${picto(featDe(ses.et[pro].id) || { cat: 'collection' })}</span><span class="l4-rt"><b>Prochaine étape</b><small>${esc(titre(featDe(ses.et[pro].id) || { nom: '' }))}</small></span><em class="l4-pn">${pro + 1} / ${n}</em></div>` : ''}
+      ${notes.length ? `<div class="l4-note"><b>Mis à jour</b>${notes.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
+      <p class="l4-s">Si tu arrêtes cette collecte, les objets déjà trouvés resteront cochés.</p>
+      <div class="l4-act"><button type="button" class="l4-p" data-l5-rep>Reprendre</button><button type="button" class="l4-p l4-p--2" data-l5-stop>Arrêter</button></div>
+      <div class="l4-conf" hidden><p>Arrêter la collecte ? Seule la collecte en cours est effacée, ta progression reste intacte.</p><div class="l4-act"><button type="button" class="l4-p l4-p--2" data-l5-stopok>Arrêter la collecte</button><button type="button" class="l4-b2" data-l5-stopnon>Annuler</button></div></div>`);
+    relancerTrace(); return true;
+  }
+
+  // contrôle (essais) : identifiants de la zone affichée et étapes préparées, sans rien modifier
+  window.__L5 = { zoneIds: () => (zn ? reels().filter((f) => C.passe(f) && dansB(f, zn.portee === 'zone' ? zn.b : null)).map((f) => f.id) : []), plan: () => (prep && prep.plan) || (ses ? ses.et.map((e) => ({ k: e.k, f: featDe(e.id) || e })) : []), get session() { return ses; } };
+
   // ===== état initial et cohérence =====
   // première ouverture sans filtres mémorisés : toutes les catégories, en groupes adaptés au zoom (vue lisible dès l'ouverture)
   // (après la création de la carte et la restauration des filtres mémorisés par appli-carte.js)
@@ -350,12 +600,14 @@
       majBarre();
     }, 30);
   };
+  new MutationObserver(() => { if (panel.hidden && ses && ses.fiche) { ses.fiche = false; setTimeout(() => { if (ses && box.hidden) { ses.actif = true; ouvrirSuivi(); } }, 380); } }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+  { const v0 = window.__CARTE_VUE; window.__CARTE_VUE = () => { if (v0) v0(); surVue(); }; }
   { const i0 = window.__CARTE_INIT; window.__CARTE_INIT = (a) => { if (i0) i0(a); demarrer(a); }; }
   if (C.atlas) demarrer(C.atlas); else majBarre();
   // un seul écran de filtres dans l'appli : tout accès « Filtres » (fiche, liste, lien) ouvre le panneau commun
   document.addEventListener('click', (e) => { if (!e.target.closest('[data-filtres], [data-open-f]')) return; e.preventDefault(); e.stopPropagation(); if (C.closePanel && !panel.hidden) C.closePanel(); ouvrirFiltres(); }, true);
   // un repère ouvert (fiche) ou la liste du site referme le panneau commun
-  document.addEventListener('click', (e) => { if (!box.hidden && vue !== 'rech' && e.target.closest('[data-list], .at-dot, .at-cl')) fermer(); }, true);
+  document.addEventListener('click', (e) => { if (!box.hidden && vue !== 'rech' && !(choixDep && vue === 'prep') && e.target.closest('[data-list], .at-dot, .at-cl')) fermer(); }, true);
   // clavier ouvert (iPhone) : la liste des résultats reste au-dessus du clavier et défile
   if (window.visualViewport) { const vv = window.visualViewport; const maj = () => document.body.style.setProperty('--l4-vv', Math.round(vv.height) + 'px'); vv.addEventListener('resize', maj); maj(); }
 })();

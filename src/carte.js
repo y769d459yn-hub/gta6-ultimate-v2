@@ -697,6 +697,22 @@
     F.forEach((f) => { if (!razProt(f)) return; e++; if (f.cx) return; const k = f.cg || f.id; g.add(k); if (trouves.has(f.id)) tg.add(k); });
     return { t: g.size, n: tg.size, e, trouvesG: tg };
   }
+  // collecte (lot 5) : objets uniques encore à trouver parmi des positions admissibles, puis ordre conseillé de proche en proche
+  // à vol d'oiseau, dans les coordonnées de la carte (un objet à plusieurs positions est pris une fois, à sa position la plus proche ;
+  // à distance égale, l'identifiant départage : même entrée, même ordre)
+  function planCollecte(F, x0, y0, max = 20) {
+    const G = new Map(), pris = new Set();
+    F.forEach((f) => { if (!razProt(f) || f.cx) return; const k = f.cg || f.id; if (trouves.has(f.id)) pris.add(k); if (!G.has(k)) G.set(k, []); G.get(k).push(f); });
+    pris.forEach((k) => G.delete(k));
+    const reste = [...G.entries()], ordre = []; let x = x0, y = y0;
+    while (reste.length && ordre.length < max) {
+      let bi = 0, bf = null, bd = Infinity;
+      reste.forEach(([, P], i) => P.forEach((f) => { const d = (f.x - x) ** 2 + (f.y - y) ** 2; if (d < bd || (d === bd && bf && f.id < bf.id)) { bd = d; bf = f; bi = i; } }));
+      ordre.push({ k: reste[bi][0], f: bf }); x = bf.x; y = bf.y; reste.splice(bi, 1);
+    }
+    let positions = 0; G.forEach((P) => { positions += P.length; });
+    return { ordre, objets: G.size, positions };
+  }
   // sources et licences : déplacées du bouton flottant vers le bas du panneau des filtres (toujours accessibles, attribution CC BY conservée)
   let razRetour = 'progression';
   function openGerer(de) {

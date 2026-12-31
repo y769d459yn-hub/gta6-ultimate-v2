@@ -374,7 +374,7 @@
       markFound(set) { st.found = set; render(true); },
       setBadge(fn) { st.badge = fn; render(true); },
       spot(on) { if (!!st.spot === !!on) return; st.spot = !!on; layer.classList.toggle('has-spot', !!on); render(true); },
-      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen,
+      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen, toWorld,
       relabel() { obsT = 0; requestAnimationFrame(place); },
       inView() {
         const [x0, y1] = toWorld(pad.left, pad.top), [x1, y0] = toWorld(W - pad.right, H - pad.bottom);
