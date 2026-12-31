@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">GTA 6 Facile</string>
-    <string name="title_activity_main">GTA 6 Facile</string>
-    <string name="package_name">fr.gta6facile.app</string>
-    <string name="custom_url_scheme">fr.gta6facile.app</string>
+    <string name="app_name">GF Facile</string>
+    <string name="title_activity_main">GF Facile</string>
+    <string name="package_name">fr.gffacile.app</string>
+    <string name="custom_url_scheme">fr.gffacile.app</string>
 </resources>
