@@ -1,7 +1,8 @@
 /* GTA 6 Facile — bibliothèque de pictogrammes de la carte (refonte du 31/12, lot 2).
    Un symbole dessiné par sous-type de repère, même grille que les icônes du site (24 × 24, trait de 2, extrémités rondes),
    pour la carte (repères) et les fiches (site et appli). Sous-type inconnu : l'icône actuelle du repère (f.icon).
-   Aucune image : uniquement des tracés SVG, sans texte ni donnée. */
+   Aucune image : uniquement des tracés SVG, sans texte ni donnée.
+   Lot 4 : conteneur, épave, météorite, damier, base et rase-mottes allégés (lisibles à 16 px). */
 (() => {
   'use strict';
   const P = {
@@ -10,9 +11,9 @@
     flamant: '<circle cx="15" cy="4.6" r="1.7"/><path d="M16.6 4.4l3 1.2-2.6 1"/><path d="M13.6 5.6c-2 1.6-1.4 3.6 0 4.8 1.7 1.4 1.3 4-1 4.4H9.5a3.6 3.6 0 0 1 0-7.2"/><path d="M11 14.8V21M11 18l2.2 1.2"/>',
     paquet: '<path d="M3 7.5l9-4 9 4-9 4z"/><path d="M3 7.5v9l9 4 9-4v-9"/><path d="M12 11.5v9M7.5 5.5l9 4"/>',
     carte: '<rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M12 8l1.1 2.2 2.4.35-1.75 1.7.4 2.4L12 13.5l-2.15 1.15.4-2.4-1.75-1.7 2.4-.35z"/><path d="M9 18h6"/>',
-    conteneur: '<rect x="2" y="6.5" width="20" height="11.5" rx="1"/><path d="M6 6.5v11.5M10 6.5v11.5M14 6.5v11.5M18 6.5v11.5"/><path d="M2 20.5h20"/>',
+    conteneur: '<rect x="2.5" y="6" width="19" height="12" rx="1.5"/><path d="M8 9.5v5M12 9.5v5M16 9.5v5"/>',
     piece: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.2"/><path d="M12 9.6v4.8"/>',
-    epave: '<path d="M3 15h18l-2.2 4H5.2z"/><path d="M12 15V4M12 5l6 7.5h-6"/><path d="M2 22c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 4-1"/>',
+    epave: '<path d="M3 14h18l-2.5 5h-13z"/><path d="M12 14V4l5.5 7H12"/><path d="M2 22h20"/>',
     bombe: '<rect x="7" y="8" width="8" height="13" rx="2"/><path d="M9 8V5h4v3M13 5h2.5"/><path d="M18.5 3.5h.01M20.5 6h.01M18.5 7.5h.01"/>',
     palette: '<path d="M12 3a9 9 0 1 0 0 18c1.6 0 2.2-1.1 1.6-2.1-.6-1.1 0-2.4 1.5-2.4H18a3 3 0 0 0 3-3c0-5.8-4-10.5-9-10.5z"/><circle cx="7.6" cy="11" r="1.1"/><circle cx="10.2" cy="7" r="1.1"/><circle cx="15" cy="7.4" r="1.1"/>',
     magazine: '<path d="M5 3h11l3 3v15H5z"/><path d="M16 3v3h3"/><path d="M8 9h8M8 12.5h8M8 16h5"/>',
@@ -20,7 +21,7 @@
     livre: '<path d="M3 4.5h6.5A2.5 2.5 0 0 1 12 7v13a2 2 0 0 0-2-2H3z"/><path d="M21 4.5h-6.5A2.5 2.5 0 0 0 12 7v13a2 2 0 0 1 2-2h7z"/>',
     bouteille: '<path d="M10 2.5h4V6l2 3v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V9l2-3z"/><path d="M10 12h4v5h-4z"/>',
     montre: '<circle cx="12" cy="12" r="6"/><path d="M12 9.2V12l2 1.5"/><path d="M9 6.6L9.7 2.5h4.6L15 6.6M9 17.4l.7 4.1h4.6l.7-4.1"/>',
-    meteorite: '<path d="M13.5 10.5L21 3M10.5 7.5l5-5M16.5 13.5l5-5"/><circle cx="9" cy="15" r="6"/><path d="M7 13.4h.01M10.6 17.2h.01M10.2 12.6h.01"/>',
+    meteorite: '<path d="M14 10l7-7M11 7l4.5-4.5M17 13l4.5-4.5"/><circle cx="9" cy="15" r="6"/>',
     jante: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3.4 9.2l5.7 1.9M14.9 12.9l5.7 1.9M6.7 19.3l3.5-4.8M13.8 9.5l3.5-4.8"/>',
     note: '<path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
     scan: '<path d="M3 7.5V4h3.5M21 7.5V4h-3.5M3 16.5V20h3.5M21 16.5V20h-3.5"/><path d="M6.5 12s2.2-3.6 5.5-3.6 5.5 3.6 5.5 3.6-2.2 3.6-5.5 3.6-5.5-3.6-5.5-3.6z"/><circle cx="12" cy="12" r="1.4"/>',
@@ -48,7 +49,7 @@
     arcade: '<path d="M6 21h12l1.2-6H4.8z"/><path d="M12 15V9.5"/><circle cx="12" cy="6.5" r="3"/><path d="M15.5 18h.01"/>',
     patte: '<circle cx="6" cy="10" r="2"/><circle cx="10" cy="5.5" r="2"/><circle cx="14" cy="5.5" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 11c-3 0-6 4.5-6 7a3 3 0 0 0 3 3c1.2 0 2-.6 3-.6s1.8.6 3 .6a3 3 0 0 0 3-3c0-2.5-3-7-6-7z"/>',
     poisson: '<path d="M2.5 12c2.5-4 6-6 10-6 4.5 0 7 3 8.5 6-1.5 3-4 6-8.5 6-4 0-7.5-2-10-6z"/><path d="M2.5 12L.8 9M2.5 12L.8 15"/><circle cx="16" cy="10.5" r="1"/>',
-    damier: '<path d="M5 21.5V3.5h14v10H5"/><path d="M9.7 3.5v10M14.3 3.5v10M5 8.5h14"/>',
+    damier: '<path d="M5 21.5V3.5h14v10H5"/><path d="M12 3.5v10M5 8.5h14"/>',
     drone: '<circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8 8l2.2 2.2M16 8l-2.2 2.2M8 16l2.2-2.2M16 16l-2.2-2.2"/><rect x="10" y="10" width="4" height="4" rx="1"/>',
     golf: '<path d="M12 18V3l7 3.5-7 3.5"/><path d="M5 19.5c0-1.1 3.1-2 7-2s7 .9 7 2-3.1 2-7 2-7-.9-7-2z"/>',
     lotus: '<path d="M12 20c-4.2 0-8-2-9-6 3.2 0 6.2 1 9 6 2.8-5 5.8-6 9-6-1 4-4.8 6-9 6z"/><path d="M12 20c-2.2-3.2-2.2-8.4 0-12.6 2.2 4.2 2.2 9.4 0 12.6z"/>',
@@ -56,10 +57,10 @@
     pont: '<path d="M2 7.5h20M4 7.5v12.5M20 7.5V20"/><path d="M4 20a8 7.5 0 0 1 16 0"/><path d="M8.5 16h7M13.5 14l2 2-2 2"/>',
     voitures: '<path d="M3 16.5V13l2-4.5h9l3 4.5h2.5a1.5 1.5 0 0 1 1.5 1.5v2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6M6 12.5h11"/>',
     haltere: '<path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/>',
-    base: '<path d="M3 21V8.5h5V21M2 21h8"/><path d="M12 9a5.2 4 0 0 1 9.5 0"/><path d="M12 9l4.7 6L21.5 9M16.7 15v3.5"/>',
+    base: '<path d="M4 21V9h4v12M2.5 21h7"/><path d="M12.5 9a4.5 4 0 0 1 9 0z"/><path d="M17 9v6.5"/>',
     tremplin: '<path d="M2 20h9l6-6"/><path d="M14 9.5c2.2-3.6 5-4.6 8-3"/><path d="M19.6 3.6l2.4 2.9-3.7.7"/>',
     parachute: '<path d="M3 11a9 7 0 0 1 18 0"/><path d="M3 11l9 8 9-8M8.4 11.4L12 19l3.6-7.6"/>',
-    rasemottes: '<path d="M2 21h20M4 21v-8h3.5v8M16.5 21v-6H20v6"/><path d="M6 6.5l5.2 1.6L16.5 5l-.6 2.4L18 9.5l-5-.5-5.5 2.6 1.2-2.4z"/>',
+    rasemottes: '<path d="M2 21h20M5 21v-7h3v7M16 21v-5h3v5"/><path d="M4 8h16M12 8l-3 3.5M12 8l-2-3M4 8L3 5.5"/>',
     cocktail: '<path d="M4 4h16l-8 9z"/><path d="M12 13v7.5M8 20.5h8M15 4l2.5-2"/>',
     discoboule: '<circle cx="12" cy="14" r="7"/><path d="M12 2.5V7M5 14h14M12 7c-2 2-2 12 0 14M12 7c2 2 2 12 0 14"/>',
     tasse: '<path d="M4 9h13v5.5a5.5 5.5 0 0 1-5.5 5.5h-2A5.5 5.5 0 0 1 4 14.5z"/><path d="M17 10.5h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v3.5M12 2.5v3.5"/>',

@@ -396,7 +396,8 @@
     const k = $('[data-keep]'); if (!k) return;
     k.hidden = !on || !state.choisi;
     if (!k.hidden) $('[data-keep-nom]', k).textContent = state.choisi.nom || state.choisi.n || '';
-    if (!k.hidden) visible(state.choisi);
+    // recentrage seulement si le repère est encore choisi au moment voulu (une fermeture qui le libère entre-temps rend la vue d'avant)
+    if (!k.hidden) { const f = state.choisi; setTimeout(() => { if (state.choisi === f && !k.hidden) visible(f, 0); }, 380); }
   }
   // le repère choisi doit être visible : entre la barre du haut et la fiche (ou le bas de l'écran), sans changer le zoom
   function visible(f, attente = 380) {
@@ -958,7 +959,8 @@
     return s;
   }
   const MOTS_VIDES = new Set(['de', 'des', 'du', 'd', 'la', 'le', 'les', 'l', 'un', 'une', 'a', 'au', 'aux', 'ou', 'et', 'en', 'est', 'sont', 'se', 'y', 'il', 'ils', 'me', 'moi', 'mon', 'ma', 'mes', 'je', 'on', 'pour', 'avec', 'dans', 'sur', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'trouver', 'trouve', 'situe', 'gta', '6', 'vi', 'gtavi', 'gta6', 'jeu', 'avoir', 'obtenir', 'peut', 'faire', 'carte']);
-  function search(q) {
+  // max : 9 suggestions sous la barre (site) ; l'appli en demande davantage pour sa liste de résultats (lot 4)
+  function search(q, max = 9) {
     const qn = norm(q); if (!qn) return [];
     const toks = qn.split(' ').filter((t) => t && !MOTS_VIDES.has(t));
     if (!toks.length) return [];
@@ -988,7 +990,7 @@
     commu.forEach((p) => { const s = score(toks, p.n, p.z); if (s) out.push({ s, p }); });
     const vus = new Set();
     const garde = (r) => !it || !r.f || (it.cat && r.f.cat === it.cat && (!it.sc || scDe(r.f, it.cat).includes(it.sc)));
-    return out.filter((r) => (it && !it.pop ? garde(r) && !(r.cat && !r.sub && r.cat.id !== it.cat) : true)).sort((a, b) => b.s - a.s).filter((r) => { const k = r.pop ? 'p' + r.pop.id : r.cat ? 'c' + r.cat.id + (r.sub ? ':' + r.sub.id : '') : ''; if (!k) return true; if (vus.has(k)) return false; vus.add(k); return true; }).slice(0, 9);
+    return out.filter((r) => (it && !it.pop ? garde(r) && !(r.cat && !r.sub && r.cat.id !== it.cat) : true)).sort((a, b) => b.s - a.s).filter((r) => { const k = r.pop ? 'p' + r.pop.id : r.cat ? 'c' + r.cat.id + (r.sub ? ':' + r.sub.id : '') : ''; if (!k) return true; if (vus.has(k)) return false; vus.add(k); return true; }).slice(0, max);
   }
   // ---------- mode exploration : la carte seule, en plein écran ; vue, filtres, sélection et panneau restaurés en sortant ----------
   let expl = null;

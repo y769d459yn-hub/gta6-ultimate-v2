@@ -55,6 +55,8 @@
     b.querySelectorAll('[data-acv]').forEach((x) => x.addEventListener('click', () => { const g = C.atlas.feats().find((y) => y.id === x.dataset.acv); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }));
     $('[data-acf]', b).addEventListener('click', () => { const fb = $('[data-filtres]'); rendre(); C.closePanel(); if (fb) fb.click(); });
   }
+  // lot 4 : un résultat de recherche hors filtre est isolé ; la vue d'avant est mémorisée avant toute modification des filtres
+  window.__ACS_AVANT = () => { if (!avant) avant = photo(); };
   window.__CARTE_SEL = (f) => {
     if (!f || f.commu || f.label) return;
     if (!avant) avant = photo(); // vue d'avant le premier repère choisi : rendue à la fermeture
@@ -171,6 +173,7 @@
           return grand ? `<div class="acs-h"><b>Prochains à trouver</b><small>à vol d’oiseau, pas un itinéraire</small></div><ul class="acs-l">${L.map((x) => ligne(x, true)).join('')}</ul>`
             : `<button type="button" class="acs-nx" data-acs-go="${esc(L[0].id)}">${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}<span>Prochain à trouver : <b>${esc(L[0].nom)}</b><small>le plus proche sur la carte, à vol d’oiseau</small></span></button>`; })()}
         ${grand ? prog(f) : ''}
+        ${grand && f.cat === 'collection' && !masque(f) && window.__L4 ? `<div class="acs-l4"><button type="button" class="acs-b acs-b1" data-acs-l4nx>${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}Prochain à trouver</button><button type="button" class="acs-b" data-acs-l4pg>${SV('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 18)}Ma progression</button></div>` : ''}
         ${grand && f.missions && f.missions.length && !spoil(f) ? `<ul class="acs-mis">${f.missions.slice(0, 6).map((m) => `<li><a href="${esc(urlP('missions/' + m.id + '/'))}">${SV('<path d="M5 21V4h11l-2 4 2 4H5"/>', 16)}<span>${esc(m.t)}</span></a></li>`).join('')}</ul>` : ''}
         <div class="acs-a">${a}<button type="button" class="acs-b acs-au" data-acs-au aria-pressed="${mode !== 'seul'}">${SV('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>', 18)}${a ? 'Autour' : 'Explorer autour'}</button></div>
         ${garS(f)}
@@ -195,6 +198,8 @@
     else if (t.hasAttribute('data-acs-au') && cur) { if (mode === 'seul') { figer(); mode = 'cat'; } else mode = 'seul'; appliquer(); const n = $('[data-acs-au]', sh); if (n) n.focus(); } // « Autour » en un geste, retour immédiat au second
     else if (t.hasAttribute('data-acs-ind') && cur) { vus.add(cur.id); rendu(); const p = $('.acs-ind', sh); if (p) { p.tabIndex = -1; p.focus(); } }
     else if (t.hasAttribute('data-acs-zoom') && cur) zoomPhoto(cur, t);
+    else if (t.hasAttribute('data-acs-l4nx') && cur && window.__L4) window.__L4.prochain(cur); // lot 4 : écran « Prochain à trouver »
+    else if (t.hasAttribute('data-acs-l4pg') && cur && window.__L4) window.__L4.progression(cur); // lot 4 : « Ma progression » de la série
     else if (t.hasAttribute('data-acs-found')) { const bt = $('[data-found]', panel); if (bt) { bt.click(); rendu(); const n = $('[data-acs-found]', sh); if (n) n.focus(); } }
     else if (t.hasAttribute('data-acs-gown')) { const bo = $('[data-gar-own]', panel); if (bo) { bo.click(); rendu(); } }
     else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
@@ -355,6 +360,7 @@
     marquer();
     const debut = () => { bc.scrollLeft = 0; }; debut(); requestAnimationFrame(debut); setTimeout(debut, 400); // la barre s'ouvre sur Véhicules (le premier)
   }
+  window.__ACS_VOIR = () => voirFeuille(); // lot 4 : panneau commun refermé, la feuille de catégorie revient
   function voirFeuille() { setTimeout(() => { if (cur) return; if (C.sel.size && !C.state.vide) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 50); }
   // ===== bouton « Recentrer sur Leonida » =====
   setTimeout(() => { const ctl = $('.atp-ctrl'); if (!ctl || ctl.querySelector('[data-recentrer]')) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'hm-btn ac-rc'; b.dataset.recentrer = ''; b.setAttribute('aria-label', 'Recentrer sur Leonida'); b.title = 'Recentrer sur Leonida';

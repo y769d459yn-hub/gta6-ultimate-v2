@@ -59,8 +59,8 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
     ok(/Caisse/.test(cur), `« Prochain à trouver » ouvre ce repère (${cur})`);
     await p.click('[data-acs-found]'); await p.waitForTimeout(300); await p.click('[data-acs-x]'); await p.waitForTimeout(500);
     const n0 = await p.evaluate(() => window.__CARTE.trouves.size);
-    await p.click('.ac-atr'); await p.waitForTimeout(300); const cache1 = await p.evaluate((id) => { const C = window.__CARTE; let fn; const sf = C.atlas.setFilter; C.atlas.setFilter = (g) => { fn = g; sf(g); }; C.applyFilter(); C.atlas.setFilter = sf; const f = C.atlas.feats().find((x) => x.id === id); return [C.opt.cacheT, fn(f)]; }, nx);
-    await p.click('.ac-atr'); await p.waitForTimeout(300); const n1 = await p.evaluate(() => [window.__CARTE.opt.cacheT, window.__CARTE.trouves.size]);
+    await p.click('[data-l4="atr"]'); await p.waitForTimeout(300); const cache1 = await p.evaluate((id) => { const C = window.__CARTE; let fn; const sf = C.atlas.setFilter; C.atlas.setFilter = (g) => { fn = g; sf(g); }; C.applyFilter(); C.atlas.setFilter = sf; const f = C.atlas.feats().find((x) => x.id === id); return [C.opt.cacheT, fn(f)]; }, nx);
+    await p.click('[data-l4="atr"]'); await p.waitForTimeout(300); const n1 = await p.evaluate(() => [window.__CARTE.opt.cacheT, window.__CARTE.trouves.size]);
     ok(cache1[0] && !cache1[1] && !n1[0] && n1[1] === n0, `« À trouver » masque les trouvés puis les rend, progression intacte (${n0} → ${n1[1]})`);
     ok(!err.length, `erreurs JavaScript : ${err.length} ${err.slice(0, 2).join(' | ')}`); await c.close(); }
   // 2. secret : indice derrière « Voir l'indice », révélation volontaire ; symbole propre seulement après

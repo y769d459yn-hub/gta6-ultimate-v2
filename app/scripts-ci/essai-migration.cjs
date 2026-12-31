@@ -24,7 +24,7 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
   ok(C.n === trouves.length, `repères trouvés relus : ${C.n}/${trouves.length}`); ok(C.absents === 0, `repères trouvés absents des nouvelles données : ${C.absents}`);
   const rp = await p.evaluate(() => { const C = window.__CARTE; C.atlas.fit && C.atlas.fit([{ x: -3200, y: 700 }, { x: 100, y: 600 }], 2, 4); return new Promise((r) => setTimeout(() => r(document.querySelectorAll('[data-rp]').length), 900)); });
   ok(rp === 2, `repères personnels affichés : ${rp}/2`);
-  await p.click('.ac-atr').catch(() => {}); await p.waitForTimeout(300); await p.click('.ac-atr').catch(() => {}); await p.waitForTimeout(300);
+  await p.click('[data-l4="atr"]').catch(() => {}); await p.waitForTimeout(300); await p.click('[data-l4="atr"]').catch(() => {}); await p.waitForTimeout(300);
   const n2 = await lit(); ok(n2['lg:carte-trouves'] === ETAT['lg:carte-trouves'], '« À trouver » activé puis désactivé : repères trouvés inchangés');
   racine = ancien; await p.reload(); await p.waitForTimeout(2500); const a2 = await lit(); ok(Object.keys(ETAT).every((k) => a2[k] === ETAT[k]), "retour à l'ancienne appli : état toujours lisible et intact");
   ok(!err.length, `erreurs JavaScript : ${err.length} ${err.slice(0, 2).join(' | ')}`);

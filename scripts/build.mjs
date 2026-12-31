@@ -4218,7 +4218,8 @@ function regleOk(r, p) {
   if (r.lieux && p.cat === 'lieux') return true;
   return false;
 }
-const subsDe = (c, p, seul) => { const L = c.sous.filter((s) => s.r && (!seul || s.r.dossier) && regleOk(s.r, p)); return L.filter((s) => !(s.r.sauf && L.some((x) => x.id === s.r.sauf))).map((s) => s.id); };
+// r.defaut : sous-catégorie « Autres … » des repères qu'aucune autre sous-catégorie ne retient (aucun repère hors filtre)
+const subsDe = (c, p, seul) => { const L = c.sous.filter((s) => s.r && (!seul || s.r.dossier) && regleOk(s.r, p)); const R = L.filter((s) => !(s.r.sauf && L.some((x) => x.id === s.r.sauf))).map((s) => s.id); const df = !seul && !R.length && c.sous.find((s) => s.r && s.r.defaut); return df ? [df.id] : R; };
 // propriétés de sortie : nouvelle catégorie (cat), sous-catégories (sc), autres catégories où le repère apparaît aussi (tg), rareté (rar)
 function carteClasse(p) {
   const cat = carteCat(p), out = { cat };
