@@ -9,6 +9,8 @@
   const LG = window.LG || {};
   const ROOT = document.body.dataset.root || './';
   const ic = (n) => (LG.ic ? LG.ic(n) : '');
+  // symbole du sous-type d'un repère (bibliothèque carte-pictos.js), sinon son icône
+  const icF = (f, d) => (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || ic(f.icon || d);
   const norm = LG.norm || ((s) => String(s).toLowerCase());
   const escH = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const g = window.gsap;
@@ -74,8 +76,23 @@
     for (const c of cs) { if (fS && !fS(f, c)) continue; C[c] = (C[c] || 0) + 1; const L = scDe(f, c); for (const x of (L.length > 1 ? new Set(L) : L)) { const k = c + ':' + x; S[k] = (S[k] || 0) + 1; } } } return { c: (k) => C[k] || 0, s: (k, x) => S[k + ':' + x] || 0 }; };
   const sousNom = (f) => { const s = scDe(f, f.cat)[0]; return (s && subNoms[f.cat + ':' + s]) || f.service || sousNoms[f.sous] || (cats[f.cat] || {}).nom || ''; };
   const rarete = (f) => (f.rar === '#' ? `Rare : ${atlas.feats().filter((x) => x.service === f.service).length} sur la carte` : f.rar || '');
-  // description courte : première phrase, sans répéter le nom
-  const court = (f) => { const p = (f.desc || '').split(/(?<=\.)\s/)[0] || ''; return p && norm(p) !== norm(f.nom) ? (p.length > 110 ? p.slice(0, 107) + '…' : p) : sousLigne(f); };
+  // indice du premier toucher (31/12) : la première phrase propre au repère. Les phrases répétées dans un sous-type (au moins 10 fois et 10 % de ses repères)
+  // (« Contenu aléatoire (une carte, de l'argent…) », 134 des 1 079 caisses jaunes, « Position estimée… ») ne distinguent aucun
+  // repère : elles sont sautées. Champ facultatif f.ind (indice court vérifié, data/carte-indices.json) prioritaire.
+  // Jamais coupé au milieu : une phrase trop longue pour une ligne de liste cède la place au secteur (texte entier dans la fiche).
+  const phrases = (d) => String(d || '').trim().split(/(?<=[.!?])\s+/).filter(Boolean);
+  let GEN = null;
+  const generiques = () => {
+    if (GEN) return GEN; GEN = new Set(); const n = {}, c = {};
+    atlas.feats().forEach((f) => { if (f.label || f.commu) return; const k = f.cat + '|' + f.sous; n[k] = (n[k] || 0) + 1; new Set(phrases(f.desc).map(norm)).forEach((p) => { const q = k + '|' + p; c[q] = (c[q] || 0) + 1; }); });
+    Object.entries(c).forEach(([q, v]) => { const k = q.slice(0, q.lastIndexOf('|')); if (v >= 10 && v >= 0.1 * n[k]) GEN.add(q); });
+    return GEN; };
+  // bruit : contenu aléatoire et provenance (« Position estimée… », « Relevé par… ») ne sont jamais un indice (la fiabilité a son propre bloc)
+  const BRUIT = /^(contenu aleatoire|position (estimee|indicative)|repere par|emplacement releve|description gtabase)/;
+  // une phrase générique mais informative (« Pas besoin de code. ») reste l'indice quand le repère n'a rien de plus précis
+  const indice = (f) => { if (f.ind) return f.ind; const k = f.cat + '|' + f.sous, G = generiques(), L = phrases(f.desc).filter((p) => norm(p) !== norm(f.nom) && !BRUIT.test(norm(p)));
+    return L.find((p) => !G.has(k + '|' + norm(p))) || L[0] || ''; };
+  const court = (f) => { const p = indice(f); return p && p.length <= 140 ? p : sousLigne(f); };
 
   Promise.all([fetch(ROOT + 'data/carte.json').then((r) => r.json()), fetch(ROOT + 'data/communaute.json').then((r) => r.json()).catch(() => ({ lieux: [], categories: [] }))]).then(([d, c]) => {
     D = d; OPT = d.options || {}; commu = c.lieux; c.categories.forEach((k) => { commuCats[k.id] = k; });
@@ -426,7 +443,7 @@
   }
 
   // ---------- listes : lignes visuelles, chargement progressif ----------
-  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : ic(f.icon)}</span>`; };
+  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : icF(f)}</span>`; };
   // même nom plusieurs fois dans une liste (même véhicule à plusieurs endroits) : le lieu s'affiche à côté du nom pour les distinguer
   let nomsListe = {};
   const ligne = (f) => {
@@ -786,7 +803,7 @@
     // haut : image 16:9, ou emplacement graphique avec l'icône de la catégorie (jamais une image inventée)
     const cap = [f.imgNote ? escH(f.imgNote) : '', f.imgCredit ? 'Image : ' + escH(f.imgCredit) : ''].filter(Boolean).join(' · ');
     const hero = f.img ? `<figure class="pn-hero pn-more" style="--c:${c.color}"><img src="${ROOT}${f.img}"${f.imgS ? ` srcset="${f.imgS.split(', ').map((x) => ROOT + x).join(', ')}" sizes="(min-width: 900px) 352px, 100vw"` : ''} alt="${escH(f.nom)}" decoding="async" loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`
-      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${ic(f.icon || c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
+      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${icF(f, c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
     const code = (f.desc || '').match(/^Code : ([^,.]+)/);
     const lead = f.desc && !f.missions && !code ? `<p class="pn-lead pn-more">${escH(prudent(court(f)))}</p>` : '';
     // informations principales : où, comment l'obtenir, rareté (seulement ce qui existe)

@@ -108,3 +108,5 @@ body{padding-left:var(--sal);padding-right:var(--sar)}
   .atp,.map-page{left:calc(88px + var(--sal))!important}
 }
 .skip{left:calc(8px + var(--sal))}
+/* icônes allégées par app-bundle (attributs de tracé par défaut retirés) : mêmes valeurs, spécificité nulle (lot 3, 31/12) */
+:where(svg.ic:not([fill])){fill:none}:where(svg.ic:not([stroke])){stroke:currentColor}:where(svg.ic:not([stroke-width])){stroke-width:2}:where(svg.ic:not([stroke-linecap])){stroke-linecap:round}:where(svg.ic:not([stroke-linejoin])){stroke-linejoin:round}
