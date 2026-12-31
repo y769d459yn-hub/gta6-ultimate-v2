@@ -4,7 +4,7 @@ La branche est un brouillon non diffusable. Ne pas fusionner dans main, lancer G
 
 ## Fiche Play (proposition)
 - Titre : GF Facile
-- Description courte : Carte, guides et suivi de progression en français.
+- Description courte : Guides et suivi de progression en français.
 - Description longue : GF Facile est un guide communautaire indépendant en français consacré à GTA 6. Retrouvez vos guides, organisez votre progression et consultez les fonctionnalités de suivi disponibles dans l'application. Il ne s'agit pas d'un jeu, ni d'une application officielle. GF Facile n'est ni affilié à Rockstar Games ou à Take-Two Interactive, ni approuvé par ces sociétés. Toute mention de la franchise sert à identifier le sujet du guide.
 - Icône : icone-play.png (512 x 512), originale, conforme à l'identité native.
 - Bannière : générer à nouveau avec le script corrigé (1024 x 500), texte sans promesse de carte. L’ancienne bannière enregistrée dans le dépôt ne doit pas être publiée tant que la carte n’est pas validée.
@@ -46,3 +46,7 @@ Autotest local réussi sur une source fictive : identité, remplacement logo, bl
 ## Suite du contrôle — 31/12/2026
 
 Le dossier `docs/` du commit 9e1e5772 n'était pas synchronisé avec les sources (publication du 03/12). Le contrôle complet repart donc de `src/`, `data/`, `vendor/` et `tools/traductions/` dans un espace temporaire. Aucun accès à l'administration ni publication. Le nouveau contrôle de préparation supprime aussi les liens dynamiques vers médias absents dans les données véhicules, armes, variantes, garages et repères ; les identifiants et autres données sont conservés. Les références retirées sont enregistrées dans audit.json. Les tuiles non justifiées restent indisponibles : la carte ne doit pas être annoncée prête. Aucun feu vert de diffusion. Voir AUDIT-GF-FACILE.md.
+
+## Brouillon local : nettoyage statique et limites fonctionnelles
+
+Le nouveau préparateur traite aussi les références des balises média, les listes srcset et les URL CSS de la copie d'audit. Les images absentes reçoivent un visuel neutre explicitement identifié comme indisponible ; les polices manquantes ne sont plus préchargées. Le texte éditorial, les liens d'attribution et les données de progression ne sont pas supprimés par ce traitement. Les pages Carte et Compte affichent un état d'indisponibilité ; l'accueil, le profil et les paramètres ne présentent plus ces services comme prêts. L'authentification web, les mises à jour de contenu et les statistiques sont désactivées dans ce brouillon. Aucune garantie de blocage global des appels natifs ou navigations externes : ne pas utiliser de compte réel. La fiche, les captures et l'application restent non publiables en l'état.

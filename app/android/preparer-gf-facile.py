@@ -2,6 +2,9 @@
 """Android GF Facile: isolated, non-distributable audit staging. No Gradle/Capacitor calls."""
 import argparse, hashlib, json, os, re, shutil, tempfile, subprocess
 from pathlib import Path
+from html import escape
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
 
 TEXT = {'.html', '.htm', '.js', '.mjs', '.css', '.json', '.txt', '.md', '.xml', '.csv', '.webmanifest', '.geojson'}
@@ -89,6 +92,138 @@ def filtrer_references_dynamiques(www):
         dump(fichier,d)
     return constats
 
+# L'analyse porte sur la copie d'audit uniquement ; les liens éditoriaux
+# et les crédits d'origine ne sont pas modifiés par ce nettoyage.
+CSS_URL = re.compile(r"""url\(\s*(?:"([^"]*)"|'([^']*)'|([^()\s]+))\s*\)""", re.I)
+FONT_FACE = re.compile(r'@font-face\s*\{[^{}]*\}', re.I)
+MEDIA_TAGS = {'img','source','video','audio','image','track','embed','iframe','object'}
+
+def nettoyer_references_statiques(www):
+    root = www.resolve()
+    constats = []
+    placeholder = root/'assets/gf-visuel-indisponible.png'
+    placeholder.parent.mkdir(parents=True,exist_ok=True)
+    subprocess.run(['convert','-size','640x360','xc:#102636','-gravity','center','-font','DejaVu-Sans','-fill','#b5c6cf','-pointsize','27','-annotate','+0+0','Visuel indisponible','PNG24:'+str(placeholder)],check=True)
+    def present(path, page):
+        if not path or path.startswith('#'): return True
+        try: u=urlsplit(path.strip())
+        except ValueError: return False
+        if u.scheme or u.netloc or path.startswith('//'): return False
+        q=(root/unquote(u.path).lstrip('/') if u.path.startswith('/') else page.parent/unquote(u.path)).resolve()
+        return root in q.parents and q.is_file()
+    def note(page, field, value):
+        constats.append({'page':page.relative_to(root).as_posix(),'champ':field,'reference':value})
+    def css(t,page):
+        def font(m):
+            urls=[next(x for x in u.groups() if x is not None) for u in CSS_URL.finditer(m.group())]
+            if any(not present(x,page) for x in urls):
+                for x in urls:
+                    if not present(x,page): note(page,'font-face',x)
+                return ''
+            return m.group()
+        t=FONT_FACE.sub(font,t)
+        def url(m):
+            v=next(x for x in m.groups() if x is not None)
+            if present(v,page): return m.group()
+            note(page,'css-url',v)
+            return 'none'
+        return CSS_URL.sub(url,t)
+    class Cleaner(HTMLParser):
+        def __init__(self,src,page):
+            super().__init__(convert_charrefs=False)
+            self.src=src;self.page=page;self.changes=[]; self.offsets=[0]
+            self.offsets.extend(m.end() for m in re.finditer(r'\n',src))
+            self.in_style=False
+        def pos(self):
+            line,col=self.getpos(); return self.offsets[line-1]+col
+        def handle_starttag(self,tag,attrs):
+            raw=self.get_starttag_text()
+            if tag=='style': self.in_style=True
+            a=dict(attrs); changed=False; skip=False
+            for key,v in attrs:
+                if not v: continue
+                if key=='style':
+                    new=css(v,self.page)
+                    if new!=v: a[key]=new;changed=True
+                elif key=='srcset' and tag in ('img','source'):
+                    # Les listes avec data: ne sont pas des médias autorisés.
+                    vals=[] if 'data:' in v.lower() else [x.strip() for x in v.split(',') if x.strip()]
+                    good=[x for x in vals if present(x.split()[0],self.page)]
+                    if not vals or len(good)!=len(vals):
+                        note(self.page,key,v);changed=True
+                        if good: a[key]=', '.join(good)
+                        else: a.pop(key,None)
+                elif (tag in MEDIA_TAGS and key in ('src','poster','href','data','xlink:href','data-src')) or (tag=='link' and key=='href' and (a.get('as') in ('font','image','video','audio') or Path(urlsplit(v).path).suffix.lower() in IMAGES|{'.woff','.woff2','.ttf','.otf'})):
+                    if present(v,self.page): continue
+                    note(self.page,key,v);changed=True
+                    if tag=='img' and key=='src':
+                        a[key]=os.path.relpath(placeholder,self.page.parent).replace(os.sep,'/')
+                        a['alt']='Visuel indisponible' + (' — '+a['alt'] if a.get('alt') else '')
+                    elif tag=='link' or tag=='source': skip=True
+                    else: a.pop(key,None)
+            if changed:
+                out='' if skip else '<'+tag+''.join(' '+k+('="'+escape(v,quote=True)+'"' if v is not None else '') for k,v in a.items())+(' />' if raw.endswith('/>') else '>')
+                self.changes.append((self.pos(),self.pos()+len(raw),out))
+        handle_startendtag=handle_starttag
+        def handle_endtag(self,tag):
+            if tag=='style':self.in_style=False
+        def handle_data(self,data):
+            if self.in_style:
+                new=css(data,self.page)
+                if new!=data:self.changes.append((self.pos(),self.pos()+len(data),new))
+        def result(self):
+            t=self.src
+            for a,b,v in reversed(self.changes): t=t[:a]+v+t[b:]
+            return t
+    for p in sorted(root.rglob('*')):
+        if not p.is_file(): continue
+        if p.suffix.lower() not in ('.html','.htm','.css'): continue
+        t=p.read_text(encoding='utf-8')
+        if p.suffix.lower()=='.css': new=css(t,p)
+        else:
+            parser=Cleaner(t,p);parser.feed(t);parser.close();new=parser.result()
+        if new!=t: write(p,new.encode())
+    return constats
+
+def restreindre_fonctions_brouillon(www):
+    constats=[]
+    def notice_page(path,title,description,credit=''):
+        p=www/path
+        if not p.is_file(): return
+        write(p,('<!doctype html><html lang="fr"><head>'+NOTICE+'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+' — GF Facile</title><style>body{background:#071e2b;color:#f7fafc;font:16px/1.6 system-ui,sans-serif;padding:24px}main{max-width:560px;margin:10vh auto}a{color:#35e0c6}small{color:#b5c6cf}</style></head><body><main><h1>'+title+'</h1><p>'+description+'</p><p><a href="../index.html#/guides">Revenir aux guides</a></p><small>'+credit+'</small></main></body></html>').encode())
+        constats.append(path)
+    notice_page('carte/index.html','Carte indisponible','Le fond de carte et les ressources associées sont en cours de vérification. La carte ne peut pas être utilisée dans ce brouillon.','Provenance des données à vérifier : GTADB (CC BY 4.0), Open GTA 6 Map. Les crédits et les données d’origine sont conservés dans les sources.')
+    notice_page('compte/index.html','Mode local','La connexion et la synchronisation sont désactivées dans ce brouillon. La progression enregistrée localement reste sur cet appareil.')
+    for path in ('assets/compte.js','assets/mesure.js'):
+        p=www/path
+        if p.is_file():
+            write(p,b'/* Service externe desactive dans le brouillon Android. */\n' + (b'window.LG_COMPTE = Promise.resolve(null);\n' if path.endswith('compte.js') else b''))
+            constats.append(path)
+    p=www/'assets/ui.js'
+    if p.is_file():
+        t=p.read_text()
+        def replace(old,new):
+            nonlocal t
+            if t.count(old)!=1: raise ValueError('Interface modifiee : revoir '+old[:70])
+            t=t.replace(old,new)
+        replace('<a class="xmap" href="carte/index.html">${illu(\'carte-reelle\', \'assets/carte-apercu.webp\', \'map\')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic(\'ext\')}</span></span><small class="xmap-cr">Carte : GTADB, CC BY 4.0</small></a>','<a class="card hero" href="#/guides"><span class="pi">${ic(\'book\')}</span><span><b>Guides et progression</b><small class="mu">Carte temporairement indisponible</small></span>${ic(\'chev\')}</a>')
+        replace("['map', 'Carte interactive', `${fr(D.totaux.reperes)} repères`, 'carte/index.html']","['map', 'Carte indisponible', 'Fond de carte en cours de vérification', 'carte/index.html']")
+        replace('Rangement noté à la main, synchronisé avec ton compte : l’appli ne lit pas ta partie.','Rangement noté à la main sur cet appareil : l’appli ne lit pas ta partie.')
+        replace("Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte","Mode local', 'Synchronisation indisponible")
+        replace('Taille, version, mises à jour','Fonctionnalités disponibles dans ce brouillon')
+        replace("Gérer mes repères trouvés', 'Réinitialiser tout ou une catégorie, restaurer","Carte indisponible', 'Ressources en cours de vérification")
+        replace("${lien('star', 'Instagram', '@gta6facile', 'https://www.instagram.com/gta6facile/', '#ff2d87', 1)}",'')
+        replace('<a class="card hero acct" href="compte/index.html"><span class="pi" style="--k:${co ? \'#3ddc84\' : \'#ff2d87\'}">${ic(\'user\')}</span><div style="flex:1;min-width:0"><b>${co ? \'Compte connecté\' : \'Sauvegarde ta progression\'}</b><div class="sub" style="margin-top:2px">${co ? \'Synchronisation active sur cet appareil\' : \'Connecte-toi pour la retrouver partout\'}</div></div>${ic(\'chev\')}</a>','<a class="card hero acct" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span><b>Mode local</b><small class="mu">Synchronisation indisponible</small></span>${ic(\'chev\')}</a>')
+        replace('<a class="card prf" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span style="flex:1;min-width:0"><b>${co ? \'Compte connecté\' : \'Mode invité\'}</b><small>${co ? \'Progression synchronisée\' : \'Progression gardée sur cet appareil · Se connecter\'}</small></span>${ic(\'chev\')}</a>','<a class="card prf" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span><b>Mode local</b><small>Progression sur cet appareil</small></span>${ic(\'chev\')}</a>')
+        replace('<button class="card li" data-pstats aria-pressed="${st}" style="--k:#19e3e3;text-align:left"><span class="pi">${ic(\'star\')}</span><span><b>Statistiques anonymes</b><small class="mu">${st ? \'Activées : une ouverture par jour au plus, sans identifiant\' : \'Désactivées (par défaut) : rien n’est envoyé\'}</small></span><span class="sw${st ? \' on\' : \'\'}"><i></i></span></button>','<div class="card li"><span class="pi">${ic(\'star\')}</span><span><b>Statistiques désactivées</b><small class="mu">Aucun envoi dans ce brouillon</small></span></div>')
+        replace('<a class="xbv-l" href="compte/index.html" data-bco>Se connecter</a>','<a class="xbv-l" href="compte/index.html" data-bco>Mode local</a>')
+        a=t.index('  async function horsLigneHtml() {')
+        b=t.index('  function brancherHorsLigne() {',a)
+        t=t[:a]+"  async function horsLigneHtml() { return `${tete('Contenu local', 'Brouillon Android', '#/profil')}<p class=\"sub\" style=\"padding:12px var(--g)\">Les mises à jour distantes sont désactivées. Certains médias et la carte sont indisponibles pendant la vérification des droits.</p>`; }\n"+t[b:]
+        write(p,t.encode())
+        constats.append('assets/ui.js')
+    return constats
+
 def stage(source, destination, vector, config, allow):
     source, destination = source.resolve(), destination.resolve()
     if not (source/'index.html').is_file(): raise ValueError('source doit être un app/www existant')
@@ -155,6 +290,19 @@ def stage(source, destination, vector, config, allow):
                     raise ValueError('liste de médias inattendue : '+rel)
                 dump(f,[n for n in liste if (www/dossier/(n+'.webp')).is_file()])
         report['references_dynamiques_retirees'] = filtrer_references_dynamiques(www)
+        report['fonctions_restreintes'] = restreindre_fonctions_brouillon(www)
+        n=www/'assets/natif.js'
+        if n.is_file():
+            t=n.read_text()
+            if 'async function compterOuverture() {' in t:
+                a=t.index('  async function compterOuverture() {')
+                b=t.index('  const TEXTE_STATS = ',a)
+                t=t[:a]+'  async function compterOuverture() {} // désactivé dans le brouillon Android\n\n'+t[b:]
+                t,nombre=re.subn(r'^  const TEXTE_STATS = .*;$', '  const TEXTE_STATS = "Les statistiques sont désactivées dans ce brouillon Android.";',t,flags=re.M)
+                if nombre!=1: raise ValueError('Texte statistiques inattendu')
+                write(n,t.encode())
+                report['fonctions_restreintes'].append('assets/natif.js (statistiques)')
+        report['references_statiques_retirees'] = nettoyer_references_statiques(www)
         if not (www/'assets/natif.js').is_file(): raise ValueError('assets/natif.js absent')
         cfg=json.loads(config.read_text())
         cfg.update(appId='fr.gffacile.app',appName='GF Facile',webDir='www')
@@ -177,7 +325,7 @@ def stage(source, destination, vector, config, allow):
 def self_test(vector):
     with tempfile.TemporaryDirectory() as td:
         r=Path(td); s=r/'source'; s.mkdir()
-        write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <a href="https://gta6facile.fr">site</a></body></html>')
+        write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <a href="https://gta6facile.fr">site</a><img src="missing.webp" alt="Photo" srcset="missing.webp 1x, licensed.png 2x"><link rel="preload" as="font" href="absent.woff2"><div style="background-image:url(missing.webp)">Texte</div></body></html>')
         write(s/'assets/natif.js',b"const SCHEMA = 'fr.gta6facile.app';\nconst CT = P.Contenu, PREF = P.Preferences;")
         write(s/'assets/logo-gf.webp',b'old mark'); write(s/'map/tile.png',b'unknown image')
         write(s/'licensed.png',b'fixture'); write(s/'bad.mp4',b'unknown')
@@ -197,6 +345,10 @@ def self_test(vector):
         assert (o/'www/assets/logo-gf.webp').read_bytes()!=b'old mark'
         assert 'GF Facile' in (o/'www/index.html').read_text() and 'https://gta6facile.fr' in (o/'www/index.html').read_text()
         assert POLICY in (o/'www/index.html').read_text()
+        page=(o/'www/index.html').read_text()
+        assert 'assets/gf-visuel-indisponible.png' in page and 'Visuel indisponible — Photo' in page
+        assert 'srcset="licensed.png 2x"' in page and 'absent.woff2' not in page and 'missing.webp' not in page
+        assert 'background-image:none' in page
         assert "connect-src 'self'" in POLICY and "form-action 'none'" in POLICY
         assert 'server' not in json.loads((o/'capacitor.config.json').read_text())
         assert (o/'www/assets/icon-192.png').read_bytes()!=b'old icon'
