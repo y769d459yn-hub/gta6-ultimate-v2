@@ -1,5 +1,5 @@
 {
-  "info": "Base éditoriale mise à jour le 29/11/2026 : 138 fiches (missions et tâches). Titres issus de guides et relevés rapportés ; conformité exacte en jeu non garantie. Les anciens intitulés et variantes restent recherchables. Ordre et classement provisoires selon les sources.",
+  "info": "Base éditoriale mise à jour le 31/12/2026 : 206 fiches (missions et tâches). Titres issus de guides et relevés rapportés ; conformité exacte en jeu non garantie. Les anciens intitulés et variantes restent recherchables. Ordre et classement provisoires selon les sources.",
   "chapitres": [
     {
       "id": "prologue",
@@ -1307,6 +1307,200 @@
       "titreFrancaisConfirme": false
     },
     {
+      "id": "skunk-apeology-101-search-for-the-skunk-ape",
+      "num": null,
+      "chapitre": "1",
+      "nom": "Skunk Apeology 101 (À la recherche du Skunk Ape)",
+      "nomEn": "Skunk Apeology 101 (Search for the Skunk Ape)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kirk",
+      "recompense": "1 000 $.",
+      "resume": "Départ : Grassrivers / marais (Kirk attend près de son pick-up).",
+      "etapes": [
+        "Trouve un prospectus de Kirk et appelle-le.",
+        "Rejoins Kirk de nuit (dors pour faire passer le temps si besoin).",
+        "Suis le drone de Kirk à travers les bois (lampe torche conseillée).",
+        "Fouille la zone : site de nourrissage au sol et marques de griffes sur un arbre.",
+        "Poursuis Mr. Mangrove (impossible à rattraper) et inspecte l'effigie sculptée sur un arbre.",
+        "Un sanglier géant surgit : reviens au pick-up de Kirk (point rose), Kirk te sauve."
+      ],
+      "bloque": [
+        "Lire un prospectus de Kirk sur le Skunk Ape (il y en a un au bar Skeeter's à Hamlet), puis appeler Kirk depuis les contacts du téléphone. Jouable uniquement de nuit, avec Jason ou Lucia."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Skunk Apeology 101 (À la recherche du Skunk Ape)",
+        "Skunk Apeology 101 (Search for the Skunk Ape)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "search-for-tree-effigies",
+      "num": null,
+      "chapitre": "1",
+      "nom": "Chercher les effigies dans les arbres",
+      "nomEn": "Search for Tree Effigies",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kirk",
+      "recompense": "Aucune récompense en argent indiquée ; débloque Help Kirk Find Mr. Mangrove.",
+      "resume": "Départ : Pelican Valley (marais, grande zone de recherche).",
+      "etapes": [
+        "Attends le message de Kirk : une grande zone est marquée dans les marais de Pelican Valley.",
+        "Trouve et inspecte 3 effigies sculptées sur des arbres, dans n'importe quel ordre.",
+        "La mission se termine dès la 3e effigie inspectée (il existe plus d'effigies que nécessaire)."
+      ],
+      "bloque": [
+        "Terminer Skunk Apeology 101 et attendre un SMS de Kirk (peut prendre du temps)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Chercher les effigies dans les arbres",
+        "Search for Tree Effigies"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "search-the-dive-sites",
+      "num": null,
+      "chapitre": "1",
+      "nom": "Fouiller les sites de plongée",
+      "nomEn": "Search the Dive Sites",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Kenton Rees",
+      "recompense": "Argent de la revente des 41 trésors.",
+      "resume": "Suite sur plusieurs chapitres. Départ : Key Lento et côtes (icônes de coffre violettes).",
+      "etapes": [
+        "Kenton marque les sites quelques-uns à la fois (7 épaves, 41 trésors).",
+        "Va au site en bateau avec équipement de plongée.",
+        "Utilise le détecteur de métaux jaune et déterre chaque trésor.",
+        "Revends les trésors à Kenton."
+      ],
+      "bloque": [
+        "Terminer Island Dreams. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Fouiller les sites de plongée",
+        "Search the Dive Sites"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "check-in-with-kenton",
+      "num": null,
+      "chapitre": "1",
+      "nom": "Retour chez Kenton",
+      "nomEn": "Check in with Kenton",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Kenton Rees",
+      "recompense": "Nouveaux sites de plongée.",
+      "resume": "Départ : Boutique de Kenton à Key Lento.",
+      "etapes": [
+        "Retourne à la boutique avec Jason.",
+        "Assiste à la scène avec Todd et attends les nouvelles coordonnées de Kenton."
+      ],
+      "bloque": [
+        "Explorer les trois premiers sites de plongée de Kenton."
+      ],
+      "sources": [
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Retour chez Kenton",
+        "Check in with Kenton"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "retest-freddies-defenses",
+      "num": null,
+      "chapitre": "1",
+      "nom": "Retester les défenses de Freddie",
+      "nomEn": "Retest Freddie's Defenses",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Freddie",
+      "recompense": "5 000 $ ; débloque la météo « ouragan ».",
+      "resume": "Départ : North Leonard County, au nord du lac Leonida (complexe clôturé vert).",
+      "etapes": [
+        "Première visite : pousse le conteneur orange avec la chargeuse, prends le tunnel, évite les mines (Focus) et abats les deux drones explosifs.",
+        "Attends le SMS de Freddie.",
+        "Trouve un nouveau moyen d'entrer dans le bunker.",
+        "Suis Freddie.",
+        "Choisis de rester ou de partir."
+      ],
+      "bloque": [
+        "S'être introduit une première fois dans le complexe de Freddie au nord du lac Leonida, puis attendre quelques jours son SMS."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Retester les défenses de Freddie",
+        "Retest Freddie's Defenses"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "the-final-flush",
+      "num": null,
+      "chapitre": "1",
+      "nom": "La chasse d'eau finale",
+      "nomEn": "The Final Flush",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Dr Merle (mouvement No Flushers)",
+      "recompense": "Endurance maximale augmentée (pour le seul personnage qui joue la mission).",
+      "resume": "Départ : Affiches : nord de Corsair Key, camping est de Watson Bay, toilettes femmes du NINE1NINE (Salton) ; rendez-vous au Frank's Waffles de Tequesta.",
+      "etapes": [
+        "Scanne une affiche No Flushers et réponds « TRUTH » ; note le code reçu (00-00-02).",
+        "Rejoins de nuit le No Flusher au Frank's Waffles (Tequesta).",
+        "Suis les indications du Dr Merle.",
+        "Fais le guet au portail.",
+        "Entre dans l'usine et trouve un moyen de descendre.",
+        "Atteins la chambre."
+      ],
+      "bloque": [
+        "Scanner avec WAiNK le QR code d'une affiche « Stop, Don't Flush! » dans des toilettes publiques, puis répondre « TRUTH »."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "La chasse d'eau finale",
+        "The Final Flush"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
       "id": "whats-in-the-bag",
       "num": 26,
       "chapitre": "2",
@@ -2101,6 +2295,555 @@
         "Départ",
         "Heurts de départ",
         "Checking Out"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "help-kirk-find-mr-mangrove",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Aider Kirk à trouver Mr. Mangrove",
+      "nomEn": "Help Kirk Find Mr. Mangrove",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kirk",
+      "recompense": "10 000 $ (seulement si tu abats Mr. Mangrove) ; fusil unique Mister Mangrove Laird 350.",
+      "resume": "Départ : Cottonmouth Lake.",
+      "etapes": [
+        "Rejoins Kirk à Cottonmouth Lake et monte dans son hélicoptère : il te donne le fusil tranquillisant Mister Mangrove Laird 350.",
+        "Tire sur Mr. Mangrove depuis l'hélico (il s'échappe toujours vers une cabane).",
+        "À pied, entre dans la cabane et ramasse Mr. Mangrove : tu respires ses spores et perds connaissance.",
+        "Hallucination : en grenouille, mange les mouches ; puis en mouche, pose-toi sur l'hélico de Kirk et surprends sa conversation (Mr. Mangrove serait Harry Sherrick, Kirk veut t'écarter du marché).",
+        "À ton réveil, Mr. Mangrove attaque Kirk : choisis qui aider."
+      ],
+      "bloque": [
+        "Terminer Search for Tree Effigies et attendre quelques jours le SMS de Kirk. Reprendre le personnage des missions précédentes, uniquement de nuit."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Aider Kirk à trouver Mr. Mangrove",
+        "Help Kirk Find Mr. Mangrove"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "check-out-mckittrick-farm",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Visite à la ferme McKittrick",
+      "nomEn": "Check Out McKittrick Farm",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kyle McKittrick",
+      "recompense": "400 $ ; Kyle ajouté aux contacts.",
+      "resume": "Départ : Ferme McKittrick, piste juste à l'est du Starlet Motel (Kelly County).",
+      "etapes": [
+        "Lis l'offre d'emploi de Kyle.",
+        "Va à la piste : Kyle, blessé à la main, te demande d'épandre ses cultures.",
+        "Décolle avec l'avion d'épandage, équipe « Spray Chemicals » dans la roue des armes et pulvérise le champ indiqué.",
+        "Atterris, gare l'avion à sa place et parle à Kyle."
+      ],
+      "bloque": [
+        "Lire un prospectus de Kyle (par exemple sur le mur devant la réception du Starlet Motel)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Visite à la ferme McKittrick",
+        "Check Out McKittrick Farm"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "collect-chemicals-for-kyle",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Les produits chimiques de Kyle",
+      "nomEn": "Collect Chemicals for Kyle",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kyle McKittrick",
+      "recompense": "1 000 $ ; endurance maximale augmentée en mangeant la fraise.",
+      "resume": "Départ : Entrepôt du Final Chapter MC, Leonard County.",
+      "etapes": [
+        "Parle à la femme au portail pour entrer dans le complexe.",
+        "Au fond, parle aux membres du Final Chapter près de la camionnette blanche : ils demandent de l'argent (5 000 $, négociables à 3 000 $, selon des joueurs ; montants non recoupés).",
+        "Paie, ou refuse et vole la camionnette (fusillade, poursuite et 2 étoiles).",
+        "Ramène la camionnette dans la grange de Kyle : il révèle ses fraises mutantes (produit Mutandis).",
+        "Accepte la fraise : hausse permanente de l'endurance maximale."
+      ],
+      "bloque": [
+        "Terminer Check Out McKittrick Farm et attendre environ une journée le SMS de Kyle."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les produits chimiques de Kyle",
+        "Collect Chemicals for Kyle"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "buddy",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Mon pote ?",
+      "nomEn": "Buddy?",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Kyle McKittrick",
+      "recompense": "5 000 $ si tu aides la police ; rien si tu laisses Kyle partir (mais il vide plus tard l'entrepôt des bikers, butin facile, et peut réapparaître avec la vache Tootsie).",
+      "resume": "Déclenchement souvent au chapitre 3. Départ : Ferme McKittrick (bouclée par la police).",
+      "etapes": [
+        "Retourne à la ferme, encerclée par la police et un agent de Mutandis.",
+        "Choix 1 : ne parle pas à la police, observe de loin ; Kyle, devenu mutant, sort de la grange et élimine les policiers, puis tu peux l'enlacer avant qu'il parte.",
+        "Choix 2 : présente-toi comme ami de Kyle, enfile une combinaison et va à la grange ; Kyle mutant attaque : abats-le."
+      ],
+      "bloque": [
+        "Terminer Collect Chemicals for Kyle et attendre un SMS étrange de Kyle (délai long, parfois jusqu'au milieu du chapitre 3)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Mon pote ?",
+        "Buddy?"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "veteran-hunted",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Vétéran à l'affût",
+      "nomEn": "Veteran Hunted",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Bret Vogel",
+      "recompense": "500 $ (BuckMe) ; fusil unique Killtelligence SM-69.",
+      "resume": "Départ : Cabane Killtelligence Provisions, nord de Lummox County (près du mont Kalaga).",
+      "etapes": [
+        "Retrouve Bret à sa boutique.",
+        "Rejoins le coin de chasse.",
+        "Suis les traces et étudie le cerf (Focus).",
+        "Abats le cerf.",
+        "Dépose la carcasse dans la zone de traitement."
+      ],
+      "bloque": [
+        "SMS de Bret reçu par Jason quelque temps après Coffee Break. Jason seul, sans Lucia."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Vétéran à l'affût",
+        "Veteran Hunted"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "brets-hunting-decks-target-decks",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Les contrats de chasse de Bret",
+      "nomEn": "Bret's Hunting Decks (Target Decks)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Bret Vogel",
+      "recompense": "Paiement par contrat (environ 1 100 $ à 18 250 $) ; tenue de chasse camouflage (contrat 4) ; arme SMS-01 (contrat 9) ; pick-up Bret's Rebel à la fin ; trophée « Fair Game ».",
+      "resume": "Faisable après l'histoire. Départ : Toute la carte (zones violettes ; menu Activités > Target Deck).",
+      "etapes": [
+        "15 contrats successifs, chacun demandant quelques animaux précis en état Parfait ou Bon.",
+        "Contrats 1 à 12 : cerfs, sanglier, crapaud buffle, serpents, panthère noire, crocodile, raton laveur albinos, ours noir, alligator albinos, etc.",
+        "Contrats 13 à 15 : animaux uniques (panthère de Belpoint Island, coyote du nord de Belville, renard blanc d'Emerald Springs).",
+        "Les gros animaux sont récupérés par l'équipe de Bret (photo) ; les petits se transportent en pick-up."
+      ],
+      "bloque": [
+        "Terminer Veteran Hunted avec Jason puis suivre les SMS de Bret. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les contrats de chasse de Bret",
+        "Bret's Hunting Decks (Target Decks)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "gellhorns-missing-tourists",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Les touristes disparus de Gellhorn",
+      "nomEn": "Gellhorn's Missing Tourists",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Alvan West",
+      "recompense": "Aucune indiquée ; débloque Missing Persons.",
+      "resume": "Départ : Entrepôt abandonné en face de l'atelier de Moses, Port Gellhorn.",
+      "etapes": [
+        "Examine une affiche : la ligne d'info est ajoutée aux contacts.",
+        "Entre dans l'entrepôt par le passage à l'arrière, entre deux barils rouges.",
+        "Dans la salle des trophées, examine les trois photos (Focus).",
+        "Retrouve les lieux des photos : casse auto, parc de caravanes, arbre."
+      ],
+      "bloque": [
+        "Examiner une affiche de personne disparue à Port Gellhorn (bureau de Linda au Starlet Motel, mur de la supérette 24/7 au sud de Delights)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les touristes disparus de Gellhorn",
+        "Gellhorn's Missing Tourists"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "missing-persons",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Personnes disparues",
+      "nomEn": "Missing Persons",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Alvan West",
+      "recompense": "Relation Jason-Lucia renforcée (seulement si tu y vas seul).",
+      "resume": "Départ : Entrepôt en face de chez Moses (Port Gellhorn), puis mine abandonnée de Kalaga.",
+      "etapes": [
+        "Retourne seul à la salle des trophées (à deux, la mission s'arrête).",
+        "Rencontre l'informateur : c'est Alvan, le tueur, qui enlève ton personnage.",
+        "Avec l'autre protagoniste, rejoins la mine.",
+        "Libère ton partenaire.",
+        "Traque le kidnappeur.",
+        "Sors de la mine."
+      ],
+      "bloque": [
+        "Terminer Gellhorn's Missing Tourists, puis retourner SEUL à la salle des trophées de l'entrepôt."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Personnes disparues",
+        "Missing Persons"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "steal-vehicles-for-moses",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Voler des véhicules pour Moses",
+      "nomEn": "Steal Vehicles for Moses",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Moses Watkins",
+      "recompense": "18 610 $ au total + bonus d'état.",
+      "resume": "Départ : Port Gellhorn (atelier de Moses) ; voitures dans le secteur.",
+      "etapes": [
+        "Vole et livre les six véhicules demandés un par un : Declasse Yosemite 1500, Karin Futo '85, Annis Hellion '95, BF Bandito '77, Declasse Vamos '74, Western Nightblade."
+      ],
+      "bloque": [
+        "Terminer la mission principale Daily Driver et attendre que Moses envoie le premier véhicule."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Voler des véhicules pour Moses",
+        "Steal Vehicles for Moses"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "collect-moses-gift",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Récupérer le cadeau de Moses",
+      "nomEn": "Collect Moses' Gift",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Moses Watkins",
+      "recompense": "Voiture unique Moses' Sultan.",
+      "resume": "Départ : Atelier de Moses, Port Gellhorn.",
+      "etapes": [
+        "Va à l'atelier.",
+        "Ouvre le petit garage à côté du principal : la Sultan de Moses t'attend."
+      ],
+      "bloque": [
+        "Livrer tous les véhicules de Steal Vehicles for Moses ; Moses envoie un SMS."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Récupérer le cadeau de Moses",
+        "Collect Moses' Gift"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "scarlet-sun-aura-reading",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Scarlet Sun (lecture d'aura)",
+      "nomEn": "Scarlet Sun (Aura Reading)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Scarlet Sun",
+      "recompense": "Aucune récompense indiquée.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop).",
+      "etapes": [
+        "Trouve le stand (enseigne violette, parasol arc-en-ciel).",
+        "Fais ta première lecture d'aura.",
+        "Attends son SMS.",
+        "Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit."
+      ],
+      "bloque": [
+        "Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Scarlet Sun (lecture d'aura)",
+        "Scarlet Sun (Aura Reading)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "wymans-classic-car-collection",
+      "num": null,
+      "chapitre": "2",
+      "nom": "La collection de voitures classiques de Wyman",
+      "nomEn": "Wyman's Classic Car Collection",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Wyman",
+      "recompense": "Transgressor Axanthic, Riata Survivor, Mamba GT Endurance, Revival Kit Car, Deviant Born Free.",
+      "resume": "Départ : Wyman's World Auto Salvage, près de Capri (Port Gellhorn).",
+      "etapes": [
+        "Scanne avec WAiNK les épaves de voitures dans 5 zones (Port Gellhorn, Keys, Ambrosia et environs, Vice City).",
+        "Rapporte les voitures/pièces à Wyman pour les restaurer."
+      ],
+      "bloque": [
+        "Posséder l'édition Ultimate, terminer Thrillbillies et récupérer le Dominator Buggy de Wyman."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "La collection de voitures classiques de Wyman",
+        "Wyman's Classic Car Collection"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "defeat-satan",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Vaincre Satan",
+      "nomEn": "Defeat Satan",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Dave et Beelzebub (deux métalleux)",
+      "recompense": "Fusil à pompe Hellspawn Comshot 12 ; santé maximale augmentée ; haut Circles of Hell ; tatouage sataniste.",
+      "resume": "Départ : Nord de Port Gellhorn, un pâté de maisons au sud du château d'eau (maison brun-jaune « Welcome to the Hellhole! »).",
+      "etapes": [
+        "Trouve la maison quand le garage est ouvert (sinon reviens plus tard, déplace ta voiture).",
+        "Discute amicalement avec Dave et Beelzebub, prends une bière, ne les provoque pas.",
+        "Participe au rituel.",
+        "Traverse les démons.",
+        "Affronte et vaincs Satan.",
+        "Récupère tes récompenses."
+      ],
+      "bloque": [
+        "Aller tard le soir (environ 22 h à 1 h) à la maison « Circles of Hell » au nord de Port Gellhorn, quand le garage est ouvert (lumière rouge). Jason ou Lucia, idéalement au chapitre 2."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Vaincre Satan",
+        "Defeat Satan"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "ufo-abduction",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Enlèvement extraterrestre",
+      "nomEn": "UFO Abduction",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "",
+      "recompense": "Santé, endurance et Focus maximaux augmentés ; trophée « The Truth Is Out There ».",
+      "resume": "Départ : Kelly County, chemins de terre (bois du centre de Gellhorn, routes à l'est de Port Gellhorn).",
+      "etapes": [
+        "Trouve la voiture abandonnée (vérifie avec le Focus).",
+        "Suis la piste de vêtements jusqu'à une femme à aider.",
+        "Retourne à la voiture.",
+        "Va dormir : tu te réveilles dans le vaisseau.",
+        "Salle des œufs, globe, porte à code, panneau lumineux, trois portes.",
+        "Trouve le lieu mystérieux, entre, rejoins la salle de contrôle, résous de nouveau le panneau.",
+        "Sors du complexe."
+      ],
+      "bloque": [
+        "Trouver de nuit (après 22 h selon GTA Wiki, vers 2 h selon Beebom et games.gg ; à partir du chapitre 2) la voiture abandonnée qui « bugue » dans Kelly County (portières ouvertes, phares qui clignotent, radio qui grésille)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Enlèvement extraterrestre",
+        "UFO Abduction"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "manhunt-hyde-island",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Chasse à l'homme (Hyde Island)",
+      "nomEn": "Manhunt (Hyde Island)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Le Chasseur (anonyme)",
+      "recompense": "Environ 15 000 $ dans le sac du hangar ; fusil unique Island Poacher FF-50.",
+      "resume": "Départ : Hyde Island (Lummox County) ou Vice City (piège du canapé).",
+      "etapes": [
+        "Fais-toi endormir et emmener sur l'île (collier explosif, sans équipement).",
+        "Tu as 10 s pour atteindre la tente éclairée et prendre le pistolet (2 balles).",
+        "Suis les lumières pour trouver les ravitaillements.",
+        "Abats le chien Caesar.",
+        "Tue le Chasseur, sniper en armure.",
+        "Fuis par le hangar à bateaux."
+      ],
+      "bloque": [
+        "Débarquer sur Hyde Island (nord de Lummox County, bateau depuis la rivière Moreau) ou aider une femme à charger un canapé dans son pick-up à Vice City (elle et ses amis t'enlèvent)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Chasse à l'homme (Hyde Island)",
+        "Manhunt (Hyde Island)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "mushroom-trip-obstacle-course",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Trip aux champignons (parcours d'obstacles)",
+      "nomEn": "Mushroom Trip (Obstacle Course)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "",
+      "recompense": "Endurance maximale augmentée (personnage qui mange le colis) ; tatouage Mind Maze Left Leg Award.",
+      "resume": "Jason dès le début, Lucia dès sa sortie de prison. Départ : Lac Tallaloko, nord de Millport (Lummox County).",
+      "etapes": [
+        "Dans le conteneur orange, interagis avec le colis « ??? » (ne choisis pas « Give Up »).",
+        "Tire le levier au fond du couloir gris.",
+        "Traverse les rondins et le couloir rose.",
+        "Grimpe sur les conteneurs flottants.",
+        "Nage dans le tunnel inondé.",
+        "Sors du trip."
+      ],
+      "bloque": [
+        "Manger le colis mystérieux dans le conteneur orange de la rive sud-est du lac Tallaloko, au nord de Millport."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Trip aux champignons (parcours d'obstacles)",
+        "Mushroom Trip (Obstacle Course)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "one-for-the-road",
+      "num": null,
+      "chapitre": "2",
+      "nom": "Une dernière pour la route",
+      "nomEn": "One for the Road",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Sal",
+      "recompense": "Chino rétro de Sal.",
+      "resume": "Départ : Port Gellhorn, sans emplacement fixe.",
+      "etapes": [
+        "Suis les coups de feu et accepte d’aider le blessé.",
+        "Passe à Ammu-Nation puis rejoins le bowling.",
+        "Détourne l’attention des gardes et protège Sal."
+      ],
+      "bloque": [
+        "Parcourir Port Gellhorn en solo. La rencontre avec Sal est aléatoire."
+      ],
+      "sources": [
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Une dernière pour la route",
+        "One for the Road"
       ],
       "titreFrancaisConfirme": false
     },
@@ -3335,6 +4078,1130 @@
       "titreFrancaisConfirme": false
     },
     {
+      "id": "the-unknown-stuntman",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Le cascadeur inconnu",
+      "nomEn": "The Unknown Stuntman",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Pas d'argent ; un SMS de l'ingénieur ouvre la suite.",
+      "resume": "Départ : Parc au sud d'Ocean Beach.",
+      "etapes": [
+        "Parle au cascadeur en blanc.",
+        "Répare la bonbonne de gaz.",
+        "Allume la mèche (la cascade finit en explosion).",
+        "Parle à l'ingénieur d'AudaCity."
+      ],
+      "bloque": [
+        "Parler au cascadeur en blanc dans le parc au sud d’Ocean Beach. L’affiche dans le hall du Bayside Apartment sert d’indice facultatif."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Le cascadeur inconnu",
+        "The Unknown Stuntman",
+        "Unknown Stuntman"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "trial-by-tire",
+      "num": null,
+      "chapitre": "3",
+      "nom": "L'épreuve du pneu",
+      "nomEn": "Trial by Tire",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Aucune indiquée.",
+      "resume": "Départ : La Perle, Vice City. Reprends le personnage de la première mission.",
+      "etapes": [
+        "Retrouve l'ingénieur d'AudaCity.",
+        "Termine le parcours.",
+        "Atteins le multiplicateur x50.",
+        "Fais le « saut de la foi ».",
+        "Reviens à la nage vers l'ingénieur."
+      ],
+      "bloque": [
+        "Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "L'épreuve du pneu",
+        "Trial by Tire",
+        "Meet the AudaCity Engineer"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "quit-your-job-sell-your-house",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Quitte ton job, vends ta maison",
+      "nomEn": "Quit Your Job, Sell Your House",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason",
+        "lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Véhicule AudaCity Sandking ; comptes « founder » d'AudaCity.",
+      "resume": "Départ : Peacock Bay Condominiums (toit).",
+      "etapes": [
+        "Retrouve Papa Audacity sur le toit.",
+        "Vole l'hélicoptère (Jason).",
+        "Vole jusqu'au point de saut.",
+        "Saut en parachute dans le stade (Courtland Park Tennis Complex) pendant l'interview de Leaf Olen.",
+        "Filme le grand saut.",
+        "Conduis Papa, jambe cassée, au centre médical.",
+        "Garde ou vends le Sandking."
+      ],
+      "bloque": [
+        "Terminer Trial by Tire, attendre le contact de Papa Audacity, puis aller aux Peacock Bay Condominiums avec Jason ET Lucia."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Quitte ton job, vends ta maison",
+        "Quit Your Job, Sell Your House",
+        "Help Papa Audacity"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "audacity-stunts",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Cascades AudaCity",
+      "nomEn": "AudaCity Stunts",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Aucune ; ces 7 cascades ne comptent pas pour le trophée des 250 sauts.",
+      "resume": "Départ : Vice City (7 lieux).",
+      "etapes": [
+        "Dalton Island : la statue dorée sert de tremplin (accès en ferry, bateau ou hélico).",
+        "Leonida Power and Light : saute la rivière.",
+        "Parking d'Ocean Beach : saut depuis le toit, vise le milieu de l'allée.",
+        "St. Vitus Medical Center : tremplin au nord-est du toit du parking.",
+        "Mastadon Sand Mill : passe dans le trou du panneau et atterris sur l'autoroute.",
+        "Downtown (débloqué après les 5 premières) : saut en parachute à travers les anneaux.",
+        "VCIA : enchaîne les sauts sur les bateaux puis saute au-dessus du panneau VICE CITY."
+      ],
+      "bloque": [
+        "Terminer Quit Your Job, Sell Your House et attendre que l'équipe envoie les lieux de cascade."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Cascades AudaCity",
+        "AudaCity Stunts"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "catching-a-whale",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Pêcher la baleine",
+      "nomEn": "Catching a Whale",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Pas d'argent ; invitation à la soirée de lancement le lendemain.",
+      "resume": "Départ : Sundown Airfield, Waning Sands.",
+      "etapes": [
+        "Monte dans l'avion avec Papa Audacity.",
+        "Survole dans l'ordre : golf Leaf Links, port, Tequesta Retreat, palais de justice, paquebot, plage d'Ocean Beach (vers le nord).",
+        "Garde l'avion stable pendant que Papa marche sur l'aile, puis prends de l'altitude.",
+        "Saute en parachute sur le yacht du « gros poisson »."
+      ],
+      "bloque": [
+        "Terminer les 7 AudaCity Stunts puis aller à Sundown Airfield (Waning Sands) quand Papa appelle."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Pêcher la baleine",
+        "Catching a Whale",
+        "Help Papa Audacity"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "the-audacity",
+      "num": null,
+      "chapitre": "3",
+      "nom": "L'AudaCity",
+      "nomEn": "The Audacity",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Papa Audacity",
+      "recompense": "Environ 25 000 $ si tu vends tes DacityCoin avant le saut final.",
+      "resume": "Départ : Neo Paloma Apartments, Tequesta.",
+      "etapes": [
+        "Va à la soirée de lancement.",
+        "Suis l'ingénieur ; Papa te confie son casque pour le saut final.",
+        "En haut de la rampe, vends tes DacityCoin (avant le saut).",
+        "Saute à moto-fusée et atterris dans la piscine : Papa déclenche le « rug pull ».",
+        "Fuis la soirée et les investisseurs armés.",
+        "Sème la police et appelle Papa (son numéro renvoie vers une arnaque)."
+      ],
+      "bloque": [
+        "Terminer Catching a Whale, attendre environ un jour l'invitation, puis aller aux Neo Paloma Apartments (Tequesta)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus",
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "L'AudaCity",
+        "The Audacity",
+        "Attend the Launch Party"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "climbing-the-cellerichain",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Gravir la Cellerichaîne",
+      "nomEn": "Climbing the Cellerichain",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Andy",
+      "recompense": "Pure Manifestick et casquette Cellerica.",
+      "resume": "Départ : Maison d'Andy à Belville (Leonard County).",
+      "etapes": [
+        "Va chez Andy ; prends le kit de bienvenue (casquette Cellerica et Manifestick).",
+        "Livraison 1 : dépose le colis sur la table du jardin à Waning Sands.",
+        "Livraison 2 : photographie Andy pour sa promo puis dépose le colis au stand Cellerica du marché de North Vice City.",
+        "Livraison 3 : prends le colis dans le garage et va à Ambrosia ; un drogué se fait passer pour le proprio (donne-lui et rattrape-le, ou refuse).",
+        "Dépose le colis dans le garage ouvert par le vrai propriétaire."
+      ],
+      "bloque": [
+        "Appel d'Andy en jouant Lucia au chapitre 3 (souvent après Mami Knows Best et Car Service). Lucia uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Gravir la Cellerichaîne",
+        "Climbing the Cellerichain"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "pay-the-cellerica-fee",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Payer les frais Cellerica",
+      "nomEn": "Pay the Cellerica Fee",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Andy",
+      "recompense": "Aucune (coûte 5 000 $, remboursés à la fin de la série).",
+      "resume": "Départ : Téléphone (BuckMe).",
+      "etapes": [
+        "Attends l'appel d'Andy.",
+        "Envoie les 5 000 $ d'inscription via BuckMe."
+      ],
+      "bloque": [
+        "Terminer Climbing the Cellerichain et attendre l'appel d'Andy (Lucia)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Payer les frais Cellerica",
+        "Pay the Cellerica Fee"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "peach",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Pêche !",
+      "nomEn": "Peach!",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Andy",
+      "recompense": "Aucune indiquée.",
+      "resume": "Départ : Campus Cellerica, Belville.",
+      "etapes": [
+        "Retrouve Andy au campus.",
+        "Visite le complexe.",
+        "Change-toi et participe à l'initiation (badge « Whisper », « Truth Exchange »).",
+        "Va au manoir de Cecilia (qui ne parle qu'en visio).",
+        "Retourne voir Andy."
+      ],
+      "bloque": [
+        "Terminer Pay the Cellerica Fee et attendre le SMS d'Andy (Lucia)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Pêche !",
+        "Peach!"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "read-the-label",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Lis l'étiquette",
+      "nomEn": "Read the Label",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Andy",
+      "recompense": "1 800 $.",
+      "resume": "Départ : Vice City / Belville (camionnette volée).",
+      "etapes": [
+        "Retrouve la camionnette Cellerica volée.",
+        "Livre-la à l'entrepôt de Cellerica."
+      ],
+      "bloque": [
+        "Terminer Peach! et continuer avec Lucia jusqu'à ce que Cecilia appelle (peut être long)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Lis l'étiquette",
+        "Read the Label"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "puff-puff-pass",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Tourne, tourne",
+      "nomEn": "Puff Puff Pass",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Andy",
+      "recompense": "10 000 $ + remboursement des 5 000 $ ; trophée « Road to Rehabilitation ».",
+      "resume": "Départ : Entrepôt Cellerica, Belville.",
+      "etapes": [
+        "Suis Felix dans l'entrepôt.",
+        "Entre dans la pièce de l'étage : les Manifesticks contiennent du crack.",
+        "Échappe-toi de l'entrepôt.",
+        "Affronte Cecilia, défigurée par la drogue, et abats-la.",
+        "Conclus avec Andy : elles reprennent Cellerica pour sevrer les clients."
+      ],
+      "bloque": [
+        "Terminer Read the Label et jouer Lucia jusqu'à ce que Cecilia te convoque à l'entrepôt de Belville."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Tourne, tourne",
+        "Puff Puff Pass"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "randys-wish-list",
+      "num": null,
+      "chapitre": "3",
+      "nom": "La liste de Randy",
+      "nomEn": "Randy's Wish List",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "Paiement par voiture livrée (selon l'état).",
+      "resume": "Départ : Vice City (voitures dispersées).",
+      "etapes": [
+        "Vole et livre les 15 voitures de la liste : Vitello, Infernus '96, Paragon, Furia, Tempesta, Gauntlet Hellfire, Banshee, Itali RSX, Windsor Drop, Toros, Jugular, Growler, Baller ST-D, Dubsta, Jubilee."
+      ],
+      "bloque": [
+        "Terminer Clonin' Keys, Makin' Gs (vol de la Zorrusso) et livrer la Zorrusso à Randy."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "La liste de Randy",
+        "Randy's Wish List"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "steal-the-coquette-d10",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Voler la Coquette D10",
+      "nomEn": "Steal the Coquette D10",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "8 500 $ et un bonus selon l’état du véhicule.",
+      "resume": "Départ : Chatfield Storage & Logistics, Waxman Island.",
+      "etapes": [
+        "Repère la Coquette D10 dans le dépôt.",
+        "Récupère-la et livre-la à Randy."
+      ],
+      "bloque": [
+        "Livrer plusieurs voitures à Randy et attendre sa demande."
+      ],
+      "sources": [
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Voler la Coquette D10",
+        "Steal the Coquette D10"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "sisters-of-the-sea",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Sœurs de la mer",
+      "nomEn": "Sisters of the Sea",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Dodos Rising",
+      "recompense": "Aucune.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Oceanarium de Vice City, Catalan Key.",
+      "etapes": [
+        "Trouve la manifestation à l'Oceanarium.",
+        "Rejoins Rosebud.",
+        "Infiltre l'Oceanarium.",
+        "Récupère le cristal.",
+        "Rejoins l'orque.",
+        "Conduis l'orque jusqu'à la mer.",
+        "Sème la police."
+      ],
+      "bloque": [
+        "Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Sœurs de la mer",
+        "Sisters of the Sea"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "bring-out-the-chimp",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Libérez le chimpanzé",
+      "nomEn": "Bring Out the Chimp",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Dodos Rising",
+      "recompense": "Aucune indiquée.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Sud du VCIA (manifestation sous un auvent jaune), bateau sous un pont.",
+      "etapes": [
+        "Parle à Noah (mégaphone).",
+        "Rejoins-le au bateau, départ de nuit vers le labo.",
+        "Photographie les sept cages de singes (étrangle les gardes).",
+        "Photographie les chimpanzés.",
+        "Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur.",
+        "Retourne au bateau."
+      ],
+      "bloque": [
+        "Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Libérez le chimpanzé",
+        "Bring Out the Chimp"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "twin-flames",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Flammes jumelles",
+      "nomEn": "Twin Flames",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Dodos Rising",
+      "recompense": "Aucune indiquée.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Watson Bay (site de fracturation).",
+      "etapes": [
+        "Retrouve Tyler à Watson Bay.",
+        "Entre dans le site de fracturation.",
+        "Déclenche l'alarme incendie.",
+        "Manipule la tête de puits (« Christmas tree »).",
+        "Remonte le foret.",
+        "Fuis le site."
+      ],
+      "bloque": [
+        "Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Flammes jumelles",
+        "Twin Flames"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "dodo-rise",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Dodo, envole-toi !",
+      "nomEn": "Dodo, Rise!",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "lucia"
+      ],
+      "donneur": "Dodos Rising",
+      "recompense": "5 000 $ envoyés par Yvonne quelque temps après.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Emerald Springs.",
+      "etapes": [
+        "Va à Emerald Springs.",
+        "Trouve puis vole l'œuf.",
+        "Fais éclore et nourris le dodo.",
+        "Récupère le dodo.",
+        "Passe chez le vétérinaire de Capri.",
+        "Atteins la tour de guet."
+      ],
+      "bloque": [
+        "Terminer Twin Flames puis attendre un message d'un numéro inconnu. Jouée avec Lucia."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Dodo, envole-toi !",
+        "Dodo, Rise!"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "yasmanis-atm-jobs",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les distributeurs de Yasmani",
+      "nomEn": "Yasmani's ATM Jobs",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Yasmani Cabrera",
+      "recompense": "Environ 30 000 à 40 000 $ en billets marqués pour les trois.",
+      "resume": "Départ : Vice City (3 distributeurs).",
+      "etapes": [
+        "Procure-toi une dépanneuse ou un treuil.",
+        "Va aux distributeurs indiqués.",
+        "Arrache chaque distributeur.",
+        "Fuis et revends les billets marqués."
+      ],
+      "bloque": [
+        "Terminer Yasmani's Jewelry Jobs et la mission Credit Check, puis attendre le contact de Yasmani."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les distributeurs de Yasmani",
+        "Yasmani's ATM Jobs"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "yasmanis-payday-loans-jobs",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les prêts sur salaire de Yasmani",
+      "nomEn": "Yasmani's Payday Loans Jobs",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Yasmani Cabrera",
+      "recompense": "Environ 12 000 $ en billets marqués par coffre.",
+      "resume": "Départ : Vice City (deux agences de prêt).",
+      "etapes": [
+        "Achète le tuyau à Yasmani.",
+        "Braque le comptoir.",
+        "Ouvre le coffre.",
+        "Sème la police et braque la seconde agence.",
+        "Revends les billets marqués."
+      ],
+      "bloque": [
+        "Terminer Yasmani's Jewelry Jobs et Credit Check, puis acheter le tuyau à 1 000 $ dans la boutique de Yasmani (Little Cuba)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les prêts sur salaire de Yasmani",
+        "Yasmani's Payday Loans Jobs"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "steal-the-gold-blammer",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Voler le Gold Blammer",
+      "nomEn": "Steal the Gold Blammer",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Yasmani Cabrera",
+      "recompense": "15 000 $.",
+      "resume": "Départ : Boutique de Yasmani, Little Cuba.",
+      "etapes": [
+        "Récupère le tuyau.",
+        "Trouve le Gold Blammer (collier volé).",
+        "Revends-le."
+      ],
+      "bloque": [
+        "Faire au moins une fois Yasmani's Payday Loans Jobs puis demander un nouveau tuyau à Yasmani."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Voler le Gold Blammer",
+        "Steal the Gold Blammer"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "join-a-street-race",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Participer à une course de rue",
+      "nomEn": "Join a Street Race",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Yago",
+      "recompense": "Jusqu'à 3 000 $ selon ta place.",
+      "resume": "Départ : Vice City (rendez-vous Hit 'n' Run VC).",
+      "etapes": [
+        "Lis le message de Manuel.",
+        "Choisis un véhicule.",
+        "Termine la course."
+      ],
+      "bloque": [
+        "Terminer Dealer's Choice et attendre quelques minutes le SMS de Manuel."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Participer à une course de rue",
+        "Join a Street Race"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "bumper-to-bumper",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Pare-chocs contre pare-chocs",
+      "nomEn": "Bumper to Bumper",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Yago",
+      "recompense": "500 $.",
+      "resume": "Départ : Restaurant de Yago, Little Cuba.",
+      "etapes": [
+        "Retrouve Yago dans son restaurant.",
+        "Améliore sa voiture au garage (kit Custom Street Racing Build + nitro, payé par Yago).",
+        "Rejoins le rassemblement et suis Yago.",
+        "Termine la course.",
+        "Sème la police puis rejoins Yago au nord de Vice City."
+      ],
+      "bloque": [
+        "Terminer Join a Street Race et attendre quelques jours (icône à cadenas : dors et reviens l'après-midi ou le soir). Jason."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Pare-chocs contre pare-chocs",
+        "Bumper to Bumper"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "brother-to-brother",
+      "num": null,
+      "chapitre": "3",
+      "nom": "De frère à frère",
+      "nomEn": "Brother to Brother",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Yago",
+      "recompense": "Voiture Yago's Elegy ; argent du sac à revendre à un receleur.",
+      "resume": "Départ : Porte arrière du restaurant El Rincon Notorio, Little Cuba.",
+      "etapes": [
+        "Conduis jusqu'au deal dans l'ouest de Vice City.",
+        "Suis Yago et Manuel : Yago abat le Guardia Brother, fusillade.",
+        "Ramasse le sac et regagne la voiture en protégeant Yago.",
+        "Poursuis Yago jusqu'à son accident : il avoue être un flic infiltré.",
+        "Tente de le sauver ou pars (Yago meurt dans les deux cas)."
+      ],
+      "bloque": [
+        "Terminer Bumper to Bumper et Race Against Yago, puis attendre quelques jours le message de Yago. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "De frère à frère",
+        "Brother to Brother"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "mall-rats",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Rats de centre commercial",
+      "nomEn": "Mall Rats",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Billy",
+      "recompense": "12 000 $.",
+      "resume": "Départ : Derrière le Malibu (Vice City).",
+      "etapes": [
+        "Retrouve Billy derrière le Malibu.",
+        "Traverse le centre commercial à moto.",
+        "Braque la bijouterie.",
+        "Échappe à la police.",
+        "Monte dans la camionnette."
+      ],
+      "bloque": [
+        "Terminer Twist Wrist, Smash, Grab et attendre l'appel de Billy au chapitre 3 (souvent vers Credit Check). En solo uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Rats de centre commercial",
+        "Mall Rats"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "the-impaler",
+      "num": null,
+      "chapitre": "3",
+      "nom": "L'Impaler",
+      "nomEn": "The Impaler",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Billy",
+      "recompense": "Aucune indiquée.",
+      "resume": "Départ : Fourrière de la police d'Ambrosia.",
+      "etapes": [
+        "Entre dans la fourrière de police d'Ambrosia.",
+        "Vole l'Impaler de police.",
+        "Sème la police.",
+        "Livre l'Impaler."
+      ],
+      "bloque": [
+        "Terminer Mall Rats, attendre l'appel de Billy et le SMS de Wyman, puis répondre à Wyman."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "L'Impaler",
+        "The Impaler"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "hometown-heroes",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Héros du coin",
+      "nomEn": "Hometown Heroes",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Billy",
+      "recompense": "10 000 $ ; trophée « The Lone Rider ».",
+      "resume": "Départ : Thrillbilly Mud Club (Ambrosia).",
+      "etapes": [
+        "Retrouve l'équipe au Mud Club.",
+        "Suis Billy jusqu'au circuit.",
+        "Pille le coffre du circuit.",
+        "Protège Billy.",
+        "Rejoins la sucrerie.",
+        "Fuis et partagez l'argent."
+      ],
+      "bloque": [
+        "Terminer The Impaler et attendre quelques jours le SMS de Billy."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Héros du coin",
+        "Hometown Heroes"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "collect-tyrones-gift",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Récupérer le cadeau de Tyrone",
+      "nomEn": "Collect Tyrone's Gift",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Tyrone",
+      "recompense": "Mitraillette unique Tyrone's W-10.",
+      "resume": "Départ : Appartement de Tyrone, La Perle (Vice City).",
+      "etapes": [
+        "Va au marqueur violet chez Tyrone.",
+        "Récupère le cadeau : la W-10 dorée de Tyrone."
+      ],
+      "bloque": [
+        "Terminer Spin On This. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Récupérer le cadeau de Tyrone",
+        "Collect Tyrone's Gift"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "tyrones-robbery-tips",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les tuyaux de Tyrone",
+      "nomEn": "Tyrone's Robbery Tips",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Tyrone",
+      "recompense": "Valeur de la drogue revendue.",
+      "resume": "Départ : Vice City.",
+      "etapes": [
+        "Récupère les pistes de Tyrone.",
+        "Vole l'acide.",
+        "Vole l'ecstasy.",
+        "Vole les anabolisants.",
+        "Vole la cocaïne.",
+        "Revends le tout à un receleur."
+      ],
+      "bloque": [
+        "Terminer les missions de Tyrone et Collect Tyrone's Gift."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les tuyaux de Tyrone",
+        "Tyrone's Robbery Tips"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "maritime-disputes",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Litiges maritimes",
+      "nomEn": "Maritime Disputes",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Kenton Rees",
+      "recompense": "Kenton marque ses deux derniers sites ; trophée « This Was No Boat Accident ».",
+      "resume": "Départ : Boutique de Kenton, Key Lento ; puis Gambit Bay.",
+      "etapes": [
+        "À la boutique, Todd (rival de Kenton) t'attend avec Cameron.",
+        "Prends le bateau de Kenton vers Gambit Bay et cherche le cargo aux jumelles.",
+        "Monte à bord et enfile l'équipement.",
+        "Trouve l'avion coulé et remonte les caisses.",
+        "Remonte à bord et trouve la soute D.",
+        "Libère Kenton et fuis."
+      ],
+      "bloque": [
+        "Avoir fait Island Dreams, vidé au moins trois sites de Kenton et vu la scène « Check in with Kenton », puis attendre son appel au chapitre 3. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Litiges maritimes",
+        "Maritime Disputes"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "dunks-robbery-tips",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les tuyaux de Dunk",
+      "nomEn": "Dunk's Robbery Tips",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Dunk",
+      "recompense": "Valeur de la drogue revendue (bas prix chez Dunk).",
+      "resume": "Départ : Kelly County.",
+      "etapes": [
+        "Scattered Pines (Port Gellhorn, au sud de Wild Hog Point) : cristal dans une caravane de dealer.",
+        "Lost Vista (Kelly County) : pilules cachées dans le parc de caravanes.",
+        "Revends à la caravane de Dunk.",
+        "Station-service 24/7.",
+        "Starlet Motel."
+      ],
+      "bloque": [
+        "Disponibles via Dunk (petit dealer de Port Gellhorn) ; GTABase indique le chapitre 3 sans condition précise."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les tuyaux de Dunk",
+        "Dunk's Robbery Tips"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "president-russos-bunkers",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les bunkers du président Russo",
+      "nomEn": "President Russo's Bunkers",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Jose Bermudez",
+      "recompense": "Pistolet Russo's 1922, carabine Cold War 556, char Ridgway.",
+      "resume": "Départ : Mémorial Friends of Freedom, Downtown Vice City.",
+      "etapes": [
+        "Parle à Jose Bermudez : il te donne l'adresse de son appartement.",
+        "Fouille sa chambre (immeuble saumon aux drapeaux cubains, NW 4th Avenue, Little Cuba) : plans d'abri, photo de Sharktooth Island, date de naissance de Russo (3 janvier 1917).",
+        "À Sharktooth Island (au nord de Waning Sands), tape 010317 sur le clavier du bunker, rétablis le courant.",
+        "Ouvre le coffre.",
+        "Trouve la trappe de Big Pine.",
+        "Explore le site secret de l'IAA.",
+        "Récupère le char et le fusil."
+      ],
+      "bloque": [
+        "Parler à Jose Bermudez (homme ivre assis contre le mur) au mémorial Friends of Freedom, est de Downtown Vice City, et lui demander ce qui s'est vraiment passé."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les bunkers du président Russo",
+        "President Russo's Bunkers"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "project-rumba-brainwashing",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Projet Rumba (lavage de cerveau)",
+      "nomEn": "Project Rumba (Brainwashing)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Jose Bermudez",
+      "recompense": "Arme Brainwasher 1922 ; Focus maximal augmenté ; tatouage Brainwash.",
+      "resume": "Départ : Site secret de l'IAA, Big Pine.",
+      "etapes": [
+        "Écoute le nouvel enregistrement, appuie sur le 2e bouton, puis assieds-toi dans le fauteuil devant l'écran hypnotique.",
+        "Boucle 1 : réponds au téléphone rouge ; Russo bloque la sortie.",
+        "Boucles 2 à 4 : utilise l'horloge de l'accueil pour passer du passé (centre propre) au présent (ruines) et résoudre les énigmes.",
+        "Boucle 5 : brise le cycle et sors."
+      ],
+      "bloque": [
+        "Terminer President Russo's Bunkers, puis appuyer sur le nouveau bouton de la salle de contrôle du bunker de Big Pine."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Projet Rumba (lavage de cerveau)",
+        "Project Rumba (Brainwashing)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "no-paws-clause",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Clause anti-pattes",
+      "nomEn": "No Paws Clause",
+      "facultative": true,
+      "manquable": true,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Chase (furry)",
+      "recompense": "Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
+      "resume": "Repère indicatif, chapitre libre. Départ : Miramar Drive, Crosstown (parfois Bayside, à l'est du Jack of Hearts).",
+      "etapes": [
+        "Propose vite à Chase de monter (sinon la police l'abat).",
+        "Avec 3 étoiles, file au parking indiqué : ses amis furries effacent ta recherche.",
+        "Un ami emmène ta voiture pour attirer la police.",
+        "Raccompagne les furries chez eux.",
+        "Choisis ta récompense."
+      ],
+      "bloque": [
+        "La nuit (21 h à 4 h), trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Clause anti-pattes",
+        "No Paws Clause"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "capri-cops-by-invitation-only",
+      "num": null,
+      "chapitre": "3",
+      "nom": "Les flics de Capri (sur invitation)",
+      "nomEn": "Capri Cops (By Invitation Only)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "",
+      "recompense": "Fusil à pompe unique CPD Moreland 850 (à prendre dans le coffre).",
+      "resume": "Repère indicatif, chapitre libre. Départ : Pavillon de Beacon Circle, centre de Capri (statue vivante dorée devant le Bean Machine).",
+      "etapes": [
+        "Laisse un policier t'arrêter (ne résiste pas) : tu te réveilles dans une cage.",
+        "Casse la porte de la cage quand l'agent sort.",
+        "Neutralise l'agent du garage, prends les clés, récupère ton équipement et le fusil CPD Moreland 850 dans le coffre de la voiture.",
+        "Élimine les policiers corrompus un par un (l'artiste dorée ne peut pas être sauvée).",
+        "Libère les autres prisonniers et fuis en voiture ou en bateau."
+      ],
+      "bloque": [
+        "Se faire arrêter par la police corrompue au pavillon de Beacon Circle (Capri), ou se rendre avec 1 ou 2 étoiles après avoir été repéré par elle."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Les flics de Capri (sur invitation)",
+        "Capri Cops (By Invitation Only)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
       "id": "ocean-beach",
       "num": 72,
       "chapitre": "4",
@@ -4450,6 +6317,349 @@
         "Repartir de zéro",
         "Starting From Zero"
       ]
+    },
+    {
+      "id": "the-last-mile-passing-the-torch",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Le Dernier Kilomètre : passage de témoin",
+      "nomEn": "The Last Mile: Passing the Torch",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Pilot Pete",
+      "recompense": "12 000 $ (BuckMe) ; fusil d'assaut unique KZ-59 de Pete.",
+      "resume": "Départ : Sundown Private Airfield, Waning Sands (Leonard County).",
+      "etapes": [
+        "Dans le hangar, passe la porte rouge vers l'arrière-salle.",
+        "Prends le KZ-59 unique de Pete sur la table et ouvre le coffre (code 3718).",
+        "Monte dans l'avion de Pete.",
+        "Survole les trois points de largage et lâche un colis de cocaïne sur chacun.",
+        "Atterris sur la piste au sud de Port Gellhorn et rends l'avion au hangar."
+      ],
+      "bloque": [
+        "Appel de Pilot Pete au début du chapitre 4, peu après la mission Pool Day. Jason uniquement."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Le Dernier Kilomètre : passage de témoin",
+        "The Last Mile: Passing the Torch"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "the-last-mile-backseat-pilot",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Le Dernier Kilomètre : copilote",
+      "nomEn": "The Last Mile: Backseat Pilot",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Pilot Pete",
+      "recompense": "20 000 $ si tous les colis sont livrés à temps.",
+      "resume": "Départ : Aérodrome (avion à récupérer).",
+      "etapes": [
+        "Récupère l'avion.",
+        "Atterris près du fournisseur.",
+        "Livre les colis dans le temps imparti.",
+        "Rends l'avion."
+      ],
+      "bloque": [
+        "Terminer Passing the Torch et attendre environ une demi-journée le SMS de Pete."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Le Dernier Kilomètre : copilote",
+        "The Last Mile: Backseat Pilot"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "petes-deliveries-southpoint-airfield",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Livraisons de Pete : Southpoint Airfield",
+      "nomEn": "Pete's Deliveries: Southpoint Airfield",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Pilot Pete",
+      "recompense": "20 000 $ si tous les colis sont livrés à temps. Titre anglais à confirmer.",
+      "resume": "Départ : Mariana County (champ du fournisseur).",
+      "etapes": [
+        "Atterris dans le champ du fournisseur.",
+        "Largue les sept colis avant la limite de temps."
+      ],
+      "bloque": [
+        "Terminer Backseat Pilot et attendre le contact de Pete ; proposée en même temps que Avery Allen & Co. (ordre libre)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Livraisons de Pete : Southpoint Airfield",
+        "Pete's Deliveries: Southpoint Airfield"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "petes-deliveries-avery-allen-co",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Livraisons de Pete : Avery Allen & Co.",
+      "nomEn": "Pete's Deliveries: Avery Allen & Co.",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Pilot Pete",
+      "recompense": "20 000 $ si tous les colis sont livrés à temps. Titre anglais à confirmer.",
+      "resume": "Départ : Piste de Kelly County (départ en hydravion).",
+      "etapes": [
+        "Pars de la piste de Kelly County.",
+        "Largue les sept colis dans le temps imparti."
+      ],
+      "bloque": [
+        "Terminer Backseat Pilot ; proposée en même temps que Southpoint Airfield (ordre libre)."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Livraisons de Pete : Avery Allen & Co.",
+        "Pete's Deliveries: Avery Allen & Co."
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "deliver-packages-pilot-pete-finale",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Le Dernier Kilomètre : fin de transmission",
+      "nomEn": "Deliver Packages (Pilot Pete, finale)",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "jason"
+      ],
+      "donneur": "Pilot Pete",
+      "recompense": "20 000 $ si tous les colis sont livrés à temps ; termine la série de Pete. Titre anglais à confirmer.",
+      "resume": "Départ : Leonard County.",
+      "etapes": [
+        "Atterris près du fournisseur.",
+        "Largue les sept colis avant 8 h (environ deux heures de jeu)."
+      ],
+      "bloque": [
+        "Terminer les deux missions « Pete's Deliveries » ; quelques jours plus tard, SMS de Pete."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Le Dernier Kilomètre : fin de transmission",
+        "Deliver Packages (Pilot Pete, finale)"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "dale-mamba",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Dale Mamba",
+      "nomEn": "Dale Mamba",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "12 110 $ + bonus d'état ; débloque l'immatriculation et la revente des voitures à traceur avancé. Titre anglais à confirmer.",
+      "resume": "Départ : Leaf Links (golf).",
+      "etapes": [
+        "Va à Leaf Links.",
+        "Trouve la clé.",
+        "Livre la Declasse Mamba GT '64."
+      ],
+      "bloque": [
+        "Progresser jusqu’à Making Gainz et livrer environ cinq voitures de la liste de Randy puis attendre son contact."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Dale Mamba"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "mansion-thrax",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Thrax au manoir",
+      "nomEn": "Mansion Thrax",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "31 510 $.",
+      "resume": "Départ : Dalton Island (spa).",
+      "etapes": [
+        "Va à Dalton Island.",
+        "Trouve et vole la Truffade Thrax.",
+        "Fuis jusqu'au ferry.",
+        "Livre la Thrax."
+      ],
+      "bloque": [
+        "Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Thrax au manoir",
+        "Mansion Thrax"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "delivery-day",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Jour de livraison",
+      "nomEn": "Delivery Day",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "25 000 $ ; trophée « Supply & Demand ».",
+      "resume": "Départ : Showroom de Randy, Vice City.",
+      "etapes": [
+        "Retrouve Randy au showroom.",
+        "Monte dans une des voitures et suis Randy.",
+        "Défends les voitures.",
+        "Atteins le port."
+      ],
+      "bloque": [
+        "Terminer Randy's Wish List, Dale Mamba et Mansion Thrax, puis attendre le contact de Randy."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Jour de livraison",
+        "Delivery Day"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "collect-the-tempesta",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Récupérer la Tempesta",
+      "nomEn": "Collect the Tempesta",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Randy",
+      "recompense": "Pegassi Raul's Tempesta ; garage Domestic Timbers (1 place).",
+      "resume": "Départ : Garage de Balsero, Vice City.",
+      "etapes": [
+        "Va au garage indiqué à Balsero.",
+        "Prends la voiture (aucun ennemi)."
+      ],
+      "bloque": [
+        "Terminer Delivery Day et attendre l'appel de Randy."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Récupérer la Tempesta",
+        "Collect the Tempesta"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "yasmanis-bank-jobs",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Les banques de Yasmani",
+      "nomEn": "Yasmani’s Bank Jobs",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Yasmani Cabrera",
+      "recompense": "Variable selon la banque et le butin.",
+      "resume": "Départ : Little Cuba, Vice City.",
+      "etapes": [
+        "Rejoins la banque indiquée.",
+        "Utilise le brouilleur de capsules de teinture pour récupérer les billets."
+      ],
+      "bloque": [
+        "Atteindre le chapitre 4 et acheter un tuyau à Yasmani."
+      ],
+      "sources": [
+        "PowerPyx"
+      ],
+      "aliasRecherche": [
+        "Les banques de Yasmani",
+        "Yasmani’s Bank Jobs"
+      ],
+      "titreFrancaisConfirme": false
+    },
+    {
+      "id": "tail-the-security-van",
+      "num": null,
+      "chapitre": "4",
+      "nom": "Filer le fourgon blindé",
+      "nomEn": "Tail the Security Van",
+      "facultative": true,
+      "manquable": false,
+      "perso": [
+        "Jason ou Lucia"
+      ],
+      "donneur": "Yasmani Cabrera",
+      "recompense": "Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
+      "resume": "Départ : Vice City.",
+      "etapes": [
+        "Débloque le tuyau.",
+        "Trouve le fourgon.",
+        "File-le jusqu'à la banque.",
+        "Suis le convoyeur dans la salle forte.",
+        "Pille la salle forte.",
+        "Fuis et revends l'argent."
+      ],
+      "bloque": [
+        "Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau."
+      ],
+      "sources": [
+        "GTA6Facile – Missions secondaires et inconnus"
+      ],
+      "aliasRecherche": [
+        "Filer le fourgon blindé",
+        "Tail the Security Van"
+      ],
+      "titreFrancaisConfirme": false
     },
     {
       "id": "bird-in-the-hand",
