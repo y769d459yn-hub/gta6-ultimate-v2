@@ -345,6 +345,9 @@ a.card:active { transform: scale(.98); }
 .crumbs::-webkit-scrollbar { display: none; }
 .crumbs .ic { width: 13px; height: 13px; flex: none; }
 .crumbs a:hover { color: var(--tx); }
+/* lot 6.1 : zone tactile du fil d'Ariane portée à ~25 px sans changer la mise en page (marges négatives compensées) */
+.crumbs { padding-bottom: 6px; margin-bottom: -6px; }
+.crumbs a { padding: 6px 0; margin: -6px 0; }
 .fiche { padding-block: 10px 36px; max-width: 860px; }
 .fiche-head { position: relative; padding: 18px 0 16px; }
 .fiche-ico { width: 72px; height: 72px; display: grid; place-items: center; border-radius: 22px; background: var(--c); color: #140a22; margin-bottom: 14px; box-shadow: 0 14px 30px -12px var(--c); }

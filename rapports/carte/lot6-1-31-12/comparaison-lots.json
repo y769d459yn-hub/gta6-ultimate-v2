@@ -1,0 +1,521 @@
+{
+ "methode": "Comparaison des versions de la carte avec une méthode identique (lot 6.1, 31/12/2026).",
+ "versions": {
+  "main": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8138,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 0,
+    "p1_methode_lots_1_3": 2432,
+    "descriptions_utiles": 6320,
+    "medias": {
+     "photo_integree_objet_exact": 407,
+     "photo_integree_representative": 368,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4447,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5140
+   },
+   "ensemble_lot6": {
+    "sans_image": 8162,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot1": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8138,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 0,
+    "p1_methode_lots_1_3": 2432,
+    "descriptions_utiles": 6320,
+    "medias": {
+     "photo_integree_objet_exact": 407,
+     "photo_integree_representative": 368,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4447,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5140
+   },
+   "ensemble_lot6": {
+    "sans_image": 8162,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot2": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8123,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 0,
+    "p1_methode_lots_1_3": 1303,
+    "descriptions_utiles": 7447,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4432,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5125
+   },
+   "ensemble_lot6": {
+    "sans_image": 8147,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot3": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8123,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 242,
+    "p1_methode_lots_1_3": 1311,
+    "descriptions_utiles": 7439,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4432,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5125
+   },
+   "ensemble_lot6": {
+    "sans_image": 8147,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot4": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8123,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 242,
+    "p1_methode_lots_1_3": 1311,
+    "descriptions_utiles": 7439,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4432,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5125
+   },
+   "ensemble_lot6": {
+    "sans_image": 8147,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot5": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8123,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 242,
+    "p1_methode_lots_1_3": 1311,
+    "descriptions_utiles": 7439,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4432,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5125
+   },
+   "ensemble_lot6": {
+    "sans_image": 8147,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot6": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8123,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 242,
+    "p1_methode_lots_1_3": 1311,
+    "descriptions_utiles": 7439,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 21,
+     "capture_externe_non_autorisee": 4432,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5125
+   },
+   "ensemble_lot6": {
+    "sans_image": 8147,
+    "position_non_exacte": 7653
+   }
+  },
+  "lot61": {
+   "reperes_hors_etiquettes": 9200,
+   "visibles_par_defaut": 8940,
+   "hors_version": 181,
+   "doublons": 27,
+   "non_verifies_masques": 79,
+   "ensemble_audit_lot6": 9094,
+   "dont_hors_version": 154,
+   "visibles": {
+    "sans_image_integree": 8124,
+    "position_non_exacte": 7647,
+    "secteur_estime_affiche": 242,
+    "p1_methode_lots_1_3": 1311,
+    "descriptions_utiles": 7439,
+    "medias": {
+     "photo_integree_objet_exact": 409,
+     "photo_integree_representative": 381,
+     "photo_integree_du_lieu": 6,
+     "illustration": 20,
+     "capture_externe_non_autorisee": 4433,
+     "aucune": 3691,
+     "fichier_indisponible_dans_le_paquet": 0
+    },
+    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
+    "sans_image_dont_photo_du_lieu_utile": 5126
+   },
+   "ensemble_lot6": {
+    "sans_image": 8148,
+    "position_non_exacte": 7653
+   }
+  }
+ },
+ "pertes": {
+  "main→lot1": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot1→lot2": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot2→lot3": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 308,
+    "ids": [
+     "o-fire-station-002",
+     "o-public-transport-040",
+     "o-bar-006",
+     "o-bar-007",
+     "o-bar-011",
+     "o-bar-012",
+     "o-bar-027",
+     "o-bar-028",
+     "o-bar-029",
+     "o-bar-030",
+     "o-bar-033",
+     "o-bar-034",
+     "o-bar-035",
+     "o-bar-036",
+     "o-bar-037",
+     "o-bar-051",
+     "o-bar-062",
+     "o-bar-064",
+     "o-bar-068",
+     "o-bar-074",
+     "o-bar-075",
+     "o-bar-077",
+     "o-bar-078",
+     "o-bar-079",
+     "o-bar-095",
+     "o-bar-097",
+     "o-bar-099",
+     "o-bar-101",
+     "o-bar-103",
+     "o-bar-109",
+     "o-bar-110",
+     "o-bar-115",
+     "o-cafe-takeout-040",
+     "o-cafe-takeout-045",
+     "o-cafe-takeout-070",
+     "o-cafe-takeout-074",
+     "o-cafe-takeout-080",
+     "o-convenience-store-017",
+     "o-convenience-store-068",
+     "o-gas-station-046"
+    ]
+   },
+   "indice_vide": {
+    "nombre": 308,
+    "ids": [
+     "o-fire-station-002",
+     "o-public-transport-040",
+     "o-bar-006",
+     "o-bar-007",
+     "o-bar-011",
+     "o-bar-012",
+     "o-bar-027",
+     "o-bar-028",
+     "o-bar-029",
+     "o-bar-030",
+     "o-bar-033",
+     "o-bar-034",
+     "o-bar-035",
+     "o-bar-036",
+     "o-bar-037",
+     "o-bar-051",
+     "o-bar-062",
+     "o-bar-064",
+     "o-bar-068",
+     "o-bar-074",
+     "o-bar-075",
+     "o-bar-077",
+     "o-bar-078",
+     "o-bar-079",
+     "o-bar-095",
+     "o-bar-097",
+     "o-bar-099",
+     "o-bar-101",
+     "o-bar-103",
+     "o-bar-109",
+     "o-bar-110",
+     "o-bar-115",
+     "o-cafe-takeout-040",
+     "o-cafe-takeout-045",
+     "o-cafe-takeout-070",
+     "o-cafe-takeout-074",
+     "o-cafe-takeout-080",
+     "o-convenience-store-017",
+     "o-convenience-store-068",
+     "o-gas-station-046"
+    ]
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot3→lot4": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot4→lot5": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot5→lot6": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 0,
+    "ids": []
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "lot6→lot61": {
+   "reperes_disparus": {
+    "nombre": 0,
+    "ids": []
+   },
+   "photo_retiree": {
+    "nombre": 1,
+    "ids": [
+     "o-garage-001"
+    ]
+   },
+   "description_videe": {
+    "nombre": 0,
+    "ids": []
+   },
+   "indice_vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "precision_degradee": {
+    "nombre": 0,
+    "ids": []
+   },
+   "position_deplacee": {
+    "nombre": 0,
+    "ids": []
+   }
+  }
+ }
+}

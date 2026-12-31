@@ -284,9 +284,8 @@
   const largeurCol = () => Math.round(Math.min(420, Math.max(380, ECR.w * 0.28)));
   function padding() {
     if (colonne()) return { top: 20, bottom: 40, left: largeurCol() + 20, right: 76 };
-    // téléphone en paysage : la fiche occupe la gauche dans l'appli, la droite sur le site (lot 6)
-    if (cote()) { const lp = panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16, g = !!document.documentElement.dataset.appli;
-      return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: g ? lp : 10, right: g ? 10 : lp }; }
+    // téléphone en paysage : la fiche et les listes occupent la gauche (site et appli, lot 6.1)
+    if (cote()) return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16, right: 10 };
     return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 10, bottom: mobile() ? 130 : 70, left: 10, right: mobile() ? 10 : (panel.hidden ? 70 : 430) };
   }
 

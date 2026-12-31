@@ -77,7 +77,8 @@ const srv = http.createServer((q, r) => { requetes++; let p = decodeURIComponent
   await ev(() => window.__CARTE.atlas.flyTo(window.__CARTE.atlas.cam.x, window.__CARTE.atlas.cam.y, window.__CARTE.atlas.cam.s / 1.6, 0)); await att(400);
   // départ modifié en touchant la carte
   await clic('[data-l5-dep]'); await clic('[data-l5-dept]'); await att(150);
-  const st = await ev(() => { const r = document.querySelector('.atp-stage').getBoundingClientRect(); const t = document.querySelector('.l4-row').getBoundingClientRect().bottom, L = document.querySelector('.l4').getBoundingClientRect(); return innerWidth >= 900 ? [(L.right + r.right) / 2, (t + r.bottom) / 2] : [r.left + r.width * 0.3, (t + L.top) / 2]; });
+  const st = await ev(() => { const r = document.querySelector('.atp-stage').getBoundingClientRect(); const t = document.querySelector('.l4-row').getBoundingClientRect().bottom, L = document.querySelector('.l4').getBoundingClientRect(); return innerWidth >= 900 ? [(L.right + r.right) / 2, (t + r.bottom) / 2] : innerWidth > innerHeight ? [(L.right + r.right) / 2 - 40, (t + L.bottom) / 2] : [r.left + r.width * 0.3, (t + L.top) / 2]; }); // paysage (lot 6.1) : colonne à gauche, carte libre à droite
+  if (process.env.CAP) await p.screenshot({ path: process.env.CAP });
   await p.mouse.click(st[0], st[1]); await att(400);
   const P2 = await ev(() => ({ dep: document.querySelector('.l4-dep small').textContent, ids: window.__L5.plan().map((x) => x.f.id).join() }));
   ok(/touché/.test(P2.dep), `02 : point de départ placé en touchant la carte (${P2.dep})`);

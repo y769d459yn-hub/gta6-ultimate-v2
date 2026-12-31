@@ -215,6 +215,17 @@
     addEventListener('keydown', k, true); document.body.append(z); if (!natif && !copie) manuel(); else $('[data-p="s"], [data-p="c"]', z).focus();
   }
   window.__L6 = Object.assign(window.__L6 || {}, { partager, zoomPhoto, lienPublic });
+  // bouton Retour d'Android (lot 6.1) : ferme d'abord ce qui est ouvert sur la carte, du plus haut au plus bas (visionneuse ou
+  // partage, vue Zone/Étapes/Mes vues, fiche, liste, plein écran) ; renvoie false quand il n'y a plus rien à fermer
+  const vu = (e) => !!e && !e.hidden && !!e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden';
+  window.__retourCarte = () => {
+    for (const [q, b] of [['.l6-z', '[data-zv=x]'], ['.l6-pt', '[data-p=x]'], ['.l4', '[data-l4-x], [data-l5-stopnon]'], ['.acs', '[data-acs-x]'], ['.atp-panel', '[data-x]']]) {
+      const e = document.querySelector(q); if (!vu(e)) continue;
+      const x = [...e.querySelectorAll(b)].find(vu); if (x) { x.click(); return true; }
+    }
+    if (document.documentElement.classList.contains('lg-explore')) { const x = document.querySelector('[data-quit-explore]'); if (x) { x.click(); return true; } }
+    return false;
+  };
   // garage (rubrique Garages et propriétés) : l'état « possédé » est celui de la fiche du site (bouton [data-gar-own] du panneau),
   // seule source de vérité : le bouton du bandeau le déclenche, donc carte, fiche, compteurs et compte restent synchronisés
   const GTY = { payant: ['Payant', '#3ddc84'], gratuit: ['Gratuit', '#ff5c8a'], deblocable: ['À débloquer', '#b388ff'], exclusif: ['Exclusif', '#ffc53d'] };
@@ -445,7 +456,7 @@
     const debut = () => { bc.scrollLeft = 0; }; debut(); requestAnimationFrame(debut); setTimeout(debut, 400); // la barre s'ouvre sur Véhicules (le premier)
   }
   window.__ACS_VOIR = () => voirFeuille(); // lot 4 : panneau commun refermé, la feuille de catégorie revient
-  function voirFeuille() { setTimeout(() => { if (cur) return; if (C.sel.size && !C.state.vide) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 50); }
+  function voirFeuille() { setTimeout(() => { if (cur || !panel.hidden) return; /* lot 6.1 : une liste ouverte entre-temps (regroupement) garde la main */ if (C.sel.size && !C.state.vide) { vue = 'cat'; grand = false; document.body.classList.remove('acs-full'); montrer(true); rendu(); } else montrer(false); }, 50); }
   // ===== bouton « Recentrer sur Leonida » =====
   setTimeout(() => { const ctl = $('.atp-ctrl'); if (!ctl || ctl.querySelector('[data-recentrer]')) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'hm-btn ac-rc'; b.dataset.recentrer = ''; b.setAttribute('aria-label', 'Recentrer sur Leonida'); b.title = 'Recentrer sur Leonida';
     b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';

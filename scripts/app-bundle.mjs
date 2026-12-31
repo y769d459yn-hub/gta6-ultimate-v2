@@ -159,59 +159,10 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   // lot 6 : carte.js expose lui-même son état et ses points d'accroche (site et appli) ; on vérifie seulement leur présence
   for (const k of ['window.__CARTE_SEL', 'window.__CARTE_BLANC', 'window.__CARTE_VUE', 'window.__CARTE_GRP', 'window.__CARTE_INIT', 'window.__CARTE = {']) if (!cj.includes(k)) { console.error(`carte.js : point d'accroche ${k} absent`); process.exit(1); }
   fs.writeFileSync(fc, cj);
-  // gestes tactiles de la copie embarquée d'atlas.js (le site reste intact) : un doigt bouge toujours un peu pendant un appui
-  // (tolérance de 10 px au toucher au lieu de 5, sinon l'appui sur un repère devient un petit glissement de la carte) ; après
-  // un pincement, la vitesse du doigt restant repart de zéro (sinon l'élan calculé depuis l'ancienne position fait sauter la carte)
-  { const fa = path.join(OUT, 'assets', 'atlas.js'); let aj = fs.readFileSync(fa, 'utf8');
-    const G = [
-      // dézoom (refonte du 31/12) : sur téléphone, à l'échelle d'une région, groupes plus espacés (moins de gros cercles, noms
-      // des zones lisibles) ; nombres exacts inchangés (aucun repère retiré), coordonnées réelles jamais déplacées
-      ['const R = 38, taille', 'const R = W < 700 ? (cam.s < 0.06 ? 96 : cam.s < 0.15 ? 76 : cam.s < 0.3 ? 52 : 38) : 38, taille'], // lot 2 : encore moins de groupes en vue de région
-      ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
-      ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
-      ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; if (stage.hasPointerCapture(id)) render(true); }"], // fin d'un pincement, un doigt encore posé : regroupements du zoom atteint
-      // fluidité : la position de la carte à l'écran est lue une fois par geste (la relire à chaque mouvement du doigt forçait
-      // le navigateur à recalculer toute la mise en page à chaque image)
-      ["if (e.pointerType === 'mouse' && e.button !== 0) return;", "if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null;"],
-      ["      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });\n      const r = stage.getBoundingClientRect();", "      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });\n      const r = stage._r || (stage._r = stage.getBoundingClientRect());"],
-      // fluidité : quand le niveau détaillé du fond couvre tout l'écran (images chargées, fondu terminé), les niveaux plus
-      // grossiers cachés dessous ne sont plus repeints (jusqu'à 3 couches peintes à chaque image sur tablette) ; ailleurs
-      // (bords de la carte, images en cours de chargement) rien ne change
-      ['      for (let L = Math.min(1, want); L <= want; L++) {', `      let plein = want > 0;
-      if (plein) { const span = T.tileSize / ((1024 * 2 ** want) / T.monde), tx0 = Math.floor((wx0 + T.zero) / span), tx1 = Math.floor((wx1 + T.zero) / span), ty0 = Math.floor((T.zero - wy1) / span), ty1 = Math.floor((T.zero - wy0) / span);
-        for (let ty = ty0; plein && ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) { const im = imgs.get(want + '/' + tx + '_' + ty); if (!levels[want].set.has(tx + '_' + ty) || !im || !im._ok || (FONDU && now - im._ok < FONDU)) { plein = false; break; } } }
-      for (let L = Math.min(1, want); L <= want; L++) {`],
-      ['ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);', 'if (plein && L !== want) continue; ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);'],
-      // fluidité : pendant un glissement sans changement de zoom, la couche des repères se déplace d'un seul bloc (une seule
-      // transformation par image au lieu d'une par repère) ; positions identiques au pixel près, recalculées repère par repère
-      // dès que le zoom, la taille ou les marges changent, et à l'arrêt
-      ['    function place() {', `    let base = null;
-    function glisser() {
-      const pl = pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom;
-      if (base && base.s === cam.s && base.W === W && base.H === H && base.pl === pl) { layer.style.transform = \`translate3d(\${(base.x - cam.x) * cam.s}px,\${(cam.y - base.y) * cam.s}px,0)\`; return; }
-      place();
-    }
-    function place() {
-      layer.style.transform = ''; base = { x: cam.x, y: cam.y, s: cam.s, W, H, pl: pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom };`],
-      // zoom (pincement, boutons, double appui, molette) : les regroupements sont recalculés PENDANT le geste dès que le zoom a
-      // changé de 20 % depuis le dernier calcul (avant : seulement au lâcher, d'où des groupes de l'ancien niveau superposés ou
-      // pas encore séparés). Cadence adaptée au coût du calcul sur l'appareil (au plus 1/6 du temps), aucun calcul pendant un
-      // simple glissement. Un doigt posé sur la carte est d'abord capturé par elle : un repère remplacé sous le doigt ne coupe pas le geste.
-      ['lastCenter = key; build(); } else place();', `lastCenter = key; build(); } else if (Math.abs(Math.log(cam.s / builtS)) > .2 && performance.now() - zReb > zPas && [...pts.keys()].every((id) => stage.hasPointerCapture(id))) { const t0 = performance.now(); build(); zReb = performance.now(); zPas = Math.max(90, (zReb - t0) * 6); } else glisser();`],
-      ['    let lastCenter = \'\';', '    let lastCenter = \'\', zReb = 0, zPas = 90;'],
-      ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 }; for (const id of pts.keys()) try { stage.setPointerCapture(id); } catch (err) { /* */ }"],
-      // geste interrompu par le système (appel, centre de contrôle, passage en arrière-plan) sans « pointerup » : les doigts
-      // fantômes sont oubliés (sinon la carte se croyait toujours touchée et ne recalculait plus les regroupements)
-      ["if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null;", "if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null; if (e.isPrimary && pts.size) oublier(false);"],
-      ['    stage.addEventListener(\'pointerup\', up);', `    function oublier(redessiner) { if (!pts.size) return; pts.clear(); pinch = null; start = null; moved = false; stage.classList.remove('is-drag'); if (redessiner) render(true); }
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') oublier(true); }); addEventListener('pagehide', () => oublier(true));
-    stage.addEventListener('pointerup', up);`],
-      // ouverture ou fermeture d'un panneau (marges de la carte modifiées) : la carte reste immobile à l'écran au lieu de sauter
-      ['setPad(p) { Object.assign(pad, p); measure(); render(true); },', 'setPad(p) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },'],
-      ['vel = { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY };', 'vel = vel.t ? { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY } : { x: 0, y: 0, t: now, px: e.clientX, py: e.clientY };'],
-    ];
-    for (const [a, b] of G) { if (!aj.includes(a)) { console.error('atlas.js : point d\'accroche des gestes introuvable : ' + a.slice(0, 50)); process.exit(1); } aj = aj.replace(a, b); }
-    fs.writeFileSync(fa, aj); }
+  // gestes tactiles (tolérance au toucher, pincement sans saut, doigts fantômes, fluidité) : intégrés à src/atlas.js depuis le
+  // lot 6.1, communs au site et à l'appli ; la copie embarquée est seulement contrôlée
+  { const aj = fs.readFileSync(path.join(OUT, 'assets', 'atlas.js'), 'utf8');
+    for (const m of ["e.pointerType === 'mouse' ? 5 : 10","function oublier(redessiner)","function glisser()","zReb = 0, zPas = 90","const ax = fx(), ay = fy();","vel = vel.t ?"]) if (!aj.includes(m)) { console.error('atlas.js : geste attendu absent : ' + m); process.exit(1); } }
   // charte de l'appli (#12EBD0) : les copies embarquées des feuilles du site passent du rose au turquoise ; les fonds deviennent
   // un turquoise foncé pour garder un texte blanc lisible. Le site et ses fichiers ne changent pas.
   for (const f of fs.readdirSync(path.join(OUT, 'assets')).filter((x) => x.endsWith('.css') && !/^(ui|appli|appli-carte)\.css$/.test(x))) {

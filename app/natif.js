@@ -540,13 +540,24 @@
   addEventListener('load', () => setTimeout(() => {
     try { window.gsap && window.gsap.globalTimeline.getChildren(true, true, true).forEach((x) => { if (x.repeat && x.repeat() === -1) x.repeat(1); }); } catch (e) {}
   }, 3000));
+  function avisRetour() {
+    let t = document.getElementById('retour-avis');
+    if (!t) { t = document.createElement('div'); t.id = 'retour-avis'; t.setAttribute('role', 'status'); t.style.cssText = 'position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);transform:translateX(-50%);z-index:9999;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:14px;background:#151E29;border:1px solid #27323F;color:#F9FBFE;font:600 15px/1.3 Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:opacity .18s;pointer-events:none'; document.body.append(t); }
+    t.textContent = 'Appuie encore sur Retour pour quitter'; t.style.opacity = '1'; clearTimeout(t._t); t._t = setTimeout(() => { t.style.opacity = '0'; }, 2000);
+  }
   try {
     P.App && P.App.addListener('backButton', ({ canGoBack }) => {
       const ouvert = document.querySelector('[data-install-ios]:not([hidden]), #menu:not([hidden]), .drawer.is-open, [aria-modal="true"]:not([hidden])');
       if (ouvert) { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); return; }
+      // lot 6.1 : sur la carte, la visionneuse, le partage, les vues, la fiche, la liste et le plein écran se ferment un par un
+      if (typeof window.__retourCarte === 'function' && window.__retourCarte()) return;
       const accueil = CHEMIN === '/index.html' && (!location.hash || location.hash === '#/'); // nouvelle interface : les écrans internes (#/…) reviennent en arrière
-      if (canGoBack && !accueil) history.back();
-      else P.App.exitApp();
+      if (canGoBack && !accueil) { history.back(); return; }
+      // ouverte directement sur une page intérieure (lien, notification) : Retour mène à l'accueil au lieu de fermer l'appli
+      if (!accueil) { location.href = ROOT + 'index.html'; return; }
+      // accueil : deux appuis en moins de 2 s pour quitter, jamais de fermeture sur un appui involontaire
+      if (Date.now() - (window.__retourT || 0) < 2000) { P.App.exitApp(); return; }
+      window.__retourT = Date.now(); avisRetour();
     });
     P.App && P.App.addListener('resume', () => auRetour());
     // iOS : geste natif de retour (balayage depuis le bord gauche), sauf sur la carte ; sans effet sur une version antérieure du binaire

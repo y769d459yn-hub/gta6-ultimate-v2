@@ -219,3 +219,14 @@ body:has(.l4:not([hidden])) [data-player-invite]{bottom:auto!important;top:calc(
 .l6-nom input{min-height:52px;padding:0 14px;border-radius:14px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;font:inherit;font-size:16px}
 .l6-nom input:focus-visible{outline:2px solid #16E6CD;outline-offset:1px}
 body:has(.atp-panel:not([hidden])) .l4-bas{visibility:hidden}
+/* lot 6.1 : téléphone en paysage (site et appli) : la vue Zone visible / Étapes / Mes vues devient une colonne à gauche, du haut
+   de l'écran jusqu'au-dessus de la barre d'onglets ; le contenu défile dans la colonne (avant : 200 px de haut, sélecteur caché
+   sous le bouton principal, bouton Chercher couvert) ; la recherche et les pastilles passent à droite de la colonne */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){
+  .l4,body.l4-haut .l4{top:calc(var(--l4-haut,8px) + env(safe-area-inset-top,0px))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important;width:min(46vw,380px);max-height:none!important;border-radius:20px;border-bottom:1px solid var(--l4-bd)}
+  .l4 .l4-pr{display:none}
+  .l4 .l4-c{flex:1 1 auto;min-height:0;padding-top:14px}
+  body.l4-on .atp .atp-top{left:calc(min(46vw,380px) + 20px + var(--sal,env(safe-area-inset-left,0px)));right:auto;width:auto;max-width:calc(100vw - min(46vw,380px) - 96px)}
+}
+/* lot 6.1 : choix du point de départ en portrait — la vue se réduit pour laisser la carte libre au toucher (site à 320 px : elle recouvrait toute la carte sous l'en-tête) */
+@media (max-width:899px) and (orientation:portrait){body.l5-choix .l4,body.l5-choix.l4-haut .l4{top:auto!important;max-height:min(34vh,240px)!important}}

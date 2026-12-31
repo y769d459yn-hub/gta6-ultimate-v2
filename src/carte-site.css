@@ -37,11 +37,12 @@ html.lg-explore .atp-info{display:none}
    voir le repère choisi au-dessus d'elle (essai 320 × 568 : le repère restait sous la fiche) */
 @media (max-width:899px){html:not([data-appli]) .acs:not(.acs-g){max-height:max(220px,calc(100dvh - var(--top-h,60px) - 76px - 210px - env(safe-area-inset-bottom,0px)));overflow-y:auto;overscroll-behavior:contain}}
 /* lot 6 : site sur téléphone en paysage : fiche et panneau dans une colonne à droite, la carte et la recherche à gauche */
+/* téléphone en paysage : même disposition que l'appli (lot 6.1) — fiche et listes à gauche, carte libre à droite, commandes à droite */
 @media (max-width:899px) and (orientation:landscape) and (max-height:520px){
-  html:not([data-appli]) .acs,html:not([data-appli]) .l4,html:not([data-appli]) body.l4-haut .l4{left:auto!important;right:max(8px,env(safe-area-inset-right,0px))!important;top:calc(var(--top-h,60px) + 8px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 72px)!important;width:min(46vw,380px)!important;max-height:none!important;border-radius:20px!important;border:1px solid #27323F!important}
-  html:not([data-appli]) .atp .atp-top{right:auto;width:calc(100vw - min(46vw,380px) - 40px);max-width:none}
-  html:not([data-appli]) .atp .atp-ctrl,html:not([data-appli]) .atp.has-panel .atp-ctrl{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important;right:12px!important}
-  html:not([data-appli]) body.acs-on .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl,html:not([data-appli]) body.l4-on .atp .atp-ctrl{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important;right:calc(min(46vw,380px) + 20px)!important}
+  html:not([data-appli]) .acs{right:auto!important;left:max(8px,env(safe-area-inset-left,0px))!important;top:calc(var(--top-h,60px) + 8px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 72px)!important;width:min(46vw,380px)!important;max-height:none!important;border-radius:20px!important;border:1px solid #27323F!important}
+  html:not([data-appli]) body.acs-on .atp .atp-top{left:calc(min(46vw,380px) + 20px);right:auto;width:calc(100vw - min(46vw,380px) - 100px);max-width:none}
+  html:not([data-appli]) .atp .atp-ctrl,html:not([data-appli]) .atp.has-panel .atp-ctrl,html:not([data-appli]) body.acs-on .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl,html:not([data-appli]) body.l4-on .atp .atp-ctrl{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important;right:max(12px,env(safe-area-inset-right,0px))!important}
 }
 @media (min-width:900px){html:not([data-appli]) .l4-row{flex-wrap:wrap;overflow:visible;row-gap:8px}}
 @media (min-width:900px){html:not([data-appli]) body .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl,html:not([data-appli]) body.l4-on .atp .atp-ctrl{display:grid!important;top:auto!important;right:20px!important;bottom:24px!important}}
+html:not([data-appli]){--l4-haut:calc(var(--top-h,60px) + 8px)}
