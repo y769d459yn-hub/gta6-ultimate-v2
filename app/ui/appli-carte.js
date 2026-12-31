@@ -161,10 +161,11 @@
         <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer">${SV(IC.x, 20)}</button></div></div>`;
     } else if (vue === 'rep' && cur) {
       const f = cur, nomCat = (C.cats[f.cat] || {}).court || (C.cats[f.cat] || {}).nom || 'Catégorie', fv = $('.pn-fav', panel), L = grand && mode !== 'seul' ? voisins(f, mode).sort((p, q) => d2(p, f) - d2(q, f)).slice(0, 12) : [];
-      const t = indiceDe(f), d = String(f.desc || '').trim(), plus = grand && !cache(f) && d && nrm(d) !== nrm(t) ? d : '', a = action(f), hero = grand && f.img && !spoil(f);
+      // seul : description complète qui contient déjà l'indice, affichée une seule fois
+      const t = indiceDe(f), d = String(f.desc || '').trim(), plus = grand && !cache(f) && d && nrm(d) !== nrm(t) ? d : '', seul = plus && t && nrm(plus).includes(nrm(t)), a = action(f), hero = grand && f.img && !spoil(f);
       sh.innerHTML = `${poignee}${tete(f, fv)}
         ${hero ? `<figure class="acs-hero"><button type="button" data-acs-zoom aria-label="Agrandir la photo"><img src="${ROOT}${esc(f.imgS || f.img)}" alt="Photo : ${esc(f.nom)}" decoding="async"></button><figcaption>${legende(f)}</figcaption></figure>` : ''}
-        ${blocInd(f)}${plus ? `<p class="acs-d">${esc(plus)}</p>` : ''}
+        ${seul ? '' : blocInd(f)}${plus ? `<p class="acs-d${seul ? ' acs-d--seul' : ''}">${esc(plus)}</p>` : ''}
         ${(() => { if (f.cat !== 'collection' || masque(f)) return ''; if (!grand && innerHeight < 700) return ''; // petit écran : le premier toucher reste au tiers, la suggestion est dans la fiche dépliée
           const L = prochains(f, grand ? 3 : 1); if (!L.length) return '';
           return grand ? `<div class="acs-h"><b>Prochains à trouver</b><small>à vol d’oiseau, pas un itinéraire</small></div><ul class="acs-l">${L.map((x) => ligne(x, true)).join('')}</ul>`

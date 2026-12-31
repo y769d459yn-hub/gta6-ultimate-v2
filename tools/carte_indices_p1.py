@@ -2,8 +2,8 @@
 """Indices courts des repères P1 (lot 2 de la refonte de la carte, 31/12/2026).
 
 Rien n'est inventé : chaque indice est déduit des données déjà publiées sur la carte.
-- secteur : champ « zone » du repère, sinon secteur commun aux 5 repères voisins les plus proches
-  (tous identiques, à moins de 700 unités) ; marqué « déduit » dans la source ;
+- secteur : seulement s'il n'est pas déjà connu (champ « zone » affiché sous le titre) : secteur commun aux 5 repères voisins les plus proches
+  (tous identiques, à moins de 700 unités), affiché « Secteur estimé » et marqué « déduit » dans la source ;
 - repère voisin : le lieu nommé le plus proche (commerce, service, activité au nom propre)
   à moins de 150 unités, cité entre guillemets avec son type.
 Les repères qui ont déjà un indice court propre ne sont pas touchés.
@@ -35,9 +35,11 @@ def voisins(p, r):
                     if d < r: out.append((d, q))
     return sorted(out, key=lambda t: t[0])
 
+FREQ = collections.Counter((p.get('nom') or '').strip().lower() for p in F)
 GENERIQUES = {'bar', 'distributeur à arracher', 'caisse jaune', 'coffre-fort', 'street food', 'station-service', 'panier de basket'}
 def repere_nomme(q):
     n = (q.get('nom') or '').strip()
+    if FREQ[n.lower()] > 2: return False  # nom porté par plusieurs lieux (« Café », « Vendeur de rue ») : ne permet pas de se repérer
     if q['cat'] not in ('commerces', 'services') or q.get('sous') in ('quartier', 'region'): return False
     if not n or n.lower() in GENERIQUES or n.lower() == str(q.get('sous', '')).lower(): return False
     if n.lower().startswith(('panier ', 'passerelle', 'pont saut', 'saut de cascade', 'stand de tir', 'sous le pont', 'course de drone', 'vol en rase')): return False
@@ -63,14 +65,16 @@ for r in P1:
     if lm:
         t = TYPE.get(lm.get('sous'), '')
         morceaux.append(f"Près de « {lm['nom']} »" + (f" ({t})" if t else '')); src.append(f"repère voisin {lm['id']}")
-    if s and s.lower() not in p['nom'].lower():
-        morceaux.append(('secteur ' if morceaux else 'Secteur : ') + s); src.append(s_src)
+    # secteur du champ « zone » : déjà affiché sous le titre de la fiche, donc pas répété dans l'indice ;
+    # secteur déduit des voisins : affiché, toujours avec la mention « estimé » (non confirmé en jeu)
+    if s and 'déduit' in s_src and s.lower() not in p['nom'].lower():
+        morceaux.append(('secteur estimé ' if morceaux else 'Secteur estimé : ') + s); src.append(s_src)
     if not morceaux: stats['aucun indice fiable'] += 1; continue
     ind = ', '.join(morceaux) + '.'
     if len(ind) > 110: stats['trop long'] += 1; continue
     out[p['id']] = {'ind': ind, 'source': ' ; '.join(src), 'date': date, 'auto': 'lot2-voisinage'}
-    stats['repère voisin' if lm else 'secteur seul'] += 1
-    if 'déduit' in s_src and s.lower() not in p['nom'].lower(): stats['dont secteur déduit'] += 1
+    stats['repère voisin' if lm else 'secteur estimé seul'] += 1
+    if 'déduit' in s_src and s.lower() not in p['nom'].lower(): stats['dont secteur estimé'] += 1
 
 f = 'data/carte-indices.json'
 J = json.load(open(f))

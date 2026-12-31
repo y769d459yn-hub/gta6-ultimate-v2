@@ -84,6 +84,19 @@ function traiterHtml(t, rel) {
   t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
   if (t.includes('tabbar--appli')) {
     t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+    // poids (lot 3, 31/12) : les icônes en ligne répètent les mêmes attributs de tracé (~110 octets × 100 000 icônes, environ 11 Mo) ;
+    // ils sont retirés des icônes « ic » qui ont exactement les valeurs par défaut, rétablies par appli.css (:where, spécificité nulle,
+    // donc toute règle existante garde la main, comme face aux attributs). Rendu identique ; le site n'est pas modifié.
+    t = t.replace(/<svg class="ic( [^"]*)?"([^>]*)>/g, (all, c, a) => {
+      const D = [' focusable="false"', ' fill="none"', ' stroke="currentColor"', ' stroke-width="2"', ' stroke-linecap="round"', ' stroke-linejoin="round"'];
+      if (!D.slice(1).every((x) => a.includes(x))) return all;
+      n.svgAllege = (n.svgAllege || 0) + 1; return `<svg class="ic${c || ''}"${D.reduce((v, x) => v.replace(x, ''), a)}>`;
+    });
+    // menu « bureau » du site : caché sous 900 px par le site et au-delà par appli.css, donc jamais visible dans l'appli (environ 1,4 Mo)
+    t = t.replace(/<nav class="nav-desktop"[\s\S]*?<\/nav>/, '');
+    // pied de page du site : logo, menu et réseaux sont masqués dans l'appli (appli.css, sans condition) ; leur balisage est retiré (environ 2,5 Mo)
+    t = t.replace(/(<footer class="foot">[\s\S]*?<\/footer>)/, (pied) => { const r = pied.replace(/<a class="brand brand--foot"[\s\S]*?<\/a>/, '').replace(/<nav aria-label="Pied de page">[\s\S]*?<\/nav>/, '').replace(/<div class="foot-social"[^>]*>(?:(?!<div)[\s\S])*?<\/a>\s*<\/div>/, '');
+      if (r !== pied) n.pieds = (n.pieds || 0) + 1; return r; });
     // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
     t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
   }
@@ -365,4 +378,4 @@ fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringif
     T[/\.html$/.test(rel) ? 'pages' : /^data\/|\.json$/.test(rel) ? 'donnees' : /\.(webp|jpe?g|png|avif|gif|svg)$/i.test(rel) && !/^assets\/(icones?|logo)/.test(rel) ? 'photos' : 'appli'] += o; }
   fs.writeFileSync(path.join(OUT, 'assets', 'app-tailles.json'), JSON.stringify(T));
 }
-console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);
+console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas, ${n.svgAllege || 0} icônes allégées, ${n.pieds || 0} pieds de page allégés`);
