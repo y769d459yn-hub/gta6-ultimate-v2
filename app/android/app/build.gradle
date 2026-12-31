@@ -1,10 +1,11 @@
 apply plugin: 'com.android.application'
 
+// GF Facile : namespace Java conservé provisoirement ; applicationId Android indépendant.
 android {
     namespace = "fr.gta6facile.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "fr.gta6facile.app"
+        applicationId "fr.gffacile.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // numéro de version : celui de la compilation GitHub pour les envois sur Google Play
@@ -35,6 +36,13 @@ android {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
+    }
+}
+
+// Blocage provisoire : aucun APK/AAB de cette nouvelle identité avant audit des droits et validation.
+gradle.taskGraph.whenReady { graph ->
+    if (graph.allTasks.any { it.project == project && (it.name.startsWith("assemble") || it.name.startsWith("bundle") || it.name.startsWith("package") || it.name.startsWith("install")) }) {
+        throw new GradleException("GF Facile : compilation de distribution bloquée jusqu’à la validation de conformité.")
     }
 }
 
