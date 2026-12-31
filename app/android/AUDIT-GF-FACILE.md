@@ -29,7 +29,7 @@ Les arbres Git `app/`, `src/` et `docs/` recensent 3 920 chemins de médias (ext
 
 ## Ressources natives
 
-Les dimensions des 29 PNG existants ont été lues directement dans leurs en-têtes sur GitHub : densités 36–192 px pour icônes et 120–480 px pour démarrage. Les 29 remplacements sont générés à partir de l'icône GF originale 512×512 déjà préparée. Les dimensions ont toutes été contrôlées. L'archive RESSOURCES-NATIVES-GF.zip contient les chemins exacts du dépôt et un manifeste (ancien blob Git, nouveau SHA-256). Les remplacements restent à intégrer à la branche, pas à main. Aucun fichier natif existant n'a été changé par la génération.
+Les dimensions des 29 PNG existants ont été lues directement dans leurs en-têtes sur GitHub : densités 36–192 px pour icônes et 120–480 px pour démarrage. Les 29 remplacements sont générés à partir de l'icône GF originale 512×512 déjà préparée. Les dimensions ont toutes été contrôlées. L'archive RESSOURCES-NATIVES-GF.zip contient les chemins exacts du dépôt et un manifeste (ancien blob Git, nouveau SHA-256). Les 29 PNG ont ensuite été intégrés à la branche Android et vérifiés individuellement (commit 49b448a4e5ff9c40af13a3dbf85780b049e59e29). Les dimensions sont conservées ; main et iOS n’ont pas été modifiés.
 
 ## Contrôle statique sans build
 
@@ -42,10 +42,16 @@ L'autotest sur données fictives est réussi : média sans justification, ancien
 
 ## Ordre de travail
 
-1. Appliquer les 29 remplacements sur la branche Android, contrôler les anciens logos et chemins utilisés dans le vrai bundle isolé.
+1. Les 29 remplacements sont intégrés. Contrôler les anciens logos et chemins utilisés dans le vrai bundle isolé avec controler-gf-facile.py.
 2. Préparer l'interface Android réelle avec médias et données autorisés, en conservant uniquement les fonctionnalités fiables et utilisables. Revoir la provenance et les crédits. Interdire les mises à jour distantes non auditées.
 3. Vérifier le compte Play (courrier reçu : nouvelle application possible uniquement si compte en règle et app réellement conforme). Examiner les droits avant une nouvelle soumission, sans reprendre l'application suspendue sous une identité de façade.
 4. Après revue, configuration Android séparée, OAuth du nouvel identifiant et tests fonctionnels. Aucun envoi sans vérifications. Blocage Gradle conservé.
 5. Captures téléphone/tablette et fiche basées exclusivement sur l'application obtenue, puis examen Google Play.
 
 Règle Google Play : https://support.google.com/googleplay/android-developer/answer/9888374?hl=fr
+
+## Complément : contrôle des sources réelles et isolement
+
+Le contrôle des fichiers réels à 49b448a4 confirme les dépendances suivantes : `app/natif.js` contient encore les chemins de mise à jour distante, la connexion Supabase, les liens vers l'ancien site et le repli des images HD. `app/ui/ui.js` contient les titres d'origine, les liens Instagram, les chargements dynamiques de vignettes et les données de carte. Le module Android Contenu n'est plus enregistré et la préparation remplace sa référence JavaScript par null. Le nouveau CSP de brouillon restreint les ressources et requêtes web à la même origine ; les liens/navigations externes et appels natifs doivent encore être revus avant utilisation. Pas de connexion réelle lors des tests. La configuration générée ne garde plus de serveur externe et les manifestes des vignettes absentes sont filtrés.
+
+Tests effectués : autotests des deux scripts, syntaxe Python, préparation et syntaxe JS sur quatre fichiers réels ; chaîne d'instantané Git et audit testée sur un dépôt fictif. La copie réelle complète reste nécessaire pour contrôler les pages, les données embarquées et les références dynamiques. Ni les tests de l'application entière ni ceux d'appareils/Play Console n'ont été faits. Aucun feu vert de diffusion.

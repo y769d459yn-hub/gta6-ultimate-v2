@@ -7,8 +7,11 @@ from xml.etree import ElementTree as ET
 TEXT = {'.html', '.htm', '.js', '.mjs', '.css', '.json', '.txt', '.md', '.xml', '.csv', '.webmanifest', '.geojson'}
 IMAGES = {'.png', '.webp', '.jpg', '.jpeg', '.svg', '.ico', '.avif', '.gif'}
 MARK = re.compile(r'(?<![\w@/])GTA\s+6\s+Facile(?![\w./@])', re.I)
-LOGO = re.compile(r'^(logo(?:[-_].*)?|favicon(?:[-_].*)?|apple-touch-icon(?:[-_].*)?)$', re.I)
-POLICY = "img-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none';"
+LOGO = re.compile(r'^(logo(?:[-_].*)?|favicon(?:[-_].*)?|apple-touch-icon(?:[-_].*)?|icon-(?:192|512|maskable-512))$', re.I)
+# Contrôle hors ligne uniquement. Ce CSP ne constitue pas un bac à sable natif.
+POLICY = ("default-src 'self'; connect-src 'self'; img-src 'self'; media-src 'self'; "
+          "font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
+          "object-src 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none';")
 NOTICE = '<meta http-equiv="Content-Security-Policy" content="' + POLICY + '">'
 NS = '{http://schemas.android.com/apk/res/android}'
 
@@ -28,7 +31,7 @@ def artwork(vector, out):
     (out/'icone.svg').write_text(svg, encoding='utf-8')
     drawing = "scale 4.7407407407,4.7407407407 " + " ".join("fill " + p.attrib[NS+'fillColor'] + " path '" + p.attrib[NS+'pathData'] + "'" for p in ET.parse(vector).getroot().findall('path'))
     subprocess.run(['convert','-size','512x512','xc:#071E2B','-draw',drawing,'PNG24:'+str(out/'icone-play.png')],check=True)
-    subprocess.run(['convert','-size','1024x500','xc:#071E2B','(',str(out/'icone-play.png'),'-resize','300x300',')','-gravity','West','-geometry','+38+0','-composite','-gravity','NorthWest','-font','DejaVu-Sans-Bold','-fill','#F7FAFC','-pointsize','65','-annotate','+365+147','GF Facile','-font','DejaVu-Sans','-pointsize','29','-fill','#35E0C6','-annotate','+369+222','Carte • Guides • Progression','-pointsize','22','-fill','#F7FAFC','-annotate','+369+276','Guide communautaire indépendant','PNG24:'+str(out/'banniere-play.png')],check=True)
+    subprocess.run(['convert','-size','1024x500','xc:#071E2B','(',str(out/'icone-play.png'),'-resize','300x300',')','-gravity','West','-geometry','+38+0','-composite','-gravity','NorthWest','-font','DejaVu-Sans-Bold','-fill','#F7FAFC','-pointsize','65','-annotate','+365+147','GF Facile','-font','DejaVu-Sans','-pointsize','29','-fill','#35E0C6','-annotate','+369+222','Guides • Progression','-pointsize','22','-fill','#F7FAFC','-annotate','+369+276','Guide communautaire indépendant','PNG24:'+str(out/'banniere-play.png')],check=True)
     return svg
 
 def stage(source, destination, vector, config, allow):
@@ -57,7 +60,11 @@ def stage(source, destination, vector, config, allow):
             if ext in IMAGES and LOGO.fullmatch(f.stem):
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 if ext == '.svg': write(dest,svg.encode())
-                else: subprocess.run(['convert',str(temp/'store'/'icone-play.png'),str(dest)],check=True)
+                else:
+                    taille=192 if f.stem.lower()=='icon-192' else 512 if f.stem.lower() in ('icon-512','icon-maskable-512') else None
+                    cmd=['convert',str(temp/'store'/'icone-play.png')]
+                    if taille: cmd+=['-resize',f'{taille}x{taille}']
+                    subprocess.run(cmd+[str(dest)],check=True)
                 report['logos_remplaces'].append(rel)
             elif ext in TEXT:
                 t = raw.decode('utf-8')
@@ -70,6 +77,7 @@ def stage(source, destination, vector, config, allow):
                     t = t.replace(old,"const SCHEMA = 'fr.gffacile.app';").replace('const CT = P.Contenu, PREF = P.Preferences;','const CT = null, PREF = P.Preferences;')
                     t += '\n;delete window.natifContenu;\n'
                 if ext in ('.html','.htm'):
+                    # Injection en début de head, avant tout script du site.
                     t,n = re.subn(r'<head(?:\s[^>]*)?>',lambda m:m.group(0)+NOTICE,t,count=1,flags=re.I)
                     if n!=1: raise ValueError('head absent : '+rel)
                 if re.search(r'data:image/|data:video/|data:audio/|GTA6Facile|GTA\s*<[^>]+>\s*6|fr\.gta6facile\.app|<svg\b|https?://[^\s"\']+\.(?:png|webp|jpg|jpeg|svg)',t,re.I):
@@ -82,10 +90,26 @@ def stage(source, destination, vector, config, allow):
                     write(dest,raw); report['media_autorises_par_registre'].append(rel)
                 else:
                     report['media_ecartes'].append({'path':rel,'sha256':h,'octets':len(raw)})
+        # L'interface charge les vignettes par les manifestes ci-dessous. Ne pas
+        # annoncer un média exclu. Ne pas toucher aux données de progression.
+        for rel, dossier in [('assets/illu.json','assets/illu'),('assets/vg.json','assets/vg')]:
+            f=www/rel
+            if f.is_file():
+                liste=json.loads(f.read_text(encoding='utf-8'))
+                if not isinstance(liste,list) or not all(isinstance(n,str) and re.fullmatch(r'[a-z0-9-]+',n) for n in liste):
+                    raise ValueError('liste de médias inattendue : '+rel)
+                dump(f,[n for n in liste if (www/dossier/(n+'.webp')).is_file()])
         if not (www/'assets/natif.js').is_file(): raise ValueError('assets/natif.js absent')
         cfg=json.loads(config.read_text())
         cfg.update(appId='fr.gffacile.app',appName='GF Facile',webDir='www')
         cfg.pop('ios',None)
+        # Interdire la configuration d'un serveur distant dans ce brouillon.
+        cfg.pop('server',None)
+        cfg.setdefault('android',{})['allowMixedContent']=False
+        cfg['android']['backgroundColor']='#071E2B'
+        cfg['backgroundColor']='#071E2B'
+        cfg.setdefault('plugins',{}).setdefault('SplashScreen',{})['backgroundColor']='#071E2B'
+        cfg['plugins'].setdefault('StatusBar',{})['backgroundColor']='#071E2B'
         dump(temp/'capacitor.config.json',cfg)
         dump(temp/'audit.json',report)
         temp.rename(destination)
@@ -101,7 +125,11 @@ def self_test(vector):
         write(s/'assets/natif.js',b"const SCHEMA = 'fr.gta6facile.app';\nconst CT = P.Contenu, PREF = P.Preferences;")
         write(s/'assets/logo-gf.webp',b'old mark'); write(s/'map/tile.png',b'unknown image')
         write(s/'licensed.png',b'fixture'); write(s/'bad.mp4',b'unknown')
-        cfg=r/'config.json'; dump(cfg,{'appId':'old','ios':{}})
+        write(s/'assets/icon-192.png',b'old icon')
+        dump(s/'assets/illu.json',['unverified'])
+        write(s/'assets/illu/unverified.webp',b'unknown image')
+        dump(s/'assets/vg.json',['unverified'])
+        cfg=r/'config.json'; dump(cfg,{'appId':'old','ios':{},'server':{'url':'https://example.test'}})
         reg=r/'rights.json'; dump(reg,{'licensed.png':{'sha256':sha(b'fixture'),'source':'test','licence':'test','preuve':'fixture'}})
         before={str(p):sha(p.read_bytes()) for p in s.rglob('*') if p.is_file()}
         o=r/'output'; stage(s,o,vector,cfg,reg)
@@ -111,6 +139,11 @@ def self_test(vector):
         assert (o/'www/assets/logo-gf.webp').read_bytes()!=b'old mark'
         assert 'GF Facile' in (o/'www/index.html').read_text() and 'https://gta6facile.fr' in (o/'www/index.html').read_text()
         assert POLICY in (o/'www/index.html').read_text()
+        assert "connect-src 'self'" in POLICY and "form-action 'none'" in POLICY
+        assert 'server' not in json.loads((o/'capacitor.config.json').read_text())
+        assert (o/'www/assets/icon-192.png').read_bytes()!=b'old icon'
+        assert json.loads((o/'www/assets/illu.json').read_text())==[]
+        assert json.loads((o/'www/assets/vg.json').read_text())==[]
         assert 'fr.gffacile.app' in (o/'www/assets/natif.js').read_text()
         assert 'const CT = null' in (o/'www/assets/natif.js').read_text()
         assert json.loads((o/'audit.json').read_text())['distribution_autorisee'] is False

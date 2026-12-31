@@ -7,16 +7,25 @@ La branche est un brouillon non diffusable. Ne pas fusionner dans main, lancer G
 - Description courte : Carte, guides et suivi de progression en français.
 - Description longue : GF Facile est un guide communautaire indépendant en français consacré à GTA 6. Retrouvez vos guides, organisez votre progression et consultez les fonctionnalités de suivi disponibles dans l'application. Il ne s'agit pas d'un jeu, ni d'une application officielle. GF Facile n'est ni affilié à Rockstar Games ou à Take-Two Interactive, ni approuvé par ces sociétés. Toute mention de la franchise sert à identifier le sujet du guide.
 - Icône : icone-play.png (512 x 512), originale, conforme à l'identité native.
-- Bannière : banniere-play.png (1024 x 500), originale.
+- Bannière : générer à nouveau avec le script corrigé (1024 x 500), texte sans promesse de carte. L’ancienne bannière enregistrée dans le dépôt ne doit pas être publiée tant que la carte n’est pas validée.
 - Captures : à refaire à partir de la version Android réellement conforme, et uniquement après tests. La carte ne doit pas être annoncée si elle reste indisponible.
 
-## Exécution locale, sans compilation
+## Exécution de bout en bout sur une copie Git complète, sans compilation native
+Python 3.12+, Node, ImageMagick et les dépendances Python de la génération des vignettes doivent être déjà installés. Récupérer la branche Android dans une copie locale complète si nécessaire, sans fusionner main. Depuis le dépôt :
+
+```sh
+python3 app/android/controler-gf-facile.py --destination /tmp/gf-facile-audit-complet
+```
+
+Le script extrait un instantané **Git de la branche Android** dans un répertoire temporaire, exécute uniquement la génération web existante sur les fichiers `docs/` déjà enregistrés, filtre les médias et produit une copie d’audit ainsi qu’un rapport. Aucune modification du site, d’iOS, du dépôt de travail, aucun build natif ni publication. Le dossier final est obligatoirement extérieur au dépôt. L’échec d’une étape n’autorise pas à publier. Ne jamais synchroniser ce dossier par Capacitor vers une application distribuable.
+
+## Exécution locale sur un app/www existant, sans compilation
 Depuis la racine du dépôt, disposer de Python 3 et ImageMagick. Un contenu app/www existant est nécessaire. Le script ne modifie pas cette source.
 ```sh
 python3 app/android/preparer-gf-facile.py --self-test
 python3 app/android/preparer-gf-facile.py --source app/www --destination /tmp/gf-facile-audit --registre app/android/REGISTRE-DROITS-GF.json
 ```
-Le dossier d'audit séparé comprend www, la configuration Capacitor Android, les visuels et audit.json. Les médias non documentés sont exclus, pas certifiés et certains écrans seront donc incomplets. Ne pas synchroniser ce brouillon dans le projet natif. Le test utilise des données fictives. Pour autoriser un média, inscrire le chemin relatif exact, son SHA-256, sa source, sa licence et une référence documentaire de preuve, puis vérifier humainement les droits, notamment les droits sous-jacents aux cartes et prises de vue. Ne pas ajouter une licence supposée.
+Le dossier d'audit séparé comprend www, la configuration Capacitor Android, les visuels et audit.json. Les médias non documentés sont exclus, pas certifiés et certains écrans seront donc incomplets. Le brouillon impose un CSP local pour les ressources et les requêtes web, les formulaires et les cadres sont désactivés ; aucune configuration de serveur distant n'est conservée. Ce n'est pas un bac à sable contre les navigations externes ou appels natifs : ne pas se connecter avec un vrai compte et ne pas ouvrir les liens externes depuis le brouillon. Les listes de vignettes sont filtrées, mais des liens calculés et des références JSON peuvent encore manquer. Ne pas synchroniser ce brouillon dans le projet natif. Le test utilise des données fictives. Pour autoriser un média, inscrire le chemin relatif exact, son SHA-256, sa source, sa licence et une référence documentaire de preuve, puis vérifier humainement les droits, notamment les droits sous-jacents aux cartes et prises de vue. Ne pas ajouter une licence supposée.
 
 ## Avant toute diffusion
 1. Examiner audit.json sur le vrai contenu et les références aux médias, y compris les éléments intégrés dans le texte, les liens, les cartes, les polices et les dépendances.
@@ -26,3 +35,10 @@ Le dossier d'audit séparé comprend www, la configuration Capacitor Android, le
 5. Présenter le résultat à l'utilisateur avant toute demande de validation Google Play.
 
 Autotest local réussi sur une source fictive : identité, remplacement logo, blocage images non documentées, source intacte, destinations isolées et mise à jour distante désactivée. Aucun test de l'application entière ni build réalisé.
+
+## État du 31/12/2026
+
+- 29 PNG natifs remplacés aux vrais chemins Android et vérifiés par empreinte Git ; aucune modification de main ou d’iOS.
+- Le contrôle de préparation a été exécuté sur les quatre vrais fichiers d’interface accessibles (index.html, ui.js, ui.css, natif.js) ; identité GF, CSP et désactivation de Contenu contrôlés, deux JS syntaxiquement valides. Ce fragment n’est pas une application fonctionnelle.
+- Chaîne de génération isolée vérifiée sur un dépôt de test fictif ; le véritable app/www complet reste à générer et contrôler dans une copie intégrale. Le téléchargement de l’archive complète n’a pas abouti dans l’environnement de travail.
+- Le registre demeure vide. Ni l’origine ni les droits de tous les médias ou données ne sont établis ; le blocage de compilation est inchangé.
