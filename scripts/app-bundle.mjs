@@ -64,6 +64,10 @@ let n = { html: 0, autres: 0, octets: 0, liens: 0, barres: 0 };
 const SPOIL_ENC = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'encyclopedie.json'), 'utf8')).filter((e) => ['personnages', 'histoire'].includes(e.cat)).map((e) => e.slug));
 function traiterHtml(t, rel) {
   const prof = rel.split('/').length - 1, R = prof ? '../'.repeat(prof) : './';
+  // Réserver les métadonnées des moteurs de recherche et des réseaux sociaux au site.
+  // Garder les données applicatives (application/json), les scripts et les styles intacts.
+  t = t.replace(/<script type="application\/ld\+json">[^<]*<\/script>\n?/g, '')
+    .replace(/<meta (?:property="og:|name="twitter:)[^>]*>\n?/g, '');
   t = t.replace(distants, versDistant);
   if (IMAGES === 'originales') t = sansCreditRockstar(t);
   t = t.replace(/<link rel="manifest"[^>]*>\n?/g, ''); // sans manifeste, le service worker du site ne s'installe pas
