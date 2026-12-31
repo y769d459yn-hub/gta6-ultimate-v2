@@ -1,0 +1,4 @@
+{
+  "_doc": "Indices courts (60 à 110 caractères) affichés au premier toucher d'un repère de la carte, à la place de la première phrase propre de sa description. Facultatif, par identifiant de repère : { \"ind\": texte, \"source\": source vérifiée (interne, jamais affichée), \"date\": AAAA-MM-JJ }. Ne rien inventer (côté de rue, récompense, distance, chapitre) ; aucune solution de secret par défaut. Vide : la règle automatique s'applique (première phrase propre au repère, phrases génériques du sous-type sautées).",
+  "indices": {}
+}

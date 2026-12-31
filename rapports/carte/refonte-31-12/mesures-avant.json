@@ -1,0 +1,57 @@
+[
+ {
+  "cas": "1-saw",
+  "id": "o-easter-egg-035",
+  "ouverture_ms": 177,
+  "feuille": {
+   "h": 373,
+   "titre": "Saw Easter Egg",
+   "coupe": false
+  }
+ },
+ {
+  "cas": "2-chariot-rdr",
+  "id": "o-easter-egg-283",
+  "ouverture_ms": 193,
+  "feuille": {
+   "h": 377,
+   "titre": "Chariot de Red Dead Redemption",
+   "coupe": false
+  }
+ },
+ {
+  "cas": "3-caisse-jaune",
+  "id": "o-yellow-loot-box-007",
+  "ouverture_ms": 191,
+  "feuille": {
+   "h": 373,
+   "titre": "Caisse jaune",
+   "coupe": false
+  }
+ },
+ {
+  "cas": "5-cache-motards",
+  "id": "o-random-event-837",
+  "ouverture_ms": 216,
+  "feuille": {
+   "h": 377,
+   "titre": "Livraison de la cache du club de motards",
+   "coupe": false
+  }
+ },
+ {
+  "cas": "6-vraie-photo",
+  "id": "o-vehicle-mod-shop-015",
+  "ouverture_ms": 239,
+  "feuille": {
+   "h": 377,
+   "titre": "One-Eyed Willie’s Auto Shop",
+   "coupe": false
+  }
+ },
+ {
+  "cas": "4-categories-region",
+  "groupes": 137,
+  "noms_de_zone": 6
+ }
+]

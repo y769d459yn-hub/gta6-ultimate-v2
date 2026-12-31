@@ -74,8 +74,23 @@
     for (const c of cs) { if (fS && !fS(f, c)) continue; C[c] = (C[c] || 0) + 1; const L = scDe(f, c); for (const x of (L.length > 1 ? new Set(L) : L)) { const k = c + ':' + x; S[k] = (S[k] || 0) + 1; } } } return { c: (k) => C[k] || 0, s: (k, x) => S[k + ':' + x] || 0 }; };
   const sousNom = (f) => { const s = scDe(f, f.cat)[0]; return (s && subNoms[f.cat + ':' + s]) || f.service || sousNoms[f.sous] || (cats[f.cat] || {}).nom || ''; };
   const rarete = (f) => (f.rar === '#' ? `Rare : ${atlas.feats().filter((x) => x.service === f.service).length} sur la carte` : f.rar || '');
-  // description courte : première phrase, sans répéter le nom
-  const court = (f) => { const p = (f.desc || '').split(/(?<=\.)\s/)[0] || ''; return p && norm(p) !== norm(f.nom) ? (p.length > 110 ? p.slice(0, 107) + '…' : p) : sousLigne(f); };
+  // indice du premier toucher (31/12) : la première phrase propre au repère. Les phrases répétées dans un sous-type (au moins 10 fois et 10 % de ses repères)
+  // (« Contenu aléatoire (une carte, de l'argent…) », 134 des 1 079 caisses jaunes, « Position estimée… ») ne distinguent aucun
+  // repère : elles sont sautées. Champ facultatif f.ind (indice court vérifié, data/carte-indices.json) prioritaire.
+  // Jamais coupé au milieu : une phrase trop longue pour une ligne de liste cède la place au secteur (texte entier dans la fiche).
+  const phrases = (d) => String(d || '').trim().split(/(?<=[.!?])\s+/).filter(Boolean);
+  let GEN = null;
+  const generiques = () => {
+    if (GEN) return GEN; GEN = new Set(); const n = {}, c = {};
+    atlas.feats().forEach((f) => { if (f.label || f.commu) return; const k = f.cat + '|' + f.sous; n[k] = (n[k] || 0) + 1; new Set(phrases(f.desc).map(norm)).forEach((p) => { const q = k + '|' + p; c[q] = (c[q] || 0) + 1; }); });
+    Object.entries(c).forEach(([q, v]) => { const k = q.slice(0, q.lastIndexOf('|')); if (v >= 10 && v >= 0.1 * n[k]) GEN.add(q); });
+    return GEN; };
+  // bruit : contenu aléatoire et provenance (« Position estimée… », « Relevé par… ») ne sont jamais un indice (la fiabilité a son propre bloc)
+  const BRUIT = /^(contenu aleatoire|position (estimee|indicative)|repere par|emplacement releve|description gtabase)/;
+  // une phrase générique mais informative (« Pas besoin de code. ») reste l'indice quand le repère n'a rien de plus précis
+  const indice = (f) => { if (f.ind) return f.ind; const k = f.cat + '|' + f.sous, G = generiques(), L = phrases(f.desc).filter((p) => norm(p) !== norm(f.nom) && !BRUIT.test(norm(p)));
+    return L.find((p) => !G.has(k + '|' + norm(p))) || L[0] || ''; };
+  const court = (f) => { const p = indice(f); return p && p.length <= 140 ? p : sousLigne(f); };
 
   Promise.all([fetch(ROOT + 'data/carte.json').then((r) => r.json()), fetch(ROOT + 'data/communaute.json').then((r) => r.json()).catch(() => ({ lieux: [], categories: [] }))]).then(([d, c]) => {
     D = d; OPT = d.options || {}; commu = c.lieux; c.categories.forEach((k) => { commuCats[k.id] = k; });
