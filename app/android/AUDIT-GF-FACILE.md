@@ -1,0 +1,51 @@
+# GF Facile — Audit Android, 31 décembre 2026
+
+Référence inspectée : branche `chatgpt/android-gf-facile`, commit `af34cbb9b9ffce697dd6e0d1c61a5b8ae1ea4e16`.
+Cet audit ne vaut pas validation Google Play ni autorisation d'utiliser des contenus tiers.
+
+## Inventaire
+
+Les arbres Git `app/`, `src/` et `docs/` recensent 3 920 chemins de médias (extensions images, polices, audio, vidéo et modèles 3D), dont 2 984 blobs distincts. Les doublons sont conservés dans le CSV pour assurer la traçabilité. Les sources, les archives et les anciens assets de fiche ne sont pas tous embarqués. `app/www` est généré et n'est pas disponible dans les arbres inspectés.
+
+| Famille | Chemins | Décision |
+|---|---:|---|
+| Photos, rendus et dérivés | 2500 | Exclure sans preuve individuelle |
+| Tuiles, carte et vignettes | 934 | Vérifier les licences et droits sous-jacents ; sinon désactiver |
+| Illustrations et substituts | 214 | Candidats à revue, pas autorisés automatiquement |
+| iOS, archives, anciennes fiches | 142 | Hors nouvelle application Android |
+| Autres | 86 | Revue individuelle |
+| Android natif | 29 | Identité originale de remplacement préparée |
+| Polices | 8 | Contrôler licence et notices |
+| Ancienne identité commune | 5 | Ne pas recopier dans Android |
+| Nouveaux visuels GF | 2 | Vérifier au moment de la nouvelle fiche |
+
+## Risques repérés
+
+- Le mode existant APP_IMAGES=originales dans scripts/app-bundle.mjs remplace certaines familles de photos mais pas l'ensemble des illustrations, références dynamiques ni tuiles. Il ne suffit donc pas à établir la conformité. Ne pas changer le mode commun : iOS et le site doivent rester inchangés.
+- Les documents de provenance (photos, cartes, illustrations) n'établissent pas à eux seuls tous les droits nécessaires à la distribution. Les images issues d'un tiers ne sont pas automatiquement autorisées même si le tiers permet de les utiliser ; vérifier ce qu'il est habilité à licencier. Un média sans preuve reste exclu, notamment les captures de jeu. Ne pas enregistrer de preuve fictive.
+- Les cartes et données de repères ne doivent pas être rendues via un chemin distant pour contourner cette exclusion. Si les droits ou la qualité ne peuvent être établis, masquer cette fonctionnalité et ne pas la promouvoir.
+- Examiner aussi les textes, les noms, l'identité visuelle, les dépendances, les images incorporées, les liens distants et l'authentification. Des mentions purement descriptives, exactes et non trompeuses du jeu peuvent être distinguées d'une identité de marque ; éviter toute prétention d'affiliation.
+- La fiche et la bannière doivent correspondre aux fonctions effectivement disponibles dans la version finale.
+
+## Ressources natives
+
+Les dimensions des 29 PNG existants ont été lues directement dans leurs en-têtes sur GitHub : densités 36–192 px pour icônes et 120–480 px pour démarrage. Les 29 remplacements sont générés à partir de l'icône GF originale 512×512 déjà préparée. Les dimensions ont toutes été contrôlées. L'archive RESSOURCES-NATIVES-GF.zip contient les chemins exacts du dépôt et un manifeste (ancien blob Git, nouveau SHA-256). Les remplacements restent à intégrer à la branche, pas à main. Aucun fichier natif existant n'a été changé par la génération.
+
+## Contrôle statique sans build
+
+```sh
+python3 app/android/audit-gf-facile.py --self-test
+python3 app/android/audit-gf-facile.py --bundle /tmp/gf-facile-audit/www --registre app/android/REGISTRE-DROITS-GF.json --rapport /tmp/rapport-gf.json
+```
+
+L'autotest sur données fictives est réussi : média sans justification, ancienne identité, URL externe et référence intégrée, ressource manquante, ressource hors bundle, URL distante dans le code ; le registre est vérifié et la source reste intacte. Aucune exécution sur le vrai bundle, ni test d'appareil ni build. Les constats statiques sont des pistes à traiter et peuvent contenir des faux positifs. Le contrôle ne saurait autoriser la distribution à lui seul.
+
+## Ordre de travail
+
+1. Appliquer les 29 remplacements sur la branche Android, contrôler les anciens logos et chemins utilisés dans le vrai bundle isolé.
+2. Préparer l'interface Android réelle avec médias et données autorisés, en conservant uniquement les fonctionnalités fiables et utilisables. Revoir la provenance et les crédits. Interdire les mises à jour distantes non auditées.
+3. Vérifier le compte Play (courrier reçu : nouvelle application possible uniquement si compte en règle et app réellement conforme). Examiner les droits avant une nouvelle soumission, sans reprendre l'application suspendue sous une identité de façade.
+4. Après revue, configuration Android séparée, OAuth du nouvel identifiant et tests fonctionnels. Aucun envoi sans vérifications. Blocage Gradle conservé.
+5. Captures téléphone/tablette et fiche basées exclusivement sur l'application obtenue, puis examen Google Play.
+
+Règle Google Play : https://support.google.com/googleplay/android-developer/answer/9888374?hl=fr

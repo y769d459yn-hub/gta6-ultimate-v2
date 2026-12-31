@@ -1,0 +1,176 @@
+[
+  {
+    "path": "app/android/app/src/main/res/drawable-hdpi/splash_logo.png",
+    "sha": "9466e1a85fa1110c057982d5d5cf1f660748a5e5",
+    "w": 180,
+    "h": 180
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable-mdpi/splash_logo.png",
+    "sha": "534ac6c623344d439ed28acbc26feddcb257d103",
+    "w": 120,
+    "h": 120
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable-xhdpi/splash_logo.png",
+    "sha": "4764b4e145804412354e1ab87f5aaab402453276",
+    "w": 240,
+    "h": 240
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable-xxhdpi/splash_logo.png",
+    "sha": "80d969f504d0fa310d437e42699cadbc259b651e",
+    "w": 360,
+    "h": 360
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable-xxxhdpi/splash_logo.png",
+    "sha": "e46f683b2bcce792b5f29739ba5ed86783bc91ac",
+    "w": 480,
+    "h": 480
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "sha": "6e4e1a162e7d3cb528a16b971517973e9bc67e55",
+    "w": 72,
+    "h": 72
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-hdpi/ic_launcher_background.png",
+    "sha": "0fb73ebcbb13aa1b88f15c65ae95e8cde9e5b742",
+    "w": 72,
+    "h": 72
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+    "sha": "c85de846d860f3437aeb27a741f9eda174a26ac9",
+    "w": 72,
+    "h": 72
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+    "sha": "5191cf5093355211e4075911013cf7505bf2ccfa",
+    "w": 72,
+    "h": 72
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-ldpi/ic_launcher.png",
+    "sha": "ba2f972144f666ddaf9a68d187a1a3870870529f",
+    "w": 36,
+    "h": 36
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-ldpi/ic_launcher_background.png",
+    "sha": "00d216a8b305921db732c71614e804e69ff27792",
+    "w": 36,
+    "h": 36
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-ldpi/ic_launcher_foreground.png",
+    "sha": "a5e34a4640d3c0b5370510c1db69d7c4f47884a2",
+    "w": 36,
+    "h": 36
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-ldpi/ic_launcher_round.png",
+    "sha": "d4eda645cfb253aab8f10424848f43cb34e9073a",
+    "w": 36,
+    "h": 36
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "sha": "d93e5d6812ddc5585b22444bb2417705d5cbbca6",
+    "w": 48,
+    "h": 48
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-mdpi/ic_launcher_background.png",
+    "sha": "5343ce27bdb612ba19d947ae5d05ef296517008e",
+    "w": 48,
+    "h": 48
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+    "sha": "2fd84e7c9145972b99656c53e8994225ac0e33b0",
+    "w": 48,
+    "h": 48
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+    "sha": "14b95562db7cfe1a9887a9aa4ca20af1355af923",
+    "w": 48,
+    "h": 48
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "sha": "53d3e0395d3f2c873730872861ceee2b15e00fc5",
+    "w": 96,
+    "h": 96
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_background.png",
+    "sha": "ed52e53549df632045cd73abef53896a95ee1307",
+    "w": 96,
+    "h": 96
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+    "sha": "abbce7a1567b54abecc4ef0df170a140c6cb4f10",
+    "w": 96,
+    "h": 96
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+    "sha": "252f5eaf47f3a68a0062afd8e33866a9c243f211",
+    "w": 96,
+    "h": 96
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "sha": "1ae4cd70fab6694cb30dc0b0be188dfcf8dafe2e",
+    "w": 144,
+    "h": 144
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_background.png",
+    "sha": "b8d5bba5c61abf1f487895a2fde5982f7a131d21",
+    "w": 144,
+    "h": 144
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+    "sha": "5fb637221c7f8c2b4527198482cf7178ffd11c4d",
+    "w": 144,
+    "h": 144
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+    "sha": "482fa216e3185a7291b53b4d549a466124c76ec2",
+    "w": 144,
+    "h": 144
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "sha": "b1d7e84470efd7492c34ecfa93318f2fed5d0762",
+    "w": 192,
+    "h": 192
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png",
+    "sha": "066a483148141a08e62341ca24f5a5ef0cd0f897",
+    "w": 192,
+    "h": 192
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+    "sha": "0efd1b18ebec70c6149af72f9e5a380fd9cadd68",
+    "w": 192,
+    "h": 192
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+    "sha": "afb143a145d75cdf7377a14b1d3742af475c7c05",
+    "w": 192,
+    "h": 192
+  }
+]
