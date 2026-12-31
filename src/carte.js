@@ -386,7 +386,7 @@
   function majCtrl() {
     if (!mobile()) { delete page.dataset.ctrl; return; }
     const ctrl = $('.atp-ctrl'); if (!ctrl) return;
-    const haut = Math.max(...['.atp-sbar', '.atp-row', '.atp-pop'].map((q) => { const e = $(q); return e && e.offsetParent && getComputedStyle(e).display !== 'none' ? e.getBoundingClientRect().bottom : 0; })) + 8; // le message « carte vide » laisse la place à droite
+    const haut = Math.max(...['.atp-sbar', '.atp-row', '.l4-row', '.atp-pop'].map((q) => { const e = $(q); return e && e.offsetParent && getComputedStyle(e).display !== 'none' ? e.getBoundingClientRect().bottom : 0; })) + 8; // le message « carte vide » laisse la place à droite
     const bas = !panel.hidden ? panel.getBoundingClientRect().top - 10 : $('.atp-regions').getBoundingClientRect().top - 10;
     const place = bas - haut, n = !panel.hidden ? 4 : 5; // 44 px par bouton + 6 px d'écart
     page.dataset.ctrl = place >= n * 50 ? 'tout' : place >= 100 ? 'mini' : 'non';

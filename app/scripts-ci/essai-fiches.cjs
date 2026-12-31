@@ -27,6 +27,15 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
     ok(F.ind === 'Dans le garage de la maison.', `caisse jaune : indice propre au repère au premier toucher (« ${F.ind} »)`);
     ok(/trouvé/i.test(F.act || ''), `collection : action principale « ${F.act} »`);
     if (+w > +h) ok(F.h <= F.vh - 40, `paysage : fiche latérale contenue dans l'écran (${F.h} px sur ${F.vh})`); else ok(F.h <= F.vh * 0.45, `premier toucher : environ un tiers de l'écran (${F.h} px sur ${F.vh})`);
+    if (+w <= +h) { // lot 5 : point visible, actions accessibles (jamais sous « Chercher »), défilement de la fiche agrandie
+      const V = await p.evaluate(() => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === 'o-yellow-loot-box-007'), st = document.querySelector('.atp-stage').getBoundingClientRect(), [x, y] = C.atlas.toScreen(f.x, f.y), sh = document.querySelector('.acs').getBoundingClientRect();
+        const row = document.querySelector('.l4-row') || document.querySelector('.atp-sbar'), haut = row ? row.getBoundingClientRect().bottom : 0, fab = document.querySelector('.tabbar--appli .tab--fab .ic'), fr = fab && fab.getBoundingClientRect();
+        const ch = [...document.querySelectorAll('.acs button, .acs a')].filter((e) => e.getClientRects().length).filter((e) => { const r = e.getBoundingClientRect(); return fr && r.left < fr.right && fr.left < r.right && r.top < fr.bottom && fr.top < r.bottom; }).map((e) => e.textContent.trim().slice(0, 20));
+        return { pt: y + st.top > haut && y + st.top < sh.top - 10, sous: ch }; });
+      ok(V.pt, 'premier toucher : le repère reste visible entre la barre du haut et la fiche');
+      ok(!V.sous.length, `premier toucher : aucune action sous le bouton Chercher (${V.sous.join(', ') || 'aucune'})`);
+      const D = await p.evaluate(async () => { const s = document.querySelector('.acs'), g = s.querySelector('[data-acs-g], .acs-pr button, .acs-pr'); if (g) g.click(); await new Promise((r) => setTimeout(r, 500)); const avant = s.scrollTop; s.scrollTop = 9999; const deb = s.scrollHeight > s.clientHeight + 2; return { deb, bouge: s.scrollTop > avant || !deb }; });
+      ok(D.bouge, `fiche agrandie : défilement ${D.deb ? 'possible' : 'inutile (tout est visible)'}`); }
     ok(!F.bulle, 'bulle flottante du repère choisi masquée (titre entier dans la fiche)');
     ok(!F.petites.length, `cibles tactiles ≥ 44 px ${F.petites.map((x) => x.join(':')).join(' ')}`);
     ok(!F.debord, 'aucun débordement horizontal');
@@ -83,7 +92,9 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
     await choisir(p, 'o-vehicle-mod-shop-015'); await p.waitForTimeout(500); const F = await fiche(p);
     const b0 = await p.$eval('.acs-ph', (e) => [e.getBoundingClientRect().width, e.getBoundingClientRect().height]);
     ok(F.picto && !F.img, 'photo en échec : pictogramme du sous-type');
-    ok(b0[0] === 56 && b0[1] === 56, `photo en échec : même cadre 56 × 56 (${b0.join(' × ')})`);
+    // lot 5 : cadre compact de 44 px sur petit écran portrait (≤ 360 px de large ou < 600 px de haut), 56 px ailleurs ; même cadre que la photo
+    const cadre = (+w <= +h && (+w <= 360 || +h <= 600)) ? 44 : 56;
+    ok(b0[0] === cadre && b0[1] === cadre, `photo en échec : même cadre ${cadre} × ${cadre} que la photo (${b0.join(' × ')})`);
     await p.waitForTimeout(1500); ok(n <= 2, `photo en échec : aucune nouvelle tentative en boucle (${n} requêtes)`);
     await c.close(); }
   // 5. vraie photo : miniature au premier toucher, grande photo seulement dépliée, crédit et nature

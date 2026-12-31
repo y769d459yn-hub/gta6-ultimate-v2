@@ -88,8 +88,15 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     ok(!!fe && (fe.noms.length ? dedans : true), `feuille « Véhicules » cohérente avec la zone (${x}, ${y}) : ${fe ? fe.noms.join(', ') || 'aucun repère' : 'absente'}`);
   }
   // 6. regroupements de 3 et de 2 repères proches : chaque appui zoome ou ouvre la liste, jamais rien
-  await vue(-4300, -2900, 0.2); await att(900);
-  let gs = await groupes(), g3 = gs.find((g) => g.n === 3) || gs.find((g) => g.n === 2), inertes = 0, etapes = 0;
+  // cadrage déterministe (lot 5) : le cadrage historique d'abord, puis des groupes isolés de 2 ou 3 repères calculés depuis les données,
+  // pour que l'essai trouve toujours un vrai regroupement, quelle que soit la largeur de l'écran
+  const cands = await page.evaluate(() => { const C = window.__CARTE, L = C.atlas.feats().filter((f) => !f.label && C.passe(f)), out = [], R = 220;
+    for (const f of L) { const pres = L.filter((g) => Math.hypot(g.x - f.x, g.y - f.y) < R); if (pres.length < 2 || pres.length > 3) continue;
+      if (L.filter((g) => Math.hypot(g.x - f.x, g.y - f.y) < R * 4).length !== pres.length) continue; out.push([f.x, f.y]); if (out.length >= 16) break; }
+    return out; });
+  let gs = [], g3 = null, inertes = 0, etapes = 0, cadre = null;
+  for (const [x, y] of [[-4300, -2900], ...cands]) { await vue(x, y, 0.2); await att(700); gs = await groupes(); g3 = gs.find((g) => g.n === 3) || gs.find((g) => g.n === 2); if (g3) { cadre = [x, y]; break; } }
+  const n0 = g3 ? g3.n : 0;
   for (let k = 0; g3 && k < 6; k++) {
     const a = await cam(); await appui(g3.x, g3.y, 6); await att(500); etapes++;
     const b = await cam(); pn = await panneau();
@@ -98,7 +105,16 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     gs = await groupes(); if (!gs.length) break;
     g3 = gs.sort((u, v) => Math.hypot(u.x - g3.x, u.y - g3.y) - Math.hypot(v.x - g3.x, v.y - g3.y))[0];
   }
-  ok(!!g3 || etapes > 0, 'regroupement de 3 ou 2 repères trouvé');
+  ok(!!cadre && etapes > 0, `regroupement de ${n0 || '3 ou 2'} repères trouvé (cadrage ${cadre ? cadre.map(Math.round).join(', ') : 'aucun'})`);
+  // sélection individuelle : chaque repère du regroupement s'ouvre seul (par la liste « Au même endroit » ou par un appui sur son point)
+  { const ids = pn && pn.visible ? pn.ids : (cadre ? await page.evaluate(([x, y]) => { const C = window.__CARTE; return C.atlas.feats().filter((f) => !f.label && C.passe(f) && Math.hypot(f.x - x, f.y - y) < 220).map((f) => f.id); }, cadre) : []); let bons = 0;
+    for (const id of ids) {
+      if (pn && pn.visible) await page.evaluate((id) => { const b = document.querySelector(`[data-panel] [data-pick="${id}"]`); if (b) b.click(); }, id);
+      else { await page.evaluate(() => window.__CARTE.closePanel()); await att(300); const P = await page.evaluate((id) => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === id); C.atlas.flyTo(f.x, f.y - 90 / C.atlas.cam.s, C.atlas.cam.s, 0); return id; }, id).then(() => att(400)).then(() => page.evaluate((id) => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === id), st = document.querySelector('.atp-stage').getBoundingClientRect(), [sx, sy] = C.atlas.toScreen(f.x, f.y); return [sx + st.left, sy + st.top]; }, id)); await appui(P[0], P[1], 0); }
+      await att(800); const fe = await feuille(), nom = await page.evaluate((id) => (window.__CARTE.atlas.feats().find((f) => f.id === id) || {}).nom, id);
+      if (fe && nom && fe.titre.includes(nom.slice(0, 12))) bons++; else console.log('  sélection', id, nom, '→', fe && fe.titre);
+      if (pn && pn.visible) { await page.evaluate(() => window.__CARTE.closePanel()); await att(500); await appui(g3.x, g3.y, 0); await att(700); pn = await panneau(); } }
+    ok(ids.length >= 2 && bons === ids.length, `regroupement : sélection individuelle de chaque repère (${bons}/${ids.length})`); }
   ok(inertes === 0, `regroupements 3/2 : ${etapes} appui(s), ${inertes} sans effet`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   // 7. appuis rapides successifs sur le même regroupement : une seule liste, aucune erreur, pas de plein écran

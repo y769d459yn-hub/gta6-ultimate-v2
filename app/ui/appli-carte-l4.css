@@ -141,3 +141,18 @@ body.l4-haut .l4-pr{display:none}
 .l4-chip--f{position:sticky;left:0;z-index:2;background:#0B0E13}
 .l4-act .l4-p{font-size:17px}
 .l4[data-vue=nx] .l4-h h2{font-size:24px}
+
+/* lot 5 : petits écrans (320 × 568 et moins de 600 px de haut) — fiche compacte, aucune action sous le bouton Chercher */
+@media (orientation:portrait) and (max-width:899px){.acs{padding-bottom:calc(14px + 16px)}}
+@media (orientation:portrait) and (max-width:360px),(orientation:portrait) and (max-height:600px){
+  .acs-f{gap:10px;padding-bottom:10px}
+  .acs-f .acs-ph{width:44px;height:44px;border-radius:12px}
+  .acs-t{min-width:0}
+  .acs-k{display:block!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .acs h2{font-size:19px}
+  .acs-a{margin-top:10px}
+  .acs-a .acs-b{font-size:14px}
+  .acs-a .acs-b1{line-height:1.15;padding:4px 8px}
+  .acs-a .acs-au{min-width:96px}
+  .l4-row{gap:6px}
+}
