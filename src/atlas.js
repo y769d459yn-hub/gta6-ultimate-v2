@@ -181,7 +181,7 @@
           const f = c.m[0], col = (cats[f.cat] || {}).color || '#ff2bd6';
           const th = vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
           el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '') + (f.gar && st.found && st.found.has('possede:' + f.id) ? ' at-dot--own' : '');
-          const icn = window.LG && window.LG.ic ? window.LG.ic(f.icon) : '';
+          const icn = (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : ''); // symbole du sous-type (carte-pictos.js), sinon l'icône du repère
           el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}${th ? `<span class="at-dot-i at-dot-i--ph"><img src="${ROOT}${escH(th)}" alt="" width="60" height="34" decoding="async"></span>` : `<span class="at-dot-i">${icn}</span>`}${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
           c.el = el; c.f = f;
           el.style.setProperty('--c', col); el.style.setProperty('--d', (i % 7) * .35 + 's');
@@ -201,6 +201,9 @@
           const xs = c.m.map((f) => f.x), ys = c.m.map((f) => f.y);
           const serres = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) * sMax < 30;
           el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); if ((serres || cam.s >= sMax * .97) && o.onCluster) o.onCluster(c.m); else fit(c.m, 2.6, 4); });
+          // repères superposés (même zoom maximal ne les sépare pas) : leurs symboles s'affichent sous le nombre, la liste s'ouvre au toucher
+          if (serres && c.m.length <= 4 && window.LG_PICTOS) { const pile = document.createElement('span'); pile.className = 'at-pile'; pile.setAttribute('aria-hidden', 'true');
+            pile.innerHTML = c.m.map((f) => `<i style="--c:${(cats[f.cat] || {}).color || '#ff2bd6'}">${window.LG_PICTOS.svg(f) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : '')}</i>`).join(''); el.append(pile); el.classList.add('at-cl--pile'); }
         }
         add(el, x, y);
       });

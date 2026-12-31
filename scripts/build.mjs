@@ -343,6 +343,7 @@ const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date
 site.majLe = [site.majLe, ...ACTUS.map((x) => x.date), ...ADMIN_ROWS.map((r) => String(r.maj || '').slice(0, 10))].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= new Date().toISOString().slice(0, 10)).sort().pop();
 const CARTE = read('carte.json');
 // indices courts par repère (refonte des fiches du 31/12) : facultatifs, rétrocompatibles (sans le fichier : aucun champ ajouté)
+const RAPPROCHEES = fs.existsSync(path.join(ROOT, 'data', 'carte-photos-rapprochees.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'carte-photos-rapprochees.json'), 'utf8')).reperes : {};
 const INDICES = fs.existsSync(path.join(ROOT, 'data', 'carte-indices.json')) ? (read('carte-indices.json').indices || {}) : {};
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
@@ -3472,7 +3473,7 @@ const STATUTS_CARTE = [
   <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
-  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 interactive et gratuite en français : plus de ${nbArrondi} lieux de Leonida, véhicules rares, coffres et codes, armes, flamants roses, collections à cocher.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
+  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 interactive et gratuite en français : plus de ${nbArrondi} lieux de Leonida, véhicules rares, coffres et codes, armes, flamants roses, collections à cocher.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['carte-pictos.js', 'atlas.js', 'carte.js'], styles: ['atlas.css'] }));
 }
 
 // ---------- LIEUX ----------
@@ -4449,6 +4450,8 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
   const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)'; p.imgT = 'illustration'; }
+  // photo déjà publiée rapprochée d'un repère sans image (data/carte-photos-rapprochees.json, contrôle visuel)
+  const rp = RAPPROCHEES[p.id]; if (rp && !p.img && fs.existsSync(path.join(ROOT, 'src', rp.img))) { p.img = rp.img; p.imgT = rp.imgT === 'exacte' ? 'exacte' : 'modele'; p.imgCredit = rp.img.startsWith('photos/armes/') ? 'GTABase' : PV.credit; if (rp.imgT !== 'exacte') p.imgNote = 'Photo du modèle standard'; }
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
   if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
@@ -4457,7 +4460,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   // fenêtre du repère : version 960 px de la photo du catalogue proposée au navigateur (srcset), l'originale reste pour les grands écrans
   if (p.img && p.img.startsWith('catalogue/') && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', p.img.slice(10)))) { const a = dimImg(p.img), b = dimImg('catalogue-mini/' + p.img.slice(10)); if (a && b && b[0] < a[0]) p.imgS = `catalogue-mini/${p.img.slice(10)} ${b[0]}w, ${p.img} ${a[0]}w`; }
   // indice court vérifié du premier toucher (facultatif, data/carte-indices.json ; source et date restent dans le fichier interne)
-  const ix = INDICES[p.id]; if (ix && typeof ix.ind === 'string' && ix.ind.trim()) p.ind = ix.ind.trim();
+  const ix = INDICES[p.id]; if (ix && typeof ix.ind === 'string' && ix.ind.trim()) { p.ind = ix.ind.trim(); if (!String(p.desc || '').trim()) p.desc = p.ind; } // desc vide : l'indice sert aussi de description (lu par les anciennes versions de l'appli)
   const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }
