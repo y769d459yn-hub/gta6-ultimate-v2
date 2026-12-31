@@ -1,1 +1,254 @@
-{}
+{
+  "illustrations-garages/mitchel-auto-center.webp": {
+    "sha256": "bb6edd4c9efb5dc1535a5097622ea24ea773fcf1f4490f5b6eaeb76fea7307fe",
+    "source": "src/illustrations-garages/mitchel-auto-center.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.mitchel-auto-center ; blob Git 38e5b876c4f50ed9626d39104c5f70cf26603a76 ; fichier fourni 01-mitchel-auto-center.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/mitchel-auto-center-mini.webp": {
+    "sha256": "4cb2ddced0d0ac18e5984001ee03e69784e763c4e8bce98a2e25bbd335156ba6",
+    "source": "src/illustrations-garages/mitchel-auto-center-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.mitchel-auto-center ; blob Git 4dea40713b831c1011f0387e1af523a7f43fbbe6 ; fichier fourni 01-mitchel-auto-center.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/persistence-road.webp": {
+    "sha256": "14e97fd27e7cbb614c7dfd0bff28ee16b569d3326102c12f9fc0479f6846bc6d",
+    "source": "src/illustrations-garages/persistence-road.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.persistence-road ; blob Git 397c4cbe2372b1595558e9641df6f9648dfddc3a ; fichier fourni 02-persistence-road.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/persistence-road-mini.webp": {
+    "sha256": "da1c31775cd36f6080cb287f5ed5733f25c53b385fba438ce4ab5ba51318f8a8",
+    "source": "src/illustrations-garages/persistence-road-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.persistence-road ; blob Git 04cedd2408ed50999f4b3cfb883e1e67eaabef17 ; fichier fourni 02-persistence-road.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/7th-avenue.webp": {
+    "sha256": "0df56e14f7d541b486d072d1e50fa646443688b950906e65f4cf77fc2cafe395",
+    "source": "src/illustrations-garages/7th-avenue.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.7th-avenue ; blob Git aba945718eea99d6d2512c6cfd1096ddee4857c2 ; fichier fourni 03-7th-avenue.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/7th-avenue-mini.webp": {
+    "sha256": "c566a78c0ae57a016bb90f836d050472fe1e561f9da5efaa955bec0f09464fc7",
+    "source": "src/illustrations-garages/7th-avenue-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.7th-avenue ; blob Git 0d626a0d6682cfc3a94629a56aa197eca06f7ca6 ; fichier fourni 03-7th-avenue.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/store-n-bolt.webp": {
+    "sha256": "4adb1a6129537e74dd0d0a16d057eb4175f91cb5f6b212a2114635019cf2891f",
+    "source": "src/illustrations-garages/store-n-bolt.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.store-n-bolt ; blob Git c00f5dbca4bd2e509a8f76add25c1feaeabbaf30 ; fichier fourni 04-store-n-bolt.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/store-n-bolt-mini.webp": {
+    "sha256": "74b1d416ac70ed7ecca89d77a8afc381845e1a5511a334819752115211f3e136",
+    "source": "src/illustrations-garages/store-n-bolt-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.store-n-bolt ; blob Git 544dd0da5bf554b32bd349d298a4de513828c228 ; fichier fourni 04-store-n-bolt.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/wyatt-motors.webp": {
+    "sha256": "518c1b7e303ba33bf982932984e008d7d37c472bcbd1953fac8ed21aa707c179",
+    "source": "src/illustrations-garages/wyatt-motors.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.wyatt-motors ; blob Git da6318b79268a1612dd3ceae6c74e2d6eb03cef7 ; fichier fourni 05-wyatt-motors.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/wyatt-motors-mini.webp": {
+    "sha256": "7c94e5251dd5f90f730e5229e8a0f4aaba9371f181f4e90ef82de8ed3f7d55bf",
+    "source": "src/illustrations-garages/wyatt-motors-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.wyatt-motors ; blob Git 0edcee94bdc5351a777bf961dbdccc65cff8e265 ; fichier fourni 05-wyatt-motors.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/vela-rota-drive.webp": {
+    "sha256": "9b31135bd219827ea9fc489b7f51c15a5539cc5f97ad92488ebd6d0a0e4891b1",
+    "source": "src/illustrations-garages/vela-rota-drive.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.vela-rota-drive ; blob Git fafb17af21f0383604defb8d4544569025614f38 ; fichier fourni 06-vela-rota-drive.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/vela-rota-drive-mini.webp": {
+    "sha256": "13cc4742aa624e654ce5421c2fde9d3f7abfd78d9753ca171f94719ca02ae2b9",
+    "source": "src/illustrations-garages/vela-rota-drive-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.vela-rota-drive ; blob Git ab746458195d3e19beeb01b48f42aad0880676bb ; fichier fourni 06-vela-rota-drive.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/bonita-court.webp": {
+    "sha256": "1ce894041ef4e66171f4b5e8cd2e38278c5aedba78212c3cdea9bf291b7f148f",
+    "source": "src/illustrations-garages/bonita-court.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.bonita-court ; blob Git ef1b85ace1e357177365dc74040ed944591b1ad2 ; fichier fourni 07-bonita-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/bonita-court-mini.webp": {
+    "sha256": "2c153c29ff7873afafedfa28812c4004ced7f30f80ff953a460989404c2e25ce",
+    "source": "src/illustrations-garages/bonita-court-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.bonita-court ; blob Git 9a27dc4426c7979fd26d7049df3890f78201840c ; fichier fourni 07-bonita-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/atlantic-court.webp": {
+    "sha256": "12c4a68c310eae354b083109a2ceb830bf69015ddac0d32450326040b9477cc6",
+    "source": "src/illustrations-garages/atlantic-court.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.atlantic-court ; blob Git 9f7289054a9cd39edfc014a856006a14de2e4f6c ; fichier fourni 08-atlantic-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/atlantic-court-mini.webp": {
+    "sha256": "27f24855166f5a1dc849e370224c8274694cea9d229302b4212d6bbcb585d498",
+    "source": "src/illustrations-garages/atlantic-court-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.atlantic-court ; blob Git c83bdec35dadf3b2a855bbe8bd38f1b239c09a2b ; fichier fourni 08-atlantic-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/port-gellhorn-station.webp": {
+    "sha256": "433e01721fb24837c00fa126cbb7b08558f705ee7aab37b86d0bac6b5726c31b",
+    "source": "src/illustrations-garages/port-gellhorn-station.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.port-gellhorn-station ; blob Git ef62d43990c8806116d6ad8e76dff7a82f40d97b ; fichier fourni 19-port-gellhorn-station.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/port-gellhorn-station-mini.webp": {
+    "sha256": "2da8f94fa284bef7a51dcb8bba5e40f9593c6dae6f80a25a60d439911f11ba5d",
+    "source": "src/illustrations-garages/port-gellhorn-station-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.port-gellhorn-station ; blob Git 28c65acc931a617087e10cd1b1c6afb9e0fe45e0 ; fichier fourni 19-port-gellhorn-station.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/thompson-court.webp": {
+    "sha256": "81fe125d2a24dd0f752e35ff0904da6394de0cb04a91ccc5868a83f8764d586c",
+    "source": "src/illustrations-garages/thompson-court.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.thompson-court ; blob Git 8887197087b47b9c1de101d48453cad1796b2545 ; fichier fourni 09-thompson-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/thompson-court-mini.webp": {
+    "sha256": "10ba036b671cf24de777b01be4f033d7c1f4e19c0c77b3a956856a043f80c0ca",
+    "source": "src/illustrations-garages/thompson-court-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.thompson-court ; blob Git 1316d42ae087eb438218c782358094e8dd1752aa ; fichier fourni 09-thompson-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/ne-15th-street.webp": {
+    "sha256": "4f069e631ca32fee42c9f50751aa52b881c14355f4c084f43b322996c85cba90",
+    "source": "src/illustrations-garages/ne-15th-street.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.ne-15th-street ; blob Git 95a461cc9ddff4e4b034b4d2c2484cfb542855aa ; fichier fourni 10-ne-15th-street.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/ne-15th-street-mini.webp": {
+    "sha256": "efa0a1716a698148982f91a8d5757bbef433a3d1ae351efacbc84935d2aaef42",
+    "source": "src/illustrations-garages/ne-15th-street-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.ne-15th-street ; blob Git 50ab62f5783830586b0fe88451acadb2bc81eeca ; fichier fourni 10-ne-15th-street.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/pegassi-residences-garage.webp": {
+    "sha256": "8e0284ea84fbb12e9549655f4bfc0b6ba755126844096d04cc1d74b6e32e4d73",
+    "source": "src/illustrations-garages/pegassi-residences-garage.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.pegassi-residences-garage ; blob Git 915f649c3a5d0beb7f25bde6411af5c41194ad84 ; fichier fourni 11-pegassi-residences.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/pegassi-residences-garage-mini.webp": {
+    "sha256": "909e3d7c73c5e1f162788074771800f7e0f137d15a71e3849daea526cb210e0c",
+    "source": "src/illustrations-garages/pegassi-residences-garage-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.pegassi-residences-garage ; blob Git 64b720466418e1432f9cb1d3c6f1e915a1373d3f ; fichier fourni 11-pegassi-residences.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/del-rio-boulevard.webp": {
+    "sha256": "b1404d728faffedaaa04a65225e997700dba6e2b1731358bd4365fce1b8f9202",
+    "source": "src/illustrations-garages/del-rio-boulevard.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.del-rio-boulevard ; blob Git c6565fca06550d8d73d70bdb07520e72c5979bcf ; fichier fourni 12-del-rio-boulevard.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/del-rio-boulevard-mini.webp": {
+    "sha256": "c5353df7e96068a632187d3ee1ed38e490370298b9bfc2bd29572c3dcf3ba313",
+    "source": "src/illustrations-garages/del-rio-boulevard-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.del-rio-boulevard ; blob Git d5502bcc0758417cb7551eef53b02b30faea53a6 ; fichier fourni 12-del-rio-boulevard.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/southside-storage.webp": {
+    "sha256": "bea0932b7e406da75fa46ca7014ac62ce32da20e02f7952dc146af1dc025eebb",
+    "source": "src/illustrations-garages/southside-storage.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.southside-storage ; blob Git 8c1d7303ce763f50d33ba44778845039457a60cb ; fichier fourni 13-southside-storage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/southside-storage-mini.webp": {
+    "sha256": "54b3d34db7fb50533917a3c9e3c21bd7ab5d3df0250bbf2460ef88141047e269",
+    "source": "src/illustrations-garages/southside-storage-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.southside-storage ; blob Git e4c7d516720543ca68db8d17761fcd29a0a1662b ; fichier fourni 13-southside-storage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/domestic-timbers.webp": {
+    "sha256": "f8a760c61f36c88dc81b2d0f7174661e8aeccdfa66e355698625f88442a8da91",
+    "source": "src/illustrations-garages/domestic-timbers.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.domestic-timbers ; blob Git 1a0592aa80daa5516338bb503a7f4f83be7a1bc5 ; fichier fourni 14-domestic-timbers.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/domestic-timbers-mini.webp": {
+    "sha256": "670156df3d39dec50b437a3ee9f63e6d8d96df76d1c13e3c9d943098ea556e25",
+    "source": "src/illustrations-garages/domestic-timbers-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.domestic-timbers ; blob Git 8a3dda6bfffe105815c8391756febb50068cc747 ; fichier fourni 14-domestic-timbers.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/paradise-garage.webp": {
+    "sha256": "661611045abaa784f4dab8b3543c1984b66e677d6ff9fbbdb028b707ecc1f221",
+    "source": "src/illustrations-garages/paradise-garage.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.paradise-garage ; blob Git e4aea437df4f6c1d4ebdad752dd383b68354cf71 ; fichier fourni 18-paradise-garage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/paradise-garage-mini.webp": {
+    "sha256": "bb29825791b13b9d751dfddee484b44a82971f9a949169b1c896c76b735687a0",
+    "source": "src/illustrations-garages/paradise-garage-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.paradise-garage ; blob Git aac3603f6f4b3c69850ab03fb1adbe1683ea8700 ; fichier fourni 18-paradise-garage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/shore-court.webp": {
+    "sha256": "3eb51277e3a0c4552613ad70ce1b762cd3b3af7bd5316a5a6e25be8b77fdba43",
+    "source": "src/illustrations-garages/shore-court.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.shore-court ; blob Git bcfec1e2b9957db6c0064aa87d5690f90d4ffd8e ; fichier fourni 20-shore-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/shore-court-mini.webp": {
+    "sha256": "e188e1b55f2a5ef671699b02595b215c418705b981c0128a818ffa163e97dd5c",
+    "source": "src/illustrations-garages/shore-court-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.shore-court ; blob Git 40de860855945822cef661521cc1ffe54f46bcbe ; fichier fourni 20-shore-court.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/caledonia-boulevard.webp": {
+    "sha256": "54c0250a457ee5fbd8c6bd69329c426ef0d8ad883006c51c366ebadc0a65650b",
+    "source": "src/illustrations-garages/caledonia-boulevard.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.caledonia-boulevard ; blob Git c38cb97c482d631cf200540d224073d83816f4c7 ; fichier fourni 21-caledonia-boulevard.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/caledonia-boulevard-mini.webp": {
+    "sha256": "14b6ade33954c6ad3f28b9e5dc3e45b40940915d2115509a3679ef4a04716e63",
+    "source": "src/illustrations-garages/caledonia-boulevard-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.caledonia-boulevard ; blob Git e7bd041d7fa75db58738206ff2ff2f86ad2249d5 ; fichier fourni 21-caledonia-boulevard.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/scuttlebutt-drive.webp": {
+    "sha256": "b73b69c29a4229a27110986b2e95a673c6678fb9c95f52eb78eeab5e764697e1",
+    "source": "src/illustrations-garages/scuttlebutt-drive.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.scuttlebutt-drive ; blob Git 4be9e029ccc34ecef7e7faad5a017a2b9b7904b2 ; fichier fourni 15-scuttlebutt-drive.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/scuttlebutt-drive-mini.webp": {
+    "sha256": "9022fe349841bda421a80ab5586ff0060324704bfd1dc7a46af2832109b7570d",
+    "source": "src/illustrations-garages/scuttlebutt-drive-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.scuttlebutt-drive ; blob Git eb0ffde94a03740725f1e35428fd85352a3fda96 ; fichier fourni 15-scuttlebutt-drive.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/diablo-roofing.webp": {
+    "sha256": "50be86d05e804b871569165b0d37a634edfe60b5c7dc9e1fdb2d4ec2fda3bf48",
+    "source": "src/illustrations-garages/diablo-roofing.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.diablo-roofing ; blob Git 912e81d888cb32e71500e6cf08cef32614e0bdc5 ; fichier fourni 16-diablo-roofing.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/diablo-roofing-mini.webp": {
+    "sha256": "2efecfb093fb3d948f96ad45708158e4a3db43e7eced22d56aa84e165cb9afe8",
+    "source": "src/illustrations-garages/diablo-roofing-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.diablo-roofing ; blob Git 5e9dc5bfd46bb2beef2b4775b1cfdc66857fff4d ; fichier fourni 16-diablo-roofing.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/mcclane-garage.webp": {
+    "sha256": "c761e9ae0507321986b0d5ad9a4ada79a96b956750dbd5c5e59edfa37aa7c929",
+    "source": "src/illustrations-garages/mcclane-garage.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.mcclane-garage ; blob Git a870e62844dc604c8e7d98f54a8fe01e5ffc9be9 ; fichier fourni 17-mcclane-garage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "illustrations-garages/mcclane-garage-mini.webp": {
+    "sha256": "a2dc6b8e4e7a08a85c28385fde91ca3805d85a28cccbed5053d98cf722b7bdcc",
+    "source": "src/illustrations-garages/mcclane-garage-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
+    "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
+    "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.mcclane-garage ; blob Git f0d843e26c05804d6df6a7685ed96f43ecb9d11d ; fichier fourni 17-mcclane-garage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  }
+}
