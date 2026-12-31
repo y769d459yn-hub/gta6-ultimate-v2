@@ -102,6 +102,17 @@ def audit_bundle(bundle, register, report, native_manifest=None):
         if suffix in MEDIA or suffix not in CODE|{'.txt','.md','.csv','.geojson'}:
             media_count+=1
             if not verified(rel,p):issue('media_non_justifie',rel)
+            elif suffix in {'.woff','.woff2','.ttf','.otf'}:
+                entry=allowed[rel]
+                name=entry.get('notice','')
+                expected=entry.get('notice_sha256','')
+                if not re.fullmatch(r'OFL-[a-z0-9-]+\.txt',name) or not re.fullmatch(r'[a-f0-9]{64}',expected):
+                    issue('notice_police_non_documentee',rel)
+                else:
+                    notice=bundle/'licenses'/name
+                    if not notice.is_file() or notice.is_symlink() or sha256(notice)!=expected:
+                        issue('notice_police_manquante_ou_alteree',rel)
+
         if suffix not in CODE: continue
         try: s=p.read_text(encoding='utf-8')
         except UnicodeError: issue('code_non_utf8',rel);continue

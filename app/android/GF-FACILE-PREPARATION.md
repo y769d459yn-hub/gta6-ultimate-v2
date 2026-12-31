@@ -62,3 +62,6 @@ Le registre d'audit passe à 75 entrées : 42 fichiers de garages et 33 illustra
 ## Nettoyage de la promotion historique (v7)
 
 Dans la copie d'audit Android, le préparateur retire les blocs de promotion des réseaux sociaux hérités du site et le marqueur de mesure historique ; aucun lien éditorial ou crédit n'est supprimé. Test sur reconstruction expérimentale : 913 pages, 5 478 liens promotionnels retirés, 75 médias documentés intacts. Les mentions d'origine, liens de sources et droits sous-jacents font toujours l'objet d'une revue. Aucun changement de main, du site ou d'iOS ni compilation native. Le blocage reste en vigueur.
+
+### Typographie (v8)
+Les quatre polices d'origine sont admissibles au registre d'audit uniquement à leur empreinte exacte. Les notices complètes OFL-anton.txt, OFL-inter.txt, OFL-intertight.txt et OFL-jetbrainsmono.txt doivent accompagner le registre dans app/android ; le préparateur les copie dans www/licenses et refuse les notices absentes/altérées. Le contrôle statique vérifie aussi ces notices. Ne pas supprimer ces notices dans un futur paquet. Le contrôle de droits global et le verrou de diffusion restent obligatoires.

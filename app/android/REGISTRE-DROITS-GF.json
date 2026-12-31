@@ -448,5 +448,37 @@
     "source": "app/ui/illu/astuce-collection.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
     "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
     "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 1658e5d2233d645eee4e6d129af44366d36428a6 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/anton-latin.woff2": {
+    "sha256": "feb9617bd3fcda1a52cbf8539985fddac2aaab0e6df8dbdac21ec3e9a179a4be",
+    "source": "src/fonts/anton-latin.woff2 @ 9e1e5772c83f18cb87df037fb3785ff60490f645",
+    "licence": "SIL Open Font License 1.1 ; notice complète à joindre au bundle.",
+    "preuve": "Blob Git 591d047fd46d5ccce0fc159506f54e88d70dab41 ; copyright intégré concordant avec la notice officielle https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt (blob 93feddee37145696e123ea65a6772cab09663f9e) ; table name et décodage WOFF2 contrôlés.",
+    "notice": "OFL-anton.txt",
+    "notice_sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+  },
+  "assets/inter-latin-var.woff2": {
+    "sha256": "88df0b5a7bc397dbc13a26bb8b3742cc62cd1c9b0dded57da7832416d6f52f42",
+    "source": "src/fonts/inter-latin-var.woff2 @ 9e1e5772c83f18cb87df037fb3785ff60490f645",
+    "licence": "SIL Open Font License 1.1 ; notice complète à joindre au bundle.",
+    "preuve": "Blob Git 40255432a3c6104bf0a82574eaa1d754ec55ab67 ; copyright intégré concordant avec la notice officielle https://github.com/google/fonts/blob/main/ofl/inter/OFL.txt (blob 21f6aff961064c2e429f570995e446bcdd555422) ; table name et décodage WOFF2 contrôlés.",
+    "notice": "OFL-inter.txt",
+    "notice_sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  "assets/inter-tight-latin-var.woff2": {
+    "sha256": "77fefe8ca19b9f69b5284832c519e0493127c1f091f0a8936884be7721c4e618",
+    "source": "src/fonts/inter-tight-latin-var.woff2 @ 9e1e5772c83f18cb87df037fb3785ff60490f645",
+    "licence": "SIL Open Font License 1.1 ; notice complète à joindre au bundle.",
+    "preuve": "Blob Git d8f79a69e4733c1a3d6df3f6ceb4164d492761bc ; copyright intégré concordant avec la notice officielle https://github.com/google/fonts/blob/main/ofl/intertight/OFL.txt (blob 18d0da5dfcf4b1703293ed87f8e3efcf34aa643f) ; table name et décodage WOFF2 contrôlés.",
+    "notice": "OFL-intertight.txt",
+    "notice_sha256": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58"
+  },
+  "assets/jetbrains-mono-latin-var.woff2": {
+    "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e",
+    "source": "src/fonts/jetbrains-mono-latin-var.woff2 @ 9e1e5772c83f18cb87df037fb3785ff60490f645",
+    "licence": "SIL Open Font License 1.1 ; notice complète à joindre au bundle.",
+    "preuve": "Blob Git cd5102a44c763f1cfe9f2b199fd5d7257491c0dd ; copyright intégré concordant avec la notice officielle https://github.com/google/fonts/blob/main/ofl/jetbrainsmono/OFL.txt (blob 821a3dac22aff15a1f1c9689a1d79c45bb58ca39) ; table name et décodage WOFF2 contrôlés.",
+    "notice": "OFL-jetbrainsmono.txt",
+    "notice_sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
   }
 }

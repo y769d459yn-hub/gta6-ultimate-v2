@@ -271,6 +271,32 @@ def restreindre_fonctions_brouillon(www):
         constats.append('assets/ui.js')
     return constats
 
+FONT_EXT = {'.woff', '.woff2', '.ttf', '.otf'}
+
+def joindre_notices_polices(www, allowed, registry_dir, retained):
+    """Les polices conservées exigent une notice complète, contrôlée et embarquée."""
+    notices = []
+    for rel in retained:
+        if Path(rel).suffix.lower() not in FONT_EXT:
+            continue
+        entry = allowed[rel]
+        name = entry.get('notice', '')
+        expected = entry.get('notice_sha256', '')
+        if not re.fullmatch(r'OFL-[a-z0-9-]+\.txt', name) or not re.fullmatch(r'[a-f0-9]{64}', expected):
+            raise ValueError('Notice de police non documentée : '+rel)
+        path = registry_dir/name
+        if not path.is_file() or path.is_symlink() or sha(path.read_bytes()) != expected:
+            raise ValueError('Notice de police manquante ou altérée : '+rel)
+        raw = path.read_bytes()
+        if b'SIL OPEN FONT LICENSE' not in raw or b'Version 1.1' not in raw:
+            raise ValueError('Notice OFL incomplète : '+rel)
+        target = www/'licenses'/name
+        if target.exists() and target.read_bytes() != raw:
+            raise ValueError('Collision de notice : '+name)
+        write(target, raw)
+        notices.append({'font':rel,'notice':'licenses/'+name,'sha256':expected})
+    return notices
+
 def stage(source, destination, vector, config, allow):
     source, destination = source.resolve(), destination.resolve()
     if not (source/'index.html').is_file(): raise ValueError('source doit être un app/www existant')
@@ -327,6 +353,7 @@ def stage(source, destination, vector, config, allow):
                     write(dest,raw); report['media_autorises_par_registre'].append(rel)
                 else:
                     report['media_ecartes'].append({'path':rel,'sha256':h,'octets':len(raw)})
+        report['notices_polices'] = joindre_notices_polices(www, allowed, allow.resolve().parent if allow else source, report['media_autorises_par_registre'])
         # L'interface charge les vignettes par les manifestes ci-dessous. Ne pas
         # annoncer un média exclu. Ne pas toucher aux données de progression.
         for rel, dossier in [('assets/illu.json','assets/illu'),('assets/vg.json','assets/vg')]:
@@ -416,6 +443,18 @@ def self_test(vector):
             try: stage(s,rejected,vector,cfg,reg)
             except ValueError: pass
             else: raise AssertionError('unsafe destination accepted')
+        # Contrôle des notices : fichier absent et altéré refusés ; copie exacte.
+        font='assets/test.woff2'; notice='OFL-test.txt'
+        raw=b'Copyright Fixture\nSIL OPEN FONT LICENSE Version 1.1\n'
+        entry={font:{'notice':notice,'notice_sha256':sha(raw)}}
+        for test in (None,b'altered'):
+            if test is not None: write(r/notice,test)
+            try: joindre_notices_polices(o/'www',entry,r,[font])
+            except ValueError: pass
+            else: raise AssertionError('Notice absente/altérée acceptée')
+        write(r/notice,raw)
+        notices=joindre_notices_polices(o/'www',entry,r,[font])
+        assert len(notices)==1 and (o/'www/licenses'/notice).read_bytes()==raw
         print('Autotest OK — source intacte, média inconnu exclu, logo/identité remplacés, diffusion bloquée.')
 
 if __name__=='__main__':

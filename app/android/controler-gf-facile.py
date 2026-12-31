@@ -17,6 +17,10 @@ REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.js
             'app/mesure-appli.js', 'app/vignettes-ui.py', 'app/capacitor.config.json',
             'app/android/preparer-gf-facile.py', 'app/android/audit-gf-facile.py',
             'app/android/REGISTRE-DROITS-GF.json',
+            'app/android/OFL-anton.txt',
+            'app/android/OFL-inter.txt',
+            'app/android/OFL-intertight.txt',
+            'app/android/OFL-jetbrainsmono.txt',
             'app/android/app/src/main/res/drawable/gf_facile_icon.xml']
 OPTIONAL = ['app/photos-gtabase']
 
