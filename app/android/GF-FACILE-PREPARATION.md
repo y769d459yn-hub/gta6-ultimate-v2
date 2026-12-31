@@ -58,3 +58,7 @@ Le registre contient désormais 42 fichiers originaux de décoration des 21 gara
 ## Illustrations décoratives de l'interface — suite du 31/12
 
 Le registre d'audit passe à 75 entrées : 42 fichiers de garages et 33 illustrations décoratives supplémentaires du 22/12/2026 (preuves documentaires et empreintes exactes, voir AUDIT-GF-FACILE.md). Les originaux sélectionnés sont déjà présents dans l'historique du dépôt aux chemins source indiqués par le registre ; ne jamais élargir automatiquement cette autorisation aux autres fichiers du dossier. La préparation v6 de la reconstruction locale conserve les 75 fichiers et filtre correctement le manifeste de l'interface. Les droits des autres éléments, les fonctions non testées et l'éligibilité Play restent à vérifier. Aucune publication ou compilation autorisée.
+
+## Nettoyage de la promotion historique (v7)
+
+Dans la copie d'audit Android, le préparateur retire les blocs de promotion des réseaux sociaux hérités du site et le marqueur de mesure historique ; aucun lien éditorial ou crédit n'est supprimé. Test sur reconstruction expérimentale : 913 pages, 5 478 liens promotionnels retirés, 75 médias documentés intacts. Les mentions d'origine, liens de sources et droits sous-jacents font toujours l'objet d'une revue. Aucun changement de main, du site ou d'iOS ni compilation native. Le blocage reste en vigueur.

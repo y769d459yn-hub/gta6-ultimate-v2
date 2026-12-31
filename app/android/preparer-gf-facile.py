@@ -185,6 +185,53 @@ def nettoyer_references_statiques(www):
         if new!=t: write(p,new.encode())
     return constats
 
+def neutraliser_promotion_site(www):
+    """Retirer uniquement la promotion sociale de l'ancienne identité et
+    le marqueur de statistiques ; préserver les liens de sources et crédits."""
+    constats=[]
+    class Cleaner(HTMLParser):
+        def __init__(self,t):
+            super().__init__(convert_charrefs=False)
+            self.t=t; self.offsets=[0]+[m.end() for m in re.finditer(r'\n',t)]
+            self.changes=[]; self.capture=None
+        def pos(self):
+            line,col=self.getpos(); return self.offsets[line-1]+col
+        def handle_starttag(self,tag,attrs):
+            a=dict(attrs)
+            if self.capture:
+                if tag==self.capture[0]: self.capture[2]+=1
+                return
+            classes=set(a.get('class','').split())
+            evt=a.get('data-evt','')
+            if (tag=='div' and 'drawer-social' in classes) or (tag=='div' and 'foot-social' in classes) or (tag=='a' and evt in {'reseau/instagram-entete','reseau/facebook-entete','reseau/instagram-menu','reseau/facebook-menu','reseau/instagram-pied','reseau/facebook-pied'}):
+                self.capture=[tag,self.pos(),1]
+            elif tag=='script' and a.get('data-gc')=='gta6facile' and a.get('src','').endswith('/mesure.js'):
+                raw=self.get_starttag_text()
+                new,n=re.subn(r'\sdata-gc=["\']gta6facile["\']','',raw)
+                if n!=1: raise ValueError('Marqueur statistiques inattendu')
+                self.changes.append((self.pos(),self.pos()+len(raw),new))
+        def handle_endtag(self,tag):
+            if self.capture and tag==self.capture[0]:
+                self.capture[2]-=1
+                if self.capture[2]==0:
+                    end=self.t.index('>',self.pos())+1
+                    self.changes.append((self.capture[1],end,''))
+                    self.capture=None
+        def result(self):
+            if self.capture: raise ValueError('Bloc social non fermé')
+            t=self.t
+            for a,b,v in reversed(self.changes): t=t[:a]+v+t[b:]
+            return t
+    for p in sorted(www.rglob('*.html')):
+        t=p.read_text(encoding='utf-8')
+        if 'data-evt="reseau/' not in t and 'data-gc="gta6facile"' not in t: continue
+        parser=Cleaner(t); parser.feed(t); parser.close()
+        new=parser.result()
+        if new!=t:
+            write(p,new.encode())
+            constats.append({'page':p.relative_to(www).as_posix(),'blocs_ou_marqueurs':len(parser.changes)})
+    return constats
+
 def restreindre_fonctions_brouillon(www):
     constats=[]
     def notice_page(path,title,description,credit=''):
@@ -303,6 +350,7 @@ def stage(source, destination, vector, config, allow):
                 write(n,t.encode())
                 report['fonctions_restreintes'].append('assets/natif.js (statistiques)')
         report['references_statiques_retirees'] = nettoyer_references_statiques(www)
+        report['promotion_site_retiree'] = neutraliser_promotion_site(www)
         if not (www/'assets/natif.js').is_file(): raise ValueError('assets/natif.js absent')
         cfg=json.loads(config.read_text())
         cfg.update(appId='fr.gffacile.app',appName='GF Facile',webDir='www')
@@ -325,7 +373,7 @@ def stage(source, destination, vector, config, allow):
 def self_test(vector):
     with tempfile.TemporaryDirectory() as td:
         r=Path(td); s=r/'source'; s.mkdir()
-        write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <a href="https://gta6facile.fr">site</a><img src="missing.webp" alt="Photo" srcset="missing.webp 1x, licensed.png 2x"><link rel="preload" as="font" href="absent.woff2"><div style="background-image:url(missing.webp)">Texte</div></body></html>')
+        write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <div class="drawer-sec drawer-social"><div><a data-evt="reseau/instagram-menu">GTA6Facile</a></div></div><a data-evt="reseau/facebook-pied">GTA6Facile</a><script src="assets/mesure.js" data-gc="gta6facile"></script><a href="https://gta6facile.fr">site</a><img src="missing.webp" alt="Photo" srcset="missing.webp 1x, licensed.png 2x"><link rel="preload" as="font" href="absent.woff2"><div style="background-image:url(missing.webp)">Texte</div></body></html>')
         write(s/'assets/natif.js',b"const SCHEMA = 'fr.gta6facile.app';\nconst CT = P.Contenu, PREF = P.Preferences;")
         write(s/'assets/logo-gf.webp',b'old mark'); write(s/'map/tile.png',b'unknown image')
         write(s/'licensed.png',b'fixture'); write(s/'bad.mp4',b'unknown')
@@ -349,6 +397,8 @@ def self_test(vector):
         assert 'assets/gf-visuel-indisponible.png' in page and 'Visuel indisponible — Photo' in page
         assert 'srcset="licensed.png 2x"' in page and 'absent.woff2' not in page and 'missing.webp' not in page
         assert 'background-image:none' in page
+        assert 'GTA6Facile' not in page and 'data-gc=' not in page and 'drawer-social' not in page
+        assert len(json.loads((o/'audit.json').read_text())['promotion_site_retiree'])==1
         assert "connect-src 'self'" in POLICY and "form-action 'none'" in POLICY
         assert 'server' not in json.loads((o/'capacitor.config.json').read_text())
         assert (o/'www/assets/icon-192.png').read_bytes()!=b'old icon'
