@@ -17,7 +17,7 @@ Python 3.12+, Node, ImageMagick et les dépendances Python de la génération de
 python3 app/android/controler-gf-facile.py --destination /tmp/gf-facile-audit-complet
 ```
 
-Le script extrait un instantané **Git de la branche Android** dans un répertoire temporaire, exécute uniquement la génération web existante sur les fichiers `docs/` déjà enregistrés, filtre les médias et produit une copie d’audit ainsi qu’un rapport. Aucune modification du site, d’iOS, du dépôt de travail, aucun build natif ni publication. Le dossier final est obligatoirement extérieur au dépôt. L’échec d’une étape n’autorise pas à publier. Ne jamais synchroniser ce dossier par Capacitor vers une application distribuable.
+Le script extrait un instantané **Git de la branche Android** dans un répertoire temporaire, reconstruit `docs/` exclusivement dans cet instantané depuis les sources Git (sans données administration distantes), génère le contenu web mobile, filtre les médias et produit une copie d’audit ainsi qu’un rapport. Aucune modification du site, d’iOS, du dépôt de travail, aucun build natif ni publication. Le dossier final est obligatoirement extérieur au dépôt. L’échec d’une étape n’autorise pas à publier. Ne jamais synchroniser ce dossier par Capacitor vers une application distribuable.
 
 ## Exécution locale sur un app/www existant, sans compilation
 Depuis la racine du dépôt, disposer de Python 3 et ImageMagick. Un contenu app/www existant est nécessaire. Le script ne modifie pas cette source.
@@ -42,3 +42,7 @@ Autotest local réussi sur une source fictive : identité, remplacement logo, bl
 - Le contrôle de préparation a été exécuté sur les quatre vrais fichiers d’interface accessibles (index.html, ui.js, ui.css, natif.js) ; identité GF, CSP et désactivation de Contenu contrôlés, deux JS syntaxiquement valides. Ce fragment n’est pas une application fonctionnelle.
 - Chaîne de génération isolée vérifiée sur un dépôt de test fictif ; le véritable app/www complet reste à générer et contrôler dans une copie intégrale. Le téléchargement de l’archive complète n’a pas abouti dans l’environnement de travail.
 - Le registre demeure vide. Ni l’origine ni les droits de tous les médias ou données ne sont établis ; le blocage de compilation est inchangé.
+
+## Suite du contrôle — 31/12/2026
+
+Le dossier `docs/` du commit 9e1e5772 n'était pas synchronisé avec les sources (publication du 03/12). Le contrôle complet repart donc de `src/`, `data/`, `vendor/` et `tools/traductions/` dans un espace temporaire. Aucun accès à l'administration ni publication. Le nouveau contrôle de préparation supprime aussi les liens dynamiques vers médias absents dans les données véhicules, armes, variantes, garages et repères ; les identifiants et autres données sont conservés. Les références retirées sont enregistrées dans audit.json. Les tuiles non justifiées restent indisponibles : la carte ne doit pas être annoncée prête. Aucun feu vert de diffusion. Voir AUDIT-GF-FACILE.md.

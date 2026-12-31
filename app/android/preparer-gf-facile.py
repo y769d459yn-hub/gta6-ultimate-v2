@@ -34,6 +34,61 @@ def artwork(vector, out):
     subprocess.run(['convert','-size','1024x500','xc:#071E2B','(',str(out/'icone-play.png'),'-resize','300x300',')','-gravity','West','-geometry','+38+0','-composite','-gravity','NorthWest','-font','DejaVu-Sans-Bold','-fill','#F7FAFC','-pointsize','65','-annotate','+365+147','GF Facile','-font','DejaVu-Sans','-pointsize','29','-fill','#35E0C6','-annotate','+369+222','Guides • Progression','-pointsize','22','-fill','#F7FAFC','-annotate','+369+276','Guide communautaire indépendant','PNG24:'+str(out/'banniere-play.png')],check=True)
     return svg
 
+def filtrer_references_dynamiques(www):
+    """Références consommées par ui.js/carte.js : activer les replis natifs
+    sans images et conserver toutes les entrées, identifiants et progressions.
+    Les chemins retirés restent documentés dans le rapport d'audit."""
+    constats = []
+    root = www.resolve()
+    def present(path):
+        if not isinstance(path, str) or not path or path.startswith(('/', '//')) or ':' in path:
+            return False
+        target = (root/path).resolve()
+        return root in target.parents and target.is_file()
+    def retirer(obj, champ, ident, chemins):
+        if obj.get(champ) and not all(present(p) for p in chemins):
+            constats.append({'id':ident,'champ':champ,'chemins':chemins})
+            obj.pop(champ, None)
+    fichier = www/'data/ui-donnees.json'
+    if fichier.is_file():
+        d = json.loads(fichier.read_text(encoding='utf-8'))
+        for v in d.get('vehicules', []):
+            i = 'vehicule:'+v['s']
+            retirer(v,'pg',i,['assets/pg/v/'+v['s']+'.webp'])
+            retirer(v,'ip',i,[v.get('ip')])
+            if v.get('im'):
+                im=v['im']
+                retirer(v,'im',i,['catalogue/'+im, ('catalogue/' if v.get('nm') else 'catalogue-mini/')+im])
+            if not (v.get('pg') or v.get('ip') or v.get('im')):
+                # Pas de badge « visuel représentatif » sans visuel.
+                v.pop('vr',None)
+        for w in d.get('armes', []):
+            if w.get('ph'):
+                ph = 'assets/pg/a/'+w['id']+'.webp' if w['ph']==1 else w['ph']
+                retirer(w,'ph','arme:'+w['id'],[ph])
+            for n,x in enumerate(w.get('un', [])):
+                retirer(x,'ph','variante:'+w['id']+':'+str(x.get('id') or n),[x.get('ph')])
+        for g in (d.get('garages') or {}).get('liste', []):
+            for ph in g.get('ph', [])[:]:
+                if not present(ph.get('u')):
+                    constats.append({'id':'garage:'+g['id'],'champ':'ph','chemins':[ph.get('u'),ph.get('m')]})
+                    g['ph'].remove(ph)
+                else:
+                    retirer(ph,'m','garage:'+g['id'],[ph.get('m')])
+        dump(fichier,d)
+    fichier = www/'data/carte.json'
+    if fichier.is_file():
+        d = json.loads(fichier.read_text(encoding='utf-8'))
+        for f in d.get('features', []):
+            p = f['properties']; i='repere:'+p['id']
+            retirer(p,'img',i,[p.get('img')])
+            retirer(p,'th',i,[p.get('th')])
+            if p.get('imgS'):
+                chemins=[x.strip().split()[0] for x in p['imgS'].split(',') if x.strip()]
+                retirer(p,'imgS',i,chemins)
+        dump(fichier,d)
+    return constats
+
 def stage(source, destination, vector, config, allow):
     source, destination = source.resolve(), destination.resolve()
     if not (source/'index.html').is_file(): raise ValueError('source doit être un app/www existant')
@@ -99,6 +154,7 @@ def stage(source, destination, vector, config, allow):
                 if not isinstance(liste,list) or not all(isinstance(n,str) and re.fullmatch(r'[a-z0-9-]+',n) for n in liste):
                     raise ValueError('liste de médias inattendue : '+rel)
                 dump(f,[n for n in liste if (www/dossier/(n+'.webp')).is_file()])
+        report['references_dynamiques_retirees'] = filtrer_references_dynamiques(www)
         if not (www/'assets/natif.js').is_file(): raise ValueError('assets/natif.js absent')
         cfg=json.loads(config.read_text())
         cfg.update(appId='fr.gffacile.app',appName='GF Facile',webDir='www')
@@ -129,6 +185,8 @@ def self_test(vector):
         dump(s/'assets/illu.json',['unverified'])
         write(s/'assets/illu/unverified.webp',b'unknown image')
         dump(s/'assets/vg.json',['unverified'])
+        dump(s/'data/ui-donnees.json',{'vehicules':[{'s':'v','im':'absent.webp','vr':True,'n':'V'}],'armes':[{'id':'a','ph':'missing.webp','un':[{'id':'b','ph':'licensed.png'}]}],'garages':{'liste':[{'id':'g','ph':[{'u':'unknown.webp'}]}]}})
+        dump(s/'data/carte.json',{'features':[{'properties':{'id':'r','img':'absent.webp','th':'unknown.webp','ph':1,'imgS':'missing.webp 480w'}}]})
         cfg=r/'config.json'; dump(cfg,{'appId':'old','ios':{},'server':{'url':'https://example.test'}})
         reg=r/'rights.json'; dump(reg,{'licensed.png':{'sha256':sha(b'fixture'),'source':'test','licence':'test','preuve':'fixture'}})
         before={str(p):sha(p.read_bytes()) for p in s.rglob('*') if p.is_file()}
@@ -146,6 +204,11 @@ def self_test(vector):
         assert json.loads((o/'www/assets/vg.json').read_text())==[]
         assert 'fr.gffacile.app' in (o/'www/assets/natif.js').read_text()
         assert 'const CT = null' in (o/'www/assets/natif.js').read_text()
+        d=json.loads((o/'www/data/ui-donnees.json').read_text())
+        assert d['vehicules']==[{'s':'v','n':'V'}]
+        assert d['armes']==[{'id':'a','un':[{'id':'b','ph':'licensed.png'}]}]
+        assert d['garages']['liste']==[{'id':'g','ph':[]}]
+        assert json.loads((o/'www/data/carte.json').read_text())['features']==[{'properties':{'id':'r','ph':1}}]
         assert json.loads((o/'audit.json').read_text())['distribution_autorisee'] is False
         for rejected in (s/'nested',o):
             try: stage(s,rejected,vector,cfg,reg)

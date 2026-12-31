@@ -11,7 +11,8 @@ import tempfile
 from pathlib import Path
 
 BRANCH = 'chatgpt/android-gf-facile'
-REQUIRED = ['docs', 'data', 'scripts', 'app/ui', 'app/donnees',
+REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.json',
+            'app/ui', 'app/donnees',
             'app/natif.js', 'app/verif-page.js', 'app/sans-commerce.js',
             'app/mesure-appli.js', 'app/vignettes-ui.py', 'app/capacitor.config.json',
             'app/android/preparer-gf-facile.py', 'app/android/audit-gf-facile.py',
@@ -60,12 +61,19 @@ def run(repo, destination):
         checkout.mkdir()
         commit=snapshot(repo, checkout)
         print('Instantané Android : '+commit, flush=True)
+        # docs/ suivi dans Git peut dater d’une ancienne publication. Reconstituer
+        # exclusivement dans l’instantané jetable, jamais dans le dépôt réel.
+        # Aucun export admin distant : uniquement des données du commit.
+        env = dict(os.environ)
+        for key in ('LASTMOD_ETAT', 'LASTMOD_AUJOURDHUI', 'CONTENU_SHA',
+                    'CONTENU_ERREUR', 'GLITCHS_VIDE', 'APP_IMAGES'):
+            env.pop(key, None)
+        env.update(GITHUB_SHA=commit, APP_IMAGES='site')
+        subprocess.run(['node','scripts/build.mjs'],cwd=checkout,env=env,check=True)
         if not (checkout/'docs/index.html').is_file():
-            raise ValueError('Le site construit docs/ manque dans cet instantané. Ne pas reconstruire ni publier le site dans le dépôt d’origine.')
+            raise ValueError('La génération isolée n’a pas produit docs/index.html.')
         # Ne pas utiliser APP_IMAGES=originales : ce mode change les crédits en masse.
-        # Les images sont filtrées ensuite à partir des preuves exactes.
-        subprocess.run(['node','scripts/app-bundle.mjs'],cwd=checkout,
-                       env={**os.environ,'APP_IMAGES':'site'},check=True)
+        subprocess.run(['node','scripts/app-bundle.mjs'],cwd=checkout,env=env,check=True)
         stage=checkout/'app/android/preparer-gf-facile.py'
         audit=checkout/'app/android/audit-gf-facile.py'
         register=checkout/'app/android/REGISTRE-DROITS-GF.json'
@@ -78,6 +86,7 @@ def run(repo, destination):
             (staged/'SOURCE.json').write_text(json.dumps({
                 'commit':commit,'branche':BRANCH,'distribution_autorisee':False,
                 'native_build':False,'publication':False,
+                'sources':'Git uniquement, sans export administration distant',
                 'limites':'Brouillon hors ligne. Les constats statiques et les preuves de droits exigent une revue humaine.'
             },indent=2,ensure_ascii=False)+'\n')
             if destination.exists():
