@@ -2567,7 +2567,7 @@
    "court": "Missions secondaires",
    "titre": "Missions secondaires et inconnus de GTA 6",
    "seo": "Missions secondaires GTA 6 : inconnus, missions secrètes et récompenses",
-   "desc": "Les 67 missions secondaires de GTA 6 hors histoire : inconnus (Skunk Ape, Pilot Pete, Cellerica, Papa Audacity…), missions secrètes (bunkers Russo, Satan, OVNI), déblocage, déroulé et récompenses.",
+   "desc": "68 missions secondaires et 3 rencontres récurrentes de GTA 6 hors histoire : inconnus (Skunk Ape, Pilot Pete, Cellerica, Papa Audacity…), missions secrètes (bunkers Russo, Satan, OVNI), déblocage, déroulé et récompenses.",
    "reponse": "En plus des missions de l'histoire, Leonida compte des dizaines de missions d'« inconnus » : un personnage (Kirk et le Skunk Ape, Pilot Pete, Andy et Cellerica, Papa Audacity…) te contacte ou t'attend quelque part, souvent après une condition précise (chapitre, prospectus, appel). Certaines missions secrètes n'ont aucun marqueur : bunkers du président Russo, Satan, enlèvement par un OVNI. Pour chacune : déblocage, déroulé et récompense, avec le lien vers la carte quand le point de départ est connu.",
    "sections": [
     {
@@ -2576,12 +2576,12 @@
      "items": [
       {
        "t": "Le cascadeur inconnu (The Unknown Stuntman)",
-       "d": "Chapitre 3. Déblocage : Lire l'affiche du spectacle de cascades dans le hall du Bayside Apartment, puis aller au parc au sud d'Ocean Beach. Départ : Parc au sud d'Ocean Beach. Déroulé : 1) Trouve l'événement du cascadeur. 2) Répare la bonbonne de gaz. 3) Allume la mèche (la cascade finit en explosion). 4) Parle à l'ingénieur d'AudaCity. Récompense : Pas d'argent ; un SMS de l'ingénieur ouvre la suite.",
+       "d": "Chapitre 3. Déblocage : Parler au cascadeur en blanc dans le parc au sud d’Ocean Beach. L’affiche dans le hall du Bayside Apartment sert d’indice facultatif. Départ : Parc au sud d'Ocean Beach. Déroulé : 1) Parle au cascadeur en blanc. 2) Répare la bonbonne de gaz. 3) Allume la mèche (la cascade finit en explosion). 4) Parle à l'ingénieur d'AudaCity. Récompense : Pas d'argent ; un SMS de l'ingénieur ouvre la suite.",
        "carte": "o-random-event-091"
       },
       {
        "t": "L'épreuve du pneu (Trial by Tire)",
-       "d": "Chapitre 3. Déblocage : Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe. Départ : Vice City (lieu fixé par l'ingénieur). Déroulé : 1) Retrouve l'ingénieur d'AudaCity. 2) Termine le parcours. 3) Atteins le multiplicateur x50. 4) Fais le « saut de la foi ». 5) Reviens à la nage vers l'ingénieur. Récompense : Aucune indiquée."
+       "d": "Chapitre 3. Déblocage : Terminer The Unknown Stuntman et attendre quelques jours le contact de l'équipe. Départ : La Perle, Vice City. Reprends le personnage de la première mission. Déroulé : 1) Retrouve l'ingénieur d'AudaCity. 2) Termine le parcours. 3) Atteins le multiplicateur x50. 4) Fais le « saut de la foi ». 5) Reviens à la nage vers l'ingénieur. Récompense : Aucune indiquée."
       },
       {
        "t": "Quitte ton job, vends ta maison (Quit Your Job, Sell Your House)",
@@ -2667,20 +2667,24 @@
        "lien": "astuces/liste-randy/"
       },
       {
+       "t": "Voler la Coquette D10 (Steal the Coquette D10)",
+       "d": "Chapitre 3. Déblocage : Livrer plusieurs voitures à Randy et attendre sa demande. Départ : Chatfield Storage & Logistics, Waxman Island. Déroulé : 1) Repère la Coquette D10 dans le dépôt. 2) Récupère-la et livre-la à Randy. Récompense : 8 500 $ et un bonus selon l’état du véhicule."
+      },
+      {
        "t": "Dale Mamba",
-       "d": "Chapitre 3. Déblocage : Livrer environ cinq voitures de la liste de Randy puis attendre son contact. Départ : Leaf Links (golf). Déroulé : 1) Va à Leaf Links. 2) Trouve la clé. 3) Livre la Declasse Mamba GT '64. Récompense : 12 110 $ + bonus d'état ; débloque l'immatriculation et la revente des voitures à traceur avancé. Titre anglais à confirmer."
+       "d": "Chapitre 4. Déblocage : Progresser jusqu’à Making Gainz et livrer environ cinq voitures de la liste de Randy puis attendre son contact. Départ : Leaf Links (golf). Déroulé : 1) Va à Leaf Links. 2) Trouve la clé. 3) Livre la Declasse Mamba GT '64. Récompense : 12 110 $ + bonus d'état ; débloque l'immatriculation et la revente des voitures à traceur avancé. Titre anglais à confirmer."
       },
       {
        "t": "Thrax au manoir (Mansion Thrax)",
-       "d": "Chapitre 3. Déblocage : Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy. Départ : Dalton Island (spa). Déroulé : 1) Va à Dalton Island. 2) Trouve et vole la Truffade Thrax. 3) Fuis jusqu'au ferry. 4) Livre la Thrax. Récompense : 31 510 $."
+       "d": "Chapitre 4. Déblocage : Livrer toutes les voitures de la liste et terminer Dale Mamba, puis attendre environ un jour l'appel de Randy. Départ : Dalton Island (spa). Déroulé : 1) Va à Dalton Island. 2) Trouve et vole la Truffade Thrax. 3) Fuis jusqu'au ferry. 4) Livre la Thrax. Récompense : 31 510 $."
       },
       {
        "t": "Jour de livraison (Delivery Day)",
-       "d": "Chapitre 3. Déblocage : Terminer Randy's Wish List, Dale Mamba et Mansion Thrax, puis attendre le contact de Randy. Départ : Showroom de Randy, Vice City. Déroulé : 1) Retrouve Randy au showroom. 2) Monte dans une des voitures et suis Randy. 3) Défends les voitures. 4) Atteins le port. Récompense : 25 000 $ ; trophée « Supply & Demand »."
+       "d": "Chapitre 4. Déblocage : Terminer Randy's Wish List, Dale Mamba et Mansion Thrax, puis attendre le contact de Randy. Départ : Showroom de Randy, Vice City. Déroulé : 1) Retrouve Randy au showroom. 2) Monte dans une des voitures et suis Randy. 3) Défends les voitures. 4) Atteins le port. Récompense : 25 000 $ ; trophée « Supply & Demand »."
       },
       {
        "t": "Récupérer la Tempesta (Collect the Tempesta)",
-       "d": "Chapitre 3. Déblocage : Terminer Delivery Day et attendre l'appel de Randy. Départ : Garage de Balsero, Vice City. Déroulé : 1) Va au garage indiqué à Balsero. 2) Prends la voiture (aucun ennemi). Récompense : Pegassi Raul's Tempesta ; garage Domestic Timbers (1 place)."
+       "d": "Chapitre 4. Déblocage : Terminer Delivery Day et attendre l'appel de Randy. Départ : Garage de Balsero, Vice City. Déroulé : 1) Va au garage indiqué à Balsero. 2) Prends la voiture (aucun ennemi). Récompense : Pegassi Raul's Tempesta ; garage Domestic Timbers (1 place)."
       }
      ]
     },
@@ -2690,21 +2694,21 @@
      "items": [
       {
        "t": "Sœurs de la mer (Sisters of the Sea)",
-       "d": "Chapitre 3. Déblocage : Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud. Départ : Oceanarium de Vice City, Catalan Key. Déroulé : 1) Trouve la manifestation à l'Oceanarium. 2) Rejoins Rosebud. 3) Infiltre l'Oceanarium. 4) Récupère le cristal. 5) Rejoins l'orque. 6) Conduis l'orque jusqu'à la mer. 7) Sème la police. Récompense : Aucune.",
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Déblocage : Rencontrer les militants de Dodos Rising devant l'Oceanarium de Vice City (Catalan Key), puis attendre le message de Rosebud. Départ : Oceanarium de Vice City, Catalan Key. Déroulé : 1) Trouve la manifestation à l'Oceanarium. 2) Rejoins Rosebud. 3) Infiltre l'Oceanarium. 4) Récupère le cristal. 5) Rejoins l'orque. 6) Conduis l'orque jusqu'à la mer. 7) Sème la police. Récompense : Aucune.",
        "carte": "o-random-event-166"
       },
       {
        "t": "Libérez le chimpanzé (Bring Out the Chimp)",
-       "d": "Chapitre 3. Déblocage : Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah. Départ : Sud du VCIA (manifestation sous un auvent jaune), bateau sous un pont. Déroulé : 1) Parle à Noah (mégaphone). 2) Rejoins-le au bateau, départ de nuit vers le labo. 3) Photographie les sept cages de singes (étrangle les gardes). 4) Photographie les chimpanzés. 5) Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur. 6) Retourne au bateau. Récompense : Aucune indiquée.",
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Déblocage : Parler aux militants de Dodos Rising au bord de l'autoroute au sud du VCIA, puis attendre le message de Noah. Départ : Sud du VCIA (manifestation sous un auvent jaune), bateau sous un pont. Déroulé : 1) Parle à Noah (mégaphone). 2) Rejoins-le au bateau, départ de nuit vers le labo. 3) Photographie les sept cages de singes (étrangle les gardes). 4) Photographie les chimpanzés. 5) Bats les gardes, puis soulève la cage du chimpanzé avec le chariot élévateur. 6) Retourne au bateau. Récompense : Aucune indiquée.",
        "carte": "o-random-event-187"
       },
       {
        "t": "Flammes jumelles (Twin Flames)",
-       "d": "Chapitre 3. Déblocage : Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler. Départ : Watson Bay (site de fracturation). Déroulé : 1) Retrouve Tyler à Watson Bay. 2) Entre dans le site de fracturation. 3) Déclenche l'alarme incendie. 4) Manipule la tête de puits (« Christmas tree »). 5) Remonte le foret. 6) Fuis le site. Récompense : Aucune indiquée."
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Déblocage : Terminer Sisters of the Sea et Bring Out the Chimp, puis attendre le message de Tyler. Départ : Watson Bay (site de fracturation). Déroulé : 1) Retrouve Tyler à Watson Bay. 2) Entre dans le site de fracturation. 3) Déclenche l'alarme incendie. 4) Manipule la tête de puits (« Christmas tree »). 5) Remonte le foret. 6) Fuis le site. Récompense : Aucune indiquée."
       },
       {
        "t": "Dodo, envole-toi ! (Dodo, Rise!)",
-       "d": "Chapitre 3. Déblocage : Terminer Twin Flames puis attendre un message d'un numéro inconnu. Jouée avec Lucia. Départ : Emerald Springs. Déroulé : 1) Va à Emerald Springs. 2) Trouve puis vole l'œuf. 3) Fais éclore et nourris le dodo. 4) Récupère le dodo. 5) Passe chez le vétérinaire de Capri. 6) Atteins la tour de guet. Récompense : 5 000 $ envoyés par Yvonne quelque temps après."
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Déblocage : Terminer Twin Flames puis attendre un message d'un numéro inconnu. Jouée avec Lucia. Départ : Emerald Springs. Déroulé : 1) Va à Emerald Springs. 2) Trouve puis vole l'œuf. 3) Fais éclore et nourris le dodo. 4) Récupère le dodo. 5) Passe chez le vétérinaire de Capri. 6) Atteins la tour de guet. Récompense : 5 000 $ envoyés par Yvonne quelque temps après."
       }
      ]
     },
@@ -2728,8 +2732,12 @@
        "carte": "o-fence-013"
       },
       {
+       "t": "Les banques de Yasmani (Yasmani’s Bank Jobs)",
+       "d": "Chapitre 4. Déblocage : Atteindre le chapitre 4 et acheter un tuyau à Yasmani. Départ : Little Cuba, Vice City. Déroulé : 1) Rejoins la banque indiquée. 2) Utilise le brouilleur de capsules de teinture pour récupérer les billets. Récompense : Variable selon la banque et le butin."
+      },
+      {
        "t": "Filer le fourgon blindé (Tail the Security Van)",
-       "d": "Chapitre 3. Déblocage : Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau. Départ : Vice City. Déroulé : 1) Débloque le tuyau. 2) Trouve le fourgon. 3) File-le jusqu'à la banque. 4) Suis le convoyeur dans la salle forte. 5) Pille la salle forte. 6) Fuis et revends l'argent. Récompense : Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
+       "d": "Chapitre 4. Déblocage : Terminer That's Where the Money Is… puis payer 10 000 $ à Yasmani pour le tuyau. Départ : Vice City. Déroulé : 1) Débloque le tuyau. 2) Trouve le fourgon. 3) File-le jusqu'à la banque. 4) Suis le convoyeur dans la salle forte. 5) Pille la salle forte. 6) Fuis et revends l'argent. Récompense : Billets marqués de la salle forte (environ 100 000 $ selon la banque).",
        "carte": "o-fence-013"
       }
      ]
@@ -2750,7 +2758,7 @@
       },
       {
        "t": "Aider Kirk à trouver Mr. Mangrove (Help Kirk Find Mr. Mangrove)",
-       "d": "Chapitre 1. Déblocage : Terminer Search for Tree Effigies et attendre quelques jours le SMS de Kirk. Jason ou Lucia, uniquement de nuit. Départ : Cottonmouth Lake. Déroulé : 1) Rejoins Kirk à Cottonmouth Lake et monte dans son hélicoptère : il te donne le fusil tranquillisant Mister Mangrove Laird 350. 2) Tire sur Mr. Mangrove depuis l'hélico (il s'échappe toujours vers une cabane). 3) À pied, entre dans la cabane et ramasse Mr. Mangrove : tu respires ses spores et perds connaissance. 4) Hallucination : en grenouille, mange les mouches ; puis en mouche, pose-toi sur l'hélico de Kirk et surprends sa conversation (Mr. Mangrove serait Harry Sherrick, Kirk veut t'écarter du marché). 5) À ton réveil, Mr. Mangrove attaque Kirk : choisis qui aider. Récompense : 10 000 $ (seulement si tu abats Mr. Mangrove) ; fusil unique Mister Mangrove Laird 350.",
+       "d": "Chapitre 2. Déblocage : Terminer Search for Tree Effigies et attendre quelques jours le SMS de Kirk. Reprendre le personnage des missions précédentes, uniquement de nuit. Départ : Cottonmouth Lake. Déroulé : 1) Rejoins Kirk à Cottonmouth Lake et monte dans son hélicoptère : il te donne le fusil tranquillisant Mister Mangrove Laird 350. 2) Tire sur Mr. Mangrove depuis l'hélico (il s'échappe toujours vers une cabane). 3) À pied, entre dans la cabane et ramasse Mr. Mangrove : tu respires ses spores et perds connaissance. 4) Hallucination : en grenouille, mange les mouches ; puis en mouche, pose-toi sur l'hélico de Kirk et surprends sa conversation (Mr. Mangrove serait Harry Sherrick, Kirk veut t'écarter du marché). 5) À ton réveil, Mr. Mangrove attaque Kirk : choisis qui aider. Récompense : 10 000 $ (seulement si tu abats Mr. Mangrove) ; fusil unique Mister Mangrove Laird 350.",
        "carte": "o-unique-weapon-073"
       }
      ]
@@ -2886,6 +2894,10 @@
        "carte": "o-fence-014"
       },
       {
+       "t": "Retour chez Kenton (Check in with Kenton)",
+       "d": "Chapitre 1. Déblocage : Explorer les trois premiers sites de plongée de Kenton. Départ : Boutique de Kenton à Key Lento. Déroulé : 1) Retourne à la boutique avec Jason. 2) Assiste à la scène avec Todd et attends les nouvelles coordonnées de Kenton. Récompense : Nouveaux sites de plongée."
+      },
+      {
        "t": "Litiges maritimes (Maritime Disputes)",
        "d": "Chapitre 3. Déblocage : Avoir fait Island Dreams, vidé au moins trois sites de Kenton et vu la scène « Check in with Kenton », puis attendre son appel au chapitre 3. Jason uniquement. Départ : Boutique de Kenton, Key Lento ; puis Gambit Bay. Déroulé : 1) À la boutique, Todd (rival de Kenton) t'attend avec Cameron. 2) Prends le bateau de Kenton vers Gambit Bay et cherche le cargo aux jumelles. 3) Monte à bord et enfile l'équipement. 4) Trouve l'avion coulé et remonte les caisses. 5) Remonte à bord et trouve la soute D. 6) Libère Kenton et fuis. Récompense : Kenton marque ses deux derniers sites ; trophée « This Was No Boat Accident ».",
        "carte": "o-fence-014"
@@ -2909,7 +2921,7 @@
      "items": [
       {
        "t": "Scarlet Sun (lecture d'aura) (Scarlet Sun (Aura Reading))",
-       "d": "Chapitre 2. Déblocage : Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS. Départ : Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop). Déroulé : 1) Trouve le stand (enseigne violette, parasol arc-en-ciel). 2) Fais ta première lecture d'aura. 3) Attends son SMS. 4) Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit. Récompense : Aucune récompense indiquée.",
+       "d": "Chapitre 2 (repère indicatif, chapitre libre). Déblocage : Faire une première lecture d'aura au stand de Scarlet Sun (en général à Grayson) puis attendre quelques jours son SMS. Départ : Grayson, Lummox County (parfois Millport ou la plage du bar The Steel Drop). Déroulé : 1) Trouve le stand (enseigne violette, parasol arc-en-ciel). 2) Fais ta première lecture d'aura. 3) Attends son SMS. 4) Retourne seul et assieds-toi sur la chaise : en pleine lecture, elle regarde la caméra, hurle « sors de ma tête » et s'enfuit. Récompense : Aucune récompense indiquée.",
        "carte": "o-random-event-632"
       }
      ]
@@ -2982,13 +2994,17 @@
       },
       {
        "t": "Clause anti-pattes (No Paws Clause)",
-       "d": "Chapitre 3. Avec : Chase (furry). Déblocage : La nuit (21 h à 4 h), à partir du chapitre 3, trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter. Départ : Miramar Drive, Crosstown (parfois Bayside, à l'est du Jack of Hearts). Déroulé : 1) Propose vite à Chase de monter (sinon la police l'abat). 2) Avec 3 étoiles, file au parking indiqué : ses amis furries effacent ta recherche. 3) Un ami emmène ta voiture pour attirer la police. 4) Raccompagne les furries chez eux. 5) Choisis ta récompense. Récompense : Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Avec : Chase (furry). Déblocage : La nuit (21 h à 4 h), trouver l'homme déguisé en renard encerclé par la police sur Miramar Drive (Crosstown) et lui proposer de monter. Départ : Miramar Drive, Crosstown (parfois Bayside, à l'est du Jack of Hearts). Déroulé : 1) Propose vite à Chase de monter (sinon la police l'abat). 2) Avec 3 étoiles, file au parking indiqué : ses amis furries effacent ta recherche. 3) Un ami emmène ta voiture pour attirer la police. 4) Raccompagne les furries chez eux. 5) Choisis ta récompense. Récompense : Mitraillette Furry DW-9 et accès à l'armurerie du repaire de Starfish Island, OU 15 000 $.",
        "carte": "o-random-event-065"
       },
       {
        "t": "Les flics de Capri (sur invitation) (Capri Cops (By Invitation Only))",
-       "d": "Chapitre 3. Déblocage : Se faire arrêter par la police corrompue au pavillon de Beacon Circle (Capri), ou se rendre avec 1 ou 2 étoiles après avoir été repéré par elle. Départ : Pavillon de Beacon Circle, centre de Capri (statue vivante dorée devant le Bean Machine). Déroulé : 1) Laisse un policier t'arrêter (ne résiste pas) : tu te réveilles dans une cage. 2) Casse la porte de la cage quand l'agent sort. 3) Neutralise l'agent du garage, prends les clés, récupère ton équipement et le fusil CPD Moreland 850 dans le coffre de la voiture. 4) Élimine les policiers corrompus un par un (l'artiste dorée ne peut pas être sauvée). 5) Libère les autres prisonniers et fuis en voiture ou en bateau. Récompense : Fusil à pompe unique CPD Moreland 850 (à prendre dans le coffre).",
+       "d": "Chapitre 3 (repère indicatif, chapitre libre). Déblocage : Se faire arrêter par la police corrompue au pavillon de Beacon Circle (Capri), ou se rendre avec 1 ou 2 étoiles après avoir été repéré par elle. Départ : Pavillon de Beacon Circle, centre de Capri (statue vivante dorée devant le Bean Machine). Déroulé : 1) Laisse un policier t'arrêter (ne résiste pas) : tu te réveilles dans une cage. 2) Casse la porte de la cage quand l'agent sort. 3) Neutralise l'agent du garage, prends les clés, récupère ton équipement et le fusil CPD Moreland 850 dans le coffre de la voiture. 4) Élimine les policiers corrompus un par un (l'artiste dorée ne peut pas être sauvée). 5) Libère les autres prisonniers et fuis en voiture ou en bateau. Récompense : Fusil à pompe unique CPD Moreland 850 (à prendre dans le coffre).",
        "carte": "o-random-event-319"
+      },
+      {
+       "t": "Une dernière pour la route (One for the Road)",
+       "d": "Chapitre 2. Avec : Sal. Déblocage : Parcourir Port Gellhorn en solo. La rencontre avec Sal est aléatoire. Départ : Port Gellhorn, sans emplacement fixe. Déroulé : 1) Suis les coups de feu et accepte d’aider le blessé. 2) Passe à Ammu-Nation puis rejoins le bowling. 3) Détourne l’attention des gardes et protège Sal. Récompense : Chino rétro de Sal."
       }
      ]
     },
@@ -3347,9 +3363,29 @@
     [
      "GTA Wiki (Fandom) : Dumpster Lawyer",
      "https://gta.fandom.com/wiki/Dumpster_Lawyer"
+    ],
+    [
+     "PowerPyx – Voler la Coquette D10 (Steal the Coquette D10)",
+     "https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/"
+    ],
+    [
+     "PowerPyx – Les banques de Yasmani (Yasmani’s Bank Jobs)",
+     "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/"
+    ],
+    [
+     "PowerPyx – Retour chez Kenton (Check in with Kenton)",
+     "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/"
+    ],
+    [
+     "PowerPyx – Une dernière pour la route (One for the Road)",
+     "https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/"
+    ],
+    [
+     "PowerPyx – Missions secondaires",
+     "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     ]
    ],
-   "maj": "2026-12-08"
+   "maj": "2026-12-31"
   },
   {
    "slug": "fins-et-choix",

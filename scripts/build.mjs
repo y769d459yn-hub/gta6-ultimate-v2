@@ -2604,7 +2604,7 @@ const COLL = (() => {
     <summary><span class="mis-n">${m.num ? m.num : icon('plus')}</span><span class="mis-t"><b>${esc(m.nom)}</b>${m.facultative || m.manquable || m.tache || ordreAVerifier(m) ? `<small>${[m.facultative ? 'facultative' : '', m.tache ? 'petite tâche' : '', m.manquable ? '<em>peut être manquée</em>' : '', ordreAVerifier(m) ? 'ordre à vérifier' : ''].filter(Boolean).join(' · ')}</small>` : ''}</span><span class="mis-done" aria-hidden="true">${icon('check')}</span></summary>
     <div class="mis-b">
       <p class="mis-r spoil">${esc(MGUIDE.missions[m.id] ? MGUIDE.missions[m.id].objectif : m.resume)}</p>
-      <ul class="mis-meta">${m.donneur ? `<li>${icon('phone')}<span><b>Donnée par</b> ${esc(m.donneur)}</span></li>` : ''}<li>${icon('user')}<span><b>Tu joues</b> ${m.perso.map((x) => PERS[x]).join(' et ')}</span></li>${m.recompense ? `<li>${icon('money')}<span><b>Récompense</b> ${esc(m.recompense)} <small>(selon GTABase, non vérifiée)</small></span></li>` : ''}</ul>
+      <ul class="mis-meta">${m.donneur ? `<li>${icon('phone')}<span><b>Donnée par</b> ${esc(m.donneur)}</span></li>` : ''}<li>${icon('user')}<span><b>Tu joues</b> ${m.perso.map((x) => PERS[x] || esc(x)).join(' et ')}</span></li>${m.recompense ? `<li>${icon('money')}<span><b>Récompense</b> ${esc(m.recompense)} <small>(selon les guides, non vérifiée)</small></span></li>` : ''}</ul>
       <h3 class="mis-h">${icon('list')}Étape par étape</h3>
       <ol class="mis-steps">${m.etapes.map((e) => `<li>${esc(e)}</li>`).join('')}</ol>
       ${MGUIDE.missions[m.id] ? `<div class="mis-help"><h3 class="mis-h">${icon('question')}Si tu es bloqué</h3><ul>${MGUIDE.missions[m.id].erreurs.map((e) => `<li><b>${esc(e.p)}</b> ${esc(e.s)}</li>`).join('')}</ul></div>` : m.bloque.length ? `<div class="mis-help"><h3 class="mis-h">${icon('question')}Si tu es bloqué</h3><ul>${m.bloque.map((e) => `<li>${esc(e)}</li>`).join('')}</ul></div>` : ''}
@@ -2678,7 +2678,7 @@ const COLL = (() => {
     const G = MGUIDE.missions[m.id];
     const suivSure = suiv && !ordreAVerifier(m) && !ordreAVerifier(suiv);
     const facts = `<dl class="facts">
-    <div><dt>${icon('user')}Tu joues</dt><dd>${m.perso.map((x) => PERS[x] || x).join(' et ')}</dd></div>
+    <div><dt>${icon('user')}Tu joues</dt><dd>${m.perso.map((x) => PERS[x] || esc(x)).join(' et ')}</dd></div>
     ${m.donneur ? `<div><dt>${icon('phone')}Donnée par</dt><dd>${m.donneur.split(', ').map((n) => PERSO_ENC[n] ? `<a href="${R}encyclopedie/${PERSO_ENC[n]}/">${esc(n)}</a>` : esc(n)).join(', ')}</dd></div>` : ''}
     ${G && (G.presents || []).length ? `<div><dt>${icon('user')}Personnages présents</dt><dd>${G.presents.map((n) => PERSO_ENC[n] ? `<a href="${R}encyclopedie/${PERSO_ENC[n]}/">${esc(n)}</a>` : esc(n)).join(', ')}</dd></div>` : ''}
     ${TROPH_MIS[m.id] ? `<div><dt>${icon('trophy')}Trophée lié</dt><dd>${TROPH_MIS[m.id].map((x) => `<a href="${R}dossiers/trophees/">${esc(x)}</a>`).join(', ')}</dd></div>` : ''}
