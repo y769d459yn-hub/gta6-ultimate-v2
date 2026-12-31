@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Identité originale GF Facile : guide et orientation, sans symbole de franchise. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#071E2B" android:pathData="M0,0H108V108H0Z" />
+    <path android:fillColor="#104454" android:pathData="M54,15A39,39 0,1 0,54 93A39,39 0,1 0,54 15Z" />
+    <path android:fillColor="#102E3C" android:pathData="M54,19A35,35 0,1 0,54 89A35,35 0,1 0,54 19Z" />
+    <path android:fillColor="#35E0C6" android:pathData="M54,23L66,48L54,58L42,48Z" />
+    <path android:fillColor="#F7FAFC" android:pathData="M23,48Q39,44 51,57L51,79Q37,67 23,71Z" />
+    <path android:fillColor="#A7F3E2" android:pathData="M85,48Q69,44 57,57L57,79Q71,67 85,71Z" />
+    <path android:fillColor="#0A5360" android:pathData="M30,55Q39,55 45,61L45,65Q38,59 30,59ZM63,61Q69,55 78,55L78,59Q70,59 63,65Z" />
+    <path android:fillColor="#35E0C6" android:pathData="M51,83H57V87H51Z" />
+</vector>
