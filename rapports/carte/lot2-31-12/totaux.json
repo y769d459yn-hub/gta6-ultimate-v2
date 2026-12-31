@@ -1,0 +1,404 @@
+{
+ "source": "app/www/data/carte.json (paquet construit), visibles avec « Tout afficher » et les options par défaut",
+ "reperes_hors_etiquettes": 9200,
+ "visibles": 8940,
+ "premier_lancement": {
+  "vide": true,
+  "categories": []
+ },
+ "totaux": {
+  "cat:activites:masques": {
+   "reperes": 1,
+   "media:aucune": 1,
+   "desc:absente": 1,
+   "indice_avant:non": 1,
+   "indice_apres:non": 1,
+   "prio:P3": 1
+  },
+  "cat:activites:visibles": {
+   "reperes": 900,
+   "media:aucune": 718,
+   "desc:utile": 520,
+   "indice_avant:oui": 698,
+   "indice_apres:oui": 698,
+   "prio:P2": 520,
+   "media:capture_du_point_distante": 182,
+   "desc:vague": 221,
+   "prio:P1": 380,
+   "desc:absente": 157,
+   "indice_avant:non": 202,
+   "indice_apres:non": 159,
+   "indice_apres:generique": 43,
+   "desc:identique_au_titre": 2
+  },
+  "cat:argent:visibles": {
+   "reperes": 680,
+   "media:aucune": 561,
+   "desc:utile": 532,
+   "indice_avant:oui": 530,
+   "indice_apres:oui": 567,
+   "prio:P2": 532,
+   "desc:identique_au_titre": 1,
+   "indice_avant:non": 150,
+   "indice_apres:non": 12,
+   "prio:P1": 148,
+   "desc:vague": 136,
+   "media:capture_du_point_distante": 119,
+   "desc:absente": 11,
+   "indice_apres:generique": 101
+  },
+  "cat:armes:masques": {
+   "reperes": 7,
+   "media:modele_exact": 5,
+   "desc:utile": 5,
+   "indice_avant:oui": 5,
+   "indice_apres:oui": 5,
+   "prio:-": 5,
+   "media:aucune": 1,
+   "desc:absente": 1,
+   "indice_avant:non": 2,
+   "indice_apres:non": 2,
+   "prio:P3": 2,
+   "media:capture_du_point_distante": 1,
+   "desc:identique_au_titre": 1
+  },
+  "cat:armes:visibles": {
+   "reperes": 406,
+   "media:aucune": 51,
+   "desc:utile": 357,
+   "indice_avant:oui": 371,
+   "indice_apres:oui": 379,
+   "prio:P2": 267,
+   "indice_avant:non": 35,
+   "indice_apres:generique": 13,
+   "media:capture_du_point_distante": 66,
+   "media:modele_exact": 129,
+   "prio:-": 126,
+   "media:modele_representatif": 160,
+   "desc:absente": 14,
+   "indice_apres:non": 14,
+   "desc:vague": 35,
+   "prio:P1": 13
+  },
+  "cat:collection:masques": {
+   "reperes": 79,
+   "media:capture_du_point_distante": 62,
+   "desc:utile": 79,
+   "indice_avant:oui": 79,
+   "indice_apres:oui": 79,
+   "prio:P3": 79,
+   "media:aucune": 17
+  },
+  "cat:collection:visibles": {
+   "reperes": 3645,
+   "media:capture_du_point_distante": 2433,
+   "desc:utile": 3110,
+   "indice_avant:oui": 3338,
+   "indice_apres:oui": 3444,
+   "prio:P2": 3110,
+   "media:aucune": 1212,
+   "desc:vague": 437,
+   "prio:P1": 535,
+   "desc:absente": 96,
+   "indice_avant:non": 307,
+   "indice_apres:non": 110,
+   "indice_apres:generique": 91,
+   "desc:identique_au_titre": 2
+  },
+  "cat:commerces:visibles": {
+   "reperes": 601,
+   "media:aucune": 538,
+   "desc:utile": 509,
+   "indice_avant:oui": 558,
+   "indice_apres:oui": 558,
+   "prio:P2": 506,
+   "media:photo_du_lieu": 3,
+   "prio:-": 3,
+   "media:capture_du_point_distante": 60,
+   "desc:vague": 77,
+   "prio:P1": 92,
+   "indice_avant:non": 43,
+   "indice_apres:generique": 28,
+   "desc:absente": 15,
+   "indice_apres:non": 15
+  },
+  "cat:missions:visibles": {
+   "reperes": 1130,
+   "media:aucune": 282,
+   "desc:utile": 1108,
+   "indice_avant:oui": 1106,
+   "indice_apres:oui": 1120,
+   "prio:P2": 1108,
+   "media:capture_du_point_distante": 848,
+   "desc:vague": 12,
+   "prio:P1": 22,
+   "desc:absente": 10,
+   "indice_avant:non": 24,
+   "indice_apres:non": 10
+  },
+  "cat:proprietes:masques": {
+   "reperes": 1,
+   "media:aucune": 1,
+   "desc:utile": 1,
+   "indice_avant:oui": 1,
+   "indice_apres:oui": 1,
+   "prio:P3": 1
+  },
+  "cat:proprietes:visibles": {
+   "reperes": 26,
+   "media:aucune": 4,
+   "desc:utile": 26,
+   "indice_avant:oui": 26,
+   "indice_apres:oui": 26,
+   "prio:P2": 5,
+   "media:illustration": 21,
+   "prio:-": 21,
+   "media:capture_du_point_distante": 1
+  },
+  "cat:secrets:visibles": {
+   "reperes": 365,
+   "media:capture_du_point_distante": 322,
+   "desc:utile": 355,
+   "indice_avant:oui": 360,
+   "indice_apres:oui": 360,
+   "prio:P2": 355,
+   "media:aucune": 43,
+   "desc:absente": 5,
+   "indice_avant:non": 5,
+   "indice_apres:non": 5,
+   "prio:P1": 10,
+   "desc:vague": 5
+  },
+  "cat:services:masques": {
+   "reperes": 4,
+   "media:aucune": 4,
+   "desc:utile": 1,
+   "indice_avant:oui": 1,
+   "indice_apres:oui": 1,
+   "prio:P3": 4,
+   "desc:absente": 3,
+   "indice_avant:non": 3,
+   "indice_apres:non": 3
+  },
+  "cat:services:visibles": {
+   "reperes": 373,
+   "media:aucune": 282,
+   "desc:utile": 309,
+   "indice_avant:oui": 314,
+   "indice_apres:oui": 314,
+   "prio:P2": 306,
+   "desc:vague": 44,
+   "prio:P1": 64,
+   "media:photo_du_lieu": 3,
+   "prio:-": 3,
+   "media:capture_du_point_distante": 88,
+   "indice_avant:non": 59,
+   "indice_apres:generique": 39,
+   "desc:absente": 18,
+   "indice_apres:non": 20,
+   "desc:identique_au_titre": 2
+  },
+  "cat:vehicules:masques": {
+   "reperes": 168,
+   "media:modele_exact": 106,
+   "desc:utile": 70,
+   "indice_avant:oui": 84,
+   "indice_apres:oui": 84,
+   "prio:-": 31,
+   "desc:vague": 14,
+   "prio:P3": 137,
+   "media:aucune": 22,
+   "media:modele_representatif": 40,
+   "desc:absente": 84,
+   "indice_avant:non": 84,
+   "indice_apres:non": 84
+  },
+  "cat:vehicules:visibles": {
+   "reperes": 814,
+   "media:modele_exact": 280,
+   "desc:utile": 621,
+   "indice_avant:oui": 714,
+   "indice_apres:oui": 714,
+   "prio:-": 226,
+   "media:modele_representatif": 221,
+   "desc:absente": 99,
+   "indice_avant:non": 100,
+   "indice_apres:non": 100,
+   "prio:P2": 549,
+   "media:capture_du_point_distante": 313,
+   "desc:identique_au_titre": 1,
+   "desc:vague": 93,
+   "prio:P1": 39
+  },
+  "masques": {
+   "reperes": 260,
+   "media:modele_exact": 111,
+   "dispo:local_valide": 151,
+   "desc:utile": 156,
+   "genre:objet_unique": 182,
+   "prio:-": 36,
+   "besoin_p1:-": 260,
+   "indice_avant:oui": 170,
+   "indice_apres:oui": 170,
+   "miniature:local_valide": 149,
+   "desc:vague": 14,
+   "genre:emplacement_homonyme": 78,
+   "prio:P3": 224,
+   "media:aucune": 46,
+   "dispo:aucun": 46,
+   "media:modele_representatif": 40,
+   "desc:absente": 89,
+   "indice_avant:non": 90,
+   "indice_apres:non": 90,
+   "media:capture_du_point_distante": 63,
+   "dispo:distant": 63,
+   "desc:identique_au_titre": 1
+  },
+  "tous": {
+   "reperes": 9200,
+   "media:aucune": 3737,
+   "dispo:aucun": 3737,
+   "desc:utile": 7603,
+   "genre:objet_unique": 6216,
+   "prio:P2": 7258,
+   "besoin_p1:-": 7897,
+   "indice_avant:oui": 8185,
+   "indice_apres:oui": 8350,
+   "genre:emplacement_homonyme": 2984,
+   "desc:vague": 1074,
+   "prio:P1": 1303,
+   "besoin_p1:indice_court_existant": 812,
+   "media:photo_du_lieu": 6,
+   "dispo:local_valide": 968,
+   "prio:-": 415,
+   "desc:identique_au_titre": 9,
+   "besoin_p1:secteur_seul": 76,
+   "indice_avant:non": 1015,
+   "indice_apres:non": 535,
+   "media:modele_exact": 520,
+   "miniature:local_valide": 939,
+   "prio:P3": 224,
+   "media:modele_representatif": 421,
+   "media:capture_du_point_distante": 4495,
+   "dispo:distant": 4495,
+   "media:illustration": 21,
+   "indice_apres:generique": 315,
+   "desc:absente": 514,
+   "besoin_p1:a_localiser_sans_secteur": 415
+  },
+  "visibles": {
+   "reperes": 8940,
+   "media:aucune": 3691,
+   "dispo:aucun": 3691,
+   "desc:utile": 7447,
+   "genre:objet_unique": 6034,
+   "prio:P2": 7258,
+   "besoin_p1:-": 7637,
+   "indice_avant:oui": 8015,
+   "indice_apres:oui": 8180,
+   "genre:emplacement_homonyme": 2906,
+   "desc:vague": 1060,
+   "prio:P1": 1303,
+   "besoin_p1:indice_court_existant": 812,
+   "media:photo_du_lieu": 6,
+   "dispo:local_valide": 817,
+   "prio:-": 379,
+   "desc:identique_au_titre": 8,
+   "besoin_p1:secteur_seul": 76,
+   "indice_avant:non": 925,
+   "indice_apres:non": 445,
+   "media:modele_exact": 409,
+   "miniature:local_valide": 790,
+   "media:capture_du_point_distante": 4432,
+   "dispo:distant": 4432,
+   "media:illustration": 21,
+   "indice_apres:generique": 315,
+   "desc:absente": 425,
+   "besoin_p1:a_localiser_sans_secteur": 415,
+   "media:modele_representatif": 381
+  }
+ },
+ "sous_types": 114,
+ "pictogrammes_distincts": 51,
+ "pictogrammes_partages": {
+  "chest": 7,
+  "plane": 6,
+  "ball": 5,
+  "user": 5,
+  "car": 5,
+  "spray": 5,
+  "flag": 4,
+  "book": 4,
+  "anchor": 3,
+  "wave": 3,
+  "trophy": 3,
+  "gun": 3
+ },
+ "phrases_generiques_par_sous_type": {
+  "services/Lieu remarquable": [
+   "repere par la communaute gtadb"
+  ],
+  "services/Gare et métro": [
+   "position estimee d apres les bandes annonces et les captures d ecran"
+  ],
+  "commerces/Bar": [
+   "secteur vice beach"
+  ],
+  "argent/Banque": [
+   "grande banque avec des billets marques braquable une fois que tu as le brouilleur de sachets d encre"
+  ],
+  "argent/Magasin à braquer": [
+   "magasin dalcool biere snacks et cigarettes"
+  ],
+  "commerces/Électronique": [
+   "magasin delectronique casques ecouteurs et coques de telephone"
+  ],
+  "armes/Armurerie": [
+   "ammu nation armes accessoires munitions et equipement",
+   "stock standard"
+  ],
+  "commerces/Vêtements": [
+   "style decontracte",
+   "style habille",
+   "style souvenir",
+   "style sport"
+  ],
+  "services/Pay 'n' Spray": [
+   "garage reparations et nouvelle peinture pour etre moins reconnu",
+   "rachete et enregistre les vehicules a traceur standard"
+  ],
+  "argent/Vitrine à casser": [
+   "preteur sur gages rachete les objets de collection cartes doublons meteorites",
+   "securite moyenne butin 14 000 a 25 000"
+  ],
+  "activites/Saut de cascade": [
+   "secteur vice city"
+  ],
+  "argent/Coffre-fort": [
+   "pas besoin de code"
+  ],
+  "activites/Passage sous un pont": [
+   "secteur vice city"
+  ],
+  "collection/Conteneur SCOOP": [
+   "ouvre le avec la disqueuse"
+  ],
+  "collection/Découverte sous-marine": [
+   "decouverte sous marine plonge jusqu au site pour la valider elle compte pour le 100"
+  ],
+  "collection/Magazine de style": [
+   "position indicative carte de gta wiki"
+  ],
+  "services/Parking": [
+   "saut de cascade sur le toit"
+  ],
+  "collection/Carte à collectionner": [
+   "description gtabase emplacement releve par un joueur avec photo du lieu",
+   "emplacement releve par les joueurs sans indication detaillee",
+   "emplacement releve par un joueur avec photo du lieu"
+  ],
+  "missions/Mission": [
+   "1 mission ici chap"
+  ]
+ }
+}

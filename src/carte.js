@@ -9,6 +9,8 @@
   const LG = window.LG || {};
   const ROOT = document.body.dataset.root || './';
   const ic = (n) => (LG.ic ? LG.ic(n) : '');
+  // symbole du sous-type d'un repère (bibliothèque carte-pictos.js), sinon son icône
+  const icF = (f, d) => (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || ic(f.icon || d);
   const norm = LG.norm || ((s) => String(s).toLowerCase());
   const escH = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const g = window.gsap;
@@ -74,8 +76,23 @@
     for (const c of cs) { if (fS && !fS(f, c)) continue; C[c] = (C[c] || 0) + 1; const L = scDe(f, c); for (const x of (L.length > 1 ? new Set(L) : L)) { const k = c + ':' + x; S[k] = (S[k] || 0) + 1; } } } return { c: (k) => C[k] || 0, s: (k, x) => S[k + ':' + x] || 0 }; };
   const sousNom = (f) => { const s = scDe(f, f.cat)[0]; return (s && subNoms[f.cat + ':' + s]) || f.service || sousNoms[f.sous] || (cats[f.cat] || {}).nom || ''; };
   const rarete = (f) => (f.rar === '#' ? `Rare : ${atlas.feats().filter((x) => x.service === f.service).length} sur la carte` : f.rar || '');
-  // description courte : première phrase, sans répéter le nom
-  const court = (f) => { const p = (f.desc || '').split(/(?<=\.)\s/)[0] || ''; return p && norm(p) !== norm(f.nom) ? (p.length > 110 ? p.slice(0, 107) + '…' : p) : sousLigne(f); };
+  // indice du premier toucher (31/12) : la première phrase propre au repère. Les phrases répétées dans un sous-type (au moins 10 fois et 10 % de ses repères)
+  // (« Contenu aléatoire (une carte, de l'argent…) », 134 des 1 079 caisses jaunes, « Position estimée… ») ne distinguent aucun
+  // repère : elles sont sautées. Champ facultatif f.ind (indice court vérifié, data/carte-indices.json) prioritaire.
+  // Jamais coupé au milieu : une phrase trop longue pour une ligne de liste cède la place au secteur (texte entier dans la fiche).
+  const phrases = (d) => String(d || '').trim().split(/(?<=[.!?])\s+/).filter(Boolean);
+  let GEN = null;
+  const generiques = () => {
+    if (GEN) return GEN; GEN = new Set(); const n = {}, c = {};
+    atlas.feats().forEach((f) => { if (f.label || f.commu) return; const k = f.cat + '|' + f.sous; n[k] = (n[k] || 0) + 1; new Set(phrases(f.desc).map(norm)).forEach((p) => { const q = k + '|' + p; c[q] = (c[q] || 0) + 1; }); });
+    Object.entries(c).forEach(([q, v]) => { const k = q.slice(0, q.lastIndexOf('|')); if (v >= 10 && v >= 0.1 * n[k]) GEN.add(q); });
+    return GEN; };
+  // bruit : contenu aléatoire et provenance (« Position estimée… », « Relevé par… ») ne sont jamais un indice (la fiabilité a son propre bloc)
+  const BRUIT = /^(contenu aleatoire|position (estimee|indicative)|repere par|emplacement releve|description gtabase)/;
+  // une phrase générique mais informative (« Pas besoin de code. ») reste l'indice quand le repère n'a rien de plus précis
+  const indice = (f) => { if (f.ind) return f.ind; const k = f.cat + '|' + f.sous, G = generiques(), L = phrases(f.desc).filter((p) => norm(p) !== norm(f.nom) && !BRUIT.test(norm(p)));
+    return L.find((p) => !G.has(k + '|' + norm(p))) || L[0] || ''; };
+  const court = (f) => { const p = indice(f); return p && p.length <= 140 ? p : sousLigne(f); };
 
   Promise.all([fetch(ROOT + 'data/carte.json').then((r) => r.json()), fetch(ROOT + 'data/communaute.json').then((r) => r.json()).catch(() => ({ lieux: [], categories: [] }))]).then(([d, c]) => {
     D = d; OPT = d.options || {}; commu = c.lieux; c.categories.forEach((k) => { commuCats[k.id] = k; });
@@ -87,10 +104,11 @@
     atlas = window.Atlas(stage, {
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
-      onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
+      onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },
       obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-cr, .tabbar')],
-      onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
+      onRegion: openRegion, onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); }, onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }
     });
+    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);
     atlas.setCommu(commu); atlas.markFound(trouves);
     // recherches populaires sans aucun repère : masquées
     $$('[data-pop]').forEach((b) => { const p = (OPT.populaires || []).find((x) => x.id === b.dataset.pop); if (!p || !nPop(p)) b.hidden = true; });
@@ -261,8 +279,14 @@
   // travail non urgent repoussé après l'affichage de la réponse (l'interaction se termine plus vite)
   const COLL = new Intl.Collator('fr').compare;
   const apresAffichage = (fn) => requestAnimationFrame(() => setTimeout(fn, 0));
+  // lot 6 : site sur ordinateur, colonne de travail à gauche (carte-site.css) ; la carte se cadre dans la partie libre
+  const colonne = () => !document.documentElement.dataset.appli && ECR.w >= 900 && !cote() && !document.documentElement.classList.contains('lg-explore');
+  const largeurCol = () => Math.round(Math.min(420, Math.max(380, ECR.w * 0.28)));
   function padding() {
-    if (cote()) return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: 10, right: panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16 };
+    if (colonne()) return { top: 20, bottom: 40, left: largeurCol() + 20, right: 76 };
+    // téléphone en paysage : la fiche occupe la gauche dans l'appli, la droite sur le site (lot 6)
+    if (cote()) { const lp = panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16, g = !!document.documentElement.dataset.appli;
+      return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: g ? lp : 10, right: g ? 10 : lp }; }
     return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 10, bottom: mobile() ? 130 : 70, left: 10, right: mobile() ? 10 : (panel.hidden ? 70 : 430) };
   }
 
@@ -369,7 +393,7 @@
   function majCtrl() {
     if (!mobile()) { delete page.dataset.ctrl; return; }
     const ctrl = $('.atp-ctrl'); if (!ctrl) return;
-    const haut = Math.max(...['.atp-sbar', '.atp-row', '.atp-pop'].map((q) => { const e = $(q); return e && e.offsetParent && getComputedStyle(e).display !== 'none' ? e.getBoundingClientRect().bottom : 0; })) + 8; // le message « carte vide » laisse la place à droite
+    const haut = Math.max(...['.atp-sbar', '.atp-row', '.l4-row', '.atp-pop'].map((q) => { const e = $(q); return e && e.offsetParent && getComputedStyle(e).display !== 'none' ? e.getBoundingClientRect().bottom : 0; })) + 8; // le message « carte vide » laisse la place à droite
     const bas = !panel.hidden ? panel.getBoundingClientRect().top - 10 : $('.atp-regions').getBoundingClientRect().top - 10;
     const place = bas - haut, n = !panel.hidden ? 4 : 5; // 44 px par bouton + 6 px d'écart
     page.dataset.ctrl = place >= n * 50 ? 'tout' : place >= 100 ? 'mini' : 'non';
@@ -379,7 +403,8 @@
     const k = $('[data-keep]'); if (!k) return;
     k.hidden = !on || !state.choisi;
     if (!k.hidden) $('[data-keep-nom]', k).textContent = state.choisi.nom || state.choisi.n || '';
-    if (!k.hidden) visible(state.choisi);
+    // recentrage seulement si le repère est encore choisi au moment voulu (une fermeture qui le libère entre-temps rend la vue d'avant)
+    if (!k.hidden) { const f = state.choisi; setTimeout(() => { if (state.choisi === f && !k.hidden) visible(f, 0); }, 380); }
   }
   // le repère choisi doit être visible : entre la barre du haut et la fiche (ou le bas de l'écran), sans changer le zoom
   function visible(f, attente = 380) {
@@ -387,9 +412,16 @@
     setTimeout(() => {
       const r = atlas.stage.getBoundingClientRect(), [sx, sy] = atlas.toScreen(f.x, f.y), [fx, fy] = atlas.toScreen(atlas.cam.x, atlas.cam.y);
       const hautEl = $('.atp-top'), haut = (hautEl ? hautEl.getBoundingClientRect().bottom - r.top : 80) + 28;
-      const bas = (!panel.hidden && mobile() ? panel.getBoundingClientRect().top - r.top : r.height - 150) - 28;
-      if (sy >= haut && sy <= bas && sx >= 36 && sx <= r.width - 36) return;
-      const tx = r.width / 2, ty = bas > haut ? (haut + bas) / 2 - 18 : r.height / 2;
+      // lot 6 : la fiche réellement affichée (bandeau commun .acs) et, sur ordinateur, la colonne de travail limitent la partie libre
+      const sh = document.querySelector('.acs'), acs = sh && !sh.hidden && document.body.classList.contains('acs-on') && sh.getClientRects().length ? sh.getBoundingClientRect() : null;
+      const bas = (acs && mobile() ? acs.top - r.top : !panel.hidden && mobile() ? panel.getBoundingClientRect().top - r.top : r.height - 150) - 28;
+      // téléphone en paysage : la fiche est à gauche (appli) ou à droite (site) ; la partie libre est de l'autre côté
+      const acsG = acs && cote() && acs.left < r.left + r.width / 3, acsD = acs && cote() && !acsG;
+      const gauche = colonne() ? largeurCol() + 36 : acsG ? acs.right - r.left + 28 : 36, droite = acsD ? acs.left - r.left - 28 : r.width - 36;
+      // colonne du site (maquette 09) : l'objet choisi est centré dans la partie libre, sauf s'il en occupe déjà le cœur
+      const cx0 = (gauche + droite) / 2, cy0 = (haut + bas) / 2;
+      if (colonne() ? Math.abs(sx - cx0) <= (droite - gauche) * 0.18 && Math.abs(sy - cy0) <= (bas - haut) * 0.18 : sy >= haut && sy <= bas && sx >= gauche && sx <= droite) return;
+      const tx = (gauche + droite) / 2, ty = bas > haut ? (haut + bas) / 2 - 18 : r.height / 2;
       atlas.flyTo(f.x - (tx - fx) / atlas.cam.s, f.y + (ty - fy) / atlas.cam.s, atlas.cam.s, .5);
     }, attente);
   }
@@ -426,14 +458,15 @@
   }
 
   // ---------- listes : lignes visuelles, chargement progressif ----------
-  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : ic(f.icon)}</span>`; };
+  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : icF(f)}</span>`; };
   // même nom plusieurs fois dans une liste (même véhicule à plusieurs endroits) : le lieu s'affiche à côté du nom pour les distinguer
   let nomsListe = {};
   const ligne = (f) => {
     const t = trouves.has(f.id), fv = estFav(f), st = statutDe(f), S = STATUTS[st] || {};
     const lieuNom = nomsListe[f.nom] > 1 ? (f.zone || f.lieuNom || secteur(f) || '') : '';
     const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', !['probable', 'capture', 'releve'].includes(st) ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
-    return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${vignette(f)}<span class="pn-r-b"><b>${escH(f.nom)}${lieuNom ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
+    const cachR = !!(window.__CARTE_CACHE && window.__CARTE_CACHE(f)); // lot 6 · 11 : secret protégé, même dans les listes
+    return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${cachR ? `<span class="pn-r-t" style="--c:${(cats[f.cat] || {}).color}">${ic("eye")}</span>` : vignette(f)}<span class="pn-r-b"><b>${cachR ? 'Secret à découvrir' : escH(f.nom)}${lieuNom && !cachR ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${cachR ? 'Touche pour choisir de le révéler' : escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
   };
   function bindPick(from, racine = panel) {
     $$('[data-pick]', racine).forEach((b) => { if (b._ok) return; b._ok = 1; b.addEventListener('click', () => { const f = atlas.feats().find((x) => x.id === b.dataset.pick); if (!f) return; state.fromList = from; b.classList.add('is-pick'); page.classList.add('is-busy'); apresAffichage(() => { atlas.select(f, { fly: true, s: Math.max(atlas.cam.s, .3) }); page.classList.remove('is-busy'); }); }); });
@@ -679,6 +712,22 @@
     F.forEach((f) => { if (!razProt(f)) return; e++; if (f.cx) return; const k = f.cg || f.id; g.add(k); if (trouves.has(f.id)) tg.add(k); });
     return { t: g.size, n: tg.size, e, trouvesG: tg };
   }
+  // collecte (lot 5) : objets uniques encore à trouver parmi des positions admissibles, puis ordre conseillé de proche en proche
+  // à vol d'oiseau, dans les coordonnées de la carte (un objet à plusieurs positions est pris une fois, à sa position la plus proche ;
+  // à distance égale, l'identifiant départage : même entrée, même ordre)
+  function planCollecte(F, x0, y0, max = 20) {
+    const G = new Map(), pris = new Set();
+    F.forEach((f) => { if (!razProt(f) || f.cx) return; const k = f.cg || f.id; if (trouves.has(f.id)) pris.add(k); if (!G.has(k)) G.set(k, []); G.get(k).push(f); });
+    pris.forEach((k) => G.delete(k));
+    const reste = [...G.entries()], ordre = []; let x = x0, y = y0;
+    while (reste.length && ordre.length < max) {
+      let bi = 0, bf = null, bd = Infinity;
+      reste.forEach(([, P], i) => P.forEach((f) => { const d = (f.x - x) ** 2 + (f.y - y) ** 2; if (d < bd || (d === bd && bf && f.id < bf.id)) { bd = d; bf = f; bi = i; } }));
+      ordre.push({ k: reste[bi][0], f: bf }); x = bf.x; y = bf.y; reste.splice(bi, 1);
+    }
+    let positions = 0; G.forEach((P) => { positions += P.length; });
+    return { ordre, objets: G.size, positions };
+  }
   // sources et licences : déplacées du bouton flottant vers le bas du panneau des filtres (toujours accessibles, attribution CC BY conservée)
   let razRetour = 'progression';
   function openGerer(de) {
@@ -786,7 +835,7 @@
     // haut : image 16:9, ou emplacement graphique avec l'icône de la catégorie (jamais une image inventée)
     const cap = [f.imgNote ? escH(f.imgNote) : '', f.imgCredit ? 'Image : ' + escH(f.imgCredit) : ''].filter(Boolean).join(' · ');
     const hero = f.img ? `<figure class="pn-hero pn-more" style="--c:${c.color}"><img src="${ROOT}${f.img}"${f.imgS ? ` srcset="${f.imgS.split(', ').map((x) => ROOT + x).join(', ')}" sizes="(min-width: 900px) 352px, 100vw"` : ''} alt="${escH(f.nom)}" decoding="async" loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`
-      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${ic(f.icon || c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
+      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${icF(f, c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
     const code = (f.desc || '').match(/^Code : ([^,.]+)/);
     const lead = f.desc && !f.missions && !code ? `<p class="pn-lead pn-more">${escH(prudent(court(f)))}</p>` : '';
     // informations principales : où, comment l'obtenir, rareté (seulement ce qui existe)
@@ -941,7 +990,8 @@
     return s;
   }
   const MOTS_VIDES = new Set(['de', 'des', 'du', 'd', 'la', 'le', 'les', 'l', 'un', 'une', 'a', 'au', 'aux', 'ou', 'et', 'en', 'est', 'sont', 'se', 'y', 'il', 'ils', 'me', 'moi', 'mon', 'ma', 'mes', 'je', 'on', 'pour', 'avec', 'dans', 'sur', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'trouver', 'trouve', 'situe', 'gta', '6', 'vi', 'gtavi', 'gta6', 'jeu', 'avoir', 'obtenir', 'peut', 'faire', 'carte']);
-  function search(q) {
+  // max : 9 suggestions sous la barre (site) ; l'appli en demande davantage pour sa liste de résultats (lot 4)
+  function search(q, max = 9) {
     const qn = norm(q); if (!qn) return [];
     const toks = qn.split(' ').filter((t) => t && !MOTS_VIDES.has(t));
     if (!toks.length) return [];
@@ -971,7 +1021,7 @@
     commu.forEach((p) => { const s = score(toks, p.n, p.z); if (s) out.push({ s, p }); });
     const vus = new Set();
     const garde = (r) => !it || !r.f || (it.cat && r.f.cat === it.cat && (!it.sc || scDe(r.f, it.cat).includes(it.sc)));
-    return out.filter((r) => (it && !it.pop ? garde(r) && !(r.cat && !r.sub && r.cat.id !== it.cat) : true)).sort((a, b) => b.s - a.s).filter((r) => { const k = r.pop ? 'p' + r.pop.id : r.cat ? 'c' + r.cat.id + (r.sub ? ':' + r.sub.id : '') : ''; if (!k) return true; if (vus.has(k)) return false; vus.add(k); return true; }).slice(0, 9);
+    return out.filter((r) => (it && !it.pop ? garde(r) && !(r.cat && !r.sub && r.cat.id !== it.cat) : true)).sort((a, b) => b.s - a.s).filter((r) => { const k = r.pop ? 'p' + r.pop.id : r.cat ? 'c' + r.cat.id + (r.sub ? ':' + r.sub.id : '') : ''; if (!k) return true; if (vus.has(k)) return false; vus.add(k); return true; }).slice(0, max);
   }
   // ---------- mode exploration : la carte seule, en plein écran ; vue, filtres, sélection et panneau restaurés en sortant ----------
   let expl = null;
@@ -980,6 +1030,8 @@
     const b = $('[data-explore]');
     if (on) {
       expl = { vue: atlas.vue(), fs: false };
+      // lot 6 · 03 : sortie évidente, en haut à gauche (aussi Échap et le bouton plein écran) ; sans API plein écran, le mode reste immersif
+      if (!$('[data-quit-explore]')) { const q = document.createElement('button'); q.type = 'button'; q.className = 'lg-quit'; q.dataset.quitExplore = ''; q.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span>Quitter</span>'; q.setAttribute('aria-label', 'Quitter le plein écran'); q.addEventListener('click', () => explorer(false)); page.appendChild(q); }
       document.documentElement.classList.add('lg-explore');
       const el = document.documentElement;
       if (el.requestFullscreen && !/iPhone|iPod/.test(navigator.userAgent)) el.requestFullscreen({ navigationUI: 'hide' }).then(() => { if (expl) expl.fs = true; }).catch(() => { /* mode immersif sans plein écran */ });
@@ -1106,4 +1158,6 @@
     $$('[data-pop]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.pop === id)); page.classList.add('is-busy');
     apresAffichage(() => { appliquerPop(p); openResults(); fitResults(); page.classList.remove('is-busy'); });
   }
+  // lot 6 : état et points d'accroche exposés au panneau commun (appli-carte.js, appli-carte-l4.js), sur le site comme dans l'appli
+  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
 })();

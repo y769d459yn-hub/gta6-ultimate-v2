@@ -179,13 +179,14 @@
         const x = c.m.reduce((s, a) => s + a.x, 0) / c.m.length, y = c.m.reduce((s, a) => s + a.y, 0) / c.m.length;
         if (c.m.length === 1) {
           const f = c.m[0], col = (cats[f.cat] || {}).color || '#ff2bd6';
-          const th = vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
+          const cachN = !!(window.__CARTE_CACHE && window.__CARTE_CACHE(f)); // lot 6 · 11 : secret protégé (nom, photo et symbole propres masqués)
+          const th = cachN ? '' : vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
           el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '') + (f.gar && st.found && st.found.has('possede:' + f.id) ? ' at-dot--own' : '');
-          const icn = window.LG && window.LG.ic ? window.LG.ic(f.icon) : '';
+          const icn = cachN ? '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>' : (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : ''); // symbole du sous-type (carte-pictos.js), sinon l'icône du repère
           el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}${th ? `<span class="at-dot-i at-dot-i--ph"><img src="${ROOT}${escH(th)}" alt="" width="60" height="34" decoding="async"></span>` : `<span class="at-dot-i">${icn}</span>`}${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
           c.el = el; c.f = f;
           el.style.setProperty('--c', col); el.style.setProperty('--d', (i % 7) * .35 + 's');
-          el.setAttribute('aria-label', `${f.nom} (${(cats[f.cat] || {}).nom || ''})`);
+          el.setAttribute('aria-label', `${cachN ? 'Secret à découvrir' : f.nom} (${(cats[f.cat] || {}).nom || ''})`);
           el.dataset.id = f.id;
           el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); select(f); });
         } else {
@@ -201,6 +202,9 @@
           const xs = c.m.map((f) => f.x), ys = c.m.map((f) => f.y);
           const serres = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) * sMax < 30;
           el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); if ((serres || cam.s >= sMax * .97) && o.onCluster) o.onCluster(c.m); else fit(c.m, 2.6, 4); });
+          // repères superposés (même zoom maximal ne les sépare pas) : leurs symboles s'affichent sous le nombre, la liste s'ouvre au toucher
+          if (serres && c.m.length <= 4 && window.LG_PICTOS) { const pile = document.createElement('span'); pile.className = 'at-pile'; pile.setAttribute('aria-hidden', 'true');
+            pile.innerHTML = c.m.map((f) => `<i style="--c:${(cats[f.cat] || {}).color || '#ff2bd6'}">${window.LG_PICTOS.svg(f) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : '')}</i>`).join(''); el.append(pile); el.classList.add('at-cl--pile'); }
         }
         add(el, x, y);
       });
@@ -211,11 +215,12 @@
         .sort((a, b) => (b.f.id === st.active) - (a.f.id === st.active) || (a.f.src === 'ogm') - (b.f.src === 'ogm') || (!!b.f.rar) - (!!a.f.rar));
       for (const c of cand) {
         const actif = c.f.id === st.active; if (!actif && prises.length >= 28) break;
-        const w = Math.min(actif ? 220 : 170, c.f.nom.length * 6.8 + 18), h = actif ? 26 : 22, y0 = c.sy + (actif ? 25 : 17) - h / 2 + 11;
+        const nomL = window.__CARTE_CACHE && window.__CARTE_CACHE(c.f) ? 'Secret à découvrir' : c.f.nom;
+        const w = Math.min(actif ? 220 : 170, nomL.length * 6.8 + 18), h = actif ? 26 : 22, y0 = c.sy + (actif ? 25 : 17) - h / 2 + 11;
         const bx = [c.sx - w / 2, y0, c.sx + w / 2, y0 + h];
         if (!actif && (prises.some((q) => coupe(q, bx)) || boites.some((q) => q[4] !== c && coupe(q, bx)))) continue;
         prises.push(bx);
-        const n = document.createElement('b'); n.className = 'at-dot-n'; n.textContent = c.f.nom; c.el.appendChild(n); c.el.classList.add('at-dot--lbl');
+        const n = document.createElement('b'); n.className = 'at-dot-n'; n.textContent = nomL; c.el.appendChild(n); c.el.classList.add('at-dot--lbl');
       }
       layer.appendChild(frag);
       place();
@@ -371,7 +376,7 @@
       markFound(set) { st.found = set; render(true); },
       setBadge(fn) { st.badge = fn; render(true); },
       spot(on) { if (!!st.spot === !!on) return; st.spot = !!on; layer.classList.toggle('has-spot', !!on); render(true); },
-      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen,
+      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen, toWorld,
       relabel() { obsT = 0; requestAnimationFrame(place); },
       inView() {
         const [x0, y1] = toWorld(pad.left, pad.top), [x1, y0] = toWorld(W - pad.right, H - pad.bottom);
