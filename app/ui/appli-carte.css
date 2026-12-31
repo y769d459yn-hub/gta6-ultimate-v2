@@ -300,3 +300,10 @@ html body .atp-row .atp-cats>:last-child{margin-right:116px}
 .acs-a{flex-wrap:wrap}.acs-a .acs-b{min-width:0;white-space:normal;text-align:center}
 .acs-a .acs-b1{flex:1 1 160px}.acs-a .acs-au{flex:1 0 auto;min-width:118px;max-width:100%}
 .acs-a .acs-b1~.acs-au{flex:0 1 auto}
+/* lot 2 : « Prochain à trouver » (même série, à vol d'oiseau) et puce « À trouver » */
+.acs-nx{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;margin-top:10px;padding:8px 12px;border-radius:14px;border:1px solid #2C333D;background:#141A21;color:#F2F4F5;text-align:left;font:600 14.5px Inter,system-ui,sans-serif}
+.acs-nx svg{flex:none;color:#10E3CC}.acs-nx span{display:grid;gap:2px}.acs-nx b{font-weight:800}.acs-nx small{color:#8F98A3;font-size:12px;font-weight:500}
+html body .atp-cats .ac-atr[aria-pressed=true]{background:#10E3CC!important;color:#04110F!important;border-color:#10E3CC!important}
+/* liste : le pictogramme garde son carré de 48 px (la règle des textes de ligne l'étirait) */
+.acs-l button>.acs-th{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center}
+.acs-h{flex-wrap:wrap;gap:2px 10px}.acs-h small{font-size:12.5px;color:#8F98A3}

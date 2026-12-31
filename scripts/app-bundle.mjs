@@ -163,7 +163,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     const G = [
       // dézoom (refonte du 31/12) : sur téléphone, à l'échelle d'une région, groupes plus espacés (moins de gros cercles, noms
       // des zones lisibles) ; nombres exacts inchangés (aucun repère retiré), coordonnées réelles jamais déplacées
-      ['const R = 38, taille', 'const R = W < 700 ? (cam.s < 0.15 ? 58 : cam.s < 0.3 ? 46 : 38) : 38, taille'],
+      ['const R = 38, taille', 'const R = W < 700 ? (cam.s < 0.06 ? 96 : cam.s < 0.15 ? 76 : cam.s < 0.3 ? 52 : 38) : 38, taille'], // lot 2 : encore moins de groupes en vue de région
       ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
       ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
       ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; if (stage.hasPointerCapture(id)) render(true); }"], // fin d'un pincement, un doigt encore posé : regroupements du zoom atteint

@@ -45,6 +45,24 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
     await p.click('[data-acs-x]'); await p.waitForTimeout(700); const sel = await p.evaluate(() => [window.__CARTE.state.solo || '', document.querySelector('.acs:not([hidden]) h2') ? 1 : 0]);
     ok(!sel[0], 'fermeture : le repère seul est rendu à la carte (filtres d’avant)');
     ok(!err.length, `erreurs JavaScript : ${err.length} ${err.slice(0, 2).join(' | ')}`); await c.close(); }
+  // 1 bis (lot 2) : symbole dessiné du sous-type, « Prochain à trouver » (même série, non trouvé), « À trouver » réversible sans perte de progression
+  { const { c, p, err } = await page(); await choisir(p, 'o-yellow-loot-box-007');
+    const sym = await p.$eval('.acs-ph', (e) => e.innerHTML.includes('M3 6.5h18v4H3z')); ok(sym, 'pictogramme dessiné du sous-type (caisse à couvercle)');
+    const mk = await p.$eval('.at-dot.is-spot .at-dot-i', (e) => e.innerHTML.includes('M3 6.5h18v4H3z')).catch(() => false); ok(mk, 'même symbole sur le repère de la carte');
+    // écran court : la suggestion n'est que dans la fiche dépliée (le premier toucher reste au tiers de l'écran)
+    const court = await p.evaluate(() => innerHeight < 700); if (court) { await p.click('[data-acs-p]'); await p.waitForTimeout(500); }
+    const SEL = court ? '.acs-l [data-acs-go]' : '[data-acs-go].acs-nx';
+    const nx = await p.$eval(SEL, (e) => e.dataset.acsGo).catch(() => '');
+    const ok1 = await p.evaluate((id) => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === id); return !!f && f.sous === 'Caisse jaune' && !C.trouves.has(id) && id !== 'o-yellow-loot-box-007'; }, nx);
+    ok(ok1, `« Prochain à trouver » : même série, pas encore trouvé (${nx})`);
+    await p.click(SEL); await p.waitForTimeout(800); const cur = await p.$eval('.acs h2', (e) => e.textContent);
+    ok(/Caisse/.test(cur), `« Prochain à trouver » ouvre ce repère (${cur})`);
+    await p.click('[data-acs-found]'); await p.waitForTimeout(300); await p.click('[data-acs-x]'); await p.waitForTimeout(500);
+    const n0 = await p.evaluate(() => window.__CARTE.trouves.size);
+    await p.click('.ac-atr'); await p.waitForTimeout(300); const cache1 = await p.evaluate((id) => { const C = window.__CARTE; let fn; const sf = C.atlas.setFilter; C.atlas.setFilter = (g) => { fn = g; sf(g); }; C.applyFilter(); C.atlas.setFilter = sf; const f = C.atlas.feats().find((x) => x.id === id); return [C.opt.cacheT, fn(f)]; }, nx);
+    await p.click('.ac-atr'); await p.waitForTimeout(300); const n1 = await p.evaluate(() => [window.__CARTE.opt.cacheT, window.__CARTE.trouves.size]);
+    ok(cache1[0] && !cache1[1] && !n1[0] && n1[1] === n0, `« À trouver » masque les trouvés puis les rend, progression intacte (${n0} → ${n1[1]})`);
+    ok(!err.length, `erreurs JavaScript : ${err.length} ${err.slice(0, 2).join(' | ')}`); await c.close(); }
   // 2. secret : indice derrière « Voir l'indice », révélation volontaire ; symbole propre seulement après
   { const { c, p } = await page(); await choisir(p, 'o-easter-egg-283'); let F = await fiche(p);
     ok(F.btInd && !F.ind, 'secret : indice caché derrière « Voir l’indice »');

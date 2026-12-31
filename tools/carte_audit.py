@@ -101,12 +101,14 @@ for p in P:
     elif indice_avant == 'non': actions.append('corrigé par la règle d’indice (phrase propre au repère, déjà dans les données)')
     if nat == 'capture_du_point_distante': actions.append('capture exacte existante hors site : à demander après accord Take-Two')
     prio = 'P1' if vis and d_etat != 'utile' and 'sans_image_locale' in causes else 'P2' if vis and causes else 'P3' if causes else '-'
+    # lot 2 : nature du manque pour un P1 (même définition qu'au lot 1, pour suivre les 2 432)
+    besoin = '-' if prio != 'P1' else 'indice_court_existant' if propres else ('a_localiser_sans_secteur' if not zone else 'secteur_seul')
     rows.append({'id': p['id'], 'nom': p['nom'], 'categorie': p['cat'], 'sous_type': p['sous'], 'zone': zone, 'visible_par_defaut': 'oui' if vis else 'non',
                  'genre': genre, 'media_nature': nat, 'media_disponibilite': dispo, 'miniature': th or '-', 'pictogramme': p.get('icon', ''),
-                 'description': d_etat, 'indice_avant': indice_avant, 'indice_apres': indice_1er, 'cause': ' + '.join(causes) or '-', 'action_recommandee': ' ; '.join(actions) or '-', 'priorite': prio})
+                 'description': d_etat, 'indice_avant': indice_avant, 'indice_apres': indice_1er, 'besoin_p1': besoin, 'cause': ' + '.join(causes) or '-', 'action_recommandee': ' ; '.join(actions) or '-', 'priorite': prio})
     for vk in (('visibles' if vis else 'masques'), 'tous'):
         t = tot[vk]; t['reperes'] += 1; t['media:' + nat] += 1; t['dispo:' + dispo] += 1; t['desc:' + d_etat] += 1; t['genre:' + genre] += 1; t['prio:' + prio] += 1
-        t['indice_avant:' + indice_avant] += 1; t['indice_apres:' + indice_1er] += 1
+        t['besoin_p1:' + besoin] += 1; t['indice_avant:' + indice_avant] += 1; t['indice_apres:' + indice_1er] += 1
         if th: t['miniature:' + th] += 1
     tot['cat:' + p['cat'] + (':visibles' if vis else ':masques')]['reperes'] += 1
     for k in ('media:' + nat, 'desc:' + d_etat, 'indice_avant:' + indice_avant, 'indice_apres:' + indice_1er, 'prio:' + prio): tot['cat:' + p['cat'] + (':visibles' if vis else ':masques')][k] += 1

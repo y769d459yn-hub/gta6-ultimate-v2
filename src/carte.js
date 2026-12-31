@@ -9,6 +9,8 @@
   const LG = window.LG || {};
   const ROOT = document.body.dataset.root || './';
   const ic = (n) => (LG.ic ? LG.ic(n) : '');
+  // symbole du sous-type d'un repère (bibliothèque carte-pictos.js), sinon son icône
+  const icF = (f, d) => (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || ic(f.icon || d);
   const norm = LG.norm || ((s) => String(s).toLowerCase());
   const escH = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const g = window.gsap;
@@ -441,7 +443,7 @@
   }
 
   // ---------- listes : lignes visuelles, chargement progressif ----------
-  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : ic(f.icon)}</span>`; };
+  const vignette = (f, cls = 'pn-r-t') => { const c = (cats[f.cat] || {}).color; return `<span class="${cls}" style="--c:${c}">${f.img ? `<img src="${ROOT}${f.img}" alt="" loading="lazy" decoding="async">` : icF(f)}</span>`; };
   // même nom plusieurs fois dans une liste (même véhicule à plusieurs endroits) : le lieu s'affiche à côté du nom pour les distinguer
   let nomsListe = {};
   const ligne = (f) => {
@@ -801,7 +803,7 @@
     // haut : image 16:9, ou emplacement graphique avec l'icône de la catégorie (jamais une image inventée)
     const cap = [f.imgNote ? escH(f.imgNote) : '', f.imgCredit ? 'Image : ' + escH(f.imgCredit) : ''].filter(Boolean).join(' · ');
     const hero = f.img ? `<figure class="pn-hero pn-more" style="--c:${c.color}"><img src="${ROOT}${f.img}"${f.imgS ? ` srcset="${f.imgS.split(', ').map((x) => ROOT + x).join(', ')}" sizes="(min-width: 900px) 352px, 100vw"` : ''} alt="${escH(f.nom)}" decoding="async" loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`
-      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${ic(f.icon || c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
+      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${icF(f, c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
     const code = (f.desc || '').match(/^Code : ([^,.]+)/);
     const lead = f.desc && !f.missions && !code ? `<p class="pn-lead pn-more">${escH(prudent(court(f)))}</p>` : '';
     // informations principales : où, comment l'obtenir, rareté (seulement ce qui existe)

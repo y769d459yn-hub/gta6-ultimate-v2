@@ -82,7 +82,7 @@
   const PROPRE = { 'o-easter-egg-283': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v7M12 14v7M3 12h7M14 12h7M5.6 5.6l5 5M13.4 13.4l5 5M18.4 5.6l-5 5M10.6 13.4l-5 5"/>' };
   const masque = (f) => f.cat === 'secrets' && !!C.opt.spoil && !vus.has(f.id); // anti-spoiler : titre générique et symbole neutre jusqu'à la révélation volontaire
   const titre = (f) => (masque(f) ? 'Secret à découvrir' : f.nom);
-  const picto = (f, cls) => `<span class="${cls} acs-pi" style="--c:${coul(f)}" aria-hidden="true">${masque(f) ? SV('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3 3.8M6.6 6.6C3.9 8.3 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/>', 26) : PROPRE[f.id] && f.cat === 'secrets' && vus.has(f.id) ? SV(PROPRE[f.id], 26) : window.LG && LG.ic ? LG.ic(f.icon || 'pin') : SV(IC.pin, 24)}</span>`;
+  const picto = (f, cls) => `<span class="${cls} acs-pi" style="--c:${coul(f)}" aria-hidden="true">${masque(f) ? SV('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3 3.8M6.6 6.6C3.9 8.3 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/>', 26) : PROPRE[f.id] && f.cat === 'secrets' && vus.has(f.id) ? SV(PROPRE[f.id], 26) : (window.LG_PICTOS && LG_PICTOS.svg(f)) || (window.LG && LG.ic ? LG.ic(f.icon || 'pin') : SV(IC.pin, 24))}</span>`;
   // photo authentique : miniature légère (carte-mini) ; absente, refusée au contrôle visuel ou en échec (hors ligne) : pictogramme, même cadre
   const vign = (f, cls) => { const s = f.th || f.img; return s && !spoil(f) ? `<img class="${cls}" src="${ROOT}${esc(s)}" alt="" loading="lazy" decoding="async" data-acs-fid="${esc(f.id)}">` : picto(f, cls); };
   const kick = (f) => { const a = [nomC(f)], s = C.sousNom ? C.sousNom(f) : f.sous, z = (C.secteur ? C.secteur(f) : '') || regNom(f); if (s && s !== a[0]) a.push(s); if (z && z !== s) a.push(z); return a.filter(Boolean); };
@@ -111,8 +111,18 @@
     if (tot.size < 2) return ''; const p = Math.round((ok.size / tot.size) * 100);
     return `<div class="acs-pg"><p><b>${ok.size} sur ${tot.size}</b> ${esc(f.sous)} trouvés · ${esc(z)}</p><span role="progressbar" aria-valuemin="0" aria-valuemax="${tot.size}" aria-valuenow="${ok.size}" aria-label="Progression dans le secteur"><i style="width:${p}%"></i></span></div>`;
   }
+  // prochains à trouver (lot 2) : même série, pas encore trouvés (un objet à plusieurs emplacements compte une fois), triés par
+  // distance sur la carte à vol d'oiseau ; jamais le GPS du téléphone, jamais de mètres (aucune échelle validée)
+  function prochains(f, n) {
+    if (f.cat !== 'collection' || !C.trouves) return [];
+    const T = C.trouves, pris = new Set(C.atlas.feats().filter((x) => x.cg && T.has(x.id)).map((x) => x.cg));
+    return C.atlas.feats().filter((x) => !x.label && !x.dbl && !x.hv && x.id !== f.id && x.cat === f.cat && x.sous === f.sous && !T.has(x.id) && !(x.cg && (pris.has(x.cg) || x.cg === f.cg)))
+      .sort((p, q) => d2(p, f) - d2(q, f)).slice(0, n);
+  }
   const fiab = (f) => { const s = C.statuts && C.statutDe && C.statuts[C.statutDe(f)]; const p = C.precisionTxt ? C.precisionTxt(f) : ''; return s || p ? `<p class="acs-fi"${s ? ` style="--c:${esc(s.c)}"` : ''}>${s ? `<b>${esc(s.n)}</b>` : ''}<span>${esc([s && s.t, p].filter(Boolean).map((x) => String(x).replace(/[.\s]+$/, '')).join('. ') + '.')}</span></p>` : ''; };
-  const ligne = (x) => `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(sousT(x))}</small></span>${SV(IC.chev, 18)}</button></li>`;
+  // ligne de liste ; « ind » (même série) : l'indice et le secteur distinguent les homonymes, au lieu de répéter la catégorie
+  const ligne = (x, ind) => { const t = ind && !cache(x) ? indiceDe(x) : '', z = ind ? (C.secteur ? C.secteur(x) : '') : '', d = ind ? [t && t.length <= 110 ? t : '', z].filter(Boolean).join(' · ') || sousT(x) : sousT(x);
+    return `<li><button type="button" data-acs-go="${esc(x.id)}">${vign(x, 'acs-th')}<span><b>${esc(x.nom)}</b><small>${esc(d)}</small></span>${SV(IC.chev, 18)}</button></li>`; };
   const tete = (f, fv) => `<div class="acs-f">${vign(f, 'acs-ph')}<div class="acs-t"><p class="acs-k" style="--c:${coul(f)}"><i aria-hidden="true"></i>${esc(sousT(f))}</p><h2>${esc(titre(f))}</h2>${f.lieuNom && !masque(f) ? `<small>${SV(IC.pin, 14)}${esc(f.lieuNom)}</small>` : ''}</div>
         <div class="acs-bt">${fv ? `<button type="button" class="acs-i" data-acs-fav aria-pressed="${fv.getAttribute('aria-pressed') === 'true'}" aria-label="Favori">${SV(IC.heart, 22)}</button>` : ''}<button type="button" class="acs-i" data-acs-x aria-label="Fermer la fiche">${SV(IC.x, 20)}</button></div></div>`;
   function zoomPhoto(f, d0) {
@@ -155,6 +165,10 @@
       sh.innerHTML = `${poignee}${tete(f, fv)}
         ${hero ? `<figure class="acs-hero"><button type="button" data-acs-zoom aria-label="Agrandir la photo"><img src="${ROOT}${esc(f.imgS || f.img)}" alt="Photo : ${esc(f.nom)}" decoding="async"></button><figcaption>${legende(f)}</figcaption></figure>` : ''}
         ${blocInd(f)}${plus ? `<p class="acs-d">${esc(plus)}</p>` : ''}
+        ${(() => { if (f.cat !== 'collection' || masque(f)) return ''; if (!grand && innerHeight < 700) return ''; // petit écran : le premier toucher reste au tiers, la suggestion est dans la fiche dépliée
+          const L = prochains(f, grand ? 3 : 1); if (!L.length) return '';
+          return grand ? `<div class="acs-h"><b>Prochains à trouver</b><small>à vol d’oiseau, pas un itinéraire</small></div><ul class="acs-l">${L.map((x) => ligne(x, true)).join('')}</ul>`
+            : `<button type="button" class="acs-nx" data-acs-go="${esc(L[0].id)}">${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}<span>Prochain à trouver : <b>${esc(L[0].nom)}</b><small>le plus proche sur la carte, à vol d’oiseau</small></span></button>`; })()}
         ${grand ? prog(f) : ''}
         ${grand && f.missions && f.missions.length && !spoil(f) ? `<ul class="acs-mis">${f.missions.slice(0, 6).map((m) => `<li><a href="${esc(urlP('missions/' + m.id + '/'))}">${SV('<path d="M5 21V4h11l-2 4 2 4H5"/>', 16)}<span>${esc(m.t)}</span></a></li>`).join('')}</ul>` : ''}
         <div class="acs-a">${a}<button type="button" class="acs-b acs-au" data-acs-au aria-pressed="${mode !== 'seul'}">${SV('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>', 18)}${a ? 'Autour' : 'Explorer autour'}</button></div>
@@ -324,6 +338,8 @@
     const mk = (cls, txt, fn) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'atp-chip ac-chip-x ' + cls; b.textContent = txt; b.addEventListener('click', fn); bc.append(b); return b; };
     const tous = mk('ac-tous', 'Tout afficher', () => { C.unsolo(); C.state.pop = ''; C.state.lq = ''; C.sel.clear(); ORDRE.forEach((k) => C.cats[k] && C.sel.add(k)); C.state.vide = false; C.applyFilter(); marquer(); voirFeuille(); });
     const aucun = mk('ac-aucun', 'Tout masquer', () => { C.unsolo(); C.state.pop = ''; C.sel.clear(); C.state.vide = true; C.applyFilter(); marquer(); voirFeuille(); });
+    // « À trouver » (lot 2) : masque les repères déjà trouvés, réversible (option mémorisée avec les filtres, progression intacte)
+    const atr = mk('ac-atr', 'À trouver', () => { C.opt.cacheT = !C.opt.cacheT; C.comptes(); C.applyFilter(); marquer(); });
     const rs = bc.querySelector('[data-reset]'); if (rs) bc.append(rs); // « Réinitialiser » en fin de barre, jamais tronqué
     // sélection multiple : un toucher ajoute ou retire la catégorie (la logique « catégorie seule » du site est interceptée)
     bc.addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (!b || !bc.contains(b)) return; e.stopPropagation(); e.preventDefault();
@@ -333,6 +349,7 @@
     const sf = a.setFilter; a.setFilter = (fn) => { sf(fn); queueMicrotask(marquer); };
     function marquer() { const n = C.state.vide ? 0 : C.sel.size;
       bc.querySelectorAll('[data-cat]').forEach((b) => { const on = !C.state.vide && !C.state.solo && C.sel.has(b.dataset.cat); b.classList.toggle('ac-on', on); b.setAttribute('aria-pressed', String(on)); });
+      atr.setAttribute('aria-pressed', String(!!C.opt.cacheT));
       tous.setAttribute('aria-pressed', String(n === ORDRE.length)); aucun.setAttribute('aria-pressed', String(n === 0 && !C.state.solo)); }
     marquer();
     const debut = () => { bc.scrollLeft = 0; }; debut(); requestAnimationFrame(debut); setTimeout(debut, 400); // la barre s'ouvre sur Véhicules (le premier)
