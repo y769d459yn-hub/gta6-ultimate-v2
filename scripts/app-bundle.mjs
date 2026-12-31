@@ -84,10 +84,23 @@ function traiterHtml(t, rel) {
   t = t.replace('<head>', `<head>${rel === 'index.html' ? FILET : ''}<script src="${R}assets/natif.js"></script>`);
   if (t.includes('tabbar--appli')) {
     t = t.replace('</head>', `<link rel="stylesheet" href="${R}assets/appli.css"></head>`); // ajustements propres à l'appli
+    // poids (lot 3, 31/12) : les icônes en ligne répètent les mêmes attributs de tracé (~110 octets × 100 000 icônes, environ 11 Mo) ;
+    // ils sont retirés des icônes « ic » qui ont exactement les valeurs par défaut, rétablies par appli.css (:where, spécificité nulle,
+    // donc toute règle existante garde la main, comme face aux attributs). Rendu identique ; le site n'est pas modifié.
+    t = t.replace(/<svg class="ic( [^"]*)?"([^>]*)>/g, (all, c, a) => {
+      const D = [' focusable="false"', ' fill="none"', ' stroke="currentColor"', ' stroke-width="2"', ' stroke-linecap="round"', ' stroke-linejoin="round"'];
+      if (!D.slice(1).every((x) => a.includes(x))) return all;
+      n.svgAllege = (n.svgAllege || 0) + 1; return `<svg class="ic${c || ''}"${D.reduce((v, x) => v.replace(x, ''), a)}>`;
+    });
+    // menu « bureau » du site : caché sous 900 px par le site et au-delà par appli.css, donc jamais visible dans l'appli (environ 1,4 Mo)
+    t = t.replace(/<nav class="nav-desktop"[\s\S]*?<\/nav>/, '');
+    // pied de page du site : logo, menu et réseaux sont masqués dans l'appli (appli.css, sans condition) ; leur balisage est retiré (environ 2,5 Mo)
+    t = t.replace(/(<footer class="foot">[\s\S]*?<\/footer>)/, (pied) => { const r = pied.replace(/<a class="brand brand--foot"[\s\S]*?<\/a>/, '').replace(/<nav aria-label="Pied de page">[\s\S]*?<\/nav>/, '').replace(/<div class="foot-social"[^>]*>(?:(?!<div)[\s\S])*?<\/a>\s*<\/div>/, '');
+      if (r !== pied) n.pieds = (n.pieds || 0) + 1; return r; });
     // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
     t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
   }
-  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"').replace('</head>', `<link rel="stylesheet" href="${R}assets/appli-carte.css"></head>`).replace('</body>', `<script src="${R}assets/appli-carte.js" defer></script></body>`); // repère seul, voisins, vue rendue (appli seulement)
+  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"').replace('</head>', `<link rel="stylesheet" href="${R}assets/appli-carte.css"><link rel="stylesheet" href="${R}assets/appli-carte-l4.css"></head>`).replace('</body>', `<script src="${R}assets/appli-carte.js" defer></script><script src="${R}assets/appli-carte-l4.js" defer></script></body>`); // repère seul, voisins, vue rendue (appli seulement)
   return t;
 }
 function copier(dir) {
@@ -140,7 +153,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     fs.mkdirSync(path.join(OUT, 'assets', 'illu'), { recursive: true }); L.forEach((f) => fs.copyFileSync(path.join(dI, f), path.join(OUT, 'assets', 'illu', f)));
     fs.writeFileSync(path.join(OUT, 'assets', 'illu.json'), JSON.stringify(L.map((f) => f.slice(0, -5)))); }
   // carte de l'appli : la copie embarquée de carte.js expose son état à appli-carte.js (le fichier du site reste intact)
-  for (const f of ['appli-carte.css', 'appli-carte.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  for (const f of ['appli-carte.css', 'appli-carte.js', 'appli-carte-l4.css', 'appli-carte-l4.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
   const fc = path.join(OUT, 'assets', 'carte.js'); let cj = fs.readFileSync(fc, 'utf8');
   const A1 = 'visible(f, o2.fly ? 1050 : 380); return r; },', A2 = '\n})();';
   if (!cj.includes(A1) || !cj.trimEnd().endsWith('})();')) { console.error('carte.js : points d\'accroche de l\'appli introuvables (repère seul)'); process.exit(1); }
@@ -154,13 +167,16 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
   if (!cj.includes(A4)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (appui sur la carte)'); process.exit(1); }
   cj = cj.replace(A4, 'onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); },');
   cj = cj.replace(A3, 'onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }\n    });\n' + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
-  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults };\n})();\n";
+  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };\n})();\n";
   fs.writeFileSync(fc, cj);
   // gestes tactiles de la copie embarquée d'atlas.js (le site reste intact) : un doigt bouge toujours un peu pendant un appui
   // (tolérance de 10 px au toucher au lieu de 5, sinon l'appui sur un repère devient un petit glissement de la carte) ; après
   // un pincement, la vitesse du doigt restant repart de zéro (sinon l'élan calculé depuis l'ancienne position fait sauter la carte)
   { const fa = path.join(OUT, 'assets', 'atlas.js'); let aj = fs.readFileSync(fa, 'utf8');
     const G = [
+      // dézoom (refonte du 31/12) : sur téléphone, à l'échelle d'une région, groupes plus espacés (moins de gros cercles, noms
+      // des zones lisibles) ; nombres exacts inchangés (aucun repère retiré), coordonnées réelles jamais déplacées
+      ['const R = 38, taille', 'const R = W < 700 ? (cam.s < 0.06 ? 96 : cam.s < 0.15 ? 76 : cam.s < 0.3 ? 52 : 38) : 38, taille'], // lot 2 : encore moins de groupes en vue de région
       ['if (!moved && Math.hypot(dx, dy) > 5) {', 'if (!moved && Math.hypot(dx, dy) > (e.pointerType === \'mouse\' ? 5 : 10)) {'],
       ["pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;", "pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };"],
       ["} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }", "} else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; if (stage.hasPointerCapture(id)) render(true); }"], // fin d'un pincement, un doigt encore posé : regroupements du zoom atteint
@@ -362,4 +378,4 @@ fs.writeFileSync(path.join(OUT, 'assets', 'images-reduites.json'), JSON.stringif
     T[/\.html$/.test(rel) ? 'pages' : /^data\/|\.json$/.test(rel) ? 'donnees' : /\.(webp|jpe?g|png|avif|gif|svg)$/i.test(rel) && !/^assets\/(icones?|logo)/.test(rel) ? 'photos' : 'appli'] += o; }
   fs.writeFileSync(path.join(OUT, 'assets', 'app-tailles.json'), JSON.stringify(T));
 }
-console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas`);
+console.log(`app/www : ${n.html} pages, ${n.autres} fichiers, ${(n.octets / 1048576).toFixed(1)} Mo, ${n.liens} liens de dossier réécrits, ${n.barres} barres du bas, ${n.svgAllege || 0} icônes allégées, ${n.pieds || 0} pieds de page allégés`);

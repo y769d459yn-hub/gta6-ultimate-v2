@@ -236,3 +236,75 @@ html.lg-explore body.acs-on .atp .atp-ctrl,html.lg-explore body.acs-on .atp.has-
 html body.acs-on .at-cr{visibility:visible;right:auto;left:calc(10px + var(--sal,env(safe-area-inset-left,0px)));bottom:calc(env(safe-area-inset-bottom,0px) + 92px + var(--acs-h,0px))}
 html body.acs-on:has(.acs.acs-g) .at-cr,html body.acs-on:has(.acs.acs-r) .at-cr{visibility:hidden}
 html.lg-explore body.acs-on .at-cr{bottom:calc(env(safe-area-inset-bottom,0px) + 28px + var(--acs-h,0px))}
+/* ===== refonte des fiches de repère (31/12) : graphite, texte cassé, turquoise réservé à l'action principale ===== */
+.acs{background:#0D1116;color:#F2F4F5}
+.acs-f{align-items:flex-start}
+.acs-ph,.acs-th{object-fit:cover;flex:none;background:#151A21}
+.acs-ph{width:56px;height:56px;border-radius:14px}
+.acs-th{width:48px;height:48px;border-radius:12px}
+.acs-fr .acs-ph{width:40px;height:40px;border-radius:10px}
+/* pictogramme du sous-type : symbole de la carte sur un carré teinté de la couleur de la catégorie (jamais un rectangle vide) */
+.acs-pi{display:grid;place-items:center;color:var(--c,#10E3CC)!important;background:color-mix(in srgb,var(--c,#10E3CC) 16%,#0D1116)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c,#10E3CC) 38%,transparent)}
+.acs-pi .ic,.acs-pi svg{width:26px;height:26px}
+.acs-th.acs-pi .ic,.acs-th.acs-pi svg{width:22px;height:22px}
+.acs-fr .acs-pi .ic,.acs-fr .acs-pi svg{width:20px;height:20px}
+/* titre entier, sur plusieurs lignes au premier toucher ; catégorie doublée d'une forme et d'un libellé */
+.acs-t h2{white-space:normal;overflow-wrap:anywhere;font-size:20px;line-height:1.2}
+.acs-k{display:flex!important;align-items:center;gap:6px;margin:0!important;color:#AEB6C0!important;font-size:13px!important;font-weight:600;line-height:1.3}
+.acs-k i{flex:none;width:10px;height:10px;border-radius:3px;transform:rotate(45deg);background:var(--c)}
+.acs-ind{margin:10px 0 0;color:#E4E8EC;font-size:15.5px;line-height:1.45}
+.acs-d{margin:8px 0 0;color:#AEB6C0;font-size:14.5px;line-height:1.5}
+.acs-ib{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;padding:0 14px;border-radius:12px;border:1.5px solid #3A424D;background:none;color:#F2F4F5;font:700 15px Inter,system-ui,sans-serif}
+.acs-a{display:flex;gap:8px;margin-top:12px}
+.acs-a .acs-b{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:14px;background:#10E3CC;border-color:#10E3CC;color:#04110F;font-weight:800}
+.acs-a .acs-b.on{background:none;color:#10E3CC}
+.acs-hero{margin:12px 0 0}
+.acs-hero button{display:block;width:100%;padding:0;border:0;background:#151A21;border-radius:14px;overflow:hidden;aspect-ratio:16/9}
+.acs-hero img{display:block;width:100%;height:100%;object-fit:cover}
+.acs-hero figcaption{margin-top:6px;color:#8F98A3;font-size:12.5px}
+.acs-pg{margin-top:12px}.acs-pg p{margin:0 0 6px;color:#AEB6C0;font-size:14px}.acs-pg b{color:#F2F4F5}
+.acs-pg span{display:block;height:6px;border-radius:9px;background:#232A33;overflow:hidden}.acs-pg i{display:block;height:100%;background:#A47CFF}
+.acs-mis{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.acs-mis a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid #2C333D;color:#F2F4F5;text-decoration:none;font-weight:600}
+.acs-fi{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#141A21;color:#AEB6C0;font-size:13px;line-height:1.45}
+.acs-fi b{display:block;color:var(--c,#F2F4F5);font-size:13.5px;margin-bottom:2px}
+.acs-l b{font-size:16px}.acs-l button{min-height:60px}
+.acs-z{position:fixed;inset:0;z-index:90;display:grid;place-items:center;align-content:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 56px) 12px calc(env(safe-area-inset-bottom,0px) + 24px);background:rgba(5,7,10,.94)}
+.acs-z img{max-width:100%;max-height:80vh;border-radius:12px;object-fit:contain}
+.acs-z p{margin:0;color:#AEB6C0;font-size:13px;text-align:center}
+.acs-z [data-acs-zx]{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;background:#1A2029}
+/* bulle tronquée du repère choisi : inutile quand la fiche affiche le nom entier (le halo reste) */
+html body.acs-on .at-dot.is-spot .at-dot-n{display:none!important}
+/* dézoom : anneaux plus fins ; noms de zones au-dessus des regroupements (l'appui passe au regroupement dessous) */
+html body .at-cl{padding:3px!important}
+html body .at-cl.at-cl--mix{padding:3.5px!important}
+html body .at-lbl{z-index:4;pointer-events:none}
+/* barre des catégories : la dernière puce défile au-delà du bouton Filtres */
+html body .atp-row .atp-cats{scroll-padding-right:120px}
+html body .atp-row .atp-cats>:last-child{margin-right:116px}
+.acs-f .acs-bt{flex-direction:row;align-self:flex-start;gap:0;margin:-6px -10px 0 0}
+/* maquettes 02 à 06 (31/12) : surtitre de catégorie en couleur (doublé du losange), action principale + « Autour » côte à côte */
+.acs-k{text-transform:uppercase;letter-spacing:.4px;font-style:italic;font-weight:800!important;color:var(--c)!important}
+.acs-k{font-size:12.5px!important}
+.acs-t h2{font-size:22px;letter-spacing:-.3px}
+.acs-a .acs-b{border-radius:14px}
+.acs-a .acs-au{flex:0 0 auto;min-width:118px;background:none;border:1.5px solid #3A424D;color:#F2F4F5;font-weight:700}
+.acs-a .acs-au[aria-pressed=true]{border-color:#10E3CC;color:#10E3CC}
+.acs-a .acs-b1 svg{flex:none}
+.acs-ind{display:block}
+/* poignée et commande Réduire : cibles de 44 px (iOS) sans agrandir la fiche */
+.acs-pr{height:40px;margin:-6px -8px -6px}
+.acs-pr .acs-p{height:44px}.acs-pr .acs-p i{margin-top:10px}
+.acs-niv{top:-2px;height:44px}
+/* texte agrandi, petit écran : les deux boutons passent l'un sous l'autre plutôt que de déborder */
+.acs-a{flex-wrap:wrap}.acs-a .acs-b{min-width:0;white-space:normal;text-align:center}
+.acs-a .acs-b1{flex:1 1 160px}.acs-a .acs-au{flex:1 0 auto;min-width:118px;max-width:100%}
+.acs-a .acs-b1~.acs-au{flex:0 1 auto}
+/* lot 2 : « Prochain à trouver » (même série, à vol d'oiseau) et puce « À trouver » */
+.acs-nx{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;margin-top:10px;padding:8px 12px;border-radius:14px;border:1px solid #2C333D;background:#141A21;color:#F2F4F5;text-align:left;font:600 14.5px Inter,system-ui,sans-serif}
+.acs-nx svg{flex:none;color:#10E3CC}.acs-nx span{display:grid;gap:2px}.acs-nx b{font-weight:800}.acs-nx small{color:#8F98A3;font-size:12px;font-weight:500}
+html body .atp-cats .ac-atr[aria-pressed=true]{background:#10E3CC!important;color:#04110F!important;border-color:#10E3CC!important}
+/* liste : le pictogramme garde son carré de 48 px (la règle des textes de ligne l'étirait) */
+.acs-l button>.acs-th{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center}
+.acs-h{flex-wrap:wrap;gap:2px 10px}.acs-h small{font-size:12.5px;color:#8F98A3}
+.acs-d.acs-d--seul{margin-top:10px;color:#E4E8EC;font-size:15.5px;line-height:1.45}

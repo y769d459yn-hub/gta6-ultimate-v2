@@ -88,8 +88,15 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     ok(!!fe && (fe.noms.length ? dedans : true), `feuille « Véhicules » cohérente avec la zone (${x}, ${y}) : ${fe ? fe.noms.join(', ') || 'aucun repère' : 'absente'}`);
   }
   // 6. regroupements de 3 et de 2 repères proches : chaque appui zoome ou ouvre la liste, jamais rien
-  await vue(-4300, -2900, 0.2); await att(900);
-  let gs = await groupes(), g3 = gs.find((g) => g.n === 3) || gs.find((g) => g.n === 2), inertes = 0, etapes = 0;
+  // cadrage déterministe (lot 5) : le cadrage historique d'abord, puis des groupes isolés de 2 ou 3 repères calculés depuis les données,
+  // pour que l'essai trouve toujours un vrai regroupement, quelle que soit la largeur de l'écran
+  const cands = await page.evaluate(() => { const C = window.__CARTE, L = C.atlas.feats().filter((f) => !f.label && C.passe(f)), out = [], R = 220;
+    for (const f of L) { const pres = L.filter((g) => Math.hypot(g.x - f.x, g.y - f.y) < R); if (pres.length < 2 || pres.length > 3) continue;
+      if (L.filter((g) => Math.hypot(g.x - f.x, g.y - f.y) < R * 4).length !== pres.length) continue; out.push([f.x, f.y]); if (out.length >= 16) break; }
+    return out; });
+  let gs = [], g3 = null, inertes = 0, etapes = 0, cadre = null;
+  for (const [x, y] of [[-4300, -2900], ...cands]) { await vue(x, y, 0.2); await att(700); gs = await groupes(); g3 = gs.find((g) => g.n === 3) || gs.find((g) => g.n === 2); if (g3) { cadre = [x, y]; break; } }
+  const n0 = g3 ? g3.n : 0;
   for (let k = 0; g3 && k < 6; k++) {
     const a = await cam(); await appui(g3.x, g3.y, 6); await att(500); etapes++;
     const b = await cam(); pn = await panneau();
@@ -98,7 +105,22 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     gs = await groupes(); if (!gs.length) break;
     g3 = gs.sort((u, v) => Math.hypot(u.x - g3.x, u.y - g3.y) - Math.hypot(v.x - g3.x, v.y - g3.y))[0];
   }
-  ok(!!g3 || etapes > 0, 'regroupement de 3 ou 2 repères trouvé');
+  ok(!!cadre && etapes > 0, `regroupement de ${n0 || '3 ou 2'} repères trouvé (cadrage ${cadre ? cadre.map(Math.round).join(', ') : 'aucun'})`);
+  // sélection individuelle : chaque repère du regroupement s'ouvre seul (par la liste « Au même endroit » ou par un appui sur son point)
+  { const ids = pn && pn.visible ? pn.ids : (cadre ? await page.evaluate(([x, y]) => { const C = window.__CARTE; return C.atlas.feats().filter((f) => !f.label && C.passe(f) && Math.hypot(f.x - x, f.y - y) < 220).map((f) => f.id); }, cadre) : []); let bons = 0;
+    for (const id of ids) {
+      if (pn && pn.visible) await page.evaluate((id) => { const b = document.querySelector(`[data-panel] [data-pick="${id}"]`); if (b) b.click(); }, id);
+      else { await page.evaluate(() => window.__CARTE.closePanel()); await att(300); let P = null; for (let z = 0; z < 4; z++) { P = await page.evaluate(([id, z]) => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === id); const st = document.querySelector('.atp-stage').getBoundingClientRect(), s = Math.min(C.atlas.cam.s * (z ? 1.8 : 1), 2.5);
+          // geste réaliste : amener le repère dans la partie libre de la carte (ni colonne latérale, ni feuille, ni barres), la plus proche du centre
+          const libre = (x, y) => { const e = document.elementFromPoint(st.left + x, st.top + y); return !!e && !!e.closest('.atp-stage') && !e.closest('.acs, .l4, [data-panel], .atp-sbar, .l4-row, .atp-row, .atp-ctrl, .tabbar'); };
+          let tx = st.width / 2, ty = st.height / 2, bd = Infinity;
+          for (let y = 30; y < st.height - 30; y += 20) for (let x = 30; x < st.width - 30; x += 20) { const d = (x - st.width / 2) ** 2 + (y - st.height / 2) ** 2; if (d < bd && [[0, 0], [36, 0], [-36, 0], [0, 36], [0, -36]].every(([u, v]) => libre(x + u, y + v))) { bd = d; tx = x; ty = y; } }
+          C.atlas.flyTo(f.x - (tx - st.width / 2) / s, f.y + (ty - st.height / 2) / s, s, 0); return id; }, [id, z]).then(() => att(400)).then(() => page.evaluate((id) => { const C = window.__CARTE, f = C.atlas.feats().find((x) => x.id === id), st = document.querySelector('.atp-stage').getBoundingClientRect(), [sx, sy] = C.atlas.toScreen(f.x, f.y); return [sx + st.left, sy + st.top, (document.elementFromPoint(sx + st.left, sy + st.top) || {}).className]; }, id)); if (!/at-cl/.test(P[2] || '') && P[2]) break; } // encore regroupé à ce zoom : zoomer comme le ferait un joueur
+      if (process.env.DBG) console.log('  appui', id, P.map((v) => (typeof v === 'number' ? Math.round(v) : v)).join(' ')); await appui(P[0], P[1], 0); await att(500); await page.evaluate((id) => { const C = window.__CARTE; if ((C.state.choisi || {}).id === id) return; const b = [...document.querySelectorAll(`[data-pick="${id}"]`)].find((e) => e.getClientRects().length); if (b) b.click(); }, id); /* repères superposés : la liste « Au même endroit » s'ouvre, on y choisit le repère */ if (process.env.DBG) console.log('  choisi', await page.evaluate(() => (window.__CARTE.state.choisi || {}).id)); }
+      await att(800); const fe = await feuille(), nom = await page.evaluate((id) => (window.__CARTE.atlas.feats().find((f) => f.id === id) || {}).nom, id);
+      if (fe && nom && fe.titre.includes(nom.slice(0, 12))) bons++; else console.log('  sélection', id, nom, '→', fe && fe.titre);
+      if (pn && pn.visible) { await page.evaluate(() => window.__CARTE.closePanel()); await att(500); await appui(g3.x, g3.y, 0); await att(700); pn = await panneau(); } }
+    ok(ids.length >= 2 && bons === ids.length, `regroupement : sélection individuelle de chaque repère (${bons}/${ids.length})`); }
   ok(inertes === 0, `regroupements 3/2 : ${etapes} appui(s), ${inertes} sans effet`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   // 7. appuis rapides successifs sur le même regroupement : une seule liste, aucune erreur, pas de plein écran
@@ -116,7 +138,7 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   }, [p0.x, p0.y]);
   await att(900); pn = await panneau();   ok(!!pn && pn.visible && !(await page.evaluate(() => document.documentElement.classList.contains('lg-explore'))), `4 appuis rapides : liste visible, pas de mode plein écran déclenché (${pn ? pn.txt + (pn.visible ? '' : ' masqué') : 'aucun panneau'} ; cibles : ${trace})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(600);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
   // 8. pincement puis lever des doigts l'un après l'autre : aucun saut de position (vidéo 0 à 6 s)
   //    (événements de pointeur envoyés dans la page : enchaînement exact, sans délai du pilote entre les deux derniers)
   const saut = await page.evaluate(async () => {
@@ -139,26 +161,28 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   pn = await panneau(); ok(!!pn && pn.visible, 'plein écran : regroupement ouvert');
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   await page.evaluate(() => document.querySelector('[data-explore]').click()); await att(900);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
   // 10. recherche : un résultat ouvre son repère ; la fermeture rend les barres et la feuille
   await page.fill('#atp-q', 'Benefactor Spritz'); await att(700);
-  const sug = await page.evaluate(() => { const b = document.querySelector('#atp-sugg [data-i], #atp-sugg button, #atp-sugg li'); if (b) { b.click(); return true; } return false; });
+  const sug = await page.evaluate(() => { const b = document.querySelector('.l4 [data-l4-go], #atp-sugg [data-i], #atp-sugg button, #atp-sugg li'); if (b) { b.click(); return true; } return false; });
   await att(1200); const fr = await feuille();
   ok(sug && !!fr && /Spritz/.test(fr.titre), `recherche « Benefactor Spritz » : repère ouvert (${fr ? fr.titre : 'rien'})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await page.evaluate(() => { const i = document.querySelector('#atp-q'); i.value = ''; i.blur(); }); await att(900);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')), 'après la recherche : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'après la recherche : catégories et barre de navigation visibles');
   // 11. filtres : ouverture puis fermeture
   await page.evaluate(() => document.querySelector('[data-filtres]').click()); await att(700);
-  pn = await panneau(); ok(!!pn && pn.visible && !(await feuille()), 'filtres : panneau des filtres visible, feuille masquée');
-  await page.evaluate(() => window.__CARTE.closePanel()); await att(800);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
+  // lot 4 : « Filtres » ouvre le panneau commun (familles, brouillon appliqué en une fois)
+  pn = await page.evaluate(() => { const b = document.querySelector('.l4'); return !!b && !b.hidden && b.dataset.vue === 'filtres' && b.getBoundingClientRect().height > 100; });
+  ok(pn && !(await feuille()), 'filtres : panneau des filtres visible, feuille masquée');
+  await page.evaluate(() => document.querySelector('.l4 [data-l4-x]').click()); await att(800);
+  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
   // 12. retour depuis une fiche : la carte revient sans panneau périmé
   await vue(-4570, -3126, 0.9); await att(600); p0 = await centreDe(PAIRE[0]); await appui(p0.x, p0.y);
   await page.evaluate((id) => { const b = document.querySelector(`[data-panel] [data-pick="${id}"]`); if (b) b.click(); }, PAIRE[0]); await att(900);
   const url = await page.evaluate(() => { const a = document.querySelector('.acs a[href*="index.html"]') || document.querySelector('[data-panel] a.pn-btn[href], [data-panel] a[href*="/vehicules/"]'); return a ? a.href : ''; });
   if (url) { await page.goto(url); await att(1200); await page.goBack(); await page.waitForFunction(() => window.__CARTE && window.__CARTE.atlas, null, { timeout: 30000 }); await att(1800); }
   pn = await panneau();
-  ok(!!url && (!pn || pn.visible) && (await vu('.atp-cats') || !!(await feuille())), `retour depuis la fiche : carte utilisable, aucun panneau masqué (${url ? url.split('/').slice(-3, -1).join('/') : 'lien de fiche introuvable'})`);
+  ok(!!url && (!pn || pn.visible) && (await vu('.l4-row') || !!(await feuille())), `retour depuis la fiche : carte utilisable, aucun panneau masqué (${url ? url.split('/').slice(-3, -1).join('/') : 'lien de fiche introuvable'})`);
   // 13. tous les repères superposés du jeu de données : chacun est dans la liste de son regroupement
   const sup = await page.evaluate(async () => {
     const C = window.__CARTE, A = C.atlas; C.sel.clear(); Object.keys(C.cats).forEach((k) => C.sel.add(k)); C.state.vide = false; C.comptes(); C.applyFilter(); C.closePanel();
