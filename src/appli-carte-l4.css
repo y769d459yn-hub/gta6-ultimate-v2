@@ -199,3 +199,23 @@ body.l5-choix .atp-stage{cursor:crosshair}
 .l4 #l4-t:focus{outline:none;box-shadow:none}
 .l4-sx{display:block;font-size:13.5px;color:#9AA3AE}
 body:has(.l4:not([hidden])) [data-player-invite]{bottom:auto!important;top:calc(env(safe-area-inset-top,0px) + 128px)!important}
+/* lot 6 : rappel de collecte en pause dans la zone ; colonne du site : la zone n'a pas de croix (la colonne n'est jamais vide) */
+.l4-pause{display:flex;align-items:center;gap:12px;margin:12px 0 4px;padding:12px;border-radius:16px;background:#151E29;border:1px solid #27323F}
+.l4-pause .l4-rt{flex:1;min-width:0}
+.l4.l4-col[data-vue=zone] [data-l4-x]{display:none}
+/* lot 6 · 02 : Mes vues */
+.l6-mv{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin:4px 0 12px;padding:10px 12px;border-radius:16px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;font:inherit;text-align:left;cursor:pointer}
+.l6-mv>span{flex:1;min-width:0;display:grid;gap:2px}.l6-mv b{font-size:16px}.l6-mv small{color:#B6C1CF;font-size:13px}
+.l6-vues{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px}
+.l6-vl{border:1px solid #27323F;border-radius:16px;background:#151E29}
+.l6-vr{display:flex;align-items:center;gap:4px;padding-right:6px}
+.l6-v{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 12px;border:0;background:none;color:#F9FBFE;font:inherit;text-align:left;cursor:pointer;border-radius:16px}
+.l6-v .l4-rt{display:grid;gap:2px;min-width:0}.l6-v b{font-size:16px}.l6-v small{color:#B6C1CF;font-size:13px;line-height:1.35}
+.l6-vm{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px 12px}.l6-vm p{flex-basis:100%;margin:0;color:#F9FBFE;font-size:15px}
+.l6-vm .l6-del{color:#ff8a8a}
+.l6-vide{margin:12px 0;padding:18px;border:1px dashed #27323F;border-radius:16px;text-align:center}.l6-vide b{display:block;font-size:16px;margin-bottom:4px}.l6-vide p{margin:0;color:#B6C1CF;font-size:14px}
+.l6-act{margin:12px 0 4px;padding:12px 14px;border-radius:16px;background:#151E29;border:1px solid #27323F}.l6-act p{margin:0}.l6-act p+p{margin-top:4px;color:#F9FBFE;font-size:15px}
+.l6-nom{display:grid;gap:8px;margin-top:8px}.l6-nom label{font-size:14px;color:#B6C1CF}
+.l6-nom input{min-height:52px;padding:0 14px;border-radius:14px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;font:inherit;font-size:16px}
+.l6-nom input:focus-visible{outline:2px solid #16E6CD;outline-offset:1px}
+body:has(.atp-panel:not([hidden])) .l4-bas{visibility:hidden}

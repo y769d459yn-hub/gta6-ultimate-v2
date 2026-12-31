@@ -10,7 +10,7 @@
 .ac-f{margin-top:10px;width:100%;min-height:44px;border-radius:12px;border:1px solid #262C36;background:#1B2028;color:#FAFAF6;font:inherit;font-weight:700;cursor:pointer}
 .ac-n{position:fixed;z-index:30;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 118px);padding:7px 14px;border-radius:99px;background:#07090Dee;border:1px solid #262C36;color:#FAFAF6;font-size:13px;font-weight:700;pointer-events:none}
 .ac-seg button:focus-visible,.ac-v button:focus-visible,.ac-f:focus-visible{outline:2px solid #12EBD0;outline-offset:2px}
-html[data-appli=carte] [data-solo]{display:none!important} /* remplacé par la pastille et le bloc « Autour de ce repère » */
+[data-solo]{display:none!important} /* remplacé par la pastille et le bloc « Autour de ce repère » */
 /* repères personnels */
 .rp-c{position:absolute;inset:0;pointer-events:none;z-index:4}
 .rp{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;display:flex;flex-direction:column;align-items:center;gap:2px;color:#FFD24A;filter:drop-shadow(0 2px 4px #000)}
@@ -135,7 +135,7 @@ body.acs-on .at-attrib--page,body.acs-full .at-attrib--page{visibility:hidden}
 .acs-l button{min-height:60px;padding:6px 0}.acs-th{width:96px;height:52px}.acs-ct{padding:0 0 4px}.acs-p{height:18px}
 @media (min-width:900px){.acs{left:100px;right:auto;width:420px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);border-radius:22px;border-bottom:1px solid #2C333D}.at-attrib--page{left:100px!important;bottom:16px!important}}
 /* v6 : carte plein écran — en-tête de page masqué (il dépassait en haut à gauche) et commandes sous l'encoche iOS */
-body:has(.atp) .top{display:none!important}
+html[data-appli=carte] body:has(.atp) .top{display:none!important}
 html.est-appli body .atp .atp-top{top:calc(8px + var(--sat,env(safe-area-inset-top,0px)))!important}
 /* v7 (22/12) : barre de toutes les catégories, défilante ; Filtres fixe à droite ; sélection multiple ; couleurs par catégorie */
 html body .atp-row{display:flex!important;align-items:center!important;gap:8px!important;overflow:visible!important}
@@ -308,3 +308,47 @@ html body .atp-cats .ac-atr[aria-pressed=true]{background:#10E3CC!important;colo
 .acs-l button>.acs-th{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center}
 .acs-h{flex-wrap:wrap;gap:2px 10px}.acs-h small{font-size:12.5px;color:#8F98A3}
 .acs-d.acs-d--seul{margin-top:10px;color:#E4E8EC;font-size:15.5px;line-height:1.45}
+/* lot 6 · 01 : action Partager (secondaire, à côté d'Autour) ; vignette agrandissable */
+.acs-a .acs-pt{flex:0 0 auto;min-width:118px;background:none;border:1.5px solid #3A424D;color:#F2F4F5;font-weight:700}
+.acs-phb{position:relative;flex:none;padding:0;border:0;background:none;border-radius:14px;cursor:zoom-in;line-height:0}
+.acs-phb i{position:absolute;right:4px;bottom:4px;display:grid;place-items:center;width:22px;height:22px;border-radius:8px;background:rgba(9,15,23,.82);color:#F9FBFE}
+.acs-phb:focus-visible{outline:2px solid #16E6CD;outline-offset:2px}
+/* lot 6 · 05 : visionneuse sur fond sombre */
+.l6-z{position:fixed;inset:0;z-index:95;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(16px,env(safe-area-inset-left,0px));background:#05080D;color:#F9FBFE;overscroll-behavior:contain;animation:l6f .18s ease-out}
+.l6-zh{display:flex;align-items:flex-start;gap:12px}.l6-zh>div{flex:1;min-width:0}
+.l6-zk{margin:0 0 2px;font:800 italic 13px/1.2 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#16E6CD}
+.l6-zh h2{margin:0;font:800 italic 22px/1.2 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+.l6-zb{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:16px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;cursor:pointer}
+.l6-zb:disabled{opacity:.4;cursor:default}
+.l6-zs{position:relative;overflow:hidden;display:grid;place-items:center;min-height:0;border-radius:18px;background:#090F17;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.l6-zs:focus-visible{outline:2px solid #16E6CD;outline-offset:2px}
+.l6-zs img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center;will-change:transform;pointer-events:none}
+.l6-zc{margin:0;color:#B6C1CF;font-size:14px;text-align:center}
+.l6-zi{margin:0;color:#8995A5;font-size:13px;text-align:center}
+.l6-zt{display:flex;justify-content:center;align-items:center;gap:12px}
+.l6-zp{min-width:84px;height:48px;border-radius:16px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;font:700 15px Inter,system-ui,sans-serif;cursor:pointer}
+@media (min-width:900px){.l6-z{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:48px}}
+/* lot 6 · 06 : feuille de partage */
+.l6-pt{position:fixed;inset:0;z-index:95;display:flex;align-items:flex-end;justify-content:center;background:rgba(5,8,13,.6);animation:l6f .18s ease-out}
+.l6-ptb{width:min(100%,480px);padding:20px 20px calc(env(safe-area-inset-bottom,0px) + 20px);border-radius:24px 24px 0 0;background:#090F17;border:1px solid #27323F;border-bottom:0;color:#F9FBFE;animation:l6m .2s ease-out}
+.l6-po{display:flex;align-items:center;gap:12px;margin:16px 0 12px;padding:12px;border-radius:16px;background:#151E29;border:1px solid #27323F}.l6-po>span{display:grid;gap:2px;min-width:0}.l6-po b{font-size:16px;overflow-wrap:anywhere}.l6-po small{color:#B6C1CF;font-size:13px}
+.l6-pi{flex:none;width:44px;height:44px}
+.l6-pn{margin:0 0 16px;color:#B6C1CF;font-size:15px;line-height:1.45}
+.l6-pm{display:grid;gap:6px;margin-bottom:12px}.l6-pm label{font-size:13px;color:#B6C1CF}.l6-pm input{min-height:48px;padding:0 12px;border-radius:14px;border:1px solid #27323F;background:#151E29;color:#F9FBFE;font:inherit;font-size:15px}
+.l6-pa{display:grid;gap:10px}.l6-pa .acs-b{min-height:52px;white-space:normal}
+@media (min-width:900px){.l6-pt{align-items:center}.l6-ptb{border-radius:24px;border-bottom:1px solid #27323F}}
+@keyframes l6f{from{opacity:0}}@keyframes l6m{from{transform:translateY(16px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.l6-z,.l6-pt,.l6-ptb{animation:none}}
+/* lot 6 · 11 : secret protégé */
+.l6-sp{display:flex;gap:12px;align-items:flex-start;margin:12px 0;padding:14px;border-radius:16px;background:#151E29;border:1px solid #27323F;color:#16E6CD}
+.l6-sp>span{display:grid;gap:4px;color:#F9FBFE}.l6-sp b{font-size:16px}.l6-sp small{color:#B6C1CF;font-size:14px;line-height:1.4}
+.l6-spa{display:grid;gap:10px;margin-top:4px}.l6-spa .acs-b{min-height:52px;white-space:normal}
+.acs:has(.l6-sp) .acs-a{display:none}
+/* lot 6 : petit écran : « Partager » en icône (nom lu par le lecteur d'écran) pour garder une seule rangée d'actions */
+@media (max-width:399px){.acs-a:has(.acs-pt){flex-wrap:nowrap}.acs-a:has(.acs-pt) .acs-b1{flex:1 1 auto;min-width:0;padding:0 10px}.acs-a .acs-pt{flex:0 0 48px;min-width:48px;padding:0}.acs-a .acs-pt span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.acs-a .acs-au{min-width:0;padding:0 12px}}
+@media (orientation:landscape) and (max-height:520px){.acs-a .acs-pt{flex:0 0 48px;min-width:48px;padding:0}.acs-a .acs-pt span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+/* lot 6 : petit téléphone (appli) : la fiche intermédiaire laisse toujours voir le repère choisi au-dessus d'elle ; elle défile
+   en elle-même (essai 320 × 568 : la fiche d'un garage, 368 px, couvrait le repère, déjà au lot 5) */
+@media (max-width:899px) and (orientation:portrait){html[data-appli] .acs:not(.acs-g){max-height:max(220px,calc(100dvh - 310px - env(safe-area-inset-bottom,0px)))}}
+/* lot 6 : téléphone en paysage (appli) : la fiche reste à gauche (la règle « tablette 700–899 px » la centrait et couvrait le repère, déjà au lot 5) */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){html[data-appli] .acs,html[data-appli] .lg-explore .acs{left:calc(8px + var(--sal,env(safe-area-inset-left,0px)));right:auto}}

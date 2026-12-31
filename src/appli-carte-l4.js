@@ -13,6 +13,7 @@
   const page = $('[data-atlas-page]'), panel = $('[data-panel]'); if (!page || !panel) return;
   const SV = (p, s = 20) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   const I = {
+    l6vue: '<path d="M4 5h16v4H4zM4 12h10v7H4zM17 12h3v7h-3z"/>',
     x: '<path d="M6 6l12 12M18 6L6 18"/>', chev: '<path d="M9 6l6 6-6 6"/>', back: '<path d="M15 6l-6 6 6 6"/>', heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     sl: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>', pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
     list: '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>', mark: '<path d="M6 3h12v18l-6-4-6 4z"/>',
@@ -48,6 +49,16 @@
   const picto = (f) => `<span class="l4-pi" style="--c:${coulC(f.cat)}" aria-hidden="true">${(window.LG_PICTOS && !cache(f) && LG_PICTOS.svg(f)) || ic((cats()[f.cat] || {}).icon || 'pin')}</span>`;
 
   // ===== panneau commun =====
+  // lot 6 : sur le site, à partir de 900 px (hors téléphone en paysage), le panneau devient la colonne de travail (carte-site.css) ;
+  // la colonne n'est jamais vide : sans fiche ni autre vue, elle montre « Explorer cette zone »
+  const COL = () => !document.documentElement.dataset.appli && innerWidth >= 900 && !(innerWidth > innerHeight && innerHeight < 520);
+  const acsOuverte = () => { const a = $('.acs'); return !!a && !a.hidden && a.getClientRects().length > 0 && getComputedStyle(a).visibility !== 'hidden' && !document.body.classList.contains('acs-full') && document.body.classList.contains('acs-on'); };
+  // la zone est relevée sur une vue stable (au démarrage, la carte prend d'abord sa vue initiale) : jamais d'actualisation en boucle
+  let tCol = 0, camCol = '';
+  const remplirCol = () => { clearTimeout(tCol); tCol = setTimeout(function essai() {
+    if (!(COL() && box.hidden && panel.hidden && !acsOuverte() && typeof ouvrirZone === 'function' && C.atlas)) return;
+    const c = C.atlas.cam, k = [c.x, c.y, c.s].map((v) => v.toFixed(2)).join(); if (k !== camCol) { camCol = k; tCol = setTimeout(essai, 200); return; }
+    zn = null; ouvrirZone({ neuf: true, focus: false }); }, 120); };
   const box = document.createElement('section'); box.className = 'l4'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-labelledby', 'l4-t');
   box.innerHTML = '<div class="l4-pr" aria-hidden="true"><i></i></div><div class="l4-c"></div>'; document.body.append(box);
   const corps = $('.l4-c', box);
@@ -57,7 +68,10 @@
     vue = v; box.dataset.vue = v; corps.innerHTML = html; box.hidden = false; document.body.classList.add('l4-on'); document.body.classList.toggle('l4-haut', !!o.haut);
     if (!o.garderDefil) corps.scrollTop = 0;
     if (o.focus !== false) { const h = $('#l4-t', box); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
+    box.classList.toggle('l4-col', COL()); majColH();
   };
+  // hauteur de la tête de colonne (recherche + pastilles, qui peuvent passer sur deux lignes) : le panneau commence juste dessous
+  function majColH() { if (!COL()) return; const st = $('.atp'), r = $('.l4-row'); if (!st || !r || !r.getClientRects().length) return; const h = Math.round(r.getBoundingClientRect().bottom - st.getBoundingClientRect().top + 12); if (h > 60 && h < 400) document.documentElement.style.setProperty('--colh', h + 'px'); }
   function fermer(annuler = true) {
     if (box.hidden) return;
     const v0 = vue;
@@ -71,9 +85,10 @@
     if (d0 && d0.isConnected && d0 !== document.body) d0.focus({ preventScroll: true }); d0 = null;
     document.body.classList.remove('acs-full'); if (window.__ACS_VOIR && panel.hidden) window.__ACS_VOIR();
     majBarre(); if (typeof relancerTrace === 'function') relancerTrace();
+    remplirCol();
   }
   const tete = (t, sous, o = {}) => `<div class="l4-h">${o.retour ? `<button type="button" class="l4-i" data-l4-ret aria-label="Retour">${SV(I.back, 22)}</button>` : ''}<div class="l4-ht">${o.kick ? `<p class="l4-k" style="--c:${o.kc || '#12EBD0'}">${esc(o.kick)}</p>` : ''}<h2 id="l4-t">${esc(t)}</h2>${sous ? `<p class="l4-s">${sous}</p>` : ''}</div>${o.droite || ''}<button type="button" class="l4-i" data-l4-x aria-label="Fermer">${SV(I.x, 22)}</button></div>`;
-  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) { e.stopPropagation(); fermer(); } }, true);
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden && !document.querySelector('.l6-z, .l6-pt')) { e.stopPropagation(); if (COL() && vue === 'zone') return; fermer(); } }, true); // la visionneuse et le partage, au-dessus, se ferment d'abord
   box.addEventListener('click', (e) => {
     if (e.target.closest('[data-l4-x]')) { fermer(); return; }
     if (e.target.closest('[data-l4-ret]') && retour) { const r = retour; retour = null; r(); }
@@ -88,7 +103,7 @@
   // ===== 01 : barre « Filtres · À trouver · Favoris », puis les catégories actives (retirables) =====
   const top = $('.atp-top'), row = document.createElement('div'); row.className = 'l4-row'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Filtres et raccourcis');
   if (top) { const r0 = $('.atp-row', top); (r0 || top).before(row); }
-  function majBarre() {
+  function majBarre() { setTimeout(majColH, 0);
     const actives = C.state.vide || C.state.solo ? [] : [...C.sel], toutes = actives.length === Object.keys(cats()).length;
     const n = (toutes ? 0 : actives.length) + Object.values(C.subs).filter((s) => s && s.size).length + (C.opt.sect ? 1 : 0);
     const chips = toutes ? '' : actives.map((k) => `<button type="button" class="l4-chip l4-chip--c" data-l4-cx="${k}" style="--c:${coulC(k)}" aria-label="Retirer le filtre ${esc((cats()[k] || {}).court || k)}">${ic((cats()[k] || {}).icon)}<span>${esc((cats()[k] || {}).court || k)}</span>${SV(I.x, 14)}</button>`).join('');
@@ -148,6 +163,7 @@
     }).join('');
     const S = secteurs();
     ouvrir('filtres', `${tete('Filtres', '', { retour: !!retour, droite: '<button type="button" class="l4-lnk" data-l4-raz>Réinitialiser</button>' })}
+      <button type="button" class="l6-mv" data-l6-vues>${SV(I.l6vue, 20)}<span><b>Mes vues</b><small>${(() => { const n = lireVues().length; return n ? pl(n, 'vue enregistrée', 'vues enregistrées') : 'Enregistre tes filtres pour les retrouver'; })()}</small></span>${SV(I.chev, 18)}</button>
       <label class="l4-sel">${SV(I.pin, 20)}<span class="sr-only">Région ou secteur</span><select data-l4-sect><option value="">Toutes les régions</option>${S.map(([s, n]) => `<option value="${esc(s)}"${s === b.sect ? ' selected' : ''}>${esc(s)} (${fmt(n)})</option>`).join('')}</select>${SV('<path d="M6 9l6 6 6-6"/>', 20)}</label>
       <button type="button" class="l4-cb l4-cb--atr" role="checkbox" aria-checked="${b.cacheT}" data-l4-batr><i aria-hidden="true">${SV(I.ok, 14)}</i><span>À trouver : masquer les objets déjà trouvés</span></button>
       <ul class="l4-fams">${lignes}</ul>
@@ -178,6 +194,82 @@
     C.comptes(); C.applyFilter(); fermer(false); if (C.sel.size) C.fitResults();
     dire(`${pl(C.resultats().length, 'repère affiché', 'repères affichés')}`);
   }
+
+  // ===== lot 6 · 02 : Mes vues =====
+  // une vue = catégories, sous-types, secteur et option « À trouver » ; jamais de recherche libre, de secret révélé ni de
+  // donnée d'un autre compte : stockage local séparé par profil (invité / compte), sur cet appareil seulement
+  const uidV = () => { try { return localStorage.getItem('lg:sb-uid') || 'invite'; } catch (e) { return 'invite'; } };
+  const KV = () => 'gf:carte-vues:' + uidV(), MAXV = 20;
+  let vuesOk = true, vMenu = '', vNom = null;
+  const lireVues = () => { try { const m = JSON.parse(localStorage.getItem(KV()) || 'null'); vuesOk = true; return m && m.v === 1 && Array.isArray(m.vues) ? m.vues.filter((v) => v && v.id && v.nom) : []; } catch (e) { vuesOk = false; return []; } };
+  const ecrireVues = (L) => { try { localStorage.setItem(KV(), JSON.stringify({ v: 1, vues: L })); vuesOk = true; return true; } catch (e) { vuesOk = false; return false; } };
+  const versVue = (b) => ({ cats: [...b.sel].filter((c) => cats()[c]).sort(), subs: Object.fromEntries(Object.entries(b.subs).filter(([k, x]) => x && x.size && b.sel.has(k)).map(([k, x]) => [k, [...x].map(String).sort()])), sect: b.sect || '', atr: !!b.cacheT });
+  const cleV = (v) => JSON.stringify({ cats: v.cats || [], subs: v.subs || {}, sect: v.sect || '', atr: !!v.atr });
+  // identifiants devenus obsolètes (catégorie, sous-type ou secteur retirés) : ignorés, et signalés dans le résumé
+  const depuisVue = (v) => { const K = cats(), sel = new Set((v.cats || []).filter((c) => K[c])), subs = {};
+    Object.entries(v.subs || {}).forEach(([k, L]) => { if (!sel.has(k)) return; const ok = new Set((K[k].sous || []).map((x) => String(x.id))), S2 = new Set((L || []).map(String).filter((x) => ok.has(x))); if (S2.size) subs[k] = S2; });
+    const S0 = secteurs().map(([x]) => x), sect = S0.includes(v.sect) ? v.sect : '';
+    return { sel, subs, sect, cacheT: !!v.atr, ouv: new Set(), perdu: (v.cats || []).some((c) => !K[c]) || (!!v.sect && !sect) }; };
+  const resumeV = (v) => { const d = depuisVue(v), K = cats();
+    const noms = [...d.sel].flatMap((c) => d.subs[c] ? [...d.subs[c]].map((x) => ((K[c].sous || []).find((y) => String(y.id) === x) || {}).nom).filter(Boolean) : [K[c].court || K[c].nom]);
+    const t = !noms.length ? 'Aucune catégorie' : noms.length > 3 ? `${noms.slice(0, 3).join(', ')} +${noms.length - 3}` : noms.join(', ');
+    return [t, d.sect || 'Toute la carte', d.cacheT ? 'À trouver' : '', d.perdu ? 'éléments retirés ignorés' : ''].filter(Boolean).join(' · '); };
+  function ouvrirVues(o = {}) {
+    const L = lireVues(), act = versVue(brouillon || copie()), dejaV = L.find((v) => cleV(v) === cleV(act));
+    retour = () => ouvrirFiltres();
+    const ligneV = (v) => `<li class="l6-vl${vMenu === v.id ? ' is-ouv' : ''}"><div class="l6-vr"><button type="button" class="l6-v" data-l6-app="${esc(v.id)}"><span class="l4-fi" style="--c:#16E6CD">${SV(I.l6vue, 20)}</span><span class="l4-rt"><b>${esc(v.nom)}</b><small>${esc(resumeV(v))}</small></span></button>
+        <button type="button" class="l4-i" data-l6-menu="${esc(v.id)}" aria-expanded="${vMenu === v.id}" aria-label="Options de la vue ${esc(v.nom)}">${SV('<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>', 20)}</button></div>
+        ${vMenu === v.id ? `<div class="l6-vm" role="group" aria-label="Options de ${esc(v.nom)}">${o.conf === v.id ? `<p>Remplacer « ${esc(v.nom)} » par les filtres actuels ?</p><button type="button" class="l4-b2" data-l6-rempl2="${esc(v.id)}">Remplacer</button><button type="button" class="l4-b2" data-l6-menu="${esc(v.id)}">Annuler</button>`
+          : `<button type="button" class="l4-b2" data-l6-ren="${esc(v.id)}">Renommer</button><button type="button" class="l4-b2" data-l6-rempl="${esc(v.id)}"${cleV(v) === cleV(act) ? ' aria-disabled="true"' : ''}>Remplacer</button><button type="button" class="l4-b2 l6-del" data-l6-del="${esc(v.id)}">Supprimer</button>`}</div>` : ''}</li>`;
+    ouvrir('vues', `${tete('Mes vues', 'Retrouve tes filtres en un geste.', { kick: 'Filtres', retour: true })}
+      ${vuesOk ? '' : '<p class="l4-sx">Stockage indisponible sur cet appareil : les vues ne peuvent pas être enregistrées.</p>'}
+      ${L.length ? `<ul class="l6-vues">${L.map(ligneV).join('')}</ul>` : '<div class="l6-vide"><b>Aucune vue enregistrée</b><p>Choisis tes filtres, puis enregistre-les ici pour les retrouver en un geste. Elles restent sur cet appareil.</p></div>'}
+      <div class="l6-act"><p class="l4-k">Filtres actuels</p><p>${esc(resumeV(act))}</p></div>
+      <div class="l4-pied"><button type="button" class="l4-p" data-l6-save${!vuesOk || !act.cats.length || dejaV || L.length >= MAXV ? ' aria-disabled="true"' : ''}>${dejaV ? `Déjà enregistrée : ${esc(dejaV.nom)}` : L.length >= MAXV ? `${MAXV} vues au maximum` : 'Enregistrer cette vue'}</button></div>`, { garderDefil: !!o.garder, focus: o.focus });
+  }
+  function ouvrirNomVue(id) {
+    const v = id ? lireVues().find((x) => x.id === id) : null; vNom = { id: v ? v.id : '' };
+    retour = () => ouvrirVues();
+    ouvrir('vuenom', `${tete(v ? 'Renommer la vue' : 'Nouvelle vue', v ? '' : resumeV(versVue(brouillon || copie())), { kick: 'Mes vues', retour: true })}
+      <form class="l6-nom" data-l6-form><label for="l6-n">Nom de la vue</label><input id="l6-n" maxlength="40" required autocomplete="off" enterkeyhint="done" value="${esc(v ? v.nom : '')}" placeholder="Ex. : cartes à trouver à Vice City"><div class="l4-pied"><button type="submit" class="l4-p">Enregistrer</button></div></form>`, { focus: false });
+    setTimeout(() => { const i = $('#l6-n', box); if (i) i.focus(); }, 60);
+  }
+  function appliquerVue(v) {
+    const d = depuisVue(v), avant = copie(); delete d.perdu;
+    brouillon = d; const cam = camDe();
+    // même appliquer que les filtres, sans recadrer : le cadrage est gardé quand la vue a des repères dans la zone visible
+    const b = brouillon; brouillon = null;
+    C.unsolo(); C.state.pop = ''; C.state.lq = ''; C.sel.clear(); b.sel.forEach((c) => cats()[c] && C.sel.add(c)); Object.keys(C.subs).forEach((k) => delete C.subs[k]);
+    Object.entries(b.subs).forEach(([k, x]) => { if (x.size && C.sel.has(k)) C.subs[k] = new Set(x); });
+    C.opt.sect = b.sect; C.opt.cacheT = b.cacheT; C.state.vide = !C.sel.size; C.comptes(); C.applyFilter(); fermer(false);
+    const bx = cadreUtile(); if (C.sel.size && !reels().some((f) => C.passe(f) && dansB(f, bx))) C.fitResults();
+    C.snack(`Vue « ${v.nom} » appliquée`, () => { brouillon = avant; appliquer(); if (!memeCam(camDe(), cam)) C.atlas.flyTo(cam.x, cam.y, cam.s, 0.35); });
+    dire(`Vue ${v.nom} appliquée : ${pl(C.resultats().length, 'repère affiché', 'repères affichés')}`);
+  }
+  box.addEventListener('click', (e) => {
+    const t = e.target.closest('button'); if (!t) return;
+    if (t.hasAttribute('data-l6-vues') && vue === 'filtres') { vMenu = ''; return ouvrirVues(); }
+    if (!['vues', 'vuenom'].includes(vue) || t.getAttribute('aria-disabled') === 'true') return;
+    const L = lireVues(), id = t.dataset.l6App || t.dataset.l6Menu || t.dataset.l6Ren || t.dataset.l6Rempl || t.dataset.l6Rempl2 || t.dataset.l6Del, v = L.find((x) => x.id === id);
+    const garde = () => { const y = corps.scrollTop; ouvrirVues({ garder: true, focus: false }); corps.scrollTop = y; const n = id && $(`[data-l6-menu="${CSS.escape(id)}"]`, box); if (n) n.focus({ preventScroll: true }); };
+    if (t.hasAttribute('data-l6-save')) return ouvrirNomVue('');
+    if (t.dataset.l6App && v) return appliquerVue(v);
+    if (t.dataset.l6Menu) { vMenu = vMenu === id ? '' : id; return garde(); }
+    if (t.dataset.l6Ren && v) return ouvrirNomVue(id);
+    if (t.dataset.l6Rempl && v) { const y = corps.scrollTop; ouvrirVues({ garder: true, conf: id, focus: false }); corps.scrollTop = y; const n = $(`[data-l6-rempl2="${CSS.escape(id)}"]`, box); if (n) n.focus(); return; }
+    if (t.dataset.l6Rempl2 && v) { Object.assign(v, versVue(brouillon || copie()), { t: Date.now() }); vMenu = ''; ecrireVues(L); dire(`Vue ${v.nom} remplacée`); return garde(); }
+    if (t.dataset.l6Del && v) { const i = L.indexOf(v); L.splice(i, 1); vMenu = ''; ecrireVues(L); garde();
+      C.snack(`Vue « ${v.nom} » supprimée`, () => { const M = lireVues(); if (!M.some((x) => x.id === v.id)) { M.splice(Math.min(i, M.length), 0, v); ecrireVues(M); } if (vue === 'vues') ouvrirVues({ garder: true, focus: false }); }); }
+  });
+  box.addEventListener('submit', (e) => {
+    if (!e.target.matches('[data-l6-form]')) return; e.preventDefault();
+    const nom = $('#l6-n', box).value.replace(/\s+/g, ' ').trim().slice(0, 40); if (!nom) return;
+    const L = lireVues();
+    if (vNom && vNom.id) { const v = L.find((x) => x.id === vNom.id); if (v) v.nom = nom; }
+    else L.push({ id: 'v' + Date.now().toString(36), nom, ...versVue(brouillon || copie()), t: Date.now() });
+    if (!ecrireVues(L)) { dire('Enregistrement impossible : stockage indisponible'); }
+    vNom = null; vMenu = ''; ouvrirVues(); dire(`Vue ${nom} enregistrée`);
+  });
 
   // ===== 03 : recherche transversale (la recherche de carte.js, présentée avec sa portée) =====
   const input = $('#atp-q'), sugg = $('#atp-sugg');
@@ -359,10 +451,14 @@
   function cadreUtile() {
     const st = stage().getBoundingClientRect(), A = C.atlas;
     const haut = Math.max(st.top, ...['.atp-sbar', '.l4-row'].map((q) => { const e = $(q); return e && e.getClientRects().length ? e.getBoundingClientRect().bottom : 0; }));
-    const lim = [st.bottom]; const bb = $('.l4-bas'); if (bb && getComputedStyle(bb).visibility !== 'hidden') lim.push(bb.getBoundingClientRect().top);
-    if (!box.hidden) lim.push(box.getBoundingClientRect().top); const tb = $('.tabbar'); if (tb && tb.getClientRects().length) lim.push(tb.getBoundingClientRect().top);
+    // limites basses : seulement ce qui couvre réellement le bas de la carte (une colonne ancrée à gauche n'en fait pas partie)
+    const enBas = (e) => { if (!e || e.hidden || !e.getClientRects().length || getComputedStyle(e).visibility === 'hidden') return null; const r = e.getBoundingClientRect(); if (!r.height || (r.left <= st.left + 120 && r.right < st.left + st.width * 0.6 && r.height > st.height * 0.4)) return null; return r.top; };
+    const lim = [st.bottom, enBas($('.l4-bas')), enBas(box), enBas($('.tabbar'))].filter((v) => v != null);
     const bas = Math.max(haut + 40, Math.min(...lim));
-    const [x0, y1] = A.toWorld(0, haut - st.top), [x1, y0] = A.toWorld(st.width, bas - st.top);
+    // colonne ou panneau ancré à gauche (site sur ordinateur, appli sur tablette) : la partie couverte n'est pas « visible »
+    let gauche = st.left; if (COL()) gauche = Math.max(gauche, Math.round(Math.min(420, Math.max(380, innerWidth * 0.28))));
+    ['.l4', '.acs', '.atp-panel'].forEach((q) => { const e = $(q); if (!e || e.hidden || !e.getClientRects().length || getComputedStyle(e).visibility === 'hidden') return; const r = e.getBoundingClientRect(); if (r.left <= st.left + 120 && r.right < st.left + st.width * 0.6 && r.height > st.height * 0.4) gauche = Math.max(gauche, r.right); });
+    const [x0, y1] = A.toWorld(gauche - st.left, haut - st.top), [x1, y0] = A.toWorld(st.width, bas - st.top);
     return [Math.min(x0, x1), Math.min(y0, y1), Math.max(x0, x1), Math.max(y0, y1)];
   }
   const camDe = () => { const c = C.atlas.cam; return { x: c.x, y: c.y, s: c.s }; };
@@ -371,6 +467,10 @@
   const admisCol = (f) => admis(f) && !f.hv && !f.cx;
   let surFermer = null; // action à la fermeture du panneau (retour exact au cadrage)
 
+  // collecte en pause : rappel discret dans la zone (reprise sans l'imposer)
+  const pauseCarte = () => { const s0 = typeof lireSes === 'function' ? lireSes() : null; if (!s0 || (ses && ses.actif) || !s0.et || !s0.et.length) return '';
+    const F = C.atlas.feats(), tr = (k) => F.some((f) => (f.cg || f.id) === k && C.trouves.has(f.id)), a = s0.et.filter((e) => tr(e.k)).length;
+    return `<div class="l4-pause"><span class="l4-fi" style="--c:${coulC('collection')}">${SV('<path d="M9 5v14M15 5v14"/>', 18)}</span><span class="l4-rt"><b>Collecte en pause</b><small>${a} sur ${s0.et.length} trouvé${a > 1 ? 's' : ''}</small></span><button type="button" class="l4-b2 l4-b2--s" data-l5-chipz>Reprendre</button></div>`; };
   // ----- 01 : explorer cette zone -----
   let zn = null; // { cam, b, portee, ouv:Set, choisi, bouge }
   function ouvrirZone(o = {}) {
@@ -392,11 +492,13 @@
     const vide = `<div class="l4-vide"><p>Aucun repère ${zn.portee === 'zone' ? 'dans cette zone' : 'sur la carte'} avec tes filtres actuels.</p>${zn.portee === 'zone' ? '<button type="button" class="l4-b2" data-l5-large>Élargir la zone</button><button type="button" class="l4-b2" data-l5-port="partout">Voir partout</button>' : '<button type="button" class="l4-b2" data-l4="filtres-z">Modifier les filtres</button>'}</div>`;
     ouvrir('zone', `${tete(pl(n, 'repère'), 'Selon tes filtres actuels', { kick: zn.portee === 'zone' ? 'Zone visible' : 'Toute la carte', kc: coulC('collection') })}${seg}${maj}
       ${n ? `<ul class="l4-fams">${lignes}</ul>` : vide}
-      <div class="l4-pied">${n ? `<button type="button" class="l4-p" data-l5-liste>${n === 1 ? 'Voir le repère' : `Voir les ${fmt(n)} repères`}</button>` : ''}</div>`, { garderDefil: !!o.garder });
+      ${pauseCarte()}
+      <div class="l4-pied">${n ? `<button type="button" class="l4-p" data-l5-liste>${n === 1 ? 'Voir le repère' : `Voir les ${fmt(n)} repères`}</button>` : ''}</div>`, { garderDefil: !!o.garder, focus: o.focus });
     dire(`${zn.portee === 'zone' ? 'Zone visible' : 'Toute la carte'} : ${pl(n, 'repère')}`);
   }
   box.addEventListener('click', (e) => {
     if (vue !== 'zone' || !zn) return; const t = e.target.closest('button'); if (!t) return;
+    if (t.hasAttribute('data-l5-chipz')) { ouvrirReprise(); return; }
     if (t.dataset.l5Fam) { const k = t.dataset.l5Fam; zn.ouv.has(k) ? zn.ouv.delete(k) : zn.ouv.add(k); ouvrirZone({ garder: true }); return; }
     if (t.dataset.l5Port) { zn.portee = t.dataset.l5Port; ouvrirZone({ garder: true }); return; }
     if (t.hasAttribute('data-l5-maj')) { const p = zn.portee; zn = null; ouvrirZoneDepuisCarte(p); return; }
@@ -528,7 +630,10 @@
   }
   function ouvrirEtapes() {
     const n = ses.et.length, nomS = NOM_S(ses.serie), lib = { ok: 'Trouvé', cur: 'En cours', pas: 'Passée', todo: 'À trouver' };
-    ouvrir('etapes', `${tete('Étapes de la collecte', `${nomS} · ${pl(n, 'étape')}`, { retour: true })}<ol class="l4-l l4-et">${ses.et.map((e, i) => { const f = featDe(e.id), s = etatEt(i); return `<li><button type="button" class="l4-r" data-l5-va="${i}"${s === 'ok' ? ' aria-disabled="true"' : ''}><span class="l4-n l4-n--${s}">${s === 'ok' ? SV(I.ok, 14) : i + 1}</span><span class="l4-rt"><b>${esc(f ? titre(f) : 'Objet retiré des données')}</b><small>${lib[s]}${f ? ' · ' + esc(secteurTxt(f) || 'Secteur non précisé') : ''}</small></span></button></li>`; }).join('')}</ol>`);
+    ouvrir('etapes', `${tete('Étapes de la collecte', `${nomS} · ${pl(n, 'étape')}`, { retour: true })}<ol class="l4-l l4-et">${ses.et.map((e, i) => { const f = featDe(e.id), s = etatEt(i); return `<li><button type="button" class="l4-r" data-l5-va="${i}"${s === 'ok' ? ' aria-disabled="true"' : ''}><span class="l4-n l4-n--${s}">${s === 'ok' ? SV(I.ok, 14) : i + 1}</span><span class="l4-rt"><b>${esc(f ? titre(f) : 'Objet retiré des données')}</b><small>${lib[s]}${f ? ' · ' + esc(secteurTxt(f) || 'Secteur non précisé') : ''}</small></span></button></li>`; }).join('')}</ol>
+      <p class="l4-sx">Ordre conseillé à vol d’oiseau, pas un itinéraire.</p>
+      <div class="l4-act"><button type="button" class="l4-b2" data-l5-pause>${SV('<path d="M9 5v14M15 5v14"/>', 18)}Mettre en pause</button><button type="button" class="l4-b2" data-l5-stop>Arrêter</button></div>
+      <div class="l4-conf" hidden><p>Arrêter la collecte ? Seule la collecte en cours est effacée, ta progression reste intacte.</p><div class="l4-act"><button type="button" class="l4-p l4-p--2" data-l5-stopok>Arrêter la collecte</button><button type="button" class="l4-b2" data-l5-stopnon>Annuler</button></div></div>`);
     retour = () => ouvrirSuivi(); relancerTrace();
   }
   function pause(msg = true) { if (!ses) return; ses.actif = false; ecrireSes(); fermer(false); relancerTrace(); majBarre(); if (msg) dire('Collecte en pause : tu peux la reprendre plus tard'); }
@@ -554,7 +659,7 @@
     if (t.hasAttribute('data-l5-stopok')) { arreter(); return; }
     if (t.hasAttribute('data-l5-rep')) { ses.actif = true; ecrireSes(); majBarre(); const r = ses.cur; allerEtape(etatEt(r) === 'ok' ? Math.max(0, prochaine(r)) : r, true); return; }
     if (t.hasAttribute('data-l5-stop')) { const z = $('.l4-conf', box); if (z) z.hidden = false; t.hidden = true; return; }
-    if (t.hasAttribute('data-l5-stopnon')) { ouvrirReprise(); return; }
+    if (t.hasAttribute('data-l5-stopnon')) { if (vue === 'etapes') { const z = $('.l4-conf', box), s0 = $('[data-l5-stop]', box); if (z) z.hidden = true; if (s0) { s0.hidden = false; s0.focus(); } return; } ouvrirReprise(); return; }
   });
   // reprise : réconciliation avec les données et la progression actuelles (objets trouvés ailleurs, retirés ou déplacés), expliquée
   function reconcilier(s) {
@@ -597,10 +702,13 @@
       let m = null; try { m = JSON.parse(localStorage.getItem('gf:carte-filtres') || 'null'); } catch (e) { /* */ }
       const lien = ['cat', 'f', 'focus', 'gerer', 'glitch', 'mission', 'pop', 'region', 'sc', 'sect', 'perso', 'q'].some((k) => new URLSearchParams(location.search).has(k));
       if (!lien && (!m || !(m.cats || []).length) && C.state.vide) { C.unsolo(); Object.keys(cats()).forEach((k) => C.sel.add(k)); C.state.vide = false; C.comptes(); C.applyFilter(); }
-      majBarre();
+      majBarre(); majColH(); remplirCol();
     }, 30);
   };
-  new MutationObserver(() => { if (panel.hidden && ses && ses.fiche) { ses.fiche = false; setTimeout(() => { if (ses && box.hidden) { ses.actif = true; ouvrirSuivi(); } }, 380); } }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+  // colonne du site : dès qu'aucune fiche ni vue n'occupe la colonne, la zone visible y revient (sans prendre le focus)
+  new MutationObserver(() => { if (COL() && box.hidden) remplirCol(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  addEventListener('resize', () => { box.classList.toggle('l4-col', COL()); majColH(); if (COL()) remplirCol(); }, { passive: true });
+  new MutationObserver(() => { if (panel.hidden) remplirCol(); if (panel.hidden && ses && ses.fiche) { ses.fiche = false; setTimeout(() => { if (ses && box.hidden) { ses.actif = true; ouvrirSuivi(); } }, 380); } }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
   { const v0 = window.__CARTE_VUE; window.__CARTE_VUE = () => { if (v0) v0(); surVue(); }; }
   { const i0 = window.__CARTE_INIT; window.__CARTE_INIT = (a) => { if (i0) i0(a); demarrer(a); }; }
   if (C.atlas) demarrer(C.atlas); else majBarre();

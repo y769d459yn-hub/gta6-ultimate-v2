@@ -104,10 +104,11 @@
     atlas = window.Atlas(stage, {
       root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
       vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
-      onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); return r; },
+      onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },
       obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-cr, .tabbar')],
-      onRegion: openRegion, onBlank: () => { menuReg(false); closePanel(); }, onView: countView, onCluster: openCluster
+      onRegion: openRegion, onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); }, onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }
     });
+    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);
     atlas.setCommu(commu); atlas.markFound(trouves);
     // recherches populaires sans aucun repère : masquées
     $$('[data-pop]').forEach((b) => { const p = (OPT.populaires || []).find((x) => x.id === b.dataset.pop); if (!p || !nPop(p)) b.hidden = true; });
@@ -278,8 +279,14 @@
   // travail non urgent repoussé après l'affichage de la réponse (l'interaction se termine plus vite)
   const COLL = new Intl.Collator('fr').compare;
   const apresAffichage = (fn) => requestAnimationFrame(() => setTimeout(fn, 0));
+  // lot 6 : site sur ordinateur, colonne de travail à gauche (carte-site.css) ; la carte se cadre dans la partie libre
+  const colonne = () => !document.documentElement.dataset.appli && ECR.w >= 900 && !cote() && !document.documentElement.classList.contains('lg-explore');
+  const largeurCol = () => Math.round(Math.min(420, Math.max(380, ECR.w * 0.28)));
   function padding() {
-    if (cote()) return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: 10, right: panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16 };
+    if (colonne()) return { top: 20, bottom: 40, left: largeurCol() + 20, right: 76 };
+    // téléphone en paysage : la fiche occupe la gauche dans l'appli, la droite sur le site (lot 6)
+    if (cote()) { const lp = panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16, g = !!document.documentElement.dataset.appli;
+      return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: g ? lp : 10, right: g ? 10 : lp }; }
     return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 10, bottom: mobile() ? 130 : 70, left: 10, right: mobile() ? 10 : (panel.hidden ? 70 : 430) };
   }
 
@@ -405,9 +412,16 @@
     setTimeout(() => {
       const r = atlas.stage.getBoundingClientRect(), [sx, sy] = atlas.toScreen(f.x, f.y), [fx, fy] = atlas.toScreen(atlas.cam.x, atlas.cam.y);
       const hautEl = $('.atp-top'), haut = (hautEl ? hautEl.getBoundingClientRect().bottom - r.top : 80) + 28;
-      const bas = (!panel.hidden && mobile() ? panel.getBoundingClientRect().top - r.top : r.height - 150) - 28;
-      if (sy >= haut && sy <= bas && sx >= 36 && sx <= r.width - 36) return;
-      const tx = r.width / 2, ty = bas > haut ? (haut + bas) / 2 - 18 : r.height / 2;
+      // lot 6 : la fiche réellement affichée (bandeau commun .acs) et, sur ordinateur, la colonne de travail limitent la partie libre
+      const sh = document.querySelector('.acs'), acs = sh && !sh.hidden && document.body.classList.contains('acs-on') && sh.getClientRects().length ? sh.getBoundingClientRect() : null;
+      const bas = (acs && mobile() ? acs.top - r.top : !panel.hidden && mobile() ? panel.getBoundingClientRect().top - r.top : r.height - 150) - 28;
+      // téléphone en paysage : la fiche est à gauche (appli) ou à droite (site) ; la partie libre est de l'autre côté
+      const acsG = acs && cote() && acs.left < r.left + r.width / 3, acsD = acs && cote() && !acsG;
+      const gauche = colonne() ? largeurCol() + 36 : acsG ? acs.right - r.left + 28 : 36, droite = acsD ? acs.left - r.left - 28 : r.width - 36;
+      // colonne du site (maquette 09) : l'objet choisi est centré dans la partie libre, sauf s'il en occupe déjà le cœur
+      const cx0 = (gauche + droite) / 2, cy0 = (haut + bas) / 2;
+      if (colonne() ? Math.abs(sx - cx0) <= (droite - gauche) * 0.18 && Math.abs(sy - cy0) <= (bas - haut) * 0.18 : sy >= haut && sy <= bas && sx >= gauche && sx <= droite) return;
+      const tx = (gauche + droite) / 2, ty = bas > haut ? (haut + bas) / 2 - 18 : r.height / 2;
       atlas.flyTo(f.x - (tx - fx) / atlas.cam.s, f.y + (ty - fy) / atlas.cam.s, atlas.cam.s, .5);
     }, attente);
   }
@@ -451,7 +465,8 @@
     const t = trouves.has(f.id), fv = estFav(f), st = statutDe(f), S = STATUTS[st] || {};
     const lieuNom = nomsListe[f.nom] > 1 ? (f.zone || f.lieuNom || secteur(f) || '') : '';
     const meta = [escH(sousNom(f)), f.rar ? `<em class="pn-r-rar">${escH(f.rar === '#' ? 'Rare' : f.rar)}</em>` : '', !['probable', 'capture', 'releve'].includes(st) ? `<em class="pn-r-st" style="--c:${S.c}">${ic(S.ic)}${escH(S.n)}</em>` : ''].filter(Boolean).join('<i>·</i>');
-    return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${vignette(f)}<span class="pn-r-b"><b>${escH(f.nom)}${lieuNom ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
+    const cachR = !!(window.__CARTE_CACHE && window.__CARTE_CACHE(f)); // lot 6 · 11 : secret protégé, même dans les listes
+    return `<li class="pn-r${t ? ' is-found' : ''}"><button type="button" data-pick="${escH(f.id)}">${cachR ? `<span class="pn-r-t" style="--c:${(cats[f.cat] || {}).color}">${ic("eye")}</span>` : vignette(f)}<span class="pn-r-b"><b>${cachR ? 'Secret à découvrir' : escH(f.nom)}${lieuNom && !cachR ? `<span class="pn-r-z"> · ${escH(lieuNom)}</span>` : ''}</b><small>${cachR ? 'Touche pour choisir de le révéler' : escH(court(f))}</small><span class="pn-r-m">${meta}</span></span><span class="pn-r-s">${t ? `<span class="pn-r-ok" title="Déjà trouvé">${ic('check')}</span>` : ''}${fv ? `<span class="pn-r-fv" title="Dans tes favoris">${ic('heart')}</span>` : ''}${ic('chevron')}</span></button></li>`;
   };
   function bindPick(from, racine = panel) {
     $$('[data-pick]', racine).forEach((b) => { if (b._ok) return; b._ok = 1; b.addEventListener('click', () => { const f = atlas.feats().find((x) => x.id === b.dataset.pick); if (!f) return; state.fromList = from; b.classList.add('is-pick'); page.classList.add('is-busy'); apresAffichage(() => { atlas.select(f, { fly: true, s: Math.max(atlas.cam.s, .3) }); page.classList.remove('is-busy'); }); }); });
@@ -1015,6 +1030,8 @@
     const b = $('[data-explore]');
     if (on) {
       expl = { vue: atlas.vue(), fs: false };
+      // lot 6 · 03 : sortie évidente, en haut à gauche (aussi Échap et le bouton plein écran) ; sans API plein écran, le mode reste immersif
+      if (!$('[data-quit-explore]')) { const q = document.createElement('button'); q.type = 'button'; q.className = 'lg-quit'; q.dataset.quitExplore = ''; q.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span>Quitter</span>'; q.setAttribute('aria-label', 'Quitter le plein écran'); q.addEventListener('click', () => explorer(false)); page.appendChild(q); }
       document.documentElement.classList.add('lg-explore');
       const el = document.documentElement;
       if (el.requestFullscreen && !/iPhone|iPod/.test(navigator.userAgent)) el.requestFullscreen({ navigationUI: 'hide' }).then(() => { if (expl) expl.fs = true; }).catch(() => { /* mode immersif sans plein écran */ });
@@ -1141,4 +1158,6 @@
     $$('[data-pop]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.pop === id)); page.classList.add('is-busy');
     apresAffichage(() => { appliquerPop(p); openResults(); fitResults(); page.classList.remove('is-busy'); });
   }
+  // lot 6 : état et points d'accroche exposés au panneau commun (appli-carte.js, appli-carte-l4.js), sur le site comme dans l'appli
+  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
 })();

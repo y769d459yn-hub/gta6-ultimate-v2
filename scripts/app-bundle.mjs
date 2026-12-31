@@ -100,7 +100,7 @@ function traiterHtml(t, rel) {
     // bouton Retour en tête de l'en-tête (pas de barre de navigateur dans l'appli) ; géré par appli.js (dans natif.js)
     t = t.replace('<header class="top">', `<header class="top"><button class="appli-retour" type="button" data-retour="${R}index.html#/guides" aria-label="Retour">${SVG('<path d="M15 6l-6 6 6 6"/>')}</button>`);
   }
-  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"').replace('</head>', `<link rel="stylesheet" href="${R}assets/appli-carte.css"><link rel="stylesheet" href="${R}assets/appli-carte-l4.css"></head>`).replace('</body>', `<script src="${R}assets/appli-carte.js" defer></script><script src="${R}assets/appli-carte-l4.js" defer></script></body>`); // repère seul, voisins, vue rendue (appli seulement)
+  if (rel === 'carte/index.html') t = t.replace(/<html\b/, '<html data-appli="carte"'); // lot 6 : la feuille et le panneau commun sont déjà chargés par la page du site // repère seul, voisins, vue rendue (appli seulement)
   return t;
 }
 function copier(dir) {
@@ -153,21 +153,11 @@ fs.writeFileSync(path.join(OUT, 'assets', 'natif.js'), [`window.NATIF_IMAGES = '
     fs.mkdirSync(path.join(OUT, 'assets', 'illu'), { recursive: true }); L.forEach((f) => fs.copyFileSync(path.join(dI, f), path.join(OUT, 'assets', 'illu', f)));
     fs.writeFileSync(path.join(OUT, 'assets', 'illu.json'), JSON.stringify(L.map((f) => f.slice(0, -5)))); }
   // carte de l'appli : la copie embarquée de carte.js expose son état à appli-carte.js (le fichier du site reste intact)
-  for (const f of ['appli-carte.css', 'appli-carte.js', 'appli-carte-l4.css', 'appli-carte-l4.js']) fs.copyFileSync(path.join(ROOT, 'app', 'ui', f), path.join(OUT, 'assets', f));
+  // lot 6 : appli-carte*.js/css vivent dans src/ (une seule source pour le site et l'appli) et arrivent avec docs/assets
+  for (const f of ['appli-carte.css', 'appli-carte.js', 'appli-carte-l4.css', 'appli-carte-l4.js']) if (!fs.existsSync(path.join(OUT, 'assets', f))) { console.error(`${f} absent de docs/assets`); process.exit(1); }
   const fc = path.join(OUT, 'assets', 'carte.js'); let cj = fs.readFileSync(fc, 'utf8');
-  const A1 = 'visible(f, o2.fly ? 1050 : 380); return r; },', A2 = '\n})();';
-  if (!cj.includes(A1) || !cj.trimEnd().endsWith('})();')) { console.error('carte.js : points d\'accroche de l\'appli introuvables (repère seul)'); process.exit(1); }
-  cj = cj.replace(A1, 'visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },');
-  // vue initiale de l'appli (dernière position volontaire validée, sinon Leonida entière) appliquée dès la création de la carte, sans saut visible
-  const A3 = 'onView: countView, onCluster: openCluster\n    });\n';
-  if (!cj.includes(A3)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (vue initiale)'); process.exit(1); }
-  // regroupement ouvert et vue déplacée : signalés à appli-carte.js (feuille masquée, liste périmée refermée, feuille tenue à jour)
-  // appuis rapides : un appui sur la carte juste après l'ouverture d'une liste ou d'un repère ne la referme pas aussitôt
-  const A4 = 'onBlank: () => { menuReg(false); closePanel(); },';
-  if (!cj.includes(A4)) { console.error('carte.js : point d\'accroche de l\'appli introuvable (appui sur la carte)'); process.exit(1); }
-  cj = cj.replace(A4, 'onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); },');
-  cj = cj.replace(A3, 'onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }\n    });\n' + '    if (window.__CARTE_INIT) window.__CARTE_INIT(atlas);\n');
-  cj = cj.trimEnd().slice(0, -A2.length) + "\n  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };\n})();\n";
+  // lot 6 : carte.js expose lui-même son état et ses points d'accroche (site et appli) ; on vérifie seulement leur présence
+  for (const k of ['window.__CARTE_SEL', 'window.__CARTE_BLANC', 'window.__CARTE_VUE', 'window.__CARTE_GRP', 'window.__CARTE_INIT', 'window.__CARTE = {']) if (!cj.includes(k)) { console.error(`carte.js : point d'accroche ${k} absent`); process.exit(1); }
   fs.writeFileSync(fc, cj);
   // gestes tactiles de la copie embarquée d'atlas.js (le site reste intact) : un doigt bouge toujours un peu pendant un appui
   // (tolérance de 10 px au toucher au lieu de 5, sinon l'appui sur un repère devient un petit glissement de la carte) ; après

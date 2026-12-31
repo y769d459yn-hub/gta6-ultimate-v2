@@ -103,8 +103,8 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
     ok(F.img, 'photo authentique : miniature au premier toucher');
     await p.click('[data-acs-p]'); await p.waitForTimeout(500); const cap = await p.$eval('.acs-hero figcaption', (e) => e.textContent).catch(() => '');
     ok(/Photo du lieu/.test(cap) && /Rockstar/.test(cap), `fiche dépliée : nature et crédit (« ${cap} »)`);
-    await p.click('[data-acs-zoom]'); await p.waitForTimeout(300); const z = await p.$('.acs-z img'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
-    ok(!!z && !(await p.$('.acs-z')), 'photo agrandie au toucher, fermée au clavier (Échap)');
+    await p.click('[data-acs-zoom]'); await p.waitForTimeout(300); const z = await p.$('.acs-z img, .l6-z img'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    ok(!!z && !(await p.$('.acs-z, .l6-z')), 'photo agrandie au toucher, fermée au clavier (Échap)');
     ok(grand0 <= 1, `aucune grande photo supplémentaire demandée avant le dépliage (${grand0})`);
     await c.close(); }
   // 6. titre long, texte agrandi (130 %), échappement du nom
