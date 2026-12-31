@@ -2752,7 +2752,7 @@
       "id": "manhunt-hyde-island",
       "num": null,
       "chapitre": "2",
-      "nom": "Chasse à l'homme (Hyde Island)",
+      "nom": "Chasse à l'homme (Hyde Island) — SAW",
       "nomEn": "Manhunt (Hyde Island)",
       "facultative": true,
       "manquable": false,
@@ -2778,7 +2778,8 @@
       ],
       "aliasRecherche": [
         "Chasse à l'homme (Hyde Island)",
-        "Manhunt (Hyde Island)"
+        "Manhunt (Hyde Island)",
+        "SAW"
       ],
       "titreFrancaisConfirme": false
     },
