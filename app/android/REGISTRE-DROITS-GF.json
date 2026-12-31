@@ -250,5 +250,203 @@
     "source": "src/illustrations-garages/mcclane-garage-mini.webp @ 7653778fde31b886de53ba695d665d1f7ec37d40",
     "licence": "Illustration décorative originale générée pour le propriétaire ; usage autorisé par le propriétaire le 29/12/2026 (preuve interne, pas une licence Rockstar). Pour audit seulement.",
     "preuve": "data/illustrations-garages.json @ 7653778fde31b886de53ba695d665d1f7ec37d40, garages.mcclane-garage ; blob Git f0d843e26c05804d6df6a7685ed96f43ecb9d11d ; fichier fourni 17-mcclane-garage.webp ; contrôle source et empreinte le 31/12/2026. Illustration IA, pas une capture du jeu. Droits sous-jacents et distribution à valider séparément."
+  },
+  "assets/illu/reprendre-collections.webp": {
+    "sha256": "a5a9b010df05099fffab335420ded5bde60a248c5f3d551e26b7c6168f338c74",
+    "source": "app/ui/illu/reprendre-collections.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 5d6408854f06322f5776b2ef556d2bcb639f65b7 ; WEBP 444x192 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-debuter.webp": {
+    "sha256": "e706213c7ff4c3bd31d33632965023b763c2ccbd882ee93f157c64a1e9e60e5a",
+    "source": "app/ui/illu/astuce-debuter.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git bfe9b04a7cc56a992914eff3bbd522424a2eb181 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/reprendre-guide.webp": {
+    "sha256": "5a19f4ee32ef1c7080a63b5f7a7d606d9814c057f7cb85e2a5daf7b5783f427b",
+    "source": "app/ui/illu/reprendre-guide.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 8ffc8271157075fe2b72e411f896413a2897cd9a ; WEBP 444x192 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-exploration.webp": {
+    "sha256": "10cfd3894af989f1ba9b805b178bf30252e36cb7e3469ff8eeb0ace0dbf47308",
+    "source": "app/ui/illu/astuce-exploration.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 98896d8c4d444e73e5cb27281fd275da98a64c02 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-argent.webp": {
+    "sha256": "096ad63204de155efc10c591d4fdab1804aeb8bb0a7f4c36c0b6513a30d73e4e",
+    "source": "app/ui/illu/astuce-argent.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 29717c16cb784d62969eec2343f07308b404704e ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/explorer-encyclopedie.webp": {
+    "sha256": "9011dce6ec5b7ebe3aa7256ec01627c843448e938f2f8cefa70d896fcba4fcf2",
+    "source": "app/ui/illu/explorer-encyclopedie.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 05ef207806a2a504dc578d4de9ba801ecb0b8627 ; WEBP 312x126 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/explorer-guide.webp": {
+    "sha256": "ad987c0083e4e7fb0795a6135d6b5f48dd9748ec986d4c17763ab63a6bc16b79",
+    "source": "app/ui/illu/explorer-guide.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 0d06ac4075a39bb78dc8984b9eb8a9f9432bb6da ; WEBP 312x126 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-carte-a-collectionner.webp": {
+    "sha256": "53d5416fc372aa8864e2cde34b17c2b227bf387ab6bf5a60285fe64ea97d11b7",
+    "source": "app/ui/illu/collection-carte-a-collectionner.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git ffe69a708fe960fe5887d029cf58c62a16bc1d68 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-caisse-jaune.webp": {
+    "sha256": "7156874a2496bf36b1b4bd474c444dea7414a773ca6de59e6f1cdb735f52ff15",
+    "source": "app/ui/illu/collection-caisse-jaune.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git b586d9591b00e6e88905a025599b0f154d9fd24c ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/guides-collections.webp": {
+    "sha256": "28838d785fa48a53e47f320a577d7a57eafb92b55ca6da8012fe21473e5eaf93",
+    "source": "app/ui/illu/guides-collections.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git c125e5f4204f63e231d61b22a883cf5bc1865f13 ; WEBP 540x420 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-tresor.webp": {
+    "sha256": "6cdbbd097794acac12ae5c4ebce41ae8b38d38883916e7d66decdabb67589aca",
+    "source": "app/ui/illu/collection-tresor.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 92494a429875096707bc878e500dec5faf331bad ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-doublon.webp": {
+    "sha256": "3fb7e87a7c28af5f7a9abde4981bead3a5ec1adb8320385c8fa509f9ab396fc7",
+    "source": "app/ui/illu/collection-doublon.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 18ad581638b319583f4fbf011c5a2a8ed470caef ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-meteorite.webp": {
+    "sha256": "cfde8a5d3d7bf1f9316f62eccd2877acf5c318cd4dc43700676005beddecf3b5",
+    "source": "app/ui/illu/collection-meteorite.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git e9aaaec81682be6ba71e4a1e9d65b8642121e7ca ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-paquet-cache.webp": {
+    "sha256": "06a98aa82a832ef30fa54de6e8ac9195f46725bd5635a46c27ee77ad7af37ff8",
+    "source": "app/ui/illu/collection-paquet-cache.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git f8485e01fea2c052ec965b697e85a4bee71ac5a2 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-decouverte-sous-marine.webp": {
+    "sha256": "93ab00c81fd54b9e5d1e0605e31ed089b936fbd552eb0f1d5bc969b7be50bed4",
+    "source": "app/ui/illu/collection-decouverte-sous-marine.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 8f191e658a2004de29a006a8f4dc2bb3fe9198a0 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-message-dans-une-bouteille.webp": {
+    "sha256": "8d9d46378c94ac7d4d7c68a9179e43a22117bae31ab8fafeb196ce2d71355645",
+    "source": "app/ui/illu/collection-message-dans-une-bouteille.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 6d1ab1a3f2d17ae4e6b464c54d6fb7f3dd884112 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-boite-a-livres.webp": {
+    "sha256": "9992935ce169cd243737b740270d640ba0595d891c50fdab390ae750070ce986",
+    "source": "app/ui/illu/collection-boite-a-livres.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git a0f648cdfb39c4cbe97395bcab953181c152929b ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collection-meditation.webp": {
+    "sha256": "f48bd77dc137990581e4f5cee10a478abfaa19d6f779ae43951cef21866f4dbf",
+    "source": "app/ui/illu/collection-meditation.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git e99f199412be22021ec54717f7cb2b59ddbccf34 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/avatar-2.webp": {
+    "sha256": "e4483513915bd7c11b664820ccbe16ab27820f366028f83d2a1624c1bea7e564",
+    "source": "app/ui/illu/avatar-2.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 7daab57fc23b06a3899f228f59623ef93bdea499 ; WEBP 256x256 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/secret-ce-qui-varie-selon-les-sources.webp": {
+    "sha256": "2cb6095c813bcc80103eb4958e4ef805d3847cedfa113642653c0d277b3de850",
+    "source": "app/ui/illu/secret-ce-qui-varie-selon-les-sources.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git f7c0ab3122fb0fd410321de6394a4bab5b5a0681 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/secret-tresors-et-messages.webp": {
+    "sha256": "f542fc99aff34ecf9189b4232e280ce316fb555255aa833072ddc946fb456a02",
+    "source": "app/ui/illu/secret-tresors-et-messages.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 67492f6dd836b792a9c337b653161e3795d57438 ; WEBP 168x168 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/collections-hero.webp": {
+    "sha256": "d2fef77490efb5aedfdb933a52af2ef7dc0e2a9487146baf36b49f24ed166426",
+    "source": "app/ui/illu/collections-hero.webp @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations.md @ 2291570afd7f08f07b05dcd3722fd0c71c3ab080 ; blob Git 5dee7013e25403bddd545fa60de1350ff80eec37 ; WEBP 1080x450 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/avatar-5.webp": {
+    "sha256": "c15c8a5524bc2080c20522ec9bc05c95f261470541ea32ed04d29698ae1db2bb",
+    "source": "app/ui/illu/avatar-5.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 945fee7649f2d337db52061fbdcd55e2601209b7 ; WEBP 256x256 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/avatar-4.webp": {
+    "sha256": "b743b5ec5919eecc5ed14720d0d1dc54a469948599aacaa7f1480c14afcadbb8",
+    "source": "app/ui/illu/avatar-4.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git f13cfd7951c5f7073b3feabd130026620070ee3e ; WEBP 256x256 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/avatar-6.webp": {
+    "sha256": "16227a99c482d3ac2119f0ea3bc033dc32a59d1ca07527d873c8e0024e3d12e7",
+    "source": "app/ui/illu/avatar-6.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git f050152bc1371511a06dcb9f66537e08c8e635b7 ; WEBP 256x256 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/avatar-3.webp": {
+    "sha256": "4cad68993e1af9f3cf7882da250134fa0e503bfe9a454a7ad27183fc6a8119d5",
+    "source": "app/ui/illu/avatar-3.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git c47317dbe53253225eabb8e9b0103dcbf28a0b1e ; WEBP 256x256 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/badge-as-des-cartes.webp": {
+    "sha256": "1ebce307f7a25bd7834bfee67ff0d63866ea94a6481e13a08d632bf8fa27c679",
+    "source": "app/ui/illu/badge-as-des-cartes.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git f004aaaa3259c2e20562784e20db89b979802e4c ; WEBP 320x320 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/badge-explorateur.webp": {
+    "sha256": "80d3f2af53189d588c9ecb401821965d9f91ba988d9933ac2b521e5d635bcd87",
+    "source": "app/ui/illu/badge-explorateur.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 6a2ed4ea8cc8e6438c06b4eb27d8407d4eb460af ; WEBP 320x320 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/badge-lecteur.webp": {
+    "sha256": "c17a4ab578ade5e47f1bb36a903d5c12e9a3c8c396205ce6111b79b64b85f4c5",
+    "source": "app/ui/illu/badge-lecteur.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 790d61f90f903acda38cf9f817e894796e5d8b6f ; WEBP 320x320 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/badge-collectionneur.webp": {
+    "sha256": "ce928231e2f342a20d9f0e136b4b2887b86534c65cdc511a751a5ed42e0e07aa",
+    "source": "app/ui/illu/badge-collectionneur.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 6e9b41f2a4967cb10951aa6b0795efe89d64a6b4 ; WEBP 320x320 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-sauvegarde-par-chapitre.webp": {
+    "sha256": "41da39f2d55ed6e6af5be81a195772cf43a72427f668e6bcae90de8fb46efea0",
+    "source": "app/ui/illu/astuce-sauvegarde-par-chapitre.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git f4f3575f47bddc50a309422ffbc7cfd60b25be76 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-sauvegarder.webp": {
+    "sha256": "4404c869e6d06f4ff56f61ac97570b430a48473c90c0d5f5f506dee6119b5e95",
+    "source": "app/ui/illu/astuce-sauvegarder.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git cd3e457c2d9b9ca413038d9fe6fd8a969c9ef152 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
+  },
+  "assets/illu/astuce-collection.webp": {
+    "sha256": "d7ffd38861bdb17c6148da9a7fc5bcd5b40239efc2ca78ed90b6805586ef621e",
+    "source": "app/ui/illu/astuce-collection.webp @ 9ba64b74b80d9788d81cd08b80d25737904a14cf",
+    "licence": "Illustration décorative originale IA ; autorisation interne du propriétaire du 22/12/2026 limitée aux emplacements décoratifs documentés. Pour audit seulement, pas une licence de tiers.",
+    "preuve": "rapports/appli/refonte/illustrations-supplementaires.md @ 9ba64b74b80d9788d81cd08b80d25737904a14cf ; blob Git 1658e5d2233d645eee4e6d129af44366d36428a6 ; WEBP 540x396 ; fichier original contrôlé visuellement et par empreinte le 31/12/2026. Décoration uniquement, jamais preuve d'un contenu du jeu ni photographie authentique."
   }
 }
