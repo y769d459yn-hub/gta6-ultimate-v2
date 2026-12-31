@@ -116,7 +116,7 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   }, [p0.x, p0.y]);
   await att(900); pn = await panneau();   ok(!!pn && pn.visible && !(await page.evaluate(() => document.documentElement.classList.contains('lg-explore'))), `4 appuis rapides : liste visible, pas de mode plein écran déclenché (${pn ? pn.txt + (pn.visible ? '' : ' masqué') : 'aucun panneau'} ; cibles : ${trace})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(600);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
   // 8. pincement puis lever des doigts l'un après l'autre : aucun saut de position (vidéo 0 à 6 s)
   //    (événements de pointeur envoyés dans la page : enchaînement exact, sans délai du pilote entre les deux derniers)
   const saut = await page.evaluate(async () => {
@@ -139,26 +139,28 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   pn = await panneau(); ok(!!pn && pn.visible, 'plein écran : regroupement ouvert');
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   await page.evaluate(() => document.querySelector('[data-explore]').click()); await att(900);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
   // 10. recherche : un résultat ouvre son repère ; la fermeture rend les barres et la feuille
   await page.fill('#atp-q', 'Benefactor Spritz'); await att(700);
-  const sug = await page.evaluate(() => { const b = document.querySelector('#atp-sugg [data-i], #atp-sugg button, #atp-sugg li'); if (b) { b.click(); return true; } return false; });
+  const sug = await page.evaluate(() => { const b = document.querySelector('.l4 [data-l4-go], #atp-sugg [data-i], #atp-sugg button, #atp-sugg li'); if (b) { b.click(); return true; } return false; });
   await att(1200); const fr = await feuille();
   ok(sug && !!fr && /Spritz/.test(fr.titre), `recherche « Benefactor Spritz » : repère ouvert (${fr ? fr.titre : 'rien'})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await page.evaluate(() => { const i = document.querySelector('#atp-q'); i.value = ''; i.blur(); }); await att(900);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')), 'après la recherche : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'après la recherche : catégories et barre de navigation visibles');
   // 11. filtres : ouverture puis fermeture
   await page.evaluate(() => document.querySelector('[data-filtres]').click()); await att(700);
-  pn = await panneau(); ok(!!pn && pn.visible && !(await feuille()), 'filtres : panneau des filtres visible, feuille masquée');
-  await page.evaluate(() => window.__CARTE.closePanel()); await att(800);
-  ok((await vu('.atp-cats')) && (await vu('.tabbar')) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
+  // lot 4 : « Filtres » ouvre le panneau commun (familles, brouillon appliqué en une fois)
+  pn = await page.evaluate(() => { const b = document.querySelector('.l4'); return !!b && !b.hidden && b.dataset.vue === 'filtres' && b.getBoundingClientRect().height > 100; });
+  ok(pn && !(await feuille()), 'filtres : panneau des filtres visible, feuille masquée');
+  await page.evaluate(() => document.querySelector('.l4 [data-l4-x]').click()); await att(800);
+  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
   // 12. retour depuis une fiche : la carte revient sans panneau périmé
   await vue(-4570, -3126, 0.9); await att(600); p0 = await centreDe(PAIRE[0]); await appui(p0.x, p0.y);
   await page.evaluate((id) => { const b = document.querySelector(`[data-panel] [data-pick="${id}"]`); if (b) b.click(); }, PAIRE[0]); await att(900);
   const url = await page.evaluate(() => { const a = document.querySelector('.acs a[href*="index.html"]') || document.querySelector('[data-panel] a.pn-btn[href], [data-panel] a[href*="/vehicules/"]'); return a ? a.href : ''; });
   if (url) { await page.goto(url); await att(1200); await page.goBack(); await page.waitForFunction(() => window.__CARTE && window.__CARTE.atlas, null, { timeout: 30000 }); await att(1800); }
   pn = await panneau();
-  ok(!!url && (!pn || pn.visible) && (await vu('.atp-cats') || !!(await feuille())), `retour depuis la fiche : carte utilisable, aucun panneau masqué (${url ? url.split('/').slice(-3, -1).join('/') : 'lien de fiche introuvable'})`);
+  ok(!!url && (!pn || pn.visible) && (await vu('.l4-row') || !!(await feuille())), `retour depuis la fiche : carte utilisable, aucun panneau masqué (${url ? url.split('/').slice(-3, -1).join('/') : 'lien de fiche introuvable'})`);
   // 13. tous les repères superposés du jeu de données : chacun est dans la liste de son regroupement
   const sup = await page.evaluate(async () => {
     const C = window.__CARTE, A = C.atlas; C.sel.clear(); Object.keys(C.cats).forEach((k) => C.sel.add(k)); C.state.vide = false; C.comptes(); C.applyFilter(); C.closePanel();

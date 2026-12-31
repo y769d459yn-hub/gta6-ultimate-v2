@@ -101,5 +101,11 @@ console.log(`${pages} pages, ${refs} références locales, ${mo.toFixed(1)} Mo`)
 uniq(warn).slice(0, 20).forEach((w) => console.log('⚠', w));
 uniq(err).slice(0, 40).forEach((e) => console.log('✗', e));
 console.log(`${uniq(err).length} erreur(s), ${uniq(warn).length} alerte(s)`);
-if (mo > 140) { console.log('✗ appli trop lourde (limite Google Play 150 Mo)'); process.exit(1); }
+// plafond interne du contenu brut (app/www) : 140 Mio, conservé pour le lot 4 (brief du 31/12/2026). Il ne vient pas d'un store :
+// Google Play limite le module de base d'un AAB à 500 Mo en taille de téléchargement compressée (l'ancienne mention de 150 Mo
+// était obsolète) ; l'App Store demande une confirmation au-delà de 200 Mo téléchargés en données mobiles. Ce plafond n'est pas
+// un objectif ; un relèvement éventuel est proposé au propriétaire avec les mesures (bundletool, CI) avant toute modification.
+const LIMITE_MIO = 140;
+if (mo > LIMITE_MIO) { console.log(`✗ appli trop lourde : ${mo.toFixed(1)} Mio pour une limite interne de ${LIMITE_MIO} Mio`); process.exit(1); }
+console.log(`marge sous la limite interne : ${(LIMITE_MIO - mo).toFixed(1)} Mio sur ${LIMITE_MIO}`);
 process.exit(err.length ? 1 : 0);
