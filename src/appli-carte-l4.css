@@ -230,3 +230,6 @@ body:has(.atp-panel:not([hidden])) .l4-bas{visibility:hidden}
 }
 /* lot 6.1 : choix du point de départ en portrait — la vue se réduit pour laisser la carte libre au toucher (site à 320 px : elle recouvrait toute la carte sous l'en-tête) */
 @media (max-width:899px) and (orientation:portrait){body.l5-choix .l4,body.l5-choix.l4-haut .l4{top:auto!important;max-height:min(34vh,240px)!important}}
+
+/* complément 7-9 (4) : suite des résultats à la demande */
+.l4-plus{display:grid;gap:8px;justify-items:center;margin:12px 0 4px}.l4-plus .l4-b2{min-height:44px}

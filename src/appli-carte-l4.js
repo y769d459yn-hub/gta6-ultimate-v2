@@ -275,21 +275,25 @@
   const input = $('#atp-q'), sugg = $('#atp-sugg');
   // clavier : quitter une recherche vide (Tab) rend la barre du bas ou le bandeau des catégories, masqués pendant la saisie
   if (input) input.addEventListener('blur', () => setTimeout(() => { const a = document.activeElement; if (input.value.trim() || !panel.hidden || (a && a.closest('.atp-search, .l4')) || (!box.hidden && vue !== 'rech')) return; if (!box.hidden) { fermer(false); return; } document.body.classList.remove('acs-full'); if (window.__ACS_VOIR) window.__ACS_VOIR(); }, 120));
-  let portee = 'partout', tq = 0, mesure = 0;
+  let portee = 'partout', tq = 0, mesure = 0, lim = 60, qPrec = '';
+  // complément 7-9 (4) : ligne reconnaissable — secteur vérifié, sinon indice de lieu, sinon « Position approximative » ;
+  // référence stable courte (identifiant de l'objet, jamais son rang dans une collecte)
+  const refDe = (f) => { const m = /(\d+)$/.exec(String(f.id || '')); return m ? `réf. ${m[1]}` : ''; };
+  const lieuDe = (f) => { const s = secteurTxt(f); if (s) return s; if (cache(f)) return ''; const t = C.indice ? String(C.indice(f) || '').trim() : ''; if (t) return t.length > 70 ? t.slice(0, 68).replace(/\s+\S*$/, '') + '…' : t; return f.precision === 'exacte' ? '' : 'Position approximative'; };
   const admis = (f) => !f.dbl && !f.commu && !f.label && (C.opt.nonconf || C.statutDe(f) !== 'nonverif'); // jamais un repère écarté pour manque de fiabilité
   // classement : titre exact, puis début du titre, puis l'ordre de carte.js (alias, synonymes, lieux, fautes raisonnables)
   const classer = (q, L) => { const n = nrm(q); return L.map((r, i) => { const t = r.f ? nrm(r.f.nom) : ''; return [r, (t === n ? 100 : t.startsWith(n) ? 40 : 0) + (r.s || 0) - i * 1e-3]; }).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
   function chercher() {
     const q = input.value.trim(); if (!q) { if (vue === 'rech') fermer(); return; }
     // « kz59 », « h4t » : lettres et chiffres collés séparés si la saisie telle quelle ne donne aucun repère
-    const t0 = performance.now(); let R = C.search(q, 1500); if (!R.some((r) => r.f) && /[a-z]\d|\d[a-z]/i.test(q)) { const R2 = C.search(q.replace(/([a-z])(\d)/gi, '$1 $2').replace(/(\d)([a-z])/gi, '$1 $2'), 1500); if (R2.some((r) => r.f)) R = R2; } mesure = performance.now() - t0;
-    const F = classer(q, R.filter((r) => r.f && admis(r.f))).map((r) => r.f), K = R.filter((r) => (r.cat || (r.pop && cats()[r.pop.cat])) && !r.f).map((r) => (r.pop ? { cat: cats()[r.pop.cat], sub: (cats()[r.pop.cat].sous || []).find((x) => (r.pop.sc || []).length === 1 && x.id === r.pop.sc[0]), nom: r.pop.nom } : r)).filter((r, i, A) => A.findIndex((x) => x.cat.id === r.cat.id && (x.sub || {}).id === (r.sub || {}).id) === i).slice(0, 3);
+    const t0 = performance.now(); let R = C.search(q, Infinity); if (!R.some((r) => r.f) && /[a-z]\d|\d[a-z]/i.test(q)) { const R2 = C.search(q.replace(/([a-z])(\d)/gi, '$1 $2').replace(/(\d)([a-z])/gi, '$1 $2'), Infinity); if (R2.some((r) => r.f)) R = R2; } mesure = performance.now() - t0;
+    if (q !== qPrec) { lim = 60; qPrec = q; } const F = classer(q, R.filter((r) => r.f && admis(r.f) && !r.f.hv)).map((r) => r.f), K = R.filter((r) => (r.cat || (r.pop && cats()[r.pop.cat])) && !r.f).map((r) => (r.pop ? { cat: cats()[r.pop.cat], sub: (cats()[r.pop.cat].sous || []).find((x) => (r.pop.sc || []).length === 1 && x.id === r.pop.sc[0]), nom: r.pop.nom } : r)).filter((r, i, A) => A.findIndex((x) => x.cat.id === r.cat.id && (x.sub || {}).id === (r.sub || {}).id) === i).slice(0, 3);
     const actifs = !C.state.vide && !C.state.solo && C.sel.size < Object.keys(cats()).length;
     const dansF = (f) => C.passe(f), hors = F.filter((f) => !dansF(f)), dedans = F.filter(dansF);
     const L = portee === 'filtres' ? dedans : F;
     const nomF = actifs ? [...C.sel].map((k) => (cats()[k] || {}).court || k).join(', ') : '';
-    const ligne = (f) => `<li><button type="button" class="l4-r" data-l4-go="${esc(f.id)}">${picto(f)}<span class="l4-rt"><b>${esc(titre(f))}</b><small>${esc([cache(f) ? (cats()[f.cat] || {}).court : C.sousNom(f), secteurTxt(f)].filter(Boolean).join(' · '))}</small></span>${SV(I.chev, 18)}</button></li>`;
-    const grp = (titreG, A) => (A.length ? `${titreG ? `<p class="l4-gt">${esc(titreG)}</p>` : ''}<ul class="l4-l">${A.slice(0, 60).map(ligne).join('')}</ul>` : '');
+    const ligne = (f) => `<li><button type="button" class="l4-r" data-l4-go="${esc(f.id)}">${picto(f)}<span class="l4-rt"><b>${esc(titre(f))}</b><small>${esc([cache(f) ? (cats()[f.cat] || {}).court : C.sousNom(f), lieuDe(f), refDe(f)].filter(Boolean).join(' · '))}</small></span>${SV(I.chev, 18)}</button></li>`;
+    let reste = lim; const grp = (titreG, A) => { if (!A.length) return ''; const n = Math.max(0, Math.min(A.length, reste)); reste -= n; return `${titreG ? `<p class="l4-gt">${esc(titreG)} <span class="l4-sx">(${fmt(A.length)})</span></p>` : ''}<ul class="l4-l">${A.slice(0, n).map(ligne).join('')}</ul>`; };
     const corpsR = L.length
       // groupes dans l'ordre de pertinence : le meilleur résultat d'abord, qu'il soit dans le filtre ou hors filtre
       ? (portee === 'partout' && actifs ? (F[0] && !dansF(F[0]) ? grp(`Hors du filtre ${nomF}`, hors) + grp('Dans tes filtres', dedans) : grp('', dedans) + grp(`Hors du filtre ${nomF}`, hors)) : grp('', L))
@@ -298,7 +302,7 @@
     const cat = K.length ? `<div class="l4-kc">${K.map((r) => `<button type="button" class="l4-chip" data-l4-kc="${r.cat.id}${r.sub ? ':' + r.sub.id : ''}" style="--c:${coulC(r.cat.id)}">${ic(r.cat.icon)}<span>${esc(r.nom || (r.sub ? r.sub.nom : r.cat.court || r.cat.nom))}</span></button>`).join('')}</div>` : '';
     ouvrir('rech', `${tete('Résultats', `Résultats pour « ${esc(q)} » · ${pl(L.length, 'repère')}`)}
       <div class="l4-seg" role="radiogroup" aria-label="Portée de la recherche"><button type="button" role="radio" aria-checked="${portee === 'partout'}" data-l4-port="partout">Partout</button><button type="button" role="radio" aria-checked="${portee === 'filtres'}" data-l4-port="filtres"${actifs ? '' : ' disabled'}>Mes filtres</button></div>
-      ${cat}${corpsR}`, { haut: true, focus: false });
+      ${cat}${corpsR}${L.length > lim ? `<div class="l4-plus"><p class="l4-s">${fmt(lim)} affichés sur ${fmt(L.length)}</p><button type="button" class="l4-b2" data-l4-plus>Afficher ${fmt(Math.min(60, L.length - lim))} de plus</button></div>` : ''}`, { haut: true, focus: false, garderDefil: !!chercher.plus });
     box.dataset.ms = mesure.toFixed(1);
     dire(L.length ? `${pl(L.length, 'résultat')}${portee === 'partout' && actifs && hors.length ? `, dont ${hors.length} hors de tes filtres` : ''}` : 'Aucun résultat');
   }
@@ -313,6 +317,7 @@
   box.addEventListener('click', (e) => {
     const t = e.target.closest('button'); if (!t) return;
     if (t.dataset.l4Port) { portee = t.dataset.l4Port; chercher(); return; }
+    if (t.hasAttribute('data-l4-plus')) { const n0 = lim; lim += 60; chercher.plus = true; chercher(); chercher.plus = false; const L2 = box.querySelectorAll('[data-l4-go]'); if (L2[n0]) L2[n0].focus({ preventScroll: true }); dire(`${Math.min(60, L2.length - n0)} résultats de plus`); return; }
     if (t.hasAttribute('data-l4-part')) { portee = 'partout'; chercher(); return; }
     if (t.dataset.l4Kc) { const [c, s] = t.dataset.l4Kc.split(':'); brouillon = { ...defaut(), sel: new Set([c]), subs: s ? { [c]: new Set([s]) } : {}, sect: C.opt.sect, cacheT: C.opt.cacheT }; if (input) { input.value = ''; const qx = $('[data-q-x]'); if (qx) qx.hidden = true; } appliquer(); return; }
     if (t.dataset.l4Go) { const f = C.atlas.feats().find((x) => x.id === t.dataset.l4Go); if (f) ouvrirRepere(f); }
