@@ -635,22 +635,47 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !dr.hidden) set(false); });
 })();
 
-// ---------- Installer l’appli (Android/Chrome : invite native ; iPhone : mode d’emploi) ----------
+// ---------- Site : application iPhone et installation web ----------
 (() => {
-  const solo = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const zones = [...document.querySelectorAll('[data-install-zone]')], ios = document.querySelector('[data-install-ios]');
-  if (solo || !zones.length) return;
-  const estIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (typeof window.NATIF_IMAGES !== 'undefined' || window.Capacitor?.isNativePlatform?.() ||
+      !/^https?:$/.test(location.protocol)) return;
+  const store = 'https://apps.apple.com/app/id6848823019';
+  const zones = [...document.querySelectorAll('[data-install-zone]')];
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  // bandeau de l'accueil : généré dans la page (aucun décalage) ; règles de plateforme et préférence déjà appliquées avant le premier affichage
+  const promo = document.querySelector('.gf-ios'), pref = 'gf:ios-banner-dismissed';
+  const btn = promo && promo.querySelector('.gf-dismiss');
+  if (btn && !btn.dataset.pret) {
+    btn.dataset.pret = '1';
+    btn.addEventListener('click', () => {
+      try { localStorage.setItem(pref, '1'); } catch {} // stockage bloqué : masqué au moins pour la page en cours
+      const suite = document.querySelector('.hx-player-sec');
+      promo.remove();
+      suite?.querySelector('a:not([hidden])')?.focus({ preventScroll: true });
+    });
+  }
+  if (ios) {
+    for (const z of zones) {
+      const link = document.createElement('a');
+      link.href = store;
+      link.className = z.className;
+      link.style.cssText = z.style.cssText;
+      link.innerHTML = z.innerHTML.replace('Installer l’appli', 'Voir sur l’App Store');
+      z.replaceWith(link);
+    }
+    return;
+  }
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone || !zones.length) return;
   let invite = null;
   const montrer = () => zones.forEach((z) => (z.hidden = false));
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; montrer(); });
   addEventListener('appinstalled', () => zones.forEach((z) => (z.hidden = true)));
-  if (estIOS) montrer();
   document.addEventListener('click', async (e) => {
-    if (e.target.closest('[data-install-close]') || e.target === ios) { ios.hidden = true; return; }
-    if (!e.target.closest('[data-install]')) return;
-    if (invite) { invite.prompt(); const r = await invite.userChoice; if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true)); invite = null; }
-    else if (ios) ios.hidden = false;
+    if (!invite || !e.target.closest('[data-install]')) return;
+    invite.prompt(); const r = await invite.userChoice;
+    if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true));
+    invite = null;
   });
 })();
 
