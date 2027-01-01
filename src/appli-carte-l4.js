@@ -43,7 +43,7 @@
   const avecOpt = (sect, cacheT, fn) => { const o = { sect: C.opt.sect, cacheT: C.opt.cacheT }; C.opt.sect = sect; C.opt.cacheT = cacheT; try { return fn(); } finally { Object.assign(C.opt, o); } };
   const secteurs = () => { const m = {}; reels().forEach((f) => { const s = C.secteur(f); if (s) m[s] = (m[s] || 0) + 1; }); return Object.keys(m).filter((s) => m[s] >= 3).sort((a, b) => a.localeCompare(b, 'fr')).map((s) => [s, m[s]]); };
   // secteur affiché : vérifié (zone de la donnée) ; sinon le secteur estimé des indices (lot 3), toujours annoncé comme tel
-  const secteurTxt = (f) => { const s = C.secteur(f); if (s) return s; const m = /secteur estimé\s*:?\s*([^,.;]+)/i.exec(C.indice ? C.indice(f) : ''); return m ? `Secteur estimé : ${m[1].trim()}` : ''; };
+  const secteurTxt = (f) => { const s = C.secteur(f); if (s) return s; const m = /secteur estimé\s*:?\s*([^,.;]+)/i.exec(C.indice ? C.indice(f) : ''); if (m) return `Secteur estimé : ${m[1].trim()}`; const e = C.secteurEstime ? C.secteurEstime(f) : ''; return e ? `Secteur estimé : ${e}` : ''; };
   const cache = (f) => f.cat === 'secrets' && !!C.opt.spoil; // anti-spoiler : nom générique partout (suggestions, annonces, favoris)
   const titre = (f) => (cache(f) ? 'Secret à découvrir' : f.nom);
   const picto = (f) => `<span class="l4-pi" style="--c:${coulC(f.cat)}" aria-hidden="true">${(window.LG_PICTOS && !cache(f) && LG_PICTOS.svg(f)) || ic((cats()[f.cat] || {}).icon || 'pin')}</span>`;
@@ -279,7 +279,7 @@
   // complément 7-9 (4) : ligne reconnaissable — secteur vérifié, sinon indice de lieu, sinon « Position approximative » ;
   // référence stable courte (identifiant de l'objet, jamais son rang dans une collecte)
   const refDe = (f) => { const m = /(\d+)$/.exec(String(f.id || '')); return m ? `réf. ${m[1]}` : ''; };
-  const lieuDe = (f) => { const s = secteurTxt(f); if (s) return s; if (cache(f)) return ''; const t = C.indice ? String(C.indice(f) || '').trim() : ''; if (t) return t.length > 70 ? t.slice(0, 68).replace(/\s+\S*$/, '') + '…' : t; return f.precision === 'exacte' ? '' : 'Position approximative'; };
+  const lieuDe = (f) => { const s = secteurTxt(f); if (cache(f)) return s; const t0 = C.indice ? String(C.indice(f) || '').trim() : ''; if (s && t0 && !/secteur estimé/i.test(t0)) return `${s} · ${t0.length > 50 ? t0.slice(0, 48).replace(/\s+\S*$/, '') + '…' : t0}`; if (s) return s; const t = C.indice ? String(C.indice(f) || '').trim() : ''; if (t) return t.length > 70 ? t.slice(0, 68).replace(/\s+\S*$/, '') + '…' : t; return f.precision === 'exacte' ? '' : 'Position approximative'; };
   const admis = (f) => !f.dbl && !f.commu && !f.label && (C.opt.nonconf || C.statutDe(f) !== 'nonverif'); // jamais un repère écarté pour manque de fiabilité
   // classement : titre exact, puis début du titre, puis l'ordre de carte.js (alias, synonymes, lieux, fautes raisonnables)
   const classer = (q, L) => { const n = nrm(q); return L.map((r, i) => { const t = r.f ? nrm(r.f.nom) : ''; return [r, (t === n ? 100 : t.startsWith(n) ? 40 : 0) + (r.s || 0) - i * 1e-3]; }).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };

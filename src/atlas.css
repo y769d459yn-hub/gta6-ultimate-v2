@@ -1017,3 +1017,6 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .atp-panel .pn-sig-c { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 0; background: #20E3C9; color: #090E13; font-weight: 800; cursor: pointer; }
 .atp-panel .pn-sig-c .ic { width: 18px; height: 18px; }
 .atp-panel .pn-sig-ok { margin: 8px 0 0; font-size: .84rem; color: #20E3C9; min-height: 1em; }
+
+/* complément 7-9 (6) : écran tactile, zone de toucher effective de 44 × 44 px (le symbole garde sa taille ; les repères trop proches sont regroupés et listés) */
+@media (pointer: coarse) { .at-dot { width: 44px; height: 44px; } }

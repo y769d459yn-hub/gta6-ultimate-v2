@@ -65,6 +65,19 @@
   const km = (d) => (d < 950 ? `${Math.max(100, Math.round(d / 100) * 100)} m` : `${(d / 1000).toFixed(1).replace('.', ',')} km`);
   // secteur : quartier de la source, sinon la région du guide
   const secteur = (f) => (f.zone ? f.zone.split(',').pop().trim() : '') || (regions[f.region] || {}).nom || '';
+  // complément 7-9 (5) : repère sans secteur documenté — secteur ESTIMÉ seulement si au moins 2 des 3 repères documentés
+  // les plus proches (à moins de 100 unités) sont dans le même quartier ; jamais présenté comme vérifié
+  let grilleZ = null; const CZ = 100, estCache = new Map();
+  const secteurEstime = (f) => {
+    if (!f || f.x == null || secteur(f)) return '';
+    if (estCache.has(f.id)) return estCache.get(f.id);
+    if (!grilleZ) { grilleZ = new Map(); atlas.feats().forEach((g) => { const z = g.zone && !g.dbl ? g.zone.split(',').pop().trim() : ''; if (!z) return; const k = Math.floor(g.x / CZ) + ':' + Math.floor(g.y / CZ); (grilleZ.get(k) || grilleZ.set(k, []).get(k)).push([g, z]); }); }
+    const cx = Math.floor(f.x / CZ), cy = Math.floor(f.y / CZ), P = [];
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) (grilleZ.get((cx + i) + ':' + (cy + j)) || []).forEach(([g, z]) => { if (g.id === f.id) return; const d = Math.hypot(g.x - f.x, g.y - f.y); if (d <= CZ) P.push([d, z]); });
+    P.sort((a, b) => a[0] - b[0]); const T = P.slice(0, 3), n = {}; T.forEach(([, z]) => { n[z] = (n[z] || 0) + 1; });
+    const best = Object.entries(n).sort((a, b) => b[1] - a[1])[0], r = best && best[1] >= 2 ? best[0] : '';
+    estCache.set(f.id, r); return r;
+  };
   const sousLigne = (f) => { const z = f.zone || f.lieuNom || (regions[f.region] || {}).nom || ''; return z && !f.nom.includes(z.split(',')[0]) ? z : (f.service || (f.tip ? f.tip.titre : '') || z); };
   // sous-catégories d'un repère dans une catégorie donnée
   // (mémorisé par repère : les sous-catégories d'un repère ne changent pas pendant la visite ; liste en lecture seule)
@@ -844,7 +857,7 @@
     const txt = f.precision === 'inconnue' ? 'Aucune source ne situe ce repère précisément : le point n’est qu’un repère visuel.'
       : f.precision === 'region' ? 'La source indique seulement la zone : cherche dans les environs du repère.'
       : 'Le repère situe le secteur, pas l’endroit exact : aide-toi de l’indice et regarde autour du point.';
-    return `<div class="pn-incert pn-more" role="note"><b>${ic('alert')}${titre}</b><p>${txt}</p>${est ? '<small>Secteur estimé d’après l’indice, pas indiqué par la source.</small>' : ''}</div>`;
+    return `<div class="pn-incert pn-more" role="note"><b>${ic('alert')}${titre}</b><p>${txt}</p>${est ? '<small>Secteur estimé d’après l’indice, pas indiqué par la source.</small>' : (() => { const e = secteurEstime(f); return e ? `<small>Secteur estimé : ${escH(e)}, d’après les repères voisins documentés (pas indiqué par la source).</small>` : ''; })()}</div>`;
   };
   // ---------- lot 7 (12) : signaler une erreur, en local (aucun envoi, aucune donnée personnelle) ----------
   const CAUSES = ['Le repère n’est pas au bon endroit', 'La photo ne correspond pas', 'Le nom ou la description est faux', 'Le repère est en double', 'L’élément n’existe pas dans le jeu', 'Autre problème'];
@@ -855,19 +868,25 @@
     <p class="pn-sig-n">Rien n’est envoyé depuis la carte. Copie ce texte et colle-le dans un message${window.LG_CONTACT ? ` à <b>${escH(window.LG_CONTACT)}</b>` : ''}.</p>
     <div class="pn-sig-b"><button type="button" class="pn-sig-c" data-sig-copier>${ic('guide')}<span>Copier le texte</span></button><button type="button" class="pn-lnk" data-sig-x>Fermer</button></div>
     <p class="pn-sig-ok" data-sig-ok role="status" aria-live="polite"></p></section>`;
+  const brouillonsSig = new Map(); // complément 7-9 (6) : brouillon conservé par repère pendant la visite (jamais enregistré ni envoyé)
   const brancherSignal = (f, z0, fermer) => {
     const z = z0 || $('[data-sig]', panel), b = z0 ? null : $('[data-sig-open]', panel); if (!z || (!z0 && !b)) return;
     const a = $('[data-sig-a]', z), m = $('[data-sig-m]', z), ok = $('[data-sig-ok]', z);
     const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('focus', f.id);
     let touche = false;
-    const texte = () => { const c = CAUSES[+(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0)]; return `Signalement carte GTA 6 Facile\nRepère : ${f.nom} (${f.id})\nLien : ${u.href}\nProblème : ${c}${m.value.trim() ? `\nPrécision : ${m.value.trim()}` : ''}`; };
-    const maj = () => { if (!touche) a.value = texte(); };
-    z.addEventListener('change', maj); m.addEventListener('input', maj); a.addEventListener('input', () => { touche = true; });
+    const bro = brouillonsSig.get(f.id);
+    if (bro) { const r = $(`input[name="pn-sig-c"][value="${bro.c}"]`, z); if (r) r.checked = true; m.value = bro.m; if (bro.touche) { a.value = bro.a; touche = true; } }
+    const garder = () => brouillonsSig.set(f.id, { c: +(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0), m: m.value, a: a.value, touche });
+    // anti-spoiler : le nom d'un secret ou d'une mission masqué ne figure pas dans le texte copié
+    const nomS = () => (opt.spoil && (f.cat === 'secrets' || f.cat === 'missions') ? 'élément masqué (anti-spoiler)' : f.nom);
+    const texte = () => { const c = CAUSES[+(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0)]; return `Signalement carte GTA 6 Facile\nRepère : ${nomS()} (${f.id})\nLien : ${u.href}\nProblème : ${c}${m.value.trim() ? `\nPrécision : ${m.value.trim()}` : ''}`; };
+    const maj = () => { if (!touche) a.value = texte(); else { const c = CAUSES[+(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0)]; if (/^Problème : .*$/m.test(a.value)) a.value = a.value.replace(/^Problème : .*$/m, `Problème : ${c}`); } garder(); };
+    z.addEventListener('change', maj); m.addEventListener('input', maj); a.addEventListener('input', () => { touche = true; garder(); });
     if (z0) maj();
     if (b) b.addEventListener('click', () => { z.hidden = !z.hidden; b.setAttribute('aria-expanded', String(!z.hidden)); if (!z.hidden) { maj(); ok.textContent = ''; z.scrollIntoView({ block: 'nearest' }); $('input[name="pn-sig-c"]:checked', z).focus(); } });
     $('[data-sig-x]', z).addEventListener('click', () => { if (fermer) { fermer(); return; } z.hidden = true; b.setAttribute('aria-expanded', 'false'); b.focus(); });
     $('[data-sig-copier]', z).addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(a.value); ok.textContent = 'Texte copié. Colle-le dans ton message : rien n’a été envoyé.'; }
+      try { if (!navigator.clipboard) throw new Error('indisponible'); await navigator.clipboard.writeText(a.value); ok.textContent = 'Texte copié. Colle-le dans ton message : rien n’a été envoyé.'; }
       catch (err) { a.focus(); a.select(); ok.textContent = 'Copie automatique impossible : le texte est sélectionné, copie-le avec ton appareil.'; }
     });
   };
@@ -1215,5 +1234,5 @@
     apresAffichage(() => { appliquerPop(p); openResults(); fitResults(); page.classList.remove('is-busy'); });
   }
   // lot 6 : état et points d'accroche exposés au panneau commun (appli-carte.js, appli-carte-l4.js), sur le site comme dans l'appli
-  window.__CARTE = { extrait, incertitude, signalerHtml, brancherSignal, get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
+  window.__CARTE = { secteurEstime, extrait, incertitude, signalerHtml, brancherSignal, get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
 })();

@@ -254,6 +254,26 @@
     return C.atlas.inView().filter((x) => !x.commu).map((x) => { const [sx, sy] = C.atlas.toScreen(x.x, x.y); return [x, sx, sy]; })
       .filter(([, , sy]) => sy >= y0 && sy <= y1).sort((a, b) => Math.hypot(a[1] - cx, a[2] - cy) - Math.hypot(b[1] - cx, b[2] - cy)).slice(0, n).map((a) => a[0]);
   }
+  // complément 7-9 (5) : le repère choisi reste dans l'espace utile (hors fiche, hors barre du haut) après ouverture,
+  // changement de hauteur, « Autour » ou rotation ; la carte ne bouge que si le repère est réellement masqué
+  let tVis = 0;
+  function garderVisible() {
+    cancelAnimationFrame(tVis); tVis = requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (!cur || vue !== 'rep' || sh.hidden || !C.atlas) return; const f = cur, stg = $('.atp-stage'); if (!stg || f.x == null) return;
+      const st = stg.getBoundingClientRect(), r = sh.getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
+      const cote = r.width < st.width * 0.7; // fiche latérale (ordinateur) ou feuille du bas (mobile)
+      const zx0 = cote ? r.right - st.left : 0, zx1 = st.width, zy0 = y0; let zy1 = cote ? st.height : r.top - st.top;
+      // barre de navigation du bas du site (tabbar), visible sur mobile : le repère ne doit pas rester dessous
+      const tb = $('.tabbar'), rb = tb && getComputedStyle(tb).display !== 'none' ? tb.getBoundingClientRect() : null;
+      if (rb && rb.height && rb.top < st.bottom) zy1 = Math.min(zy1, rb.top - st.top);
+      if (zy1 - zy0 < 36 || zx1 - zx0 < 60) return; // très petit paysage : on recentre tout de même dès 36 px de carte libre
+      const [sx, sy] = C.atlas.toScreen(f.x, f.y), m = Math.min(28, (zy1 - zy0) / 2 - 2);
+      if (sx >= zx0 + m && sx <= zx1 - m && sy >= zy0 + m && sy <= zy1 - m) return;
+      const s = C.atlas.cam.s, wx = (zx0 + zx1) / 2, wy = (zy0 + zy1) / 2;
+      const cam = C.atlas.cam; C.atlas.flyTo(cam.x - (wx - sx) / s, cam.y + (wy - sy) / s, s, 0.3); // d'après la position réelle à l'écran (la carte a une marge intérieure)
+    }));
+  }
+  addEventListener('resize', () => garderVisible(), { passive: true });
   function rendu() {
     if (reduit) grand = false;
     sh.classList.toggle('acs-g', grand); sh.classList.toggle('acs-r', reduit);
@@ -284,10 +304,11 @@
         ${grand ? fiab(f) : ''}
         ${grand && !masque(f) && C.incertitude ? C.incertitude(f).replace('pn-incert pn-more', 'pn-incert acs-inc') : ''}
         ${grand || mode !== 'seul' ? `<div class="acs-h"><b>Autour</b><small>zone visible</small></div>
-        <div class="ac-seg" role="radiogroup" aria-label="Repères affichés autour">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>` : ''}
+        <div class="ac-seg" role="radiogroup" aria-label="Repères affichés autour">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>${mode !== 'seul' ? `<p class="acs-portee" role="status">Affichage temporaire : ${mode === 'tout' ? 'toutes les catégories' : `seulement ${esc(nomCat)}`} autour de ce repère. Tes filtres reviennent à la fermeture.</p>` : ''}` : ''}
         ${L.length ? `<ul class="acs-l">${L.map(ligne).join('')}</ul>` : grand && mode !== 'seul' ? '<p class="ac-0">Aucun autre repère dans la zone visible. Dézoome puis choisis à nouveau.</p>' : ''}
         ${grand ? `<button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>` : ''}
         ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button>${window.LG_CONTACT && C.signalerHtml ? '<button type="button" class="acs-b" data-acs-sig>Signaler une erreur</button>' : ''}</div>` : ''}`;
+      garderVisible();
     } else if (vue === 'cat' && C.sel.size) {
       const k = [...C.sel], cat = C.cats[k[0]] || {}; const P = proches(grand ? 25 : 1); // repères de la zone visible, du centre vers les bords (jamais l'ancien contenu du panneau)
       sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
