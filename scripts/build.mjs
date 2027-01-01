@@ -1506,7 +1506,7 @@ function blocOu({ nom, R, lieux, texte, lien, fiab, etapes, fav, signaler, conse
   const connu = lieux.length || texte;
   const plusieurs = lieux.length > 1;
   const spoil = (s) => /chapitre|«|mission/i.test(s);
-  const carteLieu = (f, i) => `<li class="veh-location"><span class="veh-location-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><div class="veh-location-body"><b>${esc(titreLieuVeh(f, nom))}</b>${f.properties.zone ? `<span class="veh-location-zone">${icon('pin')}${esc(f.properties.zone)}</span>` : ''}<small>${esc(natureLieu(f))}</small>${f.properties.desc && f.properties.desc !== texte ? `<p>${esc(f.properties.desc)}</p>` : ''}<a class="btn veh-location-map" href="${R}carte/?focus=${esc(f.properties.id)}" aria-label="Voir ${esc(f.properties.nom)} sur la carte">${icon('map')}Voir sur la carte</a></div></li>`;
+  const carteLieu = (f, i) => `<li class="veh-location"><span class="veh-location-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><div class="veh-location-body"><b>${esc(titreLieuVeh(f, nom))}</b>${f.properties.zone ? `<span class="veh-location-zone">${icon('pin')}${esc(f.properties.zone)}</span>` : ''}<small>${esc(natureLieu(f))}</small>${f.properties.desc && f.properties.desc !== texte ? `<p>${esc(prudentV(f, f.properties.desc))}</p>` : ''}<a class="btn veh-location-map" href="${R}carte/?focus=${esc(f.properties.id)}" aria-label="Voir ${esc(f.properties.nom)} sur la carte">${icon('map')}Voir sur la carte</a></div></li>`;
   return `<section class="ou-veh" id="ou" aria-labelledby="ou-t">
     <h2 id="ou-t" class="h3">${icon('pin')}Où le trouver ?</h2>
     ${connu ? `<p class="ou-fiab">${badge(fiab.statut)}<small>${esc(fiab.texte)}</small></p>` : `<p class="ou-fiab"><span class="badge b-a-verifier">${icon('question')}Emplacement à vérifier</span></p>`}
@@ -2157,6 +2157,10 @@ const FICHES_V2_CAT = fs.existsSync(path.join(ROOT, 'data', 'fiches-v2.json')) ?
 const FICHE_V2 = new Set(['pegassi-infernus', 'bravado-gauntlet-hellfire', 'pegassi-tempesta', 'maibatsu-penumbra-ff', 'bombora-s23', 'grotti-cheetah-95', 'pfister-comet-s2', ...Object.keys(FICHES_V2_CAT)]);
 const V2_A_FAIRE = [];
 const FI_TXT = { confirme: 'Confirmé', probable: 'Probable', approx: 'Approximatif', nonverif: 'Non vérifié' };
+// complément 7-9 (8) : une apparition n'est jamais présentée comme garantie sans confirmation (même règle que la carte, src/carte.js prudent) :
+// « à coup sûr », « toujours »… tirés d'un repère non confirmé deviennent une indication des joueurs
+const PRUDENT_RE = /coup s[ûu]r|toujours|garanti|syst[ée]matique|always|guaranteed/i;
+const prudentV = (f, x) => (x && PRUDENT_RE.test(x) && f && f.properties && f.properties.fi !== 'confirme' && f.properties.statut !== 'teste' ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
 // statut du repère, avec les mêmes mots et la même définition que la légende de la carte
 const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
 const repereSt = (f) => STATUTS_CARTE.find((x) => x.id === (FI_ST[f.properties.fi] || 'nonverif'));
@@ -2222,7 +2226,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
     <ul>${autres.map((f, i) => { const [g, gt] = genre(f); const d = f.properties.desc && f.properties.desc !== v.emplacement ? traduit(f.properties.desc) : ''; return `<li class="vf-sig" id="sig-${esc(f.properties.id)}">
       ${pvImg(f.properties.id) && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', pvImg(f.properties.id))) ? `<img class="vf-sig-ph" src="${R}carte-mini/${pvImg(f.properties.id)}" alt="${esc(f.properties.nom)}" width="192" height="108" loading="lazy" decoding="async">` : ''}<p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
       <p class="vf-sig-m">${f.properties.zone ? `${icon('pin')}${esc(f.properties.zone)} · ` : ''}${esc(statutF(f))}</p>
-      <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(d)}` : ''}</p>
+      <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(prudentV(f, d))}` : ''}</p>
       <p class="vf-sig-s"><a class="btn veh-location-map" href="${R}carte/?focus=${f.properties.id}">${icon('map')}Voir sur la carte</a></p>
     </li>`; }).join('')}</ul><p class="veh-location-sources muted small">Sources des signalements : ${[...new Set(autres.map(sourceLieu))].map(esc).join(' · ')}</p>
   </details>` : ''}
@@ -3064,7 +3068,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   for (const a of D.armes) {
     const pose = (id, img, note) => { const f = mapIndex[id]; if (f && img && !f.properties.img && ['Arme au sol', 'Arme unique'].includes(f.properties.sous)) Object.assign(f.properties, { img, imgCredit: PHA.credit.replace(/^Photos?\s*:\s*/, ''), ...(note ? { imgNote: note } : {}) }); };
     for (const v of a.variantes || []) for (const id of v.carte || []) pose(id, photoV(v.id));
-    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle standard');
+    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle de référence'); // complément 7-9 (9) : photo du modèle, jamais présentée comme la variante
   }
   const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
   const parType = Object.keys(TYPES_V).map((t) => [t, VAR.filter((v) => v.type === t)]).filter(([, l]) => l.length);
@@ -4452,7 +4456,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
   // lot 6.1 (décision du propriétaire, 01/01/2027) : les illustrations IA des garages ne sont plus associées aux fiches de localisation de la carte (pictogramme) ; elles restent un visuel décoratif signalé sur les pages des garages
   // photo déjà publiée rapprochée d'un repère sans image (data/carte-photos-rapprochees.json, contrôle visuel)
-  const rp = RAPPROCHEES[p.id]; if (rp && !p.img && fs.existsSync(path.join(ROOT, 'src', rp.img))) { p.img = rp.img; p.imgT = rp.imgT === 'exacte' ? 'exacte' : 'modele'; p.imgCredit = rp.img.startsWith('photos/armes/') ? 'GTABase' : PV.credit; if (rp.imgT !== 'exacte') p.imgNote = 'Photo du modèle standard'; }
+  const rp = RAPPROCHEES[p.id]; if (rp && !p.img && fs.existsSync(path.join(ROOT, 'src', rp.img))) { p.img = rp.img; p.imgT = rp.imgT === 'exacte' ? 'exacte' : 'modele'; p.imgCredit = rp.img.startsWith('photos/armes/') ? 'GTABase' : PV.credit; if (rp.imgT !== 'exacte') p.imgNote = p.cat === 'armes' ? 'Modèle de référence' : 'Photo du modèle standard'; } // complément 7-9 (9) : armes
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
   if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si

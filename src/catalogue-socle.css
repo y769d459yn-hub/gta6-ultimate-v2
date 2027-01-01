@@ -91,3 +91,10 @@ html.gfc-on, html.gfc-on body { overflow: hidden; }
 .gfcat .gfc-res, .gfcat .gfc-tri select, .gfcat .count-line { font-family: "Inter Variable", system-ui, sans-serif; letter-spacing: 0; }
 @media (max-width: 599px) { .v2 .gfcat[data-cmode="grille"] .vgrp .grid, .v2 .gfcat[data-cmode="grille"] .vflat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .v2 .gfcat[data-cmode="grille"] .card--v .vc-ou { margin: 4px 8px 10px; font-size: .8rem; padding-inline: 8px; } }
 @media (max-width: 19em) { .v2 .gfcat[data-cmode="grille"] .vgrp .grid, .v2 .gfcat[data-cmode="grille"] .vflat { grid-template-columns: 1fr; } }
+/* complément 7-9 (7) : toutes les cibles tactiles des catalogues font au moins 44 px (raccourcis, « Où le trouver », familles,
+   ancres, noms et « Comparer ») ; la zone de toucher des noms grandit sans déplacer la mise en page */
+.vjump a, .wrap .ar-ancres a, .ar-ancres a.ar-ancres-l { min-height: 44px; display: inline-flex; align-items: center; }
+.gfcat .card--veh .vc-ou { min-height: 44px; }
+.ar-chips .chip { min-height: 44px; }
+.gfcat .ar-n a { display: inline-block; min-width: 44px; padding: 11px 0; margin: -11px 0; }
+.gfcat .ar-cmp { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }

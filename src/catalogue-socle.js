@@ -79,7 +79,7 @@
         if (!appliquer) o.restaurer(avant);
         place.after(o.controles); fond.remove(); p.remove(); ouvert = null;
         document.documentElement.classList.remove('gfc-on'); document.removeEventListener('keydown', clavier, true);
-        majBouton(); if (o.apres) o.apres();
+        majBouton(); if (o.apres) o.apres(); setTimeout(() => window.dispatchEvent(new Event('gfc:etat')), 0);
         (retour && retour.isConnected ? retour : bf).focus({ preventScroll: true });
       };
       const clavier = (e) => {
@@ -99,6 +99,15 @@
     }
     bf.addEventListener('click', ouvrir);
     window.__gfcFermer = () => { if (!ouvert) return false; ouvert.fermer(false); return true; };
-    return { majBouton };
+
+    // ---------- complément 7-9 (7) : état du catalogue conservé pendant la session, par rubrique ----------
+    // filtres du panneau + état propre au catalogue (o.etat / o.remettre : recherche, famille, tri quand ils ne sont pas dans l'adresse) ;
+    // restauré seulement au retour sur la même adresse (retour depuis une fiche) : un lien partagé ou une autre recherche l'emportent
+    const CLE = `gf:cat-etat:${o.rub}:${uid()}`;
+    const sauver = () => { if (ouvert) return; try { sessionStorage.setItem(CLE, JSON.stringify({ s: location.search, f: o.instantane(), x: o.etat ? o.etat() : null })); } catch (e) { /* stockage indisponible */ } };
+    try { const e = JSON.parse(sessionStorage.getItem(CLE) || 'null'); if (e && e.s === location.search) { if (e.x && o.remettre) o.remettre(e.x); if (e.f) o.restaurer(e.f); majBouton(); } } catch (e) { /* état illisible : ignoré */ }
+    let tS = 0; const plus = () => { clearTimeout(tS); tS = setTimeout(sauver, 150); };
+    ['input', 'change', 'click'].forEach((t) => document.addEventListener(t, plus, true)); addEventListener('pagehide', sauver); addEventListener('gfc:etat', sauver);
+    return { majBouton, sauver };
   };
 })();

@@ -133,7 +133,7 @@
   // ===== lot 6 · 04/05 : visionneuse photo (même photo que la vignette du premier toucher, aucun chargement au démarrage) =====
   // pincer centré sur les doigts, double toucher, + / −, déplacement borné, réinitialiser ; molette et clavier dans la seule
   // visionneuse ; aucun geste transmis à la carte ; focus piégé puis rendu ; échec de chargement : retour au pictogramme
-  const kickPh = (f) => (f.imgT === 'lieu' ? 'Photo du lieu' : f.imgT === 'illustration' ? 'Illustration' : f.imgT === 'exacte' ? 'Variante exacte' : f.cat === 'vehicules' || f.cat === 'armes' ? 'Modèle standard' : 'Photo');
+  const kickPh = (f) => (f.imgT === 'lieu' ? 'Photo du lieu' : f.imgT === 'illustration' ? 'Illustration' : f.imgT === 'exacte' ? 'Variante exacte' : f.cat === 'armes' ? 'Modèle de référence' : f.cat === 'vehicules' ? 'Modèle standard' : 'Photo'); // complément 7-9 (9)
   function zoomPhoto(f, d0) {
     if (!f || !f.img || spoil(f) || $('.l6-z')) return;
     const SMAX = 5, z = document.createElement('div'); z.className = 'l6-z'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-modal', 'true'); z.setAttribute('aria-labelledby', 'l6-zt');

@@ -172,7 +172,11 @@
   document.addEventListener('click', (e) => { const b = e.target.closest('.cfav[data-fv]'); if (!b) return; e.preventDefault(); e.stopPropagation(); const x = JSON.parse(b.dataset.fv); const on = basculerFavori(x);
     $$('.cfav[data-fv]').filter((y) => y.dataset.fv === b.dataset.fv).forEach((y) => { y.classList.toggle('on', on); y.setAttribute('aria-pressed', on); });
     toast(on ? `${x.t} ajouté aux favoris` : `${x.t} retiré des favoris`);
-    const d = b.closest('.cdyn'), o = d && d.__cat; if (o && o.favFiltre()) { const c = b.closest('[data-cid]'), n = c && (c.nextElementSibling || c.previousElementSibling), id = n && n.dataset.cid; o.maj(); replacer(o.racine(), id); } }, true);
+    const d = b.closest('.cdyn'), o = d && d.__cat; if (o && o.favFiltre()) { const c = b.closest('[data-cid]'), n = c && (c.nextElementSibling || c.previousElementSibling), id = n && n.dataset.cid; o.maj(); replacer(o.racine(), id);
+      // complément 7-9 (7) : la carte disparaît de « favoris uniquement » ; le focus passe au cœur de la carte suivante (ou précédente),
+      // sinon au message « aucun résultat », jamais perdu sur la page
+      const R = o.racine(), nc = id && [...R.querySelectorAll('[data-cid]')].find((y) => y.dataset.cid === id), cible = nc ? (nc.querySelector('.cfav') || nc.querySelector('a[href], button')) : R.querySelector('.cvide');
+      if (cible) { if (!nc) cible.setAttribute('tabindex', '-1'); cible.focus({ preventScroll: true }); } } }, true);
 
   // ---------- état de la galerie (conservé pendant la session) ----------
   const G = { q: '', g: '', tri: 'defaut', f: new Set() }, GV = G;
@@ -481,14 +485,15 @@
   function gCompHtml() {
     const L = GL().slice().sort((x, y) => GORD.indexOf(x.t) - GORD.indexOf(y.t) || (x.px || 0) - (y.px || 0)), a = GG(GCMP.a), b = GG(GCMP.b), t = trouves(), red = Math.round(D.garages.achat.taux * 100);
     const sel = (k, cur) => `<label class="gr-cmp-s"><span class="vh-sr">Garage ${k === 'a' ? '1' : '2'}</span><select data-gc="${k}"><option value="">Choisir un garage…</option>${GORD.map((ty) => `<optgroup label="${GC[ty][0]}">${L.filter((g) => g.t === ty).map((g) => `<option value="${g.id}"${g.id === cur ? ' selected' : ''}>${esc(g.n)}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
-    const pp = (g) => (g && g.px && g.pl ? gPrix(g) / g.pl : null);
+    const pp = (g) => (g && g.px && g.pl ? gPrix(g) / g.pl : null), pxC = (g) => (g.px ? g.px : g.t === 'gratuit' ? 0 : null);
     const mieux = (va, vb, bas) => (va == null || vb == null || va === vb ? ['', ''] : (bas ? va < vb : va > vb) ? [' win', ''] : ['', ' win']);
     const lignes = a && b ? [
       ['Type', (g) => gBadge(g)],
-      ['Prix', (g) => esc(g.px ? dol(g.px) : gPxL(g)), mieux(a.px || 0, b.px || 0, true)],
+      // complément 7-9 (8) : prix inconnu ≠ gratuit : seul un garage offert par l'histoire vaut 0 ; exclusif ou à débloquer : pas de comparaison
+      ['Prix', (g) => esc(g.px ? dol(g.px) : gPxL(g)), mieux(pxC(a), pxC(b), true)],
       [`Avec −${red} %`, (g) => (g.pxr ? dol(g.pxr) : '—')],
       ['Places', (g) => (g.pl ? String(g.pl) : 'Non précisé'), mieux(a.pl, b.pl, false)],
-      ['Prix par place', (g) => (pp(g) != null ? dol(pp(g)) : g.px ? '—' : 'Gratuit'), mieux(pp(a), pp(b), true)],
+      ['Prix par place', (g) => (pp(g) != null ? dol(pp(g)) : !g.px && g.t === 'gratuit' ? 'Gratuit' : '—'), mieux(pp(a), pp(b), true)],
       ['Zone', (g) => esc(gZone(g) || '—')],
       ['Lieu', (g) => esc(g.z)],
       ['Disponible', (g) => (g.ch ? `Chapitre ${g.ch}` : '—')],
