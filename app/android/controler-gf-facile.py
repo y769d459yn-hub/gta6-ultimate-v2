@@ -20,7 +20,7 @@ REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.js
             'app/android/gf-sauvegarde.html', 'app/android/gf-sauvegarde.js',
             'app/android/gf-sauvegarde.test.js',
             'app/android/gf-reperes.html', 'app/android/gf-reperes.js',
-            'app/android/gf-reperes.test.js',
+            'app/android/gf-reperes.test.js', 'app/android/gf-natif.test.js',
             'app/android/OFL-anton.txt',
             'app/android/OFL-inter.txt',
             'app/android/OFL-intertight.txt',
@@ -91,6 +91,8 @@ def run(repo, destination):
             staged=Path(out)/'audit'
             subprocess.run(['python3',str(stage),'--source',str(checkout/'app/www'),
                             '--destination',str(staged),'--registre',str(register)],check=True)
+            subprocess.run(['node','--test',str(checkout/'app/android/gf-natif.test.js')],
+                            env=dict(env,GF_WWW=str(staged/'www')),check=True)
             subprocess.run(['python3',str(audit),'--bundle',str(staged/'www'),
                             '--registre',str(register),'--rapport',str(staged/'rapport-statique.json')],check=True)
             (staged/'SOURCE.json').write_text(json.dumps({

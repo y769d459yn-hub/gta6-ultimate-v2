@@ -279,6 +279,13 @@ def restreindre_fonctions_brouillon(www):
         a=t.index('  async function horsLigneHtml() {')
         b=t.index('  function brancherHorsLigne() {',a)
         t=t[:a]+"  async function horsLigneHtml() { return `${tete('Contenu local', 'Brouillon Android', '#/profil')}<p class=\"sub\" style=\"padding:12px var(--g)\">Les mises à jour distantes sont désactivées. Certains médias et le fond de carte sont indisponibles pendant la vérification des droits. La liste de repères reste accessible.</p>`; }\n"+t[b:]
+        a=t.index('  function brancherHorsLigne() {')
+        b=t.index('  function parametresHtml()',a)
+        t=t[:a]+t[b:]
+        for prefix in ("    if (ecran === 'horsligne') brancherHorsLigne();", "      const bs = $('[data-pstats]');", "    let st = false; try { st = localStorage.getItem('lg:stats-appli')"):
+            t,n=re.subn(r'^'+re.escape(prefix)+r'.*\n','',t,flags=re.M)
+            if n!=1: raise ValueError('Gestionnaire inactif inattendu : '+prefix)
+        if 'natifContenu' in t: raise ValueError('Contrôle distant résiduel dans ui.js')
         write(p,t.encode())
         constats.append('assets/ui.js')
     return constats
@@ -308,6 +315,68 @@ def joindre_notices_polices(www, allowed, registry_dir, retained):
         write(target, raw)
         notices.append({'font':rel,'notice':'licenses/'+name,'sha256':expected})
     return notices
+
+def natif_local(t):
+    """Retirer physiquement les services distants de la copie web Android.
+    Marqueurs obligatoires et uniques : changement amont = arrêt, pas de repli."""
+    def cut(start, end):
+        nonlocal t
+        if t.count(start)!=1 or t.count(end)!=1: raise ValueError('Couche native modifiée : '+start)
+        a,b=t.index(start),t.index(end)
+        if b<=a: raise ValueError('Ordre natif inattendu : '+start)
+        t=t[:a]+t[b:]
+    def remove_line(prefix):
+        nonlocal t
+        t,n=re.subn(r'^'+re.escape(prefix)+r'.*\n', '', t, flags=re.M)
+        if n!=1: raise ValueError('Ligne native inattendue : '+prefix)
+    cut("window.NATIF_IMAGES = 'site';", '/* GTA 6 Facile, couche appli')
+    cut('/* GTA 6 Facile, couche appli', "(() => {\n  'use strict';\n  const C = window.Capacitor;\n  const SITE")
+    for start,end in [
+        ('  // chemin de la page', '  // ---------- styles propres'),
+        ('  // ---------- illustrations originales', '  // ---------- batterie : la boucle'),
+        ('  // ---------- images HD absentes', '  // ---------- adresse publique'),
+        ('  // ---------- mises à jour à distance', '  // ---------- démarrage, barre'),
+        ("    // iOS : geste natif de retour", "  } catch (e) {}\n})();\n\n/* Demande d'avis App Store"),
+        ("/* Demande d'avis App Store", '/* GTA 6 Facile, appli seulement : version 1.0.0'),
+        ('  async function compterOuverture()', '  function politiqueAppli()'),
+    ]: cut(start,end)
+    # Retour, partage, styles et outils locaux conservés.
+    t=t.replace("  // ---------- styles propres", "  const CHEMIN = location.pathname === '/' ? '/index.html' : location.pathname;\n  // ---------- styles propres",1)
+    for prefix in ["  const SCHEMA = ", "  const RETOUR_AUTH = ", "  const ROOT = ",
+                   "    if (RETIREES.has(cible))", "    P.App && P.App.addListener('resume',", "    setTimeout(() => compterOuverture()"]:
+        remove_line(prefix)
+    t=t.replace("  function politiqueAppli() {", '  const TEXTE_STATS = "Aucun comptage des ouvertures dans ce brouillon Android.";\n  function politiqueAppli() {',1)
+    t=t.replace("Statistiques (désactivées par défaut) :", "Statistiques (désactivées) :")
+    # Le dernier bloc est propre à l'ancien compte, remplacé par la sauvegarde locale.
+    marker='/* Compte : « Continuer sans compte »'
+    if t.count(marker)!=1: raise ValueError('Ancien bloc compte inattendu')
+    t=t[:t.index(marker)]
+    forbidden=('P.Contenu','natifContenu','natifEssaiMaj','supabase','goatcounter','P.Browser','signInWithOAuth','compterOuverture','natif.retires','RETOUR_AUTH','P.PushNotifications')
+    for word in forbidden:
+        if word in t: raise ValueError('Service distant résiduel : '+word)
+    return '/* GF Facile - couche locale Android uniquement. */\n'+t
+
+
+def enlever_ressources_inactives(www):
+    paths=('assets/supabase.min.js','assets/carte.js','assets/appli-carte.js',
+           'assets/contenu-manifeste.json','assets/contenu-regles.json')
+    remove={p for p in paths if (www/p).is_file()}
+    # Aucune dépendance textuelle hors de l'ensemble supprimé. Refus plutôt
+    # qu'une référence cassée si un écran change dans une prochaine version.
+    for f in www.rglob('*'):
+        if not f.is_file() or f.relative_to(www).as_posix() in remove or f.suffix.lower() not in TEXT: continue
+        t=f.read_text()
+        for rel in remove:
+            nom=Path(rel).name
+            if re.search(r'(?<![\w.-])'+re.escape(nom)+r'(?![\w.-])',t):
+                raise ValueError('Ressource encore utilisée : '+rel+' dans '+str(f.relative_to(www)))
+    result=[]
+    for rel in sorted(remove):
+        f=www/rel
+        result.append({'path':rel,'sha256':sha(f.read_bytes()),'octets':f.stat().st_size})
+        f.unlink()
+    return result
+
 
 def stage(source, destination, vector, config, allow):
     source, destination = source.resolve(), destination.resolve()
@@ -343,14 +412,9 @@ def stage(source, destination, vector, config, allow):
                 report['logos_remplaces'].append(rel)
             elif ext in TEXT:
                 t = raw.decode('utf-8')
+                if rel == 'assets/natif.js': t = natif_local(t)
                 t = t.replace('GTA <i>6</i> Facile','GF <i>Facile</i>')
                 t = MARK.sub('GF Facile',t)
-                if rel == 'assets/natif.js':
-                    old = "const SCHEMA = 'fr.gta6facile.app';"
-                    if t.count(old)!=1 or t.count('const CT = P.Contenu, PREF = P.Preferences;')!=1:
-                        raise ValueError('natif.js a changé : vérifier avant adaptation')
-                    t = t.replace(old,"const SCHEMA = 'fr.gffacile.app';").replace('const CT = P.Contenu, PREF = P.Preferences;','const CT = null, PREF = P.Preferences;')
-                    t += '\n;delete window.natifContenu;\n'
                 if ext in ('.html','.htm'):
                     # Injection en début de head, avant tout script du site.
                     t,n = re.subn(r'<head(?:\s[^>]*)?>',lambda m:m.group(0)+NOTICE,t,count=1,flags=re.I)
@@ -377,17 +441,8 @@ def stage(source, destination, vector, config, allow):
                 dump(f,[n for n in liste if (www/dossier/(n+'.webp')).is_file()])
         report['references_dynamiques_retirees'] = filtrer_references_dynamiques(www)
         report['fonctions_restreintes'] = restreindre_fonctions_brouillon(www)
-        n=www/'assets/natif.js'
-        if n.is_file():
-            t=n.read_text()
-            if 'async function compterOuverture() {' in t:
-                a=t.index('  async function compterOuverture() {')
-                b=t.index('  const TEXTE_STATS = ',a)
-                t=t[:a]+'  async function compterOuverture() {} // désactivé dans le brouillon Android\n\n'+t[b:]
-                t,nombre=re.subn(r'^  const TEXTE_STATS = .*;$', '  const TEXTE_STATS = "Les statistiques sont désactivées dans ce brouillon Android.";',t,flags=re.M)
-                if nombre!=1: raise ValueError('Texte statistiques inattendu')
-                write(n,t.encode())
-                report['fonctions_restreintes'].append('assets/natif.js (statistiques)')
+        report['ressources_inactives_retirees'] = enlever_ressources_inactives(www)
+        report['fonctions_restreintes'].append('assets/natif.js (services distants retirés)')
         report['references_statiques_retirees'] = nettoyer_references_statiques(www)
         report['promotion_site_retiree'] = neutraliser_promotion_site(www)
         if not (www/'assets/natif.js').is_file(): raise ValueError('assets/natif.js absent')
@@ -414,7 +469,43 @@ def self_test(vector):
         r=Path(td); s=r/'source'; s.mkdir()
         write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <div class="drawer-sec drawer-social"><div><a data-evt="reseau/instagram-menu">GTA6Facile</a></div></div><a data-evt="reseau/facebook-pied">GTA6Facile</a><script src="assets/mesure.js" data-gc="gta6facile"></script><a href="https://gta6facile.fr">site</a><img src="missing.webp" alt="Photo" srcset="missing.webp 1x, licensed.png 2x"><link rel="preload" as="font" href="absent.woff2"><div style="background-image:url(missing.webp)">Texte</div></body></html>')
         write(s/'carte/index.html',b'<html><head><title>Carte</title></head><body></body></html>')
-        write(s/'assets/natif.js',b"const SCHEMA = 'fr.gta6facile.app';\nconst CT = P.Contenu, PREF = P.Preferences;")
+        native_fixture = """window.NATIF_IMAGES = 'site';
+/* GTA 6 Facile, couche appli */
+(() => {
+  'use strict';
+  const C = window.Capacitor;
+  const SITE = 'https://gta6facile.fr';
+  const SCHEMA = 'fr.gta6facile.app';
+  const RETOUR_AUTH = SCHEMA + '://auth';
+  const ROOT = location.origin + '/';
+  // chemin de la page
+  // ---------- styles propres
+  // ---------- illustrations originales
+  // ---------- batterie : la boucle
+    if (RETIREES.has(cible)) throw Error();
+  // ---------- images HD absentes
+  // ---------- adresse publique
+  // ---------- mises à jour à distance
+  P.Contenu;
+  // ---------- démarrage, barre
+  try {
+    P.App && P.App.addListener('resume', fn);
+    // iOS : geste natif de retour
+  } catch (e) {}
+})();
+
+/* Demande d'avis App Store */
+/* GTA 6 Facile, appli seulement : version 1.0.0 */
+  async function compterOuverture() { fetch('https://goatcounter.example'); }
+  function politiqueAppli() {
+    setTimeout(() => compterOuverture(), 3000);
+  }
+/* Compte : « Continuer sans compte » */
+fetch('https://supabase.example');
+"""
+        write(s/'assets/natif.js',native_fixture.encode())
+        for name in ('supabase.min.js','carte.js','appli-carte.js','contenu-manifeste.json','contenu-regles.json'):
+            write(s/'assets'/name,b'{}')
         write(s/'assets/logo-gf.webp',b'old mark'); write(s/'map/tile.png',b'unknown image')
         write(s/'licensed.png',b'fixture'); write(s/'bad.mp4',b'unknown')
         write(s/'assets/icon-192.png',b'old icon')
@@ -447,8 +538,19 @@ def self_test(vector):
         assert (o/'www/assets/icon-192.png').read_bytes()!=b'old icon'
         assert json.loads((o/'www/assets/illu.json').read_text())==[]
         assert json.loads((o/'www/assets/vg.json').read_text())==[]
-        assert 'fr.gffacile.app' in (o/'www/assets/natif.js').read_text()
-        assert 'const CT = null' in (o/'www/assets/natif.js').read_text()
+        assert 'GF Facile - couche locale Android' in (o/'www/assets/natif.js').read_text()
+        assert 'P.Contenu' not in (o/'www/assets/natif.js').read_text()
+        assert not (o/'www/assets/supabase.min.js').exists()
+        assert not (o/'www/assets/contenu-manifeste.json').exists()
+        assert len(json.loads((o/'audit.json').read_text())['ressources_inactives_retirees'])==5
+        try: natif_local(native_fixture.replace('  // ---------- démarrage, barre',''))
+        except ValueError: pass
+        else: raise AssertionError('Couche native inattendue acceptée')
+        write(o/'www/assets/carte.js',b'{}')
+        write(o/'www/reference.js',b'fetch("assets/carte.js")')
+        try: enlever_ressources_inactives(o/'www')
+        except ValueError: pass
+        else: raise AssertionError('Dépendance active supprimée')
         d=json.loads((o/'www/data/ui-donnees.json').read_text())
         assert d['vehicules']==[{'s':'v','n':'V'}]
         assert d['armes']==[{'id':'a','un':[{'id':'b','ph':'licensed.png'}]}]

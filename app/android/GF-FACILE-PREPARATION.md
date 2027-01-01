@@ -71,3 +71,6 @@ Le brouillon Android propose désormais dans Profil et Paramètres un écran de 
 
 ### Repères locaux (v10)
 L'entrée Carte devient Repères dans le brouillon uniquement : liste sans fond de carte, recherche, filtres, anti-spoiler et progression locale. Les données existantes ne sont ni déclarées vérifiées ni réautorisées pour la distribution. Les fonctions cartographiques réelles, comptes distants et mise à jour distante demeurent bloqués. Le contrôleur exécute les 22 tests dédiés ; voir AUDIT-GF-FACILE.md. Pas de modification main/site/iOS et pas de compilation ni publication Android.
+
+### Retrait des services inactifs (v11)
+Le préparateur retire physiquement l'ancienne couche de mise à jour, les connexions OAuth, la mesure et les appels Contenu de natif.js, ainsi que cinq ressources sans dépendance détectée. Un changement inattendu des marqueurs ou une référence restante bloque la préparation. Les quatre nouveaux tests Node exécutés sur le JS généré contrôlent le démarrage web, le retour et le partage avec pont simulé et l'absence des services retirés. Total : 26 tests Node dédiés. Cela ne remplace ni les tests d'un vrai paquet Android, ni les vérifications de droits, de confidentialité et de compte Play. Le verrou de compilation et de diffusion demeure.
