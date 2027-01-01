@@ -1,4 +1,4 @@
-# Lot 6.1 — finalisation et fiabilisation (31/12/2026)
+# Lot 6.1 — finalisation et fiabilisation (31/12/2026, passe finale du 01/01/2027)
 
 Branche `claude/carte-fiches-lot6-1`, construite sur le lot 6 (PR #317, inchangée). Rien n'est fusionné, publié ni envoyé aux stores. La version 1.0.2 distribuée n'est pas touchée.
 
@@ -30,16 +30,16 @@ Chaque version (main, lots 1 à 6, lot 6.1) a été reconstruite depuis son comm
 
 Le résultat complet est dans `comparaison-lots.json`.
 
-| Mesure | main | lot 1 | lot 2 | lot 3 | lot 4 | lot 5 | lot 6 | lot 6.1 |
+| Mesure | main | lot 1 | lot 2 | lot 3 | lot 4 | lot 5 | lot 6 | lot 6.1 final |
 |---|---|---|---|---|---|---|---|---|
 | Repères (hors étiquettes) | 9 200 | 9 200 | 9 200 | 9 200 | 9 200 | 9 200 | 9 200 | 9 200 |
 | **Visibles par défaut** | 8 940 | 8 940 | 8 940 | 8 940 | 8 940 | 8 940 | 8 940 | 8 940 |
 | Ensemble compté par l'audit du lot 6 | 9 094 | 9 094 | 9 094 | 9 094 | 9 094 | 9 094 | 9 094 | 9 094 |
-| Visibles sans image intégrée | 8 138 | 8 138 | 8 123 | 8 123 | 8 123 | 8 123 | 8 123 | 8 123 |
+| Visibles sans image intégrée | 8 138 | 8 138 | 8 123 | 8 123 | 8 123 | 8 123 | 8 123 | **8 144** |
 | Visibles à position non exacte | 7 647 | 7 647 | 7 647 | 7 647 | 7 647 | 7 647 | 7 647 | 7 647 |
 | Visibles avec « Secteur estimé » affiché | 0 | 0 | 0 | 242 | 242 | 242 | 242 | 242 |
-| **Prioritaires P1 (règle des lots 1 à 3)** | 2 432 | 2 432 | 1 303 | 1 311 | 1 311 | 1 311 | 1 311 | 1 311 |
-| Descriptions utiles | 6 320 | 6 320 | 7 447 | 7 439 | 7 439 | 7 439 | 7 439 | 7 439 |
+| **Prioritaires P1 (règle des lots 1 à 3)** | 2 432 | 2 432 | 1 303 | 1 311 | 1 311 | 1 311 | 1 311 | **1 286** |
+| Descriptions utiles | 6 320 | 6 320 | 7 447 | 7 439 | 7 439 | 7 439 | 7 439 | **7 464** |
 
 ### Explication des quatre écarts
 
@@ -49,27 +49,36 @@ Le résultat complet est dans `comparaison-lots.json`.
 - 1 311 (lots 1 à 3) : repère visible, sans image, et dont la description n'est pas jugée utile.
 - 2 349 (lot 6) : indice de moins de 30 caractères et repère non vérifié en jeu, calculé sur l'ensemble de 9 094.
 
-Avec la règle des lots 1 à 3, le lot 6 et le lot 6.1 donnent toujours 1 311. Ce chiffre est stable depuis le lot 3. La baisse de 2 432 à 1 303 au lot 2 vient des descriptions ajoutées par ce lot.
+Avec la règle des lots 1 à 3, le lot 6 donne toujours 1 311 : le chiffre est stable du lot 3 au lot 6. Le lot 6.1 final descend à 1 286 grâce aux 25 indices ajoutés (§ 2 bis). La baisse de 2 432 à 1 303 au lot 2 vient des descriptions ajoutées par ce lot.
 
 **242 contre 7 648 secteurs estimés.** Le libellé « secteur estimé » du rapport du lot 6 était inexact : il comptait les **positions non exactes**, c'est-à-dire connues à l'échelle d'une zone. Il y en a 7 653 sur l'ensemble de 9 094, et 7 647 parmi les visibles ; l'écart de 5 avec 7 648 vient de la règle textuelle de l'outil du lot 6. Les 242 sont les repères qui affichent réellement « Secteur estimé » : leur secteur a été déduit de leurs voisins au lot 3. Ce nombre est stable depuis le lot 3. Le rapport du lot 6 est corrigé ici et non réécrit.
 
-**8 147 repères sans image.** Le chiffre est exact pour l'ensemble de 9 094, mais il ne distinguait pas les types de visuels. Parmi les 8 940 visibles, 8 123 n'ont pas d'image intégrée. Sur ces 8 123, 4 433 ont une capture externe (voir le tableau suivant) : il reste 3 691 repères visibles sans aucun visuel.
+**8 147 repères sans image.** Le chiffre est exact pour l'ensemble de 9 094, mais il ne distinguait pas les types de visuels. Parmi les 8 940 visibles, 8 123 n'avaient pas d'image intégrée au lot 6 ; ils sont **8 144** dans la version finale, parce que les 21 illustrations IA des garages ont quitté la carte (8 123 + 21 = 8 144). Sur ces 8 144, 4 435 ont une capture externe non reprise : il reste **3 709** repères visibles sans aucun visuel.
 
-### Types de photos (repères visibles, lot 6.1)
+### Types de photos (repères visibles, version finale)
 
 | Type | Nombre | Affichage |
 |---|---|---|
 | Photo intégrée de l'objet exact | 409 | Photo dans la fiche |
 | Photo intégrée représentative (modèle standard, mention « Visuel représentatif ») | 381 | Photo et mention |
 | Photo intégrée du lieu | 6 | Photo dans la fiche |
-| Illustration | 20 | Mention « Illustration » (20 contre 21 au lot 6 : Paradise Garage retiré) |
-| Capture externe d'origine communautaire, non intégrée (droits non accordés) | 4 433 | Pictogramme ; la capture n'est pas reprise |
-| Aucun visuel | 3 691 | Pictogramme |
+| Illustration | 0 | Les 21 illustrations IA des garages sont retirées des fiches de la carte (pictogramme) ; elles restent un visuel décoratif signalé sur les pages des garages |
+| Capture externe d'origine communautaire, non intégrée (droits non accordés) | 4 435 | Pictogramme ; la capture n'est pas reprise |
+| Aucun visuel | 3 709 | Pictogramme |
 | Fichier indisponible dans le paquet | 0 | — |
 
-**Repères qui ne nécessitent pas de photographie.** Règle proposée, à valider : un commerce, un service, une activité ou un point de départ de mission se repère par son enseigne ou son signal en jeu, et le pictogramme suffit. Les objets cachés à trouver (collections, coffres, armes, véhicules, secrets) ont besoin d'une photo du lieu. Avec cette règle, parmi les 8 123 repères sans image intégrée :
-- 2 998 peuvent se passer de photo ;
-- 5 125 gagneraient à en avoir une.
+**Priorité photographique (validée le 01/01/2027, remplace la règle par catégorie du premier bilan).** Le niveau dépend de la difficulté réelle de localisation, calculée uniquement à partir des données publiées (`tools/carte_priorite_photo.py`). La justification de chaque repère est dans `priorite-photo.csv`.
+
+| Niveau | Règle | Repères visibles sans image intégrée |
+|---|---|---|
+| **P1 — photo indispensable** | Objet à trouver dont ni la position (pas « exacte ») ni le texte (aucun repère spatial) ne suffisent ; ou accès difficile signalé (toit, étage, sous-sol, intérieur, caché, sous l'eau…) sans indication précise | **1 819** |
+| **P2 — photo utile** | Objet à trouver localisé en partie (position exacte sans texte précis, ou texte précis sans position exacte) ; ou lieu reconnaissable dont le texte signale un accès difficile | **2 802** |
+| **P3 — pictogramme suffisant** | Commerce, service, propriété, activité, départ de mission, magasin ou banque à braquer sans accès difficile signalé ; ou objet parfaitement identifiable (position exacte et texte précis) | **3 523** |
+| Total | | 8 144 |
+
+Exemples : un commerce dont le texte signale une entrée « derrière » ou « à l'étage » quitte P3 ; une carte à collectionner à position exacte avec un texte précis passe en P3.
+
+Premier bilan corrigé : le fichier du lot 6.1 donnait 8 124 repères sans image et 5 126 « photo utile ». Il datait d'avant le retrait des 20 dernières illustrations ; les chiffres de mon message précédent (8 123 et 5 125) venaient d'un calcul antérieur au retrait de Paradise Garage. Les chiffres définitifs sont ceux de cette section.
 
 ### Vérification « aucune perte »
 
@@ -81,16 +90,39 @@ Chaque repère a été comparé d'une version à la suivante sur six points : pr
 | lot 1 → lot 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | lot 2 → lot 3 | 0 | 0 | 308 | 308 | 0 | 0 |
 | lot 3 → lot 4, 4 → 5, 5 → 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| lot 6 → lot 6.1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| lot 6 → lot 6.1 final | 0 | 21 | 0 | 0 | 0 | 0 |
 
 **Les 308 du lot 3 sont des retraits voulus (décision du lot 3), sans perte d'information :**
 - 277 indices « Secteur : X » répétaient le secteur déjà affiché sous le titre de la fiche.
 - 31 indices citaient comme point de repère un lieu porté par plusieurs endroits (« Vendeur de rue » 55 fois, « Café » 15 fois…). Ils ne permettaient pas de se repérer.
-- 7 de ces 31 repères n'ont pas de secteur affiché (par exemple `o-cafe-takeout-045`, `o-arcade-002`). L'indice retiré y était vague, mais c'était leur seul texte. Il est proposé de les ajouter à la liste de travail des repères à décrire.
+- 7 de ces 31 repères n'avaient ni texte ni secteur : ils sont traités au § 2 bis.
 
-**La photo retirée au lot 6.1** est l'illustration IA du Paradise Garage (`o-garage-001`), retirée à votre demande.
+**Les 21 « photos » retirées au lot 6.1** sont les illustrations IA des garages (Paradise Garage puis les 20 autres), retirées des fiches de localisation à votre demande. Aucune photographie authentique n'a été retirée.
 
 Aucune photographie, description utile ni précision géographique n'a été perdue entre les versions.
+
+## 2 bis. Qualité des fiches (passe finale)
+
+**Les 7 repères sans texte ni secteur**, examinés un par un. Chaque indice provient des données de la carte (description et position des repères voisins du même relevé, ou secteur cité dans le nom du repère). La source de chacun est dans `data/carte-indices.json` (`auto: lot61-revue`).
+
+| Repère | Indice ajouté |
+|---|---|
+| Gator Shack (`o-cafe-takeout-045`) | À côté de l'armurerie « Richardson Hunting Supplies » ; une Vapid Sandking XT est garée sur place. |
+| Black Bear Cafe (`o-cafe-takeout-080`) | Près de l'easter egg « Locked-up Bear » (porte sur le côté d'un bâtiment) et d'une caisse jaune posée sur un toit. |
+| Tucker's Citrus Farms (`o-convenience-store-068`) | Marché fermier du stand de Tucker, sur deux niveaux : un coffre-fort au milieu du stand, en bas, et une caisse jaune à l'étage. |
+| Thrillbilly Mascot (`o-waink-sculpture-005`) | Près du stand « Boutique de produits Thrillbilly » et du saut de cascade de la Saputka River. |
+| Distributeur Watson Bay #5 (`o-towable-atm-127`) | Secteur : Watson Bay, au même endroit qu'un flamant à cocaïne caché dans une ruelle. |
+| Top Fun Drones · Waning Sands (`o-race-056`) | Secteur : Waning Sands, avec les autres courses Top Fun Drones du secteur. |
+| Bang For Your Buck (`o-arcade-002`) | **Aucun indice** : les repères voisins sont des événements aléatoires ou des lieux génériques. Rien n'est inventé ; le repère est en priorité photo P1. |
+
+**Réexamen des 1 311 prioritaires** (`reexamen-1311-prioritaires.csv`, un repère par ligne) :
+- 25 indices vérifiés ajoutés : les 6 ci-dessus et 19 « Près de « lieu permanent au nom unique » », à moins de 100 unités (magasin, banque, armurerie, garage, gare ou aéroport), avec la méthode du lot 2 étendue à ces lieux ;
+- 569 avaient déjà un indice court : rien de vérifiable à ajouter dans les données ;
+- 717 n'ont ni lieu voisin fiable ni indice : secteur seul pour 312, aucun des deux pour 405. Seule une photo ou un relevé en jeu peut les préciser.
+
+Aucun texte générique n'a été ajouté. Les indications d'accès (étage, toit, intérieur) viennent uniquement des descriptions déjà vérifiées des repères voisins.
+
+**Les 20 illustrations restantes**, vérifiées une par une : ce sont les 20 illustrations IA des garages (mention « Illustration IA – aspect du lieu non vérifié »). Aucune photo authentique autorisée n'existe : elles sont retirées des fiches de la carte et remplacées par le pictogramme des garages. Elles restent sur les pages des garages, comme visuel décoratif signalé et inscrit au registre des droits de la branche Android. Paradise Garage reste sans visuel, comme demandé au lot 6.1.
 
 ## 3. Revue premium
 
@@ -117,55 +149,79 @@ Captures avant/après dans `captures/` :
 - regroupement à 1 024 ;
 - choix du départ à 320.
 
-## 4. Validation
+## 4. Validation (résultat cumulé final, 01/01/2027)
 
-Aucun contrôle n'a été supprimé ni assoupli. Trois essais ont été adaptés à la nouvelle mise en page ou aux nouvelles données :
-- **essai-l5** : en paysage, le point touché tient compte de la colonne de gauche.
-- **essai-retour** : la visionneuse s'ouvre sur un repère qui a une photo, et non plus sur Paradise Garage, qui n'en a plus.
-- **essai-l5** : la capture, facultative (variable `CAP`), est désormais possible.
+### Adaptation des 5 contrôles mobiles sur ordinateur
+Aucun contrôle n'est supprimé. Chacun vérifie désormais l'équivalent propre à la mise en page ordinateur.
+- **essai-carte, 4 contrôles.** La « barre de navigation » est la barre du bas dans l'appli et sur le site de moins de 900 px. Sur le site à partir de 900 px, c'est le menu de l'en-tête, la barre du bas n'y existant pas par conception. Le contrôle vérifie qu'il est visible après la fermeture de la liste, la recherche, les filtres et la sortie du plein écran, et qu'il est masqué en plein écran.
+- **essai-l5, contrôle 01.** Sur le site à partir de 900 px, la vue de zone est déjà ouverte dans la colonne de travail. Le contrôle exige qu'elle soit affichée, titrée « Zone visible », et qu'elle compte exactement les repères attendus.
 
-| Essai | Appli | Site |
+Autres adaptations, sans affaiblissement :
+- essai-retour : la visionneuse s'ouvre sur un repère qui a une photo ;
+- essai-l5 : en paysage, le point touché tient compte de la colonne de gauche ; une capture facultative est possible (`CAP`).
+
+### Tests simulés (navigateur Chromium automatisé, ordinateur de travail)
+
+| Essai | Tailles | Résultat |
 |---|---|---|
-| essai-carte (9 tailles appli, 6 site) | 30/30 partout, 31/31 connecté | 30/30 de 320 à 844 × 390 ; 26/30 à 1 024 et 1 440 (voir ci-dessous) |
-| essai-fiches (5 / 6 tailles) | 35/35 ou 32/32 | 35/35 ou 32/32 |
-| essai-l4 (9 / 5 tailles) | 68/68 | 68/68 |
-| essai-l5 (8 / 5 tailles) | 36/36 | 36/36 de 320 à 844 × 390 ; 35/36 à 1 024 et 1 440 (voir ci-dessous) |
-| essai-l6 (7 / 9 tailles) | 31/31 | 31/31, 33/33 en colonne de travail |
-| essai-retour (Android) | 12/12 à 390, 844 × 390 et 1 024 | — |
-| Migration 1.0.2 → 6.1 | 8/8 | — |
-| Retour 6.1 → 1.0.2 → 6.1 | 9/9 | — |
-| Navigation | 18/18 | — |
-| Panneau, zoom, accessibilité (390 et 300) | conformes, 10/10 | — |
-| npm test | 0 erreur, 0 alerte | |
-| app-bundle --images-1280 + app-verifier | 124,9 Mo, 0 erreur, marge 15,1 Mio sous 140 | |
-| SEO (seo-diff contre le lot 6) | | 0 changement de titre, description, H1, canonical ou robots ; sitemap et robots.txt identiques ; 3 pages au texte modifié (carte, garages, Paradise Garage) |
-| seo_registre | | mêmes alertes qu'aux lots 5 et 6 (référence ancienne) ; aucune nouvelle |
-| Largeur 900 à 1 440 px (8 rubriques) | | aucun débordement |
+| essai-carte appli | 9 (320 × 568 à 1 440 × 900, paysage, hors ligne, connecté) | 30/30, 31/31 connecté |
+| essai-carte site | 7 (320 à 1 440, paysage) | **30/30 partout**, y compris 900, 1 024 et 1 440 |
+| essai-fiches | appli 5, site 7 | 35/35 ou 32/32 |
+| essai-l4 | appli 9, site 5 | 68/68 |
+| essai-l5 | appli 8, site 5 | **36/36 partout** |
+| essai-l6 | appli 7, site 9 | 31/31, 33/33 en colonne de travail |
+| essai-retour (Android simulé) | 390, 844 × 390, 1 024 | 12/12 |
+| Migration 1.0.2 → 6.1 / retour 6.1 → 1.0.2 → 6.1 | — | 8/8, 9/9 |
+| Navigation, panneau, zoom, accessibilité (390 et 300) | — | 18/18, conformes, 10/10 |
+| **Total des essais chiffrés** | 90 passages | **3 251 / 3 251** |
+| npm test | — | 0 erreur, 0 alerte ; 27 vérifications lastmod |
+| app-bundle --images-1280 + app-verifier | — | 119,4 Mo, 0 erreur, marge 15,1 Mio sous 140 Mio |
+| SEO (seo-diff contre le lot 6) | — | 0 changement de titre, description, H1, canonical ou robots ; sitemap et robots.txt identiques |
+| seo_registre | — | mêmes alertes anciennes qu'aux lots 5 et 6, aucune sur les pages de ce lot |
 
-**Contrôles non applicables au site en grand écran (≥ 900 px).** Ces essais ont été écrits pour la mise en page mobile.
-- 4 contrôles d'essai-carte exigent la barre de navigation du bas. Sur le site large, elle est masquée par conception : la navigation est dans l'en-tête. Les autres éléments vérifiés par ces contrôles, catégories et feuille, sont bien visibles.
-- Le contrôle 01 d'essai-l5 cherche un bouton « Voir la liste ». Sur le site large, la vue de zone est déjà ouverte dans la colonne, et le nombre de repères affiché est exact (4 335 sur 4 335, 4 610 sur 4 610).
+Fluidité : zoom sous un processeur ralenti 4 fois, image médiane 16,7 ms (60 images par seconde), 95e centile 50 ms.
 
-Ces 5 contrôles échouaient aussi au lot 6, avec 6 autres qui sont maintenant corrigés.
+### Tests sur émulateur (GitHub Actions)
+Émulateur Android et simulateur iOS du workflow « Application mobile » : voir § 5.
 
-## 5. Version de test pour les appareils physiques
+### Tests réellement effectués sur appareil
+**Aucun.** Je n'ai accès à aucun appareil physique. Les essais sur iPhone et Android restent à faire avec la fiche du § 8.
 
-La version de test est produite par « Application mobile » (`app.yml`), lancé à la main sur la branche du lot 6.1 avec la tâche **« aucune »**. Aucune tâche liée à un store n'est lancée ; ces tâches sont de toute façon refusées hors de `main`. Le workflow n'est pas modifié.
+## 5. Changements de main, branche Android et compatibilité
 
-Fabriquée le 01/01/2027 (run 53057941887, commit 54043385) : Android et iOS réussis, essais sur émulateur compris. Le contrôle « Le site n'est pas modifié » échoue, comme prévu : il concerne les branches qui ne touchent que l'appli, or ce lot modifie le code commun. Il ne bloque pas les compilations.
+**main** : la branche de travail contient déjà `main` en entier (1dde1fdf ; base commune identique). Il n'y a rien à intégrer. La mention du premier bilan (« 3 commits de main manquants ») était fausse et est retirée. Les derniers commits de main concernent les missions et la recherche (SAW, Papa Audacity) et l'allègement des métadonnées des pages mobiles ; ils sont déjà testés dans ce lot.
 
-Artefacts produits (Actions → run → Artifacts, conservés jusqu'au 14/01/2027) :
-- **`android-apk-test`** : APK de test non signé pour la publication, à installer à la main sur un téléphone Android (« Installer des applis inconnues »). Si la version du store est déjà installée, Android refusera l'installation, car la signature est différente. Ne désinstallez pas la version du store sans avoir sauvegardé votre progression (compte connecté).
-- **`ios-simulateur`** : appli pour simulateur iOS, à essayer sur un Mac (Xcode) ou sur Appetize.
+**Android, marque et médias** : ces changements ne sont pas sur main. Ils sont sur la branche brouillon `chatgpt/android-gf-facile` (27 commits du 31/12) :
+- nouvelle application « GF Facile », identifiant `fr.gffacile.app` ;
+- nouvelle icône ;
+- mises à jour distantes désactivées ;
+- registre des droits de 79 médias (42 illustrations de garages, 33 décorations, 4 polices sous licence OFL) ;
+- compilation bloquée.
 
-**iPhone physique** : une installation sur un vrai iPhone demande une signature de distribution. Il faut passer par TestFlight, c'est-à-dire App Store Connect, un canal du store exclu par vos consignes. Rien n'a été envoyé. Si vous le souhaitez, la tâche « testflight » pourra être lancée depuis `main` après la fusion, avec votre accord.
+Ses propres consignes interdisent de la fusionner dans main et de compiler. Elle n'est donc **pas intégrée** : l'intégrer à cette branche, qui vise main, reviendrait à la fusionner. Elle n'est pas modifiée.
 
-## 6. Problèmes restants
+Compatibilité vérifiée sans compilation, dans un dossier temporaire hors du dépôt :
+- l'autotest du préparateur Android réussit ;
+- le préparateur appliqué au paquet final du lot 6.1 fonctionne : 79 médias du registre conservés, 2 745 écartés faute de droits établis, diffusion toujours refusée comme prévu. Une copie locale du script a dû limiter l'icône `.ico` à 256 px, car l'ImageMagick 6 de l'environnement refuse plus grand ; cette limite est à reporter dans la branche Android si le même outil y sert ;
+- le nouveau `natif.js` (bouton Retour) respecte les points que le préparateur exige : schéma, module de contenu et statistiques présents une seule fois chacun.
 
-- 3 691 repères visibles n'ont aucun visuel. 4 433 n'ont qu'une capture externe, qui n'est pas reprise faute de droits. Ils attendent la réponse de Take-Two (liste `rapports/carte/images-manquantes-17-12.json`).
-- 7 repères ont perdu leur seul texte au lot 3 (indice vague retiré) et n'affichent pas de secteur : à décrire (§ 2).
-- Règle « pas de photo nécessaire » : proposition à valider (§ 2).
-- La branche n'inclut pas les 3 derniers commits de `main` : il faudra fusionner `main` avant de fabriquer un paquet pour les stores (le contrôle du workflow le rappelle).
+Décisions Android respectées par ce lot :
+- aucun média sans droits établis n'est ajouté ;
+- les illustrations IA restent signalées et ne servent plus de photo de localisation ;
+- aucune nouvelle capture Rockstar ;
+- aucun envoi, aucune clé ;
+- l'APK de test garde l'identifiant historique et ne sert qu'aux essais, pas au Play Store.
+
+## 6. Versions pour les essais physiques
+
+Fabriquées par « Application mobile », tâche « aucune », sur le dernier commit de la branche. Aucune tâche liée à un store n'est lancée.
+- **Android** : artefact `android-apk-test` (APK de débogage, identifiant historique `fr.gta6facile.app`), à installer à la main. Si la version du store est installée, Android refusera l'installation (signature différente). Ne désinstallez pas la version du store sans avoir sauvegardé votre progression (compte connecté).
+- **iOS** : artefact `ios-simulateur`, pour un Mac (Xcode) ou Appetize. Sur un iPhone physique, l'installation passe par TestFlight, un canal du store exclu sans votre accord.
+
+### Problèmes restants
+- 3 709 repères visibles n'ont aucun visuel et 4 435 n'ont qu'une capture externe non reprise. Ce sont 1 819 repères P1 et 2 802 P2 ; ils attendent la réponse de Take-Two.
+- Bang For Your Buck (`o-arcade-002`) et 716 autres repères prioritaires n'ont aucun renseignement vérifiable dans les données : photo ou relevé en jeu nécessaire.
+- La publication Android « GF Facile » reste bloquée par sa propre branche (droits, carte indisponible, compte Play) : hors du périmètre de ce lot.
 
 ## 7. Retour arrière
 
@@ -179,5 +235,6 @@ La PR est en brouillon : rien n'est en production. Après fusion, un retour arri
 | 2 | Marquer un objet trouvé puis « Annuler » (portrait et paysage) | L'objet redevient « à trouver » | ☐ | ☐ |
 | 3 | Bouton Retour : visionneuse → fiche → liste → plein écran → accueil | Chaque appui ferme un seul élément ; sur l'accueil, l'avis s'affiche puis un second appui quitte | — | ☐ |
 | 4 | Installer 1.0.2 par-dessus 6.1, puis réinstaller 6.1 | Repères trouvés, favoris et « Mes vues » conservés | ☐ | ☐ |
-| 5 | Paradise Garage, page et fiche carte | Pictogramme, plus d'illustration | ☐ | ☐ |
+| 5 | Garages sur la carte (Paradise, 7th Avenue…) puis page du garage | Pictogramme sur la carte ; visuel décoratif « Illustration IA » sur la page, sauf Paradise | ☐ | ☐ |
+| 7 | Fiche de Gator Shack, Tucker's Citrus Farms | Indice d'accès affiché (armurerie voisine, étage du marché) | ☐ | ☐ |
 | 6 | Préparer une collecte → « Toucher la carte » sur petit écran | La carte reste visible et le point se place | ☐ | ☐ |

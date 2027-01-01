@@ -23,9 +23,7 @@
      "capture_externe_non_autorisee": 4447,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5140
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8162,
@@ -54,9 +52,7 @@
      "capture_externe_non_autorisee": 4447,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5140
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8162,
@@ -85,9 +81,7 @@
      "capture_externe_non_autorisee": 4432,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5125
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8147,
@@ -116,9 +110,7 @@
      "capture_externe_non_autorisee": 4432,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5125
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8147,
@@ -147,9 +139,7 @@
      "capture_externe_non_autorisee": 4432,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5125
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8147,
@@ -178,9 +168,7 @@
      "capture_externe_non_autorisee": 4432,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5125
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8147,
@@ -209,16 +197,14 @@
      "capture_externe_non_autorisee": 4432,
      "aucune": 3691,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5125
+    }
    },
    "ensemble_lot6": {
     "sans_image": 8147,
     "position_non_exacte": 7653
    }
   },
-  "lot61": {
+  "fin": {
    "reperes_hors_etiquettes": 9200,
    "visibles_par_defaut": 8940,
    "hors_version": 181,
@@ -227,25 +213,23 @@
    "ensemble_audit_lot6": 9094,
    "dont_hors_version": 154,
    "visibles": {
-    "sans_image_integree": 8124,
+    "sans_image_integree": 8144,
     "position_non_exacte": 7647,
     "secteur_estime_affiche": 242,
-    "p1_methode_lots_1_3": 1311,
-    "descriptions_utiles": 7439,
+    "p1_methode_lots_1_3": 1286,
+    "descriptions_utiles": 7464,
     "medias": {
      "photo_integree_objet_exact": 409,
      "photo_integree_representative": 381,
      "photo_integree_du_lieu": 6,
-     "illustration": 20,
-     "capture_externe_non_autorisee": 4433,
-     "aucune": 3691,
+     "illustration": 0,
+     "capture_externe_non_autorisee": 4435,
+     "aucune": 3709,
      "fichier_indisponible_dans_le_paquet": 0
-    },
-    "sans_image_dont_pictogramme_suffisant_proposition": 2998,
-    "sans_image_dont_photo_du_lieu_utile": 5126
+    }
    },
    "ensemble_lot6": {
-    "sans_image": 8148,
+    "sans_image": 8168,
     "position_non_exacte": 7653
    }
   }
@@ -489,15 +473,35 @@
     "ids": []
    }
   },
-  "lot6→lot61": {
+  "lot6→fin": {
    "reperes_disparus": {
     "nombre": 0,
     "ids": []
    },
    "photo_retiree": {
-    "nombre": 1,
+    "nombre": 21,
     "ids": [
-     "o-garage-001"
+     "o-garage-001",
+     "o-garage-002",
+     "o-garage-003",
+     "o-garage-004",
+     "o-garage-005",
+     "o-garage-006",
+     "o-garage-007",
+     "o-garage-008",
+     "o-garage-009",
+     "o-garage-010",
+     "o-garage-011",
+     "o-garage-012",
+     "o-garage-013",
+     "o-garage-014",
+     "o-garage-015",
+     "o-garage-016",
+     "o-garage-017",
+     "o-garage-018",
+     "o-garage-019",
+     "o-garage-020",
+     "o-garage-021"
     ]
    },
    "description_videe": {

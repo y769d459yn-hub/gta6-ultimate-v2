@@ -11,9 +11,7 @@ Aucune donnée personnelle : seules les données publiques de la carte sont lues
 import json, os, re, sys
 
 DIR, NOMS = sys.argv[1], sys.argv[2:]
-# proposition (à valider) : repères dont le pictogramme, le nom et l'enseigne suffisent sur place (bâtiment, point de départ
-# signalé en jeu, zone d'événement) ; les objets cachés à trouver ont, eux, besoin d'une photo du lieu
-SANS_PHOTO_UTILE = {'commerces', 'services', 'missions', 'activites'}
+# priorité photographique : voir tools/carte_priorite_photo.py (trois niveaux, décision du 01/01/2027)
 
 def mesure(nom):
     D = json.load(open(os.path.join(DIR, nom + '.carte.json'), encoding='utf8'))
@@ -40,9 +38,7 @@ def mesure(nom):
                 'photo_integree_objet_exact': m.get('modele_exact', 0), 'photo_integree_representative': m.get('modele_representatif', 0),
                 'photo_integree_du_lieu': m.get('photo_du_lieu', 0), 'illustration': m.get('illustration', 0),
                 'capture_externe_non_autorisee': m.get('capture_du_point_distante', 0), 'aucune': m.get('aucune', 0),
-                'fichier_indisponible_dans_le_paquet': d.get('absent', 0) + d.get('echec_decodage', 0) + d.get('exclu_du_paquet', 0)},
-            'sans_image_dont_pictogramme_suffisant_proposition': n(PV, lambda p: sans_img(p) and p['cat'] in SANS_PHOTO_UTILE),
-            'sans_image_dont_photo_du_lieu_utile': n(PV, lambda p: sans_img(p) and p['cat'] not in SANS_PHOTO_UTILE)},
+                'fichier_indisponible_dans_le_paquet': d.get('absent', 0) + d.get('echec_decodage', 0) + d.get('exclu_du_paquet', 0)}},
         'ensemble_lot6': {'sans_image': n(lot6, sans_img), 'position_non_exacte': n(lot6, pos_non_exacte)},
         # contenu par repère, pour la vérification « aucune perte » d'une version à la suivante
         '_par_id': {f['properties']['id']: {'img': f['properties'].get('img') or '', 'desc': str(f['properties'].get('desc') or '').strip(), 'ind': str(f['properties'].get('ind') or '').strip(), 'precision': f['properties'].get('precision'), 'xy': tuple(round(c, 1) for c in f['geometry']['coordinates'])} for f in D['features'] if not f['properties'].get('label')},

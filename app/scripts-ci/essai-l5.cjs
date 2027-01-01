@@ -22,7 +22,8 @@ const srv = http.createServer((q, r) => { requetes++; let p = decodeURIComponent
   const att = (ms) => p.waitForTimeout(ms), ev = (fn, a) => p.evaluate(fn, a), clic = (s) => ev((s) => { const e = document.querySelector(s); if (!e) return false; e.click(); return true; }, s);
   const cap = async (nom) => { if (capDir) { await att(500); await p.screenshot({ path: path.join(capDir, nom) }); } };
   // « Voir la liste » visible à l'écran : celui du bandeau des catégories (filtres actifs) ou celui de la barre du bas
-  const voirListe = () => ev(() => { const v = [...document.querySelectorAll('[data-acs-liste], [data-l4b="liste"]')].find((e) => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]')); if (!v) return ''; v.click(); return v.hasAttribute('data-acs-liste') ? 'bandeau' : 'barre'; });
+  // site ≥ 900 px : la vue de zone est déjà ouverte dans la colonne de travail (pas de bouton « Voir la liste ») ; les mêmes contrôles s'appliquent ensuite
+  const voirListe = () => ev(() => { const v = [...document.querySelectorAll('[data-acs-liste], [data-l4b="liste"]')].find((e) => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]')); if (!v) { const z = document.querySelector('.l4[data-vue=zone]'); return !document.documentElement.hasAttribute('data-appli') && innerWidth >= 900 && z && !z.hidden && z.getClientRects().length ? 'colonne' : ''; } v.click(); return v.hasAttribute('data-acs-liste') ? 'bandeau' : 'barre'; });
   const vue = () => ev(() => { const b = document.querySelector('.l4'); return b && !b.hidden ? b.dataset.vue : ''; });
   const url = `http://localhost:${srv.address().port}/carte/`;
   await p.goto(url); await p.waitForFunction(() => window.__CARTE && window.__CARTE.atlas && window.__CARTE.atlas.feats().length > 1000, null, { timeout: 60000 }); await att(2500);

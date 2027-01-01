@@ -20,6 +20,8 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
     await page.evaluate(() => { const C = window.__CARTE; if (C.state && C.closePanel) C.closePanel(); });
     await att(300);
   };
+  // barre de navigation : barre du bas (appli, site < 900 px) ou menu de l'en-tête (site ≥ 900 px, la barre du bas n'y existe pas par conception)
+  let NAV = '.tabbar'; const nav = () => NAV;
   const vu = (s) => page.evaluate((s) => { const e = document.querySelector(s); if (!e) return false; const r = e.getBoundingClientRect(), cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || r.height === 0 || r.bottom <= 0 || r.top >= innerHeight) return false; for (let p = e; p; p = p.parentElement) { const c = getComputedStyle(p); if (c.display === 'none' || c.visibility === 'hidden' || +c.opacity === 0) return false; } return true; }, s);
   const panneau = () => page.evaluate(() => { const p = document.querySelector('[data-panel]'); if (!p || p.hidden) return null; const cs = getComputedStyle(p); return { txt: (p.querySelector('h2') || {}).textContent || '', visible: cs.visibility !== 'hidden', ids: [...p.querySelectorAll('[data-pick]')].map((e) => e.dataset.pick) }; });
   const feuille = () => page.evaluate(() => { const s = document.querySelector('.acs'); if (!s || s.hidden) return null; return { titre: (s.querySelector('h2') || {}).textContent || '', noms: [...s.querySelectorAll('.acs-l b')].map((b) => b.textContent) }; });
@@ -49,7 +51,7 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   const PAIRE = ['o-standout-vehicle-280', 'o-vehicle-spawn-333']; // Osprey DriveShaft Journey + Benefactor Spritz, même endroit (vidéo)
   const erreurs = []; page.on('pageerror', (e) => erreurs.push(e.message));
 
-  await ouvrir(); await choisirVehicules();
+  await ouvrir(); NAV = await page.evaluate(() => (!document.documentElement.hasAttribute('data-appli') && innerWidth >= 900 ? '.top .nav-desktop' : '.tabbar')); await choisirVehicules();
   ok(!!(await feuille()), 'feuille « Véhicules » affichée après le choix de la catégorie');
   // 1. appui sur un regroupement de 2 repères superposés alors que la feuille est affichée (vidéo 7 s à 35 s)
   await vue(-4570, -3126, 0.75); await att(700);
@@ -138,7 +140,7 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   }, [p0.x, p0.y]);
   await att(900); pn = await panneau();   ok(!!pn && pn.visible && !(await page.evaluate(() => document.documentElement.classList.contains('lg-explore'))), `4 appuis rapides : liste visible, pas de mode plein écran déclenché (${pn ? pn.txt + (pn.visible ? '' : ' masqué') : 'aucun panneau'} ; cibles : ${trace})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await att(600);
-  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'fermeture de la liste : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu(nav())), 'fermeture de la liste : catégories et barre de navigation visibles');
   // 8. pincement puis lever des doigts l'un après l'autre : aucun saut de position (vidéo 0 à 6 s)
   //    (événements de pointeur envoyés dans la page : enchaînement exact, sans délai du pilote entre les deux derniers)
   const saut = await page.evaluate(async () => {
@@ -156,26 +158,26 @@ async function essaiCarte(page, base, journal = console.log, opts = {}) {
   // 9. mode plein écran (exploration) : barres masquées pendant, restaurées à la sortie
   await vue(-4570, -3126, 0.75); await att(600);
   await page.evaluate(() => document.querySelector('[data-explore]').click()); await att(700);
-  ok(!(await vu('.tabbar')), 'plein écran : barre de navigation masquée (voulu)');
+  ok(!(await vu(nav())), 'plein écran : barre de navigation masquée (voulu)');
   p0 = await centreDe(PAIRE[0]); await appui(p0.x, p0.y);
   pn = await panneau(); ok(!!pn && pn.visible, 'plein écran : regroupement ouvert');
   await page.evaluate(() => window.__CARTE.closePanel()); await att(500);
   await page.evaluate(() => document.querySelector('[data-explore]').click()); await att(900);
-  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
+  ok((await vu('.l4-row')) && (await vu(nav())) && !!(await feuille()), 'sortie du plein écran : catégories, barre de navigation et feuille restaurées');
   // 10. recherche : un résultat ouvre son repère ; la fermeture rend les barres et la feuille
   await page.fill('#atp-q', 'Benefactor Spritz'); await att(700);
   const sug = await page.evaluate(() => { const b = document.querySelector('.l4 [data-l4-go], #atp-sugg [data-i], #atp-sugg button, #atp-sugg li'); if (b) { b.click(); return true; } return false; });
   await att(1200); const fr = await feuille();
   ok(sug && !!fr && /Spritz/.test(fr.titre), `recherche « Benefactor Spritz » : repère ouvert (${fr ? fr.titre : 'rien'})`);
   await page.evaluate(() => window.__CARTE.closePanel()); await page.evaluate(() => { const i = document.querySelector('#atp-q'); i.value = ''; i.blur(); }); await att(900);
-  ok((await vu('.l4-row')) && (await vu('.tabbar')), 'après la recherche : catégories et barre de navigation visibles');
+  ok((await vu('.l4-row')) && (await vu(nav())), 'après la recherche : catégories et barre de navigation visibles');
   // 11. filtres : ouverture puis fermeture
   await page.evaluate(() => document.querySelector('[data-filtres]').click()); await att(700);
   // lot 4 : « Filtres » ouvre le panneau commun (familles, brouillon appliqué en une fois)
   pn = await page.evaluate(() => { const b = document.querySelector('.l4'); return !!b && !b.hidden && b.dataset.vue === 'filtres' && b.getBoundingClientRect().height > 100; });
   ok(pn && !(await feuille()), 'filtres : panneau des filtres visible, feuille masquée');
   await page.evaluate(() => document.querySelector('.l4 [data-l4-x]').click()); await att(800);
-  ok((await vu('.l4-row')) && (await vu('.tabbar')) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
+  ok((await vu('.l4-row')) && (await vu(nav())) && !!(await feuille()), 'fermeture des filtres : catégories, barre et feuille restaurées');
   // 12. retour depuis une fiche : la carte revient sans panneau périmé
   await vue(-4570, -3126, 0.9); await att(600); p0 = await centreDe(PAIRE[0]); await appui(p0.x, p0.y);
   await page.evaluate((id) => { const b = document.querySelector(`[data-panel] [data-pick="${id}"]`); if (b) b.click(); }, PAIRE[0]); await att(900);

@@ -4450,7 +4450,7 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
-  const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)'; p.imgT = 'illustration'; }
+  // lot 6.1 (décision du propriétaire, 01/01/2027) : les illustrations IA des garages ne sont plus associées aux fiches de localisation de la carte (pictogramme) ; elles restent un visuel décoratif signalé sur les pages des garages
   // photo déjà publiée rapprochée d'un repère sans image (data/carte-photos-rapprochees.json, contrôle visuel)
   const rp = RAPPROCHEES[p.id]; if (rp && !p.img && fs.existsSync(path.join(ROOT, 'src', rp.img))) { p.img = rp.img; p.imgT = rp.imgT === 'exacte' ? 'exacte' : 'modele'; p.imgCredit = rp.img.startsWith('photos/armes/') ? 'GTABase' : PV.credit; if (rp.imgT !== 'exacte') p.imgNote = 'Photo du modèle standard'; }
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche

@@ -7542,6 +7542,156 @@
    "source": "repère voisin o-clothing-045 ; déduit : 5 repères voisins du même secteur",
    "date": "2026-12-31",
    "auto": "lot2-voisinage"
+  },
+  "o-cafe-takeout-045": {
+   "ind": "À côté de l'armurerie « Richardson Hunting Supplies » ; une Vapid Sandking XT est garée sur place.",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-ammu-nation-008, o-vehicle-spawn-380 (même relevé communautaire)",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-cafe-takeout-080": {
+   "ind": "Près de l'easter egg « Locked-up Bear » (porte sur le côté d'un bâtiment) et d'une caisse jaune posée sur un toit.",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-easter-egg-041, o-yellow-loot-box-242 (même relevé communautaire)",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-convenience-store-068": {
+   "ind": "Marché fermier du stand de Tucker, sur deux niveaux : un coffre-fort au milieu du stand, en bas, et une caisse jaune à l'étage.",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-safe-099, o-yellow-loot-box-258 (même relevé communautaire)",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-waink-sculpture-005": {
+   "ind": "Près du stand « Boutique de produits Thrillbilly » et du saut de cascade de la Saputka River.",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-clothing-081, o-stunt-jump-033 (même relevé communautaire)",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-towable-atm-127": {
+   "ind": "Secteur : Watson Bay, au même endroit qu'un flamant à cocaïne caché dans une ruelle.",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-cocaine-flamingo-030 (même relevé communautaire) ; secteur cité dans le nom du repère",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-race-056": {
+   "ind": "Secteur : Waning Sands, avec les autres courses Top Fun Drones du secteur (Hot Skidz, Thundergolf, Evergreen Mall).",
+   "source": "revue individuelle (lot 6.1) : description et position des repères voisins o-drone-race-015, o-drone-race-014 (même relevé communautaire) ; secteur cité dans le nom du repère",
+   "date": "2027-01-01",
+   "auto": "lot61-revue"
+  },
+  "o-race-045": {
+   "ind": "Près de « Diablo Roofing Garage » (garage).",
+   "source": "repère voisin o-garage-020 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-race-043": {
+   "ind": "Près de « Diablo Roofing Garage » (garage).",
+   "source": "repère voisin o-garage-020 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-race-044": {
+   "ind": "Près de « Diablo Roofing Garage » (garage).",
+   "source": "repère voisin o-garage-020 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-under-the-bridge-078": {
+   "ind": "Près de « Tactical Outlet Guns » (armurerie).",
+   "source": "repère voisin o-ammu-nation-022 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-stunt-jump-066": {
+   "ind": "Près de « Uncle Jack’s Liquor · Bayside » (magasin).",
+   "source": "repère voisin o-liquor-store-008 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-stunt-jump-042": {
+   "ind": "Près de « Mitchel Auto Center » (garage).",
+   "source": "repère voisin o-garage-002 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-ahol-street-art-024": {
+   "ind": "Près de « Southside Storage » (garage).",
+   "source": "repère voisin o-garage-017 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-bar-074": {
+   "ind": "Près de « ¡Superprecios! Market » (magasin).",
+   "source": "repère voisin o-convenience-store-052 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-cafe-takeout-079": {
+   "ind": "Près de « Tucker's Citrus Farms » (magasin).",
+   "source": "repère voisin o-convenience-store-068 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-fire-station-002": {
+   "ind": "Près de « Zak’s Liquor » (magasin).",
+   "source": "repère voisin o-liquor-store-009 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-047": {
+   "ind": "Près de « 247 · Belville » (magasin).",
+   "source": "repère voisin o-convenience-store-056 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-060": {
+   "ind": "Près de « 247 · West Kalaga » (magasin).",
+   "source": "repère voisin o-convenience-store-072 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-045": {
+   "ind": "Près de « Alpha Convenience Store · Belville » (magasin).",
+   "source": "repère voisin o-convenience-store-054 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-021": {
+   "ind": "Près de « Globe Oil Food Center · Hamlet » (magasin).",
+   "source": "repère voisin o-convenience-store-020 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-058": {
+   "ind": "Près de « Redshaw's General Store » (magasin).",
+   "source": "repère voisin o-convenience-store-070 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-027": {
+   "ind": "Près de « Xero Food Mart · Buckskin Swamp 1 » (magasin).",
+   "source": "repère voisin o-convenience-store-028 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-062": {
+   "ind": "Près de « Xero Food Mart · Buckskin Swamp 2 » (magasin).",
+   "source": "repère voisin o-convenience-store-076 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-gas-station-046": {
+   "ind": "Près de « 247 · Washington Beach » (magasin).",
+   "source": "repère voisin o-convenience-store-055 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
+  },
+  "o-vehicle-spawn-162": {
+   "ind": "Près de « Caledonia Boulevard Garage » (garage).",
+   "source": "repère voisin o-garage-019 (lieu permanent au nom unique, à moins de 100 unités)",
+   "date": "2027-01-01",
+   "auto": "lot61-voisinage"
   }
  }
 }
