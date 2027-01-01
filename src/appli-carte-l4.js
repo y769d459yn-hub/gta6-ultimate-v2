@@ -585,8 +585,27 @@
 
   // ----- 03 : suivre / 04 : reprendre (session locale) -----
   let ses = null; // { v, serie, et:[{id,k,x,y}], cur, pas:[], ici:[], retour:{cam, sel, subs, sect, cacheT}, lieu, ts }
-  const lireSes = () => { try { const s = JSON.parse(localStorage.getItem(KCOL()) || 'null'); return s && s.v === 1 && Array.isArray(s.et) ? s : null; } catch (e) { return null; } };
-  const ecrireSes = () => { try { if (ses) localStorage.setItem(KCOL(), JSON.stringify({ ...ses, ts: Date.now() })); else localStorage.removeItem(KCOL()); } catch (e) { /* stockage plein : la session reste en mémoire */ } };
+  // complément 7-9 (3) : chaque entrée est validée (objet, identifiant, clé logique, coordonnées finies) ; les champs optionnels sont
+  // remis en forme ; une session illisible n'est jamais « réparée » au hasard : seule cette collecte est écartée, jamais la progression
+  const okId = (x) => typeof x === 'string' && x.length > 0 && x.length < 200;
+  const normSes = (s) => {
+    if (!s || typeof s !== 'object' || s.v !== 1 || !Array.isArray(s.et)) return null;
+    const et = s.et.filter((e) => e && typeof e === 'object' && okId(e.id)).map((e) => ({ id: e.id, k: okId(e.k) ? e.k : e.id, x: Number.isFinite(e.x) ? e.x : null, y: Number.isFinite(e.y) ? e.y : null }));
+    const n0 = s.et.length;
+    const o = { ...s, et, pas: Array.isArray(s.pas) ? s.pas.filter(okId) : [], ici: Array.isArray(s.ici) ? s.ici.filter(okId) : [], serie: typeof s.serie === 'string' ? s.serie : '', lieu: typeof s.lieu === 'string' ? s.lieu : '' };
+    o.cur = Number.isInteger(s.cur) && s.cur >= 0 && s.cur < n0 ? s.cur : 0;
+    // indice d'origine -> clé de l'étape active, pour la retrouver après le filtrage des entrées invalides
+    const ea = s.et[o.cur]; o.curK = ea && okId(ea.id) ? (okId(ea.k) ? ea.k : ea.id) : (et[0] && et[0].k) || ''; o.curId = ea && okId(ea.id) ? ea.id : '';
+    o.invalides = n0 - et.length;
+    if (!o.retour || typeof o.retour !== 'object') o.retour = null;
+    return o;
+  };
+  let sesIllisible = false;
+  const lireSes = () => { sesIllisible = false; let s; try { const r = localStorage.getItem(KCOL()); if (!r) return null; s = JSON.parse(r); } catch (e) { sesIllisible = true; return null; }
+    const o = normSes(s); if (!o) sesIllisible = true; return o; };
+  let avisEcr = false;
+  const ecrireSes = () => { try { if (ses) { const { curK, curId, invalides, ...x } = ses; localStorage.setItem(KCOL(), JSON.stringify({ ...x, ts: Date.now() })); } else localStorage.removeItem(KCOL()); avisEcr = false; }
+    catch (e) { if (!avisEcr) { avisEcr = true; dire('Enregistrement impossible sur cet appareil : la reprise de cette collecte n’est pas garantie'); } } };
   const featDe = (id) => C.atlas.feats().find((f) => f.id === id);
   const trouveK = (k) => C.atlas.feats().some((f) => (f.cg || f.id) === k && C.trouves.has(f.id));
   const etatEt = (i) => { const e = ses.et[i]; return trouveK(e.k) ? 'ok' : ses.pas.includes(e.id) ? 'pas' : i === ses.cur ? 'cur' : 'todo'; };
@@ -596,7 +615,7 @@
     return null;
   }
   function demarrerSession() {
-    const a = camDe(); ses = { v: 1, serie: prep.serie, et: prep.plan.map((p) => ({ id: p.f.id, k: p.k, x: p.f.x, y: p.f.y })), cur: 0, pas: [], ici: [], lieu: prep.sect || (prep.plan[0] && C.secteur(prep.plan[0].f)) || '', retour: { cam: a, sel: [...C.sel], subs: Object.fromEntries(Object.entries(C.subs).map(([k, s]) => [k, [...s]])), sect: C.opt.sect || '', cacheT: !!C.opt.cacheT }, actif: true };
+    const a = camDe(); ses = { v: 1, tok: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), serie: prep.serie, et: prep.plan.map((p) => ({ id: p.f.id, k: p.k, x: p.f.x, y: p.f.y })), cur: 0, pas: [], ici: [], lieu: prep.sect || (prep.plan[0] && C.secteur(prep.plan[0].f)) || '', retour: { cam: a, sel: [...C.sel], subs: Object.fromEntries(Object.entries(C.subs).map(([k, s]) => [k, [...s]])), sect: C.opt.sect || '', cacheT: !!C.opt.cacheT }, actif: true };
     retour = null; surFermer = null; prep = null; ecrireSes(); allerEtape(0, true);
   }
   const prochaine = (de) => { const n = ses.et.length; for (let j = 1; j <= n; j++) { const i = (de + j) % n; const s = etatEt(i); if (s === 'todo') return i; } return -1; };
@@ -645,7 +664,11 @@
     const et = ses.et[ses.cur], f = et && featDe(et.id);
     if (t.hasAttribute('data-l5-ok') && f && !occupe) { occupe = true; t.setAttribute('aria-disabled', 'true');
       if (!trouveK(et.k)) { C.marquer(f, true); ses.ici = [...new Set([...ses.ici, f.id])]; C.comptes(); C.applyFilter(); majBarre(); ecrireSes();
-        if (C.snack) C.snack('Marqué comme trouvé', () => { C.marquer(f, false); ses && (ses.ici = ses.ici.filter((x) => x !== f.id), ses.cur = ses.et.findIndex((x) => x.id === f.id), ecrireSes()); C.comptes(); C.applyFilter(); if (ses && ['col', 'fin'].includes(vue)) ouvrirSuivi(); }); }
+        const tok = ses.tok, u0 = uid(), kk = et.k;
+        // complément 7-9 (3) : l'annulation vise cette action, ce compte et cette collecte ; cible disparue : aucun indice invalide
+        if (C.snack) C.snack('Marqué comme trouvé', () => { if (uid() !== u0) return; C.marquer(f, false);
+          if (ses && ses.tok === tok) { ses.ici = ses.ici.filter((x) => x !== f.id); const j = ses.et.findIndex((x) => x.k === kk); if (j >= 0) ses.cur = j; ecrireSes(); }
+          C.comptes(); C.applyFilter(); if (ses && ses.tok === tok && ['col', 'fin'].includes(vue)) ouvrirSuivi(); }); }
       dire(`${titre(f)} marqué comme trouvé`); ses.vientDe = true; ouvrirSuivi(); return; }
     if (t.hasAttribute('data-l5-suiv')) { const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else { ses.cur = ses.et.length - 1; ouvrirSuivi(); } return; }
     if (t.hasAttribute('data-l5-pas') && et) { ses.pas = [...new Set([...ses.pas, et.id])]; ecrireSes(); const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else ouvrirSuivi(); dire('Étape passée : elle reste à trouver'); return; }
@@ -663,19 +686,40 @@
   });
   // reprise : réconciliation avec les données et la progression actuelles (objets trouvés ailleurs, retirés ou déplacés), expliquée
   function reconcilier(s) {
+    // complément 7-9 (1) : la clé logique de l'étape active est mémorisée AVANT tout retrait ; on la retrouve ensuite par clé
+    // (cg ou id), puis par emplacement ; identifiants changés : « pas » et « ici » suivent ; aucun saut silencieux
     const notes = [], F = C.atlas.feats(); let ret = 0, dep = 0, ail = 0;
-    s.et = s.et.map((e) => { let f = F.find((x) => x.id === e.id);
-      if (!f || f.hv || f.dbl) { const g = F.find((x) => (x.cg || x.id) === e.k && !x.hv && !x.dbl && !x.cx); if (g) { dep++; return { id: g.id, k: e.k, x: g.x, y: g.y }; } ret++; return null; }
-      if (Math.hypot(f.x - e.x, f.y - e.y) > 1) { dep++; return { ...e, x: f.x, y: f.y }; }
+    const curK = s.curK || ((s.et[s.cur] || {}).k) || '', curId = s.curId || ((s.et[s.cur] || {}).id) || '', ordre0 = s.et.map((e) => e.k), renomme = new Map();
+    if (s.invalides) notes.push(`${pl(s.invalides, 'étape illisible ignorée', 'étapes illisibles ignorées')}.`);
+    const vus = new Set();
+    s.et = s.et.map((e) => { if (vus.has(e.k)) return null; vus.add(e.k); // un objet compte une fois, même s'il a plusieurs positions
+      const f = F.find((x) => x.id === e.id);
+      if (!f || !admisCol(f) || (f.cg || f.id) !== e.k) { // retiré, masqué (hv, dbl, cx, non confirmé caché) ou réattribué : autre emplacement admissible du même objet
+        const alt = F.filter((x) => (x.cg || x.id) === e.k && admisCol(x)); const ref = Number.isFinite(e.x) ? e : (f || null);
+        const g = alt.sort((p, q) => (ref ? Math.hypot(p.x - ref.x, p.y - ref.y) - Math.hypot(q.x - ref.x, q.y - ref.y) : 0) || (p.id < q.id ? -1 : 1))[0];
+        if (g) { dep++; if (g.id !== e.id) renomme.set(e.id, g.id); return { id: g.id, k: e.k, x: g.x, y: g.y }; }
+        ret++; return null; }
+      if (e.x == null || e.y == null || Math.hypot(f.x - e.x, f.y - e.y) > 1) { dep++; return { ...e, x: f.x, y: f.y }; }
       return e; }).filter(Boolean);
+    if (renomme.size) { s.pas = [...new Set((s.pas || []).map((id) => renomme.get(id) || id))]; s.ici = [...new Set((s.ici || []).map((id) => renomme.get(id) || id))]; }
+    const ids = new Set(s.et.map((e) => e.id)); s.pas = (s.pas || []).filter((id) => ids.has(id));
     s.et.forEach((e) => { if (trouveK(e.k) && !(s.ici || []).some((id) => (featDe(id) || {}).cg === e.k || id === e.id)) ail++; });
+    // étape active : par clé, sinon par identifiant, sinon la suivante encore à faire selon l'ordre initial (puis retour au début)
+    let c = s.et.findIndex((e) => e.k === curK); if (c < 0 && curId) c = s.et.findIndex((e) => e.id === (renomme.get(curId) || curId));
+    if (c < 0) { const p0 = Math.max(0, ordre0.indexOf(curK)), rang = new Map(ordre0.map((k, i) => [k, i])), L = s.et.map((e, i) => [i, rang.get(e.k) ?? 0]);
+      const apres = L.filter(([, r]) => r > p0).sort((a, b) => a[1] - b[1]), avant = L.filter(([, r]) => r <= p0).sort((a, b) => a[1] - b[1]);
+      const libre = ([i]) => !trouveK(s.et[i].k) && !s.pas.includes(s.et[i].id);
+      const x = apres.find(libre) || avant.find(libre) || apres[0] || avant[0]; c = x ? x[0] : 0;
+      if (curK && s.et.length) notes.push('L’étape en cours n’est plus disponible : la collecte reprend à la suivante encore à faire.'); }
+    s.cur = Math.max(0, Math.min(c, s.et.length - 1));
     if (ail) notes.push(`${pl(ail, 'objet déjà trouvé', 'objets déjà trouvés')} entre-temps : compté${ail > 1 ? 's' : ''} comme trouvé${ail > 1 ? 's' : ''}.`);
     if (dep) notes.push(`${pl(dep, 'position mise à jour', 'positions mises à jour')} depuis la dernière mise à jour des données.`);
     if (ret) notes.push(`${pl(ret, 'objet retiré', 'objets retirés')} de la carte : ${ret > 1 ? 'ils ne font' : 'il ne fait'} plus partie de la collecte.`);
-    if (s.cur >= s.et.length) s.cur = 0; return notes;
+    delete s.curK; delete s.curId; delete s.invalides; return notes;
   }
   function ouvrirReprise() {
-    const s = lireSes(); if (!s) { majBarre(); return false; } ses = s; const notes = reconcilier(ses); ses.actif = false; ecrireSes();
+    const s = lireSes(); if (!s) { if (sesIllisible) { try { localStorage.removeItem(KCOL()); } catch (e) { /* */ } dire('La collecte enregistrée était illisible : elle a été retirée. Ta progression et tes favoris sont intacts.'); } majBarre(); return false; }
+    ses = s; const notes = reconcilier(ses); ses.actif = false; ecrireSes();
     if (!ses.et.length) { ses = null; ecrireSes(); majBarre(); dire('La collecte enregistrée ne contient plus aucun objet'); return false; }
     const n = ses.et.length, faits = ses.et.filter((e) => trouveK(e.k)).length, nomS = NOM_S(ses.serie), pro = etatEt(ses.cur) === 'ok' ? prochaine(ses.cur) : ses.cur;
     ouvrir('rep', `${tete('Reprendre ma collecte', `${esc(ses.lieu || 'Zone choisie')} · Sur cet appareil`, { kick: nomS, kc: coulC('collection') })}
@@ -689,6 +733,8 @@
   }
 
   // contrôle (essais) : identifiants de la zone affichée et étapes préparées, sans rien modifier
+  // essais : reprise réelle (réconciliation + écran), sans autre effet ; ferme l'écran ensuite au besoin
+  window.__L5R = { reprendre: () => ouvrirReprise(), reconcilier: (x) => { const o = normSes(x); if (!o) return null; const n = reconcilier(o); return { s: o, notes: n }; }, lire: () => lireSes(), get illisible() { return sesIllisible; } };
   window.__L5 = { zoneIds: () => (zn ? reels().filter((f) => C.passe(f) && dansB(f, zn.portee === 'zone' ? zn.b : null)).map((f) => f.id) : []), plan: () => (prep && prep.plan) || (ses ? ses.et.map((e) => ({ k: e.k, f: featDe(e.id) || e })) : []), get session() { return ses; } };
 
   // ===== état initial et cohérence =====
