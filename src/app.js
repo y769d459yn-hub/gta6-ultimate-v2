@@ -643,18 +643,17 @@
   const zones = [...document.querySelectorAll('[data-install-zone]')];
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  const home = document.querySelector('.hx-player-sec');
-  if (home && !/android/i.test(navigator.userAgent) && !document.querySelector('.gf-ios')) {
-    const promo = document.createElement('aside');
-    promo.className = 'wrap gf-ios';
-    promo.setAttribute('aria-label', 'Application iPhone');
-    promo.innerHTML = `<a href="${store}">
-      <img src="assets/apple-touch-icon.png" width="50" height="50" alt="">
-      <span><strong>GTA 6 Facile est sur iPhone</strong>
-      <span>Retrouve la carte, tes missions et tes guides hors ligne.</span></span>
-      <b>Voir sur l’App Store <span aria-hidden="true">↗</span></b>
-    </a>`;
-    home.before(promo);
+  // bandeau de l'accueil : généré dans la page (aucun décalage) ; règles de plateforme et préférence déjà appliquées avant le premier affichage
+  const promo = document.querySelector('.gf-ios'), pref = 'gf:ios-banner-dismissed';
+  const btn = promo && promo.querySelector('.gf-dismiss');
+  if (btn && !btn.dataset.pret) {
+    btn.dataset.pret = '1';
+    btn.addEventListener('click', () => {
+      try { localStorage.setItem(pref, '1'); } catch {} // stockage bloqué : masqué au moins pour la page en cours
+      const suite = document.querySelector('.hx-player-sec');
+      promo.remove();
+      suite?.querySelector('a:not([hidden])')?.focus({ preventScroll: true });
+    });
   }
   if (ios) {
     for (const z of zones) {

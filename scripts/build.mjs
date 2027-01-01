@@ -1651,6 +1651,17 @@ function homePalms() {
   </div>
 </section>
 
+<aside class="wrap gf-ios" id="gf-ios" aria-label="Application iPhone"><div class="gf-offer">
+  <img class="gf-icon" src="${R}assets/apple-touch-icon.png" width="72" height="72" alt="">
+  <div class="gf-content"><span class="gf-new">Nouveau</span>
+  <strong>GTA 6 Facile sur iPhone</strong></div>
+  <div class="gf-info"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Appli gratuite</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6 2V5"/></svg>Carte hors ligne</span></div>
+  <div class="gf-row"><a class="gf-badge" href="https://apps.apple.com/app/id6848823019"><img src="${R}assets/badge-fr.svg" width="158" height="50" alt="Télécharger GTA 6 Facile dans l’App Store"></a><span class="gf-short">Gratuit <i aria-hidden="true"></i> Carte hors ligne</span></div>
+  <button class="gf-dismiss" type="button" aria-label="Masquer l’annonce de l’application"><svg aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1 1l10 10M1 11 11 1"/></svg></button>
+  <div class="gf-qr"><span>Scanne avec<br> ton iPhone</span><img src="${R}assets/qr-ios.png" width="111" height="111" alt="QR code de la fiche App Store"></div>
+</div></aside>
+<script>(function(){var e=document.getElementById('gf-ios'),k=false;try{k=localStorage.getItem('gf:ios-banner-dismissed')==='1'}catch(x){}var c=window.Capacitor;if(k||/android/i.test(navigator.userAgent)||typeof window.NATIF_IMAGES!=='undefined'||(c&&c.isNativePlatform&&c.isNativePlatform())||!/^https?:$/.test(location.protocol))e.remove()})()</script>
+
 <section class="wrap hx-sec hx-player-sec" aria-label="Mon espace joueur">
   <div class="hx-player" data-player-banner>
     <div class="hx-player-head">${icon('user')}<span data-player-copy>Sauvegarde ta progression</span></div>
