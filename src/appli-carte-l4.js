@@ -43,7 +43,7 @@
   const avecOpt = (sect, cacheT, fn) => { const o = { sect: C.opt.sect, cacheT: C.opt.cacheT }; C.opt.sect = sect; C.opt.cacheT = cacheT; try { return fn(); } finally { Object.assign(C.opt, o); } };
   const secteurs = () => { const m = {}; reels().forEach((f) => { const s = C.secteur(f); if (s) m[s] = (m[s] || 0) + 1; }); return Object.keys(m).filter((s) => m[s] >= 3).sort((a, b) => a.localeCompare(b, 'fr')).map((s) => [s, m[s]]); };
   // secteur affiché : vérifié (zone de la donnée) ; sinon le secteur estimé des indices (lot 3), toujours annoncé comme tel
-  const secteurTxt = (f) => { const s = C.secteur(f); if (s) return s; const m = /secteur estimé\s*:?\s*([^,.;]+)/i.exec(C.indice ? C.indice(f) : ''); return m ? `Secteur estimé : ${m[1].trim()}` : ''; };
+  const secteurTxt = (f) => { const s = C.secteur(f); if (s) return s; const m = /secteur estimé\s*:?\s*([^,.;]+)/i.exec(C.indice ? C.indice(f) : ''); if (m) return `Secteur estimé : ${m[1].trim()}`; const e = C.secteurEstime ? C.secteurEstime(f) : ''; return e ? `Secteur estimé : ${e}` : ''; };
   const cache = (f) => f.cat === 'secrets' && !!C.opt.spoil; // anti-spoiler : nom générique partout (suggestions, annonces, favoris)
   const titre = (f) => (cache(f) ? 'Secret à découvrir' : f.nom);
   const picto = (f) => `<span class="l4-pi" style="--c:${coulC(f.cat)}" aria-hidden="true">${(window.LG_PICTOS && !cache(f) && LG_PICTOS.svg(f)) || ic((cats()[f.cat] || {}).icon || 'pin')}</span>`;
@@ -275,21 +275,25 @@
   const input = $('#atp-q'), sugg = $('#atp-sugg');
   // clavier : quitter une recherche vide (Tab) rend la barre du bas ou le bandeau des catégories, masqués pendant la saisie
   if (input) input.addEventListener('blur', () => setTimeout(() => { const a = document.activeElement; if (input.value.trim() || !panel.hidden || (a && a.closest('.atp-search, .l4')) || (!box.hidden && vue !== 'rech')) return; if (!box.hidden) { fermer(false); return; } document.body.classList.remove('acs-full'); if (window.__ACS_VOIR) window.__ACS_VOIR(); }, 120));
-  let portee = 'partout', tq = 0, mesure = 0;
+  let portee = 'partout', tq = 0, mesure = 0, lim = 60, qPrec = '';
+  // complément 7-9 (4) : ligne reconnaissable — secteur vérifié, sinon indice de lieu, sinon « Position approximative » ;
+  // référence stable courte (identifiant de l'objet, jamais son rang dans une collecte)
+  const refDe = (f) => { const m = /(\d+)$/.exec(String(f.id || '')); return m ? `réf. ${m[1]}` : ''; };
+  const lieuDe = (f) => { const s = secteurTxt(f); if (cache(f)) return s; const t0 = C.indice ? String(C.indice(f) || '').trim() : ''; if (s && t0 && !/secteur estimé/i.test(t0)) return `${s} · ${t0.length > 50 ? t0.slice(0, 48).replace(/\s+\S*$/, '') + '…' : t0}`; if (s) return s; const t = C.indice ? String(C.indice(f) || '').trim() : ''; if (t) return t.length > 70 ? t.slice(0, 68).replace(/\s+\S*$/, '') + '…' : t; return f.precision === 'exacte' ? '' : 'Position approximative'; };
   const admis = (f) => !f.dbl && !f.commu && !f.label && (C.opt.nonconf || C.statutDe(f) !== 'nonverif'); // jamais un repère écarté pour manque de fiabilité
   // classement : titre exact, puis début du titre, puis l'ordre de carte.js (alias, synonymes, lieux, fautes raisonnables)
   const classer = (q, L) => { const n = nrm(q); return L.map((r, i) => { const t = r.f ? nrm(r.f.nom) : ''; return [r, (t === n ? 100 : t.startsWith(n) ? 40 : 0) + (r.s || 0) - i * 1e-3]; }).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
   function chercher() {
     const q = input.value.trim(); if (!q) { if (vue === 'rech') fermer(); return; }
     // « kz59 », « h4t » : lettres et chiffres collés séparés si la saisie telle quelle ne donne aucun repère
-    const t0 = performance.now(); let R = C.search(q, 1500); if (!R.some((r) => r.f) && /[a-z]\d|\d[a-z]/i.test(q)) { const R2 = C.search(q.replace(/([a-z])(\d)/gi, '$1 $2').replace(/(\d)([a-z])/gi, '$1 $2'), 1500); if (R2.some((r) => r.f)) R = R2; } mesure = performance.now() - t0;
-    const F = classer(q, R.filter((r) => r.f && admis(r.f))).map((r) => r.f), K = R.filter((r) => (r.cat || (r.pop && cats()[r.pop.cat])) && !r.f).map((r) => (r.pop ? { cat: cats()[r.pop.cat], sub: (cats()[r.pop.cat].sous || []).find((x) => (r.pop.sc || []).length === 1 && x.id === r.pop.sc[0]), nom: r.pop.nom } : r)).filter((r, i, A) => A.findIndex((x) => x.cat.id === r.cat.id && (x.sub || {}).id === (r.sub || {}).id) === i).slice(0, 3);
+    const t0 = performance.now(); let R = C.search(q, Infinity); if (!R.some((r) => r.f) && /[a-z]\d|\d[a-z]/i.test(q)) { const R2 = C.search(q.replace(/([a-z])(\d)/gi, '$1 $2').replace(/(\d)([a-z])/gi, '$1 $2'), Infinity); if (R2.some((r) => r.f)) R = R2; } mesure = performance.now() - t0;
+    if (q !== qPrec) { lim = 60; qPrec = q; } const F = classer(q, R.filter((r) => r.f && admis(r.f) && !r.f.hv)).map((r) => r.f), K = R.filter((r) => (r.cat || (r.pop && cats()[r.pop.cat])) && !r.f).map((r) => (r.pop ? { cat: cats()[r.pop.cat], sub: (cats()[r.pop.cat].sous || []).find((x) => (r.pop.sc || []).length === 1 && x.id === r.pop.sc[0]), nom: r.pop.nom } : r)).filter((r, i, A) => A.findIndex((x) => x.cat.id === r.cat.id && (x.sub || {}).id === (r.sub || {}).id) === i).slice(0, 3);
     const actifs = !C.state.vide && !C.state.solo && C.sel.size < Object.keys(cats()).length;
     const dansF = (f) => C.passe(f), hors = F.filter((f) => !dansF(f)), dedans = F.filter(dansF);
     const L = portee === 'filtres' ? dedans : F;
     const nomF = actifs ? [...C.sel].map((k) => (cats()[k] || {}).court || k).join(', ') : '';
-    const ligne = (f) => `<li><button type="button" class="l4-r" data-l4-go="${esc(f.id)}">${picto(f)}<span class="l4-rt"><b>${esc(titre(f))}</b><small>${esc([cache(f) ? (cats()[f.cat] || {}).court : C.sousNom(f), secteurTxt(f)].filter(Boolean).join(' · '))}</small></span>${SV(I.chev, 18)}</button></li>`;
-    const grp = (titreG, A) => (A.length ? `${titreG ? `<p class="l4-gt">${esc(titreG)}</p>` : ''}<ul class="l4-l">${A.slice(0, 60).map(ligne).join('')}</ul>` : '');
+    const ligne = (f) => `<li><button type="button" class="l4-r" data-l4-go="${esc(f.id)}">${picto(f)}<span class="l4-rt"><b>${esc(titre(f))}</b><small>${esc([cache(f) ? (cats()[f.cat] || {}).court : C.sousNom(f), lieuDe(f), refDe(f)].filter(Boolean).join(' · '))}</small></span>${SV(I.chev, 18)}</button></li>`;
+    let reste = lim; const grp = (titreG, A) => { if (!A.length) return ''; const n = Math.max(0, Math.min(A.length, reste)); reste -= n; return `${titreG ? `<p class="l4-gt">${esc(titreG)} <span class="l4-sx">(${fmt(A.length)})</span></p>` : ''}<ul class="l4-l">${A.slice(0, n).map(ligne).join('')}</ul>`; };
     const corpsR = L.length
       // groupes dans l'ordre de pertinence : le meilleur résultat d'abord, qu'il soit dans le filtre ou hors filtre
       ? (portee === 'partout' && actifs ? (F[0] && !dansF(F[0]) ? grp(`Hors du filtre ${nomF}`, hors) + grp('Dans tes filtres', dedans) : grp('', dedans) + grp(`Hors du filtre ${nomF}`, hors)) : grp('', L))
@@ -298,7 +302,7 @@
     const cat = K.length ? `<div class="l4-kc">${K.map((r) => `<button type="button" class="l4-chip" data-l4-kc="${r.cat.id}${r.sub ? ':' + r.sub.id : ''}" style="--c:${coulC(r.cat.id)}">${ic(r.cat.icon)}<span>${esc(r.nom || (r.sub ? r.sub.nom : r.cat.court || r.cat.nom))}</span></button>`).join('')}</div>` : '';
     ouvrir('rech', `${tete('Résultats', `Résultats pour « ${esc(q)} » · ${pl(L.length, 'repère')}`)}
       <div class="l4-seg" role="radiogroup" aria-label="Portée de la recherche"><button type="button" role="radio" aria-checked="${portee === 'partout'}" data-l4-port="partout">Partout</button><button type="button" role="radio" aria-checked="${portee === 'filtres'}" data-l4-port="filtres"${actifs ? '' : ' disabled'}>Mes filtres</button></div>
-      ${cat}${corpsR}`, { haut: true, focus: false });
+      ${cat}${corpsR}${L.length > lim ? `<div class="l4-plus"><p class="l4-s">${fmt(lim)} affichés sur ${fmt(L.length)}</p><button type="button" class="l4-b2" data-l4-plus>Afficher ${fmt(Math.min(60, L.length - lim))} de plus</button></div>` : ''}`, { haut: true, focus: false, garderDefil: !!chercher.plus });
     box.dataset.ms = mesure.toFixed(1);
     dire(L.length ? `${pl(L.length, 'résultat')}${portee === 'partout' && actifs && hors.length ? `, dont ${hors.length} hors de tes filtres` : ''}` : 'Aucun résultat');
   }
@@ -313,6 +317,7 @@
   box.addEventListener('click', (e) => {
     const t = e.target.closest('button'); if (!t) return;
     if (t.dataset.l4Port) { portee = t.dataset.l4Port; chercher(); return; }
+    if (t.hasAttribute('data-l4-plus')) { const n0 = lim; lim += 60; chercher.plus = true; chercher(); chercher.plus = false; const L2 = box.querySelectorAll('[data-l4-go]'); if (L2[n0]) L2[n0].focus({ preventScroll: true }); dire(`${Math.min(60, L2.length - n0)} résultats de plus`); return; }
     if (t.hasAttribute('data-l4-part')) { portee = 'partout'; chercher(); return; }
     if (t.dataset.l4Kc) { const [c, s] = t.dataset.l4Kc.split(':'); brouillon = { ...defaut(), sel: new Set([c]), subs: s ? { [c]: new Set([s]) } : {}, sect: C.opt.sect, cacheT: C.opt.cacheT }; if (input) { input.value = ''; const qx = $('[data-q-x]'); if (qx) qx.hidden = true; } appliquer(); return; }
     if (t.dataset.l4Go) { const f = C.atlas.feats().find((x) => x.id === t.dataset.l4Go); if (f) ouvrirRepere(f); }
@@ -585,8 +590,27 @@
 
   // ----- 03 : suivre / 04 : reprendre (session locale) -----
   let ses = null; // { v, serie, et:[{id,k,x,y}], cur, pas:[], ici:[], retour:{cam, sel, subs, sect, cacheT}, lieu, ts }
-  const lireSes = () => { try { const s = JSON.parse(localStorage.getItem(KCOL()) || 'null'); return s && s.v === 1 && Array.isArray(s.et) ? s : null; } catch (e) { return null; } };
-  const ecrireSes = () => { try { if (ses) localStorage.setItem(KCOL(), JSON.stringify({ ...ses, ts: Date.now() })); else localStorage.removeItem(KCOL()); } catch (e) { /* stockage plein : la session reste en mémoire */ } };
+  // complément 7-9 (3) : chaque entrée est validée (objet, identifiant, clé logique, coordonnées finies) ; les champs optionnels sont
+  // remis en forme ; une session illisible n'est jamais « réparée » au hasard : seule cette collecte est écartée, jamais la progression
+  const okId = (x) => typeof x === 'string' && x.length > 0 && x.length < 200;
+  const normSes = (s) => {
+    if (!s || typeof s !== 'object' || s.v !== 1 || !Array.isArray(s.et)) return null;
+    const et = s.et.filter((e) => e && typeof e === 'object' && okId(e.id)).map((e) => ({ id: e.id, k: okId(e.k) ? e.k : e.id, x: Number.isFinite(e.x) ? e.x : null, y: Number.isFinite(e.y) ? e.y : null }));
+    const n0 = s.et.length;
+    const o = { ...s, et, pas: Array.isArray(s.pas) ? s.pas.filter(okId) : [], ici: Array.isArray(s.ici) ? s.ici.filter(okId) : [], serie: typeof s.serie === 'string' ? s.serie : '', lieu: typeof s.lieu === 'string' ? s.lieu : '' };
+    o.cur = Number.isInteger(s.cur) && s.cur >= 0 && s.cur < n0 ? s.cur : 0;
+    // indice d'origine -> clé de l'étape active, pour la retrouver après le filtrage des entrées invalides
+    const ea = s.et[o.cur]; o.curK = ea && okId(ea.id) ? (okId(ea.k) ? ea.k : ea.id) : (et[0] && et[0].k) || ''; o.curId = ea && okId(ea.id) ? ea.id : '';
+    o.invalides = n0 - et.length;
+    if (!o.retour || typeof o.retour !== 'object') o.retour = null;
+    return o;
+  };
+  let sesIllisible = false;
+  const lireSes = () => { sesIllisible = false; let s; try { const r = localStorage.getItem(KCOL()); if (!r) return null; s = JSON.parse(r); } catch (e) { sesIllisible = true; return null; }
+    const o = normSes(s); if (!o) sesIllisible = true; return o; };
+  let avisEcr = false;
+  const ecrireSes = () => { try { if (ses) { const { curK, curId, invalides, ...x } = ses; localStorage.setItem(KCOL(), JSON.stringify({ ...x, ts: Date.now() })); } else localStorage.removeItem(KCOL()); avisEcr = false; }
+    catch (e) { if (!avisEcr) { avisEcr = true; dire('Enregistrement impossible sur cet appareil : la reprise de cette collecte n’est pas garantie'); } } };
   const featDe = (id) => C.atlas.feats().find((f) => f.id === id);
   const trouveK = (k) => C.atlas.feats().some((f) => (f.cg || f.id) === k && C.trouves.has(f.id));
   const etatEt = (i) => { const e = ses.et[i]; return trouveK(e.k) ? 'ok' : ses.pas.includes(e.id) ? 'pas' : i === ses.cur ? 'cur' : 'todo'; };
@@ -596,7 +620,7 @@
     return null;
   }
   function demarrerSession() {
-    const a = camDe(); ses = { v: 1, serie: prep.serie, et: prep.plan.map((p) => ({ id: p.f.id, k: p.k, x: p.f.x, y: p.f.y })), cur: 0, pas: [], ici: [], lieu: prep.sect || (prep.plan[0] && C.secteur(prep.plan[0].f)) || '', retour: { cam: a, sel: [...C.sel], subs: Object.fromEntries(Object.entries(C.subs).map(([k, s]) => [k, [...s]])), sect: C.opt.sect || '', cacheT: !!C.opt.cacheT }, actif: true };
+    const a = camDe(); ses = { v: 1, tok: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), serie: prep.serie, et: prep.plan.map((p) => ({ id: p.f.id, k: p.k, x: p.f.x, y: p.f.y })), cur: 0, pas: [], ici: [], lieu: prep.sect || (prep.plan[0] && C.secteur(prep.plan[0].f)) || '', retour: { cam: a, sel: [...C.sel], subs: Object.fromEntries(Object.entries(C.subs).map(([k, s]) => [k, [...s]])), sect: C.opt.sect || '', cacheT: !!C.opt.cacheT }, actif: true };
     retour = null; surFermer = null; prep = null; ecrireSes(); allerEtape(0, true);
   }
   const prochaine = (de) => { const n = ses.et.length; for (let j = 1; j <= n; j++) { const i = (de + j) % n; const s = etatEt(i); if (s === 'todo') return i; } return -1; };
@@ -645,7 +669,11 @@
     const et = ses.et[ses.cur], f = et && featDe(et.id);
     if (t.hasAttribute('data-l5-ok') && f && !occupe) { occupe = true; t.setAttribute('aria-disabled', 'true');
       if (!trouveK(et.k)) { C.marquer(f, true); ses.ici = [...new Set([...ses.ici, f.id])]; C.comptes(); C.applyFilter(); majBarre(); ecrireSes();
-        if (C.snack) C.snack('Marqué comme trouvé', () => { C.marquer(f, false); ses && (ses.ici = ses.ici.filter((x) => x !== f.id), ses.cur = ses.et.findIndex((x) => x.id === f.id), ecrireSes()); C.comptes(); C.applyFilter(); if (ses && ['col', 'fin'].includes(vue)) ouvrirSuivi(); }); }
+        const tok = ses.tok, u0 = uid(), kk = et.k;
+        // complément 7-9 (3) : l'annulation vise cette action, ce compte et cette collecte ; cible disparue : aucun indice invalide
+        if (C.snack) C.snack('Marqué comme trouvé', () => { if (uid() !== u0) return; C.marquer(f, false);
+          if (ses && ses.tok === tok) { ses.ici = ses.ici.filter((x) => x !== f.id); const j = ses.et.findIndex((x) => x.k === kk); if (j >= 0) ses.cur = j; ecrireSes(); }
+          C.comptes(); C.applyFilter(); if (ses && ses.tok === tok && ['col', 'fin'].includes(vue)) ouvrirSuivi(); }); }
       dire(`${titre(f)} marqué comme trouvé`); ses.vientDe = true; ouvrirSuivi(); return; }
     if (t.hasAttribute('data-l5-suiv')) { const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else { ses.cur = ses.et.length - 1; ouvrirSuivi(); } return; }
     if (t.hasAttribute('data-l5-pas') && et) { ses.pas = [...new Set([...ses.pas, et.id])]; ecrireSes(); const j = prochaine(ses.cur); if (j >= 0) allerEtape(j, true); else ouvrirSuivi(); dire('Étape passée : elle reste à trouver'); return; }
@@ -663,19 +691,40 @@
   });
   // reprise : réconciliation avec les données et la progression actuelles (objets trouvés ailleurs, retirés ou déplacés), expliquée
   function reconcilier(s) {
+    // complément 7-9 (1) : la clé logique de l'étape active est mémorisée AVANT tout retrait ; on la retrouve ensuite par clé
+    // (cg ou id), puis par emplacement ; identifiants changés : « pas » et « ici » suivent ; aucun saut silencieux
     const notes = [], F = C.atlas.feats(); let ret = 0, dep = 0, ail = 0;
-    s.et = s.et.map((e) => { let f = F.find((x) => x.id === e.id);
-      if (!f || f.hv || f.dbl) { const g = F.find((x) => (x.cg || x.id) === e.k && !x.hv && !x.dbl && !x.cx); if (g) { dep++; return { id: g.id, k: e.k, x: g.x, y: g.y }; } ret++; return null; }
-      if (Math.hypot(f.x - e.x, f.y - e.y) > 1) { dep++; return { ...e, x: f.x, y: f.y }; }
+    const curK = s.curK || ((s.et[s.cur] || {}).k) || '', curId = s.curId || ((s.et[s.cur] || {}).id) || '', ordre0 = s.et.map((e) => e.k), renomme = new Map();
+    if (s.invalides) notes.push(`${pl(s.invalides, 'étape illisible ignorée', 'étapes illisibles ignorées')}.`);
+    const vus = new Set();
+    s.et = s.et.map((e) => { if (vus.has(e.k)) return null; vus.add(e.k); // un objet compte une fois, même s'il a plusieurs positions
+      const f = F.find((x) => x.id === e.id);
+      if (!f || !admisCol(f) || (f.cg || f.id) !== e.k) { // retiré, masqué (hv, dbl, cx, non confirmé caché) ou réattribué : autre emplacement admissible du même objet
+        const alt = F.filter((x) => (x.cg || x.id) === e.k && admisCol(x)); const ref = Number.isFinite(e.x) ? e : (f || null);
+        const g = alt.sort((p, q) => (ref ? Math.hypot(p.x - ref.x, p.y - ref.y) - Math.hypot(q.x - ref.x, q.y - ref.y) : 0) || (p.id < q.id ? -1 : 1))[0];
+        if (g) { dep++; if (g.id !== e.id) renomme.set(e.id, g.id); return { id: g.id, k: e.k, x: g.x, y: g.y }; }
+        ret++; return null; }
+      if (e.x == null || e.y == null || Math.hypot(f.x - e.x, f.y - e.y) > 1) { dep++; return { ...e, x: f.x, y: f.y }; }
       return e; }).filter(Boolean);
+    if (renomme.size) { s.pas = [...new Set((s.pas || []).map((id) => renomme.get(id) || id))]; s.ici = [...new Set((s.ici || []).map((id) => renomme.get(id) || id))]; }
+    const ids = new Set(s.et.map((e) => e.id)); s.pas = (s.pas || []).filter((id) => ids.has(id));
     s.et.forEach((e) => { if (trouveK(e.k) && !(s.ici || []).some((id) => (featDe(id) || {}).cg === e.k || id === e.id)) ail++; });
+    // étape active : par clé, sinon par identifiant, sinon la suivante encore à faire selon l'ordre initial (puis retour au début)
+    let c = s.et.findIndex((e) => e.k === curK); if (c < 0 && curId) c = s.et.findIndex((e) => e.id === (renomme.get(curId) || curId));
+    if (c < 0) { const p0 = Math.max(0, ordre0.indexOf(curK)), rang = new Map(ordre0.map((k, i) => [k, i])), L = s.et.map((e, i) => [i, rang.get(e.k) ?? 0]);
+      const apres = L.filter(([, r]) => r > p0).sort((a, b) => a[1] - b[1]), avant = L.filter(([, r]) => r <= p0).sort((a, b) => a[1] - b[1]);
+      const libre = ([i]) => !trouveK(s.et[i].k) && !s.pas.includes(s.et[i].id);
+      const x = apres.find(libre) || avant.find(libre) || apres[0] || avant[0]; c = x ? x[0] : 0;
+      if (curK && s.et.length) notes.push('L’étape en cours n’est plus disponible : la collecte reprend à la suivante encore à faire.'); }
+    s.cur = Math.max(0, Math.min(c, s.et.length - 1));
     if (ail) notes.push(`${pl(ail, 'objet déjà trouvé', 'objets déjà trouvés')} entre-temps : compté${ail > 1 ? 's' : ''} comme trouvé${ail > 1 ? 's' : ''}.`);
     if (dep) notes.push(`${pl(dep, 'position mise à jour', 'positions mises à jour')} depuis la dernière mise à jour des données.`);
     if (ret) notes.push(`${pl(ret, 'objet retiré', 'objets retirés')} de la carte : ${ret > 1 ? 'ils ne font' : 'il ne fait'} plus partie de la collecte.`);
-    if (s.cur >= s.et.length) s.cur = 0; return notes;
+    delete s.curK; delete s.curId; delete s.invalides; return notes;
   }
   function ouvrirReprise() {
-    const s = lireSes(); if (!s) { majBarre(); return false; } ses = s; const notes = reconcilier(ses); ses.actif = false; ecrireSes();
+    const s = lireSes(); if (!s) { if (sesIllisible) { try { localStorage.removeItem(KCOL()); } catch (e) { /* */ } dire('La collecte enregistrée était illisible : elle a été retirée. Ta progression et tes favoris sont intacts.'); } majBarre(); return false; }
+    ses = s; const notes = reconcilier(ses); ses.actif = false; ecrireSes();
     if (!ses.et.length) { ses = null; ecrireSes(); majBarre(); dire('La collecte enregistrée ne contient plus aucun objet'); return false; }
     const n = ses.et.length, faits = ses.et.filter((e) => trouveK(e.k)).length, nomS = NOM_S(ses.serie), pro = etatEt(ses.cur) === 'ok' ? prochaine(ses.cur) : ses.cur;
     ouvrir('rep', `${tete('Reprendre ma collecte', `${esc(ses.lieu || 'Zone choisie')} · Sur cet appareil`, { kick: nomS, kc: coulC('collection') })}
@@ -689,6 +738,8 @@
   }
 
   // contrôle (essais) : identifiants de la zone affichée et étapes préparées, sans rien modifier
+  // essais : reprise réelle (réconciliation + écran), sans autre effet ; ferme l'écran ensuite au besoin
+  window.__L5R = { reprendre: () => ouvrirReprise(), reconcilier: (x) => { const o = normSes(x); if (!o) return null; const n = reconcilier(o); return { s: o, notes: n }; }, lire: () => lireSes(), get illisible() { return sesIllisible; } };
   window.__L5 = { zoneIds: () => (zn ? reels().filter((f) => C.passe(f) && dansB(f, zn.portee === 'zone' ? zn.b : null)).map((f) => f.id) : []), plan: () => (prep && prep.plan) || (ses ? ses.et.map((e) => ({ k: e.k, f: featDe(e.id) || e })) : []), get session() { return ses; } };
 
   // ===== état initial et cohérence =====

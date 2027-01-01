@@ -133,7 +133,7 @@
   // ===== lot 6 · 04/05 : visionneuse photo (même photo que la vignette du premier toucher, aucun chargement au démarrage) =====
   // pincer centré sur les doigts, double toucher, + / −, déplacement borné, réinitialiser ; molette et clavier dans la seule
   // visionneuse ; aucun geste transmis à la carte ; focus piégé puis rendu ; échec de chargement : retour au pictogramme
-  const kickPh = (f) => (f.imgT === 'lieu' ? 'Photo du lieu' : f.imgT === 'illustration' ? 'Illustration' : f.imgT === 'exacte' ? 'Variante exacte' : f.cat === 'vehicules' || f.cat === 'armes' ? 'Modèle standard' : 'Photo');
+  const kickPh = (f) => (f.imgT === 'lieu' ? 'Photo du lieu' : f.imgT === 'illustration' ? 'Illustration' : f.imgT === 'exacte' ? 'Variante exacte' : f.cat === 'armes' ? 'Modèle de référence' : f.cat === 'vehicules' ? 'Modèle standard' : 'Photo'); // complément 7-9 (9)
   function zoomPhoto(f, d0) {
     if (!f || !f.img || spoil(f) || $('.l6-z')) return;
     const SMAX = 5, z = document.createElement('div'); z.className = 'l6-z'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-modal', 'true'); z.setAttribute('aria-labelledby', 'l6-zt');
@@ -185,6 +185,17 @@
   const vignKo = (f) => { KO.add(f.id); document.querySelectorAll(`[data-acs-fid="${CSS.escape(f.id)}"]`).forEach((im) => { const b = im.closest('.acs-phb'); const p = document.createElement('span'); p.innerHTML = picto(f, im.className); const n = p.firstElementChild; (b || im).replaceWith(n); }); };
   document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && im.dataset && im.dataset.acsFid) { const f = C.atlas && C.atlas.feats().find((x) => x.id === im.dataset.acsFid); if (f) vignKo(f); } }, true);
 
+  // ===== lot 7 · 12 : signaler une erreur, en local — motif, précision facultative, aperçu modifiable, Copier ; rien n'est envoyé =====
+  // le brouillon (précision, aperçu retouché) survit au changement de motif ; Échap et Retour Android ferment ; focus piégé puis rendu
+  function signaler(f, d0) {
+    if ($('.l7-sg')) return;
+    const z = document.createElement('div'); z.className = 'l7-sg atp-panel'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-modal', 'true'); z.setAttribute('aria-labelledby', 'pn-sig-t');
+    z.innerHTML = C.signalerHtml(f).replace(' hidden aria-labelledby', ' aria-labelledby');
+    const fin = () => { z.remove(); removeEventListener('keydown', k, true); if (d0 && d0.isConnected) d0.focus({ preventScroll: true }); };
+    const k = (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); fin(); } else if (e.key === 'Tab') { const L = [...z.querySelectorAll('input:checked, textarea, button')]; const i = L.indexOf(document.activeElement); e.preventDefault(); (L[(i + (e.shiftKey ? -1 : 1) + L.length) % L.length] || L[0]).focus(); } };
+    document.body.append(z); C.brancherSignal(f, $('[data-sig]', z), fin); addEventListener('keydown', k, true);
+    $('input[name="pn-sig-c"]:checked', z).focus();
+  }
   // ===== lot 6 · 06 : partage d'un lien précis (?focus=ID sur l'adresse publique HTTPS de la carte) =====
   // jamais localhost, capacitor, aperçu, paramètre privé, fragment ni donnée de compte ; titre neutre pour un secret protégé
   const lienPublic = (f) => {
@@ -243,6 +254,26 @@
     return C.atlas.inView().filter((x) => !x.commu).map((x) => { const [sx, sy] = C.atlas.toScreen(x.x, x.y); return [x, sx, sy]; })
       .filter(([, , sy]) => sy >= y0 && sy <= y1).sort((a, b) => Math.hypot(a[1] - cx, a[2] - cy) - Math.hypot(b[1] - cx, b[2] - cy)).slice(0, n).map((a) => a[0]);
   }
+  // complément 7-9 (5) : le repère choisi reste dans l'espace utile (hors fiche, hors barre du haut) après ouverture,
+  // changement de hauteur, « Autour » ou rotation ; la carte ne bouge que si le repère est réellement masqué
+  let tVis = 0;
+  function garderVisible() {
+    cancelAnimationFrame(tVis); tVis = requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (!cur || vue !== 'rep' || sh.hidden || !C.atlas) return; const f = cur, stg = $('.atp-stage'); if (!stg || f.x == null) return;
+      const st = stg.getBoundingClientRect(), r = sh.getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
+      const cote = r.width < st.width * 0.7; // fiche latérale (ordinateur) ou feuille du bas (mobile)
+      const zx0 = cote ? r.right - st.left : 0, zx1 = st.width, zy0 = y0; let zy1 = cote ? st.height : r.top - st.top;
+      // barre de navigation du bas du site (tabbar), visible sur mobile : le repère ne doit pas rester dessous
+      const tb = $('.tabbar'), rb = tb && getComputedStyle(tb).display !== 'none' ? tb.getBoundingClientRect() : null;
+      if (rb && rb.height && rb.top < st.bottom) zy1 = Math.min(zy1, rb.top - st.top);
+      if (zy1 - zy0 < 36 || zx1 - zx0 < 60) return; // très petit paysage : on recentre tout de même dès 36 px de carte libre
+      const [sx, sy] = C.atlas.toScreen(f.x, f.y), m = Math.min(28, (zy1 - zy0) / 2 - 2);
+      if (sx >= zx0 + m && sx <= zx1 - m && sy >= zy0 + m && sy <= zy1 - m) return;
+      const s = C.atlas.cam.s, wx = (zx0 + zx1) / 2, wy = (zy0 + zy1) / 2;
+      const cam = C.atlas.cam; C.atlas.flyTo(cam.x - (wx - sx) / s, cam.y + (wy - sy) / s, s, 0.3); // d'après la position réelle à l'écran (la carte a une marge intérieure)
+    }));
+  }
+  addEventListener('resize', () => garderVisible(), { passive: true });
   function rendu() {
     if (reduit) grand = false;
     sh.classList.toggle('acs-g', grand); sh.classList.toggle('acs-r', reduit);
@@ -259,22 +290,29 @@
       const t = indiceDe(f), d = String(f.desc || '').trim(), plus = grand && !cache(f) && d && nrm(d) !== nrm(t) ? d : '', seul = plus && t && nrm(plus).includes(nrm(t)), a = action(f), hero = grand && f.img && !spoil(f);
       sh.innerHTML = `${poignee}${tete(f, fv)}
         ${hero ? `<figure class="acs-hero"><button type="button" data-acs-zoom aria-label="Agrandir la photo"><img src="${ROOT}${esc(f.imgS || f.img)}" alt="Photo : ${esc(f.nom)}" decoding="async"></button><figcaption>${legende(f)}</figcaption></figure>` : ''}
+        ${grand && !hero && !masque(f) && C.extrait ? C.extrait(f, C.cats[f.cat] || {}, f.precision !== 'exacte').replace('pn-hero pn-ext pn-more', 'pn-ext acs-ext') : ''}
         ${masque(f) ? `<div class="l6-sp">${SV('<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 4l16 16"/>', 22)}<span><b>Mode anti-spoiler actif</b><small>Le nom, la photo et l’indice restent cachés. Révéler ce secret ne révèle pas les autres.</small></span></div><div class="l6-spa"><button type="button" class="acs-b acs-b1" data-acs-ind>Révéler ce secret</button><button type="button" class="acs-b" data-acs-x>Retour à la carte</button></div>` : seul ? '' : blocInd(f)}${plus ? `<p class="acs-d${seul ? ' acs-d--seul' : ''}">${esc(plus)}</p>` : ''}
         ${(() => { if (f.cat !== 'collection' || masque(f)) return ''; if (!grand && innerHeight < 700) return ''; // petit écran : le premier toucher reste au tiers, la suggestion est dans la fiche dépliée
           const L = prochains(f, grand ? 3 : 1); if (!L.length) return '';
           return grand ? `<div class="acs-h"><b>Prochains à trouver</b><small>à vol d’oiseau, pas un itinéraire</small></div><ul class="acs-l">${L.map((x) => ligne(x, true)).join('')}</ul>`
             : `<button type="button" class="acs-nx" data-acs-go="${esc(L[0].id)}">${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}<span>Prochain à trouver : <b>${esc(L[0].nom)}</b><small>le plus proche sur la carte, à vol d’oiseau</small></span></button>`; })()}
+        ${(() => { if (!f.vs || masque(f)) return ''; // complément 7-9 (10) : véhicule à plusieurs endroits, choix du lieu sans quitter la fiche
+          const L = C.atlas.feats().filter((x) => x.vs === f.vs && !x.label); if (L.length < 2) return ''; const i = L.findIndex((x) => x.id === f.id); if (i < 0) return '';
+          const pv = L[(i - 1 + L.length) % L.length], nx = L[(i + 1) % L.length], lieu = (x) => esc(x.lieuNom || nomC(x));
+          return `<div class="acs-sb" role="group" aria-label="Emplacements de ce véhicule"><button type="button" class="acs-sbb" data-acs-vs="${esc(pv.id)}" data-acs-sens="p" aria-label="Emplacement précédent : ${lieu(pv)}">${SV('<path d="M15 6l-6 6 6 6"/>', 20)}</button><span class="acs-sbn">Emplacement ${i + 1} / ${L.length} <small>de ce véhicule</small></span><button type="button" class="acs-sbb" data-acs-vs="${esc(nx.id)}" data-acs-sens="n" aria-label="Emplacement suivant : ${lieu(nx)}">${SV('<path d="M9 6l6 6-6 6"/>', 20)}</button></div>`; })()}
         ${grand ? prog(f) : ''}
         ${grand && f.cat === 'collection' && !masque(f) && window.__L4 ? `<div class="acs-l4"><button type="button" class="acs-b acs-b1" data-acs-l4nx>${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}Prochain à trouver</button><button type="button" class="acs-b" data-acs-l4pg>${SV('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 18)}Ma progression</button></div>` : ''}
         ${grand && f.missions && f.missions.length && !spoil(f) ? `<ul class="acs-mis">${f.missions.slice(0, 6).map((m) => `<li><a href="${esc(urlP('missions/' + m.id + '/'))}">${SV('<path d="M5 21V4h11l-2 4 2 4H5"/>', 16)}<span>${esc(m.t)}</span></a></li>`).join('')}</ul>` : ''}
         <div class="acs-a">${a}<button type="button" class="acs-b acs-au" data-acs-au aria-pressed="${mode !== 'seul'}">${SV('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>', 18)}${a ? 'Autour' : 'Explorer autour'}</button>${lienPublic(f) ? `<button type="button" class="acs-b acs-pt" data-acs-part aria-label="Partager ce repère">${SV('<path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>', 18)}<span>Partager</span></button>` : ''}</div>
         ${garS(f)}
         ${grand ? fiab(f) : ''}
+        ${grand && !masque(f) && C.incertitude ? C.incertitude(f).replace('pn-incert pn-more', 'pn-incert acs-inc') : ''}
         ${grand || mode !== 'seul' ? `<div class="acs-h"><b>Autour</b><small>zone visible</small></div>
-        <div class="ac-seg" role="radiogroup" aria-label="Repères affichés autour">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>` : ''}
+        <div class="ac-seg" role="radiogroup" aria-label="Repères affichés autour">${[['seul', 'Lui seul'], ['cat', esc(nomCat)], ['tout', 'Tout']].map(([v, l]) => `<button type="button" role="radio" aria-checked="${mode === v}" data-acm="${v}">${l}</button>`).join('')}</div>${mode !== 'seul' ? `<p class="acs-portee" role="status">Affichage temporaire : ${mode === 'tout' ? 'toutes les catégories' : `seulement ${esc(nomCat)}`} autour de ce repère. Tes filtres reviennent à la fermeture.</p>` : ''}` : ''}
         ${L.length ? `<ul class="acs-l">${L.map(ligne).join('')}</ul>` : grand && mode !== 'seul' ? '<p class="ac-0">Aucun autre repère dans la zone visible. Dézoome puis choisis à nouveau.</p>' : ''}
         ${grand ? `<button type="button" class="acs-ch" data-acf>${SV(IC.sl, 22)}<span>Choisir les catégories</span>${SV(IC.chev, 18)}</button>` : ''}
-        ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button></div>` : ''}`;
+        ${grand ? `<div class="acs-plus">${f.url ? `<a class="acs-b acs-b1" href="${esc(urlP(f.url))}">Voir la fiche complète</a>` : ''}<button type="button" class="acs-b" data-acs-det>Tous les détails</button>${window.LG_CONTACT && C.signalerHtml ? '<button type="button" class="acs-b" data-acs-sig>Signaler une erreur</button>' : ''}</div>` : ''}`;
+      garderVisible();
     } else if (vue === 'cat' && C.sel.size) {
       const k = [...C.sel], cat = C.cats[k[0]] || {}; const P = proches(grand ? 25 : 1); // repères de la zone visible, du centre vers les bords (jamais l'ancien contenu du panneau)
       sh.innerHTML = `${poignee}<div class="acs-ct"><h2>${k.length > 1 ? k.length + ' catégories' : esc(cat.court || cat.nom || '')}</h2><button type="button" class="acs-vl" data-acs-liste>${SV(IC.list, 22)}Voir la liste</button></div>
@@ -290,6 +328,8 @@
     else if (t.hasAttribute('data-acs-au') && cur) { if (mode === 'seul') { figer(); mode = 'cat'; } else mode = 'seul'; appliquer(); const n = $('[data-acs-au]', sh); if (n) n.focus(); } // « Autour » en un geste, retour immédiat au second
     else if (t.hasAttribute('data-acs-ind') && cur) { vus.add(cur.id); rendu(); const p = $('.acs-ind', sh); if (p) { p.tabIndex = -1; p.focus(); } }
     else if (t.hasAttribute('data-acs-zoom') && cur) zoomPhoto(cur, t);
+    else if (t.hasAttribute('data-ext') && cur) { grand = false; rendu(); C.atlas.flyTo(cur.x, cur.y, Math.max(C.atlas.cam.s, 0.6), 0.5); }
+    else if (t.hasAttribute('data-acs-sig') && cur) signaler(cur, t);
     else if (t.hasAttribute('data-acs-part') && cur) partager(cur, t);
     else if (t.hasAttribute('data-acs-l4nx') && cur && window.__L4) window.__L4.prochain(cur); // lot 4 : écran « Prochain à trouver »
     else if (t.hasAttribute('data-acs-l4pg') && cur && window.__L4) window.__L4.progression(cur); // lot 4 : « Ma progression » de la série
@@ -297,6 +337,8 @@
     else if (t.hasAttribute('data-acs-gown')) { const bo = $('[data-gar-own]', panel); if (bo) { bo.click(); rendu(); } }
     else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
     else if (t.dataset.acm) { if (mode === 'seul') figer(); mode = t.dataset.acm; appliquer(); }
+    else if (t.dataset.acsVs) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsVs), sens = t.dataset.acsSens; // même bouton reçoit le focus après le rendu
+      if (g) { if (C.ensureShown) C.ensureShown(g); C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); setTimeout(() => { const n = sh.querySelector(`[data-acs-sens="${sens}"]`); if (n) n.focus({ preventScroll: true }); }, 60); } }
     else if (t.dataset.acsGo) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsGo); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }
     else if (t.hasAttribute('data-acf')) { const fb = $('[data-filtres]'); montrer(false); if (cur) { rendre(); C.closePanel(); } if (fb) fb.click(); }
     else if (t.hasAttribute('data-acs-liste') && panel.hidden && C.openResults) { C.openResults(); pleine(true); } // sélection multiple : la liste du site n'est pas encore ouverte

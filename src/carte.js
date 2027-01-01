@@ -65,6 +65,19 @@
   const km = (d) => (d < 950 ? `${Math.max(100, Math.round(d / 100) * 100)} m` : `${(d / 1000).toFixed(1).replace('.', ',')} km`);
   // secteur : quartier de la source, sinon la région du guide
   const secteur = (f) => (f.zone ? f.zone.split(',').pop().trim() : '') || (regions[f.region] || {}).nom || '';
+  // complément 7-9 (5) : repère sans secteur documenté — secteur ESTIMÉ seulement si au moins 2 des 3 repères documentés
+  // les plus proches (à moins de 100 unités) sont dans le même quartier ; jamais présenté comme vérifié
+  let grilleZ = null; const CZ = 100, estCache = new Map();
+  const secteurEstime = (f) => {
+    if (!f || f.x == null || secteur(f)) return '';
+    if (estCache.has(f.id)) return estCache.get(f.id);
+    if (!grilleZ) { grilleZ = new Map(); atlas.feats().forEach((g) => { const z = g.zone && !g.dbl ? g.zone.split(',').pop().trim() : ''; if (!z) return; const k = Math.floor(g.x / CZ) + ':' + Math.floor(g.y / CZ); (grilleZ.get(k) || grilleZ.set(k, []).get(k)).push([g, z]); }); }
+    const cx = Math.floor(f.x / CZ), cy = Math.floor(f.y / CZ), P = [];
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) (grilleZ.get((cx + i) + ':' + (cy + j)) || []).forEach(([g, z]) => { if (g.id === f.id) return; const d = Math.hypot(g.x - f.x, g.y - f.y); if (d <= CZ) P.push([d, z]); });
+    P.sort((a, b) => a[0] - b[0]); const T = P.slice(0, 3), n = {}; T.forEach(([, z]) => { n[z] = (n[z] || 0) + 1; });
+    const best = Object.entries(n).sort((a, b) => b[1] - a[1])[0], r = best && best[1] >= 2 ? best[0] : '';
+    estCache.set(f.id, r); return r;
+  };
   const sousLigne = (f) => { const z = f.zone || f.lieuNom || (regions[f.region] || {}).nom || ''; return z && !f.nom.includes(z.split(',')[0]) ? z : (f.service || (f.tip ? f.tip.titre : '') || z); };
   // sous-catégories d'un repère dans une catégorie donnée
   // (mémorisé par repère : les sous-catégories d'un repère ne changent pas pendant la visite ; liste en lecture seule)
@@ -716,6 +729,7 @@
   // à distance égale, l'identifiant départage : même entrée, même ordre)
   function planCollecte(F, x0, y0, max = 20) {
     const G = new Map(), pris = new Set();
+    atlas.feats().forEach((f) => { if (trouves.has(f.id)) pris.add(f.cg || f.id); }); // complément 7-9 (2) : trouvés sur la série complète
     F.forEach((f) => { if (!razProt(f) || f.cx) return; const k = f.cg || f.id; if (trouves.has(f.id)) pris.add(k); if (!G.has(k)) G.set(k, []); G.get(k).push(f); });
     pris.forEach((k) => G.delete(k));
     const reste = [...G.entries()], ordre = []; let x = x0, y = y0;
@@ -817,6 +831,65 @@
     if (on) { const x = $('[role="menuitem"]', m); if (x) x.focus(); }
   }
 
+  // ---------- lot 7 (02) : extrait agrandi de la vraie carte, centré sur le repère, sans photo ----------
+  // Réutilise les tuiles du fond (niveau le plus détaillé, déjà en cache si la zone a été vue) ; aucune image nouvelle.
+  // Toucher l'extrait recentre la carte ; tuile indisponible (hors ligne) : le pictogramme de la catégorie reste affiché.
+  const extrait = (f, c, approx) => {
+    const T = D && D.tuiles; if (!T || !T.niveaux || f.x == null) return '';
+    const L = T.niveaux.length - 1, set = new Set(T.niveaux[L].tuiles), span = T.monde / 2 ** L, k = T.tileSize / span;
+    const w = 420, h = 236, cx = (f.x + T.zero) * k, cy = (T.zero - f.y) * k, x0 = cx - w / 2, y0 = cy - h / 2;
+    const im = [];
+    for (let ty = Math.floor(y0 / T.tileSize); ty <= Math.floor((y0 + h) / T.tileSize); ty++) for (let tx = Math.floor(x0 / T.tileSize); tx <= Math.floor((x0 + w) / T.tileSize); tx++) {
+      if (set.has(tx + '_' + ty)) im.push(`<image href="${(window.LG_TILES && window.LG_TILES[L + '/' + tx + '_' + ty]) || `${ROOT}tiles/${L}/${tx}_${ty}.webp`}" x="${tx * T.tileSize}" y="${ty * T.tileSize}" width="${T.tileSize}" height="${T.tileSize}"/>`);
+    }
+    if (!im.length) return '';
+    const m = approx ? `<circle cx="${cx}" cy="${cy}" r="15" fill="none" stroke="#FFD072" stroke-width="3" stroke-dasharray="6 5"/><circle cx="${cx}" cy="${cy}" r="4.5" fill="#FFD072"/>`
+      : `<circle cx="${cx}" cy="${cy}" r="17" fill="#090E13" fill-opacity=".55"/><circle cx="${cx}" cy="${cy}" r="11" fill="${escH(c.color || '#20E3C9')}" stroke="#F5F8FC" stroke-width="3"/>`;
+    return `<button type="button" class="pn-hero pn-ext pn-more" data-ext style="--c:${c.color}" aria-label="Extrait de la carte centré sur ${escH(f.nom)} : toucher pour recentrer la carte">
+      <svg viewBox="${x0} ${y0} ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="${T.fond || '#5a85a3'}"/>${im.join('')}${m}</svg>
+      <span class="pn-ext-pic" aria-hidden="true">${icF(f, c.icon)}</span><span class="pn-ext-t">${ic('locate')}${approx ? 'Secteur sur la carte' : 'Voir sur la carte'}</span></button>`;
+  };
+  // ---------- lot 7 (03) : position approximative, secteur estimé, sans distance inventée ----------
+  const incertitude = (f) => {
+    if (f.precision === 'exacte') return '';
+    const est = !secteur(f) && /secteur estim/i.test(indice(f) || '');
+    const titre = f.precision === 'inconnue' ? 'Position inconnue' : f.precision === 'region' ? 'Zone seulement' : 'Position approximative';
+    const txt = f.precision === 'inconnue' ? 'Aucune source ne situe ce repère précisément : le point n’est qu’un repère visuel.'
+      : f.precision === 'region' ? 'La source indique seulement la zone : cherche dans les environs du repère.'
+      : 'Le repère situe le secteur, pas l’endroit exact : aide-toi de l’indice et regarde autour du point.';
+    return `<div class="pn-incert pn-more" role="note"><b>${ic('alert')}${titre}</b><p>${txt}</p>${est ? '<small>Secteur estimé d’après l’indice, pas indiqué par la source.</small>' : (() => { const e = secteurEstime(f); return e ? `<small>Secteur estimé : ${escH(e)}, d’après les repères voisins documentés (pas indiqué par la source).</small>` : ''; })()}</div>`;
+  };
+  // ---------- lot 7 (12) : signaler une erreur, en local (aucun envoi, aucune donnée personnelle) ----------
+  const CAUSES = ['Le repère n’est pas au bon endroit', 'La photo ne correspond pas', 'Le nom ou la description est faux', 'Le repère est en double', 'L’élément n’existe pas dans le jeu', 'Autre problème'];
+  const signalerHtml = (f) => `<section class="pn-sig pn-more" data-sig hidden aria-labelledby="pn-sig-t"><h3 id="pn-sig-t">${ic('alert')}Signaler une erreur</h3>
+    <fieldset><legend>Quel est le problème ?</legend>${CAUSES.map((x, i) => `<label><input type="radio" name="pn-sig-c" value="${i}"${i ? '' : ' checked'}><span>${escH(x)}</span></label>`).join('')}</fieldset>
+    <label class="pn-sig-l" for="pn-sig-m">Précision (facultatif)</label><textarea id="pn-sig-m" data-sig-m rows="2" maxlength="400" placeholder="Ce que tu as vu en jeu, sans donnée personnelle"></textarea>
+    <label class="pn-sig-l" for="pn-sig-a">Texte du signalement (modifiable)</label><textarea id="pn-sig-a" data-sig-a rows="6"></textarea>
+    <p class="pn-sig-n">Rien n’est envoyé depuis la carte. Copie ce texte et colle-le dans un message${window.LG_CONTACT ? ` à <b>${escH(window.LG_CONTACT)}</b>` : ''}.</p>
+    <div class="pn-sig-b"><button type="button" class="pn-sig-c" data-sig-copier>${ic('guide')}<span>Copier le texte</span></button><button type="button" class="pn-lnk" data-sig-x>Fermer</button></div>
+    <p class="pn-sig-ok" data-sig-ok role="status" aria-live="polite"></p></section>`;
+  const brouillonsSig = new Map(); // complément 7-9 (6) : brouillon conservé par repère pendant la visite (jamais enregistré ni envoyé)
+  const brancherSignal = (f, z0, fermer) => {
+    const z = z0 || $('[data-sig]', panel), b = z0 ? null : $('[data-sig-open]', panel); if (!z || (!z0 && !b)) return;
+    const a = $('[data-sig-a]', z), m = $('[data-sig-m]', z), ok = $('[data-sig-ok]', z);
+    const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('focus', f.id);
+    let touche = false;
+    const bro = brouillonsSig.get(f.id);
+    if (bro) { const r = $(`input[name="pn-sig-c"][value="${bro.c}"]`, z); if (r) r.checked = true; m.value = bro.m; if (bro.touche) { a.value = bro.a; touche = true; } }
+    const garder = () => brouillonsSig.set(f.id, { c: +(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0), m: m.value, a: a.value, touche });
+    // anti-spoiler : le nom d'un secret ou d'une mission masqué ne figure pas dans le texte copié
+    const nomS = () => (opt.spoil && (f.cat === 'secrets' || f.cat === 'missions') ? 'élément masqué (anti-spoiler)' : f.nom);
+    const texte = () => { const c = CAUSES[+(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0)]; return `Signalement carte GTA 6 Facile\nRepère : ${nomS()} (${f.id})\nLien : ${u.href}\nProblème : ${c}${m.value.trim() ? `\nPrécision : ${m.value.trim()}` : ''}`; };
+    const maj = () => { if (!touche) a.value = texte(); else { const c = CAUSES[+(($('input[name="pn-sig-c"]:checked', z) || {}).value || 0)]; if (/^Problème : .*$/m.test(a.value)) a.value = a.value.replace(/^Problème : .*$/m, `Problème : ${c}`); } garder(); };
+    z.addEventListener('change', maj); m.addEventListener('input', maj); a.addEventListener('input', () => { touche = true; garder(); });
+    if (z0) maj();
+    if (b) b.addEventListener('click', () => { z.hidden = !z.hidden; b.setAttribute('aria-expanded', String(!z.hidden)); if (!z.hidden) { maj(); ok.textContent = ''; z.scrollIntoView({ block: 'nearest' }); $('input[name="pn-sig-c"]:checked', z).focus(); } });
+    $('[data-sig-x]', z).addEventListener('click', () => { if (fermer) { fermer(); return; } z.hidden = true; b.setAttribute('aria-expanded', 'false'); b.focus(); });
+    $('[data-sig-copier]', z).addEventListener('click', async () => {
+      try { if (!navigator.clipboard) throw new Error('indisponible'); await navigator.clipboard.writeText(a.value); ok.textContent = 'Texte copié. Colle-le dans ton message : rien n’a été envoyé.'; }
+      catch (err) { a.focus(); a.select(); ok.textContent = 'Copie automatique impossible : le texte est sélectionné, copie-le avec ton appareil.'; }
+    });
+  };
   // ---------- fiche d'un repère ----------
   function openFeature(f) {
     if (state.spot && state.spot !== f.id) { state.spot = ''; atlas.spot(false); }
@@ -834,7 +907,7 @@
     // haut : image 16:9, ou emplacement graphique avec l'icône de la catégorie (jamais une image inventée)
     const cap = [f.imgNote ? escH(f.imgNote) : '', f.imgCredit ? 'Image : ' + escH(f.imgCredit) : ''].filter(Boolean).join(' · ');
     const hero = f.img ? `<figure class="pn-hero pn-more" style="--c:${c.color}"><img src="${ROOT}${f.img}"${f.imgS ? ` srcset="${f.imgS.split(', ').map((x) => ROOT + x).join(', ')}" sizes="(min-width: 900px) 352px, 100vw"` : ''} alt="${escH(f.nom)}" decoding="async" loading="lazy">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`
-      : `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${icF(f, c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
+      : extrait(f, c, f.precision !== 'exacte') || `<div class="pn-hero pn-hero--vide pn-more" style="--c:${c.color}"><span aria-hidden="true">${icF(f, c.icon)}</span>${f.imgNote ? `<small class="pn-hero-st">${escH(f.imgNote)}</small>` : ''}</div>`;
     const code = (f.desc || '').match(/^Code : ([^,.]+)/);
     const lead = f.desc && !f.missions && !code ? `<p class="pn-lead pn-more">${escH(prudent(court(f)))}</p>` : '';
     // informations principales : où, comment l'obtenir, rareté (seulement ce qui existe)
@@ -864,9 +937,9 @@
       ${G.ob ? (opt.spoil && G.t !== 'payant' ? `<button type="button" class="pn-gar-sp" data-gar-sp>${ic('eye')}Afficher comment l’obtenir <small>(peut dévoiler l’histoire)</small></button><p class="pn-gar-ob" hidden>${escH(G.ob)}</p>` : `<p class="pn-gar-ob">${escH(G.ob)}</p>`) : ''}
       <div class="pn-gar-a"><button type="button" class="pn-gar-b${gOwn ? ' is-on' : ''}" data-gar-own aria-pressed="${gOwn}">${ic('check')}<span>${gOwn ? 'Possédé' : 'Je le possède'}</span></button>${G.t === 'payant' ? `<button type="button" class="pn-gar-b pn-gar-b--2${gPlus ? ' is-on' : ''}" data-gar-plus aria-pressed="${gPlus}"${gOwn ? ' hidden' : ''}>${ic('bookmark')}<span>${gPlus ? 'Sur ma liste' : 'Acheter plus tard'}</span></button>` : ''}<a class="pn-gar-l" href="${garFiche(G.id)}">${ic('guide')}<span>Fiche du garage</span></a></div></section>` : '';
     const mail = window.LG_CONTACT;
-    const signal = mail ? `mailto:${mail}?subject=${encodeURIComponent('Erreur sur la carte : ' + f.nom)}&body=${encodeURIComponent(`Repère : ${f.nom} (${f.id})\nLien : ${location.origin}${location.pathname}?focus=${f.id}\n\nCe qui ne va pas :\n`)}` : '';
+    const signal = !!mail; // lot 7 : signalement préparé sur place, à copier (plus de courriel ouvert d'office)
     const ext = f.ext ? `<a class="pn-lnk" href="${escH(f.ext)}" target="_blank" rel="noopener">${ic(f.ph ? 'eye' : 'link')}${f.ph ? 'Photo du lieu' : 'Consulter la source'}</a>` : '';
-    const sec = `<div class="pn-sec pn-more"><button type="button" class="pn-lnk" data-share>${ic('share')}Partager</button>${ext}${signal ? `<a class="pn-lnk" href="${signal}">${ic('alert')}Signaler une erreur</a>` : ''}</div>`;
+    const sec = `<div class="pn-sec pn-more"><button type="button" class="pn-lnk" data-share>${ic('share')}Partager</button>${ext}${signal ? `<button type="button" class="pn-lnk" data-sig-open aria-expanded="false">${ic('alert')}Signaler une erreur</button>` : ''}</div>${signal ? signalerHtml(f) : ''}`;
     // plus d'infos, repliées : fiabilité, précision, source
     const det = `<details class="pn-det pn-more"><summary>${ic('shield')}Fiabilité et source</summary><dl class="pn-dl">
       <div><dt>Statut</dt><dd>${stTag(f)}</dd></div>
@@ -896,7 +969,7 @@
     const gvS = veh && f.url && (f.url.match(/^vehicules\/([^/]+)\/$/) || [])[1], gvId = gvS ? 'possede:veh:' + gvS : '';
     const gvN = () => [...trouves].filter((x) => x === gvId || x.startsWith(gvId + '~')).length, gvTxt = (n) => n ? `Dans mon garage${n > 1 ? ' (×' + n + ')' : ''} · voir` : 'Ajouter à mon garage';
     const gvBt = gvS ? `<button type="button" class="pn-vmini-a pn-gv${gvN() ? ' is-on' : ''}" data-gv-add aria-pressed="${gvN() > 0}">${ic('car')}<span>${gvTxt(gvN())}</span></button>` : '';
-    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${garB}${glx}${G ? '' : lead}${cta}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
+    showPanel(`${veh ? enTete + (gvBt ? mini.replace(/<\/div>$/, gvBt + '</div>') : mini) + hero : hero + enTete}${garB}${glx}${G ? '' : lead}${cta}${incertitude(f)}${mis}${dl}${lien}${sec}${proche}${det}${nav(f)}`, veh ? 'compact' : panel.hidden || panel.dataset.taille === 'grand' ? 'moyen' : panel.dataset.taille || 'moyen');
     panel.classList.add('pn-fiche'); panel.classList.toggle('pn-veh', veh); if (veh) taillePanneau('compact');
     bindNav();
     const bt = $('[data-found]', panel);
@@ -919,6 +992,9 @@
       snack(on ? (f.cat === 'collection' ? 'Marqué comme trouvé' : 'Marqué comme visité') : 'Marque retirée', () => { annuler(); if (bt.isConnected) majT(); });
     });
     $('[data-center]', panel).addEventListener('click', () => { if (mobile() && panel.dataset.taille === 'grand') { panel.classList.add('pn-anim'); taillePanneau('compact'); } atlas.flyTo(f.x, f.y, Math.max(atlas.cam.s, .45), .5); visible(f, 600); });
+    brancherSignal(f);
+    const ex = $('[data-ext]', panel); if (ex) ex.addEventListener('click', () => { if (mobile() && panel.dataset.taille === 'grand') { panel.classList.add('pn-anim'); taillePanneau('compact'); } atlas.flyTo(f.x, f.y, Math.max(atlas.cam.s, .6), .5); visible(f, 600); });
+    if (ex) { let n = 0; const L = ex.querySelectorAll('image'); L.forEach((x) => x.addEventListener('error', () => { if (++n === L.length) ex.classList.add('pn-ext--off'); })); }
     $('[data-share]', panel).addEventListener('click', async () => {
       const u = new URL(location.href); u.search = ''; u.searchParams.set('focus', f.id);
       try { if (navigator.share && innerWidth < 900) await navigator.share({ title: f.nom, url: u.href }); else { await navigator.clipboard.writeText(u.href); snack('Lien copié'); } } catch (err) { /* annulé */ }
@@ -1158,5 +1234,5 @@
     apresAffichage(() => { appliquerPop(p); openResults(); fitResults(); page.classList.remove('is-busy'); });
   }
   // lot 6 : état et points d'accroche exposés au panneau commun (appli-carte.js, appli-carte-l4.js), sur le site comme dans l'appli
-  window.__CARTE = { get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
+  window.__CARTE = { ensureShown, secteurEstime, extrait, incertitude, signalerHtml, brancherSignal, get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
 })();

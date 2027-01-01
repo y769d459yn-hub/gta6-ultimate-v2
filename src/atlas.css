@@ -984,3 +984,39 @@ html:has(> body.p-atlas)::-webkit-scrollbar { display: none; }
 .at-pile { position: absolute; left: 50%; top: 100%; translate: -50% 3px; display: flex; gap: 2px; padding: 2px 3px; border-radius: 8px; background: rgba(8, 10, 14, .92); border: 1px solid rgba(255, 255, 255, .18); pointer-events: none; }
 .at-pile i { display: grid; place-items: center; width: 16px; height: 16px; color: var(--c); }
 .at-pile svg { width: 14px; height: 14px; }
+/* ---------- lot 7 : extrait de la vraie carte (fiche sans photo), position approximative, signalement local ---------- */
+.atp-panel .pn-ext { position: relative; display: block; width: 100%; padding: 0; border: 0; aspect-ratio: 16 / 9; overflow: hidden; background: #0B1017; cursor: pointer; border-radius: 0; }
+.atp-panel .pn-ext svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.atp-panel .pn-ext::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(9, 14, 19, .0) 55%, rgba(9, 14, 19, .72)); pointer-events: none; }
+.atp-panel .pn-ext-pic { position: absolute; left: 10px; top: 10px; width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: rgba(9, 14, 19, .78); color: var(--c, #20E3C9); z-index: 1; }
+.atp-panel .pn-ext-pic .ic { width: 20px; height: 20px; }
+.atp-panel .pn-ext-t { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border-radius: 12px; background: rgba(9, 14, 19, .82); color: #F5F8FC; font: 700 .8rem/1 var(--fd, sans-serif); }
+.atp-panel .pn-ext-t .ic { width: 16px; height: 16px; color: #20E3C9; }
+.atp-panel .pn-ext:focus-visible { outline: 2px solid #20E3C9; outline-offset: -2px; }
+.atp-panel .pn-ext--off svg { display: none; }
+.atp-panel .pn-ext--off { background: radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--c) 22%, #0c0b14), #08070d); aspect-ratio: auto; height: 96px; }
+.atp-panel .pn-ext--off .pn-ext-pic { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 52px; }
+.atp-panel .pn-ext--off .pn-ext-t { display: none; }
+@media (max-width: 899px) { .atp-panel[data-taille="moyen"] .pn-ext { aspect-ratio: auto; height: 132px; } }
+.atp-panel .pn-incert { margin: 10px 14px 0; padding: 10px 12px; border-radius: 14px; border: 1px solid rgba(255, 208, 114, .45); background: repeating-linear-gradient(135deg, rgba(255, 208, 114, .07) 0 8px, transparent 8px 16px), #141C25; color: #F5F8FC; }
+.atp-panel .pn-incert b { display: flex; align-items: center; gap: 8px; color: #FFD072; font-size: .92rem; }
+.atp-panel .pn-incert b .ic { width: 18px; height: 18px; }
+.atp-panel .pn-incert p { margin: 4px 0 0; color: #B6C3D1; font-size: .86rem; line-height: 1.4; }
+.atp-panel .pn-incert small { display: block; margin-top: 4px; color: #FFD072; font-size: .78rem; }
+.atp-panel .pn-sig { margin: 8px 14px 12px; padding: 12px; border-radius: 16px; background: #141C25; border: 1px solid #2A3541; color: #F5F8FC; }
+.atp-panel .pn-sig h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 1rem; }
+.atp-panel .pn-sig fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 2px; }
+.atp-panel .pn-sig legend { font-size: .82rem; color: #B6C3D1; margin-bottom: 4px; }
+.atp-panel .pn-sig fieldset label { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: .9rem; cursor: pointer; }
+.atp-panel .pn-sig input[type="radio"] { width: 20px; height: 20px; accent-color: #20E3C9; flex: none; }
+.atp-panel .pn-sig-l { display: block; margin: 10px 0 4px; font-size: .82rem; color: #B6C3D1; }
+.atp-panel .pn-sig textarea { width: 100%; box-sizing: border-box; border-radius: 12px; border: 1.5px solid #2A3541; background: #0B1017; color: #F5F8FC; font: .88rem/1.4 var(--fd, sans-serif); padding: 10px; resize: vertical; user-select: text; -webkit-user-select: text; }
+.atp-panel .pn-sig textarea:focus { outline: none; border-color: #20E3C9; }
+.atp-panel .pn-sig-n { margin: 8px 0 0; font-size: .8rem; color: #B6C3D1; }
+.atp-panel .pn-sig-b { display: flex; gap: 8px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+.atp-panel .pn-sig-c { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 0; background: #20E3C9; color: #090E13; font-weight: 800; cursor: pointer; }
+.atp-panel .pn-sig-c .ic { width: 18px; height: 18px; }
+.atp-panel .pn-sig-ok { margin: 8px 0 0; font-size: .84rem; color: #20E3C9; min-height: 1em; }
+
+/* complément 7-9 (6) : écran tactile, zone de toucher effective de 44 × 44 px (le symbole garde sa taille ; les repères trop proches sont regroupés et listés) */
+@media (pointer: coarse) { .at-dot { width: 44px; height: 44px; } }
