@@ -39,7 +39,7 @@ def prepare(source, destination):
             'type':'prototype-web-independant','distribution_autorisee':False,
             'native_build':False,'publication':False,'contenus_precharges':False,
             'reseau':'aucun service distant','fichiers_www_sha256':manifest,
-            'limites':'Données personnelles locales et volontaires. Pas de catalogue, carte, contenu de jeu, migration, compte ni test natif.'
+            'limites':'Données personnelles locales et volontaires. Grille personnelle sans carte géographique ni catalogue, contenu de jeu, migration, compte ou test natif.'
         },ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         if destination.exists():
             raise ValueError('Destination créée pendant la préparation ; rien n’a été écrasé.')

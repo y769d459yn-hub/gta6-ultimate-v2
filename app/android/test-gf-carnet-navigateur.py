@@ -49,9 +49,18 @@ with sync_playwright() as pw:
     section('Garages');page.get_by_role('button',name='Supprimer',exact=True).click();page.locator('#remove-confirm').click();section('Véhicules');assert page.get_by_text('Sans garage',exact=True).is_visible();assert page.get_by_text('Véhicule personnel',exact=True).is_visible()
     # Nouveau profil local : restauration autonome exacte de trois entrées.
     newctx=browser.new_context(viewport={'width':390,'height':844});newctx.route('**/*',route);q=newctx.new_page();q.goto(a.url);q.locator('#open-backup').click();q.locator('#backup-in').fill(backup);q.locator('#import-backup').click();assert '3 entrée(s)' in q.locator('#backup-msg').inner_text();q.locator('#backup [data-close="backup"]').click();assert q.locator('#count-total').inner_text()=='3';newctx.close()
+    section('Repères')
+    page.locator('#map-board').click(position={'x':40,'y':60});assert page.locator('#editor').is_visible()
+    page.locator('#entry-title').fill('Repère personnel');page.locator('#entry-x').fill('25');page.locator('#entry-y').fill('75')
+    page.get_by_role('button',name='Enregistrer',exact=True).click()
+    marker=page.locator('#map-markers button');assert marker.count()==1;assert marker.evaluate("e=>e.style.left")=='25%'
+    marker.click();assert page.locator('#map-detail').is_visible();page.locator('#map-detail button').click()
+    page.locator('#entry-x').fill('90');page.get_by_role('button',name='Enregistrer',exact=True).click();assert marker.evaluate("e=>e.style.left")=='90%'
+    page.get_by_role('button',name='Visité',exact=True).click();page.locator('#filter').select_option('pending');assert marker.count()==0;page.locator('#filter').select_option('all');assert marker.count()==1
+    page.reload();section('Repères');assert marker.count()==1
     for width,height in [(320,640),(390,844),(800,1100),(1024,768)]:
         page.set_viewport_size({'width':width,'height':height});assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),f'Débordement horizontal : {width}'
         if a.screens:
             a.screens.mkdir(parents=True,exist_ok=True);page.screenshot(path=str(a.screens/f'carnet-{width}.png'),full_page=True)
     assert not errors,errors;assert not external,external
-    browser.close();print('Parcours Chromium OK : création, garage plein, filtres, progression, restauration, conflits, suppression sans perte, 4 formats, aucune requête externe.')
+    browser.close();print('Parcours Chromium OK : création, garage plein, filtres, progression, restauration, conflits, suppression sans perte, repères sur grille, 4 formats, aucune requête externe.')
