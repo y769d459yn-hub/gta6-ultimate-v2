@@ -14,18 +14,18 @@ async function essaiNavigation(page, base, journal) {
   // filtre + recherche + défilement
   // longue liste : défilement, fiche, retour
   await page.evaluate(() => scrollTo(0, 1800)); await attendre(400); const yL = await page.evaluate(() => scrollY);
-  const fL = await page.evaluate(() => { const a = [...document.querySelectorAll('#app a.vc')].find((x) => x.getBoundingClientRect().top > 80); return a && a.getAttribute('href'); });
-  await page.evaluate((f) => document.querySelector(`#app a.vc[href="${f}"]`).click(), fL); await attendre(); await tap('#app a[aria-label="Retour"]');
+  const fL = await page.evaluate(() => { const a = [...document.querySelectorAll('#app .vc-a')].find((x) => x.getBoundingClientRect().top > 80); return a && a.getAttribute('href'); });
+  await page.evaluate((f) => document.querySelector(`#app .vc-a[href="${f}"]`).click(), fL); await attendre(); await tap('#app a[aria-label="Retour"]');
   const yL2 = await page.evaluate(() => scrollY); ok(yL > 1000 && Math.abs(yL2 - yL) < 30, `liste complète : position de défilement conservée (${Math.round(yL)} → ${Math.round(yL2)})`);
   const inp = page.locator('#app input[type="search"]').first(); await inp.fill('pegassi'); await attendre(600);
   await page.evaluate(() => scrollTo(0, 400)); await attendre(200); const y0 = await page.evaluate(() => scrollY);
-  const n0 = await page.locator('#app a.vc').count();
-  const fiche = await page.evaluate(() => { const a = [...document.querySelectorAll('#app a.vc')].find((x) => x.getBoundingClientRect().top > 60); return a && a.getAttribute('href'); });
-  await page.evaluate((f) => { const a = document.querySelector(`#app a.vc[href="${f}"]`); a.click(); }, fiche); await attendre();
+  const n0 = await page.locator('#app .vc-a').count();
+  const fiche = await page.evaluate(() => { const a = [...document.querySelectorAll('#app .vc-a')].find((x) => x.getBoundingClientRect().top > 60); return a && a.getAttribute('href'); });
+  await page.evaluate((f) => { const a = document.querySelector(`#app .vc-a[href="${f}"]`); a.click(); }, fiche); await attendre();
   ok((await h()) === fiche, `fiche ouverte (${fiche})`);
   await tap('#app a[aria-label="Retour"]');
   ok((await h()) === '#/vehicules', 'retour de la fiche : liste des véhicules');
-  const r1 = await page.evaluate(() => ({ q: (document.querySelector('#app input[type="search"]') || {}).value, y: scrollY, n: document.querySelectorAll('#app a.vc').length }));
+  const r1 = await page.evaluate(() => ({ q: (document.querySelector('#app input[type="search"]') || {}).value, y: scrollY, n: document.querySelectorAll('#app .vc-a').length }));
   ok(r1.q === 'pegassi' && r1.n === n0, `recherche conservée (« ${r1.q} », ${r1.n} résultats)`);
   ok(Math.abs(r1.y - y0) < 30, `position de défilement conservée (${Math.round(y0)} → ${Math.round(r1.y)})`);
   await tap('#app .ut a[aria-label="Retour"]');
