@@ -16,6 +16,7 @@ REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.js
             'app/natif.js', 'app/verif-page.js', 'app/sans-commerce.js',
             'app/mesure-appli.js', 'app/vignettes-ui.py', 'app/capacitor.config.json',
             'app/android/preparer-gf-facile.py', 'app/android/audit-gf-facile.py',
+            'app/android/audit-provenance-gf.py',
             'app/android/REGISTRE-DROITS-GF.json',
             'app/android/gf-sauvegarde.html', 'app/android/gf-sauvegarde.js',
             'app/android/gf-sauvegarde.test.js',
@@ -95,6 +96,10 @@ def run(repo, destination):
                             env=dict(env,GF_WWW=str(staged/'www')),check=True)
             subprocess.run(['python3',str(audit),'--bundle',str(staged/'www'),
                             '--registre',str(register),'--rapport',str(staged/'rapport-statique.json')],check=True)
+            provenance=checkout/'app/android/audit-provenance-gf.py'
+            subprocess.run(['python3',str(provenance),'--self-test'],check=True)
+            subprocess.run(['python3',str(provenance),'--source-data',str(checkout/'data'),
+                            '--bundle',str(staged/'www'),'--rapport',str(staged/'rapport-provenance.json')],check=True)
             (staged/'SOURCE.json').write_text(json.dumps({
                 'commit':commit,'branche':BRANCH,'distribution_autorisee':False,
                 'native_build':False,'publication':False,

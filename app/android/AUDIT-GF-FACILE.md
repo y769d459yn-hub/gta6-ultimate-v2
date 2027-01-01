@@ -132,3 +132,23 @@ Dans la préparation Android uniquement, la couche natif.js ne contient plus l'a
 Cinq fichiers inutilisés (supabase.min.js, carte.js, appli-carte.js, contenu-manifeste.json, contenu-regles.json) retirés après recherche de références textuelles, soit 784 201 octets, en plus de la réduction de natif.js. Les empreintes des fichiers retirés figurent dans audit.json. La carte reste une liste locale ; aucune carte graphique recréée. Les 79 médias du registre restent à leurs empreintes exactes ; aucun ajout de contenu ni modification JSON dans data/. Reconstruction expérimentale v11 : 1 064 fichiers, 89 binaires/médias, 2 741 médias exclus, 9 266 constats statiques ; diffusion bloquée. Par rapport à v10, deux JS modifiés, six PNG locaux régénérés, cinq fichiers retirés. Les 22 tests de sauvegarde et repères, quatre tests supplémentaires du JS généré avec un pont natif simulé, l'autotest Python (dont refus des dépendances actives) et la syntaxe JS sont au vert.
 
 Les liens publics de partage et les liens éditoriaux restent présents ; ce n'est pas une preuve d'isolation native complète. Le manifeste et le binaire Android réel n'ont pas été compilés ni testés ; les droits des textes, données, autres médias, les déclarations Play et l'éligibilité du compte restent à valider. Aucun nouveau nom de fiche ou application n'autorise à réutiliser des contenus litigieux. Aucun feu vert de diffusion.
+
+## v12 — rapprochement des sources cartographiques (01/01/2027)
+
+Le nouveau contrôle `audit-provenance-gf.py` rapproche les identifiants de l'index expérimental v11 avec cinq fichiers source : carte-ogm, carte-ajouts-wiki, flamants, cartes et carte-ogm-retouches. Il conserve les appartenances simultanées, l'étiquette src déclarée, les motifs de revue et l'empreinte SHA-256 de chaque objet généré. Il refuse les identifiants dupliqués, les rapports situés dans le paquet ou les sources et l'écrasement d'un rapport. Le contrôleur complet exécute l'autotest et génère le rapport à côté de www, jamais dedans. Les sources et l'index restent inchangés.
+
+| Groupe de rapprochement | Repères |
+|---|---:|
+| OGM sans retouche identifiée dans le fichier séparé | 7 525 |
+| OGM avec retouche identifiée | 816 |
+| Cartes à sources mixtes, avec entrée OGM | 369 |
+| Cartes à sources mixtes, sans entrée OGM | 231 |
+| Flamants ajoutés, licence de l'ancienne révision à vérifier | 89 |
+| Import explicitement Wiki | 19 |
+| Étiquette Wiki, sans rapprochement dans les cinq fichiers | 4 |
+| Sans rapprochement | 153 |
+| Total (identifiants distincts) | 9 206 |
+
+9 049 entrées portent src=ogm, mais 339 d'entre elles sont absentes du fichier carte-ogm : 231 cartes mixtes, 89 flamants et 19 imports Wiki. L'appartenance par identifiant n'est pas une preuve d'origine intégrale ; 600 entrées de cartes ont des sources mixtes déclarées, 816 repères ont des retouches identifiées et 157 ne sont pas rapprochés. Le fichier carte-ogm-retouches indique notamment des compléments de GTABase, Game8 et Dexerto. Les flamants proviennent, selon le manifeste, d'une révision 0ff21776 non vérifiée séparément. La licence OGM ne couvre pas les éléments de tiers exclus par son texte. Aucun repère n'est automatiquement réautorisé.
+
+Autotest réussi ; rapport expérimental généré sur les 9 206 entrées sans duplication. Les mentions de source de l'écran Repères sont précisées dans le modèle Android, en signalant les limites de licence et les crédits mixtes. Le rapport détaillé reste hors de l'application. Aucun changement de données, aucun build, aucune publication. La provenance des textes, les droits sous-jacents, la fidélité des données et l'éligibilité Play restent à établir avant toute diffusion. Le test de bout en bout sur un dépôt complet et les tests sur appareils restent à effectuer.
