@@ -75,6 +75,19 @@ def enregistrer_secrets(dossier, valeurs, gh = "gh")
   end
 end
 
+# état d'une build après traitement : public (Internal Only), groupes qui y ont accès, soumission bêta externe
+def controle_build(asc, app_id, build, groupes, marketing, numero, dire)
+  att = build["attributes"]
+  acces = groupes.select { |g| g["attributes"]["hasAccessToAllBuilds"] || asc.tout("/v1/betaGroups/#{g['id']}/builds", "fields[builds]" => "version", "limit" => 200).any? { |b| b["id"] == build["id"] } }
+  soumis = asc.tout("/v1/betaAppReviewSubmissions", "filter[build]" => build["id"], "limit" => 5)
+  dire.("Build #{marketing} (#{numero}) : #{att['processingState']}, public #{att['buildAudienceType']}, chiffrement non exempté #{att['usesNonExemptEncryption'].inspect}")
+  dire.("Groupes ayant accès à la build : #{acces.size} (internes : #{acces.count { |g| g['attributes']['isInternalGroup'] }}, externes : #{acces.count { |g| !g['attributes']['isInternalGroup'] }}, testeurs : #{acces.sum { |g| g['testeurs'].to_i }}) ; soumission à la validation bêta externe : #{soumis.empty? ? 'aucune' : 'OUI'}")
+  dire.("Lien : https://appstoreconnect.apple.com/apps/#{app_id}/testflight/ios/#{build['id']}")
+  UI.user_error!("La build n'est pas marquée INTERNAL_ONLY par Apple") unless att["buildAudienceType"] == "INTERNAL_ONLY"
+  UI.user_error!("Un groupe externe a accès à la build") if acces.any? { |g| !g["attributes"]["isInternalGroup"] }
+  UI.user_error!("La build a été soumise à la validation bêta externe") unless soumis.empty?
+end
+
 # accès en lecture à l'API App Store Connect (jeton renouvelé toutes les 15 minutes, masqué dans les journaux)
 class Asc
   def initialize(api_key, masque)
@@ -102,7 +115,7 @@ class Asc
     res = []
     code, j = req(chemin, params)
     loop do
-      FastlaneCore::UI.user_error!("App Store Connect : réponse #{code} pour #{chemin} : vérification impossible, arrêt avant l'envoi") unless code == 200
+      FastlaneCore::UI.user_error!("App Store Connect : réponse #{code} pour #{chemin} : vérification impossible") unless code == 200
       res.concat(Array(j["data"]))
       suivant = j.dig("links", "next")
       break unless suivant
@@ -263,6 +276,8 @@ platform :ios do
 
     if verif
       dire.("Contrôles seuls (testflight-interne-verif) : rien n'est compilé ni envoyé")
+      envoyee = asc.tout("/v1/builds", "filter[app]" => app_id, "filter[version]" => dernier.to_s, "fields[builds]" => "version,processingState,buildAudienceType,usesNonExemptEncryption", "limit" => 5).first
+      controle_build(asc, app_id, envoyee, groupes, "(dernière build)", dernier, dire) if envoyee
     else
       testflight_ci(interne: true, numero: numero, version: marketing)
       dire.("Envoi terminé (Internal Only, aucune distribution) ; traitement Apple en cours")
@@ -276,14 +291,7 @@ platform :ios do
         break if %w[VALID FAILED INVALID].include?(st)
       end
       UI.user_error!("Traitement Apple non terminé après 90 minutes : à suivre dans App Store Connect") unless build && build["attributes"]["processingState"] == "VALID"
-      att = build["attributes"]
-      groupes_build = asc.tout("/v1/builds/#{build['id']}/betaGroups", "fields[betaGroups]" => "isInternalGroup", "limit" => 50)
-      code_sub, sub = asc.req("/v1/builds/#{build['id']}/betaAppReviewSubmission")
-      dire.("Build #{marketing} (#{numero}) : #{att['processingState']}, public #{att['buildAudienceType']}, chiffrement non exempté #{att['usesNonExemptEncryption'].inspect}")
-      dire.("Groupes ayant accès à la build : #{groupes_build.size} (externes : #{groupes_build.count { |g| !g['attributes']['isInternalGroup'] }}) ; soumission bêta externe : #{code_sub == 200 && sub['data'] ? 'OUI' : 'aucune'}")
-      dire.("Lien : https://appstoreconnect.apple.com/apps/#{app_id}/testflight/ios/#{build['id']}")
-      UI.user_error!("La build n'est pas marquée INTERNAL_ONLY par Apple") unless att["buildAudienceType"] == "INTERNAL_ONLY"
-      UI.user_error!("Un groupe externe a accès à la build") if groupes_build.any? { |g| !g["attributes"]["isInternalGroup"] }
+      controle_build(asc, app_id, build, groupes, marketing, numero, dire)
     end
   ensure
     File.write(ENV["GITHUB_STEP_SUMMARY"], resume.map { |l| "- #{l}\n" }.join, mode: "a") if ENV["GITHUB_STEP_SUMMARY"] && resume
