@@ -16,7 +16,7 @@ REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.js
             'app/natif.js', 'app/verif-page.js', 'app/sans-commerce.js',
             'app/mesure-appli.js', 'app/vignettes-ui.py', 'app/capacitor.config.json',
             'app/android/preparer-gf-facile.py', 'app/android/audit-gf-facile.py',
-            'app/android/audit-provenance-gf.py',
+            'app/android/audit-provenance-gf.py', 'app/android/audit-editorial-gf.py',
             'app/android/REGISTRE-DROITS-GF.json',
             'app/android/gf-sauvegarde.html', 'app/android/gf-sauvegarde.js',
             'app/android/gf-sauvegarde.test.js',
@@ -100,6 +100,11 @@ def run(repo, destination):
             subprocess.run(['python3',str(provenance),'--self-test'],check=True)
             subprocess.run(['python3',str(provenance),'--source-data',str(checkout/'data'),
                             '--bundle',str(staged/'www'),'--rapport',str(staged/'rapport-provenance.json')],check=True)
+            editorial=checkout/'app/android/audit-editorial-gf.py'
+            subprocess.run(['python3',str(editorial),'--self-test'],check=True)
+            subprocess.run(['python3',str(editorial),'--source-data',str(checkout/'data'),
+                            '--app-data',str(checkout/'app/donnees'),'--bundle',str(staged/'www'),
+                            '--rapport',str(staged/'rapport-editorial.json')],check=True)
             (staged/'SOURCE.json').write_text(json.dumps({
                 'commit':commit,'branche':BRANCH,'distribution_autorisee':False,
                 'native_build':False,'publication':False,
