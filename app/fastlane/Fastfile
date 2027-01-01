@@ -167,7 +167,7 @@ platform :ios do
     build_app(
       project: "ios/App/App.xcodeproj", scheme: "App", configuration: "Release",
       export_method: "app-store", output_directory: "build-ios", clean: true,
-      xcargs: "CURRENT_PROJECT_VERSION=#{(interne && options[:numero]) || ENV['GITHUB_RUN_NUMBER'] || 1}",
+      xcargs: "CURRENT_PROJECT_VERSION=#{(interne && options[:numero]) || ENV['GITHUB_RUN_NUMBER'] || 1}#{interne && options[:version] ? " MARKETING_VERSION=#{options[:version]}" : ''}",
       export_team_id: equipe,
       export_options: { signingStyle: "manual", provisioningProfiles: { APPLI => profil } }.merge(interne ? { testFlightInternalTestingOnly: true } : {})
     )
@@ -245,7 +245,17 @@ platform :ios do
     cible = versions.find { |v| v["attributes"]["versionString"] == marketing }
     ouvertes = %w[PREPARE_FOR_SUBMISSION WAITING_FOR_REVIEW IN_REVIEW DEVELOPER_REJECTED REJECTED METADATA_REJECTED INVALID_BINARY READY_FOR_REVIEW UNRESOLVED_ISSUES]
     etat = cible && (cible["attributes"]["appVersionState"] || cible["attributes"]["appStoreState"])
-    UI.user_error!("ARRÊT : la version #{marketing} est dans l'état #{etat} : Apple refuserait une nouvelle build pour ce numéro de version") if cible && !ouvertes.include?(etat)
+    if cible && !ouvertes.include?(etat)
+      # version déjà publiée : Apple refuse toute nouvelle build pour ce numéro. La build de test prend le numéro suivant,
+      # au seul moment de la compilation (MARKETING_VERSION en paramètre, code inchangé). Aucune fiche App Store n'est créée :
+      # un envoi TestFlight ne crée qu'une version de test.
+      suivant = marketing.split(".").map(&:to_i).tap { |p| p[-1] += 1 }.join(".")
+      deja = versions.find { |v| v["attributes"]["versionString"] == suivant }
+      etat_s = deja && (deja["attributes"]["appVersionState"] || deja["attributes"]["appStoreState"])
+      UI.user_error!("ARRÊT : #{marketing} est publiée et #{suivant} est dans l'état #{etat_s}") if deja && !ouvertes.include?(etat_s)
+      dire.("Version #{marketing} déjà publiée (#{etat}) : la build de test porte le numéro de version #{suivant} (#{etat_s || 'aucune fiche App Store, aucune créée'})")
+      marketing, etat = suivant, (etat_s || "version de test TestFlight uniquement")
+    end
     builds = asc.tout("/v1/builds", "filter[app]" => app_id, "sort" => "-uploadedDate", "fields[builds]" => "version,processingState,buildAudienceType", "limit" => 200)
     dernier = builds.map { |b| b["attributes"]["version"].to_i }.max || 0
     numero = [ENV.fetch("GITHUB_RUN_NUMBER", "1").to_i, dernier + 1].max
@@ -254,7 +264,7 @@ platform :ios do
     if verif
       dire.("Contrôles seuls (testflight-interne-verif) : rien n'est compilé ni envoyé")
     else
-      testflight_ci(interne: true, numero: numero)
+      testflight_ci(interne: true, numero: numero, version: marketing)
       dire.("Envoi terminé (Internal Only, aucune distribution) ; traitement Apple en cours")
       build = nil
       90.times do
