@@ -34,7 +34,9 @@ srv.listen(0, async () => {
     await ev(() => window.scrollTo(0, 1500)); await att(400); e = await etat(); const prem = e.prem;
     await clic('[data-cmode=galerie]'); await att(500); let e2 = await etat();
     ok(e2.mode === 'galerie' && e2.n === total, `galerie : même liste (${e2.n}/${total})`);
-    ok(e2.prem === prem, `premier élément conservé au changement de vue (${prem} → ${e2.prem})`);
+    // galerie à plusieurs colonnes : l'élément conservé peut être dans la première rangée sans être le premier du DOM ; même exigence de position (haut de la zone visible)
+    const garde = await ev((id) => { const c = [...document.querySelectorAll('.cat7 [data-cid]')].find((x) => x.dataset.cid === id), v = [...document.querySelectorAll('.cat7 [data-cid]')].find((x) => x.getBoundingClientRect().bottom > (document.querySelector('.ctool') || { getBoundingClientRect: () => ({ bottom: 0 }) }).getBoundingClientRect().bottom + 40); return c && v ? Math.abs(c.getBoundingClientRect().top - v.getBoundingClientRect().top) : 999; }, prem);
+    ok(e2.prem === prem || garde <= 2, `premier élément conservé au changement de vue (${prem} → ${e2.prem === prem ? prem : prem + ', même rangée, écart ' + Math.round(garde) + ' px'})`);
     ok(await ev(() => localStorage.getItem(`gf:cat-vue:${location.hash.slice(2)}:invite`) === 'galerie'), 'vue mémorisée pour le profil invité');
     await cap(`${rub}-galerie.png`);
     // favori : cœur distinct, lg:favs, sans ouvrir la fiche

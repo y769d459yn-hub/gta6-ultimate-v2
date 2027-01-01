@@ -69,6 +69,19 @@ srv.listen(0, async () => {
   const mr = await p.evaluate(() => { const C = window.__CARTE; const L = C.atlas.feats().filter((f) => f.cat === 'armes' && f.img && f.imgNote); return { n: L.length, notes: [...new Set(L.map((f) => f.imgNote))] }; });
   ok(mr.n > 0 && mr.notes.every((x) => /Modèle de référence|Variante exacte|livrée/.test(x)) && !mr.notes.includes('Modèle standard'), `carte : ${mr.n} armes avec photo du modèle, mention ${JSON.stringify(mr.notes)}`);
 
+  // ---------- 10. lien fiche → carte d'un véhicule à plusieurs lieux : choix du lieu dans la fiche ----------
+  const vid = await p.evaluate(() => { const m = new Map(); window.__CARTE.atlas.feats().forEach((f) => { if (f.vs) m.set(f.vs, (m.get(f.vs) || []).concat(f.id)); }); const e = [...m.values()].find((l) => l.length >= 3); return e && e[0]; });
+  await p.goto(base + 'carte/?focus=' + vid); await att(3000);
+  const s0 = await p.evaluate(() => { const n = document.querySelector('.acs:not([hidden]) .acs-sbn'); return n && n.textContent.trim(); });
+  ok(/^Emplacement 1 \/ \d+/.test(s0 || ''), `carte ouverte depuis une fiche (${vid}) : « ${s0} »`);
+  if (s0) {
+    await p.locator('.acs [data-acs-sens="n"]').click(); await att(900);
+    const s1 = await p.evaluate(() => ({ t: (document.querySelector('.acs .acs-sbn') || {}).textContent, foc: document.activeElement && document.activeElement.dataset.acsSens, prec: (document.querySelector('.acs [data-acs-sens="p"]') || { dataset: {} }).dataset.acsVs }));
+    ok(/^Emplacement 2 \//.test((s1.t || '').trim()) && s1.foc === 'n' && s1.prec === vid, `lieu suivant : « ${(s1.t || '').trim()} », focus conservé sur « suivant », précédent = ${s1.prec}`);
+    const cib = await p.evaluate(() => [...document.querySelectorAll('.acs .acs-sbb')].map((b) => { const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); }));
+    ok(cib.length === 2 && Math.min(...cib) >= 44, `boutons précédent/suivant ≥ 44 px (${cib.join(', ')})`);
+  }
+
   ok(!err.length, `aucune erreur JS ${err.slice(0, 2).join(' | ')}`);
   console.log(`\n${res.filter(Boolean).length}/${res.length} contrôles réussis`);
   await b.close(); srv.close(); process.exit(res.every(Boolean) ? 0 : 1);

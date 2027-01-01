@@ -296,6 +296,10 @@
           const L = prochains(f, grand ? 3 : 1); if (!L.length) return '';
           return grand ? `<div class="acs-h"><b>Prochains à trouver</b><small>à vol d’oiseau, pas un itinéraire</small></div><ul class="acs-l">${L.map((x) => ligne(x, true)).join('')}</ul>`
             : `<button type="button" class="acs-nx" data-acs-go="${esc(L[0].id)}">${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}<span>Prochain à trouver : <b>${esc(L[0].nom)}</b><small>le plus proche sur la carte, à vol d’oiseau</small></span></button>`; })()}
+        ${(() => { if (!f.vs || masque(f)) return ''; // complément 7-9 (10) : véhicule à plusieurs endroits, choix du lieu sans quitter la fiche
+          const L = C.atlas.feats().filter((x) => x.vs === f.vs && !x.label); if (L.length < 2) return ''; const i = L.findIndex((x) => x.id === f.id); if (i < 0) return '';
+          const pv = L[(i - 1 + L.length) % L.length], nx = L[(i + 1) % L.length], lieu = (x) => esc(x.lieuNom || nomC(x));
+          return `<div class="acs-sb" role="group" aria-label="Emplacements de ce véhicule"><button type="button" class="acs-sbb" data-acs-vs="${esc(pv.id)}" data-acs-sens="p" aria-label="Emplacement précédent : ${lieu(pv)}">${SV('<path d="M15 6l-6 6 6 6"/>', 20)}</button><span class="acs-sbn">Emplacement ${i + 1} / ${L.length} <small>de ce véhicule</small></span><button type="button" class="acs-sbb" data-acs-vs="${esc(nx.id)}" data-acs-sens="n" aria-label="Emplacement suivant : ${lieu(nx)}">${SV('<path d="M9 6l6 6-6 6"/>', 20)}</button></div>`; })()}
         ${grand ? prog(f) : ''}
         ${grand && f.cat === 'collection' && !masque(f) && window.__L4 ? `<div class="acs-l4"><button type="button" class="acs-b acs-b1" data-acs-l4nx>${SV('<path d="M5 12h14M13 6l6 6-6 6"/>', 18)}Prochain à trouver</button><button type="button" class="acs-b" data-acs-l4pg>${SV('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 18)}Ma progression</button></div>` : ''}
         ${grand && f.missions && f.missions.length && !spoil(f) ? `<ul class="acs-mis">${f.missions.slice(0, 6).map((m) => `<li><a href="${esc(urlP('missions/' + m.id + '/'))}">${SV('<path d="M5 21V4h11l-2 4 2 4H5"/>', 16)}<span>${esc(m.t)}</span></a></li>`).join('')}</ul>` : ''}
@@ -333,6 +337,8 @@
     else if (t.hasAttribute('data-acs-gown')) { const bo = $('[data-gar-own]', panel); if (bo) { bo.click(); rendu(); } }
     else if (t.hasAttribute('data-acs-fav')) { const fv = $('.pn-fav', panel); if (fv) { fv.click(); t.setAttribute('aria-pressed', fv.getAttribute('aria-pressed')); } }
     else if (t.dataset.acm) { if (mode === 'seul') figer(); mode = t.dataset.acm; appliquer(); }
+    else if (t.dataset.acsVs) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsVs), sens = t.dataset.acsSens; // même bouton reçoit le focus après le rendu
+      if (g) { if (C.ensureShown) C.ensureShown(g); C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); setTimeout(() => { const n = sh.querySelector(`[data-acs-sens="${sens}"]`); if (n) n.focus({ preventScroll: true }); }, 60); } }
     else if (t.dataset.acsGo) { const g = C.atlas.feats().find((y) => y.id === t.dataset.acsGo); if (g) C.atlas.select(g, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) }); }
     else if (t.hasAttribute('data-acf')) { const fb = $('[data-filtres]'); montrer(false); if (cur) { rendre(); C.closePanel(); } if (fb) fb.click(); }
     else if (t.hasAttribute('data-acs-liste') && panel.hidden && C.openResults) { C.openResults(); pleine(true); } // sélection multiple : la liste du site n'est pas encore ouverte

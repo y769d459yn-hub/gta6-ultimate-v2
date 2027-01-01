@@ -381,3 +381,11 @@ html body .atp-cats .ac-atr[aria-pressed=true]{background:#10E3CC!important;colo
    feuille du bas sur mobile, fenêtre centrée à partir de 900 px, toujours entière à l'écran et défilable */
 html body > .l7-sg.l7-sg.atp-panel { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto !important; max-height: 88dvh !important; overflow-y: auto !important; overscroll-behavior: contain; display: block !important; transform: none !important; }
 @media (min-width: 900px) and (min-height: 500px) { html body > .l7-sg.l7-sg.atp-panel { left: 50% !important; right: auto !important; top: 50% !important; bottom: auto !important; width: 480px !important; max-height: calc(100dvh - 48px) !important; transform: translate(-50%, -50%) !important; } }
+
+/* complément 7-9 (10) : emplacements d'un même véhicule */
+.acs-sb{display:flex;align-items:center;gap:8px;margin:10px 16px 0;padding:2px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.03)}
+.acs-sbb{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:12px;background:transparent;color:#2EE6D6;cursor:pointer}
+.acs-sbb:hover,.acs-sbb:focus-visible{background:rgba(46,230,214,.12)}
+.acs-sbb:focus-visible{outline:2px solid #2EE6D6;outline-offset:1px}
+.acs-sbn{flex:1;text-align:center;font-weight:700;font-size:.9rem;color:#E8EEF5}
+.acs-sbn small{display:block;font-weight:400;font-size:.75rem;color:#B6C3D1}

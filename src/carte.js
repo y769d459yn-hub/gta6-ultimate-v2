@@ -1234,5 +1234,5 @@
     apresAffichage(() => { appliquerPop(p); openResults(); fitResults(); page.classList.remove('is-busy'); });
   }
   // lot 6 : état et points d'accroche exposés au panneau commun (appli-carte.js, appli-carte-l4.js), sur le site comme dans l'appli
-  window.__CARTE = { secteurEstime, extrait, incertitude, signalerHtml, brancherSignal, get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
+  window.__CARTE = { ensureShown, secteurEstime, extrait, incertitude, signalerHtml, brancherSignal, get atlas() { return atlas; }, get cats() { return cats; }, state, sel, subs, opt, solo, unsolo, applyFilter, comptes, closePanel, openResults, indice, statutDe, precisionTxt, secteur, sousNom, get statuts() { return STATUTS; }, get trouves() { return trouves; }, search, passe, passeOpt, dans, scDe, objetsCol, planCollecte, estFav, lireFavs, marquer, snack, resultats, fitResults };
 })();
