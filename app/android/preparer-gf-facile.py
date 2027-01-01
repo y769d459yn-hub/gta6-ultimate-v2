@@ -234,12 +234,13 @@ def neutraliser_promotion_site(www):
 
 def restreindre_fonctions_brouillon(www):
     constats=[]
-    def notice_page(path,title,description,credit=''):
-        p=www/path
-        if not p.is_file(): return
-        write(p,('<!doctype html><html lang="fr"><head>'+NOTICE+'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+' — GF Facile</title><style>body{background:#071e2b;color:#f7fafc;font:16px/1.6 system-ui,sans-serif;padding:24px}main{max-width:560px;margin:10vh auto}a{color:#35e0c6}small{color:#b5c6cf}</style></head><body><main><h1>'+title+'</h1><p>'+description+'</p><p><a href="../index.html#/guides">Revenir aux guides</a></p><small>'+credit+'</small></main></body></html>').encode())
-        constats.append(path)
-    notice_page('carte/index.html','Carte indisponible','Le fond de carte et les ressources associées sont en cours de vérification. La carte ne peut pas être utilisée dans ce brouillon.','Provenance des données à vérifier : GTADB (CC BY 4.0), Open GTA 6 Map. Les crédits et les données d’origine sont conservés dans les sources.')
+    if (www/'carte/index.html').is_file():
+        base=Path(__file__).resolve().parent
+        page=(base/'gf-reperes.html').read_text(encoding='utf-8')
+        if page.count('<!--GF_CSP-->') != 1: raise ValueError('CSP repères absent')
+        write(www/'carte/index.html',page.replace('<!--GF_CSP-->',NOTICE).encode())
+        write(www/'assets/gf-reperes.js',(base/'gf-reperes.js').read_bytes())
+        constats.extend(['carte/index.html','assets/gf-reperes.js'])
     if (www/'compte/index.html').is_file():
         base=Path(__file__).resolve().parent
         page=(base/'gf-sauvegarde.html').read_text(encoding='utf-8')
@@ -259,12 +260,17 @@ def restreindre_fonctions_brouillon(www):
             nonlocal t
             if t.count(old)!=1: raise ValueError('Interface modifiee : revoir '+old[:70])
             t=t.replace(old,new)
-        replace('<a class="xmap" href="carte/index.html">${illu(\'carte-reelle\', \'assets/carte-apercu.webp\', \'map\')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic(\'ext\')}</span></span><small class="xmap-cr">Carte : GTADB, CC BY 4.0</small></a>','<a class="card hero" href="#/guides"><span class="pi">${ic(\'book\')}</span><span><b>Guides et progression</b><small class="mu">Carte temporairement indisponible</small></span>${ic(\'chev\')}</a>')
-        replace("['map', 'Carte interactive', `${fr(D.totaux.reperes)} repères`, 'carte/index.html']","['map', 'Carte indisponible', 'Fond de carte en cours de vérification', 'carte/index.html']")
+        replace('<a class="xmap" href="carte/index.html">${illu(\'carte-reelle\', \'assets/carte-apercu.webp\', \'map\')}<span class="xmap-t"><b>Carte<br>interactive</b><small>${fr(T.reperes)} repères</small><span class="xbtn">Explorer${ic(\'ext\')}</span></span><small class="xmap-cr">Carte : GTADB, CC BY 4.0</small></a>','<a class="card hero" href="carte/index.html"><span class="pi">${ic(\'map\')}</span><span><b>Repères hors ligne</b><small class="mu">Recherche et progression · sans carte</small></span>${ic(\'chev\')}</a>')
+        replace("['map', 'Carte interactive', `${fr(D.totaux.reperes)} repères`, 'carte/index.html']","['map', 'Repères hors ligne', 'Liste, recherche et progression', 'carte/index.html']")
+        replace("['carte/index.html', 'Carte', 'map']", "['carte/index.html', 'Repères', 'map']")
+        replace('Collections sur la carte','Liste des collections')
+        replace('l’épingle ouvre l’emplacement sur la carte','l’épingle ouvre le repère dans la liste')
+        replace('Localiser les ${fr(c.ids.length - k)} manquantes','Voir les ${fr(c.ids.length - k)} manquantes')
+        replace('Localiser les manquants','Voir les manquants')
         replace('Rangement noté à la main, synchronisé avec ton compte : l’appli ne lit pas ta partie.','Rangement noté à la main sur cet appareil : l’appli ne lit pas ta partie.')
         replace("Compte et synchronisation', 'Connexion, sauvegarde, suppression du compte","Sauvegarde locale', 'Exporter ou restaurer")
         replace('Taille, version, mises à jour','Fonctionnalités disponibles dans ce brouillon')
-        replace("Gérer mes repères trouvés', 'Réinitialiser tout ou une catégorie, restaurer","Carte indisponible', 'Ressources en cours de vérification")
+        replace("Gérer mes repères trouvés', 'Réinitialiser tout ou une catégorie, restaurer","Repères hors ligne', 'Liste sans fond de carte")
         replace("${lien('star', 'Instagram', '@gta6facile', 'https://www.instagram.com/gta6facile/', '#ff2d87', 1)}",'')
         replace('<a class="card hero acct" href="compte/index.html"><span class="pi" style="--k:${co ? \'#3ddc84\' : \'#ff2d87\'}">${ic(\'user\')}</span><div style="flex:1;min-width:0"><b>${co ? \'Compte connecté\' : \'Sauvegarde ta progression\'}</b><div class="sub" style="margin-top:2px">${co ? \'Synchronisation active sur cet appareil\' : \'Connecte-toi pour la retrouver partout\'}</div></div>${ic(\'chev\')}</a>','<a class="card hero acct" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span><b>Sauvegarde locale</b><small class="mu">Exporter ou restaurer</small></span>${ic(\'chev\')}</a>')
         replace('<a class="card prf" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span style="flex:1;min-width:0"><b>${co ? \'Compte connecté\' : \'Mode invité\'}</b><small>${co ? \'Progression synchronisée\' : \'Progression gardée sur cet appareil · Se connecter\'}</small></span>${ic(\'chev\')}</a>','<a class="card prf" href="compte/index.html"><span class="pi">${ic(\'user\')}</span><span><b>Sauvegarde locale</b><small>Exporter ou restaurer</small></span>${ic(\'chev\')}</a>')
@@ -272,7 +278,7 @@ def restreindre_fonctions_brouillon(www):
         replace('<a class="xbv-l" href="compte/index.html" data-bco>Se connecter</a>','<a class="xbv-l" href="compte/index.html" data-bco>Sauvegarde locale</a>')
         a=t.index('  async function horsLigneHtml() {')
         b=t.index('  function brancherHorsLigne() {',a)
-        t=t[:a]+"  async function horsLigneHtml() { return `${tete('Contenu local', 'Brouillon Android', '#/profil')}<p class=\"sub\" style=\"padding:12px var(--g)\">Les mises à jour distantes sont désactivées. Certains médias et la carte sont indisponibles pendant la vérification des droits.</p>`; }\n"+t[b:]
+        t=t[:a]+"  async function horsLigneHtml() { return `${tete('Contenu local', 'Brouillon Android', '#/profil')}<p class=\"sub\" style=\"padding:12px var(--g)\">Les mises à jour distantes sont désactivées. Certains médias et le fond de carte sont indisponibles pendant la vérification des droits. La liste de repères reste accessible.</p>`; }\n"+t[b:]
         write(p,t.encode())
         constats.append('assets/ui.js')
     return constats
@@ -407,6 +413,7 @@ def self_test(vector):
     with tempfile.TemporaryDirectory() as td:
         r=Path(td); s=r/'source'; s.mkdir()
         write(s/'index.html',b'<html><head><title>GTA 6 Facile</title></head><body>GTA <i>6</i> Facile <div class="drawer-sec drawer-social"><div><a data-evt="reseau/instagram-menu">GTA6Facile</a></div></div><a data-evt="reseau/facebook-pied">GTA6Facile</a><script src="assets/mesure.js" data-gc="gta6facile"></script><a href="https://gta6facile.fr">site</a><img src="missing.webp" alt="Photo" srcset="missing.webp 1x, licensed.png 2x"><link rel="preload" as="font" href="absent.woff2"><div style="background-image:url(missing.webp)">Texte</div></body></html>')
+        write(s/'carte/index.html',b'<html><head><title>Carte</title></head><body></body></html>')
         write(s/'assets/natif.js',b"const SCHEMA = 'fr.gta6facile.app';\nconst CT = P.Contenu, PREF = P.Preferences;")
         write(s/'assets/logo-gf.webp',b'old mark'); write(s/'map/tile.png',b'unknown image')
         write(s/'licensed.png',b'fixture'); write(s/'bad.mp4',b'unknown')
@@ -426,6 +433,9 @@ def self_test(vector):
         assert (o/'www/assets/logo-gf.webp').read_bytes()!=b'old mark'
         assert 'GF Facile' in (o/'www/index.html').read_text() and 'https://gta6facile.fr' in (o/'www/index.html').read_text()
         assert POLICY in (o/'www/index.html').read_text()
+        assert POLICY in (o/'www/carte/index.html').read_text()
+        assert 'Repères hors ligne' in (o/'www/carte/index.html').read_text()
+        assert (o/'www/assets/gf-reperes.js').is_file()
         page=(o/'www/index.html').read_text()
         assert 'assets/gf-visuel-indisponible.png' in page and 'Visuel indisponible — Photo' in page
         assert 'srcset="licensed.png 2x"' in page and 'absent.woff2' not in page and 'missing.webp' not in page

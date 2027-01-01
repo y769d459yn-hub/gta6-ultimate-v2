@@ -19,6 +19,8 @@ REQUIRED = ['src', 'data', 'scripts', 'vendor', 'tools/traductions', 'package.js
             'app/android/REGISTRE-DROITS-GF.json',
             'app/android/gf-sauvegarde.html', 'app/android/gf-sauvegarde.js',
             'app/android/gf-sauvegarde.test.js',
+            'app/android/gf-reperes.html', 'app/android/gf-reperes.js',
+            'app/android/gf-reperes.test.js',
             'app/android/OFL-anton.txt',
             'app/android/OFL-inter.txt',
             'app/android/OFL-intertight.txt',
@@ -83,7 +85,8 @@ def run(repo, destination):
         stage=checkout/'app/android/preparer-gf-facile.py'
         audit=checkout/'app/android/audit-gf-facile.py'
         register=checkout/'app/android/REGISTRE-DROITS-GF.json'
-        subprocess.run(['node','--test',str(checkout/'app/android/gf-sauvegarde.test.js')],check=True)
+        subprocess.run(['node','--test',str(checkout/'app/android/gf-sauvegarde.test.js'),
+                        str(checkout/'app/android/gf-reperes.test.js')],check=True)
         with tempfile.TemporaryDirectory(prefix='.gf-facile-', dir=destination.parent) as out:
             staged=Path(out)/'audit'
             subprocess.run(['python3',str(stage),'--source',str(checkout/'app/www'),

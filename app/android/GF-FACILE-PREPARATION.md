@@ -68,3 +68,6 @@ Les quatre polices d'origine sont admissibles au registre d'audit uniquement à 
 
 ### Sauvegarde locale (v9)
 Le brouillon Android propose désormais dans Profil et Paramètres un écran de sauvegarde textuelle, sans serveur ni compte. La restauration ne remplace jamais une progression différente. Ne pas supprimer l'ancienne application en supposant qu'une sauvegarde sera automatiquement récupérée : cette fonction n'est pas un mécanisme de migration inter-applications. Le contrôleur exécute les tests Node dédiés. Voir AUDIT-GF-FACILE.md pour le périmètre et les limites. Aucun changement de main, iOS ni site ; blocage de compilation et distribution maintenu.
+
+### Repères locaux (v10)
+L'entrée Carte devient Repères dans le brouillon uniquement : liste sans fond de carte, recherche, filtres, anti-spoiler et progression locale. Les données existantes ne sont ni déclarées vérifiées ni réautorisées pour la distribution. Les fonctions cartographiques réelles, comptes distants et mise à jour distante demeurent bloqués. Le contrôleur exécute les 22 tests dédiés ; voir AUDIT-GF-FACILE.md. Pas de modification main/site/iOS et pas de compilation ni publication Android.
