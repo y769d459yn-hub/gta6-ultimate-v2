@@ -214,7 +214,7 @@ Décisions Android respectées par ce lot :
 
 ## 6. Versions pour les essais physiques
 
-Fabriquées par « Application mobile », tâche « aucune », sur le dernier commit de la branche. Aucune tâche liée à un store n'est lancée.
+Fabriquées le 01/01/2027 par « Application mobile », tâche « aucune » (run 53112821901, commit afa01aba) : compilations Android et iOS et essais sur émulateur réussis. Le contrôle « Le site n’est pas modifié » échoue, comme prévu pour une branche qui touche aussi le code commun du site. Artefacts conservés jusqu’au 15/01/2027. Aucune tâche liée à un store n'est lancée.
 - **Android** : artefact `android-apk-test` (APK de débogage, identifiant historique `fr.gta6facile.app`), à installer à la main. Si la version du store est installée, Android refusera l'installation (signature différente). Ne désinstallez pas la version du store sans avoir sauvegardé votre progression (compte connecté).
 - **iOS** : artefact `ios-simulateur`, pour un Mac (Xcode) ou Appetize. Sur un iPhone physique, l'installation passe par TestFlight, un canal du store exclu sans votre accord.
 
