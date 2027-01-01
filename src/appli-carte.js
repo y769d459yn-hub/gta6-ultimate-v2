@@ -258,8 +258,10 @@
   // changement de hauteur, « Autour » ou rotation ; la carte ne bouge que si le repère est réellement masqué
   let tVis = 0;
   function garderVisible() {
-    cancelAnimationFrame(tVis); tVis = requestAnimationFrame(() => requestAnimationFrame(() => {
-      if (!cur || vue !== 'rep' || sh.hidden || !C.atlas) return; const f = cur, stg = $('.atp-stage'); if (!stg || f.x == null) return;
+    // intégration 1-9 : mesure après l'animation de hauteur de la fiche (0,26 s), jamais à mi-course ; fiche développée :
+    // la carte n'a plus d'espace utile, elle ne bouge pas (sinon le repère glissait sous la fiche, sans raison)
+    cancelAnimationFrame(tVis); clearTimeout(garderVisible.t); garderVisible.t = setTimeout(() => { tVis = requestAnimationFrame(() => {
+      if (!cur || vue !== 'rep' || sh.hidden || !C.atlas || grand) return; const f = cur, stg = $('.atp-stage'); if (!stg || f.x == null) return;
       const st = stg.getBoundingClientRect(), r = sh.getBoundingClientRect(), tp = $('.atp-top'), y0 = tp ? Math.max(0, tp.getBoundingClientRect().bottom - st.top) : 0;
       const cote = r.width < st.width * 0.7; // fiche latérale (ordinateur) ou feuille du bas (mobile)
       const zx0 = cote ? r.right - st.left : 0, zx1 = st.width, zy0 = y0; let zy1 = cote ? st.height : r.top - st.top;
@@ -271,7 +273,7 @@
       if (sx >= zx0 + m && sx <= zx1 - m && sy >= zy0 + m && sy <= zy1 - m) return;
       const s = C.atlas.cam.s, wx = (zx0 + zx1) / 2, wy = (zy0 + zy1) / 2;
       const cam = C.atlas.cam; C.atlas.flyTo(cam.x - (wx - sx) / s, cam.y + (wy - sy) / s, s, 0.3); // d'après la position réelle à l'écran (la carte a une marge intérieure)
-    }));
+    }); }, 280);
   }
   addEventListener('resize', () => garderVisible(), { passive: true });
   function rendu() {
