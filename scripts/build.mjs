@@ -3124,7 +3124,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     if (m && (+m[1] !== nA || +m[3] !== nV)) console.warn(`⚠ armes/ : la description préparée annonce ${m[1]} armes${m[2] || ''} et ${m[3]} variantes, les données en comptent ${nA} et ${nV}`);
   }
   const descArmes = (GEL.apres_gel && GEL.apres_gel.appliquer && GEL.apres_gel.description_proposee) || GEL.description || descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`);
-  emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
+  emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['catalogue-socle.js', 'armes.js'], styles: ['armes.css', 'catalogue-socle.css'], crumbs: [['Accueil', ''], ['Armes', p]],
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
       { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Armes de GTA 6', numberOfItems: FICHES.length, itemListElement: FICHES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/${url(a)}`, name: a.nom })) }] }));
 
