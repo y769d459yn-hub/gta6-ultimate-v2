@@ -1,0 +1,90 @@
+{
+ "_doc": "Photos déjà publiées sur le site associées à un repère sans image (lot 2 de la carte, 31/12/2026). exacte = même variante nommée ; modele = modèle standard, le repère ne précisant ni version, ni couleur, ni livrée. Chaque association vérifiée visuellement (planche de contrôle) ; aucune nouvelle capture.",
+ "reperes": {
+  "o-weapon-spawn-055": {
+   "img": "photos/armes/v/swamp-bait-akulus.webp",
+   "imgT": "exacte",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-unique-weapon-101": {
+   "img": "photos/armes/v/bae-luxs-w-10.webp",
+   "imgT": "exacte",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-unique-weapon-100": {
+   "img": "photos/armes/v/bae-luxes-bat.webp",
+   "imgT": "exacte",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-125": {
+   "img": "photos/armes/v/quarter-mile-es9.webp",
+   "imgT": "exacte",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-254": {
+   "img": "photos/armes/kz-59.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-278": {
+   "img": "photos/armes/kz-59.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-264": {
+   "img": "photos/armes/wcr1.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-270": {
+   "img": "photos/armes/wcr1.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-275": {
+   "img": "photos/armes/sm-69.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-276": {
+   "img": "photos/armes/type-9.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-280": {
+   "img": "photos/armes/1922-pistolet.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-283": {
+   "img": "photos/armes/h-at.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-265": {
+   "img": "photos/armes/ff-sr.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-282": {
+   "img": "photos/armes/556-fusil-d-assaut.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-260": {
+   "img": "photos/armes/nipper-38.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-263": {
+   "img": "photos/armes/nipper-38.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  },
+  "o-weapon-spawn-277": {
+   "img": "photos/armes/nipper-38.webp",
+   "imgT": "modele",
+   "controle": "visuel 31/12/2026"
+  }
+ }
+}
