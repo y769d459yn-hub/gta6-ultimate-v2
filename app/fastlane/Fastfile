@@ -239,7 +239,7 @@ platform :ios do
     end
 
     # 2. versions App Store (lecture seule) et numéro de build disponible
-    marketing = File.read("ios/App/App.xcodeproj/project.pbxproj")[/MARKETING_VERSION = ([0-9.]+);/, 1]
+    marketing = File.read(["ios/App/App.xcodeproj/project.pbxproj", "../ios/App/App.xcodeproj/project.pbxproj"].find { |p| File.exist?(p) })[/MARKETING_VERSION = ([0-9.]+);/, 1]
     versions = asc.tout("/v1/apps/#{app_id}/appStoreVersions", "filter[platform]" => "IOS", "fields[appStoreVersions]" => "versionString,appStoreState,appVersionState", "limit" => 20)
     versions.first(5).each { |v| dire.("Version App Store #{v['attributes']['versionString']} : #{v['attributes']['appVersionState'] || v['attributes']['appStoreState']}") }
     cible = versions.find { |v| v["attributes"]["versionString"] == marketing }
