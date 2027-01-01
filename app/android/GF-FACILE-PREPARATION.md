@@ -80,3 +80,16 @@ Le contrôleur exécute désormais `audit-provenance-gf.py` pour rapprocher les 
 
 ## Inventaire éditorial avant validation
 Le contrôle complet produit aussi `rapport-editorial.json` hors de www. Exécution autonome sur le brouillon : `python3 app/android/audit-editorial-gf.py --source-data data --app-data app/donnees --bundle /tmp/gf-facile-audit/www --rapport /tmp/rapport-editorial.json`. Le rapport ne reproduit pas les textes ; ses empreintes permettent de reprendre une revue à données constantes. Les fiches déclarées traduites de guides tiers, les données dont les références ne sont pas résolues et les pages hors périmètre restent à examiner. Aucun nombre de fiches rapprochées ne représente un nombre de fiches autorisées.
+
+## Prototype autonome de suivi personnel GF — v14 (01/01/2027)
+Une piste réellement indépendante des catalogues et cartes tiers : `gf-carnet.html`, `gf-carnet.css`, `gf-carnet.js`. Interface française sombre/turquoise, six rubriques vierges (missions, garages, véhicules, équipement, collections, repères), saisie personnelle, recherche, filtres, progression, capacité des garages et affectation des véhicules obtenus. Un garage plein refuse une affectation ; supprimer un garage conserve les véhicules. Les notes sont rendues en texte, jamais comme HTML. Stockage local séparé (`gf:carnet-v1`) et sauvegarde textuelle additive typée ; refus de conflit, de surcapacité, de sauvegarde invalide et d'écrasement concurrent détecté. Aucun contenu GTA, image, carte, police, catalogue ou texte tiers n'est intégré ; aucune connexion, mise à jour distante, publicité, compte ou télémétrie. CSP locale restrictive. Le prototype ne prétend pas rétablir les guides de jeu, la carte ni les données de l'application précédente. Il ne remplace pas le brouillon historique ni l'ancienne application. Aucun changement de publication ou de configuration native.
+
+Test local indépendant :
+```sh
+node --test app/android/gf-carnet.test.js
+python3 app/android/preparer-gf-carnet.py --destination /tmp/gf-carnet-prototype
+python3 -m http.server 18743 --bind 127.0.0.1 --directory /tmp/gf-carnet-prototype/www
+# Dans un autre terminal, si Python Playwright et Chromium sont installés :
+python3 app/android/test-gf-carnet-navigateur.py --chromium /usr/bin/chromium
+```
+Le préparateur ne copie que les trois fichiers d'interface autonomes, produit un manifeste d'empreintes et refuse toute destination existante ou dans un dépôt Git. Ne pas synchroniser ces fichiers par Capacitor et ne pas les présenter à Google Play avant revue du périmètre, test réel sur appareils et validation de la configuration Android. Les 17 tests Node, dont un parcours d'interface simulé, sont passés ; les 26 tests du brouillon historique passent toujours. Le test Chromium a été préparé mais son exécution n'a pas démarré : le binaire Chromium manque dans l'environnement. Aucun résultat de rendu d'écran réel, aucun paquet Android ni migration n'a donc été validé. Préserver le compte suspendu et les données de l'application précédente ; toute future soumission doit respecter les instructions de Google et le droit d'utilisation des contenus éventuellement réintroduits.
