@@ -1,6 +1,6 @@
 {
   "info": "État synthétique de la dernière vérification quotidienne : la suivante ne traite que ce qui a changé depuis.",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "open_gta6_map_revision": "ba217ce3",
   "carte_reperes": 8175,
   "flamants": {
@@ -654,5 +654,20 @@
     "jeu": "aucune version après 01.003.001 / TU 930.087.001 (08/12) : glitchs inchangés",
     "prs": "#312-#317 en brouillon, sans conflit ; #317 (lot 6) ouverte le 31/12 ; #253-#258 et #260 en brouillon",
     "checkin_312_314": "rien de nouveau ; non réarmé (consigne du lot 6 : aucune surveillance programmée)"
+  },
+  "controle_01_01": {
+    "main": "1991e9eb (#319 fusionnée : annonce App Store sur l'accueil, bandeau V3, déployée le 01/01)",
+    "ci_main": "Publier le site : vert (dernière 17:46 UTC) ; Application mobile 1991e9eb : vert après relance de l'émulateur Android (TestFlight et Play non lancés) ; Sauvegarde avant mise en ligne : verte",
+    "en_ligne": "accueil (bandeau V3 présent), carte/, sitemap.xml, glitchs/, encyclopedie/garages/, vehicules/, armes/, missions/the-audacity/ : 200 ; 6 liens réseaux (reseau/*) présents",
+    "paquet_distant": {
+      "version": "20270101132356",
+      "code": "13bb4e73…",
+      "fichiers": 3174,
+      "appMin": 2,
+      "controle": "identique à la compilation locale de main"
+    },
+    "appli_main": "app-bundle --images-1280 : 923 pages ; app-verifier 139,6 Mo, 0 erreur (marge très faible sous 140 Mio) ; la candidate #321 est à 124,9 Mio",
+    "jeu": "aucune version après 01.003.001 / TU 930.087.001 (recherche du 01/01) : glitchs inchangés (public : double-transfert-sac)",
+    "prs": "#253-#258, #260, #312-#318, #320 et #321 en brouillon ; #321 = version candidate lots 1 à 9 (verifier + diagnostic verts, aperçu Netlify), en attente de l'accord du propriétaire"
   }
 }
