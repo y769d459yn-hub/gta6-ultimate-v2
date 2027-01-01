@@ -152,7 +152,9 @@ Ces 5 contrôles échouaient aussi au lot 6, avec 6 autres qui sont maintenant c
 
 La version de test est produite par « Application mobile » (`app.yml`), lancé à la main sur la branche du lot 6.1 avec la tâche **« aucune »**. Aucune tâche liée à un store n'est lancée ; ces tâches sont de toute façon refusées hors de `main`. Le workflow n'est pas modifié.
 
-Artefacts produits :
+Fabriquée le 01/01/2027 (run 53057941887, commit 54043385) : Android et iOS réussis, essais sur émulateur compris. Le contrôle « Le site n'est pas modifié » échoue, comme prévu : il concerne les branches qui ne touchent que l'appli, or ce lot modifie le code commun. Il ne bloque pas les compilations.
+
+Artefacts produits (Actions → run → Artifacts, conservés jusqu'au 14/01/2027) :
 - **`android-apk-test`** : APK de test non signé pour la publication, à installer à la main sur un téléphone Android (« Installer des applis inconnues »). Si la version du store est déjà installée, Android refusera l'installation, car la signature est différente. Ne désinstallez pas la version du store sans avoir sauvegardé votre progression (compte connecté).
 - **`ios-simulateur`** : appli pour simulateur iOS, à essayer sur un Mac (Xcode) ou sur Appetize.
 
