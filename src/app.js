@@ -635,22 +635,48 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !dr.hidden) set(false); });
 })();
 
-// ---------- Installer l’appli (Android/Chrome : invite native ; iPhone : mode d’emploi) ----------
+// ---------- Site : application iPhone et installation web ----------
 (() => {
-  const solo = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const zones = [...document.querySelectorAll('[data-install-zone]')], ios = document.querySelector('[data-install-ios]');
-  if (solo || !zones.length) return;
-  const estIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (typeof window.NATIF_IMAGES !== 'undefined' || window.Capacitor?.isNativePlatform?.() ||
+      !/^https?:$/.test(location.protocol)) return;
+  const store = 'https://apps.apple.com/app/id6848823019';
+  const zones = [...document.querySelectorAll('[data-install-zone]')];
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const home = document.querySelector('.hx-player-sec');
+  if (home && !/android/i.test(navigator.userAgent) && !document.querySelector('.gf-ios')) {
+    const promo = document.createElement('aside');
+    promo.className = 'wrap gf-ios';
+    promo.setAttribute('aria-label', 'Application iPhone');
+    promo.innerHTML = `<a href="${store}">
+      <img src="assets/apple-touch-icon.png" width="50" height="50" alt="">
+      <span><strong>GTA 6 Facile est sur iPhone</strong>
+      <span>Retrouve la carte, tes missions et tes guides hors ligne.</span></span>
+      <b>Voir sur l’App Store <span aria-hidden="true">↗</span></b>
+    </a>`;
+    home.before(promo);
+  }
+  if (ios) {
+    for (const z of zones) {
+      const link = document.createElement('a');
+      link.href = store;
+      link.className = z.className;
+      link.style.cssText = z.style.cssText;
+      link.innerHTML = z.innerHTML.replace('Installer l’appli', 'Voir sur l’App Store');
+      z.replaceWith(link);
+    }
+    return;
+  }
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone || !zones.length) return;
   let invite = null;
   const montrer = () => zones.forEach((z) => (z.hidden = false));
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; montrer(); });
   addEventListener('appinstalled', () => zones.forEach((z) => (z.hidden = true)));
-  if (estIOS) montrer();
   document.addEventListener('click', async (e) => {
-    if (e.target.closest('[data-install-close]') || e.target === ios) { ios.hidden = true; return; }
-    if (!e.target.closest('[data-install]')) return;
-    if (invite) { invite.prompt(); const r = await invite.userChoice; if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true)); invite = null; }
-    else if (ios) ios.hidden = false;
+    if (!invite || !e.target.closest('[data-install]')) return;
+    invite.prompt(); const r = await invite.userChoice;
+    if (r.outcome === 'accepted') zones.forEach((z) => (z.hidden = true));
+    invite = null;
   });
 })();
 
