@@ -61,8 +61,10 @@ srv.listen(0, async () => {
 
   // ---------- 8. apparition jamais garantie sans confirmation ----------
   await p.goto(base + 'vehicules/pegassi-tempesta/'); await att(700);
-  const tx = await p.evaluate(() => [...document.querySelectorAll('.veh-location p, .vf-sig-d')].map((x) => x.textContent).filter((t) => /coup s[ûu]r|toujours/i.test(t)));
-  ok(tx.length && tx.every((t) => /Selon les joueurs, non vérifié/.test(t)), `fiche véhicule : « à coup sûr » d’un repère non confirmé présenté comme indication des joueurs (${tx.length})`);
+  // intégration 1-9 : le texte source ne promet plus l'apparition (« a été vue garée ici ») ; toute garantie restante d'un repère
+  // non confirmé doit être présentée comme une indication des joueurs (négations « pas toujours » exclues : déjà prudentes)
+  const tx = await p.evaluate(() => { const L = [...document.querySelectorAll('.veh-location p, .vf-sig-d, .veh-location small')].map((x) => x.textContent); return { g: L.filter((t) => /coup s[ûu]r|toujours|garanti/i.test(t.replace(/\b(?:pas|non)\s+(?:toujours|garanti\w*)/gi, ''))), vue: L.some((t) => /a été vue garée ici/.test(t)) }; });
+  ok(tx.vue && tx.g.every((t) => /Selon les joueurs, non vérifié/.test(t)), `fiche véhicule : aucune apparition garantie sans confirmation (texte prudent présent : ${tx.vue}, garanties non marquées : ${tx.g.filter((t) => !/Selon les joueurs/.test(t)).length})`);
 
   // ---------- 9. carte : arme au sol avec la photo du modèle → « Modèle de référence » ----------
   await p.goto(base + 'carte/'); await att(2500);

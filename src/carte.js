@@ -902,7 +902,7 @@
     const kicker = [c.nom, sc[0] || f.service].filter(Boolean).join(' · ');
     const titre = veh ? f.nom : t && !(/^[sm]-/.test(f.id) || (f.service && !veh)) ? t.titre : f.nom;
     // véhicule non confirmé : une indication des joueurs (« à coup sûr », « toujours ») n'est pas une présence garantie
-    const prudent = (x) => (veh && x && statutDe(f) !== 'verifie' && /coup s[ûu]r|toujours|garanti|syst[ée]matique|always|guaranteed/i.test(x) ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
+    const prudent = (x) => (veh && x && statutDe(f) !== 'verifie' && /coup s[ûu]r|toujours|garanti|syst[ée]matique|always|guaranteed/i.test(x.replace(/\b(?:pas|non)\s+(?:toujours|syst[ée]matique(?:ment)?|garanti(?:e|s|es)?)/gi, '')) ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
     const isT = trouves.has(f.id);
     // haut : image 16:9, ou emplacement graphique avec l'icône de la catégorie (jamais une image inventée)
     const cap = [f.imgNote ? escH(f.imgNote) : '', f.imgCredit ? 'Image : ' + escH(f.imgCredit) : ''].filter(Boolean).join(' · ');

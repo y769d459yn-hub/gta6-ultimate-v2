@@ -2171,7 +2171,9 @@ const FI_TXT = { confirme: 'Confirmé', probable: 'Probable', approx: 'Approxima
 // complément 7-9 (8) : une apparition n'est jamais présentée comme garantie sans confirmation (même règle que la carte, src/carte.js prudent) :
 // « à coup sûr », « toujours »… tirés d'un repère non confirmé deviennent une indication des joueurs
 const PRUDENT_RE = /coup s[ûu]r|toujours|garanti|syst[ée]matique|always|guaranteed/i;
-const prudentV = (f, x) => (x && PRUDENT_RE.test(x) && f && f.properties && f.properties.fi !== 'confirme' && f.properties.statut !== 'teste' ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
+// une négation (« pas toujours présente », « non systématique ») est déjà prudente : elle n'est pas préfixée
+const NEGATION_RE = /\b(?:pas|non)\s+(?:toujours|syst[ée]matique(?:ment)?|garanti(?:e|s|es)?)/gi;
+const prudentV = (f, x) => (x && PRUDENT_RE.test(x.replace(NEGATION_RE, '')) && f && f.properties && f.properties.fi !== 'confirme' && f.properties.statut !== 'teste' ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
 // statut du repère, avec les mêmes mots et la même définition que la légende de la carte
 const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
 const repereSt = (f) => STATUTS_CARTE.find((x) => x.id === (FI_ST[f.properties.fi] || 'nonverif'));
