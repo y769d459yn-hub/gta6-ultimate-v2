@@ -6,7 +6,7 @@ const [root, page0 = 'carte/index.html'] = process.argv.slice(2);
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.webp': 'image/webp' };
 const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html'; fs.readFile(path.join(root, p), (e, d) => { if (e) { r.statusCode = 404; return r.end(); } r.setHeader('content-type', T[path.extname(p)] || 'application/octet-stream'); r.end(d); }); });
 srv.listen(0, async () => {
-  const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ...(process.env.VIDEO ? { recordVideo: { dir: process.env.VIDEO, size: { width: 390, height: 844 } } } : {}) });
   await c.addInitScript(() => { if (sessionStorage.getItem('e7r')) return; sessionStorage.setItem('e7r', '1'); localStorage.clear(); localStorage.setItem('gf:bienvenue', '1'); sessionStorage.setItem('gf:ouv', '1'); });
   const p = await c.newPage(); const errs = []; p.on('pageerror', (e) => errs.push(e.message));
   let n = 0, ko = 0; const ok = (v, m) => { n++; if (!v) ko++; console.log(`${v ? '✓' : '✗'} ${m}`); };
@@ -90,5 +90,5 @@ srv.listen(0, async () => {
   ok(L4 === 0, `objet trouvé ailleurs (autre emplacement hors zone) : pas reproposé (${L4})`);
   ok(!errs.length, `aucune erreur JavaScript${errs.length ? ' : ' + errs.join(' | ') : ''}`);
   console.log(`\n${n - ko}/${n} contrôles réussis`);
-  await b.close(); srv.close(); process.exit(ko ? 1 : 0);
+  await c.close(); await b.close(); srv.close(); process.exit(ko ? 1 : 0); // fermer le contexte écrit la vidéo (VIDEO)
 });

@@ -9,7 +9,7 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
 const res = []; const ok = (c, m) => { res.push(!!c); console.log((c ? '✓ ' : '✗ ') + m); };
 srv.listen(0, async () => {
   const w = +W, h = +H, base = `http://localhost:${srv.address().port}/`, b = await chromium.launch();
-  const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 900, isMobile: w < 900 }); const p = await c.newPage();
+  const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 900, isMobile: w < 900, ...(process.env.VIDEO ? { recordVideo: { dir: process.env.VIDEO, size: { width: w, height: h } } } : {}) }); const p = await c.newPage();
   const err = []; p.on('pageerror', (e) => err.push(e.message));
   await p.addInitScript(() => { localStorage.setItem('gf:bienvenue', '1'); sessionStorage.setItem('gf:ouv', '1'); });
   const att = (ms) => p.waitForTimeout(ms);
@@ -84,5 +84,5 @@ srv.listen(0, async () => {
 
   ok(!err.length, `aucune erreur JS ${err.slice(0, 2).join(' | ')}`);
   console.log(`\n${res.filter(Boolean).length}/${res.length} contrôles réussis`);
-  await b.close(); srv.close(); process.exit(res.every(Boolean) ? 0 : 1);
+  await c.close(); await b.close(); srv.close(); process.exit(res.every(Boolean) ? 0 : 1);
 });

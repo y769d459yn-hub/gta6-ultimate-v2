@@ -8,13 +8,13 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
 srv.listen(0, async () => {
   const port = srv.address().port, w = +W, h = +H;
   const b = await chromium.launch();
-  const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 900, isMobile: w < 900, deviceScaleFactor: capDir ? 2 : 1 });
+  const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 900, isMobile: w < 900, deviceScaleFactor: capDir ? 2 : 1, ...(process.env.VIDEO ? { recordVideo: { dir: process.env.VIDEO, size: { width: w, height: h } } } : {}) });
   await c.addInitScript(() => { if (sessionStorage.getItem('essai89s')) return; sessionStorage.setItem('essai89s', '1'); localStorage.clear(); localStorage.setItem('lg:carte-trouves', JSON.stringify(['possede:veh:pegassi-tempesta', 'possede:arme:baseball-bat'])); });
   const p = await c.newPage(); const errs = []; p.on('pageerror', (e) => errs.push(e.message));
   let n = 0, ko = 0; const ok = (v, m) => { n++; if (!v) ko++; console.log(`${v ? '✓' : '✗'} ${m}`); };
   const att = (ms) => p.waitForTimeout(ms), ev = (fn, a) => p.evaluate(fn, a), clic = (s) => ev((s) => { const e = document.querySelector(s); if (!e) return false; e.click(); return true; }, s);
   const cap = async (nom) => { if (capDir) { await att(400); await p.screenshot({ path: path.join(capDir, nom) }); } };
-  for (const rub of ['vehicules', 'armes']) {
+  for (const rub of ['vehicules', 'armes'].filter((r) => !process.env.RUB || r === process.env.RUB)) {
     const carte = rub === 'armes' ? '[data-ar-list] [data-ar-item]' : '.card--veh', type = rub === 'armes' ? 'arme' : 'vehicule';
     console.log(`— site ${rub} (${w}×${h})`);
     await p.goto(`http://localhost:${port}/${rub}/`); await att(1500);

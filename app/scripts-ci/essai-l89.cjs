@@ -19,7 +19,7 @@ srv.listen(0, async () => {
     const v = cs && cs.find((x) => x.getBoundingClientRect().bottom > h + 40);
     return { mode: g && g.dataset.mode, n: cs ? cs.length : 0, res: (document.querySelector('.cres [role=status]') || {}).textContent, prem: v && v.dataset.cid, cols: g && getComputedStyle(g.querySelector('.grid') || g).gridTemplateColumns.split(' ').length, debord: document.documentElement.scrollWidth - innerWidth };
   });
-  for (const [rub, fav, own] of [['vehicules', 'vehicule', 'gar'], ['armes', 'arme', 'obt']]) {
+  for (const [rub, fav, own] of [['vehicules', 'vehicule', 'gar'], ['armes', 'arme', 'obt']].filter(([r]) => !process.env.RUB || r === process.env.RUB)) {
     console.log(`— ${rub} (${w}×${h}${horsLigne ? ', images indisponibles' : ''})`);
     await p.goto(`http://localhost:${port}/index.html#/${rub}`); await att(2600);
     let e = await etat(); const total = e.n;
