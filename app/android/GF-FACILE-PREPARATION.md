@@ -65,3 +65,6 @@ Dans la copie d'audit Android, le préparateur retire les blocs de promotion des
 
 ### Typographie (v8)
 Les quatre polices d'origine sont admissibles au registre d'audit uniquement à leur empreinte exacte. Les notices complètes OFL-anton.txt, OFL-inter.txt, OFL-intertight.txt et OFL-jetbrainsmono.txt doivent accompagner le registre dans app/android ; le préparateur les copie dans www/licenses et refuse les notices absentes/altérées. Le contrôle statique vérifie aussi ces notices. Ne pas supprimer ces notices dans un futur paquet. Le contrôle de droits global et le verrou de diffusion restent obligatoires.
+
+### Sauvegarde locale (v9)
+Le brouillon Android propose désormais dans Profil et Paramètres un écran de sauvegarde textuelle, sans serveur ni compte. La restauration ne remplace jamais une progression différente. Ne pas supprimer l'ancienne application en supposant qu'une sauvegarde sera automatiquement récupérée : cette fonction n'est pas un mécanisme de migration inter-applications. Le contrôleur exécute les tests Node dédiés. Voir AUDIT-GF-FACILE.md pour le périmètre et les limites. Aucun changement de main, iOS ni site ; blocage de compilation et distribution maintenu.

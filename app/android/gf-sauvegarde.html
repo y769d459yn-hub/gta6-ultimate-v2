@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><!--GF_CSP--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sauvegarde locale — GF Facile</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08151d;color:#eef6f7;font:16px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:20px 20px 48px}a{color:#39e4cd;text-decoration:none}
+h1{font-size:30px;line-height:1.15;margin:28px 0 8px}h2{font-size:20px;margin:0 0 8px}
+p{margin:8px 0 16px;color:#b8cbd1}section{border:1px solid #26424c;border-radius:20px;padding:20px;background:#10232d;margin:18px 0}
+textarea{display:block;width:100%;margin:12px 0;background:#091921;color:#e4f6f7;border:1px solid #48636a;border-radius:12px;padding:12px;min-height:110px;font:14px/1.5 monospace;resize:vertical}
+button{border:0;border-radius:12px;padding:13px 15px;background:#32e2c6;color:#06251f;font:600 16px system-ui;min-height:48px;cursor:pointer;margin:4px 4px 4px 0}
+.secondary{background:#203943;color:#e6f4f4}button:disabled{opacity:.42;cursor:default}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #7fe8fa;outline-offset:3px}
+#etat{padding:10px 0;overflow-wrap:anywhere}.error{color:#ffb1a7}.success{color:#9ff0d9}
+small{color:#b8cbd1}label{display:block;font-weight:600}
+</style><script src="../assets/gf-sauvegarde.js" defer></script></head><body><main>
+<a href="../index.html#/profil">← Mon profil</a>
+<h1>Sauvegarde locale</h1>
+<p>Conserve ta progression sans compte ni connexion. Les données restent sur ton appareil.</p>
+<section><h2>Exporter ma progression</h2><p>Missions, astuces, collections, garages, inventaire, favoris, objectifs et profil local.</p>
+<button id="generer" type="button">Créer la sauvegarde</button>
+<label for="export">Texte de sauvegarde</label><textarea id="export" readonly spellcheck="false" autocomplete="off"></textarea>
+<button id="copier" type="button" class="secondary">Copier le texte</button>
+<p><small>Conserve ce texte dans un endroit privé. Il peut contenir ton pseudo.</small></p></section>
+<section><h2>Restaurer ma progression</h2><p>Colle une sauvegarde GF Facile. Aucune progression différente déjà présente ne sera écrasée.</p>
+<label for="importer">Sauvegarde à restaurer</label><textarea id="importer" spellcheck="false" autocomplete="off" maxlength="2000000" placeholder="Colle ici le texte de sauvegarde"></textarea>
+<button id="verifier" type="button" class="secondary">Vérifier</button><button id="restaurer" type="button" disabled>Restaurer</button></section>
+<p id="etat" role="status" aria-live="polite"></p>
+<p><small>Le compte, la synchronisation en ligne, l’historique de recherche et les repères personnels ne sont pas inclus.</small></p>
+</main></body></html>
