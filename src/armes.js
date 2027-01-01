@@ -32,20 +32,23 @@
   const items = [...list.querySelectorAll('[data-ar-item]')], ordre = [...items], total = Number(page.dataset.total), totalV = Number(page.dataset.totalV || 0);
   const vItems = $$('[data-ar-item][data-v]');
   const q = $('[data-ar-q]'), budget = $('[data-ar-budget]'), tri = $('[data-ar-tri]'), masq = $('[data-ar-masq]'), conf = $('[data-ar-conf]'), cent = $('[data-ar-cent]');
-  let fam = '';
+  let fam = '', visN = 0, res = null;
+  const nFiltres = () => [masq.checked, conf.checked, cent.checked, budget.value !== ''].filter(Boolean).length;
   function maj() {
     const t = majOwn(), mots = norm(q.value).split(' ').filter(Boolean), b = budget.value === '' ? Infinity : Number(budget.value);
-    let n = 0, vis = 0;
+    let vis = 0; const nS = new Set(); // complément 7-9 (9) : compteur par identifiant logique (un modèle compté une fois)
     items.forEach((li) => {
       const a = t.has(P + li.dataset.id), px = Number(li.dataset.prix);
-      if (a && li.dataset.conf === '1') n++;
+      if (a && li.dataset.conf === '1') nS.add(li.dataset.id);
       const v = (!fam || li.dataset.fam === fam) && mots.every((w) => li.dataset.text.includes(w)) && !(masq.checked && a) && !(conf.checked && li.dataset.conf !== '1') && !(cent.checked && li.dataset.cent !== '1') && !(b !== Infinity && (!px || px > b));
       li.hidden = !v; if (v) vis++;
     });
-    const nv = new Set(vItems.map((li) => li.dataset.id).filter((id) => t.has(P + id))).size;
+    const n = nS.size, nv = new Set(vItems.map((li) => li.dataset.id).filter((id) => t.has(P + id))).size;
     $('[data-ar-n]').textContent = n; $('[data-ar-nv]').textContent = nv;
     $('[data-ar-bar]').style.width = (100 * (n + nv) / (total + totalV)) + '%';
-    $('[data-ar-vide]').hidden = !!vis;
+    $('[data-ar-vide]').hidden = !!vis; visN = vis;
+    if (res) res.firstChild.textContent = `${vis} arme${vis > 1 ? 's' : ''}`;
+    const vf = $('[data-ar-vf]'), vq = $('[data-ar-vq]'); if (vf) vf.hidden = !nFiltres(); if (vq) vq.hidden = !q.value.trim();
   }
   function trier() {
     const k = tri.value, s = [...ordre], px = (li) => Number(li.dataset.prix), st = (li, i) => (li.dataset.st ? Number(li.dataset.st.split(',')[i]) : -1);
@@ -98,6 +101,25 @@
   if (out) rendre();
   if (sel.length > 1 && location.hash === '#comparateur') setTimeout(() => document.getElementById('comparateur').scrollIntoView(), 50);
 
+  // ---------- lots 8-9 : socle commun (grille/galerie, panneau de filtres, favoris, nombre de résultats et tri) ----------
+  const sel8 = $('.ar-sel'), chips = $('.ar-chips');
+  if (window.GFCat && sel8 && chips) {
+    res = document.createElement('p'); res.className = 'count-line gfc-res'; res.innerHTML = '<span aria-live="polite"></span>';
+    const lt = tri.closest('label'); lt.classList.add('gfc-tri'); lt.firstChild.textContent = ''; lt.insertAdjacentHTML('afterbegin', '<span class="sr-only">Trier</span>'); res.appendChild(lt);
+    chips.closest('.ar-filtres').after(res);
+    const vide = $('[data-ar-vide]'); vide.insertAdjacentHTML('beforeend', ' <button class="lnk" type="button" data-ar-vf>Effacer les filtres</button> <button class="lnk" type="button" data-ar-vq>Effacer la recherche</button>');
+    const socle = window.GFCat({ root: page, rub: 'armes', cartes: () => items, champ: q.closest('label') || q, controles: sel8,
+      fav: (li) => { const a = li.querySelector('.ar-n a'); return { id: li.dataset.id, type: 'arme', t: li.querySelector('.ar-n').textContent.trim(), u: a ? `armes/${li.dataset.id}/` : 'armes/', i: 'gun', c: '#ff6b3d' }; },
+      compte: () => visN, actifs: nFiltres,
+      instantane: () => ({ b: budget.value, m: masq.checked, c: conf.checked, k: cent.checked }),
+      restaurer: (x) => { budget.value = x.b; masq.checked = x.m; conf.checked = x.c; cent.checked = x.k; maj(); },
+      vider: () => { budget.value = ''; masq.checked = conf.checked = cent.checked = false; maj(); },
+      // recherche, famille et tri ne sont pas dans l'adresse : conservés par le socle pour le retour depuis une fiche
+      etat: () => ({ q: q.value, fam, tri: tri.value }),
+      remettre: (x) => { q.value = x.q || ''; if ([...tri.options].some((o) => o.value === x.tri)) tri.value = x.tri; const c = $$('[data-ar-fam]').find((y) => y.dataset.arFam === (x.fam || '')); if (c) { fam = c.dataset.arFam; $$('[data-ar-fam]').forEach((y) => y.setAttribute('aria-pressed', y === c)); } trier(); maj(); } });
+    vide.querySelector('[data-ar-vf]').addEventListener('click', () => { budget.value = ''; masq.checked = conf.checked = cent.checked = false; fam = ''; $$('[data-ar-fam]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.arFam === '')); maj(); socle.majBouton(); });
+    vide.querySelector('[data-ar-vq]').addEventListener('click', () => { q.value = ''; maj(); q.focus(); });
+  }
   document.addEventListener('lg:remote', maj);
   maj();
 })();
