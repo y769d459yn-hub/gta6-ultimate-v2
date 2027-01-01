@@ -16,7 +16,7 @@ on:
         description: "Tâche en plus des essais habituels"
         type: choice
         default: aucune
-        options: [aucune, testflight, play, verif-aab, masquage, cle-android, captures]
+        options: [aucune, testflight, play, verif-aab, masquage, cle-android, captures, testflight-interne-verif, testflight-interne]
       formats_ios:
         description: "Captures iOS : formats à refaire (vide = tous ; ex. ipad-13)"
         type: string
@@ -349,6 +349,85 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
           GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: fastlane ios testflight_ci
+
+  # Build de test personnelle du lot 6.1 (autorisation du propriétaire du 01/01/2027) : TestFlight Internal Only.
+  # Ne s'exécute QUE sur la branche temporaire claude/testflight-interne-lot6-1, pour le code du commit validé 2524089e.
+  # Ne dépend pas de « Le site n'est pas modifié » (exception limitée à cette tâche, après contrôle : aucun déploiement).
+  testflight-interne:
+    name: TestFlight interne (build de test personnelle)
+    needs: [contenu, ios]
+    if: github.event_name == 'workflow_dispatch' && (inputs.tache == 'testflight-interne' || inputs.tache == 'testflight-interne-verif') && github.ref_name == 'claude/testflight-interne-lot6-1'
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Garde-fous (branche, code validé, aucun déploiement)
+        env:
+          VALIDE: 2524089e0f9951ebe4013d9cf7729520ed629229
+        run: |
+          test "$GITHUB_REF_NAME" = claude/testflight-interne-lot6-1
+          git merge-base --is-ancestor "$VALIDE" HEAD
+          autres=$(git diff --name-only "$VALIDE" HEAD | grep -vxE '\.github/workflows/app\.yml|app/fastlane/Fastfile' || true)
+          if [ -n "$autres" ]; then echo "::error::Fichiers modifiés depuis le commit validé :"; echo "$autres"; exit 1; fi
+          echo "OK : code de l'appli et du site identique au commit validé $VALIDE (seuls le workflow et la voie fastlane changent)"
+          bloc=$(awk '/^  testflight-interne:/{p=1;next} p&&/^  [a-z-]+:$/{exit} p' .github/workflows/app.yml)
+          if echo "$bloc" | grep -v 'grep -nE' | grep -nE 'permissions:|deploy-pages|git push|site\.yml'; then echo "::error::déploiement possible dans ce travail"; exit 1; fi
+          grep -q '^  contents: read' .github/workflows/app.yml
+          echo "OK : aucun déploiement du site (jeton en lecture seule, aucune action Pages, aucun push ; « Publier le site » ne réagit qu'à main)"
+      - name: Secrets Apple présents (certificat existant obligatoire)
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+        run: |
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID DIST_CERT_P12_B64 DIST_CERT_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v absent"; exit 1; fi
+          done; echo "secrets présents (valeurs jamais affichées)"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: app/www
+      - name: Paquet complet (images 1280 px) et mises à jour distantes figées pour cette build
+        run: |
+          test -s app/www/assets/images-reduites.json
+          node -e "
+          const fs=require('fs'),f='app/www/assets/contenu-manifeste.json',m=JSON.parse(fs.readFileSync(f));
+          const n=Object.keys(m.fichiers).length, carte=m.fichiers['data/carte.json'];
+          if(!carte) { console.error('carte absente du paquet'); process.exit(1); }
+          console.log('contenu livré : version '+m.version+', '+n+' fichiers, code '+m.code.slice(0,16)+', carte '+carte.sha256.slice(0,16)+' ('+carte.taille+' octets)');
+          m.version=20991231235959; fs.writeFileSync(f, JSON.stringify(m));
+          console.log('mises à jour distantes désactivées pour cette build : le contenu du site en ligne ne remplacera jamais la nouvelle carte');"
+      - name: Installer Capacitor et synchroniser
+        if: inputs.tache == 'testflight-interne'
+        working-directory: app
+        run: npm ci && npx cap sync ios
+      - name: Xcode 26 obligatoire pour TestFlight
+        if: inputs.tache == 'testflight-interne'
+        run: |
+          x=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$x" ]; then echo "::error::Xcode 26 introuvable sur la machine : Apple refuserait l'envoi"; exit 1; fi
+          sudo xcode-select -s "$x/Contents/Developer"; xcodebuild -version
+      - name: Installer fastlane
+        run: gem install fastlane --no-document
+      - name: Contrôles App Store Connect, puis compilation signée et envoi Internal Only
+        working-directory: app
+        env:
+          VERIF_SEULE: ${{ inputs.tache == 'testflight-interne-verif' && '1' || '' }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DIST_CERT_P12_B64: ${{ secrets.DIST_CERT_P12_B64 }}
+          DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+        run: fastlane ios testflight_interne_ci
 
   # Essai du masquage avec des valeurs FICTIVES (aucun secret transmis) : même code que la signature réelle,
   # tentatives de fuite volontaires, puis contrôle automatique du journal par le travail suivant.

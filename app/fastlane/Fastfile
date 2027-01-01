@@ -19,6 +19,8 @@ require "base64"
 require "tmpdir"
 require "shellwords"
 require "json"
+require "net/http"
+require "uri"
 
 default_platform(:ios)
 
@@ -73,9 +75,47 @@ def enregistrer_secrets(dossier, valeurs, gh = "gh")
   end
 end
 
+# accès en lecture à l'API App Store Connect (jeton renouvelé toutes les 15 minutes, masqué dans les journaux)
+class Asc
+  def initialize(api_key)
+    @cle = api_key
+  end
+
+  def jeton
+    if @jeton.nil? || Time.now - @depuis > 900
+      @jeton = Spaceship::ConnectAPI::Token.from(hash: @cle).text
+      @depuis = Time.now
+      masquer(@jeton)
+    end
+    @jeton
+  end
+
+  def req(chemin, params = {})
+    uri = URI(chemin.start_with?("https://") ? chemin : "https://api.appstoreconnect.apple.com#{chemin}")
+    uri.query = URI.encode_www_form(params) unless params.empty?
+    r = Net::HTTP.start(uri.host, 443, use_ssl: true, read_timeout: 60) { |h| h.get(uri.request_uri, "Authorization" => "Bearer #{jeton}") }
+    [r.code.to_i, (JSON.parse(r.body) rescue {})]
+  end
+
+  def tout(chemin, params = {})
+    res = []
+    code, j = req(chemin, params)
+    loop do
+      UI.user_error!("App Store Connect : réponse #{code} pour #{chemin} : vérification impossible, arrêt avant l'envoi") unless code == 200
+      res.concat(Array(j["data"]))
+      suivant = j.dig("links", "next")
+      break unless suivant
+      code, j = req(suivant)
+    end
+    res
+  end
+end
+
 platform :ios do
   desc "Compile, signe en distribution App Store et envoie la version de test sur TestFlight"
-  lane :testflight_ci do
+  # options (tâche « testflight-interne » uniquement) : interne: true, numero: n° de build. Sans option : comportement inchangé.
+  lane :testflight_ci do |options|
+    interne = options && options[:interne] == true
     setup_ci # trousseau temporaire, détruit avec la machine
     dossier = Dir.mktmpdir("signature")
     cle = File.join(dossier, "AuthKey.p8")
@@ -93,6 +133,7 @@ platform :ios do
       File.binwrite(p12, Base64.decode64(ENV["DIST_CERT_P12_B64"]))
       mdp = ENV["DIST_CERT_PASSWORD"]
     else
+      UI.user_error!("Tâche interne : certificat de distribution existant obligatoire, aucun nouveau certificat") if interne
       UI.user_error!("Ni DIST_CERT_P12_B64 ni GH_SECRETS_TOKEN : aucun certificat créé (voir app/INSTALLER-SUR-IPHONE.md)") if ENV["GH_SECRETS_TOKEN"].to_s == ""
       b64, mdp = creer_p12(dossier) do |csr, _cle|
         begin
@@ -125,9 +166,9 @@ platform :ios do
     build_app(
       project: "ios/App/App.xcodeproj", scheme: "App", configuration: "Release",
       export_method: "app-store", output_directory: "build-ios", clean: true,
-      xcargs: "CURRENT_PROJECT_VERSION=#{ENV['GITHUB_RUN_NUMBER'] || 1}",
+      xcargs: "CURRENT_PROJECT_VERSION=#{(interne && options[:numero]) || ENV['GITHUB_RUN_NUMBER'] || 1}",
       export_team_id: equipe,
-      export_options: { signingStyle: "manual", provisioningProfiles: { APPLI => profil } }
+      export_options: { signingStyle: "manual", provisioningProfiles: { APPLI => profil } }.merge(interne ? { testFlightInternalTestingOnly: true } : {})
     )
 
     # contrôle de la signature avant l'envoi : distribution App Store + droit « Se connecter avec Apple »
@@ -144,12 +185,100 @@ platform :ios do
     UI.user_error!("Profil de développement ou ad hoc inclus") if profil_inclus.include?("<key>ProvisionedDevices</key>") || profil_inclus.include?("<key>ProvisionsAllDevices</key>")
     UI.success("Signature vérifiée : Apple Distribution, profil App Store, #{APPLI}, Se connecter avec Apple")
 
-    upload_to_testflight(api_key: api_key, skip_waiting_for_build_processing: true)
+    if interne
+      # TestFlight Internal Only : envoi seul (skip_submission), aucune distribution, aucun groupe, aucune soumission
+      upload_to_testflight(api_key: api_key, ipa: ipa, skip_submission: true, skip_waiting_for_build_processing: true, distribute_external: false)
+    else
+      upload_to_testflight(api_key: api_key, skip_waiting_for_build_processing: true)
+    end
   ensure
     FileUtils.rm_rf(dossier) if dossier
   end
 
   desc "Essai du masquage avec des valeurs FICTIVES : même parcours que testflight_ci, puis tentatives de fuite volontaires"
+  # Tâches « testflight-interne-verif » (contrôles seuls) et « testflight-interne » (contrôles puis envoi Internal Only).
+  # N'affiche aucun nom ni adresse : seulement des nombres, des types et des états.
+  lane :testflight_interne_ci do
+    verif = ENV["VERIF_SEULE"] == "1"
+    dossier = Dir.mktmpdir("asc")
+    cle = File.join(dossier, "AuthKey.p8")
+    File.write(cle, ENV.fetch("ASC_KEY_P8"))
+    masquer(ENV["ASC_KEY_P8"])
+    api_key = app_store_connect_api_key(key_id: ENV.fetch("ASC_KEY_ID"), issuer_id: ENV.fetch("ASC_ISSUER_ID"), key_filepath: cle)
+    asc = Asc.new(api_key)
+    resume = []
+    dire = ->(t) { UI.message(t); resume << t }
+
+    apps = asc.tout("/v1/apps", "filter[bundleId]" => APPLI, "fields[apps]" => "bundleId")
+    apps = apps.select { |a| a["attributes"]["bundleId"] == APPLI }
+    UI.user_error!("Appli #{APPLI} introuvable (ou ambiguë) dans App Store Connect") unless apps.size == 1
+    app_id = apps[0]["id"]
+    dire.("Appli : #{APPLI} (Bundle ID officiel), identifiant App Store Connect #{app_id}")
+
+    # 1. groupes TestFlight et distribution automatique
+    groupes = asc.tout("/v1/apps/#{app_id}/betaGroups", "fields[betaGroups]" => "isInternalGroup,hasAccessToAllBuilds,publicLinkEnabled", "limit" => 200)
+    risque = []
+    groupes.each_with_index do |g, n|
+      a = g["attributes"]
+      t = asc.tout("/v1/betaGroups/#{g['id']}/betaTesters", "fields[betaTesters]" => "inviteType", "limit" => 200).size
+      g["testeurs"] = t
+      dire.("Groupe #{n + 1} : #{a['isInternalGroup'] ? 'interne' : 'externe'}, distribution automatique #{a['hasAccessToAllBuilds'] ? 'OUI' : 'non'}, lien public #{a['publicLinkEnabled'] ? 'OUI' : 'non'}, #{t} testeur(s)")
+      risque << g if a["isInternalGroup"] && a["hasAccessToAllBuilds"] && t > 0
+    end
+    code, _ = asc.req("/v1/users", "limit" => 1)
+    utilisateurs = code == 200 ? asc.tout("/v1/users", "fields[users]" => "roles", "limit" => 200).size : nil
+    dire.("Utilisateurs de l'équipe App Store Connect : #{utilisateurs.nil? ? "vérification impossible (code #{code})" : utilisateurs}")
+    dire.("Groupes externes : #{groupes.count { |g| !g['attributes']['isInternalGroup'] }} (une build Internal Only ne peut pas leur être proposée)")
+    unless risque.empty?
+      UI.user_error!("ARRÊT : un groupe interne à distribution automatique a des testeurs et le nombre d'utilisateurs de l'équipe n'est pas vérifiable") if utilisateurs.nil?
+      UI.user_error!("ARRÊT : un groupe interne à distribution automatique recevrait la build et l'équipe compte #{utilisateurs} utilisateurs") if utilisateurs > 1 || risque.any? { |g| g["testeurs"] > 1 }
+      dire.("Distribution automatique : #{risque.size} groupe interne, 1 testeur ; l'équipe ne compte qu'un utilisateur (le titulaire du compte) : personne d'autre ne peut recevoir la build")
+    else
+      dire.("Distribution automatique : aucun groupe interne avec testeurs ne recevra la build automatiquement")
+    end
+
+    # 2. versions App Store (lecture seule) et numéro de build disponible
+    marketing = File.read("ios/App/App.xcodeproj/project.pbxproj")[/MARKETING_VERSION = ([0-9.]+);/, 1]
+    versions = asc.tout("/v1/apps/#{app_id}/appStoreVersions", "filter[platform]" => "IOS", "fields[appStoreVersions]" => "versionString,appStoreState,appVersionState", "limit" => 20)
+    versions.first(5).each { |v| dire.("Version App Store #{v['attributes']['versionString']} : #{v['attributes']['appVersionState'] || v['attributes']['appStoreState']}") }
+    cible = versions.find { |v| v["attributes"]["versionString"] == marketing }
+    ouvertes = %w[PREPARE_FOR_SUBMISSION WAITING_FOR_REVIEW IN_REVIEW DEVELOPER_REJECTED REJECTED METADATA_REJECTED INVALID_BINARY READY_FOR_REVIEW UNRESOLVED_ISSUES]
+    etat = cible && (cible["attributes"]["appVersionState"] || cible["attributes"]["appStoreState"])
+    UI.user_error!("ARRÊT : la version #{marketing} est dans l'état #{etat} : Apple refuserait une nouvelle build pour ce numéro de version") if cible && !ouvertes.include?(etat)
+    builds = asc.tout("/v1/builds", "filter[app]" => app_id, "sort" => "-uploadedDate", "fields[builds]" => "version,processingState,buildAudienceType", "limit" => 200)
+    dernier = builds.map { |b| b["attributes"]["version"].to_i }.max || 0
+    numero = [ENV.fetch("GITHUB_RUN_NUMBER", "1").to_i, dernier + 1].max
+    dire.("Version #{marketing} (#{etat || 'aucune fiche App Store'}) ; dernier numéro de build envoyé : #{dernier} ; numéro retenu : #{numero}")
+
+    if verif
+      dire.("Contrôles seuls (testflight-interne-verif) : rien n'est compilé ni envoyé")
+    else
+      testflight_ci(interne: true, numero: numero)
+      dire.("Envoi terminé (Internal Only, aucune distribution) ; traitement Apple en cours")
+      build = nil
+      90.times do
+        sleep 60
+        b = asc.tout("/v1/builds", "filter[app]" => app_id, "filter[version]" => numero.to_s, "fields[builds]" => "version,processingState,buildAudienceType,usesNonExemptEncryption", "limit" => 5)
+        build = b.first
+        st = build && build["attributes"]["processingState"]
+        UI.message("traitement Apple : #{st || 'build pas encore visible'}")
+        break if %w[VALID FAILED INVALID].include?(st)
+      end
+      UI.user_error!("Traitement Apple non terminé après 90 minutes : à suivre dans App Store Connect") unless build && build["attributes"]["processingState"] == "VALID"
+      att = build["attributes"]
+      groupes_build = asc.tout("/v1/builds/#{build['id']}/betaGroups", "fields[betaGroups]" => "isInternalGroup", "limit" => 50)
+      code_sub, sub = asc.req("/v1/builds/#{build['id']}/betaAppReviewSubmission")
+      dire.("Build #{marketing} (#{numero}) : #{att['processingState']}, public #{att['buildAudienceType']}, chiffrement non exempté #{att['usesNonExemptEncryption'].inspect}")
+      dire.("Groupes ayant accès à la build : #{groupes_build.size} (externes : #{groupes_build.count { |g| !g['attributes']['isInternalGroup'] }}) ; soumission bêta externe : #{code_sub == 200 && sub['data'] ? 'OUI' : 'aucune'}")
+      dire.("Lien : https://appstoreconnect.apple.com/apps/#{app_id}/testflight/ios/#{build['id']}")
+      UI.user_error!("La build n'est pas marquée INTERNAL_ONLY par Apple") unless att["buildAudienceType"] == "INTERNAL_ONLY"
+      UI.user_error!("Un groupe externe a accès à la build") if groupes_build.any? { |g| !g["attributes"]["isInternalGroup"] }
+    end
+  ensure
+    File.write(ENV["GITHUB_STEP_SUMMARY"], resume.map { |l| "- #{l}\n" }.join, mode: "a") if ENV["GITHUB_STEP_SUMMARY"] && resume
+    FileUtils.rm_rf(dossier) if dossier
+  end
+
   lane :essai_masquage do
     setup_ci
     dossier = Dir.mktmpdir("essai")
