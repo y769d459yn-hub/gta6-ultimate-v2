@@ -576,6 +576,20 @@ html.menu-open { overflow: hidden; }
 @media (max-width: 339px) { .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 31px; height: 31px; } .v2 .top:has(.ibtn--facebook) .brand-txt b, .v2 .top:has(.ibtn--facebook) .brand-txt i { font-size: .62rem; } }
 /* zone tactile de 44 px de haut sur mobile, sans agrandir les boutons (il y a de la place au-dessus et au-dessous) */
 @media (max-width: 559px) { .v2 .top-actions:has(.ibtn--facebook) .ibtn::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); } }
+/* lot 6.1 : de 900 à 1 239 px, la barre du haut (logo, recherche, 7 rubriques, 6 boutons) dépassait de l'écran (1 123 px de
+   large quelle que soit la fenêtre : 99 px de trop à 1 024 px) ; rubriques et boutons resserrés, tout reste visible et touchable */
+@media (min-width: 900px) and (max-width: 1239px) {
+  .v2 .top { gap: 8px; padding-left: 16px; padding-right: 16px; }
+  .v2 .nav-desktop { gap: 0; flex-shrink: 0; }
+  .v2 .search-trigger { flex: 1 1 200px; min-width: 44px; }
+  .v2 .search-trigger kbd { display: none; }
+  .v2 .nav-desktop a { padding: 0 7px; letter-spacing: .05em; font-size: .74rem; }
+  .v2 .nav-desktop a::after { left: 7px; right: 7px; }
+  .v2 .top-actions, .v2 .top-actions:has(.ibtn--facebook) { gap: 4px; flex-shrink: 0; }
+  .v2 .top-actions .ibtn, .v2 .top-actions .ibtn:last-child, .v2 .top-actions:has(.ibtn--facebook) .ibtn { width: 36px; height: 36px; }
+}
+@media (min-width: 900px) and (max-width: 1023px) { .v2 .top .brand-txt { display: none; } }
+@media (min-width: 900px) and (max-width: 1099px) { .v2 .search-trigger { flex: 0 0 44px; justify-content: center; padding: 0; } .v2 .search-trigger span { display: none; } }
 
 /* Accueil web : annonce de l’application iPhone (bandeau V3 : ordinateur avec QR, mobile compact avec fermeture). */
 .gf-ios {margin-block:14px}
