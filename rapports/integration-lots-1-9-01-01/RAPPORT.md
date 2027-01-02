@@ -133,3 +133,53 @@ La branche est indépendante : `main` et les PR existantes ne sont pas modifiée
 - `captures/` : 18 captures finales (iPhone appli et site, ordinateur).
 - `paysage/` : avant/après de 7 situations (568 × 320, 844 × 390, appli 900 × 650, site 1024 × 768).
 - `videos/site-paysage-568x320.webm` : fiche ouverte, « À trouver », recherche dépliée au toucher.
+
+## 10. Passe du 02/01 après la build TestFlight 196 (commit 9f4ed042)
+
+Avant = code de la build 196 (42942c37), après = 9f4ed042. Chromium sans interface (pas un appareil réel).
+
+### Corrections
+| Défaut | Cause | Correction | Essai permanent |
+|---|---|---|---|
+| Blocage paysage → portrait, carte ouverte (bloquant) | le moteur remesurait l'écran avec les marges de l'ancienne orientation : largeur ≤ 0, échelle 0, boucle infinie des tuiles | marges et dimensions recalculées en une seule étape ; marges bornées (≤ 75 %) ; échelles, dimensions et valeurs non finies refusées ; boucle des tuiles bornée ; zoom relatif mesuré par rapport à la dernière rotation | `essai-rotation.cjs` (parcours SAW + 50 rotations : fiche, sans fiche, recherche, clavier, filtres, collecte, photo) |
+| Fiches en rotation 956×440 ↔ 440×956 (liste empilée au-dessus de la fiche) | mise en page `.md` non recalculée au passage des 900 px | relayout au franchissement, défilement conservé | `essai-rotation-fiches.cjs` (véhicules, armes, garages, missions) |
+| `fermer()` relançait la recherche et masquait la fiche (SAW, cofre, caisse jaun) | le focus rendu au champ déclenchait `chercher()` | focus rendu sans relancer la recherche ; pas de focus après sélection | `essai-recherche-focus.cjs` |
+| Mode sans spoiler : missions faites prises en compte seulement après rechargement | corpus mis en cache avec l'état « fait » | état lu à chaque recherche | `essai-spoiler.cjs` |
+| Mode sans spoiler : nom complet lu par les lecteurs d'écran | texte flouté resté accessible | libellé générique « … masqué (mode sans spoiler) » (missions, secrets, favoris, guides, fiches) | `essai-spoiler.cjs` |
+| Erreur `outerHTML` (Pegassi Infernus) | deux gestionnaires d'erreur sur la même image, le second agissait sur une image déjà retirée | un seul gestionnaire, élément connecté vérifié ; repère dont la photo échoue : pictogramme | `essai-photos-ko.cjs` (toutes les photos bloquées) |
+| Site en paysage ≤ 520 px de haut : aucun résultat visible ni touchable (déjà présent avant les lots 7-9) | en-tête figé de 93 px dans une fenêtre de 172 px | en-tête compact, non figé (même emplacement, barre de recherche et onglets dégagés) | `essai-recherche-focus.cjs` 568×320 |
+
+### Résultats avant / après
+| Essai | Avant (196) | Après |
+|---|---|---|
+| rotation 440×956 | figée dès la 1re rotation SAW | 12/12 ; 50 rotations sans écart (375×667, 390×844, 440×956, site 390×844) |
+| rotation des fiches | 8 échecs (fiche à 45 677 px) | conforme (440×956, 390×844) |
+| recherche et focus | 9 échecs | conforme (appli et site, 4 formats) |
+| anti-spoiler | 7-8 échecs | conforme (390×844, 1240×800) |
+| photos en échec | 6 échecs, 7 à 13 remplacements orphelins | conforme (appli et site, 4 formats) |
+| migrations depuis 175, 192, **196** et retours | — | conformes (repères trouvés 201/201) |
+
+### Recherche (mêmes résultats : 196 requêtes comparées, seules différences voulues : « yellow loot box », « loot »)
+| Requête, processeur ÷4 | Moteur avant → après | Saisie complète avant → après |
+|---|---|---|
+| voiture | 398 → 78 ms | 892 → 601 ms |
+| caisse jaune | 392 → 76 ms | 796 → 599 ms |
+| SAW | 306 → 42 ms | 586 → 338 ms |
+| infernus | 280 → 71 ms | 645 → 579 ms |
+
+Processeur normal : moteur 13-23 ms, saisie 36-137 ms. Le reste du temps de saisie est l'affichage des 60 lignes.
+Multilingue (données complètes) : caisse jaune 1 197, cofre 463, SAW 7 (Saw Easter Egg en tête), AK47 12 (KZ-59), RPG 12 (lance-roquettes), yellow loot box → Caisses jaunes en tête.
+
+### Fluidité de la carte (9 206 repères, 390×844, 10 + 5 cycles zoom / déplacement / regroupements / filtres)
+Processeur normal : 57-60 images/s avant comme après, pire image 33 ms (avant 50 ms). Processeur ÷4 : équivalent (pire 233 → 250 ms, variation de mesure). Aucune fuite : tas stable (13,5 → 13,9 → 13,9 Mo ; +1,7 Mo = cache de mots de la recherche), nœuds 1087 → 1103 stables, 0 erreur.
+
+### Non-régression
+Batterie complète 402 essais sur 10 formats, puis relance ciblée des échecs et des zones modifiées : tout est conforme, sauf les exceptions suivantes.
+- Retour Android et navigation lancés sur le site : non applicables, comme dans les batteries précédentes.
+- Deux essais intermittents déjà observés avant cette passe (catalogues du site à 320×568 et 1440×900, fluidité du site à 1440×900 avec 3 essais en parallèle) : ils réussissent quand on les relance seuls.
+`npm test`, app-verifier : 0 erreur. `seo_registre` : 30 alertes, identiques à `main`. Comparaison SEO avec 42942c37 (même contenu d'administration) : 0 différence sur 923 pages, plan du site et robots.txt identiques.
+
+### Limites restantes
+- Papa AudaCity : aucun repère de carte dans les données (mission seulement, trouvée par Guides → Missions). Aucun repère inventé.
+- Repères « Grey / Black Loot Box » classés dans Caisses jaunes : question de données à trancher, non modifiée.
+- Clavier iOS et feuilles pendant la rotation : simulés (viewport et focus), à confirmer sur iPhone.

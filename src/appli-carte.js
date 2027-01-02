@@ -184,8 +184,10 @@
   }
   // vignette en échec (hors ligne sans photo, média retiré) : pictogramme, plus de bouton d'agrandissement inutile
   const KO = new Set();
-  const vignKo = (f) => { KO.add(f.id); document.querySelectorAll(`[data-acs-fid="${CSS.escape(f.id)}"]`).forEach((im) => { const b = im.closest('.acs-phb'); const p = document.createElement('span'); p.innerHTML = picto(f, im.className); const n = p.firstElementChild; (b || im).replaceWith(n); }); };
-  document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && im.dataset && im.dataset.acsFid) { const f = C.atlas && C.atlas.feats().find((x) => x.id === im.dataset.acsFid); if (f) vignKo(f); } }, true);
+  // un seul gestionnaire pour toutes les vignettes marquées data-acs-fid (fiche, liste « Autour », résultats) : il remplace d'un coup
+  // chaque exemplaire encore affiché ; une image déjà retirée (autre échec simultané, nouveau rendu de la fiche) est ignorée
+  const vignKo = (f) => { KO.add(f.id); document.querySelectorAll(`[data-acs-fid="${CSS.escape(f.id)}"]`).forEach((im) => { const b = im.closest('.acs-phb'), cible = b || im; if (!cible.isConnected || !cible.parentNode) return; const p = document.createElement('span'); p.innerHTML = picto(f, im.className); cible.replaceWith(p.firstElementChild); }); };
+  document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && im.isConnected && im.dataset && im.dataset.acsFid) { const f = C.atlas && C.atlas.feats().find((x) => x.id === im.dataset.acsFid); if (f) vignKo(f); } }, true);
 
   // ===== lot 7 · 12 : signaler une erreur, en local — motif, précision facultative, aperçu modifiable, Copier ; rien n'est envoyé =====
   // le brouillon (précision, aperçu retouché) survit au changement de motif ; Échap et Retour Android ferment ; focus piégé puis rendu
@@ -352,8 +354,12 @@
   // annulation (« Annuler » du bandeau du site) : la fiche reprend aussitôt l'état réel du repère
   document.addEventListener('click', (e) => { if (e.target.closest('[data-snack-undo]')) setTimeout(() => { if (cur && !sh.hidden && vue === 'rep') rendu(); }, 0); });
   // photo en échec (hors ligne, fichier absent ou illisible) : pictogramme aussitôt, même cadre, sans nouvel essai ; photo dépliée retirée
-  sh.addEventListener('error', (e) => { const i = e.target; if (!(i instanceof HTMLImageElement)) return; const f = i.dataset.acsFid && C.atlas.feats().find((x) => x.id === i.dataset.acsFid);
-    if (f) i.outerHTML = picto(f, i.className); else { const h = i.closest('.acs-hero'); if (h) h.remove(); } }, true);
+  // (intégration 1-9, correction du 02/01) : les vignettes data-acs-fid sont traitées par vignKo (document, phase de capture, avant la fiche) ;
+  // ce gestionnaire ne traite plus que la photo dépliée. Auparavant il remplaçait aussi, par outerHTML, une image que vignKo venait de retirer :
+  // « Failed to set the 'outerHTML' property on 'Element': This element has no parent node » (Autour, fiche développée, photos indisponibles).
+  sh.addEventListener('error', (e) => { const i = e.target; if (!(i instanceof HTMLImageElement) || !i.isConnected || !sh.contains(i)) return;
+    if (i.dataset.acsFid) { const f = C.atlas.feats().find((x) => x.id === i.dataset.acsFid); if (f) vignKo(f); return; }
+    const h = i.closest('.acs-hero'); if (h) h.remove(); }, true);
   // glisser : la fiche suit le doigt, puis se cale sur le niveau voisin (haut : développer ; bas : réduire, puis fermer).
   // Un seul doigt ; ignoré si le contenu défile ; les gestes de la fiche ne passent jamais à la carte (zoom et déplacement intacts).
   let glisse = null;
@@ -389,7 +395,7 @@
     else if (e.target.closest('[data-filtres],[data-list]')) { montrer(false); document.body.classList.add('acs-full'); }
     else if (e.target.closest('[data-explore]') && !cur) setTimeout(() => { if (panel.hidden) voirFeuille(); }, 120); // plein écran : la feuille reste cohérente à l'entrée et à la sortie
   }, true);
-  const q0 = $('.atp-search input'); if (q0) q0.addEventListener('focus', () => { montrer(false); document.body.classList.add('acs-full'); });
+  const q0 = $('.atp-search input'); if (q0) q0.addEventListener('focus', () => { if (window.__GF_RENDU_FOCUS) return; montrer(false); document.body.classList.add('acs-full'); });
   // libellés courts sans troncature dans les filtres ; bouton principal « Appliquer les filtres »
   new MutationObserver(() => {
     panel.querySelectorAll('.pn-fcb[data-fc]').forEach((b) => { const c = C.cats[b.dataset.fc], n = b.querySelector('b'); if (c && n && c.court && n.textContent !== c.court) { n.title = n.textContent; n.textContent = c.court; } });

@@ -114,9 +114,14 @@
     d.regions.forEach((r) => { regions[r.id] = r; });
     Object.values(d.sousTypes || {}).forEach((L) => L.forEach((x) => { sousNoms[x.id] = x.nom; }));
     lireURL();
+    // miniature de repère indisponible (hors ligne sans photo, média retiré) : le repère reprend son pictogramme au lieu d'une pastille vide
+    const thKo = new Set(); let thT = 0;
+    document.addEventListener('error', (e) => { const i = e.target; if (!(i instanceof HTMLImageElement) || !i.closest('.at-dot-i--ph')) return; const src = i.getAttribute('src') || '';
+      const f = atlas && atlas.feats().find((x) => x.th && src.endsWith(x.th)); if (!f || thKo.has(f.th)) return; thKo.add(f.th);
+      if (!thT) thT = requestAnimationFrame(() => { thT = 0; atlas.render(true); }); }, true);
     atlas = window.Atlas(stage, {
-      root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(),
-      vignette: (f) => f.th, // miniature (armes, véhicules) préparée au build ; sinon pictogramme
+      root: ROOT, tuiles: d.tuiles, carte: d, pad: padding(), redim: 'externe', // dimensions et marges recalculées ensemble (voir plus bas)
+      vignette: (f) => (f.th && !thKo.has(f.th) ? f.th : ''), // miniature (armes, véhicules) préparée au build ; sinon (ou photo indisponible) pictogramme
       onSelect: (f, o2 = {}) => { state.choisi = f; garde(false); const r = f.commu ? openCommu(f) : openFeature(f); visible(f, o2.fly ? 1050 : 380); if (window.__CARTE_SEL) window.__CARTE_SEL(f, o2); return r; },
       obstacles: () => [...document.querySelectorAll('.atp-vide, .atp-pop, .atp-list, .atp-regb, .atp-progb, .atp-ctrl > *, .at-attrib, .at-cr, .tabbar')],
       onRegion: openRegion, onBlank: () => { if (window.__CARTE_BLANC && !window.__CARTE_BLANC()) return; menuReg(false); closePanel(); }, onView: () => { countView(); if (window.__CARTE_VUE) window.__CARTE_VUE(); }, onCluster: (m) => { openCluster(m); if (window.__CARTE_GRP) window.__CARTE_GRP(m); }
@@ -1054,9 +1059,10 @@
   // distances déjà calculées (les mêmes mots reviennent dans des milliers de fiches)
   const LEVC = new Map();
   const levC = (a, b) => { const k = a + '|' + b; let r = LEVC.get(k); if (r === undefined) { if (LEVC.size > 60000) LEVC.clear(); r = lev(a, b); LEVC.set(k, r); } return r; };
-  function motOk(t, mots) {
+  // correspondance d'un mot tapé avec UN mot du texte (3 exact ou synonyme, 2 début de mot, 1 faute de frappe, 0 sinon)
+  function motUn(t, w) {
     let best = 0;
-    for (const v of synonymes(t)) for (const w of mots) {
+    for (const v of synonymes(t)) {
       if (w === v) return 3;
       if (v.length >= 2 && w.startsWith(v)) best = Math.max(best, 2);
       // faute de frappe : seulement sur le mot tapé (les synonymes sont des mots exacts)
@@ -1064,15 +1070,46 @@
     }
     return best;
   }
+  // meilleure correspondance sur les mots d'un texte (même résultat qu'avant : maximum sur les paires synonyme × mot).
+  // Intégration 1-9 (02/01) : le résultat par mot est mémorisé le temps d'une recherche (les mêmes mots reviennent dans des milliers de fiches).
+  let MEMO = null;
+  function motOk(t, mots) {
+    const m = MEMO && (MEMO.get(t) || (MEMO.set(t, new Map()), MEMO.get(t)));
+    let best = 0;
+    for (const w of mots) {
+      let r = m ? m.get(w) : undefined; if (r === undefined) { r = motUn(t, w); if (m) m.set(w, r); }
+      if (r === 3) return 3; if (r > best) best = r;
+    }
+    return best;
+  }
+  // nom anglais officiel (vo) compté comme le nom : « yellow loot box » classe d'abord les caisses jaunes (intégration 1-9, 02/01).
+  // mots normalisés d'un texte, calculés une seule fois (intégration 1-9, 02/01) : auparavant chaque frappe renormalisait les noms
+  // et descriptions des 9 200 repères. Doublons retirés : motOk ne retient que la meilleure correspondance, le score est identique.
+  const MOTS = new Map(), MF = new WeakMap();
+  const motsDe = (t) => { t = String(t); let r = MOTS.get(t); if (!r) { r = [...new Set(norm(t).split(' '))]; MOTS.set(t, r); } return r; };
+  const motsRepere = (f) => { let m = MF.get(f); if (!m) { m = [f.vo ? [...new Set(norm(`${f.nom} ${f.vo}`).split(' '))] : motsDe(f.nom), [...new Set(norm(`${(cats[f.cat] || {}).nom} ${f.service || ''} ${f.vn || ''} ${f.vo || ''} ${f.zone || ''} ${f.desc || ''}`).split(' '))]]; MF.set(f, m); } return m; };
+  function scoreW(toks, w, e) {
+    let s = 0;
+    for (const t of toks) { const m = Math.max(motOk(t, w) * 2, motOk(t, e)); if (!m) return 0; s += m; }
+    return s;
+  }
   function score(toks, nom, extra) {
-    const w = norm(nom).split(' '), e = norm(extra).split(' ');
+    const w = motsDe(nom), e = motsDe(extra);
     let s = 0;
     for (const t of toks) { const m = Math.max(motOk(t, w) * 2, motOk(t, e)); if (!m) return 0; s += m; }
     return s;
   }
   const MOTS_VIDES = new Set(['de', 'des', 'du', 'd', 'la', 'le', 'les', 'l', 'un', 'une', 'a', 'au', 'aux', 'ou', 'et', 'en', 'est', 'sont', 'se', 'y', 'il', 'ils', 'me', 'moi', 'mon', 'ma', 'mes', 'je', 'on', 'pour', 'avec', 'dans', 'sur', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'trouver', 'trouve', 'situe', 'gta', '6', 'vi', 'gtavi', 'gta6', 'jeu', 'avoir', 'obtenir', 'peut', 'faire', 'carte']);
   // max : 9 suggestions sous la barre (site) ; l'appli en demande davantage pour sa liste de résultats (lot 4)
-  function search(q, max = 9) {
+  function search(q, max = 9) { MEMO = new Map(); try { return search0(q, max); } finally { MEMO = null; } }
+  // cache des mots des repères préparé pendant les temps morts après le chargement : la première frappe n'a plus à le construire
+  function preparerRecherche() {
+    const F = atlas.feats(); let i = 0;
+    const pas = (dl) => { const t0 = performance.now(); while (i < F.length && (dl && dl.timeRemaining ? dl.timeRemaining() > 2 : performance.now() - t0 < 8)) motsRepere(F[i++]); if (i < F.length) plus(); };
+    const plus = () => (window.requestIdleCallback ? requestIdleCallback(pas, { timeout: 1500 }) : setTimeout(pas, 30));
+    plus();
+  }
+  function search0(q, max) {
     const qn = norm(q); if (!qn) return [];
     const toks = qn.split(' ').filter((t) => t && !MOTS_VIDES.has(t));
     if (!toks.length) return [];
@@ -1098,7 +1135,7 @@
       const s = score(toks, c.nom, `${c.court} ${c.q} ${c.sens}`); if (s) out.push({ s: s + 3, cat: c });
       c.sous.forEach((x) => { const s2 = score(toks, x.nom, c.nom); if (s2) out.push({ s: s2 + 2.5, cat: c, sub: x }); });
     });
-    atlas.feats().forEach((f) => { if ((f.label && !regions[f.id]) || f.dbl) return; const s = score(toks, f.nom, `${(cats[f.cat] || {}).nom} ${f.service || ''} ${f.vn || ''} ${f.vo || ''} ${f.zone || ''} ${f.desc || ''}`); if (s) out.push({ s: s + (f.label ? 1.5 : 1) + (passe(f) ? .3 : 0), f }); });
+    atlas.feats().forEach((f) => { if ((f.label && !regions[f.id]) || f.dbl) return; const m = motsRepere(f); const s = scoreW(toks, m[0], m[1]); if (s) out.push({ s: s + (f.label ? 1.5 : 1) + (passe(f) ? .3 : 0), f }); });
     commu.forEach((p) => { const s = score(toks, p.n, p.z); if (s) out.push({ s, p }); });
     const vus = new Set();
     const garde = (r) => !it || !r.f || (it.cat && r.f.cat === it.cat && (!it.sc || scDe(r.f, it.cat).includes(it.sc)));
@@ -1169,7 +1206,7 @@
     // recherche lancée une fois la frappe terminée (évite de tout recalculer à chaque lettre sur téléphone)
     let dt = 0;
     input.addEventListener('input', () => { clearTimeout(dt); qx.hidden = !input.value; dt = setTimeout(draw, 120); });
-    input.addEventListener('focus', () => { if (input.value.trim()) draw(); menuReg(false); legende(false); });
+    input.addEventListener('focus', () => { if (window.__GF_RENDU_FOCUS) return; if (input.value.trim()) draw(); menuReg(false); legende(false); });
     input.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') { e.preventDefault(); if (dt) { clearTimeout(dt); dt = 0; draw(); } pick(sel2); }
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel2 = Math.max(0, Math.min(res.length - 1, sel2 + (e.key === 'ArrowDown' ? 1 : -1))); $$('[data-i]', sugg).forEach((b, i) => b.setAttribute('aria-selected', i === sel2)); }
@@ -1236,8 +1273,11 @@
     // (appli sur grand écran : de même quand la fiche visible apparaît, disparaît ou change de taille)
     if (window.ResizeObserver) { let kT = ''; const ro = new ResizeObserver(() => { const fa = document.querySelector('.acs'), r = fa && !fa.hidden ? fa.getBoundingClientRect() : null, k = Math.round(top.getBoundingClientRect().bottom) + '|' + (r ? [r.left, r.right].map(Math.round).join() : '');
       if (k === kT) return; kT = k; if (innerWidth >= 900 || cote()) atlas.setPad(padding(), { fixe: true }); }); ro.observe(top); const fa = document.querySelector('.acs'); if (fa) ro.observe(fa); }
-    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { atlas.setPad(padding()); if (!panel.hidden) taillePanneau(panel.dataset.taille || 'moyen'); majCtrl(); }, 150); });
+    // rotation, clavier, fenêtre : une seule étape, marges du nouvel écran et dimensions ensemble (intégration 1-9, blocage TestFlight 196),
+    // puis la fiche reprend sa taille et les marges suivent sans déplacer la vue
+    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { atlas.resize(padding()); if (!panel.hidden) { taillePanneau(panel.dataset.taille || 'moyen'); atlas.setPad(padding(), { fixe: true }); } majCtrl(); }, 150); });
     majCtrl();
+    setTimeout(preparerRecherche, 1500); // recherche prête avant la première frappe (temps morts, par tranches de quelques ms)
   }
   function popClic(id) {
     const p = (OPT.populaires || []).find((x) => x.id === id); if (!p) return;

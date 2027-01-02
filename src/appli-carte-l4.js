@@ -72,7 +72,7 @@
   };
   // hauteur de la tête de colonne (recherche + pastilles, qui peuvent passer sur deux lignes) : le panneau commence juste dessous
   function majColH() { if (!COL()) return; const st = $('.atp'), r = $('.l4-row'); if (!st || !r || !r.getClientRects().length) return; const h = Math.round(r.getBoundingClientRect().bottom - st.getBoundingClientRect().top + 12); if (h > 60 && h < 400) document.documentElement.style.setProperty('--colh', h + 'px'); }
-  function fermer(annuler = true) {
+  function fermer(annuler = true, o = {}) {
     if (box.hidden) return;
     const v0 = vue;
     if (annuler && ses && ['col', 'etapes'].includes(v0)) { ses.actif = false; ecrireSes(); } // fermer pendant une collecte : pause (reprise plus tard)
@@ -82,7 +82,10 @@
     if (vue === 'filtres' && annuler) brouillon = null; // fermer sans appliquer : le brouillon est abandonné
     if (vue === 'rech') portee = 'partout'; // chaque nouvelle recherche porte d'abord sur toute la carte
     box.hidden = true; vue = ''; retour = null; document.body.classList.remove('l4-on', 'l4-haut'); box.removeAttribute('data-vue');
-    if (d0 && d0.isConnected && d0 !== document.body) d0.focus({ preventScroll: true }); d0 = null;
+    // focus rendu à l'élément d'origine, sauf quand la fermeture ouvre une fiche (sélection d'un résultat : la fiche prend la main).
+    // Intégration 1-9 (02/01) : rendu au champ de recherche, ce focus relançait la recherche (liste rouverte au-dessus de la fiche)
+    // et masquait la fiche. Le retour de focus est désormais signalé (__GF_RENDU_FOCUS) : les écouteurs « focus » l'ignorent.
+    if (o.focus !== false && d0 && d0.isConnected && d0 !== document.body) { window.__GF_RENDU_FOCUS = true; try { d0.focus({ preventScroll: true }); } finally { window.__GF_RENDU_FOCUS = false; } } d0 = null;
     document.body.classList.remove('acs-full'); if (window.__ACS_VOIR && panel.hidden) window.__ACS_VOIR();
     majBarre(); if (typeof relancerTrace === 'function') relancerTrace();
     remplirCol();
@@ -309,7 +312,7 @@
   if (input) {
     // une seule recherche : la liste déroulante du site (masquée dans l'appli) n'est plus calculée en double pendant la saisie
     input.addEventListener('input', (e) => { clearTimeout(tq); const v = input.value.trim(); if (v) { e.stopImmediatePropagation(); const x = $('[data-q-x]'); if (x) x.hidden = false; tq = setTimeout(chercher, 110); } else tq = setTimeout(chercher, 0); }, true);
-    input.addEventListener('focus', () => { if (input.value.trim()) chercher(); });
+    input.addEventListener('focus', () => { if (window.__GF_RENDU_FOCUS) return; if (input.value.trim()) chercher(); });
     input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopImmediatePropagation(); clearTimeout(tq); chercher(); const p = $('[data-l4-go]', box); if (p) p.focus(); } }, true);
     const qx = $('[data-q-x]'); if (qx) qx.addEventListener('click', () => { if (vue === 'rech') fermer(); });
   }
@@ -325,7 +328,7 @@
   // ouvrir un repère : dans le filtre, il s'ouvre normalement ; hors filtre, il est isolé le temps de la fiche,
   // puis la fermeture rend exactement la vue, les filtres et le zoom d'avant (mécanisme de appli-carte.js)
   function ouvrirRepere(f) {
-    fermer(false); if (input) input.blur();
+    fermer(false, { focus: false }); if (input && document.activeElement === input) input.blur();
     if (window.__ACS_AVANT) window.__ACS_AVANT();
     if (!C.passe(f)) { C.solo(f); }
     C.atlas.select(f, { fly: true, s: Math.max(C.atlas.cam.s, 0.45) });

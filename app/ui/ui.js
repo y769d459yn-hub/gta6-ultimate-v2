@@ -1256,11 +1256,11 @@
   let CORPUS = null;
   async function corpus() {
     if (CORPUS) return CORPUS;
-    const it = await index(), L = [], f = faites();
+    const it = await index(), L = [];
     D.vehicules.forEach((v) => L.push({ g: 'vehicule', t: v.n, k: [v.c, v.f, v.m, v.ins, v.t].join(' '), u: '#/v/' + v.s, img: mini(v), fo: v.focus, d: v.c }));
     GL().forEach((g) => L.push({ g: 'garage', t: g.n, k: ['garage propriete', (g.va || []).join(' '), GC[g.t][1], g.z, gZone(g), g.v, g.ed].join(' '), u: '#/g/' + g.id, fo: g.c, d: `${GC[g.t][1]} · ${g.px ? dol(g.px) : 'gratuit'} · ${g.pl ? g.pl + ' place' + (g.pl > 1 ? 's' : '') : ''}` }));
     D.armes.forEach((w) => L.push({ g: 'arme', t: w.n, k: [w.fam, w.en, (w.un || []).map((x) => x.n).join(' ')].join(' '), u: '#/a/' + w.id, img: w.ph ? imgA(w) : null, fo: (w.ach || [])[0]?.c, d: w.fam }));
-    D.missions.forEach((m) => L.push({ g: 'mission', t: m.n, k: [m.dn, m.en].join(' '), u: '#/m/' + m.id, d: m.dn || 'Mission', sp: !f.has(m.id) && (m.fac || m.k > 1) }));
+    D.missions.forEach((m) => L.push({ g: 'mission', t: m.n, k: [m.dn, m.en].join(' '), u: '#/m/' + m.id, d: m.dn || 'Mission', mid: m.id, spP: !!(m.fac || m.k > 1) }));
     D.collections.forEach((c) => L.push({ g: 'collection', t: c.n, k: 'collection objets', u: '#/c/' + c.s, d: `${fr(c.ids.length)} objets` }));
     D.codes.forEach((c) => L.push({ g: 'code', t: c.n, k: [c.en, c.fn, c.e].join(' '), u: '#/codes', d: c.fn || 'Code' }));
     const ast = new Set(D.astuces.map((a) => a.s));
@@ -1275,7 +1275,9 @@
   function chercher(L, brut, filtre) {
     const qn = norm(brut), q = qn.split(' ').filter(Boolean); if (!q.length) return [];
     const alt = q.map((w) => [w, ...(SYN[w] || '').split(' ').filter(Boolean)]);
-    const sp = sansSpoil(), R2 = [];
+    // intégration 1-9 (02/01) : l'état « mission à venir » est lu à chaque recherche (progression, compte et synchronisation pris en
+    // compte aussitôt) ; le corpus mis en cache ne contient plus que des données fixes. Avant, il figeait la progression du chargement.
+    const sp = sansSpoil(), fa = sp ? faites() : null, R2 = [];
     for (const x of L) {
       if (filtre && (filtre === 'guide' ? !['guide', 'collection', 'code'].includes(x.g) : x.g !== filtre)) continue;
       let s = 0, flou = 0;
@@ -1283,7 +1285,7 @@
       else { let ok = true; for (const a of alt) { if (a.some((w) => x.nk.includes(w))) continue; const w = a[0];
           if (w.length >= 4 && x.tk.some((t) => lev(w, t.slice(0, w.length + 1), w.length >= 8 ? 2 : 1) <= (w.length >= 8 ? 2 : 1))) { flou = 1; continue; } ok = false; break; }
         if (!ok) continue; s = 200 - flou * 80 + (q.every((w) => x.nt.includes(w)) ? 100 : 0); }
-      if (sp && x.sp && s < 1000) continue; // sans spoiler : une mission à venir n'apparaît que si son nom exact est saisi
+      if (sp && x.spP && !fa.has(x.mid) && s < 1000) continue; // sans spoiler : une mission à venir n'apparaît que si son nom exact est saisi
       R2.push([s, x]);
     }
     return R2.sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t, 'fr')).map((r) => ({ ...r[1], s: r[0] }));
@@ -1420,7 +1422,7 @@
 
   // ---------- routeur ----------
   let ZC = null; // secteurs de la collection affichée
-  let dernier = '', dernierE = '', dernierH = '', navNeuve = false, parOnglet = false;
+  let dernier = '', dernierE = '', dernierH = '', navNeuve = false, parOnglet = false, remise = false;
   // mémoire de navigation (session) : position de défilement et sections dépliées de chaque écran, états des filtres,
   // conservés aussi quand on revient d'une page du site ou de la carte (rechargement de cette page)
   const sesL = (k, d) => { try { return JSON.parse(sessionStorage.getItem(k) || 'null') || d; } catch (e) { return d; } };
@@ -1468,7 +1470,7 @@
   });
   async function aller() {
     await charger();
-    if (dernierH) { POS[dernierH] = window.scrollY; noterOuv(); }
+    if (dernierH && !remise) { POS[dernierH] = window.scrollY; noterOuv(); }
     const st0 = history.state, dejaVue = !!(st0 && st0.gf === SID); // entrée déjà numérotée : retour ou avance dans l'historique
     if (dejaVue) NI = st0.i; else { NI = parOnglet ? 0 : NI + 1; try { history.replaceState({ gf: SID, i: NI }, ''); } catch (e) { /* */ } }
     sesW('ui:ni', NI); parOnglet = false; garderEtats();
@@ -1488,7 +1490,7 @@
       if (cible > 0 && Math.abs(scrollY - cible) > 2) { const t0 = performance.now(), h = location.hash; let stop = false; const geste = () => { stop = true; }; addEventListener('touchstart', geste, { once: true, passive: true }); addEventListener('wheel', geste, { once: true, passive: true });
         const re = () => { if (stop || location.hash !== h || performance.now() - t0 > 1500) return; window.scrollTo(0, cible); if (Math.abs(scrollY - cible) > 2) requestAnimationFrame(re); }; requestAnimationFrame(re); } }
     navNeuve = false; try { sessionStorage.setItem('gf:tab:' + ongletDe(ecran), location.hash || '#/'); } catch (e) { /* */ }
-    noterActivite(ecran, arg);
+    if (!remise) noterActivite(ecran, arg);
     if (ecran === 'personnaliser') brancherPerso();
     if (ecran === 'comparer') brancherComparer();
     if (ecran === 'collections') $$('[data-colf]').forEach((b) => b.addEventListener('click', () => { COLF.f = b.dataset.colf; aller(); }));
@@ -1575,6 +1577,35 @@
   }
   ouverture(); bienvenue();
   addEventListener('hashchange', aller);
+  // intégration 1-9 (02/01, accessibilité anti-spoiler) : un élément flouté (.flou) n'expose jamais son texte aux lecteurs d'écran
+  // tant qu'il n'est pas révélé. Élément actif (lien, bouton, élément focalisable) : libellé générique ; autre : texte masqué de
+  // l'arbre d'accessibilité et remplacé par un libellé générique. Révélé (classe retirée) : le vrai texte est rendu aussitôt.
+  { const lib = (e) => { const m = e.closest('a[href^="#/m/"]') || /^#\/(m|missions)\b/.test(location.hash) ? 'Mission masquée' : /^#\/(secrets|s)\b/.test(location.hash) || e.closest('.sx') ? 'Secret masqué' : 'Contenu masqué';
+      return `${m} (mode sans spoiler). Touche pour l’afficher.`; };
+    const actif = (e) => e.matches('a[href], button, [tabindex]');
+    const voiler = (e) => { if (e.dataset.voile) return; e.dataset.voile = '1';
+      if (actif(e)) { if (!e.matches('a[href], button') && !e.getAttribute('role')) { e.setAttribute('role', 'button'); e.dataset.voileR = '1'; [...e.children].forEach((x) => { if (!x.hasAttribute('aria-hidden')) { x.setAttribute('aria-hidden', 'true'); x.dataset.voileE = '1'; } }); } e.dataset.voileL = e.getAttribute('aria-label') || ''; e.setAttribute('aria-label', lib(e)); return; }
+      e.setAttribute('aria-hidden', 'true'); const l = document.createElement('span'); l.className = 'vh-sr'; l.dataset.voileLab = ''; l.textContent = lib(e); e.after(l); };
+    const lever = (e) => { if (!e.dataset.voile) return; delete e.dataset.voile;
+      if (e.dataset.voileR) { e.removeAttribute('role'); delete e.dataset.voileR; e.querySelectorAll(':scope > [data-voile-e]').forEach((x) => { x.removeAttribute('aria-hidden'); delete x.dataset.voileE; }); }
+      if (e.dataset.voileL !== undefined) { if (e.dataset.voileL) e.setAttribute('aria-label', e.dataset.voileL); else e.removeAttribute('aria-label'); delete e.dataset.voileL; return; }
+      e.removeAttribute('aria-hidden'); const l = e.nextElementSibling; if (l && l.dataset.voileLab !== undefined) l.remove(); };
+    // flou réellement appliqué : classe .flou, sauf l'en-tête d'un secret déplié (ui.css : .sx[open] summary .flou n'est plus flouté)
+    const voile = (e) => e.classList.contains('flou') && !(e.closest('summary') && e.closest('.sx') && e.closest('details') && e.closest('details').open);
+    const maj = (e) => (voile(e) ? voiler(e) : lever(e));
+    const passe = (r) => { if (r.matches && r.matches('.flou, [data-voile]')) maj(r); r.querySelectorAll('.flou, [data-voile]').forEach(maj); };
+    const mo = new MutationObserver((L) => { for (const x of L) { if (x.type === 'attributes') { if (x.attributeName === 'open') passe(x.target); else maj(x.target); } else x.addedNodes.forEach((n) => { if (n.nodeType === 1) passe(n); }); } });
+    mo.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class', 'open'] }); passe(document.body); }
+  // intégration 1-9 (02/01, rotation) : la disposition liste + fiche (.md) n'existe qu'à partir de 900 px. Quand la rotation
+  // franchit ce seuil (956 × 440 ↔ 440 × 956), la fiche ouverte est redessinée dans la disposition du nouvel écran, à la même
+  // position de défilement, filtres conservés (état de l'écran inchangé), sans nouvelle entrée d'historique ni d'activité.
+  { const mq = matchMedia('(min-width: 900px)'); let tR = 0, tRes = 0, yStable = 0;
+    // position de lecture juste avant la rotation (le navigateur peut ramener le défilement pendant le changement de taille)
+    addEventListener('scroll', () => { if (performance.now() - tRes > 400) yStable = scrollY; }, { passive: true });
+    addEventListener('resize', () => { tRes = performance.now(); }, { passive: true });
+    const bascule = () => { clearTimeout(tR); tR = setTimeout(() => { const [e, arg] = location.hash.replace(/^#\/?/, '').split('/'); if (!arg || !['v', 'a', 'm', 'c', 't', 'g'].includes(e)) return;
+      if (!!$('.md') === mq.matches) return; remise = true; navNeuve = false; POS[location.hash] = yStable; dernierH = location.hash; Promise.resolve(aller()).finally(() => { remise = false; }); }, 60); };
+    if (mq.addEventListener) mq.addEventListener('change', bascule); else if (mq.addListener) mq.addListener(bascule); }
   document.addEventListener('lg:remote', () => { if (!location.hash.startsWith('#/recherche')) aller(); }); // synchronisation du compte : affichage à jour
   aller();
 })();
