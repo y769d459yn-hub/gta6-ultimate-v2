@@ -389,3 +389,40 @@ html body > .l7-sg.l7-sg.atp-panel { position: fixed !important; left: 0 !import
 .acs-sbb:focus-visible{outline:2px solid #2EE6D6;outline-offset:1px}
 .acs-sbn{flex:1;text-align:center;font-weight:700;font-size:.9rem;color:#E8EEF5}
 .acs-sbn small{display:block;font-weight:400;font-size:.75rem;color:#B6C3D1}
+/* intégration 1-9 : fiche latérale (téléphone en paysage, tablette, ordinateur) : les commandes de la carte restent à droite, entières
+   à l'écran et hors de la fiche (la hauteur de la fiche ne les pousse plus vers le haut, la marge du panneau du site ne les décale plus) */
+@media (min-width:900px){html[data-appli] body .atp .atp-ctrl,html[data-appli] body .atp.has-panel .atp-ctrl,html[data-appli] body.acs-on .atp .atp-ctrl,html[data-appli] body.acs-on .atp.has-panel .atp-ctrl{right:calc(20px + var(--sar,0px))!important;left:auto!important;top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 24px)!important}}
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){html[data-appli]:not(.lg-explore) body.acs-on .atp .atp-ctrl,html[data-appli]:not(.lg-explore) body.acs-on .atp.has-panel .atp-ctrl{right:calc(12px + var(--sar,env(safe-area-inset-right,0px)))!important;left:auto!important;top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 92px)!important}
+  html.lg-explore[data-appli] body.acs-on .atp .atp-ctrl,html.lg-explore[data-appli] body.acs-on .atp.has-panel .atp-ctrl{right:calc(12px + var(--sar,env(safe-area-inset-right,0px)))!important;left:auto!important;top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 16px)!important}}
+/* intégration 1-9 : crédit « © » avec une fiche latérale : en bas à droite, à gauche des commandes, jamais sous la barre de recherche ni sous la fiche */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){html[data-appli] body.acs-on .at-cr,html[data-appli] body.acs-on:has(.acs.acs-r) .at-cr,html[data-appli] body.acs-on:has(.acs.acs-g) .at-cr{visibility:visible!important;left:auto!important;right:calc(62px + var(--sar,env(safe-area-inset-right,0px)))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 101px)!important}
+  html:not([data-appli]) body.acs-on .at-cr,html:not([data-appli]) body.acs-on:has(.acs.acs-r) .at-cr,html:not([data-appli]) body.acs-on:has(.acs.acs-g) .at-cr{visibility:visible!important;left:auto!important;right:calc(62px + env(safe-area-inset-right,0px))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 89px)!important}}
+@media (min-width:900px){html body.acs-on .at-cr,html body.acs-on:has(.acs.acs-r) .at-cr,html body.acs-on:has(.acs.acs-g) .at-cr{visibility:visible!important;left:auto!important;right:calc(70px + var(--sar,0px))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 33px)!important}}
+/* site, plein écran sur téléphone : les commandes restent au-dessus de la fiche (elle garde la marge de la barre du bas, 76 px) */
+@media (max-width:899px) and (orientation:portrait){html.lg-explore:not([data-appli]) body.acs-on .atp .atp-ctrl,html.lg-explore:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl{bottom:calc(env(safe-area-inset-bottom,0px) + 88px + var(--acs-h,0px))!important}}
+/* intégration 1-9 : téléphone en paysage : la colonne des commandes (droite) n'est plus recouverte par la recherche, les filtres
+   ni les boutons « Voir la liste » / « Mes repères », et ne sort plus de l'écran par le haut (appli, fiche fermée) */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){
+  html:not(.lg-explore) body .atp .atp-top{right:calc(64px + var(--sar,env(safe-area-inset-right,0px)))!important;width:auto!important;max-width:none!important}
+  html:not(.lg-explore) body .l4-bas{right:calc(64px + var(--sar,env(safe-area-inset-right,0px)))!important;left:auto!important}
+  html[data-appli]:not(.lg-explore) body:not(.acs-on) .atp .atp-ctrl{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 92px)!important}
+}
+/* téléphone en paysage : « Voir la liste » et « Mes repères » deviennent deux boutons ronds (libellés conservés pour les lecteurs d'écran),
+   à droite au-dessus de la barre du bas : la carte garde une bande libre sur toute sa largeur */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){
+  html:not(.lg-explore) body .l4-bb{width:48px;min-width:48px;padding:0!important;justify-content:center;gap:0}
+  html:not(.lg-explore) body .l4-bb span,html:not(.lg-explore) body .l4-bb small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  html:not([data-appli]):not(.lg-explore) body .l4-bas{bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important}
+}
+/* crédit « © », fiche fermée, téléphone en paysage : en bas à gauche, au-dessus de la barre du bas (il glissait sous le bouton plein écran ;
+   à droite, les boutons ronds de liste occupent la place) */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){html[data-appli]:not(.lg-explore) body:not(.acs-on) .at-cr{right:auto!important;left:calc(14px + var(--sal,env(safe-area-inset-left,0px)))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 101px)!important}
+  html:not([data-appli]):not(.lg-explore) body:not(.acs-on) .at-cr{right:auto!important;left:calc(14px + env(safe-area-inset-left,0px))!important;bottom:calc(env(safe-area-inset-bottom,0px) + 89px)!important}}
+/* appli, téléphone en paysage : la fiche latérale (42 % de la largeur) recouvrait « Filtres » et « À trouver » ; tant qu'elle est ouverte,
+   la rangée des filtres se place à sa droite et défile horizontalement (tous les filtres restent accessibles) */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){html[data-appli]:not(.lg-explore) body.acs-on .atp .l4-row{margin-left:calc(min(340px,42vw) + 8px - 12px + 10px)!important}}
+/* intégration 1-9 : champ de recherche de la carte : le contour de focus est porté par le cadre de la recherche (:focus-within) ;
+   le second contour du champ lui-même dessinait un double cadre décalé */
+.atp-search input:focus,.atp-search input:focus-visible{outline:none!important;box-shadow:none!important}
+/* téléphone en paysage : le compteur « N repères affichés » passait sous la vue Résultats / Filtres (le nombre y figure déjà) */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){body.l4-on .ac-n{visibility:hidden!important}}

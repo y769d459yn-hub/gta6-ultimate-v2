@@ -70,6 +70,8 @@
   const ROOT = '../', SV = (d, w = 20) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const IC = { pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', chev: '<path d="M9 6l6 6-6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', heart: '<path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/>', list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>', sl: '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>' };
   const sh = document.createElement('section'); sh.className = 'acs'; sh.hidden = true; sh.setAttribute('aria-label', 'Repères affichés'); document.body.append(sh);
+  // colonne du site sur ordinateur (hors plein écran) : la fiche est à côté de la carte, jamais dessus ; pas de niveau « réduit »
+  const colonneSite = () => !document.documentElement.dataset.appli && !document.documentElement.classList.contains('lg-explore') && matchMedia('(min-width:900px)').matches;
   let vue = '', grand = false, reduit = false; // trois niveaux : réduit, intermédiaire, développé (grand)
   const urlP = (u) => ROOT + (document.documentElement.dataset.appli ? String(u || '').replace(/\/$/, '/index.html') : String(u || '')); // site : adresses propres (canoniques)
   const regNom = (f) => { const r = C.atlas.feats().find((x) => x.label && x.id === f.region); return r ? r.nom : ''; };
@@ -267,7 +269,7 @@
       const zx0 = cote ? r.right - st.left : 0, zx1 = st.width, zy0 = y0; let zy1 = cote ? st.height : r.top - st.top;
       // barre de navigation du bas du site (tabbar), visible sur mobile : le repère ne doit pas rester dessous
       const tb = $('.tabbar'), rb = tb && getComputedStyle(tb).display !== 'none' ? tb.getBoundingClientRect() : null;
-      if (rb && rb.height && rb.top < st.bottom) zy1 = Math.min(zy1, rb.top - st.top);
+      if (rb && rb.height && rb.width > rb.height && rb.top < st.bottom) zy1 = Math.min(zy1, rb.top - st.top); // barre horizontale du bas seulement (sur grand écran, c'est une colonne à gauche)
       if (zy1 - zy0 < 36 || zx1 - zx0 < 60) return; // très petit paysage : on recentre tout de même dès 36 px de carte libre
       const [sx, sy] = C.atlas.toScreen(f.x, f.y), m = Math.min(28, (zy1 - zy0) / 2 - 2);
       if (sx >= zx0 + m && sx <= zx1 - m && sy >= zy0 + m && sy <= zy1 - m) return;
@@ -277,6 +279,7 @@
   }
   addEventListener('resize', () => garderVisible(), { passive: true });
   function rendu() {
+    if (reduit && colonneSite()) reduit = false;
     if (reduit) grand = false;
     sh.classList.toggle('acs-g', grand); sh.classList.toggle('acs-r', reduit);
     const niv = reduit ? 'réduite' : grand ? 'développée' : 'intermédiaire';
@@ -368,7 +371,7 @@
     sh.classList.remove('acs-drag'); sh.style.transform = '';
     if (!g.bouge) { glisse = null; return; }
     if (dy < -36) { if (reduit) reduit = false; else grand = true; rendu(); }
-    else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (!reduit) { reduit = true; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); }
+    else if (dy > 36) { if (grand) { grand = false; rendu(); } else if (!reduit && !colonneSite()) { reduit = true; rendu(); } else if (vue === 'rep') C.closePanel(); else montrer(false); }
     setTimeout(() => { glisse = null; }, 0); // le clic qui suit un glissement n'agit pas
   };
   sh.addEventListener('pointerup', finGlisse); sh.addEventListener('pointercancel', finGlisse);
@@ -376,7 +379,7 @@
   // déplacer la carte quand la fiche est à mi-hauteur : elle se réduit (le repère reste choisi et affiché) pour libérer la vue
   { const st = $('.atp-stage'); let p0 = null;
     if (st) { st.addEventListener('pointerdown', (e) => { p0 = e.isPrimary ? { x: e.clientX, y: e.clientY } : null; }, { passive: true });
-      st.addEventListener('pointermove', (e) => { if (!p0 || sh.hidden || reduit || grand || vue !== 'rep') return; if (Math.hypot(e.clientX - p0.x, e.clientY - p0.y) > 14) { p0 = null; reduit = true; rendu(); } }, { passive: true });
+      st.addEventListener('pointermove', (e) => { if (!p0 || sh.hidden || reduit || grand || vue !== 'rep' || colonneSite()) return; if (Math.hypot(e.clientX - p0.x, e.clientY - p0.y) > 14) { p0 = null; reduit = true; rendu(); } }, { passive: true });
       addEventListener('pointerup', () => { p0 = null; }, { passive: true }); } }
   // hauteur de la fiche publiée en variable CSS : les commandes de la carte restent juste au-dessus, jamais dessous
   new ResizeObserver(() => document.body.style.setProperty('--acs-h', (sh.hidden ? 0 : Math.round(sh.getBoundingClientRect().height)) + 'px')).observe(sh);
@@ -449,6 +452,9 @@
     // marquer les gestes volontaires ; la position n'est enregistrée qu'après eux
     const st = a.stage; const vouloir = () => { voulu = true; };
     st.addEventListener('pointerdown', vouloir, true); st.addEventListener('wheel', vouloir, { capture: true, passive: true });
+    // intégration 1-9 : un enregistrement pouvait tomber pendant un glissement commencé juste après un pincement (caméra pas encore
+    // déplacée) et clore le geste : la fin de chaque geste réarme donc l'enregistrement (position finale, après l'inertie)
+    addEventListener('pointerup', (e) => { if (st.contains(e.target)) voulu = true; }, true); addEventListener('pointercancel', (e) => { if (st.contains(e.target)) voulu = true; }, true);
     document.addEventListener('click', (e) => { if (e.target.closest('[data-z],[data-recentrer],.at-cl,.at-dot')) voulu = true; }, true);
     let k0 = ''; // enregistrement une fois la caméra immobile (après l'inertie ou le vol déclenché par le geste)
     setInterval(() => { if (!voulu || avant || document.querySelector('.atp-stage.is-drag')) return; const v = { x: a.cam.x, y: a.cam.y, s: a.cam.s }, k = [Math.round(v.x), Math.round(v.y), v.s.toFixed(4)].join();

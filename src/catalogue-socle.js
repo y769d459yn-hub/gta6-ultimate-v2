@@ -48,8 +48,15 @@
       const c = premier(); ecrireMode(o.rub, b.dataset.gfcMode); root.dataset.cmode = b.dataset.gfcMode;
       seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
       if (!reduit()) { root.classList.remove('gfc-fondu'); void root.offsetWidth; root.classList.add('gfc-fondu'); }
-      recaler(c);
+      recaler(c); garder(c);
     });
+    // intégration 1-9 : appareil lent : des vignettes qui finissent de se charger au-dessus de l'élément de tête le décalaient après
+    // les 5 images du recalage ; pendant 1,5 s, chaque chargement le recale, sauf si l'utilisateur fait lui-même défiler la page
+    let ancre = null, ancreFin = 0;
+    const lache = () => { ancre = null; };
+    const garder = (c) => { ancre = c; ancreFin = Date.now() + 1500; };
+    ['wheel', 'touchmove', 'keydown'].forEach((t) => addEventListener(t, lache, { passive: true, capture: true }));
+    root.addEventListener('load', () => { if (ancre && Date.now() < ancreFin) recaler(ancre, 0); else ancre = null; }, true);
 
     // ---------- favori (cœur) et possession sur chaque carte ----------
     const F = new Set(favs().map((x) => x.type + ':' + x.id)), T = trouves();

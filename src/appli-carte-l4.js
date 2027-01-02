@@ -757,7 +757,17 @@
     }, 30);
   };
   // colonne du site : dès qu'aucune fiche ni vue n'occupe la colonne, la zone visible y revient (sans prendre le focus)
-  new MutationObserver(() => { if (COL() && box.hidden) remplirCol(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  // intégration 1-9 : colonne de l'ordinateur : une fiche ouverte par l'utilisateur (toucher d'un repère ou d'un regroupement sur la carte,
+  // résultat de recherche, liste) remplace la vue « Zone visible » ; celle-ci masquait la fiche (visibility hidden sous l4-on) et le repère
+  // choisi restait sans fiche. La feuille de résultats que la carte met à jour seule (déplacement) ne ferme pas la zone.
+  let tapCarte = 0, pdx = 0, pdy = 0;
+  addEventListener('pointerdown', (e) => { pdx = e.clientX; pdy = e.clientY; }, true);
+  let tapZone = 0; // action commencée dans la vue elle-même (collecte, étape suivante…) : la vue reste ouverte
+  addEventListener('pointerup', (e) => { if (!e.target.closest) return; if (e.target.closest('.l4')) { tapZone = Date.now(); return; } if (e.target.closest('.atp-stage') && Math.hypot(e.clientX - pdx, e.clientY - pdy) < 10) tapCarte = Date.now(); }, true);
+  addEventListener('keydown', (e) => { if (e.target.closest && e.target.closest('.l4')) tapZone = Date.now(); }, true);
+  const zoneVersFiche = () => { if (COL() && !box.hidden && vue === 'zone' && Date.now() - tapZone > 1500) fermer(false); };
+  { const s1 = window.__CARTE_SEL; window.__CARTE_SEL = (f, o) => { const r = s1 ? s1(f, o) : undefined; zoneVersFiche(); return r; }; }
+  new MutationObserver(() => { if (document.body.classList.contains('acs-on') && Date.now() - tapCarte < 900) zoneVersFiche(); if (COL() && box.hidden) remplirCol(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   addEventListener('resize', () => { box.classList.toggle('l4-col', COL()); majColH(); if (COL()) remplirCol(); }, { passive: true });
   new MutationObserver(() => { if (panel.hidden) remplirCol(); if (panel.hidden && ses && ses.fiche) { ses.fiche = false; setTimeout(() => { if (ses && box.hidden) { ses.actif = true; ouvrirSuivi(); } }, 380); } }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
   { const v0 = window.__CARTE_VUE; window.__CARTE_VUE = () => { if (v0) v0(); surVue(); }; }

@@ -379,7 +379,7 @@
     return {
       cam, render, flyTo, fit, reset, select, zoomAt,
       zoomIn: () => zoomAt(fx(), fy(), 1.8), zoomOut: () => zoomAt(fx(), fy(), 1 / 1.8),
-      setPad(p) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },
+      setPad(p, o) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim && !(o && o.fixe)) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },
       setFilter(fn) { st.filter = fn; render(true); },
       setCommu(list) { st.commu = list; render(true); },
       showCommu(on) { st.showCommu = on; render(true); },

@@ -299,6 +299,12 @@
     if (colonne()) return { top: 20, bottom: 40, left: largeurCol() + 20, right: 76 };
     // téléphone en paysage : la fiche et les listes occupent la gauche (site et appli, lot 6.1)
     if (cote()) return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 6, bottom: 70, left: panel.hidden ? 10 : Math.round(Math.min(innerWidth * .46, 380)) + 16, right: 10 };
+    // intégration 1-9 : appli sur grand écran (≥ 900 px) : la fiche est une carte en bas à gauche, à côté du rail de navigation ;
+    // la zone utile de la carte est donc à sa droite (avant : marge de 430 px à droite, héritée de l'ancien panneau latéral droit,
+    // qui excluait du comptage « zone visible » et d'« Autour » des repères pourtant visibles)
+    const fa = document.querySelector('.acs'); // fiche visible (l'ancien panneau, à droite, reste masqué)
+    if (!mobile() && document.documentElement.dataset.appli && !panel.hidden && fa && !fa.hidden && getComputedStyle(fa).visibility !== 'hidden') { const pr = fa.getBoundingClientRect(), pg = page.getBoundingClientRect();
+      if (pr.width && pr.left < pg.left + pg.width / 2) return { top: (top.getBoundingClientRect().bottom - pg.top) + 10, bottom: 70, left: Math.max(10, Math.round(pr.right - pg.left) + 16), right: 76 }; }
     return { top: (top.getBoundingClientRect().bottom - page.getBoundingClientRect().top) + 10, bottom: mobile() ? 130 : 70, left: 10, right: mobile() ? 10 : (panel.hidden ? 70 : 430) };
   }
 
@@ -1225,6 +1231,11 @@
     countView();
     addEventListener('keydown', (e) => { if (e.key !== 'Escape' || e.target.closest('input, select')) return; if (!panel.hidden) closePanel(); else if (expl) explorer(false); legende(false); menuReg(false); });
     addEventListener('storage', (e) => { if (e.key === 'lg:favs' && opt.favs) applyFilter(); });
+    // intégration 1-9 : la barre du haut change de hauteur sans redimensionnement de la fenêtre (recherche et filtres sur une ligne en paysage,
+    // rangée de filtres repliée…) : la marge haute de la carte suit, sans déplacer la vue
+    // (appli sur grand écran : de même quand la fiche visible apparaît, disparaît ou change de taille)
+    if (window.ResizeObserver) { let kT = ''; const ro = new ResizeObserver(() => { const fa = document.querySelector('.acs'), r = fa && !fa.hidden ? fa.getBoundingClientRect() : null, k = Math.round(top.getBoundingClientRect().bottom) + '|' + (r ? [r.left, r.right].map(Math.round).join() : '');
+      if (k === kT) return; kT = k; if (innerWidth >= 900 || cote()) atlas.setPad(padding(), { fixe: true }); }); ro.observe(top); const fa = document.querySelector('.acs'); if (fa) ro.observe(fa); }
     let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { atlas.setPad(padding()); if (!panel.hidden) taillePanneau(panel.dataset.taille || 'moyen'); majCtrl(); }, 150); });
     majCtrl();
   }
