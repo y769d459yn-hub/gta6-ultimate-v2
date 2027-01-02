@@ -42,7 +42,7 @@
     // ---------- présentation : le premier élément visible reste en tête ----------
     const haut = () => Math.max(0, (document.querySelector('.topbar, header.site, .hdr') || { getBoundingClientRect: () => ({ bottom: 0 }) }).getBoundingClientRect().bottom);
     const premier = () => o.cartes().find((c) => !c.hidden && c.offsetParent && c.getBoundingClientRect().bottom > haut() + 40);
-    const recaler = (c, k = 4) => { if (!c || !c.offsetParent) return; window.scrollTo(0, window.scrollY + c.getBoundingClientRect().top - haut() - 16); if (k) requestAnimationFrame(() => recaler(c, k - 1)); };
+    const recaler = (c, k = 4, d = 16) => { if (!c || !c.offsetParent) return; window.scrollTo(0, window.scrollY + c.getBoundingClientRect().top - haut() - d); if (k) requestAnimationFrame(() => recaler(c, k - 1, d)); };
     seg.addEventListener('click', (e) => {
       const b = e.target.closest('[data-gfc-mode]'); if (!b || root.dataset.cmode === b.dataset.gfcMode) return;
       const c = premier(); ecrireMode(o.rub, b.dataset.gfcMode); root.dataset.cmode = b.dataset.gfcMode;
@@ -52,11 +52,11 @@
     });
     // intégration 1-9 : appareil lent : des vignettes qui finissent de se charger au-dessus de l'élément de tête le décalaient après
     // les 5 images du recalage ; pendant 1,5 s, chaque chargement le recale, sauf si l'utilisateur fait lui-même défiler la page
-    let ancre = null, ancreFin = 0;
+    let ancre = null, ancreFin = 0, ancreD = 16;
     const lache = () => { ancre = null; };
-    const garder = (c) => { ancre = c; ancreFin = Date.now() + 1500; };
+    const garder = (c, d = 16) => { ancre = c; ancreD = d; ancreFin = Date.now() + 1500; };
     ['wheel', 'touchmove', 'keydown'].forEach((t) => addEventListener(t, lache, { passive: true, capture: true }));
-    root.addEventListener('load', () => { if (ancre && Date.now() < ancreFin) recaler(ancre, 0); else ancre = null; }, true);
+    root.addEventListener('load', () => { if (ancre && Date.now() < ancreFin) recaler(ancre, 0, ancreD); else ancre = null; }, true);
 
     // ---------- favori (cœur) et possession sur chaque carte ----------
     const F = new Set(favs().map((x) => x.type + ':' + x.id)), T = trouves();
@@ -111,8 +111,18 @@
     // filtres du panneau + état propre au catalogue (o.etat / o.remettre : recherche, famille, tri quand ils ne sont pas dans l'adresse) ;
     // restauré seulement au retour sur la même adresse (retour depuis une fiche) : un lien partagé ou une autre recherche l'emportent
     const CLE = `gf:cat-etat:${o.rub}:${uid()}`;
-    const sauver = () => { if (ouvert) return; try { sessionStorage.setItem(CLE, JSON.stringify({ s: location.search, f: o.instantane(), x: o.etat ? o.etat() : null })); } catch (e) { /* stockage indisponible */ } };
-    try { const e = JSON.parse(sessionStorage.getItem(CLE) || 'null'); if (e && e.s === location.search) { if (e.x && o.remettre) o.remettre(e.x); if (e.f) o.restaurer(e.f); majBouton(); } } catch (e) { /* état illisible : ignoré */ }
+    // intégration 1-9 (02/01) : élément de tête mémorisé avec sa position. Appareil lent : le navigateur rétablissait le défilement
+    // avant que la présentation (galerie) et les vignettes soient en place, et le retour depuis une fiche arrivait des milliers de px plus bas
+    const cle = (c) => c && (c.dataset.id || (c.querySelector('a[href]') || { getAttribute: () => '' }).getAttribute('href'));
+    const sauver = () => { if (ouvert) return; try { const c = premier(); sessionStorage.setItem(CLE, JSON.stringify({ s: location.search, f: o.instantane(), x: o.etat ? o.etat() : null, t: c ? { id: cle(c), d: Math.round(c.getBoundingClientRect().top - haut()) } : null })); } catch (e) { /* stockage indisponible */ } };
+    try { const e = JSON.parse(sessionStorage.getItem(CLE) || 'null'); if (e && e.s === location.search) { if (e.x && o.remettre) o.remettre(e.x); if (e.f) o.restaurer(e.f); majBouton();
+        // retour depuis une fiche (même adresse) : l'élément de tête reprend sa place, y compris après le chargement des vignettes
+        const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+        if (e.t && e.t.id && nav.type === 'back_forward') {
+          const replacer = (k = 4) => { const c = o.cartes().find((x) => cle(x) === e.t.id); if (!c || !c.offsetParent) return; if (k === 4) garder(c, e.t.d); recaler(c, 0, e.t.d); if (k) requestAnimationFrame(() => replacer(k - 1)); };
+          requestAnimationFrame(() => replacer());
+          addEventListener('pageshow', (ev) => { if (ev.persisted) replacer(); }, { once: true });
+        } } } catch (e) { /* état illisible : ignoré */ }
     let tS = 0; const plus = () => { clearTimeout(tS); tS = setTimeout(sauver, 150); };
     ['input', 'change', 'click'].forEach((t) => document.addEventListener(t, plus, true)); addEventListener('pagehide', sauver); addEventListener('gfc:etat', sauver);
     return { majBouton, sauver };
