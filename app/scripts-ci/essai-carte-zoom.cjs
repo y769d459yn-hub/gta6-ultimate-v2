@@ -13,13 +13,18 @@ async function essaiZoom(page, base, journal = console.log, relancer) {
   const cam = (p) => p.evaluate(() => { const c = window.__CARTE.atlas.cam; return { x: c.x, y: c.y, s: c.s }; });
   let cdp = await page.context().newCDPSession(page);
   const T = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y, id]) => ({ x, y, id })) });
-  const centre = () => page.evaluate(() => { const r = document.querySelector('.atp-stage').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height * 0.45]; });
+  // point de pincement : le plus proche du point d'origine (centre, 45 % de la hauteur) où la carte est réellement libre sur ±65 px
+  // horizontalement (écart des doigts) et ±20 px verticalement ; à défaut, le point d'origine (le geste échoue alors : défaut réel)
+  const centre = () => page.evaluate(() => { const r = document.querySelector('.atp-stage').getBoundingClientRect(), x0 = r.left + r.width / 2, y0 = r.top + r.height * 0.45;
+    const libre = (x, y) => { const e = document.elementFromPoint(x, y); return !!e && !!e.closest('.atp-stage') && !e.closest('.acs, .atp-top, .atp-ctrl, .tabbar, button, a, input, .l4, .l4-bas, .l4-row'); };
+    let b = null; for (let y = r.top + 24; y < r.bottom - 24; y += 6) for (let x = r.left + 70; x < r.right - 70; x += 6) if (libre(x, y) && libre(x - 65, y) && libre(x + 65, y) && libre(x, y - 20) && libre(x, y + 20)) { const d = (x - x0) ** 2 + (y - y0) ** 2; if (!b || d < b[2]) b = [x, y, d]; }
+    return b ? [b[0], b[1]] : [x0, y0]; });
   // disposition à l'écran (repères et groupes visibles) et chevauchements : deux pastilles qui se recouvrent de plus de la moitié
   const etat = () => page.evaluate(() => {
     const L = [...document.querySelectorAll('.at-layer .at-cl, .at-layer .at-dot')].map((e) => { const b = e.getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height / 2, r: Math.min(b.width, b.height) / 2, n: (e.querySelector('b') || {}).textContent || '1' }; })
       .filter((q) => q.x > 0 && q.y > 0 && q.x < innerWidth && q.y < innerHeight);
     let sup = 0; for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) if (Math.hypot(L[i].x - L[j].x, L[i].y - L[j].y) < Math.min(L[i].r, L[j].r)) sup++;
-    return { n: L.length, sup, sig: L.map((q) => `${Math.round(q.x / 4)},${Math.round(q.y / 4)},${q.n}`).sort().join(';') };
+    return { n: L.length, sup, pts: L.map((q) => [q.x, q.y, String(q.n)]), sig: L.map((q) => `${Math.round(q.x / 4)},${Math.round(q.y / 4)},${q.n}`).sort().join(';') };
   });
   // disposition qu'aurait la carte si elle était recalculée maintenant (même caméra)
   const neuf = () => page.evaluate(() => { window.__CARTE.atlas.render(true); }).then(etat);
@@ -60,7 +65,13 @@ async function essaiZoom(page, base, journal = console.log, relancer) {
   // ===== 2. zoom =====
   await page.evaluate(() => { sessionStorage.clear(); }); await ouvrir(page);
   await page.evaluate(() => { const C = window.__CARTE; Object.keys(C.cats).forEach((k) => C.sel.add(k)); C.state.vide = false; C.applyFilter(); if (C.closePanel) C.closePanel(); }); await att(500);
-  const ecart = async (lib) => { const a = await etat(), b = await neuf(); ok(a.sig === b.sig, `${lib} : disposition à jour (${a.n} pastilles, ${b.n} attendues)`); };
+  // intégration 1-9 : l'ancienne signature arrondissait les positions à une grille de 4 px ; un écart de 0,2 px de part et d'autre
+  // d'une limite de la grille comptait comme une disposition différente. Même tolérance (4 px), sans effet de grille : chaque pastille
+  // affichée doit correspondre à une pastille recalculée (même libellé, à 4 px au plus), et réciproquement.
+  const apparie = (A, B) => { const u = new Set(); return A.every((p) => { const j = B.findIndex((q, k) => !u.has(k) && q[2] === p[2] && Math.abs(q[0] - p[0]) <= 4 && Math.abs(q[1] - p[1]) <= 4); if (j < 0) return false; u.add(j); return true; }); };
+  const ecart = async (lib) => { const a = await etat(), b = await neuf(); const d = a.pts.length === b.pts.length && apparie(a.pts, b.pts) && apparie(b.pts, a.pts);
+    const ex = d ? '' : ' ; écart max ' + Math.max(0, ...a.pts.map((p) => Math.min(...b.pts.filter((q) => q[2] === p[2]).map((q) => Math.hypot(q[0] - p[0], q[1] - p[1])), 1e9))).toFixed(1) + ' px';
+    ok(d, `${lib} : disposition à jour (${a.n} pastilles, ${b.n} attendues${ex})`); };
   // a) pincement long vers l'arrière, doigts encore posés : les groupes doivent se recomposer pendant le geste
   await page.evaluate(() => { const A = window.__CARTE.atlas; A.setVue({ x: A.cam.x, y: A.cam.y, s: A.cam.s * 4 }); }); await att(500);
   await pince(0.3, 24, 20, true); await att(250);
@@ -106,10 +117,10 @@ if (require.main === module) {
   (async () => {
     const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path');
     const racine = path.resolve(www), types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-    const srv = http.createServer((q, r) => { let f = path.join(racine, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html'; fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); }).listen(8152);
+    const srv = http.createServer((q, r) => { let f = path.join(racine, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html'; fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); }).listen(0);
     const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: +W, height: +H }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
     if (hl) await c.route(/^https?:\/\/(?!localhost)/, (r) => r.abort('internetdisconnected')); // hors ligne : rien hors de l'appli
     await c.addInitScript(() => { try { localStorage.setItem('gf:bienvenue', '1'); } catch (e) {} });
-    let pg = await c.newPage(); const r = await essaiZoom(pg, 'http://localhost:8152/', console.log, async () => { await pg.close(); pg = await c.newPage(); return pg; }); console.log(r.ko ? `${r.ko} échec(s)` : 'tout est conforme'); await b.close(); srv.close(); process.exit(r.ko ? 1 : 0);
+    let pg = await c.newPage(); const r = await essaiZoom(pg, `http://localhost:${srv.address().port}/`, console.log, async () => { await pg.close(); pg = await c.newPage(); return pg; }); console.log(r.ko ? `${r.ko} échec(s)` : 'tout est conforme'); await b.close(); srv.close(); process.exit(r.ko ? 1 : 0);
   })();
 }

@@ -1,0 +1,74 @@
+/* lot 6 : carte du site avec le panneau commun de l'appli (appli-carte*.js/css). Règles du site seulement : l'appli
+   (html[data-appli]) charge la même page sans ces règles. Ordinateur : colonne de travail à gauche, carte fluide à droite. */
+html:not([data-appli]){--col:clamp(380px,28vw,420px);--colh:136px;--c-bg:#090F17;--c-s2:#151E29;--c-sep:#27323F;--c-tx:#F9FBFE;--c-tx2:#B6C1CF;--c-ac:#16E6CD}
+/* téléphone et tablette en portrait : navigation mobile du site conservée, feuille basse au-dessus de la barre d'onglets */
+@media (max-width:899px){
+  html:not([data-appli]) .l4,html:not([data-appli]) .acs{bottom:calc(env(safe-area-inset-bottom,0px) + 76px)}
+}
+/* ordinateur et tablette en paysage : colonne de travail */
+@media (min-width:900px){
+  html:not([data-appli]) .atp::before{content:"";position:absolute;z-index:4;left:0;top:0;bottom:0;width:var(--col);background:var(--c-bg);border-right:1px solid var(--c-sep);pointer-events:none}
+  html:not([data-appli]) .atp .atp-top{left:20px;top:16px;width:calc(var(--col) - 40px);max-width:none;right:auto}
+  html:not([data-appli]) .l4,html:not([data-appli]) body.l4-haut .l4,html:not([data-appli]) .acs{left:0!important;right:auto!important;top:calc(var(--top-h,60px) + var(--colh))!important;bottom:0!important;width:var(--col)!important;max-height:none!important;border-radius:0!important;border:0!important;border-top:1px solid var(--c-sep)!important;box-shadow:none!important;background:var(--c-bg)!important;transform:none;flex-direction:column!important;flex-wrap:nowrap!important}
+  html:not([data-appli]) .l4.l4-col .l4-pr{display:none}
+  html:not([data-appli]):not(.lg-explore) .acs [data-acs-niv]{display:none!important} /* colonne du site : la fiche ne recouvre jamais la carte, « Réduire » n'a pas d'objet (gardé en plein écran) */
+  html:not([data-appli]) .l4.l4-col .l4-c{padding:16px 20px 0}
+  html:not([data-appli]) .atp-panel{left:0!important;right:auto!important;top:var(--colh)!important;bottom:0!important;width:var(--col)!important;max-height:none!important;border-radius:0!important;border:0!important;border-top:1px solid var(--c-sep)!important;background:var(--c-bg)!important}
+  html:not([data-appli]) .l4-bas{display:none!important}
+  html:not([data-appli]) .at-attrib--page{left:calc(var(--col) + 16px)!important;bottom:16px!important;right:auto!important}
+  html:not([data-appli]) .atp-ctrl,html:not([data-appli]) .has-panel .atp-ctrl{display:grid!important;right:20px!important;bottom:24px!important}
+  html:not([data-appli]) .l4-pied{bottom:0}
+  /* la colonne ne couvre pas la carte : le crédit du fond reste toujours affiché */
+  html:not([data-appli]) body.l4-on .at-attrib,html:not([data-appli]) body.acs-on .at-attrib,html:not([data-appli]) body.acs-on .at-attrib--page,html:not([data-appli]) body.acs-full .at-attrib--page{visibility:visible!important}
+}
+/* lot 6 · 03 : plein écran (site et appli) : la carte seule ; la colonne s'efface, la collecte en cours reste en carte flottante */
+.lg-quit{display:none}
+html.lg-explore .lg-quit{position:fixed;z-index:60;top:calc(env(safe-area-inset-top,0px) + 12px);left:max(12px,env(safe-area-inset-left,0px));display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 18px 0 12px;border-radius:99px;border:1px solid #27323F;background:#090F17;color:#F9FBFE;font:700 15px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+html.lg-explore .lg-quit:focus-visible{outline:2px solid #16E6CD;outline-offset:2px}
+html.lg-explore .atp .atp-top{display:none}
+html.lg-explore .l4-row{display:none!important}
+@media (min-width:900px){
+  html.lg-explore:not([data-appli]) .atp::before{display:none}
+  html.lg-explore:not([data-appli]) .l4[data-vue=zone]{display:none!important}
+  html.lg-explore:not([data-appli]) .l4,html.lg-explore:not([data-appli]) .acs{top:auto!important;bottom:16px!important;left:16px!important;width:400px!important;max-height:min(60vh,560px)!important;border-radius:22px!important;border:1px solid #27323F!important;box-shadow:0 12px 34px rgba(0,0,0,.5)!important}
+  html.lg-explore:not([data-appli]) .at-attrib--page{left:432px!important}
+}
+html.lg-explore .atp-info{display:none}
+/* lot 6 : site sur téléphone (en-tête et barre d'onglets du site gardés) : la fiche défile en elle-même et laisse toujours
+   voir le repère choisi au-dessus d'elle (essai 320 × 568 : le repère restait sous la fiche) */
+@media (max-width:899px){html:not([data-appli]) .acs:not(.acs-g){max-height:max(220px,calc(100dvh - var(--top-h,60px) - 76px - 210px - env(safe-area-inset-bottom,0px)));overflow-y:auto;overscroll-behavior:contain}}
+/* lot 6 : site sur téléphone en paysage : fiche et panneau dans une colonne à droite, la carte et la recherche à gauche */
+/* téléphone en paysage : même disposition que l'appli (lot 6.1) — fiche et listes à gauche, carte libre à droite, commandes à droite */
+@media (max-width:899px) and (orientation:landscape) and (max-height:520px){
+  html:not([data-appli]) .acs{right:auto!important;left:max(8px,env(safe-area-inset-left,0px))!important;top:calc(var(--top-h,60px) + 8px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 72px)!important;width:min(46vw,380px)!important;max-height:none!important;border-radius:20px!important;border:1px solid #27323F!important}
+  html:not([data-appli]) .acs.acs-r{bottom:auto!important}
+/* fiche réduite : la carte ne garde que l'en-tête (plus de grand cadre vide) */
+  html:not([data-appli]) body.acs-on .atp .atp-top{left:calc(min(46vw,380px) + 20px);right:auto;width:calc(100vw - min(46vw,380px) - 100px);max-width:none}
+  html:not([data-appli]) .atp .atp-ctrl,html:not([data-appli]) .atp.has-panel .atp-ctrl,html:not([data-appli]) body.acs-on .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl,html:not([data-appli]) body.l4-on .atp .atp-ctrl{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 80px)!important;right:max(12px,env(safe-area-inset-right,0px))!important}
+}
+@media (min-width:900px){html:not([data-appli]) .l4-row{flex-wrap:wrap;overflow:visible;row-gap:8px}}
+@media (min-width:900px){html:not([data-appli]) body .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp .atp-ctrl,html:not([data-appli]) body.acs-on .atp.has-panel .atp-ctrl,html:not([data-appli]) body.l4-on .atp .atp-ctrl{display:grid!important;top:auto!important;right:20px!important;bottom:24px!important}}
+html:not([data-appli]){--l4-haut:calc(var(--top-h,60px) + 8px)}
+/* intégration 1-9 : site, téléphone en paysage, fiche ouverte : la recherche (réduite à sa loupe) et les filtres partagent une seule ligne,
+   ce qui rend ~55 px de carte ; la recherche reprend toute sa largeur dès que son champ reçoit le focus ou contient du texte (le focus d’un filtre ne change rien : le toucher reste sur le bouton) */
+@media (max-width:899px) and (orientation:landscape) and (max-height:520px){
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)){display:flex;align-items:center;gap:8px}
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .atp-sbar{flex:0 0 48px;width:48px;min-width:48px;overflow:hidden;border-radius:999px}
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .atp-search input::placeholder{color:transparent}
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .atp-sugg{display:none!important}
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .l4-row{flex:1 1 auto;min-width:0;padding:0}
+}
+/* ligne compacte très étroite (< 740 px) : « Filtres » n'est plus épinglé à gauche, sinon il recouvrait « À trouver » (ligne de ~170 px) ;
+   tous les filtres défilent ensemble et chacun peut être entièrement amené sous le doigt */
+@media (max-width:739px) and (orientation:landscape) and (max-height:520px){
+  html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .l4-chip--f{position:relative;left:auto}
+}
+/* intégration 1-9 (02/01) : téléphone en paysage (≤ 520 px de haut), site. Dans la fenêtre de résultats et de filtres (172 px de haut
+   à 568 × 320, entre la barre du site et la barre d'onglets), l'en-tête figé de 93 px recouvrait les résultats : aucun n'était visible ni
+   touchable (défaut déjà présent avant les lots 7-9). Même emplacement et même largeur qu'avant (barre de recherche et onglets dégagés) :
+   en-tête compact qui défile avec la liste. */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){
+  html:not([data-appli]) .l4-h{position:static;padding:2px 0 6px}
+  html:not([data-appli]) .l4-h h2{font-size:20px;line-height:1.15}
+  html:not([data-appli]) .l4-s{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}

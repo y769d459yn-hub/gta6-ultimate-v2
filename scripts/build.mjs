@@ -342,6 +342,9 @@ const ACTUS = read('actualites.json').sort((a, b) => b.date.localeCompare(a.date
 // date de mise à jour affichée (pied de page, plan du site) : la plus récente entre site.json, les actualités et l'administration
 site.majLe = [site.majLe, ...ACTUS.map((x) => x.date), ...ADMIN_ROWS.map((r) => String(r.maj || '').slice(0, 10))].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= new Date().toISOString().slice(0, 10)).sort().pop();
 const CARTE = read('carte.json');
+// indices courts par repère (refonte des fiches du 31/12) : facultatifs, rétrocompatibles (sans le fichier : aucun champ ajouté)
+const RAPPROCHEES = fs.existsSync(path.join(ROOT, 'data', 'carte-photos-rapprochees.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'carte-photos-rapprochees.json'), 'utf8')).reperes : {};
+const INDICES = fs.existsSync(path.join(ROOT, 'data', 'carte-indices.json')) ? (read('carte-indices.json').indices || {}) : {};
 const M = site.marque;
 const ACCUEIL = read('accueil.json');
 const DOSSIERS = fs.existsSync(path.join(ROOT, 'data', 'dossiers.json')) ? read('dossiers.json').dossiers : [];
@@ -1503,7 +1506,7 @@ function blocOu({ nom, R, lieux, texte, lien, fiab, etapes, fav, signaler, conse
   const connu = lieux.length || texte;
   const plusieurs = lieux.length > 1;
   const spoil = (s) => /chapitre|«|mission/i.test(s);
-  const carteLieu = (f, i) => `<li class="veh-location"><span class="veh-location-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><div class="veh-location-body"><b>${esc(titreLieuVeh(f, nom))}</b>${f.properties.zone ? `<span class="veh-location-zone">${icon('pin')}${esc(f.properties.zone)}</span>` : ''}<small>${esc(natureLieu(f))}</small>${f.properties.desc && f.properties.desc !== texte ? `<p>${esc(f.properties.desc)}</p>` : ''}<a class="btn veh-location-map" href="${R}carte/?focus=${esc(f.properties.id)}" aria-label="Voir ${esc(f.properties.nom)} sur la carte">${icon('map')}Voir sur la carte</a></div></li>`;
+  const carteLieu = (f, i) => `<li class="veh-location"><span class="veh-location-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><div class="veh-location-body"><b>${esc(titreLieuVeh(f, nom))}</b>${f.properties.zone ? `<span class="veh-location-zone">${icon('pin')}${esc(f.properties.zone)}</span>` : ''}<small>${esc(natureLieu(f))}</small>${f.properties.desc && f.properties.desc !== texte ? `<p>${esc(prudentV(f, f.properties.desc))}</p>` : ''}<a class="btn veh-location-map" href="${R}carte/?focus=${esc(f.properties.id)}" aria-label="Voir ${esc(f.properties.nom)} sur la carte">${icon('map')}Voir sur la carte</a></div></li>`;
   return `<section class="ou-veh" id="ou" aria-labelledby="ou-t">
     <h2 id="ou-t" class="h3">${icon('pin')}Où le trouver ?</h2>
     ${connu ? `<p class="ou-fiab">${badge(fiab.statut)}<small>${esc(fiab.texte)}</small></p>` : `<p class="ou-fiab"><span class="badge b-a-verifier">${icon('question')}Emplacement à vérifier</span></p>`}
@@ -2152,12 +2155,12 @@ const UN = { 'Supercars': 'Supercar', 'Sportives': 'Sportive', 'Sportives classi
     <div class="vvar-list">${FAMV.map((f) => { const xs = f.fiches.map((s) => { const x = CATALOGUE.vehicules.find((y) => y.slug === s) || VEHICULES.find((y) => y.slug === s) || { slug: s, nom: s }; const im = x.img && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', x.img)) ? `catalogue-mini/${x.img}` : x.img ? `catalogue/${x.img}` : ''; return { s, nom: x.nom || s, im }; });
       return `<details class="vvar-f" data-fam="${f.id}"><summary><b>${esc(f.nom)}</b><small>${xs.length} versions</small></summary><ul>${xs.map((x) => `<li><a href="${R}vehicules/${x.s}/">${x.im ? `<img src="${R}${x.im}" alt="" loading="lazy" decoding="async" width="160" height="90">` : `<span class="vvar-nophoto">${icon('car')}</span>`}<span>${esc(x.nom)}${attTxt(x.s) ? `<small>${esc(attTxt(x.s))}</small>` : ''}</span></a></li>`).join('')}</ul></details>`; }).join('')}</div>
   </section>` : ''}
-  <p class="empty" data-vempty hidden>${icon('search')}Aucun véhicule ne correspond. <button class="lnk" type="button" data-vclear>Effacer les filtres</button></p>
+  <p class="empty" data-vempty hidden>${icon('search')}Aucun véhicule ne correspond. <button class="lnk" type="button" data-vclear data-vgarder>Effacer les filtres</button> <button class="lnk" type="button" data-vq>Effacer la recherche</button></p>
   <p class="note veh-sources">${icon('info')}<span>${sansLiens(`Liste et caractéristiques : <a href="https://www.gtabase.com/fr/gta-6/vehicules/" target="_blank" rel="noopener">GTABase</a> et <a href="https://gta6guide.fr/gta-6/vehicules" target="_blank" rel="noopener">gta6guide.fr</a>, recoupées avec GTA Wiki. Emplacements : repères de la carte (Open GTA 6 Map et GTA Wiki, relevés par la communauté). Photos : Rockstar Games (via GTABase, GTA Wiki) et gta6guide.fr, choisies parmi les plus nettes.`)}</span></p>
   <a class="btn btn--wide" href="${R}carte/?cat=vehicules">${icon('map')}Voir tous les véhicules sur la carte</a>
 </section>`;
   const aConfirmer = [...VEHICULES, ...CATALOGUE.vehicules].filter((y) => (VERIF[y.slug] || {}).statut !== 'confirme').length;
-  emit(p, layout({ p, title: 'Véhicules GTA 6 : liste, photos et emplacements', desc: `${total} véhicules de GTA 6 recensés (dont ${GEL_COLL._vehicules_a_confirmer ?? aConfirmer} encore à confirmer), avec photo quand elle existe. ${GEL_COLL._vehicules_ou ?? nbOu} ont un emplacement relevé par les joueurs, à ouvrir sur la carte.`, body, cls: 'p-list', scripts: ['catalogue.js'], crumbs: [['Accueil', ''], ['Véhicules', 'vehicules/']] }));
+  emit(p, layout({ p, title: 'Véhicules GTA 6 : liste, photos et emplacements', desc: `${total} véhicules de GTA 6 recensés (dont ${GEL_COLL._vehicules_a_confirmer ?? aConfirmer} encore à confirmer), avec photo quand elle existe. ${GEL_COLL._vehicules_ou ?? nbOu} ont un emplacement relevé par les joueurs, à ouvrir sur la carte.`, body, cls: 'p-list', scripts: ['catalogue-socle.js', 'catalogue.js'], styles: ['catalogue-socle.css'], crumbs: [['Accueil', ''], ['Véhicules', 'vehicules/']] }));
 }
 // ---------- FICHE VÉHICULE, NOUVELLE PRÉSENTATION (déploiement progressif : seulement les fiches listées) ----------
 // rendue après le calcul de fiabilité des repères (noterVehicules) ; mêmes titre, description, données structurées et liens que l'ancienne
@@ -2165,6 +2168,12 @@ const FICHES_V2_CAT = fs.existsSync(path.join(ROOT, 'data', 'fiches-v2.json')) ?
 const FICHE_V2 = new Set(['pegassi-infernus', 'bravado-gauntlet-hellfire', 'pegassi-tempesta', 'maibatsu-penumbra-ff', 'bombora-s23', 'grotti-cheetah-95', 'pfister-comet-s2', ...Object.keys(FICHES_V2_CAT)]);
 const V2_A_FAIRE = [];
 const FI_TXT = { confirme: 'Confirmé', probable: 'Probable', approx: 'Approximatif', nonverif: 'Non vérifié' };
+// complément 7-9 (8) : une apparition n'est jamais présentée comme garantie sans confirmation (même règle que la carte, src/carte.js prudent) :
+// « à coup sûr », « toujours »… tirés d'un repère non confirmé deviennent une indication des joueurs
+const PRUDENT_RE = /coup s[ûu]r|toujours|garanti|syst[ée]matique|always|guaranteed/i;
+// une négation (« pas toujours présente », « non systématique ») est déjà prudente : elle n'est pas préfixée
+const NEGATION_RE = /\b(?:pas|non)\s+(?:toujours|syst[ée]matique(?:ment)?|garanti(?:e|s|es)?)/gi;
+const prudentV = (f, x) => (x && PRUDENT_RE.test(x.replace(NEGATION_RE, '')) && f && f.properties && f.properties.fi !== 'confirme' && f.properties.statut !== 'teste' ? `Selon les joueurs, non vérifié : ${x.charAt(0).toLowerCase()}${x.slice(1)}` : x);
 // statut du repère, avec les mêmes mots et la même définition que la légende de la carte
 const FI_ST = { confirme: 'verifie', probable: 'probable', approx: 'nonconf', nonverif: 'nonverif' };
 const repereSt = (f) => STATUTS_CARTE.find((x) => x.id === (FI_ST[f.properties.fi] || 'nonverif'));
@@ -2230,7 +2239,7 @@ function ficheV2(v, { p, R, c, l, onM, liens = [] }) {
     <ul>${autres.map((f, i) => { const [g, gt] = genre(f); const d = f.properties.desc && f.properties.desc !== v.emplacement ? traduit(f.properties.desc) : ''; return `<li class="vf-sig" id="sig-${esc(f.properties.id)}">
       ${pvImg(f.properties.id) && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', pvImg(f.properties.id))) ? `<img class="vf-sig-ph" src="${R}carte-mini/${pvImg(f.properties.id)}" alt="${esc(f.properties.nom)}" width="192" height="108" loading="lazy" decoding="async">` : ''}<p class="vf-sig-t"><span class="veh-location-n" aria-hidden="true">${String(i + (principal ? 2 : 1)).padStart(2, '0')}</span><b>${esc(traduit(titreLieuVeh(f, v.nom)))}</b><span class="vf-genre vf-genre--${g}">${esc(gt)}</span></p>
       <p class="vf-sig-m">${f.properties.zone ? `${icon('pin')}${esc(f.properties.zone)} · ` : ''}${esc(statutF(f))}</p>
-      <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(d)}` : ''}</p>
+      <p class="vf-sig-d">${esc(natureLieu(f))}${d ? ` — ${esc(prudentV(f, d))}` : ''}</p>
       <p class="vf-sig-s"><a class="btn veh-location-map" href="${R}carte/?focus=${f.properties.id}">${icon('map')}Voir sur la carte</a></p>
     </li>`; }).join('')}</ul><p class="veh-location-sources muted small">Sources des signalements : ${[...new Set(autres.map(sourceLieu))].map(esc).join(' · ')}</p>
   </details>` : ''}
@@ -3072,7 +3081,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
   for (const a of D.armes) {
     const pose = (id, img, note) => { const f = mapIndex[id]; if (f && img && !f.properties.img && ['Arme au sol', 'Arme unique'].includes(f.properties.sous)) Object.assign(f.properties, { img, imgCredit: PHA.credit.replace(/^Photos?\s*:\s*/, ''), ...(note ? { imgNote: note } : {}) }); };
     for (const v of a.variantes || []) for (const id of v.carte || []) pose(id, photoV(v.id));
-    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle standard');
+    for (const id of auSol(a)) pose(id, photo(a.id), 'Modèle de référence'); // complément 7-9 (9) : photo du modèle, jamais présentée comme la variante
   }
   const CMP = Object.fromEntries(D.armes.map((a) => [a.id, { n: a.nom, f: a.famille, u: url(a), p: prixMin(a) || null, s: stats(a.id), c: !chargeurConteste(a.id) && a.fiche && a.fiche.chargeur || null, fb: a.fiche && a.fiche.fabricant || null, m: a.fiche && a.fiche.modifiable || null, ph: photo(a.id) }]));
   const parType = Object.keys(TYPES_V).map((t) => [t, VAR.filter((v) => v.type === t)]).filter(([, l]) => l.length);
@@ -3132,7 +3141,7 @@ if (fs.existsSync(path.join(ROOT, 'data', 'armes.json'))) {
     if (m && (+m[1] !== nA || +m[3] !== nV)) console.warn(`⚠ armes/ : la description préparée annonce ${m[1]} armes${m[2] || ''} et ${m[3]} variantes, les données en comptent ${nA} et ${nV}`);
   }
   const descArmes = (GEL.apres_gel && GEL.apres_gel.appliquer && GEL.apres_gel.description_proposee) || GEL.description || descSEO(`Les ${D.armes.length} armes de GTA 6 par famille : prix, boutiques, ${nUniq} armes uniques sur la carte et suivi des armes obtenues.`);
-  emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['armes.js'], styles: ['armes.css'], crumbs: [['Accueil', ''], ['Armes', p]],
+  emit(p, layout({ p, title: GEL.titre || 'Armes GTA 6 : liste complète, prix et boutiques', desc: descArmes, body, cls: 'p-list p-armes', scripts: ['catalogue-socle.js', 'armes.js'], styles: ['armes.css', 'catalogue-socle.css'], crumbs: [['Accueil', ''], ['Armes', p]],
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
       { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Armes de GTA 6', numberOfItems: FICHES.length, itemListElement: FICHES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/${url(a)}`, name: a.nom })) }] }));
 
@@ -3481,7 +3490,7 @@ const STATUTS_CARTE = [
   <p><a class="atp-info-top" href="#main">${icon('map')}Revenir à la carte</a></p>
 </section>`;
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Carte interactive de GTA 6', url: site.url + '/carte/', applicationCategory: 'GameApplication', operatingSystem: 'Web', inLanguage: 'fr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, description: `Carte de Leonida avec ${nbRep} repères classés en ${CC.length} catégories. Positions signalées par les joueurs, fiabilité indiquée pour chaque point.` }];
-  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 interactive et gratuite en français : plus de ${nbArrondi} lieux de Leonida, véhicules rares, coffres et codes, armes, flamants roses, collections à cocher.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['atlas.js', 'carte.js'], styles: ['atlas.css'] }));
+  emit(p, layout({ p, title: 'Map GTA 6 : carte interactive en français', desc: `Map GTA 6 interactive et gratuite en français : plus de ${nbArrondi} lieux de Leonida, véhicules rares, coffres et codes, armes, flamants roses, collections à cocher.`, body, schema: [...schema, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site.url + '/' }, { '@type': 'ListItem', position: 2, name: 'Carte', item: site.url + '/carte/' }] }], cls: 'p-atlas', v2: true, scripts: ['carte-pictos.js', 'atlas.js', 'carte.js', 'appli-carte.js', 'appli-carte-l4.js'], styles: ['atlas.css', 'appli-carte.css', 'appli-carte-l4.css', 'carte-site.css'] }));
 }
 
 // ---------- LIEUX ----------
@@ -4226,7 +4235,8 @@ function regleOk(r, p) {
   if (r.lieux && p.cat === 'lieux') return true;
   return false;
 }
-const subsDe = (c, p, seul) => { const L = c.sous.filter((s) => s.r && (!seul || s.r.dossier) && regleOk(s.r, p)); return L.filter((s) => !(s.r.sauf && L.some((x) => x.id === s.r.sauf))).map((s) => s.id); };
+// r.defaut : sous-catégorie « Autres … » des repères qu'aucune autre sous-catégorie ne retient (aucun repère hors filtre)
+const subsDe = (c, p, seul) => { const L = c.sous.filter((s) => s.r && (!seul || s.r.dossier) && regleOk(s.r, p)); const R = L.filter((s) => !(s.r.sauf && L.some((x) => x.id === s.r.sauf))).map((s) => s.id); const df = !seul && !R.length && c.sous.find((s) => s.r && s.r.defaut); return df ? [df.id] : R; };
 // propriétés de sortie : nouvelle catégorie (cat), sous-catégories (sc), autres catégories où le repère apparaît aussi (tg), rareté (rar)
 function carteClasse(p) {
   const cat = carteCat(p), out = { cat };
@@ -4457,7 +4467,9 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   if (DOUBLONS.noms[p.id] && DOUBLONS.noms[p.id] !== p.nom) { p.vo = p.vo || p.nom; p.nom = DOUBLONS.noms[p.id]; }
   const vj = VJ[p.id]; if (vj) { p.statut = 'teste'; if (p.fi) p.fi = 'confirme'; p.dv = vj.date; p.vj = vj.note || ''; delete p.hv; }
   const pl = PHOTOS_LIEUX[p.id]; if (pl && !p.img) { p.img = `photos-lieux/${pl.fichier}`; p.imgNote = `${pl.legende} · photo officielle du lieu`; p.imgCredit = pl.credit; p.imgT = 'lieu'; } if (GL_LIEUX[p.id]) p.gl = GL_LIEUX[p.id];
-  const ig = ILLU_GAR[p.id]; if (ig && !p.img) { p.img = `illustrations-garages/${ig.fichier}`; p.imgNote = 'Illustration IA – aspect du lieu non vérifié (pas une capture du jeu)'; p.imgT = 'illustration'; }
+  // lot 6.1 (décision du propriétaire, 01/01/2027) : les illustrations IA des garages ne sont plus associées aux fiches de localisation de la carte (pictogramme) ; elles restent un visuel décoratif signalé sur les pages des garages
+  // photo déjà publiée rapprochée d'un repère sans image (data/carte-photos-rapprochees.json, contrôle visuel)
+  const rp = RAPPROCHEES[p.id]; if (rp && !p.img && fs.existsSync(path.join(ROOT, 'src', rp.img))) { p.img = rp.img; p.imgT = rp.imgT === 'exacte' ? 'exacte' : 'modele'; p.imgCredit = rp.img.startsWith('photos/armes/') ? 'GTABase' : PV.credit; if (rp.imgT !== 'exacte') p.imgNote = p.cat === 'armes' ? 'Modèle de référence' : 'Photo du modèle standard'; } // complément 7-9 (9) : armes
   // photo écartée au contrôle visuel (data/photos-variantes.json « sans_photo_exacte ») : pictogramme, même pour un repère de fiche
   if (p.img && PV.sans_photo_exacte[p.id]) { delete p.img; delete p.imgCredit; delete p.imgS; p.imgT = 'aucune'; p.imgNote = 'Photo exacte de cette version : recherche en cours'; }
   // miniature du repère (armes, véhicules) : réduction de la photo de la fenêtre (tools/carte_mini.py), seulement si
@@ -4465,6 +4477,8 @@ const featsCarte = features.map((f) => { const p = { ...f.properties, ...carteCl
   if (p.img && fs.existsSync(path.join(ROOT, 'src', 'carte-mini', p.img)) && (p.cat === 'armes' ? p.img.startsWith('photos/armes/') : p.cat === 'vehicules' && !p.img3d && (p.imgT === 'exacte' || p.imgNote === 'Photo du modèle standard' || !p.imgNote))) p.th = 'carte-mini/' + p.img;
   // fenêtre du repère : version 960 px de la photo du catalogue proposée au navigateur (srcset), l'originale reste pour les grands écrans
   if (p.img && p.img.startsWith('catalogue/') && fs.existsSync(path.join(ROOT, 'src', 'catalogue-mini', p.img.slice(10)))) { const a = dimImg(p.img), b = dimImg('catalogue-mini/' + p.img.slice(10)); if (a && b && b[0] < a[0]) p.imgS = `catalogue-mini/${p.img.slice(10)} ${b[0]}w, ${p.img} ${a[0]}w`; }
+  // indice court vérifié du premier toucher (facultatif, data/carte-indices.json ; source et date restent dans le fichier interne)
+  const ix = INDICES[p.id]; if (ix && typeof ix.ind === 'string' && ix.ind.trim()) { p.ind = ix.ind.trim(); if (!String(p.desc || '').trim()) p.desc = p.ind; } // desc vide : l'indice sert aussi de description (lu par les anciennes versions de l'appli)
   const n = traduit(p.nom); if (n !== p.nom) { p.vo = p.nom; p.nom = n; } if (p.desc) p.desc = traduit(p.desc); return { ...f, properties: p }; });
 // fiches véhicules à la nouvelle présentation : après la fiabilité des repères et les traductions
 { const n0 = pages.length; for (const f of V2_A_FAIRE) f(); for (const { p, html } of pages.slice(n0)) write(p + 'index.html', html); }

@@ -239,7 +239,8 @@
        "s": [
         "Distributeur à arracher",
         "Prêt sur salaire",
-        "Opération de gang"
+        "Opération de gang",
+        "Labo Kitty Litter"
        ],
        "ids": [
         "kenton"
@@ -389,6 +390,13 @@
        ],
        "re": "rhino|militar|marshall|wastelander|waste lander|coast guard|garde-c"
       }
+     },
+     {
+      "id": "autres",
+      "nom": "Autres véhicules",
+      "r": {
+       "defaut": 1
+      }
      }
     ]
    },
@@ -537,6 +545,15 @@
      {
       "id": "animaux",
       "nom": "Animaux rares"
+     },
+     {
+      "id": "evenements",
+      "nom": "Événements étranges",
+      "r": {
+       "s": [
+        "Événement aléatoire"
+       ]
+      }
      }
     ]
    },
@@ -642,18 +659,58 @@
       }
      },
      {
+      "id": "caisses",
+      "nom": "Caisses jaunes",
+      "r": {
+       "s": [
+        "Caisse jaune"
+       ]
+      }
+     },
+     {
+      "id": "scoop",
+      "nom": "Conteneurs SCOOP",
+      "r": {
+       "s": [
+        "Conteneur SCOOP"
+       ]
+      }
+     },
+     {
+      "id": "magazines",
+      "nom": "Magazines et BD",
+      "r": {
+       "s": [
+        "Magazine ou BD",
+        "Magazine de style"
+       ]
+      }
+     },
+     {
+      "id": "streetart",
+      "nom": "Street art",
+      "r": {
+       "s": [
+        "Street art Ahol",
+        "Fresque 1010"
+       ]
+      }
+     },
+     {
+      "id": "tenues",
+      "nom": "Tenues à récupérer",
+      "r": {
+       "s": [
+        "Tenue à récupérer"
+       ]
+      }
+     },
+     {
       "id": "autres",
       "nom": "Autres objets",
       "r": {
        "s": [
-        "Caisse jaune",
-        "Magazine ou BD",
-        "Street art Ahol",
         "Boîte à livres",
-        "Conteneur SCOOP",
-        "Fresque 1010",
-        "Magazine de style",
-        "Tenue à récupérer",
         "Pièce de voiture (Wyman)"
        ]
       }
@@ -678,7 +735,12 @@
      },
      {
       "id": "secondaires",
-      "nom": "Missions secondaires"
+      "nom": "Missions secondaires",
+      "r": {
+       "s": [
+        "Mission secondaire"
+       ]
+      }
      },
      {
       "id": "evenements",
@@ -1035,6 +1097,15 @@
        "s": [
         "Ferry",
         "Location de véhicules"
+       ]
+      }
+     },
+     {
+      "id": "parkings",
+      "nom": "Parkings",
+      "r": {
+       "s": [
+        "Parking"
        ]
       }
      },
@@ -1597,7 +1668,8 @@
    "lieux:*": "services",
    "vehicules:Location de véhicules": "services",
    "lieux:Easter egg": "secrets",
-   "lieux:Énigme du portail de Vice City": "secrets"
+   "lieux:Énigme du portail de Vice City": "secrets",
+   "activites:Mission secondaire": "missions"
   },
   "secretsPrimaire": [
    "o-random-event-",
@@ -1915,9 +1987,52 @@
    [
     "randy",
     "kozlov"
+   ],
+   [
+    "flamant",
+    "flamants",
+    "flamingo",
+    "flamingos"
+   ],
+   [
+    "card",
+    "cards",
+    "carte"
+   ],
+   [
+    "kz",
+    "ak47",
+    "kalachnikov",
+    "kalash",
+    "kalashnikov"
+   ],
+   [
+    "roquette",
+    "roquettes",
+    "rpg",
+    "bazooka"
+   ],
+   [
+    "jaune",
+    "yellow"
+   ],
+   [
+    "evenement",
+    "evenements",
+    "event",
+    "events"
+   ],
+   [
+    "aleatoire",
+    "aleatoires",
+    "random"
    ]
   ],
   "traductions": [
+   [
+    "Yellow Loot Box",
+    "Caisse jaune"
+   ],
    [
     "(custom paint job)",
     "(peinture personnalisée)"
@@ -2094,6 +2209,16 @@
     ],
     "cat": "missions",
     "sc": "principales"
+   },
+   {
+    "q": [
+     "yellow loot box",
+     "yellow loot boxes",
+     "loot box jaune",
+     "loot boxes jaunes"
+    ],
+    "cat": "collection",
+    "sc": "caisses"
    },
    {
     "q": [

@@ -1,0 +1,42 @@
+{
+ "argent": {
+  "groupes": 15,
+  "reperes": 1
+ },
+ "vehicules": {
+  "groupes": 17,
+  "reperes": 0
+ },
+ "armes": {
+  "groupes": 15,
+  "reperes": 1
+ },
+ "secrets": {
+  "groupes": 21,
+  "reperes": 0
+ },
+ "collection": {
+  "groupes": 22,
+  "reperes": 2
+ },
+ "missions": {
+  "groupes": 20,
+  "reperes": 1
+ },
+ "activites": {
+  "groupes": 22,
+  "reperes": 2
+ },
+ "proprietes": {
+  "groupes": 6,
+  "reperes": 2
+ },
+ "commerces": {
+  "groupes": 14,
+  "reperes": 2
+ },
+ "services": {
+  "groupes": 15,
+  "reperes": 2
+ }
+}

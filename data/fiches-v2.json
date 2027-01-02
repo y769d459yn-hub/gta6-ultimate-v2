@@ -58,7 +58,7 @@
    "dispo": "provisoire",
    "principal": "o-standout-vehicle-038",
    "lieuPrecis": "Garage d'une maison, à Belville",
-   "emplacement": "Dans le garage d'une maison au fond d'une impasse, à Belville (Vice City) : elle y est à coup sûr et revient chaque matin, selon les guides. Certains précisent que c'est la version « Bloodless ».",
+   "emplacement": "Dans le garage d'une maison au fond d'une impasse, à Belville (Vice City), selon les guides, qui la disent de retour chaque matin : ce n'est pas encore vérifié en jeu. Certains précisent que c'est la version « Bloodless ».",
    "chercher": [
     "Il te faut le cloneur de clés, obtenu au chapitre 3 : la Jugular fait partie de la liste de Randy.",
     "Va au garage de la maison au fond de l'impasse, à Belville (bouton « Voir sur la carte »).",
@@ -79,7 +79,7 @@
    "emplacement": "Pas d'emplacement fixe pour le modèle de série : il apparaît au hasard dans la circulation, surtout à Vice City. La version la plus simple à trouver est la Firebug Dominator rouge, garée devant le motel La Cascara, à l'ouest de Port Gellhorn, dès le chapitre 2.",
    "chercher": [
     "Pour le modèle de série, roule dans Vice City : il apparaît au hasard dans la circulation.",
-    "Pour une voiture à coup sûr, va au motel La Cascara, à l'ouest de Port Gellhorn, dès le chapitre 2 : la Firebug Dominator rouge est garée devant.",
+    "Selon les guides, une Firebug Dominator rouge est garée devant le motel La Cascara, à l'ouest de Port Gellhorn, dès le chapitre 2 (pas encore vérifié en jeu).",
     "Le motel sert de base à un trafic gardé : approche prudemment avant de la prendre."
    ],
    "sources": [

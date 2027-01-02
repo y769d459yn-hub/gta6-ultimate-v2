@@ -25,18 +25,36 @@
     const cats = Object.fromEntries((C.categories || []).map((c) => [c.id, c]));
 
     // ---------- géométrie ----------
+    // intégration 1-9 (02/01, blocage à la rotation, TestFlight 196) : marges effectives « pe » toujours compatibles avec la zone.
+    // Des marges périmées (fiche latérale du paysage appliquée à l'écran portrait) donnaient une largeur utile nulle ou négative,
+    // une échelle nulle, puis une boucle des tuiles sans fin. Les marges demandées sont réduites à 75 % de la zone au plus,
+    // et l'échelle minimale reste toujours un nombre fini strictement positif.
+    const pe = { top: 0, bottom: 0, left: 0, right: 0 };
+    const num = (v) => (typeof v === 'number' && isFinite(v) ? Math.max(0, v) : 0);
+    function marges() {
+      const l = num(pad.left), r = num(pad.right), t = num(pad.top), b = num(pad.bottom);
+      const kx = l + r > W * .75 ? (W * .75) / (l + r) : 1, ky = t + b > H * .75 ? (H * .75) / (t + b) : 1;
+      pe.left = l * kx; pe.right = r * kx; pe.top = t * ky; pe.bottom = b * ky;
+    }
+    const ok = (v) => typeof v === 'number' && isFinite(v) && v > 0;
     function measure() {
-      W = stage.clientWidth || 1; H = stage.clientHeight || 1; if (typeof sizeCanvas === 'function') sizeCanvas();
-      const aw = W - pad.left - pad.right, ah = H - pad.top - pad.bottom;
-      sMin = Math.min(aw / (B.est - B.ouest), ah / (B.nord - B.sud)) * (C.vueInitiale.zoomMin ? 1 : 1);
+      W = Math.max(1, stage.clientWidth || 1); H = Math.max(1, stage.clientHeight || 1); if (typeof sizeCanvas === 'function') sizeCanvas();
+      marges();
+      const aw = W - pe.left - pe.right, ah = H - pe.top - pe.bottom;
+      const s = Math.min(aw / (B.est - B.ouest), ah / (B.nord - B.sud));
+      if (ok(s)) sMin = s; // sinon l'échelle minimale précédente (toujours valide) est conservée
       sMax = .75;
     }
-    const fx = () => pad.left + (W - pad.left - pad.right) / 2;
-    const fy = () => pad.top + (H - pad.top - pad.bottom) / 2;
+    // échelle bornée et toujours valide (une valeur infinie, nulle ou non numérique garde l'échelle courante valide)
+    const borne = (s, repli = cam.s) => Math.min(Math.max(ok(s) ? s : (ok(repli) ? repli : sMin), sMin * .8), sMax);
+    const fx = () => pe.left + (W - pe.left - pe.right) / 2;
+    const fy = () => pe.top + (H - pe.top - pe.bottom) / 2;
     const toScreen = (x, y) => [(x - cam.x) * cam.s + fx(), (cam.y - y) * cam.s + fy()];
     const toWorld = (sx, sy) => [(sx - fx()) / cam.s + cam.x, cam.y - (sy - fy()) / cam.s];
     function clamp() {
-      cam.s = Math.min(Math.max(cam.s, sMin * .8), sMax);
+      cam.s = borne(cam.s, sMin);
+      if (!isFinite(cam.x)) cam.x = C.vueInitiale.centre[0];
+      if (!isFinite(cam.y)) cam.y = C.vueInitiale.centre[1];
       const mx = 1200, my = 1200;
       cam.x = Math.min(Math.max(cam.x, B.ouest - mx), B.est + mx);
       cam.y = Math.min(Math.max(cam.y, B.sud - my), B.nord + my);
@@ -60,13 +78,21 @@
       tick++;
       const dpr = Math.min(devicePixelRatio || 1, 2);
       const want = Math.max(0, Math.min(levels.length - 1, Math.ceil(Math.log2(cam.s * dpr * T.monde / T.tileSize / 1) - 0.25)));
+      if (!ok(cam.s)) clamp(); // jamais de boucle des tuiles sur une échelle invalide
       const [wx0, wy1] = toWorld(0, 0), [wx1, wy0] = toWorld(W, H);
       const seen = new Set(), now = performance.now(); let fondu = false;
+      // protection des boucles : étendue de tuiles finie et raisonnable (un écran en demande au plus quelques dizaines)
+      const etendue = (span) => { const a = (wx1 - wx0) / span, c = (wy1 - wy0) / span; return isFinite(a) && isFinite(c) && a >= 0 && c >= 0 && (a + 2) * (c + 2) <= 4096; };
       ctx.setTransform(cvR, 0, 0, cvR, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = T.fond || '#5a85a3'; ctx.fillRect(0, 0, W, H);
+      let plein = want > 0;
+      if (plein && !etendue(T.tileSize / ((1024 * 2 ** want) / T.monde))) plein = false;
+      if (plein) { const span = T.tileSize / ((1024 * 2 ** want) / T.monde), tx0 = Math.floor((wx0 + T.zero) / span), tx1 = Math.floor((wx1 + T.zero) / span), ty0 = Math.floor((T.zero - wy1) / span), ty1 = Math.floor((T.zero - wy0) / span);
+        for (let ty = ty0; plein && ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) { const im = imgs.get(want + '/' + tx + '_' + ty); if (!levels[want].set.has(tx + '_' + ty) || !im || !im._ok || (FONDU && now - im._ok < FONDU)) { plein = false; break; } } }
       for (let L = Math.min(1, want); L <= want; L++) {
         if (L > 1 && L < want - 1) continue; // fond (niveau 1) + niveau courant et précédent
         const ppu = (1024 * 2 ** L) / T.monde, span = T.tileSize / ppu;
         if (L !== want && span * cam.s / T.tileSize > 2.2) continue; // niveau trop grossier à ce zoom : caché par le niveau détaillé
+        if (!etendue(span)) continue;
         const tx0 = Math.floor((wx0 + T.zero) / span), tx1 = Math.floor((wx1 + T.zero) / span);
         const ty0 = Math.floor((T.zero - wy1) / span), ty1 = Math.floor((T.zero - wy0) / span);
         for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
@@ -87,7 +113,7 @@
           if (!im._ok) continue;
           const [sx, sy] = toScreen(tx * span - T.zero, T.zero - ty * span), size = span * cam.s;
           const a = FONDU ? Math.min(1, (now - im._ok) / FONDU) : 1; if (a < 1) fondu = true;
-          ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);
+          if (plein && L !== want) continue; ctx.globalAlpha = a; ctx.drawImage(im, sx, sy, size + 1, size + 1);
         }
       }
       ctx.globalAlpha = 1;
@@ -140,7 +166,7 @@
       // repères du guide, regroupés en écran
       // 1) regroupement par proximité à l'écran ; 2) chaque groupe recentré sur ses membres ;
       // 3) deux groupes qui se toucheraient fusionnent (aucun repère n'est retiré, seulement regroupé)
-      const R = 38, taille = (n) => (n === 1 ? 32 : Math.min(46, 32 + Math.sqrt(n) * 2));
+      const R = W < 700 ? (cam.s < 0.06 ? 96 : cam.s < 0.15 ? 76 : cam.s < 0.3 ? 52 : 38) : 38, taille = (n) => (n === 1 ? 32 : Math.min(46, 32 + Math.sqrt(n) * 2));
       let cl = [];
       const vis = st.feats.filter((f) => !f.label && st.filter(f));
       const [vx0, vy1] = toWorld(-80, -80), [vx1, vy0] = toWorld(W + 80, H + 80); // hors écran : regroupé sans calcul fin
@@ -179,13 +205,14 @@
         const x = c.m.reduce((s, a) => s + a.x, 0) / c.m.length, y = c.m.reduce((s, a) => s + a.y, 0) / c.m.length;
         if (c.m.length === 1) {
           const f = c.m[0], col = (cats[f.cat] || {}).color || '#ff2bd6';
-          const th = vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
+          const cachN = !!(window.__CARTE_CACHE && window.__CARTE_CACHE(f)); // lot 6 · 11 : secret protégé (nom, photo et symbole propres masqués)
+          const th = cachN ? '' : vig(f); // miniature photo (armes, véhicules) : même repère, même regroupement que les autres
           el.className = 'at-dot' + (th ? ' at-dot--ph' : '') + (f.statut !== 'teste' ? ' at-dot--approx' : '') + (f.fi === 'approx' ? ' at-dot--zone' : '') + (f.ru ? ' at-dot--rare' : '') + (f.id === st.active ? ' is-on' : '') + (st.found && st.found.has(f.id) ? ' is-found' : '') + (f.id === st.active ? ' is-spot' : '') + (f.gar && st.found && st.found.has('possede:' + f.id) ? ' at-dot--own' : '');
-          const icn = window.LG && window.LG.ic ? window.LG.ic(f.icon) : '';
+          const icn = cachN ? '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>' : (window.LG_PICTOS && window.LG_PICTOS.svg(f)) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : ''); // symbole du sous-type (carte-pictos.js), sinon l'icône du repère
           el.innerHTML = `${f.id === st.active ? '<span class="at-beam" aria-hidden="true"></span>' : ''}${th ? `<span class="at-dot-i at-dot-i--ph"><img src="${ROOT}${escH(th)}" alt="" width="60" height="34" decoding="async"></span>` : `<span class="at-dot-i">${icn}</span>`}${st.found && st.found.has(f.id) ? '<span class="at-dot-ok" aria-hidden="true"></span>' : ''}${st.badge && st.badge(f) ? `<span class="at-dot-b" aria-hidden="true">${escH(st.badge(f))}</span>` : ''}`;
           c.el = el; c.f = f;
           el.style.setProperty('--c', col); el.style.setProperty('--d', (i % 7) * .35 + 's');
-          el.setAttribute('aria-label', `${f.nom} (${(cats[f.cat] || {}).nom || ''})`);
+          el.setAttribute('aria-label', `${cachN ? 'Secret à découvrir' : f.nom} (${(cats[f.cat] || {}).nom || ''})`);
           el.dataset.id = f.id;
           el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); select(f); });
         } else {
@@ -201,28 +228,39 @@
           const xs = c.m.map((f) => f.x), ys = c.m.map((f) => f.y);
           const serres = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) * sMax < 30;
           el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); if ((serres || cam.s >= sMax * .97) && o.onCluster) o.onCluster(c.m); else fit(c.m, 2.6, 4); });
+          // repères superposés (même zoom maximal ne les sépare pas) : leurs symboles s'affichent sous le nombre, la liste s'ouvre au toucher
+          if (serres && c.m.length <= 4 && window.LG_PICTOS) { const pile = document.createElement('span'); pile.className = 'at-pile'; pile.setAttribute('aria-hidden', 'true');
+            pile.innerHTML = c.m.map((f) => `<i style="--c:${(cats[f.cat] || {}).color || '#ff2bd6'}">${window.LG_PICTOS.svg(f) || (window.LG && window.LG.ic ? window.LG.ic(f.icon) : '')}</i>`).join(''); el.append(pile); el.classList.add('at-cl--pile'); }
         }
         add(el, x, y);
       });
       // noms : celui du repère choisi toujours ; les autres seulement au zoom proche et s'ils ne chevauchent rien
       const boites = cl.map((c) => { const r = taille(c.m.length) / 2 + 2; return [c.sx - r, c.sy - r, c.sx + r, c.sy + r, c]; });
       const prises = [], coupe = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
-      const cand = cl.filter((c) => c.f && (c.f.id === st.active || (cam.s >= .26 && c.sx > 60 && c.sx < W - 70 && c.sy > pad.top && c.sy < H - 40)))
+      const cand = cl.filter((c) => c.f && (c.f.id === st.active || (cam.s >= .26 && c.sx > 60 && c.sx < W - 70 && c.sy > pe.top && c.sy < H - 40)))
         .sort((a, b) => (b.f.id === st.active) - (a.f.id === st.active) || (a.f.src === 'ogm') - (b.f.src === 'ogm') || (!!b.f.rar) - (!!a.f.rar));
       for (const c of cand) {
         const actif = c.f.id === st.active; if (!actif && prises.length >= 28) break;
-        const w = Math.min(actif ? 220 : 170, c.f.nom.length * 6.8 + 18), h = actif ? 26 : 22, y0 = c.sy + (actif ? 25 : 17) - h / 2 + 11;
+        const nomL = window.__CARTE_CACHE && window.__CARTE_CACHE(c.f) ? 'Secret à découvrir' : c.f.nom;
+        const w = Math.min(actif ? 220 : 170, nomL.length * 6.8 + 18), h = actif ? 26 : 22, y0 = c.sy + (actif ? 25 : 17) - h / 2 + 11;
         const bx = [c.sx - w / 2, y0, c.sx + w / 2, y0 + h];
         if (!actif && (prises.some((q) => coupe(q, bx)) || boites.some((q) => q[4] !== c && coupe(q, bx)))) continue;
         prises.push(bx);
-        const n = document.createElement('b'); n.className = 'at-dot-n'; n.textContent = c.f.nom; c.el.appendChild(n); c.el.classList.add('at-dot--lbl');
+        const n = document.createElement('b'); n.className = 'at-dot-n'; n.textContent = nomL; c.el.appendChild(n); c.el.classList.add('at-dot--lbl');
       }
       layer.appendChild(frag);
       place();
     }
     // noms de régions : jamais l'un sur l'autre ni sous un bouton ; placés du haut vers le bas, chacun à la position libre
     // la plus proche (6 étiquettes : calcul négligeable). Sans place libre à proximité, le nom est masqué à ce niveau de zoom.
+    let base = null;
+    function glisser() {
+      const pl = pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom;
+      if (base && base.s === cam.s && base.W === W && base.H === H && base.pl === pl) { layer.style.transform = `translate3d(${(base.x - cam.x) * cam.s}px,${(cam.y - base.y) * cam.s}px,0)`; return; }
+      place();
+    }
     function place() {
+      layer.style.transform = ''; base = { x: cam.x, y: cam.y, s: cam.s, W, H, pl: pad.left + ',' + pad.top + ',' + pad.right + ',' + pad.bottom };
       const lb = [], etq = [];
       for (const n of nodes) {
         const [sx, sy] = toScreen(n.x, n.y);
@@ -247,12 +285,12 @@
         n.el.style.transform = `translate3d(${sx}px,${sy}px,0)`;
       }
     }
-    let lastCenter = '';
+    let lastCenter = '', zReb = 0, zPas = 90;
     function render(force) {
       clamp(); drawTiles(anim > 0);
       const key = st.showCommu && cam.s >= .07 ? Math.round(cam.x / (W / cam.s / 3)) + ':' + Math.round(cam.y / (H / cam.s / 3)) : '';
       const busy = pts.size > 0 || wheeling || anim > 0;
-      if (force || !builtS || (!busy && (Math.abs(Math.log(cam.s / builtS)) > .1 || key !== lastCenter))) { lastCenter = key; build(); } else place();
+      if (force || !builtS || (!busy && (Math.abs(Math.log(cam.s / builtS)) > .1 || key !== lastCenter))) { lastCenter = key; build(); } else if (Math.abs(Math.log(cam.s / builtS)) > .2 && performance.now() - zReb > zPas && [...pts.keys()].every((id) => stage.hasPointerCapture(id))) { const t0 = performance.now(); build(); zReb = performance.now(); zPas = Math.max(90, (zReb - t0) * 6); } else glisser();
       o.onView && o.onView(cam);
     }
     let raf = 0; const req = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; render(); }); };
@@ -261,7 +299,7 @@
     let tw = null, anim = 0;
     function stop() { const k = !!tw; if (tw) tw.kill(); tw = null; anim = 0; return k; }
     function flyTo(x, y, s = cam.s, dur = .9) {
-      s = Math.min(Math.max(s, sMin * .8), sMax);
+      s = borne(s); if (!isFinite(x) || !isFinite(y)) { x = cam.x; y = cam.y; }
       if (!g || reduce()) { Object.assign(cam, { x, y, s }); return render(true); }
       stop();
       const s0 = cam.s;
@@ -270,13 +308,14 @@
       tw = g.to(p, { t: 1, duration: dur, ease: 'expo.out', onUpdate: () => { cam.x = x0 + (x - x0) * p.t; cam.y = y0 + (y - y0) * p.t; cam.s = s0 * Math.pow(s / s0, p.t); render(); }, onComplete: () => { anim = 0; tw = null; render(true); } });
     }
     function zoomAt(sx, sy, f) {
-      const [mx, my] = toWorld(sx, sy); const ns = Math.min(Math.max(cam.s * f, sMin * .8), sMax);
+      const [mx, my] = toWorld(sx, sy); const ns = borne(cam.s * f);
       flyTo(mx - (sx - fx()) / ns, my + (sy - fy()) / ns, ns, .6);
     }
     function fit(list, extra = 1.4, maxF = 0) {
       const xs = list.map((f) => f.x), ys = list.map((f) => f.y);
       const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-      const aw = W - pad.left - pad.right, ah = H - pad.top - pad.bottom;
+      if (!list.length) return;
+      const aw = W - pe.left - pe.right, ah = H - pe.top - pe.bottom;
       const s = Math.min(aw / Math.max((x1 - x0) * extra, 300), ah / Math.max((y1 - y0) * extra, 300));
       flyTo((x0 + x1) / 2, (y0 + y1) / 2, maxF ? Math.min(Math.max(s, cam.s * 1.5), cam.s * maxF) : Math.max(s, cam.s * 1.5), .7);
     }
@@ -291,31 +330,31 @@
     let moved = false, armed = false, wheeling = false, stopped = false;
     const pts = new Map(); let start = null, pinch = null, vel = { x: 0, y: 0, t: 0, px: 0, py: 0 };
     stage.addEventListener('pointerdown', (e) => {
-      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return; stage._r = null; if (e.isPrimary && pts.size) oublier(false);
       if (stop()) stopped = true; armed = true; moved = false;
       pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (pts.size === 1) { start = { x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y, id: e.pointerId }; vel = { x: 0, y: 0, t: performance.now(), px: e.clientX, py: e.clientY }; }
       if (pts.size === 2) {
         const [a, b] = [...pts.values()], r = stage.getBoundingClientRect();
-        pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true;
+        pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: cam.s, m: toWorld((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top) }; moved = true; vel = { x: 0, y: 0, t: 0, px: 0, py: 0 }; for (const id of pts.keys()) try { stage.setPointerCapture(id); } catch (err) { /* */ }
       }
     });
     stage.addEventListener('pointermove', (e) => {
       if (!pts.has(e.pointerId)) return;
       pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      const r = stage.getBoundingClientRect();
+      const r = stage._r || (stage._r = stage.getBoundingClientRect());
       if (pts.size >= 2 && pinch) {
         const [a, b] = [...pts.values()];
-        cam.s = Math.min(Math.max(pinch.s * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d, sMin * .8), sMax);
+        cam.s = borne(pinch.s * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d);
         const mx = (a.x + b.x) / 2 - r.left, my = (a.y + b.y) / 2 - r.top;
         cam.x = pinch.m[0] - (mx - fx()) / cam.s; cam.y = pinch.m[1] + (my - fy()) / cam.s; req();
       } else if (start && e.pointerId === start.id) {
         const dx = e.clientX - start.x, dy = e.clientY - start.y;
-        if (!moved && Math.hypot(dx, dy) > 5) { moved = true; stage.classList.add('is-drag'); try { stage.setPointerCapture(e.pointerId); } catch (err) { /* */ } }
+        if (!moved && Math.hypot(dx, dy) > (e.pointerType === 'mouse' ? 5 : 10)) { moved = true; stage.classList.add('is-drag'); try { stage.setPointerCapture(e.pointerId); } catch (err) { /* */ } }
         if (moved) {
           cam.x = start.cx - dx / cam.s; cam.y = start.cy + dy / cam.s; req();
           const now = performance.now(), dt = Math.max(now - vel.t, 1);
-          vel = { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY };
+          vel = vel.t ? { x: (e.clientX - vel.px) / dt, y: (e.clientY - vel.py) / dt, t: now, px: e.clientX, py: e.clientY } : { x: 0, y: 0, t: now, px: e.clientX, py: e.clientY };
         }
       }
     });
@@ -332,8 +371,10 @@
         else if (stopped) setTimeout(() => render(true), 0); // après le clic éventuel sur un repère
         stopped = false;
         start = null; setTimeout(() => { moved = false; }, 0);
-      } else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; }
+      } else if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; start = { x: p.x, y: p.y, cx: cam.x, cy: cam.y, id }; vel = { x: 0, y: 0, t: 0, px: p.x, py: p.y }; if (stage.hasPointerCapture(id)) render(true); }
     };
+    function oublier(redessiner) { if (!pts.size) return; pts.clear(); pinch = null; start = null; moved = false; stage.classList.remove('is-drag'); if (redessiner) render(true); }
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') oublier(true); }); addEventListener('pagehide', () => oublier(true));
     stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
     stage.addEventListener('click', (e) => { if (!moved && !e.target.closest('.at-dot,.at-cl,.at-c,.at-lbl')) o.onBlank && o.onBlank(); });
     stage.addEventListener('pointerleave', () => { if (!pts.size && o.wheelNeedsArm) armed = false; });
@@ -342,7 +383,7 @@
       e.preventDefault(); stop(); wheeling = true;
       const r = stage.getBoundingClientRect(), sx = e.clientX - r.left, sy = e.clientY - r.top;
       const [mx, my] = toWorld(sx, sy);
-      cam.s = Math.min(Math.max(cam.s * Math.exp(-e.deltaY * (e.ctrlKey ? .012 : .0022)), sMin * .8), sMax);
+      cam.s = borne(cam.s * Math.exp(-e.deltaY * (e.ctrlKey ? .012 : .0022)));
       cam.x = mx - (sx - fx()) / cam.s; cam.y = my + (sy - fy()) / cam.s; req();
       clearTimeout(stage._wt); stage._wt = setTimeout(() => { wheeling = false; render(true); }, 160);
     }, { passive: false });
@@ -353,16 +394,28 @@
       if (e.key === '+' || e.key === '=') zoomAt(fx(), fy(), 1.8);
       if (e.key === '-') zoomAt(fx(), fy(), 1 / 1.8);
     });
-    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { const k = cam.s / sMin; measure(); cam.s = sMin * k; render(true); }, 120); });
+    // redimensionnement : dimensions et marges recalculées ENSEMBLE, en une seule étape (resize). La carte de carte.js la pilote
+    // elle-même (o.redim === 'externe'), au moment où ses marges sont à jour ; avant, deux minuteries (120 ms ici, 150 ms pour
+    // les marges) appliquaient les marges du paysage à l'écran portrait. Le zoom relatif (cam.s / sMin) est conservé.
+    // zoom relatif mesuré par rapport à la vue d'ensemble du dernier redimensionnement (sRef) : un changement de marges
+    // (fiche, clavier) qui remesure l'écran entre la rotation et ce recalcul ne fausse plus le zoom conservé (intégration 1-9, 02/01)
+    let sRef = 0;
+    function resize(p) {
+      const k = ok(cam.s / sRef) ? cam.s / sRef : ok(cam.s / sMin) ? cam.s / sMin : 1;
+      if (p) Object.assign(pad, p);
+      measure(); cam.s = borne(sMin * k, sMin); sRef = sMin; render(true);
+    }
+    let rt; if (o.redim !== 'externe') addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => resize(), 120); });
 
     measure();
-    cam.x = C.vueInitiale.centre[0]; cam.y = C.vueInitiale.centre[1]; cam.s = sMin;
+    cam.x = C.vueInitiale.centre[0]; cam.y = C.vueInitiale.centre[1]; cam.s = sMin; sRef = sMin;
     render(true);
 
     return {
       cam, render, flyTo, fit, reset, select, zoomAt,
       zoomIn: () => zoomAt(fx(), fy(), 1.8), zoomOut: () => zoomAt(fx(), fy(), 1 / 1.8),
-      setPad(p) { Object.assign(pad, p); measure(); render(true); },
+      resize, get sMin() { return sMin; }, get sMax() { return sMax; },
+      setPad(p, o) { const ax = fx(), ay = fy(); Object.assign(pad, p); measure(); if (!anim && !(o && o.fixe)) { cam.x += (fx() - ax) / cam.s; cam.y -= (fy() - ay) / cam.s; } render(true); },
       setFilter(fn) { st.filter = fn; render(true); },
       setCommu(list) { st.commu = list; render(true); },
       showCommu(on) { st.showCommu = on; render(true); },
@@ -371,10 +424,10 @@
       markFound(set) { st.found = set; render(true); },
       setBadge(fn) { st.badge = fn; render(true); },
       spot(on) { if (!!st.spot === !!on) return; st.spot = !!on; layer.classList.toggle('has-spot', !!on); render(true); },
-      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen,
+      feats: () => st.feats, nodes: () => nodes, layer, stage, toScreen, toWorld,
       relabel() { obsT = 0; requestAnimationFrame(place); },
       inView() {
-        const [x0, y1] = toWorld(pad.left, pad.top), [x1, y0] = toWorld(W - pad.right, H - pad.bottom);
+        const [x0, y1] = toWorld(pe.left, pe.top), [x1, y0] = toWorld(W - pe.right, H - pe.bottom);
         return st.feats.filter((f) => !f.label && st.filter(f) && f.x >= x0 && f.x <= x1 && f.y >= y0 && f.y <= y1);
       },
       active: () => st.active,

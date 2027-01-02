@@ -34,7 +34,7 @@
   function apply() {
     const q = input ? norm(input.value) : '';
     const toks = q ? q.split(' ').filter(Boolean) : [];
-    let total = 0, nGroupes = 0;
+    let total = 0, nGroupes = 0; const plat = st.tri && st.tri !== 'defaut';
     for (const g of groups) {
       const ok = g.cards.filter((c) => {
         if (st.type && c.dataset.cat !== st.type) return false;
@@ -47,28 +47,58 @@
         if (toks.length) { const t = c.dataset.text || ''; const w = t.split(' '); if (!toks.every((k) => t.includes(k) || (LG.tokMatch && LG.tokMatch(k, w) >= .5))) return false; }
         return true;
       });
-      const tout = g.open || toks.length > 0 || ok.length <= PAR_GROUPE + 2;
+      const tout = plat || g.open || toks.length > 0 || ok.length <= PAR_GROUPE + 2;
       const visibles = new Set(tout ? ok : ok.slice(0, PAR_GROUPE));
       g.cards.forEach((c) => { c.hidden = !visibles.has(c); });
-      g.sec.hidden = ok.length === 0;
+      g.sec.hidden = plat || ok.length === 0;
       g.n.textContent = ok.length;
-      g.more.hidden = ok.length <= PAR_GROUPE + 2 || toks.length > 0;
+      g.more.hidden = plat || ok.length <= PAR_GROUPE + 2 || toks.length > 0;
       g.more.querySelector('span').textContent = g.open ? 'Réduire' : `Voir les ${ok.length - PAR_GROUPE} autres (${g.nom})`;
       g.more.setAttribute('aria-expanded', String(g.open));
       if (jumps[g.id]) { jumps[g.id].hidden = ok.length === 0; jumps[g.id].querySelector('small').textContent = ok.length; }
       total += ok.length; if (ok.length) nGroupes++;
     }
-    $('[data-vcount]').textContent = `${total} véhicule${total > 1 ? 's' : ''} · ${nGroupes} catégorie${nGroupes > 1 ? 's' : ''}`;
+    dernier = total; if (flat) flat.hidden = !plat || !total;
+    $('[data-vcount]').textContent = plat ? `${total} véhicule${total > 1 ? 's' : ''}` : `${total} véhicule${total > 1 ? 's' : ''} · ${nGroupes} catégorie${nGroupes > 1 ? 's' : ''}`;
     const filtre = !!(st.type || Object.values(st.t).some(Boolean) || toks.length);
     $$('[data-vclear]').forEach((x) => { if (x.closest('.count-line')) x.hidden = !filtre; });
     $('[data-vempty]').hidden = total > 0;
+    const vqb = $('[data-vq]'); if (vqb) vqb.hidden = !toks.length; const vfb = $('[data-vempty] [data-vclear]'); if (vfb) vfb.hidden = !(st.type || Object.values(st.t).some(Boolean));
   }
   $$('[data-vclear]').forEach((x) => x.addEventListener('click', () => {
-    st.type = ''; st.t = {}; if (input) input.value = '';
+    st.type = ''; st.t = {}; if (input && !x.hasAttribute('data-vgarder')) input.value = '';
     $$('[data-vtoggle]').forEach((t) => t.setAttribute('aria-pressed', 'false'));
     syncDoors(); syncURL(); apply();
   }));
-  syncDoors(); apply();
+  // ---------- lots 8-9 : tri (par catégorie, A → Z, marque) et socle commun (grille/galerie, panneau de filtres, favoris) ----------
+  let dernier = 0, flat = null;
+  const tous = groups.flatMap((g) => g.cards), origine = new Map(tous.map((c) => [c, c.parentNode]));
+  const titre = (c) => (c.querySelector('.card-title') || {}).textContent || '', marque = (c) => (c.querySelector('.card-kicker') || {}).textContent || '';
+  const countLine = $('.count-line');
+  const triSel = document.createElement('label'); triSel.className = 'gfc-tri';
+  triSel.innerHTML = '<span class="sr-only">Trier</span><select data-vtri aria-label="Trier"><option value="defaut">Par catégorie</option><option value="nom">Nom (A-Z)</option><option value="marque">Marque (A-Z)</option></select>';
+  countLine.appendChild(triSel);
+  st.tri = ['nom', 'marque'].includes(params.get('tri')) ? params.get('tri') : 'defaut'; triSel.firstElementChild.nextElementSibling.value = st.tri;
+  function ranger() {
+    if (st.tri === 'defaut') { if (flat) { origine.forEach((p, c) => p.appendChild(c)); groups.forEach((g) => [...g.cards].forEach((c) => g.sec.querySelector('.grid').appendChild(c))); flat.hidden = true; } return; }
+    if (!flat) { flat = document.createElement('div'); flat.className = 'grid vflat'; flat.dataset.vflat = ''; countLine.after(flat); }
+    const cle = st.tri === 'marque' ? (c) => marque(c) + ' ' + titre(c) : titre;
+    [...tous].sort((a, b) => cle(a).localeCompare(cle(b), 'fr')).forEach((c) => flat.appendChild(c));
+  }
+  triSel.querySelector('select').addEventListener('change', (e) => { st.tri = e.target.value; const u = new URL(location.href); st.tri === 'defaut' ? u.searchParams.delete('tri') : u.searchParams.set('tri', st.tri); history.replaceState(history.state, '', u); ranger(); apply(); });
+  syncDoors(); ranger(); apply();
+  const vq = $('[data-vq]'); if (vq && input) vq.addEventListener('click', () => { input.value = ''; syncURL(); apply(); input.focus(); });
+  const bar = root.querySelector('.filterbar');
+  if (window.GFCat && bar && input) {
+    const toggles = $$('[data-vtoggle]');
+    const socle = window.GFCat({ root, rub: 'vehicules', cartes: () => tous, champ: input.closest('label') || input, controles: bar,
+      fav: (c) => { const a = c.querySelector('.vc-link'); const slug = a && (a.getAttribute('href').match(/vehicules\/([^/]+)\//) || [])[1]; return slug && { id: slug, type: 'vehicule', t: (marque(c) + ' ' + titre(c)).trim(), u: `vehicules/${slug}/`, i: 'car', c: '#ffd23f' }; },
+      possede: (c, t) => { const a = c.querySelector('.vc-link'); const slug = a && (a.getAttribute('href').match(/vehicules\/([^/]+)\//) || [])[1]; return slug && t.has('possede:veh:' + slug); },
+      compte: () => dernier, actifs: () => Object.values(st.t).filter(Boolean).length,
+      instantane: () => ({ ...st.t }), restaurer: (t) => { st.t = { ...t }; toggles.forEach((b) => b.setAttribute('aria-pressed', String(!!st.t[b.dataset.vtoggle]))); apply(); },
+      vider: () => { st.t = {}; toggles.forEach((b) => b.setAttribute('aria-pressed', 'false')); apply(); } });
+    $$('[data-vclear]').forEach((x) => x.addEventListener('click', () => socle.majBouton()));
+  }
 
   // anciens liens partagés (?v=slug, l'ancienne fenêtre d'infos) : on ouvre la fiche du véhicule
   const v = params.get('v');

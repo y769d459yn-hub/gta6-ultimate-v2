@@ -207,10 +207,15 @@
    "mini": "paradise-garage-mini.webp",
    "modele": "ChatGPT (fourni par le propriétaire)",
    "date": "2026-12-29",
-   "valide": true,
+   "valide": false,
    "fichier_fourni": "18-paradise-garage.webp",
    "sha256": "661611045abaa784",
-   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible"
+   "controle": "association par nom, contrôle visuel 29/12 : aucun texte, logo, plaque, personne ni défaut visible",
+   "retiree": {
+    "date": "2026-12-31",
+    "motif": "décision du propriétaire (lot 6.1) : l'illustration IA est remplacée par le pictogramme des garages ; aucune photo authentique dont l'utilisation est autorisée n'est disponible (captures d'origine Rockstar en attente de l'accord de Take-Two)",
+    "rendu": "pictogramme"
+   }
   },
   "shore-court": {
    "nom": "Shore Court Garage",
