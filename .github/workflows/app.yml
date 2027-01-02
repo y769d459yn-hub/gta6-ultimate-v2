@@ -350,13 +350,13 @@ jobs:
           GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: fastlane ios testflight_ci
 
-  # Build de test personnelle du lot 6.1 (autorisation du propriétaire du 01/01/2027) : TestFlight Internal Only.
-  # Ne s'exécute QUE sur la branche temporaire claude/testflight-interne-lot6-1, pour le code du commit validé 2524089e.
+  # Build de test personnelle des lots 1 à 9 (autorisation du propriétaire du 02/01/2027) : TestFlight Internal Only.
+  # Ne s'exécute QUE sur la branche temporaire claude/testflight-interne-lots-1-9, pour le code du commit validé 42942c37 (PR #321).
   # Ne dépend pas de « Le site n'est pas modifié » (exception limitée à cette tâche, après contrôle : aucun déploiement).
   testflight-interne:
     name: TestFlight interne (build de test personnelle)
     needs: [contenu, ios]
-    if: github.event_name == 'workflow_dispatch' && (inputs.tache == 'testflight-interne' || inputs.tache == 'testflight-interne-verif') && github.ref_name == 'claude/testflight-interne-lot6-1'
+    if: github.event_name == 'workflow_dispatch' && (inputs.tache == 'testflight-interne' || inputs.tache == 'testflight-interne-verif') && github.ref_name == 'claude/testflight-interne-lots-1-9'
     runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 150
     steps:
@@ -365,9 +365,9 @@ jobs:
           fetch-depth: 0
       - name: Garde-fous (branche, code validé, aucun déploiement)
         env:
-          VALIDE: 2524089e0f9951ebe4013d9cf7729520ed629229
+          VALIDE: 42942c372438b9fe15492e75ca8c6e6c3af66382
         run: |
-          test "$GITHUB_REF_NAME" = claude/testflight-interne-lot6-1
+          test "$GITHUB_REF_NAME" = claude/testflight-interne-lots-1-9
           git merge-base --is-ancestor "$VALIDE" HEAD
           autres=$(git diff --name-only "$VALIDE" HEAD | grep -vxE '\.github/workflows/app\.yml|app/fastlane/Fastfile' || true)
           if [ -n "$autres" ]; then echo "::error::Fichiers modifiés depuis le commit validé :"; echo "$autres"; exit 1; fi
