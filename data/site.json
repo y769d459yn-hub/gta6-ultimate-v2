@@ -2212,6 +2212,16 @@
    },
    {
     "q": [
+     "yellow loot box",
+     "yellow loot boxes",
+     "loot box jaune",
+     "loot boxes jaunes"
+    ],
+    "cat": "collection",
+    "sc": "caisses"
+   },
+   {
+    "q": [
      "paquet cache",
      "paquets caches",
      "hidden package"

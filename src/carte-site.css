@@ -63,3 +63,12 @@ html:not([data-appli]){--l4-haut:calc(var(--top-h,60px) + 8px)}
 @media (max-width:739px) and (orientation:landscape) and (max-height:520px){
   html:not([data-appli]):not(.lg-explore) body.acs-on:not(.l4-on):not(:has(.acs.acs-r)) .atp .atp-top:has(#atp-q:placeholder-shown):not(:has(#atp-q:focus)) .l4-chip--f{position:relative;left:auto}
 }
+/* intégration 1-9 (02/01) : téléphone en paysage (≤ 520 px de haut), site. Dans la fenêtre de résultats et de filtres (172 px de haut
+   à 568 × 320, entre la barre du site et la barre d'onglets), l'en-tête figé de 93 px recouvrait les résultats : aucun n'était visible ni
+   touchable (défaut déjà présent avant les lots 7-9). Même emplacement et même largeur qu'avant (barre de recherche et onglets dégagés) :
+   en-tête compact qui défile avec la liste. */
+@media (orientation:landscape) and (max-height:520px) and (max-width:899px){
+  html:not([data-appli]) .l4-h{position:static;padding:2px 0 6px}
+  html:not([data-appli]) .l4-h h2{font-size:20px;line-height:1.15}
+  html:not([data-appli]) .l4-s{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}

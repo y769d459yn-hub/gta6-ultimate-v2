@@ -940,3 +940,7 @@ kbd{display:inline-block;min-width:28px;padding:2px 8px;border-radius:8px;backgr
 .csheet-p .btn-s{background:none;border:0}
 .csheet-p [aria-disabled=true]{opacity:.5}
 html.csheet-on,html.csheet-on body{overflow:hidden}
+
+/* intégration 1-9 (02/01, rotation) : sous 900 px, la liste de la disposition liste + fiche n'est jamais empilée au-dessus de la fiche
+   (le temps que la fiche soit redessinée pour l'écran portrait) */
+@media (max-width:899.98px){.md{display:block}.md>.liste{display:none}}
